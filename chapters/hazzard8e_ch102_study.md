@@ -140,7 +140,7 @@ An ABI above 0.90 does not exclude arterial disease: repeat it after treadmill e
 
 Lumbar spinal stenosis (LSS) narrows the central canal, the lateral recesses or the foramina and presses on the thecal sac and the roots, most often from **osteoarthritis of the spine** (spondylosis). This acquired form typically appears from 50. The congenital form, with short pedicles, is less common and appears in the 30s to 50s.
 
-Paget disease of a vertebra may also cause it. Rheumatoid arthritis harms the neck, and ankylosing spondylitis eases with exercise: in the exam both were wrong choices for the cause (2022).
+Paget disease of a vertebra may also cause it. Rheumatoid arthritis harms the neck, and ankylosing spondylitis eases with exercise.
 
 The usual level is L4–L5, then L3–L4 and L5–S1.
 

@@ -142,7 +142,7 @@ Some emerging countries largely import trained specialists. The "other" category
 | Qualification dimension (<a href="?chapter=13#book-figure-13-2">Figure 13-2</a>) | Share of 63 countries | Key details |
 | --- | --- | --- |
 | Certified training required (panel A) | ~87% yes (55/63); ~13% no (8/63) | Nearly 90% require defined certified training |
-| Training routes, multi-select (panel B) | Other ~52%;<br>combined IM or FM ~30%;<br>2 years post-IM/FM ~25%;<br>1 year ~8–9%;<br>none ~5% | Other includes transitioning programs, tracks exceeding 2 years, or 18 months after IM |
+| Training routes, multi-select (panel B) | Other ~52%; combined IM or FM ~30% | 2 years post-IM/FM ~25%; 1 year ~8–9%; none ~5% |
 | Standardized exam required (panel C) | ~62% yes; ~38% no | Supervised training does not guarantee an exam |
 
 <a href="?chapter=13#book-table-13-1">Table 13-1</a> summarizes national workforce and training entries. Readers should not equate columns directly across countries. Single multisite programs can hold hundreds of trainees. Some cells also report total trainees rather than annual graduates.
@@ -216,11 +216,8 @@ Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a
 | Inpatient: trauma | ~31% | — |
 | Inpatient: none reported | ~3% to 4% | — |
 | Outpatient: general geriatrics | ~87% | Most common clinic (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel A) |
-| Outpatient: dementia | ~69% | — |
-| Outpatient: falls | ~55% | Falls clinics include balance and mobility |
-| Outpatient: incontinence | ~29% | — |
-| Outpatient: other specialized | ~28% | Frailty, polypharmacy, oncogeriatrics, geropsychiatry, osteoporosis, preoperation, movement disorders, day hospitals |
-| Outpatient: none reported | ~5% | — |
+| Outpatient: dementia / falls / incontinence | ~69% / ~55% / ~29% | Falls clinics include balance and mobility |
+| Outpatient: other specialized / none | ~28% / ~5% | Frailty, polypharmacy, oncogeriatrics, geropsychiatry, osteoporosis, preoperation, movement disorders, day hospitals |
 
 Syndrome-specific outpatient clinics concentrate expertise while primary care continues broader management. General geriatrics is the most common outpatient service, alongside dementia, falls/balance/mobility, incontinence, and other specialized clinics [p. 186].
 

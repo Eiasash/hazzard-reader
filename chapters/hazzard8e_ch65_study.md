@@ -220,9 +220,7 @@ Daily maximum above age 60: citalopram **20 mg**, escitalopram **10 mg**, sertra
 
 **Serotonin syndrome or neuroleptic malignant syndrome**
 
-Any serotonergic antidepressant can cause **serotonin syndrome**, more often with a second serotonergic drug. It is fast and shaky, with clonus. Neuroleptic malignant syndrome is slow, with rigidity, fever and high CPK.
-
-**Exam:** which side effect matters when a woman of 82 starts an antidepressant: delirium from paroxetine and serotonin syndrome from citalopram were both accepted. Not accepted: a long QT from venlafaxine, or orthostatic hypotension from bupropion.
+Any serotonergic antidepressant can cause **serotonin syndrome**, more often with a second serotonergic drug. It is fast and shaky, with clonus. Neuroleptic malignant syndrome is slow, with rigidity, fever and high CPK. **Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
 
 **When he starts a drug**
 

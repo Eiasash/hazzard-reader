@@ -124,8 +124,6 @@ Older adults achieve better surgical outcomes within geriatric-focused health sy
 - Mentation
 - Mobility
 
-Multicomplexity is implicit in this patient population and not a separate M (<a href="?chapter=29#p400">p. 400</a>).
-
 ## Geriatric co-management and tailored recovery pathways
 
 **Geriatric co-management is associated with shorter length of stay and fewer postoperative complications and deaths in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:

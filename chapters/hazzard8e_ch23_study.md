@@ -121,8 +121,7 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 
 | Screening tool | Older-adult threshold | Key performance and caveats |
 |---|---|---|
-| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking in older adults (≥8 in other adults, AUD) | Past-year screen |
-| AUDIT-Consumption (AUDIT-C, 3-item, 0–12) | ≥3 | The short form of the AUDIT |
+| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking (≥8 adult AUD) | Past-year screen; 3-item AUDIT-Consumption (AUDIT-C, 0–12) uses ≥3 |
 | Michigan Alcohol Screening Test–Geriatric Version (MAST-G; 24 yes/no items) | ≥5 (Short MAST-G [SMAST-G] ≥2) | Tailored to late-life stressors; 95% sensitivity, 78% specificity |
 | Comorbidity Alcohol Risk Evaluation Tool (CARET) | Algorithm-based risk | Integrates quantity, alcohol-worsened conditions, interacting drugs, and driving risk; 91% sensitivity, 68% specificity |
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD;<br>misses binge use and cannot distinguish current from past use;<br>CAGE-AID unvalidated in older adults |

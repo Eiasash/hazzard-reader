@@ -161,7 +161,7 @@ What does not make fever urinary:
 - **A high residual volume** does not reliably predict infection. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Retention</a> is still treated.
 - **Cloudy or smelly urine** is not enough, and may come from mild dehydration, diet or medicines.
 
-**Exam:** asked which sign besides fever makes a urinary infection likely in a nursing-home resident, the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
+**Exam:** the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
 
 ### Warning signs of serious infection
 
@@ -240,7 +240,7 @@ In proven cystitis an antibiotic relieves the symptoms better than placebo or an
 | **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>A good option from a creatinine clearance of **30 mL/min**<span class="study-source-link"> (p. 1709)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Trimethoprim-sulfamethoxazole (TMP-SMX)** | **Bladder, first-line:** 160/800 mg twice a day for **3 days**.<br>**Beyond it:** 160/800 mg twice a day for 7 to 14 days. Without a culture, one injected dose first. |
 | **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>If he needs more than 3 days: another dose every 2 to 3 days.<br>**Beyond it:** never, too little reaches the kidney. |
-| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug.<br>**In an ESBL infection** avoid it, even if susceptible (Maccabi, 2026). |
+| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
 | **Cefpodoxime or cefixime** | **Bladder, second-line**, for 5 to 7 days: cefpodoxime 100 mg twice a day, or cefixime 400 mg a day.<br>**Beyond it:** the book gives no dose. |
 | **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start alone before the culture, 500 mg twice a day for **5 to 7 days**. |
 
@@ -586,10 +586,10 @@ Community systemic antibiotic use in Israel remains high at **781** dispensation
 
 | Israeli surveillance / cohort | Sample & setting | Key resistance & clinical findings |
 |---|---|---|
-| **Blood infection with *E. coli***<br>Nationwide Ministry of Health (MoH) *E. coli* bloodstream infection (BSI) (2022) | **11,113** adult BSIs across all Israeli hospitals (median age **76 yr**, **85%** community-onset) | **45%** community-onset vs **65%** hospital-onset multidrug resistance (MDR);<br>30-day case-fatality rate (CFR) **16%** vs **31%**;<br>1-year CFR **47%** MDR vs **28%** non-MDR |
-| **ESBL infection at home: who, and which drug**<br>Maccabi community-onset ESBL symptomatic UTI (SUTI) (2026) | **1,455** matched patients (**331** community-onset ESBL SUTI, Shfella district) | Predictors: hospitalization ≤3 mo, MDRO carriage ≤2 yr, antibiotics ≤3 mo, prior SUTI ≤6 mo. Lowest resistance to **fosfomycin (4.9%)**; worst outcomes with **oral amoxicillin-clavulanate** (avoid even if susceptible) |
-| **After a recent quinolone or penicillin**<br>Maccabi outpatient *E. coli* urine cultures (2025) | **36,351** adults with *E. coli* urine cultures (causal instrumental-variable analysis) | Prior outpatient **quinolone** within 180 d raised ciprofloxacin resistance by **+43.9%** (number needed to harm, **NNH 2.3**); penicillin raised amoxicillin-clavulanate resistance by **+17.8%** (**NNH 5.6**) |
-| **Fosfomycin resistance**<br>Padeh-Poriya urinary Gram-negatives (2019) | **1,503** isolates (mean age **64.6 yr**; **70.4%** community-acquired) | **28.1%** ESBL-positive; **fosfomycin non-susceptibility** higher in age >50 (**30%** vs **17.6%**), hospital-acquired (**34.2%** vs **23.8%**), and ESBL+ (**31.1%** vs **20.9%**) |
+| Nationwide Ministry of Health (MoH) *E. coli* bloodstream infection (BSI) (PMID:34922002, 2022) | **11,113** adult BSIs across all Israeli hospitals (median age **76 yr**, **85%** community-onset) | **45%** community-onset vs **65%** hospital-onset multidrug resistance (MDR);<br>30-day case-fatality rate (CFR) **16%** vs **31%**;<br>1-year CFR **47%** MDR vs **28%** non-MDR |
+| Maccabi community-onset ESBL symptomatic UTI (SUTI) (PMID:41522261, 2026) | **1,455** matched patients (**331** community-onset ESBL SUTI, Shfella district) | Predictors: hospitalization ≤3 mo, MDRO carriage ≤2 yr, antibiotics ≤3 mo, prior SUTI ≤6 mo. Lowest resistance to **fosfomycin (4.9%)**; worst outcomes with **oral amoxicillin-clavulanate** (avoid even if susceptible) |
+| Maccabi outpatient *E. coli* urine cultures (PMID:39870626, 2025) | **36,351** adults with *E. coli* urine cultures (causal instrumental-variable analysis) | Prior outpatient **quinolone** within 180 d raised ciprofloxacin resistance by **+43.9%** (number needed to harm, **NNH 2.3**); penicillin raised amoxicillin-clavulanate resistance by **+17.8%** (**NNH 5.6**) |
+| Padeh-Poriya urinary Gram-negatives (PMID:30724694, 2019) | **1,503** isolates (mean age **64.6 yr**; **70.4%** community-acquired) | **28.1%** ESBL-positive; **fosfomycin non-susceptibility** higher in age >50 (**30%** vs **17.6%**), hospital-acquired (**34.2%** vs **23.8%**), and ESBL+ (**31.1%** vs **20.9%**) |
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr39-2014/he/files_circulars_mr_mr39_2014.pdf">משרד הבריאות, חוזר מינהל רפואה 39/2014 (16.11.2014), סעיפים 2.2–2.7, 3.2</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 106</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34922002/">Clin Microbiol Infect 2022 (PMID:34922002)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41522261/">Antimicrob Steward Healthc Epidemiol 2026 (PMID:41522261)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39870626/">Nat Commun 2025 (PMID:39870626)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30724694/">Microb Drug Resist 2019 (PMID:30724694)</a></p>
 

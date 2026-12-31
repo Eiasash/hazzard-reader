@@ -205,7 +205,7 @@ For a will, recalling what the person is doing with the estate and expressing so
 
 ## Transient incapacity, surrogates, and research consent
 
-Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Seek an interim solution—an informal surrogate, durable POA for health affairs, or temporary guardian (in Israel: a guardian, an activated POA, or a temporary medical decision-maker, see the table of Israeli legal mechanisms)—while clarifying the prognosis for decisional capacity. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
+Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Seek an interim solution—an informal surrogate, durable POA for health affairs, or temporary guardian—while clarifying the prognosis for decisional capacity. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
 
 Surrogates apply **substituted judgment** first, deciding as the patient would from prior wishes and long-held beliefs. When prior preferences cannot be established, surrogates use objective best interests. Because impairment lies on a continuum, patients unable to give full consent should still express assent. Assent reflects present willingness to cooperate, pleasure, or pain.
 
@@ -214,7 +214,7 @@ Combining surrogate informed consent with patient assent defines the assent-cons
 **Workflow — surrogate decision-making and assent-consent pathway (p. 153–155)**
 
 ```flow
-The patient lacks capacity for this task. It may be passing, as in delirium or after a recent stroke -> Put off a decision that is not urgent, when this is safe. For urgent care, turn to a durable POA, an informal surrogate or a temporary guardian (in Israel: a guardian, an activated POA, or a temporary medical decision-maker, see the table of Israeli legal mechanisms)
+The patient lacks capacity for this task. It may be passing, as in delirium or after a recent stroke -> Put off a decision that is not urgent, when this is safe. For urgent care, turn to a durable POA, an informal surrogate or a temporary guardian
 Are the patient's earlier wishes and beliefs known?
 yes: Decide as the patient would have decided (substituted judgment)
 no: While things are unclear and acute, protect life and function. Otherwise decide by best interests
@@ -249,21 +249,14 @@ Any guardianship order must minimize scope and duration. Courts must respect adv
 | :--- | :--- | :--- |
 | Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
 | Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity, who gets the explanation without the proxy in the room;<br>full POA signed before a trained lawyer;<br>medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives) |
-| Enduring POA: when it is valid | deposit with Administrator General is a precondition for entry into force (§32יז(א));<br>an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)) | routine approval ~3 business days;<br>inactive reminder every 3 years;<br>barred under Dying Patient Act: it does not give the proxy power there, that needs its own document;<br>2024 Amendment 21 sets 60-day review for restricted property/fees;<br>2026 Amendment 24 affirms payment-account authority |
-| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection);<br>specialist documents urgency and incapacity → social worker verifies the papers and the consent → hospital director (or health plan district physician) signs;<br>valid 6 months with re-verification before care and discharge;<br>24-hour stay on court notice (if someone gives notice of going to court, the approval is suspended for 24 hours);<br>expires immediately on guardianship filing or POA activation |
+| Enduring POA: when it is valid | deposit with Administrator General is a precondition for entry into force (§32יז(א));<br>an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב));<br>routine approval ~3 business days;<br>inactive reminder every 3 years;<br>2024 Amendment 21 sets 60-day review for restricted property/fees;<br>2026 Amendment 24 affirms payment-account authority;<br>barred under Dying Patient Act |
+| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection);<br>specialist → social worker → hospital director (or health plan district physician);<br>valid 6 months with re-verification before care and discharge;<br>24-hour stay on court notice;<br>expires immediately on guardianship filing or POA activation |
 
 ## When the power of attorney comes into force
 
 An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration, with a specialist opinion unless the POA sets another test, never sole proxy discretion. The patient resumes deciding if capacity returns.
 
-Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards:
-
-- The treating physicians judge that the patient cannot give informed consent.
-- The treatment fits the patient's wishes in the POA.
-- The proxy shows the POA and commits to seek its confirmation as soon as possible. All joint proxies (when several were appointed together) must consent and commit in writing to seek confirmation.
-- A copy and the commitment are kept in the record.
-
-Clinicians must attach formal approval within 5 days or document any delay.
+Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards. All joint proxies must commit in writing to seek confirmation. Clinicians must attach formal approval within 5 days or document any delay.
 
 ## What a decision supporter may and may not do
 

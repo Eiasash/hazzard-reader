@@ -287,8 +287,6 @@ Screening stops only when **all three criteria** are met. Confirm every item bef
 - Low risk status
 - Adequate negative prior screening
 
-Key Clinical Point 2 and text use age 65 or older for stopping cervical screening, whereas Table 36-4 states older than 65 (<a href="?chapter=36#p527">pp. 527</a>, <a href="?chapter=36#p537">537</a>).
-
 Adequate negative screening means 3 consecutive negative cytologies or 2 negative HPV cotests within 10 years. The latest test must be within 5 years. Women lacking adequate prior screening continue until criteria are met; the Israeli health basket covers screening at ages 25 to 65, and one test from 65 on if none was done in the past 10 years<span class="study-source-link"> (National Health Insurance Law, 2026; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>.
 
 ### Cervical screening: exceptions, and after hysterectomy

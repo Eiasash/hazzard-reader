@@ -162,18 +162,6 @@ Real-world value-based models combine risk sharing, coordination, and quality me
 - What time period and services are covered?
 - How are differences from the spending benchmark settled?
 
-**Geriatric payment model archetypes and key evidence**
-
-| Model archetype | Risk & payment design | Key evidence summary |
-| --- | --- | --- |
-| Full capitation (general) | Risk-adjusted per-capita budget | May reduce admissions and postacute use; worse end-of-life ratings, higher complex-patient disenrollment, ambiguous savings. |
-| Frail-elder capitation | Risk-adjusted budget + team care | Possible drops in hospitalizations and higher hospice use; more long-term data needed. |
-| Hospice | Comfort-focused end-of-life benefit, paid per day (partial capitation) | Often associated with lower end-of-life spending; complements non-hospice palliative care. |
-| Patient-centered medical home (PCMH) | Fee-for-service + monthly fee + upside bonus | Modest cancer screening gains and fewer emergency visits; ambiguous savings. |
-| Accountable care organization (ACO) | Fee-for-service + one- or two-sided shared savings | Associated with modest savings, minimal quality change, large drop in postacute care; physician ACOs outperform hospital ACOs. |
-| Bundled payment | Diagnosis-related group (DRG) payment + ~90-day postdischarge lump sum | Clear savings in joint replacement without quality loss; mixed evidence in other conditions. |
-| Institutional pay-for-performance | Fee-for-service + two-sided metric bonuses/penalties | Lower hospital readmissions; risks penalizing safety-net hospitals, mixed mortality signal. |
-
 ### Comprehensive capitation and palliative care models
 
 **Full-capitation plans and integrated frail-elder models** receive a risk-adjusted per-person budget covering defined health needs. Freed from visit-based billing, these plans help nursing-home-eligible older adults stay safely in the community by funding:

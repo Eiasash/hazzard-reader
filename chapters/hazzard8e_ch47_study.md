@@ -194,7 +194,7 @@ Start with supervised **pelvic floor (Kegel) exercises** for at least 3 months<s
 - Biofeedback helps a patient who bears down instead of squeezing.
 - Vaginal or rectal **electrical stimulation** helps a patient who cannot find the muscles at all.
 
-**Exam:** for a woman who leaks with a cough or a sneeze, these exercises were credited, and bladder enlargement was a wrong choice.
+- **Exam:** bladder enlargement was a wrong choice.
 
 After prostatectomy, leakage often resolves in the first year. Until it is clear that it will not, give exercises and avoid more surgery. Newer guidance allows surgery for bothersome leakage from 6 months if conservative treatment fails<span class="study-source-link"> (AUA/GURS/SUFU, 2024)</span>.
 
@@ -302,7 +302,7 @@ Obstructive symptoms, such as a weak stream, often respond to surgery better tha
 
 An involuntary contraction empties **less than a third** of the bladder (detrusor hyperactivity with impaired contractility, DHIC).
 
-Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#urodynamic-tests-before-prostate-surgery">consider urodynamics</a> to find it. **Exam:** asked when to look for this bladder, a man with a neurologic disease before prostate surgery was credited, not a woman before alpha blockers. Avoid the nonselective ones in a woman with any leakage.
+Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#urodynamic-tests-before-prostate-surgery">consider urodynamics</a> to find it. **Exam:** not before alpha blockers in a woman.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701</a>, <a href="?chapter=47#p703">703</a>, <a href="?chapter=47#p709">709</a>, <a href="?chapter=47#p713">713–715</a>, <a href="?chapter=38#p562">Ch. 38 p. 562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>; European Association of Urology, male lower urinary tract symptoms, 2026; NICE guideline CG97 (lower urinary tract symptoms in men), 2010; AGS Beers Criteria, 2023; European Medicines Agency finasteride and dutasteride review, 2025; Cialis (tadalafil) label (FDA), 2026; <a href="?chapter=38#p567">Ch. 38 p. 567</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c5345b7ff1fe72dfb2afcbb8,mcq-e2d127b4b2b341b7154a9425,mcq-f29bfd95e2f83369c82a4b34,mcq-01cdc59c55369cf2a42ea5c5,mcq-3452f8f6cfd764cc9e8162f6">Asked 5x · 2024, 2022</a></p>

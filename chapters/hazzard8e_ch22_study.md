@@ -74,7 +74,7 @@ In a **prescribing cascade** the side effect of a drug is mistaken for a new dis
 
 Stopping, lowering or switching the first drug is not a cascade. Neither are levodopa and furosemide together: each ends a cascade of its own, after risperidone and after amlodipine.
 
-**Exam:** asked for a prescribing cascade, donepezil, then urge incontinence, then fesoterodine was the answer; an NSAID (etodolac), then gout, then allopurinol was credited too, but only on appeal (2022): the usual drug behind gout is hydrochlorothiazide, as in the table.
+**Exam:** an NSAID (etodolac), then gout, then allopurinol was credited too, on appeal (2022).
 
 **What to do instead**
 
@@ -168,11 +168,7 @@ The risk with hydralazine is highest above **200 mg/day**, and also after more t
 
 ## Drugs that act on the brain: which goes first
 
-The **benzodiazepine** goes first.
-
-**Exam:** asked which to lower or stop first by the Beers list, venlafaxine, mirtazapine, quetiapine or clonazepam: The **benzodiazepine** goes first, even when the patient is alert (2026).
-
-The Beers list avoids all benzodiazepines: older people are more sensitive, and benzodiazepines bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
+**Exam:** The **benzodiazepine** goes first, even when the patient is alert (2026). The Beers list avoids all benzodiazepines: older people are more sensitive, and benzodiazepines bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
 
 The others go first only with a reason:
 

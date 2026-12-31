@@ -156,7 +156,7 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 
 
 **Drugs that do not go well with it**
 
-- **Clopidogrel:** no omeprazole and no esomeprazole, they block its activation. Pantoprazole is not forbidden, but its safety is not proven. Taking them 12 hours apart does not help<span class="study-source-link"> (clopidogrel label)</span>.
+- **Clopidogrel:** no omeprazole and no esomeprazole, they block its activation. Taking omeprazole 12 hours apart does not help<span class="study-source-link"> (clopidogrel label)</span>. Pantoprazole can be given: it has no important effect on clopidogrel<span class="study-source-link"> (pantoprazole label, 2026)</span>. Hazzard is more careful: not forbidden, but its safety is not proven<span class="study-source-link"> (Hazzard p. 1324)</span>.
 - **High-dose methotrexate:** its level can stay high. Think of a short pause of the PPI, but ask first why he takes it<span class="study-source-link"> (pantoprazole label)</span>.
 - **Diazepam and phenytoin:** the body clears them more slowly beside omeprazole. Warfarin and digoxin interact too.
 - **Ketoconazole and atazanavir:** half of the uptake or more is lost. Other drugs for HIV and hepatitis C interact too.

@@ -87,8 +87,6 @@ yes: Tell the patient if the agent's authority starts now, and decide as the pat
 no: First try mediation or an ethics consultation, and ask a court for a guardian only as a last resort
 ```
 
-קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
-
 **Israeli surrogate decision-making instruments and activation rules**
 
 | Israeli instrument | Scope and signing | Activation and limits |

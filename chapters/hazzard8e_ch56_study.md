@@ -367,7 +367,7 @@ Always interpret biomarkers alongside cognitive performance, everyday independen
 
 ```flow
 Prioritize longitudinal trajectories of CSF biomarkers, MRI, and cognitive scores over single static snapshots (p. 849)
-Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849), except a plasma test with sensitivity and specificity of at least 90%: it can replace amyloid PET or cerebrospinal fluid
+Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849)
 Is only CSF Aβ42 low, with no Aβ42/Aβ40 ratio?
 yes: Interpret cautiously because low CSF Aβ42 also occurs in frontotemporal and Lewy body dementias (p. 850)
 no: Use the CSF Aβ42/Aβ40 ratio, whose mean sensitivity and specificity are 85% to 90%. Combine it with phospho-tau for specificity for AD, even in prodromal stages

@@ -254,7 +254,7 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 
 | Clinical domain | Immediate clinician notification trigger (any one met) |
 |---|---|
-| **Temperature** (to call the clinician) | Above 38.1 °C |
+| **Temperature** | Above 38.1 °C |
 | **Apical heart rate** | Above 100/min or below 50/min |
 | **Respiratory rate** | Above 28/min or below 10/min |
 | **Systolic BP** | Below 90 mm Hg or above 200 mm Hg |
@@ -347,8 +347,6 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 
 ## Hospital to facility in Israel: who decides the status
 
-MoH "Code": nursing or cognitively frail care paid by the Ministry of Health (3rd Schedule; District Health Bureau approval, budget quota, means-tested copayment).
-
 Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
 
 **Who may decide the patient's status**
@@ -394,7 +392,7 @@ A 36-bed Complex Nursing ward must meet strict licensing and staffing standards.
 
 **Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
 
-Six binding criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
+Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
 
 - Home or social barriers, such as living alone
 - Prolonged medical-nursing supervision

@@ -76,7 +76,7 @@ Over 90% of sporadic and hereditary BCCs harbor uncontrolled Hedgehog (Hh) pathw
 
 | Subtype | Typical appearance and site | Key clinical behavior |
 | --- | --- | --- |
-| Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck | Can ulcerate centrally; pigment can be seen in all subtypes, and of them this one most commonly shows pigment |
+| Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck | Can ulcerate centrally; most commonly shows pigment |
 | Superficial (second most common) | Ill-defined pink-to-red scaly plaque, sometimes with thread-like translucent border and central clearing, mainly on trunk | Wide subclinical spread; mimics eczema or psoriasis (biopsy persistent rashes) |
 | Morpheaform (infiltrating, sclerosing) | Flat, firm pale white-to-yellow "scar-like" plaque with indistinct borders and ulceration | Its projections may reach more than 1 cm beyond the visible borders. It recurs more often. |
 

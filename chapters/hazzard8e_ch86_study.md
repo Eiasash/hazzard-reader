@@ -196,7 +196,7 @@ Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific,
 
 **Primary sclerosing cholangitis (PSC)** inflames and scars medium- and large-sized bile ducts. Up to 70% of large-duct PSC patients have inflammatory bowel disease (IBD), usually ulcerative colitis. Conversely, 10% of colonic IBD patients develop PSC.
 
-Exclude secondary biliary sclerosis. Variants of PSC are immunoglobulin G4 (IgG4) cholangiopathy, AIH cross-over syndromes, and small-duct PSC. Small-duct PSC lacks IBD and resembles antimitochondrial antibody (AMA)-negative PBC.
+Exclude secondary biliary sclerosis and immunoglobulin G4 (IgG4) cholangiopathy, which looks like PSC but answers to steroids<span class="study-source-link"> (Harrison 22e, pp. 326, 2737)</span>; AIH cross-over syndromes and small-duct PSC are variants of PSC. Small-duct PSC lacks IBD and resembles antimitochondrial antibody (AMA)-negative PBC.
 
 PSC typically begins in younger persons, but it occurs in old age. Older patients present with pruritus, high alkaline phosphatase, and later hyperbilirubinemia, while autoantibodies offer little diagnostic utility. **Magnetic resonance cholangiopancreatography (MRCP)** provides initial diagnosis, with endoscopic retrograde cholangiopancreatography (ERCP) enabling both diagnosis and therapy. Liver biopsy showing peribiliary "onion skinning" is often nonspecific and rarely needed.
 
@@ -492,14 +492,12 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 **Israel's National Program for Hepatitis C Elimination (launched 2021).** Israel's Ministry of Health launched a nationwide HCV elimination program in **2021** in collaboration with all four health maintenance organizations (HMOs), combining targeted screening of defined high-risk cohorts, **reflex HCV RNA polymerase chain reaction (PCR)** testing on positive serology, simplified workup, a national registry, and **universal Healthcare Basket coverage for direct-acting antivirals (DAAs)** (with estimated general-population HCV seroprevalence ~**1.96%**) ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
 - **Historical linkage gap now addressed by reflex testing:** Prior to the national program, a Maccabi cohort (2009–2020; 2,809 newly anti-HCV-positive adults) showed **94.4%** eventually underwent PCR (**50.4%** viremic), but with a median **3.9-year** delay from positive antibody to PCR — illustrating why reflex PCR and Quality Indicators in Community Healthcare (QICH) tracking of antiviral treatment among HCV RNA–positive insureds (QICH 2025, slide 5) are clinically crucial ([Adv Ther, 2025](https://pubmed.ncbi.nlm.nih.gov/39912989/)).
 
-**Hepatitis C program in Israel: results through May 2023**
-
 | Israel HCV Elimination Program metric (through May 2023) | Value (Emerg Infect Dis 2024) |
 |---|---|
 | Identified at-risk population / serologically screened | **865,382** / **555,083 (64.3%)** |
 | Anti-HCV positivity among screened | **24,361 (4.4%)** |
-| Viremic among tested seropositives / treated with DAAs | **13,379** of 20,928 (**63.9%**) / **10,711** (**80%**) |
-| Sustained virologic response (SVR) among tested | **4,618 of 4,786 (96.5%)** (estimated direct program cost **₪14,426** per cured patient) |
+| Viremic among tested seropositives / treated with DAAs | **63.9%** / **80%** |
+| Sustained virologic response (SVR) among tested | **96.5%** (direct cost **₪14,426**/cured) |
 
 <p class="section-sources">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/39320161/">Emerg Infect Dis 2024 (PMID:39320161, PMC11431911)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39912989/">Adv Ther 2025 (PMID:39912989)</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH 2025 indicator framework (Nov 2026), slide 5</a></p>
 

@@ -266,7 +266,7 @@ If you suspect bacteremia, **start broad** while cultures are pending, against g
 | **Streptococci, or staphylococci sensitive to methicillin** | By mouth: cephalexin, cefadroxil, dicloxacillin or clindamycin |
 | **MRSA** | By mouth: clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin together with doxycycline.<br>Vancomycin may be needed. |
 | **Anaerobes** | Metronidazole, a carbapenem or a β-lactamase inhibitor |
-| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above.<br>**Exam:** for fever, redness and more drainage from a stage 4 injury, cefazolin alone was wrong (too narrow). Broad cover was right, and also for cellulitis without fever. |
+| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above. |
 
 **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
 

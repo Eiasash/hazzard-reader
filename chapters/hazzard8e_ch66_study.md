@@ -230,8 +230,6 @@ In normal grief, self-worth is often preserved, and a longing to be reunited wit
 - Anhedonia
 - Active suicidal ideation
 
-Well-defined or active suicidal thoughts always require a suicide-risk assessment and prompt treatment.
-
 **Normal, complicated, and prolonged grief syndromes compared**
 
 | Grief syndrome | Key clinical distinction | Burden / Diagnostic threshold |

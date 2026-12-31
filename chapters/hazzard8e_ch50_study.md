@@ -197,7 +197,7 @@ The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: 
 
 | Test | Protocol and meaningful change | Clinical cutoffs |
 | --- | --- | --- |
-| Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 (small) / 1.0 (substantial) | `<10` predicts disability risk |
+| Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 / 1.0 | `<10` predicts disability risk |
 | Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal.<br>Under 1.0 means risk of disability and death.<br>Under 0.6 is slow, and under 0.4 very slow. |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
 | Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |

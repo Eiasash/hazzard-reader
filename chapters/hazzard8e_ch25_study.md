@@ -54,8 +54,6 @@ Chronic disease self-management fits within a three-tier prevention spectrum. Ea
 | **Secondary prevention** | Targets chronic disease risk factors, such as smoking cessation, weight loss to prevent diabetes, or treating hypertension |
 | **Tertiary prevention** | Relieves symptoms and prevents complications of established chronic disease; the main domain of chronic disease self-management |
 
-Hazzard calls this "a common interpretation", and says that the link of the framework to chronic conditions "can sometimes be interpreted in different ways". Treatment after stents or bypass, called secondary cardiac prevention in the Israeli table of this page, falls here under tertiary prevention.
-
 Self-management support for substance use in older adults is taught separately in Chapter 23.
 
 <p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard p. 345–347</a></p>
@@ -352,7 +350,7 @@ Team-based primary care or geriatrics (with a nurse, social worker, or care mana
 
 1. Identify specific outcome goals and what Mr. T is willing and able to do with his wife.
 2. Link him to community resources supporting those goals, such as physical therapy, fall prevention, and faith-based activities.
-3. Apply age- and health-status-appropriate targets for HbA1c, blood pressure, and diabetes care. The HbA1c goals by health status stand in the chapter <a href="?chapter=99s&amp;focus=full">Diabetes Mellitus</a>. The Israeli quality measure counts HbA1c up to 8% as controlled at age 75–84.
+3. Apply age- and health-status-appropriate targets for HbA1c, blood pressure, and diabetes care.
 4. Coordinate, simplify, and de-intensify medications and self-management tasks across clinicians. At his age avoid sulfonylureas, above all long-acting ones such as glyburide, because of hypoglycemia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Cut back insulin too where possible, and simplify a complex regimen<span class="study-source-link"> (ADA, 2027)</span>.
 5. Shift eligible visits to telehealth, keeping in-person ophthalmology while running joint telehealth visits with two or three specialists.
 6. Use mobile or tablet apps, the EHR patient portal, or physiological monitoring for between-visit communication.

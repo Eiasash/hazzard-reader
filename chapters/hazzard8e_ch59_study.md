@@ -186,7 +186,7 @@ In a patient with known Alzheimer disease, an acute episode of confusion may mea
 
 In Alzheimer disease, amyloid beta 42 **falls** in the cerebrospinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
-**Exam:** one question, on what further tests would show in a man with a gradual loss of memory, credited two choices. Chronic ischemic changes on MRI were one, and are right in a man with chronic hypertension. A rise of both amyloid beta and tau was the other, and is wrong, because amyloid beta 42 falls.
+**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
 
 By each definition, the diagnosis needs:
 

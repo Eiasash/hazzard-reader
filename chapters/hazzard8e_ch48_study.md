@@ -202,8 +202,8 @@ A victim with capacity who stays home should hear that family violence tends to 
 ```flow
 The safety of the victim comes first
 Is there an acute threat of violence, or immediate danger?
-yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D) when there is a reasonable ground to think that a responsible person has mistreated a helpless person. In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
-no: Create safety plan, report under Israeli Penal Law 368D when there is a reasonable ground to think that a responsible person has mistreated a helpless person, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725). In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
+yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
+no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
 Does the victim have the capacity to decide?
 yes: Explain that violence in the family gets worse, go over the safety plan for before, during and after an attack, and stay available even if the patient refuses services
 no: Document the incapacity objectively for the guardianship, and help to prevent that the suspect becomes the guardian

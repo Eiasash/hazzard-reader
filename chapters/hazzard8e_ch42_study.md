@@ -134,7 +134,7 @@ In dementia, mild is generally 5, moderate 6 (personal care with prompting) and 
 | **What counts** | Not disease, disability or cognition. | Diseases, symptoms, signs, laboratory abnormalities, daily activities and cognition, with **equal weight**: how many, not which. |
 | **What you need** | A grip meter and timed walk, not by telephone. | Many variables, unwieldy in the clinic. Shorter versions can come from the record. |
 
-<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>**Exam:** the right statement before a transcatheter aortic valve (TAVI): The **Frailty Index** can be scored after a comprehensive geriatric assessment. Wrong were: Fried by telephone, the Clinical Frailty Scale from the medical record, and FRAIL only with a physical examination.
+<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>**Exam:** the right statement before a transcatheter aortic valve (TAVI): The **Frailty Index** can be scored after a comprehensive geriatric assessment.
 
 The Frailty Index is higher in women and predicts dementia and death. It has a **universal ceiling** of about **0.7**.
 

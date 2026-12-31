@@ -102,8 +102,6 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 - **FIM:** 18 items with 1 to 7 points each, so 126 is the best result.
 - **Timed Up and Go:** he gets up from a chair, walks 3 m, turns, walks back and sits down, by the clock.
 
-**Exam:** the pair that matched was the SPPB with sarcopenia. The wrong pairs were the Barthel index with instrumental tasks (IADL), the FIM with the risk of falls, and the Timed Up and Go with basic tasks (BADL).
-
 The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
 
 **A weak grip is not always sarcopenia.** Think also of arthritis of the hand, low motivation, depression, stroke or another nerve disease, poor balance and poor circulation in the limbs. But it predicts a bad course whatever the cause.
@@ -162,7 +160,7 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 | **Protein** | It supports the exercise. The proof is weaker. |
 | **Leucine, HMB, omega-3 or creatine** | Some evidence. Leucine and HMB were given inside a complete supplement. |
 | **Vitamin D** | Not proved. It may help in severe deficiency, for example below 30 nmol/L (12 ng/mL). Below 50 nmol/L (20 ng/mL) decide by his other needs, such as bone. |
-| **Testosterone** | In men with a low level, below 200 to 300 ng/dL (that equals 6.9 to 10.4 nmol/L): more muscle, but hardly better function. More atrial fibrillation, kidney injury and pulmonary embolism.<br>**The book, and so the exam:** it may raise muscle mass, but function does not seem to improve and side effects occur.<br>**Later trials** found a stronger grip and better function by the patients' own report<span class="study-source-link"> (Harrison 22e, p. 3117)</span>. |
+| **Testosterone** | In men with a low level: more muscle, but hardly better function. More atrial fibrillation, kidney injury and pulmonary embolism. |
 | **Other hormones, pioglitazone, ACE inhibitors** | No. Estrogen with progesterone, DHEA and growth hormone failed. SARMs did not convince. |
 | **Myostatin inhibitors** | Experimental: more muscle, less fat, little gain in function |
 

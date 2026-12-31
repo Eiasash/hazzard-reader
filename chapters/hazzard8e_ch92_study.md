@@ -79,7 +79,7 @@ CT colonography finds 82% to 92% of adenomas of 1 cm or larger.
 
 CT colonography may reveal incidental findings outside the colon, of uncertain significance, that must still be worked up (about 5% to 37%)<span class="study-source-link"> (Harrison 22e, p. 518)</span>.
 
-**Exam:** Which statement on screening is true? The incidental findings on CT colonography were right; “worse than colonoscopy for small lesions” was wrong. Also wrong: “a stool blood test with sigmoidoscopy equals colonoscopy” and “the stool blood test is not proven to prevent deaths”.
+**Exam:** Which statement on screening is true? The incidental findings on CT colonography were right; “worse than colonoscopy for small lesions” was wrong.
 
 Fewer than 5% of adenomatous polyps become cancer, but timely removal can lower the risk of sporadic cancer by 50% to 90%.
 
@@ -392,7 +392,7 @@ Risk factors include human papillomavirus (HPV), receptive anal intercourse, smo
 ## Emergencies during cancer treatment
 
 - **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool. Harrison stops at 16 mg in 24 hours<span class="study-source-link"> (Harrison 22e, p. 576)</span>. The irinotecan label gives no daily limit, but at most 48 hours in a row, because of paralytic ileus<span class="study-source-link"> (irinotecan label, 2022)</span>. If this does not stop it, consider octreotide<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
 - **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
 - **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
 

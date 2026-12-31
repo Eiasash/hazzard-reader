@@ -65,7 +65,7 @@ The typical laboratory signature reflects iron sequestration. Key diagnostic fin
 - Transferrin saturation (TSAT) <20%
 - Normal-to-high ferritin (>100 ng/mL)
 
-**Exam:** a man of 92 with sepsis and deep pressure injuries has low iron and high ferritin. Which anemia is it, and how is it treated? During acute infection, low serum iron and high ferritin reflect inflammatory sequestration rather than empty stores. For example, as in this man, methicillin-resistant *Staphylococcus aureus* (MRSA) sepsis can raise CRP to 158 mg/L. Controlling the underlying infection and inflammation is the primary treatment, not IV iron. Credited: anemia of chronic disease, which gets better only with the infection. Wrong too: erythropoietin for MDS, and no diagnosis without a bone marrow examination.
+During acute infection, low serum iron and high ferritin reflect inflammatory sequestration rather than empty stores. For example, methicillin-resistant *Staphylococcus aureus* (MRSA) sepsis can raise CRP to 158 mg/L. Controlling the underlying infection and inflammation is the primary treatment, not IV iron.
 
 ## Unexplained anemia of the elderly
 
@@ -131,7 +131,9 @@ IV iron is effective when oral iron causes intolerance or fails. First check adh
 
 <span id="ch94s-stable-renal"></span>**Renal EPO-deficiency anemia** is almost always present once eGFR falls below 30 mL/min/1.73 m² (Harrison 22e).
 
-**Exam:** what causes her anemia, and what do you do? Consider a 92-year-old woman hospitalized with pneumonia, native aortic stenosis, and creatinine 1.9 mg/dL. Her LDH (275 U/L), vitamin B12, and folate are normal, with ferritin 648 ng/mL and low iron. These findings indicate renal anemia rather than prosthetic-valve hemolysis. Credited: renal anemia, treated with erythropoietin. Wrong: IV iron for iron deficiency (ferritin 648 ng/mL), haptoglobin for hemolysis on an artificial valve (her valve is her own and LDH is normal), and a bone marrow examination for MDS. Clinically, confirm chronic kidney impairment and resolve acute infection before starting an ESA.
+**Exam:** what causes her anemia, and what do you do? Consider a 92-year-old woman hospitalized with pneumonia, native aortic stenosis, and creatinine 1.9 mg/dL. Her LDH (275 U/L), vitamin B12, and folate are normal, with ferritin 648 ng/mL and low iron.
+
+These findings indicate renal anemia rather than prosthetic-valve hemolysis. Clinically, confirm chronic kidney impairment and resolve acute infection before starting an ESA.
 
 Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete.
 

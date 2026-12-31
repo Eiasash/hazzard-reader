@@ -20,7 +20,7 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 | **Prosthetist / orthotist** | Artificial limbs and orthotics | Braces, ankle-foot orthoses (AFOs), splints, shoe inserts |
 | **Nurse** | Self-care and home factors | Trains families and liaises with community services |
 | **Physician / advanced practice provider (APP)** | Medical complexity | Directs medical management and team care |
-| **Supportive specialists:** Pharmacist, dietician, social worker, psychologist/neuropsychologist, recreation therapist, chaplain | Meds, nutrition, coping, cognition, leisure | — |
+| **Supportive specialists** | Meds, nutrition, coping, cognition, leisure | Pharmacist, dietician, social worker, psychologist/neuropsychologist, recreation therapist, chaplain |
 
 ### Disability models
 

@@ -99,7 +99,7 @@ The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cut
 
 The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.
 
-**A SARC-F of 4 or more** points to sarcopenia. Then treat bone and muscle together: training against resistance, protein 1 to 1.5 g/kg/day (1.0 to 1.2 g/kg for sarcopenia without another disease, up to 1.5 g/kg with one) and creatine (some evidence). More: <a href="?chapter=49s&amp;focus=full">Sarcopenia</a>.
+**A SARC-F of 4 or more** points to sarcopenia. Then treat bone and muscle together: training against resistance, protein 1 to 1.5 g/kg/day and creatine. More: <a href="?chapter=49s&amp;focus=full">Sarcopenia</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p768">Hazzard pp. 768–772</a>; <a href="?chapter=51#book-table-51-4">Table 51-4</a>; <a href="?chapter=51#book-figure-51-7">Fig. 51-7</a>; Harrison 22e, pp. 3292, 3297; Osteoporosis Clinician's Guide, 2022; UK National Osteoporosis Guideline Group, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f61f4503b91e103bbd6d96d0">Asked 1x · 2022</a></p>
@@ -277,8 +277,6 @@ In all others judge the risk first, with FRAX and a scan.
 ## Osteoporosis in the nursing home
 
 **Every resident is at high risk**, also the one who does not walk. Give all of them at least 800 units of vitamin D and 1,200 mg/day of calcium. Measure 25(OH)D first, because a frail resident may need much more.
-
-First ask what she can still do and how long she may live. But a hip fracture takes both: it takes away function and shortens life, so frailty alone is no reason to leave her untreated.
 
 **With a fracture or risk factors add a bisphosphonate**, best IV. The fractures become fewer after only 6 months. **Denosumab** is as good, when every injection comes on time. Bone builders come only when bones go on breaking.
 

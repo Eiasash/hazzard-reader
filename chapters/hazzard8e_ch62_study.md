@@ -740,7 +740,7 @@ In the first 24 hours, seizures are **more common after a hemorrhagic than after
 
 **Alzheimer disease**, other degenerative brain diseases, brain tumors and trauma also cause seizures in old age.
 
-**Exam:** asked what is true about the causes of seizures in old age, high potassium is a wrong answer. It endangers the heart, and it can cause an ascending paralysis. Credited were more acute seizures after a hemorrhagic stroke, and Alzheimer disease as a risk (2024).
+**Exam:** high potassium is a wrong answer here. It endangers the heart, and it can cause an ascending paralysis. Credited were more acute seizures after a hemorrhagic stroke, and Alzheimer disease as a risk (2024).
 
 Poststroke seizures are more common after a severe, hemorrhagic or cortical stroke, with greater disability and at a younger age. The severity may matter more than type or place.
 

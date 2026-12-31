@@ -275,8 +275,6 @@ B-type natriuretic peptide (BNP) or its fragment NT-proBNP is the single most us
 | NT-proBNP in acute dyspnea:<br>under age 50 above **450**<br>at 50–74 above **900**<br>over age 74 above **1800** | Heart failure is likely<span class="study-source-link"> (ESC, 2026)</span>. |
 | NT-proBNP in an outpatient:<br>125 or more below age 50<br>250 or more at 50–74<br>500 or more from 75 | Heart failure is likely<span class="study-source-link"> (ESC, 2026)</span>. |
 
-In acute dyspnea, between these limits the level does not decide: do echocardiography<span class="study-source-link"> (ESC, 2021)</span>.
-
 Levels **rise with declining renal function**, advancing age (especially in women) and worsening anemia. Atrial fibrillation raises them too<span class="study-source-link"> (ESC, 2026)</span>. As a result, an elevated natriuretic peptide level loses specificity for HF with advancing age.
 
 Levels are generally lower with a higher body mass index (BMI). If the level is low but you still suspect heart failure, as in an obese patient, do echocardiography<span class="study-source-link"> (ESC, 2026)</span>.
@@ -362,7 +360,6 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 | Carvedilol | 3.125 to 6.25 mg twice daily | 25 to 50 mg twice daily |
 | Metoprolol succinate | 12.5 to 25 mg daily | 100 to 200 mg daily |
 | Bisoprolol | 1.25 to 2.5 mg daily | 10 mg daily |
-| Sacubitril/valsartan | 24/26 mg twice daily.<br>From a high dose of an ACE inhibitor or ARB: 49/51 mg twice daily, but 24/26 mg with severe renal or moderate hepatic impairment<span class="study-source-link"> (label, 2026)</span>. | 97/103 mg twice daily<span class="study-source-link"> (label, 2026)</span> |
 | Enalapril | 2.5 to 5 mg twice daily | 10 to 20 mg twice daily |
 | Captopril | 6.25 to 12.5 mg three times daily | 50 mg three times daily |
 | Lisinopril | A low dose: 2.5 to 5 mg daily<span class="study-source-link"> (Harrison 22e, p. 1995)</span> | 20 to 40 mg daily |

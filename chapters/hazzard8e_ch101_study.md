@@ -118,12 +118,6 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **Now, in Israel:** PCV20 at least 2 weeks before the drug, or as soon as possible if missed. Recombinant [zoster vaccine](?chapter=107s&focus=full) from age 18, at least 1 month before<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
-**Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
-
-**Exam:** for the influenza vaccine, going on with methotrexate unchanged was accepted too (2024).
-
-Around the other nonlive ones, the vaccines besides influenza, methotrexate goes on<span class="study-source-link"> (ACR, 2022)</span>.
-
 **On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg<span class="study-source-link"> (ACR, 2022)</span>. In Israel PCV20 is given as soon as possible, on 20 mg or more too, and his doctor may give the zoster vaccine during the treatment<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
 **On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>. Give the COVID-19 vaccine 2 to 4 weeks before the next rituximab (in the book).

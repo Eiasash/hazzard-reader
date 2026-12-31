@@ -151,8 +151,6 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 **After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
-**How to start:** gradually (½ tablet once or twice daily), and raise in ½-tablet increments to at least 1 tablet three times a day (Ham's). The tablet the Sinemet label starts with holds 25 mg carbidopa and 100 mg levodopa.
-
 **Slowness and rigidity of the arms and legs respond best.** Tremor responds in some patients. A soft voice, dysphagia, poor balance and some freezing often do not respond.
 
 **Levodopa beside a dopamine agonist**

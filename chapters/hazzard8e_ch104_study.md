@@ -298,8 +298,7 @@ Start corticosteroids at once in **anyone suspected of GCA**, before the biopsy,
 | Cellulitis after fish or swine | **Erysipelothrix rhusiopathiae**, mainly in fishmongers and bone processors | It is sensitive to penicillin but resistant to vancomycin and sulfonamides. |
 | Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. Not *Pseudomonas*. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything. Kidney injury can precede shock. Seek urgent surgical exploration even if imaging shows no gas. |
 | Gas gangrene | Gas gangrene without a penetrating wound suggests **Clostridium septicum** above all. After a penetrating dirty wound: *Clostridium perfringens*, among others. | Without a wound, look for neutropenia, gastrointestinal cancer, diverticulosis or recent abdominal radiation. |
-| Hand-foot-and-mouth disease | Coxsackievirus A16 | **Exam:** the pair with parapoxvirus was a wrong choice. |
-| Orf | Parapoxvirus causes orf. | It is another disease than hand-foot-and-mouth disease. |
+| Hand-foot-and-mouth disease | Coxsackievirus A16 | Parapoxvirus causes orf. |
 
 **Skin infection: The book's first drug**
 
@@ -429,7 +428,7 @@ Naive T cells become fewer with age, which is linked to weaker vaccine responses
 
 | What is low | What follows |
 |---|---|
-| Vitamin B12 | Antibodies after the pneumococcal polysaccharide vaccine are weaker, in one small study.<br>**Exam:** asked for a mechanism that raises the risk of infection in old age. A lack of vitamin B12 as the reason for a weaker response to the pneumococcal vaccine was credited, like low albumin for vaccines in general. |
+| Vitamin B12 | Antibodies after the pneumococcal polysaccharide vaccine are weaker, in one small study.<br>**Exam:** credited, like low albumin. |
 | Albumin | **Exam:** the response to vaccines starts to fall below 3 g/dL.<br>The book: in outpatients, mild malnutrition (3.0 to 3.5 g/dL) already reduces it.<br>Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which goes with pressure ulcers, pneumonia and higher mortality. |
 | Vitamin D | The lack, not an excess, is linked to infection: tuberculosis, *C. difficile* and SARS-CoV-2. |
 | Interleukin-2 | T cells make less of it with age, not more. Interleukin-6 rises. |

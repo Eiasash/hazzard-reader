@@ -391,8 +391,6 @@ Naldemedine belongs to the same group.
 | Prucalopride | Stimulates 5-HT4 receptors | **Stop at once if mood or behavior changes.**<br>Creatinine clearance below 30 mL/min: 1 mg once daily<span class="study-source-link"> (Motegrity label, 2025)</span>. |
 | Tenapanor | Blocks the sodium-hydrogen exchanger NHE3 | Its effect in older people is unknown. |
 
-Tenapanor was tested in IBS with constipation. For opioid constipation the American guideline makes no recommendation on lubiprostone or prucalopride<span class="study-source-link"> (AGA, 2019)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=87#p1358">Hazzard pp. 1358</a>, <a href="?chapter=87#p1375">1375</a>, <a href="?chapter=87#p1377">1377–1378</a>; Harrison 22e, p. 98; AGA opioid-induced constipation guideline, 2019; Rome Foundation, Rome V criteria, 2026; Movantik label (FDA), 2026; Relistor label (FDA), 2024; Amitiza label (FDA), 2026; Trulance label (FDA), 2024; Motegrity label (FDA), 2025</p>
 
 ## Metoclopramide for a slow gut in diabetes

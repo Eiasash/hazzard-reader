@@ -215,7 +215,7 @@ Studies differ on the time. In another study 75% of residents gained at least on
 |---|---|---|
 | **Katz** | 6 basic actions, yes or no | **6** is independent, 0 fully dependent |
 | **Barthel** | 10 basic actions and mobility | **100** is independent |
-| **FIM** | 18 items, 5 of them cognitive.<br>Each item: **7** complete independence · **6** modified independence (an aid, more time or a safety risk) · **5** supervision or setup · **4** does 75% or more himself · **3** does 50 to 74% · **2** does 25 to 49% · **1** does less than 25% | **126** is best, 18 is worst |
+| **FIM** | 18 items, 5 of them cognitive | **126** is best, 18 is worst |
 | **Lawton** | 8 household tasks: telephone, shopping, food, housekeeping, laundry, transport, medicines, money | **8** is independent |
 | **FAST** | Alzheimer disease by lost actions | stage **1** is normal, 7 is worst |
 | **CDR** | 6 areas of dementia, one of them personal care | **0** is normal, 3 is severe |

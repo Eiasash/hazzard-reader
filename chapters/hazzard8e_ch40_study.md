@@ -112,9 +112,9 @@ How to read the table below (<a href="?chapter=40#book-table-40-3">Table 40-3</a
 
 | Category | Representative Interventions |
 |---|---|
-| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin (alone it did not extend lifespan in the program); senolytics (dasatinib, quercetin, navitoclax, fisetin, others; in later program cohorts fisetin did not extend lifespan) |
+| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
 | Healthspan alone | Flavonoids, resveratrol and sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin) |
-| Lifespan alone | Acarbose, nordihydroguaiaretic acid (NDGA; median lifespan only), protandim, methionine restriction, aspirin (median lifespan only; no benefit at either of two doses in a 2019 program cohort), salicylic acid |
+| Lifespan alone | Acarbose, NDGA (median lifespan only), protandim, methionine restriction, aspirin (median lifespan only), salicylic acid |
 | Emerging candidates | Anti-growth differentiation factor 8 (anti-GDF8), growth differentiation factor 11 (GDF11), anti-activin A, cluster of differentiation 38 (CD38) inhibitors, nicotinamide adenine dinucleotide (NAD) mimetics, humanins, protein aggregation inhibitors |
 
 Sex and replication details change how these results read, both in the program and in the table above:

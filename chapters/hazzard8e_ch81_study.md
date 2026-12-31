@@ -313,7 +313,7 @@ If he cannot show it back, treat him as impaired.
 | Impaired with helper, follows no commands | Any flow | **Nebulizer** |
 | Impaired, nobody helps | No one gives him the medicines | Weigh the risk of wrong use against the benefit |
 
-*Exam trap:* A good flow does not help a patient who cannot follow commands. Asked for the right treatment in COPD with cognitive decline, the paper credited a nebulizer for a patient who follows no commands, has a helper beside him and a low flow (2023). A spacer was a wrong choice for a patient who follows no commands and has no helper. A low flow rules out dry powder.
+*Exam trap:* A good flow does not help a patient who cannot follow commands. A spacer was a wrong choice for a patient who follows no commands and has no helper. A low flow rules out dry powder.
 
 A soft mist needs only a gentle breath, and helps when he cannot press and breathe together. A metered-dose inhaler needs a slow, deep breath, preferably through a spacer.
 

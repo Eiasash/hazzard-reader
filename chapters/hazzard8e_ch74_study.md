@@ -229,7 +229,7 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 - **He also has atrial fibrillation,** after a planned stent, without an infarction: of the anticoagulant with clopidogrel 6 months are enough for most<span class="study-source-link"> (ESC, 2024)</span>.
 - **After a type 2 infarction** treat the cause, and decide on each of these drugs from the table for itself. After a bleed two antiplatelet drugs would do harm.
 
-**Two such drugs together in old age:** add a proton pump inhibitor<span class="study-source-link"> (ESC, 2024)</span>. Beside clopidogrel **not omeprazole or esomeprazole,** which block it. Pantoprazole is not forbidden, but its safety is not proven<span class="study-source-link"> (Hazzard p. 1324)</span>.
+**Two such drugs together in old age:** add a proton pump inhibitor<span class="study-source-link"> (ESC, 2024)</span>. Beside clopidogrel **not omeprazole or esomeprazole,** which block it. Pantoprazole can be given: it has no important effect on clopidogrel<span class="study-source-link"> (pantoprazole label, 2026)</span>. Hazzard is more careful: not forbidden, but its safety is not proven<span class="study-source-link"> (Hazzard p. 1324)</span>.
 
 **Ramipril 10 mg a day** lowered coronary death by 26% in 5 years, and helped more from age 65.
 

@@ -180,7 +180,7 @@ Old people catch influenza no more often than the young. But they are admitted f
 | Patient group | Regimen & window | Dosing & key precautions |
 | :--- | :--- | :--- |
 | **At home, at high risk,** and that is everybody from age 65 | **Nirmatrelvir–ritonavir** by mouth, within 5 days of the first symptom | Look at his kidneys and at his drug list (below). |
-| **High-risk symptomatic outpatient** (alternative) | IV **remdesivir,** within 7 days of the first symptom | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
+| **High-risk symptomatic outpatient** (alternative) | IV **remdesivir** (≤7 days) | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
 | **High-risk outpatient** (last-line) | Oral **molnupiravir** | Reserve only when nirmatrelvir–ritonavir and remdesivir are unavailable or unsuitable |
 | **In hospital, on low-flow oxygen** | **Remdesivir** and low-dose **dexamethasone** | Remdesivir 200 mg on day 1, then 100 mg a day for 4 more days, up to 10 days in all if he does not improve.<br>He needs more and more oxygen, and the inflammatory markers are high: add **baricitinib** or **tocilizumab**. |
 
@@ -250,8 +250,6 @@ It leaves only weak immunity, so he can get it again and again.
 | **Influenza** | Everybody, above all from age 65, and whoever cares for an old person | Every year |
 | **COVID-19** | From age 65, and younger people in risk groups | Once a year, some people twice (below) |
 | **RSV** | From age 60 when he and you decide so. From 18 to 59 at increased risk. | One dose |
-
-**The influenza vaccine is free in the health funds**<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/">Ministry of Health, 29.01.2024</a>)</span>. **Both vaccines can be given on one day,** in the autumn, at different injection sites. The Ministry of Health advises the COVID-19 vaccine from age 65 and for residents of geriatric institutions, old age homes and sheltered housing, whether or not they were vaccinated or ill before. In the season 2026–2027 Israel has Spikevax LP.8.1 and Nuvaxovid XFG<span class="study-source-link"> (<a href="https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf">Ministry of Health, COVID-19 vaccine guide, November 2026, sections 1.1, 2.1–2.2, 3.1–3.3 and 5.1</a>)</span>.
 
 **COVID-19 vaccine twice a year, 6 months apart:**
 

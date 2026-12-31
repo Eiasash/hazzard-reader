@@ -164,7 +164,7 @@ One trial studied women aged 70 and older on tamoxifen<span class="study-source-
 
 ### Competing mortality and decision tools
 
-**Most older women with early breast cancer die of non-breast-cancer causes.** Noncancer illnesses drive most deaths in in situ and localized disease. Breast cancer dominates stage IV mortality. At age 67 and older, 10-year overall survival falls across stages versus ~49% in cancer-free controls. Early stages lie above it, stage II and later below:
+**Most older women with early breast cancer die of non-breast-cancer causes.** Noncancer illnesses drive most deaths in in situ and localized disease. Breast cancer dominates stage IV mortality. At age 67 and older, 10-year overall survival falls across stages versus ~49% in cancer-free controls:
 
 **Ten-year overall survival by breast cancer stage in older adults**
 
@@ -172,7 +172,6 @@ One trial studied women aged 70 and older on tamoxifen<span class="study-source-
 | --- | --- |
 | DCIS | ~67% |
 | Stage I | ~60% |
-| Women without breast cancer | ~49% |
 | Stage II | ~42% |
 | Stage III | ~18% |
 | Stage IV | ~4% (~10% at 5 years) |
@@ -223,7 +222,7 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 
 **Offer adjuvant endocrine therapy regardless of age.** Almost all patients with hormone receptor-positive breast cancer should receive an offer of adjuvant endocrine therapy. Recurrence and mortality reductions match those seen in younger women.
 
-If she has had thrombosis, cerebrovascular disease, osteoporosis or fractures, decide together with her medical team. Letrozole, anastrozole, and exemestane (aromatase inhibitors) cause hot flashes, arthralgia, and bone loss. This bone loss raises concern in patients with falls or osteoporosis. Tamoxifen, a selective estrogen receptor modulator (SERM), carries rare thrombotic and endometrial risks. Coordinate care between oncology and her primary care clinician or geriatrician. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
+If she has had thrombosis, cerebrovascular disease, osteoporosis or fractures, decide together with her medical team. Coordinate care between oncology and her primary care clinician or geriatrician. After chemotherapy for high-risk or node-positive, HER2-negative disease, consider adding a cyclin-dependent kinase 4/6 (CDK4/6) inhibitor: abemaciclib for 2 years or ribociclib for 3 years<span class="study-source-link"> (Harrison 22e, p. 638, 2025)</span>.
 
 **Surgery remains preferred when operable and life expectancy allows.** Primary endocrine therapy suits hormone receptor-positive locally advanced tumors (T3–T4) or patients unfit for anesthesia. It shrinks tumors in 40% to 70% of patients and controls disease for 18 to 24 months.
 

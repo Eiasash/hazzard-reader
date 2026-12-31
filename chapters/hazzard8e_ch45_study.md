@@ -101,8 +101,6 @@ The **rhythm recorded during syncope** is the gold standard for cardiac syncope.
 
 About **10%** of patients who come to the emergency department with syncope have a serious outcome within 7 to 30 days, so investigate high-risk patients early.
 
-**"Consider admission" does not mean a milder finding.** The book calls these patients candidates for hospital admission too. It says that syncope during exertion, while supine or sitting, or with palpitations warrants admission. When an underlying cause is found, such as an acute coronary syndrome or a bleed, treat that cause.
-
 **Who stays in hospital after syncope**
 
 | What you find | Which | What you do |
@@ -234,7 +232,7 @@ It is found in 50% of older adults with unexplained syncope and in 24% to 36% of
 - Advise small, frequent, cold meals, high in protein and fat and low in carbohydrate, without alcohol.
 - Advise walking after the meal, not prolonged sitting.
 
-If this fails, medicines come next: caffeine, octreotide or acarbose<span class="study-source-link"> (Wieling, 2022)</span>. The doses of caffeine and octreotide are in the table above. Acarbose is given as 50 to 150 mg before meals. For octreotide there is a small single-dose study only, so it is not a routine regimen.
+If this fails, medicines come next: caffeine, octreotide or acarbose<span class="study-source-link"> (Wieling, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p675">675</a>; Wieling, Lancet Neurol, 2022; Arnold and Shibao, orthostatic hypotension review, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3">Asked 2x · 2026, 2024</a></p>
@@ -363,7 +361,7 @@ Check orthostatic vitals, near and distant vision, otoscopy, whisper or audiosco
 | **Recurrent vestibulopathy** | Attacks of more than 120 minutes to 2 days without hearing loss | The normal hearing separates it from Ménière disease. |
 | **Vestibular neuritis (neuronitis) or acute labyrinthitis**, after excluding a stroke | Sudden, severe, constant vertigo | Both commonly follow a viral infection.<br>Hearing is spared in neuritis and may be reduced in labyrinthitis. |
 | **Acoustic neuroma** (vestibular schwannoma) | Slowly growing hearing loss in one ear | The loss is greater in the high frequencies.<br>The patient is unsteady and typically has no vertigo.<br>An absent corneal reflex suggests it, especially with tinnitus and cerebellar signs. |
-| **Several senses failing together**, among other causes | Dizziness every day | Several causes often act together: cataract, macular degeneration or glaucoma, a disturbed sense of position, a stroke, cerebellar disease or parkinsonism, labyrinthitis that has not resolved, deconditioning, a medicine. |
+| **Several senses failing together**, among other causes | Dizziness every day | Ménière disease, by contrast, comes in attacks. |
 
 > Current practice (not the book): Exam: Ménière attacks last more than 120 minutes to 2 days. Now: definite disease has attacks of 20 minutes to 12 hours with low- to medium-frequency hearing loss. Probable disease has attacks of 20 minutes to 24 hours with fluctuating ear symptoms. <span class="study-source-link">— Bárány Society, 2015</span>
 

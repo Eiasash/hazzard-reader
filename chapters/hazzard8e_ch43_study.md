@@ -77,7 +77,7 @@ After a fall avoid opioids too, **except for severe acute pain**, such as a fres
 
 Orthostatic hypotension is a sustained fall in blood pressure on standing, of at least **20 mm Hg systolic** or at least **10 mm Hg diastolic**. A systolic fall of only 10 mm Hg does not count.
 
-**Exam:** among the risk factors for falls it is a **weak** one: in a woman of 96 its link with falls was weaker than that of old age, a past stroke or cognitive decline.
+**Exam:** among the risk factors for falls it is a **weak** one.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p634">Hazzard pp. 634–636</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Harrison 22e, p. 180; Kahlaee et al., antihypertensives and falls, 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3929e741ee0d01c333a58865,mcq-4cd9324a98a56ce5a20d1d9d">Asked 2x · 2025, 2020</a></p>

@@ -144,7 +144,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 
 | What happens | Drugs and diseases | Remember |
 |---|---|---|
-| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Asked which added drug may call for more levothyroxine because less is absorbed, the paper credited calcium carbonate, iron and esomeprazole. Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis, so less is absorbed. |
+| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis, so less is absorbed. |
 | **Faster liver breakdown: TSH rises** | Phenobarbital, rifampin, phenytoin, carbamazepine, sertraline | He may need a higher dose. |
 | **More binding globulin (TBG): TSH rises** | Estrogens, tamoxifen, hepatitis | Without a working gland he may need a higher dose. |
 | **Less TBG: TSH falls** | Androgens, chronic liver disease, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation. |
@@ -297,8 +297,6 @@ Cancer is found in 7% to 9% of nodules, more often in men. Neck radiation or oth
 **What does not raise the risk:** a patient with many nodules has the same risk as a patient with one. A nodule found by chance has the same risk as a palpable one of the same size.
 
 If TSH is **low**, order a radionuclide scan before any needle. A hot nodule is rarely cancer and needs no fine-needle aspiration (FNA). Every other nodule goes by the table. FNA is ultrasound-guided.
-
-The ultrasound report lists all five signs. The table decides on the needle by neck nodes, size, and whether the nodule is solid, hypoechoic or cystic.
 
 **Which nodule needs FNA**
 

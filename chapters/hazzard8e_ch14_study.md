@@ -294,7 +294,6 @@ Community and home care models all target high-risk older adults. Separate them 
 | **Hospital at Home** | Episodic acute substitution | Short-term hospital-level treatment at home replacing inpatient admission |
 | **Community Aging in Place: Advancing Better Living for Elders (CAPABLE)** | Keeps office PCP | Time-limited home program by occupational therapist (OT), registered nurse (RN), and handyman |
 | **University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC)** | Co-manages with PCP | Specialist-supervised NP leads health-system dementia co-management |
-| **Guided Care** | Inside primary care practices | Embeds one specialized nurse. The nurse delivers eight chronic care services |
 
 **Matching a community or home-based geriatric model (p. 200–203)**
 

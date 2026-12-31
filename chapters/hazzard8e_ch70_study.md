@@ -89,7 +89,7 @@ Upstream integration targets three hospital interfaces. Each setting pairs early
 
 ### Inpatient palliative care consultation triggers
 
-For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. Pain that needs opioids and delirium are examples, and on admission day a readmission for the same problem within recent months is a trigger too (in the book's figure: “> 1 admission for same reason in last several months”). **Exam:** asked when to call palliative care on the first day of admission in a life-threatening illness, the paper credited an admission for the same problem a month ago, pain that needs opioids, and delirium; age above 90 was wrong<span class="study-source-link"> (May 2024, Q84, after appeal)</span>.
+For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. Pain that needs opioids and delirium are examples, and on admission day a readmission for the same problem within recent months is a trigger too.
 
 **Palliative care consultation triggers by hospital day**
 

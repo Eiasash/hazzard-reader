@@ -95,7 +95,7 @@ A **MIBG scan** shows the sympathetic nerves of the heart. In DLB they are lost.
 
 Low dopamine transporter uptake is **78%** sensitive and **90%** specific against Alzheimer disease.
 
-**Exam:** which finding helps to diagnose a man with fast decline, good and bad days, seen children who are not there, and talk and movements in his sleep (DLB): orthostatic hypotension was credited, not slow temporal waves on EEG, a lumbar puncture, or shrunken medial temporal lobes on MRI.
+**Exam:** orthostatic hypotension was credited, not slow temporal waves on EEG.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=57#p871">Ch. 57 p. 871</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Harrison 22e, p. 3493</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-11cd4c7df5f06368806ea398">Asked 7x · 2025, 2024, 2023, 2022, 2020</a></p>
@@ -172,7 +172,7 @@ Survival is typically **6 to 10 years** in MSA.
 
 **PSP:** the trunk is stiffer than the limbs. He is apathetic and thinks slowly, but memory is usually kept. Early on the vertical gaze palsy spares the oculocephalic (doll's-eye) reflex.
 
-**Exam:** a man of 75 with dementia and "fast" saccadic movements of the eyes, which diagnosis: the answer was also PSP, not vascular dementia, Lewy body dementia or CBD. The paper called the saccades fast; in PSP the vertical saccades are slow or incomplete, often with square wave jerks.
+**Exam:** dementia with "fast" saccadic movements was also PSP.
 
 In PSP he is impulsive and lacks insight, so teaching alone may not prevent falls. Dysphagia is common. It affects 46% within the first 5 years.
 
@@ -212,7 +212,7 @@ In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystoni
 
 **Exam trap:** the **MMSE can stay quite high** in a clearly disabled patient. Executive tests can be normal early. Impulsive answers can falsely lower the memory score.
 
-**Exam:** a man of 68 eats and steals sweets, with an MMSE of 28: what will further tests show? The credited answer: the MoCA shows impaired abstract thinking. Not credited: impaired visuospatial functions, a depression scale that fits depression, or poor verbal memory.
+**Exam:** the MoCA shows impaired abstract thinking.
 
 Depression is uncommon. Delusions can be grandiose.
 
