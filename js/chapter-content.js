@@ -268,6 +268,9 @@ function stepLeads(root){
     // A complete phrase, never a word count or the width of the screen.
     const lead=node.data.match(/^\s*((?:[A-Z][^.!?:,\n]{2,68}?)(?:[.!?:](?=\s|$)|(?=,\s|\s+because\s)))/u);
     if(!lead||lead[1].trim().split(/\s+/).length<2)continue;
+    // A comma inside a bracket, or between things of one list, does not end the action: "Stop anticholinergics, opioids and ...".
+    if(!/[.!?:]\s*$/.test(lead[0])&&/^,/.test(node.data.slice(lead[0].length))&&
+       ((lead[1].match(/\(/g)||[]).length>(lead[1].match(/\)/g)||[]).length||/^,\s+(?:[^,.;:()]{1,40},\s+)*(?:and|or)\s/.test(node.data.slice(lead[0].length))))continue;
     // Leave a pure inventory of short findings at normal weight.
     if(lead[0].length===node.length&&!node.nextSibling&&
        ![...item.parentElement.children].some(li=>li.querySelector('ul,ol,strong:not(.step-lead)')||
@@ -1425,6 +1428,22 @@ function foldPractice(copy,register=()=>{}){
     }
   }
   markTraps(copy);
+  markLines(copy);
+}
+// A paragraph that holds only a short bold name is a subtitle. A paragraph that begins with Exam: is what the exam wants;
+// beside a Now line it belongs to the Current practice box and keeps its place.
+function markLines(copy){
+  const plain=el=>sourceText(el).replace(/\s+/g,' ').trim();
+  for(const p of copy.querySelectorAll('p:has(strong,b)')){
+    if(p.closest('li,table,details,figure,.note,blockquote,.reading-table-title,.study-current-practice,.mistake-trap,.memory-hook,[data-reader-metadata],'+generatedSelector))continue;
+    const text=plain(p),bold=[...p.querySelectorAll('strong,b')].find(el=>!el.closest(generatedSelector));
+    if(!bold||!text.startsWith(plain(bold)))continue;
+    if(/^(?:Exam|בבחינה):/.test(text)){
+      const next=p.nextElementSibling;
+      if(/(?:^|\s)(?:Now|היום):/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue;
+      p.classList.add('exam-line');bold.classList.add('exam-word');
+    }else if(text===plain(bold)&&!/[.:]$/.test(text)&&text.split(' ').length<=9)p.classList.add('reading-subtitle');
+  }
 }
 function markTraps(root){
   for(const el of root.querySelectorAll('p,li')){

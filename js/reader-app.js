@@ -226,6 +226,7 @@ for(const link of appTabs.querySelectorAll('a')){
 }
 fab.className='header-notebook';fab.id='headerNotebook';fab.removeAttribute('aria-haspopup');fab.removeAttribute('aria-expanded');fab.dataset.panel='notebook';fab.dataset.tab='notebook';fab.setAttribute('aria-label','Notebook');fab.title='Notebook';fab.innerHTML=HazzardIcon('notebook');
 const chapterHeader=document.createElement('header');chapterHeader.id='chapterHeader';
+let nameFrame=0;
 function trailButton(label){
   const button=document.createElement('button');
   button.type='button';button.id='nav'+label;button.className='quiet nav-trail-btn';
@@ -1010,6 +1011,7 @@ function chapterScreen(){
   return currentView==='reader'&&(readingPage||!!copy.dataset.questionShell)&&!$('#statsViewport');
 }
 function syncTabs(){
+  followChapterName();
   const pane=document.body.classList.contains('flashcards-open')?'flashcards':panel.open?panel.dataset.currentPane:null;
   const active=activeTab();
   syncTrailButtons();
@@ -2074,6 +2076,15 @@ if(matchMedia('(pointer: coarse)').matches){
   },true);
   addEventListener('touchcancel',reset,{capture:true,passive:true});
 }
+// The chapter's name stands over its first paragraph. While it is on the screen the bar above does not repeat it.
+function syncChapterName(){
+  nameFrame=0;
+  const name=currentView==='reader'&&readerScroll.scrollTop<900?copy.querySelector('h1.chapter-canonical-title'):null,box=name?.getBoundingClientRect();
+  chapterHeader.classList.toggle('name-on-page',!!box?.height&&box.bottom>chapterHeader.getBoundingClientRect().bottom);
+}
+function followChapterName(){nameFrame||=requestAnimationFrame(syncChapterName);}
+readerScroll.addEventListener('scroll',followChapterName,{passive:true});
+new MutationObserver(followChapterName).observe(copy,{childList:true});
 readerScroll.addEventListener('scroll',()=>{
   if(mcq?.active||loadingRoute||copy._mounting||currentMode==='questions'||!placeCapablePage())return;
   const now=performance.now();

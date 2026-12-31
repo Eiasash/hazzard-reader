@@ -406,7 +406,7 @@ function teachingMatch(record,id,medicine=false){
   const needle=cue.split(' ');
   const tokens=/[\p{L}\p{N}]+/gu;
   for(const block of root.querySelectorAll('p,li,td,th,.cell-line,h2,h3,h4,figcaption,figure>.reading-table-title,.memory-aid-cue,.hook-heading strong,dt,dd')){
-    if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.read-inline-question,.memory-aid-source')||
+    if(HazzardRevisionFocus.hides(block)||block.closest('.study-test,.exam-links,.exam-count,.chapter-exam-membership,.chapter-sources,.reading-source-former,.study-question-row,.article-question,.read-inline-question,.memory-aid-source')||
         block.querySelector('p,li,td,th')&&!block.matches('li'))continue;
     const map=blockTextMap(block,block.matches("figure>.reading-table-title"));
     if(rowName){
@@ -447,10 +447,10 @@ function teachingMatch(record,id,medicine=false){
   // A revised paper can replace the wording while retaining the question
   // link directly above its answer. Never land on the question count.
   if(record[0]==='articles'){
-    for(const link of root.querySelectorAll('.study-question-row a[href]')){
-      if(new URLSearchParams(link.search).get('q')!==id)continue;
-      const block=link.closest('.study-question-row').nextElementSibling;
-      if(!block?.matches('p:not(.study-question-row,.section-sources)'))continue;
+    for(const line of root.querySelectorAll('.article-question [data-question]')){
+      if(line.dataset.question!==id)continue;
+      const block=line.closest('.article-question').nextElementSibling;
+      if(!block?.matches('p:not(.article-question,.section-sources)'))continue;
       const map=blockTextMap(block);
       const first=map.text.match(/^.+?[.!?](?:\s|$)/)?.[0]||map.text;
       const hit=mappedRange(map,0,first.trimEnd().length);
@@ -483,7 +483,7 @@ async function landEvidence(node,url){
   let best=null;
   for(const block of (frame||host.copy).querySelectorAll('tr,p,li')){
     if(!frame&&(!follows(page,block)&&!block.contains(page)||end&&!follows(block,end)))continue;
-    if(block.closest('[data-reader-metadata],.reading-table-title,.chapter-sources,.reading-source-former,.study-test,.read-inline-question,.study-question-row,.chapter-exam-membership,.exam-links,.exam-count')||
+    if(block.closest('[data-reader-metadata],.reading-table-title,.chapter-sources,.reading-source-former,.study-test,.read-inline-question,.study-question-row,.article-question,.chapter-exam-membership,.exam-links,.exam-count')||
         !block.matches('tr')&&(block.closest('tr')||block.querySelector('p,li,td,th')))continue;
     const row=block.matches('tr'),map=row?null:blockTextMap(block);
     const text=row?[...block.cells].map(cell=>cell.textContent).join(' '):map.text;

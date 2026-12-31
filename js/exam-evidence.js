@@ -195,8 +195,8 @@ window.HazzardEvidence = (() => {
     }
   }
   const badgeSources=new WeakMap();
-  const askedLabel=(count,related=false)=>related?'Related questions \u00b7 '+count:'Asked \u00d7'+count;
-  const askedDescription=(count,related=false)=>related?askedLabel(count,true):askedLabel(count)+' \u00b7 '+count+' exam question'+(count===1?'':'s');
+  const askedLabel=count=>'Asked \u00d7'+count;
+  const askedDescription=count=>askedLabel(count)+' \u00b7 '+count+' exam question'+(count===1?'':'s');
   const badgeEntries=badge=>badgeSources.get(badge)?.entries;
   function askedBadge(entries,description,anchor,prefix='Asked',relations,pageInfo){
     const badge=document.createElement('span');badge.className='exam-evidence exam-links exam-count';
