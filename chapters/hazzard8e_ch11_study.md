@@ -169,7 +169,7 @@ Think twice when he had Guillain-Barré syndrome within 6 weeks after an earlier
 
 The Beers criteria say avoid for clonazepam and for quetiapine, without an order between them. Both have exceptions:
 
-- For quetiapine schizophrenia, bipolar disorder, Parkinson psychosis and add-on in major depression,.
+- For quetiapine schizophrenia, bipolar disorder, Parkinson psychosis and add-on in major depression
 - For clonazepam seizures, REM sleep behavior disorder, withdrawal from a benzodiazepine or alcohol, severe generalized anxiety disorder, and anesthesia for a procedure.
 
 So ask also why she gets quetiapine.

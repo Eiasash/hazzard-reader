@@ -103,12 +103,12 @@ FRAX uses only the hip. When the **spine** is worse, raise the risk of a major f
 
 ### Falls and weak muscles: walking tests and SARC-F
 
-**Watch her walk**, because most of these bones break in a fall. She falls easily when she
+**Watch her walk**, because most of these bones break in a fall. She falls easily when she:
 
-- Walks slower than 0.8 m/s,.
-- Needs more than 14 seconds for Timed Up and Go, or.
-- Cannot hold a semi-tandem stand for 10 seconds, or.
-- Cannot stand on one leg for 5 seconds, or.
+- Walks slower than 0.8 m/s
+- Needs more than 14 seconds for Timed Up and Go
+- Cannot hold a semi-tandem stand for 10 seconds
+- Cannot stand on one leg for 5 seconds, or
 - Has fewer than 19 points in the performance-oriented mobility assessment.
 
 The limits for other questions than falls: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">walking tests by purpose</a>.

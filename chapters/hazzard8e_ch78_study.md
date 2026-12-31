@@ -82,10 +82,10 @@ In your clinic you decide this together with him, because past 75 the benefit wi
 
 An arterial wound sits on the toes or the front of the foot and hurts. A venous wound sits above the ankle.
 
-**A bypass lasts longer than a stent.** It is still open after 5 years
+**A bypass lasts longer than a stent.** It is still open after 5 years:
 
-- In 90% from the aorta to the groins,.
-- In 70% to 80% from the groin to the knee and.
+- In 90% from the aorta to the groins
+- In 70% to 80% from the groin to the knee
 - In 60% to 70% to the lower leg.
 
 A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3 times.

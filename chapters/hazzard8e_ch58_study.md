@@ -376,8 +376,6 @@ Capacity fluctuates with the delirium. Return during a **lucid interval** and ch
 
 Neither a delirium diagnosis nor Mini-Cog settles capacity. When a decision cannot wait, an appropriate surrogate represents him (the book). **In Israel, in a medical emergency** (immediate danger to his life or of severe permanent disability), give the urgent treatment without consent if he cannot give it.
 
-Surgery and the other treatments on the law's first list need three doctors to agree, unless the emergency does not allow it.
-
 A treatment on the list in the law's First Schedule needs the agreement of three doctors, unless the emergency does not allow it (Patient's Rights Law, section 15(3)).
 
 **In Israel** a relative decides only as his attorney or guardian, or after a written approval as <a href="?chapter=laws&amp;lawCard=ima-2026-07#law-card-ima-2026-07">temporary decision maker</a>.

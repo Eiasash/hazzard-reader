@@ -558,11 +558,11 @@ Time in range means glucose of 70 to 180 mg/dL. The goal is at least **70%** of 
 
 From age 65, an endocrinologist should lead the diabetes care, when feasible, for:
 
-- Type 1 diabetes
-- Complex glucose-lowering treatment
-- Recurrent severe hypoglycemia
-- Multiple complications of diabetes
-- Hyperglycemia that needs treatment in hospital
+- type 1 diabetes
+- complex glucose-lowering treatment
+- recurrent severe hypoglycemia
+- multiple complications of diabetes
+- hyperglycemia that needs treatment in hospital
 
 ## Low glucose: who is at risk and what to do
 
