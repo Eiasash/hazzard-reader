@@ -1051,6 +1051,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       title.innerHTML=HazzardIcon('bulb')+(he?'נקודה מרכזית':'Key point');
       concept.before(point);
       point.append(title,concept,...conceptFragments);
+      // Every paragraph of the opening, up to the first choice.
+      if(body.querySelector('.mcq-option-explanation'))for(let next;(next=point.nextElementSibling)?.matches(BRIEF+',ul,ol');){
+        next.classList.add('answer-brief');next.classList.toggle('with-reasons',concept.classList.contains('with-reasons'));point.append(next);
+      }
     }
     // The option he picked, when wrong, is marked in its explanation block as on the option rows above.
     const owner=section.closest('.mcq-question,.mcq-page');

@@ -185,8 +185,8 @@ window.HazzardDiagrams=(()=>{
       const result=isFlow?flow(svg,raw,width,rtl):chart(svg,raw,width,rtl);
       if(!result){pre.classList.add('diagram-fallback');continue;}
       const previous=(existing||pre).previousElementSibling;
-       const heading=previous?.matches('p')?previous.querySelector(':scope>strong:only-child')?.innerText.trim():'';
-       const authoredTitle=heading&&heading===previous.innerText.trim()&&(isFlow||heading===result.title)?heading:'';
+       const heading=HazzardChapterContent.nameLead(previous)?.textContent.replace(/\s+/g,' ').trim();
+       const authoredTitle=heading&&(isFlow||heading===result.title)?heading:'';
       const title=authoredTitle||result.title;
       const name=isFlow&&!authoredTitle?title+' · '+result.firstStep:title;
       svg.setAttribute('viewBox','0 0 '+width+' '+result.height);

@@ -305,11 +305,11 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   #fastScroll {right:env(safe-area-inset-right,0px);gap:2px}
   #fastScroll.is-visible:not(:has(:active)) {opacity:.72}
   #fastScroll button {
-    position:relative;padding-inline-end:2px;color:var(--ink);font-size:var(--type-small);
+    position:relative;padding-inline-end:1px;color:var(--ink);font-size:11px;
     text-align:right;isolation:isolate;
   }
   #fastScroll button::before {
-    content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:14px;
+    content:"";position:absolute;z-index:-1;inset:6px 0 6px auto;inline-size:11px;
     border:1px solid var(--control);border-radius:7px;background:var(--surface);
   }
   #fastScrollTrack::before {right:5px;width:3px}

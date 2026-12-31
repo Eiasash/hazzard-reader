@@ -306,7 +306,11 @@ function layOutReadableBlocks(root,{book=false}={}){
     const points=[...text.matchAll(/(?:^|\s)\(([1-9]\d?)\)\s*(?=\S)/g)];
     const cuts=new Map(),safe=readableBoundaries(text);
     if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
-      for(const m of points){const at=m.index+m[0].indexOf('(');if(at&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}}
+      const scores=!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
+      for(const m of points){
+        const at=m.index+(scores?m[0].length:m[0].indexOf('('));
+        if(at&&at<text.length&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}
+      }
     }
     if(!book&&block.dir==='rtl'&&block.matches('.study-page p')&&text.length>240){
       for(const {node,start} of pieces){
@@ -1321,6 +1325,20 @@ function practiceFold(he=false){
   return d;
 }
 const generatedSelector='[data-reader-metadata]';
+// "**Angina: drugs first** (ESC, 2024)": a paragraph that is a name, with its source behind it. Returns the name's node.
+const nameSource=/^\s*[([][^()[\]]*(?:\b(?:19|20)\d{2}\b|\bpp?\.\s*\d|\b\d+e\b|\bTable\s+\d)[^()[\]]*[)\]]\.?$/u;
+function nameLead(node){
+  const lead=node?.matches?.('p')&&node.querySelector(':scope > strong,:scope > em,:scope > span > strong');
+  if(!lead||node.querySelector('img,svg'))return null;
+  let rest='';
+  const walker=document.createTreeWalker(node,NodeFilter.SHOW_TEXT);
+  for(let text;text=walker.nextNode();){
+    if(lead.contains(text)||text.parentElement.closest(generatedSelector+',.reading-source-former,[hidden]'))continue;
+    if(text.data.trim()&&lead.compareDocumentPosition(text)&Node.DOCUMENT_POSITION_PRECEDING)return null;
+    rest+=text.data;
+  }
+  return !rest.trim()||nameSource.test(rest.trim())?lead:null;
+}
 function sourceText(node){
   const walker=proseWalker(node,{acceptNode(text){return text.parentElement.closest(generatedSelector)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT;}});
   let text='',part;
@@ -1486,6 +1504,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nameLead,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

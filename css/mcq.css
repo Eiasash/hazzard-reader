@@ -260,6 +260,7 @@ body #mcqViewport :is(.mcq-question-toolbar,.review-progress) .mcq-question-tool
 }
 #mcqViewport .mcq-key-point h3 .ic{inline-size:17px;block-size:17px;flex:none}
 #mcqViewport .mcq-key-point .answer-brief:last-child{margin:0}
+#mcqViewport .mcq-key-point + :is(p,ul,ol){margin-block-start:var(--prose-gap)}
 /* The deciding words wait on the lower edge, above Previous and Next, until the Key point itself is reached. */
 #mcqViewport .answer-strip{
   position:sticky;inset-block-end:var(--question-actions-height);z-index:1;block-size:0;

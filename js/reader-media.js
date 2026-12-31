@@ -657,7 +657,8 @@ function readingMediaFooter(box){
   return footer;
 }
 function guideFor(box,nodes){
-  for(const [isWords,label] of [[false,'How to read'],[true,'In words']]){
+  const thing=box.dataset.printedObject?.startsWith('figure')||box.matches('figure')?'figure':'table';
+  for(const [isWords,label] of [[false,'How to read this '+thing],[true,'This '+thing+' in words']]){
     const content=nodes.filter(node=>node.matches('.figure-words,[data-reader-metadata="figure-words"]')===isWords);
     if(!content.length)continue;
     const footer=readingMediaFooter(box);
@@ -1670,12 +1671,11 @@ function mountFigure(figure){
   let title=titleOf(caption||image)||image.alt||image.getAttribute('aria-label')||'Figure';
   title=title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2');
   const before=figure.previousElementSibling;
-  const bold=before?.matches('p')&&before.querySelector(':scope > strong:only-child');
-  const lead=bold&&titleOf(bold);
+  const lead=titleOf(HazzardChapterContent.nameLead(before));
   // Use an explicit diagram label immediately before the vector as its heading.
   // Move the authored node so its bookmarks and highlights stay on the same words.
   const flowTitle=figure.matches('.study-diagram')&&image.matches('svg')&&/^(?:Flowchart|תרשים זרימה)$/u.test(title)&&
-    lead===titleOf(before)&&!!lead;
+    !!lead;
   if(flowTitle)title=lead;
   const bare=title.match(/^figure\s+\d+[-–.]\s*\d+[a-z]?\.?$/i)?.[0];
   if(bare&&image.matches('img')){
