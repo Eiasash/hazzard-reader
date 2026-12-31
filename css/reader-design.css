@@ -79,7 +79,7 @@ body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 
 body:has(#library:not([hidden])) #findToggle{display:none!important}
 
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
-#reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
+#reader #copy :is(strong,b):not(.trap-label,.hook-heading),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
 #copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}

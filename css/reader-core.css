@@ -548,7 +548,7 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 .question-modes>button {min-inline-size:0;padding-inline:6px;flex:1 1 auto}
 
 .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.question-tests a {border:1px solid var(--line);border-radius:var(--radius);justify-content:center;padding:6px;font-weight:400}
+.question-tests a {border:1px solid var(--line);border-radius:var(--radius);justify-content:center;padding:6px}
 #statsViewport .question-modes>button {min-inline-size:0;padding-inline:6px;font-size:13px}
 
 .directory-filter-trigger {position:relative;padding-inline-end:30px}
@@ -556,10 +556,8 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 
 body #readerViewport .question-modes:not([hidden]) {display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-start}
 body #readerViewport .question-modes>button:not([hidden]) {font:500 13px/1.35 var(--ui)!important;padding-inline:6px!important;white-space:nowrap;min-inline-size:0!important;flex:0 1 auto!important}
-body #readerViewport .question-tests a {font:500 var(--type-control)/1.35 var(--ui);min-inline-size:0}
-
 body #readerViewport .question-tests {margin-block:10px}
-body #readerViewport .question-tests a {color:var(--ink)}
+body #readerViewport .question-tests a {font:500 13px/1.35 var(--ui);min-inline-size:0;color:var(--ink)}
 .directory-filter-sheet .directory-narrow {display:grid;gap:0}
 body .directory-filter-sheet .directory-narrow .directory-topic-line {border:0!important;border-block-start:1px solid var(--line)!important;border-radius:0!important;min-block-size:44px!important;padding-inline:0;background:transparent!important;color:var(--ink);justify-content:space-between;font-weight:400}
 body .directory-filter-sheet .directory-narrow .directory-topic-selection {color:var(--muted);font-weight:400}
@@ -1024,7 +1022,7 @@ body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 
 body:has(#library:not([hidden])) #findToggle{display:none!important}
 
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
-#reader #copy :is(strong,b),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
+#reader #copy :is(strong,b):not(.trap-label,.hook-heading),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
 #copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
 body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!important}
@@ -1184,7 +1182,7 @@ body #reader #copy[data-chapter-id=law] a[href*="peg-dementia"] {font:inherit!im
 /* css/home-dashboard.css */
 /* Home and Progress share the same progress card. */
 body #desk.page {
-  --home-card-inset:15px;
+  --home-card-inset:12px;
   padding-block-start:calc(var(--active-header-height,var(--header-row,46px)) + var(--vv-top,0px) + 10px);
   color:var(--ink);background:var(--page);font-family:var(--ui)
 }
@@ -2020,7 +2018,7 @@ body #reader #copy h1.chapter-canonical-title {
 }
 #chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
-#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata],table *) {
+#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,[data-reader-metadata],table *) {
   margin-block:0 var(--list-gap);padding-inline-start:var(--list-indent);list-style-position:outside;
   & > li {margin-block:0 var(--point-gap);padding-inline-start:4px}
   & li > :is(ul,ol) {margin-block:var(--point-gap) 4px}

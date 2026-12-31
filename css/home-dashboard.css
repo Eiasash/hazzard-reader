@@ -1,6 +1,6 @@
 /* Home and Progress share the same progress card. */
 body #desk.page {
-  --home-card-inset:15px;
+  --home-card-inset:12px;
   padding-block-start:calc(var(--active-header-height,var(--header-row,46px)) + var(--vv-top,0px) + 10px);
   color:var(--ink);background:var(--page);font-family:var(--ui)
 }

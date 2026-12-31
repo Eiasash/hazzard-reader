@@ -178,7 +178,7 @@ body #reader #copy h1.chapter-canonical-title {
 }
 #chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
-#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata],table *) {
+#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,[data-reader-metadata],table *) {
   margin-block:0 var(--list-gap);padding-inline-start:var(--list-indent);list-style-position:outside;
   & > li {margin-block:0 var(--point-gap);padding-inline-start:4px}
   & li > :is(ul,ol) {margin-block:var(--point-gap) 4px}
