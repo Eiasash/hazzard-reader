@@ -463,6 +463,7 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
     &::before {content:"•";position:absolute;inset-inline-start:0;color:var(--blue);font-weight:400}
   }
   & :is(td,th) ul ul > li::before {content:"–"}
+  & :is(.row-band:first-child + .cell-line:last-child,ul:only-child > li:only-child:not(:has(ul,ol))) {padding-inline-start:0;&::before {content:none}}
   & :is(.cell-line,li):is(.cell-numbered,.cell-lettered) {padding-inline-start:18px;text-indent:-18px;&::before {content:none}}
   & :is(.cell-line,li).cell-lettered {margin-inline-start:18px}
   & :is(.cell-line,li):is(.cell-aside,.cell-alone,.cell-plain)::before {content:none}

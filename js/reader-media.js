@@ -733,6 +733,13 @@ function linesOfCell(cell){
       if(/:$/.test(value(line))&&!cell.querySelector('.cell-line ~ .cell-line'))block.classList.add('cell-lead');
       if(/^(?!or\b|and\b|to\b|mg\b|vs\b)[a-z]+(?![A-Za-z\d])/.test(value(line))&&!/^\d+$/.test(reader.cid))HazzardChapterContent.capitalizeBoxStart(block);
     }
+    // In the Book a bold name without a full stop heads the points under it (Table 18-2: Medications).
+    if(/^\d+$/.test(reader.cid)){
+      const blocks=[...cell.querySelectorAll('.cell-line')],name=block=>!/^[“"]|[.;:]$/.test(tableText(block))&&tableText(block)&&
+        tableText(block)===[...block.querySelectorAll('strong,b')].filter(node=>!node.parentElement.closest('strong,b')).map(tableText).join(' ');
+      if(blocks.length>2&&name(blocks[0])&&!name(blocks[1])&&(!cell.closest('td,th')?.cellIndex||/^(?:\d+-(?:day|month|year)\b|For \w+$)/.test(tableText(blocks[0]))))
+        for(const block of blocks)if(name(block))block.classList.add('cell-lead');
+    }
     return;
   }
   cell.replaceChildren();
