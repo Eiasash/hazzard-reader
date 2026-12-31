@@ -463,8 +463,15 @@ Pressure ulcers begin within hours of unrelieved pressure. Combined with acute i
 
 ## Key numbers
 
-### Basics
+### Treatment
 
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Inpatient rehabilitation in Israel | After a neurological injury: a Functional Independence Measure below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation.<br>A shorter stay needs a written reason in the record and in the discharge letter. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Rehabilitation in the community: deadlines | Assessment within 2 working days of discharge.<br>Plan and setting within 5 working days of the referral. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+
+### Basics
 
 ### Diagnosis
 
@@ -479,14 +486,6 @@ Pressure ulcers begin within hours of unrelieved pressure. Combined with acute i
 | Falls Efficacy Scale | Above 80 signals a fall risk. Higher means more fear.<br>On the International version, 28 to 64 is high concern. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
 | Balance confidence and gait efficacy scales | Balance confidence runs from 0 to 100, gait efficacy from 10 to 100.<br>Higher is better on both. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
 | Barthel Index | It runs from 0 to 100.<br>It covers basic daily activities, not instrumental ones.<br>The smallest change that matters is 9.8 points. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Inpatient rehabilitation in Israel | After a neurological injury: a Functional Independence Measure below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
-| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation.<br>A shorter stay needs a written reason in the record and in the discharge letter. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
-| Rehabilitation in the community: deadlines | Assessment within 2 working days of discharge.<br>Plan and setting within 5 working days of the referral. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
 
 ### Prognosis
 

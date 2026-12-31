@@ -497,6 +497,13 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Androgen deprivation in prostate cancer | It is linked to later dementia<span class="study-source-link"> (Jayadevappa, 2019)</span>.<br>First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
+| Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Without a bone density: 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -513,13 +520,6 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 | CARG chemotherapy toxicity score | 0 to 5 points: 30% severe toxicity.<br>6 to 9 points: 52%. 10 to 19 points: 83%. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
 | CRASH chemotherapy toxicity score | Low score: 7% hematologic and 33% nonhematologic toxicity.<br>High score: 100% hematologic and 93% nonhematologic. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
 | Acting on the geriatric assessment | Severe toxicity fell by about 20 percentage points in one trial (from age 70, advanced cancer: 51% against 71%).<br>It fell by 10.1 points in another (from age 65, a multidisciplinary team acted: 50.5% against 60.6%). | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Androgen deprivation in prostate cancer | It is linked to later dementia<span class="study-source-link"> (Jayadevappa, 2019)</span>.<br>First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
-| Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Without a bone density: 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
 
 ### Prevention
 

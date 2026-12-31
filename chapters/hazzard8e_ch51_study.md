@@ -333,19 +333,6 @@ First ask what she can still do and how long she may live. But a hip fracture ta
 
 ## Key numbers
 
-### Basics
-
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Bone density T-score categories | Normal: −1.0 or higher. Osteoporosis: −2.5 or lower.<br>Osteopenia: in between. Severe: add a fragility fracture.<br>Over 50% of hip fractures occur above −2.5. | <span class="study-source-link"><a href="?chapter=51#p760">p. 760</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2020</span> |
-| Which fracture means treat now | Wrist, vertebral or hip fragility fracture: drug therapy without waiting for a bone density scan.<br>Now: only hip and vertebral fractures. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2023</span> |
-| Risk of the next fracture | 20% within the first year. A recent fracture counts like 10 more years of age.<br>At the same T-score, age 80 carries over twice the risk of age 50. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a>, <a href="?chapter=51#p770">p. 770</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2022</span> |
-| Screening with bone density scan | All women over 65. Usually 2 years pass between scans.<br>Resorption markers can be checked from 6 weeks. | <span class="study-source-link"><a href="?chapter=51#p771">p. 771</a>, <a href="?chapter=51#p772">p. 772</a></span> |
-| When to seek a secondary cause | Compression fracture, or a Z-score under minus 2.<br>Men have secondary causes more often than women. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2025</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -360,6 +347,18 @@ First ask what she can still do and how long she may live. But a hip fracture ta
 | Romosozumab | 210 mg subcutaneously once a month, at most 12 months.<br>Do not start within a year of a myocardial infarction or stroke.<br>Against alendronate, hip fractures were 38% lower. | <span class="study-source-link"><a href="?chapter=51#p777">p. 777</a></span> |
 | Bone loss on glucocorticoids | Usually at 7.5 mg a day or more for over 3 months, mostly in the first 6 months.<br>Now: assess risk from 2.5 mg a day. | <span class="study-source-link"><a href="?chapter=51#p769">p. 769</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Fever on long-term glucocorticoids | **Exam:** more during a fever, but no increase above 10 mg of prednisone a day.<br>**Now:** below 10 mg, 10 mg a day in all.<br>Severe illness or vomiting: hydrocortisone 100 mg IV or IM at once, also above 10 mg. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a></span> · <span class="exam-chip">2026</span> |
+
+### Basics
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Bone density T-score categories | Normal: −1.0 or higher. Osteoporosis: −2.5 or lower.<br>Osteopenia: in between. Severe: add a fragility fracture.<br>Over 50% of hip fractures occur above −2.5. | <span class="study-source-link"><a href="?chapter=51#p760">p. 760</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2020</span> |
+| Which fracture means treat now | Wrist, vertebral or hip fragility fracture: drug therapy without waiting for a bone density scan.<br>Now: only hip and vertebral fractures. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2023</span> |
+| Risk of the next fracture | 20% within the first year. A recent fracture counts like 10 more years of age.<br>At the same T-score, age 80 carries over twice the risk of age 50. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a>, <a href="?chapter=51#p770">p. 770</a>, <a href="?chapter=51#p759">p. 759</a>, <a href="?chapter=51#p771">p. 771</a></span> · <span class="exam-chip">2022</span> |
+| Screening with bone density scan | All women over 65. Usually 2 years pass between scans.<br>Resorption markers can be checked from 6 weeks. | <span class="study-source-link"><a href="?chapter=51#p771">p. 771</a>, <a href="?chapter=51#p772">p. 772</a></span> |
+| When to seek a secondary cause | Compression fracture, or a Z-score under minus 2.<br>Men have secondary causes more often than women. | <span class="study-source-link"><a href="?chapter=51#p768">p. 768</a></span> · <span class="exam-chip">2025</span> |
 
 ### Follow-up
 

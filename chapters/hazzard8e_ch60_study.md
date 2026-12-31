@@ -344,16 +344,6 @@ Avoid stimulants in known heart disease or arrhythmia<span class="study-source-l
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| How common these symptoms are | Alzheimer disease (AD): almost 98% have some.<br>Psychosis: 20% to 30% in AD, over 50% with Lewy bodies.<br>Depression: up to 50%. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a>, <a href="?chapter=60#p923">p. 923</a></span> |
-| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia, with no other psychiatric disorder to explain them. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
-
-### Diagnosis
-
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -381,6 +371,15 @@ Table 60-4 (p. 924): the steps of DICE (Describe, Investigate, Create, Evaluate)
 Table 60-9 (p. 929): starting dose, maximum dose and side effects of each antidepressant in older adults; ignore its bupropion side effects, since bupropion is not sedating or anticholinergic.
 
 ![Table 60-9: Antidepressant oral dosages and side effects (p. 929)](hazzard8e_ch60_table60-9_p929.webp)
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common these symptoms are | Alzheimer disease (AD): almost 98% have some.<br>Psychosis: 20% to 30% in AD, over 50% with Lewy bodies.<br>Depression: up to 50%. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a>, <a href="?chapter=60#p923">p. 923</a></span> |
+| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia, with no other psychiatric disorder to explain them. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
+
+### Diagnosis
 
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>, <a href="?chapter=60#p922">pp. 922–925</a>, <a href="?chapter=60#p927">pp. 927–932</a>, <a href="?chapter=60#book-table-60-3">Table 60-3</a>, <a href="?chapter=60#book-table-60-4">Table 60-4</a>, <a href="?chapter=60#book-table-60-8">Table 60-8</a>, <a href="?chapter=60#book-table-60-9">Table 60-9</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3c902dfe8cf32cf96518b8b1,mcq-a542a3a627e208dabd1e6265,mcq-2da4c054f7061a52e843c385,mcq-b6e0367710cf1836980a73db,mcq-9fd9a6436651576bca84dab2,mcq-aa5c10df9c19aad52cd3cfa8,mcq-6655a23a9c4d6fc4c36f3cf9,mcq-4641bad3c4f4169ea022ed51,mcq-eb1d5bba9a6717079d54d5d1,mcq-63bf3798074f1dec36283b45,mcq-9fd00abfaa6396324e34c1d1,mcq-482e5db0580ad7a0c6dcd21c,mcq-4ea0e38022bf9d5645f8e014,mcq-57825e4b2e4819d0b41d9393,mcq-18490c5933b53a866c445587,mcq-c6a327d1e984cf14664a4c22,mcq-45b29368078d5d087a1a0b91,mcq-e912594a9fb26110b2414061,mcq-663fcbfa80f7875e874f04c2,mcq-c0cc138e1a6ccfd5eaa9fa9d,mcq-87f221efa3f09f65bf3d1d7a,mcq-a783600c347387919b4a077a,mcq-b7bab775e701c6dacdbdbbcc,mcq-96e73d093ad671f5ad7ae40e">Asked 24x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

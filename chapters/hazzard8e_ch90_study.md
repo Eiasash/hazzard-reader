@@ -341,6 +341,18 @@ Most of the recurrences after an operation come within 5 years, and 96% within 9
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Active surveillance schedule | PSA every 3 months, rectal exam every 6 months.<br>Now: PSA at least every 6 months, rectal exam at least yearly. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, EAU, 2026</span> |
+| Hormone therapy with radiation | Intermediate risk: 4 to 6 months.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>High risk: 2 to 3 years.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, AUA/ASTRO, 2022</span> |
+| First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
+| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate.<br>Exam: renal insufficiency rules zoledronic acid out. Label: not in severe renal impairment.<br>Denosumab is noninferior to it.<br>Exam: denosumab is safe in renal insufficiency. Label: Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
+| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1419">p. 1419</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -358,18 +370,6 @@ Most of the recurrences after an operation come within 5 years, and 96% within 9
 | Intermediate risk | PSA 10 to 20, or grade group 2 or 3, or T2b to T2c.<br>Unfavorable: two or three of these, or grade group 3, or half of the cores or more.<br>The EAU<span class="study-source-link"> (2026)</span> counts T2c as high risk. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
 | High risk | PSA above 20 ng/mL, or T3a, or grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
 | Very high risk | T3b or T4, or a first Gleason number of 5, or more than 4 cores of grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Active surveillance schedule | PSA every 3 months, rectal exam every 6 months.<br>Now: PSA at least every 6 months, rectal exam at least yearly. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, EAU, 2026</span> |
-| Hormone therapy with radiation | Intermediate risk: 4 to 6 months.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>High risk: 2 to 3 years.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, AUA/ASTRO, 2022</span> |
-| First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
-| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
-| Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
-| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate.<br>Exam: renal insufficiency rules zoledronic acid out. Label: not in severe renal impairment.<br>Denosumab is noninferior to it.<br>Exam: denosumab is safe in renal insufficiency. Label: Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
-| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1419">p. 1419</a></span> |
 
 ### Follow-up
 

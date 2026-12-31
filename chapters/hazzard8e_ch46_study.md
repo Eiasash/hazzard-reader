@@ -388,20 +388,6 @@ The Bates-Jensen tool rates 13 features from 1 to 5. The Bates-Jensen total runs
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Mortality with a pressure injury | Bacteremia (septicemia) from the injury: 48%.<br>In nursing homes, 64% when it does not heal within 6 months, against 11% when it does. | <span class="study-source-link"><a href="?chapter=46#p680">p. 680</a></span> |
-| Risk scales: a lower score means more risk | Braden: 6 to 23. At risk: 18 or less.<br>Norton: 5 to 20. At risk: 14 or less. | <span class="study-source-link">AHRQ toolkit, 2014</span> · <span class="exam-chip">2020</span> |
-| Strength of the scar | 40% of the tensile strength of native tissue. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a>, <a href="?chapter=46#p685">p. 685</a>, <a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p695">p. 695</a></span> |
-
-### Types
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Deep tissue injury | Deep red, maroon or purple skin, intact or not, or a blood-filled blister.<br>It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2020</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -419,6 +405,20 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 ![Table 46-2: General characteristics of moisture retentive dressing categories (p. 693)](hazzard8e_ch46_table46-2_p693.webp)
 
 ![Table 46-2 (continued): General characteristics of moisture retentive dressing categories (p. 694)](hazzard8e_ch46_table46-2-continued_p694.webp)
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mortality with a pressure injury | Bacteremia (septicemia) from the injury: 48%.<br>In nursing homes, 64% when it does not heal within 6 months, against 11% when it does. | <span class="study-source-link"><a href="?chapter=46#p680">p. 680</a></span> |
+| Risk scales: a lower score means more risk | Braden: 6 to 23. At risk: 18 or less.<br>Norton: 5 to 20. At risk: 14 or less. | <span class="study-source-link">AHRQ toolkit, 2014</span> · <span class="exam-chip">2020</span> |
+| Strength of the scar | 40% of the tensile strength of native tissue. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a>, <a href="?chapter=46#p685">p. 685</a>, <a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p695">p. 695</a></span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Deep tissue injury | Deep red, maroon or purple skin, intact or not, or a blood-filled blister.<br>It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2020</span> |
 
 ### Prevention
 

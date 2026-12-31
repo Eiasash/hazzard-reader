@@ -624,25 +624,6 @@ Ask what matters most to him in an unhurried visit with a doctor he trusts, not 
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
-| Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
-
-### Signs
-
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Spirometry cutoff for obstruction | GOLD: FEV1/FVC below 0.70. It mislabels normal aging.<br>Global Lung Initiative (GLI): Z-score below –1.64, up to age 95.<br>Only 5% of healthy people have a Z-score below –1.64.<br>GOLD labels 37.7% of older adults, GLI 15.4%.<br>Now both advise 0.70 for a patient with symptoms and exposure. | <span class="study-source-link"><a href="?chapter=81#p1236">p. 1236</a>, <a href="?chapter=81#p1244">p. 1244</a></span> · <span class="exam-chip">2026</span> |
-| Severity grades by FEV1 | GOLD, as the table of the book has it: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
-| α1-Antitrypsin deficiency | Think of it in emphysema at age 45 or younger.<br>Replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. | <span class="study-source-link"><a href="?chapter=81#p1246">p. 1246</a></span> |
-| Pseudomonas: when to culture | Hospitalization in the past 3 months, 4 or more antibiotic courses in the past year, or severe obstruction. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2025</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -661,6 +642,24 @@ Ask what matters most to him in an unhurried visit with a doctor he trusts, not 
 | Oxygen for sleep or exertion | Asleep: PaO2 55 mmHg or less, or SpO2 88% or less, for more than 5 minutes (the book). NICE does not offer oxygen when it is low only at night.<br>On exertion: the same values, if oxygen improves them and also breathlessness or exercise capacity. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> |
 
 ![Figure 81-2: Algorithm for inhaler selection by cognition, teach-back, caregiver support, and PIF (p. 1248)](hazzard8e_ch81_figure81-2.webp)
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
+| Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
+
+### Signs
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Spirometry cutoff for obstruction | GOLD: FEV1/FVC below 0.70. It mislabels normal aging.<br>Global Lung Initiative (GLI): Z-score below –1.64, up to age 95.<br>Only 5% of healthy people have a Z-score below –1.64.<br>GOLD labels 37.7% of older adults, GLI 15.4%.<br>Now both advise 0.70 for a patient with symptoms and exposure. | <span class="study-source-link"><a href="?chapter=81#p1236">p. 1236</a>, <a href="?chapter=81#p1244">p. 1244</a></span> · <span class="exam-chip">2026</span> |
+| Severity grades by FEV1 | GOLD, as the table of the book has it: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
+| α1-Antitrypsin deficiency | Think of it in emphysema at age 45 or younger.<br>Replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. | <span class="study-source-link"><a href="?chapter=81#p1246">p. 1246</a></span> |
+| Pseudomonas: when to culture | Hospitalization in the past 3 months, 4 or more antibiotic courses in the past year, or severe obstruction. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2025</span> |
 
 ### Prevention
 

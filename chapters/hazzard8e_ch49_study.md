@@ -236,6 +236,16 @@ An extra portion of protein right after exercise seems best, because old muscle 
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
+| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: 1.4 to 1.8 g/kg.<br>Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
+| Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -257,16 +267,6 @@ An extra portion of protein right after exercise seems best, because old muscle 
 | Timed Up and Go test | **Sarcopenia:** 20 seconds or more is severe.<br>**Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation.<br>**Osteoporosis chapter:** not done in 14 seconds means a risk of falls. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
 | Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding.<br>The signs: weight loss without wanting it, a low BMI, little muscle.<br>The causes: he eats or absorbs too little, or has inflammation or a heavy disease. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
 | Fried frailty phenotype | Three or more of five criteria mean frail, 1 to 2 prefrail, 0 robust.<br>Weight loss, weak grip and slow walking are shared with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
-| Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
-| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: 1.4 to 1.8 g/kg.<br>Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
-| Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
-| Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
 
 ### Follow-up
 

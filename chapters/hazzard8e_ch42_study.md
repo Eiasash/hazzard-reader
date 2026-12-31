@@ -205,6 +205,12 @@ The tools table (Table 42-3) classifies 1–2 Fried criteria as prefrail, wherea
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Exercise | Exercise improves frailty, but in Hazzard no randomized trial has yet shown reversal.<br>Now: several intervention studies show that exercise can prevent or reverse it<span class="study-source-link"> (ICFSR consensus, 2025)</span>. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -234,12 +240,6 @@ The tools table (Table 42-3) classifies 1–2 Fried criteria as prefrail, wherea
 | Clinical Frailty Scale, top levels | Level 8 is very severe frailty: fully dependent and near the end of life.<br>Level 9 is terminal illness. It means less than 6 months to live in someone not otherwise severely frail. | <span class="study-source-link"><a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
 | FRAIL scale | At least 3 of 5: fatigue, trouble with one flight of stairs, trouble walking one block, more than 5 illnesses, and weight loss over 5%. | <span class="study-source-link"><a href="?chapter=42#p622">p. 622</a></span> · <span class="exam-chip">2025</span> |
 | Frailty Index | The deficits present divided by the deficits considered. It never goes much above 0.7.<br>It is a simple unweighted count. Shorter versions can come from the medical record. | <span class="study-source-link"><a href="?chapter=42#p623">p. 623</a></span> · <span class="exam-chip">2025</span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Exercise | Exercise improves frailty, but in Hazzard no randomized trial has yet shown reversal.<br>Now: several intervention studies show that exercise can prevent or reverse it<span class="study-source-link"> (ICFSR consensus, 2025)</span>. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
 
 ### Follow-up
 

@@ -465,21 +465,6 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 
 ## Key numbers
 
-### Basics
-
-
-### Types
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -493,6 +478,20 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 | Screening before chemotherapy | Screen those older than 70 years or with several illnesses. Use VES-13 or G8.<br>Today every patient over 65 with cancer should have a geriatric assessment, not only those who screen positive. | <span class="study-source-link"><a href="?chapter=89#p1402">p. 1402</a>, ASCO, 2023</span> |
 | Scores before chemotherapy | CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
 | Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
+
+### Basics
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
 
 ### Prevention
 
