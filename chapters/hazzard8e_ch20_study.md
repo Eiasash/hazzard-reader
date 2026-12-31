@@ -39,7 +39,7 @@ Curiosity about social context also replaces unhelpful chart labels. Repeatedly 
 - Misunderstanding the visit's purpose
 - Fear of institutional placement
 
-Assess informal helpers such as relatives, neighbors, and friends. Clarify whom the patient trusts, what tasks they perform, and whether help is sustainable. A named next of kin may live far away. Meanwhile, a helpful neighbor may be someone who cannot provide personal care.
+Assess informal helpers such as relatives, neighbors, and friends. Clarify whom the patient trusts, what tasks they perform, and whether help is sustainable. A named next of kin may live far away.
 
 ### Direct service provision: counseling, therapy, groups, and education
 

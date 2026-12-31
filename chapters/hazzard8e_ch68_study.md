@@ -157,7 +157,7 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 **Opioids: dose and trap**
 
-| The opioid | Usual adult dose (immediate release: an old patient starts with 25% to 50% of it) | The trap |
+| The opioid | Usual adult dose | The trap |
 |---|---|---|
 | **Oxycodone** | 5 to 10 mg every 4 to 6 hours<br>A frail patient new to opioids: **2.5 mg** by mouth, every 6 to 8 hours at first<span class="study-source-link"> (Israeli Medical Association, 2025)</span>. | If he already takes paracetamol, give the single drug and not the combination tablet (Percocet). |
 | **Morphine** | 10 mg every 4 to 6 hours | Avoid it in poor kidney function: its metabolites build up. |
