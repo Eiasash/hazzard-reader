@@ -2120,7 +2120,7 @@ body #reader #copy h1.chapter-canonical-title {
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid[data-columns="1"] {table-layout:fixed}
 /* Short cells in three columns or more: the columns stand closer before the table gives up its form. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.close-columns :is(td,th) {padding-inline:5px;letter-spacing:-.01em}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.close-columns thead th {font-size:var(--table-size)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.close-columns {--column-size:var(--table-size)}
 :is(#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(sup,sub) {line-height:0}
 /* A printed number is the mark of its line. No bullet stands before it. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid :is(td,th) ul:has(> li > ol:first-child) {

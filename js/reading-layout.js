@@ -896,6 +896,11 @@ window.HazzardReading = (() => {
     for(const cite of copy.querySelectorAll('.study-source-cite,cite.study-locator,.pg-cite,.cite-line,.study-source-link')){
       if(!cite.closest('thead th,[hidden],.reading-source-former,.reading-sources,.law-sources,.clinical-sources,.read-references'))collectSources(cite,pages);
     }
+    // The source behind a table's name stands after the table, with its notes.
+    for(const cite of copy.querySelectorAll('.reading-table-subject .reading-source-former')){
+      const table=cite.closest('.reading-table-frame').querySelector('table'),text=!cite.parentElement.closest('.reading-source-former')&&clean(cite.textContent).replace(/^\(|\)$/g,'');
+      if(table&&/^\p{Lu}.*\b(?:19|20)\d\d\b/u.test(text)&&!/^(?:Ham|Hazzard|Harrison)/.test(text))HazzardTables.noteCell(table).append(meta('div','table-source',text));
+    }
     for(const page of copy.querySelectorAll('a.pg[data-page][id]')){
       const href='?chapter='+ch+'#'+page.id;
       addSource(pages,'Hazzard p. '+page.dataset.page,href);
