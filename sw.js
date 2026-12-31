@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'v1136';
+const CACHE_VERSION = 'v1137';
 const freshLoader = !self.registration && new URL(self.location.href).searchParams.get('fresh') === '1';
 // Older registrations revalidate sw.js but can reuse HTTP-cached imports.
 // The versioned URL also works on the first upgrade from those registrations.
@@ -45,7 +45,7 @@ async function workerError(stage,error){
 function downloadError(code,url,status){
   const error=new Error(code+': '+url);error.code=code;error.asset=url;error.status=status;return error;
 }
-// Readers can activate a waiting release by tapping Update or reloading.
+// A waiting release is put in while the reader is away, or by a reload.
 const SHELL_CACHE = 'hazzard-shell-' + CACHE_VERSION + '-sources';
 // The second slot carries its own serving marker. A missing marker selects the
 // original name, including copies installed before the first manual rebuild.
@@ -436,6 +436,11 @@ async function canRefresh(source, receipt, reloadStartedAt) {
     .filter(client => client.url.startsWith(self.registration.scope));
   return windows.length === 1 && windows[0].id === source.id;
 }
+// No window changes its version while one of them is being read.
+async function inSight() {
+  return (await self.clients.matchAll({type:'window',includeUncontrolled:true}))
+    .some(client => client.url.startsWith(self.registration.scope) && client.visibilityState === 'visible');
+}
 self.addEventListener('message', event => {
   if (!self.registration) {
     if (event.data?.type !== 'HAZZARD_PREPARE_COLD') return;
@@ -472,23 +477,25 @@ self.addEventListener('message', event => {
   if(event.data?.type==='HAZZARD_USER_NAV_BUSY'){noteNavBusy(!!event.data.busy);return;}
   if(event.data?.type==='HAZZARD_VERSION'){event.ports[0]?.postMessage({version:CACHE_VERSION});return;}
   if (event.data?.type === 'HAZZARD_APPLY_UPDATE') {
-    const refresh = event.data.via === 'refresh';
+    // Readers up to v1135 ask with a tap (no via) or a pull (refresh). A page that cannot go on without the release sends no via.
+    const refresh = event.data.via === 'refresh', away = event.data.via === 'away';
     const port = event.ports?.[0] || null;
     const online = event.data?.online !== false && self.navigator?.onLine !== false;
     const report = payload => { try { port?.postMessage(payload); } catch {} };
     const activate = () => {
-      activationMethod = refresh ? 'refresh' : 'update tap';
+      activationMethod = refresh ? 'refresh' : away ? 'while away' : 'at once';
       return self.skipWaiting();
     };
     event.waitUntil((async () => {
       try {
-        const receipt = await (refresh ? checkOfflineCopy() : offlineStatus());
-        if (refresh && !await canRefresh(event.source, receipt, event.data.reloadStartedAt)) {
+        const receipt = await (refresh || away ? checkOfflineCopy() : offlineStatus());
+        if (refresh && !await canRefresh(event.source, receipt, event.data.reloadStartedAt) || away && await inSight()) {
           report({phase:'skipped'});
           return;
         }
       } catch (initialError) {
-        if (refresh) { report({phase:'skipped'}); return; }
+        if (refresh || away) report({phase:'skipped'});
+        if (refresh || away && !online) return;
         const cache = await openShellCache();
         await cache.delete(READY_URL).catch(() => {});
         if (!online) {
@@ -504,6 +511,7 @@ self.addEventListener('message', event => {
         } catch (repairError) {
           await workerError('update repair',repairError);
           await cache.delete(READY_URL).catch(() => {});
+          if (away) return;
           if (self.navigator?.onLine !== false) {
             report({ phase: 'fallback', error: repairError?.message || 'Offline repair failed' });
           } else {
@@ -511,6 +519,8 @@ self.addEventListener('message', event => {
             return;
           }
         }
+        // The copy is whole again. It is put in the next time the reader is away.
+        if (away) return;
       }
       await activate();
     })().catch(async error=>{

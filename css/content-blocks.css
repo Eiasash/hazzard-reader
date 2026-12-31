@@ -622,4 +622,9 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 #copy .related-article-questions {margin-block-end:var(--prose-gap)}
 #copy .related-article-questions > p {margin-block:0}
 
+#copy .table-name {color:var(--accent);cursor:pointer}
+/* On a marker colour the light blue of the dark theme cannot be read: one strong blue for all four, in both themes. */
+#copy :is([data-marked]:not([data-marked=green]) .table-name,.table-name [data-marked]:not([data-marked=green])) {color:#0037b0}
+#copy .table-name::highlight(reader-yellow),#copy .table-name::highlight(reader-blue),#copy .table-name::highlight(reader-pink),#copy .table-name::highlight(reader-purple) {color:#0037b0}
+#copy .table-name [data-marked]::highlight(reader-yellow),#copy .table-name [data-marked]::highlight(reader-blue),#copy .table-name [data-marked]::highlight(reader-pink),#copy .table-name [data-marked]::highlight(reader-purple) {color:#0037b0}
 #copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}

@@ -1,6 +1,6 @@
 /* Release status is transient UI only; it never writes notebook data. */
 (() => {
-  const VERSION = 'v1136', RELEASED = '31.12.2026';
+  const VERSION = 'v1137', RELEASED = '31.12.2026';
   function isSlowNet() {
     const conn = navigator.connection;
     if (conn?.saveData || conn?.type === 'cellular') return true;
@@ -56,23 +56,14 @@
   // Read before the router starts; the marker is removed at once so a later reload does not repeat it.
   const updateFellBack=!!history.state?.hazzardUpdateFallback;
   if(updateFellBack)try{const {hazzardUpdateFallback,...state}=history.state;history.replaceState(state,'');}catch{}
-  // A pull that found nothing newer says so after its reload.
-  const nothingNewer=history.state?.hazzardNewest===VERSION;
-  if(history.state?.hazzardNewest)try{const {hazzardNewest,...state}=history.state;history.replaceState(state,'');}catch{}
   const FALLBACK_NOTICE='Updated. Offline copy still downloading; stay online until it says Available offline.';
   function start() {
-    const updateButton = document.createElement('button');
-    updateButton.id = 'readerUpdateButton'; updateButton.type = 'button'; updateButton.hidden = true;
-    const updateProgress = document.createElement('div');
-    updateProgress.id = 'readerUpdateProgress'; updateProgress.hidden = true;
-    updateProgress.setAttribute('role','status');
-    document.body.append(updateButton, updateProgress);
     const detail = document.getElementById('releaseStatus');
     detail.dataset.released=RELEASED;
     const sw = navigator.serviceWorker;
     // Also prune at startup after a previously installed worker updates offline.
     HazzardHealth.release(VERSION);
-    let registration, complete = false, progress = null, progressVersion = VERSION, otherCopyReady = false, applying = false, applyPhase = '', saveError = '', updateError = '';
+    let registration, complete = false, progress = null, progressVersion = VERSION, otherCopyReady = false, applying = false, applyPhase = '', updateError = '';
     let starting = null, preparing = false, prepareError = '', offlineUnsupported = false;
     // True until the worker first answers whether the saved copy is whole. Not known yet is never shown as missing.
     let checking=!!sw?.controller;
@@ -80,12 +71,6 @@
     let metrics=null, rebuilding=false, retryRebuild=false, downloadSize=null, packSizeRequest;
     // Set when an update had to activate online before its offline copy was complete (kept across the reload in history.state).
     let fallbackNotice=updateFellBack;
-    let newest=false;
-    const pill=nothingNewer&&document.getElementById('pullRefresh');
-    if(pill){
-      pill.textContent='Newest version · '+VERSION;pill.dataset.said='';pill.hidden=false;
-      setTimeout(()=>{if('said' in pill.dataset)pill.hidden=true;},3000);
-    }
     // Snapshot on navigation so the manual download itself never reads notebook storage.
     let recent=[];
     function rememberPriorities(){
@@ -144,8 +129,7 @@
         text=applyPhase==='saving'?'Saving before update…':applyPhase==='downloading'?progressText:'Opening the new version…';
       } else if (next || reload) {
         state='waiting';
-        text=saveError?HazzardHealth.trouble.updateSaveRetry:reload?'Reader updated · tap to reload':
-          updateError?HazzardHealth.trouble.updateTap:'New version '+incoming+' ready · tap to update';
+        text=updateError||'Version '+(incoming||versions.get(sw.controller))+' is ready. It opens the next time you come back.';
       } else if (pending) {
         state='downloading';
         text=progress!==null && workerIsNewer(progressVersion)?'Downloading '+progressVersion+' · '+progress+'%':'Preparing the new version…';
@@ -160,12 +144,6 @@
       const readiness = pending || next || reload || applying || preparing || registration?.installing ? 'pending' : complete ? 'ready' : 'incomplete';
       if (detail.dataset.readiness !== readiness) detail.dataset.readiness = readiness;
       if (detail.dataset.status !== state) detail.dataset.status = state;
-      setFlag(updateProgress, 'hidden', !pending);
-      if(pending && updateProgress.textContent!==text)updateProgress.textContent=text;
-      if(!applying&&(next||reload))window.HazzardDebug?.offer?.(incoming||versions.get(sw.controller));
-      setFlag(updateButton, 'hidden', state !== 'waiting');
-      if (updateButton.textContent !== text) updateButton.textContent = text;
-      setFlag(updateButton, 'disabled', applying);
       const download=document.getElementById('downloadOffline'),status=document.getElementById('settingsOfflineStatus');
       const again=document.getElementById('redownloadOffline');
       if(download&&again&&status){
@@ -364,23 +342,36 @@
     }
     function retryWhenVisible(delay=retryDelay){
       clearTimeout(recoveryTimer);
-      if(!sw||!navigator.onLine||document.hidden||applying||saveError||updateError)return;
+      if(!sw||!navigator.onLine||document.hidden||applying||updateError)return;
       recoveryTimer=setTimeout(reconcile,delay);
     }
     function checkReplacement(target){
       rollover=workerIsNewer(target)?target:rollover||VERSION;
       retryWhenVisible(0);
     }
+    // A note, a mark, typed words, a dialog, a file window or a timed test in hand: nothing is replaced under it.
+    function inHand(){
+      const field=document.activeElement?.closest?.('input:not([type=checkbox],[type=radio],[type=file]),textarea,[contenteditable=true]');
+      return !!(window.HazzardBusyReading?.()||document.querySelector('#markBar:not([hidden])')||field&&(field.value??field.textContent));
+    }
+    // The new version comes by itself (Eias, 31.12.2026): it is put in while the reader is away, and the next opening is
+    // the new one. A page that is being closed runs no timer, so only a page that stays gets here.
+    function updateWhileAway(){
+      setTimeout(()=>{if(document.hidden&&navigator.onLine&&!inHand())applyUpdate('away');},0);
+    }
+    // What cannot wait: the open copy is not whole and its release is gone from the site, or another window has already
+    // changed the version. Then the page loads again as soon as no question and no note is in hand.
+    const whole=()=>complete||rebuilding&&metrics?.readyToRead===true;
     async function reconcile(){
       if(!sw||!navigator.onLine||document.hidden||applying)return;
+      if(!reloadOnly()&&waiting()&&whole())return;
       if(reloadOnly()||rollover&&waiting()){
         // Never replace an answer screen or an editor under the reader.
-        if(window.HazzardBusyReading?.()||document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden]),#markBar:not([hidden])')||
-           document.activeElement?.matches('input,textarea,[contenteditable=true]')){
+        if(inHand()||document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])')){
           retryWhenVisible(5000);
           return;
         }
-        if(!saveError&&!updateError)await applyUpdate(null);
+        if(!updateError)await applyUpdate();
         return;
       }
       try{
@@ -419,90 +410,41 @@
       });
       render();
     }
-    // A pull used to reload first. The old controller served its own shell and
-    // the new worker arrived too late for that navigation's receipt check.
-    async function checkNow(signal){
-      if(!sw||!navigator.onLine)return;
-      const reg=registration||await sw.getRegistration();
-      if(!reg?.active)return;
-      if(reg!==registration)track(reg);
-      if(!reg.installing){
-        let timer;
-        try{
-          newest=await Promise.race([reg.update().then(()=>!reg.installing&&!reg.waiting&&!reloadOnly()),new Promise(resolve=>{timer=setTimeout(resolve,4000);})])===true;
-        }finally{clearTimeout(timer);}
-      }
-      // Installation includes pack verification. Keep serving the current
-      // reader while it finishes. Only a checked waiting worker can win.
-      if(signal.aborted||(!reg.installing&&(!reg.waiting||waiting())))return;
-      await new Promise(resolve=>{
-        const worker=reg.installing||reg.waiting;
-        function finish(){
-          clearTimeout(timer);
-          signal.removeEventListener('abort',finish);
-          worker.removeEventListener('statechange',check);
-          sw.removeEventListener('message',check);
-          resolve();
-        }
-        function check(){
-          if(waiting()===worker||worker.state==='redundant'||worker===sw.controller)finish();
-        }
-        const timer=setTimeout(finish,45000);
-        signal.addEventListener('abort',finish,{once:true});
-        worker.addEventListener('statechange',check);
-        sw.addEventListener('message',check);
-        requestStatus();
-        check();
-      });
-    }
-    async function requestRefresh(event){
-      event?.preventDefault();event?.stopImmediatePropagation();
-      if(applying)return;
-      if(event)window.HazzardStorage?.requestPersistence();
-      const page=location.href,request=new AbortController(),{signal}=request;
-      // An open copy remains usable during verification. A new interaction
-      // cancels the reload so it cannot interrupt a note or a new question.
-      const cancel=()=>request.abort();
-      for(const type of ['pointerdown','keydown','pagehide','visibilitychange'])
-        addEventListener(type,cancel,{signal,capture:true});
-      newest=false;
-      try{await checkNow(signal);}catch{retryWhenVisible();}
-      const interrupted=signal.aborted||location.href!==page||document.hidden;
-      request.abort();
-      if(!interrupted)await applyUpdate(event?null:waiting(),!event);
-    }
-    window.HazzardRefresh=()=>requestRefresh();
-    async function applyUpdate(reloadWorker, pull=false) {
+    async function applyUpdate(via) {
       const worker=waiting();
-      if (applying || (!pull&&(reloadWorker ? worker!==reloadWorker : !worker&&!reloadOnly()))) return;
-      trace(reloadWorker||!worker?'refresh':'update tap',{nextVersion:versions.get(worker||sw.controller)});
-      applying = true; applyPhase = 'saving'; saveError = ''; updateError = ''; render();
-      // Freeze interactions only during the requested save/activation, so a new
+      if (applying || !worker&&!reloadOnly()) return;
+      const next=versions.get(worker||sw.controller),cameBack=()=>via==='away'&&!document.hidden;
+      trace('update '+(via||'at once'),{nextVersion:next});
+      applying = true; applyPhase = 'saving'; updateError = ''; render();
+      // Freeze interactions only during the save/activation, so a new
       // answer cannot race the snapshot we are about to await.
       const surfaces = [...document.querySelectorAll('main,#appTabs,#chapterHeader,#panel,#markBar')];
       const previous = surfaces.map(element => element.inert);
       surfaces.forEach(element => { element.inert = true; });
+      function release(){
+        applying = false; applyPhase = '';
+        surfaces.forEach((element, i) => { element.inert = previous[i]; });
+        render();
+      }
       try {
         await window.HazzardPrepareUpdate();
         trace('saved');
       } catch (error) {
         HazzardHealth.error('update save',error);
         console.error('Update save failed:', error);
-        applying = false; applyPhase = ''; saveError = pull ? '' : HazzardHealth.plain(error, HazzardHealth.trouble.beforeUpdate);
-        surfaces.forEach((element, i) => { element.inert = previous[i]; });
-        render();
-        if(pull)throw error;
+        updateError = HazzardHealth.plain(error, HazzardHealth.trouble.beforeUpdate);
+        release();
         return;
       }
       let fellBack = false;
       try {
-        // Saving can outlive a worker. Never send the tap to its replacement.
-        let activated = worker ? sw.controller===worker : pull||reloadOnly();
-        if (worker && !activated && (waiting()===worker || worker.state==='activating')) {
+        // Saving can outlive a worker. Never send the request to its replacement.
+        let activated = worker ? sw.controller===worker : reloadOnly();
+        if (worker && !activated && !cameBack() && (waiting()===worker || worker.state==='activating')) {
           applyPhase='opening';render();
           activated = await new Promise((resolve, reject) => {
             const channel = typeof MessageChannel === 'function' ? new MessageChannel() : null;
-            if (reloadWorker && !channel) { resolve(false); return; }
+            if (via && !channel) { resolve(false); return; }
             let settled = false, timer;
             const restartTimer=()=>{
               clearTimeout(timer);
@@ -514,6 +456,7 @@
               clearTimeout(timer);
               worker.removeEventListener('statechange', changed);
               sw.removeEventListener('controllerchange', changed);
+              document.removeEventListener('visibilitychange', seen);
               channel?.port1.close();
               fn(arg);
             };
@@ -521,12 +464,16 @@
               if(sw.controller===worker)done(resolve,true);
               else if(worker.state==='redundant')done(resolve,false);
             }
+            // He is back before the change: this opening stays on its version, and the next time away brings the new one.
+            function seen(){if(cameBack())done(resolve,sw.controller===worker);}
+            document.addEventListener('visibilitychange', seen);
             restartTimer();
             worker.addEventListener('statechange', changed);
             sw.addEventListener('controllerchange', changed);
             if(worker.state==='activating')return;
             const message = {type:'HAZZARD_APPLY_UPDATE', online:navigator.onLine};
-            if (reloadWorker) Object.assign(message,{via:'refresh',reloadStartedAt:pull?Date.now():performance.timeOrigin});
+            if (via) message.via=via;
+            if (via==='refresh') message.reloadStartedAt=performance.timeOrigin;
             if (channel) {
               channel.port1.onmessage = msg => {
                 const data = msg.data || {};
@@ -552,31 +499,25 @@
             }
           });
         }
-        if (!activated && !pull) {
-          applying = false; applyPhase = '';
-          surfaces.forEach((element, i) => { element.inert = previous[i]; });
-          render();
-          return;
-        }
+        if (!activated) { release(); return; }
+        if (cameBack()) await window.HazzardPrepareUpdate();
         if (fellBack) try { HazzardScreenResume.keep({hazzardUpdateFallback: true}); } catch {}
-        else if (pull && newest) try { HazzardScreenResume.keep({hazzardNewest: VERSION}); } catch {}
+        window.HazzardDebug?.step('update put in',VERSION,next);
         location.reload();
       } catch (error) {
         HazzardHealth.error('update activation',error);
         console.error('Update activation failed:', error);
-        applying = false; applyPhase = ''; updateError = HazzardHealth.plain(error, HazzardHealth.trouble.updateInstall);
-        surfaces.forEach((element, i) => { element.inert = previous[i]; });
-        render();
-        if(pull)throw error;
+        updateError = HazzardHealth.plain(error, HazzardHealth.trouble.updateInstall);
+        release();
       }
     }
-    updateButton.addEventListener('click', requestRefresh, true);
     addEventListener('online', () => { updateError = ''; requestStatus(); if (!retryRebuild) registerReader(); });
     addEventListener('offline', requestStatus);
     addEventListener('hazzard-storage-status', render);
     document.addEventListener('reader-route-ready',()=>{if(rollover)retryWhenVisible(0);});
     document.addEventListener('visibilitychange', () => {
-      if(document.hidden||applying)return;
+      if(document.hidden){updateWhileAway();return;}
+      if(applying)return;
       if(registerWhenVisible||!sw?.controller||!registration?.active)registerReader();
       else if(navigator.onLine)registration.update().catch(()=>retryWhenVisible());
       requestStatus();
@@ -596,7 +537,7 @@
             const reg=await sw.getRegistration();
             if(reg)track(reg);
           }
-          if(source===registration?.waiting)checked.add(source);
+          if(source===registration?.waiting){checked.add(source);if(document.hidden)updateWhileAway();}
         }
         if(Number.isFinite(data.progress)){
           const reg=registration||await sw.getRegistration();
@@ -611,7 +552,7 @@
           complete = !rebuilding && data.version === VERSION && data.complete === true;
           if(complete&&!registration?.installing)progress=null;
           otherCopyReady = data.version !== VERSION && data.complete === true;
-          if(workerIsNewer(data.version))rollover=data.version;
+          if(workerIsNewer(data.version)){rollover=data.version;if(document.hidden)updateWhileAway();}
           else if(complete&&!workerIsNewer(rollover)&&!registration?.installing&&!registration?.waiting){
             rollover='';retryDelay=3000;probeAgain=false;
           }
@@ -620,7 +561,7 @@
         if(rollover&&(waiting()||reloadOnly()))retryWhenVisible(0);
         if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
           refreshWorker=null;
-          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source.state==='installed')applyUpdate(source);
+          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source===waiting())applyUpdate('refresh');
         }
       });
       if(!navigator.onLine)sw.getRegistration().then(reg=>{

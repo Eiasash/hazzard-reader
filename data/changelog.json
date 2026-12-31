@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1137",
+      "date": "2026-12-31",
+      "changes": [
+        "This was the last time you had to tap Update. From now on a new version is put in when you leave the app, and it is there when you come back.",
+        "Today begins with up to four questions that you missed twice or more. The number of questions a day stays the same.",
+        "In the Book, tap the name of a table in the text, such as Table 99-1: the table opens on the full screen, and Back returns you to the sentence.",
+        "Under Save file you see when the last backup was saved."
+      ]
+    },
+    {
       "version": "v1136",
       "date": "2026-12-31",
       "changes": [

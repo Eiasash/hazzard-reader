@@ -27,7 +27,6 @@ body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
   padding-inline:16px;margin-block-end:var(--tabs-height);background:var(--surface);
   border-block-start:1px solid var(--rule);min-block-size:44px;
 }
-body.reader-section-mode:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) #readerActions {margin-block-end:0}
 #readerActions .exam-return button {inline-size:100%}
 body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
 /* Sections stays between the tabs when a question adds its return row. */
@@ -42,15 +41,6 @@ body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:ha
     block-size:calc(var(--tabs-height) + 44px);padding-block-start:0;
     & .exam-return {grid-row:1;box-shadow:inset 0 -1px var(--rule)}
     & #edgeSections {grid-row:2;align-self:stretch}
-  }
-  /* The offer of an update stands between the page and the tabs. Sections keeps its place beside them. */
-  &:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) {
-    & #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
-    & #readerActions {margin-block-start:var(--update-gap,0px)}
-    & #readerActions:has(>.exam-return) {
-      margin-block-start:0;row-gap:calc(5px + var(--update-gap,0px));
-      block-size:calc(var(--tabs-height) + 44px + var(--update-gap,0px));
-    }
   }
   /* Home keeps the first place on every screen; Sections stands second (Eias, 31.12.2026). The tabs lie over the
      strip that carries Sections, leave its column free and let the touch through to it. */

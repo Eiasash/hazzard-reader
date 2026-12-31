@@ -711,7 +711,10 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
         const q=byId.get(currentId(id));
         if(q&&!seen.has(q.id)&&allowed(q)){seen.add(q.id);newQs.push(q);}
       }
-      const rows=HazzardMCQ.todayOrder(dueQs,newQs,bonusMode?null:dayOrder);
+      // An alternate case stands for the question it returns.
+      const twice=bonusMode||dayOrder.length?null:new Set(HazzardMCQ.missedTwice(items));
+      const leads=twice?dueQs.filter(q=>!doneInSet(q)&&twice.has(byId.get(reviewBatch.returned?.[q.id]||q.id))):[];
+      const rows=HazzardMCQ.todayOrder(dueQs,newQs,bonusMode?null:dayOrder,leads);
       if(!bonusMode)dayOrder=rows.map(q=>q.id);
       return rows;
     }

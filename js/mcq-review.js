@@ -385,7 +385,10 @@ window.HazzardReview = (() => {
   }
   function nextBatch(all){
     const today=day(),dueIds=catalogDue(all),size=dailySize(all);
-    const fresh=yesterdayMisses(all,dueIds,today);
+    // First the due questions missed twice or more that Today begins with, then yesterday's misses.
+    const waiting=new Set(dueIds),twice=new Set(HazzardMCQ.missedTwice(all.filter(q=>waiting.has(q.id))).map(q=>q.id));
+    const leads=dueIds.filter(id=>twice.has(id)).slice(0,HazzardMCQ.LEADS);
+    const fresh=[...new Set([...leads,...yesterdayMisses(all,dueIds,today)])];
     // Leave a place for an older due item even on a day with a full batch of new misses.
     const priority=fresh.slice(0, fresh.length<dueIds.length ? size-1 : size);
     const selected=new Set(priority);

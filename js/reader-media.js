@@ -1953,12 +1953,15 @@ function mountReadingTable(parts,order){
   return {wrap, grid, image:scan?table:null, number:scan?number:null};
 }
 
+function printedCaption(number,entry){
+  return formatTableCaption('Table '+number+(entry.title?': '+tableText(Object.assign(document.createElement('span'),{innerHTML:entry.title})):''));
+}
 function summaryProjection(copy,partner,book,number,order){
   const entry=copy._readingMaterial?.tables?.[number];
   if(!entry)return null;
   const grid=tableFromText(entry.rows,entry.beforeRows,entry.afterRows,number);
   if(!grid)return null;
-  const caption=formatTableCaption('Table '+number+(entry.title?': '+tableText(Object.assign(document.createElement('span'),{innerHTML:entry.title})):''));
+  const caption=printedCaption(number,entry);
   const wrap=document.createElement('div');wrap.className='reading-table-frame';wrap.hidden=true;
   const route=new URLSearchParams({chapter:reader.cid}).toString();
   const record={kind:'table',chapter:book,route,tableId:'table-'+HazzardTextKey('book-'+number)+'-0',title:caption};
@@ -1967,6 +1970,72 @@ function summaryProjection(copy,partner,book,number,order){
   wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);
   return grid;
 }
+// In the running text of the Book the name of a table opens that table (Eias, 31.12.2026). The words stay where they are:
+// marks, search and places read the same text. A table of another chapter is built beside the page, never in it.
+const NAMED_TABLES=/\bTables?[ \u00a0]+\d+[-–‑]\d+[a-z]?\b(?:(?:\s*,\s*(?:and\s+|or\s+)?|\s+(?:and|or|to|through)\s+)\d+[-–‑]\d+[a-z]?\b)*/gi;
+const NOT_RUNNING_TEXT='.note,.sic-note,details,.reading-table-frame,figure,table,h1,h2,h3,h4,h5,h6,[role=heading],.reading-subtitle,.chapter-misprints,.chapter-sources,[hidden],a,button,summary';
+async function linkTableNames(copy,order){
+  const shown=new Map(),blocks=new Map(),walker=HazzardChapterContent.proseWalker(copy);
+  for(const button of copy.querySelectorAll('.reading-table-frame .open-table')){
+    const table=button.closest('.reading-table-frame').querySelector('table'),number=table&&tableNumber(table);
+    if(!number||shown.has(number))continue;
+    shown.set(number,table);
+    // A table that the print sets as a list has no place in the page's order yet, and Back needs one.
+    if(!order.includes(table))order.push(table);
+  }
+  while(walker.nextNode()){
+    const node=walker.currentNode,block=node.parentElement.closest('p,li');
+    if(!block||node.parentElement.closest(NOT_RUNNING_TEXT))continue;
+    if(!blocks.has(block))blocks.set(block,[]);
+    blocks.get(block).push(node);
+  }
+  const chapters=await readingMaterial||{};
+  function named(number){
+    const own=shown.get(number)||shown.get(number.replace(/[a-z]$/,''));
+    if(own)return own;
+    const book=number.split('-')[0],entry=book!==reader.cid&&chapters[book]?.tables?.[number];
+    const grid=entry&&tableFromText(entry.rows,entry.beforeRows,entry.afterRows,number,book);
+    if(!grid)return null;
+    const wrap=document.createElement('div');
+    wrap.className='reading-table-frame';
+    tableHeadings.set(grid,{chapter:notebookTitle(book),caption:printedCaption(number,entry)});
+    wrap.append(grid);order.push(grid);installGrid(wrap,grid);
+    shown.set(number,grid);return grid;
+  }
+  for(const nodes of blocks.values()){
+    const text=nodes.map(node=>node.data).join('');
+    // From the last name to the first, so that the places before it stay right.
+    for(const match of [...text.matchAll(NAMED_TABLES)].reverse()){
+      // The tables of another book carry numbers of their own.
+      if(/\b(?:Harrison|Ham[’'])[^.;]*$/i.test(text.slice(0,match.index)))continue;
+      for(const part of [...match[0].matchAll(/(?:Tables?[ \u00a0]+)?(\d+[-–‑]\d+[a-z]?)/gi)].reverse()){
+        const table=named(part[1].toLowerCase().replace(/[–‑]/,'-'));
+        if(!table)continue;
+        const start=match.index+part.index,end=start+part[0].length;
+        let at=text.length;
+        for(const node of [...nodes].reverse()){
+          at-=node.length;
+          const from=Math.max(start,at),to=Math.min(end,at+node.length);
+          if(from>=to)continue;
+          const name=from>at?node.splitText(from-at):node,rest=to-from<name.length?[name.splitText(to-from)]:[];
+          nodes.splice(nodes.indexOf(node),1,...new Set([node,name,...rest]));
+          const link=document.createElement('span');
+          link.className='table-name';link.setAttribute('role','link');
+          if(from===start)link.tabIndex=0;
+          name.replaceWith(link);link.append(name);namedTables.set(link,table);
+        }
+      }
+    }
+  }
+}
+const namedTables=new WeakMap();
+function openNamedTable(event){
+  const table=namedTables.get(event.target.closest?.('.table-name'));
+  if(!table)return;
+  event.preventDefault();showTable(table);
+}
+readerScroll.addEventListener('click',openNamedTable);
+readerScroll.addEventListener('keydown',event=>{if(event.key==='Enter')openNamedTable(event);});
 // The Revision table and its Summary are one set of cells and marks.
 // Keep the printed version available in the viewer under the same record.
 const sharedRevisionTable=new WeakMap();
@@ -2449,6 +2518,7 @@ async function installTableViewer(){
   if(/^\d+s$/.test(reader.cid))linkSummaryTables(copy,mounted,reader.cid.slice(0,-1),tables);
   pairTables(copy);
   for(const figure of copy.querySelectorAll('figure:not(.reading-table-frame)'))mountFigure(figure);
+  if(/^\d+$/.test(reader.cid))await linkTableNames(copy,tables);
   if(groups.size)paintTableBookmarks(reader.copy);
 }
 readerScroll.addEventListener('click',event=>{

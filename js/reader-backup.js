@@ -173,6 +173,11 @@ function backupDate(at){
   const {year,month,day,hour,minute}=Object.fromEntries(parts.map(p=>[p.type,p.value]));
   return {label:day+'.'+month+'.'+year+' '+hour+':'+minute,filename:year+'-'+month+'-'+day+'-'+hour+minute};
 }
+ // "Saved" is said only for a file that this app handed to the phone, never for the date that a restored file brought along.
+ function savedLabel(at){
+  const [day,time]=backupDate(at).label.split(' ');
+  return 'Saved '+(HazzardReview.date(at)===HazzardReview.date()?'today ':day.slice(0,5)+', ')+time;
+ }
  let restoredBackupFile=0,exportedBackupFile=0;
  function refreshSentStatus(){
   const node=$('#backupSentStatus');
@@ -184,7 +189,7 @@ function backupDate(at){
      if(kind!=='sent'){
        const records=[];
        if(restoredBackupFile)records.push('Backup restored from file dated '+backupDate(restoredBackupFile).label);
-       if(exportedBackupFile)records.push('Backup download started '+backupDate(exportedBackupFile).label+'. Check Downloads.');
+       if(exportedBackupFile||at&&receipt?.savedAt===at)records.push(savedLabel(exportedBackupFile||at));
        if(!records.length)records.push(kind?'Backup file dated '+backupDate(at).label:'No backup yet');
        node.textContent=records.join(' · ');return;
      }
@@ -223,7 +228,7 @@ try{
 showPendingSend();
 function recordSentBackup(receipt,message){
   try{
-    localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({at:Date.now(),groups:receipt.groups}));
+    localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({...lastBackup().receipt,at:Date.now(),groups:receipt.groups}));
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.sentDate));return false}
   let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(receipt.fileAt))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' '+HazzardHealth.trouble.backupDate;}
   refreshBackupStatus();refreshSentStatus();notebookStatus(message+dateNote);return true;
@@ -323,11 +328,14 @@ async function notebookFile(notebook){
        notebookStatus(operation+' After sending the file, confirm below.'+kept);
      }else{
        downloadBackup(new File([json],stem+'.json',{type:'application/json'}));exportedBackupFile=at;
-       let dateNote='';try{HazzardStorage.setItem(LAST_BACKUP_KEY,String(at))}catch(error){HazzardHealth.error('last backup save',error);dateNote=' '+HazzardHealth.trouble.backupDate;}
+       let dateNote='';try{
+         HazzardStorage.setItem(LAST_BACKUP_KEY,String(at));
+         localStorage.setItem(BACKUP_SENT_KEY,JSON.stringify({...lastBackup().receipt,savedAt:at}));
+       }catch(error){HazzardHealth.error('last backup save',error);dateNote=' '+HazzardHealth.trouble.backupDate;}
        refreshBackupStatus();refreshSentStatus();
-       // The line above the buttons says it. From Home, where that line is not on the screen, the notice does.
+       // The line under the buttons says it. From Home, where that line is not on the screen, the notice does.
        const said=$('#backupSentStatus').getClientRects().length>0,more=(notice+kept+dateNote).trim();
-       notebookStatus([said?'':'Backup download requested. Check Downloads.',more].filter(Boolean).join(' '));
+       notebookStatus([said?'':savedLabel(at),more].filter(Boolean).join(' '));
      }
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.backup))}
   finally{exportBusy=false;for(const button of buttons)button.disabled=false}
@@ -388,7 +396,13 @@ function restorePendingNotes(notes,storage){
   }
   return kept;
 }
-$('#restoreNotebook').onclick=()=>$('#notebookBackupFile').click();
+// An open file window, a file on its way out and a running restore keep an update back.
+let picking=false;
+const picker=$('#notebookBackupFile'),busy=()=>exportBusy||picking;
+$('#restoreNotebook').onclick=()=>{picking=true;picker.click();};
+picker.addEventListener('cancel',()=>{picking=false;});
+// A phone that does not report a closed file window: the next touch shows that he is back.
+addEventListener('pointerdown',()=>{if(!$('#restoreNotebook').disabled)picking=false;},true);
 function readBackup(text){
   try{return JSON.parse(text)}catch{
     // Diagnostics are written last. If that tail was cut short, accept only
@@ -400,7 +414,7 @@ function readBackup(text){
 }
 async function restoreFile(event){
   const file=event.target.files?.[0];if(!file)return;
-  const restoreButton=$('#restoreNotebook');restoreButton.disabled=true;
+  const restoreButton=$('#restoreNotebook');restoreButton.disabled=picking=true;
   notebookStatus('Restoring the selected file…');
   try{
     const backup=readBackup(await file.text());
@@ -541,7 +555,7 @@ async function restoreFile(event){
       (damagedCount?' Kept '+damagedCount+(damagedCount===1?' damaged entry':' damaged entries')+' aside. Keep the original file.':'')+(keptNotes.length?' Some notes could not be attached. Their text is shown below.':'')+(skipped.length?' Skipped unreadable data from the file: '+skipped.join(', ')+'. Keep the original backup file.':'')+restoreSummary(invalid,backup.storage)+(changes.some(change=>change.key==='stage-a-display-v4')?' Restored appearance: '+reader.size+' text.':''));
     showKeptBackupItems(keptNotes);
   }catch(error){notebookStatus(HazzardHealth.plain(error,HazzardHealth.trouble.restore))}
-  finally{setButtonUnavailable(restoreButton);event.target.value=''}
+  finally{picking=false;setButtonUnavailable(restoreButton);event.target.value=''}
 };
 // Every open screen reads the notebook again after a restore or a return to an earlier copy.
 function showRestored(keys){
@@ -632,5 +646,5 @@ function showKeptBackupItems(notes){
     }
     return paneReady;
   }
-return {restoreFile,showSettings,saveFile};
+return {restoreFile,showSettings,saveFile,busy};
 };
