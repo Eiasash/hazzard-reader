@@ -287,10 +287,10 @@ _INSPECT = r"""([view, retiredLabels]) => {
       const hides = rows.length - shown;
       check(rows.length > 0 && !item.closest('details.reading-table') &&
             parseFloat(getComputedStyle(item).borderTopWidth) >= 1 &&
-            (!hides || rows.length <= 8 || study && rows.length <= 12 && !hides || more && (expanded || text(more).includes(String(rows.length)) ||
+            (view === 'Book' && !hides || rows.length <= 8 || study && rows.length <= 12 && !hides || more && (expanded || text(more).includes(String(rows.length)) ||
              study && text(more).includes(String(hides)) && /:\s*\S/.test(text(more)))),
             'TABLES open bordered grid with full count on longer tables');
-      check(!hides || rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)) ||
+      check(view === 'Book' && !hides || rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 8 || i < 6)) ||
             study && rows.every((row,i) => !!visible(row) === (expanded || rows.length <= 12 || i < 8)),
             'TABLES show all through eight rows, otherwise six until opened (Summary and Revision: twelve, otherwise eight)');
     }
