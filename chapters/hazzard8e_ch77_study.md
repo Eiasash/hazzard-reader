@@ -247,7 +247,7 @@ In sinus node disease a pacemaker relieves the symptoms and improves the quality
 
 **After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of these blocks, of either kind, may go away before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
 
-**Pace before discharge** when a high-grade AV block with symptoms or instability does not go away. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
+**Pace before discharge** when the block stays or makes him unstable. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
 
 <div hidden data-reader-metadata="part" data-part="Resynchronization and defibrillator"></div>
 

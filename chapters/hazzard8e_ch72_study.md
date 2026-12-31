@@ -274,7 +274,7 @@ Crisis scores also differ in how they weight age. The Modified Sequential Organ 
 
 ### Israeli crisis triage guidelines
 
-During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. The rules stand in Hebrew at the <a href="?chapter=72#ch72-covid-committee">end of “Israeli context”</a>.
+During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. The rules stand in Hebrew at the <a href="?chapter=72s&amp;focus=full#ch72-covid-committee">end of “Israeli context”</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Clarfield et al., JAGS 2020, pp. 1371–1374</p>
 
