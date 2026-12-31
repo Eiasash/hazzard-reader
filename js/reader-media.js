@@ -504,8 +504,10 @@ function renderColumnCase(cell){
     if(/\p{L}/u.test(node.data))first=false;
   }
 }
+// Marks of the one who typed the page are no part of a name.
+const plainName=text=>text.replace(/(\S+) \[sic; ([^\]]+)\]/gu,'$2').replace(/:\s*\(continued\):?\s*/i,': ').replace(/\s*\(continued\)/i,'').replace(/, as printed in the table(?:\s*\(p\.\s*\d+\))?/i,'').trim();
 function formatTableCaption(value){
-  const text=value.trim();
+  const text=plainName(value);
   if(/^(?:Figure|תרשים)\s+\d/iu.test(text))return text;
   const label=numberedTableCaption.exec(text);
   const normalized=id=>id.toLowerCase().replace(/[.–—]/g,'-');
@@ -703,6 +705,8 @@ function cellList(cell){
     if(!mark||line.querySelector('li'))continue;
     line.classList.add(mark[1]||!numbered?'cell-numbered':'cell-lettered');numbered||=!!mark[1];
   }
+  // A word between numbered lines (Plus, Or) is no point.
+  if(numbered)for(const line of cell.querySelectorAll('.cell-line'))if(!line.matches('.cell-numbered,.cell-lettered,.cell-aside'))line.classList.add('cell-plain');
 }
 function linesOfCell(cell){
   if(cell.querySelector('ul,ol,.cell-line'))return;
@@ -1682,7 +1686,7 @@ function mountFigure(figure){
       title=/^figure\s+\d/i.test(descriptive)?descriptive:bare.replace(/\.$/,'')+': '+descriptive;
     }
   }
-  title=title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2');
+  title=plainName(title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2'));
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const figureNumber=(figure.id||'').match(/^book-figure-(\d+-\d+[a-z]?)/i)?.[1]||
     diagramNumber(image.alt||'')||imageBasename(image).match(/(?:figure-?)(\d+-\d+[a-z]?)(?=[_.-])/i)?.[1]||diagramNumber(title);
