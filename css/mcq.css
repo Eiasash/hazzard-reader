@@ -45,12 +45,6 @@ body:has(.question-search:not([hidden])) #chapterHeader #findToggle{display:none
 /* In a lab row the test, result and units can fit beside one another.
    Let longer field labels and reference ranges wrap as whole fields. */
 @media(width < 700px){
-  body #mcqViewport .mcq-stem table.phone-records[data-lab-results] tbody tr{
-    display:flex;flex-wrap:wrap;align-items:baseline;column-gap:.5em;padding-block:4px
-  }
-  body #mcqViewport .mcq-stem table.phone-records[data-lab-results] tbody tr>:is(th,td){
-    inline-size:auto!important;margin:0;overflow-wrap:anywhere
-  }
   #mcqViewport table[data-lab-results] tbody tr>:is(th,td) p{display:inline}
   #mcqViewport table[data-lab-results] tbody tr>th{order:-2}
   #mcqViewport table[data-lab-results] tbody tr>[data-field="Value"]{order:-1}

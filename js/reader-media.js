@@ -195,46 +195,6 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
    const record=tableRecords.get(table),parts=tableHeadings.get(table);
    return [...new Set([withChapter&&parts?.chapter,parts?.caption||tableDisplayTitle(record)].filter(Boolean))].join(' · ');
  }
- function phoneTableRows(table,force=false){
-   if(table.classList.contains('phone-records'))return;
-   const rows=[...table.rows];
-   const columns=Math.max(0,...rows.map(row=>[...row.cells].reduce((total,cell)=>total+cell.colSpan,0)));
-   if(!force&&columns<3)return;
-   // Printed reviews can encode the column headings as bold data cells.
-   // A blank corner belongs to the row letters, not an unnamed field.
-   const printedHead=table.matches('.mcq-lab-table')&&columns>1&&rows.length>1&&rows[0].cells.length===columns&&
-     [...rows[0].cells].every((cell,i)=>{
-       const value=tableText(cell);
-       return value?value===tableText(cell.querySelector('strong')):i===0;
-     });
-   const heading=table.tHead?.rows[table.tHead.rows.length-1]||
-     rows.find(row=>row.cells.length>1&&[...row.cells].every(cell=>cell.tagName==='TH'&&cell.scope!=='row'))||
-     (printedHead&&rows[0]);
-   const fields=heading?[...heading.cells].flatMap(cell=>Array(cell.colSpan).fill(tableText(cell))):[];
-   const spans=[];
-   let group=null;
-    table.classList.add('phone-records');
-    if(heading&&[...heading.cells].filter(c=>!c.matches('.reading-source-former')).length===2&&
-       table.closest('.study-numbers,.cram-numbers'))table.classList.add('card-single-field');
-   for(const row of rows){
-     if(row===heading||row.parentElement===table.tHead){row.classList.add('phone-record-head');group=null;continue;}
-     let column=0,first=null;
-     for(const cell of row.cells){
-       while(spans[column]>0){spans[column]--;column++;}
-       if(column===0&&cell.colSpan===1&&cell.rowSpan===1&&row.cells.length>1)first=cell;
-       if(column)cell.dataset.field=fields[column]||(table.closest('[dir]')?.dir==='rtl'?'\u05e2\u05de\u05d5\u05d3\u05d4 ':'Column ')+(column+1);
-       if(!tableText(cell)&&!cell.querySelector('img,svg,math'))cell.classList.add('phone-record-empty');
-       for(let i=0;i<cell.colSpan;i++)spans[column+i]=cell.rowSpan>1?cell.rowSpan-1:0;
-       column+=cell.colSpan;
-     }
-     while(column<spans.length){if(spans[column]>0)spans[column]--;column++;}
-     const label=first&&!first.querySelector('a,button,input,select,textarea,summary,img,svg,math,[tabindex]')?tableText(first):'';
-     if(label&&group?.label===label&&group.section===row.parentElement){
-       group.first.classList.add('phone-record-group-title');
-       first.classList.add('phone-record-group-repeat');
-     }else group=label?{label,first,section:row.parentElement}:null;
-   }
- }
 // Cell edits change the content hash. Reuse an old bookmark only for a
 // unique named text table on its original route. Never guess from a position.
 function matchesSavedTable(record,saved){
@@ -1321,7 +1281,7 @@ function layoutGrid(table){
   layoutTableHierarchy(table,number);
   if(number==='41-1')consolidateScheduleColumns(table);
   if(/^קל להתבלבל: תשוש/.test(tableHeadings.get(table)?.caption||''))table.dataset.uniformFields='';
-  const keyTable=!!table.closest('.study-numbers');
+  const keyTable=!!table.closest('.study-numbers,.cram-numbers');
   const headRows=[...table.tHead?.rows||[]];
   const finalHead=headRows.at(-1);
   if(keyTable&&finalHead){
@@ -1380,7 +1340,7 @@ function layoutGrid(table){
   }
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
-  const keyNumbers=table.closest('.study-numbers'),keyNumberGrid=columns===2&&keyNumbers;
+  const keyNumbers=table.closest('.study-numbers,.cram-numbers'),keyNumberGrid=columns===2&&keyNumbers;
   if(keyNumberGrid)table.dataset.keyNumberGrid='';
   if(keyNumberGrid||fields.every(x=>!x))table.dataset.omitHead='';
   let carry='',span=0;
@@ -2076,11 +2036,11 @@ function linkSummaryTables(copy,mounted,book,order){
 function isTableHeading(text){
   return /^(?:table|טבלה)\s+\d+(?:[.\u2013-]\d+)?[a-z]?\s*(?:[:\u2014\u25a0.]\s*\S|[.\u2013-]\s+\S|$)/iu.test(text);
 }
-// A chapter's Key numbers, in its Revision view and on the Key numbers page: one record per row on a phone,
-// with no heading before the value when it is the only one.
+// The Key numbers page of the last days before the exam draws the same cards as Revision.
 function keyNumberTable(table){
-  if([...table.tHead?.rows[0]?.cells||[]].filter(cell=>!cell.matches('.reading-source-former')).length<=2)table.classList.add('card-single-field');
-  if(!table.querySelector('th[scope=rowgroup]'))phoneTableRows(table);
+  const box=document.createElement('div');box.className='reading-table-frame';
+  table.before(box);box.append(table);
+  layoutGrid(table);wearForm(table,box,true);
 }
 function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,groups){
   if(tableRecords.has(table))return;
@@ -2353,7 +2313,7 @@ function showTable(table,markId,switching=false){
    // Notes printed under three columns must not hold two empty ones open beside a list.
    const columns=Number(enlarged.dataset.columns)||0;
    for(const cell of columns?enlarged.querySelectorAll('[colspan]'):[])if(cell.colSpan>columns)cell.colSpan=columns;
-   enlarged.classList.remove('phone-records');
+   if(!enlarged.matches('.visual-grid'))layoutGrid(enlarged);
   HazzardEvidence.cloneTableControls(table,enlarged);
   for(const node of enlarged.querySelectorAll('[id],[tabindex],[data-unit]')){
     node.removeAttribute('id');node.removeAttribute('data-unit');
@@ -2401,13 +2361,11 @@ function showTable(table,markId,switching=false){
    tableDialog.querySelector('.table-zoom-controls').hidden=layout==='cards';
   for(const button of tableDialog.querySelectorAll('.table-views button'))button.setAttribute('aria-pressed',String(button.dataset.layout===layout));
    const stage=tableDialog.lastElementChild,table=stage.firstElementChild;
-   if(table.matches('.visual-grid'))table.classList.toggle('visual-cards',layout==='cards');
-   else if(layout==='cards')phoneTableRows(table,true);
-   else table.classList.remove('phone-records');
+   table.classList.toggle('visual-cards',layout==='cards');
    table.style.zoom='';
    table.style.minInlineSize='';
    table.removeAttribute('data-fits');
-   if(layout==='cards'&&table.matches('.visual-grid'))fitCardFields(table);
+   if(layout==='cards')fitCardFields(table);
    const width=Math.ceil(table.getBoundingClientRect().width);
    const padding=getComputedStyle(stage);
    const available=stage.clientWidth-parseFloat(padding.paddingLeft)-parseFloat(padding.paddingRight);
