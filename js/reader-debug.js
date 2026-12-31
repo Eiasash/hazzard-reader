@@ -510,10 +510,10 @@
     ['.zoom-actual','actual size'],['.zoom-fit','fit image'],['.zoom-close','close image'],['.zoom-in,[data-zoom=in]','zoom in'],
     ['.zoom-out,[data-zoom=out]','zoom out'],['img[role=button]','open picture'],['a.pg','page link'],
     ['.study-abbr','explain abbreviation'],['#copy a[href*="chapter=bank"]','reading question'],['#copy a[href*="chapter="]','reading chapter'],['a[target=_blank]','external link'],
-    ['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
+    ['#copy .table-name','table name'],['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
     ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
-    ['#readerUpdateButton','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
-    ['#settingsAdvanced a','diagnostics'],['#readerDebug a[data-twice]','practice wrong twice'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
+    ['#downloadOffline','download'],['#redownloadOffline','download again'],
+    ['#settingsAdvanced a','diagnostics'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
     ['#backupNotebook','save backup'],['#sendNotebook','send backup'],['#confirmBackupSent','confirm backup'],
     ['#backupNoteProceed','continue backup'],['#backupNoteWarning button','cancel backup'],['#restoreNotebook','restore backup'],
     ['#backupKeptItems summary','backup details'],['[data-panel=backup]','backup settings'],['[data-storage-fresh]','start fresh'],
@@ -556,7 +556,7 @@
     const local=()=>({days:{},sits:[]});
     let data=local(),visit,part,name,meta={},from,active=!document.hidden&&document.hasFocus();
     let at=performance.now(),wall=Date.now(),last=at,writeAt=at,studyTime=0;
-    let cal=date(wall),phaseTime=0,depth=0,chosen=false,offer,channel;
+    let cal=date(wall),phaseTime=0,depth=0,chosen=false,channel;
     const searches=new Map();
     // Keep one expiring eligibility cutoff per chapter across reloads.
     // Overwrite it on rereading. No visit history or cutoff goes into the file.
@@ -1126,17 +1126,6 @@
       }
       for(const box of batch.replaceMiss||[])if(db.lost?.at(-1)?.[1]===box)db.lost.pop();
       if(batch.lost)db.lost=[...(db.lost||[]),...batch.lost].slice(-50);
-      for(const version of batch.takes||[])if(!db.takes?.includes(version)){
-        db.takes=[...(db.takes||[]).slice(-99),version];
-        inc(get(today).u||={},'take');
-      }
-      if(batch.update)db.update=batch.update;
-      if(db.update&&batch.returned&&batch.returned.version!==db.update.version){
-        const dt=batch.returned.at-db.update.at;
-        if(dt>=0&&dt<gap&&db.update.screen===batch.returned.screen)
-          bump(get(today).u||={},'back',dt);
-        delete db.update;
-      }
       if(db.lost)db.lost=db.lost.filter(([d])=>Date.parse(today)-Date.parse(d)<90*day);
       // Keep 90 local dates. Fold older dates into Monday weeks. Do not expire
       // a notebook year's diagnostics just because one boot claims a far future date.
@@ -1554,12 +1543,6 @@
       if(clicked===el&&at-clickedAt<=600)fault('repeat '+label);
       clicked=el;clickedAt=tapAt=at;
       if(el.id==='navBack')back(headerAt=at);
-      if(el.id==='readerUpdateButton'){
-        const version=offer||window.HazzardRelease?.version;
-        if(!version||data.takes?.includes(version))return;
-        (data.takes||=[]).push(version);
-        data.update={at:wall,screen:name,version:window.HazzardRelease?.version};
-      }
     }
     const network=()=>navigator.connection?.type||navigator.connection?.effectiveType||'';
     navigator.connection?.addEventListener?.('change',()=>{const now=network();if(now!==net){net=now;step('network',now);}});
@@ -1588,7 +1571,6 @@
           document.wasDiscarded?'thrown away by the phone':'',network());
         (window.requestIdleCallback||setTimeout)(room);
       }
-      if(!data.returned&&r.cold)data.returned={at:Date.now(),screen:name,version:window.HazzardRelease?.version};
       if(waiting.start==null)return;
       const ms=r.start+r.settledMs-waiting.start;
       if(!waiting.sample&&ms>=0&&ms<minute){
@@ -1610,11 +1592,6 @@
       }
       inc(o,'z',ms-waiting.logged);waiting.logged=ms;
     }
-    function offered(version){
-      if(!version||offer===version||!active)return;
-      if(document.querySelector('#readerViewport:not([hidden]):not([inert]) #mcqViewport.question-run:not([hidden])'))return;
-      offer=version;inc(row().u||={},'offer');
-    }
     // Count visible trouble panels by role only. A hidden placeholder is not a failure.
     const alerts='[role=alert],#readerNotice,#highlightStorageStatus',shown=new WeakSet();
     function notice(el){
@@ -1632,7 +1609,7 @@
         }
       }
     }).observe(document.body,{subtree:true,childList:true,attributes:true,attributeFilter:['hidden']});
-    return {track,report,adopt,clear,tap,activity,fault,route,settled,offered,placeOf,sizedAt,screenName:()=>name};
+    return {track,report,adopt,clear,tap,activity,fault,route,settled,placeOf,sizedAt,screenName:()=>name};
   }
   // When the page last moved, and whether it still did as the finger came down.
   let movedAt=-Infinity,wasMoving=false;
@@ -1826,7 +1803,7 @@
   addEventListener('unhandledrejection',e=>H.error('unhandled rejection',e.reason));
   // Preparing an export needs the storage and cache readers only when Settings opens it.
   window.HazzardDebug={
-    begin,expectScroll,recent,step:usage.track.step,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,offer:usage.offered,
+    begin,expectScroll,recent,step:usage.track.step,usage:usage.report,adoptUsage:usage.adopt,clearUsage:usage.clear,
     get includeStudyDetails(){return includeStudyDetails;},
     failure(type,row){
       const at=row?.frames?.[0]||row;

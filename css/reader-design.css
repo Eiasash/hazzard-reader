@@ -61,7 +61,7 @@ body {background:var(--page);color:var(--ink)}
 #library #offSyllabusGroup>details>summary{min-height:48px;align-content:center;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui)}
 #panel #settingsAdvanced > :is(details,section) {margin-block:4px}
 
-body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + var(--update-gap,0px)) 0!important;
+body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px)) 0!important;
   width:auto!important;max-width:none!important;margin:0;padding:8px var(--gutter);border:0;border-top:1px solid var(--rule);
   border-radius:0;background:var(--surface);box-shadow:none;z-index:15}
 #markBar #highlightEditor{width:100%;max-width:44rem;margin:auto}

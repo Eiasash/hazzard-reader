@@ -803,7 +803,7 @@ new ResizeObserver(viewport).observe(panel);
 document.addEventListener('contextmenu',event=>{if(event.target.closest?.('#copy,.mcq-explanation')&&window.isReaderControl&&matchMedia('(pointer:coarse)').matches&&!isReaderControl(event.target))event.preventDefault();},true);
 // A dismissing tap is consumed: it must never also mark the text underneath.
 document.addEventListener('pointerdown',e=>{outsideStarted=panel.open&&!panel.contains(e.target)},true);
-document.addEventListener('click',e=>{if(panel.open&&panel.dataset.primary!=='true'&&!panel.contains(e.target)&&!e.target.closest('#appTabs,#chapterHeader,#findBar,#markBar,#readerUpdateButton')&&(outsideStarted||e.detail===0)){outsideStarted=false;e.preventDefault();e.stopImmediatePropagation();closePanel()}},true);
+document.addEventListener('click',e=>{if(panel.open&&panel.dataset.primary!=='true'&&!panel.contains(e.target)&&!e.target.closest('#appTabs,#chapterHeader,#findBar,#markBar')&&(outsideStarted||e.detail===0)){outsideStarted=false;e.preventDefault();e.stopImmediatePropagation();closePanel()}},true);
 let lastReaderY=0;
 function colourLabel(value){return value==='green'?'Red underline':value[0].toUpperCase()+value.slice(1)}
 // Record a character in the first visible text line, including its screen offset.
@@ -1974,109 +1974,11 @@ document.addEventListener('scroll',event=>{
 window.visualViewport?.addEventListener('scroll',()=>followScroll(document.scrollingElement,true),{passive:true});
 document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.detail===true));
 document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();if(questionScreenOpen())setHeaderHidden(false);});
-// Pull-down and automatic updates both wait for the same gestures, editors and open dialogs.
-window.HazzardBusyReading=()=>readingTools?.readerInputState.stroke?.selecting ||
+// An update waits for these gestures, editors, open dialogs and file windows.
+window.HazzardBusyReading=()=>backupTools?.busy() || readingTools?.readerInputState.stroke?.selecting ||
   !window.getSelection()?.isCollapsed || !!document.querySelector(
     'dialog[open]:not(#panel),.list-sheet[open],[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
     '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
-// Pull down at the top of any screen to reload, in the installed reader and in a browser tab alike.
-// Chrome's own pull-to-refresh stays off (html,body overscroll-behavior-y:none), so one pull reloads once.
-if(matchMedia('(pointer: coarse)').matches){
-  const indicator=document.createElement('div');
-  indicator.id='pullRefresh';
-  indicator.setAttribute('role','status');
-  indicator.hidden=true;
-  document.body.append(indicator);
-  const threshold=70;
-  let pull=null,blockedAtContact=false,refreshing=false,swallowClick=false;
-  const blocked=()=>refreshing||HazzardBusyReading();
-  // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself. A bar docked over a page
-  // (its title, Back to question, the marking tools) belongs to that page: it stands at the top only when the page does.
-  function atTop(target){
-    const page=currentPrimaryScroller();
-    if(page?.scrollTop>0&&!page.contains(target)&&!target.closest('#panel:not([data-primary=true])'))return false;
-    for(let element=target;element&&element!==document.body;element=element.parentElement){
-      const style=getComputedStyle(element);
-      if(element.scrollWidth>element.clientWidth+1&&/auto|scroll/.test(style.overflowX))return false;
-      if(element.scrollHeight>element.clientHeight+1&&/auto|scroll/.test(style.overflowY)&&element.scrollTop>0)return false;
-    }
-    return (document.scrollingElement?.scrollTop||0)===0;
-  }
-  function reset(){
-    pull=null;
-    if(!refreshing&&!indicator.hidden)indicator.hidden=true;
-  }
-  async function refresh(){
-    refreshing=true;window.HazzardDebug?.step('pulled to refresh');
-    indicator.textContent='Refreshing…';
-    indicator.hidden=false;
-    try{
-      if(window.HazzardRefresh){
-        await window.HazzardRefresh();
-        refreshing=false;reset();
-        return;
-      }
-      // The status module may still be loading on a first visit.
-      await prepareReaderUpdate();
-    }catch(error){
-      refreshing=false;
-      indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,HazzardHealth.trouble.updateSave);
-      setTimeout(()=>{if(!refreshing&&!indicator.hidden)indicator.hidden=true;},4000);
-      return;
-    }
-    location.reload();
-  }
-  // The reader can close a mark editor on pointerdown, before touchstart.
-  addEventListener('pointerdown',event=>{
-    if(event.pointerType==='touch'&&event.isPrimary)blockedAtContact=blocked();
-  },true);
-  function tableScrollsSideways(target){
-    return ['.table-wrap','.mcq-lab-scroll'].some(selector=>{
-      const container=target.closest(selector);
-      return container&&container.scrollWidth>container.clientWidth+1;
-    });
-  }
-  addEventListener('touchstart',event=>{
-    reset();swallowClick=false;
-    const target=event.target;
-    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
-       target.closest('input,textarea,select,#appTabs')||tableScrollsSideways(target)||!atTop(target))return;
-    const finger=event.touches[0];
-    pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
-  },{capture:true,passive:true});
-  addEventListener('touchmove',event=>{
-    if(!pull)return;
-    const finger=event.touches[0];
-    if(event.touches.length!==1||finger.identifier!==pull.id||blocked()||!atTop(pull.target)){
-      reset();return;
-    }
-    const dx=Math.abs(finger.clientX-pull.x),dy=finger.clientY-pull.y;
-    if(!pull.dragging&&Math.max(dx,Math.abs(dy))<6)return;
-    if(!event.cancelable||dy<=dx){
-      reset();return;
-    }
-    event.preventDefault();
-    // A drag past 6 px is a pull, not a tap on the card, row or link it started on.
-    pull.dragging=true;swallowClick=true;
-    pull.ready=dy>=threshold;
-    if(pull.ready&&indicator.hidden){
-      indicator.textContent='Release to refresh';
-      delete indicator.dataset.said;
-      indicator.hidden=false;
-    }else if(!pull.ready&&!indicator.hidden)indicator.hidden=true;
-  },{capture:true,passive:false});
-  addEventListener('touchend',event=>{
-    const finger=event.changedTouches[0];
-    const ready=pull?.ready&&finger.identifier===pull.id&&finger.clientY-pull.y>=threshold&&atTop(pull.target)&&!blocked();
-    reset();
-    if(ready){event.preventDefault();refresh();}
-  },{capture:true,passive:false});
-  addEventListener('click',event=>{
-    if(!swallowClick)return;
-    swallowClick=false;event.preventDefault();event.stopImmediatePropagation();
-  },true);
-  addEventListener('touchcancel',reset,{capture:true,passive:true});
-}
 // The chapter's name stands over its first paragraph. While it is on the screen the bar above does not repeat it.
 function syncChapterName(){
   nameFrame=0;
@@ -2343,7 +2245,7 @@ function notebookStatus(message){
   const node=$('#backupStatus'),notice=$('#backupNotice');
   node.textContent=message;node.hidden=!message;
   // The study log keeps how a save, a restore or a step back ended, not only the tap.
-  if(!message.endsWith('…'))window.HazzardDebug?.step?.('backup result',(message||'Backup download requested.').split(/(?<=[.!?])\s/)[0].slice(0,90));
+  if(!message.endsWith('…'))window.HazzardDebug?.step?.('backup result',(message||'Saved.').split(/(?<=[.!?])\s/)[0].slice(0,90));
   clearTimeout(backupNoticeTimer);hideBackupNotice();
   if(!message)return;
   const rect=node.getBoundingClientRect(),x=rect.left+rect.width/2,y=rect.top+rect.height/2;
@@ -2356,9 +2258,9 @@ function notebookStatus(message){
   viewport();
 }
 
-let backupLoaded;
+let backupLoaded,backupTools;
 function loadBackup(){
-  return backupLoaded ||= scripts(['reader-backup','reader-text-key']).then(()=>HazzardCreateBackup({
+  return backupLoaded ||= scripts(['reader-backup','reader-text-key']).then(()=>backupTools=HazzardCreateBackup({
     $, PLACE_KEY, BOOKMARK_KEY, READING_KEY, CHAPTER_SORT_KEY, panel, settingsParts, applyDisplay, readDisplay, applyNoteDraft, flushPendingNote, refreshLibraryMarks, refreshResume, LAST_BACKUP_KEY, BACKUP_SENT_KEY, lastBackup, refreshBackupStatus, removals, DRILL_KEY, MISSED_KEY, MOCK_KEY, notebookStatus, settingsPage, sectionTitle, scrollPositions, setHeaderHidden,
     get mcq(){return mcq;},
     get size(){return size;},

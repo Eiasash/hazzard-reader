@@ -265,7 +265,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1135" integrity="sha256-IhKrgits2og0Hazic5/rbeevjQX/pFcKdv3Za8PEw3k= sha256-mhwRfutHMLGbVG6WMq5UrPB8nWNnyTEO7f+Y5ROI/t8="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1135" integrity="sha256-4GAmHDbEKJTlczqFJwkm3qLU23/YyVGYtNK4ZIDxVXk= sha256-M7gpKUAZDxd2nqXwvMg0Xg5+et5KGbUVI+INWcg4U+4="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -521,11 +521,6 @@ dialog button{min-block-size:var(--tap)}
 #readerTools{position:fixed}
 #readerViewport{position:fixed;inset-block-start:var(--vv-top,0px);inset-block-end:var(--reader-bottom);inset-inline-start:var(--vv-left,0px);inline-size:var(--vv-width,100%);display:flex;flex-direction:column;overflow:hidden}
 #readerScroll{flex:1;min-block-size:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-width:none}
-#pullRefresh{position:fixed;inset-block-start:calc(var(--vv-top,0px) + var(--s3));inset-inline-start:50%;transform:translateX(-50%);z-index:10;display:flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);font:var(--small)/1.4 var(--ui);pointer-events:none}
-#pullRefresh::before{content:"";inline-size:12px;block-size:12px;border:2px solid var(--rule);border-block-start-color:var(--accent);border-radius:50%;animation:pullRefreshSpin .8s linear infinite}
-#pullRefresh[data-said]::before{display:none}
-@keyframes pullRefreshSpin{to{transform:rotate(1turn)}}
-@media (prefers-reduced-motion:reduce){#pullRefresh::before{animation:none}}
 #readerRecovery:not([hidden]){flex:none;max-block-size:45%;overflow:auto;margin-block-start:48px;padding:var(--s2) var(--gutter);background:var(--surface);border-bottom:1px solid var(--rule)}
 #readerNotice:has(+ #readerRecovery:not([hidden])){display:none}
 #reader{padding-block-end:max(var(--s8),var(--s2))}
@@ -842,7 +837,7 @@ if(window.HazzardTodayHint){
   <div id="notebookChapterList"></div>
 </section>
 <section data-pane="backup" data-title="Backup" hidden>
-<div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span></p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
+<div class="notebook-backup"><p id="backupOverview" role="status" hidden>Saved on this phone</p><div class="card-actions"><button id="backupNotebook" aria-label="Save file: back up notebook"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 4v10M8 10.5l4 4 4-4M5 19h14"/></svg><span>Save file</span></button><button id="sendNotebook" aria-label="Send backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 4L3.5 10.5l6.5 3 3 6.5zM10 13.5L20 4"/></svg><span>Send</span></button><button id="restoreNotebook" aria-label="Restore from backup"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15V5M8 8.5l4-4 4 4M5 19h14"/></svg><span>Restore</span></button></div><p class="card-status"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="4" rx="1"/><path d="M6 9v9a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1V9M10 13h4"/></svg><span id="backupSentStatus">No backup yet</span></p><input type="file" id="notebookBackupFile" accept=".json,.txt,application/json,text/plain" hidden><p id="backupStatus" class="meta" role="status" hidden></p><button id="confirmBackupSent" type="button" hidden></button></div>
 <button id="goBackNotebook" type="button" class="settings-row" hidden>Go back to the copy of an earlier day</button>
 <p class="meta backup-explainer">The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order.</p><div id="backupRecovery"></div>
 <button id="keepOnPhone" type="button" class="settings-row" hidden>Keep offline files on this phone</button><p id="storageProtectionHelp" class="meta" role="status" hidden></p>

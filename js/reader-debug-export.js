@@ -219,7 +219,7 @@
       const topic=answer.byTopic[key]||={firstRight:0,firstWrong:0,repeatedOpen:0,afterMiss:{},slowRight:0};
       if(valid.at(-1)[1]==='w'&&!HazzardReview.resolved(m.s.review.value[q.id],m.s.answers.value[q.id])){
         add(index.openMisses,key,1);chapter.open++;
-        if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;(index.twice||=[]).push(q.id);}
+        if(valid.filter(e=>e[1]==='w').length>=2){answer.repeatedOpen++;topic.repeatedOpen++;}
       }
       for(const [i,e] of valid.entries()){
         const ms=e[0]*60000,d=Date.parse(HazzardReview.day(ms));
@@ -603,8 +603,8 @@
     }
     const controls={};
     for(const day of span)merge(controls,day.c);
-    const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,twice,...results}=index;
-    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...(full?{}:{twice}),...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
+    const {topics,log,firsts,seen,episodes,exposures,read,opened,days:observed,byChapter,chapterOf,past,reasonTimes,...results}=index;
+    return {schema:2,today,recordedSince:since,recordedDays:recorded,summary,...results,...details,controls,searchesWithoutResult:source.lost,...(source.gone?.length?{logLost:source.gone}:{}),
       omitted:{localRows:source.omitted||0,days:0,weeks:0,joinedSearchSteps:joined},limitBytes:limit,days};
   }
   function serialize(out,usage){
@@ -671,13 +671,6 @@
     show(weak);
     row('Answers',result?.answers??week?.answers??'Unknown');
     row('First tries',result?result.firstRight+' right · '+result.firstWrong+' wrong':'Unknown');
-    let twice=result?.repeatedOpen??'Unknown';
-    if(usage?.twice?.length){
-      const open=document.createElement('a');open.dataset.twice='';open.textContent=twice+' · Practice';
-      open.href=HazzardMistakeCards.topicPractice({id:'twice',name:'Wrong twice or more',misses:usage.twice});
-      twice=open;
-    }
-    row('Wrong twice or more, still open (all time)',twice);
     if(!week||!week.sittings)row('Study time',usage?.days?'No study time recorded on this device yet':'Unknown');
     else{
       const days=values(week.minutesByDay).filter(n=>n!==null).length;

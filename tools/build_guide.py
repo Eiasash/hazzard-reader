@@ -138,7 +138,7 @@ def steps(page, url):
         page.wait_for_timeout(250)
 
     yield ('Put it on your phone',
-           'On Android, open the site in Chrome, open the menu and tap Add to Home screen. On iPhone, open it in Safari, tap Share, then Add to Home Screen. Open it from its icon from then on. Settings tells you when everything is saved for use without a connection. To look for a newer version, pull down at the top of any page.',
+           'On Android, open the site in Chrome, open the menu and tap Add to Home screen. On iPhone, open it in Safari, tap Share, then Add to Home Screen. Open it from its icon from then on. Settings tells you when everything is saved for use without a connection. A newer version comes by itself: it is put in when you leave the app, and the next time you open it you are in it.',
            None, [])
 
     go('?tab=settings&panel=exam-date')
@@ -152,7 +152,7 @@ def steps(page, url):
     go('?home=1')
     control('#homeStudy [data-review-link]').wait_for()
     yield ('Every day, tap Today',
-           'Today mixes new questions with the ones that are due for review, and brings back up to five that you last got wrong. A question you miss comes back after 3 days. Get it right then, and it comes one last time after 60 days. Miss it again, and it comes after 7, then 16, 35 and 60 days. Stop whenever you like and tap Today again to go on. When the day’s set is finished, the button says Done. A new day starts at 04:00, so an evening that runs past midnight stays one day. Have reviews piled up? In Practice, tap Spread them out: they come back a few a day.',
+           'Today mixes new questions with the ones that are due for review, and brings back up to five that you last got wrong. Questions you missed twice or more come first, up to four of them. A question you miss comes back after 3 days. Get it right then, and it comes one last time after 60 days. Miss it again, and it comes after 7, then 16, 35 and 60 days. Stop whenever you like and tap Today again to go on. When the day’s set is finished, the button says Done. A new day starts at 04:00, so an evening that runs past midnight stays one day. Have reviews piled up? In Practice, tap Spread them out: they come back a few a day.',
            400, [control('#homeStudy [data-review-link]')])
 
     go('?home=1')
@@ -227,7 +227,7 @@ def steps(page, url):
     frame=control('#study-key-numbers .reading-table-frame')
     centre(frame.locator('.reading-table-subject').first)
     yield ('Open a table',
-           'On Summary and Revision a long table shows its first rows, and the button below it names the rest. Tap it, or the arrows beside the title for the full screen. There, Grid puts the columns side by side, Cards puts each row under the other, and + and - change the size.',
+           'On Summary and Revision a long table shows its first rows, and the button below it names the rest. Tap it, or the arrows beside the title for the full screen. There, Grid puts the columns side by side, Cards puts each row under the other, and + and - change the size. In the Book, tap the name of a table in the text, such as Table 99-1, to open that table. Back returns you to the sentence.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=76&chapterTop=1')
@@ -278,7 +278,7 @@ def steps(page, url):
     save=control('#backupNotebook')
     centre(save)
     yield ('Back up your work',
-           'In Settings, open Backup and tap Save file. The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order. Its name begins with the day and the time. On a new phone or computer, tap Restore and choose the newest file. Your work on both devices is kept.',
+           'In Settings, open Backup and tap Save file. The file includes your notebook and a study log with your searches, question IDs, chosen answers and steps in order. The line under the buttons then says Saved today, with the time. Its name begins with the day and the time. On a new phone or computer, tap Restore and choose the newest file. Your work on both devices is kept.',
            228, [(save,'above-right')])
 
 def webp(png, crop_height, top, boxes):

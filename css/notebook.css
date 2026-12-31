@@ -82,7 +82,7 @@ body #panel .nb-undo-toast:not([hidden]) {
 body #panel[data-current-pane]:not([data-current-pane=notebook])>.nb-undo-toast {display:none}
 body #panel[data-primary=true]>.nb-undo-toast:not([hidden]) {
     inline-size:min(calc(100% - 32px),var(--tab-content-width,760px));margin-inline:auto;
-    margin-block-end:calc(var(--tabs-height,52px) + var(--update-gap,0px) + 4px);
+    margin-block-end:calc(var(--tabs-height,52px) + 4px);
   }
 body #panel .nb-undo-toast button {
   width:auto;min-height:44px;margin:0;padding:0 8px;border:0;background:none;color:var(--accent);font-weight:600;

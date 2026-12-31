@@ -998,7 +998,7 @@ body {background:var(--page);color:var(--ink)}
 #library #offSyllabusGroup>details>summary{min-height:48px;align-content:center;color:var(--muted);font:600 var(--type-small)/1.4 var(--ui)}
 #panel #settingsAdvanced > :is(details,section) {margin-block:4px}
 
-body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px) + var(--update-gap,0px)) 0!important;
+body #markBar:not([hidden]){position:fixed!important;inset:auto 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height,48px)) 0!important;
   width:auto!important;max-width:none!important;margin:0;padding:8px var(--gutter);border:0;border-top:1px solid var(--rule);
   border-radius:0;background:var(--surface);box-shadow:none;z-index:15}
 #markBar #highlightEditor{width:100%;max-width:44rem;margin:auto}
@@ -1221,7 +1221,7 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;flex-wrap:wrap;align
 /* Home fits one phone screen in Small and Medium text, also on a day with the backup line. */
 body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
   display:flex;flex-direction:column;justify-content:flex-start;gap:9px;
-  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
+  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px));
   padding-block-end:9px;
 }
 @media (min-width:900px) {
@@ -1318,7 +1318,6 @@ body.reader-section-mode #readerActions:has(#edgeSections:not([hidden])) {
   padding-inline:16px;margin-block-end:var(--tabs-height);background:var(--surface);
   border-block-start:1px solid var(--rule);min-block-size:44px;
 }
-body.reader-section-mode:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) #readerActions {margin-block-end:0}
 #readerActions .exam-return button {inline-size:100%}
 body.reader-section-mode #readerViewport:has(#edgeSections:not([hidden]))>#readerScroll {padding-block-end:0}
 /* Sections stays between the tabs when a question adds its return row. */
@@ -1333,15 +1332,6 @@ body.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])):not(:ha
     block-size:calc(var(--tabs-height) + 44px);padding-block-start:0;
     & .exam-return {grid-row:1;box-shadow:inset 0 -1px var(--rule)}
     & #edgeSections {grid-row:2;align-self:stretch}
-  }
-  /* The offer of an update stands between the page and the tabs. Sections keeps its place beside them. */
-  &:has(:is(#readerUpdateButton,#readerUpdateProgress):not([hidden])) {
-    & #readerViewport {--reader-bottom:var(--vv-bottom-gap,0px)}
-    & #readerActions {margin-block-start:var(--update-gap,0px)}
-    & #readerActions:has(>.exam-return) {
-      margin-block-start:0;row-gap:calc(5px + var(--update-gap,0px));
-      block-size:calc(var(--tabs-height) + 44px + var(--update-gap,0px));
-    }
   }
   /* Home keeps the first place on every screen; Sections stands second (Eias, 31.12.2026). The tabs lie over the
      strip that carries Sections, leave its column free and let the touch through to it. */
@@ -2418,6 +2408,7 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 #copy .related-article-questions {margin-block-end:var(--prose-gap)}
 #copy .related-article-questions > p {margin-block:0}
 
+#copy .table-name {color:var(--accent);cursor:pointer}
 #copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
