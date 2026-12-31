@@ -1023874,12 +1023874,6 @@
       "firstSix": "Myocardial infarction is now classified into",
       "sha256": "c15e66701055c2509107b61a7b53924401afaecedc67628469cc56f496f1c86d"
     },
-    "study/100s/sentence/4dbc64f75326a379b741@4dbc64f75326a379b7419ac66fb92945360ff4cc56729828289539029b356b85": {
-      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
-      "locator": "PDF p. 10",
-      "firstSix": "GRADE 2C SoA 95 Recommendation 4",
-      "sha256": "37a8d3fea7a88132cdaf20e90c4b7a587b3ecadf16bc0034e836d98aa83dfa4c"
-    },
     "study/100s/sentence/5793df55aad6f10cad60@5793df55aad6f10cad60b9cb6b8627dafbbca50a4fbf9db641263cfaa854a883": {
       "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
       "locator": "PDF p. 10",
@@ -1023891,6 +1023885,12 @@
       "locator": "PDF p. 10",
       "firstSix": "Recommendation 2 Prescribe bisphosphonates for people",
       "sha256": "dc8bc7606be24e6af871956d30ef08e5234f0e2089ed4704ba3c6ef604fd5d97"
+    },
+    "study/100s/sentence/c9ebf85f9bf8f7959749@c9ebf85f9bf8f795974958508ac19bc8618b5dfa2b8ae66d20b0f7bb583987bf": {
+      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "GRADE 2C SoA 95 Recommendation 4",
+      "sha256": "37a8d3fea7a88132cdaf20e90c4b7a587b3ecadf16bc0034e836d98aa83dfa4c"
     },
     "study/100s/sentence/e0fc9219abf86b869a85@e0fc9219abf86b869a855975a4bc4aedbc60342b8d0265262ae11458df5fa2fe": {
       "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
@@ -1024156,12 +1024156,6 @@
       "firstSix": "Secondary myocardial infarction is considered when",
       "sha256": "bcaebaa5f57c3d6194753ab219c7208d282747426b29c93faf00d994db0930e1"
     },
-    "study/74s/sentence/4e51a1b344949679f62c@4e51a1b344949679f62cc987f8770381e63163ebe5a5e60cbca87761e8bd0eae": {
-      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
-      "locator": "PDF p. 13",
-      "firstSix": "Obstructive coronary artery disease defined as",
-      "sha256": "a4c0f3b17c40c47075f3fd3e77dffb9d59dc2935a27f6bf1a28284032f667833"
-    },
     "study/74s/sentence/5c9ab18870e7ef122eda@5c9ab18870e7ef122eda72d4e66f7c8a407a982b32fe2317d61835614217c17d": {
       "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
       "locator": "PDF p. 5",
@@ -1024179,6 +1024173,18 @@
       "locator": "PDF p. 25",
       "firstSix": "to differentiate acute from chronic causes",
       "sha256": "3d4549b9babab81f38de5846ded76bf4f1debdfb9a370e012d0a54e4d1fc34b5"
+    },
+    "study/74s/sentence/94e9dc5f6c75dc8c36c0@94e9dc5f6c75dc8c36c0eb658fcf6a968e98a970c31e30a934a76d792dea25fa": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Development of a new or presumed",
+      "sha256": "8cb676dbf798af727337d0da2ec1dd221edd49788e8e88a3457fbc0cc558b5fc"
+    },
+    "study/74s/sentence/a4ce4d4a297c8619609f@a4ce4d4a297c8619609feeb3546af2805de9064de7c5fae7a98786fca5a0a239": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Obstructive coronary artery disease defined as",
+      "sha256": "a4c0f3b17c40c47075f3fd3e77dffb9d59dc2935a27f6bf1a28284032f667833"
     },
     "study/74s/sentence/a9b23460467dc90cf9de@a9b23460467dc90cf9de840ae2636ef0562d9022f3508996852e6a65ff67bbbd": {
       "source": "Hazzard 8e",
@@ -1024271,6 +1024277,66 @@
           "locator": "section: Section 5.2.1, blood pressure targets, recommendation table",
           "firstSix": "Class I Level A A systolic",
           "sha256": "b45ef49f100963c064a3e7b0d434b6d84f01a4c20394fc51b9cbf83012db0dd7"
+        }
+      ]
+    },
+    "study/96s/row/074086837a0e8295f4b2@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/074086837a0e8295f4b2@1d499eb55086cb0cac6d6161e0baa58eedd088f8ae0a91b90e53f85ba29dc803": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "D2 Normotensive shock",
+      "sha256": "4646ae62e31c6c0005008f79d6bb74f66e151fb5cb0bc70f15aa320a1509cb6f",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Conversely Category D2 requires a marker",
+          "sha256": "49f98c08fdb78f8174093f9b73e7ab0df6ee321598ceac41e91b41ccc063d8fd"
+        }
+      ]
+    },
+    "study/96s/row/074086837a0e8295f4b2@b53a4843864158c40158d8edca9bbaa46205c2665169f066f2cda257218739ca": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Category D focuses on pre-cardiopulmonary failure",
+      "sha256": "464040cf40167107cc1aa43d5df3052c14ad87f02a8c399cbb233bd3d1c05cb0"
+    },
+    "study/96s/row/074086837a0e8295f4b2@d6c00ca84e9312821c88642ff1f16241c1c02c04da8c9a93b440e2a0ebfc0acc": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Category D1 identifies patients with transient",
+      "sha256": "92898b89af9201851d203f6e4956502731a2909caa535f8ae2d245259a23129d"
+    },
+    "study/96s/row/074086837a0e8295f4b2@d901935a7716a50b47ff2c5fd57ccc4d39a3a7764fec68c4257b2c63ac4f00e0": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with acute PE in",
+      "sha256": "5905468f27ab5ee0ede31b0e9406c046b71dff41f52613f3c266d6e328689e62",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Advanced therapies including systemic throm bolysis",
+          "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd"
         }
       ]
     },
@@ -1024425,58 +1024491,6 @@
           "sha256": "73f06a4c118ae120e00515ded3153735a1a24bb58c9180b8f7848bb7f8e46b77"
         }
       ]
-    },
-    "study/96s/row/eac48869a00eb4389a91@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1515",
-      "firstSix": "In patients presenting with a first",
-      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
-      "also": [
-        {
-          "source": "subspecialty/2021_paper.pdf",
-          "locator": "PDF p. 9",
-          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
-          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1522",
-          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
-          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
-        }
-      ]
-    },
-    "study/96s/row/eac48869a00eb4389a91@1d499eb55086cb0cac6d6161e0baa58eedd088f8ae0a91b90e53f85ba29dc803": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
-      "locator": "section: AHA/ACC Acute PE Clinical Categories",
-      "firstSix": "D2 Normotensive shock",
-      "sha256": "4646ae62e31c6c0005008f79d6bb74f66e151fb5cb0bc70f15aa320a1509cb6f",
-      "also": [
-        {
-          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-          "locator": "PDF p. 15",
-          "firstSix": "Conversely Category D2 requires a marker",
-          "sha256": "49f98c08fdb78f8174093f9b73e7ab0df6ee321598ceac41e91b41ccc063d8fd"
-        }
-      ]
-    },
-    "study/96s/row/eac48869a00eb4389a91@4941a3b721362c7f7375432a6b2bcbd1d7f607c30d99524f510873898702ba82": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Advanced therapies including systemic throm bolysis",
-      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd"
-    },
-    "study/96s/row/eac48869a00eb4389a91@b53a4843864158c40158d8edca9bbaa46205c2665169f066f2cda257218739ca": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Category D focuses on pre-cardiopulmonary failure",
-      "sha256": "464040cf40167107cc1aa43d5df3052c14ad87f02a8c399cbb233bd3d1c05cb0"
-    },
-    "study/96s/row/eac48869a00eb4389a91@d6c00ca84e9312821c88642ff1f16241c1c02c04da8c9a93b440e2a0ebfc0acc": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Category D1 identifies patients with transient",
-      "sha256": "92898b89af9201851d203f6e4956502731a2909caa535f8ae2d245259a23129d"
     },
     "study/96s/sentence/037553d7c3f3aa061111@037553d7c3f3aa0611114d686fd312933b4359adb6219886d17e6476ae9bcae3": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",

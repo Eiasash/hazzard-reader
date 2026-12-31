@@ -295,7 +295,7 @@ Expect improvement by 2 weeks and near-complete response by 4 weeks.
 
 The book also gives a slower way: when the ESR is normal and the symptoms are gone, usually after 4 to 8 weeks, take off 2.5 mg every 2 to 4 weeks down to 10 mg. The British guideline does the same, and from 10 mg takes off 1 mg every 4 to 8 weeks<span class="study-source-link"> (BSR, 2026)</span>.
 
-When steroids are likely to harm him, a faster way: 1 mg every 2 to 3 weeks, to be off prednisone within 6 months. Give a bisphosphonate from the start, unless it is contraindicated<span class="study-source-link"> (BSR, 2026)</span>.
+When steroids are likely to harm him, a faster way once the disease is controlled: 1 mg every 2 to 3 weeks, to be off prednisone within 6 months. Give a bisphosphonate from the start, unless it is contraindicated<span class="study-source-link"> (BSR, 2026)</span>.
 
 A course may take at least 12 to 18 months. The aim today is to stop within 1 year<span class="study-source-link"> (EULAR, 2025)</span>.
 

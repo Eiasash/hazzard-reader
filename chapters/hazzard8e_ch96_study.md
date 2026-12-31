@@ -336,7 +336,7 @@ Five categories replace massive and submassive<span class="study-source-link"> (
 | **A** | No symptoms, found by chance | Home from the emergency room |
 | **B** | Symptoms, and a low score: PESI 85 or less, or simplified PESI 0 | Early discharge |
 | **C** | Symptoms, and a high score.<br>**C1:** right ventricle normal, and troponin and BNP normal.<br>**C2:** right ventricle abnormal, or troponin or BNP raised.<br>**C3:** right ventricle abnormal, and troponin or BNP raised. | Hospital.<br>No systemic thrombolysis in C1 and C2: more major bleeding and bleeding in the brain. In C3 its use is uncertain. |
-| **D** | The heart is about to fail.<br>**D1:** a short fall in blood pressure.<br>**D2:** signs of shock with a normal pressure. | Hospital.<br>Thrombolysis, a catheter or surgery can be considered. |
+| **D** | The heart is about to fail.<br>**D1:** a short fall in blood pressure.<br>**D2:** signs of shock with a normal pressure. | Hospital.<br>Thrombolysis can be considered when the bleeding risk allows it, also a catheter or surgery. |
 | **E** | The heart has failed.<br>**E1:** lasting or repeated low blood pressure with cardiogenic shock.<br>**E2:** shock that resists treatment, or cardiac arrest. | Hospital.<br>Thrombolysis is reasonable when the bleeding risk allows it, in E1 also a catheter or surgery. |
 
 If the first drug has to be injected, give LMWH before unfractionated heparin. By mouth give a DOAC before warfarin<span class="study-source-link"> (AHA/ACC, 2026)</span>.

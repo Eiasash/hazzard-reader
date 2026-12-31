@@ -118,7 +118,7 @@ Before an operation the same choice of test holds: <a href="?chapter=27s&amp;foc
 **Now:** three names instead of the numbers<span class="study-source-link"> (Fifth Universal Definition, 2026)</span>:
 
 - **Primary:** the artery itself is the cause. A clot on a plaque, but also a spasm, an embolus or a dissection, and a stent or graft that fails after 30 days.
-- **Secondary:** another acute illness starves the heart. It is confirmed by a stenosis of 70% or more without an acute coronary cause, or by a new wall motion abnormality.
+- **Secondary:** another acute illness starves the heart. It is confirmed by a stenosis of 70% or more, or of 50% or more that limits the flow on physiological testing, without an acute coronary cause. Imaging confirms it too: a new wall motion abnormality or loss of viable muscle, in an ischemic pattern.
 - **Procedure-related:** a complication within 30 days of a cardiac procedure.
 
 **Above age 75** a possible infarction comes with a raised troponin in 1 of 3 patients. Repeat it: the change tells acute from chronic<span class="study-source-link"> (Fifth Universal Definition, 2026)</span>.
