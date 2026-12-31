@@ -406,8 +406,10 @@ window.HazzardLawCards = (() => {
         appendLesson(card,false);
       }
     }else{
-      // The file holds them by topic name; inside a topic the required list stands first.
+      // The file holds them by topic name; inside a topic the required list stands first. The search index, built
+      // without the study page, keeps the order of the required list.
       const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c));
+      if(!window.HazzardStudyPage)orderedArticles.sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
       const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
       for(const card of [...orderedArticles,...harrison]){
