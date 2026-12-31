@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1136",
+      "date": "2026-12-31",
+      "changes": [
+        "Delirium: the book's flowchart prints two wrong routes. Olanzapine is never given intravenously, and the risperidone injection is a depot, not for acute agitation. The correction stands on the figure, in the Summary and on both medicine cards.",
+        "New in 2026: the names of a heart attack (primary, secondary, procedure-related), pulmonary embolism in categories A to E, aspirin from age 70, and blood pressure in chronic kidney disease.",
+        "The British guidelines on polymyalgia and on who needs a bone scan stand beside the others. Dexmedetomidine against delirium after surgery has a line.",
+        "No answer key was changed."
+      ]
+    },
+    {
       "version": "v1135",
       "date": "2026-12-31",
       "changes": [
