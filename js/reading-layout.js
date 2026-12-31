@@ -634,9 +634,7 @@ window.HazzardReading = (() => {
       const link=makeLink('Next chapter','?chapter='+encodeURIComponent(nextId),'reading-end-link');
       link.insertAdjacentHTML('beforeend',HazzardIcon('forward'));
       link.title=next.title;
-      // The required-articles index builds its links only on first expansion.
-      const indexed=copy.querySelector('.law-source-index')?.dataset.chapters?.split(' ').includes(nextId);
-      if(!indexed&&![...copy.querySelectorAll('a[href]')].some(a=>a.href===link.href&&!a.closest('details:not([open])')))nav.append(link);
+      nav.append(link);
     }
     copy.after(nav);
   }

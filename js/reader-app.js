@@ -194,6 +194,8 @@ for(const entry of manifestChapters){
 }
 const excludedSyllabusChapters=window.HazzardElectiveChapters=new Set(manifestChapters.filter(c=>c.offSyllabus).map(c=>String(c.number)));
 const syllabusLabel='Not in the 2026 syllabus';
+// A page that belongs to a chapter (Function and daily activities, chapter 55) has its place right after it.
+const chapterPlace=id=>pageBeside.has(id)?Number(pageBeside.get(id))+.5:Number(id);
 const orderedChapters=[...chapterCatalog.values()].sort((a,b)=>chapterNumberOrder(String(a.number),String(b.number)));
 // The chapters with a Summary and Questions, in the order Next chapter follows.
 const summaryId=c=>c.number==='articles'?'articles':c.number==='law'?'laws':c.number+'s';
@@ -210,8 +212,7 @@ function chapterNumberOrder(x,y){
   if(syllabus)return syllabus;
   const numeric=id=>/^\d+$/.test(id);
   if(!numeric(x)||!numeric(y))return numeric(x)?-1:numeric(y)?1:nonNumericRank(x)-nonNumericRank(y)||x.localeCompare(y,'en',{numeric:true});
-  const place=id=>pageBeside.has(id)?Number(pageBeside.get(id))+.5:Number(id);
-  return place(x)-place(y);
+  return chapterPlace(x)-chapterPlace(y);
 }
 let copy=$('#copy'),chapterTitle='Home',cid='home';
 const panel=$('#panel'),fab=$('#readerTools');
@@ -434,7 +435,7 @@ function loadReadingTools(){
   return readingTools || HazzardLoadScript("js/reader-reading.js").then(()=>readingTools ||= HazzardCreateReadingTools({
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
-    readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
+    readingChapterId, baseChapterId, orderedChapters, chapterPlace, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,

@@ -3,7 +3,7 @@ window.HazzardCreateReadingTools=host=>{
   const {
     $, $$, router, PLACE_KEY, BOOKMARK_KEY, searchText,
     searchBlocks, manifestChapters, manifestLoaded, chapterSource, routeAnchor, macroYield, harrisonLesson, questionScreenName,
-    readingChapterId, baseChapterId, orderedChapters, panel, syncLibraryHeader, findBar,
+    readingChapterId, baseChapterId, orderedChapters, chapterPlace, panel, syncLibraryHeader, findBar,
     markBar, clearMarkUndo, offerMarkUndo, placeUndo, readerScroll,
     markColours, chapterMarkUnits,
     closeStatistics, openPanel, returnReading, colourLabel, readingTopEdge, visibleReadingAnchor,
@@ -160,7 +160,8 @@ function chapterNavigation(mcq){
   }
   if(harrison)return;
   // The electives stand last in the list of chapters. In the chain they keep the place of their number.
-  const sequence=[...isStudy?summaryChapters():orderedChapters].sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity)||0);
+  const place=c=>chapterPlace(String(c.number))||Infinity;
+  const sequence=[...isStudy?summaryChapters():orderedChapters].sort((a,b)=>place(a)-place(b)||0);
   if(currentMode==='questions'||copy.dataset.notLoaded)return;
   const next=sequence[sequence.indexOf(chapter)+1];
    HazzardReading.finish(copy,{next,readButton:readingToggle(cid),
