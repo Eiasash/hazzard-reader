@@ -12,7 +12,7 @@ Normal aging slows him but leaves him **independent**. Before calling it dementi
 | --- | --- | --- |
 | Intelligence | Crystallized (verbal) knowledge and skills | Fluid (nonverbal) reasoning and speed |
 | Attention | Sustained attention (vigilance), primary span | Divided attention (mixed evidence) |
-| Executive function | Real-world planning and multitasking | Novel executive tasks |
+| Executive function | Real-world planning and carrying out several tasks | Novel executive tasks |
 | Memory | **Semantic** (vocabulary, general knowledge), until very late life<br>Remote, procedural, sensory | Learning and recall of new facts |
 | Language | Comprehension, vocabulary (rising through middle age), and **basic syntax** | Spontaneous word finding, semantic fluency |
 | Visuospatial | Simple construction and simple copy | Mental rotation, complex copy, assembly |
@@ -47,10 +47,8 @@ First ask him, and someone who sees him regularly, whether he still **manages al
 | --- | --- | --- |
 | **Normal aging** | He is slower but independent, and tests fit his age and education. | Explain and reassure him<span class="study-source-link"> (Ham's 8e, p. 164)</span>.<br>If suspicion remains, consider retesting in 6 to 12 months. |
 | **Subjective cognitive decline** | He feels a decline, but tests are normal. | Retest yearly. |
-| **Mild cognitive impairment (MCI)** | He, a relative or doctor noticed a change.<br>Tests are low for his age and education in **one or more** domains.<br>He is independent, but may need some help with complex tasks (finances, unfamiliar places). | Rule out head injury, cerebrovascular disease, and medical or metabolic illness as the **main** cause. They may still play a smaller part. |
+| **Mild cognitive impairment (MCI)** | He, a relative or doctor noticed a change.<br>Tests are low for his age and education in **one or more** domains. Low typically means 1 to 1.5 SD below the norm, without a formal cutoff. Memory may be spared.<br>He is independent, but may need some help with complex tasks (finances, unfamiliar places). | Rule out head injury, cerebrovascular disease, and medical or metabolic illness as the **main** cause. They may still play a smaller part. |
 | **Dementia** | **At least two** domains declined, not better explained by delirium or psychiatric illness.<br>He cannot manage medicines, money, driving or cooking alone.<br>Early Alzheimer disease spares washing and feeding. | Ask which dementia. |
-
-Low typically means 1 to 1.5 SD below the norm, without a formal cutoff. Memory may be spared.
 
 **Exam:** he is independent but slower to find words, learn and react, and no test result is given. **Normal aging** and **MCI** were both accepted, not dementia or primary progressive aphasia.
 
@@ -81,8 +79,7 @@ In an educated man who repeats himself or errs with money, a normal short test d
 | The patient has | Think of | Do |
 |---|---|---|
 | **A sudden start, clouded consciousness** | Delirium. He is also disoriented and inattentive. | Treat the cause in a calm, supportive place, and do not diagnose dementia now.<br><a href="?chapter=58s&amp;focus=full">Delirium</a> usually resolves quickly, but it may last several weeks.<br>After an operation, delirium may be the first sign of dementia. |
-| **Low mood, poor sleep and appetite** | Major depression. A crisis or earlier psychiatric illness helps to tell it from dementia. | <a href="?chapter=65s&amp;focus=full">Treat the depression</a> and keep testing his thinking.<br>When depression first comes late in life, it may be an early phase of dementia. |
-| **Poor concentration, little initiative, calm mood** | Early dementia. What points to it is that low mood is **not** prominent. | Test his thinking and ask what he still manages alone. |
+| **Low mood, poor sleep and appetite** | Major depression. A crisis or earlier psychiatric illness helps to tell it from dementia. | <a href="?chapter=65s&amp;focus=full">Treat the depression</a> and keep testing his thinking.<br>When depression first comes late in life, it may be an early phase of dementia.<br>**Poor concentration, little initiative, calm mood:** Early dementia. What points to it is that low mood is **not** prominent. Test his thinking and ask what he still manages alone. |
 | **Worse thinking after a new drug** | A drug effect or an interaction. | Review every drug he takes. |
 
 **Drugs that may cloud thinking in some patients**
@@ -96,7 +93,17 @@ In an educated man who repeats himself or errs with money, a normal short test d
 
 - Other drugs, especially those that readily cross the blood–brain barrier
 
-Once impairment is proven, these are recommended: a blood count, a metabolic panel, vitamin B12, folate, **TSH**, and a CT or MRI of the brain (<a href="?chapter=59s&amp;focus=full">all the tests</a>). PET is not routine: to tell frontotemporal dementia from Alzheimer disease, it is reserved for specialist clinics.
+### Tests once impairment is proven
+
+Once impairment is proven, these are recommended:
+
+- a blood count
+- a metabolic panel
+- vitamin B12 and folate
+- **TSH**
+- a CT or MRI of the brain (<a href="?chapter=59s&amp;focus=full">all the tests</a>)
+
+PET is not routine: to tell frontotemporal dementia from Alzheimer disease, it is reserved for specialist clinics.
 
 ### Illnesses that slow thinking
 
@@ -106,7 +113,7 @@ Once impairment is proven, these are recommended: a blood count, a metabolic pan
 |---|---|---|
 | **Uncontrolled hypertension** | It may impair speed, attention, planning, verbal fluency, drawing and sometimes memory. | Lower the pressure gradually and monitor it.<br>If it was high for years, sudden sharp lowering may starve the brain of blood. |
 | **Type 2 diabetes** | **Complex attention** most often: he cannot handle several streams of information, or attend when something competes.<br>**Verbal memory**: he has trouble taking in new verbal information. | Treating the diabetes may improve his thinking (<a href="?chapter=99s&amp;focus=full">glucose goals</a>). |
-| **Chronic kidney disease** | Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking.<br>Between 10% and 40% of these patients have cognitive impairment. |
+| **Chronic kidney disease** | Between 10% and 40% of these patients have cognitive impairment.<br>Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking. |
 | **COPD** | Memory, attention, abstraction and speed, probably from low oxygen | Oxygen helps thinking modestly.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">Home oxygen</a> is for a resting saturation of **88% or less**, or a PaO2 of 55 mm Hg or less. With heart failure or cor pulmonale, pulmonary hypertension or a hematocrit above 55% it is up to 89% or 59 mm Hg. |
 | **Sleep apnea** | Attention, memory and planning.<br>In old age this link may be weak or absent, but the risk of later dementia is higher. | CPAP may improve some aspects of thinking in some patients. |
 | **Recent heart surgery** | Attention, speed, memory and visuospatial skills, straight after the operation.<br>Decline is reported in 30% to 70% at discharge, and 15% to 25% are still impaired at 12 months. | Thinking often steadies or improves over about 12 months.<br>Keep checking it, because some patients decline further. |
@@ -133,6 +140,19 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 | Disinhibited (rude) or apathetic, craves sweets | **Behavioral variant frontotemporal dementia**<br>Early executive loss sparing memory and visuospatial skills fairly well.<br>**Exam:** **tau**, found in almost half of the group. |
 | Failing within weeks to months | **Prion disease**<br>See below. |
 
+**Behavioral variant frontotemporal dementia**
+
+In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family. Three of six features make behavioral variant frontotemporal dementia **possible**:
+
+- disinhibition
+- apathy
+- loss of empathy
+- repetitive or compulsive behavior
+- craving sweets or putting things in the mouth
+- executive loss with memory and visuospatial function spared
+
+Functional decline with frontal or temporal atrophy makes it **probable**.
+
 **Speech or movement first**
 
 | What came first | Think of |
@@ -149,11 +169,7 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 
 In corticobasal syndrome memory usually holds early. In up to 30% of some series it is Alzheimer disease<span class="study-source-link"> (Harrison 22e, p. 3488)</span>.
 
-The frontotemporal group starts gradually, usually in the late 50s to early 60s. In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family.
-
-Three of six features make it **possible**: disinhibition, apathy, loss of empathy, repetitive or compulsive behavior, craving sweets or putting things in the mouth, and executive loss with memory and visuospatial function spared. Functional decline with frontal or temporal atrophy makes it **probable**.
-
-Under age 65 the frontotemporal group is thought to be the second most common dementia. Up to 75% of proven cases also meet the criteria for probable Alzheimer disease.
+The frontotemporal group starts gradually, usually in the late 50s to early 60s. Under age 65 the frontotemporal group is thought to be the second most common dementia. Up to 75% of proven cases also meet the criteria for probable Alzheimer disease.
 
 An aphasia is **primary** only when language fails first, the rest is relatively spared and the scan does not explain it.
 
@@ -194,12 +210,12 @@ This is about 6% of dementias, potentially reversible. The triad combines wide-b
 
 Consider a **ventriculoperitoneal shunt**. It works best with the full triad. The shunt helps gait most and cognition least often. Its benefit remains unclear, and surgery adds risk. **Exam:** levodopa, rivastigmine and radiation were wrong.
 
-**Better after the shunt**
+**Better after the shunt: the book**
 
 - In a 5-year follow-up, at 6 months: walking in 83%, memory in 46%.
 - At 5 years, of those alive: walking in 39%, thinking tests in under 10%.
 
-In patients who respond to temporary CSF drainage, shunting improves gait at 3 months but not cognition or incontinence. Fewer fell (24% versus 46%), but falls that needed care were few and did not differ. Warn of subdural bleeding, 12% versus 2% with a placebo valve setting<span class="study-source-link"> (PENS trial, 2025)</span>.
+**Now (PENS trial, 2025, against a placebo valve setting):** In patients who respond to temporary CSF drainage, shunting improves gait at 3 months but not cognition or incontinence. Fewer fell (24% versus 46%), but falls that needed care were few and did not differ. Warn of subdural bleeding, 12% versus 2% with a placebo valve setting<span class="study-source-link"> (PENS trial, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=57#p866">Hazzard p. 866</a>, <a href="?chapter=57#p876">876</a>; Harrison 22e, p. 197; Luciano et al. (PENS), <em>N Engl J Med</em>, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4f1b671f9d13f1ba7f55b9b9">Asked 1x · 2020</a></p>
@@ -212,9 +228,18 @@ At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairme
 
 Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
 
+### Dementia with Lewy bodies or Parkinson disease dementia
+
 Dementia before the motor signs or within 1 year of them is **dementia with Lewy bodies**. More than 1 year after them it is **Parkinson disease dementia**. Lewy body dementia covers both. Count to the day when failing thinking ends his independence, not to the first hallucination or slowed thinking.
 
-**Probable** dementia with Lewy bodies is dementia plus at least two of these: fluctuation, well-formed visual hallucinations, acting out dreams (REM sleep behavior disorder), parkinsonism. One is enough with an indicative biomarker. Biomarkers alone are not. A normal dopamine transporter scan does not exclude it<span class="study-source-link"> (NICE NG97)</span>.
+**Probable** dementia with Lewy bodies is dementia plus at least two of these:
+
+- fluctuation
+- well-formed visual hallucinations
+- acting out dreams (REM sleep behavior disorder)
+- parkinsonism
+
+One is enough with an indicative biomarker. Biomarkers alone are not enough. A normal dopamine transporter scan does not exclude it<span class="study-source-link"> (NICE NG97)</span>.
 
 Start palliative care early: nonmotor symptoms, adjusting to changes in thinking, advance care planning. Occupational therapy and teaching patient and family may help.
 
@@ -232,7 +257,7 @@ Consider HIV and neurosyphilis testing when dementia is of unclear etiology or a
 | **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G IV, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
 | **HIV** | Slowing, inattention, poor planning and learning, hard to tell from early Alzheimer disease. | On antiretroviral therapy, 2% to 3% get dementia, 50% to 60% milder deficits. |
 | **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. | **Thiamine at once**, or it worsens rapidly. |
-| **Korsakoff syndrome** | Afterwards, old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails. | Older events are recalled best. |
+| **Korsakoff syndrome** | Afterwards, old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails.<br>Older events are recalled best. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
 | **Persistent alcohol dementia** | Poor planning, visuospatial skills and attention, even when abstinent.<br>Memory is no worse than the rest, language is kept. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
 
 <p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865</a>, <a href="?chapter=57#p875">875–877</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e, p. 1434</p>
@@ -267,6 +292,10 @@ Recognition fails regularly only in AD and Wernicke–Korsakoff syndrome, so kep
 
 AD stays possible: rarer forms begin with language, vision or planning. Depression does not separate AD from vascular dementia.
 
+<p class="section-sources">Sources: <a href="?chapter=57#p860">Hazzard p. 860</a>, <a href="?chapter=57#p863">863–872</a></p>
+
+## Living with Alzheimer disease: driving, care and drugs
+
 ### He says he drives well
 
 He may admit that he forgets, yet not see what this does to driving, cooking or money. He may get lost in familiar places. So teach the **caregiver** to limit what is unsafe. Caregiver support is essential at all stages. In the end he must stop driving. In Israel, when his thinking is actually impaired and you doubt his fitness to drive, report him to the Medical Institute for Road Safety. Advise him to stop driving until it examines him (<a href="?chapter=59s&amp;focus=full">the report</a>).
@@ -275,7 +304,7 @@ While he can still decide, help him write advance directives and name a proxy.
 
 When he later wanders or becomes agitated, look for **infection and pain**. Give him a regular day with activity and good sleep. <a href="?chapter=60s&amp;focus=full">Antipsychotics and sedatives</a> are for occasional, careful use.
 
-### Treatment
+### Treatment: the drugs for Alzheimer disease
 
 **Donepezil**, galantamine, and rivastigmine treat early-to-moderate AD, while memantine treats moderate-to-severe AD. Donepezil and the rivastigmine patch are approved for severe AD too (<a href="?chapter=59s&amp;focus=full">doses and antibodies</a>).
 
@@ -301,7 +330,7 @@ Occupational therapy, treating depression and caregiver support may help, and en
 
 <p class="section-sources">Sources: <a href="?chapter=57#p872">Hazzard pp. 872–873</a>; VasCog-2-WSO criteria, 2025</p>
 
-## Behind the names: LATE, SNAP and time
+## Behind the names: LATE and SNAP
 
 **LATE** (limbic-predominant age-related TDP-43 encephalopathy) looks like Alzheimer disease, with memory loss. Autopsies find it in 5% to 50% at age 80 and older, often with Alzheimer disease, so a positive amyloid test does not exclude it. Alone, it may progress more slowly.
 

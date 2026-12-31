@@ -98,7 +98,7 @@ Avoid scheduled proton pump inhibitors for more than 8 weeks, except for:
 
 Risks: *C. difficile* infection, pneumonia, gastrointestinal malignancy, bone loss and fractures.
 
-Other choices: amiodarone is avoided as first-line, not second-line, treatment of atrial fibrillation. It may even come first in heart failure or substantial left ventricular hypertrophy if rhythm control is preferred. The laxative to avoid is oral mineral oil, because of aspiration.
+The other answers in this question: amiodarone is avoided as first-line, not second-line, treatment of atrial fibrillation. It may even come first in heart failure or substantial left ventricular hypertrophy if rhythm control is preferred. The laxative to avoid is oral mineral oil, because of aspiration.
 
 ### Sulfonylureas
 
@@ -304,7 +304,7 @@ Once testing confirms a decline that the patient, the family or the doctor notic
 - The experts reached no consensus on a time limit after stroke (3 months 39%, 6 months 30%); beyond 3 months was kept as the most supported.
 - Microbleeds, cortical superficial siderosis and cerebral amyloid angiopathy support a vascular cause but are not sufficient alone.
 - **New vascular markers** on imaging, in blood or in the retina: the experts agreed not to use them for the diagnosis.
-- **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
+- **White matter changes**, particularly if extensive and confluent, may be enough on the scan. **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
 
 Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
 
@@ -333,6 +333,13 @@ For Alzheimer disease, **phosphorylated** tau or amyloid in CSF or plasma gives 
 
 Besides language and executive function, the domains are attention and processing speed, learning and memory, perceptual-motor function (visual perception, construction, coordination) and social cognition (recognizing emotions, insight).
 
+**Vascular MCI or vascular dementia**
+
+| Level | What it takes |
+| --- | --- |
+| **Vascular MCI (vaMCI)** | Independence is kept, if needed with more effort or strategies.<br>At least one domain is typically **1 to 2 SD** below norms (3rd to 16th percentile) and/or below the person's earlier level. |
+| **Vascular dementia (VaD)** | Cognition costs independence: the patient needs help at least with tasks such as money or medicines.<br>Help needed only because of weakness does not count.<br>At least one domain is typically **at least 2 SD** below norms (under the 3rd percentile) and/or below the person's earlier level. |
+
 **Preclinical or at-risk** means incidental vascular disease on MRI (preferred) or CT that meets the scan criterion, with no impairment and no concern from patient, informant or clinician. The preclinical category is primarily for research and prevention.
 
 ### Names, frequency and limits
@@ -343,14 +350,12 @@ Besides language and executive function, the domains are attention and processin
 
 **Limits:** these are expert consensus criteria that remain to be tested in the field. They come from three Delphi rounds: a statement was accepted when at least 75% of the 49 to 54 experts agreed.
 
-<details class="reading-extra reading-guide"><summary>Level, cause and certainty in one table</summary>
+<details class="reading-extra reading-guide"><summary>Cause and certainty in one table</summary>
 
-**VasCog-2-WSO: level, cause and certainty**
+**VasCog-2-WSO: cause and certainty**
 
 | Decision | What it takes |
 | --- | --- |
-| **Vascular MCI (vaMCI)** | Independence is kept, if needed with more effort or strategies.<br>At least one domain is typically **1 to 2 SD** below norms (3rd to 16th percentile) and/or below the person's earlier level. |
-| **Vascular dementia (VaD)** | Cognition costs independence: the patient needs help at least with tasks such as money or medicines.<br>Help needed only because of weakness does not count.<br>At least one domain is typically **at least 2 SD** below norms (under the 3rd percentile) and/or below the person's earlier level. |
 | **Decline after a stroke** | Onset is abrupt, and the deficits are still there **beyond 3 months** after the stroke. |
 | **Scan, apart from lacunes** (MRI preferred, or CT) | One of these may be enough: multiple infarcts, or a single one that is extensive or strategic;<br>white matter changes, particularly if extensive and confluent (may correspond to **Fazekas 2 or 3**);<br>at least 2 intracerebral hemorrhages, or a single one that is large, lobar or strategic. |
 | **Probable** | The clinical criteria are supported by the scan, or by a proven genetic vessel disease such as CADASIL. |
@@ -419,7 +424,7 @@ Almost everyone with Down syndrome develops AD dementia. Once memory has decline
 - Predictive values depend on how common the disease is. When a healthy person buys a test that was validated in a memory clinic, a positive result is more often false.
 - **Now:** in an impaired patient in specialized memory care, a blood test with sensitivity and specificity of at least 90% can replace amyloid PET or CSF, but not the clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>.
 
-### What to tell a patient with a positive biomarker
+### What to tell a patient with normal cognition and a positive biomarker
 
 - Say clearly that a positive amyloid test does not equal AD.
 - Diagnosing AD in a person who never develops symptoms can do psychological and social harm.
@@ -492,17 +497,17 @@ Still look for other causes of the symptoms: in old age, mixed disease is the ru
 
 ### When a result misleads
 
-- **Between the two cut-offs:** indeterminate, so test further.
+- **Between the two cut-offs** of a CSF, blood or PET result (one for confidently normal, one for confidently abnormal values)**:** indeterminate, so test further.
 - **Head trauma or cardiac arrest** may raise p-tau for a time, so a sample soon after can mislead.
 - **Renal impairment, some drugs and disorders of CSF flow** can alter plasma results.
 - **A recent brain infarct, head trauma or anoxia** raises total tau sharply, so the total tau/Aβ42 ratio can mislead. An abnormal amyloid PET still diagnoses AD.
 - **After anti-amyloid antibodies** a negative amyloid PET is not a cure (treatment-related amyloid clearance, TRAC): the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
 
-### Combined stage, Down syndrome and antibody risk
+### Down syndrome, antibody risk and combined stage
 
-- **Combined stage** (number clinical, letter biological): the usual path is 1A, 2B, 3C, 4–6D. A patient clinically worse than this often has a second disease; one who is better may have exceptional cognitive reserve.
 - **Down syndrome:** virtually all have AD pathology by their mid-40s; symptoms start on average in the mid-50s. Judge loss of independence against the person's own baseline.
 - **Before lecanemab, test for `APOE ε4`:** two copies carry a substantially greater risk of amyloid-related imaging abnormalities (ARIA). Microbleeds or siderosis on MRI raise it too.
+- **Combined stage** (number clinical, letter biological): the usual path is 1A, 2B, 3C, 4–6D. A patient clinically worse than this often has a second disease; one who is better may have exceptional cognitive reserve. What the numbers and letters mean: “Clinical stages and scan findings”, below.
 
 <details class="reading-extra reading-guide"><summary>Which biomarkers diagnose and which help stage disease?</summary>
 
@@ -572,11 +577,6 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 - Combined exercise with strength training improved cognition, especially in mild cognitive impairment. More social activity gave small gains on some tests. Computerized training improves the tasks trained, without convincing benefit for cognition.
 - Stopping smoking was associated with less dementia over 8 years (observational).
 - Treating major depression can improve psychomotor speed and delayed recall. No trial has shown that it prevents dementia.
-
-### For whom it does not hold
-
-- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
-- Lecanemab is unproven in moderate disease and when memory loss does not lead.
 - With increasing age, the risk-benefit balance of prevention may worsen.
 
 ### Distressing behavior
@@ -592,6 +592,10 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 
 The 2024 review calls trazodone, carbamazepine and valproate ineffective for agitation. Its potential first drug, if behavioral approaches fail and symptoms are dangerous, is short-term risperidone; the evidence for atypical antipsychotics is modest.
 
+- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
+- Apathy: methylphenidate may help; antidepressants do not.
+- Quetiapine: most prescribed antipsychotic, among the least proven.
+
 Fever, rigidity and altered mental state on an antipsychotic suggest neuroleptic malignant syndrome: stop it immediately.
 
 ### Cognitive drugs
@@ -603,9 +607,6 @@ Fever, rigidity and altered mental state on an antipsychotic suggest neuroleptic
 
 - Both delay institutionalization and reduce caregiver burden. Cholinesterase inhibitors are associated with modest lasting cognitive benefit and lower mortality.
 - Lewy body and vascular dementia: small benefit, weak evidence. Frontotemporal dementia: neither is recommended.
-- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
-- Apathy: methylphenidate may help; antidepressants do not.
-- Quetiapine: most prescribed antipsychotic, among the least proven.
 
 ### Types of dementia
 
@@ -617,8 +618,10 @@ Over 18 months the Clinical Dementia Rating sum of boxes (0 to 18) rose 1.21 poi
 
 An amyloid PET result below about **30 centiloids** was negative in the trial. A higher Clinical Dementia Rating sum of boxes still means clinical decline.
 
-- In trials of both, decline was 27–40% slower (relative), perhaps a 5-month delay.
+- In trials of both lecanemab and donanemab, decline was 27–40% slower (relative), perhaps a 5-month delay.
 - Aducanumab was withdrawn in November 2024.
+- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
+- Lecanemab is unproven in moderate disease and when memory loss does not lead.
 
 ### Lecanemab · European prescribing guidance
 
@@ -779,10 +782,8 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 
 Hospice criteria (survival under 6 months) need **both**:
 
-- **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a).
+- **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a). The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
 - **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
-
-The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
 
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
 
@@ -790,7 +791,7 @@ The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. 
 
 <div data-article-note></div>
 
-These criteria predict survival poorly; offer palliative care when comfort is wanted.
+These criteria do not reliably predict survival over the next six months; offer palliative care when comfort is wanted.
 
 ### Eating problems and infections
 
@@ -799,6 +800,8 @@ These criteria predict survival poorly; offer palliative care when comfort is wa
 **Eating problems (86%) and infections** (pneumonia 41%), over 18 months in nursing home residents. Incontinence and immobility are the stage itself.
 
 Feed by hand for comfort and contact with caregivers. Tube feeding is not recommended: no proven benefit, more pressure ulcers.
+
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, below.
 
 ### Antibiotics for pneumonia
 
@@ -814,6 +817,8 @@ In the terminal stage (at most two weeks to live), if he suffers significantly a
 
 ### When should a resident go to hospital?
 
+It depends on the goal of care the proxy chose:
+
 - **Comfort:** relieve symptoms; transfer rarely, as for hip fracture or unavailable palliative care.
 - **Middle road:** antibiotics in the nursing home, least invasive route.
 - **Everything, including ventilation:** for pneumonia, antibiotics there first; transfer if he deteriorates.
@@ -822,7 +827,7 @@ In the terminal stage (at most two weeks to live), if he suffers significantly a
 
 <h2 data-article-card="cited-ebrsr-2020-ch1">Stroke rehabilitation · Clinical findings</h2>
 
-On day 2, ask the patient to straighten his fingers and lift his arm sideways. If both move even slightly, **98%** have some dexterity at 6 months, otherwise **25%**. Full arm recovery is less certain: 60% if fingers extend within 72 hours.
+On day 2, ask the patient to straighten his fingers and lift his arm sideways (finger extension and shoulder abduction). If both move even slightly, **98%** have some dexterity at 6 months, otherwise **25%**. Full arm recovery is less certain: 60% if fingers extend within 72 hours.
 
 **Encourage self-feeding** when oral intake is safe. Being fed by someone else, generally too fast, raises the risk of aspiration pneumonia **20-fold**.
 
@@ -885,7 +890,6 @@ Slow down the impulsive eater, often after right hemisphere stroke.
 - **Best neurological recovery:** 95% of survivors within 11 weeks.
 - **Best daily function:** 95% of survivors within 12.5 weeks, with severe disability 16, very severe 17.
 - **Hemorrhagic against ischemic stroke** in rehabilitation: start lower (FIM 51 against 59), gain more (28 against 23.3 points) and end alike.
-- **The hand:** some finger extension and shoulder abduction on day 2 gives a 98% chance of some dexterity at 6 months. Without them it is 25%.
 
 **Limits:** Up to 5% keep recovering for up to one year. Age alone predicts recovery poorly.
 
@@ -984,7 +988,7 @@ The site of the break, its displacement and the patient's condition choose the o
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
 
-**Joint replacement** is usually preferred in older adults (the trials were from age 65, the article's figure starts above 60): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early.
+**Joint replacement** is usually preferred in older adults (the trials were from age 65, the article's figure starts above 60): displacement risks avascular necrosis and nonunion.
 
 At 60 or younger, fixation comes first.
 
@@ -1010,13 +1014,13 @@ The fracture on the exam's X-ray, subtrochanteric (below the lesser trochanter),
 
 ### Timing of surgery
 
+Aim for surgery within 48 hours of injury and mobilize early.
+
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> Does early surgery save lives?</a></p>
 
-**Exam:** Surgery within 24 hours of admission was associated with lower mortality in observational studies (relative risk 0.81).
+**Exam:** Surgery within 24 hours of admission was associated with lower mortality in observational studies (relative risk 0.81). Sicker patients were also more likely to wait.
 
 **Now:** HIP ATTACK (2020): surgery at 6 instead of 24 hours after diagnosis did not significantly lower 90-day deaths.
-
-Sicker patients were also more likely to wait.
 
 ### Care after surgery
 
@@ -1030,7 +1034,11 @@ Sicker patients were also more likely to wait.
 
 <h2 data-article-card="cited-ags-choosing-wisely-2014">Choosing Wisely · Geriatrics recommendations</h2>
 
-In advanced dementia, feed by hand; do not recommend a feeding tube. Before adding a drug, review all drugs for risk, interactions and ended indications.
+In advanced dementia, feed by hand; do not recommend a feeding tube.
+
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, under Advanced dementia · Mitchell 2015.
+
+Before adding a drug, review all drugs for risk, interactions and ended indications.
 
 ### Tube feeding
 
@@ -1063,6 +1071,8 @@ Avoid prescription appetite stimulants and high-calorie supplements for anorexia
 
 **HbA1c:** in most older adults, avoid drugs other than metformin to get below 7.5% (2014: metformin too); tight control causes more hypoglycemia.
 
+**Choosing Wisely list.** The goals in use now stand in Diabetes in older adults · ADA 2027.
+
 - 7.0–7.5%: healthy, long life expectancy
 - 7.5–8.0%: moderate comorbidity, life expectancy under 10 years
 - 8.0–9.0%: multiple morbidities, shorter life expectancy
@@ -1073,7 +1083,7 @@ Avoid prescription appetite stimulants and high-calorie supplements for anorexia
 
 **Cholinesterase inhibitors:** agree on practical goals, then reassess cognitive benefit and gastrointestinal effects periodically. Stop if no desired effect (stable cognition counts) within about 12 weeks (2014: consider stopping).
 
-### Screened to avoid one death
+### Screened to avoid one death: how many people
 
 - Breast or colorectal: 1,000 at 10 years.
 - Prostate: 1,055 men, 37 treated, at 11 years.

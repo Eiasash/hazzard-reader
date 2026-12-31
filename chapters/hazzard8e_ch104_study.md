@@ -84,7 +84,7 @@ Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRS
 
 **Now:** A hospital stay alone is no reason for such breadth. With IV antibiotics in the last 90 days it is one, if the pneumonia is severe and this is a proven risk in your hospital. Take cultures and a nasal MRSA test, and narrow<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
-Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This chapter also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
+Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This infection chapter (the page you are on) also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
 
 ### The other sites
 
@@ -103,9 +103,13 @@ Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapte
 
 Urinary infection without a catheter: see [Urinary Tract Infections](?chapter=106s&focus=full).
 
-After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam. Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
+### Allergy, and which carbapenem covers Pseudomonas
+
+After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
 **To prove an anaphylaxis** take serum tryptase. It is highest 60 to 90 minutes after the onset and can be measured for up to 5 hours<span class="study-source-link"> (Harrison p. 2813)</span>.
+
+Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
 ### Tablets, treatment at home and comfort
 
@@ -122,7 +126,7 @@ In palliative care, limit tests for infection that neither change the longer-ter
 
 ## Skin and soft tissue: which organism, which drug
 
-**The usual organism** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
+**Skin infection: The usual organism** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
 
 | The infection | The organism | What helps you decide |
 |---|---|---|
@@ -131,9 +135,10 @@ In palliative care, limit tests for infection that neither change the longer-ter
 | Cellulitis after fish or swine | **Erysipelothrix rhusiopathiae**, mainly in fishmongers and bone processors | It is sensitive to penicillin but resistant to vancomycin and sulfonamides. |
 | Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. Not *Pseudomonas*. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything. Kidney injury can precede shock. Seek urgent surgical exploration even if imaging shows no gas. |
 | Gas gangrene | Gas gangrene without a penetrating wound suggests **Clostridium septicum** above all. After a penetrating dirty wound: *Clostridium perfringens*, among others. | Without a wound, look for neutropenia, gastrointestinal cancer, diverticulosis or recent abdominal radiation. |
-| Hand-foot-and-mouth disease | Coxsackievirus A16 | Parapoxvirus causes orf. |
+| Hand-foot-and-mouth disease | Coxsackievirus A16 | **Exam:** the pair with parapoxvirus was a wrong choice. |
+| Orf | Parapoxvirus causes orf. | It is another disease than hand-foot-and-mouth disease. |
 
-**The book's first drug**
+**Skin infection: The book's first drug**
 
 | What you find | What to give |
 |---|---|
@@ -234,7 +239,7 @@ One exception: after multiple recurrences, vancomycin 125 mg daily may be consid
 
 Fever of unknown origin (FUO) means fever above 38.3 °C for **at least 3 weeks**, undiagnosed after 1 week of evaluation. **Exam:** that a week of fever is enough in older adults was a wrong choice.
 
-> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: 38.3 °C or more at least twice over that time, in a patient who is not immunocompromised, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
+> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: 38.3 °C or more at least twice over at least 3 weeks, in a patient who is not immunocompromised, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
 
 ### Causes in older adults
 
@@ -250,14 +255,16 @@ Fever of unknown origin (FUO) means fever above 38.3 °C for **at least 3 weeks*
 
 The largest **group** is infections, at 35%. The commonest **single** cause is temporal arteritis or polymyalgia rheumatica, at 19%.
 
+These are the shares of the book's table. The book's text puts it in words: autoimmune disease is nearly 1 in 4 FUOs above age 60, and giant cell arteritis alone nearly 1 in 6 FUOs at age 60 or older.
+
 **Deep venous thrombosis (DVT)**, with or without recurrent pulmonary embolism, also occasionally causes FUO.
 
 Infections lead in these older adults and in non-Western cohorts, whereas noninfectious inflammatory diseases lead in Western cohorts<span class="study-source-link"> (Harrison 22e, p. 150, 2025)</span>.
 
 ### What differs from the young
 
-- **Autoimmune disease** is a more frequent cause above age 60 than in young adults, nearly 1 in 4 FUOs.
-- **Giant cell arteritis (GCA)** causes nearly 1 in 6 FUOs at age 60 or older. It is absent under age 50 in the published series.
+- **Autoimmune disease** is a more frequent cause above age 60 than in young adults.
+- **Giant cell arteritis (GCA)** causes FUOs at age 60 or older. It is absent under age 50 in the published series.
 - **Systemic lupus erythematosus (SLE)**, common in young adults, is essentially absent in older cohorts. GCA and polyarteritis nodosa replace it.
 - **Malignancy** is about a fifth of the cases, not half.
 
@@ -325,10 +332,10 @@ Function decides the strategy, never age alone.
 
 | Strategy | When | Antibiotics |
 |---|---|---|
-| Debridement, implant kept | Within one of the time limits.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
-| One-step exchange | Past one limit or both.<br>Highly susceptible organism. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
-| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant.<br>Then antibiotics until the cultures from the operating room are negative. |
-| Suppression | Both limits passed.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | Debridement, then 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
+| Debridement, implant kept | Within one of the time limits: symptoms under 3 weeks, or under 30 days since implantation.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
+| One-step exchange | Past one limit or both: symptoms of 3 weeks or more, or 30 days or more since implantation.<br>Highly susceptible organism.<br>When keeping the implant fits too: a loose implant is exchanged. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
+| Two-step exchange | Both limits passed: symptoms of 3 weeks or more, and 30 days or more since implantation.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant.<br>Then antibiotics until the cultures from the operating room are negative. |
+| Suppression | Both limits passed: symptoms of 3 weeks or more, and 30 days or more since implantation.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | Debridement, then 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
 | Palliative care | Any symptom duration.<br>To avoid sepsis or relieve pain. | Lifelong oral.<br>Consider amputation. |
 
 ### The heart valve
@@ -384,14 +391,14 @@ If neither the family nor the family doctor can confirm an earlier pneumococcal 
 
 ### Nutrition and the aging T cell
 
-Naive T cells become fewer with age, which is linked to weaker vaccine responses.
+Naive T cells become fewer with age, which is linked to weaker vaccine responses. The loss of naive T cells is also linked to tuberculosis and zoster.
 
 **What is low, and what follows for infection and vaccines**
 
 | What is low | What follows |
 |---|---|
-| Vitamin B12 | Antibodies after the pneumococcal polysaccharide vaccine are weaker, in one small study.<br>**Exam:** credited, like low albumin. |
-| Albumin | **Exam:** the response to vaccines starts to fall below 3 g/dL.<br>The book: in outpatients, mild malnutrition (3.0 to 3.5 g/dL) already reduces it. |
+| Vitamin B12 | Antibodies after the pneumococcal polysaccharide vaccine are weaker, in one small study.<br>**Exam:** asked for a mechanism that raises the risk of infection in old age. A lack of vitamin B12 as the reason for a weaker response to the pneumococcal vaccine was credited, like low albumin for vaccines in general. |
+| Albumin | **Exam:** the response to vaccines starts to fall below 3 g/dL.<br>The book: in outpatients, mild malnutrition (3.0 to 3.5 g/dL) already reduces it.<br>Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which goes with pressure ulcers, pneumonia and higher mortality. |
 | Vitamin D | The lack, not an excess, is linked to infection: tuberculosis, *C. difficile* and SARS-CoV-2. |
 | Interleukin-2 | T cells make less of it with age, not more. Interleukin-6 rises. |
 
@@ -413,13 +420,11 @@ The vaccine schedules have a page of their own, [Prevention and Screening](?chap
 
 ## Background: aging defenses, nursing homes, travel
 
-### Aging and nutrition
+### Why older adults get infections
 
 **Comorbid disease accumulation** is the single most important risk factor for infection in older adults.
 
-With age, skin, cough and stomach acid often protect less, and neutrophils act more slowly. The loss of naive T cells is also linked to tuberculosis and zoster.
-
-Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which goes with pressure ulcers, pneumonia and higher mortality.
+With age, skin, cough and stomach acid often protect less, and neutrophils act more slowly.
 
 ### Nursing homes
 
@@ -429,7 +434,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 
 ### Travel
 
-- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare one resembles yellow fever itself and can be fatal. One dose protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>. When the risk on the journey is low, a doctor's letter of exemption is often accepted.
+- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare adverse event is one that resembles yellow fever itself and can be fatal. One dose of the vaccine protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>. When the risk on the journey is low, a doctor's letter of exemption is often accepted.
 - **Malaria prevention:** Mefloquine may cause dizziness, confusion, bradycardia or a long QT. Take care with heart disease and cardiac drugs.
 - **Travelers' diarrhea:** Fluids and electrolytes come first. Give no antibiotic when Shiga toxin is found.
 

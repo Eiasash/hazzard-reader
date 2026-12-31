@@ -25,9 +25,11 @@ Among people living at home the order changes with age. Before 75, trouble with 
 
 **Function returns roughly the way a child gains it.** Movement begins with turning in bed, then sitting up, standing, walking, and stairs at the end.
 
+**A small change of walking speed counts.** In older people without disability, every 0.1 m/s slower raises the risk of new disability by 23%. Each point lost on the SPPB raises it by 30%.
+
 <span data-exam-ids="mcq-9f480bcc831187d54db7aa64" data-reader-metadata="exam"></span>**Exam:** help with housework and shopping alone is level 5 on the [Clinical Frailty Scale](?chapter=42s&focus=full). Once he needs help with **bathing**, it is level **6**.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p741">Hazzard p. 741</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3840685/">Morris, BMC Geriatrics 2013 (interRAI scales)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7657937/">Cohen-Mansfield, J Am Geriatr Soc 1995 (nursing home order)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9373945/">Brown, J Gerontol A 2022 (order at home)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill, J Am Geriatr Soc 2006 (bathing)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/14044222/">Katz, JAMA 1963 (return)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=50#p741">Hazzard p. 741</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3840685/">Morris, BMC Geriatrics 2013 (interRAI scales)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7657937/">Cohen-Mansfield, J Am Geriatr Soc 1995 (nursing home order)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9373945/">Brown, J Gerontol A 2022 (order at home)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/17038069/">Gill, J Am Geriatr Soc 2006 (bathing)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/14044222/">Katz, JAMA 1963 (return)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35931411/">Braun, Ageing Res Rev 2022 (risk, walking speed)</a></p>
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9f480bcc831187d54db7aa64">Asked 1x · 2026</a></p>
 
@@ -67,11 +69,9 @@ Speeds, the Timed Up and Go and the choice of a cane or walker are in [Mobility 
 | Stairs, rising from a chair | 90° to 120° |
 | Getting in and out of a bathtub | about 135° |
 
-The authors set **110°** as a fair goal in rehabilitation. It covers most of daily life, but not the bathtub. For that he needs a tub bench or a shower.
+The authors of the knee study set **110°** as a fair goal in rehabilitation. It covers most of daily life, but not the bathtub. For that he needs a tub bench or a shower.
 
-**A small change of speed counts.** In older people without disability, every 0.1 m/s slower raises the risk of new disability by 23%. Each point lost on the SPPB raises it by 30%.
-
-<p class="section-sources">Sources: <a href="?chapter=55#p829">Hazzard p. 829</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10998612/">Rowe, Gait Posture 2000 (knee)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/35931411/">Braun, Ageing Res Rev 2022 (risk)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=55#p829">Hazzard p. 829</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10998612/">Rowe, Gait Posture 2000 (knee)</a></p>
 
 ## Dressing
 
@@ -155,15 +155,15 @@ So a stiff shoulder alone rarely explains why he is fed. Look at the elbow, the 
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93174381fd654b82b0cca672,mcq-d332a08b6fe7baa4d221260c">Asked 2x · 2023, 2020</a></p>
 
-## What each disease takes first
+## What each disease does to daily function
 
-| Disease | What goes first, and what to look for |
+| Disease | What goes first, or what to look for |
 |---|---|
 | **Stroke** | He rises more slowly, with his weight on the good leg, and falls more easily in that moment. |
 | **Parkinson disease** | Walking first, then housework, dressing, getting out of bed. The turning point is Hoehn and Yahr stage 3, when gait and **balance** fail. |
 | **Parkinson, stage 4** | More than half need help with most actions, except **eating and bowel control**. In stage 5 **eating and grooming** hold best. |
 | **Alzheimer disease** | Judgment and complex tasks, then choosing clothes, then dressing, bathing and the toilet. |
-| **Frontotemporal dementia, behavioral** | More loss of function than in Alzheimer disease, already at the first assessment. They had also been ill for longer, 4.4 against 3.2 years. |
+| **Frontotemporal dementia, behavioral** | More loss of function than in Alzheimer disease, already at the first assessment. The frontotemporal patients had also been ill for longer, 4.4 against 3.2 years. |
 | **Hip fracture** | The legs: trousers, toilet, stairs. The arms recover first. |
 | **Reverse shoulder replacement** | What is done behind the back: wiping, bra, shirt. |
 | **Rheumatoid arthritis** | Leisure first, then work, and self-care only in class IV. |
@@ -181,7 +181,7 @@ So a stiff shoulder alone rarely explains why he is fed. Look at the elbow, the 
 
 ## Prompt, stand by, or help by hand
 
-**In dementia, what fails tells how much help he needs.**
+**In dementia, what fails tells how much help he needs, that is, how dependent he is.**
 
 | What fails | How dependent |
 |---|---|
@@ -199,11 +199,7 @@ Studies differ on the time. In another study 75% of residents gained at least on
 
 **Judge at home, not only in the clinic.** Neither the patient's word, nor the family's, nor a test in the clinic can replace seeing him in his own home. Even the best of them, his own word and the family's, disagreed with it in 31% to 54%. They were closest for personal care.
 
-<span data-exam-ids="mcq-d77dd3b1ab1dbb492058f5df" data-reader-metadata="exam"></span>**Exam:** a man with dementia walks alone after rehabilitation, but his problem solving is 2 on the FIM. He **needs supervision**.
-
 <p class="section-sources">Sources: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13059391/">Wang, BMC Geriatrics 2026 (levels)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/1388862/">Baltes and Wahl, Psychol Aging 1992</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/10484245/">Rogers, J Am Geriatr Soc 1999</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/9176501/">Beck, Nurs Res 1997</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/25495833/">Giovannetti, Neuropsychology 2015</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/14558049/">Rogers, Arthritis Rheum 2003 (home, 57 women with knee osteoarthritis)</a></p>
-
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d77dd3b1ab1dbb492058f5df">Asked 1x · 2021</a></p>
 
 ## The scales side by side
 
@@ -211,10 +207,14 @@ Studies differ on the time. In another study 75% of residents gained at least on
 |---|---|---|
 | **Katz** | 6 basic actions, yes or no | **6** is independent, 0 fully dependent |
 | **Barthel** | 10 basic actions and mobility | **100** is independent |
-| **FIM** | 18 items, 5 of them cognitive | **126** is best, 18 is worst |
+| **FIM** | 18 items, 5 of them cognitive.<br>Each item: **7** complete independence · **6** modified independence (an aid, more time or a safety risk) · **5** supervision or setup · **4** does 75% or more himself · **3** does 50 to 74% · **2** does 25 to 49% · **1** does less than 25% | **126** is best, 18 is worst |
 | **Lawton** | 8 household tasks: telephone, shopping, food, housekeeping, laundry, transport, medicines, money | **8** is independent |
 | **FAST** | Alzheimer disease by lost actions | stage **1** is normal, 7 is worst |
 | **CDR** | 6 areas of dementia, one of them personal care | **0** is normal, 3 is severe |
+
+<span data-exam-ids="mcq-d77dd3b1ab1dbb492058f5df" data-reader-metadata="exam"></span>**Exam:** a man with dementia walks alone after rehabilitation, but his problem solving is 2 on the FIM. He **needs supervision**.
+
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d77dd3b1ab1dbb492058f5df">Asked 1x · 2021</a></p>
 
 ### Barthel, item by item
 
@@ -263,20 +263,21 @@ Studies differ on the time. In another study 75% of residents gained at least on
 | **An acute medical admission** | **35%** go home worse than they were 2 weeks before it. From age 90 it is 63%.<br>Of those who bathed alone before, about 3 in 10 need help with it a month later. Two thirds of these bathe alone again by 6 months. |
 | **Stroke** | **80%** reach their best daily function within 6 weeks, 95% within 3 months. The most severe take up to 5 months. Slow gains can go on for a year. |
 | **Hip or knee replacement** | Most of the gain in pain and function comes in the first **3 months**. |
-| **Hip fracture** | See below. |
 
-**After a hip fracture the arms return before the legs.** Arm activities peak at about **4 months**, balance and gait at about **9 months**, leg activities and household tasks at about **a year**.
+### Hip fracture
 
-Item by item:
+**After a hip fracture the arms return before the legs.** Arm activities peak at about **4 months**, balance and gait at about **9 months**, leg activities and household tasks at about **a year** (the book's figures, for the exam).
+
+Item by item, in another study:
 
 - **mainly in the first 6 months:** eating, grooming, bladder, toilet, transfers, walking
 - **up to 12 months:** bathing, dressing, stairs
 
 After two years 86% to 95% were back to their earlier level in eating, grooming and continence. Only **68% to 76%** were back to it in stairs, transfers, walking, dressing, bathing and the toilet.
 
-**Tell the family early what often stays.** Of those who managed alone before, a year later 20% need help with trousers. With help or equipment counted together, it is 40% to cross a room, 66% for the toilet and **90% for five stairs**.
-
 **Studies disagree on the late gain.** In 726 Norwegian patients no group improved between 4 and 12 months. So put the effort into the first months, and if he stops early look for delirium, depression, drugs or poor nutrition.
+
+**Tell the family early what often stays.** Of those who managed alone before, a year later 20% need help with trousers. With help or equipment counted together, it is 40% to cross a room, 66% for the toilet and **90% for five stairs**.
 
 <p class="section-sources">Sources: <a href="?chapter=53#p799">Hazzard p. 799–801</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/15069047/">Hardy and Gill, JAMA 2004 (new disability)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6601525/">Wu, J Gerontol A 2019 (new disability)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/12657063/">Covinsky, J Am Geriatr Soc 2003 (admission)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7735402/">Dharmarajan, J Am Geriatr Soc 2020 (admission)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/7741609/">Jørgensen, Arch Phys Med Rehabil 1995 (stroke)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/26871909/">Lenguerrand, PLoS One 2016 (joint replacement)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/20521027/">Alarcón, Osteoporos Int 2011 (hip fracture)</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10057789/">Dakhil, PLoS One 2023 (hip fracture)</a></p>
 

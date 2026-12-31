@@ -6,7 +6,7 @@ In an older patient with painful joints, look first for a joint that is truly **
 
 ## Rheumatoid arthritis that starts after 60
 
-**How it differs**
+**How it differs: rheumatoid arthritis after 60 and in general**
 
 | Feature | Starts after 60 | Rheumatoid arthritis (RA) in general |
 |---|---|---|
@@ -30,13 +30,13 @@ The incidence of RA rises with age and peaks in the sixth to eighth decade.
 
 | Test | What it tells you |
 |---|---|
-| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Low titers are common in healthy older people (up to 15% in Harrison, 30% by age 90 in Hazzard). |
+| **Rheumatoid factor (RF)** | It finds 70% to 78% of patients but is **not specific**: Sjögren syndrome, lupus, endocarditis and hepatitis give it too.<br>Low titers are common in healthy older people, and become more common after 60 (up to 15% in Harrison, 30% by age 90 in Hazzard). |
 | **Anti-CCP** | It is as sensitive but **more specific** (88% to 96%), and stable with normal aging.<br>It also marks erosive disease and may precede clinical onset by years. |
 | **ESR** | It rises with age, above all in women, so it does not prove active joint disease. |
 
 **Exam:** RF is too unspecific to diagnose RA, and it is common in healthy old people: both were accepted (Basic exam, 2024).
 
-RF becomes more common after 60, reaching 30% by age 90. Tuberculosis and hepatitis give low titers, not high ones.
+Tuberculosis and hepatitis give low titers, not high ones.
 
 In early arthritis a positive anti-CCP makes later RA more likely, even with negative RF. In one small study 65% of patients with late-onset RA had it, and nobody with polymyalgia rheumatica.
 
@@ -52,11 +52,11 @@ Erosions only in the first and second metacarpophalangeal joints (MCP) point els
 
 Entry requires **at least 1 joint** with definite clinical synovitis. No other disease, such as lupus, psoriasis or crystals, may explain it better. Bony finger nodes are not synovitis.
 
-**The points**
+**The points for rheumatoid arthritis**
 
 | What | Points |
 |---|---|
-| **Joints** | 1 large: 0<br>2 to 10 large: 1<br>1 to 3 small, with or without large: 2<br>4 to 10 small, likewise: 3<br>More than 10, at least 1 small: 5 |
+| **Joints** | 1 large: 0<br>2 to 10 large: 1<br>1 to 3 small, with or without large: 2<br>4 to 10 small, with or without large: 3<br>More than 10, at least 1 small: 5 |
 | **RF or anti-CCP** | Negative: 0<br>Up to and including 3 times the limit: 2<br>Above 3 times: 3 |
 | **ESR or CRP** | Raised: 1 |
 | **Duration** | 6 weeks or longer: 1 |
@@ -73,7 +73,7 @@ The score was developed at average ages of 46 to 58, and is not established afte
 
 ## What else looks like it
 
-**Clue and disease**
+**Clue and disease: what else looks like rheumatoid arthritis**
 
 | You see | Think of |
 |---|---|
@@ -98,19 +98,23 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 **The patient herself.** Assess cognition, function, social support, falls, continence, hearing and sight. Poor memory can mean missed or doubled doses. Cancer, an unhealed pressure ulcer, chronic lung disease, frequent urinary infections, high cholesterol and diverticulitis make complications likelier. Infection may show only as confusion, without fever or raised white cells.
 
-**Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
+### Vaccines, by the drug she takes
 
-**Exam:** going on unchanged was accepted too (2024).
-
-**Other vaccines.** Best before the drug, above all before rituximab. No live vaccine on a biologic. Around the other nonlive ones methotrexate goes on<span class="study-source-link"> (ACR, 2022)</span>.
+**Other vaccines than influenza: before the drug.** Best before the drug, above all before rituximab. No live vaccine on a biologic.
 
 **Exam:** PCV13 for those who never had it.
 
 **Now, in Israel:** PCV20 at least 2 weeks before the drug, or as soon as possible if missed. Recombinant [zoster vaccine](?chapter=107s&focus=full) from age 18, at least 1 month before<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
+**Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
+
+**Exam:** for the influenza vaccine, going on with methotrexate unchanged was accepted too (2024).
+
+Around the other nonlive ones, the vaccines besides influenza, methotrexate goes on<span class="study-source-link"> (ACR, 2022)</span>.
+
 **On prednisone 20 mg a day or more** give the influenza vaccine now, other nonlive vaccines once below 20 mg<span class="study-source-link"> (ACR, 2022)</span>. In Israel PCV20 is given as soon as possible, on 20 mg or more too, and his doctor may give the zoster vaccine during the treatment<span class="study-source-link"> (Ministry of Health, 2025, 2026)</span>.
 
-**On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>.
+**On rituximab** give the influenza vaccine on time. Give the other nonlive ones when the next dose is due, and that dose 2 weeks later<span class="study-source-link"> (ACR, 2022)</span>. Give the COVID-19 vaccine 2 to 4 weeks before the next rituximab (in the book).
 
 **COVID-19 vaccine, in the book.**
 
@@ -141,8 +145,8 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 |---|---|
 | Heart failure, class III or IV | No anti-TNF drug. If failure begins on one, switch class. |
 | A clot in the past | No JAK inhibitor: tofacitinib carries a higher risk of thrombosis than TNF inhibitors. If on it, change to an anti-TNF drug and keep methotrexate. |
-| Both of these | When methotrexate alone fails, adding abatacept is a non-TNF option. |
-| Serious infection within 12 months | If not at target, add a conventional drug; with sulfa allergy, hydroxychloroquine, rather than a biologic or JAK inhibitor. No new or higher steroid dose. |
+| Both of these, heart failure and a clot in the past | When methotrexate alone fails, adding abatacept is a non-TNF option. |
+| Serious infection within 12 months | If not at target, add a conventional drug rather than a biologic or JAK inhibitor; with sulfa allergy, hydroxychloroquine. No new or higher steroid dose. |
 | Nontuberculous mycobacteria in the lung | If not at target, add a conventional drug; if a biologic is needed, prefer abatacept. Lowest possible steroid dose. |
 | Lymphoma, even treated | In lymphoproliferative disorders, prefer rituximab. |
 | Rheumatoid vasculitis or interstitial lung disease | Rituximab may help, also after another biologic has failed. |
@@ -150,8 +154,8 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 **What to watch**
 
 - **Methotrexate:** low blood counts, liver, lung, mouth ulcers, infection. Lower the dose as the kidney weakens; none below eGFR 30<span class="study-source-link"> (STOPP, 2023)</span>.
-- **Hydroxychloroquine:** up to 5 mg/kg a day. May prolong QT. It can harm the retina, and leave reversible deposits in the cornea.
-  - **Exam:** eyes every year. **Now:** first check at the start; yearly ones may wait 5 years only without risk factors<span class="study-source-link"> (AAO, 2025)</span>. Starting at an older age is such a risk factor, like kidney disease and tamoxifen, so she keeps the yearly check. Not with macular degeneration or an inoperable dense cataract.
+- **Hydroxychloroquine:** Not with macular degeneration or an inoperable dense cataract. The dose is up to 5 mg/kg a day. May prolong QT. It can harm the retina, and leave reversible deposits in the cornea.
+  - **Exam:** eyes every year. **Now:** first check at the start; yearly ones may wait 5 years only without risk factors<span class="study-source-link"> (AAO, 2025)</span>. Starting at an older age is such a risk factor, like kidney disease and tamoxifen, so she keeps the yearly check.
 - **Sulfasalazine:** low white cells, stomach, rash. Not in sulfa allergy.
 - **Leflunomide:** diarrhea, liver, low white cells. Half-life 14 days: in severe toxicity stop it and give cholestyramine. Leucovorin is for methotrexate.
 - **Anti-TNF drugs:** infection, tuberculosis, fungi, more cancer in one analysis; rarely demyelination, aplastic anemia, lupus-like illness or depression.
@@ -196,14 +200,14 @@ Pleuritis and pericarditis occur in 20% to 30%, usually without symptoms.
 
 **Blood.** **Felty syndrome** is long-standing erosive RA with splenomegaly and low neutrophils. If neutropenia and splenomegaly appear early in RA with a persistent lymphocyte clone, consider T-cell large granular lymphocyte leukemia. Mild to moderate anemia is very common; first exclude an NSAID or methotrexate.
 
-What he can still do gives the functional class:
+**Function.** What he can still do gives the functional class:
 
 - **Class I:** self-care, work and leisure, all without limits.
 - **Class II:** self-care and work, but limited in leisure.
 - **Class III:** self-care, but limited in work and leisure.
 - **Class IV:** limited in self-care too.
 
-**Function.** Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. Another disease, such as a stroke, may be the reason for the limitation: treat swollen joints, not the class.
+Class IV (limited in self-care) was reported to have the survival of multivessel coronary disease. Another disease, such as a stroke, may be the reason for the limitation: treat swollen joints, not the class.
 
 When advanced RA limits walking despite control of inflammation, consider **joint replacement** for a severely damaged hip or knee.
 
@@ -252,7 +256,9 @@ In late-onset lupus 28% have Raynaud phenomenon and 24% glomerulonephritis. The 
 
 The classification criteria need an ANA of at least 1:80 and **10 points** (only the highest item per domain). They were not tested in late-onset lupus.
 
-**What gives points in lupus**
+An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
+
+**What counts and gives points in the lupus criteria**
 
 | Where | What counts |
 |---|---|
@@ -264,8 +270,6 @@ The classification criteria need an ANA of at least 1:80 and **10 points** (only
 | **Joints** | Arthritis of small joints without erosions |
 | **Kidney** | Proteinuria above 0.5 g/day, or lupus nephritis on biopsy |
 | **Antibodies** | Anti-double-stranded DNA, anti-Smith or antiphospholipid. Low C3 or C4 counts too. |
-
-An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the most: with a positive ANA it is enough alone.
 
 The original criteria also count delirium and nonscarring alopecia.
 
@@ -283,18 +287,6 @@ The original criteria also count delirium and nonscarring alopecia.
 
 ## Dry eyes and dry mouth: Sjögren syndrome
 
-### Treatment
-
-**Eyes.** Artificial tears **without preservative** come first; topical low-dose cyclosporine can be added (not by mouth). Plugs or cautery close the tear ducts, and goggles at night slow evaporation.
-
-**Exam:** Anti-TNF drugs are **not recommended** for dry eyes in primary Sjögren syndrome, because the trials failed (2026).
-
-For coexisting rheumatoid arthritis they are allowed<span class="study-source-link"> (BSR, 2025)</span>.
-
-**Mouth.** Frequent drinks, sugar-free gum, fluoride, dental visits and avoiding smoke help; artificial saliva helps little. Candida may be **red, not white**: give nystatin for 1 to 4 months and treat the dentures separately.
-
-Pilocarpine or cevimeline **by mouth** may help eyes and mouth if the glands still work. Stop anticholinergic drugs whenever possible.
-
 ### Diagnosis
 
 Test **anti-Ro** if dryness began before the anticholinergic drug, or the parotids swell. In the book the diagnosis needs symptoms, antibodies, and abnormal tests of eyes and mouth together. Now 4 points are enough, also without antibodies when the biopsy is positive.
@@ -309,6 +301,20 @@ Test **anti-Ro** if dryness began before the anticholinergic drug, or the paroti
 A swollen parotid may be a **tumor**: biopsy it, not the lip.
 
 If all antibodies are negative, measure IgG4 for **IgG4-related disease**. It is raised in only 60% to 70%, so a normal value does not exclude it.
+
+### Treatment
+
+**Eyes.** Artificial tears **without preservative** come first; topical low-dose cyclosporine can be added (not by mouth). Plugs or cautery close the tear ducts, and goggles at night slow evaporation.
+
+**Exam:** Anti-TNF drugs are **not recommended** for dry eyes in primary Sjögren syndrome, because the trials failed (2026).
+
+For coexisting rheumatoid arthritis anti-TNF drugs are allowed<span class="study-source-link"> (BSR, 2025)</span>.
+
+**Mouth.** Frequent drinks, sugar-free gum, fluoride, dental visits and avoiding smoke help; artificial saliva helps little. Candida may be **red, not white**: give nystatin for 1 to 4 months and treat the dentures separately.
+
+Pilocarpine or cevimeline **by mouth** may help eyes and mouth if the glands still work. Stop anticholinergic drugs whenever possible.
+
+For joints, lungs, kidneys and vasculitis see the table **Drug by organ in Sjögren syndrome**, below.
 
 ### Outside the glands
 
@@ -328,7 +334,7 @@ About 60% are affected, most often in the joints, **without erosions**. Lungs, n
 
 If alkaline phosphatase stays high, test antimitochondrial antibodies for **primary biliary cholangitis**.
 
-**Drug by organ**
+**Drug by organ in Sjögren syndrome**
 
 | Target | Drug |
 |---|---|

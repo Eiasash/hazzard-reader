@@ -17,7 +17,12 @@ The **geroscience hypothesis** states that shared aging mechanisms drive suscept
 
 Key terminology separates two distinct clinical goals (<a href="?chapter=40#book-table-40-1">Table 40-1</a>). **Healthspan** is the duration of healthy, active life before functional limitation and dependence occur. Lifespan is the normal duration of life for a species, typically expressed as median lifespan. Unlike healthspan, lifespan can include years lived with disability.
 
-Four core observations support the geroscience hypothesis (<a href="?chapter=40#book-table-40-2">Table 40-2</a>). Biological aging comprises distinct interacting hallmarks. Genetic and pharmacologic interventions can modify these hallmarks in animal models. Manipulations alter healthspan, lifespan, or both, while aging remains the top shared risk factor across chronic diseases.
+Four core observations support the geroscience hypothesis (<a href="?chapter=40#book-table-40-2">Table 40-2</a>):
+
+1. Biological aging comprises distinct interacting hallmarks.
+2. Genetic and pharmacologic interventions can modify these hallmarks in animal models.
+3. Manipulations alter healthspan, lifespan, or both.
+4. Aging remains the top shared risk factor across chronic diseases.
 
 ### Hallmarks of aging and caloric restriction
 
@@ -97,23 +102,23 @@ Preclinical studies establish proof-of-concept for pharmacologic geroscience. In
 
 The **National Institute on Aging (NIA)** runs the Interventions Testing Program (ITP) across three mouse sites. It uses genetically heterogeneous mice to test candidate drugs. Out of 26 drugs tested up to publication, 7 single agents extended lifespan. Combining rapamycin with metformin also produced synergistic gains.
 
-Sex and replication details change how these results read, both in the program and in <a href="?chapter=40#book-table-40-3">Table 40-3</a>:
-
-- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014). Later cohorts (2020, 2024): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan.
-- Aspirin caveat: no benefit at either of two doses in a 2019 program cohort (Miller et al. 2019).
-- Both sexes: rapamycin (larger effect in females) and glycine (small 4%–6% gain) (Miller et al. 2014, 2019).
-- Metformin: alone (0.1% of the diet) it did not extend lifespan in the program; only the rapamycin-plus-metformin combination counted (Strong et al. 2016). Table 40-3 still lists metformin and exercise under healthspan plus lifespan.
+How to read the table below (<a href="?chapter=40#book-table-40-3">Table 40-3</a>): each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
 
 **Interventions extending healthspan, lifespan, or both**
 
 | Category | Representative Interventions |
 |---|---|
-| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
+| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin (alone it did not extend lifespan in the program); senolytics (dasatinib, quercetin, navitoclax, fisetin, others; in later program cohorts fisetin did not extend lifespan) |
 | Healthspan alone | Flavonoids, resveratrol and sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin) |
-| Lifespan alone | Acarbose, NDGA (median lifespan only), protandim, methionine restriction, aspirin (median lifespan only), salicylic acid |
+| Lifespan alone | Acarbose, nordihydroguaiaretic acid (NDGA; median lifespan only), protandim, methionine restriction, aspirin (median lifespan only; no benefit at either of two doses in a 2019 program cohort), salicylic acid |
 | Emerging candidates | Anti-growth differentiation factor 8 (anti-GDF8), growth differentiation factor 11 (GDF11), anti-activin A, cluster of differentiation 38 (CD38) inhibitors, nicotinamide adenine dinucleotide (NAD) mimetics, humanins, protein aggregation inhibitors |
 
-How to read: each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
+Sex and replication details change how these results read, both in the program and in the table above:
+
+- Mainly in males: acarbose, protandim, and 17-α-estradiol. Nordihydroguaiaretic acid (NDGA) and aspirin also extended lifespan only in males in their first program reports (Strong et al. 2008; Harrison et al. 2014). Later cohorts (2020, 2024): male-only gains with canagliflozin (+14% median), astaxanthin (+12%) and meclizine (+8%); fisetin did not extend lifespan.
+- Aspirin caveat: no benefit at either of two doses in a 2019 program cohort (Miller et al. 2019).
+- Both sexes: rapamycin (larger effect in females) and glycine (small 4%–6% gain) (Miller et al. 2014, 2019).
+- Metformin: alone (0.1% of the diet) it did not extend lifespan in the program; only the rapamycin-plus-metformin combination counted (Strong et al. 2016). Table 40-3 still lists metformin and exercise under healthspan plus lifespan.
 
 ### Senotherapeutics and early human studies
 
@@ -123,18 +128,23 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 
 | Trial or Agent | Cohort and Regimen | Findings and Clinical Caveats |
 |---|---|---|
-| Rapamycin analogue (an mTOR inhibitor) | Community-dwelling older adults | Improved influenza vaccine responses and general immune responses, and lowered the rate of reported infections; in a later, larger trial a similar drug did not reduce respiratory illness<span class="study-source-link"> (Mannick et al., 2021)</span> |
-| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | Randomized controlled trial (RCT) of 25% calorie restriction for 2 years in nonobese adults aged 21–51, not older adults<span class="study-source-link"> (Ravussin et al., 2015)</span> | Safe and well tolerated; improved clinical measures of aging-related disease and biomarkers of aging |
-| Senolytics: dasatinib plus quercetin (D+Q), fisetin | Open-label pilot of intermittent D+Q in idiopathic pulmonary fibrosis (IPF), a fatal disease driven mostly by senescence | D+Q was well tolerated and safe; trials followed of D+Q in Alzheimer disease, fisetin in frailty, and a rapamycin analogue, fisetin, or metformin in older adults during coronavirus disease 2019 (COVID-19) |
+| Rapamycin analogue (an mTOR inhibitor) | Community-dwelling older adults | Improved influenza vaccine responses and general immune responses, and lowered the rate of reported infections; in a later, larger trial a similar drug did not reduce respiratory illness<span class="study-source-link"> (Mannick et al., 2021)</span>: phase 3 RTB101 missed its endpoint (26% vs 25%) |
+| CALERIE (Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy) | Randomized controlled trial (RCT) of 25% calorie restriction for 2 years in nonobese adults aged 21–51, not older adults<span class="study-source-link"> (Ravussin et al., 2015)</span> | Safe and well tolerated; improved clinical measures of aging-related disease and biomarkers of aging.<br>CALERIE achieved only 11.7% restriction |
+| Senolytics: dasatinib plus quercetin (D+Q), fisetin | Open-label pilot of intermittent D+Q in idiopathic pulmonary fibrosis (IPF), a fatal disease driven mostly by senescence | D+Q was well tolerated and safe; trials followed of D+Q in Alzheimer disease, fisetin in frailty, and a rapamycin analogue, fisetin, or metformin in older adults during coronavirus disease 2019 (COVID-19).<br>Later trials: dasatinib plus quercetin missed its bone endpoint in 60 women |
 | TAME (Targeting Aging with Metformin) | Metformin trial in older adults | Designed to forge a regulatory pathway that accepts aging biology as a target for drug development |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Pignolo et al. <em>Trends Mol Med</em> 2020</p>
 
 ## Translational geroscience and clinical trial design
 
-Translating aging discoveries into care rests on **six general principles**. Interventions must target primary aging mechanisms. They require strong preclinical support or single-disease human efficacy with pleiotropic effects.
+Translating aging discoveries into care rests on **six general principles**:
 
-Human pilot studies must first confirm safety, dosing, and target engagement across diverse older adults. Later trials: phase 3 RTB101 missed its endpoint (26% vs 25%), CALERIE achieved only 11.7% restriction, and dasatinib plus quercetin missed its bone endpoint in 60 women. Definitive trials must then evaluate clinically meaningful healthspan, resilience, or lifespan endpoints.
+1. Interventions must target primary aging mechanisms.
+2. They require strong preclinical support or single-disease human efficacy with pleiotropic effects.
+3. The intervention ultimately works to prevent, delay, ameliorate, or reverse multiple chronic conditions or geriatric syndromes.
+4. Human pilot studies must first confirm safety, dosing, and target engagement across diverse older adults.
+5. Definitive trials must then evaluate clinically meaningful healthspan, resilience, or lifespan endpoints.
+6. The successful intervention is generally applicable to older adults with multimorbidity, functional decline, and decreased resilience, and to those of racial, ethnic, and gender diversity who also live in diverse residential settings.
 
 Clinical trials use **two conceptual frameworks** to test aging interventions. Both frameworks focus on three core clinical targets: geriatric syndromes, multimorbidity, and resilience.
 
@@ -170,7 +180,7 @@ Enrollment must balance futility or harm in severely impaired patients against l
 ```flow
 Strong data from animals, or from a human disease where the drug acts in many ways -> A small human study for safety, dose and whether the drug reaches its target
 Is the aim to recover from an acute stress such as surgery, trauma or myocardial infarction?
-yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. Its weak points are that the stressors differ, and that harm is more likely in very serious illness
+yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. Its weak points are that the stressors differ, and that harm is more likely with very serious stressors
 no: Do a healthspan trial, which measures the time to new chronic diseases from different families, and also function and biomarkers of aging
 Take in different kinds of older people, and group them by function, comorbidities or biomarkers. Leave out those whom no treatment can help, and the very healthy, who have few events
 ```
@@ -200,15 +210,7 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 - Step 3: Association with multiple age-related conditions for broad aging relevance.
 - Step 4: Sensitivity to change for longitudinal responsiveness during a trial.
 - Step 5: Association between biomarker change and change in outcome risk for clinical tracking.
-- Step 6: Evidence of mediation in effective interventions. This requires an accepted geroscience outcome and an intervention proven to modify it.
-
-**Pathway — progressive validation of an aging trial biomarker (p. 602)**
-
-```flow
-The marker goes with age -> It also goes with long-term mortality
-It goes with several conditions and outcomes of age -> It follows a change over time reliably
-When it changes, the risk of the clinical outcome changes too -> In a treatment that works, the marker explains the effect on an accepted geroscience outcome
-```
+- Step 6: Evidence of mediation in effective interventions. In a treatment that works, the marker explains the effect on an accepted geroscience outcome. This requires an accepted geroscience outcome and an intervention proven to modify it.
 
 ### Candidate biomarker classes
 

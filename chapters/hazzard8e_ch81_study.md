@@ -33,6 +33,8 @@ The **air left after a quiet breath** (functional residual capacity) also rises 
 
 The ratio falls with age, so the **fixed limit of 0.70** can label healthy old people as ill. A ratio below it is frequent in healthy people of 65 or older who never smoked and have no symptoms.
 
+A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
+
 GOLD finds obstruction in **37.7%** of older adults, the age-adjusted Z-score of the Global Lung Initiative (GLI) in only **15.4%**. This overdiagnosis is not linked to symptoms, COPD admissions or death. Measuring before a bronchodilator is not the cause: GOLD uses the value after it. The lower limit of normal finds it in 19.2%.
 
 The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak breathing muscles can lower the FVC. The ratio then **looks normal and may hide COPD**.
@@ -44,8 +46,6 @@ The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak brea
 | GOLD | FEV₁/FVC below **0.70** after a bronchodilator | Mild: 80% of predicted or more<br>Moderate: 50% to below 80%<br>Severe: 30% to below 50%<br>Very severe: below 30% |
 | GLI, in Hazzard | Z-score of FEV₁/FVC below **–1.64**<br>Covers ages up to 95 | Z-score of FEV₁<br>Mild: –1.64 or higher<br>Moderate: below –1.64, down to –2.55<br>Severe: below –2.55 |
 | ERS and ATS | FEV₁/FVC below the lower limit of normal, the fifth percentile | Z-score of FEV₁<br>Mild: –1.65 to –2.5<br>Moderate: –2.51 to –4<br>Severe: below –4.1<br>In Hazzard, by percent of predicted: 70% or more mild, 50% to 69% moderate, below 50% severe |
-
-A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
 
 The exam book, Hazzard, prints the GLI grades. A Z-score that is severe there may be only moderate for the European and American societies (ERS and ATS)<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -107,7 +107,7 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 |---|---|---|
 | Arterial blood gas | At once for new drowsiness or confusion. Also in advanced COPD, past CO₂ retention or marked distress<span class="study-source-link"> (Harrison 22e, p. 2258, 2025)</span>. | It shows whether he retains CO₂. |
 | Influenza test (antigen or PCR) | Yes, in influenza season. | A positive result starts antiviral treatment. |
-| PCR for other viruses | It does not prove the cause. | Stable patients can be positive too. Only influenza and SARS-CoV-2 always count as the cause and are treated. |
+| PCR for other viruses | It must not decide about the antibiotic. **Exam:** Withholding antibiotics because of a positive rhinovirus PCR was wrong. | It does not prove the cause. Stable patients can be positive too. Only influenza and SARS-CoV-2 always count as the cause and are treated. |
 | Sputum culture | Not routinely. It may help after failed outpatient treatment or with *Pseudomonas* risk. | It often cannot tell colonizing bacteria from the true cause. |
 | C-reactive protein (CRP) | It may help. | It may show who benefits from an antibiotic. |
 | Procalcitonin | Not recommended. | It may stay low in bronchitis, and its use in intensive care worsened outcomes. |
@@ -151,6 +151,26 @@ Impending respiratory failure goes to intensive care.
 
 **Exam:** a patient with dyspnea, more purulent sputum, a saturation of 91% and no CO₂ retention gets short-acting bronchodilators, prednisone 40 mg and an oral antibiotic at home, without a mask.
 
+### How severe is the flare
+
+**For the exam**
+
+| Severity | How you know |
+|---|---|
+| Mild | Below the moderate criteria |
+| Moderate | At least 2 cardinal symptoms (dyspnea, sputum volume, purulence), no respiratory failure |
+| Severe | At least 2 cardinal symptoms with respiratory failure |
+
+**Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
+
+- breathlessness of 5 or more on a scale of 0 to 10 (VAS)
+- 24 or more breaths a minute
+- a pulse of 95 or more
+- a saturation below 92% on room air, or a fall of more than 3%
+- a CRP of 10 mg/L or more
+
+With fewer it is mild. In a severe flare the PaO₂ is 60 mm Hg or less, or CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
+
 ### Bronchodilators
 
 In every flare, step up a short-acting β₂-agonist, with or without ipratropium. In a mild flare this may be enough, and he continues his usual inhalers.
@@ -185,21 +205,17 @@ Delirium is more likely with more than 60 mg of prednisone a day, so lower such 
 | Moderate | At least 2 cardinal symptoms (dyspnea, sputum volume, purulence), no respiratory failure | One of these:<br>macrolide<br>doxycycline<br>amoxicillin–clavulanate<br>cephalosporin<br>trimethoprim–sulfamethoxazole<br>fluoroquinolone<br>With *Pseudomonas* risk: ciprofloxacin, and a sputum culture. |
 | Severe | At least 2 cardinal symptoms with respiratory failure | One of these:<br>fluoroquinolone<br>antipseudomonal penicillin<br>third-generation cephalosporin<br>With *Pseudomonas* risk: piperacillin–tazobactam or ceftazidime, and a sputum culture.<br>Only if MRSA is a concern: vancomycin. |
 
+*Pseudomonas* risk in a flare means any of these:
+
+- admission in the past 3 months
+- at least 4 antibiotic courses in the past year
+- severe obstruction
+
 If MRSA is a concern, also send a nasal swab and a sputum culture.
 
-**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest X-ray do not rule it out. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
+**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest X-ray do not rule out an antibiotic. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
 
-**Now:** give it for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
-
-**Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
-
-- breathlessness of 5 or more on a scale of 0 to 10 (VAS)
-- 24 or more breaths a minute
-- a pulse of 95 or more
-- a saturation below 92% on room air, or a fall of more than 3%
-- a CRP of 10 mg/L or more
-
-With fewer it is mild. In a severe flare the PaO₂ is 60 mm Hg or less, or CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
+**Now:** give an antibiotic for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
 
 Without pneumonia or bronchiectasis the course is typically 3 to 7 days. Bronchiectasis may need 10 to 14. At home, 5 days or less are advised now<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -243,7 +259,9 @@ Slow walking is no reason to withhold rehabilitation, which can also improve bal
 
 The program is supervised endurance and strength training, with education, pacing and pursed-lips breathing.
 
-*Exam trap:* when asked what prevents admissions, the papers offered all of these as wrong choices.
+### What does not prevent admissions
+
+*Exam trap:* when asked what prevents admissions, the papers offered all of these as wrong choices:
 
 - **Mucolytics** are not routine, only for tenacious sputum that stays despite standard treatment.
 - **Theophylline** has little efficacy, and side effects are likely.
@@ -349,7 +367,7 @@ If he cannot show it back, treat him as impaired.
 | Impaired with helper, follows no commands | Any flow | **Nebulizer** |
 | Impaired, nobody helps | No one gives him the medicines | Weigh the risk of wrong use against the benefit |
 
-*Exam trap:* A good flow does not help a patient who cannot follow commands. A spacer was a wrong choice for a patient who follows no commands and has no helper. A low flow rules out dry powder.
+*Exam trap:* A good flow does not help a patient who cannot follow commands. Asked for the right treatment in COPD with cognitive decline, the paper credited a nebulizer for a patient who follows no commands, has a helper beside him and a low flow (2023). A spacer was a wrong choice for a patient who follows no commands and has no helper. A low flow rules out dry powder.
 
 A soft mist needs only a gentle breath, and helps when he cannot press and breathe together. A metered-dose inhaler needs a slow, deep breath, preferably through a spacer.
 
@@ -437,15 +455,13 @@ When flares go on despite LABA+LAMA and eosinophils are below 100, a steroid wou
 |---|---|---|
 | Hoarseness (dysphonia) and thrush | The drug settles in the throat | Rinse, gargle and spit after each dose |
 | Pneumonia | 1.2 to 1.6 times the risk, highest with old age, frailty, low BMI, high dose or eosinophils below 100 | Consider stopping ICS |
-| Bone loss and fractures | Appear to speed up above 1000 micrograms a day of fluticasone or equivalent (studies are mixed) | In long-term use consider osteoporosis prevention |
+| Bone loss and fractures | Appear to speed up above 1000 micrograms a day of fluticasone or equivalent (studies are mixed) | In long-term use consider osteoporosis prevention<br>A pelvic fracture with a T-score between −1.0 and −2.5 is already a reason to consider <a href="?chapter=51s&amp;focus=full">drug treatment for osteoporosis</a><span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. |
 | Nontuberculous mycobacterial (NTM) infection | More cough and sputum, new bronchiectasis or infiltrates | Sputum for acid-fast stain and culture |
 | Tracheobronchomalacia | The central airways collapse<br>Looks like COPD on spirometry, but bronchodilators do not help | Consider ventilation by mask |
 
-It is also linked to cataracts, skin bruising, and contact dermatitis of the mouth, nostrils and eyes.
+The inhaled steroid is also linked to cataracts, skin bruising, and contact dermatitis of the mouth, nostrils and eyes.
 
 *Exam trap:* Stomach ulcer and upper gastrointestinal bleeding are not listed harms. Contact dermatitis of the hands was a wrong choice. Falls with injury can follow indirectly, through cataracts and bone loss. Eosinophilia shows who benefits and is not a side effect.
-
-A pelvic fracture with a T-score between −1.0 and −2.5 is already a reason to consider <a href="?chapter=51s&amp;focus=full">drug treatment for osteoporosis</a><span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>.
 
 ### Harms of the bronchodilators
 

@@ -22,17 +22,17 @@ In a frail patient, a loss she calls **intentional** carries the same risk, and 
 
 Arm circumference assesses muscle mass.
 
+**From age 70, go by GLIM** (Global Leadership Initiative on Malnutrition): a BMI below 22 is low, even inside Hazzard's normal range. GLIM does not diagnose on a low BMI alone.
+
 **What the BMI number means**
 
 | BMI (kg/m²) | Whose limit | What it means |
 | --- | --- | --- |
+| Below 22, from age 70 | GLIM, 2025 | Low.<br>In people of Asian origin the limit is 20. |
+| Below 20, from age 70 | GLIM | Severely low. |
 | 19 to 25 | Hazzard | Normal. |
 | Below 18.5 | Standard classes | Underweight. |
 | 18.5 to 24.9 | Standard classes | Healthy weight. |
-| Below 22, from age 70 | GLIM, 2025 | Low.<br>In people of Asian origin the limit is 20. |
-| Below 20, from age 70 | GLIM | Severely low. |
-
-**From age 70, go by GLIM** (Global Leadership Initiative on Malnutrition): a BMI below 22 is low, even inside Hazzard's normal range. GLIM does not diagnose on a low BMI alone.
 
 ### Albumin and prealbumin
 
@@ -58,9 +58,11 @@ In hospital, measure intake daily, until she eats enough again, when she is:
 
 ### Is it malnutrition, and how severe
 
+Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA).
+
 The **short MNA** (Mini-Nutrition Assessment) has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index. The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days.
 
-Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA). Proposed adult malnutrition criteria require at least 2 of these 6 features:
+Proposed adult malnutrition criteria require at least 2 of these 6 features:
 
 - Insufficient energy intake
 - Weight loss
@@ -77,7 +79,7 @@ No severity criteria are definitive, so read each column as one pattern.
 
 | Marker | Mild-to-moderate PEM | Severe PEM |
 | --- | --- | --- |
-| Body weight | 85% to 90% of premorbid weight remains | More than 20% is lost |
+| Body weight | 10% to 15% is lost (85% to 90% of premorbid weight remains) | More than 20% is lost |
 | Serum albumin | 25–30 g/L (2.5–3.0 g/dL) | < 21 g/L (2.1 g/dL) |
 | Serum transferrin | 1.5–2.0 g/L (150–200 mg/dL) | < 1 g/L (100 mg/dL) |
 | Total lymphocytes | 800–1200/µL | < 800/µL |
@@ -114,8 +116,6 @@ Cancer that causes weight loss is rarely occult, as careful history, physical ex
 
 Suspect **every drug she takes** when anorexia or weight loss appears, including over-the-counter, herbal, and folk products. A side effect she tolerated when well can take away her appetite during an illness.
 
-**Levetiracetam** can cause loss of appetite<span class="study-source-link"> (prescribing information, 2026)</span>.
-
 **Drug classes that can suppress appetite and change smell**
 
 - Anticonvulsants, antidepressants, muscle relaxants, drugs for parkinsonism
@@ -123,7 +123,7 @@ Suspect **every drug she takes** when anorexia or weight loss appears, including
 - Antimicrobials, antineoplastics, antiinflammatories
 - Antihistamines, bronchodilators and other asthma drugs
 
-**Exam:** levetiracetam was the drug that can reduce appetite, not olanzapine, empagliflozin or oxazepam.
+**Exam:** levetiracetam was the drug that can reduce appetite<span class="study-source-link"> (prescribing information, 2026)</span>, not olanzapine, empagliflozin or oxazepam.
 
 Olanzapine has a high risk of weight gain. Empagliflozin may lower weight a little, through glucose lost in the urine. Oxazepam, a benzodiazepine, may sedate. Drowsiness can still hinder eating.
 
@@ -162,7 +162,7 @@ Then:
 
 Give concentrated supplements (1.5–2.0 kcal/mL) between meals so they do not displace mealtime food. Consider a standard daily multivitamin for all older adults with PEM.
 
-After a hip fracture, oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped. In undernourished patients it can improve nutrition and shorten the stay. Whether it lowers mortality, the book says both<span class="study-source-link"> (pp. 429, 435)</span>.
+After a hip fracture, oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped. In undernourished patients tube feeding can improve nutrition and shorten the stay. On mortality the book contradicts itself: lower on p. 429, not better on p. 435<span class="study-source-link"> (pp. 429, 435)</span>.
 
 ### What not to give
 
@@ -195,9 +195,9 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 
 **What changes in the blood**
 
-| In the blood | First days of feeding | The trap |
+| In the blood | First days of feeding | Wrong choice, and why |
 |---|---|---|
-| **Phosphate** | **Falls.** | A deep fall weakens heart and muscles. |
+| **Phosphate** | **Falls.** A deep fall weakens heart and muscles. | — |
 | **Potassium** | **Falls.** | High potassium from muscle breakdown is a separate process. |
 | **Magnesium** | **Falls** too. | Low magnesium does not go with high potassium. |
 | **Glucose** | **Rises.** | Low glucose follows a sudden stop of parenteral nutrition. |
@@ -219,6 +219,7 @@ High risk is, for example, almost no food for more than 10 days<span class="stud
 
 - **NICE, cautious:** at most 10 kcal/kg a day at first, full needs in 4 to 7 days. After more than 15 days of almost no food, or with a BMI below 14, only 5 kcal/kg a day with the heart rhythm monitored all the time.
 - **AuSPEN (Australasian society), 2025, faster:** at least half of the energy needs from the start and the goal in 24 to 72 hours, only with close monitoring and replacement.
+- **ESPEN (2022):** in a malnourished patient, start feeding early and increase it gradually over the first 3 days. Check phosphate, magnesium, potassium and thiamine, and replace even a mild deficiency.
 
 **Two definitions of the syndrome are in use**
 
@@ -227,7 +228,7 @@ High risk is, for example, almost no food for more than 10 days<span class="stud
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
 
-ESPEN (2022): in a malnourished patient, start feeding early and increase it gradually over the first 3 days. Check phosphate, magnesium, potassium and thiamine, and replace even a mild deficiency. If phosphate, potassium or magnesium falls by more than 30% to below normal, do not increase the feed until the levels are stable<span class="study-source-link"> (AuSPEN, 2025)</span>. Check glucose, electrolytes and weight daily until stable.
+If phosphate, potassium or magnesium falls by more than 30% to below normal, do not increase the feed until the levels are stable<span class="study-source-link"> (AuSPEN, 2025)</span>. Check glucose, electrolytes and weight daily until stable.
 
 When heart failure appears soon after feeding resumes following prolonged starvation, check phosphate, potassium and magnesium and replace what is low<span class="study-source-link"> (Harrison 22e, p. 2626)</span>. Cardiac or renal impairment magnifies fluid-retention risk.
 
@@ -239,6 +240,8 @@ When heart failure appears soon after feeding resumes following prolonged starva
 First ask about her prognosis and wishes.
 
 **In advanced dementia, no feeding tube.** Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort. Tube feeding goes with agitation, restraints and worsening pressure ulcers<span class="study-source-link"> (AGS Choosing Wisely)</span>. <a href="?chapter=71#p1094">Feeding decisions in dementia</a>.
+
+**In Israel the law asks more** when the patient is defined as dying (חולה הנוטה למות): see <a href="#israeli-context">Israeli context</a>.
 
 In hospital, **start support early**: do not wait for her intake to improve. One approach acts after 5 to 7 days of severely limited intake, or a loss of over 10% of the weight before the illness. Take that as the latest point, because lost muscle is hard to regain.
 
@@ -288,7 +291,7 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 **Problems on the feed**
 
-| What you see | What to do | Do not miss |
+| What you see | What to do | Also know |
 |---|---|---|
 | **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid, or a formula high in fat. Metoclopramide is an option, but not the first in old age: it can cause tardive dyskinesia. |
 | **Diarrhea** | First exclude infection, above all *Clostridioides difficile*. Then slow the rate. | Fiber or an antidiarrheal comes later. |
@@ -299,6 +302,57 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 | **Drugs such as ciprofloxacin or azithromycin** | Hold the feed 15 minutes before and after the dose. | The feed lowers their bioavailability. |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p430">Hazzard pp. 430–432</a>; ADA Standards of Care, hospital care, 2027; OxyContin (oxycodone) label (FDA), 2026; Ham's 8e, p. 474</p>
+
+## Parenteral nutrition
+
+### The line
+
+Total parenteral nutrition (PN) is hypertonic, so it needs a central vein. Confirm the line position by x-ray before PN starts.
+
+Use a peripherally inserted central catheter (PICC) in the superior vena cava for short-term hospital therapy. Choose a tunneled catheter, such as Hickman or Groshong, for long-term or home use, because it has fewer infections.
+
+Peripheral veins tolerate only less than 10% dextrose, so peripheral PN alone usually cannot meet full needs.
+
+### Limits, monitoring and complications
+
+**Limits of parenteral nutrition**
+
+| PN parameter | Limit | Why |
+| --- | --- | --- |
+| Dextrose infusion rate | ≤ 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
+| Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Fat overload can disturb organ function and raises the risk of sepsis |
+| Blood glucose | Avoid values above 200 mg/dL | This may lower infection risk |
+
+Adjust the electrolytes for heart failure, renal dysfunction and renal or gut fluid losses.
+
+**What to check, and how often**
+
+- **Three times a day until stable:** vital signs
+- **Every day:** weight, fluid input and output, and the line site
+- **QID until stable:** bedside glucose
+- **Every day until stable, then twice a week:** electrolytes, urea nitrogen, creatinine, glucose, calcium, phosphorus and magnesium
+- **Every week:** liver tests, albumin, blood count, PT and triglycerides
+
+Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
+
+**Complications of parenteral nutrition**
+
+| Problem | What to do |
+| --- | --- |
+| High glucose | Lower the dextrose (rate and concentration) and give insulin IV.<br>If it persists, think of infection and volume depletion, and consider more of the energy from fat. |
+| Low glucose | Prevent it: do not stop or interrupt PN suddenly. |
+| High triglycerides | Lower the fat infusion rate, the frequency of lipids, or both. |
+| High carbon dioxide | Lower total calories and give more of the energy as fat. |
+| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little enteral feeding may help. |
+| Line infection | Hand hygiene and maximal barrier precautions at insertion<br>Single-lumen catheter<br>A line used only for PN<br>Aseptic line care |
+| Fluid overload | Give less volume with more concentrated nutrients. |
+| Acidosis or alkalosis | Look for a cause in the kidney or the gut.<br>Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
+
+**To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
+
+Refeeding syndrome can follow PN too: start it slowly and do not overfeed (<a href="#the-first-days-of-feeding-refeeding-syndrome">The first days of feeding</a>).
+
+<p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–434</a></p>
 
 ## Obesity: what it harms, and who should lose weight
 
@@ -348,9 +402,7 @@ In older adults, drugs and surgery for obesity are usually untested and generall
 
 Semaglutide and a dual GLP-1 and GIP agonist promote weight loss. Their safety and their effect on muscle, bone and function are not yet known in specific groups of older adults.
 
-In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers the combined rate of cardiovascular death, nonfatal infarction and nonfatal stroke<span class="study-source-link"> (SELECT, 2023)</span>. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
-
-In SELECT 6.5% had such an event with the drug and 8.0% without it.
+In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers the combined rate of cardiovascular death, nonfatal infarction and nonfatal stroke<span class="study-source-link"> (SELECT, 2023)</span>. In the trial (SELECT) 6.5% had such an event with the drug and 8.0% without it. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=30#p411">Hazzard pp. 411–414</a>; Harrison 22e, p. 3188; SELECT, 2023; STEP-HFpEF, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5a499e769081989f66f37ce2">Asked 1x · 2021</a></p>
@@ -375,11 +427,9 @@ Because micronutrient needs drop less than energy needs, meals must be nutrient 
 
 - **Adult allowance:** 0.8 g/kg/day. For older adults, some experts want 1.0 to 1.25 g/kg/day. ESPEN advises at least 1.0 g/kg/day<span class="study-source-link"> (2022)</span>.
 - **Muscle health:** the sarcopenia chapter gives 1.0 to 1.2 g/kg/day for healthy older adults and up to 1.5 g/kg/day in disease.
-- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>.
+- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg. The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis. For the acutely ill inpatient, **at least 1.5 g/kg stands**. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>.
 - **Pressure injury healing:** the exam chapter gives 1.3 to 1.5 g/kg/day. <a href="?chapter=46s&amp;focus=full">The energy that goes with it</a>.
 - **Chronic kidney disease:** KDIGO suggests 0.8 g/kg/day in stages G3 to G5. In older adults who are frail or sarcopenic, consider more. <a href="?chapter=83s&amp;focus=full#renal-protein">When to individualize protein intake in CKD</a>.
-
-The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis. For the acutely ill inpatient, **the rule above stands**.
 
 ### Water
 
@@ -499,57 +549,6 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 > Current practice (not the book): Exam: high-dose omega-3, including icosapent ethyl, is not yet recommended to prevent cardiovascular disease. Now: icosapent ethyl lowers cardiovascular risk in patients on a statin whose triglycerides stay high. <span class="study-source-link">— Harrison 22e, pp. 2100 and 3250, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=30#p418">Hazzard pp. 418</a>, <a href="?chapter=30#p420">420–421</a>, <a href="?chapter=51#p772">Ch. 51 p. 772</a>, <a href="?chapter=90#p1417">Ch. 90 p. 1417</a>, <a href="?chapter=97#p1540">Ch. 97 p. 1540</a>; Harrison 22e, pp. 2100, 2611–2612, 3250, 3262, 3301; AREDS2, 2022</p>
-
-## Parenteral nutrition
-
-### The line
-
-Total parenteral nutrition (PN) is hypertonic, so it needs a central vein. Confirm the line position by x-ray before PN starts.
-
-Use a peripherally inserted central catheter (PICC) in the superior vena cava for short-term hospital therapy. Choose a tunneled catheter, such as Hickman or Groshong, for long-term or home use, because it has fewer infections.
-
-Peripheral veins tolerate only less than 10% dextrose, so peripheral PN alone usually cannot meet full needs.
-
-### Limits, monitoring and complications
-
-**Limits of parenteral nutrition**
-
-| PN parameter | Limit | Why |
-| --- | --- | --- |
-| Dextrose infusion rate | ≤ 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
-| Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Fat overload can disturb organ function and raises the risk of sepsis |
-| Blood glucose | Avoid values above 200 mg/dL | This may lower infection risk |
-
-Adjust the electrolytes for heart failure, renal dysfunction and renal or gut fluid losses.
-
-**What to check, and how often**
-
-- **Three times a day until stable:** vital signs
-- **Every day:** weight, fluid input and output, and the line site
-- **QID until stable:** bedside glucose
-- **Every day until stable, then twice a week:** electrolytes, urea nitrogen, creatinine, glucose, calcium, phosphorus and magnesium
-- **Every week:** liver tests, albumin, blood count, PT and triglycerides
-
-Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
-
-**Complications of parenteral nutrition**
-
-| Problem | What to do |
-| --- | --- |
-| High glucose | Lower the dextrose (rate and concentration) and give insulin IV.<br>If it persists, think of infection and volume depletion, and consider more of the energy from fat. |
-| Low glucose | Prevent it: do not stop or interrupt PN suddenly. |
-| High triglycerides | Lower the fat infusion rate, the frequency of lipids, or both. |
-| High carbon dioxide | Lower total calories and give more of the energy as fat. |
-| Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little enteral feeding may help. |
-| Line infection | Hand hygiene and maximal barrier precautions at insertion<br>Single-lumen catheter<br>A line used only for PN<br>Aseptic line care |
-| Fluid overload | Give less volume with more concentrated nutrients. |
-| Acidosis or alkalosis | Look for a cause in the kidney or the gut.<br>Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
-
-**To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
-
-Refeeding syndrome can follow PN too: start it slowly and do not overfeed (<a href="#the-first-days-of-feeding-refeeding-syndrome">The first days of feeding</a>).
-
-<p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–434</a></p>
 
 ## How the body changes with age
 

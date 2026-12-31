@@ -58,12 +58,14 @@ Central disease is rare and comes with other pituitary or hypothalamic signs. If
 |---|---|---|
 | Less TSH | High-dose prednisone, other corticosteroids or dopamine | The thyroid is healthy. |
 | Less TSH, perhaps disease | Octreotide, bexarotene | They can cause true central hypothyroidism. |
-| The gland itself | Lithium<br>Interferon-α, interleukin-2 | It releases more hormone or less.<br>Thalidomide: less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic exam, 2025). |
+| The gland itself | Lithium<br>Interferon-α, interleukin-2<br>Thalidomide: less. | It releases more hormone or less. |
 | More TBG | Estrogens, tamoxifen, acute hepatitis<br>Also raloxifene, methadone, heroin, clofibrate, fluorouracil, capecitabine, mitotane | Total T4 is high, free T4 and TSH normal. |
 | Less TBG | Androgens, anabolic steroids (danazol), glucocorticoids, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
 | Looser binding to TBG | High-dose furosemide or aspirin, heparin<br>Also phenytoin, carbamazepine, sulfonylureas, fenclofenac, meclofenamate | Free T4 stays normal. |
 | Less T4 becomes T3 | Amiodarone, propylthiouracil, corticosteroids | T3 is lower. |
 | False result | High-dose biotin | Tests read falsely high or low. If they do not fit the patient, repeat with a test biotin does not disturb, if available. |
+
+**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic exam, 2025). Hazzard's table gives corticosteroids for less TSH, and lithium only for more or less thyroid hormone.
 
 When TBG or its binding changes, a healthy gland keeps free T4 normal. So measure free T4, not total T4.
 
@@ -76,7 +78,7 @@ When TBG or its binding changes, a healthy gland keeps free T4 normal. So measur
 
 Amiodarone is 37% iodine by weight. The recommended iodine intake is only 150 μg/day.
 
-With a normal gland, TSH may rise for the first 3 months; free T4 stays higher and T3 lower<span class="study-source-link"> (ETA, 2018)</span>. Only follow up: in thyrotoxicosis TSH is low.
+With a normal gland, TSH may rise for the first 3 months; free T4 stays higher and T3 lower<span class="study-source-link"> (ETA, 2018)</span>. Only follow up. A high free T4 alone is not thyrotoxicosis here: in thyrotoxicosis TSH is low.
 
 If he is tired, cold or constipated, check **TSH first**. If it is high and free T4 low, continue amiodarone and add levothyroxine. An underlying Hashimoto thyroiditis may bring this hypothyroidism. It often passes if amiodarone is stopped.
 
@@ -122,11 +124,12 @@ For severe thyrotoxic symptoms give a short course of propranolol, 20 to 40 mg t
 
 **Two subclinical states**
 
-| Compare | TSH high, free T4 normal | TSH low, free T4 and T3 normal |
-|---|---|---|
-| **Repeat before treatment** | It may be transient. Repeat with free T4.<br>TSH 4.5 to 14.9 mU/L: in 1 to 3 months.<br>15 or higher: in 1 to 2 weeks. | In 3 to 6 months. More than half stay low. |
-| **What it goes with** | TSH 7 or higher: cardiovascular death.<br>10 or higher: also coronary disease and heart failure.<br>Not fractures, dementia or depression. | Higher risk of atrial fibrillation, heart failure and cardiovascular death.<br>Fracture and dementia are associated. |
-| **Age 65 and over** | Persistently 10 or higher: treat, starting with 25 to 50 μg levothyroxine a day.<br>7.0 to 9.9: consider treatment.<br>Below 7: do not treat, test yearly. | Treat as overt disease, until the tests are normal.<br>For a hot nodule: radioiodine. |
+| Compare | Repeat before treatment | What it goes with | Age 65 and over |
+|---|---|---|---|
+| **TSH high, free T4 normal** | It may be transient. Repeat with free T4.<br>TSH 4.5 to 14.9 mU/L: in 1 to 3 months.<br>15 or higher: in 1 to 2 weeks. | TSH 7 or higher: cardiovascular death.<br>10 or higher: also coronary disease and heart failure.<br>Not fractures, dementia or depression. | Persistently 10 or higher: treat, starting with 25 to 50 μg levothyroxine a day.<br>7.0 to 9.9: consider treatment.<br>Below 7: do not treat, test yearly. |
+| **TSH low, free T4 and T3 normal** | In 3 to 6 months. More than half stay low. | Higher risk of atrial fibrillation, heart failure and cardiovascular death.<br>Fracture and dementia are associated. | Treat as overt disease, until the tests are normal.<br>For a hot nodule: radioiodine. |
+
+**Under 65**, with TSH high and free T4 normal, treat from TSH 7.0 mU/L. At 4.5 to 6.9, consider it with multiple symptoms, positive TPO antibodies, rising TSH, goiter or planned pregnancy. Without symptoms, test yearly.
 
 > Current practice (not the book): Exam: Hazzard treats subclinical hyperthyroidism in older people and gives no TSH limit. Now: below 0.1 mU/L, treat over age 65. At 0.1 to 0.39 mU/L, treatment may be considered over age 65, also without symptoms, especially with heart disease, diabetes, kidney failure or previous stroke. <span class="study-source-link">— European Thyroid Association (ETA), 2015</span>
 
@@ -135,8 +138,6 @@ From age 80, TSH up to 7.5 mIU/L is normal without thyroid disease, although the
 In subclinical hypothyroidism, levothyroxine did not relieve fatigue or other symptoms in older patients. No randomized trial has tested clinical endpoints.
 
 Hazzard does not ask for antibodies to diagnose hypothyroidism. Now: when TSH is high, consider thyroid peroxidase (TPO) antibodies once, at any adult age (NICE). Raised antibodies suggest thyroid disease: weigh them before treating<span class="study-source-link"> (NICE, 2023)</span>.
-
-**Under 65**, treat from TSH 7.0 mU/L. At 4.5 to 6.9, consider it with multiple symptoms, positive TPO antibodies, rising TSH, goiter or planned pregnancy. Without symptoms, test yearly.
 
 Evidence is insufficient to recommend routine screening<span class="study-source-link"> (USPSTF, 2015)</span>, but one symptom is enough to test TSH.
 
@@ -154,6 +155,8 @@ Fatigue (68%) and weakness (53%) are the only signs found in more than half of o
 | Depression | 28% | 52% |
 | Weight gain | 24% | 59% |
 | Paresthesia | 18% | 61% |
+
+**Levothyroxine: start, recheck, target**
 
 - **Start** levothyroxine at 25 to 50 μg a day in older patients. With known coronary disease: 12.5 to 25 μg a day<span class="study-source-link"> (Harrison 22e, p. 3032, 2025)</span>.
 - **Recheck** TSH 6 weeks after the start or a dose change, up or down. Older patients may need 7 to 8 weeks. An earlier TSH has not settled yet. The half-life of T4 is 7 days, and up to 9 days from age 80.
@@ -175,7 +178,7 @@ When TSH rises or swings on an unchanged dose, **check adherence first**. Missin
 
 | What happens | Drugs and diseases | Remember |
 |---|---|---|
-| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis. |
+| **Less is absorbed: TSH rises** | Iron (also in multivitamins), calcium carbonate, aluminum hydroxide, sucralfate, cholestyramine, sevelamer, raloxifene, proton pump inhibitors.<br>Celiac disease, *Helicobacter pylori* gastritis, atrophic gastritis, Crohn disease, short bowel. | **Exam:** Asked which added drug may call for more levothyroxine because less is absorbed, the paper credited calcium carbonate, iron and esomeprazole. Carbamazepine was accepted too, though it speeds breakdown (2024).<br>Significant malabsorption in hospital: IV levothyroxine is an option<span class="study-source-link"> (ATA, 2014)</span>.<br>Pernicious anemia with intrinsic factor antibodies: atrophic gastritis, so less is absorbed. |
 | **Faster liver breakdown: TSH rises** | Phenobarbital, rifampin, phenytoin, carbamazepine, sertraline | He may need a higher dose. |
 | **More binding globulin (TBG): TSH rises** | Estrogens, tamoxifen, hepatitis | Without a working gland he may need a higher dose. |
 | **Less TBG: TSH falls** | Androgens, chronic liver disease, nephrotic syndrome, severe systemic illness | The same dose is now too much: atrial fibrillation. |
@@ -275,6 +278,8 @@ Cancer is found in 7% to 9% of nodules, more often in men. Neck radiation or oth
 
 If TSH is **low**, order a radionuclide scan before any needle. A hot nodule is rarely cancer and needs no fine-needle aspiration (FNA). Every other nodule goes by the table. FNA is ultrasound-guided.
 
+The ultrasound report lists all five signs. The table decides on the needle by neck nodes, size, and whether the nodule is solid, hypoechoic or cystic.
+
 **Which nodule needs FNA**
 
 | What the ultrasound shows | FNA |
@@ -285,6 +290,8 @@ If TSH is **low**, order a radionuclide scan before any needle. A hot nodule is 
 | Mixed cystic-solid or spongiform ≥2 cm | FNA or observation |
 | Purely cystic | No |
 | Under 1 cm | No, if the neck nodes are normal |
+
+**A mass that grows fast in Hashimoto thyroiditis:** think of lymphoma. Diagnose by large-needle (core needle) or surgical biopsy, not FNA.
 
 In a multinodular goiter, each nodule that meets the criteria is sampled, not the goiter as such. Other nodules stay under ultrasound follow-up.
 
@@ -314,11 +321,11 @@ The laboratory reports the FNA in one of six **Bethesda classes**.
 
 | The result | What you do |
 |---|---|
-| Nondiagnostic | Repeat ultrasound-guided FNA. |
-| Benign | Ultrasound follow-up. |
-| AUS or FLUS | Atypia or follicular lesion of undetermined significance.<br>Repeat FNA, molecular testing, or both.<br>Lobectomy or thyroidectomy if suspicious for malignancy. |
-| Follicular neoplasm, or suspicious for it | TSH low or borderline low: radionuclide scan.<br>Functioning: benign.<br>Nonfunctioning: as for AUS or FLUS.<br>TSH normal or high: consider molecular testing<span class="study-source-link"> (Harrison 22e)</span>. |
-| Malignant or suspicious | Surgery, usually total thyroidectomy (small cancer: see below). |
+| I: Nondiagnostic | Repeat ultrasound-guided FNA. |
+| II: Benign | Ultrasound follow-up. |
+| III: AUS or FLUS | Atypia or follicular lesion of undetermined significance.<br>Repeat FNA, molecular testing, or both.<br>Lobectomy or thyroidectomy if suspicious for malignancy. |
+| IV: Follicular neoplasm, or suspicious for it | TSH low or borderline low: radionuclide scan.<br>Functioning: benign.<br>Nonfunctioning: as for AUS or FLUS.<br>TSH normal or high: consider molecular testing<span class="study-source-link"> (Harrison 22e)</span>. |
+| VI or V: Malignant or suspicious | Surgery, usually total thyroidectomy (small cancer: see below). |
 
 ### The benign nodule
 
@@ -349,7 +356,7 @@ Most thyroid cancers are papillary. The incidence rises with age and peaks at 65
 | Papillary or follicular | Most take up radioactive iodine. | Surgery at any age, by an experienced surgeon. |
 | Medullary | It comes from C-cells. They lack the sodium-iodide symporter, so radioactive iodine has no effect.<br>Calcitonin and carcinoembryonic antigen (CEA) follow residual disease. | Total thyroidectomy, and *RET* germline testing for every patient.<br>External radiation can be considered for extensive nodal or local disease in the neck.<br>Tyrosine kinase inhibitors are for progressive systemic disease. |
 | Anaplastic | A neck mass that grows fast, at a mean age of 65.<br>Often there is a multinodular goiter or a past papillary cancer. | Surgery, radiation and chemotherapy have limited benefit. Median survival is 5 months.<br>Palliative care joins the team. |
-| Lymphoma | It also grows fast, usually in Hashimoto thyroiditis.<br>Ultrasound shows an asymmetrical pseudocystic pattern. | Diagnose by large-needle (core needle) or surgical biopsy, not FNA.<br>Radiation and chemotherapy work better than in anaplastic cancer.<br>No thyroidectomy. |
+| Lymphoma | It also grows fast, usually in Hashimoto thyroiditis.<br>Ultrasound shows an asymmetrical pseudocystic pattern.<br>Diagnose by large-needle (core needle) or surgical biopsy, not FNA. | Radiation and chemotherapy work better than in anaplastic cancer.<br>No thyroidectomy. |
 
 **Exam:** In papillary or follicular cancer of 1 to 4 cm, without extrathyroidal extension or lymph node involvement, lobectomy may replace total thyroidectomy.
 

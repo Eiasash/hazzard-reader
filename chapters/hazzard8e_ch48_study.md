@@ -41,16 +41,6 @@ A designated caregiver may also face chronic illness. Imperfect home care may be
 - Physical abuse: 0.2%–2.1%
 - Sexual abuse: 0.3%–0.6%
 
-```chart
-type: bar
-title: Annual community elder mistreatment subtype prevalence, upper estimates (%)
-Psychological or emotional abuse (range 4.6-13%) | 13% | p. 720
-Financial mistreatment (range 3.5-6.6%) | 6.6% | p. 720
-Neglect (range 5.1-5.4%) | 5.4% | p. 720
-Physical mistreatment (range 0.2-2.1%) | 2.1% | p. 720
-Sexual abuse (range 0.3-0.6%) | 0.6% | p. 720
-```
-
 > **Worldwide community prevalence at age 60 or older (Yon and colleagues).** A 2017 meta-analysis of 52 community studies in 28 countries found 15.7% past-year prevalence. The 95% confidence interval was 12.8% to 19.3%. Subtypes were psychological 11.6%, financial 6.8%, neglect 4.2%, physical 2.6%, and sexual 0.9%.
 
 As few as 1 in 24 cases reaches authorities. Many victims endure abuse for years, and physicians file few reports. Victims often stay silent because of:
@@ -105,11 +95,7 @@ Dramatic injuries are obvious, whereas subtle cases mimic worsening chronic dise
 
 **Look where abusers strike rather than where falls land.** Assault injuries most often involve the head, face, neck, and upper extremities. In one study, bruises in physically abused older adults were more often large (> 5 cm) and more often on the face, lateral right arm, or posterior torso.
 
-Legally adjudicated abuse victims differ sharply from older fallers. Laboratory tests also cannot confirm abuse because these markers remain unvalidated:
-
-- Malnutrition and dehydration
-- Rhabdomyolysis and temperature extremes
-- Toxicology screen findings
+Legally adjudicated abuse victims differ sharply from older fallers:
 
 **Injury patterns distinguishing elder abuse from accidental falls**
 
@@ -119,6 +105,12 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 | Neck | 15% | 0% |
 | Ears | 6% | 0% |
 | Maxillofacial, dental, or neck without extremity trauma | 50% | 8% |
+
+Laboratory tests also cannot confirm abuse because these markers remain unvalidated:
+
+- Malnutrition and dehydration
+- Rhabdomyolysis and temperature extremes
+- Toxicology screen findings
 
 ### Screening with the EASI
 
@@ -140,7 +132,8 @@ Legally adjudicated abuse victims differ sharply from older fallers. Laboratory 
 - **Scoring threshold:** Question 1 establishes dependence for bathing, dressing, shopping, banking, or meals; **any "yes" on questions 2–6** triggers concern for elder mistreatment (questions 2–5 ask the patient, question 6 is the clinician's exam).
 - **Validation & exam trap:** validated only in cognitively intact older adults (sensitivity 0.47, specificity 0.75) — a negative EASI **cannot exclude** mistreatment.
 - **Memory hook:** **EASI** is **easy**: one "yes" on questions 2 to 6 is enough.
-- **In Israel:** whatever the score, discuss physical, behavioral or social warning signs with the team, document every suspicion in the medical record, and check whether a report is due<span class="study-source-link"> (Ministry of Health, circular 20/2012 and training manual on elder abuse)</span>.
+
+**In Israel:** whatever the score, discuss physical, behavioral or social warning signs with the team, document every suspicion in the medical record, and check whether a report is due<span class="study-source-link"> (Ministry of Health, circular 20/2012 and training manual on elder abuse)</span>.
 
 ### Interviewing and examining
 
@@ -176,7 +169,9 @@ no: The EASI is not validated here. Rely on a private history, on what others sa
 
 ### In the emergency department
 
-**Preventing mistreatment in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries.
+**Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours, or take other immediate steps to protect him. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
+
+**Finding a victim in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
@@ -214,10 +209,10 @@ A victim with capacity who stays home should hear that family violence tends to 
 **Algorithm — safety-first and capacity-guided management of elder mistreatment (p. 723–725)**
 
 ```flow
-Is the patient in physical danger now? The safety of the victim comes first
+The safety of the victim comes first
 Is there an acute threat of violence, or immediate danger?
-yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
-no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
+yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D) when there is a reasonable ground to think that a responsible person has mistreated a helpless person. In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
+no: Create safety plan, report under Israeli Penal Law 368D when there is a reasonable ground to think that a responsible person has mistreated a helpless person, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725). In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
 Does the victim have the capacity to decide?
 yes: Explain that violence in the family gets worse, go over the safety plan for before, during and after an attack, and stay available even if the patient refuses services
 no: Document the incapacity objectively for the guardianship, and help to prevent that the suspect becomes the guardian
@@ -251,13 +246,11 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 **Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse.
 
-Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it (below).
+Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it. Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
 Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
 
 Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
-
-Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
 
@@ -478,9 +471,9 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 
 בין העבירות שהחובה חלה עליהן: סיכון חיים ובריאות (סעיף 337), נטישה או הזנחה (סעיפים 361 ו־362), תקיפה או התעללות בחסר ישע (סעיפים 368ב ו־368ג) ועבירות מין (סעיף 368ד(ח)); מי שמחויב לדאוג לצורכי חייו של אדם שאינו מסוגל לכך ואינו מספק לו מזון, לבוש, צורכי לינה וצורכי חיים חיוניים אחרים עובר עבירה (סעיף 362(ג)). החובה אינה מותנית בהסכמת המטופל; מסבירים לו ומשתפים אותו.
 
-אחרי הדיווח העובד הסוציאלי מעביר אותו למשטרה עם המלצתו, והמשטרה אינה פועלת לפני שתיוועץ בו אלא אם נדרשת פעולה מיידית שאינה סובלת דיחוי (סעיף 368ד(ו)–(ז)). הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף.
+אחרי הדיווח העובד הסוציאלי מעביר אותו למשטרה עם המלצתו, והמשטרה אינה פועלת לפני שתיוועץ בו אלא אם נדרשת פעולה מיידית שאינה סובלת דיחוי (סעיף 368ד(ו)–(ז)).
 
-[חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report) (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).
+[חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report).
 
 חוקים נוספים שהנוהל מונה (סעיפים 1.1–1.5, עמ׳ 2–3):
 
@@ -492,6 +485,8 @@ Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nu
 במוסדות: מנהל או איש צוות במעון או במוסד נמנים בין החייבים בדיווח (סעיף 368ד(ב)), ועבירות מין, חבלה חמורה או התעללות שנעברו בחסר ישע במוסד מחייבות דיווח של מנהל או איש צוות במקום (סעיף 368ד(ד)). [הגבלה פיזית — חוזר מינהל רפואה 15/2009](?chapter=laws&lawCard=moh-physical-restraint-15-2009#law-card-moh-physical-restraint-15-2009).
 
 **חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962:** בית המשפט ממנה אפוטרופוס לבגיר שאינו יכול, דרך קבע או דרך ארעי, לדאוג לענייניו ואין מי שמוסמך ומוכן לדאוג להם במקומו (סעיף 33(א)(4)), ורק אם אי אפשר להשיג את המטרה בדרך המגבילה פחות את זכויותיו, חירותו ועצמאותו (סעיף 33א(א)). זה הליך שיפוטי, לא צעד שמחליף את הדיווח או את ההגנה המיידית.
+
+*מקורות: הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף. (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).*
 
 ### חמשת סוגי ההתעמרות והסימנים המזהים
 

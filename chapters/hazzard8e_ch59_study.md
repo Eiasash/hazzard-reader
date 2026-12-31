@@ -42,10 +42,9 @@ A score has meaning only against the patient's **earlier level and daily functio
 - **High earlier level:** the test may be normal despite obvious functional loss. Refer for neuropsychological testing. If the result does not explain his loss of function, refer to a dementia expert.
 - **Little schooling:** the test may look impaired although his function is unchanged. Use age- and education-adjusted norms.
 - **MMSE** (Mini-Mental State Examination): 30 points, and 23 or less is the usual cut-off for impairment. It asks for orientation in time and place, three words to repeat and recall, attention and calculation, language, and copying a drawing. It does not test executive function.
-- **MoCA:** also 30 points, and 26 or more is normal. It adds executive function, clock drawing and abstraction. In its first study it found 90% of patients with MCI, and the MMSE only 18%.
+- **MoCA** (Montreal Cognitive Assessment)**:** also 30 points, and 26 or more is normal. It adds executive function, clock drawing and abstraction. Abstraction on the MoCA tests similarities, such as apple and orange. In its first study it found 90% of patients with MCI, and the MMSE only 18%.
 - **When time is short** (under 5 minutes): Mini-Cog, Memory Impairment Screen, or General Practitioner Assessment of Cognition (GPCOG). The Mini-Cog is three words to recall and a clock to draw.
 - **The informant answers** the AD8, the IQCODE or the informant part of the GPCOG.
-- **Abstraction** on the Montreal Cognitive Assessment (MoCA) tests similarities, such as apple and orange.
 - **Capacity** is judged for the particular decision. **Exam:** screening tests are inaccurate for it.
 
 **When nobody is worried**, routine screening of every older adult is controversial: it is not proven that it helps. Ask whether his memory bothers him, and test if it does.
@@ -111,7 +110,7 @@ Nonamnestic presentations (language, visuospatial, executive dysfunction) are of
 
 ### Vascular or mixed
 
-By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vascular dementia needs the course above, and:
+By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vascular dementia needs the course in the table above (abrupt or stepwise; without a stroke or TIA it may be gradual, with slowed processing and poor attention), and:
 
 - **Lost independence.** Because of his cognition, not a physical deficit, he needs help at least with money or medicines.
 - **Vascular disease on imaging**, such as **at least 2 lacunes outside the brainstem**, several infarcts, or extensive, confluent white matter hyperintensities. One infarct may be enough if it is extensive or strategically placed (for example in the thalamus). So may one lacune, if strategically placed or with extensive white matter hyperintensities.
@@ -142,9 +141,12 @@ Who gets a cholinesterase inhibitor:
 - **Alzheimer dementia:** yes. If severe, use donepezil or the rivastigmine patch.
 - **Lewy body dementia:** yes. It often reduces or eliminates the visual hallucinations.
 - **Parkinson disease dementia:** yes. Rivastigmine is approved for it, in mild to moderate disease.
+- **Vascular dementia:** a trial is also appropriate (Ham's). Small benefit, weak evidence<span class="study-source-link"> (Reuben et al., 2024)</span>.
 - **Frontotemporal dementia:** no. It can aggravate agitation.
 
 Hazzard reports possible cognitive improvement in **18% to 48%** of treated patients, while most have no noticeable improvement but plateau or decline more slowly. Slower decline may improve quality of life and lighten the caregiver's load. These agents have not been shown to delay progression from MCI to dementia. Generic drugs are cost-effective.
+
+**Who gets memantine:** Memantine is for moderate-to-severe Alzheimer disease. Studies found better results in **cognition, daily activities and behavior**. It cannot yet be recommended in earlier stages. In moderate-to-severe disease, combining the two (memantine and a cholinesterase inhibitor) was not shown superior.
 
 Evidence on ginkgo conflicts. Use caution with anticoagulants.
 
@@ -176,7 +178,7 @@ Evidence on ginkgo conflicts. Use caution with anticoagulants.
 
 Any cholinesterase inhibitor (donepezil, rivastigmine, galantamine) can cause **bradycardia, AV block, syncope** and unintentional weight loss. If so, stop it. It may also provoke seizures<span class="study-source-link"> (donepezil label)</span>.
 
-Memantine is for moderate-to-severe Alzheimer disease. Studies found better results in **cognition, daily activities and behavior**. In moderate-to-severe disease, memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor. It cannot yet be recommended in earlier stages. In moderate-to-severe disease, combining the two was not shown superior.
+In moderate-to-severe Alzheimer disease, memantine may be the first drug when gastrointestinal effects or bradycardia rule out a cholinesterase inhibitor.
 
 **Exam:** after intolerance of a cholinesterase inhibitor, memantine was credited without a stage, for a man with an MMSE of 22 (2023).
 
@@ -248,7 +250,7 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 
 In Alzheimer disease, amyloid beta 42 **falls** in the cerebrospinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
-**Exam:** one question credited two choices. Chronic ischemic changes on MRI are right in a man with chronic hypertension. A rise of both amyloid beta and tau is wrong, because amyloid beta 42 falls.
+**Exam:** one question, on what further tests would show in a man with a gradual loss of memory, credited two choices. Chronic ischemic changes on MRI were one, and are right in a man with chronic hypertension. A rise of both amyloid beta and tau was the other, and is wrong, because amyloid beta 42 falls.
 
 By each definition, the diagnosis needs:
 
@@ -293,6 +295,8 @@ For behavioral symptoms start **without drugs**, by **DICE** (Describe, Investig
 
 Quetiapine is among the antipsychotics with the least evidence. Valproate, carbamazepine and trazodone do not work for agitation<span class="study-source-link"> (Reuben et al., 2024)</span>.
 
+**Which drug, when agitation threatens his safety:** <a href="?chapter=60#p928">Ch. 60, p. 928</a>. The antipsychotics with their doses also stand on this page, in Ham's table “Antipsychotics used for BPSD and prescribing considerations”.
+
 At home he may need, for example, a stove timer and help with bathing. If he makes errors with his medicines, use a pill box that a relative helps to fill. In diabetes, a relative may need to watch the insulin injection and the meal. Once he can no longer say what to do in an emergency, he needs **24-hour supervision** [<a href="?chapter=59#p916">p. 916</a>].
 
 **In Israel**, you must report a driver to the Medical Institute for Road Safety (Marvad) when his function or cognition is **actually impaired** and you doubt his fitness to drive. This duty overrides confidentiality. An early diagnosis alone is not necessarily a reason.
@@ -312,6 +316,18 @@ Mitchell's hospice criteria need **both**: stage **7c** or beyond on the Functio
 
 The FAST says what the patient can no longer do in daily life. It runs from stage 1 to stage 7f, the most severe. All its stages stand in the table below.
 
+**The FAST stages**
+
+| Stage | What is lost |
+|---|---|
+| **1** | Nothing |
+| **2** | He complains of forgetting. |
+| **3** | Co-workers notice that he does his job less well. Traveling to new places is difficult. |
+| **4** | Full skill at complex tasks, such as planning dinner for guests or handling finances |
+| **5** | Choosing proper clothes without help |
+| **6** | At least occasionally:<br>**a** dressing without help<br>**b** bathing without help<br>**c** using the toilet without help<br>**d** control of urine<br>**e** control of stool |
+| **7** | **a** speech: fewer than six intelligible words a day<br>**b** speech: one intelligible word a day<br>**c** **walking on his own**<br>**d** sitting up on his own<br>**e** smiling<br>**f** holding up his head |
+
 **What counts, and what does not**
 
 | Look at | Counts | Does not count |
@@ -327,18 +343,6 @@ The FAST says what the patient can no longer do in daily life. It runs from stag
 
 These criteria predict survival poorly, so offer palliative care by the wish for comfort. Hospice care helps with symptoms.
 
-**The FAST stages**
-
-| Stage | What is lost |
-|---|---|
-| **1** | Nothing |
-| **2** | He complains of forgetting. |
-| **3** | Co-workers notice that he does his job less well. Traveling to new places is difficult. |
-| **4** | Full skill at complex tasks, such as planning dinner for guests or handling finances |
-| **5** | Choosing proper clothes without help |
-| **6** | At least occasionally:<br>**a** dressing without help<br>**b** bathing without help<br>**c** using the toilet without help<br>**d** control of urine<br>**e** control of stool |
-| **7** | **a** speech: fewer than six intelligible words a day<br>**b** speech: one intelligible word a day<br>**c** **walking on his own**<br>**d** sitting up on his own<br>**e** smiling<br>**f** holding up his head |
-
 ### What to expect
 
 Median survival from the diagnosis of Alzheimer disease is generally **7 to 10 years**, but some die earlier [<a href="?chapter=59#p901">p. 901</a>]. In nursing home residents with advanced dementia it is **1.3 years**. To judge how fast he will worsen, first treat what is reversible, then repeat the cognitive test.
@@ -346,6 +350,8 @@ Median survival from the diagnosis of Alzheimer disease is generally **7 to 10 y
 The commonest complications are **eating problems (86%)**, febrile episodes (53%) and **pneumonia (41%)**. Inability to walk, incontinence and not recognizing the family belong to the stage itself.
 
 The late stages may bring falls, dysphagia, incontinence and immobility. Death commonly comes from pneumonia, urosepsis, dehydration, pressure sores, fractures or malnutrition.
+
+### When and how to stop the dementia drugs
 
 **Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose.
 
@@ -478,13 +484,13 @@ Worldwide, about **5% to 9%** of people older than 60 have dementia.
 
 Over half of those diagnosed with AD have mixed dementia.
 
-The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia. A cut at the **α-site** (α-secretase) prevents amyloid β.
+The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia.
 
 **A neuritic plaque** has a dense core of amyloid with damaged neurites, microglia and astrocytes around it. **A diffuse plaque** has none of these.
 
 **The neuropathologic ABC score** rates amyloid plaques (A), neurofibrillary tangles (B, Braak stage) and neuritic plaques (C, CERAD). The result is one of four levels: none, low, intermediate or high.
 
-**Amyloid β** is cut out of its precursor protein (APP) in two steps. β-secretase (BACE1) comes first and sets the pace, then γ-secretase.
+**Amyloid β** is cut out of its precursor protein (APP) in two steps. β-secretase (BACE1) comes first and sets the pace, then γ-secretase. A cut at the **α-site** (α-secretase) prevents amyloid β.
 
 Amyloid also settles in the vessels of the brain (**cerebral amyloid angiopathy**) in 80% to 90% of patients with AD. It may cause lobar hemorrhages and microbleeds.
 

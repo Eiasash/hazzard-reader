@@ -103,7 +103,7 @@ In a matched trial of 852 patients aged 70 years and older, delirium fell from *
 
 Delirious days (105 versus 161) and episodes (62 versus 90) declined, while severity and recurrence stayed unchanged. Across 14 pooled studies, HELP reduced delirium (OR 0.47) and falls (OR 0.58), with shorter-stay trends.
 
-### Nurses Improving Care for Health System Elders
+### NICHE: Nurses Improving Care for Health System Elders
 
 **Nurses Improving Care for Health System Elders (NICHE)** builds unit-wide geriatric nursing competence beyond one specialty ward. A trained Geriatric Resource Nurse (GRN) serves as the bedside peer resource on medical-surgical units. Nearly 500 designated hospitals worldwide use NICHE tools for six core areas:
 
@@ -140,22 +140,30 @@ Three perioperative models target surgical older adults at complementary clinica
 | --- | --- | --- |
 | **Orthogeriatric hip fracture co-management (AGS CoCare: Ortho)** | Daily co-management by geriatricians or trained clinicians with orthopedic surgeons | Faster surgery, shorter stay, fewer 30-day readmissions and complications, lower in-hospital mortality (RR 0.60) and long-term mortality (RR 0.83) |
 | **Geriatric Surgery Verification (American College of Surgeons [ACS] GSV)** | Hospital-wide surgical episode standards | Aligns care with patient goals, vulnerability screening, drug optimization, ICU goal review, and transitions |
-| **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | Median stay 4 vs. 6 days;<br>7-day readmissions 2.8% vs. 9.9%;<br>30-day 7.8% vs. 18.3%; complications 0.9 vs. 1.4;<br>home self-care 62.3% vs. 51.1% |
+| **Duke Perioperative Optimization of Senior Health (POSH)** | Interdisciplinary preoperative clinic for high-risk elective surgery | With POSH vs. without it:<br>median stay 4 vs. 6 days;<br>7-day readmissions 2.8% vs. 9.9%;<br>30-day readmissions 7.8% vs. 18.3%;<br>complications 0.9 vs. 1.4;<br>home self-care 62.3% vs. 51.1% |
 
-**Algorithm — selecting a hospital-based geriatric care model (p. 194, 197–200)**
+### Selecting a hospital-based geriatric care model
 
-```flow
-Find hospitalized older adults at risk of functional decline, delirium or surgical complications
-Does the patient need an urgent hip fracture operation or a high-risk planned operation?
-yes: For a hip fracture, use AGS CoCare: Ortho. Before a planned operation, use Duke POSH. The ACS GSV standards are for the whole hospital
-no: For deconditioning, use an ACE unit, or MACE, ACE Consult or the ACE Tracker on general wards. To prevent delirium from age 70, use HELP. For the nurses of the unit, use NICHE. To walk within 24 hours, use inpatient STRIDE
-```
+Find hospitalized older adults at risk of functional decline, delirium or surgical complications (p. 194, 197–200). Does the patient need an urgent hip fracture operation or a high-risk planned operation?
+
+**Yes:**
+
+- For a hip fracture, use AGS CoCare: Ortho.
+- Before a planned operation, use Duke POSH.
+- The ACS GSV standards are for the whole hospital.
+
+**No:**
+
+- For deconditioning, use an ACE unit, or MACE, ACE Consult or the ACE Tracker on general wards.
+- To prevent delirium from age 70, use HELP.
+- For the nurses of the unit, use NICHE.
+- For walking in hospital, use inpatient STRIDE: gait and balance are assessed within 24 hours of admission, then walking is supervised, daily.
 
 <p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Landefeld et al. 1995; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
 ## Community-based models
 
-### Geriatric Resources for Assessment and Care of Elders
+### GRACE: Geriatric Resources for Assessment and Care of Elders
 
 **Geriatric Resources for Assessment and Care of Elders (GRACE)** integrates geriatric care into primary care practices. It serves low-income adults aged 65 years and older. Enrollees keep their established primary care physician (PCP). A nurse practitioner (NP) and social worker perform initial and annual in-home comprehensive geriatric assessments.
 
@@ -176,7 +184,7 @@ A 2-year randomized controlled trial (RCT) enrolled 951 older adults. GRACE impr
 
 In the predefined **high-risk subgroup**, GRACE cut ED visits, hospitalizations, readmissions, and total costs by year 2. Preventive cost savings take more than 1 year to appear.
 
-### Integrated Day-Center Geriatric Care
+### PACE: Integrated Day-Center Geriatric Care
 
 Integrated day-center models, such as the Program of All-Inclusive Care for the Elderly (PACE), serve frail community-dwelling adults aged **55 years and older**. Enrollees meet nursing-home care criteria yet can live safely at home. About 50% have dementia alongside multimorbidity and ADL deficits. The interdisciplinary day health center provides:
 
@@ -208,41 +216,15 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 - Sensory loss
 - High-risk medications
 
-In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury did not fall (4.9 versus 5.3 per 100 person-years). The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
+In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury was not significantly lower: 4.9 with the program versus 5.3 per 100 person-years. The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
 
 <p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Counsell et al. 2007; Bhasin et al. 2020.</p>
 
 ## Home care and specialized outpatient models
 
-### Distinguishing outpatient and home care models
-
-Community and home care models all target high-risk older adults. Separate them by who holds primary care, who visits, and clinical scope.
-
-**Home-based and outpatient geriatric care model structures**
-
-| Model | Primary care owner | Visit team and clinical scope |
-| --- | --- | --- |
-| **GRACE** | Keeps office PCP | NP and social worker make initial and annual home visits using 12 protocols |
-| **Integrated day-center** | Transfers to day-center team | Comprehensive medical, rehabilitative, social, and long-term care at day center and home |
-| **Home-Based Primary Care (HBPC) / Independence at Home (IAH)** | Transfers to home-visit team | Longitudinal home medical visits and on-call coverage for frail homebound adults |
-| **Hospital at Home** | Episodic acute substitution | Short-term hospital-level treatment at home replacing inpatient admission |
-| **Community Aging in Place: Advancing Better Living for Elders (CAPABLE)** | Keeps office PCP | Time-limited home program by occupational therapist (OT), registered nurse (RN), and handyman |
-| **University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC)** | Co-manages with PCP | Specialist-supervised NP leads health-system dementia co-management |
-
-By contrast, Guided Care embeds one specialized nurse inside primary care practices. The nurse delivers eight chronic care services.
-
-**Algorithm — matching a community or home-based geriatric model (p. 200–203)**
-
-```flow
-In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home
-Does the patient keep a primary care physician in an office?
-yes: Choose GRACE (a nurse practitioner and a social worker assess at home, with 12 protocols), CAPABLE (occupational therapist, nurse and handyman, for daily goals) or UCLA ADC (shared care in dementia). For preventing falls, choose STEADI
-no: Choose PACE, with its day center, for adults of 55 or older who qualify for a nursing home. For frail homebound patients, choose HBPC or Independence at Home
-```
-
 ### Home-Based Primary Care and Independence at Home
 
-**Home-Based Primary Care (HBPC)** delivers longitudinal home visits for frail homebound adults. It improves quality of life without added cost. Eligible disabling conditions include:
+**Home-Based Primary Care (HBPC)** delivers longitudinal home visits for frail homebound adults. It improves quality of life without added cost. In a case-control study of home-based primary care, total costs were 17% lower over a mean of 2 years, with no difference in mortality. Eligible disabling conditions include:
 
 - Dementia and stroke
 - Heart failure
@@ -253,13 +235,13 @@ The interdisciplinary team provides periodic visits and on-call telephone suppor
 
 **Independence at Home (IAH)** is a similar program for the highest-risk adults with limited mobility. It makes the home team accountable for care across all settings and links payment to quality.
 
-Teams aim for a **first home visit within 24 to 72 hours** after discharge. They coordinate closely with NPs and home health services. In a case-control study of home-based primary care, total costs were 17% lower over a mean of 2 years, with no difference in mortality.
+Independence at Home teams aim for a **first home visit within 24 to 72 hours** after discharge. They coordinate closely with NPs and home health services.
 
 ### Hospital at Home
 
 **Hospital at Home** provides episodic acute hospital-level care at home for selected acute illnesses. It delivers daily clinician visits, intravenous therapy, and monitoring instead of inpatient admission. In older patients it probably lowers costs and later moves to residential care<span class="study-source-link"> (Cochrane review, 2024)</span>.
 
-### Community Aging in Place: Advancing Better Living for Elders
+### CAPABLE: Community Aging in Place, Advancing Better Living for Elders
 
 **CAPABLE** helps low-income community-dwelling older adults age in place. It resolves mismatches between personal capacity and home barriers. A three-member team aligns care around daily goals like showering or walking safely to the bathroom.
 
@@ -273,13 +255,15 @@ Teams aim for a **first home visit within 24 to 72 hours** after discharge. They
 
 CAPABLE improves ADLs and quality of life while reducing hospitalizations and falls. In an RCT of 300 cognitively intact low-income adults, participants received up to 10 visits over 5 months. ADL disability fell **30%** (RR 0.70, P = 0.01). The 17% decline in IADL disability was not statistically significant (RR 0.83, P = 0.13).
 
-### UCLA Dementia Care Program and structured group exercise (Gerofit)
+### UCLA Dementia Care Program
 
-Both programs are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
+Both programs, this one and Gerofit, are outpatient health-system models (<a href="?chapter=14#book-table-14-4">Table 14-4</a>).
 
-**UCLA Alzheimer's and Dementia Care (ADC) Program** pairs a dementia-specialist-supervised NP with primary and specialty clinicians. It serves patients with Alzheimer disease and related dementias (ADRD). Core elements span needs assessments, care plans, caregiver training, and support groups.
+**University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC) Program** pairs a dementia-specialist-supervised NP with primary and specialty clinicians. It serves patients with Alzheimer disease and related dementias (ADRD). Core elements span needs assessments, care plans, caregiver training, and support groups.
 
 Teams provide at least **one phone contact every 4 months**. One-year outcomes showed benefit in 58% of patients and 63% of caregivers (75% of dyads). Costs also declined.
+
+### Gerofit: structured group exercise
 
 **Gerofit** offers structured group exercise for deconditioned outpatients aged 65 years and older. Participants must be able to join independently. Multi-site dissemination improved function and well-being, delayed institutional care, and lowered mortality among adherents. Exclusions include:
 
@@ -287,6 +271,38 @@ Teams provide at least **one phone contact every 4 months**. One-year outcomes s
 - Oxygen dependence
 - Unstable cardiac disease
 - Moderate-to-severe cognitive impairment
+
+### Distinguishing outpatient and home care models
+
+Community and home care models all target high-risk older adults. Separate them by who holds primary care, who visits, and clinical scope.
+
+**Home-based and outpatient geriatric care model structures**
+
+| Model | Primary care owner | Visit team and clinical scope |
+| --- | --- | --- |
+| **GRACE** | Keeps office PCP | NP and social worker make initial and annual home visits using 12 protocols |
+| **PACE (Integrated day-center)** | Transfers to day-center team | Comprehensive medical, rehabilitative, social, and long-term care at day center and home |
+| **Home-Based Primary Care (HBPC) / Independence at Home (IAH)** | Transfers to home-visit team | Longitudinal home medical visits and on-call coverage for frail homebound adults |
+| **Hospital at Home** | Episodic acute substitution | Short-term hospital-level treatment at home replacing inpatient admission |
+| **Community Aging in Place: Advancing Better Living for Elders (CAPABLE)** | Keeps office PCP | Time-limited home program by occupational therapist (OT), registered nurse (RN), and handyman |
+| **University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC)** | Co-manages with PCP | Specialist-supervised NP leads health-system dementia co-management |
+| **Guided Care** | Inside primary care practices | Embeds one specialized nurse. The nurse delivers eight chronic care services |
+
+**Matching a community or home-based geriatric model (p. 200–203)**
+
+In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home. Does the patient keep a primary care physician in an office?
+
+**Yes:** Choose:
+
+- GRACE (a nurse practitioner and a social worker assess at home, with 12 protocols)
+- CAPABLE (occupational therapist, nurse and handyman, for daily goals)
+- or UCLA ADC (shared care in dementia)
+- For preventing falls, choose STEADI
+
+**No:**
+
+- Choose PACE, with its day center, for adults of 55 or older who qualify for a nursing home.
+- For frail homebound patients, choose HBPC or Independence at Home.
 
 <p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
 
@@ -314,16 +330,6 @@ Successful dissemination aligns spread with organizational mission. It engages e
 - Case-based learning
 - Web-based outcome tracking
 
-**Workflow — launching, sustaining, and disseminating a geriatric care model (p. 203–205)**
-
-```flow
-Show the gap in care with a patient's story, and measure where you start -> Win over the leaders with a business plan and a communication plan
-Turn the planning team into an advisory committee, with a patient in it -> Set yearly goals for the staff, follow the variable costs, and compare with other sites
-Are the results below the target after the start?
-yes: Before you give up the model, check the measures, the talk between the people involved, the training, and whether the model is followed
-no: Spread it to those who want it early. State who qualifies and what the results are, and use Project ECHO for learning from cases
-```
-
 <p class="section-sources">Sources: <a href="?chapter=14#p203">Hazzard p. 203–205</a>.</p>
 
 ## Book quirks
@@ -340,7 +346,7 @@ no: Spread it to those who want it early. State who qualifies and what the resul
 | Acute Care for Elders (ACE) unit | Prepared environment, patient-centered nursing, medical care review, and interdisciplinary rounds with transition planning. | <span class="study-source-link"><a href="?chapter=14#p194">p. 194</a></span> |
 | Walking in hospital (inpatient STRIDE) | Gait and balance are assessed within 24 hours of admission, then walking is supervised. | <span class="study-source-link"><a href="?chapter=14#p199">p. 199</a></span> |
 | GRACE home-based model | Age 65 or older with a low income. The patient keeps their own primary care doctor. | <span class="study-source-link"><a href="?chapter=14#p200">p. 200</a></span> |
-| PACE and home-based primary care | All-inclusive care (PACE): from age 55, nursing-home eligible yet living at home.<br>Home-based primary care: costs 17% lower.<br>First home visit 24 to 72 hours after discharge. | <span class="study-source-link"><a href="?chapter=14#p201">p. 201</a>, <a href="?chapter=14#p202">p. 202</a></span> |
+| PACE and home-based primary care | All-inclusive care (PACE): from age 55, nursing-home eligible yet living at home.<br>Home-based primary care: costs 17% lower.<br>Independence at Home: first home visit 24 to 72 hours after discharge. | <span class="study-source-link"><a href="?chapter=14#p201">p. 201</a>, <a href="?chapter=14#p202">p. 202</a></span> |
 | Age-Friendly care: 4Ms | What Matters, Medication, Mentation and Mobility. | <span class="study-source-link"><a href="?chapter=14#p193">p. 193</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
@@ -456,8 +462,11 @@ no: Spread it to those who want it early. State who qualifies and what the resul
 חוק ביטוח בריאות ממלכתי <span class="study-source-link">(1994)</span> מסדיר את מערכי האשפוז הגריאטרי, השיקום, המרפאות וטיפולי הבית בישראל באמצעות חלוקת אחריות מוגדרת בין ארבע קופות החולים לבין משרד הבריאות:
 - **ייעוץ גריאטרי בקהילה והערכה גריאטרית כוללנית (CGA):** הן ייעוץ רפואי גריאטרי והן הערכה גריאטרית כוללנית רב־מקצועית (CGA) כלולים בסל הבריאות באחריות קופות החולים וניתנים בהפניית רופא המשפחה, כאשר הקופות מפעילות גם ייעוץ גריאטרי מרחוק <span class="study-source-link">(מדריך קליני של משרד הבריאות לייעוץ רפואי גריאטרי, דצמבר 2023)</span>.
 - **טיפול רפואי בבית, אשפוז בית ושיקום גריאטרי:** מכוח התוספת השנייה לחוק ביטוח בריאות ממלכתי וחוזר מינהל רפואה <span class="study-source-link">(04/2009 — אמות מידה למתן טיפול שיקומי לקשישים)</span>, קופות החולים אחראיות לשיקום גריאטרי תפקודי במחלקות גריאטריה שיקומית מורשות, באשפוז יום שיקומי בקהילה, במכונים ייעודיים וביחידות המשך טיפול רב־מקצועיות בהובלת רופא המספקות הן טיפול בית והן אשפוז בית.
-- **סיווג מחלקות האשפוז הגריאטרי והממשק בין קופות החולים למשרד הבריאות:** נהלי האגף לגריאטריה וחוזרי משרד הבריאות <span class="study-source-link">(נהלים 0.2.1, 0.4.4 ו־3.4.2; חוזר מינהל רפואה 04/2010; חוזר מנכ״ל 08/2018)</span> מבחינים בין **מחלקות אשפוז גריאטרי פעיל באחריות קופות החולים** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (למטופלים סיעודיים קבועים עם צרכים רפואיים מורכבים כגון פצעי לחץ בדרגה 3–4, טיפול תוך־ורידי ממושך, פיום קנה או BiPAP, דיאליזה כרונית או טיפול אונקולוגי ופליאטיבי פעיל).
-- מחלקות הסיעוד המורכב מאוישות בנוכחות רופא בית 24 שעות ביממה ובכוננות מומחה בגריאטריה 24 שעות ביממה, להבדיל מ**אשפוז סיעודי כרוני במבחן הכנסה** (״קוד״) באחריות משרד הבריאות לפי התוספת השלישית למטופלים סיעודיים ותשושי נפש; הרצף הטיפולי בין המוסדות הסיעודיים לקופות החולים נשמר באמצעות מרפאות מתאמות של הקופות עם הסלמה לגריאטר המחוז בלשכת הבריאות.
+- **סיווג מחלקות האשפוז הגריאטרי והממשק בין קופות החולים למשרד הבריאות:** נהלי האגף לגריאטריה וחוזרי משרד הבריאות <span class="study-source-link">(נהלים 0.2.1, 0.4.4 ו־3.4.2; חוזר מינהל רפואה 04/2010; חוזר מנכ״ל 08/2018)</span> מבחינים בין מחלקות באחריות קופות החולים לבין מחלקות באחריות משרד הבריאות:
+- **מחלקות אשפוז גריאטרי פעיל באחריות קופות החולים** — תת־אקוטית, שיקומית, הנשמה ממושכת וסיעוד מורכב (למטופלים סיעודיים קבועים עם צרכים רפואיים מורכבים כגון פצעי לחץ בדרגה 3–4, טיפול תוך־ורידי ממושך, פיום קנה או BiPAP, דיאליזה כרונית או טיפול אונקולוגי ופליאטיבי פעיל).
+- **אשפוז סיעודי כרוני במבחן הכנסה** (״קוד״) באחריות משרד הבריאות לפי התוספת השלישית למטופלים סיעודיים ותשושי נפש.
+- מחלקות הסיעוד המורכב מאוישות בנוכחות רופא בית 24 שעות ביממה ובכוננות מומחה בגריאטריה 24 שעות ביממה.
+- הרצף הטיפולי בין המוסדות הסיעודיים לקופות החולים נשמר באמצעות מרפאות מתאמות של הקופות עם הסלמה לגריאטר המחוז בלשכת הבריאות.
 
 ## Test yourself
 

@@ -21,15 +21,21 @@ Missing fever, hypoxemia or respiratory symptoms do not rule out pneumonia.
 
 Examination alone is unreliable, so confirm with a chest X-ray. Initial radiographs miss signs in up to 30% of patients, especially with dehydration or neutropenia. Repeat imaging in 24 to 48 hours if suspicion remains.
 
-Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
+Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the X-ray.
 
-Tap a significant effusion beside a pneumonia (by tradition at least 10 mm). **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
 
 CT is usually kept for an atypical X-ray or no response to treatment.
 
+### Fluid beside the pneumonia: when to drain
+
+Tap a significant effusion beside a pneumonia (by tradition at least 10 mm). **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+
+### He vomited and aspirated: pneumonitis or pneumonia
+
 A patient who aspirates stomach contents, for example after vomiting, has **aspiration pneumonitis**. Many patients recover within 24 to 48 hours with supportive treatment, without antibiotics<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard p. 1680</a>, <a href="?chapter=105#p1684">p. 1684</a>; Harrison 22e, p. 2200; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard p. 1679</a>, <a href="?chapter=105#p1680">p. 1680</a>, <a href="?chapter=105#p1684">p. 1684</a>; Harrison 22e, p. 2200; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026)</p>
 
 ## How sick is he: home, hospital or intensive care
 
@@ -77,17 +83,6 @@ Below 10 points the risk is low, 10 to 19 intermediate.
 
 **Arterial pH below 7.30** weighs most (13 points), then systolic below 90 mm Hg (11 points). Confusion gives 5 points, age 5 only from 80. White cells and CRP do not count.
 
-### What the scores leave out
-
-**A low score does not send home** a patient who vomits his tablets or takes them unreliably, eats or drinks too little, or has nobody to help him.
-
-- **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
-- **Earlier function.** Patients with moderate to severe dependence die more often.
-- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more. What they ask: [Emergency Department Care](?chapter=15s&focus=full).
-- **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
-
-CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
-
 ### Pneumonia Severity Index
 
 **Points added to the age in years (10 less in a woman)**
@@ -113,9 +108,20 @@ CRP and white cells may underestimate the severity in old age. Procalcitonin may
 
 ATS/IDSA prefer this index to CURB-65, with clinical judgment<span class="study-source-link"> (2019, conditional)</span>. It gives age too much weight and leaves out COPD.
 
+### What the scores leave out
+
+**A low score does not send home** a patient who vomits his tablets or takes them unreliably, eats or drinks too little, or has nobody to help him.
+
+- **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
+- **Earlier function.** Patients with moderate to severe dependence die more often.
+- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more. What they ask: [Emergency Department Care](?chapter=15s&focus=full).
+- **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
+
+CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
+
 ### Who needs intensive care
 
-CURB-65 and this index do not answer that well. **1 major or 3 minor** criteria mean intensive care.
+CURB-65 and this index, the Pneumonia Severity Index, do not answer that well. **1 major or 3 minor** criteria mean intensive care.
 
 **ATS/IDSA criteria**
 
@@ -172,7 +178,7 @@ With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, wh
 | Think of | The patient has | What helps you decide |
 | --- | --- | --- |
 | *Pseudomonas aeruginosa* | Severe COPD with **FEV₁ below 35%** predicted<br>COPD with **more than 4 antibiotic courses** in the last year<br>Bronchiectasis with earlier colonization<br>Feeding by nasogastric tube<br>Admission to intensive care<br>Earlier colonization with *Pseudomonas* | Bronchiectasis by itself is already a reason to suspect it. |
-| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where it gives 1 point and only in a woman. In hospital-acquired pneumonia it is a risk factor for *S. aureus* (Table 105-1). |
+| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where in the Shorr score for MRSA (below the table) it gives 1 point and only in a woman. In hospital-acquired pneumonia it is a risk factor for *S. aureus* (Table 105-1). |
 | MRSA | **Care for bedsores or wounds**<br>Earlier colonization<br>All four together: serious illness, recent hospitalization, earlier IV antibiotics, living in an institution<br>Superinfection during an influenza epidemic | Suspect it also when infiltrates on both sides have cavities, primarily in severe disease. |
 | *Enterobacteriaceae* and anaerobes | Functional dependence<br>Dysphagia, reflux or vomiting<br>Stroke or dementia<br>Periodontal disease or poor oral hygiene | Dependence goes with more gram-negative colonization. |
 | *Legionella pneumophila* | Chronic steroid treatment<br>Hematologic cancer<br>Cooling towers or air conditioning<br>Contaminated water<br>Earlier *Legionella* cases in the hospital | A recent hotel stay raises the risk<span class="study-source-link"> (Harrison 22e, p. 1024)</span>. |
@@ -211,6 +217,8 @@ The book's treatment table counts day 5 itself as late.
 
 ### Health care–associated pneumonia and resistant organisms
 
+**It is called HCAP with one of these**
+
 **Exam:** Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets **one** of these criteria:
 
 - Hospitalization for 2 days or more within 90 days
@@ -222,6 +230,8 @@ The book's treatment table counts day 5 itself as late.
 
 Assisted living, earlier antibiotic tablets and a discharge half a year ago do not count.
 
+**Cover resistant bacteria with two of these (the book)**
+
 Resistant bacteria cause only 10% to 30% of these pneumonias. So the book covers them only when **at least two** of these are present:
 
 - Severe pneumonia (intensive care or Pneumonia Severity Index class V)
@@ -231,7 +241,12 @@ Resistant bacteria cause only 10% to 30% of these pneumonias. So the book covers
 - Immunosuppression
 - Antibiotics within 6 months
 
-Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant organisms are unlikely (negative predictive value 84%). The Shorr scale for resistant organisms gives these four 4, 3, 2 and 1 points in this order.
+Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant organisms are unlikely (negative predictive value 84%). The Shorr scale for resistant organisms gives these four 4, 3, 2 and 1 points in this order:
+
+- recent hospitalization: 4
+- long-term care: 3
+- hemodialysis: 2
+- critical illness: 1
 
 **Now:** HCAP is abandoned. Extra cover for MRSA or *Pseudomonas* needs locally validated risk factors<span class="study-source-link"> (ATS/IDSA, 2019)</span>. The main ones:
 
@@ -276,11 +291,11 @@ Is the pneumonia severe, or an unusual organism likely? Is he frail? If neither,
 | Fit, at home | Amoxicillin-clavulanate or a second-generation cephalosporin (cefuroxime),<br>**plus** azithromycin or a fluoroquinolone. | Healthy, no risk of a resistant organism: amoxicillin or doxycycline alone.<br>With comorbidities: the β-lactam plus a macrolide or doxycycline, or a respiratory fluoroquinolone alone. |
 | On the ward, or mildly frail | Amoxicillin-clavulanate, ceftriaxone, cefotaxime or ceftaroline,<br>**plus** azithromycin or a fluoroquinolone.<br>Mildly frail: independent or nearly so in basic daily activities before the pneumonia. | On the ward: also a respiratory fluoroquinolone alone. |
 | Severe pneumonia | Ceftriaxone, cefotaxime, ceftaroline or ertapenem,<br>**plus** azithromycin or a fluoroquinolone: better than a fluoroquinolone alone.<br>Risk of *S. aureus* or *Pseudomonas*: add its drug (below). | The same pairs. |
-| Moderately or severely frail | Ertapenem,<br>or amoxicillin-clavulanate alone,<br>or ceftriaxone plus clindamycin.<br>They cover *Enterobacteriaceae* and anaerobes: weigh local resistance. | No routine anaerobic cover, even after suspected aspiration, unless abscess or empyema is suspected. |
+| Moderately or severely frail | Ertapenem,<br>or amoxicillin-clavulanate alone,<br>or ceftriaxone plus clindamycin.<br>They cover *Enterobacteriaceae* and anaerobes: weigh local resistance. | The guideline has no row for frailty. Choose by the rows above: at home (healthy or with comorbidities), on the ward, or severe pneumonia.<br>No routine anaerobic cover, even after suspected aspiration, unless abscess or empyema is suspected. |
 | Hospital-acquired, before day 5 | Without risk factors: ceftriaxone, cefotaxime, ceftaroline or a fluoroquinolone. | Cover *Pseudomonas* too, also on a ventilator<span class="study-source-link"> (IDSA/ATS, 2016)</span>. |
 | Hospital-acquired, from day 5 | Also earlier, with risk factors: cefepime, ceftazidime or another antipseudomonal β-lactam,<br>**plus** ciprofloxacin, levofloxacin, amikacin or tobramycin.<br>Risk of MRSA: add linezolid or vancomycin. | One antipseudomonal drug for most.<br>Two classes after intravenous antibiotics within 90 days, in bronchiectasis, septic shock or ventilation for the pneumonia<span class="study-source-link"> (IDSA/ATS, 2016)</span>. |
 
-In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate alone is for the frail, clindamycin for anaerobes. In mild frailty, weigh aspiration and resistance risk carefully.
+**Exam (Hazzard):** In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate alone is for the frail, clindamycin for anaerobes. In mild frailty, weigh aspiration and resistance risk carefully.
 
 **Which drugs cover *Pseudomonas***
 
@@ -352,7 +367,7 @@ Most patients stabilize in 3 to 4 days, or up to 7 days if frail. He may go home
 
 ### Tablets and length of treatment
 
-Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment. Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
+Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment, but it argues against the short course of less than 5 days (below). Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
 
 **Exam:** 5 to 7 days are enough. Treat longer for *Legionella*, resistant gram-negative bacilli or MRSA. Fever over 72 hours, more than one sign of instability, inadequate first cover or complications may also lengthen it.
 
@@ -365,6 +380,8 @@ Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia doe
 ### Treatment failure
 
 Failure is no stability after 3 to 4 days, or deterioration, respiratory failure or septic shock within 72 hours. Mortality is fivefold higher.
+
+**No failure:** he improves slowly after severe pneumonia, or with severe COPD or untreated heart failure. Frail patients may need up to 7 days to stabilize.
 
 **Not well on day 3 to 4**
 
@@ -558,8 +575,6 @@ Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Si
 Less often the organism is inhaled (tuberculosis, viruses, fungi), spreads from nearby, enters through an endotracheal tube or comes through the blood. Staphylococcal pneumonia after influenza does not come through the blood.
 
 With age the rib cage stiffens, the breathing muscles and the immune system weaken, and the brain responds less to low oxygen and high carbon dioxide. So an older patient feels less breathless, the infection advances faster, and respiratory failure comes more easily.
-
-Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the X-ray.
 
 ### Tuberculosis
 

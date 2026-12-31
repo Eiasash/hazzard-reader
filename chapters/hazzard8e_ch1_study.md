@@ -33,7 +33,9 @@ By contrast, wolves keep clear lenses for a decade. In ancestral humans, surviva
 | Caloric restriction (CR; 60% of voluntary intake) | ~40% longer rodent lifespan; repeated in >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
 | Ames and Snell dwarf mice (growth hormone [GH] deficiency) | Mean and maximal lifespan longer: Ames >40%, Snell about 40% | Kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts, and cognitive decline |
 
-Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin. This tissue synchrony reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
+Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin.
+
+This tissue synchrony, the delay of so many diseases together (the table above), reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
 
 - One coordinating mechanism can postpone aging.
 - Mammalian aging rate can slow.
@@ -44,6 +46,33 @@ Studies in budding yeast (*Saccharomyces cerevisiae*), roundworms (*Caenorhabdit
 The key comparison is between young or middle-aged adults known to age at different rates, not between young and old donors.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–5</a>, <a href="?chapter=1#p15">15</a></p>
+
+## Normal organ aging changes across body systems
+
+A **true aging change** meets four criteria:
+
+- Absent in the young
+- Increases with age
+- Universal in the very old
+- Not caused by a specific disease
+
+**Normal organ aging changes across body systems**
+
+| System | Normal Aging Changes & Key Distinctions |
+|---|---|
+| Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
+| Drug handling | Absorption is largely unchanged;<br>higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution;<br>hepatic phase I metabolism (not phase II) and renal clearance decline. |
+| Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost;<br>90% of healthy 80-year-olds have mild central valvular regurgitation;<br>electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation;<br>arterial stiffness widens pulse pressure;<br>atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
+| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink at greater ages while keeping a larger proportion of well-known social partners. |
+| Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise;<br>neutrophil chemotaxis and phagocytosis fall;<br>naïve T cells decline while memory-phenotype T cells expand proportionally. |
+| Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC);<br>total lung capacity (TLC) stays unchanged or falls slightly;<br>diffusing capacity for carbon monoxide (DLCO) declines. |
+| Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR);<br>most lose ~10% per decade after age 40;<br>afferent and efferent arteriolar resistance both rise;<br>proteinuria is always pathologic. |
+| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
+| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
+
+**Brain protection:** Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain.
+
+<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Medicine Today, 2024.</p>
 
 ## Dietary restriction in animals and humans
 
@@ -174,19 +203,12 @@ Human diploid fibroblasts divide about 50 times (the Hayflick limit) before ente
 
 Critically shortened, uncapped telomeres trigger two distinct pathways (<a href="?chapter=1#book-figure-1-7">Figure 1-7</a>). Checkpoint status determines whether cells arrest or become malignant:
 
-**Senescence versus neoplasia pathways and pathologic consequences**
-
-| Pathway | Mechanism | Clinical / Pathologic Consequence |
-|---|---|---|
-| Senescence (intact checkpoints) | DNA damage response induces permanent arrest and impairs mitochondrial function | Promotes bone marrow failure, pulmonary fibrosis, atherosclerosis, and hepatic cirrhosis |
-| Neoplasia (absent checkpoints such as p53) | Loss of checkpoint control leads to end-to-end chromosomal fusions | Drives genomic instability and malignant transformation |
-
 **Pathway — fate of critically shortened telomeres by checkpoint status (p. 14)**
 
 ```flow
 Cells divide again and again without telomerase, or are damaged by ROS -> The telomeres, made of TTAGGG repeats, become critically short
-Is p53 intact?
-yes: The cell stops dividing for good (senescence), and its mitochondria fail. This promotes marrow failure, pulmonary fibrosis, atherosclerosis and cirrhosis
+Are the checkpoints, such as p53, intact?
+yes: The DNA damage response induces permanent arrest: the cell stops dividing for good (senescence), and its mitochondria fail. This promotes bone marrow failure, pulmonary fibrosis, atherosclerosis and hepatic cirrhosis
 no: The bare chromosome ends fuse with each other. The genome becomes unstable, and the cell can turn malignant
 ```
 
@@ -240,15 +262,6 @@ The **Interventions Testing Program (ITP)** evaluates three to six agents yearly
 | Nordihydroguaiaretic acid (NDGA) | Antioxidant and anti-inflammatory agent | Extends lifespan in males only |
 | High-glycine diet | Amino acid supplementation | Extends lifespan in both sexes |
 
-```chart
-type: bar
-title: Mouse lifespan extension in Interventions Testing Program drugs (%)
-Rapamycin, both sexes (up to) | 26% | p. 17
-Acarbose, males (smaller female gain) | 22% | p. 17
-17-alpha-estradiol, males only | 19% | p. 17
-Canagliflozin, males median only | 14% | p. 17
-```
-
 Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Diabetes is quite rare in the ITP mice, and most of them die of cancer. The acarbose and canagliflozin results should therefore prompt study of how brief glucose surges affect aging.
 
 In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
@@ -299,32 +312,6 @@ Marketed "nutritional supplements" bypass drug regulation. No evidence shows tha
 Every intervention extending rodent lifespan also lengthens healthspan. Longer healthy lives would need economic and retirement adjustments, as after falling child mortality, yet such fears have not made insulin, vaccines, smoking cessation, or adjuvant chemotherapy seem unethical.
 
 <p class="section-sources">Sources: <a href="?chapter=1#p20">Hazzard pp. 20–22</a>.</p>
-
-## Organ aging asked with this chapter — from other chapters
-
-Several past-exam questions filed under Chapter 1 come from organ-system chapters. A **true aging change** meets four criteria:
-
-- Absent in the young
-- Increases with age
-- Universal in the very old
-- Not caused by a specific disease
-
-**Normal organ aging changes across body systems**
-
-| System | Normal Aging Changes & Key Distinctions |
-|---|---|
-| Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
-| Drug handling | Absorption is largely unchanged;<br>higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution;<br>hepatic phase I metabolism (not phase II) and renal clearance decline. |
-| Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost;<br>90% of healthy 80-year-olds have mild central valvular regurgitation;<br>electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation;<br>arterial stiffness widens pulse pressure;<br>atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
-| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink at greater ages while keeping a larger proportion of well-known social partners. |
-| Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
-| Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise;<br>neutrophil chemotaxis and phagocytosis fall;<br>naïve T cells decline while memory-phenotype T cells expand proportionally. |
-| Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC);<br>total lung capacity (TLC) stays unchanged or falls slightly;<br>diffusing capacity for carbon monoxide (DLCO) declines. |
-| Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR);<br>most lose ~10% per decade after age 40;<br>afferent and efferent arteriolar resistance both rise;<br>proteinuria is always pathologic. |
-| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
-| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
-
-<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Medicine Today, 2024.</p>
 
 ## Book quirks
 

@@ -62,10 +62,9 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 | **Aspirin** | After a stent: go on, unless a bleed would be a catastrophe. No stent: only if the heart risk is greater than the bleeding risk (AHA/ACC, 2026). | Go on. |
 | **SGLT2 inhibitor** | Stop 3 days before, ertugliflozin 4 days: danger of ketoacidosis with a normal glucose. | When he eats again |
 | **GLP-1 agonist** | Weekly dose: stop more than 1 week before. Daily dose: 1 day. Now: at low risk of slow stomach emptying he may go on (ADA, 2027). | When he eats again |
-| **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. | Go on. |
-| **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation. In heart failure go on. | Go on. |
-
-If a beta-blocker is newly needed, start it more than 7 days before. No clonidine to protect the heart. No glucose-lowering tablets on the morning of surgery.
+| **Other glucose-lowering tablets** | No glucose-lowering tablets on the morning of surgery. | See **Glucose** under What the old body cannot bear. |
+| **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. If a beta-blocker is newly needed, start it more than 7 days before.<br>No clonidine to protect the heart. | Go on. |
+| **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation. In heart failure go on. | For blood pressure: start again as soon as clinically reasonable<span class="study-source-link"> (AHA/ACC, 2026)</span>. In heart failure: Go on. |
 
 **Warfarin needs no stop** for a cataract, a simple tooth extraction or a skin biopsy.
 
@@ -115,7 +114,8 @@ A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly b
 | **Kidney** | Fewer nephrons, less water and salt excreted | Too much fluid, and drugs that stay longer |
 | **Liver** | Less blood flow and oxidation | Drugs stay longer. |
 | **Insulin** | It works less, and there is less of it. | High glucose, which may bring infection |
-| **Muscle and defense** | Less muscle, less heat control, weaker immunity | Overdose, weakness, infection |
+| **Muscle and heat control** | Less muscle, less heat control, and drugs spread differently in the body | Overdose, weakness |
+| **The defense** | A weaker immunity | An infection |
 
 **Fluid is dangerous both ways.** Much fluid fills the lungs behind the stiff ventricle, and bleeding makes the pressure fall sharply.
 
@@ -158,9 +158,7 @@ Weigh every patient, also the obese one, and ask what he eats: in hospital 86% a
 
 **Which frailty scale?** The **Clinical Frailty Scale**, 9 steps that a doctor, nurse, therapist or social worker can judge, tells who may die or not go home. **FRAIL** (fatigue, stairs, walking, illnesses, weight) tells of delirium and of danger in an emergency. The Edmonton scale tells of complications.
 
-The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index looks at 30 or more health items and gives the share that is impaired.
-
-By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
+The Risk Analysis Index looks up to 1 year ahead. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
 
 **What each frailty scale counts**
 
@@ -170,6 +168,8 @@ By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, ex
 | **FRAIL** | 1 point each: fatigue, he cannot climb one flight of stairs, he cannot walk one block, more than 5 illnesses, more than 5% weight loss.<br>3 or more is frail, 1 or 2 is prefrail. |
 | **Edmonton** | 0 to 17 points in 9 domains, such as cognition, mood, medicines, nutrition and continence.<br>Higher is more frail. |
 | **Risk Analysis Index** | 14 questions: sex, age, cancer, other illnesses, where he lives, daily tasks |
+| **Frailty Index** | It looks at 30 or more health items and gives the share that is impaired. |
+| **Fried** | 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. |
 
 **The ASA class: how ill he is before the operation**
 
@@ -194,7 +194,7 @@ STS and EuroSCORE II estimate the risk of dying in a heart operation.
 
 | Look at | What to do |
 |---|---|
-| **Pain** | Ask him, and give fixed doses of several kinds of drug, not "as needed". Pain is often undertreated. |
+| **Pain** | Ask him, and give fixed doses of several kinds of drug, not "as needed". Pain is often undertreated.<br>For anxiety and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques. |
 | **Catheter** | **Out by the next morning.** In retention try intermittent catheters first. Longer than 48 hours only with a reason from the list below. |
 | **Tubes and antibiotics** | End them as soon as you can. They bring infection, also with C. difficile. |
 | **Bed** | Get him up early, with physiotherapy and breathing exercises: fewer clots, pneumonias, pressure injuries and falls in pressure. |
@@ -218,6 +218,8 @@ The antipsychotics in the book are risperidone, haloperidol, olanzapine and quet
 
 **Fast-track pathways** with few opioids, early extubation and quick return to function are safe in old patients too.
 
+**Anesthesia itself is safe.** His own risk factors predict death within 7 days better than the length of the anesthesia.
+
 **Spinal or general anesthesia?** The overall result is the same, and delirium is not rarer with the spinal. But there are fewer pneumonias. In intensive care dexmedetomidine is better than propofol when delirium is the worry.
 
 **Infarction:** opioids can hide the pain, so an ST change counts.
@@ -237,12 +239,16 @@ Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are c
 
 **A painful stiff shoulder months after heart surgery** is **adhesive capsulitis** (frozen shoulder). He can move it neither himself nor when you move it, it hurts at night, and X-ray, ultrasound and MRI show nothing. It is more common in women over 50, after an arm was not used, and with diabetes, lung disease, infarction or thyroid disease. Physiotherapy helps, and most get better in 1 to 3 years.
 
-**Memory:** a week after an abdominal or orthopedic operation 26% of people over 60 think worse. Age, more anesthetic and complications raise the risk. After heart surgery small emboli to the brain are the likely cause. In coronary bypass the operation without the pump helps only at first. Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month decline as **perioperative neurocognitive disorders (PND)**.
+**Memory:** Contemporary taxonomy groups delirium, 30-day delayed recovery, and 12-month decline as **perioperative neurocognitive disorders (PND)**.
+
+How often: a week after an abdominal or orthopedic operation 26% of people over 60 think worse. Age, more anesthetic and complications raise the risk. After heart surgery small emboli to the brain are the likely cause. In coronary bypass the operation without the pump helps the memory only at first.
 
 <p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard p. 376</a>, <a href="?chapter=27#p378">pp. 378–380</a>; <a href="?chapter=58#p889">Ch. 58, p. 889</a>; Harrison 22e, pp. 2974–2975, 3908; AGS, 2015; SCCM, 2025; AHA/ACC, 2026; AABB, 2023; CDC; ESPEN, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-10f0de0773043fed8129feaf">Asked 1x · 2026</a></p>
 
 ## Clots: the Padua score
+
+The score is for medical (nonsurgical) inpatients. This scoring has been compulsory for nonsurgical inpatients in Israel since 2014 (Lavon et al., Sci Rep 2022). The exam used it after surgery.
 
 **Points for a patient in hospital: 4 or more is high risk**
 
@@ -254,7 +260,9 @@ Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are c
 
 **Exam:** a patient of 71, one day after an operation for colon cancer, has the highest score: 3 for cancer, 2 for surgery and 1 for age make 6. A quick count: one item of 3 and one item of 1 already make 4.
 
-This scoring has been compulsory for nonsurgical inpatients in Israel since 2014 (Lavon et al., Sci Rep 2022).
+**4 points or more:** consider pharmacologic prophylaxis, and estimate the bleeding risk too. An active peptic ulcer, platelets below 50 k/μL or an age above 85 may preclude it<span class="study-source-link"> (Hazzard Ch. 96, p. 1522)</span>.
+
+**After hip fracture surgery** prophylaxis goes on for 21 to 31 days<span class="study-source-link"> (Hazzard p. 801)</span>.
 
 **After a planned joint replacement** prophylaxis often goes on for 30 days in the hip and 10 to 14 days in the knee. Drugs work better than stockings or pumps.
 
@@ -277,10 +285,6 @@ Old patients die most often after an **emergency** operation, because the diseas
 **Ask what matters to him:** often it is a good life more than a long one. Do not promise to "fix it". Tell him that recovery takes longer than in the young, perhaps with rehabilitation and help at home, and arrange the help before.
 
 Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
-
-For anxiety and pain the book advises exercise as far as he can, deep breathing, music, massage and cognitive behavioral techniques.
-
-**Anesthesia itself is safe.** His own risk factors predict death within 7 days better than the length of the anesthesia.
 
 **The five Ms** put it in order: what **matters** most, **mind**, **mobility**, **medication**, and **multimorbidity** (heart, lungs, nutrition, support). A geriatrician and the surgeon should share the care from the day the operation is planned.
 
@@ -407,13 +411,13 @@ For anxiety and pain the book advises exercise as far as he can, deep breathing,
 
 ## Israeli context
 
-בישראל חיו בסוף 2025 כ־1,316,700 תושבים בני 65 ומעלה (13.3% מהאוכלוסייה), ומהם כ־46% בני 75 ומעלה וכ־13% בני 85 ומעלה. באותה שנה נרשמו במרשם המוגבלויות כ־583,700 בני 65 ומעלה (42.2% מכלל הרשומים), נתון המדגיש את חשיבות הסינון הגריאטרי הטרום־ניתוחי.
-
 הנחיות ההסתדרות הרפואית בישראל (הר״י) מדצמבר 2024 ממליצות לאתר מטופלים בני 75 ומעלה בעלי מאפייני סיכון מוגדרים. מאפיינים אלה כוללים ירידה קוגניטיבית, ירידה משמעותית בתפקוד, בניידות או במשקל, הפרעת בליעה או אספירציות, ריבוי מחלות או תרופות, ומועמדות לניתוח גדול. לשם כך אפשר להיעזר במדד FRAIL או במדד השבריריות הקליני (Clinical Frailty Scale, CFS). הכירורג מפנה להערכה גריאטרית כשמזוהה סיכון מוגבר, בהתחשב בהיקף הניתוח ובזמן שנותר עד לביצועו.
 
 לקראת האשפוז בודקים את רשימת התרופות ואת הסיכון לדליריום. מסבירים למטופל ולמשפחה מה צפוי ומתאמים עם הצוות איזון כאב, שמירה על מחזור שינה וערות, ניידות מוקדמת, שימוש במשקפיים ובמכשירי שמיעה והוצאת צנתרים כשאין בהם עוד צורך. לפי הממצאים שוקלים פיזיותרפיה מקדימה, מערבים דיאטנית, מתכננים את התמיכה לאחר השחרור ומתעדים אילו תוצאות חשובות למטופל.
 
 בהדסה עין כרם מבקשים להביא למרפאת טרום ניתוח סיכום מרופא המשפחה עם רשימת תרופות עדכנית ואת תוצאות הבדיקות שכבר התבקשו. במהלך הביקור מתקיימים הערכה של רופא מהמחלקה המנתחת, הערכת מרדים והדרכה סיעודית. הצוות מתאים את התרופות ומזמין בדיקות או ייעוצים נוספים לפי הצורך.
+
+בישראל חיו בסוף 2025 כ־1,316,700 תושבים בני 65 ומעלה (13.3% מהאוכלוסייה), ומהם כ־46% בני 75 ומעלה וכ־13% בני 85 ומעלה. באותה שנה נרשמו במרשם המוגבלויות כ־583,700 בני 65 ומעלה (42.2% מכלל הרשומים), נתון המדגיש את חשיבות הסינון הגריאטרי הטרום־ניתוחי.
 
 <p class="section-sources">מקורות: <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">הלשכה המרכזית לסטטיסטיקה (למ״ס) 344/2026 (01.11.2026, נתוני סוף 2025)</a> · <a href="https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=4">הר״י, דצמבר 2024, עמ׳ 4–5 (סעיפים 3–4)</a> · <a href="https://ima-contentfiles.s3.amazonaws.com/Clinic_125patientforsurgery.pdf#page=5">הר״י, עמ׳ 5–6 (סעיפים 5.1–5.7)</a> · <a href="https://he.hadassah.org.il/anesthesia/pre-operation-enkarem/">הדסה עין כרם, מרפאת טרום ניתוח</a></p>
 

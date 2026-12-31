@@ -18,12 +18,14 @@ Up to 80% report debilitating fatigue, with poor concentration ("fibro fog"). Te
 
 Take a full history, examine the patient and review the medications. If no cause of the widespread pain is found, screen for fibromyalgia. Screen routinely also when an older adult has neck, upper back or low back pain.
 
+Fibromyalgia is **not a diagnosis of exclusion**. It rests on a careful history, and since 2016 it is valid beside any other diagnosis.
+
 **The 2016 criteria: all of these must be met**
 
 | What you ask | How you count | What is needed |
 |---|---|---|
 | Where was there pain or tenderness in the past week? | One point for each of 19 body areas.<br>This is the widespread pain index (WPI). | WPI of **7 or more** with a symptom score of **5 or more**<br>or WPI of **4 to 6** with a symptom score of **9 or more** |
-| How bad were fatigue, trouble thinking and waking unrefreshed in the past week? | 0 to 3 points each.<br>Add 1 point each for pain or cramps in the lower abdomen, depression and headache in the past 6 months. | This is the symptom score, from 0 to 12. It is read together with the WPI. |
+| How bad were fatigue, trouble thinking and waking unrefreshed in the past week? | 0 to 3 points each.<br>Add 1 point each for pain or cramps in the lower abdomen, depression and headache in the past 6 months.<br>This is the symptom score, from 0 to 12. | **5 or more** with a WPI of 7 or more<br>or **9 or more** with a WPI of 4 to 6.<br>It is read together with the WPI. |
 | In which regions is the pain? | Left upper, right upper, left lower, right lower and axial.<br>Jaws, chest and abdomen do not count. | At least **4 of 5** regions |
 | For how long? | Pain and symptoms at a similar level | At least **3 months** |
 
@@ -34,8 +36,6 @@ To remember: **seven and five, or four and nine**. Many painful places need fewe
 - once each: neck, upper back, lower back, chest, abdomen
 - right and left: jaw, shoulder, upper arm, lower arm, hip or buttock, upper leg, lower leg
 
-Fibromyalgia is **not a diagnosis of exclusion**. It rests on a careful history, and since 2016 it is valid beside any other diagnosis.
-
 The gold standard is clinical evaluation by a specialist, and Hazzard's authors advise against making the diagnosis with a screening tool. The self-report form of the criteria is valid for research, not for the diagnosis of an individual patient<span class="study-source-link"> (Wolfe, 2016)</span>.
 
 ### Who gets it
@@ -45,6 +45,10 @@ About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% o
 The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
 
 **What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
+
+**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, systemic lupus erythematosus (SLE) and rheumatoid arthritis (RA).
+
+**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
 
 Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
 
@@ -81,10 +85,6 @@ In one large epidemiologic study, better restorative sleep correlated with resol
 **So swollen joints on examination point to another disease**, even in a patient with known fibromyalgia. When you suspect rheumatoid arthritis (RA) or systemic lupus erythematosus (SLE), refer promptly to a rheumatologist. A negative rheumatoid factor does not exclude RA, because patients may be seronegative.
 
 Fibromyalgia can also come on top of a joint disease: it may coexist in 17% of patients with osteoarthritis, 21% with RA and 37% with SLE. Suspect it there when the pain goes beyond what the arthritis can explain, or when fatigue, unrefreshing sleep or tenderness on examination develops<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
-
-**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, SLE and RA.
-
-**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
 
 **Which other disease causes the pain**
 
@@ -156,15 +156,13 @@ In narrow-angle glaucoma avoid the SNRIs and the tricyclics. Below a creatinine 
 | The drug and its dose | CrCl in mL/min | When to avoid it, what to watch |
 | :--- | :--- | :--- |
 | **Duloxetine**<br>60 mg a day, reached slowly. The book's table gives 30 to 60 mg. | Below 30: avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma.<br>It can cause headache, nausea, diarrhea and liver toxicity. |
-| **Milnacipran**<br>12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day. | 5 to 29: halve the maintenance dose to 25 mg twice a day. It may go up to 50 mg twice a day if needed.<br>End-stage kidney disease: not recommended<span class="study-source-link"> (Savella label, 2025)</span>. | Avoid it in the same three conditions as duloxetine.<br>It can cause headache and nausea.<br>The authors do not give it to older adults, for lack of data. |
-| **Venlafaxine**<br>75 to 100 mg a day. It is not one of the three approved drugs. | 30 to 89: cut the daily dose by 25% to 50%.<br>Below 30 or on hemodialysis: cut it by at least half<span class="study-source-link"> (Effexor XR label, 2023)</span>. | Avoid it in the same three conditions as duloxetine. |
+| **Milnacipran**<br>12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day. | 5 to 29: halve the maintenance dose to 25 mg twice a day. It may go up to 50 mg twice a day if needed.<br>End-stage kidney disease: not recommended<span class="study-source-link"> (Savella label, 2025)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma.<br>It can cause headache and nausea.<br>The authors do not give it to older adults, for lack of data. |
+| **Venlafaxine**<br>75 to 100 mg a day. It is not one of the three approved drugs. | 30 to 89: cut the daily dose by 25% to 50%.<br>Below 30 or on hemodialysis: cut it by at least half<span class="study-source-link"> (Effexor XR label, 2023)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma. |
 | **Pregabalin**<br>150 to 300 mg a day, at most 450 mg. | 30 to 60: halve the dose.<br>**15 to 30: start with 25 to 50 mg a day.**<br>Below 15: start with 25 mg a day<span class="study-source-link"> (Lyrica label, 2025)</span>. | It can cause sedation, dizziness and weight gain, and may contribute to falls.<br>Start with a low dose at bedtime and raise it slowly. |
-| **Gabapentin**<br>100 to 600 mg a day. The table's maximum is 1,800 mg. | Below 60: reduce the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>UK label: 300 to 900 mg a day at 30 to 49, and 150 to 600 mg at 15 to 29<span class="study-source-link"> (Neurontin, 2026)</span>.<br>US label: 400 to 1,400 mg a day above 30 and up to 59<span class="study-source-link"> (Neurontin, 2022)</span>. | Like pregabalin, it can cause sedation and dizziness and may contribute to falls. Start low at bedtime and raise it slowly.<br>No conclusive trial supports it. In the authors' experience low doses may help pain and sleep. |
-| **Tricyclic**, such as nortriptyline<br>10 to 50 mg at night. | — | Avoid it in narrow-angle glaucoma.<br>Take an ECG before starting and periodically after that. If it shows a prolonged QT interval, avoid the drug.<br>Do not start or continue it with a corrected QT interval (QTc) **above 500 ms** or a rise of 60 ms or more over the baseline. |
+| **Gabapentin**<br>100 to 600 mg a day. The table's maximum is 1,800 mg. | The gabapentin doses on the labels are for epilepsy and neuropathic pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.<br>Below 60: reduce the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>UK label: 300 to 900 mg a day at 30 to 49, and 150 to 600 mg at 15 to 29<span class="study-source-link"> (Neurontin, 2026)</span>.<br>US label: 400 to 1,400 mg a day above 30 and up to 59<span class="study-source-link"> (Neurontin, 2022)</span>. | Like pregabalin, it can cause sedation and dizziness and may contribute to falls. Start low at bedtime and raise it slowly.<br>No conclusive trial supports it. In the authors' experience low doses may help pain and sleep. |
+| **Tricyclic**, such as nortriptyline<br>10 to 50 mg at night. | — | Avoid it in narrow-angle glaucoma.<br>Take an ECG before starting and periodically after that. If it shows a prolonged QT interval, avoid the drug.<br>**The corrected QT interval (QTc) on a tricyclic:** a rise of more than 10 ms is of growing concern, and of more than 20 ms of definite concern.<br>Do not start or continue it with a corrected QT interval (QTc) **above 500 ms** or a rise of 60 ms or more over the baseline.<br>Desipramine and nortriptyline have fewer side effects than the others, but fewer studies. |
 | **Cyclobenzaprine**<br>5 to 10 mg at night. | — | It is likely to sedate, and its side effects are similar to those of a tricyclic.<br>If an older patient clearly needs it, start with 5 mg.<br>Use beyond 2 or 3 weeks is not recommended<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. |
 | **Tramadol**<br>50 to 100 mg every 6 hours as needed.<br>Over age 75, at most 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. | Below 30: the immediate-release form every 12 hours, at most 200 mg a day. The extended-release form is avoided<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in a patient with seizures.<br>It may cause sedation and confusion. |
-
-The gabapentin doses on the labels are for epilepsy and neuropathic pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.
 
 ### Duloxetine and the other SNRIs
 
@@ -195,8 +193,6 @@ It also blocks the reuptake of serotonin. Together with an SSRI or another antid
 Do not combine pregabalin or gabapentin with an opioid: severe sedation, respiratory depression and death can follow. The exception is while replacing or reducing the opioid, and then with caution<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 
 A patient may need several drugs together, but this raises the risk of severe side effects. In older adults avoid three or more drugs that act on the brain, because of falls and fractures<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
-**The QTc on a tricyclic:** a rise of more than 10 ms is of growing concern, and of more than 20 ms of definite concern. Desipramine and nortriptyline have fewer side effects than the others, but fewer studies.
 
 Rigorous data do not support supplements, herbal medicines or vitamins, and medical cannabis rests on clinical experience and uncontrolled studies.
 
@@ -275,6 +271,12 @@ MPS can occur alone or alongside temporomandibular joint dysfunction, visceral p
 
 Under sustained pressure the pain may also spread beyond the trigger point.
 
+An **active** trigger point hurts by itself. A **latent** one hurts only when it is pressed, and may lie on the side opposite the pain, where the muscles compensate.
+
+Pressure may make the patient cry out, grimace or pull away (the jump sign). A needle or snapping palpation may make the taut band contract briefly (the local twitch response).
+
+Needling, surface EMG, thermography and ultrasound all have drawbacks, and none is used routinely for the diagnosis.
+
 **How to examine**
 
 1. Start with the muscles and joints, the nerves and the gait. Look for scoliosis, kyphosis and a difference in leg length.
@@ -295,13 +297,7 @@ Under sustained pressure the pain may also spread beyond the trigger point.
 - Internal rotation is less than 15 degrees and flexion less than 115 degrees.
 - Internal rotation is more than 15 degrees but painful, and morning stiffness of the hip lasts under 60 minutes.
 
-The original criteria also count his age and the ESR: see “Book quirks”.
-
-An **active** trigger point hurts by itself. A **latent** one hurts only when it is pressed, and may lie on the side opposite the pain, where the muscles compensate.
-
-Pressure may make the patient cry out, grimace or pull away (the jump sign). A needle or snapping palpation may make the taut band contract briefly (the local twitch response).
-
-Needling, surface EMG, thermography and ultrasound all have drawbacks, and none is used routinely for the diagnosis.
+The original criteria also count age over 50 and ESR ≤ 45 mm/h.
 
 ### Common places and what they imitate
 

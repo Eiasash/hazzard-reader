@@ -10,7 +10,7 @@ Sexuality remains a core component of quality of life into late life, yet clinic
 
 Many older men stay sexually active into late life, though partnered activity gradually declines with age. In a population-based cohort of men aged 75 to 95, about **40% of those aged 75 to 79** reported partnered sex in the past 12 months, with fewer in each older age band (<a href="?chapter=37#book-figure-37-1">Figure 37-1A</a>).
 
-Although 70% of adults welcome clinician discussion of sexuality, sexual problems appear in under 2% of primary care notes. Reasons for stopping vary; common ones are:
+Reasons for stopping sexual activity vary; common ones are:
 
 - Partner factors: no available partner, an uninterested partner, or a partner with physical limitations.
 - Psychological factors: anxiety or depression.
@@ -34,7 +34,9 @@ Normal male aging slows response times across arousal, climax, and recovery. Thi
 
 Between 1.4% and 2.4% of older men identified as gay, bisexual, or transgender (GBT) in 2017.
 
-Older GBT men experience the same sexual disorders as heterosexual peers. They may also face discrimination, poorly prepared clinicians, and added stress finding a partner, especially after moving into assisted living or a nursing home. Take an inclusive, non-assuming history that covers sexual orientation and practices:
+Older GBT men experience the same sexual disorders as heterosexual peers. They may also face discrimination, poorly prepared clinicians, and added stress finding a partner, especially after moving into assisted living or a nursing home. Take an inclusive, non-assuming history that covers sexual orientation and practices.
+
+What to look for and arrange:
 
 - About 10% of older gay men report unprotected sex, yet receive less sexually transmitted disease (STD) testing. Incidence of human immunodeficiency virus and acquired immunodeficiency syndrome (HIV/AIDS) is rising in older men.
 - Older men with prior anal sex need regular anal cancer examination because prevalence rises.
@@ -77,19 +79,10 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 **Erectile dysfunction (ED)** is the most prevalent male sexual disorder. It means an inability to obtain and sustain an erection adequate for intercourse. The four major dysfunction categories in older men are:
 
-- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age. In the Massachusetts Male Aging Study, some ED affected 55% of men at age 60 and 65% at age 70.
-- Total ED affected 15% at age 70. In the Olmsted County cohort, ED prevalence rose from 6% (ages 50–59) to 17% (60–69) and 39% (≥ 70) (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
+- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age. In the Massachusetts Male Aging Study, some ED affected 55% of men at age 60 and 65% at age 70. Total ED affected 15% at age 70.<br><br>In the Olmsted County cohort, ED prevalence rose from 6% (ages 50–59) to 17% (60–69) and 39% (≥ 70) (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
 - **Low libido:** Depends on learned responses, health-related quality of life, and, to some extent, serum testosterone. Androgen deprivation therapy (ADT) for prostate cancer, producing severe testosterone deficiency, can be associated with loss of libido.
 - **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
 - **Inability to climax or resolution without ejaculation:** becomes more common with age, from about 16% at ages 57 to 64 to 33% at age 75 and older in one large survey.
-
-```chart
-type: bar
-title: Erectile dysfunction prevalence by age group (Olmsted County cohort, %)
-50–59 | 6% | p. 550
-60–69 | 17% | p. 550
-70+ | 39% | p. 550
-```
 
 ### Vascular disease and sentinel cardiovascular risk
 
@@ -147,7 +140,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 - **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
 - **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
 - **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
-- **He took one and now needs a nitrate to save his life:** wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
+- **Nitrate after a PDE-5 inhibitor: earliest time, and only if life-threatening.** He took one and now needs a nitrate to save his life: wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
 
 > Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
@@ -156,8 +149,9 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 
 ```flow
 Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates?
-yes: Do not give a PDE-5 inhibitor. Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
+yes: Do not give a PDE-5 inhibitor
 no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with alpha-blockers. Sildenafil and vardenafil need an empty stomach
+If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
 ```
 
 ### Local pharmacotherapy, vacuum devices, implants, and rarely used oral agents
@@ -167,7 +161,7 @@ no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with al
 | **Intracavernous injection:** alprostadil (prostaglandin E1, PGE1) or papaverine ± phentolamine | 65%–90% (<a href="?chapter=37#book-table-37-3">Table 37-3</a>) | PGE1 relaxes smooth muscle via cyclic adenosine monophosphate and avoids the PDE-5 inhibitor and nitrate interaction in cardiac-cleared men still needing nitrates.<br>**Side effects** include mild penile pain (10%–15%), penile fibrosis, and prolonged erections/priapism. |
 | **Transurethral alprostadil (PGE1)** | 45%–65% | Inserted into the urethra followed by vigorous penile massage. Side effects include mild pain, minor urethral bleeding, dizziness, and hypotension. |
 | **Vacuum erection devices (VEDs)** | 75%–90% erection (65%–70% satisfaction) | Negative pressure draws blood into the penis;<br>the base constriction ring must not stay on for **> 30 minutes**.<br>Only ~12% choose VEDs initially (pain, inconvenience, premature loss of rigidity);<br>Hazzard advises caution with anticoagulants, whereas 2026 EAU guidelines consider anticoagulation and bleeding disorders a contraindication. |
-| **Penile prosthetic implants** | Low 5-year inflatable failure | Semirigid (noninflatable) or inflatable designs. **Infection (< 1% to 16%)** is the most significant complication. |
+| **Penile prosthetic implants** | 5-year failure rates for the inflatable prosthesis are low | Semirigid (noninflatable) or inflatable designs. **Infection (< 1% to 16%)** is the most significant complication. |
 | **Oral alpha-adrenergic blockers** (yohimbine, phentolamine) | 10%–20% | Rarely used because of low efficacy. |
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>)</p>
@@ -195,7 +189,7 @@ Studies linking age-related testosterone decline to ED show inconsistent results
 Hazzard requires both of the following for a diagnosis of hypogonadism:
 
 - **Compatible clinical manifestations:** Symptoms and signs such as low libido, loss of spontaneous erections, ED, and reduced sexual activity.
-- **Consistently low morning testosterone:** Low morning (preferably fasting) serum testosterone levels on at least two separate occasions.
+- **Consistently low morning testosterone:** Low morning (preferably fasting) serum testosterone levels on at least two separate occasions. Trial limit: below 275 ng/dL. In the European study 10.5 nmol/L was the limit. That is 303 ng/dL.
 
 Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
 
@@ -207,6 +201,7 @@ Active prostate or breast cancer is a contraindication to testosterone. Use caut
 - **Testosterone Trials (Sexual Function Trial):** Enrolled 459 older men (mean age 72) with low libido. Two morning mass-spectrometry testosterone levels were < 9.5 nmol/L (< 275 ng/dL). One year of therapy gave moderate, sustained gains in sexual activity, libido, and erectile function.
 - International Index of Erectile Function (IIEF) gains were clinically meaningful yet smaller than PDE-5 inhibitors. IIEF gains did not track sex-steroid rises, whereas libido and activity did without a single threshold.
 - **Eugonadal men:** Testosterone does NOT improve libido, sexual activity, or erectile function with normal testosterone. For PDE-5 inhibitor nonresponders, adding testosterone may help men with severe hypogonadism, not eugonadal men.
+- In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
 
 **Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
 
@@ -215,8 +210,6 @@ Are there symptoms or signs of low testosterone, such as low libido, ED or no sp
 yes: This is hypogonadism. Testosterone improves libido, activity and ED modestly to moderately
 no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
 ```
-
-In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 

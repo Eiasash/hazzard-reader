@@ -11,14 +11,17 @@ Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are 
 **Six specialized tissue groups** coordinate eating, speech, social interaction, and host defense. Teeth and the periodontium handle chewing and bone regeneration. Taste buds mediate taste and defense, while oral mucosa supports swallowing and speech. Facial and masticatory muscles control jaw posture and chewing.
 
 Salivary glands support seven oral functions. They protect teeth and soft tissues through continuous secretion:
-- Lubricating and cleansing tissues
-- Buffering acid and remineralizing early caries
+- Lubricating tissues
+- Cleansing tissues
+- Buffering acid
+- Remineralizing early caries
 - Antimicrobial activity
-- Mediating taste and repairing mucosa
+- Mediating taste
+- Repairing mucosa
 
 Saliva carries antiviral, antibacterial, and antifungal proteins; it also contains biomarkers of systemic inflammation such as C-reactive protein and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries. Healthy older adults retain intact salivary output and food enjoyment. Chewing and swallowing slow only slightly, smell declines, and taste changes are modest and limited to some qualities.
 
-By contrast, medically complex older adults decline across all six oral-pharyngeal processes. When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
+By contrast, medically complex older adults decline across all six oral-pharyngeal processes: taste, smell, food enjoyment, salivary output, chewing efficiency, and swallowing. When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
 - Holding food in the mouth or pain on biting
 - Dry mucosa, slipping dentures, or pharyngeal transfer
 - Avoided foods, prolonged meals, frequent liquid sips, or denture discomfort
@@ -29,16 +32,16 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 
 | Infection type | Classic presentation | Management notes |
 | :--- | :--- | :--- |
+| Pseudomembranous candidiasis | Soft white or yellow plaques that wipe off, leaving red mucosa | Topical or systemic antifungals |
+| Hyperplastic candidiasis | Firm white keratotic plaques that cannot be scraped off | Antifungal therapy and biopsy if persistent |
+| Erythematous candidiasis | Painful red mucosa, smooth bald tongue, inflammation under dentures | Antifungals plus denture disinfection |
+| Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
 | Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
 | Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
 | Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Supportive care and antiviral therapy if severe |
 | Recurrent herpes simplex virus | Lip, hard palate, or attached gingiva burning prodrome, then crusting ulcers | Topical or systemic antiviral therapy |
 | Herpes zoster | Unilateral vesicles along ophthalmic, maxillary, or mandibular trigeminal branches | Early systemic antiviral therapy |
 | Cytomegalovirus | Mononucleosis-like illness, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis | Evaluate immune status |
-| Pseudomembranous candidiasis | Soft white or yellow plaques that wipe off, leaving red mucosa | Topical or systemic antifungals |
-| Hyperplastic candidiasis | Firm white keratotic plaques that cannot be scraped off | Antifungal therapy and biopsy if persistent |
-| Erythematous candidiasis | Painful red mucosa, smooth bald tongue, inflammation under dentures | Antifungals plus denture disinfection |
-| Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
 | Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
 | Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
 
@@ -64,14 +67,6 @@ The periodontal ligament and alveolar bone anchor each tooth around central nonm
 | Dentin | Roughly 72% mineralized; lies beneath enamel |
 | Root cementum | Only about 50% mineralized; most vulnerable to decay |
 
-```chart
-type: bar
-title: Mineralization of tooth hard-tissue layers (%)
-Enamel (approximately) | 95% | p. 455
-Dentin (approximately) | 72% | p. 455
-Root cementum (approximately) | 50% | p. 455
-```
-
 ### Caries types, risk factors, and prevention
 
 **Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. Mainly *Streptococcus mutans*, but also other oral streptococci, *Actinomyces*, and lactobacilli, form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
@@ -95,9 +90,9 @@ Periodontal disease is more common in older adults and destroys tissue in episod
 - *Porphyromonas gingivalis*, *Bacteroides*, and *Fusobacterium*
 - *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*
 
-### Systemic links and aspiration risk
-
 Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
+
+### Systemic links and aspiration risk
 
 Untreated periodontitis has been reported to interfere with glycemic control in diabetes. It is also associated with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
 
@@ -124,9 +119,9 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 | Metronidazole (short-term) | 400 mg three times daily for 7–10 days |
 | Subantimicrobial doxycycline | 20 mg (anticollagenase) |
 
-Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
-
 > Current practice (not the book): Exam: drug options include short courses of clindamycin or metronidazole, and doxycycline 20 mg. Now: no routine systemic antibiotics or low-dose doxycycline with subgingival instrumentation (scaling and root planing); clindamycin carries a high *Clostridioides difficile* risk. <span class="study-source-link">— European Federation of Periodontology, 2020; ESC, 2023</span>
+
+Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
 
@@ -136,7 +131,18 @@ Whole saliva comes from three major gland pairs: parotid, submandibular, and sub
 
 **Salivary hypofunction** is objective flow loss, while xerostomia is subjective dry mouth. Neither condition is a normal consequence of aging. Reduced functional reserve instead makes older glands vulnerable to medications and systemic disease.
 
-Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses. At the bedside, palpate all major glands. Watch the duct openings while you milk the glands, to check that they are open. Apply mild citric acid or lemon juice to test gustatory output.
+Major causes fall into four categories: medications, head-and-neck oncology therapy, local gland disorders, and systemic illnesses.
+
+**Causes of salivary gland hypofunction**
+
+| Category | Key examples |
+| :--- | :--- |
+| Xerogenic medications | Anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson agents, anxiolytics, diuretics |
+| Oncology | Head-and-neck radiation, chemotherapy |
+| Local causes | Sialoliths, infections, trauma, neoplasms |
+| Systemic diseases | Sjögren disease, Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
+
+At the bedside, palpate all major glands. Watch the duct openings while you milk the glands, to check that they are open. Apply mild citric acid or lemon juice to test gustatory output.
 
 Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (<a href="?chapter=32#p457">p. 457</a>).
 
@@ -145,19 +151,17 @@ Unmanaged salivary hypofunction causes severe oral complications:
 - Mucosal cracking, dysphagia, and speaking fatigue
 - Altered taste and denture instability
 
-**Causes of salivary gland hypofunction**
-
-| Category | Key examples or diagnostic thresholds |
-| :--- | :--- |
-| Xerogenic medications | Anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson agents, anxiolytics, diuretics |
-| Oncology and local causes | Head-and-neck radiation, chemotherapy, sialoliths, infections, trauma, neoplasms |
-| Systemic diseases | Sjögren disease, Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
-
 ### Management of salivary hypofunction
 
 First **eliminate reversible medication burdens** whenever possible. Stop unnecessary xerogenic drugs, lower doses, switch to less anticholinergic agents, or split daily doses. When residual gland tissue remains, suggest sugar-free gum or mints. You may also prescribe cholinergic secretagogues.
 
-Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily. When little or no gland function remains, support comfort and protect teeth:
+Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily.
+
+Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment, and do not give it in severe impairment<span class="study-source-link"> (US label, 2024)</span>.
+
+In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
+
+When little or no gland function remains, support comfort and protect teeth:
 - Use saliva substitutes, rinses, and moisturizing gels
 - Take frequent water sips and apply lip lubrication
 - Use topical fluoride, clean teeth at least twice daily, and remove dentures during sleep
@@ -167,14 +171,10 @@ Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 3
 ```flow
 Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop or switch the drugs that dry the mouth, or lower or split their doses
 Does the salivary gland still work?
-yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID
+yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID, but do not give either in uncontrolled asthma, narrow-angle glaucoma, or acute iritis
 no: Give saliva substitutes, rinses and moisturizing gels, and frequent drinks without sugar, caffeine and gas
 Protect the teeth and the mucosa: topical fluoride, brushing at least twice daily, a balm for the lips, and dentures out overnight
 ```
-
-Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment, and do not give it in severe impairment<span class="study-source-link"> (US label, 2024)</span>.
-
-In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–458</a>; Shiboski et al., Arthritis Rheumatol 2017; Carsons et al., 2016</p>
 
@@ -257,7 +257,11 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 Animal studies suggest age-related oral motor shifts involve neuromuscular transmission rather than muscle contractility. **Dentition status, not chronological age**, drives chewing efficiency. Older adults with intact natural teeth chew only slightly slower. By contrast, edentulism, missing teeth, and removable dentures reduce chewing performance.
 
-Healthy aging preserves speech and tongue endurance despite slight declines in tongue strength. Lost hard-tissue support and weak lip tone cause drooling often mistaken for excess saliva. Phenothiazines can also induce oral tardive dyskinesia. Severe dysphagia and aspiration reflect underlying disease rather than normal aging:
+Healthy aging preserves speech and tongue endurance despite slight declines in tongue strength.
+
+Lost hard-tissue support and weak lip tone cause drooling often mistaken for excess saliva. Phenothiazines can also induce oral tardive dyskinesia.
+
+Severe dysphagia and aspiration reflect underlying disease rather than normal aging:
 - Neuropathies (oral swallow times 4- to 6-fold longer than controls) or severe salivary hypofunction
 - Stroke, dementia, motor neuron disease, or Parkinson disease
 
@@ -279,16 +283,7 @@ Start with reversible conservative measures. Options include analgesics, anti-in
 
 Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
 
-Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care; separately, dental preparation before oncology or oncologic antiresorptive therapy is covered at any age.
-
-**Dental coverage tiers and included services for age 72+**
-
-| Coverage tier | Included services and limits |
-| :--- | :--- |
-| No copayment (age 72+) | Annual periodic exam with counseling and treatment plan;<br>pair of bitewing radiographs;<br>scaling once every 6 months;<br>first 4 denture adjustment visits |
-| Reduced copayment (age 72+) | Emergency care; panoramic or status radiographs (every 2 years);<br>root planing (up to 4 quadrants every 2 years);<br>annual fluoride; restorations, extractions, and root canals |
-| Prosthetics and mobile care (age 72+) | Immediate dentures; complete dentures every 7 years per jaw (up to 9 adjustments, up to 4 mandibular support implants);<br>partial dentures every 4 years per jaw (up to 3 abutment crowns);<br>mobile clinics for centers with 150 or more older adults |
-| Oncology dental preparation (any age) | 50% covered for restorative and prosthetic care before chemotherapy or radiotherapy. 50% copayment for preventive, restorative, and prosthetic preparation before bisphosphonates or denosumab for myeloma or bone metastases |
+Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care; separately, dental preparation before oncology or oncologic antiresorptive therapy is covered at any age. Details: <a href="?chapter=32s&amp;focus=full#ch32s-israeli-dental">Israeli context</a>.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a> · Israel National Health Insurance Law (1994), Second Schedule, Part Two, s. 11</p>
 
@@ -301,6 +296,8 @@ Remove all dentures before examining the mouth. Use a strong light, mirror or to
 - Cheeks, lips, floor of mouth, gingiva, and teeth
 
 Document any mobile, decayed, missing, or fractured teeth. Record any structure showing abnormal looseness, size, color, or texture. Report signs of abscess or infection **immediately**. Document any physician-started antibiotic to prevent duplication, and coordinate antianxiety premedication when needed.
+
+### Anticoagulants and aspirin before dental procedures
 
 Do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 mg) for dental procedures, because embolic complications and deaths have been reported during subtherapeutic anticoagulation. With direct oral anticoagulants, simple extraction of 1 to 3 teeth, periodontal surgery, abscess drainage, and implant placement do not typically require interruption.
 
@@ -366,7 +363,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 ## Israeli context
 
-**זכאות לטיפולי שיניים בסל הבריאות למבוטחים שמלאו להם 72 שנים.** מבוטחים שמלאו להם **72 שנים** זכאים דרך קופות החולים למערך רחב של טיפולי שיניים מונעים, משמרים ומשקמים (פרותטיקה):
+<span id="ch32s-israeli-dental"></span>**זכאות לטיפולי שיניים בסל הבריאות למבוטחים שמלאו להם 72 שנים.** מבוטחים שמלאו להם **72 שנים** זכאים דרך קופות החולים למערך רחב של טיפולי שיניים מונעים, משמרים ומשקמים (פרותטיקה):
 - **בלא השתתפות עצמית (פטור מלא):** בדיקה תקופתית שנתית בידי רופא (כולל ייעוץ והכנת תוכנית טיפול), זוג צילומי נשך במסגרת בדיקה, הסרת אבנית (**פעם בחצי שנה**), ו**ארבעה מפגשים ראשונים** להתאמת תותבות והסרת נקודות לחץ.
 - **טיפולים משמרים ומונעים בהשתתפות עצמית מופחתת:** עזרה ראשונה דחופה, צילומי סטטוס או צילום פנורמי (פעם בשנתיים), הקצעת שורשים (רבע פה, עד ארבעה טיפולים בשנתיים), אפליקציה מקומית של פלואוריד או לקה פלואוריד (פעם בשנה), שחזורים (שרף מורכב ואמלגם), עקירות (לרבות כירורגיות) וטיפולי שורש.
 - **שיקום פרותטי ומרפאות ניידות:** תותבות מיידיות, התייעצות מומחים, **תותבות שלמות** (פעם ב-7 שנים לכל לסת, כולל עד 9 מפגשי התאמה והתקנת **עד ארבעה שתלים** לתמיכה בתותבת תחתונה), ו**תותבות חלקיות** (פעם ב-4 שנים לכל לסת, כולל עד 3 כתרים לאחיזה ו-9 מפגשי התאמה).

@@ -41,7 +41,20 @@
 
 For COVID-19 test at the first symptoms, or from 5 days after the contact.
 
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard p. 1733</a>, <a href="?chapter=108#p1735">1735</a>, <a href="?chapter=108#p1737">1737</a>, <a href="?chapter=108#p1739">1739</a>; Harrison 22e, p. 1540.</p>
+**When the swab shows another virus**
+
+| The virus | What to know |
+| --- | --- |
+| **Metapneumovirus** | Like RSV: wheeze, flares of asthma and COPD, pneumonia in the frail. Half as much severe disease. |
+| **Parainfluenza** | Type 3 is the worst. It comes back all through life. Ribavirin does not help. |
+| **Rhinovirus** | At least half of all colds. It sets off wheeze and asthma. The PCR can stay positive for long, even without symptoms. |
+| **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. IV cidofovir helps then, but it harms the kidneys. |
+
+In adults with a healthy immune system they are usually milder than influenza, RSV or COVID-19.
+
+**How often:** a virus takes part in 12% to 18% of the pneumonias of old age. Influenza, RSV and metapneumovirus are behind 8% to 14%.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1735">1735</a>, <a href="?chapter=108#p1737">1737–1738</a>, <a href="?chapter=108#p1739">1739</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537, 1540.</p>
 
 ## He has influenza
 
@@ -62,7 +75,7 @@ For COVID-19 test at the first symptoms, or from 5 days after the contact.
 
 | Agent | Treatment & prophylaxis dosing | Key cautions & renal adjustment |
 | :--- | :--- | :--- |
-| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min;<br>**30 mg** once daily at CrCl >10–30 mL/min (prophylaxis: **30 mg** once daily at >30–60, **30 mg** every other day at >10–30) |
+| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal treatment at creatinine clearance (CrCl) >30–60 mL/min: **30 mg** twice daily;<br>at CrCl >10–30 mL/min: **30 mg** once daily.<br>Renal prophylaxis at CrCl >30–60 mL/min: **30 mg** once daily;<br>at CrCl >10–30 mL/min: **30 mg** every other day. |
 | **Zanamivir** (inhaled) | Active against influenza A and B; **70%–90%** prophylactic efficacy<br>To treat: 10 mg twice daily for 5 days. To prevent: 10 mg once daily | Can provoke **bronchospasm**; **not recommended in asthma or COPD** |
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
@@ -88,7 +101,7 @@ For COVID-19 test at the first symptoms, or from 5 days after the contact.
 An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
 - **Every resident who is ill:** the treatment dose at once.
-- **Every well resident on a ward with cases, vaccinated or not:** the preventive dose, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (CDC, 2026)</span>. Other wards only when residents or staff mix.
+- **Every well resident on a ward with cases, vaccinated or not:** the preventive dose, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (CDC, 2026)</span>. Other wards only when residents or staff mix: that is the CDC rule. In Israel the Ministry of Health says all residents of the institution.
 - **Not vaccinated yet:** vaccinate now.
 - **Everybody:** clean hands, and masks for the staff. To keep the ill apart is right, but mostly there is no room.
 - **How long he infects others:** from 1 day before the first symptom, and for 5 or 6 days.
@@ -106,7 +119,7 @@ An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel
 
 **Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The cause is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
 
-**What is it now**
+**Worse after influenza: what is it now**
 
 | What you see | Think of | What it changes |
 | --- | --- | --- |
@@ -126,12 +139,12 @@ Old people catch influenza no more often than the young. But they are admitted f
 
 **Dexamethasone needs oxygen.** It lowers the mortality of hospital patients who need oxygen or a ventilator. Without that need it does not help. A saturation that is normal only **with** oxygen counts as needing it.
 
-**COVID-19 outpatient antiviral regimens, dosing, and precautions**
+**COVID-19: which drug at home, and which in hospital**
 
 | Patient group | Regimen & window | Dosing & key precautions |
 | :--- | :--- | :--- |
 | **At home, at high risk,** and that is everybody from age 65 | **Nirmatrelvir–ritonavir** by mouth, within 5 days of the first symptom | Look at his kidneys and at his drug list (below). |
-| **High-risk symptomatic outpatient** (alternative) | IV **remdesivir** (≤7 days) | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
+| **High-risk symptomatic outpatient** (alternative) | IV **remdesivir,** within 7 days of the first symptom | **200 mg** day 1, then **100 mg** daily on days 2–3; **no renal dose adjustment** |
 | **High-risk outpatient** (last-line) | Oral **molnupiravir** | Reserve only when nirmatrelvir–ritonavir and remdesivir are unavailable or unsuitable |
 | **In hospital, on low-flow oxygen** | **Remdesivir** and low-dose **dexamethasone** | Remdesivir 200 mg on day 1, then 100 mg a day for 4 more days, up to 10 days in all if he does not improve.<br>He needs more and more oxygen, and the inflammatory markers are high: add **baricitinib** or **tocilizumab**. |
 
@@ -153,7 +166,7 @@ Old people catch influenza no more often than the young. But they are admitted f
 | **Tamsulosin, salmeterol** | Avoid |
 | **Simvastatin** | Stop it 12 hours before, and until 5 days after the treatment. |
 | **Atorvastatin** | Consider stopping it for the 5 days of treatment. |
-| **Colchicine** | Forbidden when the kidneys or the liver are weak |
+| **Colchicine** | Forbidden in renal or hepatic impairment |
 | **Apixaban, warfarin, digoxin** | Look up the apixaban dose, follow the INR and the digoxin level. |
 
 These are the ones an old patient often takes. The full list is longer, so check every drug.
@@ -166,7 +179,7 @@ These are the ones an old patient often takes. The full list is longer, so check
 
 **On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range.
 
-He is most contagious at the very beginning, often before the first symptom. In one study up to 79% of the documented cases came from infections that nobody had recorded (the book says: without symptoms, or before them).
+He is most contagious at the very beginning, often before the first symptom. In one study up to 79% of the documented cases came, the book says, from infections without symptoms, or before them (the study itself: infections that nobody had recorded).
 
 **In a nursing home** test residents and staff regularly, and keep those who are positive apart. By November 2020 this sector had 2% of the cases and over a quarter of the deaths.
 
@@ -190,13 +203,15 @@ It leaves only weak immunity, so he can get it again and again.
 
 > Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
 
-**In Israel**
+**The three vaccines in Israel**
 
 | The vaccine | For whom | How often |
 | --- | --- | --- |
 | **Influenza** | Everybody, above all from age 65, and whoever cares for an old person | Every year |
 | **COVID-19** | From age 65, and younger people in risk groups | Once a year, some people twice (below) |
 | **RSV** | From age 60 when he and you decide so. From 18 to 59 at increased risk. | One dose |
+
+**The influenza vaccine is free in the health funds**<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/">Ministry of Health, 29.01.2024</a>)</span>. **Both vaccines can be given on one day,** in the autumn, at different injection sites. The Ministry of Health advises the COVID-19 vaccine from age 65 and for residents of geriatric institutions, old age homes and sheltered housing, whether or not they were vaccinated or ill before. In the season 2026–2027 Israel has Spikevax LP.8.1 and Nuvaxovid XFG<span class="study-source-link"> (<a href="https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf">Ministry of Health, COVID-19 vaccine guide, November 2026, sections 1.1, 2.1–2.2, 3.1–3.3 and 5.1</a>)</span>.
 
 **COVID-19 vaccine twice a year, 6 months apart:**
 
@@ -218,7 +233,7 @@ It leaves only weak immunity, so he can get it again and again.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1735">Hazzard pp. 1735–1737</a>; Ministry of Health immunization guide: influenza and RSV vaccines, August 2026, COVID-19 vaccines, November 2026; Medical Directorate circular 9/2026; CDC, 2026.</p>
 
-## What the exam asks about the viruses
+## The viruses themselves: receptor, origin, drift and shift
 
 **Exam:** SARS-CoV-2 enters the cells of the airway through the **ACE2 receptor** (angiotensin-converting enzyme 2).
 
@@ -242,19 +257,6 @@ It leaves only weak immunity, so he can get it again and again.
 **Hemagglutinin** lets the virus into the cell. **Neuraminidase** lets the new viruses out, and oseltamivir blocks it.
 
 Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps because the old had met similar strains before.
-
-**When the swab shows another virus**
-
-| The virus | What to know |
-| --- | --- |
-| **Metapneumovirus** | Like RSV: wheeze, flares of asthma and COPD, pneumonia in the frail. Half as much severe disease. |
-| **Parainfluenza** | Type 3 is the worst. It comes back all through life. Ribavirin does not help. |
-| **Rhinovirus** | At least half of all colds. It sets off wheeze and asthma. The PCR can stay positive for long, even without symptoms. |
-| **Adenovirus** | Colds, red eyes, pneumonia. It is severe when the immune system is weak. IV cidofovir helps then, but it harms the kidneys. |
-
-In adults with a healthy immune system they are usually milder than influenza, RSV or COVID-19.
-
-**How often:** a virus takes part in 12% to 18% of the pneumonias of old age. Influenza, RSV and metapneumovirus are behind 8% to 14%.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1737">1737–1738</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
@@ -324,8 +326,6 @@ In adults with a healthy immune system they are usually milder than influenza, R
 </div>
 
 ## Israeli context
-
-<p dir="rtl"><strong>חיסוני שפעת וקורונה בגיל המבוגר.</strong> משרד הבריאות ממליץ על חיסון עונתי נגד שפעת מדי שנה לכל אדם מגיל 65 ומעלה, והחיסון ניתן בקופות החולים ללא עלות (<a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/">משרד הבריאות, ״איזה חיסונים מתאימים לי״, 29.01.2024</a>). בנוסף, משרד הבריאות ממליץ על חיסון נגד קורונה לבני 65 ומעלה ולדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, בין אם חוסנו או חלו בעבר ובין אם לא; מומלץ לתת אותו בסתיו ובמידת האפשר במקביל לחיסון נגד שפעת באתרי הזרקה שונים (בעונת 2026–2027 זמינים בישראל Spikevax LP.8.1 ו־Nuvaxovid XFG; <a href="https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf">משרד הבריאות, תדריך החיסונים: קורונה, נובמבר 2026, סעיפים 1.1, 2.1–2.2, 3.1–3.3 ו־5.1</a>).</p>
 
 <p dir="rtl"><strong>מבוגרים בקהילה ובמוסדות.</strong> בשנת 2025 כ־4% מבני 65 ומעלה בישראל גרו במוסדות. כשני שלישים מהם התגוררו בבתי אבות ובדיור מוגן. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1">למ״ס, 2026</a></p>
 

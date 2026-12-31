@@ -39,7 +39,7 @@ Preventing both excessive depth and awareness protects frail organs. Avoiding ex
 
 ### Blood pressure targets and normothermia
 
-Keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. In older patients, particularly those with preexisting hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
+In general, keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. However, in older patients, particularly those with preexisting hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
 
 Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (<a href="?chapter=28#p392">p. 392</a>).
 
@@ -55,7 +55,7 @@ Impaired initial distribution raises hypnotic sensitivity in older adults. Decli
 | --- | --- | --- |
 | Propofol | Phenol derivative; fast induction, maintenance, antiemetic | Causes hypotension and injection pain |
 | Etomidate | Imidazole; fast induction in dilated cardiomyopathy or low ejection fraction | Inhibits cortisol synthesis (not ideal in sepsis); involuntary movements, nausea, vomiting, injection pain |
-| Ketamine | Phencyclidine derivative, N-methyl-D-aspartate (NMDA) antagonist; induction in hypotensive patients, analgesia for dressing changes | Dissociative anesthesia, hallucinations (cut by benzodiazepine premedication), excess secretions, sympathetic surge; avoid in raised intracranial pressure |
+| Ketamine | Phencyclidine derivative, N-methyl-D-aspartate (NMDA) antagonist; induction in hypotensive patients, analgesia for dressing changes | Dissociative anesthesia, hallucinations (cut by benzodiazepine premedication, but avoid this premedication in older adults because it precipitates postoperative delirium [POD]), excess secretions, sympathetic surge; avoid in raised intracranial pressure |
 | Thiopental | Barbiturate; fast induction | Involuntary movements, cough, laryngospasm, hypersensitivity |
 | Methohexital | Barbiturate; fast induction for electroconvulsive therapy (ECT) | Injection pain, marked excitatory phenomena, can provoke seizures in epilepsy |
 | Midazolam | Benzodiazepine; slow induction, anxiolysis, antegrade amnesia | Avoid in older adults because it precipitates postoperative delirium (POD); flumazenil reverses briefly, requiring observation |
@@ -71,7 +71,7 @@ Older adults have heightened CNS sensitivity to all opioids. **Reduce opioid dos
 | Morphine | Standard mu agonist | Respiratory depression, histamine release, bronchospasm, sphincter of Oddi spasm, constipation, pruritus, chest-wall rigidity, urinary retention; active metabolite morphine-6-glucuronide accumulates in renal failure |
 | Fentanyl | 100 times morphine potency; rapid lipid-soluble onset | High doses can cause chest-wall rigidity |
 | Sufentanil | Potent synthetic opioid | Respiratory depression |
-| Remifentanil | Ultra-short-acting infusion | Titratable analgesia with rapid offset |
+| Remifentanil | Ultra-short-acting infusion. Titratable analgesia with rapid offset | Respiratory depression |
 | Alfentanil | Blunts airway reflexes for intubation without muscle relaxation | Clearance slowed by coadministered erythromycin |
 
 ### Neuromuscular blockers and reversal
@@ -100,11 +100,11 @@ A 2018 meta-analysis found no difference in 30-day mortality or serious events. 
 
 Anticoagulants and antiplatelets raise **epidural hematoma** risk during neuraxial blocks. This risk also applies to paravertebral, deep plexus, and noncompressible peripheral nerve blocks. Safe planning coordinates drug cessation, warfarin bridging when indicated, catheter timing, half-lives, and organ clearance.
 
-Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days. Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes.
-
-Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. 
+Hazzard cites the 2018 American Society of Regional Anesthesia and Pain Medicine (ASRA) fourth edition guidelines. These hold apixaban for 72 hours and clopidogrel for 5 to 7 days.
 
 Low-dose apixaban for prophylaxis, 2.5 mg twice a day, needs only a 36-hour stop. Any dose given for atrial fibrillation counts as high, also 2.5 mg twice a day, and keeps the full 72 hours<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>. A block is possible sooner when the apixaban level is below 30 ng/mL or the anti-Xa activity is at most 0.1 IU/mL<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
+
+Clopidogrel is a prodrug activated by hepatic cytochrome P450 enzymes. Among the direct oral anticoagulants, kidney function matters most for dabigatran (at least 80% renal clearance) and much less for apixaban (27%)<span class="study-source-link"> — ASRA, fifth edition, 2026</span>. 
 
 ### Monitored anesthesia care
 
@@ -117,20 +117,6 @@ Match airway management to procedure length and patient tolerance. GA may be the
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
 Cognitive morbidity is the most common postoperative complication in older adults, with overlapping incidences shown below. The term **perioperative neurocognitive disorders (PND)** was established in 2018 to match DSM-5. This Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition framework defines four categories.
-
-**Approximate incidence of common postoperative complications**
-
-| Postoperative complication | Approximate incidence |
-| --- | --- |
-| Delirium | 12%–24% |
-| Cognitive dysfunction | 10%–16% |
-| Heart failure | 0.6%–6% |
-| Death | 2%–5% |
-| Pneumonia | 2%–4% |
-| Myocardial infarction | 0.4%–2% |
-| Stroke | 0.3%–1% |
-| Acute renal failure | 0.4%–0.6% |
-| Pulmonary embolism (PE) | 0.2%–0.5% |
 
 **Perioperative neurocognitive disorder categories, timing, and clinical definitions**
 
@@ -147,9 +133,23 @@ Cognitive morbidity is the most common postoperative complication in older adult
 - **≤1 week (or until discharge):** **postoperative delirium (POD)** — acute fluctuating inattention/awareness (distinct from brief emergence delirium).
 - **≤30 days vs >30 days to ≤12 months:** new non-delirium cognitive decline within 30 days is **delayed neurocognitive recovery**; decline persisting or newly diagnosed from **>30 days to 12 months** is **postoperative neurocognitive disorder** (formerly POCD).
 
+**Approximate incidence of common postoperative complications**
+
+| Postoperative complication | Approximate incidence |
+| --- | --- |
+| Delirium | 12%–24% |
+| Cognitive dysfunction | 10%–16% |
+| Heart failure | 0.6%–6% |
+| Death | 2%–5% |
+| Pneumonia | 2%–4% |
+| Myocardial infarction | 0.4%–2% |
+| Stroke | 0.3%–1% |
+| Acute renal failure | 0.4%–0.6% |
+| Pulmonary embolism (PE) | 0.2%–0.5% |
+
 ### Delirium incidence, risk factors, and screening
 
-Noncardiac POD spans 5%–52% across older studies. A 2020 meta-analysis reported pooled POD of **17%** in noncardiac GA (35 studies; n = 17,241). Cardiac surgery POD was 15% across 19 studies (n = 15,090; 95% confidence interval 13%–18%). POD worsens multiple postoperative outcomes:
+**Approximate incidence of delirium: 12%–24%.** Noncardiac POD spans 5%–52% across older studies. A 2020 meta-analysis reported pooled POD of **17%** in noncardiac GA (35 studies; n = 17,241). Cardiac surgery POD was 15% across 19 studies (n = 15,090; 95% confidence interval 13%–18%). POD worsens multiple postoperative outcomes:
 - Mortality and institutionalization
 - Cognitive and functional decline
 - Falls, hospital readmissions, and posttraumatic stress disorder (PTSD)
@@ -180,25 +180,23 @@ Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop wit
 
 Counsel patients that POD and long-term POCD appear to be **distinct entities**. In one study, cognitive decline set in at 12 months after surgery in patients with delirium, and at 36 months in those without it.
 
-In another cohort of 560 patients, 24% had POD. Among those with delirium, POCD was found in 47% at 1 month, 23% at 2 months, and 16% at 6 months. POCD can also occur without prior delirium.
-
-```chart
-type: line
-title: POCD among patients with postoperative delirium over time (%)
-1 month after noncardiac surgery | 47% | p. 390
-2 months after noncardiac surgery | 23% | p. 390
-6 months after noncardiac surgery | 16% | p. 390
-```
+In another cohort of 560 noncardiac surgery patients, 24% had POD. Among those with delirium, POCD was found in 47% at 1 month, 23% at 2 months, and 16% at 6 months. POCD can also occur without prior delirium.
 
 ### Long-term dementia risk and surgical extent
 
-Surgical admissions carry no higher cognitive risk than medical admissions: in Whitehall II, major surgical admissions brought only modest cognitive reductions, whereas medical admissions were strongly associated with decline. The Mayo Clinic Study of Aging (n = 1,819) found a small cognitive decline after surgery versus no surgery in the prior 20 years.
+In patients at increased risk (for example, preexisting dementia), consider minimally invasive or less extensive procedures, or surgery linked to functional improvement (cataract surgery) or to lower dementia risk (carotid endarterectomy, abdominal aortic aneurysm repair).
 
-In a Korean cohort of nearly 45,000 surgical patients aged 50 or older, the dementia hazard ratio (HR) over 12 years was 1.28, against 175,000 controls. A study matched 7,500 patients aged 66 or older with GA to as many with regional anesthesia. It found no difference in dementia up to 5 years after surgery.
+**Surgery**
 
-Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neurofilament light (NF-L), or glial fibrillary acidic protein (GFAP). Instead, these markers of neuronal injury were lower 5 hours after anesthesia.
+- Surgical admissions carry no higher cognitive risk than medical admissions: in Whitehall II, major surgical admissions brought only modest cognitive reductions, whereas medical admissions were strongly associated with decline.
+- The Mayo Clinic Study of Aging (n = 1,819) found a small cognitive decline after surgery versus no surgery in the prior 20 years.
+- In a Korean cohort of nearly 45,000 surgical patients aged 50 or older, the dementia hazard ratio (HR) over 12 years was 1.28, against 175,000 controls.
+- **Surgical extent** drove dementia risk in a large cohort (~64,000 vs 203,000 controls). Total gastrectomy raised dementia 1.3-fold, whereas partial gastrectomy showed no increase.
 
-**Surgical extent** drove dementia risk in a large cohort (~64,000 vs 203,000 controls). Total gastrectomy raised dementia 1.3-fold, whereas partial gastrectomy showed no increase. In patients at increased risk (for example, preexisting dementia), consider minimally invasive or less extensive procedures, or surgery linked to functional improvement (cataract surgery) or to lower dementia risk (carotid endarterectomy, abdominal aortic aneurysm repair).
+**Kind of anesthesia**
+
+- A study matched 7,500 patients aged 66 or older with GA to as many with regional anesthesia. It found no difference in dementia up to 5 years after surgery.
+- Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neurofilament light (NF-L), or glial fibrillary acidic protein (GFAP). Instead, these markers of neuronal injury were lower 5 hours after anesthesia.
 
 ### Consensus guidelines and perioperative medication precautions
 
@@ -208,18 +206,20 @@ None of the **major guidelines** recommends a drug to prevent POD. These panels 
 
 | Intervention | Panel consensus | Divergences or specifics |
 | --- | --- | --- |
-| Preoperative cognitive screening | Recommended by every panel | Universal consensus |
+| Preoperative cognitive screening | Recommended by every panel |  |
 | Multicomponent nonpharmacologic care | Recommended by AGS, ACS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
 | Medication avoidance | AGS, ACS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
-| Intraoperative strategies | Panels diverge | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI);<br>regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI);<br>cerebral perfusion: recommended (ESA, ASA) |
+| Intraoperative strategies |  | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI);<br>regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI);<br>cerebral perfusion: recommended (ESA, ASA) |
 
 **Geriatric perioperative medication thresholds, precautions, and avoided drugs**
 
 | Category or drug | Recommended or threshold | Geriatric precautions and avoided drugs |
 | --- | --- | --- |
-| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours;<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours;<br>metoclopramide 5 mg IV once;<br>propofol or aprepitant | Avoid dexamethasone (especially >4 mg);<br>avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine.<br>Avoid metoclopramide except gastroparesis <span class="study-source-link">(AGS Beers Criteria, 2023)</span> |
+| Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours;<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours;<br>metoclopramide 5 mg IV once;<br>propofol or aprepitant | Avoid dexamethasone (especially >4 mg);<br>avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
 | CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
+
+> Current practice (not the book): Exam: for nausea after surgery, metoclopramide 5 mg IV once. Now: avoid metoclopramide except gastroparesis. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">Haloperidol for dangerous agitation</a> starts lower than the dose for nausea after surgery. Haloperidol prolongs the QT interval, most of all when given intravenously, a route that is not approved<span class="study-source-link"> (US haloperidol injection label, 2026)</span>. Record an ECG and correct electrolytes before the first dose, and do not give it in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (MHRA, 2021)</span>.
 
@@ -239,6 +239,8 @@ Off-pump CABG (OPCAB) avoids cardiopulmonary bypass (CPB) and aortic manipulatio
 
 Aortic stenosis (AS) affects **2%–10%** of adults past age 75. Surgical aortic valve replacement (SAVR) on CPB carries a 1.2% stroke risk. Transcatheter aortic valve replacement (TAVR; mean age 83 years) places a retrograde femoral valve without removing the native valve. Use GA or local anesthesia plus sedation with arterial BP monitoring and robust IV access.
 
+Indications for aortic valve replacement include severe aortic stenosis and symptomatic moderate aortic stenosis.
+
 > Current practice (not the book): Exam: this chapter also replaces the aortic valve in moderate stenosis with symptoms. Now: in moderate stenosis only during bypass, ascending aorta or other valve surgery, as the book's valve chapter also says. <span class="study-source-link">— ESC/EACTS, 2025; Hazzard p. 1152</span>
 
 From age 70, TAVR is the recommended choice when a tricuspid aortic valve has suitable anatomy<span class="study-source-link"> (ESC/EACTS, 2025)</span>. TAVR now extends to the youngest-old (65–74 years) and to low-risk patients. Surgical arterial cutdown requires GA and intubation.
@@ -246,15 +248,6 @@ From age 70, TAVR is the recommended choice when a tricuspid aortic valve has su
 Conversion from sedation to GA is common for motion, inability to lie flat, TEE guidance, or complications. Patients lie supine for hours and often avoid ICU (**1- to 2-day** discharge).
 
 Despite rapid discharge, TAVR complications reach 20%. Major events include 2% stroke, 3.6% paravalvular leak, and 6% major bleeding.
-
-```chart
-type: bar
-title: Transcatheter aortic valve replacement (TAVR) complication rates (%)
-Overall complications (up to) | 20% | p. 394
-Major bleeding | 6% | p. 394
-Significant paravalvular leak | 3.6% | p. 394
-Stroke | 2% | p. 394
-```
 
 ### Mitral regurgitation
 
@@ -272,9 +265,18 @@ After ablation, AF recurs in less than 50%, against 80% on antiarrhythmic drugs.
 
 Left atrial appendage (LAA) occluders target the site where **90%** of left atrial thrombi arise. They require similar GA, TEE, and arterial monitoring. Cardiac implantable electrical devices (CIEDs) are commonly placed for sinus node dysfunction. Use sedation if patients lie still, or GA for anxiety, obstructive sleep apnea, pain, or dyspnea.
 
-<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p392">392–395</a></p>
+### Perioperative management of cardiac rhythm devices
 
-## Allow Natural Death orders, ethical tenets, and cardiac rhythm devices
+**Depressive or PTSD symptoms may affect 30% to 40%** of implantable cardioverter-defibrillator (ICD) recipients. Ease anxiety by explaining continuous ECG, oximetry, and arterial monitoring. Preoperatively, clarify primary versus secondary ICD prevention and pacemaker dependency. Severe atrioventricular (AV) nodal dysfunction confers dependency, whereas 100% biventricular pacing reflects normal function.
+
+During surgery, protect cardiac rhythm devices with strict precautions. Follow these intraoperative safety measures:
+- Keep urgent pacing, defibrillation, or cardioversion immediately available
+- Place electrosurgical return pads away from the generator and leads
+- Use bipolar cautery
+
+<p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p392">392–395</a>, <a href="?chapter=28#p395">395–396</a></p>
+
+## Allow Natural Death orders and ethical tenets
 
 Surgeries near the end of life are common, making proactive code-status planning essential. **Automatic suspension of an Allow Natural Death (AND) or Do Not Resuscitate (DNR) order is unacceptable** and betrays autonomy. Four ethical tenets guide perioperative care:
 - Autonomy: respecting informed decision-making
@@ -284,19 +286,10 @@ Surgeries near the end of life are common, making proactive code-status planning
 
 Discuss AND status early and readdress it immediately before surgery. Involve the patient or surrogate, surgeon, and anesthesiologist, plus the geriatrician, nurses, and chaplain when possible. Document one of three ASA options with a **verified time period**:
 - Full resuscitation
-- Procedure-limited resuscitation, such as compressions or intubation
-- Goal-directed resuscitation
+- Procedure-limited resuscitation: limited attempt at resuscitation defined in regard to specific procedures (eg, chest compression, intubation)
+- Goal-directed resuscitation: limited attempt at resuscitation defined with respect to the patient's goals and values
 
 Reassure the patient and family that an AND order does not mean "do not treat": complications after surgery still receive routine treatment.
-
-### Perioperative management of cardiac rhythm devices
-
-**Depressive or PTSD symptoms may affect 30% to 40%** of implantable cardioverter-defibrillator (ICD) recipients. Ease anxiety by explaining continuous ECG, oximetry, and arterial monitoring. Preoperatively, clarify primary versus secondary ICD prevention and pacemaker dependency. Severe atrioventricular (AV) nodal dysfunction confers dependency, whereas 100% biventricular pacing reflects normal function.
-
-During surgery, protect cardiac rhythm devices with strict precautions. Follow these intraoperative safety measures:
-- Keep urgent pacing, defibrillation, or cardioversion immediately available
-- Place electrosurgical return pads away from the generator and leads
-- Use bipolar cautery
 
 <p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p395">395–396</a></p>
 
@@ -336,11 +329,24 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 אוכלוסיית היעד לאיתור סיכון מוגבר כוללת מטופלים בני **75 ומעלה** עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית או דמנציה (אבחנה קיימת או מבחן סקר כגון **Mini-Cog**), ירידה תפקודית או בניידות משמעותית, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח גדול (major surgery), או לפי שיקול דעת הרופא המפנה; לאיתור שבריריות ניתן להיעזר גם בכלים כגון **FRAIL Scale** או **Clinical Frailty Scale (CFS)**.
 
-מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית בת **7 תחומים**: מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications), הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט), איתור חרדה ודיכאון, תפקוד/ניידות ונפילות, תזונה, תמיכה סוציאלית, ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**.
+מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית בת **7 תחומים**:
+
+1. מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications)
+2. הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט)
+3. איתור חרדה ודיכאון
+4. תפקוד/ניידות ונפילות
+5. תזונה
+6. תמיכה סוציאלית
+7. ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**.
 
 בסיום ההערכה מומלץ **דיון רב-צוותי** בהשתתפות מומחים מכירורגיה, גריאטריה, **הרדמה**, אונקולוגיה ותחומים נוספים לפי הצורך.
 
-תכנית ההכנה לניתוח כוללת צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן, השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12), שיחה מוקדמת עם המטופל והמשפחה על הסיכון לדליריום, ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
+תכנית ההכנה לניתוח כוללת:
+
+- צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן
+- השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12)
+- שיחה מוקדמת עם המטופל והמשפחה על הסיכון לדליריום
+- ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
 
 לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בניתוחי ושט/קיבה/לבלב/ראש-צוואר, עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.
 

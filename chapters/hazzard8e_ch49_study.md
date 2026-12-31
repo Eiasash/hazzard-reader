@@ -37,9 +37,11 @@ Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing h
 
 | What you measure | The test | What a low result means |
 |---|---|---|
-| **Strength, first** | **Handgrip.** If his hand hurts, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
+| **Strength, first** | **Handgrip:** below 27 kg in a man or 16 kg in a woman. If his hand hurts, five chair rises: more than 15 s is low. | Sarcopenia is probable. Start treatment and look for the cause. |
 | **Mass, second** | **DXA** or **bioimpedance (BIA)**: limb muscle below 7.0 kg/m² in men and 5.5 kg/m² in women | Sarcopenia is confirmed. |
-| **Performance, last** | **SPPB** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or 400 m in 6 min or more | Sarcopenia is severe. |
+| **Performance, last** | **Short Physical Performance Battery (SPPB)** of 8 or less, gait of 0.8 m/s or slower, Timed Up and Go of 20 s or more, or 400 m in 6 min or more | Sarcopenia is severe. |
+
+The **SPPB** (0 to 12 points) adds three standing positions and five chair rises to the gait speed. Below 10 points there is a risk of disability.
 
 **A normal grip, but he rises with difficulty?** Time five chair rises too, because leg weakness can hide behind a good hand. A walk of 400 m that he cannot finish counts as low as well.
 
@@ -47,11 +49,13 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **Exam:** a weak grip together with low lean mass defines sarcopenia. DXA and BIA measure mass, not strength, and the grip measures strength, not mass. The SPPB is a test for sarcopenia.
 
-**Tests that look alike:** the Barthel index measures basic daily tasks such as washing and dressing. The FIM measures how much help he needs in rehabilitation, and the Timed Up and Go how he moves.
+**Tests that look alike:** the Barthel index measures basic daily tasks such as washing and dressing. The FIM measures how much help he needs in rehabilitation, and the Timed Up and Go how he moves. The Timed Up and Go is a general measure of physical performance, which the European definition also accepts for the severity of sarcopenia (20 s or more, as in the table).
 
 - **Barthel index:** 10 items, 0 to 100 points, and 100 is full independence.
-- **FIM:** 18 items with 1 to 7 points each, so 126 is the best result ([Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim)).
+- **FIM:** 18 items with 1 to 7 points each, so 126 is the best result.
 - **Timed Up and Go:** he gets up from a chair, walks 3 m, turns, walks back and sits down, by the clock.
+
+**Exam:** the pair that matched was the SPPB with sarcopenia. The wrong pairs were the Barthel index with instrumental tasks (IADL), the FIM with the risk of falls, and the Timed Up and Go with basic tasks (BADL).
 
 The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
 
@@ -61,7 +65,7 @@ The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabil
 
 Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speaks for muscle loss.
 
-**Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. The **SPPB** (0 to 12 points) adds three standing positions and five chair rises. Below 10 points there is a risk of disability. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
+**Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
 **Limits of the three definitions**
 
@@ -73,7 +77,7 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 
 **Poor muscle quality** means little force for the size of the muscle, or fat inside it. It is not yet defined well enough for daily use.
 
-**Now** a poor performance counts as a result of sarcopenia, not as a part of it<span class="study-source-link"> (GLIS, 2024)</span>. This world definition has no limits yet, so stay with one recent definition.
+**Now** a poor performance counts as a result of sarcopenia, not as a part of it<span class="study-source-link"> (GLIS, 2024)</span>. This world definition (GLIS, 2024) has no limits yet, so stay with one recent definition.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p732">Hazzard pp. 732–736</a>; <a href="?chapter=49#book-table-49-4">Table 49-4</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=8#p121">Ch. 8, p. 121</a>; EWGSOP2, 2019; GLIS, 2024.; <a href="?chapter=43#p637">Ch. 43 p. 637</a>; Harrison 22e, p. 2618; Rehabilitation research on the FIM, 2011; FIM training manual, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a476927383fb7c173d729ef2,mcq-e04066f84a3a95a8b9aab699,mcq-f6ef6ea91e391566fe18e81f">Asked 3x · 2024, 2023, 2021</a></p>
@@ -109,11 +113,9 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 | **Protein** | It supports the exercise. The proof is weaker. |
 | **Leucine, HMB, omega-3 or creatine** | Some evidence. Leucine and HMB were given inside a complete supplement. |
 | **Vitamin D** | Not proved. It may help in severe deficiency, for example below 30 nmol/L (12 ng/mL). Below 50 nmol/L (20 ng/mL) decide by his other needs, such as bone. |
-| **Testosterone** | In men with a low level: more muscle, but hardly better function. More atrial fibrillation, kidney injury and pulmonary embolism. |
+| **Testosterone** | In men with a low level, below 200 to 300 ng/dL (that equals 6.9 to 10.4 nmol/L): more muscle, but hardly better function. More atrial fibrillation, kidney injury and pulmonary embolism.<br>**The book, and so the exam:** it may raise muscle mass, but function does not seem to improve and side effects occur.<br>**Later trials** found a stronger grip and better function by the patients' own report<span class="study-source-link"> (Harrison 22e, p. 3117)</span>. |
 | **Other hormones, pioglitazone, ACE inhibitors** | No. Estrogen with progesterone, DHEA and growth hormone failed. SARMs did not convince. |
 | **Myostatin inhibitors** | Experimental: more muscle, less fat, little gain in function |
-
-**Testosterone** may raise muscle mass in men with levels below 200 to 300 ng/dL. That equals 6.9 to 10.4 nmol/L, but function does not seem to improve and side effects occur. Later trials found a stronger grip and better function by the patients' own report<span class="study-source-link"> (Harrison 22e, p. 3117)</span>.
 
 **How to train:** move against weights or elastic bands, arms and legs, **at least twice a week**. A physiotherapist starts it, and later he trains alone or in a group. Allow close to **3 months** before you judge the result.
 
@@ -121,7 +123,7 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 
 **How heavy:** 60% to 80% of the most he can lift once. Begin at about 40% to 50% until he masters the movement. Then raise the load step by step.
 
-**Strong enough but too slow?** Then train **power**. Check first for bad hips or knees, orthostatic hypotension and poor balance. He learns the movement slowly for about 2 weeks, then lifts as fast as he can and lowers under control<span class="study-source-link"> (ICFSR, 2025)</span>.
+**Strong enough but too slow?** Then train **power**, the force he can use in a short time. Check first for bad hips or knees, orthostatic hypotension and poor balance. He learns the movement slowly for about 2 weeks, then lifts as fast as he can and lowers under control<span class="study-source-link"> (ICFSR, 2025)</span>.
 
 **Exam:** a man of 93 walked with a walker, and after a week in hospital he lies in bed. Physiotherapy can still build his muscle. The hospital stay and the bed rest are themselves causes of sarcopenia.
 
@@ -132,11 +134,11 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 | The patient | Protein a day |
 |---|---|
 | **Another disease** | Up to 1.5 g/kg |
-| **In hospital: acute illness, major surgery or trauma** | At least 1.5 g/kg. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less.<br>Another table of the book: 1.2 to 1.4 g/kg in injury or illness. |
-| **Severe stress or sepsis** | Up to 1.8 g/kg<br>The range is 1.4 to 1.8 g/kg. |
+| **In hospital: acute illness, major surgery or trauma** | **At least 1.5 g/kg.**<br>The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less. |
+| **Severe stress or sepsis** | 1.4 to 1.8 g/kg |
 | **Kidney disease, stages 3 to 5, no dialysis** | **Exam:** 0.5 to 0.6 g/kg in stages 4 and 5. **Now:** 0.8 g/kg, and more when he is frail or sarcopenic. Not above 1.3 g/kg if the kidney disease may progress. |
 
-All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">Which protein target applies?</a>
+Another table of the book: 1.2 to 1.4 g/kg in injury or illness. All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">Which protein target applies?</a>
 
 **How he gets there:** normal food first, with a dietitian, because most old people eat too little protein. If that is not enough, add a complete high-protein supplement, not protein alone. An extra portion right after exercise seems best, because old muscle then takes it up most. Training costs energy, so he needs more carbohydrate and fat too.
 

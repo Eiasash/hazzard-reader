@@ -69,7 +69,7 @@ Ask about smoking, alcohol, diet and physical activity, and about illnesses that
 | The pressure | The patient has | First step |
 | --- | --- | --- |
 | Stage 1, low risk | 130–139 or 80–89 mm Hg, and none of the five features listed below | Lifestyle change for **6 months**.<br>If SBP is still not below 130 mm Hg, consider a low-dose thiazide-type drug, typically chlorthalidone. |
-| Stage 1 with diabetes | 130–139 or 80–89 mm Hg and type 2 diabetes | A drug now, such as an ACE inhibitor.<br>In Israel only from 140/90 at age 65 to 79<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>. |
+| Stage 1 with any of the five features | 130–139 or 80–89 mm Hg, and any one of these:<br>Clinical cardiovascular disease<br>Prior stroke<br>Type 2 diabetes<br>CKD<br>A 10-year cardiovascular risk of 7.5% or more by the PREVENT equations | A drug now, in type 2 diabetes such as an ACE inhibitor.<br>In Israel only from 140/90 at age 65 to 79<span class="study-source-link"> (Israeli position paper, 2026, p. 3)</span>. |
 | Stage 2 | 140 mm Hg or more systolic, or 90 or more diastolic | **Two drugs** from the outset. |
 | Stage 2, very old or frail | Age 80 or older, or frailty | **One drug**, raised slowly<span class="study-source-link"> (Israeli position paper, 2026)</span>. |
 
@@ -83,7 +83,7 @@ In stage 1, any one of these calls for a drug at once<span class="study-source-l
 - CKD
 - A 10-year cardiovascular risk of 7.5% or more by the PREVENT equations
 
-Without any of them, a drug follows 3 to 6 months of lifestyle change if BP stays at or above 130/80 mm Hg<span class="study-source-link"> (AHA/ACC, 2025)</span>.
+> Current practice (not the book): Exam: in stage 1 without diabetes, lifestyle change for 6 months is the first step. Now: without any of the five, a drug follows 3 to 6 months of lifestyle change if BP stays at or above 130/80 mm Hg. <span class="study-source-link">— AHA/ACC, 2025</span>
 
 **The PREVENT equations** use the sex and the usual heart, metabolic and kidney values. They give the risk of vascular events and heart failure, but only at ages 30 to 79.
 
@@ -142,7 +142,7 @@ Hazzard prefers a **thiazide-type drug** for most older patients, because it low
 | --- | --- | --- |
 | Myocardial infarction | **ACE inhibitor**: it improves survival after an infarction with left ventricular dysfunction, heart failure or an anterior infarct.<br>Consider it in all with coronary disease and hypertension.<br>**Keep his β-blocker.** | — |
 | Angina | β-blocker or CCB: each eases the angina too<span class="study-source-link"> (AHA/ACC, 2023)</span> | Verapamil or diltiazem together with a β-blocker |
-| Heart failure | ACE inhibitor or ARB | With low ejection fraction:<br>Verapamil<br>Diltiazem<br>Amlodipine does not treat it |
+| Heart failure | ACE inhibitor or ARB | With low ejection fraction, not verapamil or diltiazem.<br>Amlodipine does not treat the heart failure. |
 | Type 2 diabetes | ACE inhibitor or ARB | β-blocker |
 | Kidney disease with proteinuria | ACE inhibitor or ARB: less proteinuria, kidney function preserved | Watch potassium, creatinine |
 | Peripheral artery disease | ACE inhibitor or ARB<span class="study-source-link"> (ACC/AHA, 2024)</span> | — |
@@ -188,17 +188,19 @@ Hazzard cautions against thiazides in **hyponatremia and gout**. Check the sodiu
 
 Hazzard recommends **chlorthalidone**, which is stronger and longer-acting than hydrochlorothiazide. In a trial of older adults it prevented no more cardiovascular events and caused more hypokalemia (6.0% versus 4.4%)<span class="study-source-link"> (Ishani, 2022)</span>.
 
+Persistence is also lower with thiazides than with ARBs: patients stay on a thiazide less often.
+
 ### ACE inhibitors and ARBs
 
 They lack CNS or metabolic side effects, but can cause **high potassium**. Check electrolytes and creatinine in every older patient on them, with extra care in renal insufficiency or renal artery stenosis.
 
-Dry cough is an ACE-inhibitor effect that usually resolves after switching to an ARB. Persistence is also lower with thiazides than with ARBs.
+Dry cough is an ACE-inhibitor effect that usually resolves after switching to an ARB.
 
 ### Calcium channel blockers
 
 Calcium channel antagonists lower peripheral resistance without CNS or metabolic effects. Clearance falls with age, so use **lower doses**. Long-acting dihydropyridines (such as amlodipine) are best studied.
 
-Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommended in heart failure with reduced ejection fraction (HFrEF).
+Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommended as a treatment in heart failure with reduced ejection fraction (HFrEF): amlodipine does not treat the heart failure.
 
 Non-dihydropyridines (verapamil, diltiazem) cause bradycardia, heart block, and constipation. They are contraindicated in HFrEF and high-grade atrioventricular block. Never combine them with a β-blocker<span class="study-source-link"> (Harrison 22e, p. 2144)</span>.
 
@@ -241,19 +243,21 @@ With extensive comorbidity and limited life expectancy, agree on an individual g
 | Patient profile | Start threshold (mm Hg) | Target and key rules |
 | --- | --- | --- |
 | Age 65 to 79 | Start at 140/90 in the clinic, or 135/85 at home or by day. | Aim below 130/80 if it is tolerated, but not below 120/60 <span class="study-source-link">(p. 3)</span>. |
-| Older but independent | ADL over 5 of 6, walks daily, no dementia. | Start and aim much as at age 65 to 79 <span class="study-source-link">(p. 5)</span>. |
 | Age 80 or older | Start at SBP 160 <span class="study-source-link">(p. 4)</span>.<br>This holds without CKD, heart disease or an earlier stroke.<br>The summary of the paper gives 140 to 160, depending on frailty and other illnesses <span class="study-source-link">(p. 8)</span>. | Aim first for **140 to 150** <span class="study-source-link">(p. 4)</span>, or around 140 <span class="study-source-link">(p. 8)</span>.<br>Then consider 130 to 139 if tolerated, with caution if DBP is below 60 <span class="study-source-link">(p. 8)</span>. |
-| Partly dependent | Needs daily help, at any age: start when SBP is above 160. | Aim for SBP 140 to 150 only <span class="study-source-link">(p. 5)</span>. |
+| Older but independent, also from age 80<br>ADL over 5 of 6, walks daily, no dementia. | Much as at age 65 to 79 <span class="study-source-link">(p. 5)</span>. | Start and aim much as at age 65 to 79 <span class="study-source-link">(p. 5)</span>. |
+| Partly dependent<br>Needs daily help, at any age | Start when SBP is above 160. | Aim for SBP 140 to 150 only <span class="study-source-link">(p. 5)</span>. |
 | Dementia | Treat him like a frail patient, not like the independent one. | Aim for about **140–150/70–80 mm Hg** and check the standing BP <span class="study-source-link">(p. 5)</span>. |
 | Marked dependence with cognitive decline | Decide for each patient. | Go by the symptoms, the other illnesses and the number of drugs <span class="study-source-link">(p. 5)</span>. |
 
 **The paper gives two lower limits:** 120/60 at age 65 to 79<span class="study-source-link"> (p. 3)</span>, and 120/70 as its general rule<span class="study-source-link"> (p. 8)</span>.
 
+**How many drugs to start with:** at age 65 to 79 the paper advises two together, for example a renin-angiotensin blocker with a calcium channel blocker, above all from stage 2<span class="study-source-link"> (p. 4)</span>. From age 80 or with frailty, start one drug and raise it slowly<span class="study-source-link"> (pp. 4–5)</span>.
+
 If SBP stays high, DBP around 60 is acceptable cautiously after excluding coronary ischemia<span class="study-source-link"> (p. 8)</span>.
 
 ### The goal below 120
 
-SPRINT tested a systolic goal below 120 mm Hg in selected high-risk patients. From age 75 it brought 34% fewer cardiovascular events and 33% fewer deaths than a goal below 140. Serious adverse events were not more frequent, but some others were.
+SPRINT tested a systolic goal below 120 mm Hg in selected high-risk patients. From age 75 it brought 34% fewer cardiovascular events and 33% fewer deaths than a goal below 140. Serious adverse events were not more frequent, but some others were. Intensive treatment can harm with hypotension, syncope, falls, electrolyte shifts or acute kidney injury<span class="study-source-link"> (Chen, 2022)</span>.
 
 From age 75, treating 27 patients for 3.14 years prevents one event, and treating 41 prevents one death.
 
@@ -282,7 +286,9 @@ Intensive treatment can harm at once, with hypotension, syncope, falls, electrol
 
 In SPRINT the results were the same in the frailest and in slow walkers.
 
-Six trials from age 60 tested a lower systolic goal (below 140, 130 or 120 mm Hg). Together they showed 21% fewer **major adverse cardiovascular events (MACE)** than with a higher goal. On its own, a goal below 140 instead of 150 or 160 showed no significant gain. Leaving out the trial in diabetes hardly changed the times below.
+Six trials from age 60 tested a lower systolic goal (below 140, 130 or 120 mm Hg). Together they showed 21% fewer **major adverse cardiovascular events (MACE)** than with a higher goal. On its own, a goal below 140 instead of 150 or 160 showed no significant gain.
+
+How to read a row: 34.4 months of intensive treatment to avoid one event per 100 patients.
 
 **Time to benefit for intensive blood pressure lowering**
 
@@ -293,6 +299,8 @@ Six trials from age 60 tested a lower systolic goal (below 140, 130 or 120 mm Hg
 | <span id="ch79s-time-to-benefit" data-practice-ids="mcq-7faf3ea2990c59570295210c" data-reader-metadata="exam"></span>**1 per 100** (0.01) | **34.4 months** (22.7–59.8; ~3 years) | 20.4 months |
 
 The last column is very uncertain: 20.4 months could be anything from 9.8 to 188.6.
+
+Leaving out the trial in diabetes hardly changed the times in the table.
 
 A goal below 120 takes longer to help: 37.7 months to avoid one event per 100 patients.
 
@@ -625,6 +633,7 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 ## Israeli context
 
 <div lang="he" dir="rtl">
+<p>החלק הזה חוזר בעברית על הטבלה שבסעיף The Israeli goals: אותם ספים ואותם יעדים.</p>
 <p><strong>בגיל 65–79.</strong> נייר העמדה הישראלי מציין סף להתחלת טיפול של 140/90 ממ״כ במרפאה, או 135 סיסטולי או 85 דיאסטולי במדידות בבית או בניטור בשעות הערות. היעד הוא מתחת ל־130/80 אם הטיפול נסבל, ויש לשאוף שלא ירד מתחת ל־120/60 <span class="study-source-link">(עמ׳ 3)</span>. ככלל בסיכום אין להוריד מתחת ל־120/70, ובטיפול נסבל בגיל 80 ומעלה שוקלים הפחתה רק מתחת ל־120/70 <span class="study-source-link">(עמ׳ 4)</span>. המסמך ממליץ להתחיל בטיפול משולב, למשל חוסם מערכת הרנין–אנגיוטנסין עם חוסם תעלות סידן, במיוחד ביתר לחץ דם בדרגה 2 ומעלה. <a href="https://www.ima.org.il/main/EditClinicalInstruction.aspx?ClinicalInstructionId=2708">החברה הישראלית ליתר לחץ דם והאיגוד לרפואה גריאטרית, ספטמבר 2026, עמ׳ 3–4, 8</a>.</p>
 <p><strong>מגיל 80 ובשבריריות.</strong> בגיל 80 ומעלה ללא מחלת כליה, מחלת לב או שבץ קודם, המסמך מציין סף סיסטולי של 160 ממ״כ ויעד התחלתי של 140–150. טבלת הסיכום מציינת סף התחלה של 140–160 בהתאם לשבריריות ולמחלות הרקע. אם הטיפול נסבל אפשר לשקול יעד סיסטולי של 130–139 ולהיזהר אם הלחץ הדיאסטולי מתחת ל־60; מתחילים לרוב בתרופה אחת ומעלים מינון בהדרגה <span class="study-source-link">(עמ׳ 8)</span>.</p>
 

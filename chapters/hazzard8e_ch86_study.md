@@ -67,6 +67,8 @@ Routine Alcohol Use Disorders Identification Test (AUDIT and AUDIT-C) screening 
 
 In alcohol-associated hepatitis, calculate the Maddrey score from bilirubin (mg/dL) plus 4.6 times the prolongation of prothrombin time above control (seconds). If the Maddrey score is at least 32 or the MELD score exceeds 20, check for contraindications before giving steroids.
 
+Once infection is controlled, if steroids are indicated for severe alcohol-associated hepatitis, oral prednisolone, 40 mg/d for a total duration of 4 weeks, is preferred<span class="study-source-link"> (Harrison 22e, p. 2700, 2025)</span>.
+
 Once infection is controlled, if steroids are indicated for severe alcohol-associated hepatitis but oral treatment is unsafe, give intravenous methylprednisolone 32 mg daily.
 
 Check the Lille score on day 7 of steroid treatment for severe alcohol-associated hepatitis. Below 0.45, complete 28 days in total. At 0.45 or above, stop steroids.
@@ -106,6 +108,8 @@ Because vaccine seroconversion declines with age, older adults may require an **
 
 **Hepatitis C virus (HCV)** is a blood-borne RNA virus chronically infecting an estimated 71 million people globally. Among infected patients, 50% to 80% develop chronic infection. Screen older adults for HCV, especially those with past intravenous or intranasal drug use or blood products received before 1992.
 
+**Key Israeli screening risk groups relevant to older adults:** Immigrants from the **former Soviet Union** (a large geriatric cohort in Israel), recipients of **blood transfusions before 1992** (when routine Israeli blood-bank HCV screening began), persons who inject drugs, patients with HIV or HBV coinfection, and persons who underwent invasive procedures lacking universal bloodborne precautions ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+
 Older patients suffer faster fibrosis progression, higher viral loads, and substantially higher HCC risk than younger adults.
 
 Diagnosis uses anti-HCV antibody, with HCV RNA testing when suspicion stays high despite negative antibody; a positive antibody also needs RNA, because it stays after a cure (Harrison) (<a href="?chapter=86#book-table-86-4">Table 86-4</a>).
@@ -128,11 +132,11 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 
 | Drug | Injury pattern | Key clinical features |
 |---|---|---|
-| Acetaminophen | Zone 3 hepatocellular necrosis (Figure 86-1C) | Fatal at **15–25 g**; thiol therapy within **12 hours** often prevents major injury |
-| Isoniazid | Hepatocellular necrosis (Figure 86-1D) | Hepatitis occurs in 21 of 1000, and 5% to 10% of those cases are fatal.<br>ALT rises in 10% to 36% during the first 10 weeks.<br>It is second only to acetaminophen as a drug cause of liver transplantation (LT). |
-| Methotrexate | Macrovesicular steatosis, periportal fibrosis (Figure 86-1A) | Requires regular LFT monitoring and alcohol avoidance |
+| Acetaminophen | Zone 3 hepatocellular necrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1C</a>) | Fatal at **15–25 g**; thiol therapy (acetylcysteine) within **12 hours** often prevents major injury |
+| Isoniazid | Hepatocellular necrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1D</a>) | Hepatitis occurs in 21 of 1000, and 5% to 10% of those cases are fatal.<br>ALT rises in 10% to 36% during the first 10 weeks.<br>It is second only to acetaminophen as a drug cause of liver transplantation (LT). |
+| Methotrexate | Macrovesicular steatosis, periportal fibrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1A</a>) | Requires regular LFT monitoring and alcohol avoidance |
 | Amiodarone | Phospholipidosis | Abnormal LFTs in **15%–80%**; injury can progress even after stopping |
-| Valproate, tetracyclines | Microvesicular steatosis (Figure 86-1B); tetracyclines also necrosis | Reflects mitochondrial injury; tetracycline toxicity rare with newer oral forms |
+| Valproate, tetracyclines | Microvesicular steatosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1B</a>); tetracyclines also necrosis | Reflects mitochondrial injury; tetracycline toxicity rare with newer oral forms |
 | Tamoxifen | Mixed; cholestasis, peliosis hepatis, necrosis, steatosis | Steatosis develops in **30%** of women |
 | Amoxicillin–clavulanate | Cholestatic | Low per-user risk, yet frequent cause from heavy prescribing |
 | Trimethoprim–sulfamethoxazole (TMP-sulfa), antifungals | Cholestatic | Griseofulvin, terbinafine, ketoconazole toxicity worsened by alcohol |
@@ -183,9 +187,15 @@ Subsequent decompensating events include hepatic encephalopathy (HE), variceal h
 
 ### Managing ascites and hepatic encephalopathy
 
-Recurrent ascites or hepatic hydrothorax causes pain, dyspnea, immobility, and spontaneous bacterial peritonitis (SBP) risk. Dietary sodium restriction is difficult, and diuretics often fail due to urinary incontinence, rising creatinine, hyponatremia, or hyperkalemia. In refractory ascites, **transjugular intrahepatic portosystemic shunt (TIPS)** carries higher encephalopathy and procedural hazards after age 70.
+Recurrent ascites or hepatic hydrothorax causes pain, dyspnea, immobility, and spontaneous bacterial peritonitis (SBP) risk.
 
-Intermittent large-volume paracentesis adds travel burden, discomfort, and infection risk. Reserve indwelling intraperitoneal catheters strictly for comfort-directed care during the final few weeks of life.
+1. **Salt restriction:** Dietary sodium restriction is difficult.
+2. **Diuretics:** The standard next step is to increase free water clearance with diuretics, and diuretics often fail due to urinary incontinence, rising creatinine, hyponatremia, or hyperkalemia.
+3. When diuretics fail, the choices are limited:
+   - Intermittent large-volume paracentesis adds travel burden, discomfort, and infection risk.
+   - In refractory ascites, **transjugular intrahepatic portosystemic shunt (TIPS)** carries higher encephalopathy and procedural hazards after age 70.
+
+Reserve indwelling intraperitoneal catheters strictly for comfort-directed care during the final few weeks of life.
 
 Hepatic encephalopathy fluctuates unpredictably, complicating dementia evaluation and often requiring cessation of driving. **Every new HE episode demands an active search for triggers.** Check for hemorrhage, electrolyte imbalance, sedatives, occult intracranial bleeding, or infection such as SBP. Verify actual lactulose intake, since its taste, loose stools, flatulence, and fecal incontinence lead many patients to stop it.
 
@@ -337,7 +347,7 @@ Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Pr
 
 ```flow
 Confirm the diagnosis with amylase or lipase at 3 times the upper limit or more. Lipase is more sensitive and stays high longer -> Measure triglycerides on admission, before the fluids lower them
-Start bowel rest, pain relief and IV fluids within 72 hours. If alcohol is the cause, offer treatment for it. If there are no gallstones and no heavy drinking, look for a pancreatic tumor with imaging
+Start bowel rest (now, in mild acute pancreatitis: start oral feeding within 24 to 48 hours; in severe disease unable to eat, use enteral rather than parenteral nutrition), pain relief and IV fluids (when given within the first 72 hours of presentation, they can improve outcomes). If alcohol is the cause, offer treatment for it. If there are no gallstones and no heavy drinking, look for a pancreatic tumor with imaging
 Did gallstones cause it, and is there ascending cholangitis or a lasting blockage of the bile duct?
 yes: Do an urgent ERCP with sphincterotomy, and take the stones out
 no: Do not do an urgent ERCP routinely. Do not give preventive antibiotics in sterile necrosis. Keep imipenem and drainage for infected necrosis that CT has proven
@@ -383,15 +393,6 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 - **Cyst amylase:** Table 86-9 lists above 250 U/L for a pseudocyst (after pancreatitis, no malignant potential) and below 250 U/L for serous cystadenoma, MCN and IPMN; read these as the table's typical profiles, not a strict cut-off. (p. 1350)
 - **Carcinoembryonic antigen (CEA):** below 10 ng/mL with glycogen-containing cells means serous cystadenoma (extremely low risk); above 192 ng/mL with mucin-producing cells means a mucinous lesion, MCN or IPMN. (p. 1350)
 - **Then imaging and fitness:** MCN shows peripheral calcification without duct communication, IPMN communicates with the duct; resect MCN and main-duct IPMN in patients fit for surgery, while branch-duct IPMN often suits serial imaging. (p. 1350)
-
-```chart
-type: bar
-title: Malignancy risk of pancreatic cystic lesions (%)
-Main-duct IPMN (CEA > 192 ng/mL, resect if fit) | 50% | p. 1350
-Mucinous cystic neoplasm (up to, CEA > 192 ng/mL, resect if fit) | 20% | p. 1350
-Branch-duct IPMN (CEA > 192 ng/mL, resect or monitor) | 10% | p. 1350
-Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
-```
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1349">Hazzard p. 1349–1350</a></p>
 
@@ -464,17 +465,16 @@ Pseudocyst (amylase > 250 U/L, drain only if symptomatic) | 0% | p. 1350
 ## Israeli context
 
 **Israel's National Program for Hepatitis C Elimination (launched 2021).** Israel's Ministry of Health launched a nationwide HCV elimination program in **2021** in collaboration with all four health maintenance organizations (HMOs), combining targeted screening of defined high-risk cohorts, **reflex HCV RNA polymerase chain reaction (PCR)** testing on positive serology, simplified workup, a national registry, and **universal Healthcare Basket coverage for direct-acting antivirals (DAAs)** (with estimated general-population HCV seroprevalence ~**1.96%**) ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
-- **Key Israeli screening risk groups relevant to older adults:** Immigrants from the **former Soviet Union** (a large geriatric cohort in Israel), recipients of **blood transfusions before 1992** (when routine Israeli blood-bank HCV screening began), persons who inject drugs, patients with HIV or HBV coinfection, and persons who underwent invasive procedures lacking universal bloodborne precautions ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
-- **National cascade outcomes (through May 2023):** Of **865,382** at-risk Israelis identified, **555,083 (64.3%)** completed serology and **24,361 (4.4%)** tested anti-HCV positive.
-- Among 20,928 seropositives tested for RNA, **13,379 (63.9%)** were viremic; **10,711 (80%)** received DAA therapy, and **4,618 of 4,786 (96.5%)** with post-treatment RNA testing achieved sustained virologic response (SVR), at an estimated direct program cost of **₪14,426** per cured patient ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
 - **Historical linkage gap now addressed by reflex testing:** Prior to the national program, a Maccabi cohort (2009–2020; 2,809 newly anti-HCV-positive adults) showed **94.4%** eventually underwent PCR (**50.4%** viremic), but with a median **3.9-year** delay from positive antibody to PCR — illustrating why reflex PCR and Quality Indicators in Community Healthcare (QICH) tracking of antiviral treatment among HCV RNA–positive insureds (QICH 2025, slide 5) are clinically crucial ([Adv Ther, 2025](https://pubmed.ncbi.nlm.nih.gov/39912989/)).
+
+**Hepatitis C program in Israel: results through May 2023**
 
 | Israel HCV Elimination Program metric (through May 2023) | Value (Emerg Infect Dis 2024) |
 |---|---|
 | Identified at-risk population / serologically screened | **865,382** / **555,083 (64.3%)** |
 | Anti-HCV positivity among screened | **24,361 (4.4%)** |
-| Viremic among tested seropositives / treated with DAAs | **63.9%** / **80%** |
-| Sustained virologic response (SVR) among tested | **96.5%** (direct cost **₪14,426**/cured) |
+| Viremic among tested seropositives / treated with DAAs | **13,379** of 20,928 (**63.9%**) / **10,711** (**80%**) |
+| Sustained virologic response (SVR) among tested | **4,618 of 4,786 (96.5%)** (estimated direct program cost **₪14,426** per cured patient) |
 
 <p class="section-sources">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/39320161/">Emerg Infect Dis 2024 (PMID:39320161, PMC11431911)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39912989/">Adv Ther 2025 (PMID:39912989)</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH 2025 indicator framework (Nov 2026), slide 5</a></p>
 

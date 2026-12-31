@@ -8,11 +8,7 @@ Unhealthy substance use—spanning alcohol, tobacco, cannabis, illicit drugs, an
 
 Unhealthy substance use spans **hazardous (at-risk) use**, harmful use, and substance use disorders (SUDs). Hazardous use increases the risk of medical harm. Harmful use and SUDs already cause physical or social consequences.
 
-A standard drink holds 14 g (about 18 mL) of pure ethanol. This equals 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits. Cannabis potency is rising, and the at-risk amount for adults is unclear. Any cannabis use could therefore be considered at-risk in older adults.
-
-Older benchmarks for healthy adults aged 65 or older taking no medications advised no more than 3 drinks a day and 7 a week. The 2020–2025 Dietary Guidelines replaced this with 2 drinks or less a day for men and 1 or less for women, for all adults, on drinking days.
-
-> Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
+A standard drink holds 14 g (about 18 mL) of pure ethanol. Cannabis potency is rising, and the at-risk amount for adults is unclear. Any cannabis use could therefore be considered at-risk in older adults.
 
 Complete abstinence remains advised whenever alcohol poses heightened risk, as in these situations:
 - Driving
@@ -26,9 +22,11 @@ Complete abstinence remains advised whenever alcohol poses heightened risk, as i
 | Alcohol benchmark | Threshold |
 |---|---|
 | Standard drink (14 g ethanol) | 355 mL beer, 148 mL table wine, or 44 mL distilled spirits |
-| Earlier older-adult limit (healthy, no medications) | No more than 3 drinks a day and 7 a week. |
-| 2020–2025 Dietary Guidelines (all adults) | Up to 2 drinks a day for men, and up to 1 for women. |
+| Earlier older-adult limit (healthy, aged 65 or older, no medications) | No more than 3 drinks a day and 7 a week. |
+| 2020–2025 Dietary Guidelines (all adults) | Replaced this: Up to 2 drinks a day for men, and up to 1 for women, on drinking days. |
 | Binge drinking | At least 5 drinks for men, or 4 for women, on a single occasion. |
+
+> Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
 
 ### Epidemiology and prescription misuse
 Alcohol and tobacco (mainly cigarettes) are the two most common substances used in later life. **Alcohol use disorder (AUD)** is frequently underdiagnosed. Smoking rates have stayed stable in older adults while falling in the general adult population.
@@ -130,7 +128,8 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 
 | Screening tool | Older-adult threshold | Key performance and caveats |
 |---|---|---|
-| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking (≥8 adult AUD) | Past-year screen; 3-item AUDIT-Consumption (AUDIT-C, 0–12) uses ≥3 |
+| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking in older adults (≥8 in other adults, AUD) | Past-year screen |
+| AUDIT-Consumption (AUDIT-C, 3-item, 0–12) | ≥3 | The short form of the AUDIT |
 | Michigan Alcohol Screening Test–Geriatric Version (MAST-G; 24 yes/no items) | ≥5 (Short MAST-G [SMAST-G] ≥2) | Tailored to late-life stressors; 95% sensitivity, 78% specificity |
 | Comorbidity Alcohol Risk Evaluation Tool (CARET) | Algorithm-based risk | Integrates quantity, alcohol-worsened conditions, interacting drugs, and driving risk; 91% sensitivity, 68% specificity |
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD;<br>misses binge use and cannot distinguish current from past use;<br>CAGE-AID unvalidated in older adults |
@@ -148,14 +147,6 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 - **Lower geriatric cutoffs:** **AUDIT ≥5** (vs ≥8 general adult), **AUDIT-C ≥3**, **MAST-G ≥5** (SMAST-G ≥2), and **CAGE ≥1** flag risky drinking in older adults.
 - **Best sensitivity vs clinical context:** MAST-G (95% sens) targets late-life stressors, while CARET (91% sens) captures alcohol–drug and comorbidity interactions even at lower intake.
 - **Exam trap:** CAGE does poorly at identifying binge drinking, cannot separate past from current drinking, and CAGE-AID has not been studied in older adults.
-
-```chart
-type: bar
-title: Sensitivity of older-adult alcohol screening tools (%)
-MAST-G (cutoff ≥5 of 24 items) | 95% | p. 322
-CARET (comorbidity and medication algorithm) | 91% | p. 323
-CAGE (cutoff ≥1, lifetime AUD) | 86% | p. 323
-```
 
 ### Screening follow-up and assessment
 The National Institute on Drug Abuse (NIDA) Quick Screen V1.0 screens four past-year categories. These include alcohol, tobacco, nonmedical prescriptions, and illicit drugs.
@@ -201,7 +192,7 @@ Problem-solving therapy (PST) defines one problem, selects a feasible solution, 
 ```flow
 Screen in words that do not shame, with a tool adjusted for age such as AUDIT, AUDIT-C, MAST-G or CARET -> Then do a full assessment by the DSM-5. Go through the drugs and other diseases, and test cognition and the risk of falls
 Do you suspect a disorder, or a risk of acute withdrawal from alcohol or benzodiazepines?
-yes: Arrange inpatient or closely monitored care for the withdrawal, refer to specialist care for older adults, and offer drug treatment
+yes: Acute withdrawal, or severe withdrawal likely: Arrange inpatient or closely monitored care for the withdrawal. A suspected disorder, also without withdrawal: refer to specialist care for older adults, and offer drug treatment. Regular benzodiazepine use without a disorder: a slow taper agreed with the patient, usually as an outpatient
 no: Give brief advice without judging, or a brief intervention of 15 minutes to four 1-hour sessions, with MI, adapted CBT or PST
 Stay in touch over time. If the patient returns to use, adjust the care and bring the patient back in
 ```
@@ -209,10 +200,12 @@ Stay in touch over time. If the patient returns to use, adjust the care and brin
 ### Acute withdrawal care
 Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
-Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they may increase seizure risk.
+Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
 
 ### Medications for alcohol and opioid use disorders
 Evidence-based medications are severely underutilized in older adults. Approved drugs exist for AUD, opioid use disorder (OUD), and tobacco. However, none have long-term randomized controlled trials (RCTs) exclusively in older adults.
+
+**Medications for alcohol use disorder**
 
 | AUD medication | Dose | Key profile and contraindications |
 |---|---|---|
@@ -239,24 +232,28 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
-| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse.<br><br>The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>.<br>The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic.<br>The combination is not recommended in severe hepatic impairment. |
+| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse. |
 | Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
-### Opioid overdose reversal and smoking cessation
-Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
+> Current practice (not the book): Exam: the book lists buprenorphine–naloxone as FDA approved for pain. Now: the Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. <span class="study-source-link">— Hazzard Table 23-4, p. 325; Suboxone label</span>
 
 **Pain on a stable daily dose of buprenorphine:** divide the same dose over the day. It relieves pain for a shorter time than it prevents withdrawal<span class="study-source-link"> (CDC, 2022)</span>.
 
-Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
+### Opioid overdose: naloxone
+Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
 
 **How much naloxone:** only until he breathes well. More brings on sudden withdrawal in a dependent patient<span class="study-source-link"> (Harrison p. 3691)</span>.
+
+Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
 - Daily opioid doses ≥50 morphine milligram equivalents (MME)
 - Concurrent benzodiazepine use
 - Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)
 - Other substance use disorders
 - Co-occurring mental health disorders
+
+### Stopping smoking
 
 Offer all smokers without contraindications behavioral counseling plus at least one of **7 approved therapies**. E-cigarettes have not been proven effective for quitting at the population level. The approved pharmacotherapies include:
 - Five nicotine replacement therapies (NRTs): patch, gum, lozenge, nasal spray, and inhaler
@@ -289,7 +286,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
-| Alcohol withdrawal | Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a></span> |
+| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 3679–3680 (drugs)</span> |
 | Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
 | Substance use disorder: criteria | Two or more of the DSM-5 criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
 | Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |

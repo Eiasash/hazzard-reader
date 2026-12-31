@@ -21,13 +21,13 @@ Record the indication for every prior operation and whether pain, prolapse, or i
 - Urinary and bowel habits
 - Sexual health and family malignancies
 
-Diethylstilbestrol (DES) was synthesized in 1938. An estimated 5 to 10 million pregnant women worldwide took it, in some European countries until the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters. In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade.
-
 ### The gynecologic examination
 
 The examination clarifies anatomy, uncovers early or unspoken problems, and detects disease in cognitively or neurologically impaired women. Many gynecologic and urologic symptoms emerge only during examination despite a careful history. Routine pelvic exams have low yield (<a href="?chapter=36#book-table-36-1">Table 36-1</a>). Perform them when assuming care, for symptoms or vague concerns, or to ensure optimal referral.
 
-The **American College of Obstetricians and Gynecologists (ACOG)** uniquely advises continuing annual external genitalia inspection beyond age 65. This inspection is especially helpful in cognitive impairment. ACOG also advises indefinite annual internal pelvic exams for DES daughters, even after hysterectomy.
+The **American College of Obstetricians and Gynecologists (ACOG)** uniquely advises continuing annual external genitalia inspection beyond age 65. This inspection is especially helpful in cognitive impairment.
+
+Diethylstilbestrol (DES) was synthesized in 1938. An estimated 5 to 10 million pregnant women worldwide took it, in some European countries until the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters. In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade. ACOG also advises indefinite annual internal pelvic exams for DES daughters, even after hysterectomy.
 
 ### Examining women with cognitive impairment
 
@@ -71,7 +71,7 @@ Clarify whether nipple discharge is spontaneous or expressed, and unilateral or 
 
 Without other findings, pathologic discharge carries roughly a 2% malignancy risk in young women and 20% in older women. Benign intraductal papillomas cause most cases. Refer all bloody or recurrent spontaneous discharge.
 
-Bilateral, expressed, non-bloody multiduct discharge does not indicate cancer. Duct ectasia most commonly causes blood-stained multiduct discharge or thick gray-green secretions. Check serum prolactin if galactorrhea is suspected, and inspect the skin because eczema can imitate nipple discharge.
+Bilateral, expressed, non-bloody multiduct discharge does not indicate cancer. Duct ectasia is the most common cause of blood-stained discharge from multiple ducts; a thick gray or green discharge may also indicate it. Check serum prolactin if galactorrhea is suspected, and inspect the skin because eczema can imitate nipple discharge.
 
 Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usually from *Staphylococcus aureus*. Diabetes and long-term-care residence increase risk for methicillin-resistant *Staphylococcus aureus* (MRSA). Most abscesses resolve with drainage and antibiotics. Refer persistent inflammation to exclude these conditions:
 
@@ -94,11 +94,11 @@ Older women rarely have the chronic pelvic pain (**6 months or more**) typical o
 
 ### Abdominal wall and pelvic examination
 
-Evaluate the abdomen, low back, and hips alongside the pelvis. Pelvic organ prolapse (POP) or synthetic mesh repairs can also produce chronic pain.
+First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pelvic exam from external structures to the urethra, bladder, and pelvic floor muscles. With abdominal tenderness, assess cervical, uterine, and adnexal tenderness vaginally before adding abdominal palpation. Repeat the exam at follow-up if unclear, and consider bladder pain syndrome, also called interstitial cystitis (IC).
+
+Pelvic organ prolapse (POP) or synthetic mesh repairs can also produce chronic pain.
 
 Myofascial pain with lower abdominal trigger points occurs in **30%** of patients with chronic abdominal pain and often mimics visceral disease. A positive Carnett test shows increased point tenderness when tensing the abdominal wall during a partial sit-up. This finding supports an abdominal-wall source without fully excluding internal pathology. Treating trigger points first helps clarify the diagnosis.
-
-First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pelvic exam from external structures to the urethra, bladder, and pelvic floor muscles. With abdominal tenderness, assess cervical, uterine, and adnexal tenderness vaginally before adding abdominal palpation. Repeat the exam at follow-up if unclear, and consider bladder pain syndrome, also called interstitial cystitis (IC).
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527, 530–531, 541</a>.</p>
 
@@ -205,7 +205,7 @@ Symptoms of vaginitis, vaginosis, and vulvar disorders overlap, and findings oft
 
 Bacterial vaginosis (BV) rises with age, but treat it only for bothersome symptoms or before planned vaginal surgery. Rising postmenopausal vaginal pH discourages both lactobacilli and yeast, though antibiotics, diabetes, immunosuppression, and estrogen restore candidiasis risk. Desquamative inflammatory vaginitis is an uncommon cause of discharge and dyspareunia tied to erosive lichen planus.
 
-**Vaginal infections by discharge features, diagnosis, and treatment**
+**Vaginal infections: discharge, diagnosis, and whom to treat**
 
 | Condition | Discharge and clinical features | Diagnosis and key management |
 |---|---|---|
@@ -247,13 +247,11 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 ### After breast cancer, and alternatives to estrogen
 
-**Women with a history of breast cancer should try nonhormonal therapies first.** Oral estrogen is contraindicated during breast cancer treatment.
+**Women with a history of breast cancer should try nonhormonal therapies first.** Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms. Oral estrogen is contraindicated during breast cancer treatment.
 
-Women on aromatase inhibitors may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
+Women on aromatase inhibitors who are given estrogen may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
 
-Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
-
-Ospemifene is contraindicated in known, suspected, or past breast cancer. Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms.
+Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. Ospemifene is contraindicated in known, suspected, or past breast cancer. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
 
 > Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated. <span class="study-source-link">— NICE, 2024; Harrison 22e, p. 3145, 2025</span>
 
@@ -288,6 +286,8 @@ Radical hysterectomy is the primary treatment for early-stage disease; radiation
 
 ### When to stop screening
 
+Hazzard's screening schedule uses cytology plus HPV cotesting every 5 years after age 30.
+
 Screening older women reduces severe cervical intraepithelial neoplasia (CIN) similarly to younger cohorts. However, low incidence makes routine screening unnecessary after adequate prior testing. <a href="?chapter=36#book-table-36-4">Table 36-4</a> requires confirming risk factors and prior test results rather than stopping on age alone.
 
 Screening stops only when **all three criteria** are met. Confirm every item before discontinuing testing:
@@ -295,6 +295,8 @@ Screening stops only when **all three criteria** are met. Confirm every item bef
 - Age older than 65, or 25 years after hysterectomy for CIN 2 or worse
 - Low risk status
 - Adequate negative prior screening
+
+Key Clinical Point 2 and text use age 65 or older for stopping cervical screening, whereas Table 36-4 states older than 65 (<a href="?chapter=36#p527">pp. 527</a>, <a href="?chapter=36#p537">537</a>).
 
 Adequate negative screening means 3 consecutive negative cytologies or 2 negative HPV cotests within 10 years. The latest test must be within 5 years. Women lacking adequate prior screening continue until criteria are met; the Israeli health basket covers screening at ages 25 to 65, and one test from 65 on if none was done in the past 10 years<span class="study-source-link"> (National Health Insurance Law, 2026; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>.
 
@@ -310,7 +312,7 @@ Continue screening at least **25 years** after treating or documenting regressio
 
 Do not screen after a total hysterectomy for benign disease. Vaginal cuff cytology has virtually zero positive predictive value.
 
-Many women do not know whether their cervix remains, so inspect directly and obtain pathology records before stopping. Continue annual internal pelvic exams indefinitely for DES daughters. Biopsy any visually suspicious cervix regardless of age. Hazzard's screening schedule uses cytology plus HPV cotesting every 5 years after age 30.
+Many women do not know whether their cervix remains, so inspect directly and obtain pathology records before stopping. Continue annual internal pelvic exams indefinitely for DES daughters. Biopsy any visually suspicious cervix regardless of age.
 
 **Algorithm — discontinuing cervical cancer screening in older women (p. 537)**
 
@@ -439,15 +441,6 @@ Estrogen remains the most effective therapy for vasomotor symptoms. Use of syste
 
 **In the WHI, systemic estrogen alone raised stroke risk with a relative risk of 1.39.** Estrogen plus progestin raised coronary events (1.28), breast cancer (1.26), and pulmonary embolism (2.13). Absolute risks were much lower in younger, recently menopausal women.
 
-```chart
-type: bar
-title: WHI relative risk of adverse events with systemic hormone therapy (RR, baseline 1.0)
-Estrogen alone, stroke | 1.39 | p. 540
-Estrogen plus progestin, coronary events | 1.28 | p. 540
-Estrogen plus progestin, breast cancer | 1.26 | p. 540
-Estrogen plus progestin, pulmonary embolism | 2.13 | p. 540
-```
-
 Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
 
 > Current practice (not the book): Exam: starting systemic hormone therapy after 65 is contraindicated. Now: from 60, or over 10 years after menopause, decide individually and with caution; avoid it when breast cancer or cardiovascular risk is moderate or high. <span class="study-source-link">— Harrison 22e, p. 3148, 2025; NAMS, 2022</span>
@@ -468,7 +461,7 @@ Nonhormonal options in Hazzard include **paroxetine**, clonidine, and gabapentin
 
 New vasomotor symptoms years after menopause warrant a detailed history of timing, flushing, sweating, medications, and supplements. Exclude systemic causes like thyroid dysfunction. Hormonal hot flushes do not abruptly begin years after estrogen loss.
 
-When a hormonal cause remains uncertain, try **transdermal** estrogen for 1 to 3 months. Bypassing hepatic first-pass metabolism minimizes vascular risk.
+When a hormonal cause remains uncertain, a trial of **transdermal** estrogen for 1 to 3 months can be informative. Bypassing hepatic first-pass metabolism minimizes vascular risk.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a></p>
 
@@ -525,18 +518,19 @@ When hydronephrosis is suspected in complete prolapse, check blood urea nitrogen
 
 Have the woman cough, perform a Valsalva maneuver, and stand if possible. Record the leading edge relative to the hymen and check for mucosal ulcers. Also obtain postvoid residual volume and urinalysis.
 
-The Baden-Walker system grades prolapse relative to the vaginal midpoint and introitus. The Pelvic Organ Prolapse Quantification (POP-Q) system measures nine landmarks against the hymenal ring (<a href="?chapter=36#book-figure-36-7">Figure 36-7</a>). Documenting each compartment helps surgical planning and following progress over time:
+The Baden-Walker system grades prolapse relative to the vaginal midpoint and introitus. Documenting each compartment helps surgical planning and following progress over time. The Pelvic Organ Prolapse Quantification (POP-Q) system measures nine landmarks against the hymenal ring (<a href="?chapter=36#book-figure-36-7">Figure 36-7</a>):
 
 - Anterior wall (Aa, Ba) and posterior wall (Ap, Bp)
 - Cervix or cuff (C) and posterior fornix (D)
 - Genital hiatus (gh), perineal body (pb), and total vaginal length (tvl)
+
+**POP-Q stages, by the leading edge on straining:** stage 0, no prolapse; stage I, more than 1 cm above the hymen; stage II, within 1 cm above or below the hymen; stage III, more than 1 cm beyond the hymen but not complete; stage IV, complete eversion (within 2 cm of the total vaginal length).
 
 **How to read prolapse grading**
 
 - **Reference line:** the hymenal ring marks the introitus; record the leading edge at rest and with cough, Valsalva, or standing.
 - **Baden-Walker:** asks whether the prolapse passes the vaginal midpoint, then the introitus; beyond the introitus it is more likely to cause symptoms and responds less to pelvic floor exercises.
 - **POP-Q grid:** a three-by-three record of the anterior wall (Aa, Ba) and cervix or cuff (C); genital hiatus, perineal body, and total vaginal length; posterior wall (Ap, Bp) and posterior fornix (D). A wide hiatus and a short vagina predict pessary failure.
-- **POP-Q stages, by the leading edge on straining:** stage 0, no prolapse; stage I, more than 1 cm above the hymen; stage II, within 1 cm above or below the hymen; stage III, more than 1 cm beyond the hymen but not complete; stage IV, complete eversion (within 2 cm of the total vaginal length).
 - **Use the stage:** a ring pessary usually fits stage II or III; stage IV usually needs a Gellhorn.
 
 ### Observation, referral, and local care
@@ -604,6 +598,7 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 <div lang="he" dir="rtl">
 <p><strong>מה כולל דף משרד הבריאות על סרטן בגיל המבוגר?</strong> בין הבדיקות התקופתיות המומלצות באוכלוסייה הכללית מונה הדף ממוגרפיה אחת לשנתיים מגיל 50 עד 75, בדיקת דם סמוי בצואה אחת לשנה מגיל 50, ו״בדיקה שגרתית אצל רופא נשים, כולל אולטרסאונד רחם ושחלות, לאיתור גידולים״.<br><br>הדף אינו מזכיר משטח מצוואר הרחם או בדיקת HPV לנשים מבוגרות. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/">משרד הבריאות, הגיל השלישי: ״סרטן בגיל המבוגר״, 9 באוקטובר 2024, בפסקת הבדיקות התקופתיות</a>.</p>
+<p dir="ltr" lang="en">The Israeli health basket covers cervical screening at ages 25 to 65, and one test from 65 on if none was done in the past 10 years<span class="study-source-link"> (National Health Insurance Law, 2026; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>.</p>
 <p><strong>דימום נרתיקי ונפיחות חדשה של הבטן.</strong> לפי אותו דף, ״בכל מקרה של הופעת דימום נרתיקי אצל אישה בגיל המעבר, או במקרה של נפיחות חדשה של הבטן, יש לפנות לבדיקה רפואית באופן מיידי״.</p>
 <p><strong>סיפור משפחתי של סרטן.</strong> הדף ממליץ שאנשים עם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה יקבלו ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב.</p>
 <p><strong>אולטרסאונד שחלות כבדיקת שגרה.</strong> הדף אינו מביא נימוק לאולטרסאונד שגרתי; על סקר לסרטן שחלה בנשים ללא תסמינים ראו בעמוד זה את הסעיף Ovarian cancer.</p>

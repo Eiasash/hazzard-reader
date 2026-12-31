@@ -10,7 +10,7 @@ Older adults hold diverse views on illness, independence, and end-of-life care. 
 
 Teams can analyze conflicts with the **Jonsen four-box method** or the CASES framework. The four boxes cover medical indications, patient preferences, quality of life, and contextual features. CASES stands for Clarify, Assemble, Synthesize, Explain, and Support. Ethics consultants advise on justifiable options rather than issuing binding orders.
 
-**Comparison of CASES step, Bedside or ethics consultation action**
+**CASES: what to do at each step**
 
 | CASES step | Bedside or ethics consultation action |
 | --- | --- |
@@ -48,7 +48,9 @@ no: Turn to the legal surrogate. First ask what the patient would have wanted, a
 
 Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
 
-A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year. For urgent hospital care, clinicians may temporarily rely on the document and proxy commitment. Confirmation usually arrives within 3 business days; after 5 days, attach it or document the delay.
+A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year.
+
+For urgent hospital care, when the patient cannot consent and the power of attorney has not yet come into force, clinicians may temporarily rely on the document (the power of attorney that is shown) and proxy commitment (to act to bring it into force). Confirmation that it is in force usually arrives within 3 business days; after 5 days, attach it or document the delay.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a>; Legal Capacity and Guardianship Law 1962, ss. 2–3, 32יז(ב); MoH / Administrator General letter, 7.8.2023</p>
 
@@ -88,13 +90,6 @@ Clinicians and organizations can respond to moral distress with practical steps.
 ## Truthful disclosure and breaking bad news
 
 Modern care replaces paternalistic nondisclosure by offering patients their diagnosis. Clinicians still respect a patient's right to decline details or delegate disclosure to family. A systematic review of 23 articles included more than 9,000 participants. **91% of cognitively intact and 85% of cognitively impaired people** wanted to know a dementia diagnosis.
-
-```chart
-type: bar
-title: Share of adults wanting to know a dementia diagnosis in systematic review (%)
-Cognitively intact adults (n > 9,000 review) | 91% | p. 1101
-Cognitively impaired adults (n > 9,000 review) | 85% | p. 1101
-```
 
 A second study showed no increase in depression or anxiety after dementia disclosure. Still, group preferences never dictate an individual patient's wishes. Some cultural traditions (such as *familismo*) favor informing family first. Giving unwanted diagnostic information without permission is not ethically justifiable.
 
@@ -160,7 +155,7 @@ Under section 21, clinicians cannot stop **continuous** life-sustaining treatmen
 
 Per the Israel Medical Association (2020), they may also disable future implantable cardioverter-defibrillator (ICD) shocks per the patient's wishes while pacing continues.
 
-Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
+Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable dying patient with significant suffering who is not yet in the final stage, and for whom it was determined under section 5 that he does not want his life prolonged, treatment of the incurable problem is withheld, but “accompanying treatment” is not: routine treatments for background diseases, palliative treatment, and food and fluids, even artificially<span class="study-source-link"> (Dying Patient Act, 2005, section 16)</span>. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
 <div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
 
@@ -176,8 +171,8 @@ Severe, intolerable symptoms sometimes persist near the end of life despite skil
 | --- | --- |
 | **Palliative sedation** | Last-resort intentional lowering of consciousness to relieve intractable symptoms (agitated delirium, dyspnea, pain, nausea, vomiting, urinary retention from clots, gastrointestinal pain, uncontrolled bleeding, or myoclonus) in comfort-focused terminal patients |
 | **Voluntary stopping of eating and drinking (VSED)** | Voluntarily initiated by a capacitated person near the end of life; stopping eating and drinking by advance directive (SED by AD) in advanced dementia is contested |
-| **Physician aid in dying (PAD)** | Clinician supplies means or information and a capacitated patient self-administers lethal medication (also termed physician-assisted suicide [PAS]) |
-| **Euthanasia** | Another person, such as a clinician, intentionally administers a lethal agent to end life |
+| **Physician aid in dying (PAD)** | Clinician supplies means or information and a capacitated patient self-administers lethal medication (also termed physician-assisted suicide [PAS]).<br>In Israel the law forbids it, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span> |
+| **Euthanasia** | Another person, such as a clinician, intentionally administers a lethal agent to end life.<br>In Israel the law forbids it, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span> |
 
 ### Proportional palliative sedation
 
@@ -209,7 +204,7 @@ The ethical line between palliative sedation and euthanasia rests on **intention
 
 In nursing homes and inpatient hospices, some of the more detailed SED by AD directives are difficult to implement. The Society for Post-Acute and Long-Term Care Medicine favors **comfort feeding** instead. Clinicians offer assisted oral food and fluids as tolerated, stopping upon refusal or distress. This approach rests on justice, beneficence, and nonmaleficence.
 
-A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases. In Israel the law forbids both, even at the patient's request<span class="study-source-link"> (Dying Patient Act, 2005, sections 19–20)</span>.
+A patient asking about PAD invites exploring unbearable suffering and fears of dying. This holds true even where PAD is illegal or a clinician declines participation. In the Netherlands (2013–2019), nonterminal multiple geriatric conditions accounted for 4% of euthanasia and PAS cases.
 
 <div hidden data-study-aid="Palliative sedation and VSED" data-reader-metadata="study-aid"></div>
 
@@ -267,16 +262,7 @@ Crisis scores also differ in how they weight age. The Modified Sequential Organ 
 
 ### Israeli crisis triage guidelines
 
-During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. An arm's-length triage team uses a "soft utilitarian" framework. Ideally, this team includes an intensivist, geriatrician, palliative care physician, and senior nurse.
-
-**Israeli crisis triage criteria and priority allocation rules**
-
-| Israeli crisis triage element | Guideline rule |
-| --- | --- |
-| **Primary criteria** | Premorbid basic activities of daily living (ADLs) (flagging chair-bound, bedridden, or long-term nursing care) and severe comorbidities (heart failure, chronic renal or lung failure, diabetes, advanced cancer, or advanced dementia) |
-| **Role of age** | Chronological age alone is rejected; "biological age" serves only as an advisory tie-breaker when function and comorbidity are equal (noting borderline cases and age 85 years or older) |
-| **Priority order** | Prioritize severely ill patients likely to survive only if ventilated, followed by those whose survival rises substantially with treatment; withhold ICU/ventilation when prognosis is poor even if treated (providing active palliative care) |
-| **Upstream preparation** | Encourage advance directives or enduring power of attorney in advance; if home pulse oximetry is unavailable for dyspnea, a respiratory rate over 20 breaths/min suggests worsening |
+During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage guidelines. They apply only when ICU and ventilator demand overwhelms supply. The rules stand in Hebrew at the <a href="?chapter=72#ch72-covid-committee">end of “Israeli context”</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1109–1110</a>; Clarfield et al., JAGS 2020, pp. 1371–1374</p>
 
@@ -390,29 +376,13 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ## Israeli context
 
-### הנחיות הוועדה הישראלית אד־הוק לטיפול בזקנים במשבר COVID-19 (2020) — מחוץ להזארד
-
-יש להפעיל פרוטוקולי טריאז׳ **רק** במשבר קיצוני שבו הביקוש למיטות ICU ולמכונות הנשמה עולה בהרבה על ההיצע, ואילו בכל מצב אחר חל הטיפול הרגיל <span class="study-source-link">(Clarfield et al. 2020, pp. 1371–1372)</span>; בשלב המוקדם יש לספק מענה לצרכים הבסיסיים של מבוגרים בבידוד, לעודד פנייה לאמבולנס במצבי חירום שאינם COVID (כאב חזה, שבץ), לנטר קוצר נשימה בבית (בהיעדר מד סטורציה, **קצב נשימות מעל 20 לדקה** מרמז על החמרה) ולעודד עריכת הנחיות מקדימות או ייפוי כוח מתמשך לפי החוק הישראלי שילוו כל העברה לאשפוז <span class="study-source-link">(pp. 1371–1373)</span>.
-
-במצב של מחסור חמור הציעה הוועדה מדרג עדיפויות **״תועלתני רך״** <span class="study-source-link">(p. 1372)</span>: (**1**) עדיפות לחולים קשים שצפויים למות ללא הנשמה אך בעלי פרוגנוזה טובה אם יונשמו. (**2**) אחריהם חולים שסיכויי הישרדותם משמעותיים גם ללא טיפול אך עולים במידה ניכרת עם טיפול.
-
-(**3**) **לא** יוצעו ICU או הנשמה לחולים קלים יותר שפרוגנוזתם טובה גם ללא טיפול נמרץ. (**4**) **לא** יוצעו ICU או הנשמה לחולים קשים שפרוגנוזתם גרועה גם עם טיפול, והם יקבלו טיפול פליאטיבי פעיל.
-
-**שלושה קריטריוני טריאז׳** מנחים את ההקצאה <span class="study-source-link">(pp. 1372–1374)</span>:
-
-- **יכולת תפקודית טרום־תחלואה:** תפקודי ADL בסיסיים (אכילה, לבוש, רחצה, מעברים, שליטה ושירותים, ניידות); מצב של **ריתוק לכיסא או למיטה**, **פגיעה ניכרת ב־ADL בסיסי** או שהייה ב**מוסד סיעודי או סיעודי מורכב**.
-- **תחלואה נלווית:** **תחלואה נלווית קשה** (אי־ספיקת לב, אי־ספיקת כליות כרונית, מחלת ריאות כרונית, סוכרת), **ממאירות מתקדמת**, או **דמנציה מתקדמת / אשפוז במחלקה לתשושי נפש**. קריטריון אחד לפחות מאחת משתי הרשימות מחייב דיון בוועדת אד־הוק.
-- **״גיל ביולוגי״ כשובר שוויון מייעץ בלבד:** **גיל כרונולוגי לבדו** נדחה במפורש כקריטריון יחיד, ו״גיל ביולוגי״ נלקח בחשבון אך ורק להבחנה בין מועמדים שווים בתפקוד ובתחלואה נלווית (תוך ציון מקרים גבוליים וזקנים מופלגים בני **85 שנים ומעלה**); יש להבחין בין הצעה היסטורית זו של הוועדה <span class="study-source-link">(2020)</span> לבין עמדת Hazzard השוללת גיל אף כשובר שוויון.
-
-**צוות טריאז׳ בית־חולימי בלתי־תלוי** — רצוי רופא טיפול נמרץ, גריאטר, רופא פליאטיבי ואחות בכירה — מפקח על הטריאז׳ <span class="study-source-link">(p. 1373)</span>; לאחר הטריאז׳ מחייב עקרון **עשיית הטוב** טיפול פליאטיבי פעיל ואנושי (הקלת קוצר נשימה, עירוי תת־עורי, סדציה פליאטיבית בעת הצורך) כדי שדיירי בתי אבות לא ייוותרו ללא מענה, בעוד עקרון **אי־גרימת נזק** (*Primum Non Nocere*) מגן על מטופלים שבריריים מאוד או עם דמנציה סופנית ממוות עקר על מכונת הנשמה <span class="study-source-link">(pp. 1373–1375)</span>.
-
-<div hidden data-study-aid="Israeli COVID triage guidelines" data-reader-metadata="study-aid"></div>
-
 ### ספי חקיקה וטריאז׳ מרכזיים בישראל
 
-- קריטריוני הוועדה הישראלית ל־COVID-19 <span class="study-source-link">(Clarfield 2020)</span>: **תפקוד טרום־תחלואה** ו**תחלואה נלווית** תחילה, **גיל ביולוגי** רק כשובר שוויון מייעץ (מקרים גבוליים ובני **85 שנים ומעלה**); גיל כרונולוגי לבדו נדחה <span class="study-source-link">(Clarfield et al. JAGS 2020, pp. 1372–1374; נשאל 2020)</span>.
 - חוק החולה הנוטה למות <span class="study-source-link">(2005)</span>: חולה הנוטה למות — תוחלת חיים של **6 חודשים או פחות** <span class="study-source-link">(סעיף 8(א))</span>; חולה בשלב סופי — כשל של כמה מערכות חיוניות ותוחלת חיים של **שבועיים או פחות** <span class="study-source-link">(סעיף 8(ב))</span>. גיל הכשרות הוא **17 שנים ומעלה** <span class="study-source-link">(סעיף 3)</span>. הנחיות רפואיות מקדימות וייפוי כוח תקפים **5 שנים** <span class="study-source-link">(סעיפים 34, 39)</span>.<br><br>הפסקת טיפול רציף אסורה, ואילו אי־חידוש טיפול מחזורי וניטרול שוקים ב־ICD מותרים כשהחולה אינו רוצה בהארכת חייו <span class="study-source-link">(סעיף 21; הר״י 2020; נשאל יוני 2022, יוני 2023, יוני 2025)</span>.
 - מקבל החלטות זמני <span class="study-source-link">(תיקון 16, 2024)</span>: תקף ל־**6 חודשים** לטיפול דחוף שאינו חירום תוך בדיקה מחדש של הכשירות לפני כל טיפול; **מוחרג** מענייני חוק החולה הנוטה למות <span class="study-source-link">(סעיף 57)</span>.
+- קריטריוני הוועדה הישראלית ל־COVID-19 <span class="study-source-link">(Clarfield 2020)</span>: **תפקוד טרום־תחלואה** ו**תחלואה נלווית** תחילה, **גיל ביולוגי** רק כשובר שוויון מייעץ (מקרים גבוליים ובני **85 שנים ומעלה**); גיל כרונולוגי לבדו נדחה <span class="study-source-link">(Clarfield et al. JAGS 2020, pp. 1372–1374; נשאל 2020)</span>.
+
+### חוק החולה הנוטה למות
 
 <p dir="rtl"><strong>חוק החולה הנוטה למות, התשס״ו–2005 — הגדרות וסמכות הרופא האחראי (סעיפים 2–3, 6–8).</strong> בקביעת הטיפול הרפואי בחולה הנוטה למות, מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים (סעיף 2). <strong>חולה הנוטה למות</strong> (סעיף 8(א)) הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על <strong>שישה חודשים</strong>. <strong>חולה בשלב סופי</strong> (סעיף 8(ב)) הוא חולה הנוטה למות שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף עם טיפול, אינה עולה על <strong>שבועיים</strong>.</p>
 
@@ -440,13 +410,17 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <div hidden data-study-aid="Israeli Dying Patient Act" data-reader-metadata="study-aid"></div>
 
-<p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות.<br><br>חריג: בסכנה חמורה רשאי מטפל לטפל בניגוד לרצון המטופל אם ועדת האתיקה, לאחר ששמעה אותו, אישרה זאת בתנאי החוק (סעיף 15(2)). לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
+### הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך
+
+<p dir="rtl">סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות.<br><br>חריג: בסכנה חמורה רשאי מטפל לטפל בניגוד לרצון המטופל אם ועדת האתיקה, לאחר ששמעה אותו, אישרה זאת בתנאי החוק (סעיף 15(2)). לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
 
 <p dir="rtl">תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות.</p>
 
 <p dir="rtl"><strong>ייפוי כוח מתמשך (סעיפים 32א–32כא)</strong> נחתם בפני עורך דין שעבר הכשרה ומופקד אצל האפוטרופוס הכללי כתנאי לכניסתו לתוקף (שאינה שוללת כשלעצמה כשרות משפטית, סעיף 32כ). <strong>ייפוי כוח רפואי בלבד</strong> (טופס ד׳; סעיפים 32טו, 32יז(ב)) נחתם בפני עורך דין, רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; ללא הפקדה תוקפו <strong>שנה אחת</strong> (ונמשך אם נכנס לתוקף במהלכה).</p>
 
 <p dir="rtl">לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
+
+### מקבל החלטות זמני
 
 <p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד:<br><br>(1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר);<br><br>(2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳);<br><br>(3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).<br><br>התנאי: המטופל לא הביע התנגדות לאותו אדם.</p>
 
@@ -456,9 +430,31 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <div hidden data-study-aid="Legal capacity and guardianship" data-reader-metadata="study-aid"></div>
 
-<p dir="rtl"><strong>בטיחות בנהיגה וחובת הדיווח למרב״ד בישראל.</strong> לפי סעיף <strong>12ב</strong> לפקודת התעבורה וחוזר מנכ״ל משרד הבריאות <strong>6/2023</strong> (הגוברים על סודיות רפואית לפי סעיף 20(א)(2) לחוק זכויות החולה; חוזר 6/2023 מציין בטעות סעיף 20(6)), רופא המאבחן באדם שמלאו לו <strong>16 שנים</strong> מחלה העלולה לסכן בנהיגה (פגיעה מתמשכת בתפקוד הנדרש לנהיגה או סיכון ממשי לאירוע פתאומי של אובדן שליטה) חייב לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד).</p>
+### בטיחות בנהיגה וחובת הדיווח למרב״ד בישראל
+
+<p dir="rtl">לפי סעיף <strong>12ב</strong> לפקודת התעבורה וחוזר מנכ״ל משרד הבריאות <strong>6/2023</strong>, רופא המאבחן באדם שמלאו לו <strong>16 שנים</strong> מחלה העלולה לסכן בנהיגה (פגיעה מתמשכת בתפקוד הנדרש לנהיגה או סיכון ממשי לאירוע פתאומי של אובדן שליטה) חייב לדווח למכון הרפואי לבטיחות בדרכים (מרב״ד).<br><br>סעיף 12ב וחוזר 6/2023 גוברים על סודיות רפואית לפי סעיף 20(א)(2) לחוק זכויות החולה; חוזר 6/2023 מציין בטעות סעיף 20(6).</p>
 
 <p dir="rtl">מזהירים את הנהג, ממליצים להפסיק לנהוג עד הבדיקה ומתעדים ברשומה; הדיווח עצמו אינו פוסל מיד את הרישיון, ובמגבלה זמנית מספיקה לרוב הנחיה מתועדת להימנע מנהיגה עד התייצבות. טופס הדיווח עודכן באוגוסט 2023. <a href="?chapter=laws&amp;lawCard=ima-2026-13#law-card-ima-2026-13">חוזר מנכ״ל 6/2023 ודיווח למרב״ד</a>.</p>
+
+<span id="ch72-covid-committee"></span>
+
+### הנחיות הוועדה הישראלית אד־הוק לטיפול בזקנים במשבר COVID-19 (2020) — מחוץ להזארד
+
+יש להפעיל פרוטוקולי טריאז׳ **רק** במשבר קיצוני שבו הביקוש למיטות ICU ולמכונות הנשמה עולה בהרבה על ההיצע, ואילו בכל מצב אחר חל הטיפול הרגיל <span class="study-source-link">(Clarfield et al. 2020, pp. 1371–1372)</span>; בשלב המוקדם יש לספק מענה לצרכים הבסיסיים של מבוגרים בבידוד, לעודד פנייה לאמבולנס במצבי חירום שאינם COVID (כאב חזה, שבץ), לנטר קוצר נשימה בבית (בהיעדר מד סטורציה, **קצב נשימות מעל 20 לדקה** מרמז על החמרה) ולעודד עריכת הנחיות מקדימות או ייפוי כוח מתמשך לפי החוק הישראלי שילוו כל העברה לאשפוז <span class="study-source-link">(pp. 1371–1373)</span>.
+
+במצב של מחסור חמור הציעה הוועדה מדרג עדיפויות **״תועלתני רך״** <span class="study-source-link">(p. 1372)</span>: (**1**) עדיפות לחולים קשים שצפויים למות ללא הנשמה אך בעלי פרוגנוזה טובה אם יונשמו. (**2**) אחריהם חולים שסיכויי הישרדותם משמעותיים גם ללא טיפול אך עולים במידה ניכרת עם טיפול.
+
+(**3**) **לא** יוצעו ICU או הנשמה לחולים קלים יותר שפרוגנוזתם טובה גם ללא טיפול נמרץ. (**4**) **לא** יוצעו ICU או הנשמה לחולים קשים שפרוגנוזתם גרועה גם עם טיפול, והם יקבלו טיפול פליאטיבי פעיל.
+
+**שלושה קריטריוני טריאז׳** מנחים את ההקצאה <span class="study-source-link">(pp. 1372–1374)</span>:
+
+- **יכולת תפקודית טרום־תחלואה:** תפקודי ADL בסיסיים (אכילה, לבוש, רחצה, מעברים, שליטה ושירותים, ניידות); מצב של **ריתוק לכיסא או למיטה**, **פגיעה ניכרת ב־ADL בסיסי** או שהייה ב**מוסד סיעודי או סיעודי מורכב**.
+- **תחלואה נלווית:** **תחלואה נלווית קשה** (אי־ספיקת לב, אי־ספיקת כליות כרונית, מחלת ריאות כרונית, סוכרת), **ממאירות מתקדמת**, או **דמנציה מתקדמת / אשפוז במחלקה לתשושי נפש**. קריטריון אחד לפחות מאחת משתי הרשימות מחייב דיון בוועדת אד־הוק.
+- **״גיל ביולוגי״ כשובר שוויון מייעץ בלבד:** **גיל כרונולוגי לבדו** נדחה במפורש כקריטריון יחיד, ו״גיל ביולוגי״ נלקח בחשבון אך ורק להבחנה בין מועמדים שווים בתפקוד ובתחלואה נלווית (תוך ציון מקרים גבוליים וזקנים מופלגים בני **85 שנים ומעלה**); יש להבחין בין הצעה היסטורית זו של הוועדה <span class="study-source-link">(2020)</span> לבין עמדת Hazzard השוללת גיל אף כשובר שוויון.
+
+**צוות טריאז׳ בית־חולימי בלתי־תלוי** — רצוי רופא טיפול נמרץ, גריאטר, רופא פליאטיבי ואחות בכירה — מפקח על הטריאז׳ <span class="study-source-link">(p. 1373)</span>; לאחר הטריאז׳ מחייב עקרון **עשיית הטוב** טיפול פליאטיבי פעיל ואנושי (הקלת קוצר נשימה, עירוי תת־עורי, סדציה פליאטיבית בעת הצורך) כדי שדיירי בתי אבות לא ייוותרו ללא מענה, בעוד עקרון **אי־גרימת נזק** (*Primum Non Nocere*) מגן על מטופלים שבריריים מאוד או עם דמנציה סופנית ממוות עקר על מכונת הנשמה <span class="study-source-link">(pp. 1373–1375)</span>.
+
+<div hidden data-study-aid="Israeli COVID triage guidelines" data-reader-metadata="study-aid"></div>
 
 ## Test yourself
 

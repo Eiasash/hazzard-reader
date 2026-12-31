@@ -16,12 +16,12 @@ Because women outlive men, older women more often face illness and aging without
 
 **Israeli older adult demographics comparing women and men**
 
-| Israeli demographic indicator | Women aged ≥65 | Men aged ≥65 |
+| Israeli demographic indicator | Women | Men |
 |---|---|---|
 | Life expectancy at birth (2025) | 85.9 years | 81.4 years |
-| Married (end-2024) | 48% | 76% |
-| Widowed (end-2024) | 31% (~70% at ≥85 years) | 9% |
-| Living alone (2025) | 32% | 14% |
+| Married, aged ≥65 (end-2024) | 48% | 76% |
+| Widowed, aged ≥65 (end-2024) | 31% (~70% at ≥85 years) | 9% |
+| Living alone, aged ≥65 (2025) | 32% | 14% |
 
 ### Perceived effects and communication barriers
 
@@ -35,9 +35,9 @@ Older women, including unpartnered women, value sexual function and **expect phy
 
 ### Special care settings
 
-Men with cognitive impairment are more often partnered than women. Many partnered adults remain sexually active into their 80s.
+Men with **cognitive impairment** are more often partnered than women. Many partnered adults with cognitive impairment remain sexually active into their 80s.
 
-Some report sexual problems, yet few discuss them with a partner or physician. Some engage in obligatory sex or sex without arousal. Because **consent capacity fluctuates**, address sexual effects early and include sexual wishes in advance directives.
+Some of them report sexual problems, yet few discuss them with a partner or physician. Some engage in obligatory sex or sex without arousal. Because **consent capacity fluctuates**, address sexual effects early and include sexual wishes in advance directives.
 
 **Long-term care** residents are less active due to partner scarcity, lack of privacy, dysfunction, and negative staff attitudes. Older lesbian, gay, bisexual, and transgender (LGBT) residents face heightened stigma where privacy is limited. Cognitive impairment also raises exploitation risk. Rights-oriented facilities offer private rooms, train staff for consensual intimacy, and navigate relationships involving dementia or community spouses.
 
@@ -103,7 +103,7 @@ Centrally, dopamine, norepinephrine, melanocortins, oxytocin, estrogen, and test
 
 The hypothalamic-pituitary-ovarian (HPO) axis governs cyclic gonadotropin-releasing hormone (GnRH) pulsatility, ovulation, and menopause. Meanwhile, the hypothalamic-pituitary-adrenal (HPA) axis mediates stress and adrenal androgen output.
 
-### Genitourinary syndrome of menopause and systemic illness
+### Genitourinary syndrome of menopause
 
 Adopted in 2014, **genitourinary syndrome of menopause (GSM)** groups estrogen-deficiency anatomic, physiologic, and symptomatic changes. Ongoing sexual activity appears to help preserve vulvovaginal elasticity and pelvic floor tone. Always examine persistent symptoms or postcoital bleeding. Rule out contact irritant dermatitis, vulvar dermatoses such as lichen sclerosus, infections, and urogenital dysplasia or cancer.
 
@@ -115,15 +115,21 @@ Adopted in 2014, **genitourinary syndrome of menopause (GSM)** groups estrogen-d
 | Physiologic changes | Reduced lubrication and vaginal blood flow, lower epithelial glycogen and lactobacilli, higher vaginal pH predisposing to bacterial vaginitis |
 | Symptoms | Dryness, burning, itching, dyspareunia, postcoital bleeding, reduced arousal or orgasm, dysuria, urgency or frequency, recurrent UTIs, worsened urinary or fecal incontinence |
 
+### Heart disease, diabetes, arthritis and other systemic illness
+
 Microvascular disease from smoking, hypercholesterolemia, or diabetes impairs clitoral sensation and orgasm. Women with diabetes discuss sex with physicians less often than men and stop sexual activity more often. Both treated and untreated hypertension are associated with lower sexual activity rates. Yet active older women show similar problem rates across treated, untreated, and normotensive groups.
 
-No antihypertensive class is consistently associated with female sexual dysfunction, and, on expert opinion, treating hypertension likely improves sexual function and longevity. After an uncomplicated **acute myocardial infarction (AMI)**, Hazzard says sexual activity can resume within a week. The American Heart Association advises waiting at least one week and checking that mild to moderate exertion causes no cardiac symptoms. Most previously active women resume within 1 year, and physician counseling is the single strongest predictor of resumption.
+No antihypertensive class is consistently associated with female sexual dysfunction, and, on expert opinion, treating hypertension likely improves sexual function and longevity.
+
+After an uncomplicated **acute myocardial infarction (AMI)**, Hazzard says sexual activity can resume within a week. The American Heart Association advises waiting at least one week and checking that mild to moderate exertion causes no cardiac symptoms. Most previously active women resume within 1 year, and physician counseling is the single strongest predictor of resumption.
 
 Parity, childbirth injury, trauma, obesity (confounded by body image and chronic illness), and sedentariness weaken pelvic floor muscles. Hip arthritis, hip fracture, or osteoporotic vertebral fractures impede the supine position. Suggest side-lying or nonpenetrative sex; endorphins from pleasurable sex may also ease musculoskeletal pain.
 
 Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids may bleed with sex, especially anal sex. Timing meals can partly control borborygmi.
 
-Treating constipation can overcome the dyspareunia it causes. Before cancer treatment, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
+Treating constipation can overcome the dyspareunia it causes.
+
+**Before cancer treatment**, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
 
 <p class="section-sources">Sources: <a href="?chapter=35#p511">Hazzard p. 511</a>–<a href="?chapter=35#p516">516</a>; Masters & Johnson 1966; Basson 2000; Kamp et al. 2022 (skin collagen); Shifren et al. 2007 (oral and transdermal estrogen)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-73968351b84a111fae178765">Asked 1x · 2021</a></p>
@@ -202,9 +208,11 @@ A clitoral vacuum pump may improve sensation, lubrication, and orgasm in women w
 | Oil-based lubricants | Long-lasting; suited to masturbation or non-condom sex | Degrades latex condoms |
 | Vaginal moisturizers | Applied 2–3 times weekly to hydrate tissue for several days | Condom-compatible; safe alongside hormone therapy |
 
-### Orgasmic disorder and genitourinary syndrome of menopause
+### Orgasmic disorder
 
 Acquired situational **orgasmic disorder** is most common and often accompanies low desire or relational strain. Treatment primarily focuses on masturbation instruction (sexual skills training), manually or with a vibrator. Respect limited prior experience in women aged ≥75. Provide vulvar and clitoral anatomy education, psychotherapy, and screening for comorbid arousal and sleep disorders.
+
+### Vaginal estrogen for genitourinary syndrome of menopause
 
 For moderate-to-severe GSM unrelieved by over-the-counter options, **low-dose local vaginal estrogens** are recommended. Give 4 µg or 10 µg estradiol vaginal inserts or tablets daily for 2 weeks, then twice weekly. Another option is a 7.5 µg/day estradiol vaginal ring (Estring, not systemic Femring) every 90 days.
 
@@ -216,7 +224,7 @@ Routine progestogen is not indicated with low-dose vaginal estrogen. However, en
 
 **Oral ospemifene** (60 mg orally daily with food) treats moderate-to-severe dyspareunia or dryness. It carries a boxed warning for endometrial cancer, stroke, and deep vein thrombosis (DVT).
 
-Avoid it in known, suspected, or prior breast cancer; contraindications include estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Do not combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
+Avoid ospemifene in known, suspected, or prior breast cancer; contraindications include estrogen-dependent neoplasia, active or prior thromboembolism, and undiagnosed bleeding. Do not combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
 
 **Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and has not been studied in women with prior breast cancer.
 
@@ -231,13 +239,13 @@ no: Go on without hormones. Regular sexual or pelvic-floor activity helps to kee
 
 ### Interest, arousal, and off-label therapies
 
-Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women.
+Hormone therapies are not approved for interest/arousal disorder, though relieving painful VVA can secondarily restore desire. Per Hazzard [[p. 523](?chapter=35#p523)], neither **flibanserin** nor bremelanotide is approved for postmenopausal women. By its 2025 label, flibanserin is indicated in women less than 65 years of age; it is not indicated in patients aged ≥65 years.
 
-Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement; it is not indicated in patients aged ≥65 years. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors.
+Flibanserin (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors.
 
-A boxed warning covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
+A boxed warning for flibanserin covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip after ≥3.
 
-**Bremelanotide** is a melanocortin-4 receptor agonist restricted to premenopausal women. Inject 1.75 mg subcutaneously ≥45 minutes pre-sex, maximum once per 24 hours and ≤8 doses monthly. Stop at 8 weeks without benefit; it is contraindicated in uncontrolled hypertension or cardiovascular disease. Adverse effects include transient blood pressure elevation, nausea (~40%), and focal hyperpigmentation (~1%).
+**Bremelanotide** is a melanocortin-4 receptor agonist restricted to premenopausal women. Inject 1.75 mg subcutaneously ≥45 minutes pre-sex, maximum once per 24 hours and ≤8 doses monthly. Stop bremelanotide at 8 weeks without benefit; it is contraindicated in uncontrolled hypertension or cardiovascular disease. Adverse effects include transient blood pressure elevation, nausea (~40%), and focal hyperpigmentation (~1%).
 
 Systematic reviews show no efficacy for systemic DHEA in interest/arousal disorder. **Transdermal testosterone** modestly improves postmenopausal HSDD (~1 additional satisfying event monthly), its only evidence-based female indication.
 

@@ -52,16 +52,22 @@ Write this down first. Drowsiness makes every test result worse, and it is never
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
-Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82%. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
+Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82% for new cases during hospitalization. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
 ## He does not speak, or speaks wrongly
 
-**Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three. Beside Broca aphasia, repetition tells you the transcortical motor one, flow tells you conduction aphasia, and understanding tells you global aphasia.
+**Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three.
 
 - **It flows (fluent):** normal or much speech that says little. He puts wrong sounds or wrong words (paraphasias) and is hardly aware of it.
 - **It does not flow (nonfluent):** few words, with effort, and without grammar. He knows it and is frustrated. He may still swear fluently and sing songs he knows well.
+
+What differs from Broca aphasia:
+
+- **Transcortical motor:** he can repeat.
+- **Conduction:** his speech flows.
+- **Global:** he does not understand.
 
 **Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
 
@@ -78,13 +84,13 @@ Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;
 
 **He repeats well**
 
-| Aphasia | What you hear, and where the lesion is |
-| --- | --- |
-| **Transcortical motor** | Few words. **He understands.** Supplementary motor area, or the front watershed zone |
-| **Transcortical sensory** | It flows. He does not understand. Lower parietal lobe, or the rear watershed zone |
-| **Mixed transcortical** | Few words. He does not understand. Watershed zones |
-| **Pure anomia** | It flows, he understands speech, the names are lost, and he may read and write badly. Angular or supramarginal gyrus |
-| **Thalamic** | Few words. He does not understand. Thalamus |
+| Aphasia | His speech, his understanding | Where |
+| --- | --- | --- |
+| **Transcortical motor** | Few words. **He understands.** | Supplementary motor area, or the front watershed zone |
+| **Transcortical sensory** | It flows. He does not understand. | Lower parietal lobe, or the rear watershed zone |
+| **Mixed transcortical** | Few words. He does not understand. | Watershed zones |
+| **Pure anomia** | It flows, he understands speech, the names are lost, and he may read and write badly. | Angular or supramarginal gyrus |
+| **Thalamic** | Few words. He does not understand. | Thalamus |
 
 **Mute, and the eyes are open**
 
@@ -206,6 +212,8 @@ Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives
 
 ## The face, the eyes and the ears
 
+### The crooked face, and the corneal reflex
+
 **Exam:** he wakes up with a crooked face, and the forehead is smooth on the same side. He will **not be able to close that eye**: the facial nerve itself is ill. The arm is strong.
 
 **Exam:** damage to the **trigeminal nerve** takes away the **corneal reflex**. The tongue belongs to the hypoglossal nerve, the shoulder and turning the head to the accessory nerve.
@@ -230,6 +238,8 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 
 **Deaf in one ear, unsteady, and a weak corneal reflex on the same side:** a tumor in the cerebellopontine angle.
 
+### Sight, pupils and eye movements
+
 **How well does he see?** Let him read a Snellen chart, or a near card at reading distance (14 inches), with his glasses on. Without them, a pinhole partly corrects the error.
 
 **Then the fields:** test each eye alone, with your fingers from the side. After that move your fingers on both sides at once: who neglects one side misses it only then.
@@ -243,7 +253,7 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
 | **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia, barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
-| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines, antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
+| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (the book lists them in both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
 **Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.
 
@@ -261,16 +271,29 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 
 | Oscillation / Nystagmus | Typical localization or cause |
 | --- | --- |
-| **Jerk / Horizontal** | Vestibular disorder |
+| **Jerk, horizontal** | Vestibular disorder |
 | **Vertical** | Posterior fossa disease, sedatives, or anticonvulsants |
-| **Downbeating / Upbeating** | Cervicomedullary junction (down); pons, vermis, or medulla (up) |
-| **Ocular bobbing / Palatal-ocular myoclonus** | Pontine or brainstem lesion |
-| **Seesaw / Convergence-retraction** | Parasellar/chiasmal region (seesaw); periaqueductal gray (convergence-retraction) |
-| **Periodic alternating / Rebound / Dysmetria** | Lower brainstem (periodic); cerebellar pathways (rebound, dysmetria) |
-| **Hypometric saccades / Square-wave jerks** | Parkinson disease (saccades); progressive supranuclear palsy (square-wave jerks) |
-| **Opsoclonus** | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
+| **Downbeating** | Cervicomedullary junction |
+| **Upbeating** | Pons, vermis, or medulla |
+| **Seesaw** | Parasellar/chiasmal region |
+| **Periodic alternating** | Lower brainstem |
+| **Rebound** | Cerebellar pathways |
 
 A few fine jerks at the far end of a look to the side are normal. **Periodic alternating** nystagmus changes its direction again and again. **Rebound** nystagmus jerks for a moment when the eyes come back from a long look to the side.
+
+**Other abnormal eye movements and their typical localization or causes**
+
+| Oscillation / Nystagmus | Typical localization or cause |
+| --- | --- |
+| **Ocular bobbing** | Pontine lesion |
+| **Palatal-ocular myoclonus** | Brainstem lesion |
+| **Convergence-retraction** | Periaqueductal gray |
+| **Dysmetria** | Cerebellar pathways |
+| **Hypometric saccades** | Parkinson disease |
+| **Square-wave jerks** | Progressive supranuclear palsy |
+| **Opsoclonus** | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
+
+### Hearing and vertigo
 
 **The tuning fork (512 Hz)**
 
@@ -284,7 +307,11 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Vertigo, ear or brain?** In an ear disease the nystagmus is horizontal, or horizontal and turning, and beats to one side only. In benign positional vertigo it is briefly vertical and turning at the same time. If it is purely vertical, or changes its direction when he looks to the other side, the brain is ill.
 
-**Nausea does not clear the brain:** a stroke of the brain stem or cerebellum makes him vomit too (the book: a central lesion usually comes without vertigo or nausea). An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+**Nausea does not clear the brain.** An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+
+> Current practice (not the book): Exam: a central lesion usually comes without vertigo or nausea. Now: a stroke of the brain stem or cerebellum makes him vomit too. <span class="study-source-link">— Harrison 22e, pp. 3433, 3435</span>
+
+### Tongue, throat and pain in the face
 
 **The tongue points to its weak side.** If it is also thin and twitches, the nerve on that side is ill. **Hoarse and choking:** the vagus nerve. A weaker gag reflex alone is age.
 
@@ -398,8 +425,6 @@ About half of the patients have relatives with it.
 
 **The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord. If he falls with open eyes too, think of the cerebellum.
 
-Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
-
 **What you see, and what it is**
 
 | His gait | Think of |
@@ -415,17 +440,19 @@ Test vibration with the 128 Hz fork. Vibration and position sense run in large f
 
 **He lurches wildly but does not fall:** psychosis or malingering (astasia-abasia).
 
-**Pull him backwards by the shoulders,** and stand ready to catch him. One or two steps back are normal.
+**Pull him backwards by the shoulders,** and stand ready to catch him. It tests his postural stability and the righting response. One or two steps back are normal. Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
 
-Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
+**The cerebellum** misses the target (**dysmetria**), and quick turns of the hand become irregular (**dysdiadochokinesia**). The muscles are soft and the speech is slurred.
 
-**The cerebellum** misses the target, and quick turns of the hand become irregular. The muscles are soft and the speech is slurred.
+### Feeling, and the parietal lobe
 
-The words for it are **dysmetria** (he misses the target) and **dysdiadochokinesia** (irregular quick turns).
+Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
 
 **He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
 
 Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
+
+### At the end: the vessels
 
 **Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
 

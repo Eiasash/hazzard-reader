@@ -42,15 +42,17 @@ In type 2 diabetes a high glucose seldom gives the classic symptoms. It may show
 
 Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and repeat it until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once, but only when you are sure that the low sodium caused it. In mild hyponatremia (130 to 135 mmol/L) it rarely did<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
 
-Whatever the cause, check the sodium often and keep its rise **≤8 mmol/L in the first 24 hours**. This is a ceiling, not a target: 4–6 mmol/L usually relieves severe acute symptoms.
+**How fast the sodium may rise**
 
-In chronic hyponatremia stay below 6–8 mmol/L in the first 24 hours, then below 6 mmol/L a day<span class="study-source-link"> (Harrison 22e, p. 351)</span>. Faster correction risks **osmotic demyelination**, above all in malnutrition, alcoholism or low potassium.
-
-**Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
+- **Whatever the cause,** check the sodium often and keep its rise **≤8 mmol/L in the first 24 hours**. This is a ceiling, not a target.
+- **Enough:** 4–6 mmol/L usually relieves severe acute symptoms.
+- **In chronic hyponatremia, stricter:** stay below 6–8 mmol/L in the first 24 hours, then below 6 mmol/L a day<span class="study-source-link"> (Harrison 22e, p. 351)</span>. Faster correction risks **osmotic demyelination**, above all in malnutrition, alcoholism or low potassium.
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
 **If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water IV, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
+
+**Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
 
 ### Is it real
 
@@ -75,9 +77,7 @@ SIADH is the leading cause in older adults. It comes from drugs (SSRIs, NSAIDs, 
 
 **Before you call it SIADH,** think of secondary adrenal failure and hypothyroidism: there too the volume looks normal<span class="study-source-link"> (Harrison 22e, p. 350)</span>. Hypothyroidism rarely lowers sodium unless it is severe<span class="study-source-link"> (European guideline)</span>.
 
-Low urine sodium fits dehydration and low solute intake. Dilute urine does not fit dehydration.
-
-**Exam:** Confused on escitalopram, urine osmolality 95, urine sodium 13: she drank too much.
+**Exam:** Confused on escitalopram, urine osmolality 95, urine sodium 13: she drank too much. Low urine sodium fits dehydration and low solute intake. Dilute urine does not fit dehydration. SIADH from the drug was a wrong choice too: its urine is not dilute.
 
 Concentrated urine is not always SIADH: gut losses concentrate it too and need 0.9% saline.
 
@@ -96,6 +96,8 @@ Chronic hyponatremia (≥48 hours by the European guideline) may look quiet at 1
 
 ## High sodium: is the pressure low?
 
+Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**.
+
 **High sodium: the first fluid**
 
 | Clinical presentation | Initial fluid choice | Rationale |
@@ -107,9 +109,7 @@ Chronic hyponatremia (≥48 hours by the European guideline) may look quiet at 1
 
 **Exam:** Pressure 80/40, sodium 160, glucose 250 mg/dL: 0.9% saline first, no insulin infusion. Hyperosmolar coma runs at 600 to 1200 mg/dL<span class="study-source-link"> (Harrison 22e, p. 3217)</span>.
 
-### Water deficit and speed
-
-Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**.
+### How fast to lower the sodium
 
 Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours<span class="study-source-link"> (also <a href="?chapter=H56s">Harrison 56</a>)</span>. Adjust fluid rates using serial sodium checks and ongoing losses. A faster fall risks cerebral edema<span class="study-source-link"> (Harrison, p. 353)</span>.
 
@@ -117,7 +117,7 @@ Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours<span
 
 Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access.
 
-Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg means the kidney likely loses water. Excess urine glucose can cause osmotic diuresis. Urine at 300 to 800 mOsm/kg can mean this or partial diabetes insipidus. A large volume below 300 points to diabetes insipidus, sometimes after a head injury<span class="study-source-link"> (Yun, 2023)</span>. It is now termed arginine vasopressin deficiency or resistance<span class="study-source-link"> (Harrison, p. 3016)</span>.
+Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg means the kidney likely loses water. Excess urine glucose can cause osmotic diuresis. Urine at 300 to 800 mOsm/kg can mean an osmotic diuresis or partial diabetes insipidus. A large volume below 300 points to diabetes insipidus, sometimes after a head injury<span class="study-source-link"> (Yun, 2023)</span>. It is now termed arginine vasopressin deficiency or resistance<span class="study-source-link"> (Harrison, p. 3016)</span>.
 
 ### Who gets it
 
@@ -210,14 +210,25 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 
 ### Treatment
 
+**At once**
+
 - **Infection:** always suspect it and give broad-spectrum antibiotics without waiting for cultures. Cold hides fever and a high white count<span class="study-source-link"> (Harrison 22e, p. 3771)</span>.
 - **Thyroid hormone** may need corticosteroids with it, to avoid adrenal insufficiency.
 - **Heart, in severe hypothermia:** monitor at once, because minor stimuli can start an arrhythmia. Avoid compressions and pacing while he has a heartbeat and breathes. Avoid central lines.
 - **Volume:** correct the depletion, which constricted vessels hide until he warms<span class="study-source-link"> (Paal, 2021)</span>.
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
+
+**Warming**
+
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
 - **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
+
+**When to stop**
+
 - **When to stop resuscitation in the cold:** these may end it before he is warm (33°C): a core below 10 to 12°C, a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
+
+**Afterwards**
+
 - **When he has survived the first hours:** watch for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
@@ -229,19 +240,21 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 
 **Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C as the limit. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
 
-**Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with tachycardia and a pressure that falls on standing. The core temperature is generally below 40.5°C and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
-
-Rhabdomyolysis, DIC and acute renal failure are more common in the exertional heatstroke of the young.
-
-Anticholinergics can block sweating, for example those for urge incontinence. Diuretics can deplete volume, and neuroleptics carry a rare risk of **neuroleptic malignant syndrome**.
-
-**Who is at risk:** patients with heart failure, diabetes, COPD or alcoholism, the frail, the disabled, those who live alone, those with dementia or psychiatric illness, and those without air conditioning.
+**Cool him at once**
 
 - Undress him, cool the skin with cold water or ice packs, and move him somewhere cooler.
 - Monitor core temperature continuously. Stop cooling at about **38 to 39°C**: it goes on falling<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
 - Consider cool fluid **by vein**: drinking may lead to aspiration. Old patients often need only little, and cold fluid by vein cools poorly<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
 
 > Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: cool-water spray and fans, with ice packs to neck, axillae and groin. Immersion is best proven safe in the young, not in classic heatstroke. <span class="study-source-link">— Harrison 22e, p. 3775, 2025</span>
+
+**Heat exhaustion** looks like flu: headache, dizziness, nausea, malaise and muscle cramps, often with tachycardia and a pressure that falls on standing. The core temperature is generally below 40.5°C, Harrison's limit, and the brain still works. It can go on to heatstroke<span class="study-source-link"> (Harrison 22e, p. 3774)</span>.
+
+Rhabdomyolysis, DIC and acute renal failure are more common in the exertional heatstroke of the young.
+
+Anticholinergics can block sweating, for example those for urge incontinence. Diuretics can deplete volume, and neuroleptics carry a rare risk of **neuroleptic malignant syndrome**.
+
+**Who is at risk:** patients with heart failure, diabetes, COPD or alcoholism, the frail, the disabled, those who live alone, those with dementia or psychiatric illness, and those without air conditioning.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p585">Hazzard p. 585</a>; Harrison 22e, pp. 3774–3775</p>
 
@@ -257,7 +270,11 @@ During **bed rest**, muscle mass declines up to **5% per week**, and strength ma
 
 In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, poverty of movement, and tardive dyskinesia, whereas acute dystonia is relatively rare. Early Parkinson disease may add risk.
 
-<p class="section-sources">Sources: <a href="?chapter=39#p585">Hazzard p. 585</a>, <a href="?chapter=39#p589">589–590</a>, <a href="?chapter=45#p668">Ch. 45 p. 668</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a></p>
+A urinary tract infection may present as delirium and be missed unless you look for it.
+
+In heart failure with kidney disease the advice pulls in two directions: diuresis for the heart, more salt and water for the kidney.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p585">Hazzard p. 585</a>, <a href="?chapter=39#p579">579</a>, <a href="?chapter=39#p589">589–590</a>, <a href="?chapter=45#p668">Ch. 45 p. 668</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a></p>
 
 ## Background: the words for it
 
@@ -268,10 +285,6 @@ In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, p
 - **Heterogeneity** rises: old people differ from each other more than young ones, for example in gait speed and blood pressure.
 - **The organs answer less:** receptors are fewer or weaker, so the answer comes later and is smaller.
 - **Negative feedback weakens:** norepinephrine is higher at rest, and stress hormones are switched off less well.
-
-A urinary tract infection may present as delirium and be missed unless you look for it.
-
-In heart failure with kidney disease the advice pulls in two directions: diuresis for the heart, more salt and water for the kidney.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p576">Hazzard p. 576</a>, <a href="?chapter=39#p578">578–580</a>; <a href="?chapter=39#p582">Hazzard p. 582</a></p>
 

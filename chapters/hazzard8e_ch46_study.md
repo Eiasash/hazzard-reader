@@ -65,7 +65,7 @@ If you suspect bacteremia, **start broad** while cultures are pending, against g
 | **Streptococci, or staphylococci sensitive to methicillin** | By mouth: cephalexin, cefadroxil, dicloxacillin or clindamycin |
 | **MRSA** | By mouth: clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin together with doxycycline.<br>Vancomycin may be needed. |
 | **Anaerobes** | Metronidazole, a carbapenem or a β-lactamase inhibitor |
-| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above. |
+| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above.<br>**Exam:** for fever, redness and more drainage from a stage 4 injury, cefazolin alone was wrong (too narrow). Broad cover was right, and also for cellulitis without fever. |
 
 **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
 
@@ -96,11 +96,11 @@ It re-forms, so repeat the debridement and slow it with cadexomer iodine, honey,
 
 **Always check lower-extremity arterial perfusion before debriding.**
 
+The ABI (ankle-brachial index) is the highest systolic pressure at the ankle divided by the highest in the arm. Compression, for a venous leg ulcer, is usually contraindicated below an ABI of 0.8<span class="study-source-link"> (Ham's 8e)</span>.
+
 **Leave stable eschar on a heel or ischemic limb**: dry, adherent and intact, without redness or fluctuance. Without arterial supply the wound cannot heal. Do not soften it. Watch it and debride only if infection appears<span class="study-source-link"> (NPIAP, 2016; Wound Healing Society, 2023)</span>.
 
 **Wet, boggy eschar** needs surgical debridement, even on a heel.
-
-Compression is usually contraindicated below an ABI of 0.8<span class="study-source-link"> (Ham's 8e)</span>. The ABI (ankle-brachial index) is the highest systolic pressure at the ankle divided by the highest in the arm.
 
 **Methods of debridement**
 
@@ -108,7 +108,7 @@ Compression is usually contraindicated below an ABI of 0.8<span class="study-sou
 |---|---|---|
 | **Surgical** | Extensive necrosis, sepsis, spreading cellulitis<br>Active infection with pus<br>Infected bone<br>Undermining or tunnels of unknown extent | It is the fastest.<br>Relative contraindications: anticoagulants and bleeding disorders. |
 | **Autolytic** | A moist occlusive dressing, for limited necrosis. | The patient's own macrophages and enzymes do the work. It is the slowest.<br>**Contraindicated in untreated infection**, extensive necrosis, large wounds with undermining or sinus tracts, compromised immunity and severe malnutrition. |
-| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection. Iodine and silver inhibit it<span class="study-source-link"> (collagenase label)</span>. Hazzard prints the silver sentence the other way round. |
+| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection. Iodine and silver inhibit it<span class="study-source-link"> (collagenase label)</span>. Hazzard prints the silver sentence the other way round: nanocrystalline silver can be inhibited when used in combination with collagenase, whereas iodine inhibits the activity of collagenase. |
 | **Mechanical** | A monofilament pad, for slough. | **Avoid wet-to-dry gauze**, which hurts and strips viable tissue. |
 | **Maggot therapy** | Disinfected larvae. | They completely debride more wounds than standard debridement.<br>In controlled studies 80% against 48%. |
 
@@ -145,8 +145,8 @@ Rinsing at low pressure (4 to 15 psi), for example with a needle and syringe, li
 |---|---|---|
 | Dry, or little fluid | **Hydrogel** | Harrison: it moistens and absorbs nothing.<br>Hazzard: for low to moderate fluid.<br>It needs a second dressing or tape on top. |
 | Minimal fluid, shallow | Transparent film | The wound stays visible.<br>It absorbs nothing, so the edge can macerate. |
-| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>Take care in diabetes, infection and immunosuppression. |
 | Little fluid, yellow slough | Enzymatic alginogel (Flaminal Hydro)<br>Polymeric membrane foam (PolyMem) | Hydro is for slight to moderate fluid, Forte for heavier (maker's page). |
+| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>Take care in diabetes, infection and immunosuppression. |
 | Moderate to heavy fluid | **Foam** | It absorbs without sticking to the wound. |
 | Moderate to heavy, with cavity | **Alginate** | It fills pockets and stops bleeding.<br>**Not on a wound with little fluid.**<br>It needs a second dressing on top. |
 | Moderate to heavy, flat | **Hydrofiber** pad | It absorbs and stops bleeding too.<br>It needs a second dressing on top. |
@@ -241,7 +241,7 @@ Prevent sliding with a footrest and the hips at **90°**. **Exam:** physical res
 
 A patient who cannot shift his weight should at first sit out of bed for **at most 2 hours at a time**, on a pressure-redistributing cushion. The same holds after surgery, on arrival in rehabilitation and after a long illness. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 
-### Skin and dressings
+### Preventing a pressure injury: skin, incontinence, devices, surgery
 
 - Inspect the skin daily. **Never massage reddened skin**: it can impair perfusion.
 - In incontinence, use prompted voiding, or check and change if he does not respond. Cleanse gently and use barrier ointments.
@@ -289,7 +289,7 @@ Track wounds weekly. A healing wound gets smaller and drier, with less necrotic 
 
 **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). Within 60 days, **75%** of stage 2 injuries heal, but only **17%** of stage 3 or 4.
 
-The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, exudate and tissue type. The Bates-Jensen tool rates 13 features from 1 to 5.
+The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, exudate and tissue type. The Bates-Jensen tool rates 13 features from 1 to 5. The Bates-Jensen total runs from **13 to 65**, and higher is worse.
 
 **The PUSH score, 0 to 17 points: a falling score means healing**
 
@@ -299,13 +299,11 @@ The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, ex
 | Exudate | None 0, light 1, moderate 2, heavy 3 |
 | Tissue | Closed 0, epithelium 1, granulation 2, slough 3, necrosis 4 |
 
-The Bates-Jensen total runs from **13 to 65**, and higher is worse.
+### Added treatments
 
 In general, add these only when the wound is clean and not infected, and the patient is well fed with his other illnesses under control.
 
-**Collagen dressings** lower the elastase level of a chronic wound and help fibroblasts to proliferate. Collagenase is something else: an enzyme that digests slough.
-
-**Added treatments**
+**Added treatments: for which wound, and the limit**
 
 | Treatment | For which wound | The limit |
 |---|---|---|
@@ -313,6 +311,8 @@ In general, add these only when the wound is clean and not infected, and the pat
 | Electrical stimulation | Stages 2 to 4. | The newer guideline only suggests it<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>. |
 | Low-frequency ultrasound | A deep tissue injury that is still evolving. | Evidence is modest. |
 | Hyperbaric oxygen | Chronic refractory osteomyelitis, or a failing surgical flap. | Only an adjunct. |
+
+**Collagen dressings** lower the elastase level of a chronic wound and help fibroblasts to proliferate. Collagenase is something else: an enzyme that digests slough.
 
 If stool keeps soiling the wound, consider a fecal catheter or diverting colostomy.
 

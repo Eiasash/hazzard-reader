@@ -42,6 +42,19 @@ Pain without weakness may also be fibromyalgia, rotator cuff tendinopathy, or bu
 
 ## Suspected giant cell arteritis: treat today
 
+**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Refer him to a specialist within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. A raised ESR or CRP alone is no reason to start.
+
+**Giant cell arteritis: the first dose**
+
+| The patient | The dose |
+|---|---|
+| No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
+| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
+
+Prednisone 12.5 to 25 mg a day is a dose for polymyalgia, in Harrison 10 to 20 mg<span class="study-source-link"> (Harrison 22e, p. 2903)</span>, and too little here. **Exam:** 10 to 20 mg a day was a wrong choice when arteritis is suspected.
+
+Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophylaxis from prednisone 20 mg a day.
+
 Giant cell arteritis inflames the whole wall of medium and large arteries, with granulomas. It does so in segments, with healthy pieces between them.
 
 **How often each clue is there**
@@ -60,19 +73,6 @@ Giant cell arteritis inflames the whole wall of medium and large arteries, with 
 The commonest ocular lesion is anterior ischemic optic neuropathy, with a chalky white, edematous disc.
 
 Warning signs are amaurosis fugax, postural visual changes, and diplopia. Sight may also go without warning. An earlier transient loss raises the risk of permanent loss, and vision lost for more than a few hours only very rarely returns.
-
-**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Refer him to a specialist within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. A raised ESR or CRP alone is no reason to start.
-
-**The first dose**
-
-| The patient | The dose |
-|---|---|
-| No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
-| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
-
-Prednisone 10 to 20 mg a day is a dose for polymyalgia<span class="study-source-link"> (Harrison 22e, p. 2903)</span> and too little here.
-
-Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophylaxis from prednisone 20 mg a day.
 
 ### Tocilizumab and aspirin
 
@@ -102,9 +102,9 @@ The ESR is usually markedly elevated, often to 80 to 100 mm/h or higher. Anemia 
 
 ### Ultrasound and biopsy
 
-> Current practice (not the book): Exam: temporal artery biopsy is the gold standard; ultrasound cannot routinely replace it. Now: ultrasound of the temporal and axillary arteries (halo sign) is the first test; PET or MRI is the alternative. The ACR conditionally prefers biopsy, though ultrasound may help where expertise exists. <span class="study-source-link">— EULAR, 2023; ACR, 2021</span>
+Of the temporal artery obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm because of patchy inflammation (skip lesions). The biopsy stays sensitive after steroids are started. Take it preferably in the first few days, ideally within 1 week.
 
-Obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm because of patchy inflammation (skip lesions). The biopsy stays sensitive after steroids are started. Take it preferably in the first few days, ideally within 1 week.
+> Current practice (not the book): Exam: temporal artery biopsy is the gold standard; ultrasound cannot routinely replace it. Now: ultrasound of the temporal and axillary arteries (halo sign) is the first test; PET or MRI is the alternative. The ACR conditionally prefers biopsy, though ultrasound may help where expertise exists. <span class="study-source-link">— EULAR, 2023; ACR, 2021</span>
 
 ### The biopsy is negative
 
@@ -127,6 +127,8 @@ Obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm 
 
 ### Classification criteria
 
+Classification criteria should not be used for diagnosis<span class="study-source-link"> (EULAR, 2025)</span>.
+
 The **1990 ACR criteria** (94% sensitivity, 91% specificity) require at least 3 of 5 features. CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
 
 - Age 50 years or older at onset
@@ -137,14 +139,12 @@ The **1990 ACR criteria** (94% sensitivity, 91% specificity) require at least 3 
 
 > Current practice (not the book): Exam: at least 3 of the 5 criteria. Now: a score of 6 points or more. <span class="study-source-link">— ACR/EULAR, 2022</span>
 
-The points, from age 50:
+The 2022 ACR/EULAR criteria, points from age 50:
 
 - **5 points:** a positive biopsy or an ultrasound halo
 - **3 points:** ESR of 50 mm/h or more, or CRP of 10 mg/L or more
 - **3 points:** sudden visual loss
 - **2 points each:** morning stiffness of the shoulders or neck, jaw or tongue claudication, new temporal headache, tender scalp, an abnormal temporal artery, both axillary arteries affected on imaging, PET uptake along the whole aorta
-
-Classification criteria should not be used for diagnosis<span class="study-source-link"> (EULAR, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1604">Hazzard pp. 1604–1606</a>; Harrison 22e, pp. 25, 153, 2093, 2902; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021; Ponte et al., <em>Ann Rheum Dis</em> 2022 (2022 ACR/EULAR GCA criteria)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-186034b9ada01a15d0310a5d">Asked 2x · 2026, 2022</a></p>
@@ -158,6 +158,8 @@ Keep prednisone 40 to 60 mg a day for **4 to 8 weeks**, until the symptoms are g
 - **20 to 10 mg/day:** reduce by 2.5 mg every 2 to 4 weeks to 10 mg. Below 10 mg, reduce by 1 mg every 2 to 4 weeks.
 
 > Current practice (not the book): Exam: taper slowly over months; therapy averages 2 years. Now: 15 to 20 mg/day within 2 to 3 months, aiming to stop within 12 to 18 months. <span class="study-source-link">— EULAR, 2025</span>
+
+Ill on prednisone, with fever, vomiting or low blood pressure: <a href="#ill-on-prednisone">the adrenals</a>.
 
 ### Relapse
 
@@ -232,7 +234,7 @@ Without ultrasound, classification requires at least 4 of 6 points (68% sensitiv
 
 ## Polymyalgia: dose, taper, flare
 
-### The first dose
+### Polymyalgia: the first dose
 
 > Current practice (not the book): Exam: the lowest dose that works between 12.5 and 25 mg of prednisone a day, the higher one when relapse or long treatment is likely. Now: 15 to 25 mg a day. <span class="study-source-link">— EULAR, 2025</span>
 
@@ -255,11 +257,13 @@ A course may take at least 12 to 18 months. The aim today is to stop within 1 ye
 
 Three-quarters stop glucocorticoids by 2 years. Between 10% and 30% need longer treatment or a chronic dose of up to 5 mg a day.
 
-**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg intravenously or intramuscularly at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
+Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients.
+
+### Ill on prednisone: the adrenals
+
+<span id="ill-on-prednisone"></span>**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg intravenously or intramuscularly at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
 
 **Aching or fatigue late in the taper** can come from the adrenals and not from a flare<span class="study-source-link"> (EULAR, 2025)</span>. Check a morning cortisol.
-
-Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients.
 
 ### The flare
 
@@ -283,7 +287,7 @@ Look for signs of GCA at every visit. If present, give the arteritis dose the sa
 | Statin myositis | Elevated CK | About 1% |
 | Rhabdomyolysis | More than 10 times the upper limit of normal, with kidney injury<span class="study-source-link"> (ACC/AHA, 2026)</span> | About 0.1% |
 
-Up to 25% of statin users may get muscle pain, cramps or fatigue with exercise.
+Another count, with exercise: up to 25% of statin users may get muscle pain, cramps or fatigue.
 
 Symptoms start after a median of 6 months, but can start as late as 4 years. Once the statin is stopped, the pain and the raised CK clear after a median of 2 to 3 months.
 
@@ -308,7 +312,7 @@ All lipid-lowering agents except bile acid sequestrants (resins) and plant stero
 
 ### Weaker after the statin was stopped
 
-Persistent weakness or hyperCKemia after stopping a statin may indicate another myopathy, or an immune-mediated necrotizing myopathy that the statin set off. It has appeared after 31 months to 7 years of statin treatment.
+Persistent weakness or hyperCKemia after stopping a statin may indicate another myopathy, or an immune-mediated necrotizing myopathy that the statin set off. It has appeared after 31 months to 7 years of statin treatment. **Necrotizing myopathy** means necrotic muscle fibers with little inflammation.
 
 Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that statins block. Statin-exposed patients respond to immunosuppression, though treatment may need to be aggressive and prolonged. **The statin stays off.** After rhabdomyolysis it may have to stay off too; try again only with caution<span class="study-source-link"> (ACC/AHA, 2026)</span>.
 
@@ -320,9 +324,11 @@ Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that 
 | :--- | :--- | :--- |
 | **Steroids** | Weak hips, sometimes shoulders too, with a **normal CK**.<br>EMG is myopathic, without inflammatory changes.<br>The breathing muscles can be weak even when the limbs stay strong. | Treat with steroid tapering and reconditioning exercises. |
 | **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | **Early intravenous fluids,** to protect the kidneys<span class="study-source-link"> (Harrison 22e, p. 2384)</span>.<br>No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
-| **Alcohol, chronic** | Muscle wasting, more in the legs than the arms, with a **normal CK**.<br>It is more common than the acute form. | When he stops drinking, a CK raised by alcohol without symptoms returns to normal. |
+| **Alcohol, chronic** | Muscle wasting, more in the legs than the arms, with a **normal CK**.<br>It is more common than the acute form. | — |
 | **Colchicine** | Proximal weakness with a **raised CK**.<br>Tingling feet, because colchicine harms the nerves too<span class="study-source-link"> (Harrison 22e, p. 3609)</span>.<br>The biopsy shows vacuoles.<br>Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. | **Stop colchicine** when this happens<span class="study-source-link"> (label)</span>.<br>Always adjust the colchicine dose for renal function. |
 | **Hydroxychloroquine** | Proximal and axial weakness, dysphagia, **heart failure and a long QT**.<br>It starts after 6 months to 21 years of use, is rare, and is often found late.<br>Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity and curvilinear bodies. | Stop it.<br>The strength may return only in part. |
+
+A CK raised by alcohol without symptoms returns to normal when he stops drinking.
 
 Steroid myopathy is more likely with larger doses, longer use, more frequent dosing and fluorinated steroids: dexamethasone, triamcinolone and betamethasone<span class="study-source-link"> (Harrison 22e, p. 3648)</span>.
 
@@ -362,7 +368,7 @@ The **combination** of Gottron papules, a heliotrope rash and dilated nailfold c
 | Electromyography (EMG) | The weak **proximal** muscles show myopathic changes: short, small, polyphasic motor units. |
 | Muscle biopsy | The fibers waste at the edges of the muscle bundles (perifascicular atrophy).<br>CD4+ T cells lie around the vessels and between the bundles.<br>Now the MxA stain is more sensitive, and highly specific. |
 | Complement | The membrane attack complex lies in the muscle, around small vessels: the earliest finding. |
-| Antibodies | Myositis-specific antibodies tell you what else to look for (next table). |
+| Antibodies | Myositis-specific antibodies tell you what else to look for (see “Which antibody, and what to look for first”). |
 
 **Exam:** with such a rash and a high CK, the answer was myopathic changes on EMG in the proximal muscles, not a high IgE, polymorphonuclear cells around the vessels, or a rise of C3 and C4 in the blood.
 
@@ -385,7 +391,7 @@ Among the antisynthetase antibodies, anti-Jo-1 goes with more intense muscle dis
 
 Of all patients with inflammatory myopathy 5% to 30% have anti-Mi-2, 5% to 10% anti-SRP and 6% to 10% anti-HMGCR.
 
-**Necrotizing myopathy** means necrotic muscle fibers with little inflammation. About 20% have no antibody and must also be screened for cancer.
+About 20% of patients with necrotizing myopathy have no antibody and must also be screened for cancer.
 
 **Polymyositis** is a doubtful diagnosis: inclusion body myositis, DM, necrotizing myopathy and other muscle diseases are often mistaken for it.
 
@@ -413,7 +419,7 @@ Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuit
 
 In refractory disease rituximab is preferred over cyclophosphamide, because it is less toxic.
 
-Supervised physical therapy is safe and recommended in all inflammatory myopathies. Steroids and immunosuppressive drugs do not stop [inclusion body myositis](#other-muscle-diseases-and-the-clue-to-each).
+Supervised physical therapy is safe and recommended in all inflammatory myopathies. Steroids and immunosuppressive drugs do not stop [inclusion body myositis](#inclusion-body-myositis-weak-grip-and-weak-thighs-after-50).
 
 Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of the deaths in the older patients, so examine swallowing and the lungs early.
 
@@ -421,6 +427,35 @@ The older ones also had dysphagia more often (35% against 16%) and more bacteria
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1590">Hazzard p. 1590</a>, <a href="?chapter=100#p1592">1592–1596</a>; Harrison 22e, pp. 2274–2275, 2910–2911, 2913–2914, 2916; ACR/CHEST interstitial lung disease screening guideline, 2024; Aggarwal et al., <em>N Engl J Med</em> 2022 (intravenous immunoglobulin in dermatomyositis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b278a02fd7eb7f2e75f74912">Asked 1x · 2023</a></p>
+
+## Inclusion body myositis: weak grip and weak thighs after 50
+
+**Sporadic inclusion body myositis (s-IBM)** is the most common inflammatory myopathy in patients older than 50 years. Median diagnosis age is 65 years, and s-IBM is 2 to 3 times more common in men. An older age at onset goes with faster loss of strength.
+
+Weakness progresses insidiously over years in a characteristic, often asymmetric distribution. Distal involvement occurs in 50% and predominates in up to one-third.
+
+- **Finger and wrist flexors:** flexor digitorum profundus and flexor pollicis longus are weak, sparing hand interossei.
+- **Quadriceps:** trouble on the stairs, going down more than up, is an early sign. The knees may give way and the patient may fall, and in some patients the patellar reflexes are reduced.
+- **Tibialis anterior:** a subtle foot drop adds to the falls.
+- **Cricopharyngeal dysphagia:** rarely precedes limb weakness by years and carries high aspiration risk.
+
+Serum CK is normal in about 20% and at or below 12 times the upper limit of normal in most.
+
+**The biopsy** shows inflammation between the muscle fibers, and either rimmed vacuoles or inflammatory cells that invade living fibers. With weak finger flexors or a weak quadriceps, that makes the diagnosis. This rule has a sensitivity of 90% and a specificity of 96%.
+
+No vacuoles does not exclude it: they are missing in up to 20% to 30%<span class="study-source-link"> (Harrison 22e, p. 2914)</span>. Hydroxychloroquine can cause them too.
+
+A blood test for the antibody **anti-cN1A** supports the diagnosis: sensitivity 72%, specificity 92%.
+
+**Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing.
+
+Immunosuppression does not stop the disease, and in a recent study treated patients had difficulty walking sooner than untreated ones. **Steroids** can lower the CK without giving back strength, and they go with faster atrophy of type II muscle fibers.
+
+Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap.
+
+When he has dysphagia, evaluate it first, to see whether he needs IVIG, esophageal dilation, botulinum toxin injections or cricopharyngeal myotomy.
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1595">Hazzard pp. 1595–1597</a>; Harrison 22e, p. 2914</p>
 
 ## EMG, imaging and biopsy: which muscle, and what age does
 
@@ -451,33 +486,6 @@ Biopsy diagnostic accuracy for inflammatory myopathy at age 65 years and older a
 
 ## Other muscle diseases, and the clue to each
 
-### Inclusion body myositis
-
-**Sporadic inclusion body myositis (s-IBM)** is the most common inflammatory myopathy in patients older than 50 years. Median diagnosis age is 65 years, and s-IBM is 2 to 3 times more common in men. An older age at onset goes with faster loss of strength.
-
-Weakness progresses insidiously over years in a characteristic, often asymmetric distribution. Distal involvement occurs in 50% and predominates in up to one-third.
-
-- **Finger and wrist flexors:** flexor digitorum profundus and flexor pollicis longus are weak, sparing hand interossei.
-- **Quadriceps:** trouble on the stairs, going down more than up, is an early sign. The knees may give way and the patient may fall, and in some patients the patellar reflexes are reduced.
-- **Tibialis anterior:** a subtle foot drop adds to the falls.
-- **Cricopharyngeal dysphagia:** rarely precedes limb weakness by years and carries high aspiration risk.
-
-Serum CK is normal in about 20% and at or below 12 times the upper limit of normal in most.
-
-**The biopsy** shows inflammation between the muscle fibers, and either rimmed vacuoles or inflammatory cells that invade living fibers. With weak finger flexors or a weak quadriceps, that makes the diagnosis. This rule has a sensitivity of 90% and a specificity of 96%.
-
-No vacuoles does not exclude it: they are missing in up to 20% to 30%<span class="study-source-link"> (Harrison 22e, p. 2914)</span>. Hydroxychloroquine can cause them too.
-
-A blood test for the antibody **anti-cN1A** supports the diagnosis: sensitivity 72%, specificity 92%.
-
-**Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing.
-
-Immunosuppression does not stop the disease, and in a recent study treated patients had difficulty walking sooner than untreated ones. **Steroids** can lower the CK without giving back strength, and they go with faster atrophy of type II muscle fibers.
-
-Consider immunosuppression only in narrow subgroups with rapid progression and CK above 15 times upper normal or autoimmune overlap.
-
-When he has dysphagia, evaluate it first, to see whether he needs IVIG, esophageal dilation, botulinum toxin injections or cricopharyngeal myotomy.
-
 ### Thyroid, osteomalacia and amyloid
 
 **Endocrine and metabolic myopathy profiles and treatments**
@@ -487,7 +495,7 @@ When he has dysphagia, evaluate it first, to see whether he needs IVIG, esophage
 | **Hypothyroidism** | Weakness, muscle pain, stiffness or cramps.<br>CK is **usually raised**, but can be normal.<br>Pseudomyotonia may be seen: the hand opens slowly after a grip.<br>The biopsy may show mild inflammation. | Thyroid replacement improves it rapidly.<br>Most recover by 6 months, but up to 10% are still weak at 1 year. |
 | **Hyperthyroidism** | Insidious proximal weakness, which can be greater than the muscle wasting.<br>CK is usually normal or minimally raised. | Treat the thyroid disease. |
 | **Osteomalacia** | **Bone pain and tenderness**, with or without fractures.<br>Proximal weakness, sometimes a waddling gait.<br>CK is typically normal, and the EMG may be myopathic.<br>The usual cause is vitamin D deficiency. | Usually responds to vitamin D replacement, with calcium or phosphate as the cause requires. |
-| **Amyloid myopathy** | Muscles that look large and feel like wood, with palpable nodules.<br>Or only progressive proximal weakness and dysphagia, with a raised CK and an inflammatory EMG. | It is rare.<br>The biopsy may show amyloid around muscle fibers and small vessels. |
+| **Amyloid myopathy** | Muscles that look large and feel like wood, with palpable nodules.<br>Or only progressive proximal weakness and dysphagia, with a raised CK and an inflammatory EMG.<br>It is rare.<br>The biopsy may show amyloid around muscle fibers and small vessels. | — |
 
 Up to 80% of patients with hypothyroidism have weakness, tired muscles or cramps.
 
@@ -500,8 +508,10 @@ Some muscular dystrophies appear late, with a normal or mildly raised CK and a n
 | Dystrophy | The patient has | How it is proved |
 | :--- | :--- | :--- |
 | **Facioscapulohumeral** | A **weak face**: he cannot close the eyes tightly or whistle.<br>Eye movements and swallowing are spared.<br>Then winged scapulae and weak hips, with the tibialis anterior weak early. | A genetic blood test. |
-| **Oculopharyngeal** | **Bilateral ptosis and dysphagia** from the fifth or sixth decade, and only later proximal weakness.<br>Relatives may have the same, because the inheritance is dominant. | A genetic test.<br>Surgery can correct the ptosis, and cricopharyngeal myotomy helps severe dysphagia. |
+| **Oculopharyngeal** | **Bilateral ptosis and dysphagia** from the fifth or sixth decade, and only later proximal weakness.<br>Relatives may have the same, because the inheritance is dominant. | A genetic test. |
 | **Limb-girdle** | Weak hips and shoulders, the legs earlier and worse than the arms.<br>Arrhythmia or contractures suggest laminopathy. | A DNA test together with muscle protein analysis. |
+
+Oculopharyngeal: Surgery can correct the ptosis, and cricopharyngeal myotomy helps severe dysphagia.
 
 In the facioscapulohumeral form hearing loss and disease of the retinal vessels can join.
 

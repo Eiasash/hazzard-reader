@@ -10,8 +10,6 @@ A hip fracture typically follows a fall onto the affected hip. Classically the l
 
 If gently rolling the leg hurts after trauma, start with a plain X-ray. Obtain **magnetic resonance imaging (MRI)** if plain radiographs appear normal despite suspicion. MRI finds more fractures than CT. If it is not available **within 24 hours**, or is contraindicated, consider CT<span class="study-source-link"> (NICE, 2023)</span>.
 
-Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement. For a nondisplaced neck fracture, fixation is preferred.
-
 <p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; NICE CG124 hip fracture guideline, 2023</p>
 
 ## Where is the break, and which operation
@@ -33,6 +31,8 @@ In trials, after fixation of a displaced neck from age 65, 10.0% to 48.8% needed
 
 A break of the neck is graded by its **Garden type**. In types I and II the bone is not displaced, or its ends are pressed into each other (impacted). In types III and IV it is displaced.
 
+Treat nondisplaced fractures with non–weight bearing or in situ fixation to prevent displacement. For a nondisplaced neck fracture, fixation is preferred. Non–weight bearing is the way without an operation. After fixation he bears weight as tolerated, unless the surgeon limits it for an unstable fracture.
+
 **The break, the operation, the X-ray afterwards**
 
 | Where it broke | What is done | The X-ray afterwards |
@@ -47,7 +47,7 @@ A break of the neck is graded by its **Garden type**. In types I and II the bone
 
 After the operation, a displaced neck (inside the capsule) usually shows a metal head and stem.
 
-A break between the trochanters usually shows a large screw into his own head, with a side plate or a nail of any length. Other breaks can show this too.
+A break between the trochanters usually shows a large screw into the patient's own femoral head, with a side plate or a nail of any length. Other breaks can show this too.
 
 A partial replacement (hemiarthroplasty) puts a metal head and stem into the femur. A total replacement adds a cup in the hip socket.
 
@@ -104,14 +104,6 @@ Do not use traction routinely before surgery, and give tranexamic acid to reduce
 
 ## Before the operation: what to put right, the block, the anesthesia
 
-Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. Comprehensive geriatric assessment also reduces discharge to a higher level of care<span class="study-source-link"> (Cochrane, 2018)</span>.
-
-The relative risk of death was 0.60 in the hospital and 0.83 in the long term.
-
-Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>. It did not lower delirium in the hospital.
-
-There are three models: a geriatric consultation or liaison service, a geriatric ward with an orthopedic consultant, or one integrated orthogeriatric unit.
-
 **What to put right first, and what to leave alone**
 
 | The patient has | What you do |
@@ -129,7 +121,13 @@ A nerve block before surgery lowers the pain, and may make a catheter unnecessar
 
 General and spinal anesthesia do not differ in deaths or in delirium<span class="study-source-link"> (REGAIN, 2021; RAGA, 2022)</span>. Regional techniques are linked to less opioid use.
 
-Before a spinal or epidural, <a href="?chapter=28s&amp;focus=full">apixaban</a> taken for atrial fibrillation, also 2.5 mg twice a day, is stopped for **at least 72 hours**<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>. General anesthesia avoids that wait. Experts find surgery reasonable within 36 hours of the last dose, and general anesthesia too if the eGFR is above 60<span class="study-source-link"> (expert consensus, 2024)</span>. The exam question was cancelled: all answers were accepted.
+**How long to wait after apixaban**
+
+- Before a **spinal or epidural**, <a href="?chapter=28s&amp;focus=full">apixaban</a> taken for atrial fibrillation, also 2.5 mg twice a day, is stopped for **at least 72 hours**<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>.
+- **General anesthesia** avoids that wait.
+- **Experts** find surgery reasonable within 36 hours of the last dose, and general anesthesia too if the eGFR is above 60. They did not agree on the time for a spinal<span class="study-source-link"> (expert consensus, 2024)</span>.
+
+The exam question (which anesthesia for a man of 80 on apixaban, and why) was cancelled: all answers were accepted.
 
 ### Delirium
 
@@ -148,6 +146,16 @@ Give him his glasses and hearing aids. Prepare him and the family early: deliriu
 <p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard pp. 795–797</a>, <a href="?chapter=28#p388">Ch. 28 p. 388</a>, <a href="?chapter=58#p887">Ch. 58 p. 887</a>, <a href="?chapter=77#p1201">Ch. 77 p. 1201</a>, <a href="?chapter=106#p1703">Ch. 106 p. 1703</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; Eamer, Cochrane 2018; NICE CG124 hip fracture guideline, 2023; AABB red cell transfusion guideline, 2023; REGAIN, <em>N Engl J Med</em> 2021; RAGA, <em>JAMA</em> 2022; ASRA, fifth edition, 2026; international consensus on hip fracture and direct oral anticoagulants, <em>Anaesthesia</em> 2024; Grigoryan et al., orthogeriatric care meta-analysis, 2014</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-10163f2b99f5abe875d7d917,mcq-863c990591ff2eedbfe5e922">Asked 2x · 2025, 2021</a></p>
 
+## Care shared with a geriatrician: what it gains
+
+Across 18 studies, orthogeriatric collaboration was associated with lower **in-hospital mortality**, lower long-term mortality, and shorter hospital stay. The relative risk of death was 0.60 in the hospital and 0.83 in the long term. Comprehensive geriatric assessment also reduces discharge to a higher level of care<span class="study-source-link"> (Cochrane, 2018)</span>.
+
+Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>. It did not lower delirium in the hospital.
+
+There are three models: a geriatric consultation or liaison service, a geriatric ward with an orthopedic consultant, or one integrated orthogeriatric unit.
+
+<p class="section-sources">Sources: <a href="?chapter=53#p795">Hazzard pp. 795–797</a>; <a href="https://doi.org/10.1056/NEJMcp1611090">Bhandari &amp; Swiontkowski, <em>N Engl J Med</em> 2017</a>; Eamer, Cochrane 2018; Grigoryan et al., orthogeriatric care meta-analysis, 2014</p>
+
 ## The first days: out of bed, catheter out, pain, clots
 
 - **Out of bed.** Mobilize patients on the day of surgery if possible and certainly by **postoperative day 1**. It lowers the risk of complications such as delirium, constipation, pneumonia, clots and pressure ulcers.
@@ -159,9 +167,9 @@ Give him his glasses and hearing aids. Prepare him and the family early: deliriu
 
 ### Preventing clots
 
-Continue for **21 to 31 days after the operation**, not for the whole rehabilitation and not until he walks freely.
-
 Use drugs, physical means or both. If the risk of a clot outweighs the risk of bleeding, start low-molecular-weight heparin 6 to 12 hours after surgery. Fondaparinux from 6 hours is the other choice, if the bleeding risk is low<span class="study-source-link"> (NICE, 2018)</span>.
+
+Continue for **21 to 31 days after the operation**, not for the whole rehabilitation and not until he walks freely.
 
 ### Transfusion
 
@@ -180,14 +188,14 @@ Use drugs, physical means or both. If the risk of a clot outweighs the risk of b
 |---|---|---|
 | **New confusion, even slight** | Pulmonary embolism, urinary tract infection or pneumonia, for example | Look for the cause. |
 | **Breathless, with a new third heart sound** | <a href="?chapter=76s&amp;focus=full">Heart failure</a>. This sound is highly specific in old age. | Treat it. It often gets worse after discharge, so watch for it in rehabilitation. |
-| **Pain above the pubis, small voids** | Urinary retention, after the catheter is out | Scan the bladder after he voids. Drain with a single catheter from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (expert panel, 2024)</span>. If that drains under 500 mL, no indwelling catheter. Opioids can cause retention.<br><a href="?chapter=47s&amp;focus=full#pvr-purpose">Other residual limits</a> |
+| **Pain above the pubis, small voids** | Urinary retention, after the catheter is out | Scan the bladder after he voids. Drain with a single catheter from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (expert panel, 2024)</span>. If that drains under 500 mL, no indwelling catheter. Opioids can cause retention.<br>With leg weakness, see spinal hematoma below.<br><a href="?chapter=47s&amp;focus=full#pvr-purpose">Other residual limits</a> |
 | **One leg swollen and tender** | <a href="?chapter=96s&amp;focus=full">Deep vein thrombosis</a> | If a clot is likely, do an ultrasound. If it is normal but the D-dimer is raised, repeat it in a week. |
-| **Leg weakness, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. |
+| **Leg weakness, or cannot urinate** | Spinal hematoma, after a spinal or epidural in a patient on an anticoagulant | An emergency: paralysis can be permanent. **Urgent MRI**<span class="study-source-link"> (ASRA, fifth edition, 2026)</span>, prompt reversal of any clotting disorder, and surgical decompression<span class="study-source-link"> (Harrison 22e, p. 3564)</span>. The damage tended to be reversible when the laminectomy came within 8 hours of the first signs<span class="study-source-link"> (ASRA, 2018)</span>. |
 | **Groin or buttock pain, months later** | Osteonecrosis, after a fixed femoral neck fracture | X-ray: has the femoral head collapsed? |
 
 Over 75% had at least four chronic conditions before the fracture; keep managing them. Follow weight, nutrition, mood and cognition.
 
-<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=53#p797">797</a>, <a href="?chapter=53#p801">801</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>, <a href="?chapter=76#p1173">Ch. 76 p. 1173</a>, <a href="?chapter=76#p1176">1176</a>, <a href="?chapter=96#p1518">Ch. 96 p. 1518</a>; Chrouser et al., urinary retention and catheterization algorithm, 2024; Lovenox (enoxaparin) label (FDA), 2026; AAOS OrthoInfo, osteonecrosis of the hip, 2022</p>
+<p class="section-sources">Sources: <a href="?chapter=53#p794">Hazzard p. 794</a>, <a href="?chapter=53#p797">797</a>, <a href="?chapter=53#p801">801</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>, <a href="?chapter=76#p1173">Ch. 76 p. 1173</a>, <a href="?chapter=76#p1176">1176</a>, <a href="?chapter=96#p1518">Ch. 96 p. 1518</a>; Chrouser et al., urinary retention and catheterization algorithm, 2024; Lovenox (enoxaparin) label (FDA), 2026; ASRA, fifth edition, 2026; ASRA, fourth edition, 2018; Harrison 22e, p. 3564; AAOS OrthoInfo, osteonecrosis of the hip, 2022</p>
 
 ## Will he walk again, and what comes back when
 
@@ -225,7 +233,9 @@ When recovery lags behind this sequence, look for what may be slowing it, such a
 
 **Exam:** depression slows rehabilitation. Patients with even brief depressive symptoms tend to recover less well than those with none.
 
-Depressive symptoms and cognitive problems often clear within 2 months with limited help. But depressive symptoms may be felt in hospital and for up to 6 months. **Exam:** depression is expected to improve within about half a year.
+**Exam:** depression is expected to improve within about half a year.
+
+Depressive symptoms and cognitive problems often clear within 2 months with limited help. But depressive symptoms may be felt in hospital and for up to 6 months. In the timetable above, depressive symptoms reach maximal recovery at about 4 months.
 
 Suspect depression, and not delirium, when he drops therapy and no longer enjoys what he used to like, but his attention is clear.
 
@@ -255,7 +265,7 @@ These settings and the 3 hours are the book's. It asks for both a loss of functi
 - severe disability before the fracture, for example bedbound
 - terminal illness
 
-**In Israel**, earlier limits do not exclude a patient who the doctor judges can regain his earlier function or improve significantly. Cognitive decline does not exclude one who can cooperate enough<span class="study-source-link"> (circular 4/2009, section 5.2)</span>. The rest is in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>.
+**In Israel**, by Ministry of Health circular 4/2009, earlier limits do not exclude a patient who the doctor judges can regain his earlier function or improve significantly. Cognitive decline does not exclude one who can cooperate enough<span class="study-source-link"> (circular 4/2009, section 5.2)</span>. The rest is in <a href="?chapter=55s&amp;focus=full">Rehabilitation</a>.
 
 By the same circular, a temporary order not to bear weight is no reason to withhold the referral. He goes to an inpatient ward, unless he or his proxy agreed to rehabilitation in the community and its services give the best answer<span class="study-source-link"> (sections 5.3 and 7.5)</span>.
 
@@ -287,13 +297,6 @@ The Functional Independence Measure (FIM) shows how much help he needs. It has 1
 
 The total runs from 18, total help in everything, to 126, no help at all.
 
-**Exam:** a man with dementia scored 6 for walking and 2 for problem solving. The answer: he **needs supervision**, because of the gap between his motor and cognitive ability. At 2 he needs direction more than half the time, even for simple daily activities.
-
-Two traps:
-
-- **Exam:** calling him a nursing patient by the total was a wrong choice.
-- A low cognitive score does not by itself decide whether rehabilitation goes on.
-
 **What the score of an item means**
 
 | Score | How much he does | In words |
@@ -305,6 +308,13 @@ Two traps:
 | **3** | 50% to 74% | Moderate assistance: more than touching |
 | **2** | 25% to 49% | Maximal assistance |
 | **1** | Under 25% | Total assistance, also whenever two helpers are needed |
+
+**Exam:** a man with dementia scored 6 for walking and 2 for problem solving. The answer: he **needs supervision**, because of the gap between his motor and cognitive ability. At 2 he needs direction more than half the time, even for simple daily activities.
+
+Two traps:
+
+- **Exam:** calling him a nursing patient by the total was a wrong choice.
+- A low cognitive score does not by itself decide whether rehabilitation goes on.
 
 **A short distance keeps the score low.** For more than 2 he must walk at least 150 feet (50 m), or climb a whole flight of 12 to 14 stairs. There is one exception: a patient who manages alone, but only 50 feet (15 m) or 4 to 6 stairs, gets 5.
 
@@ -329,7 +339,7 @@ Before each infusion correct dehydration and low calcium. Do not give it when cr
 
 Starting a bisphosphonate early has not been shown to harm the healing of the fracture or to raise mortality.
 
-A previous hip fracture, also an intertrochanteric one, is a reason to continue an oral bisphosphonate for at least 10 years<span class="study-source-link"> (NOGG, 2024)</span>. Another guide considers up to 10 years by mouth, if the risk stays high (<a href="?chapter=51s&amp;focus=full">Osteoporosis</a>).
+**The British guide (NOGG, 2024):** A previous hip fracture, also an intertrochanteric one, is a reason to continue an oral bisphosphonate for at least 10 years<span class="study-source-link"> (NOGG, 2024)</span>. Another guide, the American one (BHOF, 2022), considers up to 10 years by mouth, if the risk stays high (<a href="?chapter=51s&amp;focus=full">Osteoporosis</a>).
 
 ### Loss of bone and muscle
 

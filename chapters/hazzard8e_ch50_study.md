@@ -86,7 +86,7 @@ The cutoffs in the table are Hazzard's; EWGSOP2 low-performance cutoffs differ: 
 
 | Test | Protocol and meaningful change | Clinical cutoffs |
 | --- | --- | --- |
-| Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 / 1.0 | `<10` predicts disability risk |
+| Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12; change 0.5 (small) / 1.0 (substantial) | `<10` predicts disability risk |
 | Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal.<br>Under 1.0 means risk of disability and death.<br>Under 0.6 is slow, and under 0.4 very slow. |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
 | Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |
@@ -113,13 +113,15 @@ The Timed Up and Go measures mobility. To assess basic activities of daily livin
 
 ### Bedside focused mobility assessment
 
-A rapid bedside screen uses three validated tests, each taking under 2 minutes. Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
+Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
 
 Use caution in orthostatic hypotension, and avoid testing in three situations:
 
 - Walking is unsafe
 - A prescribed assistive device is absent
 - Acute coronary syndrome is suspected
+
+A rapid bedside screen uses three validated tests, each taking under 2 minutes.
 
 1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s.
    - A low count means a risk of falls: fewer than 14 stands in men and 12 in women at 60–64, 12 and 11 at 65–69, 12 and 10 at 70–74, 11 and 10 at 75–79, 10 and 9 at 80–84, 8 in both at 85–89, and 7 and 4 at 90–94.
@@ -149,7 +151,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form, preferably in hospital and long-term care<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. 
 
-**What the points mean**<span class="study-source-link"> (Delbaere et al., 2010)</span>
+**Falls Efficacy Scale–International (FES-I): What the points mean**<span class="study-source-link"> (Delbaere et al., 2010)</span>
 
 | Concern | Short form (7 to 28) | Long form (16 to 64) |
 |---|---|---|
@@ -286,17 +288,15 @@ Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This
 - **Self-care to household:** **0.67 m/s** (240 m in 6 min, <2 METs) covers self-care; **0.89 m/s** (320 m, 2.5 METs) covers household chores.
 - **Normal & community threshold:** **1.0 m/s** (360 m, 2.7 METs) is the normal benchmark; **1.1 m/s** (400 m, 3.0 METs) supports groceries/light yard work; **1.3 m/s** (480 m, 3.5 METs) supports multiple flights of stairs.
 
-```chart
-type: bar
-title: Usual gait speed across functional activity levels (m/s)
-Self-care (<2 METs) | 0.67 | p. 750
-Household (2.5 METs) | 0.89 | p. 750
-Normal cutoff (2.7 METs) | 1.0 | p. 750
-Groceries/yard (3.0 METs) | 1.1 | p. 750
-Stairs (3.5 METs) | 1.3 | p. 750
-```
+An energy-based seven-level scale spans from vigorous function to total transfer dependence.
 
-An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
+- **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs).
+- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1 or more miles (`3.5–4 METs`).
+- **Level 3:** physical activity at a usual pace for at least 15 min like walking 1/2 mile (`2.5–3.5 METs`, limited duration of activity).
+- **Level 4** covers walking 1 block, often with a cane (`2.0–2.5 METs`).
+- **Level 5:** physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker (`< 2 METs`).
+- **Level 6** is indoor wheelchair use with independent transfers (`1.5 METs`).
+- **Level 7** needs transfer help (`1 MET`).
 
 <p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
 
@@ -316,7 +316,7 @@ Start every encounter by sorting the patient into **nonambulatory, ambulatory, o
 ```flow
 Sort the patient: nonambulatory, ambulatory or vigorous -> If nonambulatory, screen standing and assisted walking. If ambulatory, look for a walking aid, a speed below 1.0 m/s, a step shorter than 2 foot lengths, or asymmetry
 Is the gait normal?
-yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then offer exercise for well elders, or look for the cause of a recent decline
+yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then, if unable, offer exercise for well elders, or look for the cause of a recent decline
 no: Look for barriers to improvement: severe dementia, an irreversible loss, a long course, or other goals. With severe barriers, compensate with caregiver training, equipment and home adaptation. Without severe barriers, screen the organ systems and start rehabilitation
 ```
 
@@ -368,7 +368,7 @@ Match specific gait abnormalities to plausible causes before prescribing an orth
 
 Sensory evaluation covers vision, vestibular organs, and peripheral nerves. Check Snellen acuity for presbyopia or cataracts, and use confrontation for glaucoma or stroke field loss. Improve lighting and contrast, switch miotic drops, use prisms for field loss, and **avoid multifocal lenses while walking**.
 
-Treat benign paroxysmal positional vertigo (BPPV) with **Epley** canalith repositioning plus vestibular rehabilitation. Treat semicircular canal disease, such as Ménière disease, with medications and vestibular rehabilitation. Test peripheral neuropathy with monofilament and vibration in diabetes or peripheral vascular disease (PVD). Manage neuropathic sensory loss with haptic enhancement and proper footwear.
+Test peripheral neuropathy with monofilament and vibration in diabetes or peripheral vascular disease (PVD). Manage neuropathic sensory loss with haptic enhancement and proper footwear.
 
 ### Central, effector, and psychosocial evaluation
 
@@ -392,17 +392,13 @@ In sedentary adults with physical limitations, a structured moderate-intensity a
 
 Minimal, non-weight-bearing light touch (**haptic feedback**) on a cane, wall, or table markedly reduces sway with eyes closed. This helps patients with sensory or vestibular loss. Split-belt treadmill training may improve post-stroke step symmetry. Body-weight-supported treadmill training offers benefits comparable to robust conventional physical therapy.
 
-Most drug treatments for mobility work best together with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone.
+Most drug treatments for mobility work best together with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication.
 
-### Psychosocial, environmental, and Israeli health-system care
+Treat benign paroxysmal positional vertigo (BPPV) with **Epley** canalith repositioning plus vestibular rehabilitation. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone. Treat semicircular canal disease, such as Ménière disease, with medications and vestibular rehabilitation.
+
+### Psychosocial and environmental care
 
 Treat depression and foster group support to reduce avoidance. Balance, strength, Tai chi, or dance exercise may lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
-
-Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6).
-
-Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). A shorter stay needs a written reason in the record and in the discharge letter.
-
-A patient referred to rehabilitation in the community needs an assessment there within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
 
 ### Care for the immobile person
 
@@ -410,7 +406,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 **Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization is feasible even in the intensive care unit (ICU) and is associated with less ICU delirium. A possible humanitarian exception is the actively dying patient, when mobilization would cause suffering without benefit.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a>; Israeli MoH Circular 4/2009 (sections 5.1.4, 7.6, 9.2, 10.3)</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p754">Hazzard p. 754</a>, <a href="?chapter=50#p755">755–756</a></p>
 
 ## Book quirks
 
@@ -438,7 +434,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 | Balance confidence and gait efficacy scales | Balance confidence runs from 0 to 100, gait efficacy from 10 to 100.<br>Higher is better on both. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
 | Barthel Index | It runs from 0 to 100.<br>It covers basic daily activities, not instrumental ones.<br>The smallest change that matters is 9.8 points. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a></span> |
 | Inpatient rehabilitation in Israel | After a neurological injury: a Functional Independence Measure below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
-| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation.<br>A shorter stay needs a written reason in the record and in the discharge letter. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
 | Rehabilitation in the community: deadlines | Assessment within 2 working days of discharge.<br>Plan and setting within 5 working days of the referral. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a>; Israeli MoH Circular 4/2009</p>
@@ -450,7 +446,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 החוזר כולל התוויה מפורשת ל**שיקום עקב ירידה תפקודית (Deconditioning)** בכושר ההליכה ובעצמאות במעברים ובקימה לאחר ריתוק ממושך למיטה, מחלה חריפה או אשפוז (סעיף 5.1.4), לצד שיקום אורתופדי ונוירולוגי.
 
-**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
+**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
 
 נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2). הכלי האחיד עצמו מומלץ, לא חובה.
 

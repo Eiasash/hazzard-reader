@@ -8,7 +8,7 @@ Moving from goals of care and resident trajectories to interdisciplinary assessm
 
 ## Goals of nursing home care and resident subgroups
 
-Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>):
+Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>), grouped here in six rows:
 
 **Core clinical goal domains in nursing home care**
 
@@ -68,14 +68,15 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 - **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
 - **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).
 - **What it means:** the category, not the diagnosis, sets placement and funding; a high-burden condition alone (for example dialysis or an ulcer) without permanent dependence does not make complex nursing.
-- **Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
 - **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
+
+**Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>; Central Bureau of Statistics 2026 (institution residents); State Comptroller 2026 (care at home); Myers-JDC-Brookdale yearbook 2025 (beds).</p>
 
 ## Clinical aspects of nursing home care
 
-NH assessment and treatment differ from office and hospital care across **ten** clinical and organizational factors (<a href="?chapter=16#book-table-16-2">Table 16-2</a>). Mental and functional status are often as important as medical diagnoses, or more important. Effective care requires an interdisciplinary team spanning core and consultative services:
+NH assessment and treatment differ from office and hospital care across **ten** clinical and organizational factors (the ten are listed in the book's <a href="?chapter=16#book-table-16-2">Table 16-2</a>). Mental and functional status are often as important as medical diagnoses, or more important. Effective care requires an interdisciplinary team spanning core and consultative services:
 
 - Core services: nursing, psychosocial care, rehabilitation, nutrition, and pharmacy.
 - Consultative services: dental, podiatry, audiology, ophthalmology, and spiritual care.
@@ -130,9 +131,15 @@ On admission, the team helps the resident or surrogate define the overall care g
 Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
 ```
 
-### Acute changes, daily care, and review schedule
+### Meetings and review schedule
+
+The interdisciplinary team meets with the resident and family **within 1 to 2 weeks** of admission. This group includes nursing, social services, dietary, activities, and rehabilitation staff. They reconvene quarterly (every 3 months) to update an actionable care plan. Standardized tools flag problems, yet acute deterioration always requires immediate evaluation rather than waiting.
+
+### Acute changes: examine on site
 
 Acute changes demand **onsite evaluation by a physician, nurse practitioner (`NP`), or physician assistant (`PA`)**. Onsite assessment yields better diagnoses, more accurate treatment, and fewer emergency department (`ED`) visits than telephone management. Infection, dehydration, and adverse drug effects top the differential. Clinicians must promptly check vital signs, oral intake, and mental status.
+
+### Capacity and daily care
 
 Daily care plans must balance medical targets with comfort and autonomy. Restrictive diets may not be medically necessary and can be unappetizing, and weight loss should be reported to nursing and medical staff. Direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus.
 
@@ -142,8 +149,6 @@ Residents with varying degrees of dementia may still be capable of participating
 - Fear
 - Metabolic shifts
 - Medications
-
-The interdisciplinary team meets with the resident and family **within 1 to 2 weeks** of admission. This group includes nursing, social services, dietary, activities, and rehabilitation staff. They reconvene quarterly (every 3 months) to update an actionable care plan. Standardized tools flag problems, yet acute deterioration always requires immediate evaluation rather than waiting.
 
 <p class="section-sources">Sources: <a href="?chapter=16#p223">Hazzard pp. 223–227</a>.</p>
 
@@ -191,14 +196,16 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 
 > Current practice (not the book): Exam: Hazzard lists 250 to 500 units of tetanus immune globulin. Now: when wound prophylaxis calls for it, the CDC recommends 250 international units intramuscularly. <span class="study-source-link">— CDC, 2025</span>
 
-<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents. High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
+<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents.
+
+> Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
+
+High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
 
 - Abnormal chest radiograph beyond a granuloma
 - Diabetes mellitus or end-stage renal disease
 - Hematologic malignancy or immunosuppression
 - Malnutrition
-
-> Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
 ### Catheter management and environmental safety
 
@@ -265,7 +272,7 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 
 | Clinical domain | Immediate clinician notification trigger (any one met) |
 |---|---|
-| **Temperature** | Above 38.1 °C |
+| **Temperature** (to call the clinician) | Above 38.1 °C |
 | **Apical heart rate** | Above 100/min or below 50/min |
 | **Respiratory rate** | Above 28/min or below 10/min |
 | **Systolic BP** | Below 90 mm Hg or above 200 mm Hg |
@@ -278,8 +285,10 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 **How to read nursing home immediate notification triggers**
 
 - **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
-- **Trap:** typical fever is absent in more than half of residents with serious infection<span class="study-source-link"> (IDSA, 2009)</span>, so do not wait for it when mental status, SpO₂, or oral intake worsens.
-- **Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
+
+**Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
+
+**Trap:** typical fever is absent in more than half of residents with serious infection<span class="study-source-link"> (IDSA, 2009)</span>, so do not wait for it when mental status, SpO₂, or oral intake worsens.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the clinical face sheet to the receiving facility.
 
@@ -297,9 +306,11 @@ no: Transfer with the clinical face sheet
 
 ### Israeli hospital-to-facility transfer criteria
 
+MoH "Code": nursing or cognitively frail care paid by the Ministry of Health (3rd Schedule; District Health Bureau approval, budget quota, means-tested copayment).
+
 Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
 
-**Authorized clinicians by inpatient long-term care status**
+**Who may decide the patient's status**
 
 | Inpatient status | Authorized clinician |
 |---|---|
@@ -307,14 +318,15 @@ Circular 26/2010 governs functional status determination for adult general-hospi
 | **Nursing or Cognitively Frail (for MoH "Code")** | **MoH District Geriatrician only** (hospital geriatrician recommends; cannot approve Code directly) |
 | **Complex Nursing (סיעודי מורכב)** | Geriatrics specialist |
 | **Rehabilitation (שיקומי)** | Geriatrics specialist or rehabilitation specialist |
-| **Subacute (תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
-| **Chronic Ventilated (מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
+| **Subacute<br>(תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
+| **Chronic Ventilated<br>(מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
 
-**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
+**How to read Israeli inpatient long-term care (LTC) status tiers (Circular 26/2010)**
 
 - **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
 - **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.
-- **Exam trap:** Chronic Ventilated (מונשם כרוני) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
+
+**Exam trap:** Chronic Ventilated (מונשם כרוני) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
 
 Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must decide within **2 working days**. Unresolved cases go to the Head of the Geriatrics Division. Rehabilitation disputes require an inpatient rehabilitation evaluation or an agreed second opinion from a geriatrics or rehabilitation specialist.
 
@@ -325,10 +337,10 @@ Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must 
 - Unstable nursing status requiring continuous monitoring.
 - Grade 3 to 4 pressure ulcer (lower grades stay in regular nursing).
 - Prolonged IV fluids or medications.
-- Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
-- Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
+- Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy. Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
 - Permanent peritoneal dialysis or hemodialysis.
-- Active malignancy treatment or blood transfusions more than once monthly.
+- Active malignancy treatment.
+- Blood transfusions more than once monthly.
 
 A 36-bed Complex Nursing ward must meet strict licensing and staffing standards. Facilities must satisfy all four operational requirements:
 
@@ -341,14 +353,14 @@ A 36-bed Complex Nursing ward must meet strict licensing and staffing standards.
 
 **Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
 
-Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
+Six binding criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
 
 - Home or social barriers, such as living alone
 - Prolonged medical-nursing supervision
 - Complex motor, cognitive, speech, or behavioral deficits
 - No suitable community facility
-- Non-weight-bearing status
-- **Post-stroke or neurological Functional Independence Measure (`FIM`) below 75 or Barthel Index below 16**
+- Non-weight-bearing status, unless the patient agreed to community rehabilitation and the community services give the optimal answer
+- **Post-stroke or neurological Functional Independence Measure (`FIM`) below 75 or Barthel Index below 16**, or the matching grade on any other assessment tool (the circular does not say which Barthel form it means)
 
 Hospitals notify the health maintenance organization (`HMO`) at least **2 working days** before discharge. The HMO specialist replies within 2 working days. Minimum inpatient stays are 14 days for orthopedic and 25 days for neurological rehabilitation.
 
@@ -377,8 +389,8 @@ Circular 20/2009 defines urgent admission (הכרח אשפוז) and strict admin
 
 - District Geriatrician approves immediate urgent admission for self or other danger, abuse or neglect, or unlicensed facilities.
 - Living-alone referrals are reported the same working day, and files transfer within **2 working days**.
-- Nurse and social-worker meetings occur within 14 working days; medical updates are required at 3 months.
-- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14, and copay 10.
+- Nurse and social-worker meetings occur within 14 working days; medical and nursing updates are required if at 3 months or more the Code has not yet been given.
+- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14 working days, and working out the copay 10 working days from receipt of all the documents.
 - Admissions report within 24 hours, dormant files close after 60 days, and private-to-Code transitions bar extra fees.
 
 ### HMO responsibilities under Procedure 0.4.4

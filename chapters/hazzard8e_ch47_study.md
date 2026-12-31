@@ -20,7 +20,7 @@ In every sudden leakage think of a **high residual**. Sudden retention may mean 
 | **Urgency after the dose** | Loop diuretic (furosemide) | Try a morning dose<span class="study-source-link"> (NHS, 2026)</span>, another hour or a lower dose. |
 | **Night leakage, leg edema** | Calcium channel blocker<br>Gabapentin, pregabalin<br>Glitazone | Replace it when feasible. |
 | **Woman with any leakage** | Nonselective alpha blocker (doxazosin, prazosin, terazosin) relaxes the urethra. | Avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
-| **Woman starting oral estrogen** | Higher risk of new or worse leakage, also with a progestin. | Avoid it, patches too. |
+| **Woman on or starting oral estrogen or a patch** | Systemic estrogen. Higher risk of new or worse leakage, also with a progestin. | Avoid it, patches too. Vaginal estrogen is different: it may help urgency in atrophic vaginitis (see Sudden urge). |
 | **Sleepy patient** | Sedative-hypnotic (also relaxes the urethra)<br>Antidepressant, antipsychotic (also anticholinergic) | Stop or replace it when feasible. |
 
 When a drug causes retention, **stop that drug first** if feasible. An alpha blocker usually does not help. **Exam:** stop oxybutynin, not tamsulosin, which relaxes the outlet.
@@ -43,7 +43,11 @@ It can press on the bladder outlet and cause reflex bladder contractions: a high
 
 If the rectum is loaded, empty it from below first. If enemas fail, exclude obstruction and give oral polyethylene glycol, with a toilet near. Then keep the bowel regular (<a href="?chapter=87s&amp;focus=full">Constipation</a>).
 
-<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701–703</a>, <a href="?chapter=47#p705">705</a>, <a href="?chapter=47#p713">713–714</a>, <a href="?chapter=47#p717">717</a>, <a href="?chapter=38#p561">Ch. 38 pp. 561–562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>, <a href="?chapter=87#p1363">Ch. 87 pp. 1363–1365</a>, <a href="?chapter=87#p1379">Ch. 87 p. 1379</a>; Harrison 22e, pp. 273, 2592–2593, 3378; AGS Beers Criteria, 2023; IDSA asymptomatic bacteriuria guideline, 2019; NICE guideline NG123 (urinary incontinence in women), 2019; NICE guideline CG148 (urinary incontinence in neurological disease), 2012; NICE guideline CG49 (faecal incontinence), 2007; AUA/SUFU overactive bladder guideline, 2024; European Association of Urology, male lower urinary tract symptoms, 2026; NHS, how to take furosemide, 2026</p>
+### Before drugs
+
+For everyone, cut back on caffeine and alcohol, and treat constipation. In women, losing **5% to 10%** of body weight reduces the leaks.
+
+<p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701–703</a>, <a href="?chapter=47#p705">705</a>, <a href="?chapter=47#p708">708</a>, <a href="?chapter=47#p713">713–714</a>, <a href="?chapter=47#p717">717</a>, <a href="?chapter=38#p561">Ch. 38 pp. 561–562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>, <a href="?chapter=87#p1363">Ch. 87 pp. 1363–1365</a>, <a href="?chapter=87#p1379">Ch. 87 p. 1379</a>; Harrison 22e, pp. 273, 2592–2593, 3378; AGS Beers Criteria, 2023; IDSA asymptomatic bacteriuria guideline, 2019; NICE guideline NG123 (urinary incontinence in women), 2019; NICE guideline CG148 (urinary incontinence in neurological disease), 2012; NICE guideline CG49 (faecal incontinence), 2007; AUA/SUFU overactive bladder guideline, 2024; European Association of Urology, male lower urinary tract symptoms, 2026; NHS, how to take furosemide, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77e6ef73149271bca24a7601,mcq-c2ee36b048f810572296abfe,mcq-2e7dd4430690d60bc89b80f4,mcq-d3016371143763c986f9973c,mcq-b0830837aa5b57c0f1e2f3e2,mcq-9dcabfcf87a03b3d498fce3d,mcq-c6b6b0376463f87b97f47931,mcq-ec5cbb9f7b28b3e7733522d9">Asked 8x · 2026, 2025, 2024, 2021</a></p>
 
 ## Which type is it? Ask what happens just before the leak
@@ -126,14 +130,12 @@ To a urologist or gynecologist, also for:
 
 Before stress surgery in a woman, do urodynamics for an unclear type, mixed leakage with mainly urge, difficult voiding, anterior or apical prolapse, or earlier stress surgery<span class="study-source-link"> (NICE NG123)</span>.
 
-### Before drugs
-
-For everyone, cut back on caffeine and alcohol, and treat constipation. In women, losing **5% to 10%** of body weight reduces the leaks.
-
 <p class="section-sources">Sources: <a href="?chapter=47#p704">Hazzard pp. 704–705</a>, <a href="?chapter=47#p707">707–709</a>, <a href="?chapter=38#p565">Ch. 38 p. 565</a>; NICE guideline NG123 (urinary incontinence in women), 2019; European Association of Urology, male lower urinary tract symptoms, 2026; Brown et al., 3IQ questionnaire, 2006; Wang et al., radiation-induced bladder injury guideline, 2024; <a href="?chapter=47#p703">Hazzard p. 703</a>; <a href="?chapter=8#p120">Ch. 8 p. 120</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7b5f1873a64c120ce3892039">Asked 1x · 2023</a></p>
 
 ## The man with a large prostate: which drug, and when to operate
+
+**Which one first:** an alpha blocker starts to act in 2 to 4 weeks. Finasteride or dutasteride is for an enlarged prostate, for example above 30 mL, and acts slowly: relief may take 6 to 10 months, so it does not help a man who wants rapid relief or has a short life expectancy. More: <a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>.
 
 **Prostate drugs**
 
@@ -167,7 +169,7 @@ Obstructive symptoms, such as a weak stream, often respond to surgery better tha
 
 An involuntary contraction empties **less than a third** of the bladder (detrusor hyperactivity with impaired contractility, DHIC).
 
-Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#before-prostate-surgery-in-a-man-with-neurologic-disease">consider urodynamics</a> to find it. **Exam:** not before alpha blockers in a woman.
+Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#before-prostate-surgery-in-a-man-with-neurologic-disease">consider urodynamics</a> to find it. **Exam:** asked when to look for this bladder, a man with a neurologic disease before prostate surgery was credited, not a woman before alpha blockers. Avoid the nonselective ones in a woman with any leakage.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701</a>, <a href="?chapter=47#p703">703</a>, <a href="?chapter=47#p709">709</a>, <a href="?chapter=47#p713">713–715</a>, <a href="?chapter=38#p562">Ch. 38 p. 562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>; European Association of Urology, male lower urinary tract symptoms, 2026; NICE guideline CG97 (lower urinary tract symptoms in men), 2010; AGS Beers Criteria, 2023; European Medicines Agency finasteride and dutasteride review, 2025; Cialis (tadalafil) label (FDA), 2026; <a href="?chapter=38#p567">Ch. 38 p. 567</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c5345b7ff1fe72dfb2afcbb8,mcq-e2d127b4b2b341b7154a9425,mcq-f29bfd95e2f83369c82a4b34,mcq-01cdc59c55369cf2a42ea5c5,mcq-3452f8f6cfd764cc9e8162f6">Asked 5x · 2024, 2022</a></p>
@@ -204,7 +206,7 @@ Start with supervised **pelvic floor (Kegel) exercises** for at least 3 months<s
 - Biofeedback helps a patient who bears down instead of squeezing.
 - Vaginal or rectal **electrical stimulation** helps a patient who cannot find the muscles at all.
 
-- **Exam:** bladder enlargement was a wrong choice.
+**Exam:** for a woman who leaks with a cough or a sneeze, these exercises were credited, and bladder enlargement was a wrong choice.
 
 After prostatectomy, leakage often resolves in the first year. Until it is clear that it will not, give exercises and avoid more surgery. Newer guidance allows surgery for bothersome leakage from 6 months if conservative treatment fails<span class="study-source-link"> (AUA/GURS/SUFU, 2024)</span>.
 
@@ -228,6 +230,10 @@ If that is not enough, consider a drug and go on training. If the drug does litt
 
 A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually tried first<span class="study-source-link"> (AUA/SUFU, 2024)</span>. The others are antimuscarinics.
 
+**Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. Their labels forbid them in **uncontrolled narrow-angle glaucoma**. Once it is treated, they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+
+Take care with an antimuscarinic also in severe gastroesophageal reflux.
+
 **Drugs for urgency**
 
 | Drug | Dose | What to watch |
@@ -239,7 +245,7 @@ A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually
 | **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
 | **Solifenacin** | 5 to 10 mg a day. | Lower dose in severe kidney disease or reduced liver function. |
 | **Tolterodine** | 1 to 2 mg twice a day.<br>Extended release: 4 mg a day. | Lower dose in severe kidney disease or reduced liver function.<br>Extended release: less dry mouth. |
-| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day.<br>Darifenacin 7.5 to 15 mg a day. | The same side effects.<br>Darifenacin: lower dose in reduced liver function. |
+| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day.<br>Darifenacin 7.5 to 15 mg a day. | The same side effects as all antimuscarinics (above).<br>Darifenacin: lower dose in reduced liver function. |
 
 Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
 
@@ -248,10 +254,6 @@ Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
 Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (EMA label)</span>.
 
 Any bladder relaxant can, rarely, cause retention, above all in an obstructed man, in diabetes or with a weak bladder. Measure the residual in these patients, and watch for retention.
-
-**Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. Their labels forbid them in **uncontrolled narrow-angle glaucoma**. Once it is treated, they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
-
-Take care with an antimuscarinic also in severe gastroesophageal reflux.
 
 **Avoid an antimuscarinic beside potassium tablets:** the bowel moves slowly, the tablet stays in one place and can cause an ulcer<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
 
@@ -390,7 +392,7 @@ In end-stage dementia, scheduled weekly enemas, alternating with constipating dr
 
 ## How common it is, and what it does to the patient
 
-In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment. It happens every day in about 12% of the women and 5% of the men.
+In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage happens every day in about 12% of the women and 5% of the men in the community. Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699</a>, <a href="?chapter=43#p634">Ch. 43 p. 634</a></p>
 

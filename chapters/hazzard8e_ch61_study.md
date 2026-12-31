@@ -120,6 +120,8 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 **After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
+**How to start:** gradually (½ tablet once or twice daily), and raise in ½-tablet increments to at least 1 tablet three times a day (Ham's). The tablet the Sinemet label starts with holds 25 mg carbidopa and 100 mg levodopa.
+
 **Slowness and rigidity of the arms and legs respond best.** Tremor responds in some patients. A soft voice, dysphagia, poor balance and some freezing often do not respond.
 
 **Levodopa beside a dopamine agonist**
@@ -129,7 +131,7 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 | **Strength** | The strongest | Weaker, but it lasts longer |
 | **Place** | First after age 70 | In a younger patient it can come first: it brings less wearing-off and dyskinesia. |
 | **Happens more often** | **Wearing-off and dyskinesia**: in over half of patients after 5 years | **Sudden sleep**, even at the wheel. **Gambling, shopping, binge eating, hypersexuality**. Hallucinations. Ankle edema. |
-| **What to do then** | See the next section. | Lower the agonist or stop it, step by step. He must not drive as long as he has sudden sleep attacks. |
+| **What to do then** | See <a href="?chapter=61s&amp;focus=full#he-slows-down-between-doses-or-moves-too-much">He slows down between doses, or moves too much</a>. | Lower the agonist or stop it, step by step. He must not drive as long as he has sudden sleep attacks. |
 
 Both can lower the blood pressure on standing.
 
@@ -147,8 +149,6 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 | **Anticholinergic** | Trihexyphenidyl or benztropine, for tremor in a younger patient, with limited effect. By the German guideline (2024) only for tremor that nothing else controls. | **Avoid it after 70.** It brings confusion, hallucinations, urinary retention and glaucoma, and is linked to freezing. |
 
 **Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone for a short time. Domperidone can prolong the QT interval.
-
-**Vomiting in hospital: ondansetron, but not to a patient on apomorphine.** Together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
 
 **Meals:** protein competes with levodopa for absorption, so he takes it before a meal rich in protein, not with it. Calcium and iron tablets hinder it too: give them at another time (Ham's).
 
@@ -215,25 +215,31 @@ The electrodes lie in the subthalamic nucleus or the internal globus pallidus. *
 
 ## He sees things or is confused
 
-Hallucinations from the drugs are mostly visual, mild and not frightening. Go step by step:
+Hallucinations from the drugs are mostly visual, mild and not frightening. Go step by step (the book's order, and the exam's):
 
 1. **Look for an acute cause:** delirium, infection, a metabolic problem. Go through all his drugs and stop those that confuse him, the newest first: anticholinergics such as oxybutynin, benzodiazepines, opioids.
 2. **Cut the Parkinson drugs** as far as his movement allows, in this order: anticholinergic, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor<span class="study-source-link"> (German Society of Neurology, 2024)</span>. **Levodopa comes last.**
 3. **If he still suffers, add quetiapine**, 25 mg at bedtime at first, or pimavanserin 34 mg once a day, which prolongs the QT interval.
 4. **If these fail or the hallucinations frighten him, give clozapine**, the strongest. It causes agranulocytosis in about 1% to 2%, so check his blood count every week. By the clozapine label (2025) it is every 2 weeks after 6 months, and every month after a year, as long as the count stays normal.
 
-**Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
-
 **Exam:** for frightening hallucinations quetiapine was the answer. Clozapine was not among the choices.
 
 **Now:** when the first steps fail, clozapine comes first. Quetiapine is the off-label alternative, only without cognitive impairment. With cognitive impairment, a change to a cholinesterase inhibitor can be offered<span class="study-source-link"> (German Society of Neurology, 2024)</span>.
 
-**Delirium during an infection:** treat the infection first. If he pulls at the oxygen or the line in spite of all care, quetiapine may be given. Clozapine and benzodiazepines can make a delirium worse.
+**Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
 
-**In hospital give every dose of levodopa on time, and never stop it at once.** Fever, rigidity and confusion after missed doses are an emergency that looks like neuroleptic malignant syndrome. Give levodopa back at once, by nasogastric tube if he cannot swallow. If severe psychosis forces a temporary stop, do it in steps over **3 days**.
+**Delirium during an infection:** treat the infection first. If he pulls at the oxygen or the line in spite of all care, quetiapine may be given. Clozapine and benzodiazepines can make a delirium worse.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p946">Hazzard pp. 946–947</a>; <a href="?chapter=60#p922">Ch. 60, p. 922</a>; German Society of Neurology, 2024; Parkinson guideline, 2026; Beers, 2023; Nuplazid label, 2026; clozapine label, 2025; hospital care review, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-b722617aa8858adb7209c45d">Asked 2x · 2026, 2021</a></p>
+
+## In hospital: every dose on time, and what not to give
+
+**In hospital give every dose of levodopa on time, and never stop it at once.** Fever, rigidity and confusion after missed doses are an emergency that looks like neuroleptic malignant syndrome. Give levodopa back at once, by nasogastric tube if he cannot swallow. If severe psychosis forces a temporary stop, do it in steps over **3 days**.
+
+**Vomiting in hospital: ondansetron, but not to a patient on apomorphine.** Together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p946">Hazzard pp. 946–947</a>; Parkinson guideline, 2026; Beers, 2023; hospital care review, 2025.</p>
 
 ## Memory, mood, sleep and blood pressure
 
@@ -271,11 +277,9 @@ Midodrine, fludrocortisone and droxidopa can all raise the pressure when he lies
 
 **Exercise starts when the diagnosis is made** and helps at every stage: endurance, strength and balance, for example Tai Chi. In moderate or advanced PD add physical therapy with gait training, to keep him walking and prevent falls.
 
-**LSVT LOUD** trains his soft voice, which sounds normal to him. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
+**LSVT LOUD** trains his soft voice, which sounds normal to him. Send him to a speech therapist when he has dysphagia. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
 
-**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he has dysphagia. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
-
-**The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling.
+**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. **The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
 
 A neurologist should follow him too, because that is linked to lower mortality. Start **palliative care** when he needs a wheelchair, swallows worse or plans to enter a nursing home. Talk about his goals before a feeding tube.
 

@@ -6,39 +6,13 @@ Medical records capture diagnoses, prescriptions, and test results, yet they oft
 
 Drawing on population surveys of older adults across clinical care, health care access, and social well-being, this chapter turns everyday patient perspectives into practical bedside questions. Two principles run throughout: primary care clinicians are trusted sources of guidance, and many concerns that matter most to patients remain unspoken unless clinicians actively invite the conversation.
 
-## Reading patient-reported surveys and the clinical record
-
-Patient-reported surveys complement the clinical record. They reveal worries, beliefs, and daily habits that charts rarely capture:
-
-- Unvoiced fear of dementia
-- Leftover medications at home
-- Cost-driven care avoidance
-- Neighborhood barriers
-
-Primary care clinicians hold a trusted role. Yet brief visits do not always cover key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
-
-Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
-
-**Checklist for reading patient-reported geriatric surveys**
-
-| Methodological detail | What to check |
-| :--- | :--- |
-| Eligible population | All older adults versus a narrower age group, women, or caregivers |
-| Exact question wording | Offered versus used service, or willingness versus current behavior |
-| Time window | Past year, past 2 years, or an acute crisis period |
-| Denominator | All respondents versus a nested subgroup, such as prescription fillers or symptomatic adults |
-
-Cross-sectional survey waves also carry nonresponse and recall limitations. Differences across calendar periods may reflect shifts in access, policy, or public health conditions. They do not reflect changing individual preferences alone.
-
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–289</a> · <a href="?chapter=21#p291">p. 291–294</a> · <a href="?chapter=21#p300">p. 300</a></p>
-
 ## Health and health care
 
 ### Brain health and dementia concerns
 
 Worry about developing dementia is widespread in midlife and older age. People with a family history or past caregiving experience feel this most. Concern often drives use of brain games, vitamins, fish oil, or over-the-counter memory supplements.
 
-Yet clinical conversations about dementia prevention remain uncommon. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025). Silence leaves worried adults relying on unproven products. In fact, **no major research studies support the effectiveness of supplements to enhance memory**.
+Yet clinical conversations about dementia prevention remain uncommon. Silence leaves worried adults relying on unproven products. In fact, **no major research studies support the effectiveness of supplements to enhance memory**.
 
 Evidence for preventing or delaying cognitive decline supports five modifiable approaches:
 
@@ -48,7 +22,7 @@ Evidence for preventing or delaying cognitive decline supports five modifiable a
 - Managing hypertension
 - Addressing hearing loss
 
-Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
+Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025). Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
 
 ### Comprehensive medication reviews and drug costs
 
@@ -74,18 +48,9 @@ Painful conditions and procedures become more common with age, yet opioid counse
 
 Unused tablets frequently stay at home after acute pain resolves in case pain returns. Many older adults also miss early tapering or prompt transition to nonopioid analgesics. Keeping unused pills does not prove misuse, but it highlights clear bedside priorities.
 
-Prescribers and dispensers should explain safe use, storage, and disposal in plain language. Help patients identify specifically where and how to discard extra pills. Review actual use, concurrent medications, and who to contact if pain persists.
+If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills. Prescribers and dispensers should explain safe use, storage, and disposal in plain language. Help patients identify specifically where and how to discard extra pills. Review actual use, concurrent medications, and who to contact if pain persists.
 
 Effective nonopioid medications and nonmedication strategies treat many painful conditions. Therefore, **opioids should not be first-line treatment for most pain conditions**.
-
-**Algorithm — medication review, antibiotic stewardship, and opioid counseling (p. 288–290)**
-
-```flow
-Review all the drugs: prescriptions, supplements, interactions and costs -> Prescribe the exact number of antibiotic pills, and explain how to dispose of leftovers safely
-Are you considering an opioid for the pain?
-yes: First try other drugs and measures without drugs. If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills
-no: Go on without an opioid, and ask again whether the patient can afford and does take the drugs
-```
 
 ### Medical cannabis
 
@@ -99,6 +64,8 @@ Romantic relationships and sexuality contribute to well-being and quality of lif
 
 Silence does not signify lack of interest. Proactively offer **private, neutral opportunities** to discuss sexual health, function, and medication side effects. Do so regardless of age or health status, while respecting a patient's choice to decline.
 
+Safe sex and drugs for erection problems: see "מיניות בגיל השלישי — עמדת משרד הבריאות", at the end of this page.
+
 ### Urinary incontinence in women
 
 Urinary leakage affects many older women, yet most manage symptoms without medical input. How often the leakage happens and how much it bothers are counted only among women who leak. So is the share who spoke to a doctor. Common self-management strategies in <a href="?chapter=21#book-figure-21-4">Figure 21-4</a> include:
@@ -110,9 +77,12 @@ Urinary leakage affects many older women, yet most manage symptoms without medic
 
 Women often avoid raising leakage for several reasons:
 
-- Considering symptoms mild or prioritizing competing issues
-- Viewing leakage as normal aging or feeling embarrassed
-- Doubting treatment helps or never being asked
+- Considering symptoms mild
+- Prioritizing competing issues
+- Viewing leakage as normal aging
+- Feeling embarrassed
+- Doubting treatment helps
+- Never being asked
 
 Yet any leakage can diminish quality of life, and leakage that deters exercise can harm overall health. Clinicians should **normalize the conversation without normalizing the symptom** as inevitable. Ask about bother, toilet barriers, avoided activities, and treatment preferences rather than judging severity by frequency alone.
 
@@ -130,7 +100,7 @@ Low-value medications, tests, and procedures rarely improve outcomes and expose 
 
 When a patient requests a test, they may fear a missed diagnosis. Refusing without addressing that fear rarely reassures them. Conversely, declining a recommended test may reflect worries about cost, discomfort, uncertain benefit, or downstream harms. Ask what the patient hopes the test will show, and explain how results change management.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>; Myers-JDC-Brookdale Institute yearbook 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>; Myers-JDC-Brookdale Institute yearbook 2025 (dementia p. 136; dental costs 2022, p. 231; medicines p. 233)</p>
 
 ## Health care access and decision making
 
@@ -180,13 +150,16 @@ Advance care planning aligns serious-illness care with a patient's values, goals
 
 - Clarifying wishes
 - Sharing them with likely decision-makers
-- Completing legal documents, such as a medical durable power of attorney and an advance directive
+- Completing legal documents, such as a medical durable power of attorney (ייפוי כוח מתמשך) and an advance directive (הנחיות מקדימות)
 
 Informal conversations with family are more common than completed legal documents. Common barriers to documentation include:
 
-- Procrastination, discomfort, or not knowing how
+- Procrastination
+- Discomfort
+- Not knowing how
 - Believing documents are unnecessary
-- Never being asked or cost
+- Never being asked
+- Cost
 
 Clinicians should actively invite advance care planning conversations and help facilitate formal documentation. Confirm that trusted surrogates understand the patient's values and can locate the directive in a crisis. Remind patients to **regularly review previous plans** so they remain accurate.
 
@@ -199,7 +172,7 @@ yes: Make sure that the people the patient trusts know the wishes, and review th
 no: Ask what stands in the way, such as discomfort or not knowing how. Help the patient to complete a medical durable power of attorney and an advance directive
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025 (emergency visits 2022, p. 133; internet 2022–2024, p. 255; mobile phones 2022, p. 187; costs, average of 2022–2024, p. 233)</p>
 
 ## Social aspects of health and well-being
 
@@ -212,15 +185,12 @@ Ageism encompasses stereotypes, prejudice, and discrimination toward older adult
 | Category | Forms observed in daily life |
 | :--- | :--- |
 | Exposure to ageist messages (2 forms) | Jokes about old age or older people; messages portraying older adults or aging as unattractive or undesirable |
-| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding;<br>assuming the person does nothing valuable;<br>insisting on helping with tasks they can do alone |
-| Internalized ageism (2 forms) | Believing that feeling lonely, depressed, sad, or worried is simply part of getting older |
+| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers;<br>assuming difficulty hearing or seeing;<br>assuming difficulty remembering or understanding;<br>assuming the person does nothing valuable;<br>or insisting on helping with tasks they can do alone |
+| Internalized ageism (2 forms) | Believing that feeling lonely is simply part of getting older;<br>believing that feeling depressed, sad, or worried is simply part of getting older |
 
-**How to read the everyday ageism categories**
+The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
 
-- **Rows:** each row is one category, and the count in parentheses is how many of the nine forms it holds (2 + 5 + 2). The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
-- **What went with poorer health:** in a survey of adults aged 50 to 80, reporting three or more of the nine forms, from any category, went with worse physical and mental health, more chronic disease and more depressive symptoms.
-
-Adults facing multiple forms of everyday ageism report worse physical and mental health. They also report higher chronic disease burden and more depressive symptoms. In contrast, those with positive views on aging report better health.
+In a survey of adults aged 50 to 80, those reporting three or more of the nine forms, from any category, report worse physical and mental health. They also report higher chronic disease burden and more depressive symptoms. In contrast, those with positive views on aging report better health.
 
 Cross-sectional survey associations do not prove causation in an individual visit. Still, dismissing a new, evaluable symptom as "normal aging" reinforces ageism. Challenge stereotypes and reinforce positive views of aging. Ask patients directly what they want to try and what support would help.
 
@@ -248,16 +218,7 @@ Older adults with chronic illness or impaired mobility face heightened risks dur
 - Enrollment in local emergency alerts
 - A shared evacuation and contact plan
 
-For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source**. Verify transport plans and accessible written emergency instructions. Confirm who can step in if routine household support is disrupted.
-
-**Workflow — disaster and outage preparedness for older adults (p. 296–297)**
-
-```flow
-Is there a 7-day supply of essential drugs, health supplies, food and water? -> Is the patient signed up for local emergency alerts, with an evacuation plan that family or friends know?
-Does the patient use medical equipment that needs electricity?
-yes: Make sure that there is another source of power, and a plan for a power cut longer than a day
-no: Go over the plans for bad weather or evacuation: mobility, chronic diseases and who can help
-```
+For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source** and a plan for a power cut longer than a day. Verify transport plans and accessible written emergency instructions. Confirm who can step in if routine household support is disrupted.
 
 ### Pets
 
@@ -310,7 +271,33 @@ Home and neighborhood features also shape whether public health advice is realis
 
 In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025; CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025 (loneliness and safety 2022–2024, pp. 187, 257; hot meal p. 233); CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
+
+## Reading patient-reported surveys and the clinical record
+
+Patient-reported surveys complement the clinical record. They reveal worries, beliefs, and daily habits that charts rarely capture:
+
+- Unvoiced fear of dementia
+- Leftover medications at home
+- Cost-driven care avoidance
+- Neighborhood barriers
+
+Primary care clinicians hold a trusted role. Yet brief visits do not always cover key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
+
+Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
+
+**Checklist for reading patient-reported geriatric surveys**
+
+| Methodological detail | What to check |
+| :--- | :--- |
+| Eligible population | All older adults versus a narrower age group, women, or caregivers |
+| Exact question wording | Offered versus used service, or willingness versus current behavior |
+| Time window | Past year, past 2 years, or an acute crisis period |
+| Denominator | All respondents versus a nested subgroup, such as prescription fillers or symptomatic adults |
+
+Cross-sectional survey waves also carry nonresponse and recall limitations. Differences across calendar periods may reflect shifts in access, policy, or public health conditions. They do not reflect changing individual preferences alone.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–289</a> · <a href="?chapter=21#p291">p. 291–294</a> · <a href="?chapter=21#p300">p. 300</a></p>
 
 ## Book quirks
 
@@ -333,17 +320,14 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 ### מדדי אוכלוסייה מרכזיים לבני 65+ בישראל (למ״ס 2026, מבקר המדינה 2026, ברוקדייל 2025)
 
-- **אוכלוסיית בני 65+, מגורים לבד ומוגבלות:** בסוף 2025 חיו בישראל כ־**1.317 מיליון** תושבים בני 65+ (**13.3%** מהאוכלוסייה). כ־**292 אלף** בני 65+ (**כ־24%**) גרו בגפם (**כ־32%** מהנשים לעומת **כ־14%** מהגברים). כ־**583.7 אלף** בני 65+ היו רשומים במרשם האנשים עם מוגבלות ב־2025 (**42.2%** מכלל הרשומים)<span class="study-source-link"> (למ״ס 344/2026)</span>.
-- **טיפול ביתי וסיעוד ארוך־טווח:** **95%** מהקשישים הסיעודיים בישראל מטופלים בביתם. נתון זה גבוה מהממוצע במדינות ה־OECD העומד על **כ־70%**. בסוף 2025 היו בישראל כ־**392,000** זכאים לגמלת סיעוד<span class="study-source-link"> (מבקר המדינה, יוני 2026)</span>.
-- **תת־אבחון של דמנציה:** שיעור תת־האבחון של דמנציה בארצות מפותחות מוערך ב־**25%–50%**<span class="study-source-link"> (שנתון ברוקדייל 2025, עמ׳ 136)</span>.
-- **שימוש במלר״ד ובאשפוז הכללי:** בשנת 2022 היוו בני 65+ **23.3%** מכלל הביקורים במלר״ד. שיעור הביקורים לאלף נפש עולה עם הגיל: **419.0** בגילי 65–74, **712.3** בגילי 75–84 ו־**1,046.8** בגיל 85+.
+- **אוכלוסיית בני 65+ ומוגבלות:** בסוף 2025 חיו בישראל כ־**1.317 מיליון** תושבים בני 65+ (**13.3%** מהאוכלוסייה). כ־**583.7 אלף** בני 65+ היו רשומים במרשם האנשים עם מוגבלות ב־2025 (**42.2%** מכלל הרשומים)<span class="study-source-link"> (למ״ס 344/2026)</span>.
+- **שימוש במלר״ד ובאשפוז הכללי:** בשנת 2022 שיעור הביקורים במלר״ד לאלף נפש עולה עם הגיל: **419.0** בגילי 65–74, **712.3** בגילי 75–84 ו־**1,046.8** בגיל 85+.
 - שיעור הביקורים החוזרים למלר״ד בתוך חודש היה **22.2%** בבני 65+ לעומת **17.5%** בכלל האוכלוסייה<span class="study-source-link"> (שנתון 2025, עמ׳ 133, 162)</span>. בשנת 2023 היוו בני 65+ **38.8%** מכלל האשפוזים הכלליים. משך השהייה הממוצע שלהם במחלקות הכלליות היה **4.7 ימים**<span class="study-source-link"> (שנתון 2025, עמ׳ 134)</span>.
-- **קושי כלכלי וויתור על טיפול מסיבות כלכליות (בני 65+):** **19.9%** התקשו לכסות את ההוצאות החודשיות של משק הבית<span class="study-source-link"> (ממוצע 2022–2024, שנתון 2025, עמ׳ 233)</span>. בשנה הקודמת ויתרו מסיבות כלכליות **8.0%** ממי שנזקקו לטיפול רפואי (שאינו שיניים), **5.7%** ממי שנזקקו לתרופות, ו־**4.0%** על ארוחה חמה לפחות פעם ביומיים<span class="study-source-link"> (שנתון 2025, עמ׳ 233)</span>. טיפולי שיניים היוו **25.1%** מההוצאה הבריאותית של משקי בית עם בני 65+, ו־**29.3%** בקרב בני 65+ הגרים לבד<span class="study-source-link"> (2022, שנתון 2025, עמ׳ 231)</span>.
-- **נגישות דיגיטלית (בני 65+):** **73.7%** השתמשו באינטרנט ב־3 החודשים הקודמים (לעומת **89.0%** בבני 20+), **79.9%** בגילי 65–74 ו־**64.7%** בגיל 75+; מבין המשתמשים המבוגרים, **67.3%** ערכו שיחות וידאו/טלפון ו־**67.2%** חיפשו מידע רפואי<span class="study-source-link"> (2022–2024, שנתון 2025, עמ׳ 255)</span>. טלפון סלולרי היה ב־**95.9%** ממשקי הבית של בני 65+ וב־**91.0%** מהגרים לבד<span class="study-source-link"> (2022, שנתון 2025, עמ׳ 187)</span>.
-- **בדידות וביטחון בשכונה (בני 65+):** **26.6%** חשו בדידות לעיתים קרובות או מדי פעם (**32.2%** מהנשים לעומת **19.9%** מהגברים). השיעור עלה מ־**23.1%** בגילי 65–74 ל־**31.6%** בבני 75+. **7.6%** חשו שאין להם על מי לסמוך בשעת משבר (**9.1%** מהגברים). **22.3%** לא היו מרוצים מתחושת הביטחון בהליכה לבד באזור המגורים בשעת החשכה<span class="study-source-link"> (2022–2024, שנתון 2025, עמ׳ 187, 257)</span>.
+
+### מיניות בגיל השלישי — עמדת משרד הבריאות
 
 <div lang="he" dir="rtl">
-<p><strong>מיניות בגיל השלישי — עמדת משרד הבריאות.</strong> מטופלים מבוגרים אינם נוטים להעלות קשיים מיניים מיוזמתם, ודף פורטל ״הגיל השלישי״ של משרד הבריאות (בשיתוף אשל-ג׳וינט) מדגיש כי מיניות, יחסי מין ואינטימיות הם חלק טבעי ובלתי נפרד מהחיים גם בגיל המבוגר, וקורא לשנות סטריאוטיפים ודעות קדומות בנושא. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/">משרד הבריאות, הגיל השלישי: ״מיניות בגיל השלישי״, 20 בנובמבר 2025</a>.</p>
+<p>מטופלים מבוגרים אינם נוטים להעלות קשיים מיניים מיוזמתם, ודף פורטל ״הגיל השלישי״ של משרד הבריאות (בשיתוף אשל-ג׳וינט) מדגיש כי מיניות, יחסי מין ואינטימיות הם חלק טבעי ובלתי נפרד מהחיים גם בגיל המבוגר, וקורא לשנות סטריאוטיפים ודעות קדומות בנושא. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/healthy-lifestyle/recreation/sexuality/">משרד הבריאות, הגיל השלישי: ״מיניות בגיל השלישי״, 20 בנובמבר 2025</a>.</p>
 <p><strong>סיווג הקשיים ופנייה לרופא המשפחה.</strong> הדף מסווג קשיים בתפקוד המיני בגיל המבוגר לשלוש קבוצות — קשיים פיזיים הקשורים לגיל, קשיים רגשיים, וקשיים הנובעים ממחלות רקע (כגון טרשת עורקים, יתר לחץ דם או דלקות מפרקים) או מתופעות לוואי של תרופות — ומציין כי לרוב הקשיים קיימים פתרונות בהתייעצות עם רופא או רופאת המשפחה (כגון חומרי סיכה על בסיס מים, טיפול הורמונלי בהנחיית גינקולוג או תרופות מרשם להפרעות זקפה לאחר הערכת הרקע הרפואי).</p>
 <p><strong>מין בטוח בגיל המבוגר.</strong> הדף מדגיש כי גם כאשר אין עוד סיכון להריון, יש להשתמש בקונדום למניעת הדבקה במחלות מועברות במגע מיני (הרפס גניטלי, הפטיטיס B, זיבה, עגבת וכלמידיה), מציין כי קוטלי זרע וחומרי סיכה אינם מונעים הדבקה, וממליץ לפנות לבדיקה (גינקולוג, אורולוג או רופא עור ומין) בכל תופעה חריגה, כאב או גרד באיברי המין.</p>
 </div>

@@ -12,11 +12,15 @@ Erikson's eighth developmental stage covers ages 65 years and older. Its central
 
 Depression and anxiety are **not normal parts of aging**. Older adults can be emotionally healthy and on average may surpass younger adults in emotional health. Clinician ageism and internalized stereotypes impair care, leading to missed sexually transmitted infection (STI) counseling. Sexual activity often continues in late life, and sexual responsiveness has no age limit.
 
-In normal grief, self-worth is often preserved, and a longing to be reunited with the deceased is often normal. By contrast, specific red-flag symptoms should raise concern for a **major depressive episode (MDE)**; well-defined or active suicidal thoughts always require a suicide-risk assessment and prompt treatment:
+### Normal grief, prolonged grief and depression
+
+In normal grief, self-worth is often preserved, and a longing to be reunited with the deceased is often normal. By contrast, specific red-flag symptoms should raise concern for a **major depressive episode (MDE)**:
 - Pervasive hopelessness and helplessness
 - Guilt and worthlessness
 - Anhedonia
 - Active suicidal ideation
+
+Well-defined or active suicidal thoughts always require a suicide-risk assessment and prompt treatment.
 
 **Normal, complicated, and prolonged grief syndromes compared**
 
@@ -30,7 +34,8 @@ In normal grief, self-worth is often preserved, and a longing to be reunited wit
 
 - **Normal grief vs MDE:** normal bereavement preserves self-worth and focuses on longing to reunite; pervasive worthlessness, hopelessness, anhedonia, or active suicidal ideation point to **major depression**.
 - **Prolonged grief disorder (PGD) threshold:** intense, disabling grief persisting **≥12 months** in adults (6 months in children/adolescents), distinct from yet often comorbid with MDD. Exam: persistent grief lasts 6 or 12 months<span class="study-source-link"> [Ch. 4]</span>. International criteria require ≥6 months<span class="study-source-link"> (ICD-11)</span>.
-- **Treatment of prolonged grief:** a psychotherapy made for grief, complicated grief treatment, 16 weeks. It worked better than interpersonal psychotherapy. In two studies antidepressants lessened the depression but not the grief<span class="study-source-link"> (Shear, 2013)</span>.
+
+**Treatment of prolonged grief:** a psychotherapy made for grief, complicated grief treatment, 16 weeks. It worked better than interpersonal psychotherapy. In two studies antidepressants lessened the depression but not the grief<span class="study-source-link"> (Shear, 2013)</span>.
 
 ### Caregiving, loneliness, and pandemic resilience
 
@@ -97,9 +102,11 @@ Psychosis impairs reality testing through positive and negative symptoms. Positi
 | Delusional disorder | Persistent delusions **≥1 month** without other primary schizophrenia symptoms (diagnosis of exclusion) | Lifetime prevalence **0.2%**;<br>average onset 40–49 years in men and 60–69 years in women;<br>antipsychotics are primary pharmacotherapy |
 | Neurocognitive psychosis | Occurs in **41%** of Alzheimer disease (AD) patients at some point in the illness; visual hallucinations predominate in Lewy body disease | AD favors delusions (misidentification, suspiciousness, theft); Lewy body disease carries severe antipsychotic sensitivity even with very low-potency agents such as quetiapine |
 
+Middle-aged and older adults with schizophrenia often show better medication adherence and self-rated mental health than their younger counterparts. They also have lower substance use and relapse, which is not primarily survivor bias. Sustained remission is predicted by psychosocial support, early treatment, better premorbid functioning, and having been married.
+
 ### Pharmacokinetics, risks, and prescribing rules
 
-Aging lowers total body water and muscle mass while raising adipose tissue. This shift expands volume of distribution and slows drug elimination. Aging also lowers hepatic protein synthesis, raising free drug levels, and increases blood-brain barrier permeability. Reduced dopamine synthesis and dopamine D2 receptor density heighten **extrapyramidal symptoms (EPS)** and falls.
+Aging lowers total body water and muscle mass while raising adipose tissue. This shift expands volume of distribution and slows drug elimination for antipsychotic medications. Aging also lowers hepatic protein synthesis, raising free drug levels, and increases blood-brain barrier permeability. Reduced dopamine synthesis and dopamine D2 receptor density heighten **extrapyramidal symptoms (EPS)** and falls.
 
 Typical and atypical antipsychotics carry a **boxed warning for increased mortality and cerebrovascular adverse events**. This warning applies to older adults with dementia-related psychosis.
 
@@ -109,7 +116,13 @@ A 2-year outpatient study of 332 adults over age 40 compared aripiprazole, olanz
 
 ### Nonpharmacological care and dosing precautions
 
-The American Psychiatric Association (APA) Council on Geriatric Psychiatry resource document guides this decision. **Nonpharmacological interventions should be attempted first-line** for behavioral and psychological symptoms of dementia (BPSD), though evidence that they are safer or more effective than antipsychotics is limited. Avoid antipsychotics unless nonpharmacological measures fail or the patient threatens substantial harm to self or others.
+**Nonpharmacological interventions should be attempted first-line** for behavioral and psychological symptoms of dementia (BPSD), though evidence that they are safer or more effective than antipsychotics is limited. Avoid antipsychotics unless nonpharmacological measures fail or the patient threatens substantial harm to self or others. The American Psychiatric Association (APA) Council on Geriatric Psychiatry resource document guides this decision.
+
+Small dementia trials evaluate several nonpharmacological approaches, though high placebo responses limit certainty. Promising options with limited large-trial evidence include:
+- One-to-one interaction
+- Music or dance therapy
+- Person-centered bathing
+- Relaxation techniques
 
 Before starting any antipsychotic in an older adult, **document informed or proxy consent**. Begin at 25% to 50% of the younger-adult dose and titrate slowly. Track symptoms with the Pittsburgh Agitation Scale (PAS) or Cohen-Mansfield Agitation Inventory (CMAI).
 
@@ -131,15 +144,11 @@ Psychosocial interventions improve function in older adults with schizophrenia o
 - Helping Older People Experience Success (HOPES): 1-year program
 - Functional Adaptation and Skills Training (FAST): 24-week course reducing emergency service use
 
-Small dementia trials evaluate several nonpharmacological approaches, though high placebo responses limit certainty. Promising options with limited large-trial evidence include:
-- One-to-one interaction
-- Music or dance therapy
-- Person-centered bathing
-- Relaxation techniques
+<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>, <a href="?chapter=66#p1041">1041</a>; Harrison 22e, p. 3672 (delusional disorder); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_6_600796726.pdf">Rexulti leaflet, Israel Ministry of Health drug registry, 2026</a></p>
 
-<p class="section-sources">Sources: <a href="?chapter=66#p1026">Hazzard p. 1026–1029</a>; Harrison 22e, p. 3672 (delusional disorder); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_6_600796726.pdf">Rexulti leaflet, Israel Ministry of Health drug registry, 2026</a></p>
+## Late-life suicide
 
-## Mood disorders and late-life suicide
+Mood disorders: <a href="?chapter=65s&amp;focus=full">Chapter 65</a>.
 
 Older adults have the highest rate of completed suicide and typically use more lethal means. They attempt suicide less often than younger people, but their attempts are more often fatal. Most visit primary care rather than psychiatry, yet several barriers impede disclosure:
 - Self-reliance beliefs and stigma
@@ -191,14 +200,6 @@ Anxiety disorders are the most common late-life psychiatric conditions. They are
 Generalized anxiety disorder (GAD) accounts for about 50% of cases, with half starting after age 65. Specific phobia accounts for about 40%, most often fear of falling. About 60% of older adults who have fallen report this fear, against 30% of those who have not.
 
 Posttraumatic stress disorder (PTSD), obsessive-compulsive disorder (OCD), and panic disorder (PD) comprise nearly all remaining 10%.
-
-```chart
-type: bar
-title: Distribution of late-life anxiety disorder diagnoses (%)
-Generalized anxiety disorder (approximately) | 50% | p. 1031
-Specific phobia, most often fear of falling (approximately) | 40% | p. 1031
-PTSD, OCD, and panic disorder combined (nearly remaining) | 10% | p. 1031
-```
 
 Older adults show greater somatic preoccupation and blunted autonomic panic symptoms. There is **no Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (DSM-5) insight requirement** that anxiety is excessive.
 
@@ -285,19 +286,11 @@ Primary insomnia is a diagnosis of exclusion. Always evaluate secondary causes b
 - Nocturnal confusion and cognitive deficits
 - Falls
 
-```chart
-type: bar
-title: Sleep-disordered breathing (SDB) prevalence across older age groups (%)
-60–69 | 32% | p. 1034
-70–79 | 33% | p. 1034
-80–99 | 36% | p. 1034
-```
-
 **Primary sleep disorders: diagnosis and initial management**
 
 | Primary sleep disorder | Diagnostic criteria & evaluation | First-line & key management |
 | :--- | :--- | :--- |
-| Obstructive sleep apnea (OSA) | Sleep-disordered breathing means apneas plus hypopneas (apnea-hypopnea index, AHI) of **more than 5 to 10 an hour**.<br>OSA syndrome adds excessive daytime sleepiness.<br>Confirm by polysomnography (PSG), and see current practice below. | Continuous positive airway pressure (CPAP), weight loss if appropriate, avoid respiratory depressants. |
+| Obstructive sleep apnea (OSA) | Sleep-disordered breathing means apneas plus hypopneas (apnea-hypopnea index, AHI) of **more than 15 events per hour, or more than 5 with symptoms** (this chapter: more than 5 to 10 an hour, out of date).<br>OSA syndrome adds excessive daytime sleepiness.<br>Confirm by polysomnography (PSG), and see current practice below. | Continuous positive airway pressure (CPAP), weight loss if appropriate, avoid respiratory depressants. |
 | Advanced sleep phase disorder | Early-evening sleepiness and early waking; evaluate with **sleep diary** (actigraphy optional) | Evening bright light **7:00–9:00 PM** plus morning outdoor sunglasses |
 | Periodic limb movements in sleep (PLMS) / Periodic limb movement disorder (PLMD) | Affects up to 45% >65 years;<br>occurs **during sleep** causing brief arousals;<br>overnight PSG required (PLMD **>15/h** plus disturbed sleep or daytime function) | Dopamine agonists (ropinirole, pramipexole) are the textbook choice for PLMS and restless legs; see current practice below |
 | Restless legs syndrome (RLS) | It affects **8.7% to 19%** of older adults.<br>There is an evening urge, worse at rest and relieved by movement.<br>The diagnosis is clinical, after excluding neuropathy, akathisia and vascular insufficiency.<br>It may be secondary to anemia or end-stage renal disease (ESRD). | Treat the underlying disease in secondary RLS. Otherwise dopamine agonists (ropinirole, pramipexole) are the textbook choice (see current practice below). |
@@ -315,9 +308,9 @@ Alcohol is the most commonly misused substance across the lifespan. It is the **
 
 The National Institute on Alcohol Abuse and Alcoholism (NIAAA) limit for older adults was **no more than 3 drinks a day and 7 a week** [<a href="?chapter=23#p317">p. 317</a>].
 
-The 2020–2025 Dietary Guidelines replace it with two drinks or less a day for men and one or less for women [<a href="?chapter=23#p317">p. 317</a>]. Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
+Abstinence is advised with interacting medications, relevant medical conditions, or alcohol use disorder (AUD) recovery.
 
-> Current practice (not the book): Exam: no more than 3 drinks a day and 7 a week in this chapter; now: in Israel, older adults are advised to avoid alcoholic drinks, as part of preventing falls. <span class="study-source-link">— Israel Ministry of Health, 2026</span>
+> Current practice (not the book): Exam: no more than 3 drinks a day and 7 a week in this chapter. The 2020–2025 Dietary Guidelines replace it with two drinks or less a day for men and one or less for women [<a href="?chapter=23#p317">p. 317</a>]; now: in Israel, older adults are advised to avoid alcoholic drinks, as part of preventing falls. <span class="study-source-link">— Israel Ministry of Health, 2026</span>
 
 Screen routinely with the validated 10-item **Short Michigan Alcohol Screening Test-Geriatric Version (SMAST-G)**. The 10-item Alcohol Use Disorders Identification Test (AUDIT) is also validated, whereas the CAGE questionnaire (Cut down, Annoyed, Guilty, Eye-opener) has variable accuracy. Pair screening with collateral history and physical findings such as hepatomegaly, bilateral hand tremor, palmar erythema, and rosacea.
 
@@ -338,7 +331,9 @@ Routine laboratory clues support screening when alcohol misuse is suspected. Typ
 
 Benzodiazepines are often overprescribed without an end point. Long-term use causes tolerance, cognitive impairment, delirium, falls, and dependence. Combining benzodiazepines with opioids markedly increases **overdose and respiratory-depression risk**. Benzodiazepine withdrawal mirrors alcohol withdrawal and requires virtually identical evaluation and acute management.
 
-Long-term opioids are frequently prescribed despite no evidence of superior long-term outcomes. Prevent misuse with **multimodal pain care**, starting with acetaminophen first-line. Other options include SNRIs, gabapentin, or pregabalin without opioid co-prescribing, while avoiding NSAID gastropathy and TCAs. Methadone, naltrexone, and buprenorphine remain understudied in older adults.
+Long-term opioids are frequently prescribed despite no evidence of superior long-term outcomes. Prevent misuse with **multimodal pain care**, starting with acetaminophen first-line. Other options include SNRIs, gabapentin, or pregabalin without opioid co-prescribing, while avoiding NSAID gastropathy and TCAs.
+
+Methadone, naltrexone, and buprenorphine, as treatments for opiate dependence, remain understudied in older adults.
 
 **Cannabis** use is rising in older cohorts and impairs cognition. It lacks adequate evidence for treating dementia, depression, or anxiety.
 
@@ -369,7 +364,9 @@ At least one personality disorder affects **11% to 15%** of older adults, compar
 
 ### Assessment and management
 
-Confirm an enduring lifelong pattern starting in adolescence or early adulthood using multisource longitudinal history. First treat comorbid psychiatric and medical illnesses. Somatic symptoms that persist after medical causes are excluded point first to somatic symptom disorder. Also consider fibromyalgia or an underlying personality disorder.
+Confirm an enduring lifelong pattern starting in adolescence or early adulthood using multisource longitudinal history. First treat comorbid psychiatric and medical illnesses.
+
+**Somatic symptoms without a medical cause.** Somatic symptoms that persist after medical causes are excluded point first to somatic symptom disorder. Also consider fibromyalgia or an underlying personality disorder.
 
 **Borderline personality disorder (BPD)** carries high medical comorbidity, including chronic pain, fibromyalgia, and migraines. BPD shows up to 80% suicidal behavior and 60% to 70% suicide attempts. Criterion remission does not guarantee functional recovery.
 
@@ -385,14 +382,12 @@ Rowe and Kahn's original model required absence of disease and disability. It al
 
 Positive traits such as **resilience, optimism, and social engagement** predict self-rated successful aging more strongly than physical health. Their survival associations rival or exceed smoking, hypertension, obesity, and inactivity. Optimal physical, cognitive, and social activity promotes neuroplasticity in older animals and probably in humans. It generates new synapses, dendrites, blood vessels, and hippocampal dentate gyrus neurons.
 
-### Wisdom, late-life schizophrenia, and promotion
+### Wisdom and healthy habits
 
 **Wisdom** integrates multiple cognitive, emotional, and social capacities. Core components of wisdom include:
 - Prosocial attitudes (compassion and empathy) and social decision-making
 - Insight, decisiveness, and acknowledgment of uncertainty
 - Emotional regulation, openness, spirituality, and humor
-
-Middle-aged and older adults with schizophrenia often show better medication adherence and self-rated mental health. They also have lower substance use and relapse, which is not primarily survivor bias. Sustained remission is predicted by psychosocial support, early treatment, better premorbid functioning, and having been married.
 
 Healthy habits promote successful cognitive and emotional aging at any age. Key actionable recommendations include:
 - Exercise, lifelong learning, and stress optimization

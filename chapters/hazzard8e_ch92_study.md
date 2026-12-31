@@ -18,6 +18,15 @@ In every patient aged 65 or older who receives systemic treatment, do a geriatri
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1445">1445</a>, <a href="?chapter=92#p1448">1448</a>, <a href="?chapter=88#p1386">Ch. 88 p. 1386</a>; ASCO geriatric oncology guideline (Dale et al., JCO 2023)</p>
 
+## What cannot wait during cancer treatment
+
+- **Fever with low neutrophils:** antibiotics within 1 hour.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
+- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
+- **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
+
 ## Colorectal cancer: who is at risk, and how it shows in old age
 
 Curative radiation for localized prostate cancer increases irradiated-bowel cancer risk by **70%** and may warrant closer screening.
@@ -65,7 +74,7 @@ CT colonography finds 82% to 92% of adenomas of 1 cm or larger.
 
 CT colonography may reveal incidental findings outside the colon, of uncertain significance, that must still be worked up (about 5% to 37%)<span class="study-source-link"> (Harrison 22e, p. 518)</span>.
 
-**Exam:** this was right; “worse than colonoscopy for small lesions” was wrong.
+**Exam:** Which statement on screening is true? The incidental findings on CT colonography were right; “worse than colonoscopy for small lesions” was wrong. Also wrong: “a stool blood test with sigmoidoscopy equals colonoscopy” and “the stool blood test is not proven to prevent deaths”.
 
 Fewer than 5% of adenomatous polyps become cancer, but timely removal can lower the risk of sporadic cancer by 50% to 90%.
 
@@ -82,7 +91,9 @@ Per 10,000 colonoscopies there are 3 to 5 perforations and 16 serious bleeds, ag
 
 Consider screening mainly when the patient has more than **10 years** to live. Stool blood tests take that long to prevent one death among 1,000 people. Stopping may be reasonable with less than the **5 to 10 years** a polyp takes to become cancer. Judge this from illness and function, not from age alone.
 
-The US Preventive Services Task Force (USPSTF) advises an individual decision at ages 76 to 85 and no screening from 86. In these years the one who was never screened gains most.
+The US Preventive Services Task Force (USPSTF) advises an individual decision at ages 76 to 85 and no screening from 86. From 76 to 85 the one who was never screened gains most.
+
+### When to start, and in Israel
 
 **In Israel**, a stool blood test is done yearly from age **50 to 75**, with colonoscopy if positive<span class="study-source-link"> (Ministry of Health)</span>. With a family history the family doctor sets how often. At average risk, most societies now start at **45**; this chapter prints 50<span class="study-source-link"> (Harrison 22e, p. 656; Hazzard, p. 1439)</span>.
 
@@ -98,8 +109,6 @@ Perioperative mortality rises gradually with age and then steeply after 80. Mort
 **Laparoscopic or open?** The outcome is the same, with a little less pain and one day less in hospital. Older adults had fewer complications with it (17.6% against 37.3%).
 
 At least **12 lymph nodes** must be examined: they show the stage, which decides about chemotherapy.
-
-**Rectal cancer gone after chemotherapy and radiation** (finger, endoscope and MRI): close surveillance without surgery is possible. 60% to 70% are cured without losing the rectum<span class="study-source-link"> (Harrison p. 658)</span>.
 
 **The stages of colorectal cancer**
 
@@ -117,7 +126,7 @@ At least **12 lymph nodes** must be examined: they show the stage, which decides
 | The situation | Give | Why |
 | :--- | :--- | :--- |
 | **Positive nodes (stage III)** | A fluoropyrimidine (fluorouracil or capecitabine), in old age too. | It is standard treatment. |
-| **Negative nodes (stage II)** | Consider chemotherapy at high risk, for example obstruction, perforation or growth into a neighboring organ.<br>**MSI-high:** no fluoropyrimidine alone. | Even then it is not proven to help, and in an MSI-high tumor a fluoropyrimidine alone helps less. |
+| **Negative nodes (stage II)** | Consider chemotherapy at high risk, for example obstruction, perforation or growth into a neighboring organ.<br>**MSI-high (defective mismatch repair):** no fluoropyrimidine alone. | Even then it is not proven to help, and in an MSI-high tumor a fluoropyrimidine alone helps less. |
 | **Fit, few other diseases** | In stage III, oxaliplatin **may be considered** on top. It is an option, not a must. | In pooled trials it brought older adults no gain in survival, and it adds toxicity. One registry hinted at a small gain from age 75. |
 | **Neuropathy or falls** | **Caution with oxaliplatin.** In stage III, fluorouracil with leucovorin alone for 6 months. | Oxaliplatin can damage the nerves, which may increase falls and limit function. |
 
@@ -131,7 +140,9 @@ Rectal cancer carries higher pelvic recurrence risk, which perioperative chemora
 
 > Current practice (not the book): Exam: resect rectal cancer, with chemoradiation before or after surgery if T3–T4 or node-positive. Now: in stage II or III, consider treatment before surgery; a mismatch-repair-deficient (MSI-high) tumor can be treated for cure with a programmed death-1 (PD-1) inhibitor, without surgery. <span class="study-source-link">— Harrison 22e, pp. 657–658, 2025</span>
 
-In average-risk stage II or III disease, preoperative fluoropyrimidine with oxaliplatin can replace chemoradiation<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>. After a complete clinical response to total preoperative therapy, close surveillance without surgery can be considered<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
+In average-risk stage II or III disease, preoperative fluoropyrimidine with oxaliplatin can replace chemoradiation<span class="study-source-link"> (Harrison 22e, p. 658, 2025)</span>.
+
+**Rectal cancer gone after chemotherapy and radiation** (finger, endoscope and MRI): close surveillance without surgery is possible. 60% to 70% are cured without losing the rectum<span class="study-source-link"> (Harrison p. 658)</span>.
 
 ### Follow-up after surgery
 
@@ -194,13 +205,6 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 
 **Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established. With warfarin check the INR more often, because patients have bled to death.
 
-### What cannot wait during treatment
-
-- **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
-- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
-- **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
-
 <p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
 
 ## Pancreatic cancer: surgery, drugs and relief
@@ -229,7 +233,7 @@ Median survival was 54.4 months with modified FOLFIRINOX against 35.0 with gemci
 |---|---|---|
 | **FOLFIRINOX** | Fit for intensive chemotherapy | Median survival is 11.1 months, against 6.8 with gemcitabine alone.<br>It can cause **febrile neutropenia**, **diarrhea** and neuropathy. |
 | **Gemcitabine with nab-paclitaxel** | Alternative to FOLFIRINOX | Survival is longer than with gemcitabine alone. The median was 8.5 against 6.7 months.<br>It can cause neuropathy and low counts. |
-| **Gemcitabine alone** | Not fit for more | It can raise liver enzymes. Febrile neutropenia belongs to FOLFIRINOX.<br>Rarely it causes **hemolytic uremic syndrome**: anemia with schistocytes, low platelets and kidney failure.<br>Median survival is 5 to 7 months. |
+| **Gemcitabine alone** | Not fit for more | It can raise liver enzymes.<br>Rarely it causes **hemolytic uremic syndrome**: anemia with schistocytes, low platelets and kidney failure.<br>Median survival is 5 to 7 months. |
 | **Maintenance olaparib** | Germline *BRCA* mutation, not progressed after at least **16 weeks** of first-line platinum | 300 mg twice daily delays progression. Survival is not significantly longer. |
 
 From age 65, adding erlotinib to gemcitabine gave no survival advantage.
@@ -245,7 +249,7 @@ Up to 80% of patients lose weight and appetite.
 | The patient has | Treatment |
 |---|---|
 | **Pain despite analgesics** | Consider **celiac plexus neurolysis for refractory pain**<span class="study-source-link"> (NICE NG85)</span>. |
-| **Jaundice** | Stent or percutaneous drainage for biliary obstruction |
+| **Jaundice,** when he does not go straight to surgery | Stent or percutaneous drainage for biliary obstruction |
 | **Bulky, oily stools** | Give **pancreatic enzymes for malabsorption**, which adds to weight loss. |
 | **Low mood** | Treat depression. |
 
@@ -256,12 +260,13 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 
 ## Liver cancer: what can be done in old age
 
+**Is it liver cancer? When is a biopsy needed?** In cirrhosis, in a nodule of 1 cm or more, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
+
 In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5-year survival and complication rates to younger patients after transarterial chemoembolization (**TACE**). They were selected patients, and not every series agrees.
 
 - **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones. In one series of frailer old patients more died, 8% against 2%.
 - **Targeted tablets** (sorafenib) are for advanced disease. **Exam:** “better than surgery or TACE” was wrong.
 - **Ablation or embolization** is a reasonable alternative to resection.
-- **When is a biopsy needed?** In cirrhosis, in a nodule of 1 cm or more, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
 
 **Barcelona Clinic Liver Cancer (BCLC) stages**
 
@@ -270,7 +275,7 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 | **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | Resection, transplantation, or ablation |
 | **Intermediate (B)** | Several nodules, only in the liver, without symptoms | TACE, if liver function is preserved |
 | **Advanced (C)** | Cancer symptoms, vascular invasion, or spread | Systemic therapy |
-| **End stage (D)** | Child–Pugh C or severe symptoms | Best supportive care |
+| **End stage (D)** | Child–Pugh C who cannot have a transplant, or severe symptoms | Best supportive care |
 
 **In an early tumor the liver decides:** resection only with Child–Pugh A and no portal hypertension. Otherwise ablation, or transplantation if he is fit for it, also with Child–Pugh C.
 

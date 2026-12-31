@@ -8,11 +8,13 @@ Older adults with multiple chronic conditions (MCC) face greater risks of death,
 
 ### Multiple chronic conditions, multimorbidity, and comorbidity
 
-Terminology in this field lacks universal consensus. **Multiple chronic conditions (MCC)** and multimorbidity are used most often, and this chapter uses MCC. Comorbidity differs because it describes a second condition relative to one index condition. For example, a clinician treating hypertension considers comorbid chronic kidney disease when choosing therapy.
-
-Treating each illness sequentially as an index condition becomes disjointed and disease-centric. From the patient's perspective, no single disease stays central over time. Breathlessness may dominate one week. Painful arthritis may decide whether the patient reaches the bathroom the next week.
+Terminology in this field lacks universal consensus. **Multiple chronic conditions (MCC)** and multimorbidity are used most often, and this chapter uses MCC.
 
 A **chronic condition** lasts at least 1 year. It requires ongoing medical care or limits activities of daily living (ADLs). MCC means two or more concurrent chronic conditions that impair health status, function, or quality of life. Managing MCC also requires complex coordination and decision-making, because not every diagnosis pair carries equal clinical weight.
+
+Comorbidity differs because it describes a second condition relative to one index condition. For example, a clinician treating hypertension considers comorbid chronic kidney disease when choosing therapy.
+
+Treating each illness sequentially as an index condition becomes disjointed and disease-centric. From the patient's perspective, no single disease stays central over time. Breathlessness may dominate one week. Painful arthritis may decide whether the patient reaches the bathroom the next week.
 
 ### Why counting conditions alone falls short
 
@@ -40,15 +42,6 @@ Including mental health disorders alters prevalence estimates and care planning 
 - 2 physical conditions: 21%
 - 3 physical conditions: 30%
 - 4 physical conditions: 37%
-
-```chart
-type: bar
-title: Depression prevalence in adults aged 50 to 74 by physical condition count (%)
-1 condition | 14% | p. 607
-2 conditions | 21% | p. 607
-3 conditions | 30% | p. 607
-4 conditions | 37% | p. 607
-```
 
 In high-income countries, **socioeconomic status (SES)** affects the age at which multimorbidity begins. In a 2012 Scottish study (<a href="?chapter=41#book-figure-41-3">Figure 41-3</a>), people in the poorest areas developed MCC earlier. Their onset occurred 10 to 15 years earlier on average than peers in the most affluent neighborhoods. Low SES in that study was particularly linked to mental health disorders co-occurring with MCC.
 
@@ -98,9 +91,9 @@ Not all chronic conditions impair quality of life and disability equally. A 2014
 | --- | --- |
 | Greatest impact on quality of life and disability | Depression, anxiety, and stroke |
 | Least impact on quality of life and disability | Hypertension |
-| Disability score for 2 conditions (by sex) | 9.9 in women versus 7.3 in men |
-| Worse disability in women | Anxiety and angina |
-| Worse disability in men | Edentulism and asthma |
+| Disability score for 2 conditions (by sex; higher is worse) | 9.9 in women versus 7.3 in men |
+| Worse disability in women than in men | Anxiety and angina |
+| Worse disability in men than in women | Edentulism and asthma |
 
 <p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a></p>
 
@@ -118,6 +111,8 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 - Osteoarthritis
 - Osteoporosis
 
+The schedule shows the workload and is not a prescription to copy: in older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+
 **Example daily medication and self-care schedule in multimorbidity**
 
 | Schedule or interval | Medications | Diet, monitoring, and other tasks |
@@ -131,22 +126,21 @@ A landmark illustration (<a href="?chapter=41#book-table-41-1">Table 41-1</a>) a
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
 | Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP).<br>Quarterly: hemoglobin A1c (HbA1c).<br>Biannual: liver function tests (LFTs).<br>Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam.<br>Every 2 years: dual-energy x-ray absorptiometry (DEXA).<br>Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
 
-The schedule shows the workload and is not a prescription to copy: in older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
 ### Polypharmacy, potentially inappropriate medications, and deprescribing
 
-MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications.
+Polypharmacy is 5 or more regular drugs. MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications.
 
 Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
 
 Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
 
-- **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies.
+- **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies. Beers 2023, examples:
+  - In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>.
+  - Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+  - In older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 - **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
 
-In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>. For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
-
-Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
 
 **Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
 
@@ -212,21 +206,21 @@ Follow three practical steps to partner effectively with caregivers:
 
 Because MCC trial evidence is limited, management relies heavily on expert consensus. Two AGS work groups created **5 Guiding Principles** and an Action Steps framework, translated below into four practical steps. This framework complements the geriatric "5Ms": mentation, medications, mobility, multicomplexity, and what matters most.
 
-### Eliciting patient goals and priorities
+### 1. Eliciting patient goals and priorities
 
 Older adults with MCC vary widely in values, medical status, and life context. Therefore, **eliciting and communicating health goals and priorities** is the essential first step. Translate broad values into concrete outcomes, such as staying home, walking to a shop, or dressing without pain. Pair each outcome with an acceptable level of treatment workload.
 
 Validated tools guide these conversations across care settings. The **Patient Priorities Identification** tool (`www.patientprioritiescare.org`) and AGS questions (`GeriatricsCareOnline.org`) fit all older adults with MCC. VITALtalk (`www.vitaltalk.org`) and Prepare for your Care (`www.prepareforyourcare.org`) fit advanced illness. Revisit priorities after major changes like functional decline or spousal loss, and document them for the whole team.
 
-### Assessing and discussing health trajectory
+### 2. Assessing and discussing health trajectory
 
 **Health trajectory** means likely patterns of change in function, health status, or quality of life, including death risk. Discussing functional expectations, such as repeated hospitalizations or needing supportive housing, may be just as helpful as a more precise prognosis.
 
+- **Ask permission first:** Explore how much detail the patient wants before discussing trajectory. Offer a "big picture view," "lots of details," or "not wanting to talk about this at all."
 - **Time horizons:** Frame decisions across 1–2, 2–5, 6–10, or 10+ year horizons. Life-expectancy calculators at `www.eprognosis.org` can support these estimates.
 - **Lag time (time to benefit):** Compare expected survival against lag times as practical guides, not rigid survival cutoffs. Many cancer screenings take about 10 years, versus 2 to 3 years for antihypertensive therapy.
-- **Ask permission first:** Explore how much detail the patient wants before discussing trajectory. Offer a "big picture view," "lots of details," or "not wanting to talk about this at all."
 
-### Addressing treatment complexity and treatment burden
+### 3. Addressing treatment complexity and treatment burden
 
 **Treatment burden** is the negative effect of managing treatments and health tasks on quality of life. Approximately 40% of older adults report treatment burden. Patients and caregivers average 2 hours per day on health tasks, such as checking blood sugar. They also spend an average of 2 hours per health care visit.
 
@@ -234,7 +228,7 @@ Heavy burden triggers a **self-reinforcing cycle**: workload increases the risk 
 
 Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
 
-### Refining and aligning the treatment plan
+### 4. Refining and aligning the treatment plan
 
 Guided by priorities, trajectory, and time to benefit, **periodically review all medications, appointments, and self-management tasks together**. Stop care that is harmful, burdensome, or misaligned with priorities. Align decisions across all clinicians around overarching patient goals rather than isolated organ targets.
 
@@ -295,7 +289,12 @@ Programs succeed best when integrated into existing health systems and targeted 
 <div lang="he" dir="rtl">
 <p dir="rtl"><strong>תפקוד ותמיכה בבית.</strong> בשנת 2025 כ־24% מבני 65 ומעלה בישראל גרו לבדם. יש לברר אילו פעולות האדם מסוגל לבצע ומי יכול לעזור כשהוא זקוק לכך. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=2">למ״ס, 2026</a></p>
 <p dir="rtl"><strong>שימוש בשירותי אשפוז.</strong> בני 65 ומעלה היוו 38.8% מהאשפוזים במחלקות הכלליות בישראל ב־2023. שיעור האשפוזים לאלף נפש עלה מ־283 בגילי 65–74 ל־588 בגיל 85 ומעלה. <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf">ברוקדייל, 2025, לוחות 2.22–2.26</a></p>
-<p><strong>ניהול הטיפול התרופתי במטופל עם מחלות כרוניות (חוזר מינהל הרפואה 3/2013).</strong><br><br>החוזר קובע שלושה עקרונות מחייבים בעת רישום תכשיר: פירוט הקשר בין התכשיר לאבחנה הקלינית ברשומה הרפואית, בדיקת מכלול הטיפול התרופתי (לרבות תוספי תזונה, תכשירים ללא מרשם, אורחות חיים, תרופות ממטפלים אחרים ותיעוד ניפוק בפועל) והתאמתו למצב הבריאותי העדכני, ומתן תמצית עדכנית כתובה של כלל התרופות והוראות הנטילה למטופל (בעברית עם שמות התכשירים באותיות לטיניות, ומומלץ גם בשפה המותאמת למטופל).</p>
+<p><strong>ניהול הטיפול התרופתי במטופל עם מחלות כרוניות (חוזר מינהל הרפואה 3/2013).</strong><br><br>החוזר קובע שלושה עקרונות מחייבים בעת רישום תכשיר:</p>
+<ol>
+<li>פירוט הקשר בין התכשיר לאבחנה הקלינית ברשומה הרפואית</li>
+<li>בדיקת מכלול הטיפול התרופתי (לרבות תוספי תזונה, תכשירים ללא מרשם, אורחות חיים, תרופות ממטפלים אחרים ותיעוד ניפוק בפועל) והתאמתו למצב הבריאותי העדכני</li>
+<li>ומתן תמצית עדכנית כתובה של כלל התרופות והוראות הנטילה למטופל (בעברית עם שמות התכשירים באותיות לטיניות, ומומלץ גם בשפה המותאמת למטופל).</li>
+</ol>
 
 <p>בדיקת מכלול הטיפול היא <strong>חובה</strong> בעת מתן מרשם חדש או חידוש מרשם לתכשיר כרוני וכן סמוך לשחרור מאשפוז (חובה במחלקה המאשפזת טרם השחרור, ואם ניתן גם בקהילה לאחריו), ו<strong>מומלצת</strong> באופן ייעודי אחת לשנה.<br><br>כאשר רושם המרשם אינו הרופא המטפל העיקרי (למשל רופא המשפחה בקהילה), עליו לשקול שינוי מיידי מול המלצה והפניה לרופא העיקרי ולהעביר אליו מידע בכתב על כל שינוי. (משרד הבריאות, חוזר מינהל הרפואה מס׳ 3/2013, 13 בינואר 2013; תחילה אפריל 2013.)</p>
 <p><strong>ייעוץ גריאטרי והערכה גריאטרית מקיפה בסל הבריאות.</strong> ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית (בראשות רופא מומחה בגריאטריה, עם אחות גריאטרית, עובד/ת סוציאלי/ת ולפי הצורך רוקח קליני ומקצועות בריאות נוספים) כלולים בסל הבריאות ובאחריות קופות החולים בהפניית רופא המשפחה.<br><br>השירות מיועד במיוחד למבוגרים הנוטלים בקביעות <strong>שש תרופות או יותר</strong>, הסובלים מ<strong>אשפוזים חוזרים</strong>, או המתמודדים עם <strong>תחלואה המצריכה פניות מרובות לרופאים מומחים</strong> (וכן למטופלים בסיכון גבוה להידרדרות או עם תסמונות גריאטריות שלא טופלו).</p>

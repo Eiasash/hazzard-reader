@@ -66,24 +66,24 @@ A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortis
 | **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once. |
 | **Operation, or admission with infection** | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours.<br>On admission, the same at once. |
 
+**Exam:** add fludrocortisone only in primary disease, if hypotension or high potassium persists on enough hydrocortisone.
+
+**Now:** give it whenever aldosterone deficiency is confirmed, starting at 50 to 100 micrograms a day<span class="study-source-link"> (Endocrine Society, 2016)</span>. Harrison starts at 100 to 150.
+
 **He takes prednisone for another disease**
 
 | Situation | Dose |
 |---|---|
 | **To compare** | Prednisone 10 mg equals about 40 mg of hydrocortisone. |
-| **Fever, or another minor illness: exam** | More than usual, by the same rule, unless he exceeds 10 mg a day, or dexamethasone 1 mg (2026). |
-| **The same: now** | Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
+| **Fever, or another minor illness: exam** | More than usual (2026). In the book by the same rule as hydrocortisone, triple it for 3 days, unless he exceeds 10 mg a day, or dexamethasone 1 mg. |
+| **The same, fever or another minor illness: now** | Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
 | **Local anesthesia** | Below 10 mg: 10 mg in all, one hour before. |
 | **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. |
-| **Operation, or admission with infection** | The same hydrocortisone as above, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
+| **Operation, or admission with infection** | The same hydrocortisone as above, 100 mg IV at induction, then 200 mg over 24 hours, and on admission the same at once, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
 
 <span class="study-source-link">(ESE/Endocrine Society, 2024)</span>
 
-He wears an alert bracelet that names the injection, and keeps hydrocortisone 100 mg IM at home, renewed every year, with **someone who can give it**.
-
-**Exam:** add fludrocortisone only in primary disease, if hypotension or high potassium persists on enough hydrocortisone.
-
-**Now:** give it whenever aldosterone deficiency is confirmed, starting at 50 to 100 micrograms a day<span class="study-source-link"> (Endocrine Society, 2016)</span>. Harrison starts at 100 to 150.
+He wears, in both cases, an alert bracelet that names the injection, and keeps hydrocortisone 100 mg IM at home, renewed every year, with **someone who can give it**.
 
 ### Bones
 
@@ -94,8 +94,6 @@ At **age 70 or over**, oral steroids for 3 months or more call for osteoporosis 
 Steroid treatment, not a pituitary or adrenal tumor, is the commonest cause of Cushing syndrome.
 
 **Pustules on the trunk, all at the same stage, after a high steroid dose:** think of folliculitis from the steroid<span class="study-source-link"> (Harrison p. 395)</span>.
-
-**A woman whose hair thins and whose voice becomes deep:** these are androgens. Look for a tumor of the ovary or the adrenal gland<span class="study-source-link"> (Harrison p. 394)</span>.
 
 **Cushing syndrome or only age**
 
@@ -121,7 +119,7 @@ With a steroid drug, ACTH and his own cortisol are low. An adrenal tumor lowers 
 - A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
 - After more than 1 month, taper over days to months to avoid adrenal crisis. Replace a hidden steroid with daily hydrocortisone and taper it.
 - Disabling aches, fatigue and poor sleep during a taper, without a flare, are withdrawal. Return to the last tolerated dose, then go slower.
-- Near prednisone 4 to 6 mg a day, measure morning cortisol at least 24 hours after the last dose. Above 10 µg/dL, stop. Up to 10, keep the dose and repeat in weeks to months; below 5, after a few months.
+- Near prednisone 4 to 6 mg a day, measure morning cortisol at least 24 hours after the last dose.<br>Above 10 µg/dL, stop.<br>Up to 10 (from 5), keep the dose and repeat in weeks to months.<br>If below 5, keep the dose and repeat after a few months.
 
 ## High calcium: the PTH divides the causes
 
@@ -193,9 +191,13 @@ Check calcium, creatinine and eGFR yearly and DXA at three sites every 1 to 2 ye
 
 Cinacalcet lowers calcium, though tolerance is often poor. It is for selected patients with symptoms who cannot have surgery, or a trial of whether surgery may help. It does not raise bone density; a **bisphosphonate** does. Neither has been shown to prevent fractures here.
 
-## Dry, low sodium, or a potassium of 6.4
+## Dry, low sodium, much urine, or a high potassium
 
-**Why he dries out.** **Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly** (2020). ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
+### Why he dries out
+
+**Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly** (2020). ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
+
+### Low sodium
 
 **Low sodium** is the most common electrolyte disorder in older people, and SIADH is its most common cause. Age predisposes, but most of it comes from other diseases and drugs, such as SSRIs, SNRIs, tricyclics, phenothiazines and carbamazepine.
 
@@ -203,11 +205,15 @@ In **SIADH** there is too much ADH without a reason, so the kidney keeps water. 
 
 A sodium as low as 130 mmol/L usually gives no complaint, yet goes with falls, fractures, cognitive impairment, admission and death. Too much water also lowers sodium ([work-up](?chapter=39s&focus=full)).
 
-**More urine at night than by day** is nocturnal polyuria: with age ADH falls short at night, above all in dementia. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
+### Much urine
+
+**More urine at night than by day** is nocturnal polyuria: although ADH as a whole rises with age, at night it falls short, above all in dementia. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
 
 **Large volumes by day as well** suggest diabetes insipidus. Its central form is now called arginine vasopressin deficiency. Refer every such patient to the endocrinologist. Do not restrict fluid before the cause is known. In the other form, arginine vasopressin resistance (nephrogenic), the kidney does not answer the hormone.
 
-**High potassium in a patient who feels well** may be false. A **very high platelet count** releases potassium in the tube. So do hemolysis, a very high white count and red cell disorders. Measure **plasma** potassium. If it is truly high, think of adrenal insufficiency ([treatment](?chapter=82s&focus=full)).
+### High potassium, or low
+
+**High potassium in a patient who feels well** (a potassium of 6.4 in the exam, 2024) may be false. A **very high platelet count** releases potassium in the tube. So do hemolysis, a very high white count and red cell disorders. Measure **plasma** potassium. If it is truly high, think of adrenal insufficiency ([treatment](?chapter=82s&focus=full)).
 
 Primary aldosteronism and low magnesium **lower** potassium. Low magnesium must be replaced.
 
@@ -254,11 +260,13 @@ Mild, low-risk disease without symptoms needs no treatment.
 
 ## Low testosterone: who gets treatment and who must not
 
+From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
+
 **Active prostate cancer**, metastatic included, and **active breast cancer** are contraindications: testosterone may stimulate the tumor. Anemia, depression and osteoporosis are not: they may improve.
 
 **Caution with:**
 
-- PSA above 4 ng/mL, or 3 if his father or brother had prostate cancer: urologist first<span class="study-source-link"> (Endocrine Society, 2018)</span>
+- PSA above 4 ng/mL, or 3 if his father or brother had prostate cancer: urologist first<span class="study-source-link"> (Endocrine Society, 2018)</span>. Measure the PSA, and examine the prostate, only if he chose screening, under 70, with at least 10 years to live
 - abnormal rectal examination
 - hematocrit above 50%, thrombophilia, untreated sleep apnea
 - International Prostate Symptom Score (IPSS) above 19 (0 to 35 points; 20 or more is severe)
@@ -293,8 +301,6 @@ Consider treating these before or with testosterone. Stop a drug he no longer ne
 ### Benefit and harm
 
 Sexual function and anemia improve moderately. Walking, mood and bone density improve slightly; **cognition does not**. Coronary plaque grew slightly, of unclear meaning, and the PSA rose. Testosterone, growth hormone and DHEA do not reverse aging. Sexual function, mood and hemoglobin improve within 3 months. Muscle strength and bone density take up to 12 months.
-
-From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
 
 **Exam:** the long-term effect on myocardial infarction, stroke and fractures is unknown.
 
@@ -377,13 +383,13 @@ Most adrenal masses found by chance are benign and make no hormone. Those that m
 
 - **Hounsfield units** measure how dense a tissue is on the CT. Water is 0 and air is minus 1000.
 - **10 Hounsfield units (HU) or less:** if homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma. **Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely. **Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
-- **Above 10 HU:** it may be a pheochromocytoma. Test for it once he is well (below). Repeat imaging by the same exam rule.
+- **Above 10 HU:** it may be a pheochromocytoma. Test for it once he is well (below). Repeat imaging by the same exam rule: until growth is under 5 mm in 12 months.
 - **Over 4 cm:** cancer is more likely. If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
 - **It grows:** above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. Discuss surgery, even if it makes no hormone.
 - **Hypertension or low potassium:** it may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. Measure aldosterone and renin.
-- **Any mass** may make slightly too much cortisol. **Exam:** testing is controversial. **Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy.
+- **Any mass** may make slightly too much cortisol. **Exam:** testing is controversial. **Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** after 1 mg dexamethasone overnight is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis.
 
-Cortisol above **1.8 µg/dL** is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis.
+**A woman whose hair thins and whose voice becomes deep:** these are androgens. Look for a tumor of the ovary or the adrenal gland<span class="study-source-link"> (Harrison p. 394)</span>.
 
 ### Primary aldosteronism
 
@@ -395,7 +401,7 @@ In primary aldosteronism the adrenal makes aldosterone by itself. He keeps salt 
 
 Correct the potassium first. **Spironolactone is the only drug that must be stopped**, for 4 weeks. Amlodipine, bisoprolol and losartan may continue. He eats salt freely for a few days before. Ideally, draw blood in the morning, at least 2 hours after he got up.
 
-Typical is aldosterone above **10 ng/dL** with renin activity below **1 ng/mL per hour**. Renin falls with age, so a high ratio is less specific.
+Typical is aldosterone above **10 ng/dL** with renin activity below **1 ng/mL per hour**. Renin falls with age, so a high ratio of aldosterone to renin (ARR) is less specific.
 
 Older patients are less likely to gain from surgery, so you may start **spironolactone or eplerenone**. Raise the dose if pressure stays high and renin low<span class="study-source-link"> (Endocrine Society, 2025)</span>.
 
@@ -442,6 +448,8 @@ Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 - **Too much:** high calcium in the urine first, later in blood. Early toxicity above 90 ng/mL, severe above 150. Safe limit: D3 4,000 IU daily.
 
 When severe deficiency is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls. Of older people at home 40% to 50% have a deficiency.
+
+### Bone after menopause
 
 **After menopause** bone is lost fastest in the first 3 to 5 years. Ask a woman of 65 or older about a low-trauma fracture, her own or in the family, and about a height loss of 10 cm or more (exam). Now: image the spine from 4 cm (BHOF, 2022).
 

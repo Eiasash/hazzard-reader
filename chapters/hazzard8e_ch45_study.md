@@ -29,6 +29,8 @@ Jerks do not exclude syncope. Hypoperfusion during syncope can trigger seizures,
 | **Aching muscles** afterward | Sometimes | Often, so they point to a seizure |
 | Confusion afterward | Less than 5 minutes | Many minutes to hours |
 
+**Cardiac syncope can look different:** it can come without warning and with cyanosis while he is unconscious. See [Is it the heart](#cardiac-syncope-signs).
+
 An older patient can stay confused or tired for longer after a faint, and be misdiagnosed with a seizure.
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665</a>, <a href="?chapter=45#p669">669–670</a>, <a href="?chapter=45#p673">673</a>; Harrison 22e, p. 3419; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a></p>
@@ -125,12 +127,13 @@ The weak baroreflex leaves an older adult already partly beta-blocked. Adding an
 | Neck and shoulder pain on standing | OH, above all neurogenic | The muscles there get too little blood ("coat-hanger pain"). |
 | Other autonomic symptoms | Neurogenic OH | Sweating, erection, bladder and bowel may fail too. |
 
-Other non-neurogenic causes include deconditioning, adrenal insufficiency and aortic stenosis. So are fever, hypertension, hemodialysis, large varicose veins, constrictive pericarditis and atrial myxoma.
+**Not neurogenic.** Other non-neurogenic causes include deconditioning, adrenal insufficiency and aortic stenosis. So are fever, hypertension, hemodialysis, large varicose veins, constrictive pericarditis and atrial myxoma.
 
-Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple system atrophy (MSA), multiple strokes, myelopathy, brain stem lesions, diabetes and amyloidosis.
+**Neurogenic, from the brain and cord.** Autonomic failure comes with Parkinson disease, Lewy body dementia, multiple system atrophy (MSA), multiple strokes, myelopathy and brain stem lesions.
 
-Other causes damage the peripheral autonomic nerves:
+**Neurogenic, from the peripheral nerves.** Other causes damage the peripheral autonomic nerves:
 
+- diabetes and amyloidosis
 - vitamin B12 deficiency
 - autoimmune or paraneoplastic disease, and pure autonomic failure
 - alcohol, chemotherapy or heavy metals
@@ -170,7 +173,7 @@ Medicines are for severe OH or postprandial hypotension that persists. Most rais
 | Droxidopa | 100 to 600 mg up to three times daily | Norepinephrine precursor, for neurogenic OH. |
 | Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
 | Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
-| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
+| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | For postprandial hypotension.<br>Small single-dose study only (Jansen, 1989), not a routine regimen |
 
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard pp. 666–668</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=76#p1176">Ch. 76 p. 1176</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a>; Harrison 22e, pp. 3014, 3019, 3547–3548; Ham's 8e, pp. 380, 387; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a>; Wieling, Lancet Neurol, 2022; Jansen, 1989; midodrine label (FDA), 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-10be7c951b2f4755be8289f0,mcq-b83da14732e3306ed9970cce">Asked 3x · 2026, 2024</a></p>
@@ -179,7 +182,7 @@ Medicines are for severe OH or postprandial hypotension that persists. Most rais
 
 **Postprandial hypotension** is a fall of at least 20 mm Hg in systolic pressure within 2 hours of the start of a meal. It can give symptoms even while the patient sits.
 
-After a meal **blood pools in the splanchnic vessels, so less blood returns to the heart**. The sympathetic response fails, so heart rate and vascular resistance do not rise. When pressure falls, the baroreflex normally lowers vagal (parasympathetic) activity. Insulin and gut peptides released by the meal, such as neurotensin and vasoactive intestinal peptide (VIP), widen vessels and may add to the fall.
+After a meal **blood pools in the splanchnic vessels, so less blood returns to the heart**. When pressure falls, the baroreflex normally lowers vagal (parasympathetic) activity. The sympathetic response fails, so heart rate and vascular resistance do not rise. Insulin and gut peptides released by the meal, such as neurotensin and vasoactive intestinal peptide (VIP), widen vessels and may add to the fall.
 
 In a geriatric hospital it was found in 23% of patients admitted with syncope or a fall.
 
@@ -195,14 +198,14 @@ It is found in 50% of older adults with unexplained syncope and in 24% to 36% of
 - Advise small, frequent, cold meals, high in protein and fat and low in carbohydrate, without alcohol.
 - Advise walking after the meal, not prolonged sitting.
 
-If this fails, medicines come next: caffeine, octreotide or acarbose<span class="study-source-link"> (Wieling, 2022)</span>.
+If this fails, medicines come next: caffeine, octreotide or acarbose<span class="study-source-link"> (Wieling, 2022)</span>. The doses of caffeine and octreotide are in the table above. Acarbose is given as 50 to 150 mg before meals. For octreotide there is a small single-dose study only, so it is not a routine regimen.
 
 <p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p675">675</a>; Wieling, Lancet Neurol, 2022; Arnold and Shibao, orthostatic hypotension review, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3">Asked 2x · 2026, 2024</a></p>
 
 ## Is it the heart: ECG, QT drugs, and who stays in hospital
 
-The heart causes about **one-third** of syncope in older patients. Cardiac syncope is associated with higher mortality at any age. These point to it:
+<a id="cardiac-syncope-signs"></a>The heart causes about **one-third** of syncope in older patients. Cardiac syncope is associated with higher mortality at any age. These point to it:
 
 - chest pain, dyspnea or palpitations before the event
 - cyanosis while he is unconscious
@@ -236,13 +239,13 @@ A drug that prolongs the QT interval can cause syncope through **torsades de poi
 
 Two drugs that prolong it add to the risk when given together. Citalopram and escitalopram are contraindicated with any other drug that prolongs the QT interval<span class="study-source-link"> (MHRA, 2011)</span>.
 
-Above age 60, give at most 20 mg of citalopram or 10 mg of escitalopram a day<span class="study-source-link"> [Ch. 60]</span>.
-
-Current guidance sets the same limits, 20 mg and 10 mg, above age 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
+> Current practice (not the book): Exam: Above age 60, give at most 20 mg of citalopram or 10 mg of escitalopram a day. Now: current guidance sets the same limits, 20 mg and 10 mg, above age 65. <span class="study-source-link">— Hazzard Ch. 60; MHRA, 2011; Israeli leaflets, 2021</span>
 
 ### Admit or send home
 
 About **10%** of patients who come to the emergency department with syncope have a serious outcome within 7 to 30 days, so investigate high-risk patients early.
+
+**"Consider admission" does not mean a milder finding.** The book calls these patients candidates for hospital admission too. It says that syncope during exertion, while supine or sitting, or with palpitations warrants admission. When an underlying cause is found, such as an acute coronary syndrome or a bleed, treat that cause.
 
 **Who stays in hospital after syncope**
 
@@ -281,7 +284,7 @@ To diagnose it, massage one side of the neck and then the other, each for **5 to
 
 CSH is an abnormal response with or without symptoms. It becomes **carotid sinus syndrome (CSS)** when massage reproduces his syncope and the story fits a reflex cause<span class="study-source-link"> (ESC, 2018)</span>.
 
-**The three forms**
+**The three forms of carotid sinus syndrome**
 
 | Form | Massage causes | Treatment of the syndrome |
 | --- | --- | --- |
@@ -331,14 +334,16 @@ Check orthostatic vitals, near and distant vision, otoscopy, whisper or audiosco
 | --- | --- | --- |
 | **Benign paroxysmal positional vertigo (BPPV)** | Spinning for less than 1 minute when the head moves | It starts suddenly.<br>Triggered by rolling in bed, looking up, lying down. Rolling over helps to tell it from orthostatic hypotension.<br>Hearing is not affected. |
 | **TIA** of the posterior circulation | Attacks of 20 to 120 minutes with double vision or slurred speech | A numb face also points to the vertebrobasilar arteries. |
-| **Vestibular migraine** | Attacks of 20 to 120 minutes with sensitivity to light and sound | Often there is no headache, or only a mild one. Ask about past migraine and a visual aura.<br>Attacks can last from 5 minutes to 72 hours.<br>Low-frequency hearing loss speaks against it. |
-| **Ménière disease** | Attacks of more than 120 minutes to 2 days with hearing loss | The sensorineural loss is in the low frequencies and fluctuates, with tinnitus or fullness in the same ear. |
+| **Vestibular migraine** | Attacks of 20 to 120 minutes with sensitivity to light and sound | Often there is no headache, or only a mild one. Ask about past migraine and a visual aura.<br>Low-frequency hearing loss speaks against it. |
+| **Ménière disease** | Attacks of more than 120 minutes to 2 days with hearing loss | The sensorineural loss is in the low frequencies and fluctuates, with tinnitus or fullness in the same ear.<br>Dizziness every day speaks against it: Ménière disease, by contrast, comes in attacks. |
 | **Recurrent vestibulopathy** | Attacks of more than 120 minutes to 2 days without hearing loss | The normal hearing separates it from Ménière disease. |
 | **Vestibular neuritis (neuronitis) or acute labyrinthitis**, after excluding a stroke | Sudden, severe, constant vertigo | Both commonly follow a viral infection.<br>Hearing is spared in neuritis and may be reduced in labyrinthitis. |
 | **Acoustic neuroma** (vestibular schwannoma) | Slowly growing hearing loss in one ear | The loss is greater in the high frequencies.<br>The patient is unsteady and typically has no vertigo.<br>An absent corneal reflex suggests it, especially with tinnitus and cerebellar signs. |
-| **Several senses failing together**, among other causes | Dizziness every day | Ménière disease, by contrast, comes in attacks. |
+| **Several senses failing together**, among other causes | Dizziness every day | Several causes often act together: cataract, macular degeneration or glaucoma, a disturbed sense of position, a stroke, cerebellar disease or parkinsonism, labyrinthitis that has not resolved, deconditioning, a medicine. |
 
 > Current practice (not the book): Exam: Ménière attacks last more than 120 minutes to 2 days. Now: definite disease has attacks of 20 minutes to 12 hours with low- to medium-frequency hearing loss. Probable disease has attacks of 20 minutes to 24 hours with fluctuating ear symptoms. <span class="study-source-link">— Bárány Society, 2015</span>
+
+> Current practice (not the book): Exam: Attacks of vestibular migraine last 20 to 120 minutes. Now: attacks can last from 5 minutes to 72 hours. <span class="study-source-link">— Bárány Society criteria</span>
 
 ### The Dix-Hallpike test
 
@@ -346,7 +351,7 @@ For brief position-triggered vertigo, perform the **Dix-Hallpike maneuver** by t
 
 ![Figure 45-1: The Dix-Hallpike maneuver for posterior-canal BPPV (p. 674)](hazzard8e_ch45_figure45-1.webp)
 
-In BPPV of the posterior canal the nystagmus is rotatory and beats upward. It starts after 1 to 5 seconds, lasts 10 to 20 seconds and weakens when the test is repeated.
+In BPPV of the posterior canal the nystagmus is rotatory (torsional) and beats upward. It starts after 1 to 5 seconds, lasts 10 to 20 seconds and weakens when the test is repeated.
 
 If the history fits BPPV but the nystagmus is horizontal or absent, do a **supine roll test** for BPPV of the lateral canal<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
 
@@ -357,7 +362,9 @@ Non-suppressible vertical nystagmus points to central lesions. Order an **MRI** 
 In continuous acute vertigo with nystagmus (acute vestibular syndrome, AVS), and only if trained in it, use HINTS (Head Impulse, Nystagmus, Test of Skew) with a finger-rub hearing test, and confirm a central or unclear result with MRI, not CT<span class="study-source-link"> (GRACE-3, 2023)</span>.
 
 - **Head impulse:** he looks at a target while you turn his head quickly by about 20 degrees. If the eyes slip and jump back to the target, there is a peripheral vestibular lesion on the side of the turn. A normal test in continuous vertigo speaks for a central cause.
+- **Nystagmus:** unidirectional horizontal nystagmus speaks for a peripheral lesion. Pure vertical, pure rotatory (torsional) or direction-changing nystagmus speaks for a central lesion.
 - **Test of skew:** cover one eye and then the other. An eye that jumps up or down shows that the two are not aligned (skew deviation).
+- **Finger-rub hearing test:** it further helps to exclude a stroke. Acute hearing loss with vertigo can come from a labyrinthine infarction of the posterior circulation, and can herald a basilar artery infarction<span class="study-source-link"> (GRACE-3, 2023; Harrison 22e, p. 247)</span>.
 
 Do not use HINTS for brief positional spells<span class="study-source-link"> (GRACE-3, 2023)</span>. Without nystagmus, assess gait.
 
@@ -365,11 +372,9 @@ Do not use HINTS for brief positional spells<span class="study-source-link"> (GR
 
 | Feature | Suggests a peripheral lesion | Suggests a central lesion |
 | --- | --- | --- |
-| Spontaneous nystagmus | Unidirectional horizontal, suppressed by visual fixation | Pure vertical, pure torsional, or direction-changing |
+| Spontaneous nystagmus | Unidirectional horizontal, suppressed by visual fixation.<br>In the book, rotatory nystagmus is also peripheral when visual fixation suppresses it. | Pure vertical, pure rotatory (torsional), or direction-changing |
 | HINTS exam in continuous vertigo | Abnormal head impulse, no skew deviation | Normal head impulse, vertical skew deviation |
-| Associated clues | Hearing loss in one ear | Diplopia, dysarthria, limb ataxia |
-
-In the book, rotatory nystagmus is also peripheral when visual fixation suppresses it.
+| Associated clues | Hearing loss in one ear. New hearing loss in continuous vertigo can also come from a stroke. | Diplopia, dysarthria, limb ataxia |
 
 An older patient with vascular risk factors and acute continuous vertigo is evaluated for **stroke** even without central signs<span class="study-source-link"> (Harrison 22e, p. 163)</span>.
 
@@ -404,7 +409,7 @@ A positive Romberg sign suggests a proprioceptive or vestibular disorder. A wide
 
 **Aminoglycosides** are especially hazardous, because they harm both the kidney and the balance organ. The patient loses balance in the dark, and his view shakes when he moves his head (oscillopsia)<span class="study-source-link"> (Harrison 22e, p. 164)</span>. Ask about over-the-counter sleep and cold preparations too.
 
-### Which tests are worth doing
+### Dizziness: Which tests are worth doing
 
 | The test | When it helps |
 | --- | --- |
@@ -428,6 +433,14 @@ Treat posterior-canal BPPV with the **Epley canalith repositioning procedure**. 
 
 It can be repeated every week until the vertigo stops and the Dix-Hallpike test is negative. Do not treat BPPV routinely with vestibular suppressants, and reassess the patient within **1 month**<span class="study-source-link"> (AAO-HNSF BPPV guideline, 2017)</span>.
 
+**The five positions, in the book:**
+
+1. He lies supine with the head rotated 45 degrees toward the affected ear and hanging below the edge of the table, as in the Dix-Hallpike test.
+2. Once the vertigo subsides, rotate the head 45 degrees to the opposite side.
+3. Rotate the head and body further in the same direction, until the head is facing downward.
+4. He sits up while you hold the head in the same position.
+5. Turn the head forward with the chin down by about 20 degrees.
+
 > Current practice (not the book): Exam: the maneuver uses a mastoid vibrator, holds each of five positions for about 10 to 15 seconds or until the vertigo subsides, and forbids lying flat for 24 to 48 hours. Now: hold the head-hanging position for at least 30 seconds and until the nystagmus stops, then each later lying position for 30 seconds. Do not restrict posture afterwards. <span class="study-source-link">— Harrison 22e, p. 164, 2025; AAO-HNS, 2017</span>
 
 ### Vestibular rehabilitation
@@ -435,6 +448,8 @@ It can be repeated every week until the vertigo stops and the Dix-Hallpike test 
 **Vestibular rehabilitation** uses eye, head, and body exercises, first supervised, then at home. It helps **chronic dizziness**. Symptoms may worsen at first. Improvement usually comes after 6 to 8 weeks.
 
 In **cervical dizziness**, physical therapy can reduce dizziness and neck pain and steady the patient. A collar or traction may help some.
+
+### Persistent dizziness (PPPD) and anxiety
 
 One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness. Treat PPPD with an SSRI, cognitive-behavioral therapy (CBT), and vestibular rehabilitation<span class="study-source-link"> (Harrison 22e, p. 165, 2025)</span>.
 
@@ -825,7 +840,7 @@ Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it i
 
 **נהיגה אחרי עילפון.** בישראל 59.2% מבני 65 ומעלה מחזיקים ברישיון נהיגה נכון לשנת 2025. חוזר מנכ״ל משרד הבריאות מונה עילפון ואזו־וגאלי טיפוסי אצל נהג רכב פרטי בעל רישיון B בלבד כדוגמה למצב זמני שבדרך כלל אינו מצריך דיווח למכון הרפואי לבטיחות בדרכים (מרב״ד).
 
-לאחר אירוע חד המחייב טיפול במחלקה לרפואה דחופה (מלר״ד) או באשפוז, מנחים להימנע מנהיגה עד להתייצבות ומתעדים את ההמלצה במכתב הסיכום. כשמחלה יוצרת סיכון מתמשך בנהיגה, הרופא שוקל את חומרתה ואת דרגת הרישיון בהתאם לחובת הדיווח. אם החליט לדווח, עליו להזהיר את הנהג ולהמליץ על הפסקת נהיגה עד לבדיקה במרב״ד. הטופס שבנספח א׳ הוחלף בטופס שבפורטל המרב״ד.
+לאחר אירוע חד המחייב טיפול במחלקה לרפואה דחופה (מלר״ד) או באשפוז, מנחים להימנע מנהיגה עד להתייצבות ומתעדים את ההמלצה במכתב הסיכום. כשמחלה יוצרת סיכון מתמשך בנהיגה, הרופא שוקל את חומרתה ואת דרגת הרישיון בהתאם לחובת הדיווח. אם החליט לדווח, עליו להזהיר את הנהג ולהמליץ על הפסקת נהיגה עד לבדיקה במרב״ד. הדיווח נעשה דרך פורטל המרב״ד: הטופס שבנספח א׳ של חוזר מנכ״ל משרד הבריאות 6/2023 הוחלף בטופס שבפורטל המרב״ד.
 
 <p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/postural-hypotension/">משרד הבריאות, לחץ דם נמוך בשינוי תנוחה כגורם לנפילות (9.1.2024)</a> · <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/medical-factors/medications/">משרד הבריאות, תרופות המגבירות סיכון לנפילות (30.11.2023)</a> · הלשכה המרכזית לסטטיסטיקה (הלמ״ס), הודעה לתקשורת 344/2026 · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk06_2023.pdf">חוזר מנכ״ל משרד הבריאות 6/2023, עמ׳ 1, 3–4</a> · <a href="https://www.gov.il/BlobFolder/policy/mk06-2023/he/files_circulars_mk_mk-275558923.pdf">עדכון המנהל הכללי מיום 24.8.2023</a>.</p>
 

@@ -26,7 +26,7 @@ Clinician judgment alone misses delirium. The chapter favors the **brief Confusi
 ### 4AT: the points
 
 1. **Alertness:** clearly abnormal (markedly drowsy or agitated) scores **4**. Mild sleepiness for less than 10 seconds after waking, then normal, scores 0.
-2. **Abbreviated Mental Test-4 (AMT4):** 1 mistake scores 1. Two or more, or untestable, scores 2.
+2. **Abbreviated Mental Test-4 (AMT4):** age, date of birth, place, current year. 1 mistake scores 1. Two or more, or untestable, scores 2.
 3. **Attention, the months backward from December:** fewer than 7, or refusing to start, scores 1. Untestable (too unwell, drowsy or inattentive) scores 2.
 4. **Acute change or fluctuation** in the past 2 weeks, still evident in the past 24 hours, scores **4**<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">full table: Delirium</a>)</span>.
 
@@ -44,9 +44,11 @@ He has 2 points for the AMT4 and 1 for the months. A total of 3 is unfinished: a
 
 **Until you know, manage him as delirious** and look for the cause<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
+### CAM: the features
+
 The **Confusion Assessment Method (CAM)** needs an **acute onset and a fluctuating course**, and **inattention**, plus disorganized thinking or altered consciousness. Without baseline history, CAM is incomplete.
 
-**Exam:** CAM could not be completed for this patient, so delirium could not be diagnosed. The answers “CAM positive with 3 points” and “4AT negative with 3 points” were wrong. CAM is a set of features, not a sum of points.
+**Exam:** CAM could not be completed for this patient, the nursing home resident with a hip fracture, so delirium could not be diagnosed. The answers “CAM positive with 3 points” and “4AT negative with 3 points” were wrong. CAM is a set of features, not a sum of points.
 
 The Ultra-Brief CAM starts with two questions, the day of the week and the months backward. A mistake in one or both only leads to the 3-Minute Diagnostic CAM (3D-CAM).
 
@@ -55,7 +57,7 @@ The Ultra-Brief CAM starts with two questions, the day of the week and the month
 The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable).
 
 - **–1, drowsy:** to your voice he keeps eye contact for **more than 10 seconds**.
-- **–2, light sedation:** less than 10 seconds.
+- **–2, light sedation:** he keeps eye contact for less than 10 seconds.
 - **–3, moderate sedation:** he moves or opens his eyes to your voice, but without eye contact.
 - **–4, deep sedation:** no answer to your voice, only to touch.
 - **+1** is restless, **+2** agitated, **+3** very agitated: he pulls out tubes or is aggressive.
@@ -244,10 +246,18 @@ Give every older patient simple, harmless measures against delirium and falls.
 
 **First, what cannot wait:**
 
-- **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
+**CT within 1 hour**
+
 - A head injury and more than one vomit, a seizure, a focal sign, or a GCS below 15 after 2 hours: head CT within 1 hour.
 - **Also within 1 hour:** a GCS of 12 or less on arrival, a suspected open or depressed skull fracture, or any sign of a basal skull fracture: hemotympanum, bruising around both eyes, CSF from the ear or nose, or bruising behind the ear (Battle sign).
+
+**CT within 8 hours**
+
+- **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
 - A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours, or within the hour if he comes later.
+
+**MRI of the neck**
+
 - **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 
 **Which bedside test fits his story**
@@ -274,13 +284,13 @@ Falls are often **multifactorial**<span class="study-source-link"> (<a href="?ch
 Hyperextension of a degenerative neck with a narrow canal sometimes causes a **central cord syndrome**, with the arms weaker than the legs<span class="study-source-link"> (Harrison 22e, p. 3564)</span>.
 
 
-### What prevents the next fall
+### What was tried against the next fall
 
 Yearly falls affect one-third of community-dwelling adults over 65 and 50% of those over 80. Within 1 year of an ED fall visit, 36% to 50% suffer another fall, revisit, or death.
 
-- In older people at increased risk, a multifactorial plan in primary care did **not** significantly reduce first serious fall injuries, compared with enhanced usual care<span class="study-source-link"> (STRIDE, 2020)</span>.
-- After an ED fall visit, stopping fall-risk drugs alone did **not** significantly reduce falls at 12 months<span class="study-source-link"> (IMPROveFALL, 2017)</span>. Of these attempts, 35% failed.
 - A brief ED physical therapy plus pharmacy consult after a fall **reduced return visits**, overall and fall-related, at 6 months<span class="study-source-link"> (GAPcare, 2020)</span>. This small trial of 110 patients counted visits, not falls. Hospital admissions did not fall significantly.
+- In older people at increased risk, a multifactorial plan in primary care did **not** significantly reduce first serious fall injuries, compared with enhanced usual care<span class="study-source-link"> (STRIDE, 2020)</span>.
+- After an ED fall visit, stopping fall-risk drugs alone did **not** significantly reduce falls at 12 months<span class="study-source-link"> (IMPROveFALL, 2017)</span>. Of the attempts to stop a drug, 35% failed.
 
 <p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard pp. 213–215</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>; Harrison 22e, p. 3564; NICE guideline NG249 (falls), 2025; NICE guideline NG136 (hypertension in adults), recommendation 1.1.5, amended 2023; NICE guideline NG232 (head injury), 2023; WSES guideline (trauma in elderly and frail patients), 2023; CDC STEADI Timed Up and Go, 30-Second Chair Stand and 4-Stage Balance tests, 2017; Bhasin et al. 2020 (STRIDE); Boyé et al. 2017 (IMPROveFALL); Goldberg et al. 2020 (GAPcare)</p>
 
@@ -304,19 +314,19 @@ The Beers list generally applies to longer prescriptions in clinics and long-ter
 
 ## In Israel: who comes, who is admitted, and how long he stays
 
-**People 65 and older in Israel, 2022**
+**People 65 and older in Israel, 2022 and 2023**
 
-| The question | The figure |
-| --- | --- |
-| Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** |
-| Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older |
-| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 21.6% of the admissions, 5.3% of the population |
-| Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% |
-| Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) |
+| The question | 2022 | 2023 |
+| --- | --- | --- |
+| Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** | The newer yearbook gives the same figures of 2022 |
+| Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older | 283 at 65 to 74, 588 at 85 and older |
+| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 21.6% of the admissions, 5.3% of the population | 38.8%, and 12.7% of the population |
+| Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% | **Internal medicine**, 44.0%<br>Acute geriatrics 3.5% |
+| Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) | Bone marrow transplantation (18.1 days) and acute geriatrics (9.8 days)<br>General surgery 3.6 days |
 
 In acute geriatrics nearly all patients are old, but few of the old are admitted there<span class="study-source-link"> (Brookdale, 2024; <a href="?chapter=15#ch15-il-yearbook">2023 and more: Israeli yearbook</a>)</span>.
 
-<p class="section-sources">Sources: Brookdale yearbook 2024, pp. 135–136, 167–169</p>
+<p class="section-sources">Sources: Brookdale yearbook 2024, pp. 135–136, 167–169; Brookdale yearbook 2025, pp. 133–134, 162–167</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c67df43fb4f95364375f911d">Asked 1x · 2026</a></p>
 
 ## What else an emergency department can offer
@@ -469,9 +479,9 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
 
-### שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי — not from Hazzard
+### שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי
 
-*מקור מחוץ להזארד (not from Hazzard) — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
+*מקור מחוץ להזארד — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
 
 #### ביקורים וביקורים חוזרים במחלקות לרפואה דחופה (נתוני 2022)
 הנתונים בלוח **2.21** (המבוססים על דיווח של **29** בתי חולים לאשפוז כללי לשנת **2022**, ונותרו זהים בשנתונים **2024** ו־**2025**) מתייחסים למספר הפניות שנרשמו במלר״דים ללא ביקורים עקב לידה, כך שאדם שביקר יותר מפעם אחת נספר בכל ביקור.

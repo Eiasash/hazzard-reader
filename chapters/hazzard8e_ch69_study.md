@@ -14,9 +14,9 @@ Breathlessness is common in dementia too (46%). Among older people at home 17% t
 
 Anxiety, money worries and questions about meaning often add to it. Breathlessness itself goes with a lower quality of life and poorer function.
 
-Three mechanisms are often the cause. Neurologic disorders cause breathlessness through respiratory muscle weakness.
-
 Breathlessness also comes without a known heart or lung disease: in a hospice survey 24% of such patients had it.
+
+Three mechanisms are often the cause. Neurologic disorders cause breathlessness through respiratory muscle weakness.
 
 **Physiologic mechanisms and clinical causes of breathlessness**
 
@@ -45,13 +45,13 @@ Fewer than half of the dyspneic patients with advanced cancer are hypoxemic.
 
 | His oxygen | What you give | What it brings |
 | --- | --- | --- |
-| COPD, low at rest | Oxygen for **at least 16 hours a day**, if PaO₂ is at most 55 mm Hg or saturation at most 88%.<br>At most 59 mm Hg or 89% is enough with heart failure or cor pulmonale, pulmonary hypertension, or a hematocrit above 55%.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">All the limits</a> | Better quality of life and longer life. |
-| Low only on walking | Consider oxygen for the walk, if saturation falls to 88% or less, in COPD or pulmonary fibrosis<span class="study-source-link"> (ATS, 2020)</span>. | Only if he breathes easier or walks farther. |
+| COPD, low at rest | Oxygen for **at least 16 hours a day**, if PaO₂ is at most 55 mm Hg or saturation at most 88%.<br>With heart failure or cor pulmonale, pulmonary hypertension, or a hematocrit above 55%, at most 59 mm Hg or 89% is enough to give oxygen.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">All the limits</a> | Better quality of life and longer life. |
+| Low only on walking | Consider oxygen for the walk, if saturation falls to 88% or less, in COPD or pulmonary fibrosis<span class="study-source-link"> (ATS, 2020)</span>. Only if he breathes easier or walks farther does he go on with it. | In some patients, easier breathing or a longer walk. |
 | COPD, only moderately low | Long-term oxygen is not suggested at rest. | No clear benefit in survival or quality of life, at rest or on effort. |
 | Advanced cancer, low | Oxygen. | It helped them more than air in two studies. |
 | Advanced illness, not low | Moving air: fan or open window.<br>Judge any oxygen early, by his relief. | In one trial, oxygen helped no more than air by cannula. |
 
-**Exam:** "oxygen only if the saturation is below 90%" was a wrong choice for a breathless man at 92%.
+**Exam:** "oxygen only if the saturation is below 90%" was a wrong choice for a breathless man at 92%, with COPD and metastatic lung cancer. The right one: noninvasive ventilation can help relieve the symptoms.
 
 **Now:** in palliative care, give oxygen for breathlessness if saturation is 90% or less on room air, not routinely above. Judge it by relief, not saturation alone<span class="study-source-link"> (Li et al., 2026)</span>.
 
@@ -60,7 +60,7 @@ Fewer than half of the dyspneic patients with advanced cancer are hypoxemic.
 <p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1256">Ch. 81 pp. 1256–1257</a>, <a href="?chapter=81#p1264">1264</a>; Harrison 22e, p. 2259; Abernethy et al., Lancet, 2010; American Thoracic Society home oxygen guideline, 2020; Li et al., medication guideline for end-of-life palliative care, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490">Asked 2x · 2024, 2022</a></p>
 
-## The mask: who gains, who must not have it
+## Noninvasive ventilation by mask: who gains, who must not have it
 
 **In advanced cancer, noninvasive ventilation by mask eased breathlessness better than oxygen and lowered the morphine needed.** All patients in the trial had acute respiratory failure and a life expectancy below 6 months.
 
@@ -68,7 +68,8 @@ Those with high carbon dioxide gained the most relief. With the mask, 11% stoppe
 
 **Advanced COPD does not rule out the mask.** In selected patients, BiPAP can improve quality of life and prolong life.
 
-In stable COPD with high carbon dioxide, any gain in survival is very slight. But when PaCO₂ is still above about 52 mm Hg 2 to 4 weeks after a flare, BiPAP at home lowers deaths within a year<span class="study-source-link"> (<a href="?chapter=81#p1257">Ch. 81, p. 1257</a>; Harrison 22e, p. 2276)</span>.
+- In stable COPD with high carbon dioxide, any gain in survival is very slight.
+- But when PaCO₂ is still above about 52 mm Hg 2 to 4 weeks after a flare, BiPAP at home lowers deaths within a year<span class="study-source-link"> (<a href="?chapter=81#p1257">Ch. 81, p. 1257</a>; Harrison 22e, p. 2276)</span>.
 
 CPAP is for obstructive sleep apnea, when he has it. It gives one constant pressure that holds the airway open. BiPAP pushes harder when he breathes in, to bring the carbon dioxide down.
 
@@ -105,7 +106,7 @@ Hazzard counts music and relaxation among the helpful measures, whereas GOLD fin
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262–1264</a>; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026</p>
 
-## How far can he walk: the MRC grade
+## How far can he walk: the MRC grade, and who gets pulmonary rehabilitation
 
 The Medical Research Council (MRC) scale grades how far breathlessness limits him.
 
@@ -131,7 +132,7 @@ Refractory dyspnea persists at rest or minimal exertion despite optimal disease 
 
 In advanced illness some studies show benefit, others do not. In COPD with severe chronic breathlessness, extended-release morphine of 8 or 16 mg a day did no better than placebo after 1 week<span class="study-source-link"> (Ekström et al., 2022)</span>. That trial did not test morphine in cancer.
 
-No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea.
+No single opioid, such as morphine versus oxycodone, is proven superior. If used, titrate the opioid carefully to the patient's reported dyspnea. In an opioid-naive patient Ham's specifies **oral morphine 2–4 mg**<span class="study-source-link"> (Ham's 8e, pp. 129–131)</span>.
 
 **Take extra care when his carbon dioxide is very high,** in untreated respiratory failure, or beside another sedative<span class="study-source-link"> (Li et al., 2026)</span>. Watch his breathing, and look for drowsiness, confusion or delirium, and constipation. Some patients will not accept a duller mind for easier breathing.
 
@@ -151,7 +152,11 @@ It may ease anxiety, but it does not reliably relieve breathlessness itself<span
 
 ## Comfort care only: ask about constipation every day
 
-**Exam:** in palliative care, ask about constipation **every day**.
+**Exam:** a woman of 87 with advanced heart failure and kidney failure refuses dialysis and wants comfort care only.
+
+- The right answer: in palliative care, ask about constipation **every day**.
+- An intravenous diuretic can be part of it.
+- For the same woman, following kidney function and electrolytes every day was a wrong choice.
 
 **Constipation affects up to 70% to 100% of palliative care patients.** Review baseline bowel habits and ask about bloating or reduced stool frequency.
 
@@ -161,13 +166,9 @@ If only liquid stool leaks, suspect overflow around impacted stool and **examine
 
 ### What stays and what stops
 
-**Exam:** a woman of 87 with advanced heart failure and kidney failure refuses dialysis and wants comfort care only. An intravenous diuretic can be part of it.
-
-It relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
+An intravenous diuretic relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
 
 In the last days of life, avoid tests that are unlikely to change his care, unless there is a clinical need<span class="study-source-link"> (NICE NG31, 2015)</span>.
-
-**Exam:** for the same woman, following kidney function and electrolytes every day was a wrong choice.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1075">Hazzard p. 1075</a>, <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262</a>, <a href="?chapter=81#p1264">1264</a>, <a href="?chapter=87#p1363">Ch. 87 p. 1363</a>; Harrison 22e, pp. 82–83; NICE care of dying adults guideline NG31, 2015</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-436c68e83cfd3b4ab7732abc">Asked 1x · 2021</a></p>
@@ -200,9 +201,9 @@ The history and examination decide the tests. Possible causes are:
 
 Mortality over 10 years was one and a half times to almost twice as high in patients who said yes to “Do you feel tired most of the time?”
 
-**Fatigue is a symptom, whereas fatigability links fatigue to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice. The Brief Fatigue Inventory scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
+**Fatigue is a symptom, whereas fatigability links fatigue to a defined task.** Fatigability measures how tired a person feels after a defined activity, for example a 5-minute treadmill test; it is more standardized but harder to fit into routine practice.
 
-The Brief Fatigue Inventory has nine questions.
+The Brief Fatigue Inventory has nine questions and scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
 
 ### What helps and what does not
 
@@ -218,7 +219,7 @@ During cancer treatment recommend exercise, cognitive behavioral therapy, mindfu
 |---|---|---|
 | Vitamin D3 | It has shown some promise. | Only in vitamin D deficiency |
 | Corticosteroid | A low dose may be considered, typically for no longer than 2 weeks<span class="study-source-link"> (Li et al., 2026)</span>. | Moderate to severe fatigue in cancer near the end of life, without a contraindication |
-| Methylphenidate or modafinil | In single trials, methylphenidate helped in prostate cancer, not advanced cancer. | Advanced illness |
+| Methylphenidate or modafinil | In single trials, methylphenidate helped in prostate cancer, not advanced cancer. | Advanced illness. **Exam:** may be considered for fatigue.<br>**Now:** in cancer-related fatigue, no modafinil and no routine psychostimulant<span class="study-source-link"> (ASCO–SIO, 2024)</span>. |
 | Donepezil | No benefit in a trial | Fatigue from an opioid in cancer |
 | Thyroid hormone | No benefit shown | Subclinical hypothyroidism |
 | Testosterone | No benefit shown | Men |
@@ -241,7 +242,9 @@ An NSAID such as ibuprofen may weaken the protection that low-dose aspirin gives
 
 One drug's side effect frequently triggers a second prescription (<a href="?chapter=22s&amp;focus=full">prescribing cascade</a>).
 
-> Current practice (not the book): Exam: an NSAID often needs a proton pump inhibitor against bleeding, or aspirin against myocardial infarction and stroke. Now: do not start aspirin for primary prevention in older adults; it raises major bleeding. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
+An NSAID often needs a proton pump inhibitor against bleeding.
+
+> Current practice (not the book): Exam: an NSAID often needs aspirin against myocardial infarction and stroke. Now: do not start aspirin for primary prevention in older adults; it raises major bleeding. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
 Evidence in patients with several diseases is thin, so more than one choice may be reasonable. Ask what matters most to him:
 

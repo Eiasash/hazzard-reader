@@ -12,7 +12,7 @@
 
 **In numbers:** with metastatic non-small-cell lung cancer half of the patients lived 11.6 months with early palliative care and 8.9 months without it. Depression came in 16% instead of 38%. The better quality of life often shows only after 4 months, so do not send him late.
 
-**Exam:** in idiopathic pulmonary fibrosis too it begins **early in the disease**. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. Prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7).
+**Exam:** in idiopathic pulmonary fibrosis too it begins **early in the disease**. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. In idiopathic pulmonary fibrosis prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7).
 
 **Not only in cancer:** in heart failure, COPD and with several diseases at once it goes with fewer visits to the emergency department, fewer admissions and fewer symptoms. In dementia the trials showed the least so far.
 
@@ -39,6 +39,8 @@ It is not only for the last stage, and a specialist helps here as well. What dif
 
 ### He eats less and less
 
+**What the studies say (exam)**
+
 **Exam:** a feeding tube in advanced dementia goes with **more pressure injuries**. It does not prolong life, does not improve it and does not prevent aspiration pneumonia. **Feeding by hand is better.**
 
 A tube also goes with more restraints. Most tubes are put in during an acute admission. So talk about it with the family before that day comes.
@@ -46,6 +48,8 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 **A tube can be right in another patient:** after a stroke swallowing often comes back, and the tube is taken out after some months.
 
 **First look for what you can mend:** a sore mouth, a bad denture, depression, constant walking, or a new drug. Donepezil brings nausea and diarrhea. Supplements and appetite drugs did not help these patients.
+
+**What Israeli law says**
 
 **Israeli law asks for more than the studies.** The studies say that a tube does not help him. The law says that a dying patient who cannot eat enough by mouth still gets food and fluids. It orders no tube for everybody: the doctor weighs whether it harms him.
 
@@ -56,7 +60,9 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 | He is | What the law says |
 | --- | --- |
 | **Dying:** at most 6 months to live (section 16) | **He gets food and fluids,** also by another way than the mouth, and also against his earlier wish. Not when it is shown to harm him or to make him suffer. |
-| **In the final stage:** several organs failed, at most 2 weeks to live (section 17) | He suffers much and had not wanted his life prolonged: **no food, but fluids go on,** unless they harm him or make him suffer. |
+| **In the final stage:** several organs failed, at most 2 weeks to live (section 17) | If he suffers much and had not wanted his life prolonged: **no food, but fluids go on,** unless they harm him or make him suffer. |
+
+**Dementia alone does not make him a dying patient.** The responsible doctor writes the decision about food and fluids and its medical reasons in the record<span class="study-source-link"> (National Committee, 11.8.2016, pp. 1–2, 5)</span>.
 
 A dying patient **who can decide** may refuse food and fluids. First try to persuade him. Pain and suffering are always treated, as he wishes, also when the drug carries a reasonable risk to his life (section 23).
 
@@ -79,13 +85,14 @@ The doctor does not decide this alone, but with the nurse, the speech therapist,
 
 **Exam:** a dying man with advanced dementia and deep pressure injuries gets aspiration pneumonia. **Antibiotics can prolong his life but do not make him more comfortable.** Being a dying patient does not forbid them.
 
-**Ask first what the treatment is for**
+**Pneumonia in advanced dementia: ask first what the treatment is for**
 
 | The goal | What to do |
 | --- | --- |
-| **Comfort** | No antibiotic is needed. An opioid, a fan and paracetamol ease him. |
+| **Comfort** | No antibiotic is needed. In Israel, when he is dying and can no longer decide, it is left out only in the final stage, when he suffers much and had not wanted his life prolonged: see below. An opioid, a fan and paracetamol ease him. |
 | **To live longer, with little burden** | An antibiotic by mouth, and into the muscle when he cannot swallow. He stays where he is. |
-| **Hospital and a drip** | They gave no longer life than tablets, and the most discomfort. |
+
+Hospital and a drip gave no longer life than tablets, and the most discomfort.
 
 **In Israel the law narrows the choice of comfort.** A dying patient who can no longer decide still gets routine treatment of a new illness, also against his earlier wish. The law does not name pneumonia, but an Israeli study counts it in (Harpaz, 2024).
 
@@ -109,7 +116,7 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 2. Look for what sets it off.
 3. Take it away: pain, a full bladder, noise.
 4. Try what is not a drug.
-5. Only then a drug, when he or those who care for him are in danger.
+5. Only then a drug, when he is in danger, puts others in danger or suffers badly.
 
 **An antipsychotic is the last step,** only when he is in danger, puts others in danger or suffers badly: the lowest dose, for the shortest time, looked at again at least every 6 weeks<span class="study-source-link"> (NICE, 2018)</span>.
 
@@ -141,6 +148,10 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 **Talk while he still can.** In dementia this means early. It is a talk that goes on over the years, not a form. It goes with less distress for the one who will decide for him, and without more anxiety.
 
+**He speaks another language:** take a trained interpreter, in the room or on the phone. A relative may leave things out.
+
+**Ask who is close to him.** A friend, or a partner whom the family does not accept, may be the one who cares for him. He has to name this person in writing, or the law may choose somebody else. Ask which name and which pronoun he uses.
+
 **Advance care planning documents, roles, and limits**
 
 | Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
@@ -160,7 +171,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 **In hospital 17% of people over 65 leave alive after resuscitation, and only 7% go home.** With metastatic cancer, sepsis or several failing organs it is worse.
 
-**Structured steps for cardiopulmonary resuscitation discussions**
+**ICARE: Structured steps for cardiopulmonary resuscitation discussions**
 
 | Step (<a href="?chapter=67#book-table-67-5">Table 67-5</a>) | Action |
 | --- | --- |
@@ -174,10 +185,6 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 **He is close to death and has a defibrillator:** talk about switching it off.
 
-**He speaks another language:** take a trained interpreter, in the room or on the phone. A relative may leave things out.
-
-**Ask who is close to him.** A friend, or a partner whom the family does not accept, may be the one who cares for him. He has to name this person in writing, or the law may choose somebody else. Ask which name and which pronoun he uses.
-
 <p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1053</a>; <a href="?chapter=67#book-table-67-3">Table 67-3</a>.</p>
 
 ## He is very frail
@@ -186,11 +193,11 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 **How frail, and what still helps**
 
-| Criteria | The stage | What helps |
+| The stage, by its criteria | What it looks like | What helps |
 | --- | --- | --- |
-| **1 to 2** | Pre-frail. It shows only under stress. | Treating what sets it off, moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
-| **3** | Frail: weak, slow, less active | All of the row above, and **strength training.** Stretching, Tai chi and aerobic exercise help too. Supplements only together with it. Training before an operation. |
-| **4 to 5, with low albumin and low cholesterol** | End stage: many die within 6 to 12 months. | **Change the home and add help.** Hard rehabilitation may harm. |
+| **Pre-frail: 1 to 2 signs** | It shows only under stress. | Treating what sets it off, moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
+| **Frail: 3 signs** | Weak, slow, less active | All that helps the pre-frail, and **strength training.** Stretching, Tai chi and aerobic exercise help too. Supplements only together with it. Training before an operation. |
+| **End stage: 4 to 5 signs, with low albumin and low cholesterol** | Many die within 6 to 12 months. | **Change the home and add help.** Hard rehabilitation may harm. |
 
 **Not sure whether he can still get better?** Try to improve his function for a set time. If it fails, talk again about goals and prognosis.
 
@@ -198,7 +205,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1049</a>; <a href="?chapter=67#book-table-67-2">Table 67-2</a>.</p>
 
-## The last weeks and days
+## Breathlessness, opioids, and the last days
 
 **Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
 
@@ -221,13 +228,13 @@ The truth, told well, does not take away his hope and does not make him more anx
 | **Breathless with normal oxygen** | A fan, or air through the nose |
 | **Advanced cancer and failing lungs** | Try noninvasive ventilation. It saves morphine, but some cannot tolerate the mask. |
 
-For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus).
+For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “He takes an opioid” below.
 
 ### He takes an opioid
 
 **Start a laxative on the same day.** Constipation comes in 41% to 94% of these patients.
 
-**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
+**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus). Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
 
 **He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous subcutaneous infusion.
 
@@ -386,8 +393,8 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 ### Key Israeli benchmarks and statutory cutoffs
 
 - In Israel in 2025, people aged 65 or older accounted for **83.3%** of deaths. At age 65, mean remaining life expectancy was **20.2 years for men** and **23.0 years for women**. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=10)
-- **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage; age **80** noted as literature confounder.
-- The PEG rule is for a dying patient with dementia.
+- **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage.
+- The PEG rule is for a dying patient with dementia. The age **80** noted as literature confounder is explained under “מגבלות הספרות” below.
 
 ### הפעלת שירות פליאטיבי והוספיס בישראל
 
@@ -398,6 +405,8 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 אוכלוסיית היעד כוללת חולי סרטן עם מצוקה גופנית או נפשית ניכרת בכל שלב, אי־ספיקת לב/ריאות/כבד/כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת וחולים מחוסרי הכרה; הצוות הייעודי המוסדי כולל לפחות רופא, אחות, פסיכולוג ועובדת סוציאלית (סעיפים 6, 8).
 
 ### מסגרת חוק החולה הנוטה למות ומזון ונוזלים כצורך חיוני
+
+אותם כללים כמו למעלה, תחת He eats less and less, וכאן עם מספרי הסעיפים וההחלטות.
 
 קביעה של **חולה הנוטה למות** (סעיף **8(א)**) דורשת בעיה רפואית חשוכת מרפא ותוחלת חיים של עד **6 חודשים** אף אם יינתן טיפול רפואי. קביעה של **חולה בשלב סופי** (סעיף **8(ב)**) דורשת כשל של כמה מערכות חיוניות ותוחלת חיים של עד **שבועיים** אף אם יינתן טיפול רפואי. דמנציה כשלעצמה אינה מספיקה לקביעה; המנדט של מותב הוועדה הארצית ([המלצות מ־11.8.2016, ז׳ אב תשע״ו](https://www.gov.il/he/pages/peg-dementia)) חל על חולה עם קיהיון (דמנציה) שהוגדר כך לפי [חוק החולה הנוטה למות, התשס״ו-2005](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) (עמ׳ 1–2). העיקרון המנחה בחוק הוא ש**מזון ונוזלים אינם טיפול במחלה חשוכת המרפא אלא צורך חיוני לקיום החיים**, והחוק מקנה זכות שווה לחיים לחולה כשיר ולחולה דמנטי כאחד (סעיף **2** — מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים; עמ׳ 2–3).
 

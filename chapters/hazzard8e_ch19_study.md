@@ -58,9 +58,13 @@ Choosing Wisely unites **over 90** medical societies to identify low-value pract
 | Prescribing | Adding a medication without review | Conduct a drug regimen review before prescribing. |
 | Hospitalized delirium | Physical restraints for behavioral symptoms | Identify triggers and provide safe supportive care. |
 
-Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>).
+Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
 
-Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia. Across all recommendations, avoiding low-value care requires active reassessment to address distress, weight loss, or poor sleep.
+**Choosing Wisely (the table above):** in most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.
+
+**Targets of Chapter 99, by health:** Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>).
+
+Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia.
 
 **Algorithm — avoiding low-value care in multimorbid older adults (p. 264)**
 
@@ -115,7 +119,7 @@ Quality measurement serves **two primary purposes** in value-based care. First, 
 
 Care coordination means **deliberately organizing patient-care activities and sharing information** among participants for safer, more effective care. Broader definitions incorporate social and community-based services alongside clinical care. <a href="?chapter=19#book-table-19-2">Table 19-2</a> divides coordination into broad approaches and specific operational activities.
 
-**Core organizational components of value-based care delivery**
+**Care coordination: broad approaches and specific activities**
 
 | Domain | Components |
 | --- | --- |
@@ -142,16 +146,6 @@ On the outcome side, regular medication reconciliation counters inappropriate pr
 
 A small fraction of older adults accounts for most health care spending. Programs therefore use **risk stratification** to predict hospitalizations, readmissions, and injurious falls. Predictive scores direct tailored outreach to high-risk patients before crises occur. Even with scores, clinicians must identify modifiable drivers like medication harm, missing home support, or transport barriers.
 
-**Workflow — moving across the financial risk-sharing spectrum with quality safeguards (p. 265)**
-
-```flow
-Fee-for-service: the provider carries no financial risk -> One-sided (upside) risk: bonuses or shared savings
-Upside and downside risk together: bonuses and penalties -> A bundled payment for a whole episode, up to 90 days after discharge -> Full capitation, adjusted for risk
-Does the plan set a minimum quality together with the shared risk?
-yes: Coordinate care, reconcile drugs and find those at high risk, to prevent hospitalizations
-no: The payment rewards withholding care that the patient needs
-```
-
 <p class="section-sources">Sources: <a href="?chapter=19#p264">Hazzard pp. 264–266</a></p>
 
 ## Care-delivery and payment model archetypes
@@ -161,6 +155,18 @@ Real-world value-based models combine risk sharing, coordination, and quality me
 - Who is accountable?
 - What time period and services are covered?
 - How are differences from the spending benchmark settled?
+
+**Geriatric payment model archetypes and key evidence**
+
+| Model archetype | Risk & payment design | Key evidence summary |
+| --- | --- | --- |
+| Full capitation (general) | Risk-adjusted per-capita budget | May reduce admissions and postacute use; worse end-of-life ratings, higher complex-patient disenrollment, ambiguous savings. |
+| Frail-elder capitation | Risk-adjusted budget + team care | Possible drops in hospitalizations and higher hospice use; more long-term data needed. |
+| Hospice | Comfort-focused end-of-life benefit, paid per day (partial capitation) | Often associated with lower end-of-life spending; complements non-hospice palliative care. |
+| Patient-centered medical home (PCMH) | Fee-for-service + monthly fee + upside bonus | Modest cancer screening gains and fewer emergency visits; ambiguous savings. |
+| Accountable care organization (ACO) | Fee-for-service + one- or two-sided shared savings | Associated with modest savings, minimal quality change, large drop in postacute care; physician ACOs outperform hospital ACOs. |
+| Bundled payment | Diagnosis-related group (DRG) payment + ~90-day postdischarge lump sum | Clear savings in joint replacement without quality loss; mixed evidence in other conditions. |
+| Institutional pay-for-performance | Fee-for-service + two-sided metric bonuses/penalties | Lower hospital readmissions; risks penalizing safety-net hospitals, mixed mortality signal. |
 
 ### Comprehensive capitation and palliative care models
 
@@ -220,18 +226,6 @@ Lower-extremity joint replacement bundles achieve significant spending reduction
 
 Hospital programs have been linked to fewer readmissions and modestly better patient experience. However, they risk disproportionately penalizing safety-net hospitals and complex patient panels. Hospital programs also show mixed evidence of higher mortality. Evidence remains limited that the newer outpatient and nursing-facility programs improve outcomes or reduce spending.
 
-**Geriatric payment model archetypes and key evidence**
-
-| Model archetype | Risk & payment design | Key evidence summary |
-| --- | --- | --- |
-| Full capitation (general) | Risk-adjusted per-capita budget | May reduce admissions and postacute use; worse end-of-life ratings, higher complex-patient disenrollment, ambiguous savings. |
-| Frail-elder capitation | Risk-adjusted budget + team care | Possible drops in hospitalizations and higher hospice use; more long-term data needed. |
-| Hospice | Comfort-focused end-of-life benefit, paid per day (partial capitation) | Often associated with lower end-of-life spending; complements non-hospice palliative care. |
-| PCMH | Fee-for-service + monthly fee + upside bonus | Modest cancer screening gains and fewer emergency visits; ambiguous savings. |
-| ACO | Fee-for-service + one- or two-sided shared savings | Associated with modest savings, minimal quality change, large drop in postacute care; physician ACOs outperform hospital ACOs. |
-| Bundled payment | DRG + ~90-day postdischarge lump sum | Clear savings in joint replacement without quality loss; mixed evidence in other conditions. |
-| Institutional pay-for-performance | Fee-for-service + two-sided metric bonuses/penalties | Lower hospital readmissions; risks penalizing safety-net hospitals, mixed mortality signal. |
-
 <p class="section-sources">Sources: <a href="?chapter=19#p267">Hazzard pp. 267–272</a> (also p. 265).</p>
 
 ## Quality measurement and implementation in geriatric care
@@ -250,19 +244,22 @@ Structural and process measures are valid only when evidence links them to bette
 | Process | Clinical actions delivered to patients | Post-AMI beta-blockers, annual influenza vaccination, fecal occult blood test (FOBT) or colonoscopy screening, and yearly diabetic foot exams; tracked in real time, often requiring chart or registry review. |
 | Outcomes | Patient health state ("gold standard") | Direct clinical events or patient-reported health; must be risk-adjusted for baseline illness and non-health-system factors. |
 
+**Trap:** an influenza vaccination rate is a process measure, not an outcome; accreditation is a structure measure.
+
 **How to read the Donabedian domains**
 
 - **Ask what the measure looks at:** what the provider has (structure), what the provider does (process), or what happens to the patient (outcome).
 - **Validity:** a structure or process measure counts only if evidence links it to better outcomes, as for beta-blockers after AMI.
 - **Outcome subtypes:** clinical events and patient-reported outcomes are patient-centered; blood pressure, HbA1c, and 30-day readmissions are proxies; every outcome needs risk adjustment.
-- **Trap:** an influenza vaccination rate is a process measure, not an outcome; accreditation is a structure measure.
 
-Outcomes fall into **two distinct categories** that require careful interpretation. Operationalizing any quality measure requires specifying four details:
+Operationalizing any quality measure requires specifying four details:
 
 - What is being measured
 - Who belongs in the denominator, including exclusions
 - The measurement time frame
 - The data source, such as patient reports, medical records, or administrative claims
+
+Outcomes fall into **two distinct categories** that require careful interpretation.
 
 **Patient-centered versus proxy clinical outcome measure categories**
 
@@ -303,7 +300,7 @@ For example, a pharmacist medication-review program fails if inner-setting staff
 
 ```flow
 Structure: accreditation, electronic records and orders, checked from time to time -> Process: beta-blocker after a myocardial infarction, vaccines, screening, checked in real time
-Outcome: use what matters to the patient (events, reported outcomes) together with valid indirect measures, such as blood pressure and HbA1c. Readmission within 30 days is another such measure
+Outcome: use what matters to the patient (events, reported outcomes) together with valid indirect measures, such as blood pressure and HbA1c. Readmission within 30 days is a utilization proxy that only reflects worsened health
 Does the older adult have several diseases or a short life expectancy?
 yes: Weigh a benefit that comes after 5-10 years against hypoglycemia now, drug interactions and an impractical regimen
 no: Use the standard targets, and adjust the outcomes for risk
@@ -360,9 +357,11 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 בדוח שפורסם בנובמבר 2026 (נתוני 2025) מדדי האיכות הייעודיים לבני 65+ ולמחלות כרוניות מדגימים התאמה חלקית לגיל המבוגר — למשל יעד איזון של **HbA1c עד 8%** בחולי סוכרת בני 75–84 (לעומת עד 7% בחולים צעירים שאינם ותיקים) — לצד מעקב אחר חיסון שפעת, חיסון פנאומוקוקלי מצומד, טיפול תרופתי באוסטאופורוזיס לאחר שבר צוואר הירך ושימוש בבנזודיאזפינים.
 
+**מדדי איכות לאומיים בקהילה: שיעור הביצוע (2025)**
+
 | מדד איכות בקהילה (2025) | קבוצת יעד | שיעור ביצוע ארצי (QICH 2026) |
 |---|---|---|
-| איזון HbA1c (יעד עד 8% בגיל 75–84) | חולי סוכרת בני 18–84 | **79.0%** מאוזנים; ביצוע בדיקה **86.8%** (שקף 34) |
+| איזון HbA1c (יעד עד 7%; עד 8% בגיל 75–84 ובוותיקים) | חולי סוכרת בני 18–84 | **79.0%** מאוזנים; ביצוע בדיקה **86.8%** (שקף 34) |
 | חיסון שפעת עונתי | בני 65 ומעלה | **57.0%** (שקף 110) |
 | חיסון פנאומוקוקלי מצומד | בני 65 ומעלה | **47.7%**, עלייה מ־**33.1%** ב־2024 (שקף 112) |
 | טיפול תרופתי באוסטאופורוזיס לאחר שבר ירך | בני 65–85 | נשים **41.2%**, גברים **29.8%** (שקף 114) |

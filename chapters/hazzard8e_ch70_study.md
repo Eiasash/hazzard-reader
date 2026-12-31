@@ -20,16 +20,6 @@ In Israel, a man of 65 can expect 20.2 more years, about 11.7 of them healthy, a
 
 Both geriatrics and palliative care target the sickest 5% at highest risk.
 
-```chart
-type: bar
-title: Older-adult morbidity and frailty prevalence (%)
-At least one chronic condition | 80% | p. 1078
-At least two chronic conditions | 50% | p. 1078
-Community-dwelling prefrail | 45% | p. 1078
-Community-dwelling frail (approximately) | 15% | p. 1078
-Highest-risk sickest target group | 5% | p. 1079
-```
-
 Unlike younger patients with one sudden illness, frail older adults face prolonged, fluctuating functional and cognitive decline. Acute exacerbations punctuate this course and drive nonlinear transitions across home, hospital, rehabilitation, and nursing facilities. Five longitudinal pillars support these trajectories:
 
 - Early **advance care planning (ACP)** to align care with patient values.
@@ -81,9 +71,11 @@ Inpatient consultation patterns vary sharply with age. Goals clarification shoul
 
 Persistent inpatient obstacles delay referral and fragment hospital care. Upstream teams must address five common barriers:
 
-- Late consultation and frequent team turnover
+- Late consultation
+- Frequent team turnover
 - Reluctance to pivot from curative focus
-- Variable clinician alignment and high medical complexity
+- Variable clinician alignment
+- High medical complexity
 
 Upstream integration targets three hospital interfaces. Each setting pairs early screening with structured palliative pathways:
 
@@ -93,7 +85,7 @@ Upstream integration targets three hospital interfaces. Each setting pairs early
 
 ### Inpatient palliative care consultation triggers
 
-For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. Pain that needs opioids and delirium are examples, and on admission day a readmission for the same problem within recent months is a trigger too.
+For inpatients with **life-threatening or life-limiting illness**, primary teams apply the two-stage screen in Figure 70-3. Difficult-to-control physical or psychological symptoms are a trigger on any day. Pain that needs opioids and delirium are examples, and on admission day a readmission for the same problem within recent months is a trigger too (in the book's figure: “> 1 admission for same reason in last several months”). **Exam:** asked when to call palliative care on the first day of admission in a life-threatening illness, the paper credited an admission for the same problem a month ago, pain that needs opioids, and delirium; age above 90 was wrong<span class="study-source-link"> (May 2024, Q84, after appeal)</span>.
 
 **Palliative care consultation triggers by hospital day**
 
@@ -113,8 +105,8 @@ For inpatients with **life-threatening or life-limiting illness**, primary teams
 **Algorithm — inpatient palliative care consultation screening (p. 1082)**
 
 ```flow
-Screen every inpatient with a life-threatening or life-limiting illness on day 1. Ask yourself whether you would be surprised if the patient died within 12 months, because a "no" is a trigger. Look also for symptoms that are hard to control, more than one recent admission for the same reason, a complex home or transition, and failure to thrive
-Is there any trigger on day 1?
+Screen every inpatient with a life-threatening or life-limiting illness on day 1
+Is there any trigger of day 1 in the table above?
 yes: Ask for a palliative care consult on day 1, together with the active treatment
 no: Give basic palliative care yourself, and screen again on the next days. Look for the surprise question, symptoms that do not respond, more than 7 days in the ICU, and questions about goals and prognosis
 ```
@@ -141,14 +133,19 @@ Homebound older adults tend to be older, female, and lower income. They carry hi
 
 For mobile patients, clinics build early relationships, link primary with specialty care, and support post-hospital follow-up. Under **Improving Outpatient Palliative Care (IPAL)** frameworks, clinic structure varies across four dimensions:
 
-- Affiliation and embedded versus stand-alone design
-- Consultative role and homebound continuity
+- Affiliation
+- Embedded versus stand-alone design
+- Consultative role
+- Homebound continuity
 
 Patients seen in clinics alongside usual care have fewer hospital and skilled nursing facility days. Studies associate clinic care with gains across six clinical domains:
 
-- Symptom control and performance status
-- Patient satisfaction and caregiver outcomes
-- Advance care planning (ACP) and hospice use
+- Symptom control
+- Performance status
+- Patient satisfaction
+- Caregiver outcomes
+- Advance care planning (ACP)
+- Hospice use
 
 ### Nononcology clinic evidence and access limitations
 
@@ -171,9 +168,13 @@ Many homebound older adults with serious illness have intensive symptom and ACP 
 
 The ideal model mirrors hospice using a **six-discipline interdisciplinary team (IDT)**: physician, nurse, social worker, chaplain, aide, and pharmacist. Integrating it with longitudinal home-based primary or geriatric care especially helps families facing long, unpredictable trajectories with frequent exacerbations, as in frailty and dementia. Core home-based services span seven domains:
 
-- Symptom control and medication simplification
-- Goals-of-care support and hospice transition
-- Caregiver respite, spiritual care, and 24/7 crisis access
+- Symptom control
+- Medication simplification
+- Goals-of-care support
+- Hospice transition
+- Caregiver respite
+- Spiritual care
+- 24/7 crisis access
 
 **Algorithm — matching community palliative care to mobility and trajectory (p. 1083–1085)**
 
@@ -243,15 +244,7 @@ Basing access on vulnerability rather than rigid survival cutoffs, alongside dis
 
 In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The law balances the sanctity of life with patient autonomy and relief of suffering.
 
-**Long-term care facilities and hospice: Category or provision vs Rule under Dying Patient Law (2005)**
-
-| Category or provision | Rule under Dying Patient Law (2005) |
-| :--- | :--- |
-| **Dying patient** | Incurable illness with life expectancy **≤6 months** despite medical treatment |
-| **Final-stage patient** | Multiorgan failure with life expectancy **≤2 weeks** |
-| **Palliative symptom relief (section 23)** | Mandated to relieve pain and suffering even if it carries reasonable risk to the patient's life |
-| **Prohibited vs permitted actions** | **Prohibits** active euthanasia, assisted suicide, and stopping continuous treatment (such as mechanical ventilation);<br>**permits**, in line with the patient's wishes, withholding treatment and not renewing cyclic treatment or continuous treatment that stopped unintentionally |
-| **Advance directives and proxy** | Valid for **5 years** and renewable |
+Its rules stand in Hebrew under “Israeli context”.
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; CBS press release 344/2026; Ministry of Health circular 30/2009; Dying Patient Act 2005 (sections 8, 19–23, 34, 39).</p>
 
@@ -322,11 +315,11 @@ In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The la
 
 סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו.
 
-החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
+החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף, כגון הנשמה מכנית (סעיף 21), אך מתיר הימנעות מטיפול, וכן הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה.
 
 בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** ו/או למנות **מיופה כוח** לאחר קבלת מידע רפואי.
 
-ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** שאין להם עניין כלכלי או אחר ושאינם מיופה הכוח (תוקף, הארכה ורישום במאגר משרד הבריאות — ראו בטבלה לעיל וכן [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** שאין להם עניין כלכלי או אחר ושאינם מיופה הכוח (תוקף: **5 שנים**, עם אפשרות הארכה, סעיפים 34, 39; רישום במאגר משרד הבריאות — ראו [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
 
 **חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות.
 

@@ -8,9 +8,18 @@
 
 ## Is it age or disease
 
+**When a change may be called age.** It has to meet all four:
+
+- It is absent in the young.
+- It increases with age.
+- Everybody who is very old has it.
+- No known disease explains it.
+
+So hidden coronary disease and hypertension have to be excluded first. Early studies did not do this and made age look worse than it is.
+
 **Exam:** of the changes in an old heart, **atheroma in the coronary arteries** is disease. Calcium and fat in the valves and fibrosis of the conduction system come with age. The walls may thicken a little, but the mass does not rise.
 
-**Exam:** a **mild mitral leak** is normal in old age. A right axis, a narrower pulse pressure, a lower aortic impedance and a lighter heart are not.
+**Exam:** a **mild mitral leak** is normal in old age. A right axis, a narrower pulse pressure, a lower aortic impedance and a lighter heart are not. In autopsies, the weight of the heart for body size did not change with age in men and rose in women<span class="study-source-link"> (<a href="?chapter=73#p1118">p. 1118</a>)</span>.
 
 **Exam:** the **left atrium gets larger** and the **axis turns to the left**. The mass of the left ventricle does not rise, and the septum between the atria gets thicker, not thinner.
 
@@ -37,15 +46,15 @@ In the report write "delayed relaxation" or "normal for age", not "impaired rela
 
 ![Figure 73-3: Normal 18-year-old versus 84-year-old heart showing chamber shortening, aortic dilation, sigmoid septum, and left atrial dilation (p. 1121)](hazzard8e_ch73_figure-73-3_p1121.webp)
 
-A is the heart of an 18-year-old. B is the heart of an 84-year-old man.
-
 ### The valves
 
 **The mild leaks** probably come from the valve rings, which get wider with age. By age 80, 90% of healthy people have leaks of several valves, the aortic valve first and most.
 
-**Aortic sclerosis** is a thick valve without significant narrowing. The jet is slower than 2.5 m/s<span class="study-source-link"> (Harrison 22e, p. 2038)</span>. The American guideline draws the line at 2 m/s, where mild stenosis begins<span class="study-source-link"> (ACC/AHA, 2020)</span>. It is common in old age but not harmless: cardiovascular mortality is 1.5 times higher.
+**Aortic sclerosis** is a thick valve without significant narrowing. It is common in old age but not harmless: cardiovascular mortality is 1.5 times higher. The jet is slower than 2.5 m/s<span class="study-source-link"> (Harrison 22e, p. 2038)</span>. The American guideline draws the line at 2 m/s, where mild stenosis begins<span class="study-source-link"> (ACC/AHA, 2020)</span>.
 
-**Calcific aortic stenosis** is disease, and statins do not slow it. **A severe aortic leak** is disease too. Age is its strongest risk factor. In patients who come to aortic valve surgery, the commonest cause of the leak is a wide aortic ring of unknown cause.
+**Calcific aortic stenosis** is disease, and statins do not slow it.
+
+**A severe aortic leak** is disease too. Age is its strongest risk factor. In patients who come to aortic valve surgery, the commonest cause of the leak is a wide aortic ring of unknown cause.
 
 **Heavy calcium in the mitral annulus** is probably disease. Up to 40% of women over 90 have it, four women for each man. Look for AV block and bundle branch block beside it. The valve often leaks a little and is rarely narrow.
 
@@ -78,11 +87,11 @@ Calcium in the aortic cusps, the mitral annulus and the coronary arteries often 
 
 The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute each decade, and the pulse varies less from beat to beat.
 
-**What this means for drugs:** atropine, dobutamine and other beta-adrenergic drugs may need a higher dose. But the risk that a drug causes **bradycardia or high-grade AV block** is higher in the old.
+**What this means for drugs:** atropine, dobutamine and other beta-adrenergic drugs may need a higher dose. But the risk that a drug causes **bradycardia or high-grade AV block** is higher in the old. The old sinus node seems more sensitive to calcium channel blockers. So far this was shown in guinea pigs.
 
 **Extra beats are normal.** In healthy older adults atrial premature beats reach 88% on a 24-hour recording, without more cardiac risk over the next decade. On exertion more than half of healthy people over 80 have single ventricular beats.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1122</a>, <a href="?chapter=73#p1125">1125</a>; <a href="?chapter=27#p375">Hazzard ch. 27, p. 375</a>; Harrison 22e, p. 1872; European Society of Cardiology syncope guidelines, 2018.</p>
+<p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1122</a>, <a href="?chapter=73#p1125">1125</a>, <a href="?chapter=73#p1117">1117</a>; <a href="?chapter=27#p375">Hazzard ch. 27, p. 375</a>; Harrison 22e, p. 1872; European Society of Cardiology syncope guidelines, 2018.</p>
 
 ## Breathless, with swollen legs
 
@@ -92,13 +101,13 @@ The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute e
 
 **How the old ventricle fills:** early filling falls, and the atrium has to push in more at the end. Healthy old people without any heart disease have this pattern too.
 
-**When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral annulus (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
-
 The report compares two waves: **E** is the early filling, **A** the atrial contraction. From mild to severe the patterns are:
 
 - **Delayed relaxation** (mild): E is lower than A.
 - **Pseudonormal** (moderate): E is higher than A again.
 - **Restrictive** (severe): E is more than 1.5 times A (Harrison; other limits say 2).
+
+**When age has become heart failure:** the pressure in the left atrium rises, and early filling goes up again. The pattern then only looks normal (pseudonormal). Tissue Doppler of the mitral annulus (`e'`) sees through it: this velocity falls with age and hardly depends on the pressure, so it stays low.
 
 On peak effort the wedge pressure of healthy people over 60 is about 8 mm Hg. A wedge pressure of **25 mm Hg or more on effort**, with a ventricle that contracts well, means HFpEF, the commonest heart failure in old age<span class="study-source-link"> (ESC, 2026)</span>. A large left atrium alone does not prove it. More: <a href="?chapter=76s&amp;focus=full">Heart Failure</a>.
 
@@ -162,28 +171,13 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 | --- | --- |
 | **Collagen between the cells** | It about doubles and is more cross-linked. It lies in fine strands everywhere, unlike the patches after an infarction. Not every study found this in healthy people. |
 | **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress.<br>A brown pigment (lipofuscin) fills up to 10% of the cell in very old hearts. |
-| **Sinus node** | It loses most of its pacemaker cells, and **fat** takes their place: 90% by age 70 in the text of the book, 75% in its table. |
+| **Sinus node** | It loses most of its pacemaker cells (90% by age 70 in the text of the book, 75% in its table), and **fat** takes their place. |
 | **AV node** | It loses only a few cells. It gets **fibrosis**, like the His bundle and the left anterior fascicle. |
 | **Calcium store of the muscle cell** (sarcoplasmic reticulum) | It takes up and holds **less** calcium, so the muscle relaxes more slowly. In the young heart 90% of the calcium goes in and out of this store. |
 | **Beta-receptors** | More norepinephrine in the blood, and a weaker answer to it |
 
-The old sinus node seems more sensitive to calcium channel blockers. So far this was shown in guinea pigs.
-
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a">Asked 1x · 2026</a></p>
-
-## When a change may be called age
-
-It has to meet all four:
-
-- It is absent in the young.
-- It increases with age.
-- Everybody who is very old has it.
-- No known disease explains it.
-
-So hidden coronary disease and hypertension have to be excluded first. Early studies did not do this and made age look worse than it is.
-
-<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>.</p>
 
 ## Book quirks
 

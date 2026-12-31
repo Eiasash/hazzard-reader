@@ -18,7 +18,7 @@ To tell these diseases apart, ask for the **earliest symptom**, whether in think
 | Vague trouble with memory, concentration and mood, worse within months. | **Creutzfeldt-Jakob disease**<br>Later come stiffness and jerks (myoclonus), often set off by a startle. DLB swings from day to day over years. |
 | Trouble with gait and bladder control | **Normal pressure hydrocephalus**<br>Thinking often fails later, mostly executive function. |
 
-<a href="?chapter=57s&amp;focus=full">Work-up and treatment of the last two</a>.
+<a href="?chapter=57s&amp;focus=full">Work-up and treatment of Creutzfeldt-Jakob disease and normal pressure hydrocephalus</a>.
 
 If falls, stiffness or autonomic failure came first, see the look-alikes of Parkinson disease.
 
@@ -40,6 +40,8 @@ If falls, stiffness or autonomic failure came first, see the look-alikes of Park
 
 In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and executive function often suffer early. Memory is at first better kept than in Alzheimer disease.
 
+Dementia before the motor signs, or within 1 year of them, is DLB. Dementia **more than 1 year** after them is **Parkinson disease dementia**.
+
 - **Fluctuation:** ask about staring spells, daytime sleepiness and incoherent speech. The MMSE can swing by up to **50%** from day to day. Alzheimer disease may fluctuate too, but in advanced stages.
 - **Visual hallucinations** come early and are well formed, such as people or animals. About two thirds of patients have such hallucinations or misperceptions. A dementia that begins with taking someone close for an impostor is highly likely DLB.
 - **Acting out dreams** (REM sleep behavior disorder, RBD) occurs in **85%** of cases. It is uncommon in dementias without α-synuclein, such as Alzheimer disease.
@@ -47,7 +49,14 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 - **Onset:** mean age 75 (range 50 to 80), slightly more often in men.
 - **Decline:** the MMSE commonly drops **4 to 5 points** a year, against 3 in Alzheimer disease. Mean survival is **10 years** in autopsy-confirmed cases. In some, death came within 1 to 2 years.
 
-**What counts**
+**Probable or possible DLB: the rule of the exam, and now**
+
+- **Probable** DLB is dementia with two core features, or one core and at least one suggestive feature. Two core features are enough, without MRI, PET or sleep study.
+- **Possible** DLB is one core feature alone, or only suggestive features.
+
+**Now:** Probable: two core features, or one core feature and at least one indicative biomarker. Possible: one core feature alone, or only indicative biomarkers<span class="study-source-link"> (DLB consensus, 2017)</span>.
+
+**What counts toward the diagnosis of DLB**
 
 | Feature | Exam: 2005 | Now: 2017 |
 |---|---|---|
@@ -63,12 +72,9 @@ In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and execut
 
 A **MIBG scan** shows the sympathetic nerves of the heart. In DLB they are lost.
 
-- **Probable** DLB is dementia with two core features, or one core and at least one suggestive feature. Two core features are enough, without MRI, PET or sleep study.
-- **Possible** DLB is one core feature alone, or only suggestive features.
+Low dopamine transporter uptake is **78%** sensitive and **90%** specific against Alzheimer disease.
 
-**Now:** read "indicative biomarker" for "suggestive feature" in both lines. Low dopamine transporter uptake is **78%** sensitive and **90%** specific against Alzheimer disease.
-
-**Exam:** orthostatic hypotension was credited, not slow temporal waves on EEG.
+**Exam:** which finding helps to diagnose a man with fast decline, good and bad days, seen children who are not there, and talk and movements in his sleep (DLB): orthostatic hypotension was credited, not slow temporal waves on EEG, a lumbar puncture, or shrunken medial temporal lobes on MRI.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=57#p871">Ch. 57 p. 871</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Harrison 22e, p. 3493</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-11cd4c7df5f06368806ea398">Asked 7x · 2025, 2024, 2023, 2022, 2020</a></p>
@@ -84,16 +90,16 @@ A **MIBG scan** shows the sympathetic nerves of the heart. In DLB they are lost.
 | Severe acting out of dreams | **Melatonin** first, then clonazepam. Clonazepam may worsen thinking, gait and falls. Mirtazapine and SSRIs can <a href="?chapter=44s&amp;focus=full">bring the dreams on</a>. |
 | Intolerable behavior | Only then an <a href="?chapter=60s&amp;focus=full">atypical antipsychotic</a>, cautiously. He may react severely. |
 
+Cholinesterase inhibitors also treat <a href="?chapter=59s&amp;focus=full">Alzheimer dementia</a>, even when severe, but not mild cognitive impairment.
+
+**Exam:** who should get a cholinesterase inhibitor: Lewy body dementia with worse hallucinations was credited. After appeal, so was Alzheimer disease with MMSE 8. Not credited: memory complaints with MMSE 24 and unchanged function, and frontotemporal dementia with worse disinhibition.
+
 **What can harm him**
 
 - Never give **typical antipsychotics**: they can cause neuroleptic malignant syndrome and death<span class="study-source-link"> (Harrison 22e, p. 3493)</span>.
 - Avoid **anticholinergics**, including many over-the-counter cold remedies. They can cause confusion and psychosis.
 - **Amantadine** can worsen hallucinations.
 - **Benzodiazepines**, such as diazepam, can bring on delirium.
-
-Cholinesterase inhibitors also treat <a href="?chapter=59s&amp;focus=full">Alzheimer dementia</a>, even when severe, but not mild cognitive impairment.
-
-**Exam:** Lewy body dementia with worse hallucinations was credited. After appeal, so was Alzheimer disease with MMSE 8.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=44#p655">Ch. 44 p. 655</a>, <a href="?chapter=59#p911">Ch. 59 pp. 911–912</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; Harrison 22e, p. 3493; McKeith et al. DLB Consortium fourth consensus report, 2017; NICE NG97 dementia guideline, 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-4de2f99d12c0f96618a8056a,mcq-9643bbe4c185d5b5e3955d8b">Asked 3x · 2025, 2023</a></p>
@@ -123,14 +129,11 @@ In **Parkinson disease** the tremor is at rest, the start is often one-sided, an
 | Falls, often backward. Vertical saccades slow or incomplete. | **Progressive supranuclear palsy (PSP)**<br>Falls are the first sign in 60%. Abnormal eye movements are the **hallmark**. Failing to look **down** is more specific than up. |
 | A stiff, dystonic arm, often on one side. | **Corticobasal degeneration (CBD)**<br>Finger jerks on tapping, cortical sensory loss, sometimes an **alien limb**. Saccades start late but run at normal speed, often horizontal. |
 
-- **MSA:** the tremor is postural, not at rest. It begins at a mean age of 54. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
-- **PSP:** the trunk is stiffer than the limbs. He is apathetic and thinks slowly, but memory is usually kept. Early on the vertical gaze palsy spares the oculocephalic (doll's-eye) reflex.
-- **CBD:** apraxia, commonly on both sides (Harrison: asymmetric).
-- **Levodopa** helps about **one-third** in MSA, only early on. In PSP it helps some, for a time, and in CBD a minority.
-
-**Exam:** dementia with "fast" saccadic movements was also PSP.
+**Levodopa** helps about **one-third** in MSA, only early on. In PSP it helps some, for a time, and in CBD a minority.
 
 ### MSA: pressure and stridor
+
+**MSA:** the tremor is postural, not at rest. It begins at a mean age of 54. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
 
 **Exam:** The older criteria ask for a systolic fall of 30 mm Hg, but in practice 20 systolic or 10 diastolic is enough unless the pulse rises as it should.
 
@@ -140,13 +143,23 @@ Stockings, salt and fluids may help, then **midodrine** or **fludrocortisone**.
 
 **Stridor** carries a risk of **sudden death**. He sleeps on his side; consider positive airway pressure, and weigh tracheostomy against his goals of care.
 
-### Care and course
+Survival is typically **6 to 10 years** in MSA.
+
+### PSP: falls and eyes
+
+**PSP:** the trunk is stiffer than the limbs. He is apathetic and thinks slowly, but memory is usually kept. Early on the vertical gaze palsy spares the oculocephalic (doll's-eye) reflex.
+
+**Exam:** a man of 75 with dementia and "fast" saccadic movements of the eyes, which diagnosis: the answer was also PSP, not vascular dementia, Lewy body dementia or CBD. The paper called the saccades fast; in PSP the vertical saccades are slow or incomplete, often with square wave jerks.
 
 In PSP he is impulsive and lacks insight, so teaching alone may not prevent falls. Dysphagia is common. It affects 46% within the first 5 years.
 
-In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystonic limb. Cholinesterase inhibitors have no basis.
+Survival in PSP is typically **6 to 10 years** from the diagnosis.
 
-Survival is typically **6 to 10 years** in MSA, and in PSP from diagnosis.
+### CBD: a stiff arm
+
+**CBD:** the stiff arm is often on one side; the apraxia is commonly on both sides (Harrison: asymmetric).
+
+In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystonic limb. Cholinesterase inhibitors have no basis.
 
 ### Ataxia: other causes
 
@@ -174,7 +187,7 @@ Survival is typically **6 to 10 years** in MSA, and in PSP from diagnosis.
 
 **Exam trap:** the **MMSE can stay quite high** in a clearly disabled patient. Executive tests can be normal early. Impulsive answers can falsely lower the memory score.
 
-**Exam:** the MoCA shows impaired abstract thinking.
+**Exam:** a man of 68 eats and steals sweets, with an MMSE of 28: what will further tests show? The credited answer: the MoCA shows impaired abstract thinking. Not credited: impaired visuospatial functions, a depression scale that fits depression, or poor verbal memory.
 
 Depression is uncommon. Delusions can be grandiose.
 
@@ -217,21 +230,21 @@ Up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying).
 
 <p class="section-sources">Sources: <a href="?chapter=60#p932">Ch. 60 p. 932</a>; <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=31#p447">447</a>, <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
 
-## Weeks after a blow to the head
+## A blow to the head: the first day and the weeks after
 
 An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsciousness under **30 minutes** and post-traumatic amnesia under **24 hours**.
 
 **The GCS** adds up eye opening (1 to 4), speech (1 to 5) and movement (1 to 6). A total of 9 to 12 is a moderate injury, below 9 a severe one.
 
-**Three causes**
+Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
+
+**Three causes of complaints weeks later**
 
 - **Postconcussive syndrome:** **irritability, anxiety, depression, even subtle personality change**, with headache, dizziness, poor sleep, fatigue and poor memory. Reassure, lighten his tasks for now, treat the headache. It usually settles, sometimes after many months, but may stay.
 - **Subdural hematoma:** confusion or drowsiness over days to weeks, even after a slight blow. Urgent [CT](?chapter=64s&focus=full) or MRI.
 - **Pituitary failure:** fatigue, weight loss, hypotension, low sodium, even after a mild injury. This suggests a lack of ACTH: measure morning cortisol. Consider investigations or referral for hypopituitarism.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 **Exam:** Postconcussive syndrome is common (**30% to 80%**). Injury severity does not directly predict it, though the paper also accepted the opposite.
-
-Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs urgent reassessment. If confirmed, consider immediate CT. With a normal CT and no other reason to admit, he can go home at his own baseline GCS (perhaps below 15 in dementia), with an adult for the first **24 hours**.<span class="study-source-link"> (NICE NG232, 2023)</span>
 
 <p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3571, 3572, 3575; NICE NG232 head injury guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44">Asked 1x · 2024</a></p>
@@ -240,18 +253,19 @@ Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs u
 
 Causes include tumors (mostly metastases), infection and these:
 
-- **Thinking or behavior worse for weeks:** autoimmune or paraneoplastic encephalitis. Test for antibodies even with a normal MRI. Add immunosuppression and look for a tumor.
+- **Autoimmune or paraneoplastic encephalitis:** thinking or behavior worse for weeks. Test for antibodies even with a normal MRI. Add immunosuppression and look for a tumor.
 - **A stroke, old or new:** the leading cause after 65, perhaps in half. A seizure at onset usually means hemorrhage.
 - **A cortical hemorrhage:** cerebral amyloid angiopathy. Hypertension usually bleeds deep.
 - **Alzheimer disease:** epilepsy in 10% to 22%, more than in other dementias. It can start in mild disease, with faster decline. In a seizure he may be awake but unresponsive.
-- **Unexplained delirium:** nonconvulsive status or repeated seizures. Obtain an EEG.
 - **Brain metastases** come most often from lung, breast, kidney or colorectal cancer, or from melanoma.
+
+**Unexplained delirium:** think of nonconvulsive status or repeated seizures. Obtain an EEG.
 
 Choose a drug with few interactions, not phenytoin, phenobarbital, carbamazepine or valproic acid:
 
 - **Lamotrigine:** raise it slowly because of rash.
 - **Levetiracetam:** dose by kidney function, plus 250 to 500 mg after each hemodialysis. Watch for irritability.
-- **Oxcarbazepine:** it still induces enzymes<span class="study-source-link"> (Harrison 22e, p. 3427)</span>. Watch for low sodium.
+- **Oxcarbazepine** is on the book's list too, but it still induces enzymes<span class="study-source-link"> (Harrison 22e, p. 3427)</span>. Watch for low sodium.
 - **Lacosamide** also suits.
 
 Side effects to weigh: dizziness, falls, poor thinking and bone loss.
@@ -310,8 +324,8 @@ Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**
 
 ## Israeli context
 
-- **אפידמיולוגיה במכבי:** **ALS** (1997–2013): היארעות **1.8/100,000**, שכיחות **8.1/100,000**, חציון הישרדות **3.5 שנים** (ללא טרכאוסטומיה **2.5 שנים**). **PSP** מעל גיל 40 (2000–2018): שכיחות **5.3/100,000**, היארעות **1.0/100,000**, עיכוב אבחנתי חציוני **4.2 שנים**, הישרדות **4.9 שנים**.
 - **חובת דיווח למרב״ד (סעיף 12ב; חוזר 6/2023):** חלה מגיל **16+** כשהרופא המטפל אבחן מחלה וסבור שהיא עלולה לסכן בנהיגה, וגוברת על סודיות. נדרשת פגיעה תפקודית או קוגניטיבית בפועל, או סכנה ממשית לאובדן שליטה פתאומי, כמו פרכוס או אובדן הכרה. אבחנה התחלתית בלי אלה, גם של דמנציה או פרקינסון, אינה מספיקה. מזהירים, ממליצים להפסיק לנהוג עד לבדיקה במרב״ד ומתעדים; הדיווח אינו פוסל רישיון מיד. ראו [דיווח על כשירות לנהיגה](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+- **אפידמיולוגיה במכבי:** **ALS** (1997–2013): היארעות **1.8/100,000**, שכיחות **8.1/100,000**, חציון הישרדות **3.5 שנים** (ללא טרכאוסטומיה **2.5 שנים**). **PSP** מעל גיל 40 (2000–2018): שכיחות **5.3/100,000**, היארעות **1.0/100,000**, עיכוב אבחנתי חציוני **4.2 שנים**, הישרדות **4.9 שנים**.
 
 <p class="section-sources">מקורות: <a href="https://pubmed.ncbi.nlm.nih.gov/27617889/">Neuroepidemiology 2016 (PMID:27617889)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/36138862/">Brain Sciences 2022 (PMID:36138862)</a> · <a href="?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13">פקודת התעבורה סעיף 12ב וחוזר 6/2023</a></p>
 

@@ -4,8 +4,6 @@
 
 Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared airway and foodway, so normal aging narrows functional reserve without making an older adult's swallow inherently impaired; dysphagia emerges when acute illness, neurologic disease, or medications exhaust that reserve (p437, p442).
 
-The chapter moves from normal swallowing mechanics and presbyphagia through causes, medications, warning signs, and instrumental assessment to compensatory and rehabilitative interventions, oral hygiene, and the ethical trade-offs of feeding tubes in advanced dementia.
-
 ## Dysphagia, presbyphagia, and aspiration
 
 **Dysphagia** is difficulty swallowing from impaired oral preparation or bolus transit to the esophagus and stomach. Presbyphagia describes normal age-related swallowing changes in healthy older adults without inherent impairment. Acute illness or certain medications can push a vulnerable adult from presbyphagia to overt dysphagia. Distinguishing dysphagia, presbyphagia, and globus prevents misdiagnosis and overtreatment.
@@ -25,68 +23,8 @@ Dysphagia affects 55% to 86% of older adults hospitalized for pneumonia. It inde
 
 Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluation of swallowing (FEES). It characterizes bolus flow, structural movement timing, and pressure generation. Clinicians monitor pulmonary injury alongside eating outcomes, though primary comorbidities often drive mortality. An interdisciplinary team enables early detection and combines compensatory with rehabilitative care.
 
-```chart
-type: bar
-title: Reported dysphagia prevalence across older adult populations (%)
-Community-dwelling older adults (near) | 15% | p. 437
-Assisted living and nursing homes (upward of) | 40% | p. 437
-Recent acute stroke (up to, range 50% to 75%) | 75% | p. 445
-Older adults hospitalized for pneumonia (up to, range 55% to 86%) | 86% | p. 438
-```
-
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
-
-## How a normal swallow works
-
-Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
-
-**Normal swallowing phases across oral and pharyngeal subsystems**
-
-| Subsystem | Key phases and mechanisms (<a href="?chapter=31#book-figure-31-3">Figure 31-3</a>, <a href="?chapter=31#book-figure-31-4">Figure 31-4</a>) |
-| :--- | :--- |
-| **Horizontal (oral cavity)** | Largely volitional preparatory phase (lip/buccal containment, enzymatic saliva lubrication, chewing into a cohesive bolus) and oral transport phase (tongue grooves and seals propel the bolus posteriorly without gravity) |
-| **Vertical (pharynx, larynx, tongue dorsum)** | Gravity assists as sequential linguapalatal contact and descending pharyngeal constrictors propel the bolus; tight velopharyngeal closure prevents nasal leakage and builds positive driving pressure |
-
-Airway protection spans **three levels of sphincteric closure**: the aryepiglottic folds, false vocal folds, and true vocal folds. The true vocal folds serve as "the last line of defense." Suprahyoid, thyrohyoid, and pharyngeal elevator muscles lift the hyolaryngeal complex upward and forward. Together with tongue-base retraction, this movement shields the laryngeal vestibule and routes the bolus laterally around the airway.
-
-The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal swallowing, UES relaxation and opening occur before the bolus reaches the hypopharynx. Opening requires four criteria:
-- Muscle tone relaxation
-- Tissue compliance
-- Hyolaryngeal traction force
-- Bolus pulsion force
-
-**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
-
-```flow
-In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
-The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
-The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
-```
-
-### Neural and muscular coordination
-
-Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-31-2">Table 31-2</a>). The cerebrum, midbrain, paired brainstem centers, and cranial nerve (CN) pathways coordinate it. A normal swallow takes 2 seconds or less. It engages chewing muscles and 26 pairs of striated pharyngeal and laryngeal muscles (<a href="?chapter=31#book-figure-31-5">Figure 31-5</a>).
-
-<a href="?chapter=31#book-table-31-2">Table 31-2</a> covers masseter, temporalis, and pterygoid (CN V), facial (CN VII), and lingual (CN XII) muscles. Pharyngeal muscles rely on CN IX and X. Efferent motor fibers run in the cranial nerves and the ansa cervicalis.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
-
-## Senescent swallowing and functional reserve
-
-Healthy aging narrows oropharyngeal functional reserve without causing overt dysphagia by itself. Stressors such as central nervous system (CNS)-altering medications, nasogastric (NG) tubes, tracheostomy, or frailty overwhelm this reserve. <a href="?chapter=31#book-figure-31-6">Figure 31-6</a> shows how **sarcopenia** and aging lead to presbyphagia. Presbyphagia combined with stroke or dementia raises the risk of dysphagia, with dehydration, malnutrition, pneumonia, and readmission.
-
-In adults **older than 65**, key pharyngeal events start later than in adults younger than 45. These delayed events include laryngeal vestibule closure, maximal hyolaryngeal excursion, and UES opening. Healthy older adults generally avoid airway invasion, yet they compensate less effectively under demanding conditions.
-
-Oral events may uncouple from the pharyngeal response (<a href="?chapter=31#book-figure-31-7">Figure 31-7</a>). Material can then pool in the valleculae and pyriform sinuses beside an open airway.
-
-### Functional reserve and central changes
-
-Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**. Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
-
-Centrally, slower swallowing correlates with **periventricular white-matter hyperintensities (PVHs)** along corticobulbar tracts, and cerebral atrophy may also contribute. Peripherally, facial, masticatory, and lingual muscles undergo age-related losses in strength and contraction speed. A slower yet coordinated swallow in healthy older adults may represent compensatory motor-unit recruitment rather than neurologic deterioration.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
 
 ## Etiologies, neuromuscular mimics, and dysphagia-inducing medications
 
@@ -116,7 +54,7 @@ Between **50% and 75%** of patients with recent acute stroke develop eating and 
 
 **Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, renal failure, an immunocompromised status, and cachexia. Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
 
-Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling NG tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
+Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling nasogastric (NG) tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
 
 ### Myasthenia gravis: fatigable chewing and diplopia
 
@@ -161,7 +99,13 @@ More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href
 | **Delayed neuromuscular responses** | Delirium-promoting agents (anticholinergics, opiates, benzodiazepines) and extrapyramidal agents (antipsychotics) |
 | **Esophageal injury / inflammation** | LES-relaxing agents (calcium channel blockers, nitrates) and large poorly transiting pills |
 
-<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis).</p>
+Taking pills lying down or with too little water can cause pill esophagitis. Common culprits include:
+- Doxycycline and tetracycline
+- Quinidine and phenytoin
+- Potassium chloride and ferrous sulfate
+- Nonsteroidal anti-inflammatory drugs (NSAIDs) and bisphosphonates
+
+<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-5ca3f594502cdce2347b4070">Asked 4x · 2026, 2025, 2023</a></p>
 
 ## Warning signs, history, and localizing the swallow failure
@@ -190,7 +134,11 @@ Symptom timing, location, and bolus consistency localize the **swallowing failur
 | **Esophageal (solids only)** | Substernal sticking seconds after swallowing; neck or chest pain, heartburn | Intermittent: lower esophageal (Schatzki) ring or eosinophilic esophagitis; progressive: peptic stricture or carcinoma |
 | **Esophageal (solids + liquids)** | Substernal sticking with both consistencies | Neuromuscular or motility disorder |
 
-Two additional esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration. Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
+### Zenker diverticulum and achalasia
+
+Two additional esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration.
+
+Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
 
 In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
 
@@ -202,7 +150,11 @@ Sublingual nifedipine or isosorbide dinitrate before meals is least effective an
 
 ## Screening, the team, and assessment tools
 
-Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**. In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
+Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**.
+
+In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
+
+In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
 
 **Test him when he is awake and attentive.** An inattentive patient gives the poorest result, and he may aspirate during the test.
 
@@ -259,8 +211,6 @@ no: Do a portable FEES with real food. It suits long-term care, severe obesity a
 Treat the mechanism that you found, with postures, a changed diet and exercises
 ```
 
-In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
 
 ## Treatment: compensation, diet modification, and rehabilitation
@@ -309,12 +259,6 @@ In Israel, write the texture as a level (0–7) of the International Dysphagia D
 
 Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
 
-Taking pills lying down or with too little water can cause pill esophagitis. Common culprits include:
-- Doxycycline and tetracycline
-- Quinidine and phenytoin
-- Potassium chloride and ferrous sulfate
-- Nonsteroidal anti-inflammatory drugs (NSAIDs) and bisphosphonates
-
 **Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
 
 ### Oral care trials and medication-associated microaspiration
@@ -327,7 +271,7 @@ Medication choice alters microaspiration risk, which rises with male sex, dement
 
 An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 2513 (pill esophagitis) and p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
 
 ## Oral versus nonoral intake and feeding tubes in advanced dementia
@@ -346,11 +290,13 @@ There is **no evidence** that feeding tubes prolong survival in dementia with dy
 
 ### AGS Choosing Wisely and feeding tubes in advanced dementia: not from Hazzard
 
-The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https://doi.org/10.1111/jgs.12226) advises oral assisted feeding over tubes in advanced dementia. Its guidance states: "Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding." Food remains the preferred nutrient.
+The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https://doi.org/10.1111/jgs.12226) advises oral assisted feeding over tubes in advanced dementia<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Its guidance states: "Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding." Food remains the preferred nutrient.
 
 Observational studies show **careful hand feeding** matches tube feeding for survival, aspiration pneumonia, functional status, and comfort. Conversely, percutaneous tubes are associated with agitation, more physical and chemical restraints, and worsening pressure ulcers.
 
-The American Geriatrics Society advises against feeding tubes in advanced dementia and offers feeding by hand instead<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+
+### Appetite stimulants and supplements
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 
@@ -360,6 +306,57 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (pp. 430–431); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
+
+## How a normal swallow works
+
+Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
+
+**Normal swallowing phases across oral and pharyngeal subsystems**
+
+| Subsystem | Key phases and mechanisms (<a href="?chapter=31#book-figure-31-3">Figure 31-3</a>, <a href="?chapter=31#book-figure-31-4">Figure 31-4</a>) |
+| :--- | :--- |
+| **Horizontal (oral cavity)** | Largely volitional preparatory phase (lip/buccal containment, enzymatic saliva lubrication, chewing into a cohesive bolus) and oral transport phase (tongue grooves and seals propel the bolus posteriorly without gravity) |
+| **Vertical (pharynx, larynx, tongue dorsum)** | Gravity assists as sequential linguapalatal contact and descending pharyngeal constrictors propel the bolus; tight velopharyngeal closure prevents nasal leakage and builds positive driving pressure |
+
+Airway protection spans **three levels of sphincteric closure**: the aryepiglottic folds, false vocal folds, and true vocal folds. The true vocal folds serve as "the last line of defense." Suprahyoid, thyrohyoid, and pharyngeal elevator muscles lift the hyolaryngeal complex upward and forward. Together with tongue-base retraction, this movement shields the laryngeal vestibule and routes the bolus laterally around the airway.
+
+The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal swallowing, UES relaxation and opening occur before the bolus reaches the hypopharynx. Opening requires four criteria:
+- Muscle tone relaxation
+- Tissue compliance
+- Hyolaryngeal traction force
+- Bolus pulsion force
+
+**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
+
+```flow
+In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
+The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
+The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
+```
+
+### Neural and muscular coordination
+
+Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-31-2">Table 31-2</a>). The cerebrum, midbrain, paired brainstem centers, and cranial nerve (CN) pathways coordinate it. A normal swallow takes 2 seconds or less. It engages chewing muscles and 26 pairs of striated pharyngeal and laryngeal muscles (<a href="?chapter=31#book-figure-31-5">Figure 31-5</a>).
+
+<a href="?chapter=31#book-table-31-2">Table 31-2</a> covers masseter, temporalis, and pterygoid (CN V), facial (CN VII), and lingual (CN XII) muscles. Pharyngeal muscles rely on CN IX and X. Efferent motor fibers run in the cranial nerves and the ansa cervicalis.
+
+<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
+
+## Senescent swallowing and functional reserve
+
+Healthy aging narrows oropharyngeal functional reserve without causing overt dysphagia by itself. Stressors such as central nervous system (CNS)-altering medications, nasogastric (NG) tubes, tracheostomy, or frailty overwhelm this reserve. <a href="?chapter=31#book-figure-31-6">Figure 31-6</a> shows how **sarcopenia** and aging lead to presbyphagia. Presbyphagia combined with stroke or dementia raises the risk of dysphagia, with dehydration, malnutrition, pneumonia, and readmission.
+
+In adults **older than 65**, key pharyngeal events start later than in adults younger than 45. These delayed events include laryngeal vestibule closure, maximal hyolaryngeal excursion, and UES opening. Healthy older adults generally avoid airway invasion, yet they compensate less effectively under demanding conditions.
+
+Oral events may uncouple from the pharyngeal response (<a href="?chapter=31#book-figure-31-7">Figure 31-7</a>). Material can then pool in the valleculae and pyriform sinuses beside an open airway.
+
+### Functional reserve and central changes
+
+Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**. Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
+
+Centrally, slower swallowing correlates with **periventricular white-matter hyperintensities (PVHs)** along corticobulbar tracts, and cerebral atrophy may also contribute. Peripherally, facial, masticatory, and lingual muscles undergo age-related losses in strength and contraction speed. A slower yet coordinated swallow in healthy older adults may represent compensatory motor-unit recruitment rather than neurologic deterioration.
+
+<p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
 
 ## Book quirks
 

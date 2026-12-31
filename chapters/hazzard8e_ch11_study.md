@@ -8,7 +8,7 @@
 
 ## Will he live long enough
 
-**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time: an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
+**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time (the times here are how long he has left to live): an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
 
 **How long it takes until it helps**
 
@@ -18,7 +18,7 @@
 | **Antidepressant** | 6 to 8 weeks | |
 | **Antihypertensives** | First seen after 1 year, full after 5. Strict control: 1 to 3 years | Hip fracture in the first 45 days, falls |
 | **Statin without a disease of the arteries** | 2.5 years | Muscle pain |
-| **CT of the lungs in a heavy smoker** | 6 years | False alarms |
+| **CT of the lungs in a heavy smoker** | 6 years. Do not screen with less than 10 years to live | False alarms |
 | **Stool test, mammography** | **10 to 11 years** | False alarms, needless treatment |
 | **PSA** | More than 10 years | Biopsy, incontinence |
 | **Strict control of the glucose** | **8 to 15 years** | Low glucose |
@@ -31,9 +31,7 @@
 
 In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for men (Central Bureau of Statistics, 2025 data).
 
-**Strict blood pressure:** with more than 3 years to live it probably helps him. With less than 1 year it may harm more.
-
-Of 100 people aged 60 or older on strict control, 1 is spared a major event of the heart or vessels in 34.4 months.
+**Strict blood pressure:** with more than 3 years to live it probably helps him. With less than 1 year it may harm more. Of 100 people aged 60 or older on strict control, 1 is spared a major event of the heart or vessels in 34.4 months.
 
 **A statin above 75 without a disease of the arteries:** the benefit is not proven, so weigh his risk with him. When he becomes frail or has little time left, you may stop it. For primary prevention after age 75, Israel also accepts a low-intensity statin when cardiovascular risk is high and function is good<span class="study-source-link"> (Israeli dyslipidemia guideline, 2021)</span>.
 
@@ -74,7 +72,7 @@ Between 50 and 69 mammography lowers deaths from breast cancer by 27%.
 
 **A complaint is no screening.** A lump in the breast, blood in the stool or a new iron deficiency anemia needs an answer, also when he stopped all screening. In a frail or very ill person weigh how far you go. CT colonography is gentler than colonoscopy.
 
-**The whisper test:** whisper 3 to 6 words at a set distance from his ear, up to 24 inches (an arm's length). He fails when he cannot repeat half of them. The HHIE-S is a questionnaire on hearing loss.
+**Breast:** above 75, 14 to 27 of 100 women get a false alarm within 10 years when they are screened every 2 years, and nearly twice as many when every year.
 
 **Bowel, which test:** a stool test every year, a sigmoidoscopy every 5 years or a colonoscopy every 10 years. No study shows that one is better.
 
@@ -84,7 +82,9 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **What it costs him:** one in 10 stool tests with guaiac gives a false alarm, and then comes a colonoscopy. Of 1,000 colonoscopies 1 perforates, 3 bleed badly, 12 harm heart or lungs and 1 kills. Who was never screened gains most.
 
-**Breast:** above 75, 14 to 27 of 100 women get a false alarm within 10 years when they are screened every 2 years, and nearly twice as many when every year.
+**Lung:** in one trial 96 of 100 positive scans were false alarms. Do not screen with less than 10 years to live, although deaths fall after 6 years already. Do not screen a person who could not be operated on or treated.
+
+Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At least one positive scan came in 39%.
 
 **Cervix, when you may stop:** 3 clean smears in a row, or 2 clean smears with a virus test, within 10 years, **the last one within 5 years**. A healthy woman who never had this is still screened after 65.
 
@@ -92,9 +92,7 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **When her earlier smear was normal,** nearly every new abnormal one is a false alarm: of 110 only 1 was true.
 
-**Lung:** in one trial 96 of 100 positive scans were false alarms. Do not screen with less than 10 years to live, although deaths fall after 6 years already. Do not screen a person who could not be operated on or treated.
-
-Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At least one positive scan came in 39%.
+**The whisper test:** whisper 3 to 6 words at a set distance from his ear, up to 24 inches (an arm's length). He fails when he cannot repeat half of them. The HHIE-S is a questionnaire on hearing loss.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>; <a href="?chapter=8#p119">Ch. 8, p. 119</a>; <a href="?chapter=99#p1561">Ch. 99, p. 1561</a>; Ministry of Health, 2024 and 2026; COLONPREV (Lancet 2025); British Society of Gastroenterology, 2021. More on PSA: <a href="?chapter=90s">Summary of Prostate Cancer</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-754300e4e14e133ec8506c3d">Asked 2x · 2024, 2020</a></p>
@@ -111,7 +109,7 @@ Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a 
 
 **Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the neuropathic pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. Immunosuppression is a reason for it in Israel today, but she is healthy.
 
-> Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
+> Current practice (not the book): Exam: in immunocompromised adults, decide on the recombinant zoster vaccine (RZV) case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
 **The vaccines: exam and Israel**
 
@@ -157,17 +155,19 @@ The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
 
 The Beers criteria say avoid for clonazepam and for quetiapine, without an order between them. Both have exceptions: for quetiapine schizophrenia, bipolar disorder, Parkinson psychosis and add-on in major depression, for clonazepam seizures and REM sleep disorder. So ask also why she gets quetiapine.
 
-If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
-
 **His habits: what to ask and what to do**
 
 | | What you ask | What you do |
 | --- | --- | --- |
 | **Food** | Did he lose 5% of his weight or more in 6 to 12 months? | Look for the cause: drugs, teeth, low mood, eating alone, a strict diet. Albumin shows inflammation, not hunger. |
 | **Moving** | How often does he walk? | 30 minutes on 5 days a week. Not used to it: 5 to 10 light minutes. |
-| **Smoking** | At every visit | After advice alone up to 25% stop or smoke less. Add nicotine, varenicline or bupropion. |
+| **Smoking** | Does he smoke? At every visit | After advice alone up to 25% stop or smoke less. Add nicotine, varenicline or bupropion. |
 | **Alcohol** | More than 7 drinks a week, or many at once? | A short talk. If he depends on it: a treatment program, perhaps naltrexone. **Never beside an opioid such as tramadol.** |
 | **Mood and people** | PHQ-2. Does he feel lonely? | Treat the depression. Mend what keeps him at home, such as his hearing. |
+
+**Bupropion and varenicline, to stop smoking:** watch for agitation, low mood and thoughts of suicide.
+
+If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
 
 **He cannot rise or stand alone: strength first, then balance, then distance.**
 
@@ -188,8 +188,6 @@ Losing weight and gaining it back again and again raises the mortality.
 **Loneliness** is the distress of feeling that one's ties are not enough. It goes with pain, distress and a higher mortality. Ask with the UCLA scale (3 questions). The Berkman-Syme index asks about his social contacts.
 
 Social ties act on health through habits, through the mind, and through stress hormones and the immune system.
-
-**Bupropion and varenicline:** watch for agitation, low mood and thoughts of suicide.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=11#p165">Hazzard pp. 165–169</a>; <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; <a href="?chapter=30#p406">Ch. 30, p. 406</a>; AGS Beers Criteria, 2023; Izquierdo 2025.; PHQ and GAD-7 instruction manual</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
@@ -423,7 +421,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 
 **שלבקת חוגרת ושפעת.** שינגריקס ניתן בשתי מנות. משרד הבריאות ממליץ עליו מעל גיל 50 ומציין זכאות בסל מגיל 65 וכן מגיל 18 למדוכאי חיסון בקבוצת סיכון, בהשתתפות עצמית. לקבלת החיסון נדרשים מרשם והפניה מרופא המשפחה. חיסון נגד שפעת מומלץ מדי שנה לכל אדם מגיל 65, וזריקת דחף נגד טטנוס־דיפתריה ניתנת אחת לעשר שנים. [משרד הבריאות, חיסון נגד שלבקת חוגרת, סעיפי שינגריקס ושימו לב, 19.11.2025](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/shingles-vaccine/) · [איזה חיסונים מתאימים לי, סעיפי חיסון נגד מחלת השפעת וזריקת דחף נגד טטנוס, 29.01.2024](https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/)
 
-**קורונה.** משרד הבריאות ממליץ על חיסון נגד קורונה לבני 65 ומעלה ולדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, בין אם חוסנו או חלו בעבר ובין אם לא. מומלץ לתת אותו בסתיו, ובמידת האפשר יחד עם החיסון נגד שפעת. [משרד הבריאות, תדריך החיסונים, נובמבר 2026, סעיפים 1.1 ו־3.1–3.3](https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf)
+**קורונה.** משרד הבריאות ממליץ על חיסון נגד קורונה לבני 65 ומעלה ולדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, בין אם חוסנו או חלו בעבר ובין אם לא. מומלץ לתת אותו בסתיו, ובמידת האפשר יחד עם החיסון נגד שפעת. מנה נוספת לאחר 6 חודשים (שתי מנות בשנה) מומלצת מגיל 75, מגיל 65 לדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, ובכל גיל בדיכוי חיסוני חמור. [משרד הבריאות, תדריך החיסונים, נובמבר 2026, סעיפים 1.1 ו־3.1–3.3 ו־3.4](https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf)
 
 ## Test yourself
 

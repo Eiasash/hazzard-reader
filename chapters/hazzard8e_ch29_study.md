@@ -74,6 +74,8 @@ Older adults achieve better surgical outcomes within geriatric-focused health sy
 - Mentation
 - Mobility
 
+Multicomplexity is implicit in this patient population and not a separate M (<a href="?chapter=29#p400">p. 400</a>).
+
 ### Geriatric co-management and tailored recovery pathways
 
 **Geriatric co-management is associated with shorter length of stay and fewer postoperative complications and deaths in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:
@@ -86,9 +88,9 @@ Older adults achieve better surgical outcomes within geriatric-focused health sy
 | Geriatric ward | Geriatrician leads primary care with orthopedic surgical consultation |
 | Shared care | Orthopedic surgeon and geriatrician share primary responsibility |
 
-Most orthogeriatric studies show improved outcomes over standard care, though specific benefits vary. One retrospective study examined over 1,800 patients aged 75 years or older undergoing elective cancer surgery. Surgical complication rates were similar across care groups.
+Most orthogeriatric studies show improved outcomes over standard care, though specific benefits vary.
 
-However, **90-day mortality probability was 4.3% with geriatric co-management versus 8.9% with surgical care alone**. Co-managed patients also received more physical therapy, occupational therapy, speech rehabilitation, and nutrition.
+One retrospective study examined over 1,800 patients aged 75 years or older undergoing elective cancer surgery. Surgical complication rates in this study were similar across care groups. However, **90-day mortality probability was 4.3% with geriatric co-management versus 8.9% with surgical care alone**. Co-managed patients also received more physical therapy, occupational therapy, speech rehabilitation, and nutrition.
 
 Most hospitals use procedure-specific enhanced recovery after surgery (ERAS) pathways, which have cut complications and length of stay. However, the same pathway serves young and old, fit and frail. Tailoring ERAS to older patients is an area of innovation; it often adds automated physical therapy and nutrition consults triggered by screening criteria.
 
@@ -100,6 +102,8 @@ Most hospitals use procedure-specific enhanced recovery after surgery (ERAS) pat
 
 A seminal 2002 study surveyed seriously ill older adults. **Patients were more willing to risk death than severe cognitive or functional impairment.** Before consenting, older surgical candidates want to know their expected cognitive and functional recovery over a year or longer. In most prospective cohorts, patients decline initially after surgery and recover near baseline over 6 to 12 months.
 
+In 266 surgeries (216 participants) with initial worsening in the Precipitating Events Project (PEP), **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) were significantly associated with a higher likelihood of recovery.
+
 The Precipitating Events Project (PEP) followed 754 community-dwelling adults aged 70 years or older. All participants were initially independent in four basic activities of daily living (ADLs). Monthly interviews tracked those four ADLs, five instrumental ADLs (IADLs), driving, and three mobility tasks:
 
 - Basic ADLs: bathing, dressing, walking, and transferring
@@ -110,8 +114,6 @@ The Precipitating Events Project (PEP) followed 754 community-dwelling adults ag
 Basic and complex tasks recover at different speeds. **Ward ambulation does not ensure independent medication management or shopping at home.**
 
 Among 350 major surgery admissions in PEP, 69 had no change in disability, or an improvement, at the first follow-up.
-
-In 266 surgeries (216 participants) with initial worsening, **65.4% (174) recovered to baseline at 6 months**. Another 28.6% (76) survived below baseline, and 6% (16) died. Elective surgery (hazard ratio [HR] 1.72) and nonfrail status (HR 1.60) were significantly associated with a higher likelihood of recovery.
 
 ### Intercurrent illness and readmissions
 
@@ -131,21 +133,13 @@ Unrelated readmissions affected 36% of patients (203 patients, 345 readmissions)
 
 One patient may meet multiple LOI criteria simultaneously. Composite LOI therefore cannot be summed from individual components and does not equal permanent nursing-home placement. The practical impact depends on baseline function, dependents relying on the patient, and temporary caregiver support.
 
-```chart
-type: bar
-title: Loss of independence at hospital discharge by age group (%)
-65–74 | 50% | p. 402
-75–84 | 67% | p. 402
-85+ | 84% | p. 402
-```
-
 ### Postoperative delirium
 
 **Delirium is the most common surgical complication in older adults, affecting up to 50% postoperatively.** Despite its frequency, delirium remains underrecognized and undertreated. Delirium carries a two- to fivefold higher risk of major complications and a threefold higher risk of institutional discharge.
 
-Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments. Confirming baseline cognition with an informant is therefore essential.
+Affected patients also experience longer hospital stays, more readmissions, and higher mortality. Up to 40% of cases are preventable with simple perioperative care adjustments.
 
-Before surgery look for the risk factors: older age, comorbidity, and a Mini-Mental State Examination score below 25<span class="study-source-link"> (ESAIC, 2023)</span>. Give multicomponent nondrug prevention to every patient at risk, and no drug for routine prevention<span class="study-source-link"> (ESAIC, 2023)</span>.
+Before surgery look for the risk factors: older age, comorbidity, and a Mini-Mental State Examination score below 25<span class="study-source-link"> (ESAIC, 2023)</span>. Confirming baseline cognition with an informant is essential. Give multicomponent nondrug prevention to every patient at risk, and no drug for routine prevention<span class="study-source-link"> (ESAIC, 2023)</span>.
 
 If nondrug measures fail to control delirium, use low-dose haloperidol for a short time; avoid benzodiazepines except in alcohol withdrawal<span class="study-source-link"> (ESAIC, 2023)</span>.
 
@@ -157,7 +151,9 @@ Delirium worsens outcomes as severely as major surgical complications. One cohor
 | :--- | :--- | :--- |
 | Major complication without delirium | Prolonged stay relative risk (RR) 2.8 (95% confidence interval [CI] 1.9–4.0) | Not reported |
 | Delirium without major complication | Prolonged stay RR 1.9 (95% CI 1.4–2.7) | Institutional discharge RR 1.5 (95% CI 1.3–1.7); readmission RR 2.3 (95% CI 1.4–3.7) |
-| Both major complication and delirium | Mean 13 days (standard deviation [SD] 11) | Institutional discharge RR 1.8 (95% CI 1.4–2.5); readmission RR 3.0 (95% CI 1.3–6.8) |
+| Both major complication and delirium | In days, below the table | Institutional discharge RR 1.8 (95% CI 1.4–2.5); readmission RR 3.0 (95% CI 1.3–6.8) |
+
+Patients who had both a major complication and delirium had the highest rates of adverse outcomes, with a mean length of stay of 13 days (standard deviation [SD] 11).
 
 Delirium can follow an uncomplicated operation, while surgical complications can occur in cognitively clear patients. Screen for both independently and communicate delirium status at care transitions.
 
@@ -170,14 +166,6 @@ Postoperative cognitive dysfunction now belongs to the 2018 perioperative neuroc
 The Postoperative Cognitive Dysfunction in Elderly Cancer patients (PICNIC) study tested 219 adults aged 65 years or older. Cognitive testing occurred 2 weeks preoperatively and 3 months postoperatively. At 3 months, 12% (26) had cognitive decline, 53% (117) improved, and 10% experienced delirium.
 
 **Decline occurred in 18% of patients older than 75 years or having major surgery (anesthesia over 210 minutes).** That rate rose to 37% among patients with lower preoperative Mini-Mental State Examination (MMSE) scores.
-
-```chart
-type: bar
-title: 3-month postoperative cognitive decline in PICNIC cancer cohort (%)
-All older surgical patients (age ≥ 65 yr) | 12% | p. 402
-Age > 75 yr or anesthesia > 210 min | 18% | p. 402
-Plus lower preoperative MMSE score | 37% | p. 402
-```
 
 ### Quality of life after cancer surgery
 
@@ -266,7 +254,16 @@ Older adults vary widely in health status and priorities, making surgical qualit
 
 <div lang="he" dir="rtl">
 <p><strong>הנחיות קליניות ישראליות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024).</strong> המכון לאיכות ברפואה של ההסתדרות הרפואית בישראל (הר״י) פרסם בדצמבר 2024 קווים מנחים משותפים בשם החברה הישראלית לכירורגיה גריאטרית, איגוד הכירורגים בישראל, האיגוד הישראלי לרפואה גריאטרית ואיגוד הרופאים המרדימים בישראל (בהשתתפות אגף הגריאטריה במשרד הבריאות) להערכה והכנה של מבוגרים לקראת ניתוח אלקטיבי.</p>
-<p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong><br><br>ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה.<br><br>לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון FRAIL Scale, Clinical Frailty Scale (CFS), G8, fTRST, Pictorial Fit-Frail Scale, Frailty Index או Frailty Phenotype.</p>
+<p><strong>אוכלוסיית היעד לאיתור סיכון והפניה להערכה גריאטרית טרום-ניתוחית.</strong><br><br>ההנחיה מגדירה מטופלים בסיכון בגיל <strong>75 ומעלה</strong> עם אחד או יותר מהמצבים הבאים: ירידה קוגניטיבית קודמת או דמנציה (כולל מבחן סקר כגון Mini-Cog), ירידה תפקודית משמעותית או ירידה משמעותית בניידות, בעיות תזונתיות (ירידה משמעותית במשקל, קושי בבליעה או אספירציות), ריבוי מחלות רקע משמעותיות, ריבוי תרופות, מועמדות לניתוח נרחב (major surgery), או לפי שיקול דעת הרופא המפנה.<br><br>לאיתור שבריריות ממליצה ההנחיה להיעזר בכלים כגון:</p>
+<ul>
+<li>FRAIL Scale</li>
+<li>Clinical Frailty Scale (CFS)</li>
+<li>G8</li>
+<li>fTRST</li>
+<li>Pictorial Fit-Frail Scale</li>
+<li>Frailty Index</li>
+<li>או Frailty Phenotype</li>
+</ul>
 <p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>.<br><br>בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר בכלי הערכת סיכון כירורגי וב-<strong>ePrognosis</strong>.</p>
 <p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה.</p>
 </div>

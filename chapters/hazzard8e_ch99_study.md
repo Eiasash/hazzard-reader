@@ -58,9 +58,11 @@ If he cannot reach the goal on these drugs without clinically significant hypogl
 | Intermediate | Fasting 90–150<br>Bedtime 100–180 | Fasting 100–150<br>Bedtime 150–180 |
 | Poor | Fasting 100–180<br>Bedtime 110–200 | Fasting 100–180<br>Bedtime 150–250 |
 
-### When the question names the ADA
+### Which table for the exam
 
 **Exam:** the two tables above, which Hazzard takes from the Endocrine Society.
+
+### When the question names the ADA
 
 **Now:** the American Diabetes Association (ADA) avoids relying on HbA1c in very complex or poor health: prevent hypoglycemia and symptomatic hyperglycemia<span class="study-source-link"> (ADA, 2027)</span>.
 
@@ -72,7 +74,11 @@ If he cannot reach the goal on these drugs without clinically significant hypogl
 | Complex or intermediate | Below 8.0% | Fasting or before meals 90–150<br>Bedtime 100–180 |
 | Very complex or poor | No number | Fasting or before meals 100–180<br>Bedtime 110–200 |
 
-**Older exam papers:** the earlier ADA table used BP below 140/90 mm Hg in healthy and intermediate health and below 150/90 mm Hg in very complex or poor health. Its HbA1c goals were below 7.5%, 8.0% and 8.5%, the same upper limits as in Hazzard<span class="study-source-link"> (ADA, 2020)</span>.
+**Older exam papers:** the earlier ADA table had these goals. For HbA1c they were the same upper limits as in Hazzard<span class="study-source-link"> (ADA, 2020)</span>.
+
+- **Healthy:** HbA1c below 7.5%, BP below 140/90 mm Hg
+- **Intermediate:** HbA1c below 8.0%, BP below 140/90 mm Hg
+- **Very complex or poor health:** HbA1c below 8.5%, BP below 150/90 mm Hg
 
 **Exam:** for an independent woman with intact cognition, the credited answer was HbA1c below 7.5%, **fasting glucose up to 150 mg/dL and BP 140/80 mm Hg**.
 
@@ -115,6 +121,16 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 
 **Now:** SGLT2 inhibitors and GLP-1 agonists generally come before metformin. With cardiovascular disease, a high risk of it or CKD, give one of these two **whatever the HbA1c**<span class="study-source-link"> (ADA, 2027)</span>.
 
+| The patient has | Choose | Avoid or watch |
+|---|---|---|
+| **Coronary disease or a past stroke** | An SGLT2 inhibitor such as empagliflozin, or a GLP-1 agonist such as semaglutide. Both reduce cardiovascular events. | A DPP-4 inhibitor does not reduce them.<br>Metformin has no cardiovascular outcome trial of its own<span class="study-source-link"> (ESC, 2026)</span>.<br>**Exam:** giving it to prevent another stroke was a wrong choice. |
+| **Heart failure** | An SGLT2 inhibitor, at any ejection fraction and any HbA1c.<br>Consider semaglutide or tirzepatide too when he has symptoms, an ejection fraction of at least 45% and a BMI of at least 30 kg/m²<span class="study-source-link"> (ESC, 2026)</span>. | Pioglitazone is not used.<br>Saxagliptin brought more admissions for heart failure. |
+| **CKD or albuminuria** | An SGLT2 inhibitor or a GLP-1 agonist, to slow the kidney disease. | Sulfonylureas are not used in renal insufficiency. |
+| **Weight loss, poor eating or gastroparesis** | Consider a DPP-4 inhibitor. It does not cause weight loss. | A GLP-1 agonist causes nausea and weight loss, and slows the stomach.<br>An SGLT2 inhibitor causes weight loss and can deplete volume.<br>Metformin can reduce the appetite. |
+| **A high risk of low glucose**, as in dementia or irregular meals | Metformin, a DPP-4 inhibitor, an SGLT2 inhibitor or a GLP-1 agonist, without insulin or a sulfonylurea. | Insulin, sulfonylureas and glinides (repaglinide, nateglinide) cause low glucose. |
+| **Steatohepatitis** | A GLP-1 agonist or pioglitazone. | In hepatic insufficiency, avoid pioglitazone. |
+| **Decompensated cirrhosis** | Insulin, with the dose adjusted. | Sulfonylureas and pioglitazone are avoided.<br>Acarbose is contraindicated in any cirrhosis. |
+
 **How each class lowers glucose**
 
 | Class | What it does |
@@ -127,16 +143,6 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 | **Glinides**<br>repaglinide, nateglinide | The pancreas releases insulin quickly, at the meal.<br>They cause hypoglycemia. |
 | **Pioglitazone** | The tissues and the liver respond better to insulin.<br>Weight gain. |
 | **Acarbose** | The gut digests carbohydrates more slowly.<br>Lows are rare. |
-
-| The patient has | Choose | Avoid or watch |
-|---|---|---|
-| **Coronary disease or a past stroke** | An SGLT2 inhibitor such as empagliflozin, or a GLP-1 agonist such as semaglutide. Both reduce cardiovascular events. | A DPP-4 inhibitor does not reduce them.<br>Metformin has no cardiovascular outcome trial of its own<span class="study-source-link"> (ESC, 2026)</span>.<br>**Exam:** giving it to prevent another stroke was a wrong choice. |
-| **Heart failure** | An SGLT2 inhibitor, at any ejection fraction and any HbA1c.<br>Consider semaglutide or tirzepatide too when he has symptoms, an ejection fraction of at least 45% and a BMI of at least 30 kg/m²<span class="study-source-link"> (ESC, 2026)</span>. | Pioglitazone is not used.<br>Saxagliptin brought more admissions for heart failure. |
-| **CKD or albuminuria** | An SGLT2 inhibitor or a GLP-1 agonist, to slow the kidney disease. | Sulfonylureas are not used in renal insufficiency. |
-| **Weight loss, poor eating or gastroparesis** | Consider a DPP-4 inhibitor. It does not cause weight loss. | A GLP-1 agonist causes nausea and weight loss, and slows the stomach.<br>An SGLT2 inhibitor causes weight loss and can deplete volume.<br>Metformin can reduce the appetite. |
-| **A high risk of low glucose**, as in dementia or irregular meals | Metformin, a DPP-4 inhibitor, an SGLT2 inhibitor or a GLP-1 agonist, without insulin or a sulfonylurea. | Insulin, sulfonylureas and glinides (repaglinide, nateglinide) cause low glucose. |
-| **Steatohepatitis** | A GLP-1 agonist or pioglitazone. | In hepatic insufficiency, avoid pioglitazone. |
-| **Decompensated cirrhosis** | Insulin, with the dose adjusted. | Sulfonylureas and pioglitazone are avoided.<br>Acarbose is contraindicated in any cirrhosis. |
 
 ### Kidney limits
 
@@ -193,11 +199,11 @@ A possible bladder cancer signal was seen with dapagliflozin<span class="study-s
 
 Liraglutide, semaglutide and dulaglutide reduce cardiovascular events and may slow CKD, with no dose change in kidney disease. Avoid exenatide and lixisenatide below an eGFR of 30.
 
-**Usual subcutaneous dose:**
+**Usual dose:**
 
-- **Liraglutide:** 0.6 to 1.8 mg once a day
-- **Semaglutide:** 0.25 to 1 mg once a week, or 3 to 14 mg a day as a tablet
-- **Dulaglutide:** 0.75 mg once a week. Trials went up to 4.5 mg.
+- **Liraglutide:** subcutaneous, 0.6 to 1.8 mg once a day
+- **Semaglutide:** subcutaneous, 0.25 to 1 mg once a week, or as a tablet, 3 to 14 mg a day
+- **Dulaglutide:** subcutaneous, 0.75 mg once a week. Trials went up to 4.5 mg.
 
 In type 2 diabetes at high cardiovascular risk, semaglutide reduced cardiovascular events. The same trial found more retinopathy complications with semaglutide<span class="study-source-link"> (SUSTAIN-6 and Harrison 22e, p. 3213)</span>.
 
@@ -289,6 +295,8 @@ Long-acting insulins cause less hypoglycemia at night than NPH. Glargine U-300 a
 Give rapid-acting insulin just before the meal, or within 20 minutes after it starts.
 
 Change the dose that was acting at the time of the reading<span class="study-source-link"> (Gloucestershire Hospitals NHS, 2022)</span>.
+
+**Low or high at this hour: which dose to change**
 
 | Reading | What you change |
 | --- | --- |
@@ -390,7 +398,7 @@ In HHS, **intravenous volume and sodium replacement** is the focus of treatment.
 1. **Fluid.** Start with 0.9% saline. In older adults, and in heart failure or dialysis, give smaller boluses, such as 250 mL, with frequent hemodynamic checks.
 2. **Sodium.** In HHS a normal measured sodium can hide a large lack of water. Add 1.6 mmol/L to it for each 100 mg/dL rise in glucose. Change to 0.45% saline only if the osmolality does not fall although he got enough fluid and insulin. An early rise in sodium is expected and is no reason to change. Harrison changes when serum sodium is above 150 mmol/L<span class="study-source-link"> (Harrison 22e, p. 3219)</span>.
 3. **Potassium.** It falls during treatment. Below 3.5 mmol/L on admission, replace it first and delay the insulin. Otherwise, once he passes enough urine, replace it below 5.0 mmol/L.
-4. **Insulin.** In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously.
+4. **Insulin.** In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously. In HHS without acidosis and with at most mild or moderate ketonemia, start at 0.05 units/kg/h without a routine bolus.
 5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
 6. **Bicarbonate.** Consider it only below pH 7.0.
 7. **The trigger.** In HHS, look for infection (mostly urinary or pneumonia), stroke and corticosteroids.
@@ -404,6 +412,8 @@ Monitor glucose closely to avoid hypoglycemia: it can fall precipitously as volu
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-404df6b6e3e250f64badb08a,mcq-beb097c831ad72e5aa36d24b">Asked 3x · 2026, 2023, 2022</a></p>
 
 ## Is it diabetes: diagnosis and screening
+
+**How common diabetes is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
 
 In late life type 2 diabetes is most often found as a high glucose on a **routine blood test**. The classic thirst, frequent urination and hunger are relatively uncommon.
 
@@ -448,8 +458,6 @@ Conditions that shorten red blood cell survival falsely lower HbA1c. Check gluco
 - Severe hepatic or renal disease
 
 Do the same in anemia and after a transfusion or erythropoietin<span class="study-source-link"> (ADA, 2027)</span>.
-
-**How common it is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
 
 ### Who to screen, and how often
 
@@ -499,7 +507,7 @@ The reasons:
 
 **Exam trap:** normal aging does **not** lower fasting glucose or insulin levels, and it does not improve insulin sensitivity.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025; <a href="?chapter=99#p1562">Hazzard pp. 1562</a>, <a href="?chapter=99#p1585">1585</a></p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025; <a href="?chapter=99#p1562">Hazzard pp. 1562</a>, <a href="?chapter=99#p1585">1585</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-f705217fdbb945bd5ee28a3c,mcq-d4c5ed16d4adcbcec8e93954,mcq-90bbae3292be580263244c30">Asked 4x · 2026, 2024, 2022, 2021</a></p>
 
 ## Heart and vessels: statin, blood pressure, aspirin
@@ -538,9 +546,9 @@ Measure it **lying and standing** before you add a drug or choose a lower goal.
 
 **In Israel**, the Israeli Medical Association (2026) aims for:
 
+- **In general:** not below 120/70 mm Hg. If the diastolic is low and the systolic still high, a diastolic around 60 may be allowed with caution, once coronary ischemia is excluded<span class="study-source-link"> (p. 8)</span>.
 - **Age 65 to 79:** below 130/80 mm Hg if tolerated, but not below 120/60<span class="study-source-link"> (p. 3)</span>.
 - **Age 80 or older:** systolic **around 140 mm Hg**. If tolerated, 130 to 139 is allowed, with caution when the diastolic is below 60<span class="study-source-link"> (p. 8)</span>.
-- **In general:** not below 120/70 mm Hg<span class="study-source-link"> (p. 8)</span>.
 
 Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular risk. A diastolic pressure below 70 mm Hg may itself raise the risk of death in older adults.
 
@@ -735,7 +743,7 @@ On CGM, keep time below 70 mg/dL to at most 4% in good health and below 1% in al
 
 Time in range means glucose of 70 to 180 mg/dL. The goal is at least **70%** of the time in good health and at least **50%** in frailty or complex illness<span class="study-source-link"> (ADA, 2027)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1565">Hazzard pp. 1565–1566</a>, <a href="?chapter=99#p1574">1574–1576</a>, <a href="?chapter=99#p1585">p. 1585</a>; ADA Standards of Care 2027, sections 5 and 13; Knowler et al., Diabetes Prevention Program 21-year follow-up, 2025</p>
+<p class="section-sources">Sources: <a href="?chapter=99#p1565">Hazzard pp. 1565–1566</a>, <a href="?chapter=99#p1574">1574–1576</a>, <a href="?chapter=99#p1585">p. 1585</a>; ADA Standards of Care 2027, sections 5 and 13; Knowler et al., Diabetes Prevention Program 21-year follow-up, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (26.11.2026)</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-00447e6d3dddf948ba023322,mcq-4521ba287fc28c4115f1d742,mcq-f603c1f000f2b50035e3edce">Asked 3x · 2026, 2025, 2024</a></p>
 
 ## Nursing home and the end of life
@@ -974,12 +982,6 @@ no: Ham's does not ask to hold it</code></pre>
 <p class="section-sources">Sources: Ham's 8e, pp. 459–460</p>
 
 </div>
-
-## Israeli context
-
-**אבחון והיפוגליקמיה (משרד הבריאות):** אבחון ב־HbA1c ≥6.5%, צום ≥126, העמסת 75 ג׳ שעתיים ≥200 או אקראי ≥200 עם תסמינים. מתחת ל־**70 מ״ג/ד״ל** כשהמטופל ער ובולע בבטחה — **15 ג׳ פחמימה מהירה ובדיקה אחרי 15 דקות**; בהפרעת הכרה/בליעה — אפס דרך הפה ועזרה דחופה.
-
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (26.11.2026)</a></p>
 
 ## Test yourself
 

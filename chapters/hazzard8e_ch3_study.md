@@ -10,7 +10,7 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 **Immune aging is not uniform suppression**
 
-- Immunosenescence combines low-grade resting inflammation with weaker responses to acute stimuli, especially new antigens rather than recall memory.
+- Immunosenescence combines low-grade resting inflammation (inflammaging) with weaker responses to acute stimuli, especially new antigens rather than recall memory.
 - Hematopoietic stem-cell numbers can rise while differentiation deteriorates, shifting output toward myeloid lineages over lymphoid progenitors.
 - Aging alters neutrophils, monocytes, dendritic cells, and natural killer cells, impairing acute clearance while allowing persistent inflammation.
 - Inflammaging associates with mortality and age-related disease, though a causal link has not yet been shown.
@@ -23,11 +23,9 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 **Vaccines and investigational approaches**
 
-- High-dose and adjuvanted influenza vaccines boost older adults' responses; high-dose vaccine showed **24% relative efficacy** against influenza-like illness versus standard dose.
-- Recombinant zoster vaccine reduced shingles by 97% in adults aged 50 or older and by 90% in those aged 70 or older, also lowering postherpetic neuralgia.
-- Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory; Dutch CAPiTA results precede widespread childhood conjugate vaccination, which reduces circulating vaccine serotypes where established.
-- Coronavirus disease 2019 disproportionately affected older adults, with heterogeneous clinical studies examining immune and inflammatory shifts.
-- Low-dose rapamycin, in the trial its analogue everolimus (RAD001)<span class="study-source-link"> (Mannick et al., 2014)</span>, enhanced older adults' influenza vaccine antibody response by **about 20%**, whereas the cited mouse experiments measured lifespan rather than vaccine response.
+- Conjugating pneumococcal polysaccharide to protein enables T-cell help and memory.
+- Coronavirus disease 2019 disproportionately affected older adults, with approximately 80% of deaths from COVID-19 occurring in adults 65 years and older.
+- Low-dose rapamycin, in the trial its analogue everolimus (RAD001)<span class="study-source-link"> (Mannick et al., 2014)</span>, enhanced older adults' influenza vaccine antibody response by **about 20%**.
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 
@@ -47,10 +45,6 @@ Human neutrophils live **about 5 days** in vivo, and aging impairs four function
 | Signal transduction | Blunted granulocyte-macrophage colony-stimulating factor (GM-CSF) survival signaling and triggering receptor expressed on myeloid cells-1 (TREM-1) cytokine and reactive oxygen species (ROS) signaling |
 
 Resolution of inflammation requires macrophages to clear dying neutrophils by efferocytosis. In a human skin model, apoptotic neutrophil clearance was slower in older adults. Local inflammation can therefore persist even when recruitment and bacterial killing are impaired.
-
-**Other immune compartments shift in the opposite direction.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age. Meanwhile, dendritic cells (DCs) often produce less additional cytokine upon new stimulation.
-
-In adaptive immunity, thymic involution reduces naïve T-cell output with age. Antigen-experienced memory T cells therefore make up a larger proportion of the pool.
 
 <p class="section-sources">Sources: <a href="?chapter=3#ch3-neutrophil-chemotaxis">Hazzard p. 50 (Neutrophil function)</a>; <a href="?chapter=3#ch3-neutrophil-clearance">p. 51 (Resolution of inflammation)</a>; <a href="?chapter=3#p47">p. 47, 50–52, 55–57</a></p>
 
@@ -74,13 +68,15 @@ Natural killer (NK) cells destroy virus-infected and tumor cells, including via 
 
 | Pattern recognition receptor | Key ligands | Downstream pathway and products |
 | --- | --- | --- |
-| Surface Toll-like receptors (TLRs): TLR4, TLR5, TLR1/2, TLR2/6 | Gram-negative lipopolysaccharide (LPS), flagellin, microbial lipopeptides | Intracellular adaptors activate nuclear factor kappa B (NF-κB) for IL-6, TNF-α, and costimulation |
+| Surface Toll-like receptors (TLRs): TLR4, TLR5, TLR1/2, TLR2/6 | Gram-negative lipopolysaccharide (LPS), flagellin, microbial lipopeptides | Intracellular adaptors activate nuclear factor kappa B (NF-κB) for interleukin-6 (IL-6), tumor necrosis factor-α (TNF-α), and costimulation |
 | Endosomal TLRs: TLR3, TLR7, TLR8, TLR9 | Viral double-stranded ribonucleic acid (dsRNA), single-stranded RNA (ssRNA), unmethylated CG-rich DNA | Interferon regulatory factors (IRF3, IRF7) drive type I interferon; NF-κB drives inflammatory cytokines |
 | Cytosolic RNA sensors: RIG-I (retinoic acid-inducible gene-I) and MDA-5 (melanoma differentiation antigen-5) | Intracellular viral RNA | Mitochondrial antiviral signaling protein (MAVS) drives type I interferon |
 | Cytosolic DNA sensors: cyclic GMP-AMP synthase (cGAS) | Viral or damaged-cell DNA | Stimulator of interferon genes (STING) induces type I interferon |
 | NLRP3 inflammasome | Microbial motifs, silica, asbestos, uric acid, extracellular adenosine triphosphate (ATP), necrotic cells | Adaptor protein specks activate caspase-1 to cleave immature interleukin-1β (IL-1β) and interleukin-18 (IL-18) |
 
 ### Inflammaging and innate cell shifts
+
+**Other immune compartments shift in the opposite direction from neutrophil function.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age.
 
 **Inflammaging describes higher resting IL-6, TNF-α, C-reactive protein (CRP), and clotting factors.** Multiple chronic stimuli sustain this low-grade inflammatory state. Proposed drivers include:
 
@@ -96,6 +92,8 @@ Higher inflammatory markers associate with several adverse aging outcomes, thoug
 - Mortality and muscle weakness
 - Cardiovascular disease and diabetes
 - Alzheimer disease and osteoporosis
+
+Meanwhile, dendritic cells (DCs) often produce less additional cytokine upon new stimulation.
 
 **Innate immune cell changes with aging**
 
@@ -119,7 +117,7 @@ Infections are cleared badly and inflammation lasts longer. Inflammaging goes wi
 
 Developing lymphocytes generate unique antigen receptors through somatic recombination. Immunoglobulin (Ig) heavy chains and T-cell receptor (TCR) β chains undergo variable, diversity, and joining (VDJ) recombination. In contrast, Ig light chains and TCR α chains undergo VJ recombination.
 
-Recombination-activating genes 1 and 2 (RAG1 and RAG2) cleave DNA. Nonhomologous end-joining (NHEJ) DNA repair proteins then rejoin the segments imprecisely.
+Recombination-activating genes 1 and 2 (RAG1 and RAG2) cleave DNA. Nonhomologous end-joining (NHEJ) DNA repair proteins then rejoin the segments imprecisely. In B cells, somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID).
 
 ### Thymic selection
 
@@ -128,6 +126,8 @@ B cells recognize antigen directly, whereas T cells require peptide bound to MHC
 Negative selection in the thymic medulla deletes high-affinity self-reactive clones. Regulatory T cells (Tregs) and γδ T cells also develop in the thymus.
 
 ### Thymic involution and memory expansion
+
+In adaptive immunity, thymic involution reduces naïve T-cell output with age. Antigen-experienced memory T cells therefore make up a larger proportion of the pool.
 
 The thymus is largest in infancy and shrinks from childhood. Thymic involution narrows the naïve T-cell repertoire as adipose replaces FoxN1-regulated epithelium, particularly after puberty. Thymic T-cell generation falls to **about 10%** of infant capacity by young adulthood. Scant T-cell receptor excision circles (TRECs) confirm minimal thymic output in older adults. Peripheral division therefore maintains the T-cell pool.
 
@@ -139,7 +139,7 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 | --- | --- | --- |
 | T cells | Loss of costimulatory CD28, mainly on CD8+ cells; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired mitogen-induced proliferation; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
 | Helper, Treg, and tissue T cells | Likely subset-specific shifts in follicular help, immune restraint, and tissue-resident memory | Blood Treg numbers rise while inducible Treg development falls; net effect undetermined |
-| B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies; somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID) |
+| B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies |
 
 **Timeline — T-cell development, thymic involution, and repertoire contraction (pp. 55–57)**
 
@@ -160,7 +160,7 @@ High-dose and adjuvanted influenza vaccines improve immune responses in older ad
 | Vaccine or target | Immune mechanism and key trial finding |
 | --- | --- |
 | Varicella-zoster virus | Declining cell-mediated control allows reactivation;<br>live-vaccine protection fell sharply with age.<br>Adjuvanted recombinant vaccine cut shingles by 97% (age ≥ 50) and 90% (age ≥ 70), also reducing postherpetic neuralgia. |
-| Pneumococcus | Polysaccharide triggers direct B-cell responses;<br>protein conjugation recruits T-cell help and memory.<br>The Dutch Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) showed fewer vaccine-type pneumonia and invasive cases with the 13-valent conjugate vaccine before routine childhood vaccination. |
+| Pneumococcus | Polysaccharide triggers direct B-cell responses;<br>protein conjugation recruits T-cell help and memory.<br>The Dutch Community-Acquired Pneumonia Immunization Trial in Adults (CAPiTA) showed fewer vaccine-type pneumonia and invasive cases with the 13-valent conjugate vaccine before routine childhood vaccination, which reduces circulating vaccine serotypes where established. |
 | Coronavirus disease 2019 (COVID-19) | **Severe illness** features stronger inflammatory responses, though clinical studies vary widely.<br>**Original messenger RNA (mRNA) vaccine trials** demonstrated protection, neutralizing antibodies, and T-cell responses in older adults for the studied strains and follow-up periods. |
 
 ```chart
@@ -173,7 +173,7 @@ Recombinant adjuvanted vaccine, age 50 or older | 97% | p. 61
 Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
 ```
 
-**Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis. Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers.
+**Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis. Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers, whereas the cited mouse experiments measured lifespan rather than vaccine response: rapamycin administration to mice late in life resulted in significant lifespan extension (14% for female and 9% extension for male mice).
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 

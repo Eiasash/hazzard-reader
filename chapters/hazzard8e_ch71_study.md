@@ -8,8 +8,6 @@ Serious-illness communication is a longitudinal clinical skill that aligns treat
 
 ## Rationale, communication gaps, and provider barriers
 
-Older adults are living longer with multiple chronic conditions. Noncancer illnesses now account for most hospice diagnoses. Examples include congestive heart failure (CHF), chronic obstructive pulmonary disease (COPD), and dementia.
-
 Advance care planning (ACP) is an ongoing process rather than a one-time legal form. It clarifies and shares personal values, life goals, and care preferences across stages of health.
 
 ### Communication gaps and provider barriers
@@ -18,19 +16,9 @@ In a systematic review, **61%–91%** of older adults wanted to discuss their en
 
 Yet across separate cohorts, only 2%–29% of frail older adults had discussed EOL plans with a clinician. Across 60 recorded advance directive (AD) visits, physicians spoke 70% of the time. They explored patient values in detail less than 33% of the time.
 
-```chart
-type: bar
-title: Serious-illness communication preferences vs clinical reality (%)
-Older adults wanting EOL talks (up to, range 61-91%) | 91% | p. 1089
-Patients wanting difficult news (up to, range 75-90%) | 90% | p. 1094
-Physician talk time in AD visits | 70% | p. 1089
-AD visits exploring values in detail (less than) | 33% | p. 1089
-Frail older adults with prior EOL talk (up to, range 2-29%) | 29% | p. 1089
-```
-
 Four recurring clinician barriers explain much of this gap. Each has a practical remedy:
 
-**Comparison of Barrier, Practical solution**
+**Four barriers to the talk and what to do**
 
 | Barrier | Practical solution |
 | --- | --- |
@@ -63,20 +51,10 @@ Priorities shift as serious illness evolves. Clinicians can adapt one flexible s
 | --- | --- |
 | 1. Prepare | In clinic, protect time, invite chosen caregivers, and align with other clinicians beforehand. In hospital, use a private seated room, include the interdisciplinary team (consulting physicians, nurses, chaplains), and hold a brief provider premeeting. |
 | 2. Clarify understanding and preferences | Ask what the patient or incapacitated patient's surrogate has heard about the illness.<br>Separately clarify **information preference** (detail level and recipient)<br>and **decision-making preference** (independent, shared, or clinician-led), as a significant minority decline full detail. |
-| 3. Educate and explore values | Deliver short, jargon-free chunks using ASK–TELL–ASK. Before weighing interventions, explore psychosocial burden, what gives life meaning (including quantity-versus-quality trade-offs), and hopes and concerns about worsening illness. |
-| 4. Respond to emotions | Address emotional cues before returning to clinical facts. Pair nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements. |
+| 3. Educate and explore values | Deliver short, jargon-free chunks using ASK–TELL–ASK (explained below). Before weighing interventions, explore psychosocial burden, what gives life meaning (including quantity-versus-quality trade-offs), and hopes and concerns about worsening illness. |
+| 4. Respond to emotions | Address emotional cues before returning to clinical facts. Pair nonverbal empathy (eye contact, open posture, leaning in, appropriate light touch) with verbal NURSE statements (explained below). |
 | 5. Guide decision-making | Present goal-concordant options;<br>clinicians need not offer every technically possible option.<br>Confirm goals, ask permission before recommending (such as home hospice or symptom control over CPR), and expect major transitions (hospice, nursing home) to span multiple visits. |
 | 6. Summarize and plan | Review decisions, invite questions, and set concrete follow-up. Reaffirm nonabandonment regardless of chosen goals, thank the patient, and frame planning as an ongoing partnership. |
-
-**Workflow — six-step serious-illness communication pathway (p. 1090–1092)**
-
-```flow
-Prepare: protect the time, find a private room, invite the caregivers whom the patient chooses, and meet with the other clinicians first -> Ask what the patient understands, how much the patient wants to know, and who decides -> Teach in small pieces without jargon, with ASK-TELL-ASK, and ask about hopes and values -> Answer feelings with your body language and with NURSE statements
-Is a medical decision needed at this visit?
-yes: Offer the options that fit the goals, and ask for permission before you recommend. A big change may need several visits
-no: Write down the hopes and values you heard, for the next visits
-Summarize the plan, invite questions, promise that you will not leave the patient, and set the next visit
-```
 
 Start Step 2 by checking what the patient understands. *"Just so we're on the same page, could you tell me what you have heard about your medical condition?"*
 
@@ -94,15 +72,25 @@ Emotional reactions require empathy before clinical problem-solving. Use **NURSE
 | S: Support | *"No matter what decision we make, I'll be here for you."* |
 | E: Explore | *"Tell me more about how you're feeling."* |
 
+**Workflow — six-step serious-illness communication pathway (p. 1090–1092)**
+
+```flow
+Prepare: protect the time, find a private room, invite the caregivers whom the patient chooses, and meet with the other clinicians first -> Ask what the patient understands, how much the patient wants to know, and who decides -> Teach in small pieces without jargon, with ASK-TELL-ASK, and ask about hopes and values -> Answer feelings with your body language and with NURSE statements
+Is a medical decision needed at this visit?
+yes: Offer the options that fit the goals, and ask for permission before you recommend. A big change may need several visits
+no: Write down the hopes and values you heard, for the next visits
+Summarize the plan, invite questions, promise that you will not leave the patient, and set the next visit
+```
+
 <p class="section-sources">Sources: <a href="?chapter=71#p1090">Hazzard p. 1090–1092</a>.</p>
 
 ## Age-specific communication barriers, supportive networks, and surrogate decision-making
 
 ### Sensory and cognitive barriers
 
-Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging.
+Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging. Older patients may also withhold symptoms such as pain because they take them as normal for their age.
 
-**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort may reduce capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but avoid shouting. Shouting raises vocal pitch, making speech harder for people with hearing impairment to understand. Older patients may also withhold symptoms such as pain because they take them as normal for their age.
+**Hearing loss is the third most common chronic condition** in older adults. Extra listening effort may reduce capacity to encode long-term memories, draw inferences, and follow complex discussions. Speak slightly louder, slightly slower, and clearly, but avoid shouting. Shouting raises vocal pitch, making speech harder for people with hearing impairment to understand.
 
 Optimize the room for lip-reading and clear audio. Use these practical steps during every visit:
 - Sit directly facing the patient with eye contact and lips at face level.
@@ -136,16 +124,18 @@ yes: Follow the directive, and teach the family early about the next stages of t
 no: Ask what the patient would choose (substituted judgment). Use best interest only when the wishes cannot be inferred. If the conflict goes on, turn to the administration of the medical center
 ```
 
+Israel's Dying Patient Law (§§16–17) mandates food and fluids as accompanying treatment. This rule applies to dying patients who lack capacity and are not in the final stage, even against a prior AD.
+
 ### Israeli legal framework for surrogate decisions
 
 In Israel, three statutes govern informed consent, surrogate authority, and end-of-life decision-making. Their rules and time limits shape how clinicians apply surrogate hierarchies in practice:
 
-**Comparison of Israeli statute, Key thresholds, Clinical decision rules**
+**Three Israeli laws: limits and rules**
 
 | Israeli statute | Key thresholds | Clinical decision rules |
 | --- | --- | --- |
 | Patient's Rights Law (1996). | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
-| Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
+| Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** (§32יז(ב)) | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
 | Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage **≤2 weeks** (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding or non-renewal of cyclic treatment (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if they cause suffering or harm (§§16–17). |
 
 ### Discussing prognosis in multimorbidity
@@ -176,7 +166,7 @@ Skillful delivery can increase satisfaction and lower patient anxiety and depres
 
 Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
 
-**Comparison of Step, Clinical action**
+**SPIKES: six steps for difficult news**
 
 | Step | Clinical action |
 | --- | --- |
@@ -219,9 +209,13 @@ International guidance lets surrogates decline artificial nutrition via ADs. In 
 
 In the **final stage** (≤2 weeks), a patient without capacity who suffers significantly and is known not to want life prolonged is no longer given food, according to those wishes.
 
-**Fluids stay mandatory** even then, unless the responsible physician finds that they cause suffering or harm (§17). The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation.
+**Fluids stay mandatory** even then, unless the responsible physician finds that they cause suffering or harm (§17).
 
-Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage. Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
+**PEG in advanced dementia in Israel**
+
+The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation. Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage.
+
+Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
 
 ### End-of-life preferences beyond resuscitation
 
@@ -260,10 +254,6 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 ## Israeli context
 
-### Key Israeli statutory thresholds
-- **Dying Patient Law (2005):** dying patient **`≤6` months** (§8(a)); final stage **`≤2` weeks** (§8(b)); capacity age **17** (§6); AD and power of attorney binding validity **5 years** (renewable, §§34, 39).
-- **Other instruments:** unfiled medical power of attorney validity **1 year** (Legal Capacity Law §32יז(ב)); temporary medical decision-maker **6 months** (Patient's Rights Law §14א).
-
 **הסכמה מדעת, מסירת מידע ומקבל החלטות זמני (חוק זכויות החולה, תשנ"ו-1996).** לפי סעיף 13(א)–(ג) לחוק, מתן טיפול רפואי מותנה ב**הסכמה מדעת** לאחר מסירת המידע הרפואי הדרוש באורח סביר — לרבות האבחנה, הפרוגנוזה, מהות הטיפול, תועלתו, סיכוניו, והסיכויים והסיכונים של חלופות או של היעדר טיפול — בשלב מוקדם ככל האפשר ובאופן המאפשר הבנה מרבית.
 
 הימנעות ממסירת מידע רפואי מסוים למטופל מותרת לפי סעיף 13(ד) **אך ורק באישור ועדת אתיקה** כי המסירה עלולה לגרום נזק חמור לבריאותו הגופנית או הנפשית (בקשת בני משפחה להסתיר אבחנה אינה פוטרת את הרופא מחובה זו).
@@ -274,7 +264,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 על ייפוי כוח רפואי ניתן לחתום גם בפני רופא, אחות מוסמכת, עובד סוציאלי או פסיכולוג, ולא רק בפני עורך דין; אם לא הופקד אצל האפוטרופוס הכללי, תוקפו **לשנה אחת** בלבד (סעיף 32יז(ב)).
 
-סעיף 32ט(ב) קובע מדרג החלטות המקביל למדרג הקליני בפרק:<br><br>(1) הנחיות מקדימות,<br><br>(2) בירור רצון הממנה ככל שניתן,<br><br>(3) רצונו הקודם, השקפת עולמו ואורח חייו (שיפוט חלופי), ו-(4) טובת הממנה. **הבחנה משפטית קריטית:** לפי סעיף 32ו(ב)(5), ייפוי כוח מתמשך רגיל **אינו מסמיך** לבצע פעולה או להביע רצון לפי **חוק החולה הנוטה למות** — לצורך החלטות סוף חיים יש לערוך טפסים ייעודיים לפי חוק החולה הנוטה למות.
+סעיף 32ט(ב) קובע מדרג החלטות המקביל למדרג הקליני בפרק:<br><br>(1) הנחיות מקדימות,<br><br>(2) בירור רצון הממנה ככל שניתן,<br><br>(3) רצונו הקודם, השקפת עולמו ואורח חייו (שיפוט חלופי),<br><br>ו-(4) טובת הממנה.<br><br>**הבחנה משפטית קריטית:** לפי סעיף 32ו(ב)(5), ייפוי כוח מתמשך רגיל **אינו מסמיך** לבצע פעולה או להביע רצון לפי **חוק החולה הנוטה למות** — לצורך החלטות סוף חיים יש לערוך טפסים ייעודיים לפי חוק החולה הנוטה למות.
 
 **חוק החולה הנוטה למות (תשס"ו-2005).** החוק מגדיר **חולה הנוטה למות** כמי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על **6 חודשים** (סעיף 8(א)), ו**חולה בשלב סופי** כחולה הנוטה למות שבו כשלו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים** (סעיף 8(ב)).
 

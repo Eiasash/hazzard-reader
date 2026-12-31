@@ -62,9 +62,9 @@ The echo gives three numbers: how wide the valve opens (**valve area**), how fas
 
 **When the numbers disagree:** a weak or small ventricle pumps little blood, so the gradient can stay below 40 although the stenosis is severe (**low-flow, low-gradient stenosis**). Calcium above 2,000 units on CT in a man, or 1,200 in a woman, then points to a severe stenosis. Above 3,000 or 1,600 this is very specific<span class="study-source-link"> (European guideline, 2025)</span>.
 
-With symptoms this valve is replaced too. If the ejection fraction is above 50%, first make sure that the valve explains the symptoms.
+With symptoms this valve, a low-flow, low-gradient severe stenosis, is replaced too. If the ejection fraction is above 50%, first make sure that the valve explains the symptoms.
 
-The other way round, anemia, hyperthyroidism or a fistula can raise the gradient: treat that first and repeat the echo.
+The other way round, the gradient can also be too high, because anemia, hyperthyroidism or a fistula can raise the gradient: treat that first and repeat the echo.
 
 **Replace the valve in severe stenosis when**
 
@@ -72,7 +72,14 @@ The other way round, anemia, hyperthyroidism or a fistula can raise the gradient
 - the **ejection fraction is below 50%**, even without symptoms
 - he has **another operation** on the heart or the ascending aorta, such as a bypass
 
-**Consider it early**, at low surgical risk, when his blood pressure falls or he tires early on an exercise test, when the velocity is 5 m/s or more, when BNP is repeatedly more than 3 times normal, or when the stenosis grows fast. The usual pace is 0.3 m/s and 0.1 cm² a year. A moderate stenosis is replaced only during another heart operation. In a mild one even that is disputed, unless the valve is moderately to severely calcified.
+**Consider it early**, at low surgical risk:
+
+- when his blood pressure falls or he tires early on an exercise test
+- when the velocity is 5 m/s or more
+- when BNP is repeatedly more than 3 times normal
+- or when the stenosis grows fast. The usual pace is 0.3 m/s and 0.1 cm² a year.
+
+**A moderate stenosis** is replaced only during another heart operation. In a mild one even that is disputed, unless the valve is moderately to severely calcified.
 
 **Exam:** severe stenosis without symptoms, with an ejection fraction of 50% or more and no other operation, gets follow-up, not surgery.
 
@@ -138,6 +145,22 @@ After TAVR, new breathlessness with a wide pulse pressure points to a leak aroun
 <p class="section-sources">Sources: <a href="?chapter=75#p1151">Hazzard pp. 1151–1153</a>, <a href="?chapter=75#p1160">p. 1160</a>; <a href="?chapter=75#book-table-75-3">Table 75-3</a>; <a href="?chapter=75#book-table-75-12">Table 75-12</a>; ESC/EACTS, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-65b34859cab672fc287d6c20,mcq-4f72edde12c83ecaea816428,mcq-6773688c3c44df05d7ecb0b5,mcq-92f1bc01da4974c018371e81">Asked 4x · 2026, 2025, 2024</a></p>
 
+## Mechanical or tissue valve
+
+**Which valve?** The choice is his, unless he cannot take warfarin. Many surgeons advise a tissue valve from age 65 in the aortic and from 70 in the mitral position. It wears out more slowly in old people and in the aortic position: from age 70, 90% are still sound after 15 to 20 years. Of those over 75, 90% to 95% have needed no second operation. A mechanical valve causes fewer clots in the aortic position too. A stentless valve does not prolong his life.
+
+**Other aortic valves you will read about**
+
+| The valve | When, and what to know |
+|---|---|
+| **Homograft**, from a donor | In endocarditis with loss of tissue. No drugs against rejection. It calcifies heavily, so a second operation is much harder. |
+| **Ross operation** | His own pulmonary valve goes into the aortic position. Rarely done in old age: the risk is higher and the benefit small. |
+| **Sutureless valve** | It goes in much faster and opens wider, but still needs open surgery with the heart-lung machine. |
+| **Catheter valve** | A balloon opens it, or it expands by itself. |
+| **Repair of the aortic valve** | Only with normal leaflets: 85% need no second operation within 10 years. Rarely for a calcified valve. |
+
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
+
 ## A prosthetic valve: which anticoagulant
 
 A **mechanical valve needs warfarin for life**. No direct oral anticoagulant such as apixaban, and no aspirin or clopidogrel in its place.
@@ -163,18 +186,6 @@ A **mechanical valve needs warfarin for life**. No direct oral anticoagulant suc
 
 **Now:** stop it at least 4 days before major surgery and start it again within 24 hours. Heparin in between is still for a mitral valve and for risk factors. Do not stop warfarin for a tooth extraction or a cataract.
 
-**Which valve?** The choice is his, unless he cannot take warfarin. Many surgeons advise a tissue valve from age 65 in the aortic and from 70 in the mitral position. It wears out more slowly in old people and in the aortic position: from age 70, 90% are still sound after 15 to 20 years. Of those over 75, 90% to 95% have needed no second operation. A mechanical valve causes fewer clots in the aortic position too. A stentless valve does not prolong his life.
-
-**Other aortic valves you will read about**
-
-| The valve | When, and what to know |
-|---|---|
-| **Homograft**, from a donor | In endocarditis with loss of tissue. No drugs against rejection. It calcifies heavily, so a second operation is much harder. |
-| **Ross operation** | His own pulmonary valve goes into the aortic position. Rarely done in old age: the risk is higher and the benefit small. |
-| **Sutureless valve** | It goes in much faster and opens wider, but still needs open surgery with the heart-lung machine. |
-| **Catheter valve** | A balloon opens it, or it expands by itself. |
-| **Repair of the aortic valve** | Only with normal leaflets: 85% need no second operation within 10 years. Rarely for a calcified valve. |
-
 A **holosystolic murmur at the apex** with a mitral tissue valve means a leak. Order an echo soon, even if he feels well.
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; <a href="?chapter=75#book-table-75-15">Table 75-15</a>; Harrison 22e, pp. 952, 1867; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
@@ -195,9 +206,9 @@ It needs **both**: a high-risk heart, and a dental procedure that touches the gu
 | The patient | The book and the exam | Now |
 |---|---|---|
 | **Takes tablets** | **Amoxicillin 2 g**, 1 hour before | The same, 30 to 60 minutes before |
-| **Allergic to penicillin** | Clindamycin 600 mg or cephalexin 2 g, 1 hour before. The exam also accepted azithromycin 500 mg. | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g, 30 to 60 minutes before. **No clindamycin.** |
+| **Allergic to penicillin** | Clindamycin 600 mg or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 1 hour before. The exam also accepted azithromycin 500 mg. | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before. **No clindamycin.** |
 | **Cannot swallow** | Ampicillin 2 g by injection, 30 minutes before | Ampicillin 2 g, or cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
-| **Cannot swallow, and allergic** | Clindamycin 600 mg or cefazolin 1 g by injection, 30 minutes before | Cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
+| **Cannot swallow, and allergic** | Clindamycin 600 mg or cefazolin 1 g (not after anaphylaxis, angioedema or urticaria from penicillin) by injection, 30 minutes before | Cefazolin or ceftriaxone 1 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before |
 
 No cephalosporin after anaphylaxis, angioedema or urticaria from penicillin. Before any valve operation his teeth must be in order, and every infection in the mouth treated.
 
@@ -235,17 +246,6 @@ With sudden chest pain and a new diastolic murmur do CT angiography of the aorta
 
 After age 75 all this comes earlier, and with a reduced ejection fraction he does worse.
 
-**Chronic: operate when it is severe and**
-
-- he has symptoms, whatever the ejection fraction
-- the ejection fraction is below 50% (now 55% or less, at low surgical risk)
-- he has another heart operation
-- the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
-- **now, at low surgical risk, already** above 22 mm/m² at the end of systole, or an end-systolic volume above 45 mL/m²<span class="study-source-link"> (European guideline, 2025)</span>
-- the ventricle keeps growing above 65 mm at the end of diastole, at low surgical risk: a possible reason
-
-A moderate leak counts only when he has another heart operation.
-
 The echo measures how much of each beat leaks back.
 
 **How severe is the aortic regurgitation**
@@ -256,9 +256,20 @@ The echo measures how much of each beat leaks back.
 | **Vena contracta**, the jet at its narrowest | Below 0.3 cm | 0.3 to 0.59 cm | 0.6 cm or more |
 | **Volume that leaks back in a beat** | Below 30 mL | 30 to 59 mL | 60 mL or more |
 | **Share of the beat that leaks back** | Below 30% | 30% to 49% | 50% or more |
-| **Orifice of the leak** | Below 10 mm² | 10 to 29 mm² | 30 mm² or more |
+| **Orifice of the leak** | Below 10 mm² (0.10 cm²) | 10 to 29 mm² (0.10 to 0.29 cm²) | 30 mm² (0.30 cm²) or more |
 
 **Severe is "the sixes":** a vena contracta of 0.6 cm, a regurgitant volume of 60 mL a beat, a jet of 65% of the outflow tract, each of them or more. Then half of the stroke leaks back (50%), through an orifice of 30 mm² or more. If the echo is poor or does not fit, cardiac MRI measures the leak.
+
+**Chronic: operate when it is severe and**
+
+- he has symptoms, whatever the ejection fraction
+- the ejection fraction is below 50% (now 55% or less, at low surgical risk)
+- he has another heart operation
+- the left ventricle measures more than 50 mm at the end of systole: consider it, after two studies that agree. **Now** that is a clear reason, and so is more than 25 mm/m² in a small patient.
+- **now, at low surgical risk, already** above 22 mm/m² at the end of systole, or an end-systolic volume above 45 mL/m²<span class="study-source-link"> (European guideline, 2025)</span>
+- the ventricle keeps growing above 65 mm at the end of diastole, at low surgical risk: a possible reason
+
+A moderate leak counts only when he has another heart operation.
 
 **Follow-up:** mild every 2 to 3 years (now 3 to 5), moderate every 1 to 2 years, severe once or twice a year, and every 4 to 6 months when the ventricle is wider than 70 mm.
 
@@ -272,16 +283,6 @@ Without symptoms he may exercise, but not lift or press hard. For hypertension g
 
 ## Mitral regurgitation: the valve or the ventricle
 
-**Primary or secondary**
-
-| Look at | Primary | Secondary |
-|---|---|---|
-| **What is ill** | The leaflet or its cords: prolapse, a flail leaflet, endocarditis, rheumatic disease | The left ventricle: it is wide and pulls on normal leaflets |
-| **What comes first** | **Surgery**, a repair rather than a new valve | **Full heart failure treatment**, with an SGLT2 inhibitor. The leak itself can shrink with it. |
-| **When to intervene** | Symptoms, with an ejection fraction above 30%. Without symptoms: an ejection fraction below 60% (now 60% or less), or a left ventricle of 40 mm or more at the end of systole. | Symptoms that stay in spite of it. **Now** a catheter clip (edge-to-edge repair) is advised for selected patients. |
-
-At another heart operation a severe leak is repaired too, and a moderate one may be. With symptoms and an ejection fraction of 30% or less surgery is only a possibility. New atrial fibrillation or pulmonary hypertension is a reason to consider surgery. With none of these, operate early only if a lasting repair is almost certain. A clip in primary disease is for a patient at high surgical risk.
-
 **How severe is the mitral regurgitation**
 
 | On the echo | Mild | Moderate | Severe |
@@ -290,13 +291,25 @@ At another heart operation a severe leak is repaired too, and a moderate one may
 | **Vena contracta**, the jet at its narrowest | Below 0.3 cm | 0.3 to 0.69 cm | 0.7 cm or more |
 | **Volume that leaks back in a beat** | Below 30 mL | 30 to 59 mL | 60 mL or more |
 | **Share of the beat that leaks back** | Below 30% | 30% to 49% | 50% or more |
-| **Orifice of the leak** | Below 0.20 cm² | 0.20 to 0.39 cm² | 0.40 cm² or more |
+| **Orifice of the leak** | Below 0.20 cm² (20 mm²) | 0.20 to 0.39 cm² (20 to 39 mm²) | 0.40 cm² (40 mm²) or more |
 
 **Severe** means a regurgitant volume of 60 mL a beat or more, a fraction of 50% or more, a vena contracta of 0.7 cm or more, or an orifice of 0.40 cm² or more. If he is breathless although the leak looks moderate at rest, do an echo during exercise.
 
+**Primary or secondary**
+
+| Look at | Primary | Secondary |
+|---|---|---|
+| **What is ill** | The leaflet or its cords: prolapse, a flail leaflet, endocarditis, rheumatic disease | The left ventricle: it is wide and pulls on normal leaflets |
+| **What comes first** | **Surgery**, a repair rather than a new valve | **Full heart failure treatment**, with an SGLT2 inhibitor. The leak itself can shrink with it. |
+| **When to intervene** | Symptoms, with an ejection fraction above 30%. Without symptoms: an ejection fraction below 60% (now 60% or less), or a left ventricle of 40 mm or more at the end of systole. | Symptoms that stay in spite of full heart failure treatment. **Now** a catheter clip (edge-to-edge repair) is advised for selected patients. |
+
+At another heart operation a severe leak is repaired too, and a moderate one may be.
+
+**In primary regurgitation:** With symptoms and an ejection fraction of 30% or less surgery is only a possibility. New atrial fibrillation or pulmonary hypertension is a reason to consider surgery. With none of these, operate early only if a lasting repair is almost certain. A clip in primary disease is for a patient at high surgical risk.
+
 In a severe leak the murmur can become softer, when the pressures in the atrium and the ventricle become equal.
 
-**Without an operation** the ejection fraction decides how long he lives. After 10 years 70% are alive if it was above 60%, 53% if it was 50% to 60%, and 32% if it was below 50%. A severe leak, above all with a flail leaflet, costs 7% a year.
+**Without an operation** the ejection fraction decides how long he lives. After 10 years 70% are alive if it was above 60%, 53% if it was 50% to 60%, and 32% if it was below 50%. A severe leak, above all with a flail leaflet, has a mortality of 7% a year.
 
 **Follow-up without symptoms:** severe every 6 to 12 months after an exercise test, moderate every 1 to 2 years, mild every 3 to 5 years. With a normal ventricle, normal blood pressure and no pulmonary hypertension he needs no drug and may exercise freely.
 

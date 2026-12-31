@@ -56,9 +56,11 @@ Most men have no complaint when it is found. Urinary symptoms are rare, because 
 
 > Current practice (not the book): Exam: refer for ultrasound-guided biopsy after an abnormal PSA or DRE; now: prostate MRI first, and no biopsy when the MRI is negative and clinical suspicion is low. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 697, 2025</span>
 
-**The Gleason score is two numbers, and the first counts more.** So 3 + 4 is better than 4 + 3, although both make 7. Today the total runs from 6 to 10.
+**The Gleason score is two numbers, and the first counts more.** The pathologist grades the cancer from 1 to 5. The first number is the most frequent grade in the specimen, the second the next most frequent. So 3 + 4 is better than 4 + 3, although both make 7.
 
-The pathologist grades the cancer from 1 to 5. The first number is the most frequent grade in the specimen, the second the next most frequent. In the book the total runs from 2 to 10, and 10 is the most aggressive.
+In the book the total runs from 2 to 10, and 10 is the most aggressive. Today the total runs from 6 to 10.
+
+A grade is not a grade group: 3 + 4 is grade group 2.
 
 **The five grade groups**
 
@@ -86,15 +88,12 @@ The pathologist grades the cancer from 1 to 5. The first number is the most freq
 | **Very low.** All of these: T1c, grade group 1, PSA below 10, fewer than 3 cores with cancer (at most half of each), PSA density below 0.15 | None |
 | **Low.** All of these: PSA below 10, grade group 1, and no more than half of one lobe (T1 to T2a) | None |
 | **Intermediate.** PSA 10 to 20, or grade group 2 or 3, or T2b to T2c | Abdomen and pelvis. Bones too when it is unfavorable, T2 and the PSA above 10. |
-| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a) | Abdomen and pelvis, **and bones** |
+| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a). So a PSA above 20 is high risk also when the Gleason score is low. | Abdomen and pelvis, **and bones** |
+| **Very high. One of these is enough:** T3b or T4, a first Gleason number of 5, or more than 4 cores of grade group 4 or 5 | Abdomen and pelvis, **and bones** |
 
-So a PSA above 20 is high risk also when the Gleason score is low.
+**Favorable, in the intermediate group,** means only one of the three (PSA 10 to 20, grade group 2 or 3, T2b to T2c), grade group 1 or 2, and cancer in fewer than half of the cores. **Unfavorable** means two or three of them, or grade group 3, or half of the cores or more.
 
 PSA density is the PSA divided by the volume of the prostate.
-
-**Favorable** means only one of the three, grade group 1 or 2, and cancer in fewer than half of the cores. **Unfavorable** means two or three of them, or grade group 3, or half of the cores or more.
-
-**Very high,** with the same scans: T3b or T4, a first Gleason number of 5, or more than 4 cores of grade group 4 or 5.
 
 > Current practice (not the book): Exam: pelvic and abdominal imaging in favorable intermediate risk, plus a bone scan in high risk. Now: no staging imaging in favorable intermediate risk; PSMA PET/CT, if available, in unfavorable intermediate and high risk. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 698, 2025</span>
 
@@ -113,14 +112,14 @@ PSA density is the PSA divided by the volume of the prostate.
 | **Watchful waiting** | He will probably die of something else. | No routine tests. You treat when it hurts him. |
 | **Active surveillance** | Low risk, and he wants a cure if it grows. **Today the first choice there.** | **Exam:** PSA every 3 months, rectal exam every 6, biopsy up to every year |
 | **Operation** | More than 10 years to live, and fit | He may lose urine. |
-| **Radiation from outside** | None of the three things above | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
+| **Radiation from outside** | None of the three things above: no Crohn disease or ulcerative colitis, no active connective tissue disease, no small vessels damaged by hypertension or diabetes. All three are relative: weigh them. | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
 | **Seeds (brachytherapy)** | Alone: low risk and a prostate below 60 g. Intermediate risk: together with radiation from outside. High risk: a poor candidate | Once, under anesthesia. More trouble when he had a TURP before. |
 
 **Waiting until it hurts has a price:** more bone pain, fractures, spinal cord compression and blocked ureters.
 
 **For an operation** choose a surgeon and a hospital that do many. Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more.
 
-**The erection is lost in up to half of the men with each of the three,** after radiation from outside only later.
+**The erection is lost in up to half of the men with each of the three (an operation, radiation from outside, seeds),** after radiation from outside only later.
 
 > Current practice (not the book): Exam: watchful waiting with at least 5 years to live in low or intermediate risk, 5 years or less in asymptomatic high risk. Now: with under 10 years to live and no complaints, whatever the risk group. <span class="study-source-link">— EAU, 2026</span>
 
@@ -143,7 +142,9 @@ In the book: 70 to 75 Gy in low risk, and 75 to 80 Gy in intermediate and high r
 
 ## After the treatment the PSA rises
 
-**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone. Hormones after an operation are only for cancer in the lymph nodes.
+**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone.
+
+Hormones after an operation, when the PSA has fallen as it should, are only for cancer in the lymph nodes.
 
 **How often to look:**
 
@@ -179,9 +180,13 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 **Pain in the hip or thigh when he stands, and a bright spot there on the bone scan:** an X-ray at once. He does not put weight on it until the surgeon and the radiotherapist have seen him.
 
+### The hormones: which, how, and what they do to him
+
 **Exam:** a very old man with a clear head has pain in all his bones, metastases and a huge PSA. He gets an **LHRH agonist.** Not only comfort care, no operation, and no fluorouracil. He is not too old for it: it takes away the pain.
 
 > Current practice (not the book): Exam: ADT, usually an LHRH agonist. Now: in fit men, ADT plus abiraterone, apalutamide, enzalutamide or darolutamide. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 702, 2025</span>
+
+**Beside the first hormones** in new metastases docetaxel is given only together with abiraterone or darolutamide.
 
 **The hormone drugs by name**
 
@@ -226,7 +231,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 | | Zoledronic acid | Denosumab |
 | --- | --- | --- |
-| **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks |
+| **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks. This is for bone metastases; for thin bone under hormones, without metastases, it is 60 mg every 6 months |
 | **Renal impairment** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
 | **Before the first dose** | Dentist | Dentist. Correct a low calcium. |
 | **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL,** or by 1.0 if it was 1.4 or more at the start; go on when it is back within 10%. Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
@@ -252,7 +257,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 ## The hormones no longer work
 
-**Prove it first:** the PSA rises or new metastases come **although testosterone is below 50 ng/dL.** Does he take an antiandrogen? Stop that first.
+**Prove it first (castration-resistant prostate cancer, CRPC; with metastases mCRPC):** the PSA rises or new metastases come **although testosterone is below 50 ng/dL.** Does he take an antiandrogen? Stop that first.
 
 Stopping the antiandrogen helps for 5 months at most.
 
@@ -273,8 +278,6 @@ Stopping the antiandrogen helps for 5 months at most.
 **When a BRCA gene is damaged** and the hormones have failed, olaparib can also be given together with abiraterone.
 
 Rucaparib is another such drug, for a BRCA mutation after a newer hormone drug and chemotherapy with a taxane.
-
-**Beside the first hormones** in new metastases docetaxel is given only together with abiraterone or darolutamide.
 
 Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival in PSMA-positive mCRPC after conventional treatments<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span>.
 

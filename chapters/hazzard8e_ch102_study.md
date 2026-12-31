@@ -6,6 +6,11 @@ Before you call back pain “nonspecific”, exclude tumor, infection, fracture 
 
 ## Is it something dangerous: the red flags
 
+**What cannot wait**
+
+- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain X-ray. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
+- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
+
 Nine flags suggest a systemic disease and justify imaging.
 
 1. Age over 70 years.
@@ -28,11 +33,6 @@ Nine flags suggest a systemic disease and justify imaging.
 
 If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
-**What cannot wait**
-
-- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain X-ray. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
-- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
-
 ## Fracture, tumor, infection or an aneurysm
 
 **Fracture of a vertebra**
@@ -49,11 +49,17 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 - Think of a metastasis, multiple myeloma or lymphoma, more rarely a tumor of the spinal cord or behind the peritoneum.
 - **Blood tests and imaging**, even with a normal examination.
 
+Early tumor pain comes from stretched periosteum. After a fracture, it comes mainly from nerve compression and instability. Sudden pain without injury may be a pathological fracture.
+
 **Infection**
 
 - Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.
 - Fever may be absent, so check for prosthetic valves, venous catheters, injection drug use or recent *Staphylococcus aureus* bacteremia. In endocarditis back pain is the most common complaint of the muscles and bones.
 - **On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP.
+
+Discitis or vertebral osteomyelitis needs MRI of the whole spine, with and without contrast, for a second focus.
+
+Give no antibiotic until the organism is known, except in sepsis, unstable circulation or a neurologic deficit. A deficit also needs immediate surgery. If *Staphylococcus aureus* grew in the blood within the past 3 months and the MRI fits, treat it: most patients need no biopsy<span class="study-source-link"> (IDSA, 2015)</span>. Drugs: <a href="?chapter=H136s">Osteomyelitis</a>.
 
 **Aneurysm or another organ**
 
@@ -62,12 +68,6 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 - Fainting or low blood pressure suggests a ruptured aneurysm: bedside **ultrasound of the aorta** at once<span class="study-source-link"> (NICE NG156)</span>.
 
 Tumor and infection are rare causes, but commoner with age. Look for them thoroughly when severe pain persists and the back, sacrum, hips and strength are normal.
-
-Early tumor pain comes from stretched periosteum. After a fracture, it comes mainly from nerve compression and instability. Sudden pain without injury may be a pathological fracture.
-
-Discitis or vertebral osteomyelitis needs MRI of the whole spine, with and without contrast, for a second focus.
-
-Give no antibiotic until the organism is known, except in sepsis, unstable circulation or a neurologic deficit. A deficit also needs immediate surgery. If *Staphylococcus aureus* grew in the blood within the past 3 months and the MRI fits, treat it: most patients need no biopsy<span class="study-source-link"> (IDSA, 2015)</span>. Drugs: <a href="?chapter=H136s">Osteomyelitis</a>.
 
 ## How it started and what brings it on
 
@@ -80,15 +80,10 @@ Give no antibiotic until the organism is known, except in sepsis, unstable circu
 
 | Type | How you know it |
 |---|---|
-| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back. |
-| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle. |
-| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks. |
-| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45. |
-
-- **Mechanical:** the X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis).
-- **Herniated disc:** half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55.
-- **Stenosis:** the leg pain may be only in the calf, and may last longer than disc sciatica.
-- **Inflammatory:** examples are ankylosing spondylitis and psoriatic arthritis. Reactive arthritis and inflammatory bowel disease can cause it too.
+| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back.<br>The X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis). |
+| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle.<br>Half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55. |
+| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks.<br>The leg pain may be only in the calf, and may last longer than disc sciatica. |
+| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45.<br>Examples are ankylosing spondylitis and psoriatic arthritis. Reactive arthritis and inflammatory bowel disease can cause it too. |
 
 Brief pain on sitting up, with comfortable walking, is **mechanical**, even when the MRI shows stenosis.
 
@@ -96,12 +91,12 @@ Brief pain on sitting up, with comfortable walking, is **mechanical**, even when
 
 Lumbar stenosis is felt mainly **in the legs**, not in the neck or upper back. The legs are heavy, numb, cramping or burning on prolonged standing and walking: this is **neurogenic claudication**. Usually both legs are involved, though one may be worse. Weakness is infrequent.
 
-The other form is pain along one root, mostly **L5**, from a narrow lateral recess or foramen.
-
 - **Flexion relieves:** Sitting, bending forward, squatting, and leaning on a walker or cart (shopping cart sign). Walking uphill or upstairs is easier, because he bends forward.
 - **Extension worsens:** Prolonged standing, walking, going downhill or downstairs, and lying prone.
 
 The reason: extension bulges discs, infolds yellow ligaments (ligamentum flavum), and thickens relaxed roots. Flexion does the opposite and makes the canal larger.
+
+The other form, beside neurogenic claudication, is pain along one root, mostly **L5**, from a narrow lateral recess or foramen.
 
 Stenosis should not hurt on sitting up from lying, nor cause severe pain on bending or lifting. That suggests a mechanical cause.
 
@@ -113,7 +108,7 @@ Stenosis should not hurt on sitting up from lying, nor cause severe pain on bend
 
 Calf and buttock pain occurs in both, so the place alone does not decide.
 
-**What tells the two apart**
+**What tells the two apart: neurogenic or vascular claudication**
 
 | Feature | From the spine | From the arteries |
 | --- | --- | --- |
@@ -131,7 +126,7 @@ An ABI above 0.90 does not exclude arterial disease: repeat it after treadmill e
 
 Lumbar spinal stenosis (LSS) narrows the central canal, the lateral recesses or the foramina and presses on the thecal sac and the roots, most often from **osteoarthritis of the spine** (spondylosis). This acquired form typically appears from 50. The congenital form, with short pedicles, is less common and appears in the 30s to 50s.
 
-Paget disease of a vertebra may also cause it. Rheumatoid arthritis harms the neck, and ankylosing spondylitis eases with exercise.
+Paget disease of a vertebra may also cause it. Rheumatoid arthritis harms the neck, and ankylosing spondylitis eases with exercise: in the exam both were wrong choices for the cause (2022).
 
 The usual level is L4–L5, then L3–L4 and L5–S1.
 
@@ -151,11 +146,11 @@ In another study of people over 65 without back pain, all had disc degeneration,
 
 In older patients a plain X-ray may be reasonable. Red flags, or a serious or progressive deficit, call for imaging<span class="study-source-link"> (Harrison 22e, p. 122)</span>.
 
-**Choosing the test**
+**Choosing the test in back pain**
 
 | Test | When, and what to know |
 |---|---|
-| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
+| **X-ray** | Fracture, slipped vertebra, diffuse idiopathic skeletal hyperostosis (DISH), spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
 | **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
 | **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
 | **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
@@ -181,7 +176,7 @@ The pain typically resolves in **4 to 6 weeks**, but tell him it can take severa
 For acute pain, choose by severity and comorbidities:
 
 - acetaminophen
-- an NSAID
+- an NSAID, not in symptomatic heart failure or with a creatinine clearance below 30 mL/min<span class="study-source-link"> (Beers, 2023)</span>
 - a weak opioid with acetaminophen, or tramadol
 - a drug that blocks serotonin or norepinephrine reuptake; after a fall or fracture only if nothing safer exists<span class="study-source-link"> (Beers, 2023)</span>
 
@@ -226,7 +221,7 @@ After either fracture, start an <a href="?chapter=51s&amp;focus=full">antiresorp
 
 Older people often have several causes at once. Find the one that hurts most.
 
-**Finding the source**
+**Finding the source: hip, back or nerve root**
 
 | Think of | What you find |
 |---|---|
@@ -295,13 +290,13 @@ Manipulation is best supported in acute pain without radiculopathy, which does w
 - **Low mood:** treat depression and anxiety together with the back, because they may worsen disability.
 - **Family:** therapists train the caregiver in body mechanics, pacing and fall safety, above all when cognitive impairment makes him forget the exercises.
 
-### Which drug
+### Which drug in chronic back pain
 
 > Current practice (not the book): Exam: opioids may help severe pain, but watch closely for confusion and constipation. Nortriptyline, desipramine, gabapentin or pregabalin may be added with caution. Now: none routinely in chronic primary low back pain (over 3 months, without underlying disease, fracture or deformity). <span class="study-source-link">— World Health Organization, 2023</span>
 
 **Drugs in chronic pain**
 
-- **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain. It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
+- **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain (WHO speaks of back pain without a fracture or another known cause). It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
 - **NSAIDs:** short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out. Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min. Watch for ulcers and bleeding.
 - **Tramadol, other opioids:** not routine. Check sodium when starting or changing tramadol (SIADH). Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose.
 - **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic. After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists.

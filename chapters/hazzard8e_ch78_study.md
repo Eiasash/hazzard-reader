@@ -56,9 +56,7 @@ An angiography comes only when somebody plans to open the artery.
 
 **An anticoagulant in full dose for PAD alone does harm**<span class="study-source-link"> (ACC/AHA, 2024)</span>. He takes it only for another reason, such as atrial fibrillation.
 
-**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.** An infarction or PAD needs one at any age, and so does diabetes up to 75.
-
-In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven.
+**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.** In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs one (a statin) at any age, and so does diabetes up to 75.
 
 **Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
 
@@ -99,15 +97,19 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 **Vertigo, double vision, unsteadiness, nausea and general weakness usually do not come from the carotid.**
 
+**After a focal attack, image the carotids.** Hazzard advises against screening an asymptomatic person solely for a bruit, aneurysm or previous neck radiation.
+
+**Before coronary bypass:** consider carotid duplex if he is over 70, had a TIA or stroke, has a carotid bruit or has left main coronary disease<span class="study-source-link"> (ESVS, 2023)</span>.
+
+**Which test:** ultrasound first, then CT or MR angiography. A catheter angiography itself can cause a stroke. It is only for results that contradict each other.
+
 **Exam:** a frail woman of 78 after a transient ischemic attack has a stenosis of 50%. **Drugs for sure.** An operation is possible, and **how long she is likely to live** decides about it. A stent was the only wrong answer.
 
 **Exam:** an independent woman of 75 with a bruit has a stenosis of 80% and no symptoms. The answer was **endarterectomy**.
 
 > Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
-**That trial counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years. With a stent it was 2.8% instead of 6.0% with drugs alone. With endarterectomy it was 3.7% instead of 5.3%, and this can be chance.
-
-The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone.
+**That trial (CREST-2) counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years. With a stent it was 2.8% instead of 6.0% with drugs alone. With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone (1245 patients in these two groups together).
 
 **Which stenosis gets a procedure**
 
@@ -116,7 +118,8 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 | **Below 50%** | Drugs | Drugs |
 | **50% to 69%** | Weigh it, and only in a very good center | Drugs |
 | **70% or more** | After a TIA or a nondisabling stroke, aim for endarterectomy within 14 days.<br>Defer it after a disabling stroke or a large infarct. | **Exam:** operate above 70% to 80%. **Now:** strong drugs, perhaps with a stent |
-| **Only if this center's own risk of stroke or death in 30 days is** | below 6% | below 3% |
+
+**A procedure? Only if this center's own risk of stroke or death in 30 days is below 6% with symptoms and below 3% without symptoms.**
 
 **Why within 14 days:** in studies 11% to 25% had a stroke within 14 days after a transient ischemic attack from a carotid stenosis.
 
@@ -137,13 +140,7 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 **Transcarotid artery revascularization (TCAR)** uses a small neck incision and dynamic flow reversal to bypass the aortic arch. Hazzard credits it with the lowest perioperative stroke risk of any procedure, but no randomized controlled trials (RCTs) have evaluated TCAR (ESVS 2023).
 
-> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now, after symptoms: already from age 70, and within 14 days of them at any age. After neck radiation each patient is decided alone. <span class="study-source-link">— ESVS, 2023</span>
-
-**After a focal attack, image the carotids.** Hazzard advises against screening an asymptomatic person solely for a bruit, aneurysm or previous neck radiation.
-
-**Before coronary bypass:** consider carotid duplex if he is over 70, had a TIA or stroke, has a carotid bruit or has left main coronary disease<span class="study-source-link"> (ESVS, 2023)</span>.
-
-**Which test:** ultrasound first, then CT or MR angiography. A catheter angiography itself can cause a stroke. It is only for results that contradict each other.
+> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now, after symptoms: already from age 70, and within 14 days of them at any age. After neck radiation (by the book a stent) each patient is decided alone: operation or stent is weighed for each one separately. <span class="study-source-link">— ESVS, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a>; ESVS 2023; CREST-2 (N Engl J Med 2026).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
@@ -154,6 +151,8 @@ The stent has its price early: 7 strokes and 1 death in the first 44 days, and n
 
 **It is an aneurysm from about 3 cm.** The hand feels most of the large ones and misses most of the small ones, so ultrasound decides.
 
+**Ultrasound cannot show it** through the abdomen? A CT without contrast is enough to measure, also when his kidneys fail.
+
 The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. An aneurysm grows by 0.1 to 0.4 cm a year on average.
 
 **Who gets it:** 1% to 3% of people, depending on whom you screen. Over 95% of the patients have smoked. Below age 80 it is twice as common in men, above 80 equally common.
@@ -162,14 +161,14 @@ The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. 
 
 | | The book | In Israel |
 | --- | --- | --- |
-| **Men** | Over 65 who ever smoked, over 55 with a relative who had one | 65 to 74 who smoke or ever smoked: in the basic basket |
+| **Men** | Over 65 who ever smoked, over 55 with a relative who had one | 65 to 74 who smoke or ever smoked: in the basic basket.<br>Man or woman with a parent, sibling or child who had one: ask for a referral |
 | **Women** | At 65 who ever smoked or have such a relative | Man or woman with a parent, sibling or child who had one: ask for a referral |
 
 ESC 2024 recommends screening first-degree relatives of AAA patients (especially siblings) from 50, and screening may be considered in men from 75 and in women from 75 who smoke or have hypertension.
 
 In the exam answer by the book. In your clinic order by the Israeli column.
 
-**How often, and when to repair**
+**How often an ultrasound, and when to repair**
 
 | Diameter | What to do |
 | --- | --- |
@@ -177,7 +176,7 @@ In the exam answer by the book. In your clinic order by the Israeli column.
 | **4.0 to 4.9 cm** | Every 12 months. **Now:** in women every 6 months from 4.5 cm |
 | **5.0 to 5.4 cm** | **Woman: repair it,** if she is fit for it. Man: every 6 months. |
 | **5.5 cm and more** | **Repair it,** if he is fit for it |
-| **Any size, more than 0.5 cm in 6 months** | **Send him to the surgeon** |
+| **Any size, when it grows more than 0.5 cm in 6 months** | **Send him to the surgeon** |
 
 The book says **above** 5.5 cm and above 5 cm, the newer American guideline **from** 5.5 cm and from 5.0 cm.
 
@@ -206,8 +205,6 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 **The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit, renal arteries that are involved or a complex pelvic anatomy.
 
 **After it:** CT after 1 month, then ultrasound once a year if nothing leaks and it does not grow<span class="study-source-link"> (ACC/AHA, 2022)</span>.
-
-**Ultrasound cannot show it** through the abdomen? A CT without contrast is enough to measure, also when his kidneys fail.
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; American aortic guideline, 2022; ESC 2024; Harrison 22e, p. 2169; Maccabi, 2026; Israeli Society for Vascular Surgery.</p>
 

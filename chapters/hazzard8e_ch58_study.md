@@ -109,8 +109,8 @@ Look for a drug added or changed recently. Ask about over-the-counter drugs: som
 | **Z-drugs** | Zolpidem (Zodorm) | Avoid. In dementia a single dose can be enough.<br>If he eats, phones or walks about while not fully awake, stop it at once. |
 | **Benzodiazepines** | Oxazepam (Vaben) | Avoid. If withdrawal is possible, taper carefully.<br>If he cannot sleep during the taper, pause it at the present dose, then go on more slowly. |
 | **Opioids** | All of them<span class="study-source-link"> (Beers, 2023)</span>, meperidine above all | Avoid meperidine. Treat pain with nondrug measures too, to keep opioids low. |
-| **Antipsychotics** | Regular or as needed | They can worsen delirium. Avoid for behavior, unless nondrug care has failed or is impossible and he threatens substantial harm to himself or others. |
-| **Corticosteroids** | Oral or by injection | If needed, give the lowest dose for the shortest time and watch for delirium. |
+| **Antipsychotics** | All of them. Regular or as needed. | They can worsen delirium. Avoid for behavior, unless nondrug care has failed or is impossible and he threatens substantial harm to himself or others. |
+| **Corticosteroids** | All of them. Oral or by injection. | If needed, give the lowest dose for the shortest time and watch for delirium. |
 | **H2 blockers** | Famotidine | Avoid.<br>If he still needs acid suppression, give a proton pump inhibitor, beyond 8 weeks only for a reason such as erosive esophagitis. |
 
 **The sign that names the drug**
@@ -152,22 +152,25 @@ The validated hospital precipitants each raise the risk two- to fourfold, and th
 
 Major iatrogenic events, such as bleeding from over-anticoagulation, double the risk.
 
+**Act at once:**
+
+- fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
+- bleeding, such as a soaked dressing and a rising pulse after surgery: check the hemoglobin first
+- vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
+- carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
+- myocardial infarction or heart failure, with little pain or dyspnea
+- respiratory failure, often without dyspnea or tachypnea
+
 Look for these too:
 
 - infection, sometimes without fever or leukocytosis
 - COVID-19, where delirium can come without the typical symptoms
-- fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
 - new diarrhea during an antibiotic: test for *Clostridioides difficile*
-- myocardial infarction or heart failure, with little pain or dyspnea
-- bleeding, such as a soaked dressing and a rising pulse after surgery: check the hemoglobin first
-- respiratory failure, often without dyspnea or tachypnea
 - **abnormal albumin**, sodium, glucose or potassium, a high urea-to-creatinine ratio, or metabolic acidosis
 - hypercalcemia, thyroid or adrenal disease
-- vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
-- carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
 - renal or hepatic failure
 - dehydration, major surgery, trauma, an urgent admission, coma, or more than 10 days in the ICU
-- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
+- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>, and urinary retention: bladder scan
 
 Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
 
@@ -230,9 +233,15 @@ These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40
 
 The warm drink, relaxing music and back massage cut the use of sleeping medicines in hospital from 54% to 31%.
 
-**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as tachycardia that fluids do not correct.
+### After a hip fracture
+
+**After a hip fracture**, proactive geriatric consultation also cut delirium, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as tachycardia that fluids do not correct.
+
+### Pain
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
+
+### Physical restraint
 
 **Avoid physical restraints.** They increase agitation, injury and delirium.
 
@@ -254,6 +263,10 @@ A nurse assesses him **every other hour**. Staff visit at least every half hour,
 **Quietness alone is no reason for one**<span class="study-source-link"> (AGS, 2015)</span>. But ask the quiet patient what he sees and fears. If he is distressed and calming him has failed, consider haloperidol for a week or less<span class="study-source-link"> (NICE, 2023)</span>.
 
 **Exam:** fighting only during dressing changes was no reason to start one. Look for pain and treat it<span class="study-source-link"> (NICE, 2023)</span>.
+
+**Avoid antipsychotics in Parkinson disease and Lewy body dementia.** Clozapine and quetiapine worsen parkinsonism less, but clozapine can cause agranulocytosis.
+
+**Benzodiazepines** worsen delirium. They are the treatment of choice only for seizures and alcohol or medication withdrawal. **Exam:** an agitated alcoholic after surgery, refusing oral drugs, got **IV lorazepam** first.
 
 **Before the first dose of haloperidol,** take an ECG and correct the electrolytes. **A long QTc rules it out**<span class="study-source-link"> (MHRA, 2021)</span>. With a long QTc or low potassium avoid quetiapine too. If palpitations come just before a faint, put him on a heart monitor, even after a normal ECG<span class="study-source-link"> (ESC, 2018)</span>.
 
@@ -281,13 +294,9 @@ It can cause extrapyramidal symptoms and acute dystonia.
 
 Antipsychotics do not shorten delirium or lower mortality, and may prolong it. In dementia they are linked to higher mortality.
 
-**Avoid them in Parkinson disease and Lewy body dementia.** Clozapine and quetiapine worsen parkinsonism less, but clozapine can cause agranulocytosis.
+In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>. The choice over propofol holds when light sedation or less delirium matters most. Clonidine was safe but had no effect on delirium.
 
-**Benzodiazepines** worsen delirium. They are the treatment of choice only for seizures and alcohol or medication withdrawal. **Exam:** an agitated alcoholic after surgery, refusing oral drugs, got **IV lorazepam** first.
-
-In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>; melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium<span class="study-source-link"> (APA, 2025)</span>. Clonidine was safe but had no effect on delirium.
-
-The choice over propofol holds when light sedation or less delirium matters most. In the ICU, another guideline suggests melatonin<span class="study-source-link"> (SCCM, 2025)</span>.
+**APA 2025:** melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium. In the ICU, another guideline, **SCCM 2025**, suggests melatonin.
 
 **Exam:** dexmedetomidine and slowly titrated **IV haloperidol** were both accepted for a ventilated patient pulling at his tube.
 
@@ -321,7 +330,7 @@ Neither a delirium diagnosis nor Mini-Cog settles capacity. When a decision cann
 
 The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or subcutaneously.
 
-> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
+> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. The first dose of midazolam is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation. Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
 
 **In Israel**, midazolam sedation is for a dying patient whom other palliative treatment did not relieve enough. A specialist trained in palliative medicine recommends it. The patient consents. If he cannot and had not refused it, his proxy or guardian does, or doctors may decide under the Patient's Rights Law<span class="study-source-link"> (Circular 04/2015)</span>.
 

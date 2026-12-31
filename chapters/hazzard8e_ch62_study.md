@@ -53,6 +53,8 @@ In the deep branches of the ACA, an embolus is a more common cause than local at
 
 If the loss in that eye is complete and stays, the central retinal artery is usually blocked. This is an emergency. Look at once for disease of the carotid on that side, either atherosclerosis or giant cell arteritis.
 
+### Posterior cerebral artery
+
 **The same half of the field in both eyes** is lost when the distal PCA is blocked, on the side opposite the lesion. A PCA stroke can also cause:
 
 - **Alexia without agraphia:** The patient cannot read, though the rest of his language is intact. The infarct is in the dominant hemisphere and reaches the splenium of the corpus callosum.
@@ -123,13 +125,13 @@ The nerve gives the level: III in the midbrain, VI (abducens) and VII in the low
 
 | On the side of the lesion | On the opposite side | Syndrome and site |
 |---|---|---|
-| CN III palsy | Weakness | **Weber**, midbrain |
-| CN III palsy | Ataxia and tremor, with or without weakness | **Claude** or **Benedikt**, midbrain |
-| CN VI palsy | Weakness | **Raymond**, lower pons |
-| Facial palsy | Weakness | **Millard-Gubler**, lower pons |
-| Loss of gaze toward the lesion | Weakness | **Foville**, lower pons |
-| Tongue palsy | Weakness that spares the face<br>Loss of position and vibration sense | **Medial medullary** |
-| Loss of pain and temperature in the face<br>Horner syndrome<br>Limb ataxia | Loss of pain and temperature in the arm and leg | **Wallenberg**, lateral medulla |
+| **Same side:** CN III palsy | Weakness | **Weber**, midbrain |
+| **Same side:** CN III palsy | Ataxia and tremor, with or without weakness | **Claude** or **Benedikt**, midbrain |
+| **Same side:** CN VI palsy | Weakness | **Raymond**, lower pons |
+| **Same side:** Facial palsy | Weakness | **Millard-Gubler**, lower pons |
+| **Same side:** Loss of gaze toward the lesion | Weakness | **Foville**, lower pons |
+| **Same side:** Tongue palsy | Weakness that spares the face<br>Loss of position and vibration sense | **Medial medullary** |
+| **Same side:** Loss of pain and temperature in the face<br>Horner syndrome<br>Limb ataxia | Loss of pain and temperature in the arm and leg | **Wallenberg**, lateral medulla |
 
 **Parinaud** syndrome is not crossed: the patient cannot look up, and often cannot look down either.
 
@@ -158,24 +160,6 @@ Isolated brainstem strokes typically spare cognition and language. When swallowi
 
 Consider thrombolysis when the deficit disables him, the drug can start within **4.5 hours**, and CT shows no hemorrhage and no large infarct, unless the table below bars it.
 
-In the first large trial, within 3 hours, 12% more patients had a good outcome with the drug. Between 3 and 4.5 hours it was 7.2%. But 6% had a symptomatic intracranial hemorrhage, and more than half of these died. The earlier it is given, the better the result.
-
-**The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, limb coordination, and sensation.
-
-It takes 6 to 7 minutes. It underestimates a posterior circulation stroke.
-
-A low or improving score changes nothing as long as what remains disables him. If nothing disables him, do not give it: alteplase was no better than aspirin.
-
-Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
-
-The dose of alteplase is **0.9 mg/kg** intravenously, up to **90 mg**<span class="study-source-link"> (ESO, 2023)</span>. The first 10% is an immediate bolus, and the rest runs over 1 hour.
-
-Within 4.5 hours, tenecteplase is preferred when a large artery is occluded<span class="study-source-link"> (ESO, 2023)</span>.
-
-Do not give tenecteplase at 0.40 mg/kg in stroke<span class="study-source-link"> (ESO, 2023)</span>.
-
-> Current practice (not the book): Exam: alteplase; tenecteplase is an alternative while more evidence is awaited. Now: within 4.5 hours either drug, tenecteplase as a single 0.25 mg/kg bolus (maximum 25 mg). <span class="study-source-link">— AHA/ASA, 2026; ESO, 2023</span>
-
 Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 
 **When thrombolysis is barred**
@@ -201,6 +185,24 @@ Check these first<span class="study-source-link"> (Ham's 8e, p. 618)</span>.
 - a direct oral anticoagulant within 48 hours
 
 **Age above 80 does not bar it**, nor does an earlier stroke with diabetes. Between 3 and 4.5 hours, weigh risk and benefit.
+
+In the first large trial, within 3 hours, 12% more patients had a good outcome with the drug. Between 3 and 4.5 hours it was 7.2%. But 6% had a symptomatic intracranial hemorrhage, and more than half of these died. The earlier it is given, the better the result.
+
+**The NIHSS** (National Institutes of Health Stroke Scale) measures how severe the stroke is. It has 11 items, and the points run from 0 to 42: higher is worse. It asks about consciousness, eyes and face, neglect, language, the strength of arms and legs, limb coordination, and sensation.
+
+It takes 6 to 7 minutes. It underestimates a posterior circulation stroke.
+
+A low or improving score changes nothing as long as what remains disables him. If nothing disables him, do not give it: alteplase was no better than aspirin.
+
+Before the drug you need only a fingerstick glucose, and the INR if he takes warfarin<span class="study-source-link"> (Ham's 8e, p. 619)</span>.
+
+The dose of alteplase is **0.9 mg/kg** intravenously, up to **90 mg**<span class="study-source-link"> (ESO, 2023)</span>. The first 10% is an immediate bolus, and the rest runs over 1 hour.
+
+Within 4.5 hours, tenecteplase is preferred when a large artery is occluded<span class="study-source-link"> (ESO, 2023)</span>.
+
+> Current practice (not the book): Exam: alteplase; tenecteplase is an alternative while more evidence is awaited. Now: within 4.5 hours either drug, tenecteplase as a single 0.25 mg/kg bolus (maximum 25 mg). <span class="study-source-link">— AHA/ASA, 2026; ESO, 2023</span>
+
+Do not give tenecteplase at 0.40 mg/kg in stroke<span class="study-source-link"> (ESO, 2023)</span>.
 
 #### Later than 4.5 hours, or on waking
 
@@ -235,7 +237,7 @@ Do not delay, even when perfusion imaging looks favorable.
 
 **Basilar artery occlusion**, within 24 hours and without extensive infarction: at an NIHSS of 10 or more, consider adding thrombectomy, on very weak evidence. Below 10, medical treatment alone appeared safer<span class="study-source-link"> (ESO/ESMINT, 2024)</span>.
 
-The American guideline now recommends it within 24 hours at an NIHSS of 10 or more, with little or no disability before and a PC-ASPECTS of at least 6 (the same CT score for the territory of the basilar artery). At an NIHSS of 6 to 9 it is not well established<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+The American guideline now recommends thrombectomy within 24 hours at an NIHSS of 10 or more, with little or no disability before and a PC-ASPECTS of at least 6 (the same CT score for the territory of the basilar artery). At an NIHSS of 6 to 9 it is not well established<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 ### After the treatment
 
@@ -297,7 +299,7 @@ Weakness on one side for 60 minutes or more already gives 4 points, before age, 
 
 **Exam:** Add up the points. A score of 4 or more means an elevated risk of another stroke.
 
-**Now:** Do not use the score to judge the risk or the urgency. Refer everyone with a suspected TIA immediately, to be seen by a specialist within 24 hours of the onset<span class="study-source-link"> (NICE NG128, 2019)</span>.
+**Now:** Do not use the score to judge the risk or the urgency. Refer everyone with a suspected TIA immediately, to be seen by a specialist within 24 hours of the onset<span class="study-source-link"> (NICE NG128, 2019)</span>. The score still selects the high-risk TIA (4 or more) that gets aspirin and clopidogrel, under Preventing the next stroke<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 In the original score the points start at the cutoff itself: age 60 or older, blood pressure 140/90 mm Hg or higher<span class="study-source-link"> (Johnston et al., Lancet, 2007)</span>. For a stroke within 2 days, Johnston calls 4 to 5 moderate risk and 6 to 7 high risk.
 
@@ -358,6 +360,8 @@ Lacunes lie in the lenticular nuclei, especially the putamen (65%), the pons (39
 
 A wedge-shaped infarct that reaches the cortex looks embolic. Search for a source in the heart, the aorta or the rhythm, even without cardiac symptoms.
 
+Palpitations may come from atrial fibrillation. Persistent fever with a prosthetic valve or a known valve lesion strongly suggests endocarditis.
+
 **Atrial fibrillation** raises the risk of a stroke three- to fivefold. In the oldest old it causes up to 40% of ischemic strokes.
 
 **A source in the heart: anticoagulate or not**
@@ -407,16 +411,20 @@ Small strokes or dementia with large white matter changes can also come from **B
 
 In most older patients an extensive hypercoagulable panel is usually not warranted.
 
-Palpitations may come from atrial fibrillation. Persistent fever with a prosthetic valve or a known valve lesion strongly suggests endocarditis.
+### Cerebral venous sinus thrombosis
 
-<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p957">957–965</a>, <a href="?chapter=62#p970">970–974</a>, <a href="?chapter=62#book-table-62-1">Table 62-1</a>; Hazzard pp. 1158, 1172; Harrison 22e, pp. 2837–2838, 3447; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, p. 24</p>
+The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already intracranial bleeding.
+
+When he is neurologically stable, change to an oral anticoagulant such as warfarin for **3 to 6 months**, or until imaging shows that the thrombosis has resolved, depending on risk and benefit.
+
+<p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard pp. 954–955</a>, <a href="?chapter=62#p957">957–965</a>, <a href="?chapter=62#p970">970–974</a>, <a href="?chapter=62#p975">975</a>, <a href="?chapter=62#book-table-62-1">Table 62-1</a>; Hazzard pp. 1158, 1172; Harrison 22e, pp. 2837–2838, 3447; Stroke Rehabilitation Clinician Handbook 2020, Ch. 1, p. 24</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08ad58cb588514eb5cb52bcb,mcq-fd265aa00a76f0d393b73d2a">Asked 2x · 2026, 2021</a></p>
 
 ## Preventing the next stroke
 
 ### Stroke that did not come from the heart
 
-Give **aspirin 50 to 325 mg/day** as soon as possible after the stroke or TIA, unless it is contraindicated or the risk of bleeding is too high. Clopidogrel is also a first-line drug.
+Give **aspirin 50 to 325 mg/day** as soon as possible after the stroke or TIA, unless it is contraindicated or the risk of bleeding is too high. After thrombolysis avoid it until the CT or MRI at **24 hours** has ruled out a hemorrhage, unless strongly indicated. Clopidogrel is also a first-line drug.
 
 After a **minor stroke** (NIHSS 3 or less) or a **high-risk TIA** (ABCD2 score 4 or more), start aspirin and clopidogrel within 24 hours, provided he had no thrombolysis.
 
@@ -472,9 +480,7 @@ From about **70 years** of age, endarterectomy tended to give better results tha
 
 Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. A smoker should stop, but that is not the whole treatment. A statin lowers the risk of stroke even when LDL is not high.
 
-> Current practice (not the book): Exam: in asymptomatic stenosis above 70% to 80%, endarterectomy is generally advised when life expectancy is more than 5 years. Now: in severe stenosis, adding a stent to intensive medical treatment lowered the 4-year risk of a stroke on that side, or of a stroke or death around the procedure. Adding endarterectomy gave no significant benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
-
-Hazzard's chapter on stroke decides case by case.
+> Current practice (not the book): Exam: in asymptomatic stenosis above 70% to 80%, endarterectomy is generally advised when life expectancy is more than 5 years (chapter 78 of Hazzard). Hazzard's chapter on stroke decides case by case. Now: in severe stenosis, adding a stent to intensive medical treatment lowered the 4-year risk of a stroke on that side, or of a stroke or death around the procedure. Adding endarterectomy gave no significant benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
 ### Intracranial stenosis
 
@@ -496,7 +502,7 @@ After a large-artery or lacunar stroke with LDL above 100 mg/dL, atorvastatin **
 
 In a frail patient with a life expectancy of less than 5 years the benefit is uncertain, so decide together with him<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
-**What the patient himself can do: the targets**
+**What the patient himself can do: the targets for good cardiovascular health in general (Life's Simple 7)**
 
 | What | Target |
 |---|---|
@@ -505,12 +511,6 @@ In a frail patient with a life expectancy of less than 5 years the benefit is un
 | **Exercise** | At least 150 minutes a week moderate, or 75 minutes vigorous |
 | **Food** | Fruit and vegetables, more than 4.5 cups a day. Whole grains, more than 3 servings a day. Fish, more than 2 servings a week. Sugary drinks, no more than about a liter a week.<br>Sodium 1500 mg/day. |
 | **Tests** | Blood pressure below 120/80 mm Hg, total cholesterol below 200 mg/dL, fasting glucose below 100 mg/dL |
-
-### Cerebral venous sinus thrombosis
-
-The usual treatment is **early heparin**, unfractionated or low-molecular-weight, often even when there is already intracranial bleeding.
-
-When he is neurologically stable, change to an oral anticoagulant such as warfarin for **3 to 6 months**, or until imaging shows that the thrombosis has resolved, depending on risk and benefit.
 
 <p class="section-sources">Sources: <a href="?chapter=62#p954">Hazzard p. 954</a>, <a href="?chapter=62#p970">pp. 970–975</a>; <a href="?chapter=78#p1213">Ch. 78 pp. 1213–1214</a>; Harrison 22e, p. 3449; Ham's 8e, pp. 621–622; AHA/ASA acute ischemic stroke guideline (Prabhakaran et al., 2026); CREST-2 (Brott et al., <em>N Engl J Med</em> 2026)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
@@ -628,7 +628,7 @@ In the first 24 hours, seizures are **more common after a hemorrhagic than after
 
 **Alzheimer disease**, other degenerative brain diseases, brain tumors and trauma also cause seizures in old age.
 
-**Exam:** high potassium is a wrong answer here. It endangers the heart, and it can cause an ascending paralysis.
+**Exam:** asked what is true about the causes of seizures in old age, high potassium is a wrong answer. It endangers the heart, and it can cause an ascending paralysis. Credited were more acute seizures after a hemorrhagic stroke, and Alzheimer disease as a risk (2024).
 
 Poststroke seizures are more common after a severe, hemorrhagic or cortical stroke, with greater disability and at a younger age. The severity may matter more than type or place.
 
@@ -829,7 +829,7 @@ The dementia is **mixed** when the patient meets the criteria for VCID and for a
 
 **Exam:** A man with cognitive decline and new focal signs had four lacunes, a positive tau in the cerebrospinal fluid and APOE4 carrier status. The answer was **mixed dementia, vascular and Alzheimer**, and not vascular dementia alone.
 
-The exam counted these markers as the Alzheimer part. The article is stricter: phosphorylated tau, or two copies of ε4.
+The exam counted these markers as the Alzheimer part. The VasCog-2 article is stricter than the exam: phosphorylated tau, or two copies of ε4. Being a carrier alone is not enough.
 
 ### Probable, possible or at risk
 

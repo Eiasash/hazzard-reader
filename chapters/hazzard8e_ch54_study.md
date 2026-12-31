@@ -6,27 +6,22 @@ Older adults retain the physiologic capacity to improve aerobic fitness, skeleta
 
 ## Aging, Mortality Benefits, and Sedentary Behavior
 
-Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone. In adults >60 years, at least **150 minutes/week** of moderate-to-vigorous physical activity (MVPA) is associated with 28% lower all-cause mortality.
+Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone.
 
-Even modest activity confers a mortality benefit compared with inactivity. Elite fitness (>2 standard deviations above the mean for age and sex) is associated with 80% lower mortality than the lowest fitness.
+**All-cause mortality by exercise modality and fitness**
 
-Older adults doing guideline-concordant strength training had 46% lower odds of all-cause mortality. In a meta-analysis of >1,400 studies, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise.
+- In adults >60 years, at least **150 minutes/week** of moderate-to-vigorous physical activity (MVPA) is associated with 28% lower all-cause mortality.
+- Even modest activity confers a mortality benefit compared with inactivity.
+- Elite fitness (>2 standard deviations above the mean for age and sex) is associated with 80% lower mortality than the lowest fitness.
+- Older adults doing guideline-concordant strength training had 46% lower odds of all-cause mortality.
+- In a meta-analysis of >1,400 studies, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise.
+- Older women doing strength training plus ≥150 minutes/week of aerobic activity had 46% lower all-cause mortality.
 
-Older women doing strength training plus ≥150 minutes/week of aerobic activity had 46% lower all-cause mortality. Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
+Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
 
 **Sedentary behavior** is waking sitting, reclining, or lying at ≤1.5 metabolic equivalents (METs). Older adults are the most sedentary age group, and sedentary time is associated with sarcopenia, functional limitation and, when prolonged, poor metabolic health.
 
 More breaks in sitting are associated with better physical function independent of MVPA. In one study, reducing sedentary time over 2 years was associated with lower all-cause mortality.
-
-```chart
-type: bar
-title: All-cause mortality risk reduction by exercise modality and fitness (%)
-Any resistance training (meta-analysis) | 21% | p. 805
-Moderate-to-vigorous activity at least 150 min/wk (>60 yr) | 28% | p. 805
-Resistance plus aerobic training (meta-analysis) | 40% | p. 805
-Strength plus at least 150 min/wk aerobic (older women) | 46% | p. 805
-Elite cardiorespiratory fitness (>2 SD vs lowest) | 80% | p. 805
-```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–806</a>.</p>
 
@@ -42,7 +37,7 @@ Muscle **power** (force × velocity) appears to decline even faster and is a str
 
 ### Functional threshold and the LIFE trial
 
-Daily tasks require a physiologic threshold (Figure 54-2). Walking 5 km/h takes 3.2 METs, where 1 MET equals 3.5 mL oxygen/kg/min. Function fails only below threshold, so equal fitness gains yield **large functional gains** only in frail groups:
+Daily tasks require a physiologic threshold (Figure 54-2). Walking 5 km/h takes 3.2 METs, where 1 MET equals 3.5 mL oxygen/kg/min. Function fails only below threshold, so equal fitness gains yield **large functional gains** only in frail groups. Three hypothetical exercise studies are shown. Each study produces the same absolute improvement in fitness:
 
 - Study 1 (frail adults): large functional gains.
 - Study 2 (near-frail adults): modest functional gains.
@@ -106,6 +101,8 @@ In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall.
 
 In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>. The target is below 130/80 mm Hg if tolerated, and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
 
+את לחץ הדם מודדים בישיבה ובעמידה, כדי לא להחמיץ תת־לחץ דם אורתוסטטי. חוסמי בטא וחוסמי אלפא אינם קו ראשון, כי במבוגרים תופעות הלוואי שלהם שכיחות יותר<span class="study-source-link"> (הר״י, 2026)</span>.
+
 <p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; O'Connor et al. (HF-ACTION), <em>JAMA</em>, 2009; European Society of Cardiology peripheral arterial guideline, 2024</p>
 
 ## Obesity, Osteoporosis, and Cancer
@@ -118,6 +115,8 @@ In the Diabetes Prevention Program (DPP), ≥150 minutes/week of exercise plus 7
 
 ### Osteoporosis and bone loading
 
+In osteoporosis, combine progressive resistance, balance, and back-extensor exercises with impact loading<span class="study-source-link"> (BHOF, 2022)</span>. With vertebral osteoporosis, avoid jumping<span class="study-source-link"> (ICFSR, 2025)</span> and extreme bending or twisting of the spine, especially under load<span class="study-source-link"> (BHOF, 2022)</span>.
+
 Animal studies suggest bone cells desensitize quickly during repetitive loading and respond best to **five osteogenic principles** (not yet rigorously tested in humans):
 
 - Few high-magnitude loads
@@ -126,15 +125,13 @@ Animal studies suggest bone cells desensitize quickly during repetitive loading 
 - Site-specific loading
 - Rest intervals between bouts
 
-Four sets of 90 loads outperform 360 continuous loads. Eight-hour rest intervals outperform 0.5-hour rests. Cycling single sets across exercises before repeating sets may further boost osteogenesis.
+**Animal studies:** Four sets of 90 loads outperform 360 continuous loads. Eight-hour rest intervals outperform 0.5-hour rests. Cycling single sets across exercises before repeating sets may further boost osteogenesis.
 
 Youth exercise may raise peak bone mass (~30% thicker dominant-arm humeral cortex in tennis players). In older adults, the main benefit may be **preserving bone mass**. Postmenopausal BMD gains average 1%–3% (up to 5% versus controls) and appear to require vigorous weight-bearing or resistance loading.
 
 ### Fracture risk reduction
 
 Prospective cohorts suggest ~50% lower hip fracture risk in the top activity quintile. Walking and standing both show dose–response reductions in fracture risk. An 11-trial pooled analysis found ~50% fewer total and ~40% fewer vertebral fractures, though the authors urged caution because publication bias was likely. The 12-year Erlangen study of 137 osteopenic women found fewer fractures without statistical significance.
-
-In osteoporosis, combine progressive resistance, balance, and back-extensor exercises with impact loading<span class="study-source-link"> (BHOF, 2022)</span>. With vertebral osteoporosis, avoid jumping<span class="study-source-link"> (ICFSR, 2025)</span> and extreme bending or twisting of the spine, especially under load<span class="study-source-link"> (BHOF, 2022)</span>.
 
 ### Cancer risk and survivorship
 
@@ -182,7 +179,7 @@ Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditio
 
 **Soft-tissue overuse injuries** are by far the most common exercise injuries and likely increase with age. Eccentric loading (lowering weights) may raise muscle injury risk; warm-ups, cool-downs, stretching, and slow progression reduce it.
 
-Vigorous exertion transiently increases sudden cardiac death during exercise, especially in sedentary adults. Overall, however, active men have only 30% the sudden-death risk of sedentary men.
+Vigorous exertion transiently increases sudden cardiac death during exercise, especially in sedentary adults. Overall, however, active men have only 30% of the sudden-death risk of sedentary men.
 
 ### Diabetes precautions
 
@@ -194,7 +191,7 @@ Ensure meticulous foot care and supportive, well-fitted footwear. Patients with 
 
 Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
 
-Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>.
+Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
 
 > Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
 
@@ -217,7 +214,7 @@ Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a
 
 | Domain | Hazzard target (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) | Practical details |
 | --- | --- | --- |
-| Endurance | 150–300 minutes/week moderate or 75–150 minutes/week vigorous | Printed table specifies ≥30 minutes/day (≥10-minute bouts) moderate or ≥20–30 minutes/day vigorous |
+| Endurance | 150–300 minutes/week moderate or 75–150 minutes/week vigorous | ≥30 minutes/day (≥10-minute bouts) moderate, to total 150–300 minutes/week, or ≥20–30 minutes/day vigorous, to total 75–150 minutes/week |
 | Strength | 8–10 exercises, 8–12 repetitions, ≥2 days/week | Target major muscle groups at moderate-to-vigorous intensity |
 | Flexibility | Sustained static stretches, ≥2 days/week | Cover major muscle groups at moderate intensity |
 | Balance | Progressive stance, gait, and sensory challenges | Narrowing base; tandem walk or circle turns; heel or toe stands; eyes closed |
@@ -235,7 +232,7 @@ Many older adults cannot reach 150 minutes/week of activity. When this target is
 
 In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They also improve adherence after stroke, in HF, or in chronic lung disease.
 
-Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism:
+Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism (giving up the exercise program):
 
 - Warm-ups with slow progression
 - Enthusiastic leadership
@@ -293,7 +290,7 @@ To prevent injury and giving up, use warm-ups, slow progress, flexible goals set
 
 - **משרד הבריאות — המחלקה הארצית לפיזיותרפיה <span class="study-source-link">(״פעילות גופנית מותאמת אישית בגיל המבוגר״, עדכון נובמבר 2025)</span>:** גם פעילות מועטה עדיפה על היעדר פעילות. מומלץ להתאים את משך האימון ואת העצימות לכושר, לתפקוד וליכולת האישית. מתחילים לאט ומתקדמים בהדרגה. <br><br>כדאי להכניס תנועה לשגרת היום: ללכת למכולת ברגל, לשאת את הקניות הביתה, לעבוד בגינה, ולקחת הפסקות תנועה יזומות. <br><br>חשובות גם נעליים מתאימות ושתייה מספקת. עדיף להתאמן עם חברים. מי שלא יוצא מהבית יכול לתרגל בבית, גם בישיבה על כיסא יציב.
 - **נייר עמדה של החברה הישראלית ליתר לחץ דם והאיגוד הישראלי לרפואה גריאטרית <span class="study-source-link">(הר״י, 2026)</span>:** ממליץ על פעילות גופנית סדירה המותאמת ליכולת האישית במבוגרים בגילי 65–79. בבני 80 ומעלה מומלצת פעילות גופנית מתונה לפי היכולת, תוך הדגשת **פעילות גופנית קבוצתית** בגיל ≥80 להפחתת בדידות ודיכאון.
-- נייר העמדה ממליץ בגיל הזה **שלא** לרדת במשקל, בגלל החשש לאיבוד מסת שריר, למעט קשישים במצב מצוין או עם השמנה חולנית. את לחץ הדם מודדים בישיבה ובעמידה, כדי לא להחמיץ תת־לחץ דם אורתוסטטי. חוסמי בטא וחוסמי אלפא אינם קו ראשון, כי במבוגרים תופעות הלוואי שלהם שכיחות יותר.
+- נייר העמדה ממליץ בגיל הזה (80 ומעלה) **שלא** לרדת במשקל, בגלל החשש לאיבוד מסת שריר, למעט קשישים במצב מצוין או עם השמנה חולנית.
 
 ## Test yourself
 

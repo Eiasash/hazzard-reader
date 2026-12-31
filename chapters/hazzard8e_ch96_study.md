@@ -12,13 +12,13 @@ A high bleeding risk score tells you **what to correct**. By itself it is no rea
 
 Platelets clumping in the EDTA tube make the count falsely low. Confirm clumps on the peripheral smear and repeat the platelet count in citrate. If they clump there too, count fresh blood without anticoagulant at once, if possible.
 
-Platelets are tiny blue granular bodies without a nucleus, usually about 1 per 20 red cells.
+**Reading the smear**
 
-**Exam:** The exam credited thrombocytosis for the abundant platelets on a smear.
+Platelets are tiny blue granular bodies without a nucleus, usually about 1 per 20 red cells.
 
 To estimate the count roughly, average five to six oil-immersion fields and multiply by 20,000.
 
-The wrong choices look different: small red cells in thalassemia minor, many small lymphocytes in chronic lymphocytic leukemia, blasts in acute myeloid leukemia.
+**Exam:** A picture of a blood smear, and the diagnosis was asked. The exam credited thrombocytosis for the abundant platelets on a smear. The wrong choices look different: small red cells in thalassemia minor, many small lymphocytes in chronic lymphocytic leukemia, blasts in acute myeloid leukemia.
 
 **Why the platelets are low**
 
@@ -35,7 +35,7 @@ A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinog
 
 ### After a new drug
 
-<span data-exam-ids="mcq-3906ed2ba944bc31f884ba0c" data-reader-metadata="exam"></span>Drugs are the most common cause in older adults, usually within a week of the first dose.
+<span data-exam-ids="mcq-3906ed2ba944bc31f884ba0c" data-reader-metadata="exam"></span>Drugs are the most common cause of low platelets in older adults, usually within a week of the first dose.
 
 **Easily confused: immune or marrow drug thrombocytopenia**
 
@@ -44,11 +44,7 @@ A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinog
 | **Immune, antibodies already present** | Within 24 hours | Possible with GP IIb/IIIa inhibitors such as abciximab |
 | **Immune, recall (anamnestic) response** | Day 3 to 10 | **Exam:** **trimethoprim–sulfamethoxazole**, day 5 |
 | **Marrow suppression, not immune** | After 2 weeks | Prolonged linezolid |
-| **First immune reaction** | After 2 weeks | First exposure to a drug |
-
-Sources differ on a first exposure: a median of 21 days in Harrison<span class="study-source-link"> (p. 923)</span>, usually 5 to 10 days in a review<span class="study-source-link"> (2022)</span>.
-
-A drug is the most common cause of low platelets in old age. Usually the platelets are already low in the first week.
+| **First immune reaction** | After 2 weeks.<br>Sources differ on a first exposure: a median of 21 days in Harrison<span class="study-source-link"> (p. 923)</span>, usually 5 to 10 days in a review<span class="study-source-link"> (2022)</span>. | First exposure to a drug |
 
 Quinine, vancomycin, piperacillin and furosemide are known culprits<span class="study-source-link"> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>)</span>. A new drug is the likely cause if platelets recover after stopping it, usually in 7 to 10 days, and stay normal on the other drugs. Exclude other causes.
 
@@ -72,7 +68,7 @@ Suspect HIT when the platelets fall by half or below 100,000/µL. They rarely dr
 
 HIT typically appears **5 to 14 days** after starting heparin. It can come earlier after heparin in the past 3 months. The risk is higher with unfractionated than with low-molecular-weight heparin, and after surgery.
 
-A fall at 48 hours is too early without recent heparin. A long aPTT fits heparin itself. The antibody is not against GP IIb/IIIa.
+**Exam:** Which finding fits HIT? A new deep vein thrombosis. The wrong choices: a fall at 48 hours is too early without recent heparin. A long aPTT fits heparin itself. The antibody is not against GP IIb/IIIa.
 
 **The steps**
 
@@ -106,7 +102,7 @@ Bone marrow is not routine. Examine it when a second cytopenia is unexplained or
 
 **No or minor bleeding, exam:** treat newly diagnosed ITP (`<3 months`) when platelets are `<30 × 10⁹/L`. First-line therapy is **prednisone 0.5–2.0 mg/kg/day** or dexamethasone 40 mg/day for 4 days. On steroids, watch blood pressure, glucose, sleep, mood, stomach, muscles and bones.
 
-**In older patients** one review<span class="study-source-link"> (2023)</span> gives prednisone for only 3 weeks, and often dexamethasone 20 mg/day instead of 40 when he is frail. It treats everyone below `20 × 10⁹/L`. With an anticoagulant, a count above 50 is safer.
+**In older patients** one review<span class="study-source-link"> (2023)</span> gives prednisone for only 3 weeks, and often dexamethasone 20 mg/day instead of 40 when he is frail. The review treats everyone below `20 × 10⁹/L`. With an anticoagulant, a count above 50 is safer.
 
 At **20 to 50 × 10⁹/L** the added bleeding risks decide. The same review advises considering treatment when a patient without an anticoagulant has more than two of these:
 
@@ -124,6 +120,8 @@ Ask about earlier bleeding: spontaneous, or after trauma, an operation, a tooth 
 Go through **all the drugs**: anticoagulants, aspirin, NSAIDs, over-the-counter and herbal products. Ask about diet, for vitamin K deficiency.
 
 **Petechiae**, especially on the legs, epistaxis, and gingival bleeding suggest platelet or vascular defects. Clotting factor disorders can cause large, palpable ecchymoses, hematomas, hemarthroses and extensive bleeding after a procedure.
+
+**Groin pain with the hip held bent in a patient who bleeds easily:** if the hip still turns, think of blood in the iliopsoas muscle and not in the joint<span class="study-source-link"> (Harrison p. 2967)</span>.
 
 PT tests the extrinsic pathway (factor VII) and aPTT the intrinsic pathway (factors XII, XI, IX and VIII). Both test the common pathway.
 
@@ -151,15 +149,13 @@ The **lupus anticoagulant** is the most common acquired inhibitor. It prolongs t
 
 More than 20% die when the diagnosis is late or missed.
 
-**Groin pain with the hip held bent in a patient who bleeds easily:** if the hip still turns, think of blood in the iliopsoas muscle and not in the joint<span class="study-source-link"> (Harrison p. 2967)</span>.
+The bleeding of acquired hemophilia A requires a bypassing agent: activated prothrombin complex concentrate or recombinant factor VIIa. Recombinant porcine factor VIII can be effective too. Usually start immunosuppression early to remove the antibody.
 
 **The mixing study** tells who bleeds and who clots. His plasma is mixed with normal plasma, and the aPTT is measured at once and after incubation at 37 °C:
 
 - **It corrects and stays corrected:** a factor is missing, such as factor XI.
 - **It may correct at first, but is long after incubation:** an antibody against factor VIII, and he bleeds.
 - **It does not correct:** a lupus anticoagulant, and he clots. Heparin in the sample can look the same.
-
-The bleeding requires a bypassing agent: activated prothrombin complex concentrate or recombinant factor VIIa. Recombinant porcine factor VIII can be effective too. Usually start immunosuppression early to remove the antibody.
 
 ### Abnormal platelet function
 
@@ -198,9 +194,9 @@ Think of it when a clot, or a stroke before 55, comes with unexplained low plate
 
 Test for lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I. Repeat a positive test after at least 12 weeks: an acute clot can make it transiently positive. Do not screen older adults routinely.
 
-After a first unprovoked venous clot, give lifelong warfarin, INR 2 to 3. After an arterial clot, clotting and bleeding risk decide: 2 to 3 or 3 to 4, with or without aspirin 75 to 100 mg.
+In antiphospholipid syndrome, after a first unprovoked venous clot, give lifelong warfarin, INR 2 to 3. After an arterial clot, clotting and bleeding risk decide: 2 to 3 or 3 to 4, with or without aspirin 75 to 100 mg.
 
-Direct oral anticoagulants increase the risk of arterial events, especially with triple-positive antibodies. Never use one after an arterial clot. In a few cases, a single venous clot or intolerance to warfarin may allow one<span class="study-source-link"> (Harrison 22e, pp. 2446, 2839)</span>.
+In antiphospholipid syndrome direct oral anticoagulants increase the risk of arterial events, especially with triple-positive antibodies. Never use one after an arterial clot. In a few cases, a single venous clot or intolerance to warfarin may allow one<span class="study-source-link"> (Harrison 22e, pp. 2446, 2839)</span>.
 
 **Other thrombophilias**
 
@@ -234,7 +230,7 @@ A high score alone does not order a drug. Active peptic ulcer disease, platelets
 
 Otherwise a drug generally works better: low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban or aspirin.
 
-After hip or knee replacement or hip fracture surgery, use both<span class="study-source-link"> (duration: <a href="?chapter=14">chapter 14</a>)</span>.
+After hip or knee replacement or hip fracture surgery, use both a drug and pneumatic compression or graduated stockings<span class="study-source-link"> (duration: <a href="?chapter=14">chapter 14</a>)</span>.
 
 After a stroke, stockings do not prevent clots<span class="study-source-link"> (<a href="?chapter=62">chapter 62</a>)</span>. For a stroke patient who is immobile, consider **intermittent pneumatic compression**. Stop it once he is mobile, goes home or reaches day 30, whichever comes first<span class="study-source-link"> (NICE, 2018)</span>.
 
@@ -249,25 +245,13 @@ A **deep vein thrombosis (DVT)** from the knee up (proximal), if occlusive, typi
 
 A **pulmonary embolism (PE)** may give no symptoms, breathlessness, pleuritic pain or sudden death. Look also for hemoptysis, syncope, hypoxemia, tachypnea and tachycardia. More than 40% also have pain and swelling of a leg, and in up to 60% a DVT is found.
 
+Sinus tachycardia with an S wave in lead I and a Q wave and inverted T wave in lead III can suggest PE<span class="study-source-link"> (Harrison 22e, p. 2160)</span>.
+
 A tender, warm, red vein, often with a palpable cord, is superficial thrombosis. An arm DVT can give a swollen, painful, red arm.
 
 Only about 20% of patients examined for DVT have one, so score first.
 
 ### The two Wells scores
-
-**What the score leads to in an outpatient**
-
-| The score | Leg clot (DVT) | Embolism (PE) |
-|---|---|---|
-| **"Likely" begins at** | **2 or more** | **Over 4**<br>(exactly 4 is unlikely) |
-| **Unlikely** | D-dimer first.<br>Negative: ruled out.<br>Positive: ultrasound. | D-dimer first.<br>Negative: ruled out.<br>Positive: CT angiography. |
-| **Likely** | Ultrasound first, even if D-dimer is negative.<br>Ultrasound negative: measure D-dimer.<br>D-dimer negative: essentially ruled out.<br>D-dimer positive: ultrasound again in 1 week. | Straight to CT angiography.<br>If it cannot be done at once, start the anticoagulant first, unless the bleeding risk forbids it<span class="study-source-link"> (NICE, 2023)</span>. |
-
-**In a patient already in hospital** the scores were not validated, and D-dimer is often high from the illness itself. It rarely helps.
-
-From age 50, in outpatients in whom PE is **unlikely**, the D-dimer cutoff is **age × 10 µg/L** if the assay's usual cutoff is 500. A result between 500 and his own cutoff is still negative.
-
-> Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: from age 50, the same cutoff may safely rule out DVT when the Wells score says DVT is unlikely. The study used a highly sensitive test. <span class="study-source-link">— JAMA, 2026</span>
 
 **Wells score for a DVT: 1 point each**
 
@@ -291,15 +275,27 @@ Subtract 2 points if an alternative diagnosis is at least as likely.
 | 1.5 points each | Heart rate `>100 beats/min`; immobilization or surgery within 4 weeks; prior VTE |
 | 1.0 point each | Hemoptysis; active cancer |
 
-Oxygen saturation is not part of the score. The page [Respiratory System](?chapter=80s&focus=full) reads the same points in three bands.
+Oxygen saturation is not part of the score. Ham reads the same points in three bands: below 2 low, 2 to 6 moderate, above 6 high probability<span class="study-source-link"> (Ham's 8e, p. 610)</span>.
+
+**What the score leads to in an outpatient**
+
+| The score | Leg clot (DVT) | Embolism (PE) |
+|---|---|---|
+| **"Likely" begins at** | **2 or more** | **Over 4**<br>(exactly 4 is unlikely) |
+| **Unlikely** | D-dimer first.<br>Negative: ruled out.<br>Positive: ultrasound. | D-dimer first.<br>Negative: ruled out.<br>Positive: CT angiography. |
+| **Likely** | Ultrasound first, even if D-dimer is negative.<br>Ultrasound negative: measure D-dimer.<br>D-dimer negative: essentially ruled out.<br>D-dimer positive: ultrasound again in 1 week. | Straight to CT angiography.<br>If it cannot be done at once, start the anticoagulant first, unless the bleeding risk forbids it<span class="study-source-link"> (NICE, 2023)</span>. |
 
 **Exam:** Hip fracture surgery two weeks ago (1.5), a pulse of 120 (1.5) and hemoptysis (1) make 4, the highest of the four patients. If no other diagnosis is as likely as PE, add 3: with 7 she is "likely" and goes straight to CT. Cancer in remission and a pulse of 95 give no points.
 
-### The pictures
+**In a patient already in hospital** the scores were not validated, and D-dimer is often high from the illness itself. It rarely helps.
+
+From age 50, in outpatients in whom PE is **unlikely**, the D-dimer cutoff is **age × 10 µg/L** if the assay's usual cutoff is 500. A result between 500 and his own cutoff is still negative.
+
+> Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: from age 50, the same cutoff may safely rule out DVT when the Wells score says DVT is unlikely. The study used a highly sensitive test. <span class="study-source-link">— JAMA, 2026</span>
+
+### Which scan
 
 **Whole-leg ultrasound** shows the upper and lower veins in one study, without a repeat. Choose it when the patient cannot come back. The **two-point scan** sees only the groin and the knee, so the repeat for a positive D-dimer matters most. MR venography helps when ultrasound is inconclusive or not feasible.
-
-Sinus tachycardia with an S wave in lead I and a Q wave and inverted T wave in lead III can suggest PE<span class="study-source-link"> (Harrison 22e, p. 2160)</span>.
 
 **CT pulmonary angiography** is the first imaging test for PE. It also shows a dilated right ventricle and other diagnoses. A chest X-ray mainly excludes other causes. Rarely the X-ray shows a dark area without vessels (Westermark sign) or a wedge on the pleura (Hampton hump).
 
@@ -325,9 +321,11 @@ In a pulmonary embolism (PE) with a systolic pressure **below 90 mm Hg**, or a f
 
 With a normal pressure and a strained right ventricle it brought more major bleeding, more bleeding strokes and no fewer deaths, though fewer patients collapsed. Age over 75 is a relative contraindication.
 
-Do not dissolve a DVT through a catheter as a routine. In one trial it did not prevent the post-thrombotic syndrome and brought more major bleeding within 10 days (1.7% against 0.3%). In another it was 14.4 percentage points less frequent at 2 years.
+Do not dissolve a DVT through a catheter as a routine. In one trial it did not prevent the post-thrombotic syndrome and brought more major bleeding within 10 days (1.7% against 0.3%). In another the post-thrombotic syndrome was 14.4 percentage points less frequent at 2 years.
 
-It may be reasonable in selected younger patients with an iliofemoral clot and a low bleeding risk. The trials took nobody above 75.
+The catheter may be reasonable in selected younger patients with an iliofemoral clot and a low bleeding risk. The trials took nobody above 75.
+
+### At home or in hospital
 
 An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), can usually be treated at home. Other diseases, bleeding risk or little support may require admission.
 
@@ -364,9 +362,9 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 ### Starting heparin and warfarin
 
-Give an IV bolus of 80 U/kg of UFH followed by 18 U/kg/h, monitored every 6 hours until stable. Aim for an anti-Xa level of 0.35 to 0.7 U/mL, which is typically 1.5 to 2.5 times the control aPTT. Harrison gives 0.3 to 0.7.
-
 **Which heparin first:** LMWH. It brings fewer clots, fewer major bleeds and fewer deaths than UFH, and usually needs no monitoring.
+
+Give an IV bolus of 80 U/kg of UFH followed by 18 U/kg/h, monitored every 6 hours until stable. Aim for an anti-Xa level of 0.35 to 0.7 U/mL, which is typically 1.5 to 2.5 times the control aPTT. Harrison gives 0.3 to 0.7.
 
 UFH can also be given subcutaneously in a fixed dose without monitoring: 333 U/kg first, then 250 U/kg every 12 hours. This is rarely used, for a short time and in some patients.
 
@@ -398,6 +396,23 @@ In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and it
 
 **Serious bleeding now:** stop the anticoagulant and any antiplatelet drug, give fluids and blood as needed, and find and treat the site. Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on. Vitamin K does not help against a DOAC.
 
+The reversal agent depends on the drug he takes **now**: check it and the time of his last dose.
+
+**Anticoagulant reversal agents**
+
+| Anticoagulant | Reversal agent | Key clinical note |
+| :--- | :--- | :--- |
+| UFH or LMWH | Protamine sulfate | It neutralizes UFH, but LMWH only partly. |
+| Warfarin | Four-factor prothrombin complex concentrate (PCC) plus vitamin K | In serious bleeding give PCC at once, with 5 to 10 mg of vitamin K by slow IV infusion.<br>Vitamin K alone takes about 24 hours.<br>Plasma is slower. Use it only when there is no PCC. |
+| Dabigatran | Idarucizumab | For life-threatening or uncontrolled bleeding, or before emergency surgery. |
+| Rivaroxaban or apixaban | **Exam:** andexanet alfa, or four-factor PCC if unavailable.<br>**Now:** four-factor PCC. | For life-threatening or uncontrolled bleeding. |
+
+> Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
+
+Doses by INR in brain hemorrhage are in [Cerebrovascular Disease](?chapter=62s&focus=full#stopping-and-reversing-the-drugs)<span class="study-source-link"> (<a href="?chapter=62#p977">chapter 62</a>)</span>.
+
+### Before he bleeds
+
 **How often:** on an anticoagulant 3% to 5% of older patients have a major bleed each year, against 1% to 2% of younger ones.
 
 **HAS-BLED adds up the risk of bleeding, one point each**
@@ -412,7 +427,7 @@ In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and it
 - an antiplatelet drug or an NSAID
 - more than 8 drinks a week
 
-**Before he bleeds:** a HAS-BLED score of **3 or more** means high bleeding risk<span class="study-source-link"> (<a href="?chapter=77#p1202">chapter 77</a>)</span>. By itself it never forbids the drug. Tested mainly in atrial fibrillation on warfarin, it shows what to correct:
+A HAS-BLED score of **3 or more** means high bleeding risk<span class="study-source-link"> (<a href="?chapter=77#p1202">chapter 77</a>)</span>. By itself it never forbids the drug. Tested mainly in atrial fibrillation on warfarin, it shows what to correct:
 
 - Stop unindicated antiplatelets and replace NSAIDs with acetaminophen or a selective COX-2 inhibitor
 - Control blood pressure
@@ -420,21 +435,6 @@ In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and it
 - **Earlier gastrointestinal bleeding:** consider a proton pump inhibitor or an H2 blocker
 - **Unstable INR:** consider an anticoagulation clinic or a DOAC
 - **Poor adherence:** teach the patient
-
-The reversal agent depends on the drug he takes **now**: check it and the time of his last dose.
-
-**Anticoagulant reversal agents**
-
-| Anticoagulant | Reversal agent | Key clinical note |
-| :--- | :--- | :--- |
-| UFH or LMWH | Protamine sulfate | It neutralizes UFH, but LMWH only partly. |
-| Warfarin | Four-factor prothrombin complex concentrate (PCC) plus vitamin K | In serious bleeding give PCC at once, with 5 to 10 mg of vitamin K by slow IV infusion.<br>Vitamin K alone takes about 24 hours.<br>Plasma is slower. Use it only when there is no PCC. |
-| Dabigatran | Idarucizumab | For life-threatening or uncontrolled bleeding, or before emergency surgery. |
-| Rivaroxaban or apixaban | **Exam:** andexanet alfa, or four-factor PCC if unavailable.<br>**Now:** four-factor PCC. | For life-threatening or uncontrolled bleeding. |
-
-> Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
-
-Doses by INR in brain hemorrhage are in Cerebrovascular Disease<span class="study-source-link"> (<a href="?chapter=62#p977">chapter 62</a>)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1521">Hazzard pp. 1521–1522</a>, <a href="?chapter=77#p1202">Ch. 77 p. 1202</a>; Harrison 22e, pp. 948–949, 952–954; ESO/EANS intracerebral haemorrhage guideline, 2025; Ham's 8e, p. 184</p>
 

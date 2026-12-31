@@ -51,17 +51,17 @@ Risk is scored with the revised International Prognostic Scoring System (IPSS-R)
 
 | IPSS-R variable | Score 0 | Higher-score cutoffs |
 |---|---|---|
-| Cytogenetics | Very good (0) | Good (1), Intermediate (2), Poor (3), Very poor (4) |
-| Bone marrow blasts | ≤2% | >2% to <5% (1), 5%–10% (2), >10% (3) |
-| Hemoglobin (g/dL) | ≥10 | 8 to <10 (1), <8 (1.5) |
-| Platelets (×10⁹/L) | ≥100 | 50 to <100 (0.5), <50 (1) |
+| Cytogenetics | Very good (0) | Good (1)<br>Intermediate (2)<br>Poor (3)<br>Very poor (4) |
+| Bone marrow blasts | ≤2% | >2% to <5% (1)<br>5%–10% (2)<br>>10% (3) |
+| Hemoglobin (g/dL) | ≥10 | 8 to <10 (1)<br><8 (1.5) |
+| Platelets (×10⁹/L) | ≥100 | 50 to <100 (0.5)<br><50 (1) |
 | Absolute neutrophil count (×10⁹/L) | ≥0.8 | <0.8 (equivalent to <800/µL; 0.5) |
+
+Normal chromosomes and a 5q deletion are a good group. Monosomy 7, alone or with one more change, and three abnormalities are poor. More than three are very poor.
 
 **Spleen size, B symptoms, age and lactate dehydrogenase (LDH) are not items of the score.** Age, LDH, ferritin and performance status only refine the estimate of survival. They do not predict AML.
 
 **Memory hook:** "**C**hromosomes and **B**lasts **B**eat the blood counts": cytogenetics up to 4, blasts up to 3, hemoglobin, platelets and neutrophils only small steps.
-
-Normal chromosomes and a 5q deletion are a good group. Monosomy 7, alone or with one more change, and three abnormalities are poor. More than three are very poor.
 
 Up to **3 points** is lower risk, above 3 to **4.5** is intermediate, and above **4.5** is higher risk.
 
@@ -123,17 +123,17 @@ Traditional diagnosis requires **20% or more myeloid blasts** in bone marrow. Wi
 
 > Current practice (not the book): Exam: AML needs 20% or more myeloid blasts in the marrow. Now: some genetic forms are diagnosed at any blast count, for example acute promyelocytic leukemia and *NPM1*-mutated AML. <span class="study-source-link">— WHO, 2022; Harrison 22e, p. 826, 2025</span>
 
-Cytogenetic abnormalities are the single strongest prognostic factor in AML. Older adults more often have unfavorable cytogenetics, such as 5q- and 7q-. Multidrug resistance 1 (MDR1) expression and secondary AML after MDS are also more common.
+Cytogenetic abnormalities are the single strongest prognostic factor in AML. Older adults more often have unfavorable cytogenetics, such as 5q- and 7q- (in MDS a 5q deletion is a good group). Multidrug resistance 1 (MDR1) expression and secondary AML after MDS are also more common.
 
-Their blasts are less prone to apoptosis after standard induction, and the RAS and TNF pathways are more active (see [cancer and aging](?chapter=88)).
+**Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`.
+
+The blasts of older adults are less prone to apoptosis after standard induction, and the RAS and TNF pathways are more active (see [cancer and aging](?chapter=88)).
 
 Ask about what can cause AML:
 
 - MDS before it, or Down syndrome
 - chemotherapy: alkylating agents, topoisomerase inhibitors, nitrosoureas
 - radiation or benzene
-
-**Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`.
 
 ### Who can be treated, and with what
 
@@ -157,7 +157,7 @@ Half were alive after 14.7 months with it, and after 9.6 months on azacitidine a
 
 On **geriatric assessment before treatment**, poor cognition or physical performance predicts shorter survival with intensive therapy. With less intensive therapy, dependence in daily activities or more comorbidity does.
 
-The limits were a modified Mini-Mental score below 77 and a Short Physical Performance Battery (SPPB) below 9. The SPPB tests balance, walking and getting up from a chair: [Physical function](?chapter=50s&focus=full).
+The limits were a modified Mini-Mental score (3MS, a scale of 0 to 100) below 77 and a Short Physical Performance Battery (SPPB) below 9. The SPPB tests balance, walking and getting up from a chair: [Physical function](?chapter=50s&focus=full).
 
 Test for mutations: with an *IDH1* R132 mutation, patients with newly diagnosed AML who are unfit for standard induction can start ivosidenib plus azacitidine<span class="study-source-link"> (EMA, 2026)</span>. Relapsed or refractory AML with an *FLT3* mutation can be treated with oral gilteritinib<span class="study-source-link"> (EMA, 2026)</span>.
 
@@ -180,15 +180,15 @@ Treat APL aggressively in older adults too, because a response is likely. Regime
 
 Suspect chronic lymphocytic leukemia (CLL) in a well patient with many mature lymphocytes and normal hemoglobin and platelets.
 
-**Exam:** Discharge him to the hematology clinic. He needs no admission, marrow biopsy or G-CSF.
+**Exam:** A healthy man of 86 after a fall had 31.2 × 10³/µL white cells, 85% lymphocytes and 11% neutrophils. Discharge him to the hematology clinic. He needs no admission, marrow biopsy or G-CSF.
+
+Because marked lymphocytosis lowers the neutrophil percentage, always calculate the absolute neutrophil count (ANC). For example, 11% neutrophils at a WBC of 31.2 × 10³/µL equals 3,432/µL, not neutropenia.
 
 **B-cell CLL accounts for over 95% of cases.** Diagnosis requires 5 × 10⁹/L or more monoclonal B lymphocytes on peripheral-blood flow cytometry.
 
 CLL cells coexpress CD5, CD20, CD23 and CD43 with weak surface immunoglobulin. The smear shows small mature-appearing lymphocytes and smudge cells. Take a **bone marrow biopsy** only for unexplained cytopenias or before therapy.
 
 Exclude mantle cell lymphoma (CD5+, CD23−) using cyclin D1 or FISH for `t(11;14)`; hairy-cell leukemia is CD103++, and CD5 and CD23 are negative.
-
-Because marked lymphocytosis lowers the neutrophil percentage, always calculate the absolute neutrophil count (ANC). For example, 11% neutrophils at a WBC of 31.2 × 10³/µL equals 3,432/µL, not neutropenia.
 
 Leukostasis is very rare in CLL, unlike in acute leukemia, because most of the cells are small and mature.
 
@@ -214,7 +214,7 @@ Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia i
 
 Many reticulocytes point to destruction of red cells, very few to failed production.
 
-Treat autoimmune cytopenias with glucocorticoids. In immune thrombocytopenia, intravenous immunoglobulin (IVIG) is part of the first treatment. In pure red-cell aplasia it is for refractory cases.
+Treat autoimmune cytopenias with glucocorticoids. In immune thrombocytopenia, intravenous immunoglobulin (IVIG) is part of the first treatment. In autoimmune pure red-cell aplasia it is for refractory cases.
 
 Red-cell aplasia with giant pronormoblasts in the marrow means parvovirus B19. Measure the virus in the blood, because antibodies are commonly absent. Almost all patients with persistent infection respond to IVIG.
 
@@ -255,20 +255,6 @@ In kidney failure both chains may rise, but their ratio stays close to normal (0
 
 ### MGUS, smoldering or active
 
-**Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions. Cut-offs: protein **30** g/L, marrow **10**%.
-
-**Criteria and risk**
-
-| Disorder | Protein and marrow | Organ damage and course |
-|---|---|---|
-| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage and no amyloidosis.<br>About 1% a year progress.<br>Monitor every 6 to 12 months. |
-| Smoldering myeloma | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB damage, SLiM biomarker or amyloidosis.<br>About 50% progress within 5 years.<br>Monitor every 3 to 6 months. |
-| Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or biopsy-proven plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
-
-MGUS may show monoclonal protein in the urine.
-
-IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloidosis. Light-chain MGUS progresses in 0.3% a year, to light-chain myeloma or amyloidosis.
-
 **Limits of CRAB and SLiM**
 
 - Hypercalcemia: serum calcium >11 mg/dL or >1 mg/dL above the upper limit of normal
@@ -280,6 +266,20 @@ IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloid
 
 Anemia or renal disease explained by iron deficiency or stable diabetic nephropathy does not qualify as myeloma damage. In iron deficiency, look for the bleeding.
 
+**Criteria and risk**
+
+| Disorder | Protein and marrow | Organ damage and course |
+|---|---|---|
+| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage and no amyloidosis.<br>About 1% a year progress.<br>Monitor every 6 to 12 months. |
+| Smoldering myeloma | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB damage, SLiM biomarker or amyloidosis.<br>About 50% progress within 5 years.<br>Monitor every 3 to 6 months. |
+| Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or biopsy-proven plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
+
+**Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions. Cut-offs: protein **30** g/L, marrow **10**%.
+
+MGUS may show monoclonal protein in the urine.
+
+IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloidosis. Light-chain MGUS progresses in 0.3% a year, to light-chain myeloma or amyloidosis.
+
 ### Follow-up
 
 MGUS is found in about 3% in the book, and by Harrison in 1% of people above age 50 and up to 10% above age 75.
@@ -289,6 +289,8 @@ The risk of myeloma rises with three findings: a protein other than IgG, an abno
 In MGUS, consider treatment for severe polyneuropathy when the clone is the likely cause, especially if no other cause is found.
 
 > Current practice (not the book): Exam: smoldering myeloma was only observed, and early lenalidomide is an emerging option at intermediate or high risk. Now: daratumumab is approved for high-risk disease, and the rest are still watched. <span class="study-source-link">— EMA, 2026; EHA–EMN, 2025</span>
+
+### Waldenström: thick blood (hyperviscosity)
 
 In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **IgM hyperviscosity** can control serious symptoms, such as altered consciousness or paresis. Visual disturbances may also occur. With a high IgM, exchange before rituximab or withhold it at first, because it can raise the IgM.
 
@@ -322,7 +324,7 @@ Bone pain brings three of five patients.
 
 Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease.
 
-### Myeloma drugs
+### Stage and outlook
 
 The **Revised** International Staging System, now in use, adds LDH and the high-risk chromosome changes t(4;14), t(14;16) and del(17p) to two blood tests. The older system has only the two tests:
 
@@ -332,6 +334,8 @@ The **Revised** International Staging System, now in use, adds LDH and the high-
 
 A frailty score from age above 80, dependence in daily activities and other diseases predicts harm from the treatment, and survival.
 
+### Myeloma drugs
+
 Selected fit adults, generally under age 75, may have an autologous stem cell transplantation. Induction before it now often adds daratumumab as a fourth drug<span class="study-source-link"> (Harrison 22e, p. 891, 2025)</span>.
 
 **Kidney dose and harm**
@@ -340,7 +344,7 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 |---|---|---|
 | Lenalidomide | Given continuously with dexamethasone, a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
-| Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis) |
+| Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis: acyclovir/valacyclovir) |
 | Dexamethasone | Low dose: 40 mg once a week | High doses shortened life, by more clots and infections. |
 | Carfilzomib | For relapsed or refractory disease, as is pomalidomide | Cardiotoxicity, dyspnea and cytopenias |
 
@@ -413,7 +417,10 @@ Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid leukemia<span c
 | Rituximab | CD20, a marker on B cells and not a mutation |
 | Lenalidomide | Cytokines and vessels around the tumor, not the T cell receptor |
 
-### Chronic myelogenous leukemia
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
+
+## Chronic myelogenous leukemia
 
 The Philadelphia chromosome or its product, found in the blood by PCR or FISH, confirms the diagnosis. Bone marrow biopsy remains required for complete cytogenetic evaluation.
 
@@ -427,12 +434,12 @@ Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and de
 
 **Choosing the tyrosine kinase inhibitor**
 
-| Drug | What decides |
+| Drug | For or against it |
 |---|---|
 | Imatinib | Longest-term safety data; standard benchmark in older adults |
-| Nilotinib | Arterial occlusion, QT prolongation, heart failure and diabetes |
-| Dasatinib | Pleural effusion and pulmonary hypertension |
-| Bosutinib | Gastrointestinal (GI), hepatic, and renal toxicity |
+| Nilotinib | Harm: arterial occlusion, QT prolongation, heart failure and diabetes |
+| Dasatinib | Harm: pleural effusion and pulmonary hypertension |
+| Bosutinib | Harm: gastrointestinal (GI), hepatic, and renal toxicity |
 
 Taking the drug **every day** is critical, with PCR monitoring. When the *BCR::ABL1* level rises, first ask about missed tablets, and repeat the test before you change the drug. Allogeneic transplantation has a minimal role in older chronic-phase patients.
 
@@ -442,7 +449,9 @@ The drug may be stopped in first chronic phase without high Sokal risk, after at
 
 The Sokal score rates the risk at the diagnosis: 60% to 65% of patients are at low risk, 25% to 30% at intermediate and 10% at high risk.
 
-### Polycythemia vera
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
+
+## Polycythemia vera
 
 Diagnosis: a *JAK2* mutation with hematocrit above **49% (men) or 48% (women)**, or hemoglobin above 16.5 or 16 g/dL. Most patients also need a marrow biopsy<span class="study-source-link"> (Thiele et al., 2025)</span>.
 
@@ -455,7 +464,6 @@ Burning red feet (erythromelalgia) usually respond to aspirin. If aspirin fails,
 If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider ruxolitinib. It can shrink an enlarged spleen and relieve night sweats and itching<span class="study-source-link"> (Harrison 22e, p. 821)</span>. It also works when he cannot tolerate hydroxyurea.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
 
 ## What cancer treatment harms
 
@@ -468,7 +476,7 @@ If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider
 | Trastuzumab | Heart | Usually reversible, not dose related. |
 | Cisplatin | Low magnesium<br>Neuropathy | Low magnesium can bring calcium down, not up. |
 | Vincristine | Neuropathy | It may impair function and increase falls. |
-| Fluorouracil | Low blood counts<br>Mouth sores<br>Diarrhea<br>Hand-foot syndrome | Numb feet point to cisplatin instead. |
+| Fluorouracil | Low blood counts<br>Mouth sores<br>Diarrhea<br>Hand-foot syndrome | Numb feet point to cisplatin or vincristine instead. |
 | Rituximab | Long loss of B cells | Linked to infections such as *Pneumocystis* pneumonia.<br>**Exam:** low platelets were a wrong choice. |
 
 On bleomycin, a dry cough or breathlessness can be the first sign. Measure lung diffusing capacity before the first dose. Repeated monthly during treatment, it may show damage before symptoms. Harrison advises stopping bleomycin if it falls by at least 25% from baseline<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
@@ -557,9 +565,9 @@ Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is poss
 
 > Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with a better side-effect profile than the brentuximab combination. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
 
-### Newer treatment of large B-cell lymphoma
+### The risk scores
 
-The **International Prognostic Index (IPI)** gives 1 point for each of five signs:
+The **International Prognostic Index (IPI)** of large B-cell lymphoma gives 1 point for each of five signs:
 
 - age above 60
 - high LDH
@@ -569,14 +577,16 @@ The **International Prognostic Index (IPI)** gives 1 point for each of five sign
 
 With R-CHOP, 94% are alive after 4 years at 0 points, 80% at 1 or 2, and 53% at 3 to 5.
 
-With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
-
 Other lymphomas have their own score:
 
 - **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
 - **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
 
   Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
+
+### Newer treatment of large B-cell lymphoma
+
+With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
 
 In the book, chimeric antigen receptor (CAR) T cells come after two or more lines of treatment. Today they are also given when first treatment fails or relapse comes within 12 months<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
 

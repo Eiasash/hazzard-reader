@@ -101,9 +101,11 @@ Ocular disease accounts for most chronic vision loss in older adults. Four prima
 
 AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas, and dense central scotomas. Patients lose acuity, contrast sensitivity, and color vision. Print reading, depth perception, and facial recognition become difficult, often causing social withdrawal.
 
-With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present. In intermediate AMD, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
+With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present.
 
-**Wet AMD** is treated with intravitreal anti-VEGF injections. The first injections are monthly, three of them with aflibercept. Then aflibercept 2 mg is given every 8 weeks, aflibercept 8 mg every 12 or 16 weeks, and faricimab up to every 16 weeks.
+**In intermediate AMD**, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
+
+**Wet AMD** is treated with intravitreal anti-VEGF injections. The first injections are monthly; with aflibercept, three of them. Then aflibercept 2 mg is given every 8 weeks, aflibercept 8 mg every 12 or 16 weeks, and faricimab up to every 16 weeks.
 
 **Dry AMD with geographic atrophy:** intravitreal pegcetacoplan slows the growth of the lesion, but does not improve visual function.
 
@@ -172,7 +174,7 @@ In Israel, send every older adult for an eye examination every other year, to de
 
 A pre-visit telephone interview clarifies task-specific goals before the appointment. Ask about medical self-care, such as loading an insulin syringe, checking blood glucose, or changing an ostomy bag. During clinic visits, apply five core accommodations:
 - Always face, make eye contact, and speak directly to the older adult.
-- Offer your arm for sighted guide. In narrow spaces, ask the patient to step behind you while holding your arm.
+- Offer your arm for sighted guide (<a href="?chapter=33s&amp;focus=full#ch33s-human-guide">Human Guide</a>).
 - State your name upon entering and announce when leaving the room.
 - Never leave the person standing alone without a wall or furniture nearby for tactile balance.
 - Replace pointing with concrete spatial cues ("the red chair against the white wall to your right").
@@ -237,28 +239,12 @@ The six main categories of low-vision aids match optical properties to daily tas
 
 ### Three-step training sequence and reading outcomes
 
-Rehabilitation training follows a clear progression from basic control to daily function. Instruction advances through three sequential stages:
+Rehabilitation training follows a clear progression from basic control to daily function. Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals. Instruction advances through three sequential stages:
 - **Unaided visual skills:** fixation, scanning, tracking, and PRL development in maculopathy
-- **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing
-- **Daily task integration:** applying skills to individualized daily activities
-
-**Timeline — three-step low-vision rehabilitation sequence (p. 481)**
-
-```flow
-Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals -> Stage 1: train the vision without aids: fixing, scanning, tracking and using the PRL
-Lend a device for a trial at home. This is stage 2: train the focal distance, eye-head coordination and eccentric viewing -> Stage 3: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
-```
+- **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing. Lend a device for a trial at home
+- **Daily task integration:** applying skills to individualized daily activities: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
 
 Reading is the primary goal of older-adult vision rehabilitation. In a Swedish cohort, **71%** of older adults could read the newspaper after rehabilitation. At 3 years, 48% still read the newspaper. Meanwhile, fluent readers (≥70 words/minute) rose from 41% to 48%.
-
-```chart
-type: bar
-title: Reading outcomes after low-vision rehabilitation in Swedish older adults (%)
-Able to read newspaper right after rehabilitation | 71% | p. 482
-Able to read newspaper at 3-year follow-up | 48% | p. 482
-Fluent readers (≥70 words/min) after rehabilitation | 41% | p. 482
-Fluent readers (≥70 words/min) at 3-year follow-up | 48% | p. 482
-```
 
 In another study of macular loss, a PRL below the scotoma went with faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension can remain near normal.
 
@@ -341,7 +327,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 - Explain procedures before touching the patient, and announce when leaving the room.
 - Describe room layouts using compass directions from the bed, and orient meals using clock coordinates.
 
-For the **Human Guide** technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
+<span id="ch33s-human-guide"></span>For the **Human Guide** (sighted guide) technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. In narrow spaces, ask the patient to step behind you while holding your arm. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p479">Hazzard p. 479</a>, <a href="?chapter=33#p484">484–487</a></p>
 
@@ -512,7 +498,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Israeli context
 
-**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**. התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
+**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**.<br><br>התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
 
 במסגרת נוהל עבודה משותף בין שירות קש"ת (לשעבר השירות לעיוור) למוסד לביטוח לאומי (חוזר פברואר 2015), קיימת **הכרה הדדית בבדיקות הראייה** (לרבות הכרה אוטומטית במי שנקבעו לו 90% נכות ומעלה בראייה בביטוח לאומי, או העברת חוות דעת רופא האמון לביטוח הלאומי), ולקשישים מרותקי בית ניתן במקרים חריגים לקבוע זכאות על סמך מסמכים רפואיים בלבד [כל-זכות — תעודת עיוור / לקוי ראייה](https://www.kolzchut.org.il/he/%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%A2%D7%99%D7%95%D7%95%D7%A8_/_%D7%9C%D7%A7%D7%95%D7%99_%D7%A8%D7%90%D7%99%D7%99%D7%94).
 

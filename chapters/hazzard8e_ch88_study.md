@@ -8,7 +8,7 @@ Cancer is primarily a disease of older adults, yet age alone is no reliable guid
 
 An older patient fell, now depends on his daughter, and his cancer has been staged. Next comes a **CGA**, before treatment is chosen.
 
-**Why not these first**
+**Exam, the other answers: Why not these first, before the CGA**
 
 - **Inpatient rehabilitation:** the setting is usually chosen after evaluating his disability and other diseases.
 - **Palliative care:** in advanced cancer it starts early, alongside active treatment, not instead of it<span class="study-source-link"> (ASCO, 2024)</span>.
@@ -94,7 +94,7 @@ All along, go back to the goals of the patient and the caregiver.
 | **Body composition:** less lean mass, more fat | Distribution of drugs |
 | **Liver and kidneys:** a smaller liver with less blood flow, a lower GFR | Hepatic metabolism and renal excretion of drugs |
 
-**In Israel**, the assessment is in the health basket. Reasons to refer include recurrent falls, a new unexplained decline in function, six or more regular drugs and repeated admissions<span class="study-source-link"> (Ministry of Health, 2023)</span>.
+**In Israel**, the assessment is in the health basket<span class="study-source-link"> (Ministry of Health, 2023)</span>. When to refer: see [the referral in Israel](#geriatric-referral-in-israel).
 
 ### If surgery is planned
 
@@ -187,7 +187,9 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort and hasten death. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
 
-Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough (see Radiation).
+Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough.
+
+In an immunocompromised patient, white plaques that scrape off, with painful swallowing, suggest **esophageal** candidiasis<span class="study-source-link"> (IDSA, 2016)</span>. Give oral fluconazole. Nystatin treats only the mouth<span class="study-source-link"> (Harrison 22e, pp. 1723 and 2513)</span>.
 
 **In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
 
@@ -310,15 +312,13 @@ Normal tissue may react 10% to 15% more in older patients, so monitor them.
 | Where | Early, up to months | Late, months to years |
 | --- | --- | --- |
 | Brain | Drowsiness and unsteadiness, which can pass. | Whole-brain irradiation can cause progressive brain injury beginning 9 months to 10 years later. Over age 60 the cognitive risk is high. |
-| Head and neck | Loss of taste and a dry mouth. In a frail patient who eats little this can be fatal if missed. | Radiation to the head and neck can damage the retina and cause blindness. So can cataract. |
+| Head and neck | Loss of taste and a dry mouth. In a frail patient who eats little this can be fatal if missed. | Radiation to the head and neck can damage the retina and cause blindness. So can cataract, which radiation causes too<span class="study-source-link"> (Harrison 22e, p. 554)</span>. |
 | Chest | Pneumonitis, usually after 2 to 6 months. | Chest irradiation can cause pneumonitis followed by pulmonary fibrosis.<br>**Exam:** not emphysema.<br>Constrictive pericarditis after 5 to 10 years<br>Early coronary disease and infarction<br>Esophageal cancer |
 | Pelvis | Cystitis, usually self-limiting. | Cystitis again, from injured vessels. |
 
 The **testis, ovary and bone marrow** are the most sensitive organs. Bone, heart, muscle and nerves resist immediate injury.
 
 Second tumors begin in the **second decade** after treatment, at about 1% per year.
-
-In an immunocompromised patient, white plaques that scrape off, with painful swallowing, suggest **esophageal** candidiasis<span class="study-source-link"> (IDSA, 2016)</span>. Give oral fluconazole. Nystatin treats only the mouth<span class="study-source-link"> (Harrison 22e, pp. 1723 and 2513)</span>.
 
 **Courses that fit older patients**
 
@@ -349,7 +349,9 @@ An NSAID slows methotrexate clearance, so the same dose can bring mouth sores an
 
 Methotrexate can collect in ascites and slowly return to the blood, prolonging marrow suppression<span class="study-source-link"> (Harrison 22e, p. 564)</span>.
 
-Acute nausea and vomiting are **less** frequent in older patients, but can quickly lead to dehydration and kidney injury. These are more frequent and more severe:
+Acute nausea and vomiting are **less** frequent in older patients, but can quickly lead to dehydration and kidney injury.
+
+These harms of chemotherapy are more frequent and more severe in older patients:
 
 - Neurotoxicity with taxanes, platinums, vincristine, high-dose cytarabine, and bortezomib.
 - Cardiotoxicity with doxorubicin.
@@ -376,7 +378,7 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 | **3 each** | No dehydration<br>Fell ill at home<br>Moderate symptoms (instead of the 5 for few) |
 | **2** | Age below 60 |
 
-**Danger signs**
+**Danger signs: harms of three cancer drugs, what you see and what to do**
 
 | Treatment | What you see | What to do |
 | --- | --- | --- |
@@ -390,9 +392,9 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 
 In an unresectable or metastatic solid tumor, deficient DNA mismatch repair can make pembrolizumab an option after progression on prior treatment when no satisfactory alternative remains<span class="study-source-link"> (Harrison 22e, p. 560; Keytruda Qlex label)</span>.
 
-Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. Some severe events need high-dose glucocorticoids and admission. Thyroid disease and new diabetes generally do not: replace the hormone.
+**Checkpoint inhibitors. What they are:** antibodies such as pembrolizumab, nivolumab, ipilimumab and atezolizumab, which free the T cells to attack the tumor.
 
-**What they are:** antibodies such as pembrolizumab, nivolumab, ipilimumab and atezolizumab, which free the T cells to attack the tumor.
+Checkpoint inhibitors can harm almost any organ. Severe events are no more frequent in older adults, but survival after them is worse. Some severe events need high-dose glucocorticoids and admission. Thyroid disease and new diabetes generally do not: replace the hormone.
 
 **What they inflame:** bowel, lung, liver, skin, thyroid, joints, heart muscle and pituitary.
 
@@ -523,11 +525,13 @@ Frailty and heart disease are described in some survivors, mostly of childhood c
 
 ## Israeli context
 
-<p dir="rtl"><strong>סקר סרטן בישראל.</strong> לנשים בסיכון ממוצע מוצעת ממוגרפיה אחת לשנתיים בגילים 50–74. לפי הספר (שיקולי מניעה וסקר), בבחירת הבדיקה יש לשקול את הזמן הצפוי עד לתועלת, את מצבה הבריאותי ואת העדפותיה של המטופלת. <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">משרד הבריאות</a></p>
+<p dir="rtl"><strong>סקר סרטן בישראל.</strong> גילי הממוגרפיה לנשים בסיכון ממוצע מופיעים בטבלת הסקר של משרד הבריאות בעמוד זה. לפי הספר (שיקולי מניעה וסקר), בבחירת הבדיקה יש לשקול את הזמן הצפוי עד לתועלת, את מצבה הבריאותי ואת העדפותיה של המטופלת. <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">משרד הבריאות</a></p>
 
-<p dir="rtl"><strong>הפניה להערכה גריאטרית מקיפה בישראל.</strong> משרד הבריאות מציין שנפילות חוזרות, ירידה תפקודית חדשה ולא מוסברת, נטילה קבועה של שש תרופות או יותר ואשפוזים חוזרים הם בין המצבים המצדיקים הערכה גריאטרית מקיפה. ההערכה כוללת תפקוד יומיומי, קוגניציה, תזונה, מצב חברתי ונפשי וסקירת תרופות. השירות כלול בסל הבריאות ובאחריות קופות החולים, וניתן לקבל הפניה מרופא המשפחה. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">משרד הבריאות</a>, ״ייעוץ רפואי גריאטרי״, סעיף ״הערכה גריאטרית מקיפה״, 18.12.2023.</p>
+<p dir="rtl"><a id="geriatric-referral-in-israel"></a><strong>הפניה להערכה גריאטרית מקיפה בישראל.</strong> משרד הבריאות מציין שנפילות חוזרות, ירידה תפקודית חדשה ולא מוסברת, נטילה קבועה של שש תרופות או יותר ואשפוזים חוזרים הם בין המצבים המצדיקים הערכה גריאטרית מקיפה. ההערכה כוללת תפקוד יומיומי, קוגניציה, תזונה, מצב חברתי ונפשי וסקירת תרופות. השירות כלול בסל הבריאות ובאחריות קופות החולים, וניתן לקבל הפניה מרופא המשפחה.</p>
 
-<p dir="rtl"><strong>דוגמה ממרפאה אונקוגריאטרית בישראל.</strong> במרכז הרפואי תל אביב (איכילוב) השירות מיועד למטופלים מעל גיל 70 שאובחנו בסרטן. ניתן לערוך הערכה בעת האבחנה, במהלך הטיפול או אחריו כשמופיעים, בין השאר, נפילות, ירידה בתפקוד או בזיכרון, ריבוי תרופות או מחלות רקע מרובות. ההמלצות מועברות דו-כיוונית: האונקולוג מקבל מידע המסייע בבחירת סוג הטיפול ומשכו, ורופא המשפחה מקבל המלצות לניהול המצבים הכרוניים הנלווים. <a href="https://www.tasmc.org.il/unit-index-page/internalmed/oncology/onco-geriatric/">איכילוב</a>, ״אבחון והערכה במרפאה אונקוגריאטרית״, 01.10.2024.</p>
+<p dir="rtl"><strong>דוגמה ממרפאה אונקוגריאטרית בישראל.</strong> במרכז הרפואי תל אביב (איכילוב) השירות מיועד למטופלים מעל גיל 70 שאובחנו בסרטן. ניתן לערוך הערכה בעת האבחנה, במהלך הטיפול או אחריו כשמופיעים, בין השאר, נפילות, ירידה בתפקוד או בזיכרון, ריבוי תרופות או מחלות רקע מרובות. ההמלצות מועברות דו-כיוונית: האונקולוג מקבל מידע המסייע בבחירת סוג הטיפול ומשכו, ורופא המשפחה מקבל המלצות לניהול המצבים הכרוניים הנלווים.</p>
+
+<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">משרד הבריאות</a>, ״ייעוץ רפואי גריאטרי״, סעיף ״הערכה גריאטרית מקיפה״, 18.12.2023 · <a href="https://www.tasmc.org.il/unit-index-page/internalmed/oncology/onco-geriatric/">איכילוב</a>, ״אבחון והערכה במרפאה אונקוגריאטרית״, 01.10.2024.</p>
 
 ## Test yourself
 

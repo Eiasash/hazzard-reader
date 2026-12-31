@@ -4,11 +4,11 @@
 
 The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower gastrointestinal (GI) bleeding, and they often present with less pain and tenderness than the disease deserves.
 
-The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
+The organizing idea of the chapter is that a mild-looking older abdomen, which may lack guarding or marked tenderness, does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
 
 ## Aging of the gastrointestinal tract
 
-**Why it matters.** Visceral sensitivity declines with age. Older patients with gastrointestinal (GI) perforation or colitis may lack guarding or marked tenderness. Clinicians can therefore underestimate ischemia or perforation. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
+**Why it matters.** Visceral sensitivity declines with age. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
 
 ### What aging changes and what it spares
 
@@ -21,8 +21,6 @@ Physiologic aging alters several GI functions (<a href="?chapter=84#book-figure-
 - Thinned internal anal sphincter and impaired colonic motility.
 - Impaired gut immunity, altered GI drug metabolism, and increased cholelithiasis.
 
-**Small intestine.** Small-bowel function stays largely preserved without severe mucosal damage or resection (<a href="?chapter=84#book-table-84-1">Table 84-1</a>). Iron deficiency or malnutrition therefore requires a disease cause, such as blood loss, rather than aging alone.
-
 **Age-related changes in small-bowel enzymes and epithelium**
 
 | Small-bowel feature | Age-related change |
@@ -32,19 +30,21 @@ Physiologic aging alters several GI functions (<a href="?chapter=84#book-figure-
 | Disaccharidase and aminopeptidase | Unchanged; lactose, mannitol, and lipid uptake spared after age 60 |
 | Rapidly absorbed proteins (whey) | Increased uptake |
 | Micronutrients and lipids | Decreased uptake of vitamins D and B12, folate, calcium, copper, zinc, fatty acids, cholesterol, and iron (dietary iron usually suffices) |
-| Visceral chemosensitivity | Increased hormone responsiveness and satiety |
+| Visceral chemosensitivity (response to hormones) | Increased hormone responsiveness and satiety |
+
+**Small intestine.** Small-bowel function stays largely preserved without severe mucosal damage or resection (<a href="?chapter=84#book-table-84-1">Table 84-1</a>). Iron deficiency or malnutrition therefore requires a disease cause, such as blood loss, rather than aging alone. In the absence of significant small bowel damage or surgical resection, these changes are unlikely to result in significant weight loss or malnutrition.
 
 **Colon.** Altered epithelial growth and differentiation raise the risk of mucosal dysplasia and colon cancer (<a href="?chapter=84#book-table-84-2">Table 84-2</a>). Constipation rises after age 60 from reduced myenteric acetylcholine, lower calcium entry, and fewer smooth muscle cells. Loss of myenteric neurons producing nitric oxide impairs colonic relaxation and predisposes to diverticulosis.
 
 ### Gut immunity and drug metabolism
 
-The GI tract is the largest immune organ. Older adults are therefore more vulnerable to enteric infections (<a href="?chapter=84#book-table-84-3">Table 84-3</a>). This impaired mucosal defense helps explain why *Clostridioides difficile* infection clusters in older adults.
-
-Key mucosal defenses fall with aging, while antigen presentation and Peyer patch counts vary. Specifically, aging reduces:
+The GI tract is the largest immune organ. Key mucosal defenses fall with aging, while antigen presentation and Peyer patch counts vary. Specifically, aging reduces:
 - Mucosal T-cell and B-cell immunity.
 - Rectal T-lymphocyte counts.
 - Interleukin-2 (IL-2) release.
 - Recruitment of immunoglobulin A (IgA)-producing B lymphocytes in the small bowel, and IgA production.
+
+Older adults are therefore more vulnerable to enteric infections (<a href="?chapter=84#book-table-84-3">Table 84-3</a>). This impaired mucosal defense helps explain why *Clostridioides difficile* infection clusters in older adults.
 
 **Cytochrome P450 3A (CYP3A)** is expressed in both the gut and liver. Although CYP3A activity drops by 25% to 50% with aging, polypharmacy still drives most drug interactions. Gut and liver CYP3A metabolize:
 - Calcium channel antagonists and cholesterol-lowering agents.
@@ -68,7 +68,7 @@ Key mucosal defenses fall with aging, while antigen presentation and Peyer patch
 
 ### Colonoscopy
 
-Advanced age does not contraindicate endoscopy. Elective and emergency colonoscopy remain safe and high-yield even after age 80. Standard-dose **polyethylene glycol-based electrolyte lavage (PEG-ELS)** is well tolerated and cleanses more than 95% of colons. Split-dose regimens, with part taken 6 to 8 hours before the exam, are recommended.
+Advanced age does not contraindicate endoscopy. Elective and emergency colonoscopy remain safe and high-yield even after age 80. Standard-dose **polyethylene glycol-based electrolyte lavage (PEG-ELS)** is well tolerated and cleanses more than 95% of colons. Split-dose regimens, with part taken 6 to 8 hours before the procedure, are recommended.
 
 **Avoid sodium phosphate osmotic preparations** in older adults because fluid shifts risk electrolyte disturbances, phosphate nephropathy, and renal failure. Before prep, assess cardiac and renal function, medications, drinking ability, and toilet access. Older adults are sensitive to benzodiazepines, opioids, and propofol. Give small incremental sedation doses with close cardiopulmonary monitoring.
 
@@ -92,7 +92,7 @@ Painful diverticular disease causes crampy left lower quadrant pain relieved by 
 
 ### Diverticulitis and segmental colitis
 
-Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. About 5% develop acute diverticular disease<span class="study-source-link"> (Harrison 22e, p. 2578)</span>. **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
+Diverticulitis occurs when stool obstructs a diverticular neck, causing microperforation or macroperforation. In Hazzard, 10% to 25% of patients followed 10 or more years develop diverticulitis, with under 20% hospitalized. In Harrison, about 5% develop acute diverticular disease<span class="study-source-link"> (Harrison 22e, p. 2578)</span>. **Reduced visceral sensation** may blunt rebound tenderness, fever, and leukocytosis, so suspected diverticulitis demands prompt evaluation.
 
 **Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis (Harrison [p. 2579]). Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
 
@@ -104,7 +104,9 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 **Admission thresholds should be low** because older adults face high dehydration and complication risks. Patients with severe pain, nausea, or vomiting often need hospitalization. Immunocompetent patients with mild uncomplicated disease tolerating clear fluids can undergo close outpatient care without routine antibiotics. Most patients improve within 48 to 72 hours.
 
-Do give antibiotics in uncomplicated disease with frailty, comorbidities, immunosuppression, vomiting, refractory symptoms, C-reactive protein above 140 mg/L or white blood cells above 15 × 10⁹/L<span class="study-source-link"> (AGA, 2021)</span>. To prevent recurrence, advise a healthy diet, normal weight, exercise and no smoking; avoid regular nonsteroidal anti-inflammatory drugs (except aspirin for secondary cardiovascular prevention), and do not forbid nuts or popcorn<span class="study-source-link"> (AGA, 2021; ACG, 2026)</span>.
+Do give antibiotics in uncomplicated disease with frailty, comorbidities, immunosuppression, vomiting, refractory symptoms, C-reactive protein above 140 mg/L or white blood cells above 15 × 10⁹/L<span class="study-source-link"> (AGA, 2021)</span>.
+
+To prevent recurrence of diverticulitis, advise a healthy diet, normal weight, exercise and no smoking; avoid regular nonsteroidal anti-inflammatory drugs (except aspirin for secondary cardiovascular prevention), and do not forbid nuts or popcorn<span class="study-source-link"> (AGA, 2021; ACG, 2026)</span>.
 
 **Surgery.** Interventional radiology or surgical drainage treats abscesses. Surgery is indicated when medical therapy fails within 72 hours, or for refractory abscess, obstruction, or bladder involvement. Elective segmental resection is individualized by disease severity, surgical risk, and patient preference rather than episode count.
 
@@ -114,7 +116,9 @@ Hemorrhage affects 3% to 5% of diverticulosis patients, causing 30% to 40% of si
 
 In Hazzard, bleeding stops on its own in 70% to 80% and recurs in 22% to 38%. Recent series (Harrison 22e) report 90% or higher cessation and rebleeding as low as about 15% over 4 to 5 years.
 
-Initial care prioritizes intravenous fluids and blood products. Once stabilized, patients undergo colonoscopy after rapid purge to diagnose and treat active bleeding. Tagged red blood cell scintigraphy or CT angiography localizes recurrent bleeding for transcatheter intervention.
+Initial care prioritizes intravenous fluids and blood products. Once stabilized, patients undergo colonoscopy after rapid purge to diagnose and treat active bleeding. Now: colonoscopy after preparation, but not urgently; CT angiography first if ongoing major bleeding prevents preparation (see <a href="?chapter=84s&amp;focus=full#ch84s-lower-bleed-treatment">Localization and treatment</a> under Lower gastrointestinal bleeding).
+
+Tagged red blood cell scintigraphy or CT angiography localizes recurrent bleeding for transcatheter intervention.
 
 Consider surgery for refractory bleeding, instability, or transfusion over **3 units** of packed red cells in 24 hours. Preoperative localization allows limited resection instead of blind total colectomy.
 
@@ -139,7 +143,9 @@ Postinfectious urgency resembling diarrhea-predominant IBS can persist for weeks
 
 *Clostridioides (Clostridium) difficile* is an anaerobic, spore-forming, gram-positive bacillus and the leading cause of nosocomial infectious diarrhea. Frequent hospitalizations, antibiotic exposure, and institutional care drive high rates in older adults. **Two of three infections** occur at age 65 or older.
 
-Antibiotics disrupt normal colonic flora. Ampicillin, amoxicillin, cephalosporins, and clindamycin are the commonest triggers, though any antibiotic can cause disease. Patients with intact immune systems who mount an early antitoxin antibody response usually become asymptomatic carriers, whereas others develop colitis. Risk factors include (<a href="?chapter=84#book-table-84-5">Table 84-5</a>):
+Antibiotics disrupt normal colonic flora. Ampicillin, amoxicillin, cephalosporins, and clindamycin are the commonest triggers, though any antibiotic can cause disease. Patients with intact immune systems who mount an early antitoxin antibody response usually become asymptomatic carriers, whereas others develop colitis.
+
+Risk factors for *C. difficile* infection include (<a href="?chapter=84#book-table-84-5">Table 84-5</a>):
 - Antimicrobials and older age.
 - Nasogastric tubes and GI procedures.
 - Acid suppression.
@@ -177,6 +183,8 @@ Fecal microbiota transplantation works well after a failed **6- to 8-week** vanc
 - Moderate disease unresponsive after 1 week.
 - Possibly severe, or even fulminant, disease that has not responded to 48 hours of standard therapy; use only conventional transplantation here<span class="study-source-link"> (AGA, 2024)</span>.
 
+> Current practice (not the book): Exam: fecal transplant after 3 or more mild-to-moderate episodes and a failed 6- to 8-week vancomycin taper. Now: offer it after treating the second recurrence (third episode), but not in severe immunocompromise. <span class="study-source-link">— AGA, 2024 and 2026</span>
+
 **Algorithm — treatment and recurrence management of C. difficile colitis (p. 1304–1305)**
 
 ```flow
@@ -191,8 +199,6 @@ no: Complete the 10-day course. Do not add other antibiotics by reflex, or probi
 
 Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refractory infection. Clinical experience in older adults remains limited.
 
-> Current practice (not the book): Exam: fecal transplant after 3 or more mild-to-moderate episodes and a failed 6- to 8-week vancomycin taper. Now: offer it after treating the second recurrence (third episode), but not in severe immunocompromise. <span class="study-source-link">— AGA, 2024 and 2026</span>
-
 > Current practice (not the book): Exam: bezlotoxumab is an option in disease refractory to other treatments. Now: bezlotoxumab is discontinued; it had only been an add-on to antibiotics to lower recurrence. <span class="study-source-link">— FDA, 2026; IDSA/SHEA, 2021</span>
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1304">Hazzard p. 1304–1305</a>; AGA fecal microbiota-based therapies guideline (Peery et al.), 2024; AGA Clinical Practice Update on <em>C. difficile</em>, 2026</p>
@@ -201,7 +207,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 
 Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Both cause chronic watery diarrhea with histologic inflammation despite normal endoscopic and radiologic findings. **Collagenous colitis** features a thickened subepithelial collagen band. Both forms occur most often in the sixth to eighth decades, with a strong female predominance.
 
-Patients report months to years of watery diarrhea and crampy pain relieved by fasting. Smoking, nonsteroidal anti-inflammatory drugs (NSAIDs), and acid suppressants are frequent associations. Exam, fecal occult blood, and colonoscopy are typically normal, so **colonic biopsies** establish the diagnosis. Exclude infectious causes (stool cultures, ova and parasites, and *Clostridioides difficile* toxin) before diagnosing microscopic colitis.
+Patients report months to years of watery diarrhea and crampy pain relieved by fasting. Smoking, nonsteroidal anti-inflammatory drugs (NSAIDs), and acid suppressants are frequent associations. Physical examination, fecal occult blood, and colonoscopy are typically normal, so **colonic biopsies** establish the diagnosis. Exclude infectious causes (stool cultures, ova and parasites, and *Clostridioides difficile* toxin) before diagnosing microscopic colitis.
 
 ### Treatment
 
@@ -257,7 +263,7 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Sulfasalazine | **4 to 6 g/day** | Nausea, folate deficiency, hemolysis in glucose-6-phosphate dehydrogenase (G6PD) deficiency |
 | Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated |
 | Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, avascular necrosis, hyperglycemia, hypertension, cataracts, glaucoma, myopathy, Cushingoid appearance, irritability |
-| Azathioprine / 6-mercaptopurine | **3 mg/kg** / **1.5 mg/kg**. Usual 2–3 and 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset (6 to 12 weeks in Hazzard).<br>Up to 4 to 6 months (Harrison [p. 2565]);<br>pancreatitis, pancytopenia, hepatitis, skin cancer |
+| Azathioprine / 6-mercaptopurine | Azathioprine **3 mg/kg**, usual 2–3 mg/kg.<br>6-mercaptopurine **1.5 mg/kg**, usual 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset: 6 to 12 weeks in Hazzard. Up to 4 to 6 months in Harrison [p. 2565];<br>pancreatitis, pancytopenia, hepatitis, skin cancer |
 | Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy, headache, nausea, vomiting |
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease; metronidazole: irreversible neuropathy, anorexia, nausea, vomiting, disulfiram-like effect; ciprofloxacin: tendon rupture, diarrhea, nausea, vomiting, rash, hepatitis |
 
@@ -275,16 +281,9 @@ For refractory, fulminant, steroid-dependent, or dysplastic UC, **total proctoco
 
 ### Colorectal cancer surveillance
 
-Long-standing colonic IBD raises early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC.
+Long-standing colonic IBD raises the rate of early and missed colorectal cancer (CRC) up to threefold compared with non-IBD peers. Crohn colitis is believed to carry a risk equal to UC.
 
-In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates place colitis cancer risk at 1.5 to 2 times the general population. [Harrison 22e, p. 2570]
-
-```chart
-type: line
-title: Cumulative colorectal cancer risk in ulcerative colitis (%)
-After 10 years of disease | 2% | p. 1309
-After 30 years of disease | 18% | p. 1309
-```
+In UC, cumulative CRC risk rises from **2% after 10 years to 18% after 30 years**. Current estimates in Harrison place colitis cancer risk at 1.5 to 2 times the general population. [Harrison 22e, p. 2570]
 
 Perform surveillance colonoscopy with random pancolonic biopsies **every 1 to 3 years**, starting 8 to 10 years after onset.
 
@@ -331,7 +330,7 @@ Defer colonoscopy acutely to avoid perforation, and leave it out with signs of p
 
 ### Severity and management
 
-Hazzard (<a href="?chapter=84#book-table-84-13">Table 84-13</a>) prints a greater-than sign for sodium and omits the white blood cell (WBC) comparison sign. This staging guides fluid resuscitation, antibiotics, and surgical timing.
+This staging of colon ischemia guides fluid resuscitation, antibiotics, and surgical timing.
 
 **Colon ischemia severity and management (ACG criteria use low sodium and a high white cell count)**
 
@@ -348,6 +347,8 @@ Hazzard (<a href="?chapter=84#book-table-84-13">Table 84-13</a>) prints a greate
 - **Severe (>3 moderate criteria OR any red flag):** peritoneal signs, pneumatosis, portal venous gas, gangrene, pancolitis, or **isolated right colon ischemia** → emergent surgery consult, ICU, and antibiotics (**avoid systemic steroids**, which raise perforation risk).
 - **Memory hook:** "**None, up to three, more than three**": no risk factor is mild, 1–3 moderate, more than 3 (or a red flag such as peritonitis, gas in the bowel wall, gangrene, pancolitis or right-sided ischemia) severe.
 
+Hazzard (<a href="?chapter=84#book-table-84-13">Table 84-13</a>) prints a greater-than sign for sodium and omits the white blood cell (WBC) comparison sign.
+
 Core treatment includes bowel rest, cardiac optimization, serial monitoring, and systemic antibiotics for moderate or severe disease. Systemic glucocorticoids offer no proven benefit and increase perforation risk.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309–1311</a>; ACG Guideline on Colon Ischemia (2015, Table 6).</p>
@@ -356,7 +357,7 @@ Core treatment includes bowel rest, cardiac optimization, serial monitoring, and
 
 ### Mechanical obstruction
 
-Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater. The cecum, with the colon's largest radius, has the highest wall tension and is most prone to ischemia and perforation. Common mechanical causes include:
+Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater (in obstruction; toxic megacolon of colitis: the transverse or right colon is wider than 6 cm, with loss of haustration). The cecum, with the colon's largest radius, has the highest wall tension and is most prone to ischemia and perforation. Common mechanical causes include:
 - Malignancy and volvulus.
 - Stricture and adhesions.
 - Fecal impaction and intussusception.
@@ -371,12 +372,14 @@ Severe abdominal distention with absent flatus or stool is classic. However, pai
 
 Initial care corrects hypoxemia, hypovolemia, offending drugs, and electrolytes, especially **hypokalemia** and hypomagnesemia. Combine this with bowel rest, nothing by mouth, intravenous hydration, and a rectal flatus tube. Hypokalemia impairs neuronal acetylcholine signaling to smooth muscle, prolonging transit and triggering pseudo-obstruction. Most patients recover with conservative therapy.
 
-For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigmine at 1 to 2 mg** intravenously or subcutaneously. Monitor closely and repeat a second dose if needed. Absolute contraindications are neostigmine hypersensitivity and mechanical bowel or urinary obstruction; relative contraindications include (<a href="?chapter=84#book-table-84-14">Table 84-14</a>):
+For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigmine at 1 to 2 mg** intravenously or subcutaneously. Monitor closely and repeat a second dose if needed.
+
+**Current practice (not the book).** Give neostigmine once conservative care (up to 72 hours) has failed: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
+
+Absolute contraindications are neostigmine hypersensitivity and mechanical bowel or urinary obstruction; relative contraindications include (<a href="?chapter=84#book-table-84-14">Table 84-14</a>):
 - Recent myocardial infarction and acidosis.
 - Asthma and bradycardia.
 - Peptic ulcer disease and beta-blocker use.
-
-Give neostigmine once conservative care (up to 72 hours) has failed: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready<span class="study-source-link"> (ASGE, 2020)</span>.
 
 Patients failing medical therapy may undergo careful colonoscopic decompression without excess air insufflation, or surgical cecostomy. Prognosis remains guarded, with in-hospital mortality approaching **30%**, largely from underlying illness. Colonic perforation occurred in 3% of cases in one series.
 
@@ -385,7 +388,7 @@ Patients failing medical therapy may undergo careful colonoscopic decompression 
 ```flow
 The colon is dilated after surgery or in severe illness. Exclude a mechanical block (volvulus, tumor, stricture, impaction), look for gas in the rectum, and measure the cecum. A diameter of 12 cm or more means megacolon -> Give bowel rest and intravenous fluids, stop the drugs that slow the bowel, and correct oxygen, volume and electrolytes
 Does the dilation persist?
-yes: Give neostigmine 1-2 mg intravenously or subcutaneously if there is no absolute contraindication, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
+yes: Give neostigmine 1-2 mg intravenously or subcutaneously if there is no absolute contraindication, with cardiac monitoring and atropine ready, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
 no: Continue the same care and treat the underlying illness. Most patients recover, but overall almost 30% die in the hospital
 ```
 
@@ -405,7 +408,7 @@ Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A B
 
 ### Localization and treatment
 
-Hazzard recommends urgent colonoscopy after a rapid colonic purge for most significant lower GI bleeding. Its diagnostic yield and therapeutic capability are high.
+<span id="ch84s-lower-bleed-treatment"></span>Hazzard recommends urgent colonoscopy after a rapid colonic purge for most significant lower GI bleeding. Its diagnostic yield and therapeutic capability are high.
 
 > Current practice (not the book): Exam: urgent colonoscopy after a rapid purge for most significant lower GI bleeding. Now: colonoscopy after preparation, but not urgently; CT angiography first if ongoing major bleeding prevents preparation. <span class="study-source-link">— ACG, 2023; Harrison 22e, p. 320, 2025</span>
 
@@ -507,7 +510,7 @@ Endoscopic options include electrocoagulation, injection, heater probe, and argo
 
 **Israeli clinical cohorts in lower GI disease (elderly-onset IBD and fecal microbiota transplantation for C. difficile infection).**
 - **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. <br><br>Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
-- **Fecal microbiota transplantation (FMT) for recurrent/refractory C. difficile infection (CDI):** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, interquartile range 53–82), overall 2-month cure was **87.4%** with similar efficacy across colonoscopy (45%), capsules (33%), and upper-GI routes (22%); severe CDI (odds ratio, `OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
+- **Fecal microbiota transplantation (FMT) for recurrent/refractory C. difficile infection (CDI):** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, interquartile range 53–82), overall 2-month cure was **87.4%** with similar efficacy across the routes used: colonoscopy (45% of the transplants), capsules (33%), and upper-GI routes (22%); severe CDI (odds ratio, `OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr15-2022/he/files_regulation_National_Center_for_Infection_Control_mr15-2022-n2.4.pdf">משרד הבריאות, נספח 2.4 לחוזר מינהל רפואה 15/2022 (08.03.2022), סעיפים 2–7</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 95</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40089251/">Clin Gastroenterol Hepatol 2025 (PMID:40089251)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30598584/">World J Gastroenterol 2018 (PMID:30598584)</a></p>
 

@@ -32,11 +32,13 @@ Aging shifts this balance against memory consolidation. Aged rodents show impair
 
 ### Cognitive resistance and resilience
 
-Not every older brain with neuropathology fails clinically. At autopsy, cognitively intact and impaired older adults can harbor equal burdens of **neuropathologic lesions**. Clinically, a scan abnormality or tissue lesion is distinct from functional disability.
+Not every older brain with neuropathology fails clinically. At autopsy, cognitively intact and impaired older adults can harbor equal burdens of **neuropathologic lesions**:
 
 - Amyloid plaques and neurofibrillary tangles (NFTs)
 - Lewy bodies and vascular lesions
 - Cortical atrophy and hippocampal sclerosis
+
+Clinically, a scan abnormality or tissue lesion is distinct from functional disability.
 
 **Algorithm — separating normal cognitive aging, MCI, and dementia (p. 836)**
 
@@ -57,13 +59,13 @@ Structural brain aging is diffuse and involves both the cerebellum and cerebral 
 
 Total gray-matter volume declines linearly from roughly 0.85 L toward 0.5 L. White-matter volume, which is largely myelin, declines nonlinearly. Because individual scatter is wide, magnetic resonance imaging (MRI) atrophy cannot diagnose dementia or estimate neuron counts.
 
-Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling may drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>).
+Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling may drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>), joined below in four rows.
 
 **Structural hallmarks of the aging brain**
 
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
-| Neurons and synapses | Neuronal loss.<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
+| Neurons and synapses | Neuronal loss (no substantial loss of total neurons in memory-forming regions, see Synaptic remodeling and excitotoxicity).<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
 | Glia and organelles | There are more activated astrocytes and microglia, and mitochondria change shape. |
 | Protein deposits | Parenchymal amyloid plaques (β-amyloid); intraneuronal NFTs (phosphorylated tau) |
 | Macroscopic & vascular | Reduced gray-matter volumes; increased atherosclerosis and arteriosclerosis |
@@ -228,7 +230,7 @@ Ligand competition worsens this receptor shift. BDNF competes with NGF at TrkA h
 
 **Autophagy** clears toxic intracellular protein aggregates and damaged organelles. Double-membrane autophagosomes enclose cargo and fuse with lysosomes for digestion. More than 40 machinery proteins and compartment-specific receptors regulate this pathway, including reticulophagy (ER-phagy), mitophagy, and nucleophagy. Disabled macroautophagy is a hallmark of aging contributing to neurodegeneration, cancer, and inflammation.
 
-Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis. This intervention **extends lifespan by 20% to 80%**, whereas blocking autophagy accelerates aging. In ER proteostasis, the transporter AT-1 imports cytosolic acetyl coenzyme A (acetyl-CoA). Acetyltransferases ATase1 and ATase2 then use acetyl-CoA to acetylate glycoproteins.
+Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis. This intervention (stimulating autophagy in these animals) **extends lifespan by 20% to 80%**, whereas blocking autophagy accelerates aging. In ER proteostasis, the transporter AT-1 imports cytosolic acetyl coenzyme A (acetyl-CoA). Acetyltransferases ATase1 and ATase2 then use acetyl-CoA to acetylate glycoproteins.
 
 Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` duplication) causes segmental progeria with multiorgan degeneration and cognitive impairment. Biochemical ATase inhibition rescues this phenotype and delays AD in mice. Autophagy operates selectively by organelle and compartment. Consequently, no single "one-approach" autophagy drug fits all neurodegenerative diseases.
 
@@ -256,7 +258,11 @@ Across rodents, nonhuman primates, and humans, normal brain aging alters **only 
 - **Cholesterol-related genes (`APOE` and `CETP`):** `APOE2` links to longevity and lower AD incidence, whereas `APOE4` increases AD risk. Cholesteryl ester transfer protein (`CETP`) variants raising high-density lipoprotein (HDL) slow atherosclerosis. These variants link to longevity, likely via reduced vascular disease.
 - **Other candidates:** An angiotensin-converting enzyme isoform associates with longevity through unclear mechanisms. The multigene major histocompatibility system also links to longevity, possibly by sustaining immune function.
 
-### Segmental progeroid syndromes and Alzheimer genetics
+### Genetics of Alzheimer disease
+
+In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk (`APOE`: see Longevity genes above).
+
+### Segmental progeroid syndromes
 
 Progeroid syndromes are classified as unimodal (single organ) or segmental (multiorgan), with clinical focus on segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>). **Progeroid syndromes are specific diseases rather than true replicas of normal aging**. They arise from defects in DNA transcription, repair, recombination, or nuclear lamin structure. Patients develop shortened lifespans alongside characteristic multiorgan findings:
 
@@ -278,19 +284,6 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Trichothiodystrophy | Autosomal recessive | ~10 years |
 | Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
 | Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years (see Book quirks) |
-
-```chart
-type: bar
-title: Mean lifespan in segmental progeroid syndromes (Hazzard Table 56-3, years)
-Down syndrome (trisomy 21, approximately) | 60 | p. 846
-Werner syndrome (WRN, approximately 45-50, up to) | 50 | p. 846
-Berardinelli-Seip syndrome (approximately) | 40 | p. 846
-Cockayne syndrome (ERCC8 or ERCC6, approximately) | 20 | p. 846
-Hutchinson-Gilford progeria (LMNA, approximately 10-15, up to) | 15 | p. 846
-Trichothiodystrophy (approximately) | 10 | p. 846
-```
-
-In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk.
 
 ### The brain as a regulator of lifespan
 
@@ -330,7 +323,7 @@ Risk factors for cardiovascular disease, cancer, and diabetes overlap closely wi
 - **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
 - **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
 
-Correct vision loss too: uncorrected vision loss and high low-density lipoprotein (LDL) cholesterol were added to the modifiable risk factors for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>. The list now holds 14 factors, which account for nearly half of the risk of dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
+Correct vision loss too: uncorrected vision loss and high low-density lipoprotein (LDL) cholesterol were added to the modifiable risk factors for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>. The Lancet Commission list now holds 14 factors, which account for nearly half of the risk of dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 ### Calorie intake
 
@@ -394,7 +387,7 @@ Each CSF analyte answers a distinct question, and no mechanism explains why CSF 
 
 > Current practice (not the book): Exam and now: raised plasma p-tau217 can establish Alzheimer disease in a cognitively impaired patient in specialized care, but it is not a screening test. The book's low rating of blood tests is out of date. <span class="study-source-link">— Alzheimer's Association, 2024 and 2025</span>
 
-What the result can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
+What the result of a plasma test, such as p-tau217, can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
 
 - **Sensitivity and specificity of at least 90%:** it can replace amyloid PET or cerebrospinal fluid.
 - **Sensitivity of at least 90%, but specificity of only 75%:** it can only triage. A negative result makes Alzheimer disease very unlikely. Confirm a positive one by cerebrospinal fluid or amyloid PET.
@@ -405,7 +398,7 @@ Always interpret biomarkers alongside cognitive performance, everyday independen
 
 ```flow
 Prioritize longitudinal trajectories of CSF biomarkers, MRI, and cognitive scores over single static snapshots (p. 849)
-Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849)
+Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher predictive power (p. 849), except a plasma test with sensitivity and specificity of at least 90%: it can replace amyloid PET or cerebrospinal fluid
 Is only CSF Aβ42 low, with no Aβ42/Aβ40 ratio?
 yes: Interpret cautiously because low CSF Aβ42 also occurs in frontotemporal and Lewy body dementias (p. 850)
 no: Use the CSF Aβ42/Aβ40 ratio, whose mean sensitivity and specificity are 85% to 90%. Combine it with phospho-tau for specificity for AD, even in prodromal stages

@@ -33,19 +33,21 @@ A last question asks how much these problems disturb his daily life.
 | Symptoms that count | What it is | What to do |
 |---|---|---|
 | **None, or only on several days** | No depressive disorder | **Exam:** look for another cause and follow. |
-| **One to four, without item 1 or 2**, and daily life suffers | "Other" in the book | Reassure, support him, and tell him to call if it gets worse. |
-| **Two to four, with item 1 or 2** | Minor depression | Watch, and give supportive counseling. No drug. After one or more months without improvement: brief psychotherapy (the book's table also allows a drug). |
+| **One to four, without item 1 or 2**, and daily life suffers | "Other" in the book: not major and not minor depression | Reassure, support him, and tell him to call if it gets worse. |
+| **Two to four, with item 1 or 2** | Minor depression | No drug: [Does he need a drug at all](?chapter=65s&focus=full#does-he-need-a-drug-at-all). |
 | **Three to four with low mood, for 2 years** | Probable dysthymia | An antidepressant, psychotherapy or both. |
 | **Five or more, with item 1 or 2** | Major depression | If moderate, he chooses psychotherapy, an antidepressant or both. If severe, include the antidepressant. |
 
 **Exam:** With only "several days", minor depression with follow-up only was accepted too.
 
-Shaded answers count.
-
 ![Figure 65-2: Patient Health Questionnaire-9 (PHQ-9) form (p. 1010)](hazzard8e_ch65_figure65-2a_p1010.webp)
 
+In the form above, the shaded answers count as a symptom.
+
+**Other screens: PHQ-2, GDS, Cornell**
+
 - Screen with the **PHQ-2**: **3 or more** should prompt the full **PHQ-9**.
-- The 15-item Geriatric Depression Scale (GDS) does not emphasize physical symptoms. It takes 5 to 10 minutes, and the patient can fill it out himself.
+- The 15-item Geriatric Depression Scale (GDS) does not emphasize physical symptoms. It takes 5 to 10 minutes, and the patient can fill it out himself. A GDS-15 of 5 or more flags need for further evaluation<span class="study-source-link"> (Ham's 8e, p. 224)</span>.
 - In cognitive impairment, ask the caregiver to complete the **Cornell Scale for Depression in Dementia**. A score of 6 or more is positive.
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1010">Hazzard pp. 1010–1012</a>, <a href="?chapter=65#p1015">1015</a>; <a href="?chapter=8#p123">Ch. 8 p. 123</a>; Ham's 8e, p. 224; PHQ-9 and PHQ-2 instruction manual (Pfizer)</p>
@@ -77,8 +79,6 @@ Prolonged grief is more likely in women, older or less educated people, after lo
 - **Hip fracture:** depressive symptoms often clear within 2 months with little treatment.
 - **Antihypertensives:** beta-blockers, reserpine and clonidine can cause depression. **Exam:** not ACE inhibitors.
 
-Before an antidepressant, ask about any past **mania**. In bipolar depression start no antidepressant, and refer him.
-
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1019">1019</a>; <a href="?chapter=4#p80">Ch. 4 p. 80</a>; <a href="?chapter=9#p136">Ch. 9 p. 136</a>; <a href="?chapter=53#p801">Ch. 53 p. 801</a>; <a href="?chapter=59#p900">Ch. 59 p. 900</a>, <a href="?chapter=59#p905">905</a>; <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>, <a href="?chapter=60#p931">931</a>; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; <a href="?chapter=88#p1392">Ch. 88 p. 1392</a>; Ham's 8e, pp. 221, 223–224, 226; Dolphin et al., apathy in Alzheimer disease, 2023; Treml et al., prolonged grief in ICD-11 and DSM-5-TR, 2024; Kersting et al., prevalence of complicated grief, 2011; Shear et al., complicated grief in older adults, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5b7cd8474f47b3387f03b012,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5">Asked 3x · 2022, 2021</a></p>
 
@@ -91,24 +91,28 @@ Before an antidepressant, ask about any past **mania**. In bipolar depression st
 - a plan
 - access to the means (always ask about a gun)
 
-**What raises the risk**
+**What raises the risk: danger now**
+
+- he will not agree on a safety plan, or seems to play down his thoughts
+- hopelessness
+- agitation, anxiety, impulsivity, or feeling a burden to others
+- aggression or thoughts of killing others
+- recent discharge from a psychiatric hospital
+- a recent loss, or the wish to join the person who died
+- **insomnia**
+- alcohol or other substances
+- uncontrolled pain, above all in older men: treat it
+- acute medical problems
+
+**What raises the risk over the years**
 
 - **a previous attempt**, the most important
 - male sex
-- **insomnia**
 - **caring for a dependent person**
-- hopelessness
 - isolation
-- alcohol or other substances
-- uncontrolled pain, above all in older men: treat it
 - several physical illnesses
-- a recent loss, or the wish to join the person who died
 - suicide in the family, or abuse in the past
-- recent discharge from a psychiatric hospital
-- agitation, anxiety, impulsivity, or feeling a burden to others
-- aggression or thoughts of killing others
-- acute medical problems, money worries, unemployment
-- he will not agree on a safety plan, or seems to play down his thoughts
+- money worries, unemployment
 
 What protects him:
 
@@ -142,7 +146,7 @@ Food, housing, safety and critical medicines usually come first: call the social
 
 | The patient has | What he gets |
 |---|---|
-| **PHQ-9 of 5 to 9, or minor depression** | **No drug**: none has shown a benefit. Offer support, guided self-help or behavioral activation. |
+| **PHQ-9 of 5 to 9, or minor depression** | **No drug**: none has shown a benefit. Offer support, guided self-help or behavioral activation.<br>Minor depression: Watch, and give supportive counseling. After one or more months without improvement: brief psychotherapy (the book's table also allows a drug). |
 | **An anxiety disorder as well** | That is its own reason for an antidepressant. |
 | **Moderate major depression** | **He chooses** psychotherapy, a drug or both. Drugs can cause falls and low sodium: psychotherapy alone is an option. |
 | **Severe major depression** | A drug, alone or with psychotherapy. |
@@ -169,6 +173,8 @@ How much: supervised exercise of low to moderate intensity, 30 to 40 minutes, 3 
 
 ## Which drug, and which one not for him
 
+Before an antidepressant, ask about any past **mania**. In bipolar depression start no antidepressant, and refer him.
+
 Start with an SSRI, but not **paroxetine**.
 
 **What else he has**
@@ -179,25 +185,33 @@ Start with an SSRI, but not **paroxetine**.
 | Long QT | Avoid **citalopram** and escitalopram | QT lengthens with the dose: torsades de pointes. Its QRS complexes grow and shrink. |
 | Tramadol | Avoid SSRIs, **venlafaxine** and **mirtazapine** | Serotonin syndrome |
 | NSAID or anticoagulant | SSRIs with care | Can cause gastrointestinal bleeding |
-| Seizures or psychosis | Avoid **bupropion** | Seizures, but no orthostatic hypotension |
-| Hypertension | **Venlafaxine** with care | Rises with the dose |
+| Seizures or psychosis | Avoid **bupropion** | Seizures |
+| Orthostatic hypotension | **Bupropion**, but not with seizures or psychosis | It causes no orthostatic hypotension |
+| Hypertension | **Venlafaxine** with care | Blood pressure rises with the dose |
 | Low sodium or falls | SSRIs and SNRIs with care | Can worsen both: check **everyone's** sodium at start and dose changes |
 | Kidney failure | **Mirtazapine** allowed, maybe a lower dose | Slower clearance |
 | Sexual side effects | **Mirtazapine**, **bupropion** or **vortioxetine** | Fewer with all three |
 
 Daily maximum above age 60: citalopram **20 mg**, escitalopram **10 mg**, sertraline **200 mg**. Now, UK and Israel: the citalopram and escitalopram limits apply above 65<span class="study-source-link"> (MHRA, 2011; Israeli leaflets, 2021)</span>.
 
-Any serotonergic antidepressant can cause **serotonin syndrome**, more often with a second serotonergic drug. It is fast and shaky, with clonus. Neuroleptic malignant syndrome is slow, with rigidity, fever and high CPK. **Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
+**Serotonin syndrome or neuroleptic malignant syndrome**
+
+Any serotonergic antidepressant can cause **serotonin syndrome**, more often with a second serotonergic drug. It is fast and shaky, with clonus. Neuroleptic malignant syndrome is slow, with rigidity, fever and high CPK.
+
+**Exam:** which side effect matters when a woman of 82 starts an antidepressant: delirium from paroxetine and serotonin syndrome from citalopram were both accepted. Not accepted: a long QT from venlafaxine, or orthostatic hypotension from bupropion.
 
 **When he starts a drug**
 
+- Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.
 - He should drive with extra caution until he knows how it affects him.
 - **New agitation**, also after a change of treatment: ask about suicidal thoughts. If it is marked or lasts, review the drug<span class="study-source-link"> (NICE, 2022)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=60#p929">Hazzard Ch. 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=103#p1653">Ch. 103 p. 1653</a>; Harrison 22e, pp. 1956, 3517, 3666; AGS Beers Criteria, 2023; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024; citalopram (Celexa) label (FDA), 2023; mirtazapine (Remeron) label (FDA), 2025; citalopram and escitalopram labels (Israel), 2021; MHRA, citalopram and escitalopram and the QT interval, 2011; Medsafe, neuroleptic malignant syndrome or serotonin syndrome, 2012</p>
+<p class="section-sources">Sources: <a href="?chapter=60#p929">Hazzard Ch. 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=103#p1653">Ch. 103 p. 1653</a>; Harrison 22e, pp. 1956, 3517, 3666; AGS Beers Criteria, 2023; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024; citalopram (Celexa) label (FDA), 2023; mirtazapine (Remeron) label (FDA), 2025; citalopram and escitalopram labels (Israel), 2021; MHRA, citalopram and escitalopram and the QT interval, 2011; Medsafe, neuroleptic malignant syndrome or serotonin syndrome, 2012; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; Ham's 8e, p. 224; <a href="?chapter=65#p1014">Hazzard pp. 1014–1015</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 4x · 2024, 2022, 2020</a></p>
 
 ## He takes it and is not better
+
+**Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
 
 1. Ask about **missed doses** and side effects.
 2. Allow **6–8 weeks** for a measurable effect.
@@ -210,10 +224,6 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 Measure the level 12 hours after a dose: 1 week after the start and after each change, then weekly until it is stable. In older people go on every 3 months. Check weight, kidneys, thyroid and calcium before the start and at least every 6 months.
 
 **Psychotic depression:** an antidepressant together with an antipsychotic, such as olanzapine or quetiapine. The antipsychotic goes on for some months after remission, if he tolerates it<span class="study-source-link"> (NICE, 2022)</span>.
-
-**Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
-
-Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.
 
 Psychotherapy: change the type if there is no gain after 1 or 2 months.
 
@@ -237,7 +247,7 @@ Afterwards an antidepressant, and sometimes maintenance ECT, helps prevent relap
 
 Treatment may be needed for at least **6 months** after remission (NICE). Continue **indefinitely** only after several episodes or a true relapse after stopping. Otherwise consider tapering once he is well or an adequate trial failed.
 
-Taper most SSRIs, SNRIs and mirtazapine over **2 to 4 weeks**, and tricyclics over several months. Today the dose is cut stepwise over weeks or months as symptoms allow, even fluoxetine 40 to 60 mg daily<span class="study-source-link"> (NICE, 2022)</span>.
+> Current practice (not the book): Exam: taper most SSRIs, SNRIs and mirtazapine over 2 to 4 weeks, and tricyclics over several months. Now: the dose is cut stepwise over weeks or months as symptoms allow, even fluoxetine 40 to 60 mg daily. <span class="study-source-link">— NICE, 2022</span>
 
 **Withdrawal or relapse**
 
@@ -283,6 +293,8 @@ Living alone by choice is no problem in itself. **Isolation** is few contacts, *
 - **Act:** do something, such as physical activity, reading or a hobby.
 - **Belong:** do something together with other people, such as a book club.
 - **Commit:** do something meaningful, such as volunteer work.
+
+**Erikson's stages of life**
 
 Erikson: midlife sets generativity against stagnation (care). Later life sets ego integrity against despair (wisdom).
 

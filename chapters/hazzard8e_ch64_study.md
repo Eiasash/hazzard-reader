@@ -36,7 +36,7 @@ TBI is a modifiable risk factor for dementia: advise head protection in contact 
 
 Small studies after single moderate-to-severe TBI show distinct regional pathology. In **39** brains examined 1 to 47 years after injury, amyloid-beta plaques were denser than in controls. In deaths at age 60 or younger, neurofibrillary tangles (NFTs) clustered in superficial cortical layers and sulcal depths. This distribution resembles CTE rather than AD.
 
-Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison 22e notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
+Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison's textbook notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
 
 ### Mixed pathology and chronic axonal injury
 
@@ -124,6 +124,51 @@ No CTE-specific drug or biomarker exists today. Clinical care targets observable
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3477, 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
 
+## Head injury in older adults: current practice beside the chapter — not from Hazzard
+
+Hazzard focuses on late TBI consequences rather than acute management. These rules from the National Institute for Health and Care Excellence (NICE) and recent trials complement the chapter.
+
+### Grading severity and deciding on a CT head scan
+
+The GCS scores eye opening (1–4), verbal response (1–5), and best motor response (1–6) for a 3–15 total. Since 2014, recording individual components (such as **E3V4M6**) is preferred over the sum alone.
+
+**NICE head CT timing criteria in head injury**
+
+| NICE head CT timing | Clinical indications |
+| --- | --- |
+| Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
+| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
+| Consider within 8 hours (or 1 hour if delayed) | **Any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs |
+
+**How to read NICE head CT timing criteria (NG232)**
+
+- **Scan within 1 hour:** GCS ≤12 on arrival, GCS <15 at 2 hours, suspected skull fracture, seizure, focal deficit, or >1 vomiting episode.
+- **Scan within 8 hours (or 1 hour if delayed >8 h):** any loss of consciousness or amnesia plus **age ≥65**, coagulopathy, dangerous mechanism (fall >1 m or 5 stairs), or >30 min retrograde amnesia — and consider CT within 8 hours (or 1 hour if delayed) for **any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs.
+
+After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
+
+### Anticoagulants and their reversal
+
+Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
+
+> Current practice (not the book): Exam: in life-threatening bleeding on apixaban or rivaroxaban, andexanet alfa, PCC if it is unavailable. Now: four-factor PCC; the risks of andexanet are judged to outweigh its benefits, and it has left the American market. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 954, 2025</span>
+
+### Chronic subdural hematoma
+
+Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
+
+Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially.
+
+Symptomatic hematomas are usually evacuated via burr holes, with a drain left after the operation. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>.
+
+Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
+
+### Seizures after head injury
+
+Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
+
+<p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
+
 ## CTE neuropathology: the diagnostic lesion
 
 ### Read the histology in order: cell, vessel and cortical location
@@ -166,15 +211,6 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 | 2016 validation panel | 27 cases (17 CTE) | Rater–CTE odds ratio 72.11 (95% confidence interval 19.5 to 267.0) blinded; 256.91 (95% confidence interval 63.6 to 1558.6) unblinded |
 | Mayo Clinic Brain Bank | 66 athletes vs 198 controls | CTE in 21/66 (32%) contact-sport athletes; 0/198 non-trauma controls |
 
-```chart
-type: bar
-title: CTE vs ARTAG frequency in autopsy validation cohorts (%)
-Older Europeans with ARTAG (n = 310) | 38% | p. 1004
-Contact-sport athletes with CTE, Mayo Bank (21/66) | 32% | p. 1004
-Older Europeans with CTE (0/310) | 0% | p. 1004
-Non-trauma controls with CTE, Mayo Bank (0/198) | 0% | p. 1004
-```
-
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–999, 1001, 1003–1004</a>.</p>
 
 ## Staging CTE
@@ -208,15 +244,6 @@ Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I�
 - Entorhinal cortex and amygdala
 - Thalamus, mammillary body, and cerebellar dentate nucleus
 
-**Algorithm — CTE neuropathological diagnosis and McKee staging (p. 1000–1004)**
-
-```flow
-Look for the lesion that proves CTE, with a stain for p-tau: tangles in neurons and disordered neurites around a vessel, at the depth of a sulcus. Tau in astrocytes alone is ARTAG, not CTE -> Stage I (mild): 1-2 isolated lesions at sulcal depths. Amyloid-beta is not required -> Stage II (mild): 3 or more larger lesions in several regions, with superficial tangles on the sulcal walls and gyral crests. The medial temporal lobe is spared
-Has it spread to the medial temporal lobe, or are 5 or more of the 10 consensus features present?
-yes: High CTE (stages III-IV). Stage III has confluent patches with the hippocampus (CA4, CA2, CA1), entorhinal cortex and amygdala. Stage IV also fills the diencephalon, brainstem, cerebellar dentate and spinal cord
-no: Low CTE (stages I-II), with fewer than 5 of the 10 consensus features and local lesions in the cortex, with some tangles in the locus coeruleus and the nucleus basalis
-```
-
 <p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a></p>
 
 ## Progression and what predicts stage
@@ -228,50 +255,6 @@ Among donated brains, CTE stage correlated significantly with **football career 
 Neuroinflammation, p-tau staining density, and white-matter rarefaction increase with stage and correlate with dementia. Even so, age-related comorbidities commonly coexist with CTE and may help drive clinical progression. Tau burden, premortem symptoms, and coexisting pathologies therefore represent separate clinical observations.
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 1000–1005</a></p>
-
-## Head injury in older adults: current practice beside the chapter — not from Hazzard
-
-Hazzard focuses on late TBI consequences rather than acute management. These rules from the National Institute for Health and Care Excellence (NICE) and recent trials complement the chapter.
-
-### Grading severity and deciding on a CT head scan
-
-The GCS scores eye opening (1–4), verbal response (1–5), and best motor response (1–6) for a 3–15 total. Since 2014, recording individual components (such as **E3V4M6**) is preferred over the sum alone.
-
-After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
-
-**NICE head CT timing criteria in head injury**
-
-| NICE head CT timing | Clinical indications |
-| --- | --- |
-| Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
-| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
-
-**How to read NICE head CT timing criteria (NG232)**
-
-- **Scan within 1 hour:** GCS ≤12 on arrival, GCS <15 at 2 hours, suspected skull fracture, seizure, focal deficit, or >1 vomiting episode.
-- **Scan within 8 hours (or 1 hour if delayed >8 h):** any loss of consciousness or amnesia plus **age ≥65**, coagulopathy, dangerous mechanism (fall >1 m or 5 stairs), or >30 min retrograde amnesia — and consider CT within 8 hours (or 1 hour if delayed) for **any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs.
-
-### Anticoagulants and their reversal
-
-Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
-
-> Current practice (not the book): Exam: in life-threatening bleeding on apixaban or rivaroxaban, andexanet alfa, PCC if it is unavailable. Now: four-factor PCC; the risks of andexanet are judged to outweigh its benefits, and it has left the American market. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 954, 2025</span>
-
-### Chronic subdural hematoma
-
-Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
-
-Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially.
-
-Symptomatic hematomas are usually evacuated via burr holes, with a drain left after the operation. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>.
-
-Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
-
-### Seizures after head injury
-
-Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
-
-<p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
 
 ## Book quirks
 
@@ -300,12 +283,6 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 **סקר הנפילות הלאומי לבני 65+ בקהילה (מלב״ם ומשרד הבריאות, 2018–2019).** בסקר הארצי (3,181 מרואיינים בני 65+ החיים בקהילה) דיווחו **23.8%** על נפילה אחת לפחות בשנה האחרונה — **29.4%** מהנשים לעומת **16.4%** מהגברים (הבדל מובהק), ובעלייה מ־**17.8%** בגילי 65–69 ל־**29.8%** בגילי 80 ומעלה.
 
 כ־**44.5%** מהנופלים נפלו פעמיים או יותר (21.7% פעמיים, 22.8% שלוש פעמים ומעלה); כמחצית הנפילות אירעו בבית (**45.5%**) וכמחצית בחוץ (**45.3%**). פחד מנפילות דווח ב־**48.2%** מכלל המשתתפים (**69.8%** בקרב נופלים). **49.9%** מהנופלים נבדקו רפואית, **14.2%** אושפזו, **19.7%** סבלו משבר (**26.6%** בערבים לעומת **16.3%** ביהודים, הבדל מובהק) ו־**0.6%** סבלו מ**דימום תוך־גולגולתי**.
-
-| מדד נפילות וחבלות ראש בישראל (65+) | ממצא עיקרי | מקור |
-|---|---|---|
-| שיעור נפילות שנתי בקהילה | **23.8%** (נשים **29.4%**, גברים **16.4%**; גיל 80+: **29.8%**) | מלב״ם (2019), עמ׳ 60–61 |
-| אשפוז, שבר ודימום תוך־גולגולתי | אשפוז **14.2%**, שבר **19.7%**, דימום תוך־גולגולתי **0.6%** | מלב״ם (2019), עמ׳ 6, 61 |
-| הטיית GCS בפגיעת ראש מבודדת | ציון GCS עולה עם הגיל בכל רמת חומרה אנטומית (AIS), בזינוק מעל גיל **64** בנפילות מגובה העמידה | רשם הטראומה (n = 18,534; PMID:32050793) |
 
 **נתוני רשם הטראומה הלאומי (INTR) על חבלות ראש (TBI) בזקנים בישראל.**
 - **היארעות ותמותה מ־TBI לפי גיל:** המחקר סקר נפגעים מאושפזים ב־19 מרכזי טראומה בישראל (2002–2011). שיעור ההיארעות השנתי של TBI אשפוזי בישראל בשנת 2011 היה **31.8 ל־100,000**. ההיארעות הסגולית לגיל הייתה **הגבוהה ביותר בקשישים**. למבוגרים צעירים יותר היו שיעורים גבוהים יותר של אשפוז ב־ICU, ניתוחים ושיקום מאשר לקשישים.

@@ -19,6 +19,7 @@ Add electrolytes, kidney and liver tests. Look for ischemia or sleep apnea only 
 - **Paroxysmal:** it stops by itself or after treatment, within 7 days.
 - **Persistent:** more than 7 days.
 - **Long-standing persistent:** more than 1 year.
+- **Permanent:** patient and doctor have decided together not to try for the sinus rhythm any more<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 AF makes a stroke **5 times** as likely, and warfarin takes away 64% of that risk. Aspirin alone does not protect him.
 
@@ -87,7 +88,9 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 | **Rivaroxaban** | 20 mg a day. 15 mg at a clearance of 15 to 49 mL/min. Not below 15 mL/min, and not in moderate or severe cirrhosis (Child-Pugh B or C). It causes more gastrointestinal bleeding. |
 | **Edoxaban** | 60 mg a day. 30 mg at a clearance of 15 to 50 mL/min, at 60 kg or less, or with dronedarone, cyclosporine, erythromycin or ketoconazole. It protects less above 95 mL/min. |
 | **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It causes more gastrointestinal bleeding. |
-| **Warfarin** | An INR of 2 to 3 for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
+| **Warfarin** | An INR of 2 to 3, also for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
+
+### Kidney, liver and other drugs
 
 **Never dabigatran together with** dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth.
 
@@ -101,7 +104,11 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
 
-**Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory. Without bleeding, hold it at an INR of 3.5 to 10 until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
+**Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory.
+
+### He bleeds, or the INR is too high
+
+Without bleeding, hold warfarin at an INR of 3.5 to 10, until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
 **A dangerous bleed:** for dabigatran give **idarucizumab**. Without it, use dialysis or prothrombin complex. For apixaban, rivaroxaban or edoxaban give **four-factor prothrombin complex**, 25 to 50 units/kg, and no longer the book's andexanet, whose risk of thrombosis is now judged greater than its benefit<span class="study-source-link"> (FDA, 2025)</span>.
 
@@ -109,9 +116,13 @@ A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does no
 
 **After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
+### Around a procedure, and when he cannot take it
+
 **A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
 **He cannot take an anticoagulant for long:** close the left atrial appendage (**Watchman**). Then warfarin for 45 days, until an echo shows it closed, aspirin with clopidogrel for 6 months, and aspirin for life. With a high bleeding risk: no warfarin, but clopidogrel for 6 months with aspirin. A surgeon can close it during a heart operation.
+
+### AF found by a device, or a stroke without a cause
 
 **The pacemaker reports fast atrial episodes:** first look at the recording. The book considers an anticoagulant after more than 6 minutes with a score above 2, or more than 24 hours with a score above 1.
 
@@ -124,11 +135,13 @@ A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does no
 
 ## Slow the heart, or bring back the sinus rhythm
 
+**Shock or pulmonary edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
+
 **Slow it** when the old patient has few or no symptoms. Rhythm drugs went with more deaths above age 70. **Bring back the sinus rhythm** when AF gives him symptoms. If you are not sure that they come from AF, bring it back once and see whether he feels better.
 
 **Now:** the sinus rhythm is also offered in the first year after the diagnosis<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
-**To slow the heart**
+**To slow the heart in atrial fibrillation**
 
 | The drug | What to know |
 |---|---|
@@ -146,11 +159,9 @@ A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does no
 |---|---|---|
 | **Heart failure or a reduced ejection fraction** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone**<br>Dronedarone also not in permanent AF. |
 | **Coronary disease** | Sotalol, dofetilide, dronedarone, amiodarone | **Flecainide, propafenone** |
-| **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. | Amiodarone only later: it harms thyroid, lung, liver and skin. |
+| **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. Amiodarone only later: it harms thyroid, lung, liver and skin. | – |
 
 Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long and large U waves appear, stop it and check potassium at once.
-
-**Shock or pulmonary edema from fast AF:** cardiovert at once, without waiting for anything. The electric shock works in 75% to 90%, drugs in 30% to 75%.
 
 **A stable patient, when AF has lasted more than 48 hours or nobody knows how long:** give an anticoagulant for 3 weeks before the cardioversion, or start it and look for a clot in the left atrium by a transesophageal echo. Go on with the anticoagulant for at least 4 weeks after it<span class="study-source-link"> (Harrison 22e, p. 1949)</span>.
 
@@ -175,7 +186,7 @@ Before you order it, lay the symptom beside the ECG strip: bradycardia or a paus
 
 **Sinus node disease** is the most common reason for a pacemaker in old age. The node scars with age. Outside causes are ischemia, infiltrative and connective tissue disease, heart surgery, hormone and muscle disease. The ECG shows a pulse below 60, pauses, or P waves that drop out (sinoatrial exit block). He is dizzy, tired on effort or faints.
 
-**What the ECG shows**
+**What the ECG shows in a slow heart**
 
 | On the ECG | What it is, and the pacemaker |
 |---|---|
@@ -206,14 +217,16 @@ A block that gets worse on exercise lies below the node.
 
 In sinus node disease a pacemaker relieves the symptoms and improves the quality of life.
 
+### Resynchronization (CRT) in heart failure
+
 **The NYHA class** tells how much heart failure limits him: I no symptoms in ordinary activity, II symptoms in ordinary activity, III already in less than ordinary activity, IV at rest ([Heart Failure](?chapter=76s&focus=full#nyha-class)).
 
 **CRT in heart failure** helps most with an ejection fraction of 35% or less, sinus rhythm, **left bundle branch block** and a **QRS of 150 ms or more**, in NYHA II to IV (walking). With a QRS of 120 to 149 ms it helps less.
 
 **It may also help** with an ejection fraction of 35% or less in:
 
-- another block with a QRS of 150 ms or more, in NYHA II to IV (walking)
-- another block with a QRS of 120 to 149 ms, in NYHA III or IV (walking)
+- another bundle branch block, not the left one, with a QRS of 150 ms or more, in NYHA II to IV (walking)
+- another bundle branch block, not the left one, with a QRS of 120 to 149 ms, in NYHA III or IV (walking)
 - AF with the usual criteria for resynchronization, or when the ventricle has to be paced
 - an old pacemaker that is changed and paces the right ventricle more than 40% of the time
 
@@ -221,7 +234,9 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **It does not help** without left bundle branch block when the QRS is below 150 ms in NYHA I or II, or when he has less than 1 year to live.
 
-**After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of them lose it before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
+### After a catheter valve (TAVR)
+
+**After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of these blocks, of either kind, may go away before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
 
 **Pace before discharge** when a high-grade AV block with symptoms or instability does not go away. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
 
@@ -254,7 +269,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 ## Other fast hearts
 
-**What to do**
+**What to do in fast rhythms other than AF**
 
 | The rhythm | What to do |
 |---|---|
@@ -273,7 +288,7 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **Think of the heart** when there was no warning, when he fainted on exertion or lying down, when he is an older man with heart disease, had few faints before, or lost a relative to sudden death.
 
-**Orthostatic hypotension** is a fall of 20 mm Hg systolic or 10 diastolic within 3 minutes of standing. An initial form comes within 15 seconds and passes, a delayed one after 3 minutes. It is found in 30% of people over 75. Stop the drug, give salt and fluids, then midodrine or fludrocortisone.
+**Orthostatic hypotension** is a fall of 20 mm Hg systolic or 10 diastolic within 3 minutes of standing. An initial form comes within 15 seconds and passes, a delayed one after 3 minutes. It is found in 30% of people over 75. Stop the drug that lowers the pressure, such as a diuretic or a vasodilator, give salt and fluids, then midodrine or fludrocortisone.
 
 **Three kinds of vasovagal faint**
 

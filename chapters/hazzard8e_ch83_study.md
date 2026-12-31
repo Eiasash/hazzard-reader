@@ -54,15 +54,17 @@ If his renal arteries are already diseased, a little fluid loss or a slightly lo
 - **Around the ureter:** retroperitoneal fibrosis.
 - **Bladder and urethra:** cancer, a stone, a clot, a stricture or phimosis.
 
-**Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
-
-**Exam:** hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure was credited too. Hypocalcemia was a wrong choice: it often follows AKI (2024).
-
-**Hepatorenal syndrome** is intrinsic in the book's table, but hard to tell from prerenal injury.
-
 One blocked ureter usually does not raise the creatinine much, unless he had CKD before or the other kidney does not work. When **both ureters are blocked but the bladder does not retain urine**, strongly suspect a malignant mass in the lower abdomen.
 
 If the first blood and urine tests are abnormal, consider a kidney ultrasound with Doppler.
+
+**Hard to place: in the kidney, or before it?**
+
+**Malignant hypertension** injures the small renal vessels, but the book lists the acute heart failure it causes as prerenal.
+
+**Exam:** asked for a cause of intrinsic acute kidney injury: hemolytic-uremic syndrome was credited as intrinsic. After appeal, this heart failure, the acute one from malignant hypertension, was credited too. Hypocalcemia was a wrong choice: it often follows AKI (2024).
+
+**Hepatorenal syndrome** is intrinsic in the book's table, but hard to tell from prerenal injury.
 
 In prerenal injury the tubules still work: they hold back sodium and concentrate the urine. The **fractional excretion of sodium (FENa)** measures this.
 
@@ -106,6 +108,22 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 
 **Tumor lysis syndrome** during lymphoma or leukemia therapy causes AKI with hyperkalemia, hyperphosphatemia, and hyperuricemia.
 
+### Interstitial nephritis
+
+**Stop the offending drug**: this is the most important step. Look first at drugs started recently. If there is none, suspect a **proton pump inhibitor**, even one taken for a long time.
+
+Virtually any drug can cause it. The commonest are antibiotics (especially penicillins, cephalosporins and ciprofloxacin), proton pump inhibitors, NSAIDs and diuretics.
+
+Autoimmune disease and infections can cause it too. Glucose in the urine, a fractional sodium excretion above 1% and renal tubular acidosis are signs of damaged tubules.
+
+Nausea, vomiting and malaise are nonspecific, and older adults may have few symptoms. Fever or rash suggests an allergic drug reaction, but may be absent.
+
+White cells and white-cell casts in the urine support the diagnosis. Eosinophils in blood or urine do not decide. Proteinuria is usually mild, but an NSAID can also cause nephrotic syndrome.
+
+Consider a biopsy if the diagnosis would change treatment. Corticosteroids improve the outcome when started within **14 days** of the first symptoms. Keep the course short and the dose as low as is effective.
+
+About **80%** of older patients recover partly or fully within 6 months.
+
 <p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1283</a>, <a href="?chapter=83#p1287">1287</a>; <a href="?chapter=60#p929">Ch. 60 p. 929</a>; <a href="?chapter=68#p1063">Ch. 68 p. 1063</a>; Harrison 22e, pp. 340, 342, 2373–2377, 2379, 2380–2382, 2427; KDIGO AKI guideline, 2012; KDIGO CKD guideline, 2024; ACR gout guideline, part 2, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7e475d72d1c6b9b8c726614b,mcq-7f71419177e54d446b41de5d,mcq-37ef49b08af5012046c10790">Asked 3x · 2026, 2024, 2022</a></p>
 
@@ -120,7 +138,7 @@ ATN follows ischemia, sepsis, hemolysis or toxins. The toxins include intravenou
 | Congested | Lung and leg edema from heart failure.<br>**A diuretic, not saline,** although the creatinine rose. |
 | Blocked | A full bladder or a dilated renal pelvis.<br>**Drain promptly.**<br>Bladder outlet: a catheter.<br>Ureter: a stent or nephrostomy. |
 
-He may need fluid urgently when:
+He may need fluid urgently, if he is dry or swollen but dry inside, when:
 
 - the systolic pressure is below 100 mm Hg
 - the pulse is above 90
@@ -159,11 +177,11 @@ Ask for his wishes in good time. Older adults starting dialysis in intensive car
 
 ### Before contrast
 
-First ask whether contrast can be avoided; give it when the study's benefit is worth the risk. The risk is higher with old age, CKD, diabetes, heart failure, volume depletion or other nephrotoxins. In these patients stop nephrotoxins, hydrate with intravenous isotonic saline, and choose a low- or iso-osmolar contrast agent.
+First ask whether contrast can be avoided; give it when the study's benefit is worth the risk. The risk is higher with old age, CKD, diabetes, heart failure, volume depletion or other nephrotoxins. In these patients stop nephrotoxins, hydrate with intravenous isotonic saline, and choose a low- or iso-osmolar contrast agent. Give the fluid only without severe heart failure or congestion<span class="study-source-link"> (IMA, 2023)</span>.
 
 > Current practice (not the book): Exam: isotonic saline before contrast in any of these higher-risk patients; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and consider it at 30 to 44 in a high-risk patient. <span class="study-source-link">— ACR–NKF, 2020</span>
 
-**In Israel**, prevention is recommended in AKI, below an eGFR of 30, or below 45 with risk factors. Give the fluid only without severe heart failure or congestion<span class="study-source-link"> (IMA, 2023)</span>.
+**In Israel**, prevention is recommended in AKI, below an eGFR of 30, or below 45 with risk factors<span class="study-source-link"> (IMA, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1279">Hazzard pp. 1279</a>, <a href="?chapter=83#p1282">1282–1283</a>; Harrison 22e, pp. 2380, 2383–2384; NICE CG174 intravenous fluid therapy guideline, 2017; EAU male LUTS guideline, 2026; UKKA hyperkalemia guideline, 2026; KDIGO AKI guideline, 2012; ACR–NKF contrast consensus (Davenport et al.), 2020; Israeli Medical Association, iodinated contrast in kidney disease, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9534df35cf56acbc6bcb3f35">Asked 1x · 2021</a></p>
@@ -183,7 +201,7 @@ Up to 40% of patients with kidney failure itch, and it can spoil their sleep. Th
 
 With gabapentin, watch for sedation, dizziness and falls, and for respiratory depression together with an opioid<span class="study-source-link"> (Neurontin label, 2022)</span>. Hazzard's perioperative table says to avoid it in end-stage kidney disease<span class="study-source-link"> (<a href="?chapter=28#p392">p. 392</a>)</span>. **Exam:** for itch on hemodialysis, low-dose gabapentin is credited (2024, 2026).
 
-For postherpetic neuralgia the label gives 100 to 300 mg once a day at a creatinine clearance of 15 mL/min, proportionally less below it, and an extra dose after each hemodialysis<span class="study-source-link"> (Neurontin label, 2022)</span>.
+The dose for itch is not given here. For another use, postherpetic neuralgia, the label gives 100 to 300 mg once a day at a creatinine clearance of 15 mL/min, proportionally less below it, and an extra dose after each hemodialysis<span class="study-source-link"> (Neurontin label, 2022)</span>.
 
 Intravenous difelikefalin, a kappa-opioid agonist, also reduced itch in trials. Avoid the anticholinergic drugs diphenhydramine and hydroxyzine if at all possible.
 
@@ -273,19 +291,6 @@ The usual risk factors explain only part of it. Kidney failure adds its own: ane
 
 ## Should he start dialysis, and may he stop?
 
-### A request to stop
-
-Up to one-third of patients stop dialysis, or are taken off it, each year.
-
-Cognitively intact patients have the right to stop dialysis. Before stopping:
-
-1. Make sure that it does not come from **depression** or a burden that can be eased.
-2. Document that he can decide.
-3. Involve his family and friends.
-4. Arrange palliative or hospice care.
-
-**In Israel**, a patient who can decide may refuse dialysis even if he is not a dying patient, and no proxy decides in his place (<a href="#israeli-context">Israeli context</a>).
-
 ### When to start
 
 Discuss his wishes once the eGFR falls below about **20 mL/min/1.73 m²**. With heavy comorbidity and poor function, dialysis may not improve quality of life or function, and may worsen them.
@@ -322,6 +327,19 @@ Separately, unsafe or violent behavior may harm other patients' care.
 
 **Exam:** planning to stop dialysis was a wrong choice in mild dementia, in a patient who walks alone with a walker (2025).
 
+### A request to stop
+
+Up to one-third of patients stop dialysis, or are taken off it, each year.
+
+Cognitively intact patients have the right to stop dialysis. Before stopping:
+
+1. Make sure that it does not come from **depression** or a burden that can be eased.
+2. Document that he can decide.
+3. Involve his family and friends.
+4. Arrange palliative or hospice care.
+
+**In Israel**, a patient who can decide may refuse dialysis even if he is not a dying patient, and no proxy decides in his place (<a href="#israeli-context">Israeli context</a>).
+
 ### Access, transplant or conservative care
 
 Consider planning the access, or a transplant before any dialysis, once the GFR falls **below 15 to 20 mL/min/1.73 m²** or the risk of needing dialysis or a transplant within 2 years is above 40%<span class="study-source-link"> (KDIGO, 2024)</span>. The Kidney Failure Risk Equation (KFRE) gives this risk from age, sex, eGFR and ACR.
@@ -335,13 +353,9 @@ Hemodialysis takes three sessions a week, about 4 hours each.
 | **Arteriovenous (AV) fistula** (3 months to mature) | It is linked with longer survival, and with fewer infections and admissions than a graft.<br>With a short life expectancy it may mature too slowly, so choose the access with him. |
 | **AV graft** | It has been used in a broader population than the fistula.<br>It lasts less long, with more infections and admissions. |
 | **Dialysis catheter** | For the patient referred late or with acute kidney failure.<br>High rates of bacteremia, malfunction and venous stenosis. |
-| **Peritoneal dialysis** | For the patient who wants his own schedule, a freer diet and no travel.<br>Watch for peritonitis, back pain, hyperglycemia, obesity and hernia. |
-| **Kidney transplant** | Better survival and quality of life than waiting on dialysis, even with diabetes or hypertension.<br>Less rejection but higher infection risk in older age. |
-| **Conservative care** | Very old or frail patients: survival and quality of life may be similar to dialysis.<br>Full medical care continues, with geriatric and palliative support. |
-
-- **Peritoneal dialysis:** with poor function he needs a committed caregiver.
-- **Transplant:** assess cognition and frailty beforehand. A living donor may offset some comorbidity risk.
-- **Conservative care:** a dietary intervention can add 6 to 12 months without dialysis. The book does not name the diet.
+| **Peritoneal dialysis** | For the patient who wants his own schedule, a freer diet and no travel.<br>Watch for peritonitis, back pain, hyperglycemia, obesity and hernia.<br>With poor function he needs a committed caregiver. |
+| **Kidney transplant** | Better survival and quality of life than waiting on dialysis, even with diabetes or hypertension.<br>Less rejection but higher infection risk in older age.<br>Assess cognition and frailty beforehand. A living donor may offset some comorbidity risk. |
+| **Conservative care** | Very old or frail patients: survival and quality of life may be similar to dialysis.<br>Full medical care continues, with geriatric and palliative support.<br>A dietary intervention can add 6 to 12 months without dialysis. The book does not name the diet. |
 
 ### Prognosis and advance care planning
 
@@ -443,6 +457,12 @@ When the creatinine also rises quickly, particularly over a few days, it is call
 - **Creatinine rising:** exclude prerenal and postrenal causes, then consider an **urgent biopsy**.
 - **Rapidly progressive disease:** empiric immunosuppression, mainly corticosteroids, may be justified before the biopsy result, for example when full anticoagulation makes a biopsy risky.
 
+A biopsy is riskier with:
+
+- Frailty and limited life expectancy
+- Small echogenic kidneys, or known chronic kidney disease
+- Anemia, thrombocytopenia, or coagulopathy
+
 The antibodies give the type. Pauci-immune means that the biopsy shows few or no immune deposits.
 
 **Rapidly progressive glomerulonephritis: the five types**
@@ -454,12 +474,6 @@ The antibodies give the type. Pauci-immune means that the biopsy shows few or no
 | **III:** pauci-immune | No | Yes |
 | **IV:** mixed | Yes | Yes |
 | **V:** pauci-immune | No | No |
-
-A biopsy is riskier with:
-
-- Frailty and limited life expectancy
-- Small echogenic kidneys, or known chronic kidney disease
-- Anemia, thrombocytopenia, or coagulopathy
 
 **Glomerulonephritis: the clue and the cause**
 
@@ -488,22 +502,6 @@ A biopsy is riskier with:
 Consider adding cyclophosphamide when the biopsy shows crescentic or proliferative disease, or when a complication may **threaten life**, such as lung bleeding, severe hemolytic anemia or thrombocytopenia. Recent studies suggest rituximab has equivalent potency.
 
 Maintenance treatment is usually needed, at the lowest dose that prevents a flare, alongside supportive care.
-
-### Interstitial nephritis
-
-**Stop the offending drug**: this is the most important step. Look first at drugs started recently. If there is none, suspect a **proton pump inhibitor**, even one taken for a long time.
-
-Virtually any drug can cause it. The commonest are antibiotics (especially penicillins, cephalosporins and ciprofloxacin), proton pump inhibitors, NSAIDs and diuretics.
-
-Autoimmune disease and infections can cause it too. Glucose in the urine, a fractional sodium excretion above 1% and renal tubular acidosis are signs of damaged tubules.
-
-Nausea, vomiting and malaise are nonspecific, and older adults may have few symptoms. Fever or rash suggests an allergic drug reaction, but may be absent.
-
-White cells and white-cell casts in the urine support the diagnosis. Eosinophils in blood or urine do not decide. Proteinuria is usually mild, but an NSAID can also cause nephrotic syndrome.
-
-Consider a biopsy if the diagnosis would change treatment. Corticosteroids improve the outcome when started within **14 days** of the first symptoms. Keep the course short and the dose as low as is effective.
-
-About **80%** of older patients recover partly or fully within 6 months.
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1283">Hazzard pp. 1283–1285</a>, <a href="?chapter=83#p1287">1287</a>; Harrison 22e, pp. 2381, 2414, 2417, 2420</p>
 
@@ -580,7 +578,7 @@ Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or 
 
 - Acute kidney injury (AKI) or progressive CKD
 - Severe albuminuria that persists (A3, above 300 mg/g). Now: above 700 mg/g, or from 300 with hematuria<span class="study-source-link"> (KDIGO, 2024)</span>
-- Urinary red-cell casts, even before 3 months prove CKD: acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
+- Urinary red-cell casts: refer even before the 3 months that prove CKD have passed, because acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
 - Refractory hypertension or persistent potassium abnormalities
 - Recurrent or extensive stones, or hereditary kidney disease
 
@@ -595,7 +593,7 @@ Untreated, a chronic kidney disease such as diabetic nephropathy used to cost 7 
 
 With diabetes and CKD, this chapter's goal is below **130/80 mm Hg**. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. <a href="?chapter=99s&amp;focus=full#diabetes-bp">Diabetes targets</a>.
 
-> Current practice (not the book): Exam: systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy. <span class="study-source-link">— KDIGO, 2024</span>
+> Current practice (not the book): Exam: in CKD in general, systolic 120 to 130 mm Hg and diastolic under 90. Now: systolic below 120 mm Hg if tolerated, by standardized measurement; less strict with frailty, falls, postural hypotension or very limited life expectancy. <span class="study-source-link">— KDIGO, 2024</span>
 
 ### ACE inhibitor or ARB
 
@@ -646,7 +644,7 @@ Suspect renal artery stenosis with:
 
 - hypertension that starts after age 50 (above all diastolic), accelerates or resists treatment
 - diffuse atherosclerosis with a low GFR
-- a creatinine rise days to weeks after starting an ACE inhibitor or ARB
+- a creatinine rise days to weeks after starting an ACE inhibitor or ARB (a rise of up to 30% within 4 weeks is no reason to stop it)
 - unexplained, worsening azotemia with bland sediment and proteinuria below 1 g/day
 - recurrent pulmonary edema
 - an abdominal or flank bruit
@@ -804,13 +802,17 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 אצל מטופל יציב מטבולית השוהה במכון מעל שלושה חודשים, נבדקת הערכה תזונתית לפחות אחת לשנה. הערכה נוספת נדרשת בשינוי מצב, בחריגת בדיקות או לפי בקשת המטופל או המשפחה. אצל מטופל לא יציב נדרשת **הערכה חודשית** או לפי שיקול דעת התזונאי, ובתיעוד נבדקים גם יכולת קנייה, בישול, לעיסה, בליעה וצריכה בפועל.
 
-בתנאי החוק, מותר להימנע מחידוש טיפול מחזורי בעל נקודת סיום ברורה, אך אסור להפסיק טיפול רציף העלול לגרום מוות. כשאדם מסוגל להביע את רצונו, מבררים אותו ישירות. במבקש להפסיק דיאליזה חשוב לברר אם יש **דיכאון או סבל הניתן להקלה**.
+כשאדם מסוגל להביע את רצונו, מבררים אותו ישירות. במבקש להפסיק דיאליזה חשוב לברר אם יש **דיכאון או סבל הניתן להקלה**.
 
 לפי חוק זכויות החולה (תשנ״ו–1996, סעיף 13), אין לתת טיפול רפואי ללא הסכמה מדעת, ולכן **מטופל בר־דעת רשאי לסרב לדיאליזה**. לפי סעיף 15(2), טיפול בניגוד לרצון מטופל בסכנה חמורה מותר רק באישור ועדת אתיקה לאחר שמיעתו ובהתקיים כל תנאי החוק.
 
 ### חוק החולה הנוטה למות (תשס״ו–2005): הימנעות מדיאליזה ואי־חידוש טיפול מחזורי
 
-*מקור מחוץ להזארד: חוק החולה הנוטה למות, תשס״ו–2005 (נוסח עדכני 21.01.2024), והנחיות הוועדה הארצית (11.08.2016).*
+#### טיפול מחזורי לעומת טיפול רציף: מעמד הדיאליזה בחוק
+
+סעיף 3 מבחין בין **טיפול רפואי מחזורי** הניתן בהפסקות ברורות בין מחזורים (או תוכנן מראש כמחזורי) לבין טיפול רפואי רציף הניתן ללא הפסקות. החוק אוסר לחלוטין על המתה במעשה (סעיף 19) ועל סיוע להתאבדות (סעיף 20).
+
+סעיף 21 אוסר להפסיק טיפול רציף בחולה הנוטה למות אם ההפסקה עלולה לגרום מוות, בין שהוא כשיר ובין שלא. לעומת זאת, סעיף 21 **מתיר להימנע מחידוש טיפול מחזורי** בעל נקודת סיום ברורה, וכן מחידוש טיפול רציף שנפסק שלא במכוון או כדין, בכפוף לסעיפים 15–18. **בבחינה:** דיאליזה אינה טיפול רציף, ומכבדים בקשה של חולה נוטה למות כשיר שלא לחדש אותה<span class="study-source-link"> (2020)</span>.
 
 #### הגדרות יסוד, חזקות ומי מוסמך להכריע
 
@@ -820,11 +822,7 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 לפי **חזקת הרצון לחיות** (סעיף 4), כל אדם מוחזק כרוצה להוסיף לחיות אלא אם הוכח אחרת מעבר לכל ספק סביר. לפי חזקת הכשרות (סעיפים 3, 6–7), אדם בן 17 שנים ומעלה המסוגל להביע רצון ולא הוכרז פסול דין נחשב כשיר. שלילת כשרותו מחייבת החלטה מנומקת ומתועדת של הרופא האחראי לאחר התייעצות עם המטפלים והמומחים.
 
-#### טיפול מחזורי לעומת טיפול רציף: מעמד הדיאליזה בחוק
-
-סעיף 3 מבחין בין **טיפול רפואי מחזורי** הניתן בהפסקות ברורות בין מחזורים (או תוכנן מראש כמחזורי) לבין טיפול רפואי רציף הניתן ללא הפסקות. החוק אוסר לחלוטין על המתה במעשה (סעיף 19) ועל סיוע להתאבדות (סעיף 20).
-
-סעיף 21 אוסר להפסיק טיפול רציף בחולה הנוטה למות אם ההפסקה עלולה לגרום מוות, בין שהוא כשיר ובין שלא. לעומת זאת, סעיף 21 **מתיר להימנע מחידוש טיפול מחזורי**, וכן מחידוש טיפול רציף שנפסק שלא במכוון או כדין, בכפוף לסעיפים 15–18. **בבחינה:** דיאליזה אינה טיפול רציף, ומכבדים בקשה של חולה נוטה למות כשיר שלא לחדש אותה<span class="study-source-link"> (2020)</span>.
+#### ממה מותר להימנע: לפי כשירות ושלב
 
 - **חולה נוטה למות בעל כשרות (סעיפים 5(א), 15):** מכבדים ישירות את רצונו המפורש שלא להאריך חיים, ללא צורך במיופה כוח. עם זאת, יש לעשות מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (גם מלאכותית), טיפולים שגרתיים וטיפול מקל.
 - **חולה נוטה למות שאינו כשיר בסבל משמעותי (סעיפים 5(ב)–(ג), 16):** כשנקבע רצון שלא להאריך חיים (הנחיות מקדימות, מיופה כוח, ועדה או רופא אחראי לפי הצהרת קרוב על רצון החולה), נמנעים מטיפולי הבעיה חשוכת המרפא. דיאליזה מנויה במפורש לצד החייאה, הנשמה, ניתוח, כימותרפיה והקרנות.<br><br>מנגד, אין להימנע מטיפול נלווה, מטיפול מקל וממזון ונוזלים גם באופן מלאכותי, ללא חריג בסעיף זה (ראו להלן לגבי נוזלים בשלב הסופי והנחיות הוועדה הארצית למזון ונוזלים).
@@ -837,6 +835,8 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 אדם כשיר רשאי להשאיר **הנחיות רפואיות מקדימות** או למנות מיופה כוח בכתב בפני 2 עדים חסרי אינטרס (הנחיות: לאחר מידע רפואי לפי סעיף 32). תוקף המסמכים הוא 5 שנים וניתן להאריכו לתקופות נוספות של עד 5 שנים (סעיפים 30–39).
 
 במחלוקת הפונה לוועדה מוסדית (סעיפים 45–47), שומרים על חיי המטופל באמצעי לא רציף ככל הניתן (סעיף 22), ומטפל המתנגד מטעמי מצפון או שיקול דעת מעביר את הטיפול לאחר (סעיף 56).
+
+*מקור מחוץ להזארד: חוק החולה הנוטה למות, תשס״ו–2005 (נוסח עדכני 21.01.2024), והנחיות הוועדה הארצית (11.08.2016).*
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=16">משרד הבריאות, כלי בקרה לדיאליזה בקהילה (02.06.2026), עמ׳ 16</a>–<a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/insp-dialysis-mi/he/files_databases_inspections_dialysis_insp-dialysis-mi.pdf#page=17">18</a>; <a href="https://me.health.gov.il/older-adult/services-rights/before-saying-goodbye/euthanasia/">משרד הבריאות, המתת חסד (25.05.2026)</a>; חוק החולה הנוטה למות, תשס״ו–2005 (עדכון 21.01.2024); המלצות מותב הוועדה הארצית (11.08.2016); חוק זכויות החולה, תשנ״ו–1996, סעיפים 13 ו־15(2); <a href="?chapter=83#p1296">Hazzard p. 1296–1297</a>.</p>
 

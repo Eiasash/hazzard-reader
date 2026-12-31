@@ -94,12 +94,14 @@ In the nursing home, chronic urinary complaints and advanced dementia hide the u
 
 **Which sign allows an antibiotic (Loeb)**
 
+Loeb was made for the decision on an antibiotic, and the exam used it (see She has a catheter). The three other tools, below, are for comparison.
+
 **Without a catheter**, one of these, new or worse:
 
 - dysuria, which is enough alone
 - fever (37.8 °C, or 1.3 °C above baseline) with at least one of: urgency, frequency, visible blood, suprapubic or flank tenderness, incontinence
 
-A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new delirium are only warning signs.
+Rigors and new delirium are only warning signs.
 
 **With a catheter**, one of these is enough alone: fever, flank tenderness, rigors or new delirium. Burning and the other urinary signs are not listed.
 
@@ -107,19 +109,9 @@ A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new del
 
 | Tool | No catheter | Catheter |
 |---|---|---|
-| **AHRQ** | Dysuria alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
-| **IOU, for cystitis** | Dysuria with gross hematuria, suprapubic pain, frequency or urgency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
-| **Delphi, for the frail** | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Flank pain with fever, rigors or clear delirium, and no other focus.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
-
-Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
-
-Without a catheter, revised McGeer counts an infection when the culture is positive and there is one of these:
-
-- dysuria, or pain or swelling of the testes, the epididymis or the prostate
-- fever or leukocytosis, with one urinary sign
-- two urinary signs without fever
-
-The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
+| **AHRQ**, a newer tool<br>Agency for Healthcare Research and Quality | Dysuria alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
+| **IOU, for cystitis**<br>Improving Outcomes of UTI | Dysuria with gross hematuria, suprapubic pain, frequency or urgency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
+| **Delphi, for the frail**<br>International Delphi Consensus | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Flank pain with fever, rigors or clear delirium, and no other focus.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
 
 What does not make fever urinary:
 
@@ -127,7 +119,7 @@ What does not make fever urinary:
 - **A high residual volume** does not reliably predict infection. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Retention</a> is still treated.
 - **Cloudy or smelly urine** is not enough, and may come from mild dehydration, diet or medicines.
 
-**Exam:** the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
+**Exam:** asked which sign besides fever makes a urinary infection likely in a nursing-home resident, the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
 
 ### Warning signs
 
@@ -152,6 +144,18 @@ A positive dipstick proves nothing: nitrite can be positive in harmless coloniza
 Collect a clean-catch midstream sample. In severe dementia or incontinence with high UTI probability, use brief in-and-out catheterization if voiding fails.
 
 **Near the end of life**, hospice alone is no reason to withhold work-up or treatment. If she can report symptoms and should live long enough to benefit, consider usual care. If not, first check her advance wishes or ask her surrogate: if the goal is comfort, treating only the symptoms may be best.
+
+### Only for counting infections: McGeer
+
+Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
+
+Without a catheter, revised McGeer counts an infection when the culture is positive and there is one of these:
+
+- dysuria, or pain or swelling of the testes, the epididymis or the prostate
+- fever or leukocytosis, with one urinary sign
+- two urinary signs without fever
+
+The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
 
 ## She has a catheter: infection or colonization
 
@@ -196,10 +200,10 @@ In proven cystitis an antibiotic relieves the symptoms better than placebo or an
 
 | The drug | Only the bladder, or beyond it |
 |---|---|
-| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
+| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>A good option from a creatinine clearance of **30 mL/min**<span class="study-source-link"> (p. 1709)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Trimethoprim-sulfamethoxazole (TMP-SMX)** | **Bladder, first-line:** 160/800 mg twice a day for **3 days**.<br>**Beyond it:** 160/800 mg twice a day for 7 to 14 days. Without a culture, one injected dose first. |
 | **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>If he needs more than 3 days: another dose every 2 to 3 days.<br>**Beyond it:** never, too little reaches the kidney. |
-| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
+| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug.<br>**In an ESBL infection** avoid it, even if susceptible (Maccabi, 2026). |
 | **Cefpodoxime or cefixime** | **Bladder, second-line**, for 5 to 7 days: cefpodoxime 100 mg twice a day, or cefixime 400 mg a day.<br>**Beyond it:** the book gives no dose. |
 | **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start alone before the culture, 500 mg twice a day for **5 to 7 days**. |
 
@@ -214,7 +218,7 @@ Pivmecillinam is another option, for the bladder only<span class="study-source-l
 - **Creatinine clearance below 30 mL/min:** no nitrofurantoin, and usually less ciprofloxacin. TMP-SMX: a lower dose at 15 to 29, none below 15<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 - **Local resistance to TMP-SMX above 20%:** no TMP-SMX without a culture.
 - **Warfarin or phenytoin:** avoid TMP-SMX. If clearance is also below 30, give fosfomycin.
-- ***Proteus*:** most resist nitrofurantoin, like most *Pseudomonas* and some *Klebsiella*. Without TMP-SMX, give amoxicillin-clavulanate if susceptible.
+- ***Proteus*:** most resist nitrofurantoin, like most *Pseudomonas* and some *Klebsiella*. Without TMP-SMX, give amoxicillin-clavulanate if susceptible and not ESBL.
 
 ### How many days
 
@@ -231,9 +235,9 @@ With one of these risk factors for complications, **7 days** are enough for most
 
 Give 10 to 14 days for a slow response or bacteremia (today's rule: next section).
 
-**An older man** with signs only from the bladder and no fever gets the same first-line drugs: being a man no longer makes every infection complicated. **7 days** usually suffice if he improves within 72 hours, also with an enlarged prostate.
+**First exclude prostatitis in an older man.** Its signs: cystitis that keeps coming back, fever, or pain in the pelvis or perineum. The acute form needs at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX, the chronic form usually 4 to 6 weeks<span class="study-source-link"> (Harrison 22e, 2025)</span>. IDSA says only that 10 to 14 days may help the acute form; evidence is lacking<span class="study-source-link"> (IDSA, 2025)</span>.
 
-**First exclude prostatitis.** Its signs: cystitis that keeps coming back, fever, or pain in the pelvis or perineum. The acute form needs at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX, the chronic form usually 4 to 6 weeks<span class="study-source-link"> (Harrison 22e, 2025)</span>. IDSA says only that 10 to 14 days may help the acute form; evidence is lacking<span class="study-source-link"> (IDSA, 2025)</span>.
+**An older man** with signs only from the bladder and no fever gets the same first-line drugs: being a man no longer makes every infection complicated. **7 days** usually suffice if he improves within 72 hours, also with an enlarged prostate.
 
 ## Fever, vomiting or flank pain: beyond the bladder
 
@@ -557,10 +561,10 @@ Community systemic antibiotic use in Israel remains high at **781** dispensation
 
 | Israeli surveillance / cohort | Sample & setting | Key resistance & clinical findings |
 |---|---|---|
-| Nationwide Ministry of Health (MoH) *E. coli* bloodstream infection (BSI) (PMID:34922002, 2022) | **11,113** adult BSIs across all Israeli hospitals (median age **76 yr**, **85%** community-onset) | **45%** community-onset vs **65%** hospital-onset multidrug resistance (MDR);<br>30-day case-fatality rate (CFR) **16%** vs **31%**;<br>1-year CFR **47%** MDR vs **28%** non-MDR |
-| Maccabi community-onset ESBL symptomatic UTI (SUTI) (PMID:41522261, 2026) | **1,455** matched patients (**331** community-onset ESBL SUTI, Shfella district) | Predictors: hospitalization ≤3 mo, MDRO carriage ≤2 yr, antibiotics ≤3 mo, prior SUTI ≤6 mo. Lowest resistance to **fosfomycin (4.9%)**; worst outcomes with **oral amoxicillin-clavulanate** (avoid even if susceptible) |
-| Maccabi outpatient *E. coli* urine cultures (PMID:39870626, 2025) | **36,351** adults with *E. coli* urine cultures (causal instrumental-variable analysis) | Prior outpatient **quinolone** within 180 d raised ciprofloxacin resistance by **+43.9%** (number needed to harm, **NNH 2.3**); penicillin raised amoxicillin-clavulanate resistance by **+17.8%** (**NNH 5.6**) |
-| Padeh-Poriya urinary Gram-negatives (PMID:30724694, 2019) | **1,503** isolates (mean age **64.6 yr**; **70.4%** community-acquired) | **28.1%** ESBL-positive; **fosfomycin non-susceptibility** higher in age >50 (**30%** vs **17.6%**), hospital-acquired (**34.2%** vs **23.8%**), and ESBL+ (**31.1%** vs **20.9%**) |
+| **Blood infection with *E. coli***<br>Nationwide Ministry of Health (MoH) *E. coli* bloodstream infection (BSI) (2022) | **11,113** adult BSIs across all Israeli hospitals (median age **76 yr**, **85%** community-onset) | **45%** community-onset vs **65%** hospital-onset multidrug resistance (MDR);<br>30-day case-fatality rate (CFR) **16%** vs **31%**;<br>1-year CFR **47%** MDR vs **28%** non-MDR |
+| **ESBL infection at home: who, and which drug**<br>Maccabi community-onset ESBL symptomatic UTI (SUTI) (2026) | **1,455** matched patients (**331** community-onset ESBL SUTI, Shfella district) | Predictors: hospitalization ≤3 mo, MDRO carriage ≤2 yr, antibiotics ≤3 mo, prior SUTI ≤6 mo. Lowest resistance to **fosfomycin (4.9%)**; worst outcomes with **oral amoxicillin-clavulanate** (avoid even if susceptible) |
+| **After a recent quinolone or penicillin**<br>Maccabi outpatient *E. coli* urine cultures (2025) | **36,351** adults with *E. coli* urine cultures (causal instrumental-variable analysis) | Prior outpatient **quinolone** within 180 d raised ciprofloxacin resistance by **+43.9%** (number needed to harm, **NNH 2.3**); penicillin raised amoxicillin-clavulanate resistance by **+17.8%** (**NNH 5.6**) |
+| **Fosfomycin resistance**<br>Padeh-Poriya urinary Gram-negatives (2019) | **1,503** isolates (mean age **64.6 yr**; **70.4%** community-acquired) | **28.1%** ESBL-positive; **fosfomycin non-susceptibility** higher in age >50 (**30%** vs **17.6%**), hospital-acquired (**34.2%** vs **23.8%**), and ESBL+ (**31.1%** vs **20.9%**) |
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr39-2014/he/files_circulars_mr_mr39_2014.pdf">משרד הבריאות, חוזר מינהל רפואה 39/2014 (16.11.2014), סעיפים 2.2–2.7, 3.2</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 106</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34922002/">Clin Microbiol Infect 2022 (PMID:34922002)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41522261/">Antimicrob Steward Healthc Epidemiol 2026 (PMID:41522261)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39870626/">Nat Commun 2025 (PMID:39870626)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30724694/">Microb Drug Resist 2019 (PMID:30724694)</a></p>
 

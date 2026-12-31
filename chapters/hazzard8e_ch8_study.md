@@ -6,7 +6,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ## Scope of geriatric assessment and settings
 
-**Geriatric assessment looks beyond disease to function.** It evaluates cognitive, affective, social, economic, environmental, spiritual, and functional domains, plus advance care planning. Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician can perform geriatric assessment; comprehensive geriatric assessment (CGA) is the interdisciplinary version.
+**Geriatric assessment looks beyond disease to function.** Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician can perform geriatric assessment; comprehensive geriatric assessment (CGA) is the interdisciplinary version.
 
 **Ask systematically, because older patients underreport problems.** Many do not recognize falls as treatable. Others feel embarrassed by urinary incontinence or assume hearing loss is untreatable with age.
 
@@ -31,7 +31,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 | Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss ≥ 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
 | AudioScope 3 (1–2 min) | 60-dB pretone, then 500, 1,000, 2,000, and 4,000 hertz (Hz) at 40 dB; fail if missing 1,000 or 2,000 Hz in both ears or both in one ear | Loss ≥ 25 or > 30 dB: 3.1–5.8 / 0.20–0.40; > 40 dB: 3.4 / 0.05 |
 | Whispered voice (1 min) | Stand behind patient, occlude opposite ear, whisper 3–6 random items at 15–61 centimeters (cm); fail if < half repeated | Loss ≥ 25 or > 30 dB: 5.1 / 0.03 |
-| Questionnaires (2 min) | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | HHIE-S: 3.5 and 3.1 / 0.52 and 0.43; less accurate for mild loss |
+| Questionnaires (2 min) | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | HHIE-S: loss ≥ 25 or > 30 dB: 3.5 / 0.52; > 40 dB: 3.1 / 0.43; less accurate for mild loss |
 
 **How to read the simple tests of hearing loss**
 
@@ -43,11 +43,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates. In Israel, hearing is tested as needed: the family physician examines first and refers, if needed, to an ear, nose and throat specialist<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
 
-### Preventive screening and life expectancy
-
-**Weigh life expectancy against time to benefit before screening.** Guidelines recommend screening everyone older than 65 for diabetes with fasting plasma glucose or hemoglobin A1c (HbA1c) (<a href="?chapter=99#p1561">p1561</a>). Breast and colorectal screening may be most appropriate above 10 years of expected survival (<a href="?chapter=11#p161">p161</a>). Modeling suggests biennial mammography stays cost-effective at a life expectancy of 9.5 years or more (<a href="?chapter=11#p161">p161</a>).
-
-<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=99#p1561">p. 1561</a></p>
+<p class="section-sources">Sources: <a href="?chapter=8#p118">Hazzard p. 118–119</a>; <a href="?chapter=8#book-table-8-1">Table 8-1</a></p>
 
 ## Malnutrition and weight loss
 
@@ -61,9 +57,11 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **In hospital, monitor food intake rather than serum proteins.** Hospital malnutrition is associated with higher mortality, delayed recovery, and nursing-home placement. The most practical assessment is nurses' daily meal intake percentage or formal calorie counts.
 
-**Serum proteins fall with inflammation, and nursing homes track rapid weight shifts.** Serum albumin (half-life about 18 days) may give an idea of baseline status. Prealbumin (half-life about 2 days) may reflect treatment response, though inflammation, stress, trauma or surgery can lower albumin acutely. In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
+**Serum proteins fall with inflammation.** Serum albumin (half-life about 18 days) may give an idea of baseline status, though inflammation, stress, trauma or surgery can lower albumin acutely. Prealbumin (half-life about 2 days) may reflect treatment response.
 
 > Current practice (not the book): Exam: serum albumin may show the baseline nutritional status. Now: neither albumin nor prealbumin is used to diagnose malnutrition, because inflammation, injury and illness lower both. <span class="study-source-link">— Harrison 22e, p. 2617, 2025</span>
+
+**Nursing homes track rapid weight shifts.** In nursing homes, ≥ 5% weight loss or gain in 30 days, or ≥ 10% in 180 days, triggers evaluation.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p119">Hazzard p. 119–120</a></p>
 
@@ -102,6 +100,8 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 
 **Test quadriceps strength with an armless chair.** Watch the patient rise from a hard armless chair without using hands.
 
+To sort older adults by fall risk, measure gait speed first; the Timed Up and Go is the alternative<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
+
 **Gait and balance tests, protocols, and fall-risk cutoffs**
 
 | Test (time) | Protocol | Cutoff and clinical meaning |
@@ -118,21 +118,11 @@ no: Continue routine care and repeat fall screening annually (p. 120)
 - **SPPB (0–12):** combines chair stands, balance stances, and gait speed from 0 (worst) to 12 (best).
 - **Functional reach:** inability to reach carries 8.1× adjusted odds of >2 falls in 6 months, ≤15 cm carries 4.0× odds, and 15 to <25 cm carries 2.0× odds.
 
-```chart
-type: bar
-title: Functional reach adjusted odds ratio for >2 falls in 6 months
-Reach 15 to <25 cm | 2.0 | p. 121
-Reach ≤15 cm | 4.0 | p. 121
-Unable to reach | 8.1 | p. 121
-```
-
-To sort older adults by fall risk, measure gait speed first; the Timed Up and Go is the alternative<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
-
 ### Mobility Assessment in Older Adults (James et al. 2021): not from Hazzard
 
 **Structured bedside testing detects early mobility decline.** The 30-second chair stand test counts full stands with arms crossed over the chest, without armrests. Fewer than 10 stands for men or 9 for women aged 80 to 84 indicates fall risk.
 
-**Measure four-stage balance and 4-meter gait speed.** The four-stage balance test holds feet together, semitandem, tandem, and one-leg stances for 10 seconds each. Time usual gait speed over 4 meters between 2-meter acceleration and deceleration zones. Speed below 0.8 meters/second is slow.
+**Measure four-stage balance and 4-meter gait speed.** The four-stage balance test holds feet together, semitandem, tandem, and one-leg stances for 10 seconds each (the book: the first three). Time usual gait speed over 4 meters between 2-meter acceleration and deceleration zones (the book: 10 meters, more than 13 seconds). Speed below 0.8 meters/second is slow.
 
 **Abnormal mobility tests require diagnostic follow-up and treatment.** Detecting gait and balance disorders enables targeted interventions against falls, frailty, and disability. Each 0.1 m/s faster baseline gait speed across observational cohorts associates with higher survival (pooled hazard ratio 0.88, 95% CI 0.87–0.90; Studenski et al., JAMA). Acting on validated mobility screens is central to age-friendly care.
 
@@ -180,7 +170,9 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 - Disorganized thinking
 - Altered consciousness
 
-**Use the Ultra-Brief 2-Item Screen (UB-2) for rapid delirium checks.** Ask the patient for the day of the week and months backward from December. After any error go on with a longer interview, the 3-Minute Diagnostic Confusion Assessment Method (3D-CAM). Recheck cognition weeks after recovery.
+**Use the Ultra-Brief 2-Item Screen (UB-2) for rapid delirium checks.** Ask the patient for the day of the week and months backward from December. After any error go on with a longer interview, the 3-Minute Diagnostic Confusion Assessment Method (3D-CAM).
+
+Recheck cognition weeks after recovery from delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121–123</a>; <a href="?chapter=8#book-table-8-4">Table 8-4</a>.</p>
 
@@ -297,6 +289,12 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 <p class="section-sources">Sources: <a href="?chapter=8#p124">Hazzard p. 124–126</a>.</p>
 
+## Preventive screening and life expectancy
+
+**Weigh life expectancy against time to benefit before screening.** Guidelines recommend screening everyone older than 65 for diabetes with fasting plasma glucose or hemoglobin A1c (HbA1c) (<a href="?chapter=99#p1561">p1561</a>). Breast and colorectal screening may be most appropriate above 10 years of expected survival (<a href="?chapter=11#p161">p161</a>). Modeling suggests biennial mammography stays cost-effective at a life expectancy of 9.5 years or more (<a href="?chapter=11#p161">p161</a>).
+
+<p class="section-sources">Sources: <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=99#p1561">p. 1561</a></p>
+
 ## Goals of care and advance directives
 
 **Elicit realistic, patient-directed goals of care.** Ask about personal priorities and concrete goals, such as bathing safely, sleeping pain-free, or attending a family event. In multimorbid or frail patients, goals often span diseases and focus on nonmedical priorities. These goals can guide care planning, be measured, and change over time.
@@ -327,7 +325,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 ### Applying CGA in six steps
 
-**Apply CGA in six structured steps.** First gather data, discuss team priorities, and build a plan with the patient and family. Use motivational interviewing to gauge readiness. Then implement recommendations, monitor progress, and revise the plan whenever progress stalls.
+**Apply CGA in six structured steps: after targeting, they cover assessment and implementation.** First gather data, discuss team priorities, and build a plan with the patient and family. Use motivational interviewing to gauge readiness. Then implement recommendations, monitor progress, and revise the plan whenever progress stalls.
 
 **Prioritize urgent interventions and assign clear ownership.** Address emergencies first, such as stopping a delirium-inducing drug immediately. Assign responsibility for starting and tracking each action. Teams may implement changes directly, advise primary clinicians, or coach patients to advocate for recommendations.
 
@@ -344,7 +342,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 ## Evidence for comprehensive geriatric assessment and its adaptations
 
-**CGA consistently improves problem detection, while clinical outcomes vary by setting.** Inpatient geriatric evaluation and management, or acute care of the elderly (ACE), units let dedicated teams assume primary care. Mobile ACE services replicate these elements without a separate ward.
+**CGA consistently improves problem detection, while clinical outcomes vary by setting.** Inpatient geriatric evaluation and management, or acute care of the elderly (ACE), units let dedicated teams assume primary care of the patient, thus facilitating the implementation of recommendations. Mobile ACE services replicate these elements without a separate ward.
 
 **Strongest evidence favors inpatient units and young-old home visits.** Earlier inpatient trials showed stronger benefits than newer ones, suggesting baseline hospital care has improved. Overall, the best evidence supports inpatient geriatric units and preventive home visits for adults aged 73–78 years.
 

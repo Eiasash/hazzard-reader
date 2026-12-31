@@ -17,7 +17,7 @@ Then ask: is a disease behind it, which drug, for how long, and what happens whe
 | **T-score between −1.0 and −2.5** | **Exam:** follow the bone loss, with exercise and without a drug. **Now:** a drug when the risk for 10 years (FRAX) is 20% for a major fracture or 3% for the hip. |
 | **Broke a wrist, an upper arm or the pelvis** | **Exam:** after a wrist fracture a drug without a scan. **Now:** scan first. Give a drug when the density is low. Otherwise decide case by case. |
 | **A woman with a marked kyphosis and risk factors** | A drug, without a density scan. X-ray the spine: it may show a vertebral fracture. |
-| **Takes prednisone for months** | From age 70, at 7.5 mg a day or more, or after a fragility fracture: a drug from the first day. In all others judge the risk first. |
+| **Takes prednisone for months** | **Any one of these alone is enough:** a drug from the first day.<br>From age 70, or<br>at 7.5 mg a day or more for 3 months, or<br>after a fragility fracture.<br>In all others judge the risk first. |
 
 **Exam:** a woman of 84 falls in the shower and breaks ribs and a lumbar vertebra. A scan one year ago did not show osteoporosis. Give a **bisphosphonate**: calcium and vitamin D alone are not enough.
 
@@ -75,9 +75,9 @@ The limits for other questions: <a href="?chapter=50s&amp;focus=full#walking-cut
 
 The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, walking across a room, getting up from a chair, climbing 10 steps, and falls in the last year.
 
-**A SARC-F of 4 or more** points to sarcopenia. Then treat bone and muscle together: training against resistance, protein 1 to 1.5 g/kg/day and creatine. More: <a href="?chapter=49s&amp;focus=full">Sarcopenia</a>.
+**A SARC-F of 4 or more** points to sarcopenia. Then treat bone and muscle together: training against resistance, protein 1 to 1.5 g/kg/day (1.0 to 1.2 g/kg for sarcopenia without another disease, up to 1.5 g/kg with one) and creatine (some evidence). More: <a href="?chapter=49s&amp;focus=full">Sarcopenia</a>.
 
-**Who needs a scan (DXA)**
+### Who needs a scan (DXA)
 
 - Every woman over 65
 - A woman under 65 after menopause with one more risk factor
@@ -87,9 +87,7 @@ The **SARC-F** has five questions, each with 0 to 2 points: carrying a weight, w
 
 Wait about 2 years between two scans. A change below 3% to 6% at the hip or 2% to 4% at the spine may be only the error of the scan<span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>.
 
-In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate).
-
-DXA is covered at any age, as often as needed, after 3 months or more of a glucocorticoid or with a disease that raises the risk of osteoporosis<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
+**In Israel:** what the health basket pays, and from what age: see [the scan in Israel](#dxa-in-israel).
 
 **Turnover markers in the blood** do not find osteoporosis. They tell you from 6 weeks on whether she takes her drug. With an antiresorptive they fall, the resorption markers first and the formation markers months later. With teriparatide they rise.
 
@@ -104,7 +102,7 @@ DXA is covered at any age, as often as needed, after 3 months or more of a gluco
 
 <div hidden data-study-aid="Secondary osteoporosis screen" data-reader-metadata="study-aid"></div>
 
-**Think of it, and test**
+**A disease behind osteoporosis: Think of it, and test**
 
 | Think of | Test |
 |---|---|
@@ -132,7 +130,13 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 
 **Now:** judge the risk of a fracture already at 2.5 mg a day for more than 3 months<span class="study-source-link"> (ACR, 2022)</span>.
 
-**A drug from the first day, without waiting for a scan:** from age 70, at 7.5 mg a day or more for 3 months, or after a fragility fracture<span class="study-source-link"> (UK guideline, 2024; ECTS, 2024)</span>. In all others judge the risk first, with FRAX and a scan.
+**A drug from the first day, without waiting for a scan:** any one of these alone is enough<span class="study-source-link"> (UK guideline, 2024; ECTS, 2024)</span>.
+
+- from age 70
+- at 7.5 mg a day or more for 3 months
+- or after a fragility fracture
+
+In all others judge the risk first, with FRAX and a scan.
 
 **Which one:** a bisphosphonate, or else denosumab or teriparatide. Add calcium and vitamin D, and keep prednisone as low as the disease allows.
 
@@ -152,9 +156,9 @@ About 30% of these patients have osteoporosis. The bone goes in the **first 6 mo
 | The drug | Dose, effect, trap |
 |---|---|
 | **Alendronate** | 70 mg by mouth once a week. She takes it **fasting, with plain water only**: coffee or orange juice cuts its absorption by about 60%. It halves fractures of hip and vertebra. After the tablet she must sit or stand for 30 minutes. Not below an eGFR of 35 mL/min, and not with an esophageal stricture. |
-| **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. |
+| **Risedronate** | 35 mg once a week, or 150 mg once a month, by mouth. Vertebral fractures fall by 41% to 49%, others by 36%. It also protects the bone on prednisone. Not at 30 mL/min or below. |
 | **Zoledronic acid** | 5 mg IV once a year. Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%). Fever and aches may follow. Not below 35 mL/min. |
-| **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** |
+| **Denosumab** | 60 mg subcutaneously every 6 months. Vertebral fractures fall by 68%, hip fractures by 40%. **Never miss a dose.** Below 30 mL/min or on dialysis denosumab can drop the calcium severely. |
 | **Teriparatide** | 20 mcg subcutaneously every day. It builds bone. Vertebral fractures fall by 65%, others by 53%. At most 2 years. Not together with a bisphosphonate. |
 | **Romosozumab** | 210 mg subcutaneously once a month. It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows. At most 12 months. Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day. It protects only the vertebra (30% to 55% fewer fractures). It can cause deep vein thrombosis. |
@@ -212,10 +216,8 @@ Other adverse effects of each drug:
 
 | The harm | How you find it, and what to do |
 |---|---|
-| **Atypical fracture of the femur** | **Pain in the thigh or groin**, mostly after more than 5 years of a bisphosphonate. The bone breaks below the trochanters or in the shaft. X-ray both femurs, then MRI or a bone scan. After you stop the drug the risk falls quickly. |
+| **Atypical fracture of the femur** | **Pain in the thigh or groin**, mostly after more than 5 years of a bisphosphonate. The bone breaks below the trochanters or in the shaft. X-ray both femurs, then MRI or a bone scan.<br>**On the X-ray** the femur breaks straight across from the outer side, and the cortex there is thick. Then stop the drug, take the weight off the leg and call the orthopedic surgeon. After you stop the drug the risk falls quickly. |
 | **Osteonecrosis of the jaw** | Bare dead bone that does not heal in 8 weeks, often after a tooth was pulled. Do not delay the drug for a dental check-up, but let a dentist treat severe disease first. |
-
-**On the X-ray** the femur breaks straight across from the outer side, and the cortex there is thick. Then stop the drug, take the weight off the leg and call the orthopedic surgeon.
 
 **Exam:** after 7 years of alendronate the possible harm is an **atypical fracture of the femur**. A dead jaw is a possible harm of **denosumab** too.
 
@@ -238,7 +240,7 @@ Other adverse effects of each drug:
 
 **Aim for 75 nmol/L (30 ng/mL) or more.** On another page the book asks for more than 80. Below 35 nmol/L falls rise by 30%. From age 75 a healthy person can take vitamin D without a blood test<span class="study-source-link"> (Endocrine Society, 2024)</span>.
 
-**Never one huge dose.** 500,000 units once a year or 60,000 units once a month bring more falls. The yearly dose tends to bring more fractures too.
+**Never one huge dose** as the regular dose for everybody. 500,000 units once a year or 60,000 units once a month bring more falls. The yearly dose tends to bring more fractures too. The short loading with 50,000 units in the table is something else: it is for a level of 30 nmol/L or less.
 
 **Exercise against resistance for the legs** builds bone at the hip and prevents falls. Brisk walking or cycling alone does not build bone. After a vertebral fracture a physiotherapist teaches posture and how to bend and lift.
 
@@ -248,9 +250,9 @@ Other adverse effects of each drug:
 
 **Every resident is at high risk**, also the one who does not walk. Give all of them at least 800 units of vitamin D and 1,200 mg/day of calcium. Measure 25(OH)D first, because a frail resident may need much more.
 
-**With a fracture or risk factors add a bisphosphonate**, best IV. The fractures become fewer after only 6 months. **Denosumab** is as good, when every injection comes on time. Bone builders come only when bones go on breaking.
+First ask what she can still do and how long she may live. But a hip fracture takes both: it takes away function and shortens life, so frailty alone is no reason to leave her untreated.
 
-First ask what she can still do and how long she may live. But a hip fracture takes both.
+**With a fracture or risk factors add a bisphosphonate**, best IV. The fractures become fewer after only 6 months. **Denosumab** is as good, when every injection comes on time. Bone builders come only when bones go on breaking.
 
 <p class="section-sources">Sources: <a href="?chapter=51#p778">Hazzard p. 778</a>.</p>
 
@@ -447,6 +449,10 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 </div>
 
 ## Israeli context
+
+<a id="dxa-in-israel"></a>**זכאות מול המלצה.** סל הבריאות מממן בדיקת צפיפות עצם אחת לחמש שנים מעל גיל 60, ובמצבים המפורטים בפסקה הבאה גם לפני כן. משרד הבריאות ממליץ על בדיקת סקר מגיל 65.
+
+In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate). It covers it at any age, as often as needed, after 3 months or more of a glucocorticoid or with a disease that raises the risk of osteoporosis<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
 
 **בדיקת סקר בגיל המבוגר.** בדף הבדיקות התקופתיות של משרד הבריאות מומלצת בדיקת צפיפות עצם אחת לחמש שנים מגיל 65. השירות כרוך בהשתתפות עצמית לפי תנאי הביקור במכון, וזו המלצה לבדיקת סקר באוכלוסייה.
 

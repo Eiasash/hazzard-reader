@@ -8,7 +8,7 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 
 ## The creatinine: how much filtration is left
 
-**Exam:** a woman of 79 goes from 0.8 to 1.1 mg/dL within a year, without complaints. This is not age: her muscle has shrunk, so the creatinine should have stayed stable. An eGFR of 51.1 is stage 3a, not stage 2.
+**Exam:** a woman of 79 goes from 0.8 to 1.1 mg/dL within a year, without complaints. This is not age: her muscle has shrunk, so the creatinine should have stayed stable. An eGFR of 51.1 is stage 3a (45 to 59), not stage 2.
 
 **A rise of 0.3 mg/dL within 48 hours is acute kidney injury,** also when the result is still inside the normal range<span class="study-source-link"> (KDIGO, 2012)</span>. A meal of cooked meat or fish can raise it for some hours too, so repeat the test at least 12 hours after such a meal<span class="study-source-link"> (KDIGO, 2024)</span>.
 
@@ -45,11 +45,15 @@ At rest the old kidney keeps water, salt and potassium in balance. Under load it
 | **Potassium** | Normal at rest. As the filtration falls, he excretes a larger share of it, but less than a young person would. |
 | **Tubules** | He concentrates urine less and gets rid of acid more slowly. He takes back less glucose and amino acids, but only because there are fewer nephrons. |
 
-**Never normal: lasting proteinuria.** A healthy adult loses less than 150 mg a day, also in old age. Look for the disease. Only protein during fever, exercise, emotional stress or heart failure, or with obesity or sleep apnea (below 1 g a day), or only while standing, is harmless.
+**Never normal: lasting proteinuria.** A healthy adult loses less than 150 mg a day, also in old age. The book, and so the exam: proteinuria is always a pathological finding and requires a full work-up. Look for the disease.
+
+**An exception from outside the book (Harrison):** protein during fever, exercise, emotional stress or heart failure, or with obesity or sleep apnea, can be transient (below 1 g a day), or it comes only while standing. Only the protein that comes while standing is harmless<span class="study-source-link"> (Harrison 22e, p. 2414)</span>.
 
 About 5% to 10% lose filtration fast without another disease. Hypertension and diabetes speed the loss up.
 
 **So take care:** the old kidney is injured easily by poor perfusion and by toxins (**acute kidney injury**). Give fluids slowly, because he does not get rid of salt and water fast.
+
+**A kidney that fails fast** in a patient with widespread arterial disease: think of **emboli**.
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1274</a>; Harrison 22e, pp. 2413–2414.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ed04f987b65bb44e392ebaeb,mcq-644ec3dbed6cc9d59591d245,mcq-03e515ea1394f1b7d0176064,mcq-9d2304f27d614fa4907fbfd2">Asked 4x · 2024, 2023, 2022, 2020</a></p>
@@ -66,9 +70,9 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 
 | The step | What you give | What to know |
 |---|---|---|
-| **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. The potassium stays as high as it was.<br>It starts in 1 to 3 minutes and lasts 30 to 60. |
-| **Then: push it into the cells** | **Insulin**, 10 units with 25 g of glucose. Add nebulized salbutamol, 10 to 20 mg, never alone. | Insulin works within 15 minutes, salbutamol longer. In heart disease give 10 mg, on a monitor. |
-| **Last: take it out of the body** | A loop diuretic, the binder **SZC** (10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once.<br>SZC is sodium zirconium cyclosilicate. It works within 1 hour, and the potassium is normal after a median of 2.2 hours. |
+| **First: protect the heart** | Calcium gluconate IV, when the ECG has changed | It works at once, but not for long. The potassium stays as high as it was, so do not wait with the other two steps.<br>It starts in 1 to 3 minutes and lasts 30 to 60. |
+| **Push it into the cells** | **Insulin**, 10 units with 25 g of glucose. Add nebulized salbutamol, 10 to 20 mg, never alone. | Insulin works within 15 minutes, salbutamol longer. In heart disease give 10 mg, on a monitor. |
+| **Take it out of the body** | A loop diuretic, the binder **SZC** (10 g three times a day, up to 72 hours) or dialysis | The diuretic needs a kidney that still works. A dialysis patient goes to dialysis at once.<br>SZC is sodium zirconium cyclosilicate. It works within 1 hour, and the potassium is normal after a median of 2.2 hours. |
 
 **How much calcium gluconate 10%?**
 
@@ -106,7 +110,7 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 
 **Now:** in a stable patient with chronic kidney disease keep the ACE inhibitor or ARB. Lower the potassium with diet, a diuretic or a binder, and reduce the drug only if that fails<span class="study-source-link"> (KDIGO, 2024)</span>.
 
-**In acute illness, dehydration or acute kidney injury hold it,** whatever the potassium. From 6.0 mmol/L stop it too, if he may not get a binder<span class="study-source-link"> (UKKA, 2026)</span>.
+**In acute illness, dehydration or acute kidney injury hold it (the ACE inhibitor or ARB),** whatever the potassium. From 6.0 mmol/L stop it too, if he may not get a binder<span class="study-source-link"> (UKKA, 2026)</span>.
 
 **A high value from the community laboratory: repeat it**
 
@@ -134,6 +138,8 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 - **It goes into the cells:** insulin. Adrenergic drugs and shifts in the acid-base balance or the osmolality move it too.
 
 **Treat it by mouth**, that is the safest. IV only when it is severe or he has an arrhythmia: **10 or 20 mmol at a time**, and measure again and again. No glucose in the infusion at first, because insulin pushes potassium into the cells.
+
+**It is an infusion, and this is how fast:** 10 to 20 mmol an hour through a central vein, with cardiac monitoring in intensive care. A higher rate is only for acutely life-threatening complications. Through a peripheral vein the usual strength is 20 to 40 mmol per liter of saline<span class="study-source-link"> (Harrison 22e, p. 357)</span>.
 
 **Check the magnesium.** While it is low, the potassium does not come up.
 
@@ -203,8 +209,6 @@ He is born with about 1 million nephrons in each kidney and makes no new ones. T
 **Hyperfiltration** is too much pressure in the glomeruli that are left. That it harms them is only a hypothesis, and it is not a part of normal aging. An ACE inhibitor widens the vessel after the glomerulus and so lowers this pressure. It slows a kidney disease, but nobody knows whether it slows normal aging.
 
 **In rats it is different:** the kidney grows for life and protein in the urine is normal. Eating a third less stops the aging of their kidney. In people neither fewer calories nor less protein is proved to do that.
-
-**A kidney that fails fast** in a patient with widespread arterial disease: think of **emboli**.
 
 Kidney failure is a disease of old age: new cases peak from 80 to 84. After giving one kidney away, people lost no filtration faster over 20 years.
 
@@ -303,11 +307,11 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 
 ## Israeli context
 
-**הרישום הלאומי לטיפול כלייתי חליפי בישראל (מלב״ם, משרד הבריאות — דוח 2024).** כלל מכוני הדיאליזה מדווחים מדי רבעון לרישום הלאומי המנוהל במלב״ם מאז 2006 (מכוח תקנות בריאות העם). נכון לסוף שנת 2024 טופלו בישראל **7,060** חולים בדיאליזה כרונית (לעומת 7,063 ב־2023), מהם **1,643** חולים חדשים שהחלו דיאליזה במהלך 2024, ונפטרו **1,309** מטופלי דיאליזה.
+**הרישום הלאומי לטיפול כלייתי חליפי בישראל (מלב״ם, משרד הבריאות — דוח 2024).** כלל מכוני הדיאליזה מדווחים מדי רבעון לרישום הלאומי המנוהל במלב״ם מאז 2006 (מכוח תקנות בריאות העם).
 
 | מדד כליות ודיאליזה בישראל | נתון עדכני | פירוט ומקור |
 |---|---|---|
-| הימצאות בדיאליזה (סוף 2024) | **7,060** מטופלים | **6,484 (91.8%)** המודיאליזה (רגילה **78.0%**, המודיאפילטרציה **13.8%**); **576 (8.2%)** דיאליזה צפקית (מלב״ם 2024, עמ׳ 5) |
+| הימצאות בדיאליזה כרונית (סוף 2024) | **7,060** מטופלים (לעומת 7,063 ב־2023) | **6,484 (91.8%)** המודיאליזה (רגילה **78.0%**, המודיאפילטרציה **13.8%**); **576 (8.2%)** דיאליזה צפקית (מלב״ם 2024, עמ׳ 5) |
 | היארעות ותמותה בדיאליזה (2024) | **1,643** חדשים; **1,309** פטירות | 408 מטופלי דיאליזה עברו השתלת כליה במהלך השנה (מלב״ם 2024, עמ׳ 5) |
 | מקום הטיפול בדיאליזה (סוף 2024) | קהילה **47.9%**, בי״ח **43.9%**, בית **8.1%** | **51.1%** מהמטופלים (3,606) במכונים ובתי חולים פרטיים, כולם בהמודיאליזה (מלב״ם 2024, עמ׳ 5) |
 | השתלות כליה (2024) | **496** מושתלים (**470** בארץ, **26** בחו״ל) | **88** השתלות מקדימות ללא דיאליזה; בילינסון מוביל עם **205 (43.6%)** בארץ (מלב״ם 2024, עמ׳ 5, 15) |
@@ -316,9 +320,9 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 
 **דמוגרפיה של מטופלי דיאליזה מבוגרים וגישה וסקולרית בישראל.** למעלה ממחצית מאוכלוסיית מטופלי ההמודיאליזה הכרונית בישראל מבוגרים מגיל **68 שנים**.
 
-בניתוח ממרכז ישראלי יחיד נכללו **612** גישות וסקולריות, מהן 196 במטופלים בני >75 שנים. הגיל הממוצע בקבוצת בני >75 היה **80.5 ± 4.3 שנים**. גיל מבוגר **לא** השפיע על שיעור הכישלון הראשוני של הגישה (`OR 1.5`, `p = 0.648`), בעוד פיסטולה עורקית־ורידית רדיוצפלית נשאה סיכון גבוה יותר לכישלון ראשוני (`OR 3.5`). **8%** מהמטופלים בני >75 נפטרו לפני השימוש בגישה, ממצא התומך בתכנון אישי של הגישה הווסקולרית<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access, 2024</a>)</span>.
+בניתוח ממרכז ישראלי יחיד נכללו **612** גישות וסקולריות, מהן 196 במטופלים בני יותר מ־75 שנים. הגיל הממוצע בקבוצת בני יותר מ־75 היה **80.5 ± 4.3 שנים**. גיל מבוגר **לא** השפיע על שיעור הכישלון הראשוני של הגישה (`OR 1.5`, `p = 0.648`), בעוד פיסטולה עורקית־ורידית רדיוצפלית נשאה סיכון גבוה יותר לכישלון ראשוני (`OR 3.5`). **8%** מהמטופלים בני יותר מ־75 נפטרו לפני השימוש בגישה, ממצא התומך בתכנון אישי של הגישה הווסקולרית<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access, 2024</a>)</span>.
 
-לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו <span class="study-source-link">[פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context)</span>.
+לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו [פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/dialysis-in-israel-2024/he/files_publications_units_ICDC_dialysisinisrael2024.pdf">משרד הבריאות (מלב״ם), דו״ח מטופלי דיאליזה והשתלות כליה בישראל 2024 (2025), עמ׳ 5–6, 15</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 37–39, 103</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access 2024 (PMID:35791072)</a></p>
 

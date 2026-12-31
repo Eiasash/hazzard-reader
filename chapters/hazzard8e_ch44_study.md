@@ -98,7 +98,12 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 
 A long-term brotizolam (Bondormin) user who is falling needs a <a href="?chapter=23s">gradual taper</a> plus CBT-I, never abrupt cessation. Cut by 5% to 10% every 2 to 4 weeks, at most 25% every 2 weeks<span class="study-source-link"> (ASAM, 2025)</span>.
 
-**Why not trazodone?** Reserve sedating antidepressants (trazodone, mirtazapine) for comorbid depression. Without depression, trazodone's gain is gone after 2 weeks, and standing pressure may fall.
+**If he stays on one of these, a Z-drug or temazepam, which are better avoided, the doses for him:**
+
+- **Zolpidem:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>
+- **Eszopiclone:** 1 mg, up to 2
+- **Zaleplon:** 5 mg, up to 10
+- **Temazepam:** 7.5 mg, up to 30
 
 ### Which one if he must
 
@@ -110,15 +115,17 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 |---|---|
 | Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal. |
 | Wakes and lies awake | **Low-dose doxepin 3 mg, at most 6 mg**<br>Not within 3 hours of a meal.<br>Above 6 mg/day, strongly anticholinergic. |
-| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions. |
+| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>.<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions. |
 | Depression | **Trazodone from 25 mg after food**<br>Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |
 | Depression, weight gain welcome | **Mirtazapine from 7.5 mg**<br>More appetite and weight.<br>Half-life 31 to 39 hours: drowsy by day. |
+
+**Why not trazodone?** Reserve sedating antidepressants (trazodone, mirtazapine) for comorbid depression. Without depression, trazodone's gain is gone after 2 weeks, and standing pressure may fall.
 
 **No doxepin** with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks.
 
 In mild-to-moderate Alzheimer dementia, suvorexant added about half an hour of sleep and shortened the time awake, but patients woke just as often<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
-Suvorexant is contraindicated in narcolepsy and can impair driving. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
+Suvorexant is contraindicated in narcolepsy and can impair driving<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
 
 > Current practice (not the book): Exam: suvorexant is the only drug specifically approved for insomnia in Alzheimer dementia. Now: it is approved for insomnia in general, not for dementia specifically. <span class="study-source-link">— Belsomra label, 2025</span>
 
@@ -133,13 +140,6 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Doxepin 15.3 hours, its metabolite 31
 - Lemborexant 17 to 19 hours
 - Mirtazapine 31 to 39 hours in older adults
-
-**If he stays on one of these, the doses for him:**
-
-- **Zolpidem:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>
-- **Eszopiclone:** 1 mg, up to 2
-- **Zaleplon:** 5 mg, up to 10
-- **Temazepam:** 7.5 mg, up to 30
 
 ### Not for sleep
 
@@ -202,11 +202,11 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 | After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
 | He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
 
-**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024). It is not normal aging or dementia behavior, so an antipsychotic is wrong.
+**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024). It is not normal aging or dementia behavior, so an antipsychotic is wrong. Forgetting did not exclude REM sleep behavior disorder: sleepwalking and sleep terror rarely begin in old age.
 
 **Kicks on a sleep study are not yet a disease.** Periodic limb movement disorder (PLMD) needs at least 15 an hour, and disturbed sleep or sleepiness by day that nothing else explains better. Restless legs, REM sleep behavior disorder, narcolepsy and untreated sleep apnea must be excluded first<span class="study-source-link"> (AASM, 2025)</span>, so treat the apnea before counting kicks again.
 
-Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely. So do 70% of patients with REM sleep behavior disorder and 45% to 65% of those with narcolepsy.
+Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely. Periodic leg movements are also found in 70% of patients with REM sleep behavior disorder and 45% to 65% of those with narcolepsy.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–652</a>, <a href="?chapter=44#p654">654–655</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM 2025 RLS/PLMD guideline; FDA warning on complex sleep behaviors, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eebcff8ec2efad1443c4bb06">Asked 1x · 2024</a></p>
@@ -297,6 +297,10 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 | **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg; start with 2.5–5 mg in the evening<span class="study-source-link"> (Ham's 8e, p. 364)</span> |
 | **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
 
+**Augmentation** means that the symptoms come earlier in the day, grow stronger, or spread to the arms and trunk. It comes in 2% to 15% a year on dopamine agonists, more with higher doses and longer use, and much more often on levodopa.
+
+Preferably add a drug of another class and take the dopamine drug away slowly. Stopping it at once can bring the symptoms back badly<span class="study-source-link"> (AASM, 2025)</span>. In one trial, pregabalin matched pramipexole with less augmentation.
+
 **Exam:** magnesium is the drug that does not fit (2024). It is often suggested, as for leg cramps, but it is **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>.
 
 **What to watch**
@@ -306,10 +310,6 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 - **Dopamine agonists:** nausea and sleepiness. They can take away restraint, so ask about gambling and spending<span class="study-source-link"> (pramipexole label, §5.3)</span>.
 
 > Current practice (not the book): Exam: dopamine agonists and α2δ ligands are both accepted first-line. Now: gabapentin, gabapentin enacarbil or pregabalin first; avoid routine pramipexole, ropinirole, rotigotine and levodopa because of augmentation. <span class="study-source-link">— AASM, 2025</span>
-
-**Augmentation** means that the symptoms come earlier in the day, grow stronger, or spread to the arms and trunk. It comes in 2% to 15% a year on dopamine agonists, more with higher doses and longer use, and much more often on levodopa.
-
-Preferably add a drug of another class and take the dopamine drug away slowly. Stopping it at once can bring the symptoms back badly<span class="study-source-link"> (AASM, 2025)</span>. In one trial, pregabalin matched pramipexole with less augmentation.
 
 
 <p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; Harrison 22e, p. 217; Ham's 8e, p. 365; AASM 2025 RLS/PLMD guideline; DGN restless legs guideline (Germany), 2024; pramipexole label (FDA), 2026</p>
@@ -325,12 +325,15 @@ Other clues:
 
 - Witnessed gasping during sleep and daytime fatigue despite adequate sleep suggest obstructive apnea even at normal weight.
 - Insomnia, confusion at night, or poor mood or thinking by day.
+- A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
+- Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
+
+**When he has another disease**
+
 - In **stable heart failure**, waking breathless can be hard to tell from sleep apnea, so order a sleep study.
 - In **COPD**, think of sleep apnea too (**overlap syndrome**): when he has its features, or signs of nocturnal hypoventilation, such as morning headache, peripheral edema, a saturation below 94% on room air or unexplained polycythemia.
 - With the overlap syndrome, severe hypercapnia, a saturation below 94% or acute ventilatory failure are among the reasons for a rapid assessment. Treatment of both: [COPD](?chapter=81s&focus=full).
 - With **an opioid** and any sleep complaint, think of central apnea and look at the dose.
-- A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
-- Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
 
 **Obstructive or central**
 
