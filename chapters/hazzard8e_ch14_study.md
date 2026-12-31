@@ -6,6 +6,8 @@ Older adults rarely experience illness as an isolated single-organ event: dimini
 
 Geriatric models of care organize interdisciplinary teams around preserving physical function, preventing iatrogenic harm, and keeping vulnerable older adults safely in the least restrictive care setting across hospital, perioperative, community, and home environments (<a href="?chapter=14#p191">p191</a>–<a href="?chapter=14#p192">p192</a>).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Framework for geriatric care models
 
 ### Goals, model selection, and Age-Friendly care
@@ -48,6 +50,8 @@ Geriatrics models, quality improvement (QI) projects, and clinical research serv
 Payment structure strongly determines whether effective programs survive (<a href="?chapter=14#book-table-14-3">Table 14-3</a>). **Fee-for-service reimbursement** pays for each service used, so a model that saves money may not bring in enough to be sustainable. By contrast, episode-based, value-based, and capitated financing reward preventing emergency visits, readmissions, and institutional care.
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard p. 191–194</a>; Hazzard Ch. 12, p. 172; Harrison 22e, ch. 489.</p>
+
+<div hidden data-reader-metadata="part" data-part="In hospital"></div>
 
 ## Hospital-based models
 
@@ -161,6 +165,8 @@ Find hospitalized older adults at risk of functional decline, delirium or surgic
 
 <p class="section-sources">Sources: <a href="?chapter=14#p194">Hazzard p. 194–195</a>, <a href="?chapter=14#p197">p. 197–200</a>; Landefeld et al. 1995; Fox et al. 2012; Hung et al. 2013; Inouye et al. 1999; Hshieh et al. 2018; Grigoryan et al. 2014; McDonald et al. 2018.</p>
 
+<div hidden data-reader-metadata="part" data-part="In the community"></div>
+
 ## Community-based models
 
 ### GRACE: Geriatric Resources for Assessment and Care of Elders
@@ -219,6 +225,8 @@ Pooled capitated funding covers all medical and long-term care, allowing flexibl
 In a cluster-RCT of 5,451 adults aged 70 years and older, the primary outcome was negative. First adjudicated serious fall injury was not significantly lower: 4.9 with the program versus 5.3 per 100 person-years. The hazard ratio (HR) was 0.92 (95% confidence interval [CI] 0.80–1.06, P = 0.25). Self-reported fall injuries were modestly lower (HR 0.90).
 
 <p class="section-sources">Sources: <a href="?chapter=14#p196">Hazzard p. 196</a>, <a href="?chapter=14#p200">p. 200–202</a>; Counsell et al. 2007; Bhasin et al. 2020.</p>
+
+<div hidden data-reader-metadata="part" data-part="Home and clinic"></div>
 
 ## Home care and specialized outpatient models
 
@@ -306,7 +314,9 @@ In an older adult in the community, look at mobility, at who gives primary care,
 
 <p class="section-sources">Sources: <a href="?chapter=14#p193">Hazzard p. 193</a>, <a href="?chapter=14#p196">p. 196</a>, <a href="?chapter=14#p200">p. 200–203</a>, <a href="?chapter=14#p205">p. 205</a>; Hazzard Ch. 17, pp. 238, 243; Boult et al. 2011; De Jonge et al. 2014; Szanton et al. 2019; Reuben et al. 2019; Morey et al. 2018.</p>
 
-## Implementation, sustainability, and dissemination
+<div hidden data-reader-metadata="part" data-part="Running a model"></div>
+
+## Starting, sustaining and spreading a geriatric care model
 
 Launching a geriatric care model follows three structured steps. Leaders first match the model to a **local care problem** using a compelling patient story. That story should align with organizational culture and financing.
 
@@ -340,14 +350,31 @@ Successful dissemination aligns spread with organizational mission. It engages e
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| HELP against delirium | From age 70, with at least 1 risk factor.<br>It works on cognition, sleep, walking, vision, hearing and fluids.<br>40% lower odds of delirium. Severity and recurrence were not lower. | <span class="study-source-link"><a href="?chapter=14#p198">p. 198</a>, Inouye et al., 1999</span> |
+| Age-Friendly care: 4Ms | What Matters, Medication, Mentation and Mobility. | <span class="study-source-link"><a href="?chapter=14#p193">p. 193</a></span> |
+
+### In hospital
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Acute Care for Elders (ACE) unit | Prepared environment, patient-centered nursing, medical care review, and interdisciplinary rounds with transition planning. | <span class="study-source-link"><a href="?chapter=14#p194">p. 194</a></span> |
+| HELP against delirium | From age 70, with at least 1 risk factor.<br>It works on cognition, sleep, walking, vision, hearing and fluids.<br>40% lower odds of delirium. Severity and recurrence were not lower. | <span class="study-source-link"><a href="?chapter=14#p198">p. 198</a>, Inouye et al., 1999</span> |
 | Walking in hospital (inpatient STRIDE) | Gait and balance are assessed within 24 hours of admission, then walking is supervised. | <span class="study-source-link"><a href="?chapter=14#p199">p. 199</a></span> |
+
+### In the community
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | GRACE home-based model | Age 65 or older with a low income. The patient keeps their own primary care doctor. | <span class="study-source-link"><a href="?chapter=14#p200">p. 200</a></span> |
 | PACE and home-based primary care | All-inclusive care (PACE): from age 55, nursing-home eligible yet living at home.<br>Home-based primary care: costs 17% lower.<br>Independence at Home: first home visit 24 to 72 hours after discharge. | <span class="study-source-link"><a href="?chapter=14#p201">p. 201</a>, <a href="?chapter=14#p202">p. 202</a></span> |
-| Age-Friendly care: 4Ms | What Matters, Medication, Mentation and Mobility. | <span class="study-source-link"><a href="?chapter=14#p193">p. 193</a></span> |
+
+### Home and clinic
+
+
+### Running a model
 
 <p class="section-sources">Sources: <a href="?chapter=14#p191">Hazzard pp. 191–205</a>; Inouye et al. 1999</p>
 

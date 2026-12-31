@@ -4,6 +4,8 @@
 
 Benign prostatic hyperplasia is a histologic finding; prostate enlargement, outlet obstruction and lower urinary tract symptoms overlap only partly, so the work-up separates what the prostate contributes from bladder, drug and comorbidity causes. Treatment follows how much the symptoms bother the man and whether complications such as retention are present (p555, p563).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Prostate growth, definitions and natural course
 
 ### Definitions and pathology
@@ -46,6 +48,8 @@ Higher baseline prostate-specific antigen (PSA) also predicts 4-year AUR or surg
 - Worsening symptoms or α-blocker failure
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–558</a>, <a href="?chapter=38#book-table-38-1">Table 38-1</a>, <a href="?chapter=38#book-figure-38-2">Figures 38-2–38-3</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Symptoms, bother and the initial workup
 
@@ -126,19 +130,34 @@ For example, passing 1,020 mL overnight equals 51% of a 1,985 mL daily total. Wi
 
 <p class="section-sources">Sources: <a href="?chapter=38#p561">Hazzard pp. 561–563</a>, <a href="?chapter=38#book-table-38-4">Tables 38-4–38-5</a></p>
 
-## Watchful waiting and indications for referral
+## Urodynamic tests before prostate surgery
 
-### Watchful waiting and behavioral measures
+<span data-exam-ids="mcq-e2d127b4b2b341b7154a9425" data-reader-metadata="exam"></span>
 
-Fewer than **10% of men** need upfront surgery, and no treatment prolongs life or guarantees a permanent cure. Active observation suits men with uncomplicated mild-to-moderate symptoms who prefer avoiding medication and can attend follow-up.
+### Why urgency and retention can coexist
 
-In one program, self-management through education, fluid timing, and voiding habits cut medication or surgery need by 30%–50% versus standard care. Only 17% of placebo patients progressed by 4 years in the Medical Therapy of Prostatic Symptoms (MTOPS) trial.
+A detrusor can contract involuntarily during bladder filling yet generate too little sustained pressure to empty during voiding. This syndrome is **detrusor hyperactivity with impaired contractility (DHIC)**. It causes urgency or leakage alongside a weak stream and elevated residual urine.
 
-A 556-man randomized trial compared watchful waiting with TURP over 3 years. Symptom scores fell **38% with watchful waiting versus 66% with TURP**. One-third crossed over to surgery, with no difference in sexual function or well-being. **Trial outcomes during watchful waiting:** retention in 2.9%, PVR above 350 mL in 5.8% and worsening LUTS in 4.3%. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>.
+Prostate surgery relieves outlet resistance, so patients with pure obstruction benefit most. When impaired detrusor contraction also contributes, symptomatic relief from surgery is often smaller.
 
-Advise avoiding nonprescription cold tablets containing α-agonists and antihistamines, which can trigger retention. Monitor men taking anticholinergics, opioids, or calcium channel blockers closely.
+### Preoperative urodynamic evaluation
 
-### When to refer to a urologist
+Consider urodynamics before prostate surgery in frail older men when excluding DHIC matters. This applies especially to men with **Parkinson disease or spinal cord injury**. Filling cystometry detects involuntary contractions and assesses compliance and contractility.
+
+Pressure-flow voiding studies separate high-pressure, low-flow obstruction from weak-contraction emptying. Postvoiding residual alone cannot identify the cause. Urodynamics is unnecessary initially for mild-to-moderate LUTS, but is recommended if medical therapy fails.
+
+**Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
+
+```flow
+This is a frail older man who wants surgery or in whom drugs failed. Do a filling cystometry and a pressure-flow study, above all in Parkinson disease or spinal cord injury
+Is the bladder pressure high with a low flow, and does the detrusor still work?
+yes: The bladder outlet is obstructed. Without an overactive or a weak detrusor, surgery relieves the symptoms best
+no: A weak detrusor (as in DHIC) adds to the urgency and retention. Expect less benefit from surgery, and tell the patient so
+```
+
+<p class="section-sources">Sources: <a href="?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425">Hazzard p. 562</a>, <a href="?chapter=38#p568">p. 568</a>; <a href="?chapter=47#p701">Hazzard Ch. 47, p. 701</a>.</p>
+
+## When to refer to a urologist
 
 Incontinence with a distended bladder signals overflow leakage, which storage drugs worsen. For incontinence, <a href="?chapter=47s&amp;focus=full#pvr-purpose">refer from a residual of 200 mL</a>. Prompt urologic referral is needed for **urinary retention (PVR above 250–300 mL)** or these complications:
 
@@ -154,6 +173,20 @@ Is there retention (a residual above 250 to 300 mL), repeated infection, a bladd
 yes: Refer to a urologist promptly
 no: Mild or moderate symptoms without complications get watchful waiting and self-management. Symptoms that bother get drug treatment that fits the patient
 ```
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Watchful waiting
+
+### Watchful waiting and behavioral measures
+
+Fewer than **10% of men** need upfront surgery, and no treatment prolongs life or guarantees a permanent cure. Active observation suits men with uncomplicated mild-to-moderate symptoms who prefer avoiding medication and can attend follow-up.
+
+In one program, self-management through education, fluid timing, and voiding habits cut medication or surgery need by 30%–50% versus standard care. Only 17% of placebo patients progressed by 4 years in the Medical Therapy of Prostatic Symptoms (MTOPS) trial.
+
+A 556-man randomized trial compared watchful waiting with TURP over 3 years. Symptom scores fell **38% with watchful waiting versus 66% with TURP**. One-third crossed over to surgery, with no difference in sexual function or well-being. **Trial outcomes during watchful waiting:** retention in 2.9%, PVR above 350 mL in 5.8% and worsening LUTS in 4.3%. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Residual urine by purpose</a>.
+
+Advise avoiding nonprescription cold tablets containing α-agonists and antihistamines, which can trigger retention. Monitor men taking anticholinergics, opioids, or calcium channel blockers closely.
 
 <p class="section-sources">Sources: <a href="?chapter=38#p562">Hazzard pp. 562–566</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, pp. 703–704</a></p>
 
@@ -173,7 +206,7 @@ Match medical therapy to the patient's primary goal. Choose between rapid sympto
 
 In CombAT (Combination of Avodart and Tamsulosin), 4-year retention or surgery fell to 4.2% on the combination. That compared with 5.2% on dutasteride alone and 12% on tamsulosin alone.
 
-### Medication safety
+### Safety of the prostate and bladder drugs
 
 All α-blockers can cause significant hypotension, several interact via cytochrome P450, and doxazosin can worsen heart failure. Bladder antimuscarinics also pose cognitive and retention risks in older adults; avoid them in dementia or delirium<span class="study-source-link"> (American Geriatrics Society [AGS] Beers Criteria, 2023)</span> and when PVR exceeds 150 mL<span class="study-source-link"> (EAU, 2026)</span>.
 
@@ -229,33 +262,6 @@ Trials of saw palmetto show no consistent advantage over placebo for moderate-to
 
 <p class="section-sources">Sources: <a href="?chapter=38#p564">Hazzard pp. 564–568</a>, <a href="?chapter=38#book-table-38-6">Table 38-6</a>; Flomax label, 2024 (α1A share); Proscar label, 2026 (enzyme type, PLESS rates, PSA rebaseline, prevention); Cialis label, 2026 (nitrates); EAU male LUTS guideline, 2026 (40 mL cutoff, peak flow, acute retention); <a href="https://pubmed.ncbi.nlm.nih.gov/24913721/">Fisher et al. Cochrane 2014</a> (trial without catheter)</p>
 
-## Before prostate surgery in a man with neurologic disease
-
-<span data-exam-ids="mcq-e2d127b4b2b341b7154a9425" data-reader-metadata="exam"></span>
-
-### Why urgency and retention can coexist
-
-A detrusor can contract involuntarily during bladder filling yet generate too little sustained pressure to empty during voiding. This syndrome is **detrusor hyperactivity with impaired contractility (DHIC)**. It causes urgency or leakage alongside a weak stream and elevated residual urine.
-
-Prostate surgery relieves outlet resistance, so patients with pure obstruction benefit most. When impaired detrusor contraction also contributes, symptomatic relief from surgery is often smaller.
-
-### Preoperative urodynamic evaluation
-
-Consider urodynamics before prostate surgery in frail older men when excluding DHIC matters. This applies especially to men with **Parkinson disease or spinal cord injury**. Filling cystometry detects involuntary contractions and assesses compliance and contractility.
-
-Pressure-flow voiding studies separate high-pressure, low-flow obstruction from weak-contraction emptying. Postvoiding residual alone cannot identify the cause. Urodynamics is unnecessary initially for mild-to-moderate LUTS, but is recommended if medical therapy fails.
-
-**Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
-
-```flow
-This is a frail older man who wants surgery or in whom drugs failed. Do a filling cystometry and a pressure-flow study, above all in Parkinson disease or spinal cord injury
-Is the bladder pressure high with a low flow, and does the detrusor still work?
-yes: The bladder outlet is obstructed. Without an overactive or a weak detrusor, surgery relieves the symptoms best
-no: A weak detrusor (as in DHIC) adds to the urgency and retention. Expect less benefit from surgery, and tell the patient so
-```
-
-<p class="section-sources">Sources: <a href="?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425">Hazzard p. 562</a>, <a href="?chapter=38#p568">p. 568</a>; <a href="?chapter=47#p701">Hazzard Ch. 47, p. 701</a>.</p>
-
 ## Surgical options and their trade-offs
 
 Frail men can still benefit from treatment when aligned with goals. Some need postoperative nursing for PVR checks and physical therapy.
@@ -279,15 +285,17 @@ After TURP the symptoms fall by 87% at 3 months, and still by 75% at 7 years.
 
 Newer minimally invasive options are water vapor thermal therapy, Aquablation (a robotic water jet), and prostatic artery embolization<span class="study-source-link"> (AUA, 2023; EAU, 2026)</span>.
 
-### Abandoned procedures
+### Abandoned prostate procedures
 
 Transurethral needle ablation gave less durable relief than TURP, while microwave thermotherapy and urethral stents lack efficacy<span class="study-source-link"> (AUA, 2023; EAU, 2026)</span>. Reserve stents only for high-risk men with recurrent AUR unfit for surgery or chronic catheterization. Stents carry high risks of migration, infection, stricture, and encrustation.
 
-### Prevention
+<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a>; AUA BPH guideline amendment 2023 (PMID 37706750) &amp; 2026 Part III (PMID 42095468).</p>
+
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Prevention of benign prostatic hyperplasia
 
 Physical activity, a low-meat, vegetable-rich diet, and managing obesity and diabetes link observationally to lower BPH risk. However, no intervention trials support prevention. Antidepressants are another risk factor that can be changed.
-
-<p class="section-sources">Sources: <a href="?chapter=38#p565">Hazzard p. 565</a>, <a href="?chapter=38#p568">pp. 568–570</a>; AUA BPH guideline amendment 2023 (PMID 37706750) &amp; 2026 Part III (PMID 42095468).</p>
 
 ## Book quirks
 
@@ -303,19 +311,29 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
-| Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
-| Drugs that tip into retention | An opioid or an antihistamine such as loratadine: stop it first.<br>Cold tablets with alpha-agonists too. | <span class="study-source-link"><a href="?chapter=38#p564">p. 564</a>, December 2021 exam</span> · <span class="exam-chip">2021</span> |
-| Finasteride and dutasteride | Finasteride 5 mg, dutasteride 0.5 mg a day.<br>The prostate shrinks by up to 30% in 6 months. Symptoms may need 6 to 10.<br>Sexual dysfunction: 8% above placebo. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
-| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 | Prostate symptom score (IPSS) | 0 to 7 is mild, 8 to 19 moderate, 20 to 35 severe.<br>From 8, consider surgery if drugs fail. | <span class="study-source-link"><a href="?chapter=38#p559">p. 559</a>, <a href="?chapter=38#p568">p. 568</a></span> |
-| Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, biopsy, where screening makes sense. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
-| Selective alpha-blockers | Tamsulosin 0.4 to 0.8 mg, silodosin 8 mg, alfuzosin 10 mg a day. They work within 2 to 4 weeks.<br>Watch for orthostatic hypotension. Do not start one before planned cataract surgery: floppy iris. | <span class="study-source-link"><a href="?chapter=38#p565">p. 565</a>, <a href="?chapter=38#p566">p. 566</a></span> |
-| Tadalafil for urinary symptoms | 5 mg a day. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 | Nocturia and nocturnal polyuria | Almost 80% of older men have nocturia.<br>Polyuria means that a third or more of the 24-hour urine is passed during sleeping hours. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Drugs that tip into retention | An opioid or an antihistamine such as loratadine: stop it first.<br>Cold tablets with alpha-agonists too. | <span class="study-source-link"><a href="?chapter=38#p564">p. 564</a>, December 2021 exam</span> · <span class="exam-chip">2021</span> |
+| Selective alpha-blockers | Tamsulosin 0.4 to 0.8 mg, silodosin 8 mg, alfuzosin 10 mg a day. They work within 2 to 4 weeks.<br>Watch for orthostatic hypotension. Do not start one before planned cataract surgery: floppy iris. | <span class="study-source-link"><a href="?chapter=38#p565">p. 565</a>, <a href="?chapter=38#p566">p. 566</a></span> |
+| Finasteride and dutasteride | Finasteride 5 mg, dutasteride 0.5 mg a day.<br>The prostate shrinks by up to 30% in 6 months. Symptoms may need 6 to 10.<br>Sexual dysfunction: 8% above placebo. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, biopsy, where screening makes sense. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Tadalafil for urinary symptoms | 5 mg a day. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, p. 703</a>; Proscar label, 2026; EAU male LUTS guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e2d127b4b2b341b7154a9425,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-7c2dad0adf8d1917ff506524">Asked 3x · 2024, 2022, 2020</a></p>

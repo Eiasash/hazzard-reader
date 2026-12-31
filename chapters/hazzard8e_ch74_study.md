@@ -6,7 +6,27 @@
 
 He gains from the proven treatments as much as a younger patient, or more, and he bleeds more easily. What he wants and how frail he is decide how far to go.
 
-## Chest pressure on effort: which test?
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Coronary disease in old age: causes, risks, deaths
+
+**More plaques, and each one tears less easily.** Old plaques hold more calcium and less soft fat. But there are many more of them, and so there are more events.
+
+**A low cholesterol after 75 is no good news.** It may come from frailty, poor food or inflammation. The lowest and the highest values both go with more risk. Cholesterol and LDL rise until the seventh or eighth decade, faster in women after menopause, and then often fall. The older he is, the less the LDL tells about his risk, and above 80 there are few data. Still, from 70 to 100 a higher LDL went with more infarctions in one large study.
+
+**The particles that carry the lipids** are chylomicrons, VLDL, IDL, LDL and HDL. All but HDL carry ApoB. ApoB and lipoprotein(a) are what builds plaque.
+
+**How it begins:** with an infarction in about 40%, with sudden death in 10% to 20%. The first infarction comes at 66 in men and at 72 in women on average. More than 80% of deaths from coronary disease come after age 65, and above 75 most patients are women.
+
+**Deaths in hospital after an infarction** rise from under 1% below age 50 to about 4% in the seventies and 8% from age 80. In the sixties they are about 2.5%.
+
+**Risk factors:** lipids, blood pressure, diabetes, smoking, obesity, kidney disease and family. Ask also about an early menopause, a connective tissue disease and HIV. Arterial stiffness and a stiff ventricle add to it, because less blood reaches the heart between beats.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1135</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Stable angina: the signs, and which test
 
 **First ask whether it is stable.** New, worsening or stubborn symptoms need a quick workup, perhaps in hospital. No stress test before unstable angina is excluded. And listen to the heart: a murmur can mean that a valve is the reason.
 
@@ -90,6 +110,41 @@ The ECG of an old patient may show little: T waves turned down, or ST depression
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1136">Hazzard p. 1136</a>, <a href="?chapter=74#p1138">p. 1138</a>, <a href="?chapter=74#p1139">p. 1139</a>; <a href="?chapter=74#book-figure-74-3">Figure 74-3</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Treatment of angina: drugs, a stent or a bypass
+
+**Angina: drugs first**<span class="study-source-link"> (ESC, 2024)</span>
+
+| The patient | The drug |
+|---|---|
+| **Most patients** | A beta-blocker or a calcium channel blocker. If one is not enough: a beta-blocker with amlodipine. |
+| **A reduced ejection fraction (40% or less)** | A beta-blocker. **No diltiazem and no verapamil.** |
+| **Bradycardia or low blood pressure** | Add ranolazine. **Not** with a creatinine clearance below 30 mL/min (EMA), a long QT, liver disease, diltiazem, verapamil or a macrolide. At 30 to 80 raise the dose with care. |
+| **Reduced ejection fraction, sinus rhythm above 70, no beta-blocker possible** | Ivabradine, never with diltiazem or verapamil |
+
+For the attack itself a short-acting nitrate. A long-acting nitrate can be added, with some hours a day without it. **No nitrate beside sildenafil or a similar drug.**
+
+**In stable disease waiting is safe,** as long as the ejection fraction is at least 35% and the left main artery is not narrow. A stent then does not lengthen life, even with severe ischemia on the test. It does relieve angina: of patients with pain every day or week 50% were free of it after a year, against 20% on drugs alone.
+
+**A stent or a bypass makes sense when**
+
+- angina stays in spite of all the drugs he tolerates
+- he cannot take the drugs: bradycardia, hypotension, or he wants fewer tablets
+- **more than one artery is stenosed and the ejection fraction is below 35%: here it lengthens life,** even when he has little pain. Now this is proven for a bypass, not for a stent<span class="study-source-link"> (ESC, 2024)</span>.
+
+**Bypass rather than a stent:** left main stenosis, an ejection fraction below 35% with viable myocardium, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
+
+**What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%. The risk to die from the procedure is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
+
+**He fears a stroke more than a second procedure:** then a stent fits him better. Do not promise him that it protects his memory. Up to half of the patients test worse when they leave after a bypass. Half of these recover within 6 months, and in many the loss comes back later. But one study found no difference from patients after angioplasty.
+
+An operation on the beating heart (off-pump) does not spare the memory either.
+
+A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (fractional flow reserve). Drug-eluting stents are better than bare metal, also in old and frail patients who need a short time on two drugs.
+
+<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1144">pp. 1144–1147</a>; ESC, 2024.</p>
+
 ## An acute infarction: the artery, and the drugs of the first day
 
 **Open the artery**
@@ -149,7 +204,7 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 <p class="section-sources">Sources: <a href="?chapter=74#p1140">Hazzard p. 1140</a>, <a href="?chapter=74#p1143">pp. 1143–1147</a>; Harrison 22e, pp. 944, 2110; ESC, 2023; EMA and FDA labels.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf">Asked 2x · 2024</a></p>
 
-## Going home after an infarction
+## After an infarction: drugs at home, and rehabilitation
 
 **Exam:** a woman of 81 had an NSTEMI and a stent. Her ejection fraction is 45%, her pulse 58, her pressure 116/80. Beside aspirin, clopidogrel and atorvastatin add **ramipril alone**. Her pulse is too slow for bisoprolol, and at this pressure she does not need lercanidipine beside ramipril.
 
@@ -194,6 +249,8 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>, <a href="?chapter=74#p1147">p. 1147</a>; ESC, 2023 and 2024; AHA/ACC, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-13e618f70748ac4d528540ae">Asked 1x · 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
 ## Aspirin and statins: who needs them?
 
@@ -273,38 +330,7 @@ Measure lipoprotein(a) once in every adult<span class="study-source-link"> (ACC/
 <p class="section-sources">Sources: <a href="?chapter=74#p1139">Hazzard pp. 1139–1143</a>; Harrison 22e, pp. 2100, 3249–3251; ESC/EAS, 2019 and 2025; ESC, 2023 and 2024; ACC/AHA, 2026; ADA, 2027; STAREE, 2026.; ACC and AHA guideline on dyslipidemia, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8c6249eede6e862a64792745">Asked 1x · 2022</a></p>
 
-## Angina that stays: more drugs, a stent or a bypass?
-
-**Angina: drugs first**<span class="study-source-link"> (ESC, 2024)</span>
-
-| The patient | The drug |
-|---|---|
-| **Most patients** | A beta-blocker or a calcium channel blocker. If one is not enough: a beta-blocker with amlodipine. |
-| **A reduced ejection fraction (40% or less)** | A beta-blocker. **No diltiazem and no verapamil.** |
-| **Bradycardia or low blood pressure** | Add ranolazine. **Not** with a creatinine clearance below 30 mL/min (EMA), a long QT, liver disease, diltiazem, verapamil or a macrolide. At 30 to 80 raise the dose with care. |
-| **Reduced ejection fraction, sinus rhythm above 70, no beta-blocker possible** | Ivabradine, never with diltiazem or verapamil |
-
-For the attack itself a short-acting nitrate. A long-acting nitrate can be added, with some hours a day without it. **No nitrate beside sildenafil or a similar drug.**
-
-**In stable disease waiting is safe,** as long as the ejection fraction is at least 35% and the left main artery is not narrow. A stent then does not lengthen life, even with severe ischemia on the test. It does relieve angina: of patients with pain every day or week 50% were free of it after a year, against 20% on drugs alone.
-
-**A stent or a bypass makes sense when**
-
-- angina stays in spite of all the drugs he tolerates
-- he cannot take the drugs: bradycardia, hypotension, or he wants fewer tablets
-- **more than one artery is stenosed and the ejection fraction is below 35%: here it lengthens life,** even when he has little pain. Now this is proven for a bypass, not for a stent<span class="study-source-link"> (ESC, 2024)</span>.
-
-**Bypass rather than a stent:** left main stenosis, an ejection fraction below 35% with viable myocardium, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
-
-**What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%. The risk to die from the procedure is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
-
-**He fears a stroke more than a second procedure:** then a stent fits him better. Do not promise him that it protects his memory. Up to half of the patients test worse when they leave after a bypass. Half of these recover within 6 months, and in many the loss comes back later. But one study found no difference from patients after angioplasty.
-
-An operation on the beating heart (off-pump) does not spare the memory either.
-
-A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (fractional flow reserve). Drug-eluting stents are better than bare metal, also in old and frail patients who need a short time on two drugs.
-
-<p class="section-sources">Sources: <a href="?chapter=74#p1138">Hazzard p. 1138</a>, <a href="?chapter=74#p1144">pp. 1144–1147</a>; ESC, 2024.</p>
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
 ## The frail patient and his wishes
 
@@ -320,22 +346,6 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1146">Hazzard pp. 1146–1148</a>.</p>
 
-## Why the old heart gets it
-
-**More plaques, and each one tears less easily.** Old plaques hold more calcium and less soft fat. But there are many more of them, and so there are more events.
-
-**A low cholesterol after 75 is no good news.** It may come from frailty, poor food or inflammation. The lowest and the highest values both go with more risk. Cholesterol and LDL rise until the seventh or eighth decade, faster in women after menopause, and then often fall. The older he is, the less the LDL tells about his risk, and above 80 there are few data. Still, from 70 to 100 a higher LDL went with more infarctions in one large study.
-
-**The particles that carry the lipids** are chylomicrons, VLDL, IDL, LDL and HDL. All but HDL carry ApoB. ApoB and lipoprotein(a) are what builds plaque.
-
-**How it begins:** with an infarction in about 40%, with sudden death in 10% to 20%. The first infarction comes at 66 in men and at 72 in women on average. More than 80% of deaths from coronary disease come after age 65, and above 75 most patients are women.
-
-**Deaths in hospital after an infarction** rise from under 1% below age 50 to about 4% in the seventies and 8% from age 80. In the sixties they are about 2.5%.
-
-**Risk factors:** lipids, blood pressure, diabetes, smoking, obesity, kidney disease and family. Ask also about an early menopause, a connective tissue disease and HIV. Arterial stiffness and a stiff ventricle add to it, because less blood reaches the heart between beats.
-
-<p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1135</a>.</p>
-
 ## Book quirks
 
 - Key Clinical Point 3 states total cholesterol, LDL-C, and triglycerides rise from the third to the seventh decade, whereas the body text says to the seventh or eighth decade (pp. 1133–1134).
@@ -349,25 +359,39 @@ A narrowing deserves a stent when the pressure behind it falls to 0.80 or less (
 
 ## Key numbers
 
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |
 | Exercise ECG as the first test | A normal resting ECG, able to exercise, and no earlier stent or bypass: exercise ECG first.<br>Now CT angiography or stress imaging first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a>, <a href="?chapter=74#p1139">p. 1139</a>, ESC 2024</span> · <span class="exam-chip">2023</span> |
 | When stress testing needs imaging | A paced rhythm, an abnormal resting ECG, or an earlier stent or bypass.<br>Unable to exercise: drug stress imaging. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Angioplasty for a myocardial infarction: the drugs | Aspirin, clopidogrel or ticagrelor, and one parenteral anticoagulant.<br>Enoxaparin with fondaparinux cannot replace clopidogrel or ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
-| Ramipril or beta-blocker after a myocardial infarction | Mildly reduced ejection fraction and bradycardia: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
-| Clopidogrel with aspirin after NSTEMI | In non-ST-elevation myocardial infarction (NSTEMI), adding it cut cardiovascular death, infarction or stroke by 20%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
-| Antiplatelet choice in old age | Prasugrel: boxed warning from age 75, because of bleeding. If essential, give 5 mg daily.<br>From age 70, in non-ST-elevation acute coronary syndrome, clopidogrel bleeds less than ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a>, ESC, 2023, Lancet, 2020</span> · <span class="exam-chip">2024</span> |
-| Aspirin for primary prevention | After 70: no gain in disability-free survival, and more major hemorrhage.<br>In diabetes, 100 mg a day cut cardiovascular events. Major bleeding rose from 3.2% to 4.1%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
 | Repeat stress test without new symptoms | Not before 2 years after coronary angioplasty (PCI), or 5 after bypass surgery.<br>A change in symptoms is a reason to test again. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024</span> |
-| Ramipril for high cardiovascular risk | The dose tested was 10 mg a day.<br>After 5 years, coronary death was 26% lower. The benefit was greater from age 65. | <span class="study-source-link"><a href="?chapter=74#p1143">p. 1143</a></span> · <span class="exam-chip">2020</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | When to choose bypass surgery | Ejection fraction under 35% with viable muscle.<br>Left main disease, or diabetes with multivessel disease. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
+| Fibrinolysis in old age | At 75 or older it cut deaths by 15%.<br>Intracranial hemorrhage after 70: 0.7% to 2.1%, nearly 3% after 85. | <span class="study-source-link"><a href="?chapter=74#p1145">p. 1145</a>, <a href="?chapter=74#p1146">p. 1146</a></span> |
+| Angioplasty for a myocardial infarction: the drugs | Aspirin, clopidogrel or ticagrelor, and one parenteral anticoagulant.<br>Enoxaparin with fondaparinux cannot replace clopidogrel or ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
+| Clopidogrel with aspirin after NSTEMI | In non-ST-elevation myocardial infarction (NSTEMI), adding it cut cardiovascular death, infarction or stroke by 20%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
 | Early invasive care in NSTEMI | Death or MI at 30 days fell by 44% from age 65, and by 56% after 75. | <span class="study-source-link"><a href="?chapter=74#p1144">p. 1144</a></span> |
+| Antiplatelet choice in old age | Prasugrel: boxed warning from age 75, because of bleeding. If essential, give 5 mg daily.<br>From age 70, in non-ST-elevation acute coronary syndrome, clopidogrel bleeds less than ticagrelor. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a>, ESC, 2023, Lancet, 2020</span> · <span class="exam-chip">2024</span> |
+| Creatinine clearance in acute coronary syndrome | Calculate it in every patient from age 75.<br>A fall of 10 mL/min raises in-hospital mortality as much as 10 more years of age. | <span class="study-source-link"><a href="?chapter=74#p1147">p. 1147</a></span> |
+| Ramipril or beta-blocker after a myocardial infarction | Mildly reduced ejection fraction and bradycardia: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
+| Ramipril for high cardiovascular risk | The dose tested was 10 mg a day.<br>After 5 years, coronary death was 26% lower. The benefit was greater from age 65. | <span class="study-source-link"><a href="?chapter=74#p1143">p. 1143</a></span> · <span class="exam-chip">2020</span> |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aspirin dose for secondary prevention | 81 mg daily. Above 150 mg/day bleeding rises without added efficacy. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> |
+| Aspirin for primary prevention | After 70: no gain in disability-free survival, and more major hemorrhage.<br>In diabetes, 100 mg a day cut cardiovascular events. Major bleeding rose from 3.2% to 4.1%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
 | Statin above age 75 | With vascular disease: yes, at any age. Without it: no proven benefit.<br>Now a moderate dose may be reasonable without it too, if he is likely to live 2.5 years or more.<br>A moderate dose: atorvastatin 10 to 20 mg or rosuvastatin 5 to 10 mg a day. A high one: atorvastatin 40 to 80 mg or rosuvastatin 20 to 40 mg. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a>, <a href="?chapter=74#p1142">p. 1142</a>, ACC/AHA 2026</span> · <span class="exam-chip">2022</span> |
 | LDL goal with vascular disease | Below 55 mg/dL, and at least half of where it began.<br>After a second event within 2 years on the highest statin dose: below 40 mg/dL may be considered. | <span class="study-source-link">ESC 2023, ESC/EAS 2025</span> |
-| Aspirin dose for secondary prevention | 81 mg daily. Above 150 mg/day bleeding rises without added efficacy. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> |
-| Creatinine clearance in acute coronary syndrome | Calculate it in every patient from age 75.<br>A fall of 10 mL/min raises in-hospital mortality as much as 10 more years of age. | <span class="study-source-link"><a href="?chapter=74#p1147">p. 1147</a></span> |
-| Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |
-| Fibrinolysis in old age | At 75 or older it cut deaths by 15%.<br>Intracranial hemorrhage after 70: 0.7% to 2.1%, nearly 3% after 85. | <span class="study-source-link"><a href="?chapter=74#p1145">p. 1145</a>, <a href="?chapter=74#p1146">p. 1146</a></span> |
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=74#p1133">Hazzard pp. 1133–1148</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92fb4b43790e0815a2591e91,mcq-50a8d3094541c315ba9859cf,mcq-a4e3d6ba430e0534aff9d3e6,mcq-fa33b286f3d03d33e2242529,mcq-7b6cc300fca7b2feb736490d,mcq-8c6249eede6e862a64792745,mcq-13e618f70748ac4d528540ae">Asked 7x · 2024, 2023, 2022, 2020</a></p>

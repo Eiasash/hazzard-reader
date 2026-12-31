@@ -6,6 +6,20 @@
 
 If he stayed awake, ask whether the room spun or he felt unsteady. Check his pulse and blood pressure lying down and standing.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common and how harmful syncope and dizziness are
+
+Up to 47% of healthy adults have syncope in their lifetime, and 2% to 6% of older adults each year. Even after extensive inpatient testing, up to 40% of cases remain unexplained.
+
+In the year after an emergency visit for syncope, 7% died and 16% were hospitalized again for a recurrence. In 6.0% a device was inserted.
+
+Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it is associated with falls, disability, stroke, depressive symptoms and social isolation.
+
+<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–666</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Syncope"></div>
+
 ## Was it a faint, a seizure or a fall
 
 **Syncope** is a transient loss of consciousness from cerebral hypoperfusion. The patient is unresponsive, loses postural tone, and recovers spontaneously and completely.
@@ -29,14 +43,14 @@ Jerks do not exclude syncope. Hypoperfusion during syncope can trigger seizures,
 | **Aching muscles** afterward | Sometimes | Often, so they point to a seizure |
 | Confusion afterward | Less than 5 minutes | Many minutes to hours |
 
-**Cardiac syncope can look different:** it can come without warning and with cyanosis while he is unconscious. See [Is it the heart](#cardiac-syncope-signs).
+**Cardiac syncope can look different:** it can come without warning and with cyanosis while he is unconscious. See [Cardiac syncope](#cardiac-syncope-signs).
 
 An older patient can stay confused or tired for longer after a faint, and be misdiagnosed with a seizure.
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665</a>, <a href="?chapter=45#p669">669–670</a>, <a href="?chapter=45#p673">673</a>; Harrison 22e, p. 3419; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7e29198920ca95a14795d359">Asked 1x · 2023</a></p>
 
-## What to do first: pressure, ECG, and look for a bleed
+## First tests after syncope: pressure, ECG, hidden bleed
 
 Ask the patient or a witness about the **1 to 2 hours** before the event: a meal, a medicine, exercise, standing up or straining. Ask also about heart disease.
 
@@ -64,7 +78,7 @@ Obtain a **baseline ECG** in every patient. Check troponin and serial ECGs for c
 
 Order other blood tests by suspicion: dehydration, anemia, adrenal insufficiency, hypoxia or diabetes. Pulmonary embolism can present with syncope, breathlessness and pleuritic chest pain<span class="study-source-link"> (ESC, 2018)</span>.
 
-### Further tests
+### Further tests after syncope
 
 The **rhythm recorded during syncope** is the gold standard for cardiac syncope. If it is normal, arrhythmia is excluded. A Holter without symptoms does not exclude it, and pauses only during sleep do not prove the cause.
 
@@ -83,9 +97,29 @@ The **rhythm recorded during syncope** is the gold standard for cardiac syncope.
 <p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p671">671–672</a>, <a href="?chapter=84#p1312">Ch. 84 p. 1312</a>, <a href="?chapter=85#p1332">Ch. 85 p. 1332</a>; Harrison 22e, pp. 161, 318, 2381; Ham's 8e, pp. 383, 386; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-34ff8f5428c6552af1c3341b">Asked 1x · 2022</a></p>
 
-## The pressure falls on standing
+## Admit or send home after syncope
 
-### Why it happens with age
+About **10%** of patients who come to the emergency department with syncope have a serious outcome within 7 to 30 days, so investigate high-risk patients early.
+
+**"Consider admission" does not mean a milder finding.** The book calls these patients candidates for hospital admission too. It says that syncope during exertion, while supine or sitting, or with palpitations warrants admission. When an underlying cause is found, such as an acute coronary syndrome or a bleed, treat that cause.
+
+**Who stays in hospital after syncope**
+
+| What you find | Which | What you do |
+| --- | --- | --- |
+| Abnormal ECG | Prolonged QT interval<br>Fascicular block<br>Sinus pauses or repetitive sinoatrial block<br>Persistent bradycardia or slow atrial fibrillation, below 40 beats/min<br>Ventricular arrhythmia<br>Brugada pattern | Consider admission |
+| Heart disease | Acute coronary syndrome<br>Heart failure or new dyspnea<br>Valve disease or an undiagnosed murmur<br>Family history of sudden death | Consider admission |
+| Dangerous circumstances | Syncope during exertion<br>Syncope while supine or sitting, without a reflex trigger<br>Palpitations with the event | Admit |
+| Unstable patient | Vital signs that stay abnormal<br>Volume depletion<br>Gastrointestinal bleeding<br>Acute change in hematocrit to below 30% | Consider admission |
+| Implanted cardiac device | It does not work properly | Consider admission. Have any device interrogated promptly. |
+| Patient who needs watching | Syncope recurs<br>Nobody can observe him<br>He cannot call for help | Observe in hospital for at least 24 hours |
+| Reflex or orthostatic syncope | None of the findings above | **Send home** if he can be observed, keep up his fluids and be kept safe there |
+
+<div hidden data-reader-metadata="part" data-part="Orthostatic hypotension"></div>
+
+## Orthostatic hypotension: causes, diagnosis and treatment
+
+### Why the pressure falls on standing with age
 
 Standing pools 500 to 1,000 mL of blood in the legs and splanchnic vessels. Venous return and cardiac output fall. The **baroreflex** limits the drop in pressure: the heart speeds up and the vessels tighten.
 
@@ -108,7 +142,7 @@ When pressure regulation is impaired, acute dosing of an antihypertensive may ad
 - **Delayed OH:** the same fall, but only after 3 minutes. A short standing test misses it.
 - **In a patient with hypertension**, a systolic limit of 30 mm Hg instead of 20 has been proposed as more specific<span class="study-source-link"> (AHA, 2024)</span>.
 
-### Drugs that cause it
+### Drugs that cause orthostatic hypotension
 
 - Diuretics, beta-blockers, nitrates, and alpha-1 blockers
 - Tricyclic antidepressants, monoamine oxidase inhibitors (MAOIs), and antipsychotics
@@ -143,13 +177,13 @@ In Parkinson disease with OH, attention and executive function are more often im
 
 **MSA** can look like Parkinson disease or Lewy body dementia, but without hallucinations or cognitive defects. Levodopa helps poorly, briefly or not at all. MSA can cause life-threatening laryngeal stridor. Norepinephrine is usually normal at rest but fails to rise on standing.
 
-### Treatment: first the drugs
+### Treating orthostatic hypotension: first stop the culprit drug
 
 **Withdraw, replace or reduce the culprit drug first.** In older adults this is often the only step needed.
 
 **Exam:** the drug review comes before Holter, echocardiography and strengthening exercise.
 
-### Then measures without drugs
+### Treating orthostatic hypotension without drugs
 
 **Exam:** sleeping with the head raised **30 to 45 degrees** can help. Wrong choices: avoiding cold, salt, coffee or smoking.
 
@@ -160,7 +194,7 @@ In Parkinson disease with OH, attention and executive function are more often im
 - **Counterpressure:** squat or cross the legs when symptoms begin. This needs a warning, and helps less in reflex syncope above age 60<span class="study-source-link"> (ESC, 2018)</span>.
 - **Habits:** avoid warm places and straining, and sit on the edge of the bed before standing.
 
-### When that is not enough
+### Drugs for orthostatic and postprandial hypotension
 
 Medicines are for severe OH or postprandial hypotension that persists. Most raise the supine pressure too, so monitor it.
 
@@ -178,7 +212,9 @@ Medicines are for severe OH or postprandial hypotension that persists. Most rais
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard pp. 666–668</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=76#p1176">Ch. 76 p. 1176</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a>; Harrison 22e, pp. 3014, 3019, 3547–3548; Ham's 8e, pp. 380, 387; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a>; Wieling, Lancet Neurol, 2022; Jansen, 1989; midodrine label (FDA), 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-10be7c951b2f4755be8289f0,mcq-b83da14732e3306ed9970cce">Asked 3x · 2026, 2024</a></p>
 
-## The pressure falls after a meal
+<div hidden data-reader-metadata="part" data-part="Postprandial hypotension"></div>
+
+## Postprandial hypotension: signs, causes and treatment
 
 **Postprandial hypotension** is a fall of at least 20 mm Hg in systolic pressure within 2 hours of the start of a meal. It can give symptoms even while the patient sits.
 
@@ -191,7 +227,7 @@ It is found in 50% of older adults with unexplained syncope and in 24% to 36% of
 - hypertension, diabetes, renal failure, angina and cerebrovascular disease
 - Parkinson disease, autonomic failure, alcohol use disorder and polypharmacy
 
-### Treatment
+### Treatment of postprandial hypotension
 
 - Give antihypertensives between meals rather than with food.
 - Avoid diuretics, and maintain intravascular volume.
@@ -203,7 +239,9 @@ If this fails, medicines come next: caffeine, octreotide or acarbose<span class=
 <p class="section-sources">Sources: <a href="?chapter=45#p668">Hazzard pp. 668</a>, <a href="?chapter=45#p675">675</a>; Wieling, Lancet Neurol, 2022; Arnold and Shibao, orthostatic hypotension review, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-66fec28ab46cb543ad7d9cf3">Asked 2x · 2026, 2024</a></p>
 
-## Is it the heart: ECG, QT drugs, and who stays in hospital
+<div hidden data-reader-metadata="part" data-part="Cardiac syncope"></div>
+
+## Cardiac syncope: signs, causes and QT drugs
 
 <a id="cardiac-syncope-signs"></a>The heart causes about **one-third** of syncope in older patients. Cardiac syncope is associated with higher mortality at any age. These point to it:
 
@@ -241,28 +279,30 @@ Two drugs that prolong it add to the risk when given together. Citalopram and es
 
 > Current practice (not the book): Exam: Above age 60, give at most 20 mg of citalopram or 10 mg of escitalopram a day. Now: current guidance sets the same limits, 20 mg and 10 mg, above age 65. <span class="study-source-link">— Hazzard Ch. 60; MHRA, 2011; Israeli leaflets, 2021</span>
 
-### Admit or send home
-
-About **10%** of patients who come to the emergency department with syncope have a serious outcome within 7 to 30 days, so investigate high-risk patients early.
-
-**"Consider admission" does not mean a milder finding.** The book calls these patients candidates for hospital admission too. It says that syncope during exertion, while supine or sitting, or with palpitations warrants admission. When an underlying cause is found, such as an acute coronary syndrome or a bleed, treat that cause.
-
-**Who stays in hospital after syncope**
-
-| What you find | Which | What you do |
-| --- | --- | --- |
-| Abnormal ECG | Prolonged QT interval<br>Fascicular block<br>Sinus pauses or repetitive sinoatrial block<br>Persistent bradycardia or slow atrial fibrillation, below 40 beats/min<br>Ventricular arrhythmia<br>Brugada pattern | Consider admission |
-| Heart disease | Acute coronary syndrome<br>Heart failure or new dyspnea<br>Valve disease or an undiagnosed murmur<br>Family history of sudden death | Consider admission |
-| Dangerous circumstances | Syncope during exertion<br>Syncope while supine or sitting, without a reflex trigger<br>Palpitations with the event | Admit |
-| Unstable patient | Vital signs that stay abnormal<br>Volume depletion<br>Gastrointestinal bleeding<br>Acute change in hematocrit to below 30% | Consider admission |
-| Implanted cardiac device | It does not work properly | Consider admission. Have any device interrogated promptly. |
-| Patient who needs watching | Syncope recurs<br>Nobody can observe him<br>He cannot call for help | Observe in hospital for at least 24 hours |
-| Reflex or orthostatic syncope | None of the findings above | **Send home** if he can be observed, keep up his fluids and be kept safe there |
-
 <p class="section-sources">Sources: <a href="?chapter=45#p667">Hazzard pp. 667</a>, <a href="?chapter=45#p673">673</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, pp. 1171, 1956, 1970; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; Medicines and Healthcare products Regulatory Agency, 2011; Kubitza et al., rivaroxaban and the QT interval, 2008; citalopram and escitalopram labels (Israel), 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1dfbf73e2dc873a06712d01b">Asked 1x · 2021</a></p>
 
-## Reflex faint, carotid sinus and pacemaker
+## Pacemaker or defibrillator after syncope
+
+Before pacing, look for a reversible cause of the bradycardia. A cholinesterase inhibitor such as donepezil can cause bradycardia, AV block and syncope, so stop it first.
+
+**Pacing** is the treatment of choice for symptomatic AV block and sick sinus syndrome. In a frail older adult it may be appropriate if it can improve his quality of life and prevent falls or syncope.
+
+In **bifascicular block**, empirical pacing may help when syncope stays unexplained after a reasonable workup, especially if it came without warning, while supine or during effort.
+
+Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is indicated in:
+
+- syncope due to VT with an ejection fraction (EF) below 35%
+- syncope with a previous MI
+- VT induced during an electrophysiologic study
+
+With an EF above 35%, consider an ICD when syncope due to VT recurs and drugs and ablation have failed or could not be performed.
+
+> Current practice (not the book): Exam: an ICD is indicated for syncope with a previous MI. Now: it is indicated if an electrophysiologic study induces VT, or in symptomatic heart failure with an EF of 35% or lower after at least 3 months of optimal treatment, with at least 1 year of good function expected. Otherwise, consider it in unexplained syncope with a reduced EF. <span class="study-source-link">— European Society of Cardiology, 2018</span>
+
+<div hidden data-reader-metadata="part" data-part="Reflex syncope"></div>
+
+## Reflex syncope: vasovagal, situational and carotid sinus
 
 ### Vasovagal and situational syncope
 
@@ -298,25 +338,9 @@ Orthostatic hypotension or vasovagal syncope may coexist in one-third of patient
 
 Routine carotid Doppler ultrasound is unnecessary for syncope.
 
-### Who gets a pacemaker, who an ICD
-
-Before pacing, look for a reversible cause of the bradycardia. A cholinesterase inhibitor such as donepezil can cause bradycardia, AV block and syncope, so stop it first.
-
-**Pacing** is the treatment of choice for symptomatic AV block and sick sinus syndrome. In a frail older adult it may be appropriate if it can improve his quality of life and prevent falls or syncope.
-
-In **bifascicular block**, empirical pacing may help when syncope stays unexplained after a reasonable workup, especially if it came without warning, while supine or during effort.
-
-Treat SVT and VT with antiarrhythmic drugs or catheter ablation. An **implantable cardioverter-defibrillator (ICD)** is indicated in:
-
-- syncope due to VT with an ejection fraction (EF) below 35%
-- syncope with a previous MI
-- VT induced during an electrophysiologic study
-
-With an EF above 35%, consider an ICD when syncope due to VT recurs and drugs and ablation have failed or could not be performed.
-
-> Current practice (not the book): Exam: an ICD is indicated for syncope with a previous MI. Now: it is indicated if an electrophysiologic study induces VT, or in symptomatic heart failure with an EF of 35% or lower after at least 3 months of optimal treatment, with at least 1 year of good function expected. Otherwise, consider it in unexplained syncope with a reduced EF. <span class="study-source-link">— European Society of Cardiology, 2018</span>
-
 <p class="section-sources">Sources: <a href="?chapter=45#p667">Hazzard pp. 667</a>, <a href="?chapter=45#p669">669</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=59#p911">Ch. 59 p. 911</a>; Harrison 22e, p. 158; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; de Lange et al., carotid sinus massage consensus statement, 2026</p>
+
+<div hidden data-reader-metadata="part" data-part="Dizziness"></div>
 
 ## Dizziness: how long does it last, and is the hearing affected
 
@@ -453,7 +477,7 @@ In **cervical dizziness**, physical therapy can reduce dizziness and neck pain a
 
 One study supports selective serotonin reuptake inhibitors (SSRIs) for chronic anxiety-associated dizziness. Treat PPPD with an SSRI, cognitive-behavioral therapy (CBT), and vestibular rehabilitation<span class="study-source-link"> (Harrison 22e, p. 165, 2025)</span>.
 
-### Suppressants: only briefly
+### Drugs that suppress vertigo: only briefly
 
 Antihistamines (meclizine), anticholinergics (scopolamine) and benzodiazepines (diazepam) are dangerous in older adults and often cause falls and confusion. If one is needed, give a low dose for an acute episode only.
 
@@ -473,16 +497,6 @@ Treat Ménière disease with a low-salt diet, adding diuretics, glucocorticoids,
 
 <p class="section-sources">Sources: <a href="?chapter=45#p675">Hazzard pp. 675–676</a> (<a href="?chapter=45#p676">Figure 45-2</a>); Harrison 22e, pp. 164–165, 247; American Academy of Otolaryngology–Head and Neck Surgery BPPV guideline, 2017; World Falls Guidelines, 2022; Lord et al., multifocal glasses and falls, 2002</p>
 
-## How common, how harmful
-
-Up to 47% of healthy adults have syncope in their lifetime, and 2% to 6% of older adults each year. Even after extensive inpatient testing, up to 40% of cases remain unexplained.
-
-In the year after an emergency visit for syncope, 7% died and 16% were hospitalized again for a recurrence. In 6.0% a device was inserted.
-
-Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it is associated with falls, disability, stroke, depressive symptoms and social isolation.
-
-<p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–666</a></p>
-
 ## Book quirks
 
 - The third Key Clinical Point overstates cardiac causes of syncope in older adults as "most prevalent" [p. 665], whereas the chapter text reports about one-third [p. 667].
@@ -493,26 +507,58 @@ Dizziness affects 4% to 30% of adults aged 65 years or older. When chronic, it i
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common syncope is | Up to 47% of healthy adults have it in their lifetime.<br>Even after evaluation, up to 40% of cases remain unexplained. | <span class="study-source-link"><a href="?chapter=45#p665">p. 665</a>, <a href="?chapter=45#p666">p. 666</a></span> |
+
+### Syncope
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pressure around a meal or drug | Ask about the 1 to 2 hours before the event.<br>Measure before the meal or drug, and 30 and 60 minutes after it. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
+| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is diagnostic.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
+| When to admit after syncope | Long QT, Brugada pattern, ventricular arrhythmia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
+| Syncope: whom to observe in the hospital | At least 24 hours if it recurs, nobody can watch the patient, or the patient cannot call for help. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
+
+### Orthostatic hypotension
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Orthostatic hypotension | On standing, systolic pressure falls by at least 20 mmHg or diastolic by at least 10.<br>Measure twice over 5 minutes lying down, then at 1 and 3 minutes standing. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p672">p. 672</a></span> · <span class="exam-chip">2024</span> |
-| Postprandial hypotension | The systolic pressure falls by 20 mmHg or more within 2 hours of starting a meal.<br>It is found in 50% of older adults with unexplained syncope. | <span class="study-source-link"><a href="?chapter=45#p668">p. 668</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Sleeping with the head raised | Exam: 30° to 45° may help in orthostatic hypotension.<br>Now: the whole bed must be tilted. The American Heart Association (2024) judges that impractical and unsafe, the European guideline (2018) still advises it. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> · <span class="exam-chip">2024</span> |
-| How long the vertigo lasts | Under 1 minute: benign positional vertigo.<br>20 to 120 minutes: TIA or migraine.<br>120 minutes to 2 days: Ménière disease or recurrent vestibulopathy.<br>Now: Ménière 20 minutes to 12 hours, vestibular migraine 5 minutes to 72 hours. | <span class="study-source-link"><a href="?chapter=45#p670">p. 670</a></span> · <span class="exam-chip">2021</span> |
-| When to admit after syncope | Long QT, Brugada pattern, ventricular arrhythmia or a lasting rate below 40 a minute.<br>An acute hematocrit fall to below 30%. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
-| Syncope: whom to observe in the hospital | At least 24 hours if it recurs, nobody can watch the patient, or the patient cannot call for help. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a></span> |
-| Pressure around a meal or drug | Ask about the 1 to 2 hours before the event.<br>Measure before the meal or drug, and 30 and 60 minutes after it. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
-| Dix-Hallpike test | The head is turned 45 degrees.<br>Vertigo and a rotatory nystagmus start after 1 to 5 seconds.<br>They last 10 to 20 seconds and fatigue with repeat testing. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a>, <a href="?chapter=45#p674">p. 674</a></span> |
-| Carotid sinus hypersensitivity | Asystole of 3 seconds or longer, a systolic fall of more than 50 mmHg, or both.<br>If stimulation causes syncope, it is carotid sinus syndrome. | <span class="study-source-link"><a href="?chapter=45#p669">p. 669</a></span> |
-| Carotid sinus massage | Massage one side, then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or myocardial infarction. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
 | Drugs for severe orthostatic hypotension | Midodrine 2.5 to 10 mg three times a day. Not in urinary retention or severe heart disease.<br>Fludrocortisone 0.1 to 0.5 mg daily. Now 0.05 to 0.2 mg, and none in heart failure. | <span class="study-source-link">[<a href="?chapter=45#p675">p. 675</a>]</span> |
+
+### Postprandial hypotension
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Postprandial hypotension | The systolic pressure falls by 20 mmHg or more within 2 hours of starting a meal.<br>It is found in 50% of older adults with unexplained syncope. | <span class="study-source-link"><a href="?chapter=45#p668">p. 668</a></span> · <span class="exam-chip">2026, 2024</span> |
+
+### Cardiac syncope
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Cardiac syncope in older adults | It is about one-third of cases.<br>Known heart disease points to it with 95% sensitivity but only 45% specificity. | <span class="study-source-link"><a href="?chapter=45#p667">p. 667</a>, <a href="?chapter=45#p671">p. 671</a></span> |
-| Rhythm monitoring after syncope | A 24-hour Holter finds the cause in only 1% to 2% of unselected patients.<br>Asystole over 3 seconds while awake is diagnostic.<br>With an ejection fraction below 40%, up to 50% have arrhythmias. | <span class="study-source-link"><a href="?chapter=45#p672">p. 672</a>, <a href="?chapter=45#p671">p. 671</a></span> |
 | Blood tests that predict a cardiac event | Abnormal troponin.<br>B-type natriuretic peptide (BNP) of 300 pg/mL or more.<br>N-terminal pro-BNP above 156 pg/mL. | <span class="study-source-link"><a href="?chapter=45#p671">p. 671</a></span> |
+
+### Reflex syncope
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Carotid sinus massage | Massage one side, then the other, each for 5 to 10 seconds.<br>Not with a carotid bruit or heart block, or within 3 months of a TIA, stroke or myocardial infarction. | <span class="study-source-link">[<a href="?chapter=45#p669">p. 669</a>]</span> |
+| Carotid sinus hypersensitivity | Asystole of 3 seconds or longer, a systolic fall of more than 50 mmHg, or both.<br>If stimulation causes syncope, it is carotid sinus syndrome. | <span class="study-source-link"><a href="?chapter=45#p669">p. 669</a></span> |
 | Pacing in carotid sinus syndrome | Dual-chamber pacing is the treatment of choice for the cardioinhibitory form. It abolishes syncope in 85% to 90%. | <span class="study-source-link"><a href="?chapter=45#p675">p. 675</a></span> |
+
+### Dizziness
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How long the vertigo lasts | Under 1 minute: benign positional vertigo.<br>20 to 120 minutes: TIA or migraine.<br>120 minutes to 2 days: Ménière disease or recurrent vestibulopathy.<br>Now: Ménière 20 minutes to 12 hours, vestibular migraine 5 minutes to 72 hours. | <span class="study-source-link"><a href="?chapter=45#p670">p. 670</a></span> · <span class="exam-chip">2021</span> |
+| Dix-Hallpike test | The head is turned 45 degrees.<br>Vertigo and a rotatory nystagmus start after 1 to 5 seconds.<br>They last 10 to 20 seconds and fatigue with repeat testing. | <span class="study-source-link"><a href="?chapter=45#p673">p. 673</a>, <a href="?chapter=45#p674">p. 674</a></span> |
 | Epley maneuver | In the book, each of five positions is held for 10 to 15 seconds. Then no lying flat for 24 to 48 hours.<br>Now each position is held for at least 30 seconds, with no limits on posture afterwards. | <span class="study-source-link">[<a href="?chapter=45#p676">p. 676</a>], Harrison p. 164; AAO-HNS, 2017</span> |
 | Vestibular rehabilitation | It usually brings improvement after 6 to 8 weeks. | <span class="study-source-link">[<a href="?chapter=45#p676">p. 676</a>]</span> |
-| How common syncope is | Up to 47% of healthy adults have it in their lifetime.<br>Even after evaluation, up to 40% of cases remain unexplained. | <span class="study-source-link"><a href="?chapter=45#p665">p. 665</a>, <a href="?chapter=45#p666">p. 666</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=45#p665">Hazzard pp. 665–676</a> · <a href="?chapter=45#p667">Table 45-1</a> · <a href="?chapter=45#p674">Figure 45-1</a> · <a href="?chapter=45#p676">Figure 45-2</a> · Harrison 22e, p. 164 · AAO-HNS BPPV guideline, 2017</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-4c5e3d0b0dc72c3a12baa7a7,mcq-b83da14732e3306ed9970cce,mcq-66fec28ab46cb543ad7d9cf3,mcq-10be7c951b2f4755be8289f0,mcq-7e29198920ca95a14795d359,mcq-34ff8f5428c6552af1c3341b,mcq-96ca17572f1dc65de0f78ebe,mcq-1dfbf73e2dc873a06712d01b">Asked 9x · 2026, 2024, 2023, 2022, 2021</a></p>

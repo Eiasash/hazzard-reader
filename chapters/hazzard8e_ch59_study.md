@@ -4,7 +4,102 @@
 
 Confirm cognitive decline from baseline and test whether daily independence remains intact. Time course and clinical picture separate Alzheimer disease from its mimics. **Biomarkers** are not routine. As dependence deepens, care shifts from symptom-delaying drugs toward comfort.
 
-## Is it dementia, or MCI
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common dementia is, and the brain changes
+
+**In Israel**, dementia is diagnosed in 8.4% of people from age 65 and in 32.5% from age 85. True figures are higher<span class="study-source-link"> (Brookdale yearbook 2024, data for 2019)</span>.
+
+Worldwide, about **5% to 9%** of people older than 60 have dementia.
+
+Over half of those diagnosed with Alzheimer disease (AD) have mixed dementia.
+
+The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia.
+
+**A neuritic plaque** has a dense core of amyloid with damaged neurites, microglia and astrocytes around it. **A diffuse plaque** has none of these.
+
+**The neuropathologic ABC score** rates amyloid plaques (A), neurofibrillary tangles (B, Braak stage) and neuritic plaques (C, CERAD). The result is one of four levels: none, low, intermediate or high.
+
+**Amyloid β** is cut out of its precursor protein (APP) in two steps. β-secretase (BACE1) comes first and sets the pace, then γ-secretase. A cut at the **α-site** (α-secretase) prevents amyloid β.
+
+Amyloid also settles in the vessels of the brain (**cerebral amyloid angiopathy**) in 80% to 90% of patients with AD. It may cause lobar hemorrhages and microbleeds.
+
+Amyloid is thought to come first, but unlike tau it is not strongly linked to cognition.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p897">Hazzard p. 897</a>; <a href="?chapter=59#p898">Hazzard pp. 898–899</a>, <a href="?chapter=59#p909">909</a>; Harrison 22e, p. 3489; Reuben et al., JAMA Intern Med 2024; Brookdale yearbook, 2024</p>
+
+## Age and genes
+
+**Age** is the strongest risk factor for Alzheimer disease (AD). AD prevalence is about 3% at 65–74, 17% at 75–84 and 32% at 85 and older.
+
+More than **95%** of AD is late-onset: it begins after age 65.
+
+Familial AD makes up **1%–5%** of cases and typically begins in the late 40s or early 50s. Known mutations explain about 40% of it. Only specialists test for them, if familial AD is suspected.
+
+<div hidden data-study-aid="Familial AD genes" data-reader-metadata="study-aid"></div>
+
+**Genes in Alzheimer disease**
+
+| Gene | Chromosome | Clinical role |
+|---|---|---|
+| **PSEN1** (presenilin 1) | 14 | PSEN1 accounts for 78% of familial AD mutations |
+| **APP** (amyloid precursor protein) | 21 | About 18% of familial cases<br>An extra copy may explain AD in Down syndrome |
+| **PSEN2** (presenilin 2) | 1 | About 4% of familial cases |
+| **APOE** (apolipoprotein E) | 19 | Only established gene for late-onset AD<br>ε4 raises risk, ε2 protects |
+
+*MAPT* mutations cause a familial frontotemporal dementia with parkinsonism.
+
+APOE ε4: one copy increases AD risk fourfold, two copies 12-fold. By age 85, **27%** of people with one copy had AD, and 55% with two. ε4 is neither necessary nor sufficient, so do not test routinely.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p894">Hazzard pp. 894–895</a>, <a href="?chapter=59#p897">897–900</a>, <a href="?chapter=59#p906">906</a>, <a href="?chapter=63#p990">Ch. 63 p. 990</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68133d1fcd7810143b5b5659,mcq-6983d574baa602f3d7b1fc45,mcq-187eadc07d0f6464af5a1c18,mcq-f1b068fb860ad775dde65af8">Asked 4x · 2024, 2023, 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Types of dementia and how to tell them apart
+
+**Dementias by first symptom and course**
+
+| The patient has | Think of | Course and clues |
+|---|---|---|
+| Progressive loss of memory for recent events | **Alzheimer disease** | Insidious onset over months to years, then gradual worsening.<br>Behavior and thinking are often worse in the evening. |
+| An abrupt or stepwise change | **Vascular dementia** | One event: acute loss, then some stabilization.<br>Several infarcts: stepwise decline.<br>Without a stroke or TIA: it may be gradual, with slowed processing and poor attention. |
+| Fluctuating attention and alertness | **Dementia with Lewy bodies** | Core features: this fluctuation, recurrent visual hallucinations, spontaneous parkinsonism and REM sleep behavior disorder.<br>Neuroleptic sensitivity, repeated falls and syncope support it. |
+| Early change in behavior or language | **Frontotemporal dementia** | Insidious onset, with relative sparing of memory and visuospatial skills.<br>The behavioral form may bring disinhibition, apathy, loss of empathy, perseveration and hyperorality. |
+
+Lewy body dementia is diagnosed without a cerebrospinal fluid (CSF) test. Visuospatial ability, attention and executive function may suffer most.
+
+### Probable Alzheimer disease
+
+The patient meets the criteria for dementia, with **insidious onset** and clear worsening. There is **no competing cause**, such as a stroke tied to the decline, extensive infarcts, core features of Lewy body dementia, or a drug that affects cognition.
+
+Documented decline or a causal *APP*, *PSEN1* or *PSEN2* mutation raises the certainty. *APOE* ε4 does not.
+
+Nonamnestic presentations (language, visuospatial, executive dysfunction) are often missed or delayed in diagnosis. The leading early deficit names the form: finding words, recognizing objects and faces, or judgment.
+
+### Vascular or mixed
+
+By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vascular dementia needs the course in the table above (abrupt or stepwise; without a stroke or TIA it may be gradual, with slowed processing and poor attention), and:
+
+- **Lost independence.** Because of his cognition, not a physical deficit, he needs help at least with money or medicines.
+- **Vascular disease on imaging**, such as **at least 2 lacunes outside the brainstem**, several infarcts, or extensive, confluent white matter hyperintensities. One infarct may be enough if it is extensive or strategically placed (for example in the thalamus). So may one lacune, if strategically placed or with extensive white matter hyperintensities.
+
+Full criteria: [Cerebrovascular Disease](?chapter=62s&focus=full).
+
+**The [Fazekas score](?chapter=articles#law-card-ima-article-vascog-2-wso-2025)** grades white matter lesions on MRI from 0 to 3: 0 to 1 is generally normal in aging, 2 can be normal over age 70, and 3 carries a risk of cognitive and physical decline.
+
+The dementia is **mixed** when he also meets the criteria for a neurodegenerative disease such as Alzheimer disease. Suspect it when he declined gradually before or after the stroke. The Alzheimer part is then called **possible**, not probable, Alzheimer disease.
+
+Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Alzheimer disease is present too, or is the cause instead. So may a causal mutation or two copies of *APOE* ε4.
+
+**Exam:** New focal signs, four lacunes, positive CSF tau and *APOE* ε4 meant **mixed vascular and Alzheimer dementia**.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024; Italian consensus on MRI in dementia, 2022</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2024, 2023, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Is it dementia or mild cognitive impairment (MCI)
 
 Start with what the patient used to do, what now takes longer and who has had to take over. In mild cognitive impairment (MCI) there is a reported change and objective impairment in at least one domain, judged against age and education.
 
@@ -49,7 +144,7 @@ A score has meaning only against the patient's **earlier level and daily functio
 
 **When nobody is worried**, routine screening of every older adult is controversial: it is not proven that it helps. Ask whether his memory bothers him, and test if it does.
 
-### The work-up
+### Work-up of memory loss
 
 Interview the patient and an informant separately. Many patients with Alzheimer disease do not notice the loss themselves, and the family brings them. Without a close informant he may need a structured cognitive test. Then look for what can be treated:
 
@@ -70,13 +165,13 @@ In a specialty clinic, FDG-PET helps to tell frontotemporal dementia from Alzhei
 
 After a sudden change, or with a carotid bruit, prefer MRI and add carotid ultrasound or MRA. Consider EEG for suspected seizures or Creutzfeldt-Jakob disease. A focal seizure early in the decline suggests a brain tumor or a metastasis<span class="study-source-link"> (Harrison p. 3476)</span>.
 
-### At diagnosis, with the family
+### Telling the patient and the family the diagnosis
 
 - Ask whom the patient wants involved and what you may share.
 - Explain the diagnosis, what may change and whom to contact for help. Give it in writing too<span class="study-source-link"> (NICE NG97, 1.1.6–8)</span>. Use the words “Alzheimer disease”, to him and to the family.
 - **In Israel**, discuss an [enduring power of attorney](?chapter=laws&focus=full) while he can still understand and sign it. He chooses who can act for him later<span class="study-source-link"> (Ministry of Justice, 2026)</span>.
 
-### Delirium and depression
+### Delirium or depression instead of dementia
 
 **Delirium** may last weeks to months after an illness. Do not diagnose dementia while it is resolving: ask about his earlier level and **retest after recovery**. Dementia is a risk factor for delirium, so a delirium may suggest an underlying dementia.
 
@@ -87,48 +182,50 @@ In a patient with known Alzheimer disease, an acute episode of confusion may mea
 <p class="section-sources">Sources: <a href="?chapter=59#p900">Hazzard p. 900</a>, <a href="?chapter=59#p910">910</a>, <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=59#p895">Hazzard pp. 895–896</a>, <a href="?chapter=59#p901">901</a>, <a href="?chapter=59#p903">903–907</a>, <a href="?chapter=59#p911">911</a>, <a href="?chapter=59#p915">915–916</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>; Harrison 22e, pp. 197, 3380; VasCog-2-WSO vascular dementia criteria, 2025; Kaur et al., MoCA Memory Index Score, 2018; ADA Standards of Care in Diabetes, 2027; Stroke Rehabilitation Clinician Handbook, 2020; Nasreddine et al., MoCA, 2005</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-969d468917902ea022b54f50,mcq-6512e0a92fe1fe2be71f47ee,mcq-98ec853f03c4ddcd93ba163a,mcq-a0fa9b557074f9332ce13a1b,mcq-2ef61450ff3feeb769b59483,mcq-a68f3e9d6b27e3350372761f,mcq-1c4533a4cd0e8662d06d60b3">Asked 7x · 2026, 2021</a></p>
 
-## Which dementia is it
+## Alzheimer markers and stages
 
-**Dementias by first symptom and course**
+In Alzheimer disease, amyloid beta 42 **falls** in the cerebrospinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
 
-| The patient has | Think of | Course and clues |
+**Exam:** one question, on what further tests would show in a man with a gradual loss of memory, credited two choices. Chronic ischemic changes on MRI were one, and are right in a man with chronic hypertension. A rise of both amyloid beta and tau was the other, and is wrong, because amyloid beta 42 falls.
+
+By each definition, the diagnosis needs:
+
+- **AT(N), 2018:** abnormal amyloid and abnormal tau.
+- **Alzheimer's Association, 2024:** one abnormal **Core 1** marker, even without symptoms.
+- **International Working Group (IWG), 2024:** cognitive impairment in a specific clinical picture, and positive CSF or PET markers.
+
+**Core 1** markers change early: amyloid PET, CSF ratios and accurate plasma **p-tau217**. **Core 2** markers (tau PET) change later and, with Core 1, may stage biological severity.
+
+Total tau, atrophy and neurofilament light are not specific. Neurogranin in the CSF marks synaptic damage.
+
+**Clinical stages (Alzheimer's Association)**
+
+| Stage | Cognitive tests | Daily life |
 |---|---|---|
-| Progressive loss of memory for recent events | **Alzheimer disease** | Insidious onset over months to years, then gradual worsening.<br>Behavior and thinking are often worse in the evening. |
-| An abrupt or stepwise change | **Vascular dementia** | One event: acute loss, then some stabilization.<br>Several infarcts: stepwise decline.<br>Without a stroke or TIA: it may be gradual, with slowed processing and poor attention. |
-| Fluctuating attention and alertness | **Dementia with Lewy bodies** | Core features: this fluctuation, recurrent visual hallucinations, spontaneous parkinsonism and REM sleep behavior disorder.<br>Neuroleptic sensitivity, repeated falls and syncope support it. |
-| Early change in behavior or language | **Frontotemporal dementia** | Insidious onset, with relative sparing of memory and visuospatial skills.<br>The behavioral form may bring disinhibition, apathy, loss of empathy, perseveration and hyperorality. |
+| **Stage 0** | Normal, and so are the markers | No symptoms, but a causal mutation or Down syndrome |
+| **Stage 1** | Normal, with abnormal markers | No decline |
+| **Stage 2** | Still in the expected range | Recent decline, fully independent |
+| **Stage 3** | Impaired (on the MoCA, 26 and above is normal) | Independent, maybe slower |
+| **Stages 4 to 6** | Impaired | Mild, moderate and severe dementia |
 
-Lewy body dementia is diagnosed without a cerebrospinal fluid (CSF) test. Visuospatial ability, attention and executive function may suffer most.
+For the IWG, normal cognition with amyloid is only **at risk**, even with positive p-tau in CSF or blood. **Presymptomatic** disease is normal cognition with a very high lifetime risk, for example:
 
-### Probable Alzheimer disease
+- Down syndrome
+- a mutation in *APP*, *PSEN1* or *PSEN2*
+- two *APOE* ε4 copies with loss of function of *SORL1*
+- amyloid PET and neocortical tau PET, both positive
 
-The patient meets the criteria for dementia, with **insidious onset** and clear worsening. There is **no competing cause**, such as a stroke tied to the decline, extensive infarcts, core features of Lewy body dementia, or a drug that affects cognition.
+Outside research, do not test people with normal cognition. Blood tests are for objective impairment, in specialist memory care, after a full clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
 
-Documented decline or a causal *APP*, *PSEN1* or *PSEN2* mutation raises the certainty. *APOE* ε4 does not.
+- **Triage test** (sensitivity at least 90%, specificity at least 75%): confirm a positive result by amyloid PET or CSF.
+- **At least 90% for both:** the test can replace them.
 
-Nonamnestic presentations (language, visuospatial, executive dysfunction) are often missed or delayed in diagnosis. The leading early deficit names the form: finding words, recognizing objects and faces, or judgment.
+<p class="section-sources">Sources: <a href="?chapter=59#p908">Hazzard pp. 908–910</a>; Harrison 22e, pp. 3448, 3477; Alzheimer's Association revised criteria (Jack et al.), 2024; International Working Group recommendation (Dubois et al.), 2024; Alzheimer's Association blood biomarker guideline, 2025; MoCA Cognition, MoCA Test FAQ</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-892f3ac99385c931f627310d,mcq-a1dae018a6c6f55cc5b317e8,mcq-910c7b9e34f0328d4580d477">Asked 4x · 2026, 2022</a></p>
 
-### Vascular or mixed
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
-By the VasCog-2-WSO criteria<span class="study-source-link"> (2025)</span>, vascular dementia needs the course in the table above (abrupt or stepwise; without a stroke or TIA it may be gradual, with slowed processing and poor attention), and:
-
-- **Lost independence.** Because of his cognition, not a physical deficit, he needs help at least with money or medicines.
-- **Vascular disease on imaging**, such as **at least 2 lacunes outside the brainstem**, several infarcts, or extensive, confluent white matter hyperintensities. One infarct may be enough if it is extensive or strategically placed (for example in the thalamus). So may one lacune, if strategically placed or with extensive white matter hyperintensities.
-
-Full criteria: [Cerebrovascular Disease](?chapter=62s&focus=full).
-
-**The [Fazekas score](?chapter=articles#law-card-ima-article-vascog-2-wso-2025)** grades white matter lesions on MRI from 0 to 3: 0 to 1 is generally normal in aging, 2 can be normal over age 70, and 3 carries a risk of cognitive and physical decline.
-
-The dementia is **mixed** when he also meets the criteria for a neurodegenerative disease such as Alzheimer disease. Suspect it when he declined gradually before or after the stroke. The Alzheimer part is then called **possible**, not probable, Alzheimer disease.
-
-Amyloid PET, or amyloid or phosphorylated tau in CSF or plasma, may mean that Alzheimer disease is present too, or is the cause instead. So may a causal mutation or two copies of *APOE* ε4.
-
-**Exam:** New focal signs, four lacunes, positive CSF tau and *APOE* ε4 meant **mixed vascular and Alzheimer dementia**.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p895">Hazzard p. 895</a>, <a href="?chapter=59#p900">900–901</a>, <a href="?chapter=59#p904">904</a>, <a href="?chapter=59#p908">908</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; VasCog-2-WSO vascular dementia criteria, 2025; NIA-AA criteria of Alzheimer dementia (McKhann et al.), 2011; Livingston et al., Lancet 2024; Italian consensus on MRI in dementia, 2022</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5df16a1d0d61c7ad67f08df6,mcq-a27bfbe9359d6d1da40dbdc6,mcq-e571d83442c0d0404eb7e495,mcq-4dff765078655193f686e847,mcq-6d95836c1f971f2123c4f768">Asked 5x · 2026, 2024, 2023, 2020</a></p>
-
-## Which drug, for whom, and what to promise
+## Dementia drugs: who gets which, and the doses
 
 **How severe is Alzheimer disease?** The MMSE ranges used by NICE were **21 to 26** for mild, **10 to 20** for moderate and **below 10** for severe disease<span class="study-source-link"> (NICE TA217, final scope)</span>.
 
@@ -172,9 +269,9 @@ Evidence on ginkgo conflicts. Use caution with anticoagulants.
 - **Oral rivastigmine:** in moderate to severe kidney or mild to moderate liver impairment he may tolerate only lower doses.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p910">Hazzard pp. 910–913</a>, <a href="?chapter=24#p334">Ch. 24 pp. 334–335</a>, <a href="?chapter=63#p984">Ch. 63 pp. 984</a>, <a href="?chapter=63#p991">991</a>; memantine tablets label (FDA), 2026; rivastigmine patch label (FDA), 2024; rivastigmine capsules label (FDA), 2022</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-333c6cc4d497b022ec3bf4c1,mcq-4de2f99d12c0f96618a8056a,mcq-141fb224311d4c71ea10eacd,mcq-08e57c41fba38974834cfcc7,mcq-0971fea2ad0a50b32c98cc69">Asked 5x · 2026, 2023, 2021, 2020</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-333c6cc4d497b022ec3bf4c1,mcq-4de2f99d12c0f96618a8056a,mcq-141fb224311d4c71ea10eacd,mcq-08e57c41fba38974834cfcc7,mcq-0971fea2ad0a50b32c98cc69,mcq-b779bb4d9377055ce33a959e">Asked 6x · 2026, 2023, 2021, 2020</a></p>
 
-## He fainted, or feels unwell on the drug
+## Side effects of the dementia drugs
 
 Any cholinesterase inhibitor (donepezil, rivastigmine, galantamine) can cause **bradycardia, AV block, syncope** and unintentional weight loss. If so, stop it. It may also provoke seizures<span class="study-source-link"> (donepezil label)</span>.
 
@@ -193,9 +290,15 @@ In moderate-to-severe Alzheimer disease, memantine may be the first drug when ga
 Headache is among the adverse effects listed for memantine, with dizziness, confusion and constipation.
 
 <p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p913">913</a>, <a href="?chapter=22#p306">Ch. 22 p. 306</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>; Aricept (donepezil) label (FDA), 2021; AGS Beers Criteria, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-aa26bdef996a98dd1c649114,mcq-b779bb4d9377055ce33a959e">Asked 8x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-f7dd1def9d494cc738077131,mcq-dfce84d3a202c484afe8b6bc,mcq-d867a75a5001c634eaea9903,mcq-432e69e7294ba1333bbb87f6,mcq-dcd1c4f9584716e2e478c212,mcq-aa26bdef996a98dd1c649114">Asked 7x · 2026, 2024, 2023, 2022, 2020</a></p>
 
-## He asks for the antibody treatment
+## When and how to stop the dementia drugs
+
+**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose.
+
+Do not stop a cholinesterase inhibitor while psychosis, agitation or aggression is active, unless the drug made it worse<span class="study-source-link"> (Canadian consensus, 2022)</span>.
+
+## Antibodies against amyloid: lecanemab and donanemab
 
 <span id="ch59s-lecanemab" data-practice-ids="mcq-be30faa89f4f223edef3ac59" data-reader-metadata="exam"></span>**Lecanemab** and **donanemab** are for **mild cognitive impairment or mild dementia** due to Alzheimer disease, with amyloid proven by PET or CSF.
 
@@ -246,149 +349,9 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 <p class="section-sources">Sources: <a href="?chapter=59#p911">Hazzard p. 911</a>; lecanemab trial (Clarity AD), NEJM 2023; Kisunla (donanemab) label (FDA), 2026; European Medicines Agency overviews of Leqembi (lecanemab) and Kisunla (donanemab), 2026; Rabinovici et al., donanemab appropriate use recommendations, 2025; Leqembi (lecanemab) label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-be30faa89f4f223edef3ac59">Asked 1x · 2025</a></p>
 
-## Alzheimer markers and stages
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-In Alzheimer disease, amyloid beta 42 **falls** in the cerebrospinal fluid (CSF) and phosphorylated tau (p-tau) **rises**.
-
-**Exam:** one question, on what further tests would show in a man with a gradual loss of memory, credited two choices. Chronic ischemic changes on MRI were one, and are right in a man with chronic hypertension. A rise of both amyloid beta and tau was the other, and is wrong, because amyloid beta 42 falls.
-
-By each definition, the diagnosis needs:
-
-- **AT(N), 2018:** abnormal amyloid and abnormal tau.
-- **Alzheimer's Association, 2024:** one abnormal **Core 1** marker, even without symptoms.
-- **International Working Group (IWG), 2024:** cognitive impairment in a specific clinical picture, and positive CSF or PET markers.
-
-**Core 1** markers change early: amyloid PET, CSF ratios and accurate plasma **p-tau217**. **Core 2** markers (tau PET) change later and, with Core 1, may stage biological severity.
-
-Total tau, atrophy and neurofilament light are not specific. Neurogranin in the CSF marks synaptic damage.
-
-**Clinical stages (Alzheimer's Association)**
-
-| Stage | Cognitive tests | Daily life |
-|---|---|---|
-| **Stage 0** | Normal, and so are the markers | No symptoms, but a causal mutation or Down syndrome |
-| **Stage 1** | Normal, with abnormal markers | No decline |
-| **Stage 2** | Still in the expected range | Recent decline, fully independent |
-| **Stage 3** | Impaired (on the MoCA, 26 and above is normal) | Independent, maybe slower |
-| **Stages 4 to 6** | Impaired | Mild, moderate and severe dementia |
-
-For the IWG, normal cognition with amyloid is only **at risk**, even with positive p-tau in CSF or blood. **Presymptomatic** disease is normal cognition with a very high lifetime risk, for example:
-
-- Down syndrome
-- a mutation in *APP*, *PSEN1* or *PSEN2*
-- two *APOE* ε4 copies with loss of function of *SORL1*
-- amyloid PET and neocortical tau PET, both positive
-
-Outside research, do not test people with normal cognition. Blood tests are for objective impairment, in specialist memory care, after a full clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
-
-- **Triage test** (sensitivity at least 90%, specificity at least 75%): confirm a positive result by amyloid PET or CSF.
-- **At least 90% for both:** the test can replace them.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p908">Hazzard pp. 908–910</a>; Harrison 22e, pp. 3448, 3477; Alzheimer's Association revised criteria (Jack et al.), 2024; International Working Group recommendation (Dubois et al.), 2024; Alzheimer's Association blood biomarker guideline, 2025; MoCA Cognition, MoCA Test FAQ</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-50913261c9d08f2875dc46ce,mcq-892f3ac99385c931f627310d,mcq-a1dae018a6c6f55cc5b317e8,mcq-910c7b9e34f0328d4580d477">Asked 4x · 2026, 2022</a></p>
-
-## Living with it: activity, behavior, safety
-
-Exercise and mental and social activities may bring cognitive benefits. Choose activities that use the abilities still **intact**. Drilling the lost one frustrates: a patient who has lost language but not visuospatial skills may hate crosswords and enjoy checkers [<a href="?chapter=59#p915">p. 915</a>].
-
-For behavioral symptoms start **without drugs**, by **DICE** (Describe, Investigate, Create, Evaluate), unless agitation threatens his safety or living situation<span class="study-source-link"> (<a href="?chapter=60#p924">Ch. 60, p. 924</a>)</span>.
-
-Quetiapine is among the antipsychotics with the least evidence. Valproate, carbamazepine and trazodone do not work for agitation<span class="study-source-link"> (Reuben et al., 2024)</span>.
-
-**Which drug, when agitation threatens his safety:** <a href="?chapter=60#p928">Ch. 60, p. 928</a>. The antipsychotics with their doses also stand on this page, in Ham's table “Antipsychotics used for BPSD and prescribing considerations”.
-
-At home he may need, for example, a stove timer and help with bathing. If he makes errors with his medicines, use a pill box that a relative helps to fill. In diabetes, a relative may need to watch the insulin injection and the meal. Once he can no longer say what to do in an emergency, he needs **24-hour supervision** [<a href="?chapter=59#p916">p. 916</a>].
-
-**In Israel**, you must report a driver to the Medical Institute for Road Safety (Marvad) when his function or cognition is **actually impaired** and you doubt his fitness to drive. This duty overrides confidentiality. An early diagnosis alone is not necessarily a reason.
-
-When you report, advise him to stop driving until the Institute examines him, and document it<span class="study-source-link"> (MoH circular 6/2023)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p915">Hazzard pp. 915–916</a>, <a href="?chapter=60#p924">Ch. 60 p. 924</a>; Reuben et al., JAMA Intern Med 2024; <a href="?chapter=laws#law-card-ima-2026-13">MoH driving circular 6/2023</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-825df84a1ac736a4d39649d1">Asked 1x · 2020</a></p>
-
-## Advanced dementia: how long, and what helps
-
-**Advanced dementia** is stage 7, the last stage of the Global Deterioration Scale (1 to 7). He no longer recognizes his family, hardly speaks, cannot walk on his own, needs help with every daily activity and is incontinent of urine and stool.
-
-### Under six months to live
-
-Mitchell's hospice criteria need **both**: stage **7c** or beyond on the Functional Assessment Staging (FAST), and **at least one complication in the past year**.
-
-The FAST says what the patient can no longer do in daily life. It runs from stage 1 to stage 7f, the most severe. All its stages stand in the table below.
-
-**The FAST stages**
-
-| Stage | What is lost |
-|---|---|
-| **1** | Nothing |
-| **2** | He complains of forgetting. |
-| **3** | Co-workers notice that he does his job less well. Traveling to new places is difficult. |
-| **4** | Full skill at complex tasks, such as planning dinner for guests or handling finances |
-| **5** | Choosing proper clothes without help |
-| **6** | At least occasionally:<br>**a** dressing without help<br>**b** bathing without help<br>**c** using the toilet without help<br>**d** control of urine<br>**e** control of stool |
-| **7** | **a** speech: fewer than six intelligible words a day<br>**b** speech: one intelligible word a day<br>**c** **walking on his own**<br>**d** sitting up on his own<br>**e** smiling<br>**f** holding up his head |
-
-**What counts, and what does not**
-
-| Look at | Counts | Does not count |
-|---|---|---|
-| **Function** | Cannot walk on his own (7c), with all the losses from 6a on | Needs help with bathing (6b)<br>Speaks few words (7a) |
-| **Lungs** | Aspiration pneumonia | Other pneumonia |
-| **Urinary tract** | Pyelonephritis or another upper infection | Lower infection |
-| **Skin** | Several pressure ulcers of stage 3 or 4 | A single ulcer<br>Shallower ulcers |
-| **Other infection** | Septicemia<br>Fever that recurs after antibiotics | Cellulitis |
-| **Eating** | Too little to sustain life: in a tube-fed patient, weight loss above **10%** in 6 months, or albumin below **2.5 g/dL**. | Intake that sustains life |
-
-**Exam:** the weight loss and the low albumin were credited although no tube was mentioned. A low MMSE was a wrong choice.
-
-These criteria predict survival poorly, so offer palliative care by the wish for comfort. Hospice care helps with symptoms.
-
-### What to expect
-
-Median survival from the diagnosis of Alzheimer disease is generally **7 to 10 years**, but some die earlier [<a href="?chapter=59#p901">p. 901</a>]. In nursing home residents with advanced dementia it is **1.3 years**. To judge how fast he will worsen, first treat what is reversible, then repeat the cognitive test.
-
-The commonest complications are **eating problems (86%)**, febrile episodes (53%) and **pneumonia (41%)**. Inability to walk, incontinence and not recognizing the family belong to the stage itself.
-
-The late stages may bring falls, dysphagia, incontinence and immobility. Death commonly comes from pneumonia, urosepsis, dehydration, pressure sores, fractures or malnutrition.
-
-### When and how to stop the dementia drugs
-
-**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose.
-
-Do not stop a cholinesterase inhibitor while psychosis, agitation or aggression is active, unless the drug made it worse<span class="study-source-link"> (Canadian consensus, 2022)</span>.
-
-### Pneumonia: longer life or comfort
-
-Six months after suspected pneumonia, **50%** had died.
-
-Residents given antibiotics for pneumonia lived **273 days longer** on average but had **more discomfort**. Mortality did not differ between mouth, muscle and vein. Mitchell knows of no randomized trial.
-
-In one study **67%** of nursing home residents with advanced dementia carried multidrug-resistant bacteria. Exposure to antibiotics was the strongest risk factor.
-
-When comfort is the goal, treat only the symptoms and agree on a do-not-hospitalize order in advance.
-
-**In Israel**, for a dying patient who is no longer competent:
-
-- He must still get routine treatment of intercurrent illnesses, antibiotics included, even against an earlier wish.
-- The law does not name pneumonia; an Israeli study reads it as included (Harpaz, 2024).
-- Antibiotics may be withheld only in the terminal stage (at most two weeks to live), if he both suffers significantly and did not want life prolonged.
-
-Asymptomatic bacteriuria alone does not justify antibiotics.
-
-### Eating and drinking
-
-As swallowing becomes difficult, he may need a modified diet and **one-on-one feeding**. **Feeding tubes are not recommended** at the end of life. They do not prolong survival or add comfort, and have not been shown to reduce pressure sores, infection or aspiration [<a href="?chapter=59#p916">p. 916</a>].
-
-**In Israel**, a **dying patient** with dementia (at most six months to live, even with treatment) must be given food and fluids, even by artificial means, unless a clear, specific medical contraindication is documented. Until the terminal stage, the earlier wish of a patient who is no longer competent does not cancel this.
-
-In the **terminal stage** (several vital systems have failed, at most two weeks to live, even with treatment) he must still be given fluids, unless they cause suffering or harm.
-
-When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastric tube for comfort, when medically possible. It is **prohibited during an acute illness and in the terminal stage**, because it endangers his life<span class="study-source-link"> (Dying Patient Law and its national committee)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=59#p901">Hazzard p. 901</a>, <a href="?chapter=59#p916">916–917</a>; <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Mitchell, NEJM 2015</a>; Israel Dying Patient Law, 2005, sections 8, 16 and 17; <a href="?chapter=laws#law-card-ima-2026-05">Israel Dying Patient Law PEG guidance</a>; Canadian Consensus Conference on Dementia, deprescribing, 2022</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7f8661f001992e760b345025,mcq-99b3495842400fac1e566ca7,mcq-22ad374d60860dc3b36fced5,mcq-afc59f4904977cff5ceae519,mcq-14495b2b993ed80a455dcf47">Asked 5x · 2024, 2022, 2021, 2020</a></p>
-
-## How to lower the risk
+## Risk factors of dementia, and how to lower them
 
 The Lancet Commission advises<span class="study-source-link"> (2020, 2024)</span>:
 
@@ -450,53 +413,104 @@ Hazzard puts about **a third** of Alzheimer cases worldwide down to risk factors
 <p class="section-sources">Sources: <a href="?chapter=59#p897">Hazzard p. 897</a>; <a href="?chapter=59#p896">Hazzard p. 896</a>; <a href="?chapter=59#p911">Hazzard p. 911</a>, <a href="?chapter=59#p915">915</a>, <a href="?chapter=79#p1223">Ch. 79 p. 1223</a>; Livingston et al., Lancet 2020, 2024; Reuben et al., JAMA Intern Med 2024; Lee et al., <em>J Am Geriatr Soc</em> 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26ba0a6e4969ec4edfbd0987,mcq-4bec111cf773419535c13cb7,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-cae00a287bb5d67f443b04bb,mcq-7c85e40d5ccc8aaa1481c211,mcq-41b2b9e9aed4c3e21ea1a031">Asked 7x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
 
-## Age and genes
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
-**Age** is the strongest risk factor for Alzheimer disease (AD). AD prevalence is about 3% at 65–74, 17% at 75–84 and 32% at 85 and older.
+## Living with dementia: activity, behavior, safety
 
-More than **95%** of AD is late-onset: it begins after age 65.
+Exercise and mental and social activities may bring cognitive benefits. Choose activities that use the abilities still **intact**. Drilling the lost one frustrates: a patient who has lost language but not visuospatial skills may hate crosswords and enjoy checkers [<a href="?chapter=59#p915">p. 915</a>].
 
-Familial AD makes up **1%–5%** of cases and typically begins in the late 40s or early 50s. Known mutations explain about 40% of it. Only specialists test for them, if familial AD is suspected.
+For behavioral symptoms start **without drugs**, by **DICE** (Describe, Investigate, Create, Evaluate), unless agitation threatens his safety or living situation<span class="study-source-link"> (<a href="?chapter=60#p924">Ch. 60, p. 924</a>)</span>.
 
-<div hidden data-study-aid="Familial AD genes" data-reader-metadata="study-aid"></div>
+Quetiapine is among the antipsychotics with the least evidence. Valproate, carbamazepine and trazodone do not work for agitation<span class="study-source-link"> (Reuben et al., 2024)</span>.
 
-**Genes in Alzheimer disease**
+**Which drug, when agitation threatens his safety:** <a href="?chapter=60#p928">Ch. 60, p. 928</a>. The antipsychotics with their doses also stand on this page, in Ham's table “Antipsychotics used for BPSD and prescribing considerations”.
 
-| Gene | Chromosome | Clinical role |
+At home he may need, for example, a stove timer and help with bathing. If he makes errors with his medicines, use a pill box that a relative helps to fill. In diabetes, a relative may need to watch the insulin injection and the meal. Once he can no longer say what to do in an emergency, he needs **24-hour supervision** [<a href="?chapter=59#p916">p. 916</a>].
+
+**In Israel**, you must report a driver to the Medical Institute for Road Safety (Marvad) when his function or cognition is **actually impaired** and you doubt his fitness to drive. This duty overrides confidentiality. An early diagnosis alone is not necessarily a reason.
+
+When you report, advise him to stop driving until the Institute examines him, and document it<span class="study-source-link"> (MoH circular 6/2023)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p915">Hazzard pp. 915–916</a>, <a href="?chapter=60#p924">Ch. 60 p. 924</a>; Reuben et al., JAMA Intern Med 2024; <a href="?chapter=laws#law-card-ima-2026-13">MoH driving circular 6/2023</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-825df84a1ac736a4d39649d1">Asked 1x · 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Advanced dementia: how long, and what helps
+
+**Advanced dementia** is stage 7, the last stage of the Global Deterioration Scale (1 to 7). He no longer recognizes his family, hardly speaks, cannot walk on his own, needs help with every daily activity and is incontinent of urine and stool.
+
+### Hospice criteria: under six months to live
+
+Mitchell's hospice criteria need **both**: stage **7c** or beyond on the Functional Assessment Staging (FAST), and **at least one complication in the past year**.
+
+The FAST says what the patient can no longer do in daily life. It runs from stage 1 to stage 7f, the most severe. All its stages stand in the table below.
+
+**The FAST stages**
+
+| Stage | What is lost |
+|---|---|
+| **1** | Nothing |
+| **2** | He complains of forgetting. |
+| **3** | Co-workers notice that he does his job less well. Traveling to new places is difficult. |
+| **4** | Full skill at complex tasks, such as planning dinner for guests or handling finances |
+| **5** | Choosing proper clothes without help |
+| **6** | At least occasionally:<br>**a** dressing without help<br>**b** bathing without help<br>**c** using the toilet without help<br>**d** control of urine<br>**e** control of stool |
+| **7** | **a** speech: fewer than six intelligible words a day<br>**b** speech: one intelligible word a day<br>**c** **walking on his own**<br>**d** sitting up on his own<br>**e** smiling<br>**f** holding up his head |
+
+**What counts, and what does not**
+
+| Look at | Counts | Does not count |
 |---|---|---|
-| **PSEN1** (presenilin 1) | 14 | PSEN1 accounts for 78% of familial AD mutations |
-| **APP** (amyloid precursor protein) | 21 | About 18% of familial cases<br>An extra copy may explain AD in Down syndrome |
-| **PSEN2** (presenilin 2) | 1 | About 4% of familial cases |
-| **APOE** (apolipoprotein E) | 19 | Only established gene for late-onset AD<br>ε4 raises risk, ε2 protects |
+| **Function** | Cannot walk on his own (7c), with all the losses from 6a on | Needs help with bathing (6b)<br>Speaks few words (7a) |
+| **Lungs** | Aspiration pneumonia | Other pneumonia |
+| **Urinary tract** | Pyelonephritis or another upper infection | Lower infection |
+| **Skin** | Several pressure ulcers of stage 3 or 4 | A single ulcer<br>Shallower ulcers |
+| **Other infection** | Septicemia<br>Fever that recurs after antibiotics | Cellulitis |
+| **Eating** | Too little to sustain life: in a tube-fed patient, weight loss above **10%** in 6 months, or albumin below **2.5 g/dL**. | Intake that sustains life |
 
-*MAPT* mutations cause a familial frontotemporal dementia with parkinsonism.
+**Exam:** the weight loss and the low albumin were credited although no tube was mentioned. A low MMSE was a wrong choice.
 
-APOE ε4: one copy increases AD risk fourfold, two copies 12-fold. By age 85, **27%** of people with one copy had AD, and 55% with two. ε4 is neither necessary nor sufficient, so do not test routinely.
+These criteria predict survival poorly, so offer palliative care by the wish for comfort. Hospice care helps with symptoms.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p894">Hazzard pp. 894–895</a>, <a href="?chapter=59#p897">897–900</a>, <a href="?chapter=59#p906">906</a>, <a href="?chapter=63#p990">Ch. 63 p. 990</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68133d1fcd7810143b5b5659,mcq-6983d574baa602f3d7b1fc45,mcq-187eadc07d0f6464af5a1c18,mcq-f1b068fb860ad775dde65af8">Asked 4x · 2024, 2023, 2022</a></p>
+### Survival and complications in advanced dementia
 
-## How common it is, and what happens in the brain
+Median survival from the diagnosis of Alzheimer disease is generally **7 to 10 years**, but some die earlier [<a href="?chapter=59#p901">p. 901</a>]. In nursing home residents with advanced dementia it is **1.3 years**. To judge how fast he will worsen, first treat what is reversible, then repeat the cognitive test.
 
-**In Israel**, dementia is diagnosed in 8.4% of people from age 65 and in 32.5% from age 85. True figures are higher<span class="study-source-link"> (Brookdale yearbook 2024, data for 2019)</span>.
+The commonest complications are **eating problems (86%)**, febrile episodes (53%) and **pneumonia (41%)**. Inability to walk, incontinence and not recognizing the family belong to the stage itself.
 
-Worldwide, about **5% to 9%** of people older than 60 have dementia.
+The late stages may bring falls, dysphagia, incontinence and immobility. Death commonly comes from pneumonia, urosepsis, dehydration, pressure sores, fractures or malnutrition.
 
-Over half of those diagnosed with AD have mixed dementia.
+### Pneumonia: longer life or comfort
 
-The hallmarks of AD are **amyloid plaques**, **neurofibrillary tangles** (tau) and neuritic plaques. **Loss of neurons and synapses** is constant and eventually the direct cause of the dementia.
+Six months after suspected pneumonia, **50%** had died.
 
-**A neuritic plaque** has a dense core of amyloid with damaged neurites, microglia and astrocytes around it. **A diffuse plaque** has none of these.
+Residents given antibiotics for pneumonia lived **273 days longer** on average but had **more discomfort**. Mortality did not differ between mouth, muscle and vein. Mitchell knows of no randomized trial.
 
-**The neuropathologic ABC score** rates amyloid plaques (A), neurofibrillary tangles (B, Braak stage) and neuritic plaques (C, CERAD). The result is one of four levels: none, low, intermediate or high.
+In one study **67%** of nursing home residents with advanced dementia carried multidrug-resistant bacteria. Exposure to antibiotics was the strongest risk factor.
 
-**Amyloid β** is cut out of its precursor protein (APP) in two steps. β-secretase (BACE1) comes first and sets the pace, then γ-secretase. A cut at the **α-site** (α-secretase) prevents amyloid β.
+When comfort is the goal, treat only the symptoms and agree on a do-not-hospitalize order in advance.
 
-Amyloid also settles in the vessels of the brain (**cerebral amyloid angiopathy**) in 80% to 90% of patients with AD. It may cause lobar hemorrhages and microbleeds.
+**In Israel**, for a dying patient who is no longer competent:
 
-Amyloid is thought to come first, but unlike tau it is not strongly linked to cognition.
+- He must still get routine treatment of intercurrent illnesses, antibiotics included, even against an earlier wish.
+- The law does not name pneumonia; an Israeli study reads it as included (Harpaz, 2024).
+- Antibiotics may be withheld only in the terminal stage (at most two weeks to live), if he both suffers significantly and did not want life prolonged.
 
-<p class="section-sources">Sources: <a href="?chapter=59#p897">Hazzard p. 897</a>; <a href="?chapter=59#p898">Hazzard pp. 898–899</a>, <a href="?chapter=59#p909">909</a>; Harrison 22e, p. 3489; Reuben et al., JAMA Intern Med 2024; Brookdale yearbook, 2024</p>
+Asymptomatic bacteriuria alone does not justify antibiotics.
+
+### Eating and drinking
+
+As swallowing becomes difficult, he may need a modified diet and **one-on-one feeding**. **Feeding tubes are not recommended** at the end of life. They do not prolong survival or add comfort, and have not been shown to reduce pressure sores, infection or aspiration [<a href="?chapter=59#p916">p. 916</a>].
+
+**In Israel**, a **dying patient** with dementia (at most six months to live, even with treatment) must be given food and fluids, even by artificial means, unless a clear, specific medical contraindication is documented. Until the terminal stage, the earlier wish of a patient who is no longer competent does not cancel this.
+
+In the **terminal stage** (several vital systems have failed, at most two weeks to live, even with treatment) he must still be given fluids, unless they cause suffering or harm.
+
+When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastric tube for comfort, when medically possible. It is **prohibited during an acute illness and in the terminal stage**, because it endangers his life<span class="study-source-link"> (Dying Patient Law and its national committee)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=59#p901">Hazzard p. 901</a>, <a href="?chapter=59#p916">916–917</a>; <a href="?chapter=articles#law-card-cited-mitchell-advanced-dementia-2015">Mitchell, NEJM 2015</a>; Israel Dying Patient Law, 2005, sections 8, 16 and 17; <a href="?chapter=laws#law-card-ima-2026-05">Israel Dying Patient Law PEG guidance</a>; Canadian Consensus Conference on Dementia, deprescribing, 2022</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7f8661f001992e760b345025,mcq-99b3495842400fac1e566ca7,mcq-22ad374d60860dc3b36fced5,mcq-afc59f4904977cff5ceae519,mcq-14495b2b993ed80a455dcf47">Asked 5x · 2024, 2022, 2021, 2020</a></p>
 
 ## Book quirks
 
@@ -506,27 +520,39 @@ Amyloid is thought to come first, but unlike tau it is not strongly linked to co
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Mild cognitive impairment (MCI) | MCI: approximately 12% to 15% progress each year to AD or other dementia.<br>Daily independence is kept. Losing it means dementia. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026, 2021</span> |
-| Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD), after 3 months on 10 mg and only if strongly indicated. It must not be split, crushed or chewed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
-| Memantine dose | 10 mg twice daily, or 28 mg once daily in extended release.<br>With a creatinine clearance of 5 to 29 mL/min, 5 mg twice daily or 14 mg once daily.<br>It can cause headache. | <span class="study-source-link"><a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#p914">p. 914</a></span> |
-| Hospice in dementia: the 6-month line | Functional Assessment Staging (FAST) stage 7c or later, plus a listed complication in the past year.<br>These criteria predict survival poorly. | <span class="exam-chip">2024, 2020</span> |
-| Complications that count for hospice | Aspiration pneumonia, pyelonephritis, septicemia, several pressure ulcers of stage 3 or 4, fever that returns after antibiotics, or eating too little to live.<br>Too little, in a tube-fed patient: weight loss above 10% in 6 months, or albumin below 2.5 g/dL.<br>The exam counted both without a tube. | <span class="exam-chip">2024, 2020</span> |
-| Share of dementia from modifiable risks | Exam: about 40%, from 12 factors.<br>Now: 45%, from 14 factors. Hearing loss and high LDL weigh most. | <span class="study-source-link">Reuben 2024, Lancet 2024</span> · <span class="exam-chip">2026, 2025</span> |
-| Domains needed for dementia | National Institute on Aging–Alzheimer's Association: at least two, with loss of function.<br>DSM-5: at least one.<br>The first list has five domains, DSM-5 has six. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026</span> |
-| Lecanemab: effect and harm | 0.45 points less decline on the Clinical Dementia Rating–Sum of Boxes over 18 months.<br>That is 27% less decline than on placebo.<br>Brain edema in 12.6% and bleeding in 17.3% on imaging. | <span class="study-source-link">Clarity AD 2023</span> · <span class="exam-chip">2025</span> |
-| Alzheimer stages 2 and 3 | Stage 2 is a decline with test scores still in the expected range.<br>In stage 3 the scores are impaired but the person is still independent. |  |
+| Genes of familial Alzheimer disease | Presenilin 1 carries 78% of the familial mutations.<br>*APP* accounts for about 18%, presenilin 2 for about 4%.<br>Familial Alzheimer disease (AD) is 1% to 5% of all cases. | <span class="study-source-link"><a href="?chapter=59#p897">p. 897</a>, <a href="?chapter=59#p898">p. 898</a></span> · <span class="exam-chip">2024, 2023</span> |
 | APOE ε4 and Alzheimer disease | One copy raises the risk about fourfold, two about 12-fold.<br>It is neither necessary nor sufficient. | <span class="study-source-link"><a href="?chapter=59#p895">p. 895</a>, <a href="?chapter=59#p898">p. 898</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Genes of familial Alzheimer disease | Presenilin 1 carries 78% of the familial mutations.<br>*APP* accounts for about 18%, presenilin 2 for about 4%.<br>Familial AD is 1% to 5% of all cases. | <span class="study-source-link"><a href="?chapter=59#p897">p. 897</a>, <a href="?chapter=59#p898">p. 898</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Blood pressure and cognition | In SPRINT-MIND, a systolic goal of 120 instead of 140 mmHg cut new cases of MCI by 19%.<br>The fall in probable dementia was not significant. | <span class="study-source-link"><a href="?chapter=59#p915">p. 915</a></span> · <span class="exam-chip">2023</span> |
-| Advanced dementia: what comes | Eating problems occur in 86% and pneumonia in 41%.<br>Median survival is 1.3 years. | <span class="study-source-link">Mitchell, NEJM 2015</span> · <span class="exam-chip">2022</span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Imaging for vascular dementia | At least 2 lacunes outside the brainstem, several infarcts, or extensive white matter changes (Fazekas 2 to 3).<br>One lacune may be enough if strategic or with such changes. One infarct may be enough if extensive or strategic. |  |
-| Vascular MCI or vascular dementia | MCI: typically 1 to 2 standard deviations below the norm, independence kept.<br>Dementia: typically at least 2 below, independence lost. |  |
+| Vascular mild cognitive impairment (MCI) or vascular dementia | MCI: typically 1 to 2 standard deviations below the norm, independence kept.<br>Dementia: typically at least 2 below, independence lost. |  |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Domains needed for dementia | National Institute on Aging–Alzheimer's Association: at least two, with loss of function.<br>DSM-5: at least one.<br>The first list has five domains, DSM-5 has six. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026</span> |
+| Mild cognitive impairment (MCI) | MCI: approximately 12% to 15% progress each year to AD or other dementia.<br>Daily independence is kept. Losing it means dementia. | <span class="study-source-link"><a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p895">p. 895</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Alzheimer stages 2 and 3 | Stage 2 is a decline with test scores still in the expected range.<br>In stage 3 the scores are impaired but the person is still independent. |  |
 
 Table 59-2 (p. 896): the four criteria for mild cognitive impairment.
 
 ![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD), after 3 months on 10 mg and only if strongly indicated. It must not be split, crushed or chewed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
+| Memantine dose | 10 mg twice daily, or 28 mg once daily in extended release.<br>With a creatinine clearance of 5 to 29 mL/min, 5 mg twice daily or 14 mg once daily.<br>It can cause headache. | <span class="study-source-link"><a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#p914">p. 914</a></span> |
+| Lecanemab: effect and harm | 0.45 points less decline on the Clinical Dementia Rating–Sum of Boxes over 18 months.<br>That is 27% less decline than on placebo.<br>Brain edema in 12.6% and bleeding in 17.3% on imaging. | <span class="study-source-link">Clarity AD 2023</span> · <span class="exam-chip">2025</span> |
 
 Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
 
@@ -535,6 +561,21 @@ Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
 ![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 913)](hazzard8e_ch59_table59-7_p913.webp)
 
 ![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 914)](hazzard8e_ch59_table59-x_p914.webp)
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Share of dementia from modifiable risks | Exam: about 40%, from 12 factors.<br>Now: 45%, from 14 factors. Hearing loss and high LDL weigh most. | <span class="study-source-link">Reuben 2024, Lancet 2024</span> · <span class="exam-chip">2026, 2025</span> |
+| Blood pressure and cognition | In SPRINT-MIND, a systolic goal of 120 instead of 140 mmHg cut new cases of MCI by 19%.<br>The fall in probable dementia was not significant. | <span class="study-source-link"><a href="?chapter=59#p915">p. 915</a></span> · <span class="exam-chip">2023</span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Advanced dementia: what comes | Eating problems occur in 86% and pneumonia in 41%.<br>Median survival is 1.3 years. | <span class="study-source-link">Mitchell, NEJM 2015</span> · <span class="exam-chip">2022</span> |
+| Hospice in dementia: the 6-month line | Functional Assessment Staging (FAST) stage 7c or later, plus a listed complication in the past year.<br>These criteria predict survival poorly. | <span class="exam-chip">2024, 2020</span> |
+| Complications that count for hospice | Aspiration pneumonia, pyelonephritis, septicemia, several pressure ulcers of stage 3 or 4, fever that returns after antibiotics, or eating too little to live.<br>Too little, in a tube-fed patient: weight loss above 10% in 6 months, or albumin below 2.5 g/dL.<br>The exam counted both without a tube. | <span class="exam-chip">2024, 2020</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=59#p893">Hazzard pp. 893–916</a> (<a href="?chapter=59#p895">pp. 895–898</a>, <a href="?chapter=59#p903">p. 903</a>, <a href="?chapter=59#p907">p. 907</a>, <a href="?chapter=59#p911">pp. 911–916</a>).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-987cf6b109f3fe9f8d976b83,mcq-969d468917902ea022b54f50,mcq-a1dae018a6c6f55cc5b317e8,mcq-a27bfbe9359d6d1da40dbdc6,mcq-5df16a1d0d61c7ad67f08df6,mcq-892f3ac99385c931f627310d,mcq-6512e0a92fe1fe2be71f47ee,mcq-50913261c9d08f2875dc46ce,mcq-26ba0a6e4969ec4edfbd0987,mcq-333c6cc4d497b022ec3bf4c1,mcq-4bec111cf773419535c13cb7,mcq-be30faa89f4f223edef3ac59,mcq-f7dd1def9d494cc738077131,mcq-7f8661f001992e760b345025,mcq-e571d83442c0d0404eb7e495,mcq-68133d1fcd7810143b5b5659,mcq-dfce84d3a202c484afe8b6bc,mcq-6983d574baa602f3d7b1fc45,mcq-99b3495842400fac1e566ca7,mcq-d867a75a5001c634eaea9903,mcq-4de2f99d12c0f96618a8056a,mcq-2a6291bad9a3b4e07c81b32e,mcq-d174954cc165e4a4bf4cb9e3,mcq-432e69e7294ba1333bbb87f6,mcq-4dff765078655193f686e847,mcq-187eadc07d0f6464af5a1c18,mcq-cae00a287bb5d67f443b04bb,mcq-22ad374d60860dc3b36fced5,mcq-dcd1c4f9584716e2e478c212,mcq-910c7b9e34f0328d4580d477,mcq-f1b068fb860ad775dde65af8,mcq-08e57c41fba38974834cfcc7,mcq-1c4533a4cd0e8662d06d60b3,mcq-a68f3e9d6b27e3350372761f,mcq-141fb224311d4c71ea10eacd,mcq-afc59f4904977cff5ceae519,mcq-2ef61450ff3feeb769b59483,mcq-7c85e40d5ccc8aaa1481c211,mcq-a0fa9b557074f9332ce13a1b,mcq-b779bb4d9377055ce33a959e,mcq-98ec853f03c4ddcd93ba163a,mcq-aa26bdef996a98dd1c649114,mcq-41b2b9e9aed4c3e21ea1a031,mcq-825df84a1ac736a4d39649d1,mcq-6d95836c1f971f2123c4f768,mcq-14495b2b993ed80a455dcf47,mcq-0971fea2ad0a50b32c98cc69">Asked 47x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

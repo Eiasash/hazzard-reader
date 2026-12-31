@@ -4,6 +4,33 @@
 
 In some older patients the tumor is more resistant, or chronic diseases and functional impairment make treatment harder to tolerate. Choose treatment by **disease risk, fitness and other illnesses**, not by age alone.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common blood cancers are, and their causes
+
+**Age at diagnosis**
+
+| Disease | Age | Remember |
+|---|---|---|
+| Chronic lymphocytic leukemia | Median about 70 | The most common leukemia in the Western Hemisphere |
+| Acute myeloid leukemia | Median 68 to 72 | About one-third are 75 or older |
+| Chronic myelogenous leukemia | Average about 65 | Just over 10% of leukemias |
+| Myelodysplastic syndrome | About 80% above 70 | Overall 3-year survival 45% |
+| Hodgkin lymphoma | Peaks: 20s–30s and 60s–70s | Reed-Sternberg cells with CD15 and CD30 |
+| Diffuse large B-cell lymphoma | Median 65 or more | About 30% of non-Hodgkin lymphomas.<br>Follicular lymphoma is another 30%. |
+
+Multiple myeloma is the second most common hematologic malignancy. Of the lymphomas, 80% to 85% come from B cells.
+
+Lymphoma is associated with:
+
+- immunosuppression and organ transplantation
+- autoimmune diseases, such as rheumatoid arthritis, lupus, Sjögren syndrome and celiac disease
+- HIV, human T-lymphotropic virus type 1, Epstein-Barr virus, hepatitis B and C, *Helicobacter pylori* and human herpesvirus 8
+
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1497">1497</a>, <a href="?chapter=95#p1499">1499</a>; <a href="?chapter=95#p1483">Hazzard p. 1483</a>, <a href="?chapter=95#p1486">1486</a>, <a href="?chapter=95#p1489">1489–1490</a>, <a href="?chapter=95#p1493">1493–1494</a>, <a href="?chapter=95#p1500">1500</a>, <a href="?chapter=95#p1503">1503</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Myelodysplastic syndrome"></div>
+
 ## Anemia in an older patient: is it the marrow?
 
 **Which anemia it is**
@@ -43,7 +70,7 @@ For MDS, dysplasia counts from **10%** of the cells of a lineage. A myeloid clon
 
 Myelodysplastic syndromes (MDS) are clonal hematopoietic stem-cell disorders marked by **ineffective hematopoiesis**, where blood precursors fail to mature. Peripheral cytopenias occur despite a typically hypercellular bone marrow, although roughly 20% of marrows are hypocellular. It may progress to acute myeloid leukemia (AML).
 
-### How bad is it
+### Risk score in myelodysplastic syndrome
 
 Risk is scored with the revised International Prognostic Scoring System (IPSS-R).
 
@@ -83,7 +110,7 @@ The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) 
 
 A molecular score (IPSS-M), which adds gene mutations to the revised score, is becoming the standard<span class="study-source-link"> (Harrison 22e, p. 817, 2025)</span>.
 
-### Which drug
+### Treatment of myelodysplastic syndrome
 
 - **Very low or low risk, no symptoms:** observe.
 - **Symptoms from low counts:** at every risk, give transfusions, and antibiotics for infection. This is the mainstay in lower-risk or frail patients.
@@ -115,6 +142,8 @@ On lenalidomide 10 mg, with at least 100,000 platelets/µL at the start, stop it
 <p class="section-sources">Sources: <a href="?chapter=95#p1484">Hazzard pp. 1484–1486</a>; Harrison 22e, pp. 817–818, 832; Greenberg et al., Blood 2012; WHO classification of myeloid neoplasms, 2022; Della Porta et al., <em>Lancet Haematol</em> 2024; Reblozyl (luspatercept) label (EMA), 2026; Revlimid (lenalidomide) label (FDA), 2023; AABB red cell transfusion guideline, 2023; Mushtaq et al., platelet therapy review, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-834756aabc08598d8f45a7f5,mcq-b578cae21497c87587477f29">Asked 3x · 2026, 2024, 2022</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Acute myeloid leukemia"></div>
+
 ## Acute myeloid leukemia in old age
 
 Acute myeloid leukemia (AML) presents as marrow failure, with fatigue, dyspnea, bleeding, fever or infection. The blood may show no blasts.
@@ -135,7 +164,7 @@ Ask about what can cause AML:
 - chemotherapy: alkylating agents, topoisomerase inhibitors, nitrosoureas
 - radiation or benzene
 
-### Who can be treated, and with what
+### Treatment of acute myeloid leukemia
 
 Untreated or unresponsive AML may be rapidly fatal (median survival below 2 months), mostly from infection and hemorrhage. **Antileukemic therapy improves survival over best supportive care** for many older adults.
 
@@ -176,7 +205,9 @@ Treat APL aggressively in older adults too, because a response is likely. Regime
 <p class="section-sources">Sources: <a href="?chapter=95#p1486">Hazzard p. 1486</a>, <a href="?chapter=43#p637">Ch. 43 p. 637</a>; <a href="?chapter=95#p1487">Hazzard pp. 1487–1489</a>, <a href="?chapter=88#p1385">Ch. 88 pp. 1385–1386</a>; Harrison 22e, pp. 826, 834; WHO classification of myeloid neoplasms, 2022; DiNardo et al., NEJM 2020; Tibsovo (ivosidenib) label (EMA), 2026; Xospata (gilteritinib) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-68050a5cca6b5c86ca5a1754">Asked 1x · 2025</a></p>
 
-## Many lymphocytes on a routine count: chronic lymphocytic leukemia
+<div hidden data-reader-metadata="part" data-part="Chronic lymphocytic leukemia"></div>
+
+## Chronic lymphocytic leukemia: many lymphocytes on a routine count
 
 Suspect chronic lymphocytic leukemia (CLL) in a well patient with many mature lymphocytes and normal hemoglobin and platelets.
 
@@ -192,7 +223,7 @@ Exclude mantle cell lymphoma (CD5+, CD23−) using cyclin D1 or FISH for `t(11;1
 
 Leukostasis is very rare in CLL, unlike in acute leukemia, because most of the cells are small and mature.
 
-### Stage and outlook
+### Rai stage and outlook
 
 **Rai staging, clinical features, and management of CLL**
 
@@ -208,7 +239,7 @@ In stages 3 and 4 the low count comes from the marrow, not from antibodies.
 
 **Deletion 13q, or `del(13q)`, confers a better prognosis**, whereas `del(11q)`, `del(17p)`, and *TP53* mutations confer worse outcomes. *IGHV*, `del(17p)`, and *TP53* status guide first-line therapy.
 
-### A new anemia
+### New anemia in chronic lymphocytic leukemia
 
 Autoimmune hemolytic anemia (**AIHA**) is the most common autoimmune cytopenia in CLL. For new anemia, obtain a reticulocyte count, direct Coombs testing (IgG and C3), indirect bilirubin, LDH, and haptoglobin.
 
@@ -218,11 +249,11 @@ Treat autoimmune cytopenias with glucocorticoids. In immune thrombocytopenia, in
 
 Red-cell aplasia with giant pronormoblasts in the marrow means parvovirus B19. Measure the virus in the blood, because antibodies are commonly absent. Almost all patients with persistent infection respond to IVIG.
 
-### Infections
+### Infections and vaccines in chronic lymphocytic leukemia
 
 **Recurrent infections are the leading cause of death in CLL.** Give pneumococcal, influenza, COVID-19, recombinant zoster, and respiratory syncytial virus (RSV) vaccines early while immunity remains intact. Avoid live vaccines. IVIG may benefit patients with recurrent bacterial infections and hypogammaglobulinemia.
 
-### When to treat, and with what
+### When to treat chronic lymphocytic leukemia, and with what
 
 Therapy for B-cell CLL is generally noncurative and reserved for symptomatic disease or progressive cytopenias. A lymphocyte count that doubles in less than 6 months is also a reason to treat.
 
@@ -239,9 +270,125 @@ When one of these three fails, **pirtobrutinib** may still work, because it bind
 <p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard pp. 1490–1492</a>; Harrison 22e, pp. 591, 814–815, 853–856; Imbruvica (ibrutinib) label (FDA), 2025; Jaypirca (pirtobrutinib) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d7ef5d7a467c8ade6436f4f5,mcq-bdd5fcf0889facd18a58bee9">Asked 2x · 2024, 2020</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Lymphoma"></div>
+
+## Lymphoma: signs, biopsy, stage and fitness
+
+A slow (indolent) lymphoma often presents with slowly growing nodes, splenomegaly or low blood counts.
+
+An aggressive one is more likely to bring a rapidly growing mass, B symptoms and high LDH, calcium and uric acid. Untreated, it threatens life within weeks to months.
+
+The **B symptoms** are fever above 38°C, unexplained weight loss above 10% over 6 months, and drenching night sweats.
+
+### Biopsy of the lymph node
+
+**An excisional or incisional core lymph node biopsy is preferred.** Fine-needle aspiration may initially distinguish reactive nodes, carcinoma, and lymphoma, but cannot determine subtype.
+
+When PET shows nodes of different activity, it may direct the biopsy to **the most active node**, generally the most aggressive.
+
+### Stages of lymphoma
+
+- **Stage I (limited):** one node or a group of adjacent nodes.
+- **Stage II (limited):** two or more nodal groups on the same side of the diaphragm.
+- **Stage III (advanced):** nodes on both sides of the diaphragm, or above it with spleen involvement.
+- **Stage IV (advanced):** additional noncontiguous involvement outside the lymphatic system.
+
+In Hodgkin lymphoma a letter is added: A without B symptoms, B with them.
+
+Bulky means 10 cm or more on CT or over one third of the transthoracic diameter.
+
+PET-CT stages lymphomas that take up its tracer, and CT the others. If PET shows no bone lesions, a marrow biopsy may not be necessary in Hodgkin lymphoma and most large B-cell lymphoma. Slow lymphoma in the marrow is generally not seen on PET.
+
+### Fitness before lymphoma treatment
+
+Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure. Overall survival was 84% in fit and 47% in nonfit patients.
+
+**The performance status (ECOG), from 0 to 5**
+
+| Grade | The patient |
+|---|---|
+| **0** | Fully active |
+| **1** | Walks and does light work, no hard work |
+| **2** | Cares for himself but cannot work. Up more than half of the day. |
+| **3** | Limited self-care. In bed or a chair more than half of the day. |
+| **4** | Completely disabled, always in bed or a chair |
+| **5** | Dead |
+
+<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 503, 558, 861, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024)</p>
+
+## Risk scores in lymphoma
+
+The **International Prognostic Index (IPI)** of large B-cell lymphoma gives 1 point for each of five signs:
+
+- age above 60
+- high LDH
+- performance status 2 or more
+- stage III or IV
+- more than 1 place outside the lymph nodes
+
+With R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone), 94% are alive after 4 years at 0 points, 80% at 1 or 2, and 53% at 3 to 5.
+
+Other lymphomas have their own score:
+
+- **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
+- **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
+
+  Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
+
+## Treatment of lymphoma
+
+**Treatment by patient**
+
+| The patient has | Give | Why |
+|---|---|---|
+| Diffuse large B-cell lymphoma, fit | R-CHOP: rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone | Best chance of cure. |
+| Large B-cell lymphoma, heart rules out doxorubicin | Rituximab and combination chemotherapy without an anthracycline | May still cure.<br>Even reduced-dose R-mini-CHOP contains doxorubicin. |
+| Large B-cell lymphoma, full dose impossible | R-mini-CHOP, about half the dose, or chemotherapy without an anthracycline | Typical above age 80 or with frailty.<br>Less toxic, less effective, can still cure. |
+| Follicular lymphoma, no symptoms | Watch while tumor burden is low | Early treatment does not lengthen life.<br>In stage I or II, radiation alone may be an option. |
+| Follicular lymphoma, symptoms or bulk | Rituximab with bendamustine, CHOP or CVP (CHOP without doxorubicin) | For control, not cure. |
+| Follicular lymphoma, frail | Rituximab alone, or low-dose radiation to the site that troubles him | May palliate effectively. |
+| Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
+| Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin, with or without radiation by place and response | Protects older patients' lungs. |
+
+With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
+
+## Newer treatment of large B-cell lymphoma
+
+With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
+
+In the book, chimeric antigen receptor (CAR) T cells come after two or more lines of treatment. Today they are also given when first treatment fails or relapse comes within 12 months<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
+
+Their two dangers are cytokine release syndrome, which can mimic sepsis, and neurotoxicity.
+
+## Follicular lymphoma: when watching ends
+
+**Three threes or one seven:** 3 node sites of at least 3 cm each, or one of at least 7 cm, call for treatment. So does any one of these:
+
+- symptomatic splenomegaly
+- pleural effusion or ascites
+- B symptoms, or neutrophils below 1.0 × 10⁹/L or platelets below 100 × 10⁹/L
+- high LDH or a performance status of at least 1
+- β2-microglobulin of 3 mg/L or more, or more than 5 × 10⁹/L lymphoma cells in the blood
+
+Average survival can be longer than 15 years.
+
+Up to half of patients may transform to aggressive disease, about 3% a year<span class="study-source-link"> (Harrison 22e, p. 865)</span>. Suspect it with rapid nodal growth, new B symptoms, hypercalcemia, high LDH or Ki-67, or higher uptake on PET.
+
+## Advanced Hodgkin lymphoma
+
+Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is possible, poor function caused by the lymphoma need not exclude treatment, although the prognosis is usually worse<span class="study-source-link"> (Harrison 22e, p. 558)</span>.
+
+> Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with a better side-effect profile than the brentuximab combination. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
+
+## Response of lymphoma, and follow-up scans
+
+End-of-treatment complete metabolic response equals complete remission despite residual masses, and routine surveillance imaging is increasingly discouraged. In slow lymphoma, follow-up scans can still be considered.
+
+<div hidden data-reader-metadata="part" data-part="Plasma cell diseases"></div>
+
 ## A monoclonal protein: MGUS, smoldering or myeloma?
 
-### Which test
+### Tests for a monoclonal protein
 
 Rouleaux are red cells stacked like coins on a blood smear and suggest excess serum proteins.
 
@@ -280,7 +427,7 @@ MGUS may show monoclonal protein in the urine.
 
 IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloidosis. Light-chain MGUS progresses in 0.3% a year, to light-chain myeloma or amyloidosis.
 
-### Follow-up
+### Follow-up of MGUS and smoldering myeloma
 
 MGUS is found in about 3% in the book, and by Harrison in 1% of people above age 50 and up to 10% above age 75.
 
@@ -316,7 +463,7 @@ A long bone at risk of breaking may be fixed by surgery first, generally with ra
 
 New leg weakness, severe back pain or loss of bladder or bowel control may mean **spinal cord compression**. It needs an emergency MRI, glucocorticoids and local radiation, sometimes after surgical decompression.
 
-### Symptoms and imaging
+### Symptoms and imaging of myeloma
 
 Excess filtered light chains can injure the proximal tubules and cause Fanconi syndrome, with urinary loss of glucose and amino acids despite normal blood glucose.
 
@@ -324,7 +471,7 @@ Bone pain brings three of five patients.
 
 Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease.
 
-### Stage and outlook
+### Stage and outlook of myeloma
 
 The **Revised** International Staging System, now in use, adds LDH and the high-risk chromosome changes t(4;14), t(14;16) and del(17p) to two blood tests. The older system has only the two tests:
 
@@ -380,45 +527,7 @@ With a few clonal cells in the marrow (under 10%), it becomes myeloma within 3 y
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1502">Hazzard p. 1502</a>; <a href="?chapter=95#p1506">Hazzard p. 1506</a>; Harrison 22e, pp. 890, 895–898; Darzalex (daratumumab) label (EMA), 2026</p>
 
-## Pairs to know: disease, mutation, drug
-
-**The change that marks each disease**
-
-| Disease | Its change | Remember |
-|---|---|---|
-| Chronic myelogenous leukemia | `t(9;22)`, the Philadelphia chromosome | *BCR::ABL1*.<br>Not `t(8;21)`: that is acute myeloid leukemia. |
-| Essential thrombocythemia | A **JAK2 mutation** in about half of patients<span class="study-source-link"> (Harrison 22e, p. 823)</span>. | A negative test does not exclude it.<br>Granulocytes growing too, with at most grade 1 fibrosis, suggest **prefibrotic myelofibrosis**<span class="study-source-link"> (Thiele et al., 2025)</span>. |
-| Paroxysmal nocturnal hemoglobinuria | *PIGA* mutation | The gene lies on the X chromosome. |
-| Burkitt lymphoma | `t(8;14)(q24;q32)` | *MYC* / *IGH*; also `t(8;22)`, `t(2;8)` |
-| Follicular lymphoma | `t(14;18)(q32;q21)` | *BCL-2* / *IGH* |
-| Mantle cell lymphoma | `t(11;14)(q13;q32)` | *BCL-1* (*CCND1*) / *IGH* |
-| Mucosa-associated (MALT) lymphoma | `t(11;18)(q21;q21)` | *API2* / *MALT1* |
-| Anaplastic large-cell lymphoma | `t(2;5)(p23;q35)` | *NPM1* / *ALK* |
-| Lymphoplasmacytoid lymphoma | `t(9;14)(p13;q32)` | *PAX5* / *IGH*.<br>Over 90% of Waldenström patients carry *MYD88* L265P. |
-| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC*.<br>Very aggressive. |
-
-Pairs the papers mix up:
-
-- **Exam:** multiple myeloma with *MYC* was not credited. *MYC* marks Burkitt lymphoma.
-- p53 changes come late in chronic myelogenous leukemia.
-- *BCR::ABL1* is also found in about half of older adults with B-lineage acute lymphoblastic leukemia.
-
-**Exam:** even so, only Burkitt lymphoma with t(8;14) was credited.
-
-Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid leukemia<span class="study-source-link"> (Harrison 22e, p. 567)</span>.
-
-**Other drugs and their targets**
-
-| Drug | Its target |
-|---|---|
-| Trastuzumab | HER2 on the tumor cell |
-| Bevacizumab | Vascular endothelial growth factor (VEGF) |
-| Taxanes | Microtubules of the mitotic spindle |
-| Rituximab | CD20, a marker on B cells and not a mutation |
-| Lenalidomide | Cytokines and vessels around the tumor, not the T cell receptor |
-
-<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
+<div hidden data-reader-metadata="part" data-part="Myeloproliferative diseases"></div>
 
 ## Chronic myelogenous leukemia
 
@@ -465,7 +574,49 @@ If polycythemia vera remains symptomatic despite tolerated hydroxyurea, consider
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
 
-## What cancer treatment harms
+<div hidden data-reader-metadata="part" data-part="Mutations and drugs"></div>
+
+## Mutations and drug targets: pairs to know
+
+**The change that marks each disease**
+
+| Disease | Its change | Remember |
+|---|---|---|
+| Chronic myelogenous leukemia | `t(9;22)`, the Philadelphia chromosome | *BCR::ABL1*.<br>Not `t(8;21)`: that is acute myeloid leukemia. |
+| Essential thrombocythemia | A **JAK2 mutation** in about half of patients<span class="study-source-link"> (Harrison 22e, p. 823)</span>. | A negative test does not exclude it.<br>Granulocytes growing too, with at most grade 1 fibrosis, suggest **prefibrotic myelofibrosis**<span class="study-source-link"> (Thiele et al., 2025)</span>. |
+| Paroxysmal nocturnal hemoglobinuria | *PIGA* mutation | The gene lies on the X chromosome. |
+| Burkitt lymphoma | `t(8;14)(q24;q32)` | *MYC* / *IGH*; also `t(8;22)`, `t(2;8)` |
+| Follicular lymphoma | `t(14;18)(q32;q21)` | *BCL-2* / *IGH* |
+| Mantle cell lymphoma | `t(11;14)(q13;q32)` | *BCL-1* (*CCND1*) / *IGH* |
+| Mucosa-associated (MALT) lymphoma | `t(11;18)(q21;q21)` | *API2* / *MALT1* |
+| Anaplastic large-cell lymphoma | `t(2;5)(p23;q35)` | *NPM1* / *ALK* |
+| Lymphoplasmacytoid lymphoma | `t(9;14)(p13;q32)` | *PAX5* / *IGH*.<br>Over 90% of Waldenström patients carry *MYD88* L265P. |
+| Double-hit diffuse large B-cell lymphoma | `t(14;18)` + `t(8;14)` | *BCL2* + *MYC*.<br>Very aggressive. |
+
+Pairs the papers mix up:
+
+- **Exam:** multiple myeloma with *MYC* was not credited. *MYC* marks Burkitt lymphoma.
+- p53 changes come late in chronic myelogenous leukemia.
+- *BCR::ABL1* is also found in about half of older adults with B-lineage acute lymphoblastic leukemia.
+
+**Exam:** even so, only Burkitt lymphoma with t(8;14) was credited.
+
+Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid leukemia<span class="study-source-link"> (Harrison 22e, p. 567)</span>.
+
+**Other drugs and their targets**
+
+| Drug | Its target |
+|---|---|
+| Trastuzumab | HER2 on the tumor cell |
+| Bevacizumab | Vascular endothelial growth factor (VEGF) |
+| Taxanes | Microtubules of the mitotic spindle |
+| Rituximab | CD20, a marker on B cells and not a mutation |
+| Lenalidomide | Cytokines and vessels around the tumor, not the T cell receptor |
+
+<p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-356253b1a4c51ce96b4853a6,mcq-b87950cb6b2124547e0a8d7f,mcq-ec9219ca017b0042d2b52e06">Asked 3x · 2023, 2022</a></p>
+
+## Side effects of cancer drugs and radiation
 
 **Each drug and its harm**
 
@@ -486,141 +637,6 @@ Lasting brain damage appears **9 months to 10 years** after radiation, not withi
 <p class="section-sources">Sources: <a href="?chapter=95#p1497">Hazzard p. 1497</a>; Harrison 22e, pp. 562–563, 565, 579, 754–756; bleomycin label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-54855672e06bbe4e0da24eee,mcq-07260844643f477f7ea9f8b6">Asked 2x · 2024</a></p>
 
-## An enlarged lymph node: lymphoma
-
-A slow (indolent) lymphoma often presents with slowly growing nodes, splenomegaly or low blood counts.
-
-An aggressive one is more likely to bring a rapidly growing mass, B symptoms and high LDH, calcium and uric acid. Untreated, it threatens life within weeks to months.
-
-The **B symptoms** are fever above 38°C, unexplained weight loss above 10% over 6 months, and drenching night sweats.
-
-### Biopsy
-
-**An excisional or incisional core lymph node biopsy is preferred.** Fine-needle aspiration may initially distinguish reactive nodes, carcinoma, and lymphoma, but cannot determine subtype.
-
-When PET shows nodes of different activity, it may direct the biopsy to **the most active node**, generally the most aggressive.
-
-### Stage
-
-- **Stage I (limited):** one node or a group of adjacent nodes.
-- **Stage II (limited):** two or more nodal groups on the same side of the diaphragm.
-- **Stage III (advanced):** nodes on both sides of the diaphragm, or above it with spleen involvement.
-- **Stage IV (advanced):** additional noncontiguous involvement outside the lymphatic system.
-
-In Hodgkin lymphoma a letter is added: A without B symptoms, B with them.
-
-Bulky means 10 cm or more on CT or over one third of the transthoracic diameter.
-
-PET-CT stages lymphomas that take up its tracer, and CT the others. If PET shows no bone lesions, a marrow biopsy may not be necessary in Hodgkin lymphoma and most large B-cell lymphoma. Slow lymphoma in the marrow is generally not seen on PET.
-
-### Fitness before treatment
-
-Do a **comprehensive geriatric assessment**, because performance status alone may misjudge many older patients. In one study of large B-cell lymphoma, frail patients gained nothing from treatment meant to cure. Overall survival was 84% in fit and 47% in nonfit patients.
-
-**The performance status (ECOG), from 0 to 5**
-
-| Grade | The patient |
-|---|---|
-| **0** | Fully active |
-| **1** | Walks and does light work, no hard work |
-| **2** | Cares for himself but cannot work. Up more than half of the day. |
-| **3** | Limited self-care. In bed or a chair more than half of the day. |
-| **4** | Completely disabled, always in bed or a chair |
-| **5** | Dead |
-
-### Treatment
-
-**Treatment by patient**
-
-| The patient has | Give | Why |
-|---|---|---|
-| Diffuse large B-cell lymphoma, fit | R-CHOP: rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone | Best chance of cure. |
-| Large B-cell lymphoma, heart rules out doxorubicin | Rituximab and combination chemotherapy without an anthracycline | May still cure.<br>Even reduced-dose R-mini-CHOP contains doxorubicin. |
-| Large B-cell lymphoma, full dose impossible | R-mini-CHOP, about half the dose, or chemotherapy without an anthracycline | Typical above age 80 or with frailty.<br>Less toxic, less effective, can still cure. |
-| Follicular lymphoma, no symptoms | Watch while tumor burden is low | Early treatment does not lengthen life.<br>In stage I or II, radiation alone may be an option. |
-| Follicular lymphoma, symptoms or bulk | Rituximab with bendamustine, CHOP or CVP (CHOP without doxorubicin) | For control, not cure. |
-| Follicular lymphoma, frail | Rituximab alone, or low-dose radiation to the site that troubles him | May palliate effectively. |
-| Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
-| Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin, with or without radiation by place and response | Protects older patients' lungs. |
-
-With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
-
-### Follicular lymphoma: when watching ends
-
-**Three threes or one seven:** 3 node sites of at least 3 cm each, or one of at least 7 cm, call for treatment. So does any one of these:
-
-- symptomatic splenomegaly
-- pleural effusion or ascites
-- B symptoms, or neutrophils below 1.0 × 10⁹/L or platelets below 100 × 10⁹/L
-- high LDH or a performance status of at least 1
-- β2-microglobulin of 3 mg/L or more, or more than 5 × 10⁹/L lymphoma cells in the blood
-
-Average survival can be longer than 15 years.
-
-Up to half of patients may transform to aggressive disease, about 3% a year<span class="study-source-link"> (Harrison 22e, p. 865)</span>. Suspect it with rapid nodal growth, new B symptoms, hypercalcemia, high LDH or Ki-67, or higher uptake on PET.
-
-### Advanced Hodgkin lymphoma
-
-Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is possible, poor function caused by the lymphoma need not exclude treatment, although the prognosis is usually worse<span class="study-source-link"> (Harrison 22e, p. 558)</span>.
-
-> Current practice (not the book): Exam: ABVD, or brentuximab vedotin plus AVD, for advanced Hodgkin lymphoma. Now: nivolumab plus AVD, which holds the disease longer with a better side-effect profile than the brentuximab combination. <span class="study-source-link">— N Engl J Med, 2024; Harrison 22e, p. 870, 2025</span>
-
-### The risk scores
-
-The **International Prognostic Index (IPI)** of large B-cell lymphoma gives 1 point for each of five signs:
-
-- age above 60
-- high LDH
-- performance status 2 or more
-- stage III or IV
-- more than 1 place outside the lymph nodes
-
-With R-CHOP, 94% are alive after 4 years at 0 points, 80% at 1 or 2, and 53% at 3 to 5.
-
-Other lymphomas have their own score:
-
-- **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
-- **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
-
-  Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
-
-### Newer treatment of large B-cell lymphoma
-
-With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
-
-In the book, chimeric antigen receptor (CAR) T cells come after two or more lines of treatment. Today they are also given when first treatment fails or relapse comes within 12 months<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
-
-Their two dangers are cytokine release syndrome, which can mimic sepsis, and neurotoxicity.
-
-### Response
-
-End-of-treatment complete metabolic response equals complete remission despite residual masses, and routine surveillance imaging is increasingly discouraged. In slow lymphoma, follow-up scans can still be considered.
-
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1494">1494–1501</a>; Harrison 22e, pp. 503, 558, 861, 863–865, 870; SWOG S1826 (Herrera et al., <em>N Engl J Med</em> 2024)</p>
-
-## How common these diseases are, and what causes them
-
-**Age at diagnosis**
-
-| Disease | Age | Remember |
-|---|---|---|
-| Chronic lymphocytic leukemia | Median about 70 | The most common leukemia in the Western Hemisphere |
-| Acute myeloid leukemia | Median 68 to 72 | About one-third are 75 or older |
-| Chronic myelogenous leukemia | Average about 65 | Just over 10% of leukemias |
-| Myelodysplastic syndrome | About 80% above 70 | Overall 3-year survival 45% |
-| Hodgkin lymphoma | Peaks: 20s–30s and 60s–70s | Reed-Sternberg cells with CD15 and CD30 |
-| Diffuse large B-cell lymphoma | Median 65 or more | About 30% of non-Hodgkin lymphomas.<br>Follicular lymphoma is another 30%. |
-
-Multiple myeloma is the second most common hematologic malignancy. Of the lymphomas, 80% to 85% come from B cells.
-
-Lymphoma is associated with:
-
-- immunosuppression and organ transplantation
-- autoimmune diseases, such as rheumatoid arthritis, lupus, Sjögren syndrome and celiac disease
-- HIV, human T-lymphotropic virus type 1, Epstein-Barr virus, hepatitis B and C, *Helicobacter pylori* and human herpesvirus 8
-
-<p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1497">1497</a>, <a href="?chapter=95#p1499">1499</a>; <a href="?chapter=95#p1483">Hazzard p. 1483</a>, <a href="?chapter=95#p1486">1486</a>, <a href="?chapter=95#p1489">1489–1490</a>, <a href="?chapter=95#p1493">1493–1494</a>, <a href="?chapter=95#p1500">1500</a>, <a href="?chapter=95#p1503">1503</a></p>
-
 ## Book quirks
 
 - On p. 1485, Tables 95-1 and 95-2 omit the thousands multiplier (cells/µL instead of ×10⁹/L) for platelets and neutrophils, leave gaps at exactly 2% blasts and 10 g/dL hemoglobin, overlap platelets at 50–100 and ≥100, and print < 1.5–3.0 for Low risk.
@@ -637,27 +653,30 @@ Lymphoma is associated with:
 
 ## Key numbers
 
+### Myelodysplastic syndrome
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| MGUS, not yet myeloma | Monoclonal gammopathy of undetermined significance: serum M-protein below 30 g/L and clonal plasma cells below 10%.<br>No CRAB damage: calcium, renal, anemia, bone. | <span class="study-source-link">p. 1502, p. 1503</span> · <span class="exam-chip">2023</span> |
-| Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
 | What scores risk in MDS | The revised score (IPSS-R) for myelodysplastic syndromes (MDS) uses cytogenetics, marrow blasts and blood counts.<br>A neutrophil count below 800/µL counts. Splenomegaly does not. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Diagnosing CLL | Chronic lymphocytic leukemia (CLL) needs monoclonal B lymphocytes of 5 × 10⁹/L or more on flow cytometry. | <span class="study-source-link"><a href="?chapter=95#p1490">p. 1490</a></span> · <span class="exam-chip">2020</span> |
-| Poor outlook in older adults with AML | Unfavorable cytogenetics and acute myeloid leukemia (AML) after MDS are more frequent.<br>Untreated, median survival is under 2 months. | <span class="study-source-link"><a href="?chapter=95#p1487">p. 1487</a></span> · <span class="exam-chip">2025</span> |
-| Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells ≥60%, light-chain ratio ≥100.<br>Or over 1 MRI lesion ≥5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |
-| Lymphoma translocations | Burkitt: t(8;14).<br>Follicular: t(14;18).<br>Mantle cell: t(11;14). | <span class="study-source-link"><a href="?chapter=95#p1494">p. 1494</a></span> · <span class="exam-chip">2023</span> |
-| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1505">p. 1505</a>; Harrison 22e, p. 892</span> · <span class="exam-chip">2021</span> |
-| Treating acute promyelocytic leukemia (APL) | Start all-trans retinoic acid (ATRA) at once on suspicion.<br>White cells 10,000/µL or less: add arsenic. Above: add an anthracycline. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
-| Smoldering myeloma | M-protein ≥30 g/L, urine ≥500 mg a day, or 10% to under 60% plasma cells, without CRAB damage.<br>Monitor every 3 to 6 months. About 50% progress within 5 years. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
-| Advanced Rai stages of CLL | Stage III: hemoglobin below 11 g/dL.<br>Stage IV: platelets below 100,000/µL. |  |
-| MGUS follow-up | Every 6 to 12 months. About 1% a year progress. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
 | Red cell support in MDS | An erythropoiesis drug helps most with serum erythropoietin below 500 mU/mL.<br>Transfusion-dependent, lower risk, expected survival over 1 year: start iron chelation. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> |
-| Chronic phase of CML | In chronic myelogenous leukemia (CML), blasts are under 10%.<br>Blast phase means 20% or more. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
-| Bleomycin in Hodgkin | Stage I–IIA: older patients stop it after 2 cycles, to protect the lungs. | <span class="study-source-link"><a href="?chapter=95#p1500">p. 1500</a></span> |
 
 Table 95-1 (p. 1485): points for each IPSS-R variable in myelodysplastic syndromes; read platelets and neutrophils in thousands per microliter.
 
 ![Table 95-1: Revised International Prognostic Scoring System (IPSS) for myelodysplastic syndromes (p. 1485)](hazzard8e_ch95_table95-1_p1485.webp)
+
+### Acute myeloid leukemia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Poor outlook in older adults with AML | Unfavorable cytogenetics and acute myeloid leukemia (AML) after MDS are more frequent.<br>Untreated, median survival is under 2 months. | <span class="study-source-link"><a href="?chapter=95#p1487">p. 1487</a></span> · <span class="exam-chip">2025</span> |
+| Treating acute promyelocytic leukemia (APL) | Start all-trans retinoic acid (ATRA) at once on suspicion.<br>White cells 10,000/µL or less: add arsenic. Above: add an anthracycline. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
+
+### Chronic lymphocytic leukemia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Diagnosing CLL | Chronic lymphocytic leukemia (CLL) needs monoclonal B lymphocytes of 5 × 10⁹/L or more on flow cytometry. | <span class="study-source-link"><a href="?chapter=95#p1490">p. 1490</a></span> · <span class="exam-chip">2020</span> |
+| Advanced Rai stages of CLL | Stage III: hemoglobin below 11 g/dL.<br>Stage IV: platelets below 100,000/µL. |  |
 
 Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia from the other B-cell neoplasms.
 
@@ -666,6 +685,30 @@ Table 95-6 (p. 1491): surface markers that separate chronic lymphocytic leukemia
 Table 95-7 (p. 1491): Rai stages 0 to 4 of chronic lymphocytic leukemia with the risk group and findings of each stage.
 
 ![Table 95-7: CLL Rai clinical classification (p. 1491)](hazzard8e_ch95_table-95-7_p1491.webp)
+
+### Lymphoma
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Lymphoma translocations | Burkitt: t(8;14).<br>Follicular: t(14;18).<br>Mantle cell: t(11;14). | <span class="study-source-link"><a href="?chapter=95#p1494">p. 1494</a></span> · <span class="exam-chip">2023</span> |
+| Bleomycin in Hodgkin | Stage I–IIA: older patients stop it after 2 cycles, to protect the lungs. | <span class="study-source-link"><a href="?chapter=95#p1500">p. 1500</a></span> |
+
+### Plasma cell diseases
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
+| MGUS, not yet myeloma | Monoclonal gammopathy of undetermined significance: serum M-protein below 30 g/L and clonal plasma cells below 10%.<br>No CRAB damage: calcium, renal, anemia, bone. | <span class="study-source-link">p. 1502, p. 1503</span> · <span class="exam-chip">2023</span> |
+| MGUS follow-up | Every 6 to 12 months. About 1% a year progress. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
+| Smoldering myeloma | M-protein ≥30 g/L, urine ≥500 mg a day, or 10% to under 60% plasma cells, without CRAB damage.<br>Monitor every 3 to 6 months. About 50% progress within 5 years. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
+| Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells ≥60%, light-chain ratio ≥100.<br>Or over 1 MRI lesion ≥5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |
+| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1505">p. 1505</a>; Harrison 22e, p. 892</span> · <span class="exam-chip">2021</span> |
+
+### Myeloproliferative diseases
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Chronic phase of CML | In chronic myelogenous leukemia (CML), blasts are under 10%.<br>Blast phase means 20% or more. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1483">Hazzard pp. 1483–1506</a>; Harrison 22e pp. 888, 892</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c0958b48b6b8fb43106b759b,mcq-39946414e0773be4fb99f910,mcq-d7ef5d7a467c8ade6436f4f5,mcq-834756aabc08598d8f45a7f5,mcq-356253b1a4c51ce96b4853a6,mcq-bd9893fe8c4027b4668a863e,mcq-e3641c7ad953ca3a3d403746,mcq-7f65ec8a88d55d3dce770791,mcq-bdd5fcf0889facd18a58bee9,mcq-e8b485ecde3675dc9786a734">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

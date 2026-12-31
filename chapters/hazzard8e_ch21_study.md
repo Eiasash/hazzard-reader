@@ -6,7 +6,73 @@ Medical records capture diagnoses, prescriptions, and test results, yet they oft
 
 Drawing on population surveys of older adults across clinical care, health care access, and social well-being, this chapter turns everyday patient perspectives into practical bedside questions. Two principles run throughout: primary care clinicians are trusted sources of guidance, and many concerns that matter most to patients remain unspoken unless clinicians actively invite the conversation.
 
-## Health and health care
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Reading patient-reported surveys and the clinical record
+
+Patient-reported surveys complement the clinical record. They reveal worries, beliefs, and daily habits that charts rarely capture:
+
+- Unvoiced fear of dementia
+- Leftover medications at home
+- Cost-driven care avoidance
+- Neighborhood barriers
+
+Primary care clinicians hold a trusted role. Yet brief visits do not always cover key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
+
+Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
+
+**Checklist for reading patient-reported geriatric surveys**
+
+| Methodological detail | What to check |
+| :--- | :--- |
+| Eligible population | All older adults versus a narrower age group, women, or caregivers |
+| Exact question wording | Offered versus used service, or willingness versus current behavior |
+| Time window | Past year, past 2 years, or an acute crisis period |
+| Denominator | All respondents versus a nested subgroup, such as prescription fillers or symptomatic adults |
+
+Cross-sectional survey waves also carry nonresponse and recall limitations. Differences across calendar periods may reflect shifts in access, policy, or public health conditions. They do not reflect changing individual preferences alone.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–289</a> · <a href="?chapter=21#p291">p. 291–294</a> · <a href="?chapter=21#p300">p. 300</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Medicines"></div>
+
+## Comprehensive medication reviews and drug costs
+
+Older adults often manage complex regimens across multiple prescribers and more than one pharmacy. No single clinician or dispensing list captures everything a patient takes. Reconciling only intended prescriptions can miss unfilled drugs, stretched doses, nonprescription products, and supplements.
+
+In Israel, adults aged 65 and older often face drug costs. Over the prior year, **5.7%** who needed medications forwent them because of financial difficulty. That rate was 6.8% at ages 65 to 74 versus 4.2% at ages 75 and older.
+
+A comprehensive medication review (CMR) evaluates every prescription and nonprescription agent. Visits occur in person, by telephone, or by video, often with a pharmacist alongside the patient or caregiver. It checks actual use alongside indications, adverse effects, interactions, and affordability.
+
+Routine refill visits rarely assess the entire regimen, and pharmacist-led CMRs remain underused. Clinicians should proactively recommend CMRs and screen for cost-related nonadherence. Also invite patients to name the regimen question they most want answered.
+
+## Leftover antibiotics
+
+Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet some patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives. Others simply forget to discard leftover pills or do not know how to dispose of them.
+
+Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Give careful consideration to the **number of pills** prescribed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
+
+Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
+
+## Opioid counseling, leftovers, and pain management
+
+Painful conditions and procedures become more common with age, yet opioid counseling often stops at dosing frequency. In <a href="?chapter=21#book-figure-21-1">Figure 21-1</a>, patients recall **how often to take an opioid** far more often than other topics. Clinicians less often discuss side effects, tapering, addiction risk, overdose risk, or leftover disposal.
+
+Unused tablets frequently stay at home after acute pain resolves in case pain returns. Many older adults also miss early tapering or prompt transition to nonopioid analgesics. Keeping unused pills does not prove misuse, but it highlights clear bedside priorities.
+
+If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills. Prescribers and dispensers should explain safe use, storage, and disposal in plain language. Help patients identify specifically where and how to discard extra pills. Review actual use, concurrent medications, and who to contact if pain persists.
+
+Effective nonopioid medications and nonmedication strategies treat many painful conditions. Therefore, **opioids should not be first-line treatment for most pain conditions**.
+
+## Medical cannabis
+
+Interest in medical cannabis among older adults has outpaced primary-care screening and rigorous geriatric safety trials. In <a href="?chapter=21#book-figure-21-2">Figure 21-2</a>, willingness to ask a clinician or belief in pain relief differs from current use. Both also differ from proven analgesic efficacy. Many older adults are open to discussing medical cannabis yet are rarely asked during routine visits.
+
+Clinicians should screen neutrally for cannabis use and ask which specific product treats which symptom. Explore what prompted the interest, including curiosity, family advice, inadequate current analgesia, or side-effect concerns. Be transparent about the **limited rigorous safety and dosing evidence** in older adults.
+
+<div hidden data-reader-metadata="part" data-part="Health concerns"></div>
+
+## Brain health, sexual health, incontinence, teeth and low-value care
 
 ### Brain health and dementia concerns
 
@@ -23,40 +89,6 @@ Evidence for preventing or delaying cognitive decline supports five modifiable a
 - Addressing hearing loss
 
 Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025). Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
-
-### Comprehensive medication reviews and drug costs
-
-Older adults often manage complex regimens across multiple prescribers and more than one pharmacy. No single clinician or dispensing list captures everything a patient takes. Reconciling only intended prescriptions can miss unfilled drugs, stretched doses, nonprescription products, and supplements.
-
-In Israel, adults aged 65 and older often face drug costs. Over the prior year, **5.7%** who needed medications forwent them because of financial difficulty. That rate was 6.8% at ages 65 to 74 versus 4.2% at ages 75 and older.
-
-A comprehensive medication review (CMR) evaluates every prescription and nonprescription agent. Visits occur in person, by telephone, or by video, often with a pharmacist alongside the patient or caregiver. It checks actual use alongside indications, adverse effects, interactions, and affordability.
-
-Routine refill visits rarely assess the entire regimen, and pharmacist-led CMRs remain underused. Clinicians should proactively recommend CMRs and screen for cost-related nonadherence. Also invite patients to name the regimen question they most want answered.
-
-### Leftover antibiotics
-
-Clinicians advise patients to finish prescribed antibiotic courses to treat infection and limit antimicrobial resistance. Yet some patients stop early, leaving unused tablets in home medicine cabinets. Patients may save pills for future infections or relatives. Others simply forget to discard leftover pills or do not know how to dispose of them.
-
-Taking leftover antibiotics or someone else's prescription without medical supervision carries serious risks. These include drug interactions, adverse effects, and rising antimicrobial resistance. Give careful consideration to the **number of pills** prescribed so excess tablets do not invite misuse. Counsel patients against self-treatment without evaluation.
-
-Encourage returning unused antibiotics through community take-back programs or safe disposal guidelines.
-
-### Opioid counseling, leftovers, and pain management
-
-Painful conditions and procedures become more common with age, yet opioid counseling often stops at dosing frequency. In <a href="?chapter=21#book-figure-21-1">Figure 21-1</a>, patients recall **how often to take an opioid** far more often than other topics. Clinicians less often discuss side effects, tapering, addiction risk, overdose risk, or leftover disposal.
-
-Unused tablets frequently stay at home after acute pain resolves in case pain returns. Many older adults also miss early tapering or prompt transition to nonopioid analgesics. Keeping unused pills does not prove misuse, but it highlights clear bedside priorities.
-
-If you prescribe an opioid, talk about side effects, tapering, addiction, overdose and what to do with leftover pills. Prescribers and dispensers should explain safe use, storage, and disposal in plain language. Help patients identify specifically where and how to discard extra pills. Review actual use, concurrent medications, and who to contact if pain persists.
-
-Effective nonopioid medications and nonmedication strategies treat many painful conditions. Therefore, **opioids should not be first-line treatment for most pain conditions**.
-
-### Medical cannabis
-
-Interest in medical cannabis among older adults has outpaced primary-care screening and rigorous geriatric safety trials. In <a href="?chapter=21#book-figure-21-2">Figure 21-2</a>, willingness to ask a clinician or belief in pain relief differs from current use. Both also differ from proven analgesic efficacy. Many older adults are open to discussing medical cannabis yet are rarely asked during routine visits.
-
-Clinicians should screen neutrally for cannabis use and ask which specific product treats which symptom. Explore what prompted the interest, including curiosity, family advice, inadequate current analgesia, or side-effect concerns. Be transparent about the **limited rigorous safety and dosing evidence** in older adults.
 
 ### Sexual health
 
@@ -102,7 +134,9 @@ When a patient requests a test, they may fear a missed diagnosis. Refusing witho
 
 <p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–292</a> · <a href="?chapter=21#book-figure-21-1">Figure 21-1</a> · <a href="?chapter=21#book-figure-21-2">Figure 21-2</a> · <a href="?chapter=21#book-figure-21-3">Figure 21-3</a> · <a href="?chapter=21#book-figure-21-4">Figure 21-4</a>; Myers-JDC-Brookdale Institute yearbook 2025 (dementia p. 136; dental costs 2022, p. 231; medicines p. 233)</p>
 
-## Health care access and decision making
+<div hidden data-reader-metadata="part" data-part="Access and decisions"></div>
+
+## Health care access: telehealth, emergency visits and costs
 
 ### Telehealth and patient portals
 
@@ -144,7 +178,9 @@ Many patients prefer contacting their primary care clinician or clinic staff fir
 
 Financial strain also causes silent care avoidance. In Israel, 19.9% of adults aged 65 and older report difficulty covering monthly household expenses. Among those needing non-dental care, 8.0% forwent it over the prior year due to cost. That rate was 9.8% at ages 65 to 74 versus 5.8% at ages 75 and older.
 
-### Advance care planning
+<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025 (emergency visits 2022, p. 133; internet 2022–2024, p. 255; mobile phones 2022, p. 187; costs, average of 2022–2024, p. 233)</p>
+
+## Advance care planning
 
 Advance care planning aligns serious-illness care with a patient's values, goals, and preferences (<a href="?chapter=21#book-figure-21-6">Figure 21-6</a>). It involves three distinct steps:
 
@@ -172,9 +208,9 @@ yes: Make sure that the people the patient trusts know the wishes, and review th
 no: Ask what stands in the way, such as discomfort or not knowing how. Help the patient to complete a medical durable power of attorney and an advance directive
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=21#p293">Hazzard p. 293–295</a> · <a href="?chapter=21#book-figure-21-5">Figure 21-5</a> · <a href="?chapter=21#book-figure-21-6">Figure 21-6</a>; Myers-JDC-Brookdale Institute yearbook 2025 (emergency visits 2022, p. 133; internet 2022–2024, p. 255; mobile phones 2022, p. 187; costs, average of 2022–2024, p. 233)</p>
+<div hidden data-reader-metadata="part" data-part="Social life"></div>
 
-## Social aspects of health and well-being
+## Ageism, food insecurity, emergencies, pets, caregiving and loneliness
 
 ### Everyday ageism
 
@@ -273,46 +309,38 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 <p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025 (loneliness and safety 2022–2024, pp. 187, 257; hot meal p. 233); CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
 
-## Reading patient-reported surveys and the clinical record
-
-Patient-reported surveys complement the clinical record. They reveal worries, beliefs, and daily habits that charts rarely capture:
-
-- Unvoiced fear of dementia
-- Leftover medications at home
-- Cost-driven care avoidance
-- Neighborhood barriers
-
-Primary care clinicians hold a trusted role. Yet brief visits do not always cover key topics like sexual health, emergency preparedness, and drug costs. Survey findings sharpen bedside questions. They do not supply individual diagnoses, efficacy estimates, or treatment prescriptions.
-
-Before applying survey results, evaluate **four methodological details**. Each detail determines how far the finding generalizes to your patient:
-
-**Checklist for reading patient-reported geriatric surveys**
-
-| Methodological detail | What to check |
-| :--- | :--- |
-| Eligible population | All older adults versus a narrower age group, women, or caregivers |
-| Exact question wording | Offered versus used service, or willingness versus current behavior |
-| Time window | Past year, past 2 years, or an acute crisis period |
-| Denominator | All respondents versus a nested subgroup, such as prescription fillers or symptomatic adults |
-
-Cross-sectional survey waves also carry nonresponse and recall limitations. Differences across calendar periods may reflect shifts in access, policy, or public health conditions. They do not reflect changing individual preferences alone.
-
-<p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard p. 287–289</a> · <a href="?chapter=21#p291">p. 291–294</a> · <a href="?chapter=21#p300">p. 300</a></p>
-
 ## Book quirks
 
 - In Sexual health, the prose on p. 290 reverses the denominator wording printed on Figure 21-3 (p. 291).
 
 ## Key numbers
 
+### Basics
+
+
+### Medicines
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Habits that protect cognition | Evidence backs physical activity, diabetes control, stopping smoking, blood pressure control and hearing care. | <span class="study-source-link"><a href="?chapter=21#p287">p. 287</a></span> |
 | Medicines skipped for cost | 5.7% of Israelis 65 and older who needed medicines went without them in the past year. |  |
-| Loneliness | In Israel 26.6% of people 65 and older feel lonely sometimes or often.<br>Women 32.2%, men 19.9%.<br>Living alone is not the same as feeling lonely. | <span class="study-source-link"><a href="?chapter=21#p297">p. 297</a></span> |
+
+### Health concerns
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Undiagnosed dementia | An estimated 25% to 50% of cases in developed countries. |  |
-| Emergency supply at home | Keep a 7-day supply of medicines, health supplies, food and water.<br>Electric medical equipment needs another source of power. | <span class="study-source-link"><a href="?chapter=21#p296">p. 296</a></span> |
+| Habits that protect cognition | Evidence backs physical activity, diabetes control, stopping smoking, blood pressure control and hearing care. | <span class="study-source-link"><a href="?chapter=21#p287">p. 287</a></span> |
+
+### Access and decisions
+
+
+### Social life
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Everyday ageism | Reporting 3 or more of 9 forms went with worse physical and mental health. | <span class="study-source-link"><a href="?chapter=21#p294">p. 294</a></span> |
+| Emergency supply at home | Keep a 7-day supply of medicines, health supplies, food and water.<br>Electric medical equipment needs another source of power. | <span class="study-source-link"><a href="?chapter=21#p296">p. 296</a></span> |
+| Loneliness | In Israel 26.6% of people 65 and older feel lonely sometimes or often.<br>Women 32.2%, men 19.9%.<br>Living alone is not the same as feeling lonely. | <span class="study-source-link"><a href="?chapter=21#p297">p. 297</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=21#p287">Hazzard pp. 287–300</a>; Myers-JDC-Brookdale Institute yearbook 2025; State Comptroller, population-aging report (June 2026)</p>
 

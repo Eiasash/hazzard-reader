@@ -4,6 +4,18 @@
 
 In an older patient with painful joints, look first for a joint that is truly **swollen**. Rheumatoid factor and ESR rise with age and can mislead. Read the drug list, because a drug can cause lupus. Before an anti-TNF drug, look for latent tuberculosis.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common autoimmune joint diseases are, and why
+
+Rheumatoid arthritis (RA) affects about 0.8% of people in Western countries and begins most often in the sixth to eighth decades. About 5% of women older than 55 have it. T cells inflame the synovium, and the pannus erodes bone.
+
+Smoking is a strong risk factor. Smoking cessation is associated with lower RA activity and may delay seropositive RA. Gum disease may play a part. After parvovirus B19 and some other viruses a similar arthritis passes by itself.
+
+Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most common of the diseases on this page, after rheumatoid arthritis. It affects nine women to one man and peaks in the fourth and fifth decades.
+
+<div hidden data-reader-metadata="part" data-part="Rheumatoid arthritis"></div>
+
 ## Rheumatoid arthritis that starts after 60
 
 **How it differs: rheumatoid arthritis after 60 and in general**
@@ -24,7 +36,7 @@ The incidence of RA rises with age and peaks in the sixth to eighth decade.
 
 **The benign form:** up to a third start explosively, like an infection, with fever and night sweats. Most are in remission within 1 year, with or without treatment. Do not promise this when RF is high.
 
-## What the blood tests and the first images prove
+## Blood tests and first images in rheumatoid arthritis
 
 **Three blood tests**
 
@@ -48,7 +60,7 @@ Early X-rays show soft-tissue swelling, thin bone around the joint and erosions 
 
 Erosions only in the first and second metacarpophalangeal joints (MCP) point elsewhere: calcium pyrophosphate crystals, hyperparathyroidism or hemochromatosis.
 
-## Is it rheumatoid arthritis: a swollen joint first, then the points
+## Criteria for rheumatoid arthritis: swollen joint, then points
 
 Entry requires **at least 1 joint** with definite clinical synovitis. No other disease, such as lupus, psoriasis or crystals, may explain it better. Bony finger nodes are not synovitis.
 
@@ -71,7 +83,7 @@ Entry requires **at least 1 joint** with definite clinical synovitis. No other d
 
 The score was developed at average ages of 46 to 58, and is not established after 60.
 
-## What else looks like it
+## What else looks like rheumatoid arthritis
 
 **Clue and disease: what else looks like rheumatoid arthritis**
 
@@ -126,7 +138,7 @@ Around the other nonlive ones, the vaccines besides influenza, methotrexate goes
 
 **A dirty wound after rituximab.** Within 24 weeks give tetanus immunoglobulin. Later, a [booster](?chapter=16s&focus=full) if the last was 5 or more years ago<span class="study-source-link"> (CDC, 2026)</span>.
 
-## Which drug, and what else she has
+## Drugs for rheumatoid arthritis: steps, other diseases, harms
 
 **Disease activity** is measured with a score. The SDAI adds the tender and the swollen joints (28 are examined), the rating of the patient and of the doctor (0 to 10 each) and the CRP in mg/dL. Below 3.3 is remission. The CDAI and the DAS28 are used in the same way.
 
@@ -175,7 +187,7 @@ For few swollen joints, intra-articular steroid injections may be safer than ora
 
 **NSAIDs** harm the kidney and cause gastrointestinal bleeding, more with age and anticoagulants. COX-2 inhibitors bring more cardiac events.
 
-## She has had it for years: neck, hands, lungs, blood
+## Long-standing rheumatoid arthritis: neck, hands, lungs, blood
 
 **Neck.** Patients with RA lasting over 10 years risk **atlantoaxial (C1–C2) instability**. Hands and legs that slowly become weak or numb, above all with brisk reflexes or upgoing toes, suggest **pressure on the cervical cord**. Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem.
 
@@ -212,6 +224,8 @@ Class IV (limited in self-care) was reported to have the survival of multivessel
 When advanced RA limits walking despite control of inflammation, consider **joint replacement** for a severely damaged hip or knee.
 
 **Cardiovascular disease** is the most common cause of death in RA.
+
+<div hidden data-reader-metadata="part" data-part="Lupus"></div>
 
 ## Lupus in an older patient: first, is it a drug
 
@@ -273,7 +287,7 @@ An item gives 2 to 10 points. Nephritis of class III or IV on biopsy gives the m
 
 The original criteria also count delirium and nonscarring alopecia.
 
-**Treatment**
+**Treatment of Sjögren syndrome**
 
 - **Everyone:** hydroxychloroquine, 5 mg/kg of real body weight daily<span class="study-source-link"> (EULAR, 2024)</span>. If the retina forbids it, quinacrine.
 - Keep maintenance prednisone at 5 mg/day or less, and stop it when possible<span class="study-source-link"> (EULAR, 2024)</span>.
@@ -285,9 +299,11 @@ The original criteria also count delirium and nonscarring alopecia.
 
 **Belimumab** is an antibody against BAFF, a factor that stimulates B lymphocytes. **Anifrolumab** blocks the interferon pathway. Either may be added to control lupus and to get off the steroid<span class="study-source-link"> (EULAR, 2024)</span>.
 
+<div hidden data-reader-metadata="part" data-part="Sjögren syndrome"></div>
+
 ## Dry eyes and dry mouth: Sjögren syndrome
 
-### Diagnosis
+### Diagnosis of Sjögren syndrome
 
 Test **anti-Ro** if dryness began before the anticholinergic drug, or the parotids swell. In the book the diagnosis needs symptoms, antibodies, and abnormal tests of eyes and mouth together. Now 4 points are enough, also without antibodies when the biopsy is positive.
 
@@ -302,7 +318,7 @@ A swollen parotid may be a **tumor**: biopsy it, not the lip.
 
 If all antibodies are negative, measure IgG4 for **IgG4-related disease**. It is raised in only 60% to 70%, so a normal value does not exclude it.
 
-### Treatment
+### Treatment of Sjögren syndrome
 
 **Eyes.** Artificial tears **without preservative** come first; topical low-dose cyclosporine can be added (not by mouth). Plugs or cautery close the tear ducts, and goggles at night slow evaporation.
 
@@ -316,7 +332,7 @@ Pilocarpine or cevimeline **by mouth** may help eyes and mouth if the glands sti
 
 For joints, lungs, kidneys and vasculitis see the table **Drug by organ in Sjögren syndrome**, below.
 
-### Outside the glands
+### Sjögren syndrome outside the glands
 
 About 60% are affected, most often in the joints, **without erosions**. Lungs, nerves, thyroid (13% to 45%) and kidneys (about 10%) may suffer too, and vitamin B12 may be low.
 
@@ -342,9 +358,11 @@ If alkaline phosphatase stays high, test antimitochondrial antibodies for **prim
 | **Severe interstitial pneumonitis or nephritis, vasculitis** | Consider **rituximab**. |
 | **Other organs** | Azathioprine may help more than leflunomide or sulfasalazine. |
 
-### Lymphoma warning
+### Lymphoma warning in Sjögren syndrome
 
 A new monoclonal IgM band is already a warning; so are lymph nodes that stay enlarged. Later, globulins may fall and antibodies disappear: this is **not remission**. The risk is 44 times normal, the highest in autoimmune disease.
+
+<div hidden data-reader-metadata="part" data-part="Cancer and joints"></div>
 
 ## Which cancer goes with which joint disease
 
@@ -379,7 +397,7 @@ It may be mistaken for rheumatoid arthritis for months or years. Search only whe
 
 **Clubbing with new bone on the hands and feet only,** the long bones normal: Graves disease, treated or untreated (thyroid acropachy)<span class="study-source-link"> (Harrison p. 2971)</span>.
 
-### Myositis
+### Cancer with myositis
 
 **Dermatomyositis** raises the risk of cancer 4 to 5 times. Polymyositis doubles it, above all 1 to 5 years after the diagnosis.
 
@@ -387,21 +405,13 @@ The usual cancers with myositis are breast, lung, gynecologic and gastrointestin
 
 Older age, vasculitis of the fingers and a **normal creatine kinase** are possible warnings. An overlap syndrome adds no further risk. For single antibodies see <a href="?chapter=100s&amp;focus=full">Myopathies</a>.
 
-### Cancer drugs
+### Joint disease from cancer drugs
 
 **Immune checkpoint inhibitors** can cause **new** arthritis, polymyalgia, myositis, lupus or Sjögren syndrome, and may worsen an old disease. Give a steroid first, with the oncologist. If it fails: hydroxychloroquine, methotrexate, anti-TNF or anti-IL-6 drugs.
 
 Aromatase inhibitors cause joint pain in up to half of women. Chemotherapy without adequate prophylaxis can bring on gout.
 
 Taxanes can cause muscle and joint pain and a rash like cutaneous lupus. Bleomycin can cause Raynaud phenomenon and a skin disease like scleroderma.
-
-## How common it is, and why
-
-Rheumatoid arthritis (RA) affects about 0.8% of people in Western countries and begins most often in the sixth to eighth decades. About 5% of women older than 55 have it. T cells inflame the synovium, and the pannus erodes bone.
-
-Smoking is a strong risk factor. Smoking cessation is associated with lower RA activity and may delay seropositive RA. Gum disease may play a part. After parvovirus B19 and some other viruses a similar arthritis passes by itself.
-
-Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most common of these diseases, after rheumatoid arthritis. It affects nine women to one man and peaks in the fourth and fifth decades.
 
 ## Book quirks
 
@@ -423,26 +433,41 @@ Late-onset lupus is about 10% of all lupus. Sjögren syndrome is the second most
 
 ## Key numbers
 
+### Basics
+
+
+### Rheumatoid arthritis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Late-onset rheumatoid arthritis (LORA) | After age 60, men and women alike.<br>Acute, in 2 to 6 large proximal joints, like polymyalgia rheumatica.<br>Dry eyes and mouth are common. No nodules. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2023, 2021</span> |
 | Anti-CCP or rheumatoid factor | Anti-cyclic citrullinated peptide (anti-CCP) is as sensitive as rheumatoid factor (RF), at 70% to 78%.<br>It is more specific, at 88% to 96%, and does not appear to rise with age. | <span class="study-source-link"><a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
+| RF and ESR in old age | RF becomes more common after 60 and reaches 30% by age 90.<br>The erythrocyte sedimentation rate (ESR) rises with age, especially in women. It is less specific. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2024</span> |
+| Positive rheumatoid factor: outlook | Worse disease at any age of onset: more erosions, poorer function, higher mortality. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2024</span> |
 | Who enters the criteria | At least 1 joint with definite synovitis that no other disease explains better.<br>Then 6 points or more mean definite rheumatoid arthritis. | <span class="study-source-link"><a href="?chapter=101#p1607">p. 1607</a>, <a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
 | Criteria points: joints | 1 large joint: 0. Several large joints: 1.<br>1 to 3 small joints: 2. 4 to 10 small joints: 3.<br>More than 10 joints, at least 1 small: 5. | <span class="study-source-link"><a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
 | Criteria points: blood and time | Low-positive RF or anti-CCP: 2. High-positive: 3.<br>Raised C-reactive protein or sedimentation rate: 1.<br>Duration of 6 weeks or more: 1. | <span class="study-source-link"><a href="?chapter=101#p1608">p. 1608</a></span> · <span class="exam-chip">2024</span> |
-| RF and ESR in old age | RF becomes more common after 60 and reaches 30% by age 90.<br>The erythrocyte sedimentation rate (ESR) rises with age, especially in women. It is less specific. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2024</span> |
-| Methotrexate and the flu vaccine | Hold methotrexate for 2 weeks after the vaccine if the arthritis allows it. | <span class="study-source-link"><a href="?chapter=101#p1619">p. 1619</a></span> · <span class="exam-chip">2024</span> |
-| Positive rheumatoid factor: outlook | Worse disease at any age of onset: more erosions, poorer function, higher mortality. | <span class="study-source-link"><a href="?chapter=101#p1610">p. 1610</a></span> · <span class="exam-chip">2024</span> |
 | Before an anti-TNF drug | Test for latent tuberculosis: Mantoux or interferon-gamma release assay, and a chest x-ray.<br>If positive, rule out active disease, then treat for at least 1 month first.<br>Screen for hepatitis B. | <span class="study-source-link"><a href="?chapter=101#p1617">p. 1617</a></span> · <span class="exam-chip">2024</span> |
-| Late-onset lupus | It starts after age 55. Women outnumber men by about 4 to 1.<br>Cytopenias 45%, interstitial pneumonitis 41%.<br>Serositis 32%. Skin and kidneys are less involved. | <span class="study-source-link"><a href="?chapter=101#p1619">p. 1619</a>, <a href="?chapter=101#p1621">p. 1621</a></span> · <span class="exam-chip">2023</span> |
-| Dry eyes in Sjögren syndrome | Artificial tears and low-dose cyclosporine eye drops.<br>Block the tear ducts.<br>Anti-tumor necrosis factor (TNF) drugs are not recommended. | <span class="study-source-link"><a href="?chapter=101#p1623">p. 1623</a></span> · <span class="exam-chip">2026</span> |
-| Atlantoaxial instability | Older patients with rheumatoid arthritis for over 10 years are at particular risk.<br>Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem. | <span class="study-source-link"><a href="?chapter=101#p1612">p. 1612</a></span> |
+| Methotrexate and the flu vaccine | Hold methotrexate for 2 weeks after the vaccine if the arthritis allows it. | <span class="study-source-link"><a href="?chapter=101#p1619">p. 1619</a></span> · <span class="exam-chip">2024</span> |
 | Antirheumatic drugs at target | At target 6 months or more: keep all doses. Second best, lower them. Stop last, and gradually.<br>Now: in lasting remission reduce with caution, because stopping often brings a flare.<br>Serious infection in the past year: add a conventional drug rather than a biologic.<br>No anti-TNF in heart failure class III to IV. | <span class="study-source-link"><a href="?chapter=101#p1616">p. 1616</a></span> |
-| Prednisolone and infection | Keep it short, under 3 months.<br>5 mg a day goes with 30% more serious infection after 3 months and 100% more after 3 years. | <span class="study-source-link"><a href="?chapter=101#p1618">p. 1618</a></span> |
 | Antimalarial and leflunomide | Hydroxychloroquine: 5 mg/kg a day, eyes checked every year.<br>Now: first eye check at the start. Yearly ones may wait 5 years only without risk factors, and starting at an older age is one.<br>Leflunomide: half-life 14 days. Cholestyramine washes it out. | <span class="study-source-link"><a href="?chapter=101#p1614">p. 1614</a></span> |
+| Prednisolone and infection | Keep it short, under 3 months.<br>5 mg a day goes with 30% more serious infection after 3 months and 100% more after 3 years. | <span class="study-source-link"><a href="?chapter=101#p1618">p. 1618</a></span> |
+| Atlantoaxial instability | Older patients with rheumatoid arthritis for over 10 years are at particular risk.<br>Before intubation tell the anesthetist: overextending the neck may harm the cord or brainstem. | <span class="study-source-link"><a href="?chapter=101#p1612">p. 1612</a></span> |
+
+### Lupus
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | ANA and lupus | Entry: antinuclear antibody (ANA) of 1:80 or more at least once.<br>Then 10 points or more, with at least one clinical criterion.<br>Low titers in up to one-third of older adults. | <span class="study-source-link"><a href="?chapter=101#p1620">p. 1620</a>, EULAR/ACR, 2019</span> |
-| Sjögren tests | Schirmer: less than 5 mm wet after 5 minutes.<br>Lip biopsy: more than one focus of 50 lymphocytes per 4 mm². | <span class="study-source-link"><a href="?chapter=101#p1622">p. 1622</a></span> |
 | Drug-induced lupus | All are ANA-positive. Over 90% have antihistone antibodies with procainamide or hydralazine.<br>Hydralazine risk is highest above 200 mg/day or 100 g in all. | <span class="study-source-link"><a href="?chapter=101#p1625">p. 1625</a></span> |
+| Late-onset lupus | It starts after age 55. Women outnumber men by about 4 to 1.<br>Cytopenias 45%, interstitial pneumonitis 41%.<br>Serositis 32%. Skin and kidneys are less involved. | <span class="study-source-link"><a href="?chapter=101#p1619">p. 1619</a>, <a href="?chapter=101#p1621">p. 1621</a></span> · <span class="exam-chip">2023</span> |
+
+### Sjögren syndrome
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Sjögren tests | Schirmer: less than 5 mm wet after 5 minutes.<br>Lip biopsy: more than one focus of 50 lymphocytes per 4 mm². | <span class="study-source-link"><a href="?chapter=101#p1622">p. 1622</a></span> |
+| Dry eyes in Sjögren syndrome | Artificial tears and low-dose cyclosporine eye drops.<br>Block the tear ducts.<br>Anti-tumor necrosis factor (TNF) drugs are not recommended. | <span class="study-source-link"><a href="?chapter=101#p1623">p. 1623</a></span> · <span class="exam-chip">2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=101#p1607">Hazzard pp. 1607–1628</a>; <a href="?chapter=101#book-table-101-1">Table 101-1</a>; <a href="?chapter=101#book-table-101-2">Table 101-2</a>; <a href="?chapter=101#book-table-101-4">Table 101-4</a>; <a href="?chapter=101#book-table-101-5">Table 101-5</a>; <a href="?chapter=101#book-table-101-7">Table 101-7</a>; <a href="?chapter=101#book-table-101-8">Table 101-8</a>; <a href="?chapter=101#book-table-101-11">Table 101-11</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc6cb801b618efb366d202a9,mcq-0102d7d6e5b1cbbe232c2184,mcq-089f5e7bee6ff0439beb7058,mcq-dd417a7bb5968ba747380bb0,mcq-345208681a53f5565b36e6b5,mcq-cfab57b8fd5040313f58e263,mcq-1e0a386f06ead1859e01f5c4,mcq-5e98e5b4f20aeaa91b485dcd,mcq-5bd556826b1d81bb1416aceb,mcq-01e5bcbd23cbdd830e31b724">Asked 10x · 2026, 2024, 2023, 2021</a></p>

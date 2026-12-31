@@ -6,7 +6,9 @@ Integrative geriatrics brings conventional medical care and complementary health
 
 Moving from the integrative geriatric assessment through dietary supplements, mind-body practices, manual therapies, and traditional medical systems, one practical rule governs every decision: match the exact preparation, dose, population, and functional goal to what matters most to the patient, recognizing that deprescribing a low-value supplement can be just as integrative as starting a movement program (p331–332, p342–343).
 
-## Whole-person framework and patterns of use
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Integrative medicine: categories, use and what to ask
 
 ### Integrative geriatrics and four modality categories
 
@@ -65,6 +67,8 @@ Adding an integrative health history to the CGA (<a href="?chapter=24#book-table
 | Natural products | Explicit herbal and dietary supplement medication review |
 
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329–331, 342–343</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Supplements"></div>
 
 ## Dietary supplements: oversight, polypharmacy, and safety
 
@@ -277,6 +281,8 @@ Proposed mechanisms of saw palmetto include weak 5-α-reductase inhibition, dihy
 
 <p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a>; Harrison 22e, p. 3926</p>
 
+<div hidden data-reader-metadata="part" data-part="Practices and therapies"></div>
+
 ## Mind-body practices
 
 Mind-body practices include movement modalities (tai chi, yoga, contemplative dance, Pilates, Feldenkrais) and seated meditation. They coordinate motor, cognitive, and breath training across multiple organ systems. They therefore suit geriatric syndromes such as falls, chronic pain, cognitive decline, and affective disorders.
@@ -381,7 +387,9 @@ Safety vigilance is critical because TCM products can be adulterated or mislabel
 
 <p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a>; Harrison 22e, p. 3926; European Union Regulation 2015/403 (ephedra)</p>
 
-## Integrating care around what matters
+<div hidden data-reader-metadata="part" data-part="Care plan"></div>
+
+## Integrative care plan: a clinical case
 
 ### Clinical case: baseline comprehensive geriatric assessment
 
@@ -393,7 +401,7 @@ She is independent in activities of daily living (ADLs). She needs help with ins
 - Gout and lumbar spinal stenosis
 - Mild cognitive impairment (MCI), falls, and depression
 
-### Baseline medications and assessment findings
+### Clinical case: medications and assessment findings
 
 She drinks wine only on holidays. Her eight daily medications are:
 
@@ -405,7 +413,7 @@ On CGA, her **Timed Up and Go (TUG) is 15 seconds**. This exceeds the 12-second 
 
 Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan follows.
 
-### Her care plan
+### Clinical case: integrative care plan
 
 Returning to Ms. S (<a href="?chapter=24#book-figure-24-3">Figure 24-3</a>), her team maps **8 CGA-identified geriatric syndromes** onto her central goal. Her priority is living independently as long as possible. Tai chi serves as the anchor modality because it targets 6 of her 8 syndromes:
 
@@ -440,23 +448,37 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Asking about supplements | Patients often do not tell. Ask directly about herbs and supplements.<br>The total number of drugs is the most important predictor of harm. | <span class="study-source-link"><a href="?chapter=24#p331">p. 331</a></span> |
-| Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
-| Melatonin and valerian before bed | **Exam:** immediate-release melatonin 0.3 to 2 mg, 1 hour before. Valerian 300 to 900 mg, 30 minutes to 2 hours before.<br>**Now:** prolonged-release melatonin from age 55, for up to 3 months. Valerian is not recommended. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
+
+### Supplements
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
-| Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
 | Coenzyme Q10 | Statin muscle symptoms: now not recommended routinely.<br>Heart failure with a low ejection fraction: 100 mg thrice daily cut deaths. | <span class="study-source-link"><a href="?chapter=24#p334">p. 334</a>, ACC/AHA 2026</span> |
 | Ginkgo in dementia | EGb761, 240 mg a day, may improve behavioral symptoms.<br>Use caution with bleeding disorders or antithrombotics. |  |
 | Vitamin E dose | 800 IU a day is for biopsy-proven fatty liver hepatitis without diabetes.<br>It does not stop mild cognitive impairment from becoming dementia. | <span class="study-source-link">p. 334, p. 335</span> |
-| S-adenosylmethionine (SAM-e) | 200 to 1,600 mg a day, on an empty stomach.<br>Screen for bipolar disorder: it may bring on mania. |  |
 | Chondroitin for the hand | The hand had a conditional exception, from a trial of 800 mg a day.<br>Now: strongly against, for hand, knee and hip. | <span class="study-source-link"><a href="?chapter=24#p335">p. 335</a>, ACR 2026</span> |
-| Meditation and blood pressure | It falls by 7 mmHg systolic and 4 mmHg diastolic.<br>This is particularly striking over age 70. |  |
-| Saw palmetto | 160 mg twice a day, with 8 weeks to judge the response.<br>It likely has no effect on prostate-specific antigen. |  |
+| S-adenosylmethionine (SAM-e) | 200 to 1,600 mg a day, on an empty stomach.<br>Screen for bipolar disorder: it may bring on mania. |  |
+| Melatonin and valerian before bed | **Exam:** immediate-release melatonin 0.3 to 2 mg, 1 hour before. Valerian 300 to 900 mg, 30 minutes to 2 hours before.<br>**Now:** prolonged-release melatonin from age 55, for up to 3 months. Valerian is not recommended. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
 | Black cohosh | Safety beyond 6 months is not known.<br>Be careful when estrogen is contraindicated. | <span class="study-source-link"><a href="?chapter=24#p337">p. 337</a></span> |
+| Saw palmetto | 160 mg twice a day, with 8 weeks to judge the response.<br>It likely has no effect on prostate-specific antigen. |  |
+
+### Practices and therapies
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
+| Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
+| Meditation and blood pressure | It falls by 7 mmHg systolic and 4 mmHg diastolic.<br>This is particularly striking over age 70. |  |
 | Acupuncture course | A typical course is 12 to 15 sessions over 6 to 8 weeks, for chronic pain. |  |
 | Metals in Ayurvedic products | About one in four tested had high levels of lead.<br>Almost half had high levels of mercury. | <span class="study-source-link"><a href="?chapter=24#p342">p. 342</a></span> |
+
+### Care plan
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a>; ACR 2026 Osteoarthritis Guideline Summary (p. 3); European Alliance of Associations for Rheumatology (EULAR, 2018, hand osteoarthritis)</p>
 

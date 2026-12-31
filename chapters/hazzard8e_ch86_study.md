@@ -6,6 +6,8 @@ The liver and pancreas sustain baseline resting function remarkably well into ad
 
 Most standard therapies used in younger adults remain safe in appropriately selected older patients, so geriatric management balances disease control against comorbidity, physiological reserve, and palliative goals across hepatobiliary and pancreatic illness (p1337).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Liver aging and pharmacology
 
 ### Morphology and resting function
@@ -37,7 +39,34 @@ Start hepatically cleared drugs **30% to 40% lower** than middle-aged doses and 
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard p. 1337–1339</a>, <a href="?chapter=86#p1342">p. 1342</a></p>
 
-## Fatty liver disease
+## Pancreatic anatomy, physiology and aging
+
+### Anatomy and exocrine–endocrine regulation
+
+Common bile and main pancreatic ducts join at the duodenal papilla inside the pancreatic head (<a href="?chapter=86#book-figure-86-3">Figure 86-3</a>). Impacted gallstones therefore cause pancreatitis, and **pancreatic head tumors cause obstructive jaundice**. <span class="study-source-link">(p. 1349)</span> Endocrine islets release insulin, glucagon, pancreatic polypeptide, and somatostatin; exocrine acini release enzymes and duct cells release bicarbonate.
+
+Duodenal enterokinase converts inactive trypsinogen into **trypsin**, which activates other zymogens and autoactivates trypsinogen in the presence of calcium. Duodenal acid stimulates secretin to drive vagally mediated ductal bicarbonate output. Human pancreatic acini lack cholecystokinin (CCK) receptors. Duodenal protein instead raises cholecystokinin-releasing factor (CCK-RF) and CCK to trigger vagal enzyme release.
+
+### Aging and the pancreas
+
+Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**.
+
+In one computed tomography (CT) study (Saisho et al., 2007), volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then declines while pancreatic fat rises. In that study, obesity, unlike aging, expanded both parenchyma and fat.
+
+Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade.
+
+Endoscopic retrograde cholangiopancreatography studies show slight duct widening in the head and body but not the tail; the book describes no rise in sphincter of Oddi pressure.
+
+Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea warrants a search for disease.
+
+Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis and pancreatic adenocarcinoma rise with age, and incidental pancreatic lesions are now often found on imaging.
+
+<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>, <a href="?chapter=86#p1349">p. 1349</a> (pancreatic head tumors); Saisho et al., Clin Anat, 2007</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Liver"></div>
+
+## Fatty liver and alcohol-associated liver disease
 
 ### Nonalcoholic fatty liver disease and steatohepatitis
 
@@ -45,7 +74,7 @@ Alcohol-related and non-alcohol-related fatty liver diseases are the two most co
 
 Patients with metabolic syndrome are at high risk. Its components are hypertension, insulin resistance, central adiposity, high body mass index (BMI), and dyslipidemia. In one multicenter study, older NAFLD patients had higher rates of **steatohepatitis and advanced fibrosis** than younger patients.
 
-### Diagnosis, treatment, and prognosis
+### Nonalcoholic fatty liver: diagnosis, treatment, prognosis
 
 Patients usually present like younger adults, with incidental steatosis on imaging or mild aminotransferase elevation. Diagnosis first excludes heavy alcohol intake, hepatotoxic medications, viral hepatitis, and metabolic disorders. Visible steatosis does not reflect fibrosis, so stage fibrosis with the Fibrosis-4 (FIB-4) score and elastography.
 
@@ -229,6 +258,8 @@ Gallbladder cancer occurs mainly in older adults, presents late, and carries a p
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1344">Hazzard p. 1344</a>; Harrison 22e, pp. 664, 665</p>
 
+<div hidden data-reader-metadata="part" data-part="Gallbladder, bile ducts"></div>
+
 ## Biliary disease
 
 ### Cholelithiasis and choledocholithiasis
@@ -290,30 +321,7 @@ no: Drain the gallbladder through the skin. This can be a bridge to surgery or t
 <p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1344">p. 1344–1346</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-79233eb27b6824ea7b609f8d">Asked 1x · 2021</a></p>
 
-## Pancreatic anatomy, physiology and aging
-
-### Anatomy and exocrine–endocrine regulation
-
-Common bile and main pancreatic ducts join at the duodenal papilla inside the pancreatic head (<a href="?chapter=86#book-figure-86-3">Figure 86-3</a>). Impacted gallstones therefore cause pancreatitis, and **pancreatic head tumors cause obstructive jaundice**. <span class="study-source-link">(p. 1349)</span> Endocrine islets release insulin, glucagon, pancreatic polypeptide, and somatostatin; exocrine acini release enzymes and duct cells release bicarbonate.
-
-Duodenal enterokinase converts inactive trypsinogen into **trypsin**, which activates other zymogens and autoactivates trypsinogen in the presence of calcium. Duodenal acid stimulates secretin to drive vagally mediated ductal bicarbonate output. Human pancreatic acini lack cholecystokinin (CCK) receptors. Duodenal protein instead raises cholecystokinin-releasing factor (CCK-RF) and CCK to trigger vagal enzyme release.
-
-### Aging and the pancreas
-
-Normal aging alters pancreatic composition and stimulated output without impairing baseline digestion (<a href="?chapter=86#book-table-86-7">Table 86-7</a>). After the seventh decade, **fat and fibrosis increase while pancreatic weight decreases**.
-
-In one CT study (Saisho et al., 2007), volume plateaus from ages 20 to 60 (72.4 ± 25.8 cm³), then declines while pancreatic fat rises. In that study, obesity, unlike aging, expanded both parenchyma and fat.
-
-Maximal secretin- and CCK-stimulated juice volume rises until the fifth decade and then declines. Bicarbonate output falls after the fourth decade.
-
-Endoscopic retrograde cholangiopancreatography studies show slight duct widening in the head and body but not the tail; the book describes no rise in sphincter of Oddi pressure.
-
-Despite these shifts, **clinically apparent exocrine deficiency is rare in healthy older adults**, so steatorrhea warrants a search for disease.
-
-Alcoholic pancreatitis occurs mainly in middle age. In contrast, gallstone pancreatitis and pancreatic adenocarcinoma rise with age, and incidental pancreatic lesions are now often found on imaging.
-
-<p class="section-sources">Sources: <a href="?chapter=86#p1347">Hazzard p. 1347–1348</a>, <a href="?chapter=86#p1349">p. 1349</a> (pancreatic head tumors); Saisho et al., Clin Anat, 2007</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7d142f5429d687f80e6f9eef">Asked 1x · 2022</a></p>
+<div hidden data-reader-metadata="part" data-part="Pancreas"></div>
 
 ## Acute and chronic pancreatitis
 
@@ -403,17 +411,34 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> · <span class="exam-chip">2021</span> |
-| The aging pancreas | Fat, fibrosis and reduced weight after the seventh decade.<br>Bicarbonate decreases steadily after the fourth decade. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
 | Drugs and the old liver | Liver blood flow falls about 35% to 40%. Phase I metabolism falls by up to 50%.<br>Drugs cleared mainly by the liver: start 30% to 40% lower. | <span class="study-source-link"><a href="?chapter=86#p1337">p. 1337</a>, <a href="?chapter=86#p1338">p. 1338</a>, <a href="?chapter=86#p1342">p. 1342</a></span> |
+| The aging pancreas | Fat, fibrosis and reduced weight after the seventh decade.<br>Bicarbonate decreases steadily after the fourth decade. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
+
+### Liver
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Acetaminophen overdose | The fatal dose is 15 to 25 g.<br>The antidote is acetylcysteine. Given within 12 hours, it often prevents serious toxicity. | <span class="study-source-link"><a href="?chapter=86#p1339">p. 1339</a></span> |
-| Tests for bile duct stones | Ultrasound sensitivity for common bile duct stones is 20% to 38%.<br>Endoscopic ultrasound has 94%.<br>Magnetic resonance duct imaging (MRCP) has 57% to 100%. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
-| Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
-| Cancer watch in liver disease | Cirrhosis: ultrasound and alpha-fetoprotein every 6 months, although the interval is controversial.<br>Primary sclerosing cholangitis: yearly magnetic resonance imaging is a good option. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a>, <a href="?chapter=86#p1343">p. 1343</a></span> |
 | Liver transplant and shunt after 70 | Other diseases often preclude a transplant.<br>A transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | <span class="study-source-link"><a href="?chapter=86#p1343">p. 1343</a></span> |
+| Cancer watch in liver disease | Cirrhosis: ultrasound and alpha-fetoprotein every 6 months, although the interval is controversial.<br>Primary sclerosing cholangitis: yearly magnetic resonance imaging is a good option. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a>, <a href="?chapter=86#p1343">p. 1343</a></span> |
+
+### Gallbladder, bile ducts
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Tests for bile duct stones | Ultrasound sensitivity for common bile duct stones is 20% to 38%.<br>Endoscopic ultrasound has 94%.<br>Magnetic resonance duct imaging (MRCP) has 57% to 100%. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
 | Bile duct endoscopy after 80 | ERCP complications were 6.8%, against 5.1% below 80, in one study.<br>Symptomatic duct stones recurred in 20%, against 4% at age 50 or younger. | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> |
+| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> · <span class="exam-chip">2021</span> |
+
+### Pancreas
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
 | Pancreatic cyst fluid | Amylase above 250 U/L: pseudocyst.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 | Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm.<br>50% for a main-duct papillary mucinous neoplasm, and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 

@@ -6,7 +6,54 @@
 
 The treatment is **resistance exercise**, for arms and legs, at least twice a week, with enough protein. No drug is approved.
 
-## When to think of it, and what SARC-F asks
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How muscle ages, and how common sarcopenia is
+
+After age 40 he loses about 8% of his muscle per decade. At 70 about 24% is gone, and then it goes almost twice as fast. **Strength goes faster:** 3% to 4% a year after age 50.
+
+**The three muscle fibers**
+
+| The fiber | Speed and force | Energy and fatigue |
+|---|---|---|
+| **Type I** | Slow and weak | Aerobic. It hardly tires. |
+| **Type IIa** | Fast and strong | Aerobic and anaerobic. It resists fatigue. |
+| **Type IIx** | Very fast and very strong | Anaerobic. It tires quickly. |
+
+A **motor unit** is one motor neuron with all the muscle fibers it drives.
+
+**The fast fibers go first**, and with them **power**, the force he can use in a short time. At 70 about 40% of the motor units are gone, and in the nineties two-thirds. The nerves that are left take over the orphaned fibers, which then become slower. So rising from a chair costs him almost his full force. Exercise over many years slows this.
+
+**In the muscle itself** repair cells (satellite cells) are lost and fat grows in (**myosteatosis**), so a muscle can keep its size and still be weak. It also takes up less protein, and its mitochondria and growth signals (IGF-1, mTOR) work badly.
+
+**Risks:** too little protein over many years, long illness that limits moving or eating, inflammation and diabetes. A Mediterranean diet goes with better function. When **osteoporosis** comes with it (**osteosarcopenia**), some risks multiply.
+
+**How common:** with function in the definition, 10% to 15% of old people at home have it, more than 20% in hospital, more than 40% in nursing homes and perhaps more than 50% in rehabilitation. By mass alone it would be up to 40% at home. Men and women are alike.
+
+<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–734</a>; <a href="?chapter=49#book-table-49-1">Table 49-1</a>; <a href="?chapter=49#book-figure-49-1">Figure 49-1</a>.</p>
+
+## Causes of sarcopenia, signs of improvement, and outlook
+
+**Look for the cause** with a comprehensive geriatric assessment. Most patients have more than one.
+
+- **Disease:** heart failure, COPD, cancer, arthritis, osteoporosis, diabetes, low testosterone, liver, kidney or nerve disease
+- **Too little movement:** a sedentary life, bed rest
+- **Too little food:** poor appetite, mouth problems, little protein, too few micronutrients, malabsorption
+- **From medicine:** corticosteroids, a stay in hospital, an order to rest
+
+If none is found and it came slowly, it is **primary**, from age. With a cause it is **secondary**.
+
+**Is he better?** Measure what he can do. A gain of **0.1 m/s** in gait speed or of **1 point** in the Short Physical Performance Battery (SPPB) counts, and 0.05 m/s is a small gain. Do not judge by the mass: it is hard to measure and does not matter to most old patients.
+
+**What patients want most** is to move better, then to manage at home, to fall less, to be less tired and to live better.
+
+**What it means for him:** mortality is 3 to 4 times that of people in similar health. Frailty and disability are much more frequent, falls and fractures only slightly. Admissions and readmissions also seem more frequent, and the quality of life is poorer.
+
+<p class="section-sources">Sources: <a href="?chapter=49#p733">Hazzard p. 733</a>, <a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=49#p738">p. 738</a>; <a href="?chapter=49#book-table-49-5">Table 49-5</a>; <a href="?chapter=50#p744">Ch. 50, p. 744</a>; EWGSOP2, 2019.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## When to suspect sarcopenia, and the SARC-F questions
 
 **Think of it** when he is weak or slow, loses muscle, falls, has trouble with daily tasks, or struggles to rise from a chair or bed. Then measure his grip.
 
@@ -102,6 +149,8 @@ Without a machine, measure the calf with a tape: a thin calf, below 31 cm, speak
 <p class="section-sources">Sources: <a href="?chapter=49#p736">Hazzard p. 736</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; GLIM, 2025; ESPEN and EASO, 2022.; <a href="?chapter=49#p733">Hazzard p. 733</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-26395cd7bc1ac5981b1b7da5">Asked 1x · 2026</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Treatment: resistance exercise, then protein
 
 **What works against sarcopenia**
@@ -145,49 +194,6 @@ Another table of the book: 1.2 to 1.4 g/kg in injury or illness. All targets in 
 <p class="section-sources">Sources: <a href="?chapter=49#p737">Hazzard pp. 737–738</a>; <a href="?chapter=55#p832">Ch. 55, p. 832</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a>; <a href="?chapter=83#p1280">Ch. 83, p. 1280</a>; ICFSR, 2018 and 2025; TRAVERSE, 2023; Harrison 22e, p. 2717; KDIGO, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8a56f26a86525647deb9581,mcq-54abfb3201d262c46e1c4f83,mcq-31782ec7576d24363ccf2c35">Asked 3x · 2024, 2020</a></p>
 
-## The cause, and whether he gets better
-
-**Look for the cause** with a comprehensive geriatric assessment. Most patients have more than one.
-
-- **Disease:** heart failure, COPD, cancer, arthritis, osteoporosis, diabetes, low testosterone, liver, kidney or nerve disease
-- **Too little movement:** a sedentary life, bed rest
-- **Too little food:** poor appetite, mouth problems, little protein, too few micronutrients, malabsorption
-- **From medicine:** corticosteroids, a stay in hospital, an order to rest
-
-If none is found and it came slowly, it is **primary**, from age. With a cause it is **secondary**.
-
-**Is he better?** Measure what he can do. A gain of **0.1 m/s** in gait speed or of **1 point** in the SPPB counts, and 0.05 m/s is a small gain. Do not judge by the mass: it is hard to measure and does not matter to most old patients.
-
-**What patients want most** is to move better, then to manage at home, to fall less, to be less tired and to live better.
-
-**What it means for him:** mortality is 3 to 4 times that of people in similar health. Frailty and disability are much more frequent, falls and fractures only slightly. Admissions and readmissions also seem more frequent, and the quality of life is poorer.
-
-<p class="section-sources">Sources: <a href="?chapter=49#p733">Hazzard p. 733</a>, <a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=49#p738">p. 738</a>; <a href="?chapter=49#book-table-49-5">Table 49-5</a>; <a href="?chapter=50#p744">Ch. 50, p. 744</a>; EWGSOP2, 2019.</p>
-
-## How muscle ages, and how common sarcopenia is
-
-After age 40 he loses about 8% of his muscle per decade. At 70 about 24% is gone, and then it goes almost twice as fast. **Strength goes faster:** 3% to 4% a year after age 50.
-
-**The three muscle fibers**
-
-| The fiber | Speed and force | Energy and fatigue |
-|---|---|---|
-| **Type I** | Slow and weak | Aerobic. It hardly tires. |
-| **Type IIa** | Fast and strong | Aerobic and anaerobic. It resists fatigue. |
-| **Type IIx** | Very fast and very strong | Anaerobic. It tires quickly. |
-
-A **motor unit** is one motor neuron with all the muscle fibers it drives.
-
-**The fast fibers go first**, and with them **power**, the force he can use in a short time. At 70 about 40% of the motor units are gone, and in the nineties two-thirds. The nerves that are left take over the orphaned fibers, which then become slower. So rising from a chair costs him almost his full force. Exercise over many years slows this.
-
-**In the muscle itself** repair cells (satellite cells) are lost and fat grows in (**myosteatosis**), so a muscle can keep its size and still be weak. It also takes up less protein, and its mitochondria and growth signals (IGF-1, mTOR) work badly.
-
-**Risks:** too little protein over many years, long illness that limits moving or eating, inflammation and diabetes. A Mediterranean diet goes with better function. When **osteoporosis** comes with it (**osteosarcopenia**), some risks multiply.
-
-**How common:** with function in the definition, 10% to 15% of old people at home have it, more than 20% in hospital, more than 40% in nursing homes and perhaps more than 50% in rehabilitation. By mass alone it would be up to 40% at home. Men and women are alike.
-
-<p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–734</a>; <a href="?chapter=49#book-table-49-1">Table 49-1</a>; <a href="?chapter=49#book-figure-49-1">Figure 49-1</a>.</p>
-
 ## Book quirks
 
 - Table 49-1 prints "Slow" for Type IIx fatigue resistance, whereas the accompanying text states that Type IIx fibers fatigue rapidly (p. 730).
@@ -201,26 +207,38 @@ A **motor unit** is one motor neuron with all the muscle fibers it drives.
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| What diagnoses sarcopenia | Strength first: reduced handgrip strength with low lean mass.<br>Low physical performance grades the severity. | <span class="study-source-link">p. 732, p. 734</span> · <span class="exam-chip">2021</span> |
-| Grip and gait cutoffs (EWGSOP2) | The revised European definition (EWGSOP2): grip below 27 kg in men and 16 kg in women.<br>Gait speed of 0.8 m/s or less. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> · <span class="exam-chip">2023, 2021</span> |
-| Test for strength, mass and performance | Strength: handgrip.<br>Mass: X-ray absorptiometry (DXA) or bioelectrical impedance (BIA).<br>Performance: gait speed or the Short Physical Performance Battery (SPPB). | <span class="study-source-link">p. 734, p. 735</span> · <span class="exam-chip">2024, 2023</span> |
-| Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
-| Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
-| Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
-| SARC-F questionnaire | Strength, assistance in walking, rising from a chair, climbing stairs and falls.<br>A score of 4 or more is positive. Specificity is about 95%. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
-| Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability, 8 or less severe sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg.<br>The book gives 1.4 to 1.8 g/kg there. Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
-| Gait speed limits | Above 1.2 m/s is desired. Below 1.0 m/s there is a risk of disability.<br>Below 0.6 m/s is slow, below 0.4 very slow. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
-| A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
-| Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
-| Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
-| Fried frailty phenotype | Three or more of five criteria mean frail, 1 to 2 prefrail, 0 robust.<br>Weight loss, weak grip and slow walking are shared with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
-| Timed Up and Go test | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation.<br>**Osteoporosis chapter:** not done in 14 seconds means a risk of falls. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
-| Asian and SDOC grip and gait cutoffs | Asian group (AWGS): grip below 28 kg in men, 18 in women, gait below 1.0 m/s.<br>Sarcopenia Definition and Outcomes Consortium (SDOC): below 35.5 and 20 kg. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
 | Muscle and strength loss with age | After 40, about 8% of mass is lost per decade.<br>After 50, strength falls faster, about 3% to 4% a year. | <span class="study-source-link"><a href="?chapter=49#p729">p. 729</a></span> |
 | How common sarcopenia is | Community, with function: about 10% to 15%.<br>By mass alone: up to 40%.<br>Over 20% in hospital and over 40% in nursing homes. | <span class="study-source-link"><a href="?chapter=49#p732">p. 732</a>, <a href="?chapter=49#p733">p. 733</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| SARC-F questionnaire | Strength, assistance in walking, rising from a chair, climbing stairs and falls.<br>A score of 4 or more is positive. Specificity is about 95%. | <span class="study-source-link"><a href="?chapter=49#p734">p. 734</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> · <span class="exam-chip">2024</span> |
+| What diagnoses sarcopenia | Strength first: reduced handgrip strength with low lean mass.<br>Low physical performance grades the severity. | <span class="study-source-link">p. 732, p. 734</span> · <span class="exam-chip">2021</span> |
+| Test for strength, mass and performance | Strength: handgrip.<br>Mass: X-ray absorptiometry (DXA) or bioelectrical impedance (BIA).<br>Performance: gait speed or the Short Physical Performance Battery (SPPB). | <span class="study-source-link">p. 734, p. 735</span> · <span class="exam-chip">2024, 2023</span> |
+| Grip and gait cutoffs (EWGSOP2) | The revised European definition (EWGSOP2): grip below 27 kg in men and 16 kg in women.<br>Gait speed of 0.8 m/s or less. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Asian and SDOC grip and gait cutoffs | Asian group (AWGS): grip below 28 kg in men, 18 in women, gait below 1.0 m/s.<br>Sarcopenia Definition and Outcomes Consortium (SDOC): below 35.5 and 20 kg. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
+| Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability, 8 or less severe sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Gait speed limits | Above 1.2 m/s is desired. Below 1.0 m/s there is a risk of disability.<br>Below 0.6 m/s is slow, below 0.4 very slow. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
+| Timed Up and Go test | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation.<br>**Osteoporosis chapter:** not done in 14 seconds means a risk of falls. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
+| Low muscle mass with normal function | It points to malnutrition.<br>The Global Leadership Initiative on Malnutrition (GLIM) asks for at least one phenotypic and one etiologic finding. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a></span> · <span class="exam-chip">2026</span> |
+| Fried frailty phenotype | Three or more of five criteria mean frail, 1 to 2 prefrail, 0 robust.<br>Weight loss, weak grip and slow walking are shared with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Daily protein target | For muscle health in a healthy older adult, aim for 1 to 1.2 g/kg/day rather than the adult allowance of 0.8 g/kg/day. <a href="?chapter=30s&amp;focus=full#protein-purpose">Protein targets by clinical setting</a>. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024</span> |
+| Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg.<br>The book gives 1.4 to 1.8 g/kg there. Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
+| Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
+| A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=49#p729">Hazzard pp. 729–738</a>; <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a> (Table 30-9); <a href="?chapter=8#p121">Ch. 8, p. 121</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; <a href="?chapter=50#p743">Ch. 50, pp. 743–744</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-26395cd7bc1ac5981b1b7da5,mcq-e8a56f26a86525647deb9581,mcq-59f85952926fe582c920abfa,mcq-54abfb3201d262c46e1c4f83,mcq-e04066f84a3a95a8b9aab699,mcq-a476927383fb7c173d729ef2,mcq-f6ef6ea91e391566fe18e81f,mcq-31782ec7576d24363ccf2c35">Asked 8x · 2026, 2024, 2023, 2021, 2020</a></p>

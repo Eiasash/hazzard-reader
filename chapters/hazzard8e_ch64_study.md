@@ -6,9 +6,11 @@ A remote head injury and a new dementia invite one label, but this chapter keeps
 
 Traumatic brain injury (TBI) of every severity is a risk factor for dementia and parkinsonism, while chronic traumatic encephalopathy (CTE), the tauopathy of repetitive head impacts, is diagnosed only by neuropathological examination after death.
 
-## Traumatic brain injury and dementia
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-### Describe the injury before asking what it predicts
+## Traumatic brain injury: types, severity, what to ask
+
+### Type and severity of the injury, and the history
 
 Traumatic brain injury (TBI) varies in frequency (single or multiple) and type (focal or diffuse). Mechanisms include penetrating trauma, blunt impact, or blast injury. Severity is graded by the **Glasgow Coma Scale (GCS)**, loss of consciousness (LOC) duration, and posttraumatic amnesia.
 
@@ -20,111 +22,11 @@ Next, ask an informant what changed and when. Persistent deficits from severe tr
 
 Outcome may be substantially influenced by injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
 
-### All-cause dementia versus Alzheimer disease
-
-Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison's textbook puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
-
-Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, microinfarcts, and amyloid angiopathy likewise show no association.
-
-**Exam:** asked what goes with head injury, the paper credited two answers: Alzheimer disease, in spite of these autopsies, and **normal pressure hydrocephalus**. Scars in the meninges after the injury can block the resorption of cerebrospinal fluid<span class="study-source-link"> (Harrison 22e, p. 3483)</span>.
-
-Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
-
-TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
-
-### Neuropathology after remote moderate or severe injury
-
-Small studies after single moderate-to-severe TBI show distinct regional pathology. In **39** brains examined 1 to 47 years after injury, amyloid-beta plaques were denser than in controls. In deaths at age 60 or younger, neurofibrillary tangles (NFTs) clustered in superficial cortical layers and sulcal depths. This distribution resembles CTE rather than AD.
-
-Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison's textbook notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
-
-### Mixed pathology and chronic axonal injury
-
-Long-term survivors often display mixed pathologies that resist one diagnostic label. Two patients with early-onset dementia after single moderate-to-severe TBI had severe atrophy (**brain weight below 930 g**). One of them also had repeated head impacts in combat.
-
-Both showed posterior corpus callosum degeneration, cerebral amyloid angiopathy, atypical AD, and atypical CTE without perivascular lesions. One patient also had atypical alpha-synuclein and TAR DNA-binding protein 43 (TDP-43) inclusions.
-
-Axonal injury is among the most common neuropathologies after TBI of any severity. Chronic blood–brain barrier disruption affected **47%** of single moderate-to-severe TBI survivors at 1 year or more. These brains also showed persistent microglial inflammation and corpus callosum thinning.
-
-These selected tissue findings do not predict clinical probability after concussion. However, animal models confirm chronic axonal, myelin, and neuronal loss.
-
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e, pp. 3571, 3576; Livingston et al., Lancet Commission on dementia prevention, 2024</p>
 
-## Traumatic brain injury and Parkinson disease
+<div hidden data-reader-metadata="part" data-part="Acute head injury"></div>
 
-Any lifetime TBI is implicated as a risk factor for Parkinson disease (PD). In older adults, recall bias or reverse causation from early movement impairment can obscure short-term risk.
-
-Middle-aged and older TBI patients had a **44%** higher relative risk of PD than nonbrain traumatic injury controls. This risk rose with greater injury severity and frequency. Keep that comparator in mind: 44% is a relative group difference, not an absolute chance of PD.
-
-### Cohort definitions and contact-sport exposure
-
-Cohort definitions also shape neuropathological findings. In a study of three cohorts, TBI with LOC of 1 hour or less was associated with cortical Lewy bodies and with faster parkinsonism progression. LOC exceeding 1 hour was associated with cerebral microinfarcts, Lewy bodies, faster parkinsonism progression, and clinical PD.
-
-Another large autopsy series of more than 4,000 participants found no link with cortical Lewy bodies. Therefore, LOC duration is not a diagnostic rule for post-traumatic PD.
-
-Contact-sport athletes carry an increased risk of PD and parkinsonism. Repetitive head impacts (RHI) show a dose-related link to neocortical Lewy body disease (LBD). Neocortical LBD associates with parkinsonism and dementia.
-
-Analyses adjusted for age, sex, and apolipoprotein E (*APOE*) ε4 status. Playing **more than 8 years** best predicted neocortical LBD. The odds ratio was 6.24 (95% confidence interval 1.5 to 25, p = 0.011).
-
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 999</a>; Crane et al. (2016).</p>
-
-## Chronic traumatic encephalopathy: exposure and clinical picture
-
-### Who is exposed
-
-CTE is a hyperphosphorylated tau (p-tau) neurodegeneration linked to repetitive mild TBI, including asymptomatic **subconcussive** impacts. In football players, pathology worsens with exposure duration. CTE has been found in these groups:
-
-- Contact-sport athletes: American football, boxing, ice hockey, soccer, baseball, rugby, wrestling, and bull riding
-- Blast-exposed military veterans
-- Assault or domestic-violence victims
-
-Whole-mount p-tau sections show irregular, patchy perivascular deposits concentrated at frontal and temporal sulcal depths. Affected regions also contain dot-like neurites and subpial or periventricular p-tau astrocytes.
-
-Older series are hard to compare because diagnosis requires p-tau immunohistochemistry beyond CERAD silver staining for AD. National Institute of Neurological Disorders and Stroke (NINDS) criteria allow re-examination of brain banks. Using these criteria, CTE appeared in **1% to 30%** of selected cases, sometimes alongside AD.
-
-Because brain-bank specimens are selected, they provide no population denominator. Harrison's textbook notes that CTE prevalence was low in a large autopsy study of military service members.
-
-### Symptoms and the age pattern
-
-Clinical presentations of CTE are nonspecific across behavioral, cognitive, dementia, and motor domains. Early features may include **headache, poor concentration, mood swings, short-term memory loss, and depression**. Later progression spans several domains:
-
-- Behavioral: impaired judgment, explosiveness, paranoia, aggression, violence, and suicidality
-- Motor and cognitive: parkinsonism, gait abnormalities, and visuospatial deficits
-
-Behavioral and mood symptoms are more common in younger patients. Motor and cognitive decline predominate in older adults. Neither clinical pattern can identify CTE during life.
-
-### Evaluating a living patient
-
-**No neuroimaging, laboratory, or cognitive test can definitively diagnose CTE during life**. Diagnosis always requires postmortem neuropathology. Evaluation documents head-impact exposure from contact sports, concussions, or military blasts. History records behavioral, mood, cognitive, or motor symptoms, relying on informants for planning or impulse changes.
-
-Examination screens for LBD, parkinsonism, and language deficits. Clinicians also check for fasciculations or motor neuron disease to identify alternative or coexisting causes.
-
-Every patient needs neuropsychological testing of memory, attention, language, and visuospatial function. Routine laboratory tests and brain magnetic resonance imaging (MRI) could also be considered.
-
-Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
-
-**Workflow — evaluating a living patient with suspected CTE or remote TBI (p. 997, p. 1000)**
-
-```flow
-Ask about blows to the head: contact sport, concussions, blows without symptoms, military blasts and physical abuse. Ask about changes in behavior, mood, cognition and movement -> In the neurologic examination, look for Lewy body disease, parkinsonism, language deficits, fasciculations and motor neuron disease -> Order neuropsychological testing (memory, attention, language, visuospatial). Consider routine blood tests and an MRI of the brain
-Do you need more tests to tell it from another neurodegenerative disease?
-yes: Consider amyloid or tau PET, or amyloid and tau in the CSF. No test confirms CTE during life
-no: Treat the symptoms and any other disorder, and explain to the family that CTE can be diagnosed only after death
-```
-
-> Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
-
-Traumatic encephalopathy syndrome (TES) is the research name for the clinical picture: substantial repetitive head impacts, progressive cognitive or behavioral decline, and no other disorder that fully explains it<span class="study-source-link"> (NINDS, 2021)</span>. A single moderate or severe TBI does not qualify, and a diagnosis of TES is not a diagnosis of CTE<span class="study-source-link"> (NINDS, 2021)</span>.
-
-### Explaining the result to a family
-
-Families often ask whether remote head trauma explains dementia and whether a scan can quantify CTE. Explain separately that prior TBI informs risk and functional trajectory. By contrast, CTE diagnosis and staging remain strictly postmortem.
-
-No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
-
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3477, 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
-
-## Head injury in older adults: current practice beside the chapter — not from Hazzard
+## Head injury: scan, anticoagulants, subdural hematoma, seizures (not Hazzard)
 
 Hazzard focuses on late TBI consequences rather than acute management. These rules from the National Institute for Health and Care Excellence (NICE) and recent trials complement the chapter.
 
@@ -169,9 +71,115 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 <p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
 
+<div hidden data-reader-metadata="part" data-part="Dementia and Parkinson"></div>
+
+## Dementia after brain injury: all-cause versus Alzheimer
+
+Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison's textbook puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
+
+Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. They also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, microinfarcts, and amyloid angiopathy likewise show no association.
+
+**Exam:** asked what goes with head injury, the paper credited two answers: Alzheimer disease, in spite of these autopsies, and **normal pressure hydrocephalus**. Scars in the meninges after the injury can block the resorption of cerebrospinal fluid<span class="study-source-link"> (Harrison 22e, p. 3483)</span>.
+
+Always distinguish three separate endpoints: clinical dementia diagnosis, AD neuropathology, and all-cause dementia. A cohort link with all-cause dementia does not prove AD pathology in an individual. TBI of any severity links to all-cause dementia, whereas repetitive mild TBI and head impacts link to **chronic traumatic encephalopathy (CTE)**.
+
+TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
+
+## Neuropathology after remote moderate or severe injury
+
+Small studies after single moderate-to-severe TBI show distinct regional pathology. In **39** brains examined 1 to 47 years after injury, amyloid-beta plaques were denser than in controls. In deaths at age 60 or younger, neurofibrillary tangles (NFTs) clustered in superficial cortical layers and sulcal depths. This distribution resembles CTE rather than AD.
+
+Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison's textbook notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
+
+## Mixed pathology and chronic axonal injury
+
+Long-term survivors often display mixed pathologies that resist one diagnostic label. Two patients with early-onset dementia after single moderate-to-severe TBI had severe atrophy (**brain weight below 930 g**). One of them also had repeated head impacts in combat.
+
+Both showed posterior corpus callosum degeneration, cerebral amyloid angiopathy, atypical AD, and atypical CTE without perivascular lesions. One patient also had atypical alpha-synuclein and TAR DNA-binding protein 43 (TDP-43) inclusions.
+
+Axonal injury is among the most common neuropathologies after TBI of any severity. Chronic blood–brain barrier disruption affected **47%** of single moderate-to-severe TBI survivors at 1 year or more. These brains also showed persistent microglial inflammation and corpus callosum thinning.
+
+These selected tissue findings do not predict clinical probability after concussion. However, animal models confirm chronic axonal, myelin, and neuronal loss.
+
+## Traumatic brain injury and Parkinson disease
+
+Any lifetime TBI is implicated as a risk factor for Parkinson disease (PD). In older adults, recall bias or reverse causation from early movement impairment can obscure short-term risk.
+
+Middle-aged and older TBI patients had a **44%** higher relative risk of PD than nonbrain traumatic injury controls. This risk rose with greater injury severity and frequency. Keep that comparator in mind: 44% is a relative group difference, not an absolute chance of PD.
+
+### Loss of consciousness, contact sport and Lewy bodies
+
+Cohort definitions also shape neuropathological findings. In a study of three cohorts, TBI with LOC of 1 hour or less was associated with cortical Lewy bodies and with faster parkinsonism progression. LOC exceeding 1 hour was associated with cerebral microinfarcts, Lewy bodies, faster parkinsonism progression, and clinical PD.
+
+Another large autopsy series of more than 4,000 participants found no link with cortical Lewy bodies. Therefore, LOC duration is not a diagnostic rule for post-traumatic PD.
+
+Contact-sport athletes carry an increased risk of PD and parkinsonism. Repetitive head impacts (RHI) show a dose-related link to neocortical Lewy body disease (LBD). Neocortical LBD associates with parkinsonism and dementia.
+
+Analyses adjusted for age, sex, and apolipoprotein E (*APOE*) ε4 status. Playing **more than 8 years** best predicted neocortical LBD. The odds ratio was 6.24 (95% confidence interval 1.5 to 25, p = 0.011).
+
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 999</a>; Crane et al. (2016).</p>
+
+<div hidden data-reader-metadata="part" data-part="Chronic traumatic encephalopathy"></div>
+
+## Chronic traumatic encephalopathy: exposure and clinical picture
+
+### Who gets CTE
+
+CTE is a hyperphosphorylated tau (p-tau) neurodegeneration linked to repetitive mild TBI, including asymptomatic **subconcussive** impacts. In football players, pathology worsens with exposure duration. CTE has been found in these groups:
+
+- Contact-sport athletes: American football, boxing, ice hockey, soccer, baseball, rugby, wrestling, and bull riding
+- Blast-exposed military veterans
+- Assault or domestic-violence victims
+
+Whole-mount p-tau sections show irregular, patchy perivascular deposits concentrated at frontal and temporal sulcal depths. Affected regions also contain dot-like neurites and subpial or periventricular p-tau astrocytes.
+
+Older series are hard to compare because diagnosis requires p-tau immunohistochemistry beyond CERAD silver staining for AD. National Institute of Neurological Disorders and Stroke (NINDS) criteria allow re-examination of brain banks. Using these criteria, CTE appeared in **1% to 30%** of selected cases, sometimes alongside AD.
+
+Because brain-bank specimens are selected, they provide no population denominator. Harrison's textbook notes that CTE prevalence was low in a large autopsy study of military service members.
+
+### Symptoms of CTE by age
+
+Clinical presentations of CTE are nonspecific across behavioral, cognitive, dementia, and motor domains. Early features may include **headache, poor concentration, mood swings, short-term memory loss, and depression**. Later progression spans several domains:
+
+- Behavioral: impaired judgment, explosiveness, paranoia, aggression, violence, and suicidality
+- Motor and cognitive: parkinsonism, gait abnormalities, and visuospatial deficits
+
+Behavioral and mood symptoms are more common in younger patients. Motor and cognitive decline predominate in older adults. Neither clinical pattern can identify CTE during life.
+
+### Work-up of suspected CTE during life
+
+**No neuroimaging, laboratory, or cognitive test can definitively diagnose CTE during life**. Diagnosis always requires postmortem neuropathology. Evaluation documents head-impact exposure from contact sports, concussions, or military blasts. History records behavioral, mood, cognitive, or motor symptoms, relying on informants for planning or impulse changes.
+
+Examination screens for LBD, parkinsonism, and language deficits. Clinicians also check for fasciculations or motor neuron disease to identify alternative or coexisting causes.
+
+Every patient needs neuropsychological testing of memory, attention, language, and visuospatial function. Routine laboratory tests and brain magnetic resonance imaging (MRI) could also be considered.
+
+Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
+
+**Workflow — evaluating a living patient with suspected CTE or remote TBI (p. 997, p. 1000)**
+
+```flow
+Ask about blows to the head: contact sport, concussions, blows without symptoms, military blasts and physical abuse. Ask about changes in behavior, mood, cognition and movement -> In the neurologic examination, look for Lewy body disease, parkinsonism, language deficits, fasciculations and motor neuron disease -> Order neuropsychological testing (memory, attention, language, visuospatial). Consider routine blood tests and an MRI of the brain
+Do you need more tests to tell it from another neurodegenerative disease?
+yes: Consider amyloid or tau PET, or amyloid and tau in the CSF. No test confirms CTE during life
+no: Treat the symptoms and any other disorder, and explain to the family that CTE can be diagnosed only after death
+```
+
+> Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
+
+Traumatic encephalopathy syndrome (TES) is the research name for the clinical picture: substantial repetitive head impacts, progressive cognitive or behavioral decline, and no other disorder that fully explains it<span class="study-source-link"> (NINDS, 2021)</span>. A single moderate or severe TBI does not qualify, and a diagnosis of TES is not a diagnosis of CTE<span class="study-source-link"> (NINDS, 2021)</span>.
+
+### Explaining CTE to the family
+
+Families often ask whether remote head trauma explains dementia and whether a scan can quantify CTE. Explain separately that prior TBI informs risk and functional trajectory. By contrast, CTE diagnosis and staging remain strictly postmortem.
+
+No CTE-specific drug or biomarker exists today. Clinical care targets observable symptoms and coexisting AD or vascular disease. Management also prioritizes patient safety and caregiver support.
+
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1004–1005</a>; Harrison 22e, pp. 3477, 3576–3577; Katz et al., NINDS Consensus Diagnostic Criteria for TES, Neurology 2021;96:848–863</p>
+
 ## CTE neuropathology: the diagnostic lesion
 
-### Read the histology in order: cell, vessel and cortical location
+### The CTE lesion: cell, vessel and cortical location
 
 The pathognomonic CTE lesion is **neuronal** (<a href="?chapter=64#book-table-64-1">Table 64-1</a>). P-tau forms neuronal NFTs and disordered dot-like and thread-like neurites, with or without thorny astrocytes. Aggregates center around a small vessel at a cortical sulcal depth and in deeper cortical layers.
 
@@ -199,7 +207,7 @@ Astrocytic tau requires careful distinction in older brains, where age-related t
 
 Misclassifying ARTAG as mild CTE causes false claims that CTE is common in normal aging. In 310 older Europeans, ARTAG appeared in **38%** while CTE appeared in none.
 
-### What selected samples can establish
+### What the CTE autopsy studies show
 
 Expert neuropathologist consensus exercises show strong reliability for identifying the CTE lesion across tauopathies. Brain-bank series also show marked enrichment in contact-sport athletes over unexposed controls.
 
@@ -215,7 +223,7 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 
 ## Staging CTE
 
-### Stage and severity answer different questions
+### CTE stages I to IV, low and high
 
 Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.5) and 18 controls. Modeled on Braak staging, McKee and colleagues defined four pathological stages (I to IV). They based staging mainly on large hemispheric p-tau sections (<a href="?chapter=64#book-table-64-1">Table 64-1</a>; <a href="?chapter=64#book-figure-64-3">Figure 64-3</a>).
 
@@ -246,7 +254,7 @@ Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I�
 
 <p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a></p>
 
-## Progression and what predicts stage
+## Progression of CTE, and what predicts its stage
 
 P-tau pathology worsens with age in most people with CTE, forming the basis of McKee staging. However, some older individuals retain low-stage pathology, supporting an **indolent** course. Greater burden spreads lesions across multiple sulcal depths, superficial cortex, hippocampus, entorhinal cortex, amygdala, brainstem, and cerebellum. Staging maps anatomical distribution at death rather than symptom onset or rate of decline.
 
@@ -264,15 +272,32 @@ Neuroinflammation, p-tau staining density, and white-matter rarefaction increase
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
+
+### Acute head injury
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE). | <span class="study-source-link">NICE, 2023</span> |
+| Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet, or prothrombin concentrate if it is unavailable.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
+| Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
+
+### Dementia and Parkinson
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Dementia after traumatic brain injury (TBI) | All-cause dementia risk rises by 63% to 96%, most after severe injury.<br>It is listed as a risk factor for Alzheimer disease, but large autopsy cohorts find no link. | <span class="study-source-link">Harrison 22e, p. 3576, <a href="?chapter=64#p997">p. 997</a></span> · <span class="exam-chip">2024</span> |
-| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE). | <span class="study-source-link">NICE, 2023</span> |
-| Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet, or prothrombin concentrate if it is unavailable.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
-| Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
-| Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
-| Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
 | Loss of consciousness and pathology | 1 hour or less went with cortical Lewy bodies.<br>Over 1 hour went with microinfarcts, Lewy bodies and Parkinson disease. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
+| Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
+
+### Chronic traumatic encephalopathy
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | CTE low or high on tissue blocks | Low: fewer than 5 of 10 features, stages I and II.<br>High: 5 or more features, stages III and IV. | <span class="study-source-link"><a href="?chapter=64#p1001">p. 1001</a>, <a href="?chapter=64#p1004">p. 1004</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a>, <a href="?chapter=60#p924">p. 924</a> (DICE); Harrison 22e, pp. 3571, 3576</p>

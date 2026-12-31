@@ -4,6 +4,18 @@
 
 Gastrointestinal cancers are mostly diseases of older adults, yet older adults are underrepresented in the trials that set treatment standards. Where data for his age are lacking, weigh the toxicity of treatment against other diseases, function and support, and refer early to an oncologist.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common gastrointestinal cancers are, and the outlook
+
+In colorectal cancer, median age at diagnosis is **68 years** in men and 72 in women, and nearly one-third are 80 or older.
+
+The median age is 68 for stomach and esophageal cancer and 70 for pancreatic cancer.
+
+At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. Functional limits and isolation almost certainly contribute. In localized disease, heart failure, COPD and diabetes cause part of the deaths. With noncancer deaths excluded, older adults’ overall survival is not significantly shorter.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard p. 1445</a>, <a href="?chapter=92#p1446">1446</a>, <a href="?chapter=92#p1449">1449</a>; <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1437">1437–1438</a></p>
+
 ## Too old for cancer treatment?
 
 Do not decide on treatment by age alone. Weigh frailty, function, other diseases and his goals. In well-selected patients:
@@ -18,14 +30,7 @@ In every patient aged 65 or older who receives systemic treatment, do a geriatri
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1445">1445</a>, <a href="?chapter=92#p1448">1448</a>, <a href="?chapter=88#p1386">Ch. 88 p. 1386</a>; ASCO geriatric oncology guideline (Dale et al., JCO 2023)</p>
 
-## What cannot wait during cancer treatment
-
-- **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
-- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
-- **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
-
-<p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
+<div hidden data-reader-metadata="part" data-part="Colorectal cancer"></div>
 
 ## Colorectal cancer: who is at risk, and how it shows in old age
 
@@ -87,13 +92,13 @@ About one person in two has such a polyp by age 70. From age 75 advanced tumors 
 
 Per 10,000 colonoscopies there are 3 to 5 perforations and 16 serious bleeds, against 0.2 and 0.5 with sigmoidoscopy.
 
-### When to stop
+### When to stop colorectal screening
 
 Consider screening mainly when the patient has more than **10 years** to live. Stool blood tests take that long to prevent one death among 1,000 people. Stopping may be reasonable with less than the **5 to 10 years** a polyp takes to become cancer. Judge this from illness and function, not from age alone.
 
 The US Preventive Services Task Force (USPSTF) advises an individual decision at ages 76 to 85 and no screening from 86. From 76 to 85 the one who was never screened gains most.
 
-### When to start, and in Israel
+### When to start colorectal screening, and in Israel
 
 **In Israel**, a stool blood test is done yearly from age **50 to 75**, with colonoscopy if positive<span class="study-source-link"> (Ministry of Health)</span>. With a family history the family doctor sets how often. At average risk, most societies now start at **45**; this chapter prints 50<span class="study-source-link"> (Harrison 22e, p. 656; Hazzard, p. 1439)</span>.
 
@@ -144,7 +149,7 @@ In average-risk stage II or III disease, preoperative fluoropyrimidine with oxal
 
 **Rectal cancer gone after chemotherapy and radiation** (finger, endoscope and MRI): close surveillance without surgery is possible. 60% to 70% are cured without losing the rectum<span class="study-source-link"> (Harrison p. 658)</span>.
 
-### Follow-up after surgery
+### Follow-up after colorectal cancer surgery
 
 After curative resection, lifetime risk is 3%–5% for another bowel cancer and over 15% for adenomas. Surveillance includes colonoscopy at **1 year** and usually every 3 years, plus carcinoembryonic antigen (CEA) testing. Regular CT is of uncertain value; if done, it is once or twice a year for the first 3 years.
 
@@ -170,7 +175,7 @@ In frail and older patients one trial (FOCUS2) started every drug at 80% of the 
 
 A few metastases may be removed for cure in old age too. In one center patients of 70 or older did as well after liver resection as younger ones (5-year survival 35%).
 
-### Which drug for which tumor
+### Colorectal cancer drugs by tumor marker
 
 Test every colorectal tumor for mismatch repair. If it is defective (high microsatellite instability, MSI-high), offer germline testing too<span class="study-source-link"> (Harrison 22e, p. 654)</span>.
 
@@ -189,7 +194,7 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 
 > Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: first-line, give them with chemotherapy for left-sided tumors with intact mismatch repair and no *RAS* or *BRAF* mutation; later, cetuximab with encorafenib for *BRAF* V600E disease. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
 
-### What does more harm in old age
+### Side effects of the colorectal cancer drugs
 
 **Side effects by drug**
 
@@ -207,6 +212,8 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
 
+<div hidden data-reader-metadata="part" data-part="Pancreatic cancer"></div>
+
 ## Pancreatic cancer: surgery, drugs and relief
 
 Older adults less often receive biopsy confirmation, risking misdiagnosis and inaccurate prognosis. So get **tissue** before you call a pancreatic mass incurable, by biopsy under endoscopic ultrasound<span class="study-source-link"> (Harrison 22e, p. 674)</span>. It is also needed before chemotherapy.
@@ -215,7 +222,7 @@ Older adults less often receive biopsy confirmation, risking misdiagnosis and in
 
 Almost **10%** of patients carry an inherited variant that may raise the risk, so many oncologists offer genetic testing (*BRCA* included), whatever the age or family history.
 
-### Surgery
+### Surgery for pancreatic cancer
 
 Resection is the only potentially curative therapy. In selected patients **over 70**, 6% died and 45% had major complications, as in younger patients. Five-year survival was slightly lower (21% against 29%), possibly from other diseases.
 
@@ -225,7 +232,7 @@ Median survival was 54.4 months with modified FOLFIRINOX against 35.0 with gemci
 
 > Current practice (not the book): Exam: chemotherapy before surgery is a potential option in borderline resectable or locally advanced pancreatic cancer. Now: it is the standard approach. <span class="study-source-link">— Harrison 22e, p. 674, 2025</span>
 
-### Metastatic disease
+### Metastatic pancreatic cancer: which regimen
 
 **Which regimen for whom**
 
@@ -240,7 +247,7 @@ From age 65, adding erlotinib to gemcitabine gave no survival advantage.
 
 **Exam:** “doxorubicin (Adriamycin) combinations prolong survival” was wrong.
 
-### Relief of symptoms
+### Pancreatic cancer: relief of symptoms
 
 Up to 80% of patients lose weight and appetite.
 
@@ -257,6 +264,8 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard pp. 1445–1446</a>, <a href="?chapter=92#p1451">1451</a>; Harrison 22e, pp. 595, 674, 676, 2381; Kindler et al., JCO 2022 (POLO final overall survival); NICE pancreatic cancer guideline (NG85), 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f9a24fcda06002dc5dd9baca">Asked 1x · 2023</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Liver cancer"></div>
 
 ## Liver cancer: what can be done in old age
 
@@ -281,13 +290,13 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 
 **The Child–Pugh score** adds up bilirubin, albumin, clotting (INR), ascites and encephalopathy: high is bad. Class A is 5 or 6 points, B is 7 to 9 and C is 10 to 15. The points for each: [Child-Pugh](?chapter=H347s&focus=full).
 
-### Small tumor in a frail patient
+### Small liver tumor in a frail patient
 
 **Ablation** is reasonable and aims at cure in early disease. An abnormal **G8** frailty score predicts complications after liver surgery. The G8 is a short interview with up to 17 points, and 14 or less is abnormal.
 
 With up to 3 nodules of 3 cm or less, surgery was not superior to radiofrequency ablation in patients under 80<span class="study-source-link"> (SURF trial, 2025)</span>.
 
-### Drugs for advanced disease
+### Drugs for advanced liver cancer
 
 With inoperable HCC and Child–Pugh A, sorafenib prolonged survival. Lenvatinib gave similar survival at 65 or older and in younger adults.
 
@@ -306,6 +315,8 @@ More: [cirrhosis surveillance](?chapter=86s&focus=full).
 <p class="section-sources">Sources: <a href="?chapter=88#p1389">Ch. 88 p. 1389</a>; <a href="?chapter=92#p1448">Hazzard pp. 1448–1449</a>; Harrison 22e, pp. 662–664, 2633; Singal et al., Hepatology 2023 (AASLD HCC guidance); Taddei et al., Hepatology 2025 (AASLD HCC critical update); Kawaguchi et al., JCO 2025 (SURF); Yopp et al., J Hepatol 2026 (IMbrave050); Hazzard p. 1389</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-20e54ddaf7f4529fefdbae47">Asked 1x · 2024</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Esophageal cancer"></div>
+
 ## Esophageal cancer: which type, which risk
 
 **Risk factors by cell type**
@@ -319,7 +330,7 @@ Long PPI treatment has not been shown to raise the risk in Barrett esophagus. Mo
 
 Dysphagia in a patient who drinks and smokes points to squamous cell cancer.
 
-### Treatment
+### Treatment of esophageal cancer
 
 Most studies, not all, suggest that age does not limit surgery. Older patients have more heart and lung complications, without clear effect on mortality. But in one center patients in their eighties had a more than threefold higher mortality than those of 50 to 79. Chemoradiation is then an alternative.
 
@@ -332,21 +343,11 @@ A single drug, such as capecitabine, may palliate **metastatic** disease, partic
 <p class="section-sources">Sources: <a href="?chapter=92#p1449">Hazzard pp. 1449–1450</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>; Harrison 22e, pp. 642, 644–645</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edac86c45eaf0d742915980">Asked 1x · 2021</a></p>
 
-## Anal cancer, and the pelvic bones after it
-
-Localized anal cancer is treated with fluorouracil, **mitomycin** and radiation. This spares the sphincter: 60% to 73% are free of recurrence and colostomy at 4 years. Cisplatin with fluorouracil is for advanced disease.
-
-Metastatic disease may respond well to carboplatin with paclitaxel<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>. PD-1 inhibitors may be an option, but their activity is limited<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>.
-
-In women aged 65 or older this radiation can raise the risk of **pelvic fracture** threefold. After chemoradiation, older women need regular bone density tests and a bisphosphonate ([Osteoporosis](?chapter=51s&focus=full)).
-
-Risk factors include human papillomavirus (HPV), receptive anal intercourse, smoking, and HIV or other immunosuppression. Female sex, genital warts and many sexual partners raise the risk too.
-
-<p class="section-sources">Sources: <a href="?chapter=92#p1451">Hazzard p. 1451</a>; Harrison 22e, p. 659</p>
+<div hidden data-reader-metadata="part" data-part="Stomach and bile duct"></div>
 
 ## Stomach and bile duct cancer
 
-### Stomach
+### Stomach cancer
 
 Gastrectomy remains the only curative therapy, except for a very early tumor (2 cm or less, well or moderately differentiated, not deep, no nodes, no invasion of vessels), which may be removed through the endoscope.
 
@@ -362,7 +363,7 @@ In advanced disease, age did not predict survival. A pooled analysis found more 
 
 > Current practice (not the book): Exam: older adults are unlikely to benefit from FLOT (fluorouracil, leucovorin, oxaliplatin, docetaxel). Now: FLOT before surgery may be chosen for very fit patients with localized gastric cancer. <span class="study-source-link">— Harrison 22e, p. 649, 2025</span>
 
-### Bile ducts
+### Bile duct cancer
 
 Resection is the only potentially curative treatment; adjuvant options include 6 months of capecitabine. ERCP is well tolerated even at **90 or older**.
 
@@ -372,15 +373,30 @@ In advanced cholangiocarcinoma that was already treated, test the tumor: pemigat
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1446">Hazzard pp. 1446–1448</a>, <a href="?chapter=92#p1450">1450–1451</a>; Harrison 22e, pp. 647, 649, 668–669; Herceptin (trastuzumab) label (FDA)</p>
 
-## How common these cancers are, and the outlook
+<div hidden data-reader-metadata="part" data-part="Anal cancer"></div>
 
-In colorectal cancer, median age at diagnosis is **68 years** in men and 72 in women, and nearly one-third are 80 or older.
+## Anal cancer, and the pelvic bones after it
 
-The median age is 68 for stomach and esophageal cancer and 70 for pancreatic cancer.
+Localized anal cancer is treated with fluorouracil, **mitomycin** and radiation. This spares the sphincter: 60% to 73% are free of recurrence and colostomy at 4 years. Cisplatin with fluorouracil is for advanced disease.
 
-At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. Functional limits and isolation almost certainly contribute. In localized disease, heart failure, COPD and diabetes cause part of the deaths. With noncancer deaths excluded, older adults’ overall survival is not significantly shorter.
+Metastatic disease may respond well to carboplatin with paclitaxel<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>. PD-1 inhibitors may be an option, but their activity is limited<span class="study-source-link"> (Harrison 22e, p. 659, 2025)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=92#p1445">Hazzard p. 1445</a>, <a href="?chapter=92#p1446">1446</a>, <a href="?chapter=92#p1449">1449</a>; <a href="?chapter=92#p1435">Hazzard p. 1435</a>, <a href="?chapter=92#p1437">1437–1438</a></p>
+In women aged 65 or older this radiation can raise the risk of **pelvic fracture** threefold. After chemoradiation, older women need regular bone density tests and a bisphosphonate ([Osteoporosis](?chapter=51s&focus=full)).
+
+Risk factors include human papillomavirus (HPV), receptive anal intercourse, smoking, and HIV or other immunosuppression. Female sex, genital warts and many sexual partners raise the risk too.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1451">Hazzard p. 1451</a>; Harrison 22e, p. 659</p>
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Emergencies during cancer treatment
+
+- **Fever with low neutrophils:** antibiotics within 1 hour.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
+- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
+- **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
+
+<p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
 
 ## Book quirks
 
@@ -393,20 +409,48 @@ At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. F
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1437">p. 1437</a></span> · <span class="exam-chip">2025</span> |
+
+### Colorectal cancer
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Colorectal cancer after prostate radiation | Curative radiation for localized prostate cancer raises the risk in the irradiated bowel by 70%. | <span class="study-source-link"><a href="?chapter=92#p1438">p. 1438</a></span> · <span class="exam-chip">2026</span> |
-| Barrett esophagus and adenocarcinoma | Chronic reflux leads to adenocarcinoma through Barrett esophagus. Squamous cancer comes from alcohol and tobacco.<br>About 0.4% to 0.5% a year progress. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
-| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. The one who was never screened gains most. | <span class="study-source-link"><a href="?chapter=92#p1439">p. 1439</a>, <a href="?chapter=92#p1440">p. 1440</a>; USPSTF, 2021</span> |
 | Colorectal screening in Israel | Fecal occult blood test once a year from 50 to 75. Colonoscopy if positive. | <span class="study-source-link">MoH, 2026</span> |
-| Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
-| Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
+| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. The one who was never screened gains most. | <span class="study-source-link"><a href="?chapter=92#p1439">p. 1439</a>, <a href="?chapter=92#p1440">p. 1440</a>; USPSTF, 2021</span> |
 | Lymph nodes in colon resection | Examine at least 12, to avoid understaging. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a></span> |
 | Adjuvant chemotherapy for colon cancer | Stage III, if oxaliplatin is given: for most, 3 months of it with capecitabine is enough.<br>In older adults oxaliplatin added no survival, and its neuropathy may increase falls. | <span class="study-source-link"><a href="?chapter=92#p1441">p. 1441</a>, André et al., 2020</span> |
 | Bevacizumab and arterial clots | At 65 or older: 7.1% versus 2.3%.<br>With a prior thrombosis: 17.9%. | <span class="study-source-link"><a href="?chapter=92#p1444">p. 1444</a></span> |
+
+### Pancreatic cancer
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
+| Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
 | Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
+
+### Liver cancer
+
+
+### Esophageal cancer
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Barrett esophagus and adenocarcinoma | Chronic reflux leads to adenocarcinoma through Barrett esophagus. Squamous cancer comes from alcohol and tobacco.<br>About 0.4% to 0.5% a year progress. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
+
+### Stomach and bile duct
+
+
+### Anal cancer
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1451">p. 1451</a></span> |
-| Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1437">p. 1437</a></span> · <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a>; Harrison 22e p. 642 (Barrett progression); André et al. NEJM 2020; Kawaguchi et al. JCO 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>

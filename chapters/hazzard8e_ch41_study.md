@@ -4,7 +4,9 @@
 
 Older adults with multiple chronic conditions (MCC) face greater risks of death, functional decline, diminished quality of life, and long-term care placement, yet single-disease guidelines often conflict and clinical trials rarely enroll them. Providing person- and family-centered care anchored in what matters most to the patient—rather than applying disease checklists sequentially—is a core skill of geriatric medicine.
 
-## Terminology and definitions
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Multimorbidity and comorbidity: what the terms mean
 
 ### Multiple chronic conditions, multimorbidity, and comorbidity
 
@@ -97,7 +99,9 @@ Not all chronic conditions impair quality of life and disability equally. A 2014
 
 <p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a></p>
 
-## Clinical challenges and potential solutions
+<div hidden data-reader-metadata="part" data-part="Guidelines and evidence"></div>
+
+## Limits of single-disease guidelines and trials
 
 ### Single-disease clinical practice guidelines
 
@@ -126,50 +130,6 @@ The schedule shows the workload and is not a prescription to copy: in older adul
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
 | Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP).<br>Quarterly: hemoglobin A1c (HbA1c).<br>Biannual: liver function tests (LFTs).<br>Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam.<br>Every 2 years: dual-energy x-ray absorptiometry (DEXA).<br>Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
 
-### Polypharmacy, potentially inappropriate medications, and deprescribing
-
-Polypharmacy is 5 or more regular drugs. MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications.
-
-Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
-
-Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
-
-- **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies. Beers 2023, examples:
-  - In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>.
-  - Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-  - In older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-- **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
-
-For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
-
-**Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
-
-**Clinical reasons to consider deprescribing medications**
-
-| Reason to consider deprescribing | Clinical note |
-| --- | --- |
-| Lack of valid indication | An old chart diagnosis does not prove ongoing need |
-| Duplicative therapy | Example: taking both a proton pump inhibitor (PPI) and a histamine-2 (H2)-blocker |
-| Organ impairment | Adjust doses for hepatic or renal impairment |
-| Interactions | Check drug-drug, drug-food, and drug-disease interactions |
-| Lack of time to benefit | Time to benefit is longer than the patient's likely remaining life |
-| Low magnitude of effect | Minimal clinically meaningful benefit |
-| Adverse drug events | Side effects outweigh therapeutic value |
-| Medication cost | Financial burden affecting adherence or well-being |
-
-Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop, and begin with the drug that has the least benefit for its harm and the lowest risk of withdrawal or rebound<span class="study-source-link"> (JAMA Internal Medicine, 2015)</span>.
-
-Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
-
-**Algorithm — systematic deprescribing in multiple chronic conditions (p. 610–611)**
-
-```flow
-Review every drug with explicit criteria (Beers, STOPP/START) and with judgment (the 10 questions of the MAI)
-Is there a reason to stop: no valid indication, a duplicate, renal or hepatic impairment, an interaction, no time to benefit, a small effect, a side effect or a high cost?
-yes: Ask about the goals of the patient and the family, plan how to taper or stop, and watch what happens
-no: Go on with the drug, and check again when the function of an organ or the general health changes
-```
-
 ### Appraising limited clinical trial evidence
 
 Single-disease clinical trials routinely exclude older adults with MCC. **The average trial participant has half the chronic conditions of the average primary care patient.** Proactive retention, missing-data methods, lifespan inclusion policies, and multivariate risk prediction broaden applicability, yet trial evidence remains scarce. The AGS Expert Panel on the Care of Older Adults with Multimorbidity proposes several appraisal questions:
@@ -180,29 +140,11 @@ Single-disease clinical trials routinely exclude older adults with MCC. **The av
 - **Absolute versus relative risk:** Lowering risk from 2% to 1% equals a 1% absolute risk reduction (ARR) and a 50% relative risk reduction (RRR). Focusing on the RRR overestimates benefit, and multiple conditions can change baseline risk, so anchor decisions in the ARR.
 - **Time to benefit and harm:** If a treatment needs 5 years to benefit and the patient is unlikely to live that long, starting it may not help. Time to harm is the matching interval until an adverse effect appears.
 
-### Care coordination across multiple clinicians
-
-Managing MCC typically involves multiple clinicians across specialties. Coordination needs rise as the number of providers grows. Scattered care in an episodic, single-disease system increases **unnecessary tests and procedures**. It also increases patient harm and logistical burden for families.
-
-Primary care clinicians face time and administrative limits when coordinating specialist care. Health systems increasingly use **care or case managers**, typically nurses or social workers, to support coordination and self-management. Evidence for these programs is mixed, though some improve outcomes and lower costs. In practice, clearly assign who follows tests, monitors side effects, and adjusts shared regimens.
-
-### Partnering with informal caregivers and care partners
-
-Most daily care for older adults with MCC comes from **informal caregivers**, meaning unpaid family or friends. Almost half of caregivers also assist with health tasks like coordinating visits and managing medications. Because help is often bidirectional with active recipient involvement, clinicians increasingly use the term "care partners."
-
-Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient.
-
-Almost half of caregivers were not asked during routine visits whether they needed help managing care. The National Academies advise: identify, assess and support them. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
-
-Follow three practical steps to partner effectively with caregivers:
-
-1. **Routinely identify** involved caregivers and verify which tasks they can realistically sustain.
-2. **Assess caregiver needs** and capacity.
-3. **Support identified needs** through health system and community referrals while safeguarding patient autonomy and privacy.
-
 <p class="section-sources">Sources: <a href="?chapter=41#p609">Hazzard p. 609–612</a></p>
 
-## Stepwise clinical approach to the patient
+<div hidden data-reader-metadata="part" data-part="Care plan"></div>
+
+## Four steps of care in multimorbidity
 
 Because MCC trial evidence is limited, management relies heavily on expert consensus. Two AGS work groups created **5 Guiding Principles** and an Action Steps framework, translated below into four practical steps. This framework complements the geriatric "5Ms": mentation, medications, mobility, multicomplexity, and what matters most.
 
@@ -250,6 +192,76 @@ no: Go on, and ask about the priorities again after a major change in health or 
 
 <p class="section-sources">Sources: <a href="?chapter=41#p612">Hazzard p. 612–613</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Polypharmacy"></div>
+
+## Polypharmacy, potentially inappropriate medications, and deprescribing
+
+Polypharmacy is 5 or more regular drugs. MCC drives polypharmacy: **about 50%** of adults aged 65 or older take over five regular medications. In long-term care, up to 91% of residents take five or more regular medications.
+
+Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
+
+Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
+
+- **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies. Beers 2023, examples:
+  - In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>.
+  - Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+  - In older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+- **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
+
+For drugs on the Beers list, a companion guide gives safer alternatives, often non-drug measures<span class="study-source-link"> (AGS, 2025)</span>. Computer alerts based on STOPP/START need a trained clinician's judgment, because over half may not matter for the patient at hand<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
+
+**Deprescribing** means stopping or reducing medications. Guidance on stopping drugs lags behind starting them, yet physician recommendations make patients more open to deprescribing. First review every product actually taken, including over-the-counter items, intermittent drugs, and outside prescriptions. Then screen each medication for reasons to deprescribe; the book's eight are not a complete list:
+
+**Clinical reasons to consider deprescribing medications**
+
+| Reason to consider deprescribing | Clinical note |
+| --- | --- |
+| Lack of valid indication | An old chart diagnosis does not prove ongoing need |
+| Duplicative therapy | Example: taking both a proton pump inhibitor (PPI) and a histamine-2 (H2)-blocker |
+| Organ impairment | Adjust doses for hepatic or renal impairment |
+| Interactions | Check drug-drug, drug-food, and drug-disease interactions |
+| Lack of time to benefit | Time to benefit is longer than the patient's likely remaining life |
+| Low magnitude of effect | Minimal clinically meaningful benefit |
+| Adverse drug events | Side effects outweigh therapeutic value |
+| Medication cost | Financial burden affecting adherence or well-being |
+
+Incorporate **patient and family preferences and therapy goals** when choosing drugs to stop, and begin with the drug that has the least benefit for its harm and the lowest risk of withdrawal or rebound<span class="study-source-link"> (JAMA Internal Medicine, 2015)</span>.
+
+Set a concrete plan to taper or stop the drug, and monitor for withdrawal or rebound symptoms. Communicate the plan across clinicians so another service does not restart it. Evidence-based algorithms are available through the Canadian Deprescribing Network (`www.deprescribing.org`).
+
+**Algorithm — systematic deprescribing in multiple chronic conditions (p. 610–611)**
+
+```flow
+Review every drug with explicit criteria (Beers, STOPP/START) and with judgment (the 10 questions of the MAI)
+Is there a reason to stop: no valid indication, a duplicate, renal or hepatic impairment, an interaction, no time to benefit, a small effect, a side effect or a high cost?
+yes: Ask about the goals of the patient and the family, plan how to taper or stop, and watch what happens
+no: Go on with the drug, and check again when the function of an organ or the general health changes
+```
+
+<div hidden data-reader-metadata="part" data-part="Care team"></div>
+
+## Care coordination across multiple clinicians
+
+Managing MCC typically involves multiple clinicians across specialties. Coordination needs rise as the number of providers grows. Scattered care in an episodic, single-disease system increases **unnecessary tests and procedures**. It also increases patient harm and logistical burden for families.
+
+Primary care clinicians face time and administrative limits when coordinating specialist care. Health systems increasingly use **care or case managers**, typically nurses or social workers, to support coordination and self-management. Evidence for these programs is mixed, though some improve outcomes and lower costs. In practice, clearly assign who follows tests, monitors side effects, and adjusts shared regimens.
+
+## Partnering with informal caregivers and care partners
+
+Most daily care for older adults with MCC comes from **informal caregivers**, meaning unpaid family or friends. Almost half of caregivers also assist with health tasks like coordinating visits and managing medications. Because help is often bidirectional with active recipient involvement, clinicians increasingly use the term "care partners."
+
+Caregiving has a dual impact. Caregiving is associated with higher burden and worse quality of life for the caregiver. Having a caregiver is associated with **better medication adherence, healthier behaviors, and fewer emergency visits** for the recipient.
+
+Almost half of caregivers were not asked during routine visits whether they needed help managing care. The National Academies advise: identify, assess and support them. Clinicians often hesitate because balancing caregiver engagement with patient privacy and autonomy feels uncertain.
+
+Follow three practical steps to partner effectively with caregivers:
+
+1. **Routinely identify** involved caregivers and verify which tasks they can realistically sustain.
+2. **Assess caregiver needs** and capacity.
+3. **Support identified needs** through health system and community referrals while safeguarding patient autonomy and privacy.
+
+<div hidden data-reader-metadata="part" data-part="Results"></div>
+
 ## Evidence for multimorbidity interventions
 
 A **2015 Cochrane review** evaluated 17 interventions aimed at improving care for people with MCC. Twelve studies used an organizational approach with a care or case manager supporting coordination and self-management. The remaining five studies focused on patient education and engagement through chronic disease self-management workshops.
@@ -272,15 +284,34 @@ Programs succeed best when integrated into existing health systems and targeted 
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Multimorbidity | 2 or more chronic conditions at the same time.<br>Chronic means 1 year or more, with ongoing care or limits in daily activities.<br>Worldwide, 1 in 3 adults has it. | <span class="study-source-link">p. 606, p. 607</span> |
+
+### Guidelines and evidence
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Guidelines added up | One woman with 5 chronic conditions: 12 drugs, 19 doses a day. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
+| Absolute or relative risk | A fall from 2% to 1% is 1% absolute and 50% relative.<br>Base decisions on the absolute one. | <span class="study-source-link"><a href="?chapter=41#p611">p. 611</a></span> |
+
+### Care plan
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Time until a treatment helps | Blood pressure treatment: 2 to 3 years. Many cancer screenings: about 10 years.<br>Set it against life expectancy: 1 to 2, 2 to 5, 6 to 10, or over 10 years. | <span class="study-source-link"><a href="?chapter=41#p613">p. 613</a></span> |
-| Number of drugs | Above 4, the risk of injurious falls increases.<br>Polypharmacy is 5 or more regular drugs.<br>In long-term care, up to 91% take 5 or more. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
-| Absolute or relative risk | A fall from 2% to 1% is 1% absolute and 50% relative.<br>Base decisions on the absolute one. | <span class="study-source-link"><a href="?chapter=41#p611">p. 611</a></span> |
-| Checking the drug list | 20% to 79% of older adults take at least one potentially inappropriate medication.<br>The Medication Appropriateness Index asks 10 questions about each medicine. | <span class="study-source-link">p. 610, p. 611</span> |
 | Treatment burden | About 40% of older adults report some.<br>Health tasks take about 2 hours a day, and each visit another 2. | <span class="study-source-link"><a href="?chapter=41#p613">p. 613</a></span> |
-| Multimorbidity | 2 or more chronic conditions at the same time.<br>Chronic means 1 year or more, with ongoing care or limits in daily activities.<br>Worldwide, 1 in 3 adults has it. | <span class="study-source-link">p. 606, p. 607</span> |
-| Guidelines added up | One woman with 5 chronic conditions: 12 drugs, 19 doses a day. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
+
+### Polypharmacy
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Number of drugs | Above 4, the risk of injurious falls increases.<br>Polypharmacy is 5 or more regular drugs.<br>In long-term care, up to 91% take 5 or more. | <span class="study-source-link"><a href="?chapter=41#p610">p. 610</a></span> |
+| Checking the drug list | 20% to 79% of older adults take at least one potentially inappropriate medication.<br>The Medication Appropriateness Index asks 10 questions about each medicine. | <span class="study-source-link">p. 610, p. 611</span> |
+
+### Care team
 
 <p class="section-sources">Sources: <a href="?chapter=41#p605">Hazzard pp. 605–614</a></p>
 

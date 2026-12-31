@@ -8,6 +8,8 @@ With no reliable forensic marker yet, a high index of suspicion, separate interv
 
 In Israel, a reasonable ground to think that the person responsible for a helpless older adult has harmed or neglected him obliges the physician to report (Israeli context, below).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Definitions and forms of mistreatment
 
 **No single definition exists, though the 2014 Elder Justice Roadmap likely captures current understanding best.** Proposed schemes classify mistreatment by abuse type, motive, perpetrator relationship, and setting.
@@ -31,7 +33,7 @@ A designated caregiver may also face chronic illness. Imperfect home care may be
 
 <p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard p. 719–720</a> (<a href="?chapter=48#book-table-48-1">Table 48-1</a>)</p>
 
-## How common it is and who is at risk
+## How common mistreatment is, and who is at risk
 
 **Mistreatment is common and largely hidden.** Hazzard reports annual mistreatment in up to **10%** of community-dwelling older adults. Smaller studies report rates near 50% in dementia. Most cases are psychological, financial, or neglect:
 
@@ -64,7 +66,7 @@ Victim disability relates inconsistently to mistreatment. Instead, **perpetrator
 
 <p class="section-sources">Sources: <a href="?chapter=48#p720">Hazzard p. 720–722</a> (<a href="?chapter=48#book-table-48-2">Table 48-2</a>); <a href="https://pubmed.ncbi.nlm.nih.gov/28104184/">Yon et al., Lancet Glob Health, 2017</a></p>
 
-## Why it happens: three theories
+## Why mistreatment happens: three theories
 
 **The underlying mechanism guides the clinical intervention.** Three theories may explain why mistreatment occurs, and identifying the primary driver shapes the support plan.
 
@@ -80,9 +82,9 @@ Discerning which mechanism drives the mistreatment allows the team to match the 
 
 <p class="section-sources">Sources: <a href="?chapter=48#p721">Hazzard p. 721–722</a></p>
 
-## Recognizing mistreatment
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
 
-### Why it is missed and how it presents
+## How mistreatment presents, and why it is missed
 
 **Identification is one of the hardest tasks in geriatric medicine.** Chronic diseases mimic abuse, and findings can be misattributed in either direction. Hurried evaluations in a chaotic emergency department (ED) obscure the truth. A suspected abuser's presence and unfamiliar reporting laws also deter clinicians.
 
@@ -91,7 +93,7 @@ Dramatic injuries are obvious, whereas subtle cases mimic worsening chronic dise
 - Repeated ED visits for heart failure or chronic obstructive pulmonary disease exacerbation
 - Fractures, depression, or malnutrition
 
-### Injury patterns
+## Injury patterns: abuse or fall
 
 **Look where abusers strike rather than where falls land.** Assault injuries most often involve the head, face, neck, and upper extremities. In one study, bruises in physically abused older adults were more often large (> 5 cm) and more often on the face, lateral right arm, or posterior torso.
 
@@ -112,7 +114,11 @@ Laboratory tests also cannot confirm abuse because these markers remain unvalida
 - Rhabdomyolysis and temperature extremes
 - Toxicology screen findings
 
-### Screening with the EASI
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Screening, interview, and examination for mistreatment
+
+### Screening with the Elder Abuse Suspicion Index (EASI)
 
 **The Elder Abuse Suspicion Index (EASI) raises suspicion but cannot exclude mistreatment.** It was validated in 953 cognitively intact older patients of family doctors, with sensitivity 0.47 and specificity 0.75. Question 1 establishes dependence, and any "yes" on questions 2–6 prompts concern (<a href="?chapter=48#ch48-easi">Figure 48-1</a>).
 
@@ -167,28 +173,13 @@ yes: Use the EASI together with your judgment. A yes to any of questions 2 to 6 
 no: The EASI is not validated here. Rely on a private history, on what others saw, on the team, and on the physical and cognitive examination
 ```
 
-### In the emergency department
-
-**Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours, or take other immediate steps to protect him. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
-
-**Finding a victim in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
-
-Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
-
 <p class="section-sources">Sources: <a href="?chapter=48#p722">Hazzard p. 722–725</a> (<a href="?chapter=48#ch48-missed-care">missed care</a>, <a href="?chapter=48#ch48-easi">Figure 48-1</a>, <a href="?chapter=48#ch48-interview">interview</a>, <a href="?chapter=48#ch48-assessment">Table 48-3</a>); <a href="?chapter=15#p213">Hazzard ch. 15, p. 213</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/19558476/">Wiglesworth et al. 2009</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/32534832/">Rosen et al. 2020</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/18928055/">Yaffe et al. 2008</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Management: safety, capacity and support
 
-### Outcomes and the evidence
-
-**Mistreatment carries severe morbidity and mortality.** Victims have a threefold risk of death compared with nonabused controls.
-
-Mistreatment is associated with more ED visits, hospitalizations, dementia, depression, and nursing home placement. No randomized trials of reasonable quality evaluate interventions. Interdisciplinary case-review teams also lack evidence-based validation. Management must be tailored to:
-
-- Mistreatment type and mechanism
-- Comorbidities, caregiver burden, and available resources
-
-### Safety first
+### Safety plan for the victim
 
 **Victim safety is the immediate priority in every confirmed case.** Assess acute danger first, and build a safety plan even without immediate threat. If the perpetrator becomes violent, call police or use shelters, ED evaluation, hospital admission, or respite care. For a capable patient staying home, <a href="?chapter=48#ch48-safety-plan">Table 48-4</a> outlines a three-phase safety plan.
 
@@ -200,7 +191,7 @@ Mistreatment is associated with more ED visits, hospitalizations, dementia, depr
 | During an episode | Activate the plan quickly and discreetly;<br>briefly appease the abuser if safe;<br>use self-defense tools only with extreme caution |
 | After an episode | Family violence is a chronic problem that usually recurs and escalates.<br>Change the locks as soon as possible.<br>Strongly consider a protection order.<br>Tell neighbors and the landlord that the abuser no longer lives there. |
 
-### Capacity decides the route
+### The victim's decision-making capacity decides the route
 
 **Decision-making capacity determines the legal and clinical path.** A safety plan helps little when frailty or cognitive impairment limits self-protection; when the victim lacks capacity, the likely route is a guardian, sought with social services (<a href="?chapter=48#ch48-capacity">capacity guidance</a>). The clinician provides objective documentation of incapacity and helps ensure the alleged abuser is not appointed guardian.
 
@@ -224,7 +215,44 @@ no: Document the incapacity objectively for the guardianship, and help to preven
 
 Trauma-informed care maximizes patient control and limits re-traumatization. Emphasize privacy, ask permission before touching, and limit repeated retellings. Avoid labels like abuse or neglect if the patient rejects them, even with cognitive impairment.
 
-### Mandatory reporting and protection in Israel
+<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); MoH circular 22/03, 2003, s. 1.3 (protection-order periods)</p>
+
+## Suspected abuse in the emergency department
+
+**Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours, or take other immediate steps to protect him. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
+
+**Finding a victim in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
+
+Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Mistreatment in long-term care
+
+**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse.
+
+Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it. Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
+
+Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
+
+Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
+
+<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Outcomes of mistreatment, and evidence on interventions
+
+**Mistreatment carries severe morbidity and mortality.** Victims have a threefold risk of death compared with nonabused controls.
+
+Mistreatment is associated with more ED visits, hospitalizations, dementia, depression, and nursing home placement. No randomized trials of reasonable quality evaluate interventions. Interdisciplinary case-review teams also lack evidence-based validation. Management must be tailored to:
+
+- Mistreatment type and mechanism
+- Comorbidities, caregiver burden, and available resources
+
+<div hidden data-reader-metadata="part" data-part="Israeli law"></div>
+
+## Mandatory reporting and protection in Israel
 
 **Israeli law mandates reporting suspected mistreatment of helpless older adults.** MoH Circular 22/03 (2003) estimates 3%–8% of older Israelis (20,000–50,000) face mistreatment, mostly in family trust or care settings. Under Penal Law 368A and 368D, clinicians must report suspected neglect, assault, or abuse promptly. This applies when a responsible person (*achrai*) mistreats a helpless person (*hasar yesha*).
 
@@ -240,20 +268,6 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
-<p class="section-sources">Sources: <a href="?chapter=48#p723">Hazzard p. 723–725</a> (<a href="?chapter=48#ch48-safety-plan">Table 48-4</a>, <a href="?chapter=48#ch48-capacity">capacity</a>); MoH circular 22/03, 2003, s. 1.3 (protection-order periods)</p>
-
-## Mistreatment in long-term care
-
-**Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse.
-
-Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it. Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
-
-Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
-
-Assisted-living and board-and-care facilities face far less regulation while caring for sicker residents, and abuse data there remain scarce. Clinicians may encounter institutional mistreatment either inside facilities or in the ED.
-
-<p class="section-sources">Sources: <a href="?chapter=48#p725">Hazzard p. 725–726</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/27295575/">Lachs et al. Ann Intern Med, 2016</a></p>
-
 ## Book quirks
 
 - On p. 722, the book's sentence comparing maxillofacial, dental, or neck injuries without extremity trauma in abuse victims versus fallers is garbled; the original study (Rosen et al. 2020) reports 50% versus 8%.
@@ -261,16 +275,48 @@ Assisted-living and board-and-care facilities face far less regulation while car
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common mistreatment is | Up to 10% of community-dwelling older adults each year.<br>Nearly 50% of people with dementia in several smaller studies.<br>As few as 1 in 24 cases are identified. | <span class="study-source-link"><a href="?chapter=48#p720">p. 720</a></span> |
+
+### Signs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Silence with the caregiver present | Refusing to answer while the caregiver is there points to psychological mistreatment. Interview the patient alone. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> · <span class="exam-chip">2022</span> |
+| Abuse or fall: where the injury is | Left cheek or zygoma: 22% in abuse, 3% in falls.<br>Neck 15% against 0%, ear 6% against 0%.<br>Bruises are more often over 5 cm. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Elder Abuse Suspicion Index (EASI) | Five questions for the patient and one for the physician. A yes to any of questions 2 to 6 raises concern.<br>Sensitivity 0.47, specificity 0.75, tested with intact cognition. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Suspected abuse: ward or home | If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9</span> · <span class="exam-chip">2026, 2023</span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mistreatment in long-term care | Over 50% of nursing aides are hit by a resident each year.<br>20.2% of residents had a mistreatment event with another resident within 1 month. | <span class="study-source-link"><a href="?chapter=48#p725">p. 725</a></span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Risk of death in victims | The risk of death is threefold higher in victims of mistreatment. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> |
+
+### Israeli law
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Suspected abuse or neglect | A dependent person (חסר ישע), harmed by the person responsible: report to the welfare officer or the police. Consent is not needed. | <span class="study-source-link">MoH circular 22/03, s. 9, Penal Law §368D</span> · <span class="exam-chip">2026, 2023</span> |
-| Suspected abuse: ward or home | If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9</span> · <span class="exam-chip">2026, 2023</span> |
-| Silence with the caregiver present | Refusing to answer while the caregiver is there points to psychological mistreatment. Interview the patient alone. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> · <span class="exam-chip">2022</span> |
-| Abuse or fall: where the injury is | Left cheek or zygoma: 22% in abuse, 3% in falls.<br>Neck 15% against 0%, ear 6% against 0%.<br>Bruises are more often over 5 cm. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
-| Elder Abuse Suspicion Index (EASI) | Five questions for the patient and one for the physician. A yes to any of questions 2 to 6 raises concern.<br>Sensitivity 0.47, specificity 0.75, tested with intact cognition. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
-| How common mistreatment is | Up to 10% of community-dwelling older adults each year.<br>Nearly 50% of people with dementia in several smaller studies.<br>As few as 1 in 24 cases are identified. | <span class="study-source-link"><a href="?chapter=48#p720">p. 720</a></span> |
-| Risk of death in victims | The risk of death is threefold higher in victims of mistreatment. | <span class="study-source-link"><a href="?chapter=48#p723">p. 723</a></span> |
-| Mistreatment in long-term care | Over 50% of nursing aides are hit by a resident each year.<br>20.2% of residents had a mistreatment event with another resident within 1 month. | <span class="study-source-link"><a href="?chapter=48#p725">p. 725</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=48#p719">Hazzard pp. 719–726</a>; Rosen et al., Ann Emerg Med, 2020; Lachs et al., Ann Intern Med, 2016; MoH circular 22/03, s. 9 (24 h); Penal Law s. 368A (18 years)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-632ba530eb4611e16d60adfe,mcq-e8ba38432f0a33923c977eb3,mcq-e3c3ec0e57070e39c010d2fe">Asked 3x · 2026, 2023, 2022</a></p>

@@ -8,7 +8,25 @@ When a patient bleeds, begin with hemoglobin, platelet count, prothrombin time (
 
 A high bleeding risk score tells you **what to correct**. By itself it is no reason to withhold a needed anticoagulant.
 
-## The platelets are low: look at the smear, then count the days
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How clotting works, and what age changes
+
+Each decade, fibrinogen rises about 10 mg/dL and von Willebrand factor (VWF) 10% to 20%. Age also brings higher PAI-1, plasmin–antiplasmin complexes, and D-dimer. Higher fibrinogen goes with more cardiovascular disease.
+
+PAI-1 (plasminogen activator inhibitor-1) blocks fibrinolysis, so **fibrinolytic activity falls**. Rising D-dimer gives false positives, so from age 50 its cutoff can rise with age.
+
+Aging itself adds bleeding risk, but the net effect seems to favor clots.
+
+Platelets hold on to VWF through glycoprotein (GP) Ib and to each other through fibrinogen (GP IIb/IIIa). Tissue factor with factor VIIa starts the cascade, thrombin amplifies it, and fibrin forms. Antithrombin and proteins C and S limit it, and plasmin splits fibrin into D-dimer.
+
+An injured vessel wall, slow flow and blood that clots too easily (Virchow's triad) favor venous thrombosis: 2 to 3 per 1,000 people a year, about 7 per 1,000 over age 70.
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1511</a>, <a href="?chapter=96#p1515">1515–1517</a>, <a href="?chapter=96#p1519">p. 1519</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Low platelets"></div>
+
+## Low platelets: the smear, the causes, new drugs
 
 Platelets clumping in the EDTA tube make the count falsely low. Confirm clumps on the peripheral smear and repeat the platelet count in citrate. If they clump there too, count fresh blood without anticoagulant at once, if possible.
 
@@ -33,7 +51,7 @@ Low platelets with hemolysis, normal PT and aPTT and a negative direct antiglobu
 
 A positive antiglobulin test points to Evans syndrome, a long PT or low fibrinogen to DIC.
 
-### After a new drug
+### Low platelets after a new drug
 
 <span data-exam-ids="mcq-3906ed2ba944bc31f884ba0c" data-reader-metadata="exam"></span>Drugs are the most common cause of low platelets in older adults, usually within a week of the first dose.
 
@@ -58,7 +76,7 @@ Quinine, vancomycin, piperacillin and furosemide are known culprits<span class="
 <p class="section-sources">Sources: <a href="?chapter=96#p1513">Hazzard pp. 1513–1515</a> (<a href="?chapter=96#book-table-96-4">Table 96-4</a>); Harrison 22e, pp. 437, 443, 784, 828, 921, 923–925, 1219; Kashiwagi et al., diagnosis of immune thrombocytopenia, 2023; Marini et al., drug-induced immune thrombocytopenias, 2022; ISTH guideline on thrombotic thrombocytopenic purpura, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e247c689f7a545bc6908eec6,mcq-3906ed2ba944bc31f884ba0c">Asked 2x · 2026, 2023</a></p>
 
-## Platelets fall on heparin
+## Heparin-induced thrombocytopenia: signs, 4Ts score and treatment
 
 Heparin-induced thrombocytopenia (HIT) makes clots, more often venous than arterial, not bleeding. The finding that fits is a new deep vein thrombosis while the platelets fall.
 
@@ -113,7 +131,9 @@ At **20 to 50 × 10⁹/L** the added bleeding risks decide. The same review advi
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1514">Hazzard pp. 1514–1515</a>; Harrison 22e, p. 924; Crickx et al., immune thrombocytopenia in older adults, 2023</p>
 
-## He bleeds: read the PT and the aPTT
+<div hidden data-reader-metadata="part" data-part="Bleeding disorders"></div>
+
+## Bleeding disorders: reading the PT and the aPTT
 
 Ask about earlier bleeding: spontaneous, or after trauma, an operation, a tooth extraction or a birth, or with heavy periods. Ask about iron deficiency anemia and earlier transfusions too. Bleeding in the family, above all since childhood, may suggest an inherited disorder.
 
@@ -170,7 +190,9 @@ Platelets may work poorly even when their count is normal.
 <p class="section-sources">Sources: <a href="?chapter=96#p1511">Hazzard pp. 1511–1513</a>, <a href="?chapter=96#p1515">p. 1515</a>; Harrison 22e, pp. 474–475, 932, 936</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b80e76fc9d76538fb9789ac7">Asked 1x · 2023</a></p>
 
-## Who will clot, and which cause is behind it
+<div hidden data-reader-metadata="part" data-part="Venous thrombosis"></div>
+
+## Risk factors for venous thromboembolism
 
 **What raises the risk of venous thromboembolism (VTE)**
 
@@ -186,9 +208,12 @@ Platelets may work poorly even when their count is normal.
 
 SSRIs may cause bleeding instead.
 
-### Antiphospholipid syndrome
+<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard pp. 1515–1516</a>, <a href="?chapter=77#p1200">Ch. 77 p. 1200</a>, <a href="?chapter=88#p1390">Ch. 88 p. 1390</a>; Harrison 22e, pp. 819, 2446, 2838–2839</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-531c47b20663cad65778d880,mcq-08ad58cb588514eb5cb52bcb">Asked 2x · 2026, 2025</a></p>
 
-Think of it when a clot, or a stroke before 55, comes with unexplained low platelets, 20 to 130 × 10⁹/L in the criteria<span class="study-source-link"> (Harrison 22e, p. 2838)</span>.
+## Antiphospholipid syndrome and other thrombophilias
+
+Think of antiphospholipid syndrome when a clot, or a stroke before 55, comes with unexplained low platelets, 20 to 130 × 10⁹/L in the criteria<span class="study-source-link"> (Harrison 22e, p. 2838)</span>.
 
 **Exam:** At 65, a second ischemic stroke with low platelets calls for the tests. Palpitations point to atrial fibrillation. On-and-off fever and a father's myocardial infarction at 80 point to neither.
 
@@ -207,39 +232,9 @@ In antiphospholipid syndrome direct oral anticoagulants increase the risk of art
 | Protein C, S or antithrombin deficiency | 0.02%–0.3% prevalence | Uncommon inherited anticoagulant deficiencies |
 | Myeloproliferative neoplasms | Arterial and venous thrombosis | JAK2 V617F mutation favors splanchnic veins (hepatic, portal, splenic, mesenteric).<br>High hemoglobin without dehydration or chronic hypoxemia may be polycythemia vera<span class="study-source-link"> (<a href="?chapter=95">chapter 95</a>)</span>. |
 
-<p class="section-sources">Sources: <a href="?chapter=96#p1515">Hazzard pp. 1515–1516</a>, <a href="?chapter=77#p1200">Ch. 77 p. 1200</a>, <a href="?chapter=88#p1390">Ch. 88 p. 1390</a>; Harrison 22e, pp. 819, 2446, 2838–2839</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-531c47b20663cad65778d880,mcq-08ad58cb588514eb5cb52bcb">Asked 2x · 2026, 2025</a></p>
-
-## Who gets prophylaxis: Padua, then the bleeding check
-
-In hospitalized medical patients, a **Padua Prediction Score of 4 or more** indicates high VTE risk (32-fold higher incidence than below 4).
-
-**Padua prediction score risk factors and point values**
-
-| Padua points | Risk factors |
-| :--- | :--- |
-| 3 points each | Active malignancy (ongoing treatment or within 6 months); previous VTE; immobilization `≥3 days`; known thrombophilia |
-| 2 points | Recent trauma or surgery (`≤1 month`) |
-| 1 point each | Age `≥70 years`; cardiac or respiratory failure;<br>acute ischemic stroke or myocardial infarction;<br>acute infection or rheumatologic disease;<br>obesity (body mass index [BMI] `>30 kg/m²`);<br>active hormonal treatment |
-
-**Exam:** A man of 71, one day after surgery for colon cancer, scores highest: 3 for cancer, 2 for surgery and 1 for age, together **6**.
-
-A man of 89, bedridden for a year, has 4: immobility 3, age 1. A man of 75 in day hospital has 2: heart failure 1, age 1.
-
-A high score alone does not order a drug. Active peptic ulcer disease, platelets below **50 K/µL** or age over **85** may rule it out. Then use pneumatic compression or graduated stockings alone.
-
-Otherwise a drug generally works better: low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban or aspirin.
-
-After hip or knee replacement or hip fracture surgery, use both a drug and pneumatic compression or graduated stockings<span class="study-source-link"> (duration: <a href="?chapter=14">chapter 14</a>)</span>.
-
-After a stroke, stockings do not prevent clots<span class="study-source-link"> (<a href="?chapter=62">chapter 62</a>)</span>. For a stroke patient who is immobile, consider **intermittent pneumatic compression**. Stop it once he is mobile, goes home or reaches day 30, whichever comes first<span class="study-source-link"> (NICE, 2018)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=96#p1522">Hazzard p. 1522</a>; NICE guideline NG89 (venous thromboembolism), 2018; Teasell et al., Stroke Rehabilitation Clinician Handbook, 2020</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-15cb6cf6f024d61f71bb1c94">Asked 1x · 2021</a></p>
-
 ## Is it a leg clot or a pulmonary embolism
 
-### What he comes with
+### Signs of leg clot and pulmonary embolism
 
 A **deep vein thrombosis (DVT)** from the knee up (proximal), if occlusive, typically gives one swollen, tender, red leg. Up to 50% of leg DVTs are in the calf (distal) and may be silent.
 
@@ -293,7 +288,7 @@ From age 50, in outpatients in whom PE is **unlikely**, the D-dimer cutoff is **
 
 > Current practice (not the book): Exam: in suspected DVT, the age-adjusted D-dimer cutoff is still being validated and not yet in clinical use. Now: from age 50, the same cutoff may safely rule out DVT when the Wells score says DVT is unlikely. The study used a highly sensitive test. <span class="study-source-link">— JAMA, 2026</span>
 
-### Which scan
+### Which scan for a clot
 
 **Whole-leg ultrasound** shows the upper and lower veins in one study, without a repeat. Choose it when the patient cannot come back. The **two-point scan** sees only the groin and the knee, so the repeat for a positive D-dimer matters most. MR venography helps when ultrasound is inconclusive or not feasible.
 
@@ -315,7 +310,7 @@ In severe kidney failure or contrast allergy, or to spare a young woman's chest 
 
 ## Treating the clot: which drug, which dose, how long
 
-### First: is the pressure low
+### Pulmonary embolism with low pressure: thrombolysis
 
 In a pulmonary embolism (PE) with a systolic pressure **below 90 mm Hg**, or a fall of at least 40 mm Hg from baseline, systemic thrombolysis may be warranted on top of the anticoagulant. With an intermediate bleeding risk, thrombolysis through a catheter is an alternative, because the dose is lower.
 
@@ -325,11 +320,11 @@ Do not dissolve a DVT through a catheter as a routine. In one trial it did not p
 
 The catheter may be reasonable in selected younger patients with an iliofemoral clot and a low bleeding risk. The trials took nobody above 75.
 
-### At home or in hospital
+### Treating a clot at home or in hospital
 
 An uncomplicated leg clot, or a PE at low risk by the PE severity index (PESI), can usually be treated at home. Other diseases, bleeding risk or little support may require admission.
 
-### Which drug for this patient
+### Which anticoagulant for this patient
 
 **Doses of the direct oral anticoagulants (DOACs)**
 
@@ -376,7 +371,7 @@ A routine loading dose is not recommended: it may increase bleeding without prot
 
 Rarely, warfarin can cause skin necrosis in protein C or S deficiency, usually 2 to 5 days after the start<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
-### How long
+### How long to give the anticoagulant
 
 A clot after a passing trigger, such as surgery, needs **3 months** of anticoagulation. Then stop.
 
@@ -392,26 +387,36 @@ In the post-thrombotic syndrome the leg stays painful, heavy and swollen, and it
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1517">Hazzard p. 1517</a>, <a href="?chapter=96#p1519">pp. 1519–1521</a>; Harrison 22e, pp. 947, 949, 952–953, 2162–2163; ASH guideline on venous thromboembolism in cancer, 2021; Lovenox (enoxaparin) label (FDA); Eliquis (apixaban) label (FDA), 2025; Israeli apixaban guide, 2026; Xarelto (rivaroxaban) label (FDA), 2026; Savaysa (edoxaban) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026</p>
 
-## Bleeding on an anticoagulant
+## Who gets prophylaxis: Padua, then the bleeding check
 
-**Serious bleeding now:** stop the anticoagulant and any antiplatelet drug, give fluids and blood as needed, and find and treat the site. Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on. Vitamin K does not help against a DOAC.
+In hospitalized medical patients, a **Padua Prediction Score of 4 or more** indicates high VTE risk (32-fold higher incidence than below 4).
 
-The reversal agent depends on the drug he takes **now**: check it and the time of his last dose.
+**Padua prediction score risk factors and point values**
 
-**Anticoagulant reversal agents**
+| Padua points | Risk factors |
+| :--- | :--- |
+| 3 points each | Active malignancy (ongoing treatment or within 6 months); previous VTE; immobilization `≥3 days`; known thrombophilia |
+| 2 points | Recent trauma or surgery (`≤1 month`) |
+| 1 point each | Age `≥70 years`; cardiac or respiratory failure;<br>acute ischemic stroke or myocardial infarction;<br>acute infection or rheumatologic disease;<br>obesity (body mass index [BMI] `>30 kg/m²`);<br>active hormonal treatment |
 
-| Anticoagulant | Reversal agent | Key clinical note |
-| :--- | :--- | :--- |
-| UFH or LMWH | Protamine sulfate | It neutralizes UFH, but LMWH only partly. |
-| Warfarin | Four-factor prothrombin complex concentrate (PCC) plus vitamin K | In serious bleeding give PCC at once, with 5 to 10 mg of vitamin K by slow IV infusion.<br>Vitamin K alone takes about 24 hours.<br>Plasma is slower. Use it only when there is no PCC. |
-| Dabigatran | Idarucizumab | For life-threatening or uncontrolled bleeding, or before emergency surgery. |
-| Rivaroxaban or apixaban | **Exam:** andexanet alfa, or four-factor PCC if unavailable.<br>**Now:** four-factor PCC. | For life-threatening or uncontrolled bleeding. |
+**Exam:** A man of 71, one day after surgery for colon cancer, scores highest: 3 for cancer, 2 for surgery and 1 for age, together **6**.
 
-> Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
+A man of 89, bedridden for a year, has 4: immobility 3, age 1. A man of 75 in day hospital has 2: heart failure 1, age 1.
 
-Doses by INR in brain hemorrhage are in [Cerebrovascular Disease](?chapter=62s&focus=full#stopping-and-reversing-the-drugs)<span class="study-source-link"> (<a href="?chapter=62#p977">chapter 62</a>)</span>.
+A high score alone does not order a drug. Active peptic ulcer disease, platelets below **50 K/µL** or age over **85** may rule it out. Then use pneumatic compression or graduated stockings alone.
 
-### Before he bleeds
+Otherwise a drug generally works better: low-dose unfractionated heparin, low-molecular-weight heparin, fondaparinux, dose-adjusted warfarin, apixaban, rivaroxaban or aspirin.
+
+After hip or knee replacement or hip fracture surgery, use both a drug and pneumatic compression or graduated stockings<span class="study-source-link"> (duration: <a href="?chapter=14">chapter 14</a>)</span>.
+
+After a stroke, stockings do not prevent clots<span class="study-source-link"> (<a href="?chapter=62">chapter 62</a>)</span>. For a stroke patient who is immobile, consider **intermittent pneumatic compression**. Stop it once he is mobile, goes home or reaches day 30, whichever comes first<span class="study-source-link"> (NICE, 2018)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=96#p1522">Hazzard p. 1522</a>; NICE guideline NG89 (venous thromboembolism), 2018; Teasell et al., Stroke Rehabilitation Clinician Handbook, 2020</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-15cb6cf6f024d61f71bb1c94">Asked 1x · 2021</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Bleeding on anticoagulants"></div>
+
+## Bleeding risk on an anticoagulant: the HAS-BLED score
 
 **How often:** on an anticoagulant 3% to 5% of older patients have a major bleed each year, against 1% to 2% of younger ones.
 
@@ -436,21 +441,26 @@ A HAS-BLED score of **3 or more** means high bleeding risk<span class="study-sou
 - **Unstable INR:** consider an anticoagulation clinic or a DOAC
 - **Poor adherence:** teach the patient
 
+## Serious bleeding on an anticoagulant: stop and reverse
+
+**Serious bleeding now:** stop the anticoagulant and any antiplatelet drug, give fluids and blood as needed, and find and treat the site. Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on. Vitamin K does not help against a DOAC.
+
+The reversal agent depends on the drug he takes **now**: check it and the time of his last dose.
+
+**Anticoagulant reversal agents**
+
+| Anticoagulant | Reversal agent | Key clinical note |
+| :--- | :--- | :--- |
+| UFH or LMWH | Protamine sulfate | It neutralizes UFH, but LMWH only partly. |
+| Warfarin | Four-factor prothrombin complex concentrate (PCC) plus vitamin K | In serious bleeding give PCC at once, with 5 to 10 mg of vitamin K by slow IV infusion.<br>Vitamin K alone takes about 24 hours.<br>Plasma is slower. Use it only when there is no PCC. |
+| Dabigatran | Idarucizumab | For life-threatening or uncontrolled bleeding, or before emergency surgery. |
+| Rivaroxaban or apixaban | **Exam:** andexanet alfa, or four-factor PCC if unavailable.<br>**Now:** four-factor PCC. | For life-threatening or uncontrolled bleeding. |
+
+> Current practice (not the book): Exam: in life-threatening bleeding on rivaroxaban or apixaban, reverse with andexanet alfa. Now: give four-factor PCC 25–50 units/kg; andexanet causes more thrombosis and has left the American market. <span class="study-source-link">— Harrison 22e, p. 954, 2025; FDA, December 2025</span>
+
+Doses by INR in brain hemorrhage are in [Cerebrovascular Disease](?chapter=62s&focus=full#stopping-and-reversing-the-drugs)<span class="study-source-link"> (<a href="?chapter=62#p977">chapter 62</a>)</span>.
+
 <p class="section-sources">Sources: <a href="?chapter=96#p1521">Hazzard pp. 1521–1522</a>, <a href="?chapter=77#p1202">Ch. 77 p. 1202</a>; Harrison 22e, pp. 948–949, 952–954; ESO/EANS intracerebral haemorrhage guideline, 2025; Ham's 8e, p. 184</p>
-
-## How clotting works, and what age changes
-
-Each decade, fibrinogen rises about 10 mg/dL and von Willebrand factor (VWF) 10% to 20%. Age also brings higher PAI-1, plasmin–antiplasmin complexes, and D-dimer. Higher fibrinogen goes with more cardiovascular disease.
-
-PAI-1 (plasminogen activator inhibitor-1) blocks fibrinolysis, so **fibrinolytic activity falls**. Rising D-dimer gives false positives, so from age 50 its cutoff can rise with age.
-
-Aging itself adds bleeding risk, but the net effect seems to favor clots.
-
-Platelets hold on to VWF through glycoprotein (GP) Ib and to each other through fibrinogen (GP IIb/IIIa). Tissue factor with factor VIIa starts the cascade, thrombin amplifies it, and fibrin forms. Antithrombin and proteins C and S limit it, and plasmin splits fibrin into D-dimer.
-
-An injured vessel wall, slow flow and blood that clots too easily (Virchow's triad) favor venous thrombosis: 2 to 3 per 1,000 people a year, about 7 per 1,000 over age 70.
-
-<p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1511</a>, <a href="?chapter=96#p1515">1515–1517</a>, <a href="?chapter=96#p1519">p. 1519</a></p>
 
 ## Book quirks
 
@@ -462,22 +472,40 @@ An injured vessel wall, slow flow and blood that clots too easily (Virchow's tri
 
 ## Key numbers
 
+### Basics
+
+
+### Low platelets
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Platelet fall after a drug | Within 24 hours: antibody already there.<br>Day 3 to 10: immune recall, as with trimethoprim-sulfamethoxazole.<br>After 2 weeks: marrow, or a new antibody. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a></span> · <span class="exam-chip">2026</span> |
-| Antiphospholipid syndrome | An unexplained lowest platelet count of 20 to 130 G/L scores 2 points toward classification.<br>Repeat a positive antibody test after at least 12 weeks. | <span class="study-source-link">Harrison 22e, p. 2838, <a href="?chapter=96#p1516">p. 1516</a></span> · <span class="exam-chip">2026</span> |
 | Heparin-induced thrombocytopenia (HIT) | It typically starts 5 to 14 days after heparin, with clots rather than bleeding.<br>Stop all heparin at once and give another anticoagulant. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>, Harrison 22e, p. 948</span> · <span class="exam-chip">2022</span> |
-| Wells points for pulmonary embolism | 3 each: signs of a DVT, embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> · <span class="exam-chip">2021</span> |
-| Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, active cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Immune thrombocytopenia (ITP) | Isolated platelets below 100 × 10⁹/L define it.<br>Treat below 30 with no or minor bleeding: prednisone 0.5 to 2.0 mg/kg a day, or dexamethasone 40 mg a day for 4 days.<br>Serious bleeding: immunoglobulin, dexamethasone and platelets together. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>; Crickx, 2023</span> |
+
+### Bleeding disorders
+
+
+### Venous thrombosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Antiphospholipid syndrome | An unexplained lowest platelet count of 20 to 130 G/L scores 2 points toward classification.<br>Repeat a positive antibody test after at least 12 weeks. | <span class="study-source-link">Harrison 22e, p. 2838, <a href="?chapter=96#p1516">p. 1516</a></span> · <span class="exam-chip">2026</span> |
+| Wells points for pulmonary embolism | 3 each: signs of a deep vein thrombosis (DVT), embolism likeliest.<br>1.5 each: heart rate over 100, surgery or immobility within 4 weeks, earlier clot.<br>1 each: hemoptysis, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> · <span class="exam-chip">2021</span> |
 | Wells score: likely or not | Deep vein thrombosis (DVT) is likely at 2 or more.<br>Pulmonary embolism (PE) is likely above 4. | <span class="study-source-link"><a href="?chapter=96#p1517">p. 1517</a>, <a href="?chapter=96#p1519">p. 1519</a></span> |
 | Age-adjusted D-dimer cutoff | Only when PE is unlikely by the Wells score, in outpatients from age 50: age × 10 µg/L, if the usual cutoff is 500. | <span class="study-source-link"><a href="?chapter=96#p1519">p. 1519</a></span> |
-| Immune thrombocytopenia (ITP) | Isolated platelets below 100 × 10⁹/L define it.<br>Treat below 30 with no or minor bleeding: prednisone 0.5 to 2.0 mg/kg a day, or dexamethasone 40 mg a day for 4 days.<br>Serious bleeding: immunoglobulin, dexamethasone and platelets together. | <span class="study-source-link"><a href="?chapter=96#p1514">p. 1514</a>; Crickx, 2023</span> |
+| Heparin infusion for a clot | 80 U/kg bolus, then 18 U/kg/h.<br>Anti-Xa target 0.35 to 0.7 U/mL. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a></span> |
 | Apixaban for a clot | 10 mg twice daily for 7 days, then 5 mg twice daily.<br>Now, in Israel: not below a creatinine clearance of 15 mL/min or on dialysis.<br>After 6 months, 2.5 mg twice daily is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953</span> |
 | Rivaroxaban for a clot | 15 mg twice daily for 21 days, then 20 mg a day, both with food.<br>**Exam:** avoid below a creatinine clearance (CrCl) of 30 mL/min. **Now:** below 15, and between 15 and 30 the proof is thin.<br>After 6 months, 10 mg is an option. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>, Harrison 22e, p. 953; AGS Beers Criteria, 2023</span> |
 | Dabigatran and edoxaban | Both start after 5 days of parenteral therapy. Dabigatran: 150 mg twice daily, not below CrCl 30.<br>Edoxaban: 60 mg a day, 30 mg if CrCl is 15 to 50, weight 60 kg or less, or with certain P-glycoprotein inhibitors. None below CrCl 15. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a>; edoxaban label</span> |
-| How long to anticoagulate | Provoked by a passing risk factor: 3 months.<br>Unprovoked with low to moderate bleeding risk: longer. Nearly 20% recur within 2 years. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a></span> |
 | Starting warfarin for a clot | Overlap heparin at least 5 days, and until the international normalized ratio (INR) is over 2.0 for 24 hours.<br>Target INR 2.0 to 3.0. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a></span> |
-| Heparin infusion for a clot | 80 U/kg bolus, then 18 U/kg/h.<br>Anti-Xa target 0.35 to 0.7 U/mL. | <span class="study-source-link"><a href="?chapter=96#p1520">p. 1520</a></span> |
+| How long to anticoagulate | Provoked by a passing risk factor: 3 months.<br>Unprovoked with low to moderate bleeding risk: longer. Nearly 20% recur within 2 years. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a></span> |
+| Padua score | 4 or more: high clot risk in medical inpatients.<br>3 each: earlier clot, active cancer, immobility 3 days or more, thrombophilia. 2: trauma or surgery in the last month. | <span class="study-source-link"><a href="?chapter=96#p1522">p. 1522</a></span> · <span class="exam-chip">2021</span> |
+
+### Bleeding on anticoagulants
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | HAS-BLED score | 3 or more is high bleeding risk. Fix the risks. It is not a reason to withhold the anticoagulant.<br>One point each: systolic above 160, liver, kidneys, stroke, bleeding, unstable INR, over 65, antiplatelet drug or NSAID, alcohol. | <span class="study-source-link"><a href="?chapter=96#p1521">p. 1521</a>, <a href="?chapter=77#p1202">Ch. 77, p. 1202</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=96#p1509">Hazzard pp. 1509–1522</a>; Harrison 22e p. 948 (HIT onset), p. 2838 (Table 369-2, 2023 ACR/EULAR antiphospholipid syndrome classification criteria); <a href="?chapter=77#p1202">Hazzard p. 1202</a> (ch. 77; HAS-BLED score of 3–9 is high risk); Pradaxa (dabigatran) and Savaysa (edoxaban) prescribing information, 2026; Lavon &amp; Tamir, Sci Rep, 2022, Table 1 (Padua).</p>

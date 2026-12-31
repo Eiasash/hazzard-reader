@@ -4,7 +4,49 @@
 
 In older adults, bacteria in the urine usually mean colonization, not infection. They mean infection only with a **new urinary symptom**, or with fever or another warning sign that nothing else explains. The site of infection, kidney function and the culture decide the antibiotic.
 
-## Bacteria grew in the urine: is she ill from it
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common urinary infection is, risk factors and outcome
+
+These numbers show the family why a positive culture means little. Bacteria without symptoms are found in:
+
+- 5% to 20% of women at home aged 65 to 90, nearly 45% above 90
+- about 5% of men at home, 20% above 80
+- 15% to 50% of nursing-home residents
+- practically everybody after 1 month with a catheter
+
+Symptomatic infections are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
+
+At home almost 30% clear by themselves within 6 months.
+
+**An earlier infection** is the most common risk factor for a new one, and a catheter is a strong one. Among diseases diabetes is the strongest, at every age, with more pyelonephritis and with uncommon organisms such as *Pseudomonas* and *Proteus*.
+
+An enlarged prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
+
+Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia it is 14% to 33%, but bacteremia from another source is usually worse.
+
+In a study of 25 nursing homes, a program against needless antibiotics for cystitis lowered all antibiotic use and *Clostridioides difficile*, without more admissions or deaths.
+
+## Organisms that cause urinary infection
+
+***E. coli* causes 75% to 95%** of infections in women at home, with or without symptoms. In the nursing home it still leads, before *Proteus*, *Klebsiella* and *Enterococcus*.
+
+***Staphylococcus aureus*, also MRSA, may come from the blood**, the route in less than 2% of infections. Look for bacteremia and its source, above all without a catheter. *Salmonella* calls for the same.
+
+**Mixed skin flora** at home usually means contamination. In the nursing home mixed growth is a minority, 10% to 25% of residents with bacteriuria, more with a long-term catheter.
+
+At home, think of another organism with:
+
+- male sex or abnormal urinary tract
+- diabetes, or infection in the past 12 months
+- trimethoprim-sulfamethoxazole (TMP-SMX) failure
+- symptoms for over 7 days, or fever, vomiting or flank pain
+
+About half of nursing-home *E. coli* resist fluoroquinolones, but in one study 93% were susceptible to nitrofurantoin. In another count 20% resisted extended-spectrum cephalosporins.
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Bacteria in the urine: infection or only colonization
 
 Without fever, rigors, clear delirium or unstable vital signs, and without a new urinary symptom, she gets **no antibiotic**. This holds also when she functions less well, falls, eats less or is confused without clear delirium. Look for another cause.
 
@@ -27,9 +69,9 @@ None of these changes the decision:
 
 **Memory hook** for ASB: "**Two** for **her**, **one** for **him**, **one** from the **tube**."
 
-### The symptoms that count
+### Symptoms that count as urinary infection
 
-In cognitively intact older adults, as a rule, symptomatic UTI begins with new or worsening urinary symptoms. Urgency and leaking unchanged for years do not count.
+In cognitively intact older adults, as a rule, symptomatic urinary tract infection (UTI) begins with new or worsening urinary symptoms. Urgency and leaking unchanged for years do not count.
 
 New dysuria is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
 
@@ -86,7 +128,7 @@ In hospital patients with delirium, those treated for asymptomatic bacteriuria h
 
 Outside older adults, pregnancy is the other screening indication.
 
-## Fever or a vague change: what to do today
+## Fever or a vague change: is it urinary infection
 
 <a id="p1705"></a>
 
@@ -94,7 +136,7 @@ In the nursing home, chronic urinary complaints and advanced dementia hide the u
 
 **Which sign allows an antibiotic (Loeb)**
 
-Loeb was made for the decision on an antibiotic, and the exam used it (see She has a catheter). The three other tools, below, are for comparison.
+Loeb was made for the decision on an antibiotic, and the exam used it (see Catheter in place). The three other tools, below, are for comparison.
 
 **Without a catheter**, one of these, new or worse:
 
@@ -121,7 +163,7 @@ What does not make fever urinary:
 
 **Exam:** asked which sign besides fever makes a urinary infection likely in a nursing-home resident, the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
 
-### Warning signs
+### Warning signs of serious infection
 
 With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or hyperglycemia, look for **any** infection and other causes. The <a href="?chapter=58s&amp;focus=full">Confusion Assessment Method (CAM)</a> shows whether it is delirium.
 
@@ -129,7 +171,7 @@ If it looks like a UTI, send urinalysis and culture, then start a broad-spectrum
 
 **Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With dysuria or flank pain, suspect infection beyond the bladder.
 
-### A vague change
+### A vague change without urinary signs
 
 She fell, eats less, functions worse or behaves differently, without warning or urinary signs.
 
@@ -145,7 +187,7 @@ Collect a clean-catch midstream sample. In severe dementia or incontinence with 
 
 **Near the end of life**, hospice alone is no reason to withhold work-up or treatment. If she can report symptoms and should live long enough to benefit, consider usual care. If not, first check her advance wishes or ask her surrogate: if the goal is comfort, treating only the symptoms may be best.
 
-### Only for counting infections: McGeer
+### McGeer criteria: only for counting infections
 
 Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
 
@@ -157,7 +199,7 @@ Without a catheter, revised McGeer counts an infection when the culture is posit
 
 The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
 
-## She has a catheter: infection or colonization
+## Catheter in place: infection or colonization
 
 With a long-term catheter, nearly everyone has bacteria and pus cells in the urine. Cloudy or smelly urine proves nothing.
 
@@ -183,14 +225,9 @@ Little urine in the bag and a full bladder on ultrasound mean a **blocked cathet
 
 **Now:** In an older patient with functional or cognitive impairment, bacteriuria and delirium without local urinary signs, fever or unstable circulation need observation and a search for other causes, not an antibiotic<span class="study-source-link"> (IDSA, 2019)</span>.
 
-### What to do
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
-1. If the catheter is no longer needed, remove it as soon as possible.
-2. If still needed after **more than 2 weeks**, replace it and take the culture from the new one, before the antibiotic. It then shows the bladder, not the catheter wall.
-3. Send urinalysis and culture, start an antibiotic, then adjust it.
-4. Treat for 7 to 14 days by the response<span class="study-source-link"> (Harrison 22e, p. 1094)</span>. The book's rule for infection beyond the bladder: 7 days if she responds within 72 hours, 10 to 14 with a slow response or bacteremia. Most studies of shorter courses excluded catheters<span class="study-source-link"> (IDSA, 2025)</span>.
-
-## Burning only: which drug and how many days
+## Cystitis: which drug and how many days
 
 Send a urine culture first: older adults more often carry multidrug-resistant bacteria. Until it is back, choose by an earlier culture; without one, by local resistance (generally much higher in nursing homes). Check the creatinine clearance.
 
@@ -220,7 +257,7 @@ Pivmecillinam is another option, for the bladder only<span class="study-source-l
 - **Warfarin or phenytoin:** avoid TMP-SMX. If clearance is also below 30, give fosfomycin.
 - ***Proteus*:** most resist nitrofurantoin, like most *Pseudomonas* and some *Klebsiella*. Without TMP-SMX, give amoxicillin-clavulanate if susceptible and not ESBL.
 
-### How many days
+### How many days to treat cystitis
 
 Fewer than 7 days work as well as a longer course, which may bring more side effects. The exam pairs right drugs with wrong days. Well-controlled diabetes without complications does not lengthen the course.
 
@@ -239,7 +276,7 @@ Give 10 to 14 days for a slow response or bacteremia (today's rule: next section
 
 **An older man** with signs only from the bladder and no fever gets the same first-line drugs: being a man no longer makes every infection complicated. **7 days** usually suffice if he improves within 72 hours, also with an enlarged prostate.
 
-## Fever, vomiting or flank pain: beyond the bladder
+## Pyelonephritis and other infection beyond the bladder
 
 The book calls this **complicated UTI**. Acute pyelonephritis, the infection of the kidney itself, belongs to it.
 
@@ -259,7 +296,7 @@ A stable patient with mild to moderate illness and enough support can be treated
 
 **Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison pp. 1075, 2453)</span>.
 
-### The first drug
+### First drug for infection beyond the bladder
 
 With fever and vomiting, start **IV ceftriaxone**. Never give nitrofurantoin, oral fosfomycin or pivmecillinam, even when the culture says susceptible and her clearance is good.
 
@@ -273,7 +310,7 @@ At home you may start with a fluoroquinolone tablet alone. Before any other empi
 
 **Look for an obstruction** and relieve it.
 
-### Tablets and days
+### Change to tablets, and how many days
 
 When she is better and the culture is back, change to a fluoroquinolone or TMP-SMX if susceptible. With TMP-SMX, check the potassium. An oral beta-lactam is less effective. If she is very ill or resistance is likely, consider staying on the injected drug until the culture is back.
 
@@ -283,7 +320,14 @@ When she is better and the culture is back, change to a fluoroquinolone or TMP-S
 
 Most of these studies left out catheters, severe sepsis, immunosuppression, abscess, chronic kidney disease, complete obstruction, bacterial prostatitis and urologic surgery.
 
-## What the antibiotic can do to her
+## Treatment of a catheter infection
+
+1. If the catheter is no longer needed, remove it as soon as possible.
+2. If still needed after **more than 2 weeks**, replace it and take the culture from the new one, before the antibiotic. It then shows the bladder, not the catheter wall.
+3. Send urinalysis and culture, start an antibiotic, then adjust it.
+4. Treat for 7 to 14 days by the response<span class="study-source-link"> (Harrison 22e, p. 1094)</span>. The book's rule for infection beyond the bladder: 7 days if she responds within 72 hours, 10 to 14 with a slow response or bacteremia. Most studies of shorter courses excluded catheters<span class="study-source-link"> (IDSA, 2025)</span>.
+
+## Side effects and interactions of the antibiotics
 
 **Harm from nitrofurantoin and fluoroquinolones**
 
@@ -309,24 +353,9 @@ TMP-SMX raises serum creatinine by roughly 20%. Antacids and vitamins may reduce
 
 Her own recent antibiotic is the main risk for resistance. After treatment of a urinary infection it is **over four times more likely** within 1 month, and in many patients it lasts up to 12 months.
 
-## Which organism grew
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-***E. coli* causes 75% to 95%** of infections in women at home, with or without symptoms. In the nursing home it still leads, before *Proteus*, *Klebsiella* and *Enterococcus*.
-
-***Staphylococcus aureus*, also MRSA, may come from the blood**, the route in less than 2% of infections. Look for bacteremia and its source, above all without a catheter. *Salmonella* calls for the same.
-
-**Mixed skin flora** at home usually means contamination. In the nursing home mixed growth is a minority, 10% to 25% of residents with bacteriuria, more with a long-term catheter.
-
-At home, think of another organism with:
-
-- male sex or abnormal urinary tract
-- diabetes, or infection in the past 12 months
-- TMP-SMX failure
-- symptoms for over 7 days, or fever, vomiting or flank pain
-
-About half of nursing-home *E. coli* resist fluoroquinolones, but in one study 93% were susceptible to nitrofurantoin. In another count 20% resisted extended-spectrum cephalosporins.
-
-## Cystitis that keeps coming back
+## Recurrent cystitis: definition and prevention
 
 Recurrent means at least **3 infections in 12 months or 2 in 6 months**, with symptoms, each cleared by treatment before the next.
 
@@ -348,7 +377,7 @@ Consider them only rarely, for:
 - infected stones that stay
 - frequent recurrences from the prostate, or with chronic renal failure
 
-## Does she need this catheter, and how to care for it
+## Urinary catheter: who needs one, and its care
 
 The best prevention is **no catheter**. If she needs one, take it out as soon as possible.
 
@@ -375,27 +404,6 @@ The best prevention is **no catheter**. If she needs one, take it out as soon as
 
 Antimicrobial-coated catheters delay colonization, but in a trial two types did not prevent symptomatic infection.
 
-## How common it is, who gets it, and what comes of it
-
-These numbers show the family why a positive culture means little. Bacteria without symptoms are found in:
-
-- 5% to 20% of women at home aged 65 to 90, nearly 45% above 90
-- about 5% of men at home, 20% above 80
-- 15% to 50% of nursing-home residents
-- practically everybody after 1 month with a catheter
-
-Symptomatic infections are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
-
-At home almost 30% clear by themselves within 6 months.
-
-**An earlier infection** is the most common risk factor for a new one, and a catheter is a strong one. Among diseases diabetes is the strongest, at every age, with more pyelonephritis and with uncommon organisms such as *Pseudomonas* and *Proteus*.
-
-An enlarged prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
-
-Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia it is 14% to 33%, but bacteremia from another source is usually worse.
-
-In a study of 25 nursing homes, a program against needless antibiotics for cystitis lowered all antibiotic use and *C. difficile*, without more admissions or deaths.
-
 ## Book quirks
 
 - Figure 106-1 defines pyuria as more than 10 white blood cells per high-power field, whereas the text and Table 106-1 write 10 or more (p. 1704).
@@ -408,33 +416,50 @@ In a study of 25 nursing homes, a program against needless antibiotics for cysti
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Staphylococcus aureus in the urine | Without a catheter, suspect spread from the blood and look for bacteremia. This includes methicillin-resistant strains. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2023</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pyuria | It means 10 or more white blood cells per high-power field. It may come with colonization as well as with infection. | <span class="study-source-link"><a href="?chapter=106#p1699">p. 1699</a></span> |
+| Culture cutoffs without symptoms | Women: two voided samples in a row with 10⁵ colony-forming units (cfu)/mL or more. Men: one sample.<br>From a catheter, 10² cfu/mL or more of one uropathogen. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a>, <a href="?chapter=106#p1701">p. 1701</a></span> |
 | Bacteria in urine without symptoms | Do not screen and do not treat, even in diabetes, in long-term care (LTC) or with a catheter.<br>The exception is a urologic procedure that injures the mucosa. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2026</span> |
 | Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: nephrostomy change too. Now: before a nephrostomy is placed, only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
-| Pyelonephritis with vomiting | Start IV ceftriaxone, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
+| Bacteriuria without symptoms after a kidney transplant | **Exam and IDSA:** more than 1 month after transplant, do not screen or treat.<br>**Israeli hospital circular:** kidney recipients are an exception, with no time limit. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
 | Vague decline or a fall | No urine test for a change in behavior (except delirium), a fall, functional decline or poor appetite.<br>If the patient is stable, antibiotics can wait for up to 1 week. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1705">p. 1705</a></span> |
-| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
 | Catheter infection (CAUTI): when | The catheter is still in place, or it was removed within the last 48 hours. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> · <span class="exam-chip">2024</span> |
+| Old catheter before a culture | Replace or remove a catheter that has been in place for over 2 weeks before you take the culture. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a></span> |
 | Catheter urine culture cutoff | Infectious Diseases Society of America: 10³ colony-forming units (cfu)/mL or more.<br>The long-term care society AMDA asks for 10⁵, but warns that some have only 10². | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2024</span> |
+
+Table 106-3 (p. 1705): surveillance definition of urinary tract infection in long-term care residents without a catheter: symptoms needed plus culture counts.
+
+![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
 | Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
-| Staphylococcus aureus in the urine | Without a catheter, suspect spread from the blood and look for bacteremia. This includes methicillin-resistant strains. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2023</span> |
-| Bacteriuria without symptoms after a kidney transplant | **Exam and IDSA:** more than 1 month after transplant, do not screen or treat.<br>**Israeli hospital circular:** kidney recipients are an exception, with no time limit. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
-| Old catheter before a culture | Replace or remove a catheter that has been in place for over 2 weeks before you take the culture. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a></span> |
+| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
+| Pyelonephritis with vomiting | Start IV ceftriaxone, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
 | Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
-| Culture cutoffs without symptoms | Women: two voided samples in a row with 10⁵ cfu/mL or more. Men: one sample.<br>From a catheter, 10² cfu/mL or more of one uropathogen. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a>, <a href="?chapter=106#p1701">p. 1701</a></span> |
-| Recurrent infection | Three or more symptomatic infections in 12 months, or two or more in 6 months, each after the one before has cleared. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> |
-| Pyuria | It means 10 or more white blood cells per high-power field. It may come with colonization as well as with infection. | <span class="study-source-link"><a href="?chapter=106#p1699">p. 1699</a></span> |
 
 In Table 106-6 read trimethoprim-sulfamethoxazole as 160/800 mg.
 
 ![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
 
-Table 106-3 (p. 1705): surveillance definition of urinary tract infection in long-term care residents without a catheter: symptoms needed plus culture counts.
+### Prevention
 
-![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Recurrent infection | Three or more symptomatic infections in 12 months, or two or more in 6 months, each after the one before has cleared. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=106#p1699">Hazzard pp. 1699–1717</a> · <a href="?chapter=106#book-table-106-1">Tables 106-1</a>–<a href="?chapter=106#book-table-106-7">106-7</a> · <a href="?chapter=106#book-figure-106-1">Figures 106-1</a>–<a href="?chapter=106#book-figure-106-2">106-2</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7b82a0ad50cab63832650a2,mcq-60d358f39722f9df5a3990cc,mcq-81abf0ac32298245ce5a44eb,mcq-d4b7c6cbda3fa63a7b531e1f,mcq-526291ef04bcef123eab45db,mcq-3cb8fac0718a2905aacae94c,mcq-ae154a823b266b763176fd45,mcq-88049e9258702f86458e6b46,mcq-c2587af5add4e2fcc0bfd570,mcq-6cd2288bce5f4bc9856bf941">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

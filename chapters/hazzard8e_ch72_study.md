@@ -4,7 +4,9 @@
 
 Ethical dilemmas arise from conflicts in values between patients, families, and clinicians—most often balancing autonomy against beneficence, nonmaleficence, or justice. Assess decision-specific capacity first, elicit what matters to the patient without assuming values from age or background, and apply local law where clinical ethics and statutes diverge.
 
-## Ethical dilemmas, decisional capacity, and frameworks
+<div hidden data-reader-metadata="part" data-part="Ethical conflicts"></div>
+
+## Ethical dilemmas: the four boxes and CASES
 
 Older adults hold diverse views on illness, independence, and end-of-life care. Never assume values from age, diagnosis, race, ethnicity, or religion without asking. Ethical dilemmas usually involve conflicting duties, such as respecting autonomy versus preventing harm (beneficence and nonmaleficence).
 
@@ -19,38 +21,6 @@ Teams can analyze conflicts with the **Jonsen four-box method** or the CASES fra
 | **3. Synthesize** | Identify ethically justifiable options and weigh their clinical and personal impacts |
 | **4. Explain** | Communicate the ethical synthesis clearly to stakeholders (primarily formal consultants) |
 | **5. Support** | Arrange follow-up and ongoing support (primarily formal consultants) |
-
-### Assessing decisional capacity
-
-Legal competence is judged by a court. In contrast, decisional capacity is a clinical judgment for a **specific decision at a specific time**. A capable decision requires four distinct abilities:
-
-- **Understanding:** Comprehend and retain information, and link interventions to likely outcomes.
-- **Appreciation:** Apply that clinical information to one's own situation.
-- **Reasoning:** Compare treatment options against personal values.
-- **Expressing a choice:** Communicate a consistent decision.
-
-Immediate memory, language, and executive function support these abilities. However, they are not capacity elements themselves. **No single cognitive screening cutoff** establishes or rules out capacity. For example, a Mini-Mental State Examination (MMSE) score of 30/30 does not prove capacity alone.
-
-A capacitated patient may refuse recommended care, including rehabilitation, surgery, dialysis, or a feeding tube. Disagreeing with medical advice does not prove depression or incapacity. When cognition fluctuates, assess capacity during a lucid period.
-
-Sometimes a capacitated patient chooses a riskier discharge home. Explore the reason behind that choice. Then arrange home supports such as nursing, therapy, meal delivery, or an alert system.
-
-**Algorithm — resolving refusal of care via CASES and decisional capacity (p. 1099)**
-
-```flow
-Clarify the conflict of values. Collect the medical facts, the reasons of the patient and the rules of the institution -> Assess the capacity for this decision, now
-Does the patient have the capacity to refuse this care?
-yes: Respect the refusal. Ask what worries the patient, and arrange safety at home, such as a visiting nurse, therapy, meals or an alert device
-no: Turn to the legal surrogate. First ask what the patient would have wanted, and only when that is unknown decide by best interest
-```
-
-### Israeli legal capacity framework
-
-Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
-
-A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year.
-
-For urgent hospital care, when the patient cannot consent and the power of attorney has not yet come into force, clinicians may temporarily rely on the document (the power of attorney that is shown) and proxy commitment (to act to bring it into force). Confirmation that it is in force usually arrives within 3 business days; after 5 days, attach it or document the delay.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1099</a>; <a href="?chapter=10#p151">Ch. 10 p. 151–153</a>; Legal Capacity and Guardianship Law 1962, ss. 2–3, 32יז(ב); MoH / Administrator General letter, 7.8.2023</p>
 
@@ -87,6 +57,42 @@ Clinicians and organizations can respond to moral distress with practical steps.
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard p. 1097–1098, 1100–1101</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Capacity"></div>
+
+## Assessing decisional capacity
+
+Legal competence is judged by a court. In contrast, decisional capacity is a clinical judgment for a **specific decision at a specific time**. A capable decision requires four distinct abilities:
+
+- **Understanding:** Comprehend and retain information, and link interventions to likely outcomes.
+- **Appreciation:** Apply that clinical information to one's own situation.
+- **Reasoning:** Compare treatment options against personal values.
+- **Expressing a choice:** Communicate a consistent decision.
+
+Immediate memory, language, and executive function support these abilities. However, they are not capacity elements themselves. **No single cognitive screening cutoff** establishes or rules out capacity. For example, a Mini-Mental State Examination (MMSE) score of 30/30 does not prove capacity alone.
+
+A capacitated patient may refuse recommended care, including rehabilitation, surgery, dialysis, or a feeding tube. Disagreeing with medical advice does not prove depression or incapacity. When cognition fluctuates, assess capacity during a lucid period.
+
+Sometimes a capacitated patient chooses a riskier discharge home. Explore the reason behind that choice. Then arrange home supports such as nursing, therapy, meal delivery, or an alert system.
+
+**Algorithm — resolving refusal of care via CASES and decisional capacity (p. 1099)**
+
+```flow
+Clarify the conflict of values. Collect the medical facts, the reasons of the patient and the rules of the institution -> Assess the capacity for this decision, now
+Does the patient have the capacity to refuse this care?
+yes: Respect the refusal. Ask what worries the patient, and arrange safety at home, such as a visiting nurse, therapy, meals or an alert device
+no: Turn to the legal surrogate. First ask what the patient would have wanted, and only when that is unknown decide by best interest
+```
+
+## Israeli legal capacity framework
+
+Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years or older are presumed capable. Supported decision-making assists adults who can decide with help. **Guardianship is a last resort** when an enduring power of attorney or less restrictive option fails.
+
+A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year.
+
+For urgent hospital care, when the patient cannot consent and the power of attorney has not yet come into force, clinicians may temporarily rely on the document (the power of attorney that is shown) and proxy commitment (to act to bring it into force). Confirmation that it is in force usually arrives within 3 business days; after 5 days, attach it or document the delay.
+
+<div hidden data-reader-metadata="part" data-part="Telling the truth"></div>
+
 ## Truthful disclosure and breaking bad news
 
 Modern care replaces paternalistic nondisclosure by offering patients their diagnosis. Clinicians still respect a patient's right to decline details or delegate disclosure to family. A systematic review of 23 articles included more than 9,000 participants. **91% of cognitively intact and 85% of cognitively impaired people** wanted to know a dementia diagnosis.
@@ -118,6 +124,8 @@ Structured communication improves difficult conversations. The six-step **SPIKES
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1101">Hazzard p. 1101–1102</a>; <a href="?chapter=10#p152">Ch. 10 p. 152</a>; <a href="?chapter=81#p1264">Ch. 81 p. 1264</a></p>
 
+<div hidden data-reader-metadata="part" data-part="End of life"></div>
+
 ## Decision-making in chronic and advanced illness
 
 When a patient lacks decision-specific capacity, an authorized surrogate guides care. Knowing prior wishes reduces surrogate stress. **Substituted judgment** applies the patient's known values and directives whenever evidence exists. Otherwise, the surrogate and team use the best-interest standard by weighing benefits, risks, and burdens.
@@ -136,7 +144,9 @@ Instead, ask **what Matters** to the patient, using the Age-Friendly Health Syst
 | **Dialysis withdrawal** | Before honoring a capacitated patient's request to stop, screen for **depression** and remediable burdens, document capacity, involve family, clarify resuscitation and nutrition wishes, and arrange palliative care |
 | **Withholding versus withdrawing** | Secular bioethics views both as **ethically equivalent**, though withdrawing feels psychologically harder |
 
-### Israeli Dying Patient Act (2005)
+<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Dying Patient Act 2005; IMA 2020</p>
+
+## Israeli Dying Patient Act (2005)
 
 In Israel, the **Dying Patient Act (2005)** sets legal thresholds that differ from secular bioethics. A "dying patient" has an incurable condition and a life expectancy of at most 6 months even with medical treatment.
 
@@ -158,8 +168,6 @@ Per the Israel Medical Association (2020), they may also disable future implanta
 Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable dying patient with significant suffering who is not yet in the final stage, and for whom it was determined under section 5 that he does not want his life prolonged, treatment of the incurable problem is withheld, but “accompanying treatment” is not: routine treatments for background diseases, palliative treatment, and food and fluids, even artificially<span class="study-source-link"> (Dying Patient Act, 2005, section 16)</span>. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
 <div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
-
-<p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1102–1103</a>; <a href="?chapter=59#p916">Ch. 59 p. 916</a>; <a href="?chapter=83#p1294">Ch. 83 p. 1294, 1296–1297</a>; Dying Patient Act 2005; IMA 2020</p>
 
 ## Managing refractory suffering near the end of life
 
@@ -210,6 +218,8 @@ A patient asking about PAD invites exploring unbearable suffering and fears of d
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1098">Hazzard p. 1098, 1104–1106</a>; Surges, Brunsch et al., <em>Palliative Medicine</em>, 2024; Israel Ministry of Health Circular 04/2015 (palliative sedation); Dying Patient Act, 2005, ss. 16(ב), 17</p>
 
+<div hidden data-reader-metadata="part" data-part="Safety"></div>
+
 ## Balancing autonomy with safety: driving, firearms, and long-term care
 
 Common medical triggers for **driving cessation** include epilepsy, stroke, dementia, visual impairment, and medication adverse effects. Ethical analysis balances patient safety, public safety, and confidentiality. Counsel patients empathetically and provide a written recommendation. Document objective functional risks, referrals (social work or driving rehabilitation), and reporting steps.
@@ -248,6 +258,8 @@ Facilities must also evaluate the proposed partner's cognition, awareness of wis
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1106">Hazzard p. 1106–1109</a>; <a href="?chapter=37#p549">Ch. 37 p. 549</a>; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
 
+<div hidden data-reader-metadata="part" data-part="Scarce resources"></div>
+
 ## Resource allocation and ageism
 
 In Western medicine, autonomy predominates under ordinary conditions. Genuine scarcity of "space" (intensive care unit [ICU] beds), "staff," and "stuff" (ventilators) elevates distributive justice. Front-line clinicians must not ration at the bedside, as it invites ad hoc bias and moral distress. Instead, an **interdisciplinary triage committee** outside direct care applies transparent crisis standards with retrospective review.
@@ -272,16 +284,36 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 ## Key numbers
 
+### Ethical conflicts
+
+
+### Capacity
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Dying patient under the Israeli law | Incurable, with a life expectancy of at most 6 months, even with treatment.<br>Final stage: several vital systems have failed, and life expectancy is at most 2 weeks. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2025, 2023, 2022</span> |
-| What may be withheld or switched off | Cyclic treatment, such as dialysis, need not be renewed when he does not want his life prolonged. In the final stage, high potassium may be left untreated, unless he is known to want treatment.<br>Continuous pacing stays on. Future defibrillator shocks may be disabled. | <span class="study-source-link">Dying Patient Act, 2005, IMA, 2020</span> · <span class="exam-chip">2025, 2022</span> |
-| Who declares the patient dying | The responsible physician. In hospital this is the department or unit director. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
-| Dying patient without capacity | Order: advance directives, then a medical proxy, then a committee.<br>Without these, the responsible physician weighs what a close person states. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 | Decision-making capacity | It needs understanding, appreciation, reasoning and expressing a choice. | <span class="study-source-link"><a href="?chapter=10#p151">Ch. 10, p. 151</a>, <a href="?chapter=10#p152">Ch. 10, p. 152</a></span> · <span class="exam-chip">2024</span> |
+
+### Telling the truth
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | SPIKES for breaking bad news | Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary. | <span class="study-source-link"><a href="?chapter=72#p1102">p. 1102</a></span> · <span class="exam-chip">2024</span> |
+
+### End of life
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Request to stop dialysis | Check that the decision does not come from depression. | <span class="study-source-link"><a href="?chapter=83#p1296">Ch. 83, p. 1296</a></span> · <span class="exam-chip">2023</span> |
+| Dying patient under the Israeli law | Incurable, with a life expectancy of at most 6 months, even with treatment.<br>Final stage: several vital systems have failed, and life expectancy is at most 2 weeks. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2025, 2023, 2022</span> |
+| Who declares the patient dying | The responsible physician. In hospital this is the department or unit director. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 | Age of capacity under the Act | A person of 17 years or older can count as having capacity. | <span class="study-source-link">Dying Patient Act, 2005</span> |
+| Dying patient without capacity | Order: advance directives, then a medical proxy, then a committee.<br>Without these, the responsible physician weighs what a close person states. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
+| What may be withheld or switched off | Cyclic treatment, such as dialysis, need not be renewed when he does not want his life prolonged. In the final stage, high potassium may be left untreated, unless he is known to want treatment.<br>Continuous pacing stays on. Future defibrillator shocks may be disabled. | <span class="study-source-link">Dying Patient Act, 2005, IMA, 2020</span> · <span class="exam-chip">2025, 2022</span> |
+
+### Safety
+
+
+### Scarce resources
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=10#p151">Ch. 10 pp. 151–152</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c96af8d727732c9078673e23,mcq-3cb7ddba4d5a84d56620fbae,mcq-48a5d49ae2033ae5ac32e7a1,mcq-b548e0a478043a7ca7d21e89,mcq-77439aa8a979ace4bbc4db8e,mcq-7bd5c333fb742a1192c41f33,mcq-da1e76694d63f5b833729f75,mcq-494727bd6d0b833fa37bea32">Asked 8x · 2025, 2024, 2023, 2022, 2020</a></p>

@@ -6,6 +6,26 @@
 
 He may only say that he does less, so ask what he has given up. Severe dementia, severe frailty or less than 1 year to live means palliative care, not a new valve.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Causes of valve disease, and how common it is
+
+After age 65, 90% of aortic stenosis comes from calcium on a normal valve with three cusps. A **bicuspid valve**, in about 2% of people, narrows in the fourth to sixth decade. A rheumatic valve is earlier still and usually has mitral disease beside it.
+
+**Aortic sclerosis** is thick leaflets that do not block the blood. It is found in 25% of people over 65 and in 48% over 75, more often in men and with hypertension, smoking, diabetes and hyperlipidemia. About 10% go on to stenosis within 5 years, and it goes with more cardiovascular events.
+
+**How common they are**
+
+| The disease | Who has it |
+|---|---|
+| **Any moderate or severe valve disease** | Below 1% at 18 to 44 years, 13% from 75 |
+| **Aortic stenosis** | 2% to 9% of old people. It is their leading valve disease. |
+| **Chronic aortic regurgitation** | 20% to 30% over 65, for long without symptoms |
+| **Mitral regurgitation** | About 2% of all people. Its most common cause, prolapse: 1% to 2.5%. |
+| **Mitral stenosis** | Rare in old age, but it may be increasing. |
+
+<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1150</a>, <a href="?chapter=75#p1153">p. 1153</a>, <a href="?chapter=75#p1156">p. 1156</a>, <a href="?chapter=75#p1158">p. 1158</a>.</p>
+
 ## A murmur or a pulse: which valve is it
 
 **What you hear and feel**
@@ -27,7 +47,9 @@ Order an echocardiogram for a systolic murmur that is early, late, holosystolic,
 <p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard pp. 1150–1154</a>, <a href="?chapter=75#p1156">pp. 1156–1158</a>; <a href="?chapter=75#book-table-75-4">Table 75-4</a>; Harrison 22e, pp. 1861–1867, 2047, 2053.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1ca54bc9605d926030d7d932,mcq-8b25bc06ab666f9e2b1a5628,mcq-0cb5ebbfdf9b6fcfbc2a7d24,mcq-84fa6dc3c314a805e10625d0,mcq-842d3e1ee5c32df82a7895ae,mcq-ac78425d31aff77f8821da4d">Asked 6x · 2025, 2024, 2021</a></p>
 
-## Aortic stenosis: how he presents
+<div hidden data-reader-metadata="part" data-part="Aortic stenosis"></div>
+
+## Signs of aortic stenosis
 
 **The three symptoms**
 
@@ -46,7 +68,7 @@ Angina with only moderate stenosis: look for coronary disease before you blame t
 <p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard pp. 1150–1151</a>; Harrison 22e, pp. 2037–2038.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-451247c9890caf3f339aeb4d,mcq-3e9b544b729728bac5b28c1c,mcq-d2c5ea7ebee8dc1b114cfb92">Asked 3x · 2024, 2023</a></p>
 
-## How severe is it, and does he need a new valve now
+## Aortic stenosis: severity, and when to replace the valve
 
 The echo gives three numbers: how wide the valve opens (**valve area**), how fast the blood shoots through it (**peak velocity**), and the pressure step across it (**mean gradient**). The tighter the valve, the smaller the area and the higher the other two.
 
@@ -90,7 +112,7 @@ The other way round, the gradient can also be too high, because anemia, hyperthy
 <p class="section-sources">Sources: <a href="?chapter=75#p1150">Hazzard p. 1150</a>, <a href="?chapter=75#p1152">p. 1152</a>; <a href="?chapter=75#book-table-75-1">Table 75-1</a>; <a href="?chapter=75#book-table-75-2">Table 75-2</a>; ESC/EACTS, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-76fb4ce0edbbab9f1ac529f2,mcq-e4cde6058ec0e9998ca3d55c">Asked 2x · 2023, 2020</a></p>
 
-## No symptoms: test him and follow him
+## Aortic stenosis without symptoms: exercise test and follow-up
 
 If he says that he feels well, a supervised **exercise test** can bring out symptoms in up to a third. Stop it at a fall in blood pressure, clear ST depression or an arrhythmia. A systolic rise of less than 20 mm Hg is abnormal too. **Never test a patient with symptoms.**
 
@@ -105,7 +127,7 @@ He may exercise. Treat hypertension as in others, and an ACE inhibitor is allowe
 <p class="section-sources">Sources: <a href="?chapter=75#p1151">Hazzard pp. 1151–1152</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a48ff09dba8d7490a501c290">Asked 1x · 2024</a></p>
 
-## Surgery, catheter or comfort care
+## Aortic stenosis: surgery, catheter valve or palliative care
 
 **Three ways in symptomatic severe stenosis**
 
@@ -145,75 +167,7 @@ After TAVR, new breathlessness with a wide pulse pressure points to a leak aroun
 <p class="section-sources">Sources: <a href="?chapter=75#p1151">Hazzard pp. 1151–1153</a>, <a href="?chapter=75#p1160">p. 1160</a>; <a href="?chapter=75#book-table-75-3">Table 75-3</a>; <a href="?chapter=75#book-table-75-12">Table 75-12</a>; ESC/EACTS, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-65b34859cab672fc287d6c20,mcq-4f72edde12c83ecaea816428,mcq-6773688c3c44df05d7ecb0b5,mcq-92f1bc01da4974c018371e81">Asked 4x · 2026, 2025, 2024</a></p>
 
-## Mechanical or tissue valve
-
-**Which valve?** The choice is his, unless he cannot take warfarin. Many surgeons advise a tissue valve from age 65 in the aortic and from 70 in the mitral position. It wears out more slowly in old people and in the aortic position: from age 70, 90% are still sound after 15 to 20 years. Of those over 75, 90% to 95% have needed no second operation. A mechanical valve causes fewer clots in the aortic position too. A stentless valve does not prolong his life.
-
-**Other aortic valves you will read about**
-
-| The valve | When, and what to know |
-|---|---|
-| **Homograft**, from a donor | In endocarditis with loss of tissue. No drugs against rejection. It calcifies heavily, so a second operation is much harder. |
-| **Ross operation** | His own pulmonary valve goes into the aortic position. Rarely done in old age: the risk is higher and the benefit small. |
-| **Sutureless valve** | It goes in much faster and opens wider, but still needs open surgery with the heart-lung machine. |
-| **Catheter valve** | A balloon opens it, or it expands by itself. |
-| **Repair of the aortic valve** | Only with normal leaflets: 85% need no second operation within 10 years. Rarely for a calcified valve. |
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
-
-## A prosthetic valve: which anticoagulant
-
-A **mechanical valve needs warfarin for life**. No direct oral anticoagulant such as apixaban, and no aspirin or clopidogrel in its place.
-
-**Warfarin and aspirin by valve**
-
-| The valve | The book and the exam | Now |
-|---|---|---|
-| **Mechanical, mitral** | INR 2.5 to 3.5, with aspirin 75 to 325 mg | INR 3.0, or 3.5 with a risk factor. No routine aspirin. |
-| **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily, 2.0 is allowed. |
-| **On-X, aortic** | INR 1.5 to 2.0 after 3 months, with aspirin | The low INR only without a risk factor |
-| **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg<br>With a risk factor no 3-month limit: aortic INR 2 to 3, mitral 2.5 to 3.5 | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
-| **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
-
-**Risk factors** in the book are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30%. **Now** a clotting disorder still counts, and so does an ejection fraction below 35%. A clot or embolus counts only within the last 12 months, and atrial fibrillation only together with a significant mitral stenosis<span class="study-source-link"> (European guideline, 2025)</span>.
-
-**INR 5 to 10:** hold warfarin. Check the INR every day, and start warfarin again in another dose once it is below 5.
-
-- **He does not bleed:** the exam also gives 1 to 2.5 mg of vitamin K by mouth. Now you only hold warfarin, from an INR of 4.5 to 10. Above 10 he gets 2 to 3 mg of vitamin K by mouth<span class="study-source-link"> (European guideline, 2025)</span>.
-- **He bleeds:** the exam gives fresh frozen plasma. Now a major bleed gets four-factor prothrombin complex with vitamin K.
-
-**Before an operation, exam:** stop warfarin 48 to 72 hours before and start it again within 24 hours after. A mechanical mitral valve, or an aortic one with a risk factor, gets **heparin** in between: from an INR below 2 until 4 to 6 hours before surgery. The others need none.
-
-**Now:** stop it at least 4 days before major surgery and start it again within 24 hours. Heparin in between is still for a mitral valve and for risk factors. Do not stop warfarin for a tooth extraction or a cataract.
-
-A **holosystolic murmur at the apex** with a mitral tissue valve means a leak. Order an echo soon, even if he feels well.
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; <a href="?chapter=75#book-table-75-15">Table 75-15</a>; Harrison 22e, pp. 952, 1867; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ca4ef9243406c07cf8276806">Asked 1x · 2025</a></p>
-
-## Before the dentist: endocarditis prophylaxis
-
-It needs **both**: a high-risk heart, and a dental procedure that touches the gum or the root of a tooth or pierces the mucosa, such as scaling or an extraction.
-
-- **High risk:** any prosthetic valve, also by catheter, a valve repaired with prosthetic material, earlier endocarditis, complex congenital heart disease, a transplanted heart with a diseased valve, and a ventricular assist device.
-- **Not high risk:** a native valve, even with severe rheumatic mitral stenosis, a bicuspid valve or prolapse. Nor aortic sclerosis with a jet below 2 m/s, or the physiologic leak of a normal mitral, tricuspid or pulmonary valve.
-- **No prophylaxis** for bronchoscopy, gastroscopy, colonoscopy or cystoscopy without active infection.
-
-**An old rule:** the book's Table 75-13 still recommends it for a bicuspid valve and for prolapse with regurgitation. This is no longer done.
-
-**Which antibiotic**
-
-| The patient | The book and the exam | Now |
-|---|---|---|
-| **Takes tablets** | **Amoxicillin 2 g**, 1 hour before | The same, 30 to 60 minutes before |
-| **Allergic to penicillin** | Clindamycin 600 mg or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 1 hour before. The exam also accepted azithromycin 500 mg. | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before. **No clindamycin.** |
-| **Cannot swallow** | Ampicillin 2 g by injection, 30 minutes before | Ampicillin 2 g, or cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
-| **Cannot swallow, and allergic** | Clindamycin 600 mg or cefazolin 1 g (not after anaphylaxis, angioedema or urticaria from penicillin) by injection, 30 minutes before | Cefazolin or ceftriaxone 1 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before |
-
-No cephalosporin after anaphylaxis, angioedema or urticaria from penicillin. Before any valve operation his teeth must be in order, and every infection in the mouth treated.
-
-<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard p. 1161</a>; <a href="?chapter=75#book-table-75-13">Table 75-13</a>; <a href="?chapter=75#book-table-75-14">Table 75-14</a>; AHA, 2026; ESC, 2023.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c1702190897fa5c2a444d31c,mcq-de92a386e0ddf092e78f5d24">Asked 2x · 2025, 2021</a></p>
+<div hidden data-reader-metadata="part" data-part="Aortic regurgitation"></div>
 
 ## Aortic regurgitation: acute or chronic
 
@@ -281,6 +235,8 @@ Without symptoms he may exercise, but not lift or press hard. For hypertension g
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1153">Hazzard pp. 1153–1155</a>; <a href="?chapter=75#book-table-75-4">Table 75-4</a>; <a href="?chapter=75#book-table-75-5">Table 75-5</a>; <a href="?chapter=75#book-table-75-6">Table 75-6</a>; Harrison 22e, p. 1866; ACC/AHA, 2020; ESC/EACTS, 2025.</p>
 
+<div hidden data-reader-metadata="part" data-part="Mitral regurgitation"></div>
+
 ## Mitral regurgitation: the valve or the ventricle
 
 **How severe is the mitral regurgitation**
@@ -320,6 +276,8 @@ Surgery gives an old patient back his expected years as it does a young one. In 
 **Acute** regurgitation, from a torn papillary muscle after an infarction, a torn cord or endocarditis, brings shock or sudden breathlessness and needs surgery.
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1158">Hazzard pp. 1158–1160</a>; <a href="?chapter=75#book-table-75-10">Table 75-10</a>; <a href="?chapter=75#book-table-75-11">Table 75-11</a>; Harrison 22e, pp. 1988, 2052–2054; ESC/EACTS, 2025.</p>
+
+<div hidden data-reader-metadata="part" data-part="Mitral stenosis"></div>
 
 ## Mitral stenosis: atrial fibrillation, balloon or surgery
 
@@ -379,23 +337,79 @@ If the symptoms are worse than the valve looks at rest, do an echo during exerci
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1155">Hazzard pp. 1155–1158</a>; <a href="?chapter=75#book-table-75-7">Table 75-7</a>; <a href="?chapter=75#book-table-75-8">Table 75-8</a>; <a href="?chapter=75#book-table-75-9">Table 75-9</a>; ACC/AHA, 2020; ESC/EACTS, 2025.</p>
 
-## How it begins, and how common it is
+<div hidden data-reader-metadata="part" data-part="Prosthetic valves"></div>
 
-After age 65, 90% of aortic stenosis comes from calcium on a normal valve with three cusps. A **bicuspid valve**, in about 2% of people, narrows in the fourth to sixth decade. A rheumatic valve is earlier still and usually has mitral disease beside it.
+## Mechanical or tissue valve
 
-**Aortic sclerosis** is thick leaflets that do not block the blood. It is found in 25% of people over 65 and in 48% over 75, more often in men and with hypertension, smoking, diabetes and hyperlipidemia. About 10% go on to stenosis within 5 years, and it goes with more cardiovascular events.
+**Which valve?** The choice is his, unless he cannot take warfarin. Many surgeons advise a tissue valve from age 65 in the aortic and from 70 in the mitral position. It wears out more slowly in old people and in the aortic position: from age 70, 90% are still sound after 15 to 20 years. Of those over 75, 90% to 95% have needed no second operation. A mechanical valve causes fewer clots in the aortic position too. A stentless valve does not prolong his life.
 
-**How common they are**
+**Other aortic valves you will read about**
 
-| The disease | Who has it |
+| The valve | When, and what to know |
 |---|---|
-| **Any moderate or severe valve disease** | Below 1% at 18 to 44 years, 13% from 75 |
-| **Aortic stenosis** | 2% to 9% of old people. It is their leading valve disease. |
-| **Chronic aortic regurgitation** | 20% to 30% over 65, for long without symptoms |
-| **Mitral regurgitation** | About 2% of all people. Its most common cause, prolapse: 1% to 2.5%. |
-| **Mitral stenosis** | Rare in old age, but it may be increasing. |
+| **Homograft**, from a donor | In endocarditis with loss of tissue. No drugs against rejection. It calcifies heavily, so a second operation is much harder. |
+| **Ross operation** | His own pulmonary valve goes into the aortic position. Rarely done in old age: the risk is higher and the benefit small. |
+| **Sutureless valve** | It goes in much faster and opens wider, but still needs open surgery with the heart-lung machine. |
+| **Catheter valve** | A balloon opens it, or it expands by itself. |
+| **Repair of the aortic valve** | Only with normal leaflets: 85% need no second operation within 10 years. Rarely for a calcified valve. |
 
-<p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1150</a>, <a href="?chapter=75#p1153">p. 1153</a>, <a href="?chapter=75#p1156">p. 1156</a>, <a href="?chapter=75#p1158">p. 1158</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
+
+## A prosthetic valve: which anticoagulant
+
+A **mechanical valve needs warfarin for life**. No direct oral anticoagulant such as apixaban, and no aspirin or clopidogrel in its place.
+
+**Warfarin and aspirin by valve**
+
+| The valve | The book and the exam | Now |
+|---|---|---|
+| **Mechanical, mitral** | INR 2.5 to 3.5, with aspirin 75 to 325 mg | INR 3.0, or 3.5 with a risk factor. No routine aspirin. |
+| **Mechanical, aortic** | INR 2 to 3, with a risk factor 2.5 to 3.5, with aspirin | INR 2.5, or 3.0 with a risk factor. No routine aspirin. If he bleeds easily, 2.0 is allowed. |
+| **On-X, aortic** | INR 1.5 to 2.0 after 3 months, with aspirin | The low INR only without a risk factor |
+| **Tissue valve** | INR 2 to 3 for 3 months, and aspirin 75 to 100 mg<br>With a risk factor no 3-month limit: aortic INR 2 to 3, mitral 2.5 to 3.5 | For 3 months: aspirin or warfarin after an aortic valve, warfarin after a mitral or tricuspid one |
+| **Catheter valve (TAVR)** | Not in the table | Aspirin alone, 75 to 100 mg a day, for 12 months, and often longer. If he needs an anticoagulant, only that. |
+
+**Risk factors** in the book are atrial fibrillation, an earlier embolus, a clotting disorder, and an ejection fraction below 30%. **Now** a clotting disorder still counts, and so does an ejection fraction below 35%. A clot or embolus counts only within the last 12 months, and atrial fibrillation only together with a significant mitral stenosis<span class="study-source-link"> (European guideline, 2025)</span>.
+
+**INR 5 to 10:** hold warfarin. Check the INR every day, and start warfarin again in another dose once it is below 5.
+
+- **He does not bleed:** the exam also gives 1 to 2.5 mg of vitamin K by mouth. Now you only hold warfarin, from an INR of 4.5 to 10. Above 10 he gets 2 to 3 mg of vitamin K by mouth<span class="study-source-link"> (European guideline, 2025)</span>.
+- **He bleeds:** the exam gives fresh frozen plasma. Now a major bleed gets four-factor prothrombin complex with vitamin K.
+
+**Before an operation, exam:** stop warfarin 48 to 72 hours before and start it again within 24 hours after. A mechanical mitral valve, or an aortic one with a risk factor, gets **heparin** in between: from an INR below 2 until 4 to 6 hours before surgery. The others need none.
+
+**Now:** stop it at least 4 days before major surgery and start it again within 24 hours. Heparin in between is still for a mitral valve and for risk factors. Do not stop warfarin for a tooth extraction or a cataract.
+
+A **holosystolic murmur at the apex** with a mitral tissue valve means a leak. Order an echo soon, even if he feels well.
+
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard pp. 1161–1163</a>; <a href="?chapter=75#book-table-75-15">Table 75-15</a>; Harrison 22e, pp. 952, 1867; ESC/EACTS, 2025; ACC/AHA, 2020.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ca4ef9243406c07cf8276806">Asked 1x · 2025</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Endocarditis prevention"></div>
+
+## Before the dentist: endocarditis prophylaxis
+
+It needs **both**: a high-risk heart, and a dental procedure that touches the gum or the root of a tooth or pierces the mucosa, such as scaling or an extraction.
+
+- **High risk:** any prosthetic valve, also by catheter, a valve repaired with prosthetic material, earlier endocarditis, complex congenital heart disease, a transplanted heart with a diseased valve, and a ventricular assist device.
+- **Not high risk:** a native valve, even with severe rheumatic mitral stenosis, a bicuspid valve or prolapse. Nor aortic sclerosis with a jet below 2 m/s, or the physiologic leak of a normal mitral, tricuspid or pulmonary valve.
+- **No prophylaxis** for bronchoscopy, gastroscopy, colonoscopy or cystoscopy without active infection.
+
+**An old rule:** the book's Table 75-13 still recommends it for a bicuspid valve and for prolapse with regurgitation. This is no longer done.
+
+**Which antibiotic**
+
+| The patient | The book and the exam | Now |
+|---|---|---|
+| **Takes tablets** | **Amoxicillin 2 g**, 1 hour before | The same, 30 to 60 minutes before |
+| **Allergic to penicillin** | Clindamycin 600 mg or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 1 hour before. The exam also accepted azithromycin 500 mg. | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before. **No clindamycin.** |
+| **Cannot swallow** | Ampicillin 2 g by injection, 30 minutes before | Ampicillin 2 g, or cefazolin or ceftriaxone 1 g, 30 to 60 minutes before |
+| **Cannot swallow, and allergic** | Clindamycin 600 mg or cefazolin 1 g (not after anaphylaxis, angioedema or urticaria from penicillin) by injection, 30 minutes before | Cefazolin or ceftriaxone 1 g (not after anaphylaxis, angioedema or urticaria from penicillin), 30 to 60 minutes before |
+
+No cephalosporin after anaphylaxis, angioedema or urticaria from penicillin. Before any valve operation his teeth must be in order, and every infection in the mouth treated.
+
+<p class="section-sources">Sources: <a href="?chapter=75#p1161">Hazzard p. 1161</a>; <a href="?chapter=75#book-table-75-13">Table 75-13</a>; <a href="?chapter=75#book-table-75-14">Table 75-14</a>; AHA, 2026; ESC, 2023.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c1702190897fa5c2a444d31c,mcq-de92a386e0ddf092e78f5d24">Asked 2x · 2025, 2021</a></p>
 
 ## Book quirks
 
@@ -412,31 +426,63 @@ After age 65, 90% of aortic stenosis comes from calcium on a normal valve with t
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg.<br>Mild: over 1.5 cm², under 3 m/s, under 25 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Also a low gradient with ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Valve replacement or palliation | Consider replacement if remaining life expectancy is at least 1 year. Palliate if it is under 1 year.<br>Also palliate with severe dementia or severe frailty. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2025</span> |
-| Catheter (TAVR) or surgical (SAVR) aortic valve | Catheter: less stroke, major bleeding and atrial fibrillation. But more pacemakers and leak around the valve.<br>Surgery: favored for triple-vessel coronary disease that needs bypass. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a>, <a href="?chapter=75#p1153">p. 1153</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Antibiotic before dental work | Amoxicillin 2 g by mouth, 1 hour before. In penicillin allergy the exam answer is clindamycin 600 mg.<br>Cephalexin 2 g is the other choice. Now clindamycin is no longer advised. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
-| Penicillin allergy, current practice | Give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30 to 60 minutes before.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC, 2023</span> |
-| Who needs endocarditis antibiotics | Prosthetic valve, prior endocarditis, transplant valve disease, complex congenital heart disease.<br>Before dental work that handles the gum or the root tip, or pierces the mucosa.<br>Not for native mitral stenosis or bronchoscopy. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2021</span> |
-| Mechanical valve anticoagulation | Lifelong warfarin, never a direct oral anticoagulant. Mitral INR 2.5 to 3.5. Aortic 2 to 3, or 2.5 to 3.5 with a risk factor such as an ejection fraction below 30%.<br>The book adds aspirin 75 to 325 mg daily. Now aspirin only in selected patients. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a>, ESC/EACTS, 2025</span> · <span class="exam-chip">2025</span> |
-| Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
+| How common valve disease is | Moderate or severe: below 1% at 18 to 44 years, 13% from 75.<br>Aortic stenosis: 2% to 9% of old people. | <span class="study-source-link"><a href="?chapter=75#p1149">p. 1149</a></span> |
+
+### Aortic stenosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Angina with aortic stenosis | Angina occurs in two-thirds. Coronary artery disease may be the cause, though 40% have none that is significant. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a>, <a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2023</span> |
 | Bleeding in severe aortic stenosis | Platelet function is impaired, and 20% may have nosebleeds or bruises.<br>Heyde syndrome is bowel bleeding from angiodysplasia of the colon. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
-| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less, at low surgical risk.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
-| Mitral stenosis: severity | Severe: area under 1.0 cm², mean gradient over 10 mmHg. Now 1.5 cm² or less is severe.<br>Symptoms usually start at an area of 2.5 to 1.5 cm². | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
-| Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Untreated symptomatic aortic stenosis | With angina, 50% survive 5 years.<br>With syncope, 3-year mortality is 50%. With heart failure, 2-year mortality is 50%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
+| Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg.<br>Mild: over 1.5 cm², under 3 m/s, under 25 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Also a low gradient with ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Balloon aortic valvuloplasty | A bridge or palliation only. Valve area rarely exceeds 1.0 cm².<br>Restenosis follows within 6 months to a year. One-year mortality is 35% to 50%. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Exercise test in silent stenosis | Never with symptoms. It may bring them out in up to a third.<br>Stop it at a pressure fall, ST depression or arrhythmia.<br>After an abnormal test, 19% stay symptom-free for 2 years, against 85%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
-| Severe aortic regurgitation on echo | Jet 65% or more of the outflow tract, vena contracta 0.6 cm or more.<br>Regurgitant volume 60 mL or more, fraction 50% or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
+| Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
+| Valve replacement or palliation | Consider replacement if remaining life expectancy is at least 1 year. Palliate if it is under 1 year.<br>Also palliate with severe dementia or severe frailty. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a>, <a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2025</span> |
+| Catheter (TAVR) or surgical (SAVR) aortic valve | Catheter: less stroke, major bleeding and atrial fibrillation. But more pacemakers and leak around the valve.<br>Surgery: favored for triple-vessel coronary disease that needs bypass. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a>, <a href="?chapter=75#p1153">p. 1153</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Risk of surgery by the STS score | Below 4% low, 4% to 8% intermediate, above 8% high.<br>Above 50% for death or a major complication: no surgery. | <span class="study-source-link"><a href="?chapter=75#p1160">p. 1160</a></span> |
+
+### Aortic regurgitation
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Severe aortic regurgitation on echo | Jet 65% or more of the outflow tract, vena contracta 0.6 cm or more.<br>Regurgitant volume 60 mL or more, fraction 50% or more. | <span class="study-source-link"><a href="?chapter=75#p1154">p. 1154</a></span> |
 | Chronic aortic regurgitation in one year | Normal ventricle: 3.5% get symptoms. Reduced ejection fraction: more than 25%.<br>Above 50 mm at the end of systole: 19% get worse or die, at 40 to 50 mm 6%.<br>NYHA II: 6% die. NYHA III or IV: 25%. | <span class="study-source-link"><a href="?chapter=75#p1153">p. 1153</a></span> |
+| Severe aortic regurgitation: operate | For symptoms, or an ejection fraction below 50%. Now 55% or less, at low surgical risk.<br>Consider it at an end-systolic size over 50 mm. Confirm in two studies. | <span class="study-source-link"><a href="?chapter=75#p1155">p. 1155</a></span> |
+
+### Mitral regurgitation
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Mitral regurgitation without an operation | Alive after 10 years: 70% if the ejection fraction was above 60%, 53% if 50% to 60%, 32% if below 50%. | <span class="study-source-link"><a href="?chapter=75#p1158">p. 1158</a></span> |
+
+### Mitral stenosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mitral stenosis: severity | Severe: area under 1.0 cm², mean gradient over 10 mmHg. Now 1.5 cm² or less is severe.<br>Symptoms usually start at an area of 2.5 to 1.5 cm². | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
 | Mitral stenosis: alive after 10 years | No or few symptoms: 80%. With symptoms: 50% to 60%.<br>Surgery needed but not done: below 30%. | <span class="study-source-link"><a href="?chapter=75#p1156">p. 1156</a></span> |
-| How common valve disease is | Moderate or severe: below 1% at 18 to 44 years, 13% from 75.<br>Aortic stenosis: 2% to 9% of old people. | <span class="study-source-link"><a href="?chapter=75#p1149">p. 1149</a></span> |
+
+### Prosthetic valves
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mechanical valve anticoagulation | Lifelong warfarin, never a direct oral anticoagulant. Mitral INR 2.5 to 3.5. Aortic 2 to 3, or 2.5 to 3.5 with a risk factor such as an ejection fraction below 30%.<br>The book adds aspirin 75 to 325 mg daily. Now aspirin only in selected patients. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a>, ESC/EACTS, 2025</span> · <span class="exam-chip">2025</span> |
+
+### Endocarditis prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Who needs endocarditis antibiotics | Prosthetic valve, prior endocarditis, transplant valve disease, complex congenital heart disease.<br>Before dental work that handles the gum or the root tip, or pierces the mucosa.<br>Not for native mitral stenosis or bronchoscopy. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2021</span> |
+| Antibiotic before dental work | Amoxicillin 2 g by mouth, 1 hour before. In penicillin allergy the exam answer is clindamycin 600 mg.<br>Cephalexin 2 g is the other choice. Now clindamycin is no longer advised. | <span class="study-source-link"><a href="?chapter=75#p1161">p. 1161</a></span> · <span class="exam-chip">2025</span> |
+| Penicillin allergy, current practice | Give cephalexin 2 g, azithromycin or clarithromycin 500 mg, or doxycycline 100 mg, 30 to 60 minutes before.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC, 2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=75#p1149">Hazzard pp. 1149–1163</a> (<a href="?chapter=75#book-table-75-1">Tables 75-1</a>–<a href="?chapter=75#book-table-75-15">75-15</a>, <a href="?chapter=75#book-figure-75-1">Figure 75-1</a>); AHA prevention of infective endocarditis wallet card, pp. 1–2 (Wilson et al., 2021 statement); ESC infective endocarditis guideline, 2023, Recommendation Table 1 and Table 6 (PDF p. 14).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-92f1bc01da4974c018371e81,mcq-4f72edde12c83ecaea816428,mcq-de92a386e0ddf092e78f5d24,mcq-ca4ef9243406c07cf8276806,mcq-65b34859cab672fc287d6c20,mcq-6773688c3c44df05d7ecb0b5,mcq-a48ff09dba8d7490a501c290,mcq-3e9b544b729728bac5b28c1c,mcq-8b25bc06ab666f9e2b1a5628,mcq-d2c5ea7ebee8dc1b114cfb92,mcq-76fb4ce0edbbab9f1ac529f2,mcq-451247c9890caf3f339aeb4d,mcq-1ca54bc9605d926030d7d932,mcq-c1702190897fa5c2a444d31c,mcq-e4cde6058ec0e9998ca3d55c">Asked 15x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

@@ -6,7 +6,39 @@
 
 **Influenza:** oseltamivir at once. **COVID-19:** nirmatrelvir–ritonavir at home, dexamethasone when he needs oxygen. **RSV:** no drug, only support, and gowns and gloves for the staff.
 
-## Which virus is it
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## The viruses themselves: receptor, origin, drift and shift
+
+**Exam:** SARS-CoV-2 enters the cells of the airway through the **ACE2 receptor** (angiotensin-converting enzyme 2).
+
+**The three wrong answers, put right:** it is an RNA virus, not a DNA virus. It came to man from an animal, so its origin is zoonotic, not anthroponotic (from infected people). It was found in the stool, although nobody is known to have caught it that way.
+
+**Three coronaviruses came from animals in the last decades:**
+
+- SARS in 2002, by way of the palm civet
+- MERS in 2012, by way of the camel
+- SARS-CoV-2 in 2019. Bats and pangolins are suspected; whether an animal stood between is not known.
+
+**The first SARS virus uses the same receptor.** The difference is the time: it grows deep in the lungs and spreads most when the patient is most ill. SARS-CoV-2 is highest in the throat at the very beginning, so people pass it on before they feel ill.
+
+**Influenza: drift and shift**
+
+| | What happens | What follows |
+| --- | --- | --- |
+| **Drift** | Small mutations every year | A new vaccine every year |
+| **Shift** | A whole piece of the RNA (it has 8) comes from an animal virus | A pandemic, as in 1957, 1968 and 2009 |
+
+**Hemagglutinin** lets the virus into the cell. **Neuraminidase** lets the new viruses out, and oseltamivir blocks it.
+
+Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps because the old had met similar strains before.
+
+<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1737">1737–1738</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Which virus is it: influenza, RSV or COVID-19
 
 **Exam:** RSV and influenza give similar symptoms. Fever is more typical of **influenza**. Wheezing is stronger in **RSV**.
 
@@ -29,7 +61,7 @@
 <p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard pp. 1734–1738</a>; Harrison 22e, p. 1547.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-b0f7ab1d00cb03ea73d29af6">Asked 2x · 2026, 2024</a></p>
 
-## The swab
+## The swab: which test, and what it shows
 
 **Influenza:** RT-PCR is over 95% sensitive and specific. The rapid antigen test may find only 20% of the old patients who have it. So a **negative rapid test does not rule out influenza**.
 
@@ -56,7 +88,9 @@ In adults with a healthy immune system they are usually milder than influenza, R
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1735">1735</a>, <a href="?chapter=108#p1737">1737–1738</a>, <a href="?chapter=108#p1739">1739</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537, 1540.</p>
 
-## He has influenza
+<div hidden data-reader-metadata="part" data-part="Influenza"></div>
+
+## Influenza: which drug, and the doses
 
 **Do not wait for the result.** From age 65, in a nursing home, or with heart or lung disease or immunosuppression, start oseltamivir as soon as you think of influenza.
 
@@ -88,7 +122,7 @@ In adults with a healthy immune system they are usually milder than influenza, R
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1736">Hazzard p. 1736</a>; IDSA influenza guideline 2019; Harrison 22e, pp. 1488, 1550; oseltamivir and baloxavir prescribing information 2025.</p>
 
-## Somebody near him has influenza
+## Influenza near him: preventive oseltamivir
 
 **Exam:** an older woman with asthma lives with her daughter, who has influenza. She was not vaccinated and now agrees to the vaccine. **Give her oseltamivir as well**, in the preventive dose.
 
@@ -96,7 +130,7 @@ In adults with a healthy immune system they are usually milder than influenza, R
 
 **For whom:** a person at high risk who was in contact with influenza and was not vaccinated lately. Start within 2 days of the contact and go on until 1 week after the **last** contact. If he falls ill, change to the treatment dose.
 
-### An outbreak in the nursing home
+### An influenza outbreak in the nursing home
 
 An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
@@ -115,7 +149,7 @@ An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel
 <p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard pp. 1734–1736</a>; Harrison 22e, p. 1488; CDC, 2026; Medical Directorate circular 9/2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-64640bac662198d1ca08d8b2">Asked 1x · 2024</a></p>
 
-## He gets worse after influenza
+## Complications of influenza: he gets worse
 
 **Exam:** an old woman from a nursing home gets pneumonia soon after influenza. The cause is ***Streptococcus pneumoniae***, and beside it *Staphylococcus aureus*.
 
@@ -133,7 +167,9 @@ Old people catch influenza no more often than the young. But they are admitted f
 <p class="section-sources">Sources: <a href="?chapter=108#p1734">Hazzard p. 1734</a>, <a href="?chapter=105#p1683">1683</a>, <a href="?chapter=105#p1688">1688–1689</a>; Harrison 22e, pp. 1547, 1550. More: <a href="?chapter=105s&amp;focus=full">Bacterial Pneumonia and Tuberculosis</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-fd87e9c1bd94354816599257">Asked 1x · 2023</a></p>
 
-## He has COVID-19
+<div hidden data-reader-metadata="part" data-part="COVID-19"></div>
+
+## COVID-19: drugs, risk and isolation
 
 > Current practice (not the book): Exam: dexamethasone when oxygen is needed; antivirals are unproven. Now: high-risk outpatients get nirmatrelvir–ritonavir within 5 days of symptom onset or intravenous remdesivir; inpatients on oxygen get remdesivir plus dexamethasone. <span class="study-source-link">— Harrison 22e, pp. 1488, 1542, 2025; Paxlovid and Veklury labels, 2026</span>
 
@@ -187,7 +223,9 @@ He is most contagious at the very beginning, often before the first symptom. In 
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1738">Hazzard pp. 1738–1740</a>; Harrison 22e, pp. 1488–1489, 1541–1542; nirmatrelvir–ritonavir prescribing information, February 2026; remdesivir prescribing information 2026; tocilizumab prescribing information.</p>
 
-## He has RSV
+<div hidden data-reader-metadata="part" data-part="RSV"></div>
+
+## RSV: support, and how it spreads
 
 **Support him, and treat the flare of his asthma, COPD or heart failure.** No drug is of proven use in old age. Ribavirin is the only licensed one, it was hardly studied in adults, and it can harm an unborn child of a nurse or visitor.
 
@@ -199,7 +237,9 @@ It leaves only weak immunity, so he can get it again and again.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1736">Hazzard pp. 1736–1737</a>.</p>
 
-## The three vaccines
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Vaccines against influenza, COVID-19 and RSV
 
 > Current practice (not the book): Exam: there is no licensed RSV vaccine. Now: in Israel, one dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. <span class="study-source-link">— Ministry of Health, 2026</span>
 
@@ -233,34 +273,6 @@ It leaves only weak immunity, so he can get it again and again.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1735">Hazzard pp. 1735–1737</a>; Ministry of Health immunization guide: influenza and RSV vaccines, August 2026, COVID-19 vaccines, November 2026; Medical Directorate circular 9/2026; CDC, 2026.</p>
 
-## The viruses themselves: receptor, origin, drift and shift
-
-**Exam:** SARS-CoV-2 enters the cells of the airway through the **ACE2 receptor** (angiotensin-converting enzyme 2).
-
-**The three wrong answers, put right:** it is an RNA virus, not a DNA virus. It came to man from an animal, so its origin is zoonotic, not anthroponotic (from infected people). It was found in the stool, although nobody is known to have caught it that way.
-
-**Three coronaviruses came from animals in the last decades:**
-
-- SARS in 2002, by way of the palm civet
-- MERS in 2012, by way of the camel
-- SARS-CoV-2 in 2019. Bats and pangolins are suspected; whether an animal stood between is not known.
-
-**The first SARS virus uses the same receptor.** The difference is the time: it grows deep in the lungs and spreads most when the patient is most ill. SARS-CoV-2 is highest in the throat at the very beginning, so people pass it on before they feel ill.
-
-**Influenza: drift and shift**
-
-| | What happens | What follows |
-| --- | --- | --- |
-| **Drift** | Small mutations every year | A new vaccine every year |
-| **Shift** | A whole piece of the RNA (it has 8) comes from an animal virus | A pandemic, as in 1957, 1968 and 2009 |
-
-**Hemagglutinin** lets the virus into the cell. **Neuraminidase** lets the new viruses out, and oseltamivir blocks it.
-
-Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps because the old had met similar strains before.
-
-<p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1734</a>, <a href="?chapter=108#p1737">1737–1738</a>; <a href="?chapter=105#p1681">Ch. 105 pp. 1681–1683</a>; Harrison 22e, pp. 1533–1537.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f297a4ae2b83c4e68890a250">Asked 1x · 2024</a></p>
-
 ## Book quirks
 
 - Hazzard p. 1735 misprints influenza-like illness (ILI) as "intensive lifestyle intervention" in the recombinant vaccine discussion.
@@ -274,18 +286,41 @@ Only types A and B matter in man. In 1918 and 2009 the young died most, perhaps 
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days, in older adults typically 7. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |
+| Testing for influenza | RT-PCR is over 95% sensitive.<br>A rapid antigen test may catch as few as 20%.<br>So a negative rapid test does not rule out influenza. | <span class="study-source-link">p. 1733, p. 1735</span> |
+
+### Influenza
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | When to treat influenza | From age 65, do not wait for the test result: the risk of severe disease is higher.<br>Now: also after 48 hours in anyone hospitalized, severely ill or getting worse. | <span class="study-source-link">IDSA 2019, Harrison 22e, p. 1550</span> |
-| Prophylaxis after influenza exposure | At high risk and not vaccinated lately: oseltamivir beside the vaccine.<br>Start within 2 days of the contact, go on until 1 week after the last contact.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a>, Harrison 22e, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Oseltamivir adult dose | 75 mg twice a day for 5 days to treat, or once a day to prevent.<br>The dose is adjusted in renal insufficiency. | <span class="study-source-link">Harrison 22e, p. 1487, p. 1488</span> · <span class="exam-chip">2024</span> |
+| Prophylaxis after influenza exposure | At high risk and not vaccinated lately: oseltamivir beside the vaccine.<br>Start within 2 days of the contact, go on until 1 week after the last contact.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a>, Harrison 22e, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Influenza outbreak in a nursing home | Give oseltamivir or zanamivir to exposed residents, vaccinated or not.<br>At least 2 weeks, and until 1 week after the last case. | <span class="study-source-link">CDC, 2026</span> |
-| Testing for influenza | RT-PCR is over 95% sensitive.<br>A rapid antigen test may catch as few as 20%.<br>So a negative rapid test does not rule out influenza. | <span class="study-source-link">p. 1733, p. 1735</span> |
+
+### COVID-19
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions. | <span class="study-source-link">Harrison 22e, p. 1542</span> |
-| RSV vaccine in Israel | One dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
-| COVID vaccine in Israel | From age 65: one dose a year.<br>Two, 6 months apart: from age 75, from 65 in an institution or sheltered housing, and at any age with severe immune suppression. | <span class="study-source-link">MoH, November 2026</span> |
+
+### RSV
+
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | High-dose influenza vaccine | It has 4 times the antigen of the standard dose.<br>Enhanced vaccines work better in older adults. | <span class="study-source-link">p. 1734, p. 1735</span> |
-| Incubation of the three viruses | Influenza: 1 to 4 days, typically 2.<br>RSV: 3 to 5 days.<br>COVID-19: about 5 days, in older adults typically 7. | <span class="study-source-link">p. 1735, p. 1737, p. 1738</span> |
+| COVID vaccine in Israel | From age 65: one dose a year.<br>Two, 6 months apart: from age 75, from 65 in an institution or sheltered housing, and at any age with severe immune suppression. | <span class="study-source-link">MoH, November 2026</span> |
+| RSV vaccine in Israel | One dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79f5aabcf9100a6621351cea,mcq-64640bac662198d1ca08d8b2,mcq-b0f7ab1d00cb03ea73d29af6,mcq-f297a4ae2b83c4e68890a250,mcq-fd87e9c1bd94354816599257">Asked 5x · 2026, 2024, 2023</a></p>

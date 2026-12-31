@@ -6,9 +6,11 @@ Older adults with advancing frailty, dementia, and multimorbidity spend most of 
 
 Delivering high-quality geriatric palliative care requires blending geriatrics and palliative medicine concurrently from diagnosis, matching each patient to a care model they can physically reach as function declines, and transferring goals and symptom plans seamlessly across every transition.
 
-## Geriatrics and palliative care integration
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-### Purpose and timing
+## What palliative care is, and its overlap with geriatrics
+
+### Purpose of palliative care, and when to start
 
 Palliative care improves **quality of life (QOL)** in serious illness by relieving physical, psychological, and spiritual distress. It supports both patients and family caregivers. It is not "comfort care only" for the actively dying. Start it at diagnosis or escalating frailty alongside disease-directed and rehabilitative therapy.
 
@@ -47,6 +49,8 @@ An ideal continuum tracks patients across all care intensities, anchoring pallia
 Frailty causes gradual multidimensional vulnerability rather than clear single-organ terminal decline. This makes prognosis uncertain over a longer horizon. A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers. If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again<span class="study-source-link"> (Canadian dementia consensus, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>; CBS press release 344/2026.</p>
+
+<div hidden data-reader-metadata="part" data-part="In hospital"></div>
 
 ## Palliative care in the acute care setting
 
@@ -112,6 +116,8 @@ no: Give basic palliative care yourself, and screen again on the next days. Look
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1080">Hazzard p. 1080–1082</a>, Figure 70-3; May 2024 subspecialty exam Q84 (official key after appeal).</p>
+
+<div hidden data-reader-metadata="part" data-part="In the community"></div>
 
 ## Community and outpatient palliative care
 
@@ -201,7 +207,9 @@ Widespread adoption still faces four systemic obstacles. Funding and workforce g
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084</a></p>
 
-## Long-term care facilities and hospice
+<div hidden data-reader-metadata="part" data-part="Nursing home"></div>
+
+## Palliative care in nursing homes
 
 ### Long-term care (LTC) facilities: epidemiology, outcomes, and barriers
 
@@ -228,7 +236,11 @@ Several systemic barriers impede palliative delivery in nursing homes. Four fact
 - Adequate nursing and aide staffing
 - Active hospital and hospice partnerships
 
-### Hospice philosophy and the late-referral problem
+<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; CBS press release 344/2026; Ministry of Health circular 30/2009; Dying Patient Act 2005 (sections 8, 19–23, 34, 39).</p>
+
+<div hidden data-reader-metadata="part" data-part="Hospice and law"></div>
+
+## Hospice philosophy and the late-referral problem
 
 Hospice delivers holistic physical, emotional, spiritual, and planning care for life-limiting illness.
 
@@ -240,13 +252,11 @@ Treating palliative care and hospice as the same thing blocks earlier palliative
 
 Basing access on vulnerability rather than rigid survival cutoffs, alongside disease-modifying care, may allow longer holistic support.
 
-### Israeli Dying Patient Law (2005)
+## Israeli Dying Patient Law (2005)
 
 In Israel, end-of-life decisions follow the **Dying Patient Law (2005)**. The law balances the sanctity of life with patient autonomy and relief of suffering.
 
 Its rules stand in Hebrew under “Israeli context”.
-
-<p class="section-sources">Sources: <a href="?chapter=70#p1084">Hazzard p. 1084–1086</a>; Miller et al. 2016; CBS press release 344/2026; Ministry of Health circular 30/2009; Dying Patient Act 2005 (sections 8, 19–23, 34, 39).</p>
 
 ## Book quirks
 
@@ -254,15 +264,33 @@ Its rules stand in Hebrew under “Israeli context”.
 
 ## Key numbers
 
+### Basics
+
+
+### In hospital
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Palliative consult on admission | Repeat admission for the same reason within recent months.<br>A complex home or transition, or failure to thrive. | <span class="study-source-link"><a href="?chapter=70#p1082">p. 1082</a></span> · <span class="exam-chip">2024</span> |
 | Palliative consult on any day | Pain or other symptoms hard to control. (The 2024 key also took pain that needs opioids, and delirium.)<br>A death within 12 months that would not surprise you.<br>Later: more than 7 days in intensive care, or unclear goals. | <span class="study-source-link"><a href="?chapter=70#p1082">p. 1082</a></span> · <span class="exam-chip">2024</span> |
+
+### In the community
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Homebound older adults | Two-year mortality is about 40% when they are completely homebound. | <span class="study-source-link"><a href="?chapter=70#p1084">p. 1084</a></span> |
+| Israel: home palliative care | Health funds must run it 24 hours a day.<br>For cancer and end-stage organ failure.<br>Also severe stroke, advanced neurodegeneration and unconsciousness. | <span class="study-source-link">Ministry of Health circular 30/2009</span> |
+
+### Nursing home
+
+
+### Hospice and law
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Length of hospice stay | Median 18 days in Hazzard. Over half enroll for 30 days or less.<br>Of these, 28% die in the first 7 days. | <span class="study-source-link"><a href="?chapter=70#p1085">p. 1085</a></span> |
 | Dying patient in Israeli law | Life expectancy of at most 6 months despite treatment.<br>Final stage: several vital systems failing, at most 2 weeks. | <span class="study-source-link">Dying Patient Act 2005</span> |
 | Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
-| Israel: home palliative care | Health funds must run it 24 hours a day.<br>For cancer and end-stage organ failure.<br>Also severe stroke, advanced neurodegeneration and unconsciousness. | <span class="study-source-link">Ministry of Health circular 30/2009</span> |
-| Length of hospice stay | Median 18 days in Hazzard. Over half enroll for 30 days or less.<br>Of these, 28% die in the first 7 days. | <span class="study-source-link"><a href="?chapter=70#p1085">p. 1085</a></span> |
-| Homebound older adults | Two-year mortality is about 40% when they are completely homebound. | <span class="study-source-link"><a href="?chapter=70#p1084">p. 1084</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a>; Dying Patient Act 2005 (sections 8, 34, 39)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>

@@ -4,6 +4,8 @@
 
 Older adults retain the physiologic capacity to improve aerobic fitness, skeletal muscle strength, and muscle power, and—because the link between physiologic reserve and daily function follows a nonlinear threshold—frail patients with little or no reserve may realize large functional gains; prescriptions work best when specific, tailored and written rather than generic advice.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Aging, Mortality Benefits, and Sedentary Behavior
 
 Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone.
@@ -49,6 +51,108 @@ The overall hazard ratio (HR) was **0.82** (95% confidence interval [CI] 0.69–
 
 <p class="section-sources">Sources: <a href="?chapter=54#p806">Hazzard pp. 806–807</a>; Pahor et al. (LIFE), <em>JAMA</em>, 2014.</p>
 
+<div hidden data-reader-metadata="part" data-part="Prescription"></div>
+
+## Exercise Prescription, Progression, and Adherence
+
+Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For frequent fallers or mobility-limited patients, aerobic exercise alone is not enough: combine strength training with balance exercises<span class="study-source-link"> (World Falls Guidelines, 2022)</span>, such as progressively narrower stances, dynamic movements (tandem walk, circle turns), heel and toe stands, and standing with eyes closed.
+
+**Older adult exercise prescription targets by domain**
+
+| Domain | Hazzard target (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) | Practical details |
+| --- | --- | --- |
+| Endurance | 150–300 minutes/week moderate or 75–150 minutes/week vigorous | ≥30 minutes/day (≥10-minute bouts) moderate, to total 150–300 minutes/week, or ≥20–30 minutes/day vigorous, to total 75–150 minutes/week |
+| Strength | 8–10 exercises, 8–12 repetitions, ≥2 days/week | Target major muscle groups at moderate-to-vigorous intensity |
+| Flexibility | Sustained static stretches, ≥2 days/week | Cover major muscle groups at moderate intensity |
+| Balance | Progressive stance, gait, and sensory challenges | Narrowing base; tandem walk or circle turns; heel or toe stands; eyes closed |
+
+> Current practice (not the book): Exam: moderate activity in bouts of at least 10 minutes; balance exercises for frequent fallers. Now: bouts of any length count; balance and strength training on 3 or more days a week for everyone from 65. <span class="study-source-link">— WHO, 2020</span>
+
+### Modifications for frailty and adherence
+
+Many older adults cannot reach 150 minutes/week of activity. When this target is unattainable, apply **four older-adult modifications**:
+
+- Stay as physically active as abilities and conditions allow.
+- Add balance training if at risk of falling.
+- Judge effort relative to personal fitness level.
+- Account for how chronic conditions alter safe physical activity.
+
+In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They also improve adherence after stroke, in heart failure (HF), or in chronic lung disease.
+
+Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism (giving up the exercise program):
+
+- Warm-ups with slow progression
+- Enthusiastic leadership
+- Regular feedback and praise
+- Spousal or family support
+- Participant-set flexible goals based on time rather than distance
+- Distractions such as music
+
+**Workflow — prescribing and sustaining older-adult therapeutic exercise (p. 813–814)**
+
+```flow
+Write a prescription that fits the patient, for endurance, strength, flexibility and balance. General advice is not enough
+Can the patient reach 150 to 300 minutes a week of moderate aerobic activity?
+yes: Combine 150 to 300 minutes a week of moderate (or 75 to 150 of vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days a week. Add balance training for a patient who tends to fall
+no: The patient stays as active as the diseases allow and judges the effort by personal fitness. In a very frail adult, start with low intensity, strength or balance work
+To prevent injury and giving up, use warm-ups, slow progress, flexible goals set in time, support from the family and regular praise
+```
+
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Safety"></div>
+
+## Cardiac contraindications to exercise
+
+Hazzard lists **seven cardiac conditions** in which exercise training may be contraindicated:
+
+- Unstable angina
+- Uncontrolled hypertension
+- Uncontrolled cardiac arrhythmias
+- Recent myocardial infarction (MI)
+- Severe aortic stenosis (AS) and other valvular diseases
+- Acute pericarditis
+- Decompensated HF
+
+In <a href="?chapter=75s&amp;focus=full#as-severity">severe AS</a>, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
+
+**Severe aortic stenosis** is a valve area of 1 cm² or less, a peak velocity of 4.0 m/s or more and a mean gradient of 40 mm Hg or more. All grades: [Valvular Heart Disease](?chapter=75s&focus=full).
+
+> Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
+
+## Risks, Diabetes Precautions, and Pre-Exercise Screening
+
+**Soft-tissue overuse injuries** are by far the most common exercise injuries and likely increase with age. Eccentric loading (lowering weights) may raise muscle injury risk; warm-ups, cool-downs, stretching, and slow progression reduce it.
+
+Vigorous exertion transiently increases sudden cardiac death during exercise, especially in sedentary adults. Overall, however, active men have only 30% of the sudden-death risk of sedentary men.
+
+### Diabetes precautions
+
+In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues). In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones, and give carbohydrate first if it is below 5.0 mmol/L (90 mg/dL)<span class="study-source-link"> (Harrison 22e, p. 3206, 2025)</span>.
+
+Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure.
+
+### Pre-exercise screening and medication review
+
+Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
+
+Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
+
+> Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
+
+**Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
+
+```flow
+First look for a reason in the heart not to exercise: unstable angina, uncontrolled hypertension or arrhythmia, a recent MI, severe aortic stenosis, acute pericarditis or decompensated HF
+Does the patient have any of these, or unstable symptoms?
+yes: Do not start the training yet. Evaluate the patient first
+no: An adult without symptoms who starts moderate exercise needs no routine stress test. Review the drugs, start low and go slow. Warn a diabetic patient that hypoglycemia can come 24 to 48 hours later, and speak about foot care. With proliferative retinopathy, the patient must avoid the Valsalva maneuver
+```
+
+<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Harrison 22e, p. 3206; ICFSR consensus (Izquierdo et al.), 2025; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
+
+<div hidden data-reader-metadata="part" data-part="Exercise by disease"></div>
+
 ## Cardiovascular Disease and Hypertension
 
 Aerobic fitness and activity inversely predict cardiovascular disease (CVD) death. Their predictive strength matches blood pressure (BP), obesity, smoking, or diabetes. For coronary heart disease (CHD), short bouts equal longer sessions when total energy matches.
@@ -70,24 +174,6 @@ Exercise in CVD raises VO₂max by 15%–25% through central cardiac or peripher
 Aerobic training lowers arterial stiffness and may increase circulating endothelial progenitor cells (EPCs). However, endothelial gains are blunted in postmenopausal women not taking estrogen.
 
 Exercise training raises high-density lipoprotein cholesterol (HDL-C, HDL2-C) and lowers triglycerides and very-low-density lipoprotein (VLDL) (<a href="?chapter=54#book-table-54-2">Table 54-2</a>). Apolipoprotein A-I also rises, though lipid data in older adults are lacking. By contrast, resistance training shows **no consistent lipoprotein effect**.
-
-### Cardiac contraindications
-
-Hazzard lists **seven cardiac conditions** in which exercise training may be contraindicated:
-
-- Unstable angina
-- Uncontrolled hypertension
-- Uncontrolled cardiac arrhythmias
-- Recent myocardial infarction (MI)
-- Severe aortic stenosis (AS) and other valvular diseases
-- Acute pericarditis
-- Decompensated HF
-
-In <a href="?chapter=75s&amp;focus=full#as-severity">severe AS</a>, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
-
-**Severe aortic stenosis** is a valve area of 1 cm² or less, a peak velocity of 4.0 m/s or more and a mean gradient of 40 mm Hg or more. All grades: [Valvular Heart Disease](?chapter=75s&focus=full).
-
-> Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
 
 ### Hypertension and blood pressure response
 
@@ -175,84 +261,6 @@ Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditio
 
 <p class="section-sources">Sources: <a href="?chapter=54#p811">Hazzard pp. 811–813</a>.</p>
 
-## Risks, Diabetes Precautions, and Pre-Exercise Screening
-
-**Soft-tissue overuse injuries** are by far the most common exercise injuries and likely increase with age. Eccentric loading (lowering weights) may raise muscle injury risk; warm-ups, cool-downs, stretching, and slow progression reduce it.
-
-Vigorous exertion transiently increases sudden cardiac death during exercise, especially in sedentary adults. Overall, however, active men have only 30% of the sudden-death risk of sedentary men.
-
-### Diabetes precautions
-
-In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues). In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones, and give carbohydrate first if it is below 5.0 mmol/L (90 mg/dL)<span class="study-source-link"> (Harrison 22e, p. 3206, 2025)</span>.
-
-Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure.
-
-### Pre-exercise screening and medication review
-
-Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
-
-Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
-
-> Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
-
-**Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
-
-```flow
-First look for a reason in the heart not to exercise: unstable angina, uncontrolled hypertension or arrhythmia, a recent MI, severe aortic stenosis, acute pericarditis or decompensated HF
-Does the patient have any of these, or unstable symptoms?
-yes: Do not start the training yet. Evaluate the patient first
-no: An adult without symptoms who starts moderate exercise needs no routine stress test. Review the drugs, start low and go slow. Warn a diabetic patient that hypoglycemia can come 24 to 48 hours later, and speak about foot care. With proliferative retinopathy, the patient must avoid the Valsalva maneuver
-```
-
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Harrison 22e, p. 3206; ICFSR consensus (Izquierdo et al.), 2025; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
-
-## Exercise Prescription, Progression, and Adherence
-
-Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For frequent fallers or mobility-limited patients, aerobic exercise alone is not enough: combine strength training with balance exercises<span class="study-source-link"> (World Falls Guidelines, 2022)</span>, such as progressively narrower stances, dynamic movements (tandem walk, circle turns), heel and toe stands, and standing with eyes closed.
-
-**Older adult exercise prescription targets by domain**
-
-| Domain | Hazzard target (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) | Practical details |
-| --- | --- | --- |
-| Endurance | 150–300 minutes/week moderate or 75–150 minutes/week vigorous | ≥30 minutes/day (≥10-minute bouts) moderate, to total 150–300 minutes/week, or ≥20–30 minutes/day vigorous, to total 75–150 minutes/week |
-| Strength | 8–10 exercises, 8–12 repetitions, ≥2 days/week | Target major muscle groups at moderate-to-vigorous intensity |
-| Flexibility | Sustained static stretches, ≥2 days/week | Cover major muscle groups at moderate intensity |
-| Balance | Progressive stance, gait, and sensory challenges | Narrowing base; tandem walk or circle turns; heel or toe stands; eyes closed |
-
-> Current practice (not the book): Exam: moderate activity in bouts of at least 10 minutes; balance exercises for frequent fallers. Now: bouts of any length count; balance and strength training on 3 or more days a week for everyone from 65. <span class="study-source-link">— WHO, 2020</span>
-
-### Modifications for frailty and adherence
-
-Many older adults cannot reach 150 minutes/week of activity. When this target is unattainable, apply **four older-adult modifications**:
-
-- Stay as physically active as abilities and conditions allow.
-- Add balance training if at risk of falling.
-- Judge effort relative to personal fitness level.
-- Account for how chronic conditions alter safe physical activity.
-
-In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They also improve adherence after stroke, in HF, or in chronic lung disease.
-
-Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism (giving up the exercise program):
-
-- Warm-ups with slow progression
-- Enthusiastic leadership
-- Regular feedback and praise
-- Spousal or family support
-- Participant-set flexible goals based on time rather than distance
-- Distractions such as music
-
-**Workflow — prescribing and sustaining older-adult therapeutic exercise (p. 813–814)**
-
-```flow
-Write a prescription that fits the patient, for endurance, strength, flexibility and balance. General advice is not enough
-Can the patient reach 150 to 300 minutes a week of moderate aerobic activity?
-yes: Combine 150 to 300 minutes a week of moderate (or 75 to 150 of vigorous) aerobic work with 8 to 10 strength exercises and static stretching at least 2 days a week. Add balance training for a patient who tends to fall
-no: The patient stays as active as the diseases allow and judges the effort by personal fitness. In a very frail adult, start with low intensity, strength or balance work
-To prevent injury and giving up, use warm-ups, slow progress, flexible goals set in time, support from the family and regular praise
-```
-
-<p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a></p>
-
 ## Book quirks
 
 - Hazzard p. 805 misprints the sedentary behavior energy threshold inequality in reverse as ≥1.5 times resting energy expenditure instead of ≤1.5 metabolic equivalents (METs).
@@ -265,24 +273,41 @@ To prevent injury and giving up, use warm-ups, slow progress, flexible goals set
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mortality with strength and fitness | Any resistance training: 21% lower. Together with aerobic training: 40% lower.<br>Elite against lowest fitness: 80% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a></span> |
+| Energy cost of sitting and walking | Sedentary means 1.5 metabolic equivalents (METs) or less.<br>Walking at 5 km/h costs 3.2 METs. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
+| What aging takes | Peak oxygen consumption falls faster with each decade, by more than 20% per decade from the seventies on.<br>By age 80, strength is about 30% to 40% of its peak. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
+| Gain in maximal oxygen consumption | 6% to 30% in sedentary healthy older adults, in as little as 3 weeks.<br>15% to 25% in cardiovascular disease. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a>, <a href="?chapter=54#p807">p. 807</a></span> |
+| Structured activity in the LIFE trial | It lowered the risk of major mobility disability (hazard ratio 0.82). | <span class="study-source-link">Pahor et al. (LIFE), JAMA, 2014</span> |
+
+### Prescription
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Aerobic exercise each week | 150 to 300 minutes of moderate activity, or 75 to 150 minutes of vigorous activity.<br>From 150 minutes, all-cause mortality after age 60 was 28% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a>, <a href="?chapter=54#p813">p. 813</a></span> |
 | Strength training each week | 8 to 10 exercises with 8 to 12 repetitions, on at least 2 days.<br>Static stretching also on at least 2 days.<br>Now from age 65: balance and strength training on 3 or more days. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+
+### Safety
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Sudden death in active men | Their overall risk is only 30% of that in sedentary men. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
 | Type 1 diabetes: glucose before exercise | Above 14 mmol/L (250 mg/dL) with ketones, delay the exercise.<br>Below 5.0 mmol/L (90 mg/dL), take carbohydrate first. | <span class="study-source-link">Harrison 22e, p. 3206</span> |
 | Low glucose after exercise in diabetes | After vigorous exercise insulin sensitivity stays raised for 24 to 48 hours. Hypoglycemia can come late, within this window. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
-| Chronic heart failure | Supervised aerobic training: 35% lower mortality and 28% fewer readmissions. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
 | Effort when a beta-blocker blunts the pulse | Judge it on the Borg scale of 6 to 20.<br>Aerobic work: 12 to 14. Resistance work: 15 to 18. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
-| Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: about 3 mmHg overall, less in hypertension. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
-| Mortality with strength and fitness | Any resistance training: 21% lower. Together with aerobic training: 40% lower.<br>Elite against lowest fitness: 80% lower. | <span class="study-source-link"><a href="?chapter=54#p805">p. 805</a></span> |
-| Gain in maximal oxygen consumption | 6% to 30% in sedentary healthy older adults, in as little as 3 weeks.<br>15% to 25% in cardiovascular disease. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a>, <a href="?chapter=54#p807">p. 807</a></span> |
-| What aging takes | Peak oxygen consumption falls faster with each decade, by more than 20% per decade from the seventies on.<br>By age 80, strength is about 30% to 40% of its peak. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
-| Structured activity in the LIFE trial | It lowered the risk of major mobility disability (hazard ratio 0.82). | <span class="study-source-link">Pahor et al. (LIFE), JAMA, 2014</span> |
-| Bone after menopause | Exercise adds 1% to 3% on average, up to 5% against controls. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
-| Weight target to prevent diabetes | 7% weight loss with exercise, in the Diabetes Prevention Program. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
+
+### Exercise by disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Strength training and the heart | Cardiovascular deaths were fewest at 1 to 50 minutes a week. The curve may be J-shaped. | <span class="study-source-link"><a href="?chapter=54#p807">p. 807</a></span> |
-| Sudden death in active men | Their overall risk is only 30% of that in sedentary men. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
-| Energy cost of sitting and walking | Sedentary means 1.5 metabolic equivalents (METs) or less.<br>Walking at 5 km/h costs 3.2 METs. | <span class="study-source-link"><a href="?chapter=54#p806">p. 806</a></span> |
+| Chronic heart failure | Supervised aerobic training: 35% lower mortality and 28% fewer readmissions. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
+| Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: about 3 mmHg overall, less in hypertension. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
+| Weight target to prevent diabetes | 7% weight loss with exercise, in the Diabetes Prevention Program. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
+| Bone after menopause | Exercise adds 1% to 3% on average, up to 5% against controls. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–814</a>; Pahor et al. (LIFE), <em>JAMA</em>, 2014; Harrison 22e, p. 3206 (exercise and glucose); ICFSR consensus, 2025</p>
 

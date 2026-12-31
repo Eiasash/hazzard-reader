@@ -6,6 +6,8 @@
 
 Study summary of Chapter 3; the book and the full chapter are the reference.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Overview of immune aging
 
 **Immune aging is not uniform suppression**
@@ -29,32 +31,17 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–62</a></p>
 
-## Neutrophil recruitment and clearance
-
-<span data-practice-ids="mcq-464ec512c4048c136965e84e"></span>
-
-Human neutrophils live **about 5 days** in vivo, and aging impairs four functional domains. Older neutrophils follow chemical gradients poorly during chemotaxis, so fewer cells reach infections or healing wounds promptly. Once they arrive, engulfing bacteria by phagocytosis and killing them inside the cell both decline.
-
-**Age-related neutrophil impairments and functional consequences**
-
-| Impaired neutrophil domain | Functional consequence in older adults |
-| --- | --- |
-| Chemotaxis | Slower directed migration to infection or wound sites |
-| Phagocytosis and killing | Reduced bacterial engulfment and intracellular destruction |
-| Neutrophil extracellular trap (NET) formation | Weaker extracellular pathogen trapping |
-| Signal transduction | Blunted granulocyte-macrophage colony-stimulating factor (GM-CSF) survival signaling and triggering receptor expressed on myeloid cells-1 (TREM-1) cytokine and reactive oxygen species (ROS) signaling |
-
-Resolution of inflammation requires macrophages to clear dying neutrophils by efferocytosis. In a human skin model, apoptotic neutrophil clearance was slower in older adults. Local inflammation can therefore persist even when recruitment and bacterial killing are impaired.
-
-<p class="section-sources">Sources: <a href="?chapter=3#ch3-neutrophil-chemotaxis">Hazzard p. 50 (Neutrophil function)</a>; <a href="?chapter=3#ch3-neutrophil-clearance">p. 51 (Resolution of inflammation)</a>; <a href="?chapter=3#p47">p. 47, 50–52, 55–57</a></p>
-
-## Hematopoiesis and innate immune signaling
+## Hematopoietic stem cells in old age
 
 **Hematopoietic stem cell (HSC) count and function diverge with age.** Stem-cell numbers can rise even as repopulating capacity falls. Differentiation also shifts toward myeloid rather than lymphoid progenitors.
 
 Proposed mechanisms include intrinsic deoxyribonucleic acid (DNA) damage and telomere shortening. Increased bone marrow fat may also alter local cytokines. Mouse transplantation experiments demonstrate this functional decline most clearly.
 
-### Innate barriers and antigen presentation
+<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Innate immunity"></div>
+
+## Innate barriers and antigen presentation
 
 Earliest host defense relies on physical barriers and rapid immune effectors. Key first-line components include:
 
@@ -74,7 +61,26 @@ Natural killer (NK) cells destroy virus-infected and tumor cells, including via 
 | Cytosolic DNA sensors: cyclic GMP-AMP synthase (cGAS) | Viral or damaged-cell DNA | Stimulator of interferon genes (STING) induces type I interferon |
 | NLRP3 inflammasome | Microbial motifs, silica, asbestos, uric acid, extracellular adenosine triphosphate (ATP), necrotic cells | Adaptor protein specks activate caspase-1 to cleave immature interleukin-1β (IL-1β) and interleukin-18 (IL-18) |
 
-### Inflammaging and innate cell shifts
+## Neutrophil recruitment and clearance
+
+<span data-practice-ids="mcq-464ec512c4048c136965e84e"></span>
+
+Human neutrophils live **about 5 days** in vivo, and aging impairs four functional domains. Older neutrophils follow chemical gradients poorly during chemotaxis, so fewer cells reach infections or healing wounds promptly. Once they arrive, engulfing bacteria by phagocytosis and killing them inside the cell both decline.
+
+**Age-related neutrophil impairments and functional consequences**
+
+| Impaired neutrophil domain | Functional consequence in older adults |
+| --- | --- |
+| Chemotaxis | Slower directed migration to infection or wound sites |
+| Phagocytosis and killing | Reduced bacterial engulfment and intracellular destruction |
+| Neutrophil extracellular trap (NET) formation | Weaker extracellular pathogen trapping |
+| Signal transduction | Blunted granulocyte-macrophage colony-stimulating factor (GM-CSF) survival signaling and triggering receptor expressed on myeloid cells-1 (TREM-1) cytokine and reactive oxygen species (ROS) signaling |
+
+Resolution of inflammation requires macrophages to clear dying neutrophils by efferocytosis. In a human skin model, apoptotic neutrophil clearance was slower in older adults. Local inflammation can therefore persist even when recruitment and bacterial killing are impaired.
+
+<p class="section-sources">Sources: <a href="?chapter=3#ch3-neutrophil-chemotaxis">Hazzard p. 50 (Neutrophil function)</a>; <a href="?chapter=3#ch3-neutrophil-clearance">p. 51 (Resolution of inflammation)</a>; <a href="?chapter=3#p47">p. 47, 50–52, 55–57</a></p>
+
+## Inflammaging and innate cell shifts
 
 **Other immune compartments shift in the opposite direction from neutrophil function.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age.
 
@@ -111,9 +117,9 @@ IL-6, TNF-alpha, CRP and clotting factors stay high (inflammaging) -> At the sam
 Infections are cleared badly and inflammation lasts longer. Inflammaging goes with less muscle mass and strength, cardiovascular disease and mortality
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard p. 47–52, Table 3-1, Table 3-2</a></p>
+<div hidden data-reader-metadata="part" data-part="Adaptive immunity"></div>
 
-## How T cells and B cells acquire specificity and memory
+## T cells, B cells, and the aging thymus
 
 Developing lymphocytes generate unique antigen receptors through somatic recombination. Immunoglobulin (Ig) heavy chains and T-cell receptor (TCR) β chains undergo variable, diversity, and joining (VDJ) recombination. In contrast, Ig light chains and TCR α chains undergo VJ recombination.
 
@@ -151,6 +157,8 @@ Naive (CD45RA+) T cells fall. CMV drives a few memory clones to expand, and CD8+
 
 <p class="section-sources">Sources: <a href="?chapter=3#p52">Hazzard p. 52–59, Table 3-3</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Vaccines and drugs"></div>
+
 ## Vaccine responses and investigational treatments
 
 High-dose and adjuvanted influenza vaccines improve immune responses in older adults. One trial summarized by Hazzard compared high-dose and standard-dose vaccines. The high-dose vaccine showed **24% relative efficacy** for preventing influenza-like illness.
@@ -185,13 +193,28 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 
 ## Key numbers
 
+### Basics
+
+
+### Innate immunity
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Neutrophils in old age | Chemotaxis falls, so fewer cells reach an infection.<br>They also engulf and kill less. | <span class="study-source-link"><a href="?chapter=3#p50">p. 50</a>, <a href="?chapter=3#p51">p. 51</a></span> · <span class="exam-chip">2021</span> |
+
+### Adaptive immunity
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Thymus output of new T cells | By young adulthood it is about 10% of that in infancy. | <span class="study-source-link"><a href="?chapter=3#p55">p. 55</a></span> |
+| Monoclonal gammopathy | It affects up to 3% of people aged 50 or older, and 5% of those 70 or older. | <span class="study-source-link"><a href="?chapter=3#p58">p. 58</a></span> |
+
+### Vaccines and drugs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | High-dose flu vaccine | Against influenza-like illness, its relative efficacy over the standard dose was 24%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |
 | Zoster vaccine and age | Recombinant: 97% less zoster from age 50, and 90% less from age 70. Both trials together, age 70 or older: 91%.<br>Live: protection fell from 64% at ages 60 to 69 to 18% over age 80. | <span class="study-source-link"><a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1728">p. 1728</a></span> |
-| Monoclonal gammopathy | It affects up to 3% of people aged 50 or older, and 5% of those 70 or older. | <span class="study-source-link"><a href="?chapter=3#p58">p. 58</a></span> |
-| Thymus output of new T cells | By young adulthood it is about 10% of that in infancy. | <span class="study-source-link"><a href="?chapter=3#p55">p. 55</a></span> |
 | Rapamycin and vaccines | Experimental: low doses raised the antibody response to influenza vaccination by about 20%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=3#p47">Hazzard pp. 47–62</a></p>

@@ -6,6 +6,8 @@ The aging gut keeps most of its secretory and absorptive reserve, but colonic mo
 
 The organizing idea of the chapter is that a mild-looking older abdomen, which may lack guarding or marked tenderness, does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Aging of the gastrointestinal tract
 
 **Why it matters.** Visceral sensitivity declines with age. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
@@ -54,6 +56,8 @@ Older adults are therefore more vulnerable to enteric infections (<a href="?chap
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard p. 1299–1301, 1303–1304</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Investigating lower GI symptoms in older adults
 
 **Age shifts the likely diagnosis.** Comorbidities, cognitive impairment, depression, and polypharmacy complicate history-taking, so subtle clues are easily missed. Disease probabilities shift with age (<a href="?chapter=84#book-table-84-4">Table 84-4</a>), guiding likelihood without excluding diagnoses. Physical exam findings and routine liver tests stay normal with aging, so abnormal results always warrant workup.
@@ -72,13 +76,15 @@ Advanced age does not contraindicate endoscopy. Elective and emergency colonosco
 
 **Avoid sodium phosphate osmotic preparations** in older adults because fluid shifts risk electrolyte disturbances, phosphate nephropathy, and renal failure. Before prep, assess cardiac and renal function, medications, drinking ability, and toilet access. Older adults are sensitive to benzodiazepines, opioids, and propofol. Give small incremental sedation doses with close cardiopulmonary monitoring.
 
-### Other tests
+### Other tests for lower GI symptoms
 
 Unsedated endoscopic ultrasound evaluates the rectal wall, anal sphincters, and pelvic floor in fecal incontinence. It also stages rectal cancer and allows fine-needle aspiration. **Wireless capsule endoscopy** finds small-bowel angioectasias and ulcers in obscure bleeding or iron-deficiency anemia. However, it cannot biopsy or treat lesions.
 
 Computed tomography (CT) colonography detects polyps larger than 5 mm at rates similar to colonoscopy. Barium enema visualizes strictures, fistulas, or mucosal lesions. Positive findings on either test still require colonoscopy for biopsy or lesion removal.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard p. 1299, 1301–1302</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diverticular disease"></div>
 
 ## Diverticular disease
 
@@ -96,7 +102,7 @@ Diverticulitis occurs when stool obstructs a diverticular neck, causing microper
 
 **Segmental colitis associated with diverticulosis (SCAD)** inflames interdiverticular mucosa while sparing diverticular orifices. It usually involves the left colon and affects under 1% of patients with diverticulosis (Harrison [p. 2579]). Chronic diarrhea, pain, and intermittent bleeding can mimic IBD.
 
-### Diagnosis, treatment, and surgery
+### Diverticulitis: diagnosis, treatment, and surgery
 
 **Diagnosis.** Abdominal and pelvic CT confirms diverticulitis. Colonoscopy should wait until acute inflammation resolves, at least 6 to 8 weeks<span class="study-source-link"> (AGA, 2021)</span>, to avoid perforation. With alarm symptoms it should come sooner.
 
@@ -124,6 +130,8 @@ Consider surgery for refractory bleeding, instability, or transfusion over **3 u
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1302">Hazzard p. 1302–1303, 1306, 1314</a>; Harrison 22e, pp. 2578–2579; AGA clinical practice update (Peery et al.), 2021; ACG colonic diverticulitis guideline (Peery et al.), 2026</p>
 
+<div hidden data-reader-metadata="part" data-part="Diarrhea"></div>
+
 ## Diarrhea
 
 Diarrhea is less common than constipation in older adults yet causes substantial morbidity. Acute diarrhea lasts less than **2 weeks**. It usually stems from viral or bacterial infection, medications, drug interactions, or supplements. Chronic diarrhea lasts longer than 2 weeks and generally reflects superimposed disease rather than aging.
@@ -139,7 +147,7 @@ Postinfectious urgency resembling diarrhea-predominant IBS can persist for weeks
 
 ## Clostridioides difficile infection
 
-### Who gets it and why
+### C. difficile infection: who gets it and why
 
 *Clostridioides (Clostridium) difficile* is an anaerobic, spore-forming, gram-positive bacillus and the leading cause of nosocomial infectious diarrhea. Frequent hospitalizations, antibiotic exposure, and institutional care drive high rates in older adults. **Two of three infections** occur at age 65 or older.
 
@@ -153,13 +161,13 @@ Risk factors for *C. difficile* infection include (<a href="?chapter=84#book-tab
 
 Poor functional status independently predicts severe disease (<a href="?chapter=84#book-figure-84-2">Figure 84-2</a>). Disease spans asymptomatic carriage to pseudomembranous colitis and toxic megacolon. Severe colitis can progress to colonic ileus or toxic dilation.
 
-### Diagnosis
+### Diagnosis of C. difficile infection
 
 Diagnostic tests perform similarly across age groups. Stool toxin enzyme immunoassay is rapid and specific, though sensitivity is lower. Polymerase chain reaction (PCR) detects toxin genes and can turn positive in asymptomatic carriers.
 
 Stool culture and cytotoxicity assays resolve equivocal cases. Reserve flexible sigmoidoscopy for severe or uncertain cases, where **pseudomembranes** are nearly pathognomonic (<a href="?chapter=84#book-figure-84-3">Figure 84-3</a>). Diagnose only when compatible symptoms, typically acute diarrhea, accompany the laboratory result, preferably from multistep testing<span class="study-source-link"> (AGA, 2026)</span>. Do not retest stool after treatment as a test of cure<span class="study-source-link"> (AGA, 2026)</span>.
 
-### Treatment
+### Treatment of C. difficile infection
 
 Stop the offending antibiotic whenever possible, or narrow its spectrum if treatment must continue. Metronidazole carries higher failure and relapse rates in older adults; do not use it outside fulminant disease<span class="study-source-link"> (AGA, 2026)</span>. In mild-to-moderate disease, Hazzard gives a 10-day course of either oral vancomycin **125 mg four times daily** or oral fidaxomicin 200 mg twice daily.
 
@@ -169,7 +177,7 @@ Fulminant disease presents with hypotension, shock, ileus, or megacolon. Give va
 
 If oral dosing is impossible, give vancomycin retention enemas (500 mg in 100 mL normal saline) every 6 hours. Intravenous vancomycin does not enter the colonic lumen and is ineffective. Probiotics such as *Lactobacillus GG* and *Saccharomyces boulardii* lack proven effectiveness in well-designed studies.
 
-### Recurrence, microbiota therapy and bezlotoxumab
+### Recurrent C. difficile infection: antibiotics, microbiota therapy, bezlotoxumab
 
 Relapse of the same strain usually occurs within **28 days**, though new-strain reinfection also occurs. Because drug resistance is rare, Hazzard retreats a first recurrence with the original drug.
 
@@ -209,7 +217,7 @@ Microscopic colitis encompasses lymphocytic colitis and collagenous colitis. Bot
 
 Patients report months to years of watery diarrhea and crampy pain relieved by fasting. Smoking, nonsteroidal anti-inflammatory drugs (NSAIDs), and acid suppressants are frequent associations. Physical examination, fecal occult blood, and colonoscopy are typically normal, so **colonic biopsies** establish the diagnosis. Exclude infectious causes (stool cultures, ova and parasites, and *Clostridioides difficile* toxin) before diagnosing microscopic colitis.
 
-### Treatment
+### Treatment of microscopic colitis
 
 Treat microscopic colitis by removing triggers first. Stop smoking and offending medications (<a href="?chapter=84#book-table-84-8">Table 84-8</a>), including:
 - NSAIDs and lansoprazole.
@@ -221,6 +229,8 @@ Roughly one-third respond to bulking agents or antidiarrheals like bismuth subsa
 Second-line options include mesalamine, sulfasalazine, immunomodulators, and anti-tumor necrosis factor (TNF) agents. Prednisone is poorly tolerated, and surgery is a last resort.
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1305">Hazzard p. 1305–1306</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Inflammatory bowel disease"></div>
 
 ## Inflammatory bowel disease late in life
 
@@ -252,7 +262,7 @@ Flexible sigmoidoscopy with biopsy usually suffices for diagnosis (<a href="?cha
 
 **Toxic megacolon on imaging:** the transverse or right colon is wider than 6 cm, with loss of haustration.
 
-### Drugs and their limits in older adults
+### Drugs for inflammatory bowel disease in older adults
 
 Medical therapy follows the same principles across ages, tailored for toxicity (<a href="?chapter=84#book-table-84-10">Table 84-10</a>). Topical aminosalicylates treat distal UC, though distal disease in older patients can be refractory to topical therapy and may require oral therapy.
 
@@ -273,7 +283,7 @@ Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduc
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
-### Surgery
+### Surgery for inflammatory bowel disease
 
 Older adults tolerate ileal or ileocolonic Crohn resection well with low recurrence rates. Debilitated patients with extensive Crohn colitis benefit from initial subtotal colectomy with ileostomy; a later proctocolectomy may be unnecessary if the rectum is spared.
 
@@ -295,23 +305,13 @@ With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repea
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1306">Hazzard p. 1306–1309</a>; Harrison 22e, pp. 2557, 2565, 2570; BSG IBD colorectal surveillance guideline (East et al.), 2025</p>
 
-## Small bowel ischemia
-
-Small bowel ischemia is uncommon and typically results from superior mesenteric artery (SMA) occlusion. Acute thromboembolic occlusion causes catastrophic pan-intestinal ischemia with hemodynamic instability and a very poor prognosis in older adults.
-
-Progressive atherosclerotic narrowing produces **intestinal angina** (postprandial cramping pain), postprandial diarrhea, and weight loss from food fear. Early symptoms are nonspecific and this condition is often overlooked. CT angiography is increasingly used instead of conventional angiography as it is safer and less invasive. Endovascular angioplasty is safer than open vascular surgery in older patients.
-
-If a technically adequate fasting duplex scan shows normal flow in the celiac and superior mesenteric arteries, obstructive mesenteric disease is unlikely. Investigate other causes of the pain and weight loss, including gastrointestinal cancer, with upper and lower endoscopy<span class="study-source-link"> (Harrison 22e, p. 2587)</span>.
-
-Abrupt severe pain after months of cramps following meals and weight loss suggests acute thrombosis on chronic mesenteric arterial narrowing<span class="study-source-link"> (Harrison 22e, pp. 2587–2588)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309</a>.</p>
+<div hidden data-reader-metadata="part" data-part="Bowel ischemia"></div>
 
 ## Colon ischemia
 
-### Presentation and causes
+### Colon ischemia: presentation and causes
 
-Colon ischemia (CI) is the commonest intestinal vascular disorder in older adults. It spans transient ischemic colitis, gangrene, and fulminant pancolitis. SMA and inferior mesenteric artery collaterals include the marginal artery of Drummond, central anastomotic artery, and arc of Riolan. Prolonged low flow induces persistent vasoconstriction.
+Colon ischemia (CI) is the commonest intestinal vascular disorder in older adults. It spans transient ischemic colitis, gangrene, and fulminant pancolitis. Superior mesenteric artery (SMA) and inferior mesenteric artery collaterals include the marginal artery of Drummond, central anastomotic artery, and arc of Riolan. Prolonged low flow induces persistent vasoconstriction.
 
 About **90%** of patients are older than 60 and have widespread atherosclerosis. Up to 10% have colon cancer, stricture, or diverticulitis. Most cases lack identifiable vascular occlusion (<a href="?chapter=84#book-table-84-11">Table 84-11</a>). Recognized precipitants include (<a href="?chapter=84#book-table-84-12">Table 84-12</a>):
 - Cardiac arrhythmia, shock, thromboembolism, and cholesterol emboli.
@@ -322,13 +322,13 @@ Patients typically develop mild crampy left lower quadrant pain. Bloody diarrhea
 
 The sigmoid colon is affected in 50% to 60% of cases and the rectum in under 10%. Exclude *Salmonella*, *Shigella*, *Campylobacter*, and *Escherichia coli* O157:H7 in every case. Unlike small bowel ischemia, flow usually normalizes before presentation, making angiography unnecessary and prognosis favorable.
 
-### Imaging and endoscopy
+### Imaging and endoscopy in colon ischemia
 
 For sudden pain and bloody diarrhea, obtain abdominal and pelvic CT with oral and intravenous contrast per the American College of Gastroenterology (ACG) 2015 guidelines. Look for wall thickening, thumbprinting, or pneumatosis. Obtain urgent multiphasic CT angiography and surgical advice if severe wall changes, laboratory inflammation, renal impairment, or instability suggest acute mesenteric ischemia.
 
 Defer colonoscopy acutely to avoid perforation, and leave it out with signs of peritonitis, gangrene or pneumatosis. If it is safe, perform gentle examination with minimal insufflation at **24 to 48 hours**, when mucosal blebs and ulceration are visible.
 
-### Severity and management
+### Severity and management of colon ischemia
 
 This staging of colon ischemia guides fluid resuscitation, antibiotics, and surgical timing.
 
@@ -353,6 +353,20 @@ Core treatment includes bowel rest, cardiac optimization, serial monitoring, and
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309–1311</a>; ACG Guideline on Colon Ischemia (2015, Table 6).</p>
 
+## Small bowel ischemia
+
+Small bowel ischemia is uncommon and typically results from superior mesenteric artery (SMA) occlusion. Acute thromboembolic occlusion causes catastrophic pan-intestinal ischemia with hemodynamic instability and a very poor prognosis in older adults.
+
+Progressive atherosclerotic narrowing produces **intestinal angina** (postprandial cramping pain), postprandial diarrhea, and weight loss from food fear. Early symptoms are nonspecific and this condition is often overlooked. CT angiography is increasingly used instead of conventional angiography as it is safer and less invasive. Endovascular angioplasty is safer than open vascular surgery in older patients.
+
+If a technically adequate fasting duplex scan shows normal flow in the celiac and superior mesenteric arteries, obstructive mesenteric disease is unlikely. Investigate other causes of the pain and weight loss, including gastrointestinal cancer, with upper and lower endoscopy<span class="study-source-link"> (Harrison 22e, p. 2587)</span>.
+
+Abrupt severe pain after months of cramps following meals and weight loss suggests acute thrombosis on chronic mesenteric arterial narrowing<span class="study-source-link"> (Harrison 22e, pp. 2587–2588)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=84#p1309">Hazzard p. 1309</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Colonic obstruction"></div>
+
 ## Colonic obstruction and acute colonic pseudo-obstruction
 
 ### Mechanical obstruction
@@ -368,7 +382,7 @@ Most colonic obstructions in older adults are mechanical. **Megacolon** means a 
 
 Severe abdominal distention with absent flatus or stool is classic. However, pain may be mild, and after bowel cleansing before surgery, no early passage of stool is expected. Plain radiographs show marked colonic dilation, often **10 cm or greater** at the cecum, with rectal gas. Always exclude peritoneal signs and mechanical causes like volvulus, tumor, stricture, or impaction.
 
-### Management and prognosis
+### Ogilvie syndrome: management and prognosis
 
 Initial care corrects hypoxemia, hypovolemia, offending drugs, and electrolytes, especially **hypokalemia** and hypomagnesemia. Combine this with bowel rest, nothing by mouth, intravenous hydration, and a rectal flatus tube. Hypokalemia impairs neuronal acetylcholine signaling to smooth muscle, prolonging transit and triggering pseudo-obstruction. Most patients recover with conservative therapy.
 
@@ -394,9 +408,11 @@ no: Continue the same care and treat the underlying illness. Most patients recov
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1310">Hazzard p. 1310–1311</a>; <a href="?chapter=87#p1361">Ch. 87, pp. 1361–1362</a>; ASGE guideline on acute colonic pseudo-obstruction (Naveed et al.), 2020</p>
 
+<div hidden data-reader-metadata="part" data-part="Lower GI bleeding"></div>
+
 ## Lower gastrointestinal bleeding
 
-### First steps and excluding an upper source
+### Lower GI bleeding: first steps, excluding an upper source
 
 Lower GI bleeding originates distal to the ligament of Treitz and rises sharply with age. In older adults, it arises mostly from diverticula, vascular ectasias, and CI (<a href="?chapter=84#book-table-84-15">Table 84-15</a>). Bright red blood suggests a distal colon or brisk upper source. Melena points to the right colon or upper GI tract.
 
@@ -436,19 +452,52 @@ Endoscopic options include electrocoagulation, injection, heater probe, and argo
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
+
+### Diverticular disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Diverticulitis: when surgery | Most improve in 48 to 72 hours.<br>Surgery if medical therapy fails within 72 hours. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
+| Diverticular bleeding | It stops on its own in 70% to 80%.<br>More than 3 units in 24 hours may require surgery. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
+
+### Diarrhea
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| First C. difficile infection | Oral vancomycin 125 mg four times a day for 10 days, or fidaxomicin 200 mg twice daily.<br>Now fidaxomicin first. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a>, AGA 2026</span> |
+| Fulminant C. difficile (shock, ileus, megacolon) | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |
+| Microscopic colitis | Budesonide 9 mg a day by mouth is first line. | <span class="study-source-link"><a href="?chapter=84#p1306">p. 1306</a></span> |
+
+### Inflammatory bowel disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Drug doses in bowel inflammation | Sulfasalazine 4 to 6 g a day. Mesalamine up to 4.8 g.<br>Prednisone up to 60 mg a day. Azathioprine 3 mg/kg.<br>Infliximab 5 to 10 mg/kg, not in class III to IV heart failure. | <span class="study-source-link"><a href="?chapter=84#p1307">p. 1307</a></span> |
+| Cancer surveillance in colitis | First colonoscopy 8 to 10 years after onset, then every 1 to 3 years.<br>Ulcerative colitis: cancer risk 2% at 10 years, 18% at 30.<br>Stop when life expectancy is below 10 years. | <span class="exam-chip">2024</span> |
+
+### Bowel ischemia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Ischemia of the colon | Bloody diarrhea comes with the pain or within 24 hours.<br>Severe: more than 3 criteria, such as systolic pressure below 90 mmHg or hemoglobin below 12 g/dL. | <span class="study-source-link">p. 1310, p. 1311</span> |
+
+### Colonic obstruction
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg. | <span class="study-source-link"><a href="?chapter=84#p1310">p. 1310</a>, <a href="?chapter=84#p1311">p. 1311</a>, <a href="?chapter=87#p1361">p. 1361</a>, <a href="?chapter=87#p1362">p. 1362</a></span> · <span class="exam-chip">2023</span> |
-| Cancer surveillance in colitis | First colonoscopy 8 to 10 years after onset, then every 1 to 3 years.<br>Ulcerative colitis: cancer risk 2% at 10 years, 18% at 30.<br>Stop when life expectancy is below 10 years. | <span class="exam-chip">2024</span> |
-| First C. difficile infection | Oral vancomycin 125 mg four times a day for 10 days, or fidaxomicin 200 mg twice daily.<br>Now fidaxomicin first. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a>, AGA 2026</span> |
-| Fulminant C. difficile (shock, ileus, megacolon) | Oral vancomycin 500 mg four times a day.<br>Plus intravenous metronidazole 500 mg every 8 hours. | <span class="study-source-link"><a href="?chapter=84#p1305">p. 1305</a></span> |
-| Diverticulitis: when surgery | Most improve in 48 to 72 hours.<br>Surgery if medical therapy fails within 72 hours. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
+
+### Lower GI bleeding
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Lower bleed from an upper source | A BUN-to-creatinine ratio above 20:1 usually points to an upper source.<br>About 12% of presumed lower bleeds come from there. | <span class="study-source-link"><a href="?chapter=84#p1312">p. 1312</a></span> |
-| Diverticular bleeding | It stops on its own in 70% to 80%.<br>More than 3 units in 24 hours may require surgery. | <span class="study-source-link"><a href="?chapter=84#p1303">p. 1303</a></span> |
-| Ischemia of the colon | Bloody diarrhea comes with the pain or within 24 hours.<br>Severe: more than 3 criteria, such as systolic pressure below 90 mmHg or hemoglobin below 12 g/dL. | <span class="study-source-link">p. 1310, p. 1311</span> |
 | Angiography or red-cell scan | Angiography needs 0.5 mL/min of bleeding, the scan 0.1 mL/min. | <span class="study-source-link"><a href="?chapter=84#p1313">p. 1313</a></span> |
-| Microscopic colitis | Budesonide 9 mg a day by mouth is first line. | <span class="study-source-link"><a href="?chapter=84#p1306">p. 1306</a></span> |
-| Drug doses in bowel inflammation | Sulfasalazine 4 to 6 g a day. Mesalamine up to 4.8 g.<br>Prednisone up to 60 mg a day. Azathioprine 3 mg/kg.<br>Infliximab 5 to 10 mg/kg, not in class III to IV heart failure. | <span class="study-source-link"><a href="?chapter=84#p1307">p. 1307</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=84#p1299">Hazzard pp. 1299–1313</a>; <a href="?chapter=87#p1362">Ch. 87, p. 1362</a> (Ogilvie cecal dilation)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-93ccedd90799481334f485da,mcq-e4acb3e9acd387f3ab55774a">Asked 2x · 2024, 2023</a></p>

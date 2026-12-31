@@ -4,6 +4,8 @@
 
 Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p. 547</a>). <br><br>Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Sexuality, sexual physiology, and aging men
 
 ### Sexual behaviors and normal physiological aging
@@ -44,34 +46,7 @@ What to look for and arrange:
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard p. 547–549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1A</a>; <a href="?chapter=37#book-table-37-1">Table 37-1</a>)</p>
 
-## Sex in long-term care and dementia
-
-### Long-term care privacy and capacity to consent
-
-Desire for intimacy persists in residential long-term care, yet privacy barriers and couple separation are common. Relationships between unmarried residents and behaviors labeled "sexually inappropriate" often trigger ethical tension. Clinicians must balance resident autonomy, safety, and staff or family expectations.
-
-When cognitive impairment is present, evaluate individual capacity to consent using knowledge, capacity, and voluntariness. Remember that legal definitions of sexual consent vary by jurisdiction. Crucially, **there are no surrogate decision makers for sexual relations**. Formal psychological capacity assessment may therefore be required.
-
-### Sexuality in cognitive impairment and dementia
-
-Cognitive impairment does not eliminate sexuality or sexual function. Partnered sex declines as cognition worsens, yet most community-dwelling partnered men with dementia remain active (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>). Compared with cognitively normal men of the same age, they more often reported obligatory sex and sex without arousal.
-
-Advanced dementia complicates intimacy when patients forget prior sexual activity or stop recognizing their partner. Role conflict also arises when a spouse becomes a full-time caregiver. Ask the partner directly about sexual conflicts and frame changes as part of dementia. Suggest nonsexual intimacy, including touching, holding hands, and massage.
-
-### Inappropriate sexual behavior in dementia
-
-Inappropriate sexual behavior (ISB) affects **7% to 25%** of people with dementia. Prevalence is higher in men, nursing facility residents, and severe cognitive impairment. There is no universally accepted definition; ISB has been described as heightened sexual drive or sexual behaviors that interfere with function and occur at inappropriate times or with nonconsenting persons. Common examples of ISB include:
-
-- Unwanted verbal remarks or sexual advances
-- Unwanted touching or sexual aggression
-- Public disrobing or public masturbation
-
-ISB creates ethical tension between patient autonomy and preventing trauma to families, staff, and vulnerable residents. No established treatment protocols exist; start with nonpharmacologic care and keep drugs for refractory, unsafe, or distressing behavior<span class="study-source-link"> (J Am Geriatr Soc, 2025; Kales, 2014)</span>. Approaches that have been tried:
-
-- **Environmental and behavioral strategies:** Redirection, distraction, clothing modification, and avoiding external cues; single rooms in long-term care. Supportive psychotherapy can help spouses and families.
-- **Off-label pharmacotherapy:** Hazzard notes no controlled trials exist. Medications reported to reduce ISB include selective serotonin reuptake inhibitors (SSRIs), venlafaxine, and first-generation and atypical antipsychotics. Other reports describe medroxyprogesterone acetate, gonadotropin-releasing hormone (GnRH) analogues, cyproterone acetate, cholinesterase inhibitors, pindolol, and gabapentin.
-
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>)</p>
+<div hidden data-reader-metadata="part" data-part="Erectile dysfunction"></div>
 
 ## Categories and etiologies of erectile dysfunction
 
@@ -84,7 +59,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 - **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
 - **Inability to climax or resolution without ejaculation:** becomes more common with age, from about 16% at ages 57 to 64 to 33% at age 75 and older in one large survey.
 
-### Vascular disease and sentinel cardiovascular risk
+### Vascular disease: erectile dysfunction as a cardiac warning
 
 **Vascular disease is the most common cause of ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It includes atherosclerotic arterial occlusive disease and corpora cavernosal venous leak. Penile hypoxia replaces cavernosal smooth muscle with connective tissue. This impairs sinusoidal expansion and compression of draining subtunical venules.
 
@@ -94,11 +69,11 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 - Screen all men under age 70 presenting with ED for occult CVD.
 - Before starting ED therapy, ask about chest discomfort on exertion and exercise tolerance, and stabilize unstable or severely symptomatic heart disease first<span class="study-source-link"> (EAU, 2026)</span>.
 
-### Diabetes mellitus
+### Diabetes as a cause of erectile dysfunction
 
 **Diabetes mellitus is the most common single disease causing ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It acts through both vascular injury and autonomic neuropathy. Age, diabetes duration, autonomic neuropathy, and complications predict ED better than hyperglycemia severity alone. Because ED can be the first presenting sign, evaluate all newly diagnosed men for diabetes.
 
-### Neurologic, systemic, endocrine, urologic, lifestyle, and medication causes
+### Other causes of erectile dysfunction, including drugs
 
 | Etiology group | Specific causes and clinical rules |
 | --- | --- |
@@ -108,7 +83,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 | **Non-testosterone endocrine** | Hypercortisolemia, hypothyroidism (delayed ejaculation), and hyperthyroidism (premature ejaculation) are associated with low libido and ED. Normalizing thyroid status often improves function, taking up to 6 months after achieving a euthyroid state. |
 | **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED,<br>whereas **2026 European Association of Urology (EAU) guidelines** find no proof it raises unassisted recovery.<br>**Pelvic radiation** causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
 | **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight.<br>Smoking impairs smooth muscle and accelerates atherosclerosis;<br>heavy alcohol (> 3 drinks/day) is linked to ED. |
-| **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially SSRIs, venlafaxine, and tricyclics). |
+| **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially selective serotonin reuptake inhibitors [SSRIs], venlafaxine, and tricyclics). |
 
 **How to read the causes of erectile dysfunction**
 
@@ -119,7 +94,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 
 ## Evaluation and treatments for erectile dysfunction
 
-### Initial clinical evaluation
+### Evaluating erectile dysfunction: history and examination
 
 Initiating the sexual conversation is often the hardest step. Brief normalizing questions legitimize the topic for patients. Try asking one of these simple prompts:
 
@@ -166,13 +141,15 @@ If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device wit
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>)</p>
 
+<div hidden data-reader-metadata="part" data-part="Low testosterone"></div>
+
 ## Testosterone, hypogonadism, and male sexual function
 
 ### Androgen physiology and threshold effects
 
 Both **testosterone and its active metabolite estradiol** support normal male sexual function. Severe castration-range suppression from ADT reduces libido, sexual activity, and erectile function.
 
-A 16-week GnRH-agonist suppression and add-back trial in healthy older men revealed a low threshold. Desire and erections fell slightly below 6.9 nmol/L (200 ng/dL). However, significant declines versus controls waited until testosterone dropped below **3.5 nmol/L (100 ng/dL)**.
+A 16-week gonadotropin-releasing hormone (GnRH) agonist suppression and add-back trial in healthy older men revealed a low threshold. Desire and erections fell slightly below 6.9 nmol/L (200 ng/dL). However, significant declines versus controls waited until testosterone dropped below **3.5 nmol/L (100 ng/dL)**.
 
 Studies linking age-related testosterone decline to ED show inconsistent results. By contrast, **libido correlates more consistently with serum testosterone** in healthy older men:
 
@@ -213,6 +190,37 @@ no: The level is normal, and testosterone does not improve libido, activity or E
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Dementia and consent"></div>
+
+## Sex in long-term care and dementia
+
+### Long-term care privacy and capacity to consent
+
+Desire for intimacy persists in residential long-term care, yet privacy barriers and couple separation are common. Relationships between unmarried residents and behaviors labeled "sexually inappropriate" often trigger ethical tension. Clinicians must balance resident autonomy, safety, and staff or family expectations.
+
+When cognitive impairment is present, evaluate individual capacity to consent using knowledge, capacity, and voluntariness. Remember that legal definitions of sexual consent vary by jurisdiction. Crucially, **there are no surrogate decision makers for sexual relations**. Formal psychological capacity assessment may therefore be required.
+
+### Sexuality in cognitive impairment and dementia
+
+Cognitive impairment does not eliminate sexuality or sexual function. Partnered sex declines as cognition worsens, yet most community-dwelling partnered men with dementia remain active (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>). Compared with cognitively normal men of the same age, they more often reported obligatory sex and sex without arousal.
+
+Advanced dementia complicates intimacy when patients forget prior sexual activity or stop recognizing their partner. Role conflict also arises when a spouse becomes a full-time caregiver. Ask the partner directly about sexual conflicts and frame changes as part of dementia. Suggest nonsexual intimacy, including touching, holding hands, and massage.
+
+### Inappropriate sexual behavior in dementia
+
+Inappropriate sexual behavior (ISB) affects **7% to 25%** of people with dementia. Prevalence is higher in men, nursing facility residents, and severe cognitive impairment. There is no universally accepted definition; ISB has been described as heightened sexual drive or sexual behaviors that interfere with function and occur at inappropriate times or with nonconsenting persons. Common examples of ISB include:
+
+- Unwanted verbal remarks or sexual advances
+- Unwanted touching or sexual aggression
+- Public disrobing or public masturbation
+
+ISB creates ethical tension between patient autonomy and preventing trauma to families, staff, and vulnerable residents. No established treatment protocols exist; start with nonpharmacologic care and keep drugs for refractory, unsafe, or distressing behavior<span class="study-source-link"> (J Am Geriatr Soc, 2025; Kales, 2014)</span>. Approaches that have been tried:
+
+- **Environmental and behavioral strategies:** Redirection, distraction, clothing modification, and avoiding external cues; single rooms in long-term care. Supportive psychotherapy can help spouses and families.
+- **Off-label pharmacotherapy:** Hazzard notes no controlled trials exist. Medications reported to reduce ISB include selective serotonin reuptake inhibitors (SSRIs), venlafaxine, and first-generation and atypical antipsychotics. Other reports describe medroxyprogesterone acetate, gonadotropin-releasing hormone (GnRH) analogues, cyproterone acetate, cholinesterase inhibitors, pindolol, and gabapentin.
+
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>)</p>
+
 ## Book quirks
 
 - Hazzard p. 551 words the Massachusetts Male Aging Study result as "of the men who developed ED, 22% were in the lowest tertile … but 12% were in the highest," which would leave 66% in the middle tertile. Read as the ED rate within each tertile, 22% and 12% fit the overall 16%.
@@ -220,16 +228,28 @@ no: The level is normal, and testosterone does not improve libido, activity or E
 
 ## Key numbers
 
+### Basics
+
+
+### Erectile dysfunction
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Erectile dysfunction (ED) | Under age 70, screen for hidden cardiovascular disease. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a></span> |
+| Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
 | Oral PDE-5 inhibitors | Sildenafil and its class (PDE-5 inhibitors): never with nitrates. Take care with alpha-blockers.<br>They work in 45% to 90%. A high-fat meal delays sildenafil and vardenafil. | <span class="study-source-link"><a href="?chapter=37#p551">p. 551</a>, <a href="?chapter=37#p552">p. 552</a></span> |
+| When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+| Penile implant infection | From less than 1% to 16%. Failure at 5 years is low. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+
+### Low testosterone
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How much testosterone sex needs | Below 200 ng/dL: a slight drop. Below 100 ng/dL: a significant loss. |  |
 | Diagnosing hypogonadism | Symptoms or signs, plus consistently low testosterone on at least 2 morning samples.<br>Trial limit: below 275 ng/dL. In the European study 10.5 nmol/L was the limit. That is 303 ng/dL. |  |
 | Testosterone and fracture | Hazard ratio 1.43 in the TRAVERSE trial.<br>Major cardiovascular events were not more frequent: 7.0% and 7.3%. |  |
-| When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
-| Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
-| How much testosterone sex needs | Below 200 ng/dL: a slight drop. Below 100 ng/dL: a significant loss. |  |
-| Penile implant infection | From less than 1% to 16%. Failure at 5 years is low. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+
+### Dementia and consent
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial (Lincoff et al., 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (Snyder et al., 2024)</a></p>
 

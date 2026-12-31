@@ -6,19 +6,9 @@
 
 Study summary of Chapter 6; the book and the full chapter are the reference.
 
-## Applying the social ecological model to a fall
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
-
-- Individual level: fall-prevention education for a renter.
-- Interpersonal level: a neighbor clearing snow protects mobility.
-- Organizational level: lease terms and landlord rules; a landlord refusing step repairs creates risk.
-- Community level: affordable housing supply.
-- Public policy level: patterns of homeownership.
-
-Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with community-based organizations (CBOs), document referrals, and verify whether help arrived.
-
-## Name the determinant, the unequal outcome and the aim of intervention
+## Social determinants, health disparity and health equity: definitions
 
 Social determinants of health (SDOH) are daily life conditions across five domains. They influence an estimated **80%** of health outcomes. They act directly when air pollution triggers asthma exacerbations. They also act indirectly when chronic social and environmental stressors are linked to higher rates of respiratory and cardiovascular disease.
 
@@ -34,13 +24,27 @@ Figure 6-1 groups social determinants into five distinct domains:
 
 Any domain can act at the individual, interpersonal, organizational, community, or public-policy level.
 
-## Follow a plausible pathway rather than using identity as an explanation
+## Applying the social ecological model to a fall
+
+A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
+
+- Individual level: fall-prevention education for a renter.
+- Interpersonal level: a neighbor clearing snow protects mobility.
+- Organizational level: lease terms and landlord rules; a landlord refusing step repairs creates risk.
+- Community level: affordable housing supply.
+- Public policy level: patterns of homeownership.
+
+Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with community-based organizations (CBOs), document referrals, and verify whether help arrived.
+
+<div hidden data-reader-metadata="part" data-part="Why it happens"></div>
+
+## Pathways from social exposures and racism to disease
 
 Figure 6-2 outlines a life-course framework linking external exposures to clinical disease. Group labels mark where experiences differ, not personal biology. Repeated relocation can disrupt care continuity, social ties, medications, and exercise, altering blood pressure or mood.
 
 **The National Institute on Aging framework: four kinds of exposure**
 
-These are not the five domains above.
+These are not the five domains of social determinants.
 
 | Framework domain (Figure 6-2) | Representative exposures and pathways |
 | --- | --- |
@@ -53,7 +57,7 @@ Race is a social construct, not a biological category. Racism operates at system
 
 Among older adults of color, racism often compounds ageism. Figure 6-3 illustrates intersectionality through an older Black woman's experience. Her risk reflects interacting ageism, racism, and gender discrimination, which are not always simply additive. Ask how each patient identifies and which experiences matter most to their care.
 
-## Why history belongs in a present-day assessment
+## Historical policies, housing and medical mistrust
 
 Historical policies shape present-day housing, environmental hazards, and family wealth. In one historical example, slavery, segregation, and state-sponsored lending bias blocked inherited wealth for African-American families across generations. Home equity is often the main source of family wealth. Redlining denied credit by neighborhood, while later reverse redlining steered high-cost loans to Black and Latinx neighborhoods.
 
@@ -72,7 +76,9 @@ Figure 6-4 maps exposures across infancy, childhood, early and middle adulthood,
 
 The structural perspective asks why housing insecurity, dangerous work, and restricted education recur across life. The **weathering hypothesis** links chronic exposure to structural disadvantage to disproportionate rates of disease. Asking only about deficits misses protective assets like spiritual practices, community meals, and lifelong coping skills. However, resilience does not remove the need to address structural barriers.
 
-## Population-specific barriers require individual questions
+<div hidden data-reader-metadata="part" data-part="Who is affected"></div>
+
+## Barriers in Indigenous, immigrant, rural and other older adults
 
 Indigenous older adults face displacement and uneven care alongside strong cultural resources. Immigrant subpopulations are highly diverse, so avoid broad Latinx or Asian generalizations. Clarify each patient's preferred language, disrupted support networks, and legal eligibility (legal statuses affecting it: naturalized citizen, lawful permanent resident, unauthorized immigrant, and refugee).
 
@@ -82,7 +88,9 @@ Lesbian, gay, bisexual, and transgender plus (LGBT+) older adults more often liv
 
 Among incarcerated people, **age 50** often marks older age. Imprisonment can accelerate aging by 10 to 15 years. After release, patients may need mental health care, accessible housing, or nursing-home support despite major benefit and admission barriers. Transition plans must confirm actual placement rather than counting an eligible referral as success.
 
-## Use a life story to choose one useful action
+<div hidden data-reader-metadata="part" data-part="How to ask"></div>
+
+## Social history: life story, barriers and avoiding bias
 
 Table 6-1 pairs open life-story questions with social domains. Asking about a usual day or stopped activities may reveal practical barriers better than a structured screening template.
 
@@ -100,7 +108,19 @@ A brief chart note like "lives with family" hides real caregiving roles. The pat
 | Do not withhold treatment | Never skip standard therapy due to SDOH complexity; discuss preferences and arrange tailored support |
 | Do not commit attribution error | Never blame symptoms solely on identity or background, which drives invasive questioning or inappropriate escalation |
 
-## What changes at the level of a team or an organization
+## Case: driving safety and a wrong family assumption
+
+A **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
+
+Marshall stormed out and suffered minor injuries in a crash. The driving safety concern was valid, yet the unverified family assumption broke therapeutic trust. Never rely on marital status alone for sensitive decisions like driving cessation.
+
+Only afterward did the team meet his male partner and learn Marshall always identified as queer. Severe military discrimination had left him isolated. About 5 years earlier, he lost contact with his children after coming out. Asking whom he trusted and arranging immediate transport could have kept him safe and honored his support network.
+
+<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29; Central Bureau of Statistics press release 344/2026</p>
+
+<div hidden data-reader-metadata="part" data-part="How to help"></div>
+
+## Clinic and organization: social-needs screening and referral
 
 Clinicians can immediately adapt communication, arrange interpreters and qualified language services, and ask permission before involving relatives. Durable system change requires broader organizational investment.
 
@@ -121,7 +141,7 @@ yes: Match what the patient wants with a community service you have checked, or 
 no: Note the strengths that help the patient cope, and ask again when health or support changes
 ```
 
-## Community-based services: match the service to the actual bottleneck
+## Community-based services: types and bottlenecks
 
 Community-based supports and services address educational, wellness, nutrition, counseling, financial, safety, and housing needs.
 
@@ -138,15 +158,7 @@ Effective use of community-based supports and services (CBSS) reduces skipped me
 
 Match the service to the household's real constraint, such as work-hour respite versus home repair. A directory listing confirms that a program exists, not that a slot is open or affordable.
 
-## The driving case: address safety and preserve the relationship needed to make it possible
-
-A **75-year-old** African-American veteran named Marshall visits a memory clinic. He has visuospatial and short-term memory impairment plus recent minor collisions. Seeing "married" in the chart, the clinician assumed his wife should be called.
-
-Marshall stormed out and suffered minor injuries in a crash. The driving safety concern was valid, yet the unverified family assumption broke therapeutic trust. Never rely on marital status alone for sensitive decisions like driving cessation.
-
-Only afterward did the team meet his male partner and learn Marshall always identified as queer. Severe military discrimination had left him isolated. About 5 years earlier, he lost contact with his children after coming out. Asking whom he trusted and arranging immediate transport could have kept him safe and honored his support network.
-
-<p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard p. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29; Central Bureau of Statistics press release 344/2026</p>
+<div hidden data-reader-metadata="part" data-part="Pitfalls"></div>
 
 ## Social-determinants assessment pitfalls
 
@@ -161,10 +173,25 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Social determinants of health | Economic stability, education, health care, the neighborhood, and the social and community context.<br>They play a role in an estimated 80% of health outcomes. | <span class="study-source-link"><a href="?chapter=6#p95">p. 95</a></span> |
+
+### Why it happens
+
+
+### Who is affected
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Aging in prison | Age 50 or older often counts as an older incarcerated adult.<br>Incarceration may accelerate aging by 10 to 15 years. | <span class="study-source-link"><a href="?chapter=6#p99">p. 99</a></span> |
+
+### How to ask
+
+
+### How to help
 
 <p class="section-sources">Sources: <a href="?chapter=6#p95">Hazzard pp. 95–105</a>; Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28–3.29</p>
 

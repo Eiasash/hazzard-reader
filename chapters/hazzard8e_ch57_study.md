@@ -4,7 +4,9 @@
 
 Normal aging slows him but leaves him **independent**. Before calling it dementia, look for illness, low mood, drugs and delirium: with treatment, their effects may stabilize or even reverse. Then ask what came first and how fast.
 
-## He forgets words: is it still normal aging
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Normal aging: what stays and what slows
 
 **What stays, what slows**
 
@@ -54,7 +56,7 @@ First ask him, and someone who sees him regularly, whether he still **manages al
 
 Alzheimer dementia also starts slowly and worsens. "Probable" excludes other causes, "possible" allows an atypical or unclear history or mixed picture.
 
-### What happens to MCI
+### Course of mild cognitive impairment (MCI)
 
 - Research suggests **80%** develop Alzheimer disease within 5 to 8 years: 10% to 15% a year, against 1% to 2% in the population.
 - Any dementia, also vascular or Lewy body, follows in 12% to 15% a year.
@@ -72,7 +74,9 @@ In an educated man who repeats himself or errs with money, a normal short test d
 <p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard p. 862</a>, <a href="?chapter=57#p867">867–869</a>; <a href="?chapter=59#p904">Ch. 59 p. 904</a>, <a href="?chapter=59#p906">906–907</a>; Harrison 22e, pp. 197, 3480</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-de043ba5e122226b81f19afc,mcq-7b2b812163373e9d00543031">Asked 2x · 2020</a></p>
 
-## Before you call it dementia: what can be treated
+<div hidden data-reader-metadata="part" data-part="Treatable causes"></div>
+
+## Treatable conditions that can pass for dementia
 
 **What can pass for dementia**
 
@@ -93,7 +97,7 @@ In an educated man who repeats himself or errs with money, a normal short test d
 
 - Other drugs, especially those that readily cross the blood–brain barrier
 
-### Tests once impairment is proven
+### Blood tests and scan once impairment is proven
 
 Once impairment is proven, these are recommended:
 
@@ -127,6 +131,8 @@ PET is not routine: to tell frontotemporal dementia from Alzheimer disease, it i
 In people with hypertension aged 50 or older, aiming for a systolic pressure **below 120** instead of below 140 mm Hg lowered mild cognitive impairment, though not dementia alone<span class="study-source-link"> (Harrison 22e, p. 3489, 2025)</span>. The goals for each patient stand under <a href="?chapter=79s&amp;focus=full#bp-comparison">Hypertension</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=57#p857">Hazzard pp. 857–862</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; <a href="?chapter=79#p1220">Ch. 79 p. 1220</a>; <a href="?chapter=81#p1256">Ch. 81 p. 1256</a>; Harrison 22e, p. 3489; NICE NG97 dementia guideline, 2018</p>
+
+<div hidden data-reader-metadata="part" data-part="Which dementia"></div>
 
 ## Which dementia is it: what came first
 
@@ -180,89 +186,6 @@ Features, scans, drugs: [Other Neurodegenerative Disorders](?chapter=63s&focus=f
 <p class="section-sources">Sources: <a href="?chapter=57#p862">Hazzard pp. 862–863</a>, <a href="?chapter=57#p867">867</a>, <a href="?chapter=57#p870">870</a>, <a href="?chapter=57#p872">872–874</a>, <a href="?chapter=57#p876">876</a>; <a href="?chapter=31#p445">Ch. 31 p. 445</a>; <a href="?chapter=61#p939">Ch. 61 p. 939</a>; <a href="?chapter=63#p981">Ch. 63 pp. 981–983</a>, <a href="?chapter=63#p987">987–989</a>; Harrison 22e, pp. 3488, 3530; Rascovsky et al. International bvFTD Criteria, 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-84574748534649bfe7575675,mcq-bdc90ebe3c1c31ceaf06284d,mcq-6e959b7192d8e122edb0cdea,mcq-2123175e42ed252688cfa361">Asked 4x · 2025, 2024, 2023</a></p>
 
-## Worse within weeks or months: prion disease
-
-Sporadic Creutzfeldt-Jakob disease (CJD), about 85% of human prion disease (genetic 10% to 15%), is mostly diagnosed in the 60s.
-
-1. **At first it can look like depression**, Alzheimer disease or Lewy body dementia: usually poor memory, concentration and problem solving, often apathy, mood swings, poor sleep and appetite. Language is mostly kept. Neurologic signs are uncommon early.
-2. Disease progresses within months to **hyperreflexia**, incoordination, abnormal eye movements or incontinence in some. Startle jerks (myoclonus) come later.
-
-**Points elsewhere**
-
-- One-sided signs: corticobasal syndrome
-- Rest tremor: Parkinson disease
-- Early frontal release signs: supranuclear palsy
-
-> Current practice (not the book): Exam: diagnose with EEG, MRI hyperintensities, and CSF 14-3-3 protein. Now: with CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531, 2025</span>
-
-Diffusion MRI shows a **bright cortex and striatum**, the EEG periodic sharp wave complexes in about 60%. A negative RT-QuIC does not exclude CJD (sensitivity 90% to 95%, specificity 98% to 99%).
-
-No treatment changes the course, so care centers on **hospice**, relief of symptoms, help with disability, end-of-life decisions and bereavement. **Exam:** donanemab, antipsychotics and electroconvulsive therapy were wrong.
-
-Autoimmune encephalitis, also over weeks and often with seizures, is **treatable**: test for antibodies.
-
-<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865</a>, <a href="?chapter=57#p876">876</a>; <a href="?chapter=61#p941">Ch. 61 p. 941</a>; <a href="?chapter=63#p994">Ch. 63 p. 994</a>; Harrison 22e, pp. 3526, 3530–3532</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d916d6ad3dc4260447e9cfc6,mcq-fd46d1f8dfade18bbb3c4376">Asked 2x · 2024, 2023</a></p>
-
-## Falls, wet, and slow to think: normal pressure hydrocephalus
-
-This is about 6% of dementias, potentially reversible. The triad combines wide-based gait disturbance or imbalance, urinary incontinence, and often late executive-attentional decline sparing language. Falls are common. Memory loss is not prominent early. The scan shows **large ventricles** and sulci crowded at the vertex.
-
-Consider a **ventriculoperitoneal shunt**. It works best with the full triad. The shunt helps gait most and cognition least often. Its benefit remains unclear, and surgery adds risk. **Exam:** levodopa, rivastigmine and radiation were wrong.
-
-**Better after the shunt: the book**
-
-- In a 5-year follow-up, at 6 months: walking in 83%, memory in 46%.
-- At 5 years, of those alive: walking in 39%, thinking tests in under 10%.
-
-**Now (PENS trial, 2025, against a placebo valve setting):** In patients who respond to temporary CSF drainage, shunting improves gait at 3 months but not cognition or incontinence. Fewer fell (24% versus 46%), but falls that needed care were few and did not differ. Warn of subdural bleeding, 12% versus 2% with a placebo valve setting<span class="study-source-link"> (PENS trial, 2025)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=57#p866">Hazzard p. 866</a>, <a href="?chapter=57#p876">876</a>; Harrison 22e, p. 197; Luciano et al. (PENS), <em>N Engl J Med</em>, 2025</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4f1b671f9d13f1ba7f55b9b9">Asked 1x · 2020</a></p>
-
-## He has Parkinson disease and his thinking fails
-
-Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. Now: not in mild cognitive impairment (Parkinson guideline, 2024). The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
-
-At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with Parkinson disease for 20 years or more, over 80% are expected to get dementia.
-
-Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
-
-### Dementia with Lewy bodies or Parkinson disease dementia
-
-Dementia before the motor signs or within 1 year of them is **dementia with Lewy bodies**. More than 1 year after them it is **Parkinson disease dementia**. Lewy body dementia covers both. Count to the day when failing thinking ends his independence, not to the first hallucination or slowed thinking.
-
-**Probable** dementia with Lewy bodies is dementia plus at least two of these:
-
-- fluctuation
-- well-formed visual hallucinations
-- acting out dreams (REM sleep behavior disorder)
-- parkinsonism
-
-One is enough with an indicative biomarker. Biomarkers alone are not enough. A normal dopamine transporter scan does not exclude it<span class="study-source-link"> (NICE NG97)</span>.
-
-Start palliative care early: nonmotor symptoms, adjusting to changes in thinking, advance care planning. Occupational therapy and teaching patient and family may help.
-
-<p class="section-sources">Sources: <a href="?chapter=57#p870">Hazzard pp. 870–872</a>; <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p944">944</a>, <a href="?chapter=61#p947">947–948</a>; <a href="?chapter=63#p983">Ch. 63 p. 983</a>; DLB Consortium Fourth Consensus Report (McKeith et al. 2017); NICE NG97 dementia guideline, 2018; Exelon Patch (rivastigmine) label (FDA), 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6cc2532e17ec18447c17651">Asked 1x · 2025</a></p>
-
-## Syphilis, HIV or alcohol behind it
-
-Consider HIV and neurosyphilis testing when dementia is of unclear etiology or atypical, or he has specific risk factors, not in every new dementia. HIV makes neurosyphilis more likely.
-
-**Infection or alcohol**
-
-| Think of | The patient has | Do and expect |
-|---|---|---|
-| **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G IV, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
-| **HIV** | Slowing, inattention, poor planning and learning, hard to tell from early Alzheimer disease. | On antiretroviral therapy, 2% to 3% get dementia, 50% to 60% milder deficits. |
-| **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. | **Thiamine at once**, or it worsens rapidly. |
-| **Korsakoff syndrome** | Afterwards, old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails.<br>Older events are recalled best. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
-| **Persistent alcohol dementia** | Poor planning, visuospatial skills and attention, even when abstinent.<br>Memory is no worse than the rest, language is kept. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
-
-<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865</a>, <a href="?chapter=57#p875">875–877</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e, p. 1434</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-2a3ea14e94c9dbd28fcf1c08">Asked 1x · 2025</a></p>
-
 ## What the memory tests tell: Alzheimer disease or another
 
 Test him with a story and a list of at least **10 words**, at once and after a delay. Then show him the words among others.
@@ -294,9 +217,11 @@ AD stays possible: rarer forms begin with language, vision or planning. Depressi
 
 <p class="section-sources">Sources: <a href="?chapter=57#p860">Hazzard p. 860</a>, <a href="?chapter=57#p863">863–872</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Alzheimer disease"></div>
+
 ## Living with Alzheimer disease: driving, care and drugs
 
-### He says he drives well
+### Driving, safety and planning ahead
 
 He may admit that he forgets, yet not see what this does to driving, cooking or money. He may get lost in familiar places. So teach the **caregiver** to limit what is unsafe. Caregiver support is essential at all stages. In the end he must stop driving. In Israel, when his thinking is actually impaired and you doubt his fitness to drive, report him to the Medical Institute for Road Safety. Advise him to stop driving until it examines him (<a href="?chapter=59s&amp;focus=full">the report</a>).
 
@@ -316,6 +241,16 @@ There is little evidence that vitamin E protects memory or other thinking. In a 
 
 <p class="section-sources">Sources: <a href="?chapter=57#p860">Hazzard p. 860</a>, <a href="?chapter=57#p863">863–872</a>; <a href="?chapter=59#p912">Ch. 59 pp. 912–913</a>; van Dyck et al. (lecanemab trial), <em>N Engl J Med</em>, 2023; NICE NG97 dementia guideline, 2018; Ministry of Health circular 6/2023, fitness to drive</p>
 
+## LATE and SNAP: what looks like Alzheimer disease
+
+**LATE** (limbic-predominant age-related TDP-43 encephalopathy) looks like Alzheimer disease, with memory loss. Autopsies find it in 5% to 50% at age 80 and older, often with Alzheimer disease, so a positive amyloid test does not exclude it. Alone, it may progress more slowly.
+
+**SNAP** (suspected non-Alzheimer disease pathophysiology) is a pattern of markers, not a disease: brain loss without amyloid. It raises the risk of decline even when thinking is normal, and more in mild cognitive impairment. Brain loss, amyloid and tau together carry the greatest risk.
+
+<p class="section-sources">Sources: <a href="?chapter=57#p874">Hazzard pp. 874–875</a>; Nelson et al., LATE consensus report, 2019</p>
+
+<div hidden data-reader-metadata="part" data-part="Vascular dementia"></div>
+
 ## Vascular or mixed dementia
 
 **Vascular cognitive impairment** means that the scan shows vascular disease and thinking fails in **at least one domain**. In mild impairment he is independent and typically scores 1 to 2 SD below the norm. In dementia he typically scores at least 2 SD below<span class="study-source-link"> (VasCog-2-WSO, 2025)</span>, and his **thinking**, not weakness or sensory loss from the stroke, takes his independence (<a href="?chapter=62s&amp;focus=full">criteria</a>).
@@ -330,13 +265,92 @@ Occupational therapy, treating depression and caregiver support may help, and en
 
 <p class="section-sources">Sources: <a href="?chapter=57#p872">Hazzard pp. 872–873</a>; VasCog-2-WSO criteria, 2025</p>
 
-## Behind the names: LATE and SNAP
+<div hidden data-reader-metadata="part" data-part="Lewy body dementia"></div>
 
-**LATE** (limbic-predominant age-related TDP-43 encephalopathy) looks like Alzheimer disease, with memory loss. Autopsies find it in 5% to 50% at age 80 and older, often with Alzheimer disease, so a positive amyloid test does not exclude it. Alone, it may progress more slowly.
+## Dementia with Lewy bodies or Parkinson disease dementia
 
-**SNAP** (suspected non-Alzheimer disease pathophysiology) is a pattern of markers, not a disease: brain loss without amyloid. It raises the risk of decline even when thinking is normal, and more in mild cognitive impairment. Brain loss, amyloid and tau together carry the greatest risk.
+Dementia before the motor signs or within 1 year of them is **dementia with Lewy bodies**. More than 1 year after them it is **Parkinson disease dementia**. Lewy body dementia covers both. Count to the day when failing thinking ends his independence, not to the first hallucination or slowed thinking.
 
-<p class="section-sources">Sources: <a href="?chapter=57#p874">Hazzard pp. 874–875</a>; Nelson et al., LATE consensus report, 2019</p>
+**Probable** dementia with Lewy bodies is dementia plus at least two of these:
+
+- fluctuation
+- well-formed visual hallucinations
+- acting out dreams (REM sleep behavior disorder)
+- parkinsonism
+
+One is enough with an indicative biomarker. Biomarkers alone are not enough. A normal dopamine transporter scan does not exclude it<span class="study-source-link"> (NICE NG97)</span>.
+
+Start palliative care early: nonmotor symptoms, adjusting to changes in thinking, advance care planning. Occupational therapy and teaching patient and family may help.
+
+## Parkinson disease dementia: course and drugs
+
+Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. Now: not in mild cognitive impairment (Parkinson guideline, 2024). The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
+
+At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with Parkinson disease for 20 years or more, over 80% are expected to get dementia.
+
+Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
+
+<p class="section-sources">Sources: <a href="?chapter=57#p870">Hazzard pp. 870–872</a>; <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p944">944</a>, <a href="?chapter=61#p947">947–948</a>; <a href="?chapter=63#p983">Ch. 63 p. 983</a>; DLB Consortium Fourth Consensus Report (McKeith et al. 2017); NICE NG97 dementia guideline, 2018; Exelon Patch (rivastigmine) label (FDA), 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6cc2532e17ec18447c17651">Asked 1x · 2025</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Other dementias"></div>
+
+## Normal pressure hydrocephalus: gait, bladder, slow thinking
+
+This is about 6% of dementias, potentially reversible. The triad combines wide-based gait disturbance or imbalance, urinary incontinence, and often late executive-attentional decline sparing language. Falls are common. Memory loss is not prominent early. The scan shows **large ventricles** and sulci crowded at the vertex.
+
+Consider a **ventriculoperitoneal shunt**. It works best with the full triad. The shunt helps gait most and cognition least often. Its benefit remains unclear, and surgery adds risk. **Exam:** levodopa, rivastigmine and radiation were wrong.
+
+**Better after the shunt: the book**
+
+- In a 5-year follow-up, at 6 months: walking in 83%, memory in 46%.
+- At 5 years, of those alive: walking in 39%, thinking tests in under 10%.
+
+**Now (PENS trial, 2025, against a placebo valve setting):** In patients who respond to temporary CSF drainage, shunting improves gait at 3 months but not cognition or incontinence. Fewer fell (24% versus 46%), but falls that needed care were few and did not differ. Warn of subdural bleeding, 12% versus 2% with a placebo valve setting<span class="study-source-link"> (PENS trial, 2025)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=57#p866">Hazzard p. 866</a>, <a href="?chapter=57#p876">876</a>; Harrison 22e, p. 197; Luciano et al. (PENS), <em>N Engl J Med</em>, 2025</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-4f1b671f9d13f1ba7f55b9b9">Asked 1x · 2020</a></p>
+
+## Dementia from syphilis, HIV or alcohol
+
+Consider HIV and neurosyphilis testing when dementia is of unclear etiology or atypical, or he has specific risk factors, not in every new dementia. HIV makes neurosyphilis more likely.
+
+**Infection or alcohol**
+
+| Think of | The patient has | Do and expect |
+|---|---|---|
+| **Syphilitic dementia** | He may have hallucinations, delusions, personality or mood change, ataxia or strokes.<br>Neurosyphilis can occur at any time, but the **dementia comes late**, generally 5 to 25 years after infection. | Penicillin G IV, 18 to 24 million units daily for 10 to 14 days.<br>Evidence that thinking improves is limited. Afterwards consider occupational therapy or cognitive rehabilitation. |
+| **HIV** | Slowing, inattention, poor planning and learning, hard to tell from early Alzheimer disease. | On antiretroviral therapy, 2% to 3% get dementia, 50% to 60% milder deficits. |
+| **Wernicke encephalopathy** | Acute confusion, nystagmus, ataxia. | **Thiamine at once**, or it worsens rapidly. |
+| **Korsakoff syndrome** | Afterwards, old and new memories are lost far beyond other abilities, often with confabulation.<br>Word meaning is kept, recognition fails.<br>Older events are recalled best. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
+| **Persistent alcohol dementia** | Poor planning, visuospatial skills and attention, even when abstinent.<br>Memory is no worse than the rest, language is kept. | In both alcohol dementias, timely abstinence and nutrition may improve thinking or halt decline. |
+
+<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865</a>, <a href="?chapter=57#p875">875–877</a>; <a href="?chapter=59#p906">Ch. 59 p. 906</a>; Harrison 22e, p. 1434</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-2a3ea14e94c9dbd28fcf1c08">Asked 1x · 2025</a></p>
+
+## Prion disease: worse within weeks or months
+
+Sporadic Creutzfeldt-Jakob disease (CJD), about 85% of human prion disease (genetic 10% to 15%), is mostly diagnosed in the 60s.
+
+1. **At first it can look like depression**, Alzheimer disease or Lewy body dementia: usually poor memory, concentration and problem solving, often apathy, mood swings, poor sleep and appetite. Language is mostly kept. Neurologic signs are uncommon early.
+2. Disease progresses within months to **hyperreflexia**, incoordination, abnormal eye movements or incontinence in some. Startle jerks (myoclonus) come later.
+
+**Points elsewhere**
+
+- One-sided signs: corticobasal syndrome
+- Rest tremor: Parkinson disease
+- Early frontal release signs: supranuclear palsy
+
+> Current practice (not the book): Exam: diagnose with EEG, MRI hyperintensities, and CSF 14-3-3 protein. Now: with CSF real-time quaking-induced conversion (RT-QuIC) and diffusion-weighted MRI; 14-3-3 is less accurate. <span class="study-source-link">— Harrison 22e, pp. 3530–3531, 2025</span>
+
+Diffusion MRI shows a **bright cortex and striatum**, the EEG periodic sharp wave complexes in about 60%. A negative RT-QuIC does not exclude CJD (sensitivity 90% to 95%, specificity 98% to 99%).
+
+No treatment changes the course, so care centers on **hospice**, relief of symptoms, help with disability, end-of-life decisions and bereavement. **Exam:** donanemab, antipsychotics and electroconvulsive therapy were wrong.
+
+Autoimmune encephalitis, also over weeks and often with seizures, is **treatable**: test for antibodies.
+
+<p class="section-sources">Sources: <a href="?chapter=57#p865">Hazzard p. 865</a>, <a href="?chapter=57#p876">876</a>; <a href="?chapter=61#p941">Ch. 61 p. 941</a>; <a href="?chapter=63#p994">Ch. 63 p. 994</a>; Harrison 22e, pp. 3526, 3530–3532</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d916d6ad3dc4260447e9cfc6,mcq-fd46d1f8dfade18bbb3c4376">Asked 2x · 2024, 2023</a></p>
 
 ## Book quirks
 
@@ -351,26 +365,58 @@ Occupational therapy, treating depression and caregiver support may help, and en
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | What normal aging keeps | Semantic memory (vocabulary and general knowledge) holds until very late life.<br>Comprehension and basic syntax stay intact. | <span class="study-source-link"><a href="?chapter=57#p855">p. 855</a></span> · <span class="exam-chip">2026, 2024, 2020</span> |
 | What normal aging slows | New learning, word finding and reaction time.<br>Delayed recall is tested after 15 to 30 minutes.<br>Less is recalled, but the share kept is generally stable. | <span class="study-source-link"><a href="?chapter=57#p855">p. 855</a></span> · <span class="exam-chip">2020</span> |
 | Mild cognitive impairment (MCI) | One or more domains are impaired, but daily independence is preserved, though he may need some help with complex tasks.<br>Typically 1 to 1.5 standard deviations (SD) below the norm. There is no formal cutoff. | <span class="study-source-link"><a href="?chapter=57#p868">p. 868</a>, <a href="?chapter=57#p869">p. 869</a></span> · <span class="exam-chip">2020</span> |
-| Parkinson or Lewy body dementia | Parkinson disease dementia (PDD): dementia comes over 1 year after the motor signs.<br>Dementia with Lewy bodies (DLB): dementia comes before them, or within 1 year. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> · <span class="exam-chip">2025</span> |
-| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is approved for mild to moderate dementia.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=61#p948">Ch. 61, p. 948</a>, Exelon label, 2024</span> · <span class="exam-chip">2025</span> |
-| Creutzfeldt-Jakob disease (CJD) | It advances within months. The sporadic form is mostly diagnosed in the 60s (typical range 40 to 80).<br>Later signs: hyperreflexia, incoordination, abnormal saccades, incontinence.<br>Care is hospice and support. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Course of MCI | Research suggests 80% reach Alzheimer disease in 5 to 8 years.<br>A year: 10% to 15%, general population 1% to 2%.<br>As many as 15% to 40% later test normal. | <span class="study-source-link"><a href="?chapter=57#p869">p. 869</a></span> |
+
+### Treatable causes
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Cognitive decline after heart surgery | It is reported in 30% to 70% of patients at discharge.<br>After 12 months, 15% to 25% still have it. | <span class="study-source-link"><a href="?chapter=57#p859">p. 859</a></span> |
+
+### Which dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Behavioral variant frontotemporal dementia (FTD) | Executive function fails early, and the Mini-Mental State Examination (MMSE) is often normal.<br>At least three of six core features make the diagnosis possible, not yet probable. | <span class="study-source-link"><a href="?chapter=57#p873">p. 873</a>, <a href="?chapter=63#p982">Ch. 63, p. 982</a></span> · <span class="exam-chip">2024</span> |
 | Nonfluent primary progressive aphasia (PPA) | Usually tau. Speech is labored or loses grammar, often with apraxia of speech.<br>Simple phrases are understood, complex ones are not. | <span class="study-source-link"><a href="?chapter=57#p873">p. 873</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Corticobasal syndrome (CBS) | Asymmetric rigidity, myoclonus, alien limb and unilateral apraxia.<br>It starts on average in the early 60s. | <span class="study-source-link"><a href="?chapter=57#p874">p. 874</a></span> · <span class="exam-chip">2025</span> |
-| Normal pressure hydrocephalus and shunt | Gait, continence and thinking fail. A shunt works best with the full triad.<br>Walking was better in 83% at 6 months. After 5 years it still was in 39% of survivors. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2020</span> |
-| Syphilitic dementia | It generally comes 5 to 25 years after infection.<br>Hallucinations, delusions, ataxia, strokes or global decline. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2025</span> |
-| Probable dementia with Lewy bodies | Dementia with two or more core features, or one with an indicative biomarker.<br>Visual hallucinations with an MMSE above 20 favor it over Alzheimer disease. | <span class="study-source-link"><a href="?chapter=57#p871">p. 871</a></span> |
-| Alzheimer disease drugs by stage | Cholinesterase inhibitors: early to moderate. Memantine: moderate to severe.<br>Current labels extend donepezil and the rivastigmine patch to severe disease. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a>, <a href="?chapter=59#p912">Ch. 59, p. 912</a>, <a href="?chapter=59#p913">Ch. 59, p. 913</a></span> |
+
+### Alzheimer disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Alzheimer dementia | At least two cognitive domains, enough to impair daily independence.<br>The pathology often begins 20 years or more before dementia. | <span class="study-source-link"><a href="?chapter=57#p862">p. 862</a></span> |
 | Memory and naming in Alzheimer disease | Recall and recognition both fail. Phonemic cues are unlikely to help naming.<br>Test with a list of at least 10 words with recognition, plus story recall. | <span class="study-source-link">p. 863, p. 867</span> |
+| Alzheimer disease drugs by stage | Cholinesterase inhibitors: early to moderate. Memantine: moderate to severe.<br>Current labels extend donepezil and the rivastigmine patch to severe disease. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a>, <a href="?chapter=59#p912">Ch. 59, p. 912</a>, <a href="?chapter=59#p913">Ch. 59, p. 913</a></span> |
+
+### Vascular dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Vascular dementia | A deficit in at least one domain that itself, not weakness or sensory loss from a stroke, takes away daily function.<br>Alzheimer disease occurs with it in 20% to 40% of patients with dementia. | <span class="study-source-link"><a href="?chapter=57#p872">p. 872</a></span> |
-| Course of MCI | Research suggests 80% reach Alzheimer disease in 5 to 8 years.<br>A year: 10% to 15%, general population 1% to 2%.<br>As many as 15% to 40% later test normal. | <span class="study-source-link"><a href="?chapter=57#p869">p. 869</a></span> |
-| Cognitive decline after heart surgery | It is reported in 30% to 70% of patients at discharge.<br>After 12 months, 15% to 25% still have it. | <span class="study-source-link"><a href="?chapter=57#p859">p. 859</a></span> |
+
+### Lewy body dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Parkinson or Lewy body dementia | Parkinson disease dementia (PDD): dementia comes over 1 year after the motor signs.<br>Dementia with Lewy bodies (DLB): dementia comes before them, or within 1 year. | <span class="study-source-link"><a href="?chapter=57#p870">p. 870</a></span> · <span class="exam-chip">2025</span> |
+| Probable dementia with Lewy bodies | Dementia with two or more core features, or one with an indicative biomarker.<br>Visual hallucinations with an MMSE above 20 favor it over Alzheimer disease. | <span class="study-source-link"><a href="?chapter=57#p871">p. 871</a></span> |
+| Drug for Parkinson disease dementia | A cholinesterase inhibitor. The rivastigmine patch is approved for mild to moderate dementia.<br>Dopaminergic and anticholinergic drugs may provoke hallucinations. | <span class="study-source-link"><a href="?chapter=61#p948">Ch. 61, p. 948</a>, Exelon label, 2024</span> · <span class="exam-chip">2025</span> |
+
+### Other dementias
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Normal pressure hydrocephalus and shunt | Gait, continence and thinking fail. A shunt works best with the full triad.<br>Walking was better in 83% at 6 months. After 5 years it still was in 39% of survivors. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2020</span> |
+| Syphilitic dementia | It generally comes 5 to 25 years after infection.<br>Hallucinations, delusions, ataxia, strokes or global decline. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2025</span> |
+| Creutzfeldt-Jakob disease (CJD) | It advances within months. The sporadic form is mostly diagnosed in the 60s (typical range 40 to 80).<br>Later signs: hyperreflexia, incoordination, abnormal saccades, incontinence.<br>Care is hospice and support. | <span class="study-source-link"><a href="?chapter=57#p876">p. 876</a></span> · <span class="exam-chip">2024, 2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=57#p853">Hazzard pp. 853–856</a>, <a href="?chapter=57#p856">pp. 856–862</a>, <a href="?chapter=57#p862">pp. 862–877</a> · <a href="?chapter=61#p948">Ch. 61, p. 948</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2a3ea14e94c9dbd28fcf1c08,mcq-d6cc2532e17ec18447c17651,mcq-10163f2b99f5abe875d7d917,mcq-2123175e42ed252688cfa361,mcq-2c222ff05e233d6a6fe09f61,mcq-fd46d1f8dfade18bbb3c4376,mcq-bdc90ebe3c1c31ceaf06284d,mcq-84574748534649bfe7575675,mcq-d916d6ad3dc4260447e9cfc6,mcq-6e959b7192d8e122edb0cdea,mcq-7b2b812163373e9d00543031,mcq-4f1b671f9d13f1ba7f55b9b9,mcq-de043ba5e122226b81f19afc">Asked 14x · 2026, 2025, 2024, 2023, 2020</a></p>

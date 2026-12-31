@@ -4,6 +4,8 @@
 
 Geriatric assessment extends the disease-oriented medical evaluation to cognitive, affective, social, economic, environmental, spiritual, functional and frailty status and to the patient's preferences for advance care planning, with function and frailty at the center (<a href="?chapter=8#p117">p117</a>, <a href="?chapter=8#book-figure-8-1">Figure 8-1</a>). The chapter first gives the brief office screens one clinician can use (vision, hearing, nutrition, continence, falls, medicines, cognition, mood, function and frailty), then the interdisciplinary comprehensive geriatric assessment (CGA), whose best evidence is for inpatient geriatric units and home assessments of young-old patients (<a href="?chapter=8#p118">p118</a>, <a href="?chapter=8#p128">p128</a>–<a href="?chapter=8#p131">131</a>).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Scope of geriatric assessment and settings
 
 **Geriatric assessment looks beyond disease to function.** Instruments guide rather than replace clinical judgment, and informal probing answers belong in the chart. One clinician can perform geriatric assessment; comprehensive geriatric assessment (CGA) is the interdisciplinary version.
@@ -15,6 +17,18 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 **Tailor nursing-home and home visits to daily realities.** In nursing homes, focus on nutrition and self-care rather than instrumental activities of daily living (IADLs) like shopping. At home, inspect home safety and cleanliness.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard p. 117–118</a>; <a href="?chapter=8#book-figure-8-1">Figure 8-1</a>.</p>
+
+## Assessment in the office and by telehealth
+
+**Streamline office assessment using previsit data and staff.** Past records, electronic previsit questionnaires, and trained staff (10–20 min) collect history and initial screens, freeing clinician time. Structured electronic health record (EHR) templates improved care quality for falls, dementia, and urinary incontinence. They also improved patient-reported fall and incontinence outcomes.
+
+**Divide screening between previsit forms and office staff.** Previsit forms cover history, nutrition, mood, function, environment, and brief syndrome screens, excluding cognition. Office staff then screen vision, hearing, continence, falls, and cognition. The clinician evaluates positive results.
+
+**Use telehealth selectively for follow-up.** Telehealth grew over 20% during coronavirus disease 2019 (COVID-19), yet roughly 38% of older adults remain unready. Video visits require working equipment plus adequate vision, hearing, and cognition, often with a caregiver. Use telephone or video mainly for follow-up, because physical exams and subtle gait signs require in-person visits.
+
+<p class="section-sources">Sources: <a href="?chapter=8#p127">Hazzard p. 127–128</a>; <a href="?chapter=8#book-table-8-7">Table 8-7</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Physical screens"></div>
 
 ## Vision and hearing
 
@@ -139,6 +153,8 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Cognition and mood"></div>
+
 ## Cognition and delirium
 
 **Assess cognition whenever impairment is suspected.** Dementia prevalence rises sharply with age. Evaluate promptly when a patient or informant reports memory or functional change. Brief screens shift dementia probability without establishing a diagnosis. For screening people without suspicion the evidence is insufficient, by the US Preventive Services Task Force in 2020 (<a href="?chapter=8#p121">p. 121</a>).
@@ -176,7 +192,7 @@ Recheck cognition weeks after recovery from delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121–123</a>; <a href="?chapter=8#book-table-8-4">Table 8-4</a>.</p>
 
-## Mood
+## Depression screening
 
 **Depression is common, underdiagnosed, and treatable.** Underreporting, atypical presentations, cognitive impairment, or Parkinson disease often mask affective disorders. Unrecognized depression is associated with more disability, morbidity, mortality, and health care use. Gather caregiver input when needed.
 
@@ -186,7 +202,9 @@ Recheck cognition weeks after recovery from delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123</a></p>
 
-## Function
+<div hidden data-reader-metadata="part" data-part="Function and frailty"></div>
+
+## Function in daily activities
 
 **Distinguish what a person can do from what others do for them.** Function reflects the net impact of health conditions within a person's environment and support system. Any functional change should trigger diagnostic evaluation, because perceived task difficulty often precedes dependence. Ask who helps, with which task step, and why.
 
@@ -273,6 +291,8 @@ Recheck cognition weeks after recovery from delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Hazzard p. 123–126</a>; <a href="?chapter=8#book-figure-8-2">Figure 8-2</a>; <a href="?chapter=8#book-table-8-5">Table 8-5</a>; <a href="?chapter=8#book-table-8-6">Table 8-6</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/11844005/">Saliba et al. 2001</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Support, prevention, goals"></div>
+
 ## Social support, finances, environment and spirituality
 
 **Establish who helps and whether support is sustainable.** Family or friend support often decides whether a dependent person stays home or enters a facility. Identify who helps with specific BADLs and IADLs, and whether help is paid or voluntary. Also clarify who can assist during illness.
@@ -303,15 +323,7 @@ Recheck cognition weeks after recovery from delirium.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p126">Hazzard p. 126–127</a>.</p>
 
-## Assessment in the office and by telehealth
-
-**Streamline office assessment using previsit data and staff.** Past records, electronic previsit questionnaires, and trained staff (10–20 min) collect history and initial screens, freeing clinician time. Structured electronic health record (EHR) templates improved care quality for falls, dementia, and urinary incontinence. They also improved patient-reported fall and incontinence outcomes.
-
-**Divide screening between previsit forms and office staff.** Previsit forms cover history, nutrition, mood, function, environment, and brief syndrome screens, excluding cognition. Office staff then screen vision, hearing, continence, falls, and cognition. The clinician evaluates positive results.
-
-**Use telehealth selectively for follow-up.** Telehealth grew over 20% during coronavirus disease 2019 (COVID-19), yet roughly 38% of older adults remain unready. Video visits require working equipment plus adequate vision, hearing, and cognition, often with a caregiver. Use telephone or video mainly for follow-up, because physical exams and subtle gait signs require in-person visits.
-
-<p class="section-sources">Sources: <a href="?chapter=8#p127">Hazzard p. 127–128</a>; <a href="?chapter=8#book-table-8-7">Table 8-7</a>.</p>
+<div hidden data-reader-metadata="part" data-part="Comprehensive assessment"></div>
 
 ## Comprehensive geriatric assessment
 
@@ -375,19 +387,44 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 ## Key numbers
 
+### Basics
+
+
+### Physical screens
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Vision and hearing screens | Snellen chart, with glasses: failing to read all the 6/12 (20/40) letters needs evaluation.<br>AudioScope at 40 dB: missing 1,000 or 2,000 Hz fails. Refer for audiometry. | <span class="study-source-link"><a href="?chapter=8#p119">p. 119</a></span> |
+| Weight loss that needs evaluation | Here: more than 4% in a year. Preventive Care and Nutrition: 5% or more in 6 to 12 months.<br>Nursing home: 5% in 30 days, or 10% in 180 days, gain or loss. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a>, <a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
+| Positive incontinence screen | Any leak in the past year, and leakage on at least 6 separate days. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
+| Falls question that predicts injury | Two or more falls in a year. Ask at the first visit and every year. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
+| Walking tests | Timed Up and Go: more than 12 seconds needs further evaluation.<br>Gait slower than 0.8 meters a second predicts recurrent falls. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
+| Timed chair stands | Count full stands with the arms crossed. The count runs for 30 seconds.<br>Low at ages 80 to 84: under 10 for men, under 9 for women. | <span class="study-source-link">NEJM, 2021</span> · <span class="exam-chip">2023</span> |
+
+### Cognition and mood
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Depression scales | Patient Health Questionnaire-9 (PHQ-9): 10 or more, with 88% sensitivity and 88% specificity.<br>In dementia: a Cornell Scale score of 6 or more. | <span class="study-source-link"><a href="?chapter=8#p123">p. 123</a></span> |
+
+### Function and frailty
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Clinical Frailty Scale: two scores | 6, moderately frail: help with all outside activities and keeping house. Bathing needs help too.<br>9: terminally ill, under 6 months to live, without severe frailty. | <span class="study-source-link"><a href="?chapter=8#p124">p. 124</a>, CFS guidance, 2020</span> |
-| Cancer screening and life expectancy | Breast and colorectal screening may be most appropriate above 10 years of expected survival.<br>Mammography every other year stays cost-effective from 9.5 years. | <span class="study-source-link"><a href="?chapter=11#p161">Ch. 11, p. 161</a></span> · <span class="exam-chip">2024</span> |
-| Timed chair stands | Count full stands with the arms crossed. The count runs for 30 seconds.<br>Low at ages 80 to 84: under 10 for men, under 9 for women. | <span class="study-source-link">NEJM, 2021</span> · <span class="exam-chip">2023</span> |
-| Geriatric assessment before chemotherapy | From age 65, comprehensive geriatric assessment (CGA) identifies a higher risk of toxicity. | <span class="study-source-link"><a href="?chapter=88#p1388">Ch. 88, p. 1388</a></span> · <span class="exam-chip">2022</span> |
-| Falls question that predicts injury | Two or more falls in a year. Ask at the first visit and every year. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
-| Walking tests | Timed Up and Go: more than 12 seconds needs further evaluation.<br>Gait slower than 0.8 meters a second predicts recurrent falls. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
 | Frailty cutoffs | Physical phenotype: 3 or more of 5 is frail. 1 or 2 is prefrail.<br>Vulnerable Elders Survey (VES-13): 3 or more of 10 points means vulnerable. | <span class="study-source-link"><a href="?chapter=8#p125">p. 125</a>, <a href="?chapter=8#p126">p. 126</a></span> |
-| Weight loss that needs evaluation | Here: more than 4% in a year. Preventive Care and Nutrition: 5% or more in 6 to 12 months.<br>Nursing home: 5% in 30 days, or 10% in 180 days, gain or loss. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a>, <a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
-| Depression scales | Patient Health Questionnaire-9 (PHQ-9): 10 or more, with 88% sensitivity and 88% specificity.<br>In dementia: a Cornell Scale score of 6 or more. | <span class="study-source-link"><a href="?chapter=8#p123">p. 123</a></span> |
-| Vision and hearing screens | Snellen chart, with glasses: failing to read all the 6/12 (20/40) letters needs evaluation.<br>AudioScope at 40 dB: missing 1,000 or 2,000 Hz fails. Refer for audiometry. | <span class="study-source-link"><a href="?chapter=8#p119">p. 119</a></span> |
-| Positive incontinence screen | Any leak in the past year, and leakage on at least 6 separate days. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
+
+### Support, prevention, goals
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Cancer screening and life expectancy | Breast and colorectal screening may be most appropriate above 10 years of expected survival.<br>Mammography every other year stays cost-effective from 9.5 years. | <span class="study-source-link"><a href="?chapter=11#p161">Ch. 11, p. 161</a></span> · <span class="exam-chip">2024</span> |
+
+### Comprehensive assessment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Geriatric assessment before chemotherapy | From age 65, comprehensive geriatric assessment (CGA) identifies a higher risk of toxicity. | <span class="study-source-link"><a href="?chapter=88#p1388">Ch. 88, p. 1388</a></span> · <span class="exam-chip">2022</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=8#p117">Hazzard pp. 117–131</a>; <a href="?chapter=11#p161">p. 161</a>; <a href="?chapter=88#p1388">p. 1388</a>; <a href="https://doi.org/10.1056/NEJMvcm2009406">James et al. 2021</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9f480bcc831187d54db7aa64,mcq-e8ffe5e4732e7d63293662ad,mcq-04264ad2870fe33fb2ff62e0,mcq-d197b64bdd5cccc4cb77d9b4">Asked 4x · 2026, 2024, 2023, 2022</a></p>

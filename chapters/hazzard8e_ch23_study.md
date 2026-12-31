@@ -4,6 +4,8 @@
 
 Unhealthy substance use—spanning alcohol, tobacco, cannabis, illicit drugs, and hazardous or nonmedical use of prescription medications—is rising among older adults, who experience greater harm at lower doses because of physiologic aging, multimorbidity, and polypharmacy. Effective geriatric care links nonstigmatizing screening and age-sensitive diagnosis to brief behavioral interventions, safe withdrawal or tapering plans, evidence-based pharmacotherapy, and longitudinal follow-up.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Spectrum of unhealthy substance use and epidemiology
 
 Unhealthy substance use spans **hazardous (at-risk) use**, harmful use, and substance use disorders (SUDs). Hazardous use increases the risk of medical harm. Harmful use and SUDs already cause physical or social consequences.
@@ -28,7 +30,7 @@ Complete abstinence remains advised whenever alcohol poses heightened risk, as i
 
 > Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
 
-### Epidemiology and prescription misuse
+### Which substances are most common
 Alcohol and tobacco (mainly cigarettes) are the two most common substances used in later life. **Alcohol use disorder (AUD)** is frequently underdiagnosed. Smoking rates have stayed stable in older adults while falling in the general adult population.
 
 Late-life cannabis use has risen markedly alongside higher potency and broader access. Concurrent use of cannabis and alcohol has increased as well.
@@ -47,7 +49,7 @@ Unintentional misuse often stems from clinical and prescribing pitfalls. Key dri
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a>; <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israel Ministry of Health, fall prevention, 2026</a></p>
 
-## Risk factors, age-related vulnerability, and clinical presentation
+## Risk factors and age-related vulnerability
 
 Unhealthy alcohol use is more common at ages 65–74 than ≥75. It is more frequent in men, though rates are rising sharply in older women. Risk is also higher among single, divorced, separated, or affluent adults.
 
@@ -70,7 +72,13 @@ Multiple central and clearance changes further increase sensitivity and lower to
 - White-matter loss and increased blood-brain barrier (BBB) permeability
 - Altered dopaminergic, glutaminergic, and serotoninergic signaling
 
-### Clinical presentation and drug interactions
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
+
+## Clinical presentation and drug interactions
+
 Because impairment goes unrecognized, substance harm often presents atypically in later life. Common clinical presentations include:
 - Delirium and functional decline
 - Falls, fractures, and motor vehicle crashes
@@ -94,22 +102,7 @@ Co-prescribing multiplies adverse events, compounded by multiple prescribers, bo
 | Alcohol and benzodiazepines | Magnified injury and cognitive impairment. |
 | Smoking + cytochrome P450 (CYP450) 1A2 substrates (clozapine, olanzapine, theophylline) | Smoking lowers drug levels;<br>stopping, including during a hospital stay, raises them.<br>Watch for toxicity and review the dose |
 
-### Benzodiazepines and physical dependence
-Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
-- Seizure disorders
-- Rapid eye movement (REM) sleep behavior disorder
-- Benzodiazepine or ethanol withdrawal
-- Severe generalized anxiety disorder
-- Periprocedural anesthesia
-
-Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam are also 3 or more CNS-active drugs, a combination to avoid because of falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
-
-Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>.
-
-Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Nonstigmatizing communication, screening, and diagnosis
 
@@ -177,6 +170,8 @@ Several clinical pitfalls further obscure the diagnosis. Clinicians must watch f
 - Appropriately prescribed medications such as benzodiazepines may cause physical dependence without SUD
 
 <p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a>; Harrison 22e, p. 2629</p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Psychosocial interventions, withdrawal care, and pharmacotherapy
 
@@ -266,6 +261,23 @@ Starting varenicline before the quit date may increase quit rates. Start it 1 we
 
 <p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a>; Harrison 22e, pp. 3679–3680 (alcohol withdrawal); US product labels (naltrexone, disulfiram, buprenorphine–naloxone); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_1_1314596121.pdf">Suboxone, 2021</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105624.pdf">Nyxoid, 2024</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline), 2024</a>; <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes">World Health Organization, e-cigarettes, 2024</a></p>
 
+## Benzodiazepines: when to avoid and how to taper
+
+Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
+- Seizure disorders
+- Rapid eye movement (REM) sleep behavior disorder
+- Benzodiazepine or ethanol withdrawal
+- Severe generalized anxiety disorder
+- Periprocedural anesthesia
+
+Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam are also 3 or more CNS-active drugs, a combination to avoid because of falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
+
+Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>.
+
+Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
 ## Follow-up and long-term outcomes
 
 Fewer older adults seek specialized SUD care. Some studies suggest they do better in it than younger adults, particularly in **age-tailored programs**. Maintain regular check-ins after any brief intervention, pharmacotherapy start, or specialty referral.
@@ -283,19 +295,33 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
-| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 3679–3680 (drugs)</span> |
+| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
 | Substance use disorder: criteria | Two or more of the DSM-5 criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 3679–3680 (drugs)</span> |
 | Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Acamprosate | 666 mg three times daily. With creatinine clearance 30 to 50 mL/min, give 333 mg. Avoid below 30. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Disulfiram | Generally avoid in older adults, and avoid with liver or heart disease. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
-| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
 | Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all. | <span class="study-source-link">FDA label</span> |
+| Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; US varenicline product label (FDA); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>

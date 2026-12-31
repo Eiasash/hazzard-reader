@@ -6,6 +6,8 @@
 
 **In advanced dementia it means three things:** feed him by hand first, because a tube does not help him, look for pain when he is restless, and ask what an antibiotic is for.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## When palliative care begins
 
 **Exam:** a man with lung cancer and a metastasis in the spine will get chemotherapy and radiation. **Palliative care now can improve his life and lengthen it.** It does not wait for the PET-CT or for pain, and it goes with less depression, not more.
@@ -31,13 +33,81 @@ In Israel, the statutory health basket funds palliative and hospice care through
 <p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1047</a>; <a href="?chapter=80#p1231">Ch. 80, p. 1231</a>; Temel 2010; PANTHER-IPF 2012; <a href="?chapter=67#ch67-ipf">NICE QS79, Statement 5</a>; Ministry of Health Circular 30/2009; State Comptroller, population-aging report (June 2026).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-541d754d4b0be259fbc19247">Asked 2x · 2026, 2022</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Prognosis and wishes"></div>
+
+## Prognosis: how long will he live
+
+**You will be too optimistic.** Doctors say 3 to 5 times more than it turns out. So take an index that counts age, diseases and function (ePrognosis).
+
+**The surprise question:** would I be surprised if he died in the next year? If not, talk with him about his goals now.
+
+**In advanced dementia** these say that the time is short: weight loss that cannot be turned, a low BMI, needing help with everything, and a very high age.
+
+**What no longer pays:** cancer screening and tight control of the glucose need years to help. If he will not live that long, he gets only the harm. In a fit old person who has more than 10 years, screening for bowel cancer can still be right.
+
+**How to tell him:**
+
+1. Ask what he knows about his illness, and whether he wants to hear more.
+2. Give a range: days to weeks, weeks to months, months to years. Or the best, the worst and the most likely course.
+3. Name what he feels, and be silent.
+4. Ask what he makes of it. He may repeat your words exactly and still expect to be at next year's wedding.
+
+The truth, told well, does not take away his hope and does not make him more anxious.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp. 1050–1052</a>, <a href="?chapter=11#p162">Ch. 11, p. 162</a>.; <a href="?chapter=67#p1048">Hazzard p. 1048</a></p>
+
+## Goals of care and advance care planning
+
+**Talk while he still can.** In dementia this means early. It is a talk that goes on over the years, not a form. It goes with less distress for the one who will decide for him, and without more anxiety.
+
+**He speaks another language:** take a trained interpreter, in the room or on the phone. A relative may leave things out.
+
+**Ask who is close to him.** A friend, or a partner whom the family does not accept, may be the one who cares for him. He has to name this person in writing, or the law may choose somebody else. Ask which name and which pronoun he uses.
+
+**Advance care planning documents, roles, and limits**
+
+| Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
+| --- | --- |
+| **Surrogate designation** (durable power of attorney for health care, or health care proxy) | Names a trusted adult to decide if capacity is lost, but does not specify wishes; vital when estranged from family or choosing outside default hierarchies |
+| **Future-care directives** (living will) | Records wishes for hypothetical loss of capacity, though it cannot anticipate every future clinical scenario |
+| **Portable clinician orders** (POLST), for current care | Translates preferences on resuscitation, artificial nutrition, and life support into actionable orders across home, hospital, and long-term care |
+
+**The Israeli laws behind these papers:**
+
+- [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)
+- [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent)
+- [Urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09)
+- [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)
+
+### Resuscitation: should he have it
+
+**In hospital 17% of people over 65 leave alive after resuscitation, and only 7% go home.** With metastatic cancer, sepsis or several failing organs it is worse.
+
+**ICARE: Structured steps for cardiopulmonary resuscitation discussions**
+
+| Step (<a href="?chapter=67#book-table-67-5">Table 67-5</a>) | Action |
+| --- | --- |
+| **I:** Introduction | Orient the conversation and ask permission to discuss resuscitation |
+| **C:** Care goals | Explore what matters most, what a good day looks like, and unacceptable treatments |
+| **A:** Alignment | Summarize and reflect the patient's goals back |
+| **R:** Recommendation | Ask permission, then recommend natural death or CPR matching those goals |
+| **E:** Exploration | Explore further if the patient's choice conflicts with stated goals |
+
+**He wants resuscitation but never a life on machines?** Then ask what he hopes for after it. That is the last step, E.
+
+**He is close to death and has a defibrillator:** talk about switching it off.
+
+<p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1053</a>; <a href="?chapter=67#book-table-67-3">Table 67-3</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Advanced dementia"></div>
+
 ## Advanced dementia
 
 **Exam:** how does palliative care in dementia differ from that in cancer? **Not in the burden: the physical symptoms are as heavy.** In their last year 64% of these patients had pain, 59% constipation and 57% no appetite. Confusion came in 83%, urinary incontinence in 72% and low mood in 61%.
 
 It is not only for the last stage, and a specialist helps here as well. What differs is the long, slow course, and that he can no longer tell you what hurts.
 
-### He eats less and less
+### Eating less in advanced dementia: hand, tube, law
 
 **What the studies say (exam)**
 
@@ -81,7 +151,7 @@ The doctor does not decide this alone, but with the nurse, the speech therapist,
 
 **No PEG while he is acutely ill, and none in dementia in the final stage:** it endangers his life.
 
-### He has pneumonia
+### Pneumonia in advanced dementia
 
 **Exam:** a dying man with advanced dementia and deep pressure injuries gets aspiration pneumonia. **Antibiotics can prolong his life but do not make him more comfortable.** Being a dying patient does not forbid them.
 
@@ -102,7 +172,7 @@ Only in the final stage is it left out, when he suffers much and had not wanted 
 
 **His urine smells or shows bacteria?** That alone is no reason for an antibiotic. Look for a sign of infection, such as fever. In one study treating a suspected urinary infection did not prolong life.
 
-### He is restless: is it pain
+### Restless in advanced dementia: is it pain
 
 **Exam:** he cannot speak and is restless. Measure his pain with [PAINAD](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0017/212921/Pain-assessment-advanced-dementia-scale.pdf): you watch his breathing, his sounds, his face, his body and whether he can be comforted. Scales of numbers or faces need his own answer. Score him while he is moved. If he grimaces each time you turn the hip, it hurts, and he is not aggressive.
 
@@ -123,71 +193,9 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 <p class="section-sources">Sources: <a href="?chapter=67#p1047">Hazzard pp. 1047–1048</a>; <a href="?chapter=68#p1058">Ch. 68, p. 1058</a>; Husebo 2011; McCarthy 1997; Mitchell 2015; Givens 2010; NICE NG97, 2018; Israeli Dying Patient Act, 2005; National Committee on PEG, 2016.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-a7281baa9e47a1ae8a80819e,mcq-e30d5b23a9f65b0c495739e2">Asked 5x · 2025, 2023, 2021, 2020</a></p>
 
-## How long will he live
+<div hidden data-reader-metadata="part" data-part="Frailty"></div>
 
-**You will be too optimistic.** Doctors say 3 to 5 times more than it turns out. So take an index that counts age, diseases and function (ePrognosis).
-
-**The surprise question:** would I be surprised if he died in the next year? If not, talk with him about his goals now.
-
-**In advanced dementia** these say that the time is short: weight loss that cannot be turned, a low BMI, needing help with everything, and a very high age.
-
-**What no longer pays:** cancer screening and tight control of the glucose need years to help. If he will not live that long, he gets only the harm. In a fit old person who has more than 10 years, screening for bowel cancer can still be right.
-
-**How to tell him:**
-
-1. Ask what he knows about his illness, and whether he wants to hear more.
-2. Give a range: days to weeks, weeks to months, months to years. Or the best, the worst and the most likely course.
-3. Name what he feels, and be silent.
-4. Ask what he makes of it. He may repeat your words exactly and still expect to be at next year's wedding.
-
-The truth, told well, does not take away his hope and does not make him more anxious.
-
-<p class="section-sources">Sources: <a href="?chapter=67#p1050">Hazzard pp. 1050–1052</a>, <a href="?chapter=11#p162">Ch. 11, p. 162</a>.; <a href="?chapter=67#p1048">Hazzard p. 1048</a></p>
-
-## What he wants
-
-**Talk while he still can.** In dementia this means early. It is a talk that goes on over the years, not a form. It goes with less distress for the one who will decide for him, and without more anxiety.
-
-**He speaks another language:** take a trained interpreter, in the room or on the phone. A relative may leave things out.
-
-**Ask who is close to him.** A friend, or a partner whom the family does not accept, may be the one who cares for him. He has to name this person in writing, or the law may choose somebody else. Ask which name and which pronoun he uses.
-
-**Advance care planning documents, roles, and limits**
-
-| Document function (<a href="?chapter=67#book-table-67-4">Table 67-4</a>) | Role and clinical limits |
-| --- | --- |
-| **Surrogate designation** (durable power of attorney for health care, or health care proxy) | Names a trusted adult to decide if capacity is lost, but does not specify wishes; vital when estranged from family or choosing outside default hierarchies |
-| **Future-care directives** (living will) | Records wishes for hypothetical loss of capacity, though it cannot anticipate every future clinical scenario |
-| **Portable clinician orders** (POLST), for current care | Translates preferences on resuscitation, artificial nutrition, and life support into actionable orders across home, hospital, and long-term care |
-
-**The Israeli laws behind these papers:**
-
-- [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)
-- [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent)
-- [Urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09)
-- [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)
-
-### Should he be resuscitated
-
-**In hospital 17% of people over 65 leave alive after resuscitation, and only 7% go home.** With metastatic cancer, sepsis or several failing organs it is worse.
-
-**ICARE: Structured steps for cardiopulmonary resuscitation discussions**
-
-| Step (<a href="?chapter=67#book-table-67-5">Table 67-5</a>) | Action |
-| --- | --- |
-| **I:** Introduction | Orient the conversation and ask permission to discuss resuscitation |
-| **C:** Care goals | Explore what matters most, what a good day looks like, and unacceptable treatments |
-| **A:** Alignment | Summarize and reflect the patient's goals back |
-| **R:** Recommendation | Ask permission, then recommend natural death or CPR matching those goals |
-| **E:** Exploration | Explore further if the patient's choice conflicts with stated goals |
-
-**He wants resuscitation but never a life on machines?** Then ask what he hopes for after it. That is the last step, E.
-
-**He is close to death and has a defibrillator:** talk about switching it off.
-
-<p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1053</a>; <a href="?chapter=67#book-table-67-3">Table 67-3</a>.</p>
-
-## He is very frail
+## Frailty: the stages, and what still helps
 
 **Count five signs:** weight loss, exhaustion, a weak grip, slow walking, little activity.
 
@@ -205,11 +213,13 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1049</a>; <a href="?chapter=67#book-table-67-2">Table 67-2</a>.</p>
 
-## Breathlessness, opioids, and the last days
+<div hidden data-reader-metadata="part" data-part="Symptoms"></div>
+
+## Breathlessness, opioids and constipation
 
 **Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
 
-### He is short of breath
+### Breathlessness: what helps
 
 **Exam:** COPD and lung cancer with metastases, short of breath, and the saturation is not low. **Noninvasive ventilation can ease him.** An opioid can help too, but oxycodone is no better than another one. Relaxation helps from the start. The saturation alone does not decide about oxygen.
 
@@ -228,9 +238,9 @@ The truth, told well, does not take away his hope and does not make him more anx
 | **Breathless with normal oxygen** | A fan, or air through the nose |
 | **Advanced cancer and failing lungs** | Try noninvasive ventilation. It saves morphine, but some cannot tolerate the mask. |
 
-For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “He takes an opioid” below.
+For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “Opioids: laxative, kidneys, infusion” below.
 
-### He takes an opioid
+### Opioids: laxative, kidneys, infusion
 
 **Start a laxative on the same day.** Constipation comes in 41% to 94% of these patients.
 
@@ -238,13 +248,18 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 **He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous subcutaneous infusion.
 
-### His breath rattles
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp. 1071–1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; <a href="?chapter=72#p1105">p. 1105</a>; Abernethy 2010; Nava 2013; NICE NG31, 2015; Harrison 22e, p. 91.; <a href="?chapter=67#p1053">Hazzard p. 1053</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Last days"></div>
+
+## Rattling breath near death
 
 He is not choking, and it probably does not trouble him. Tell this to the family, and turn him on his side. **Do not suction:** it seldom helps and it is unpleasant.
 
 **A drug only when it troubles him:** scopolamine, hyoscine butylbromide, glycopyrronium or atropine. Look again preferably every 4 hours, at the latest within 12 hours. If he gets too sleepy, confused or cannot pass urine, change the drug earlier.
 
-### Nothing helps any more
+## Palliative sedation and total pain
 
 **Palliative sedation is the last resort:** a symptom that he cannot bear, after every other treatment failed. That he is dying is no reason by itself.
 
@@ -252,28 +267,47 @@ He is not choking, and it probably does not trouble him. Tell this to the family
 
 Cicely Saunders, the founder of modern palliative care, called this **total pain**: physical, psychological, social and spiritual.
 
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard Ch. 69, pp. 1071–1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, p. 1377</a>; <a href="?chapter=72#p1105">p. 1105</a>; Abernethy 2010; Nava 2013; NICE NG31, 2015; Harrison 22e, p. 91.; <a href="?chapter=67#p1053">Hazzard p. 1053</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 3x · 2022, 2021</a></p>
-
 ## Book quirks
 
 - On p1047, Hazzard prints "metastatic lung cell cancer" for metastatic non-small-cell lung cancer and rounds the Temel trial early-care median survival from 11.6 to 12 months.
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Early palliative care in lung cancer | Metastatic non-small-cell cancer: median survival 11.6 months with early palliative care, 8.9 with usual care. | <span class="study-source-link">Temel 2010</span> · <span class="exam-chip">2026</span> |
-| Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
-| Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%): 89% or 59 mmHg. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
-| Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (at most 2 weeks): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
-| Constipation with opioids | It occurs in 41% to 94% of users.<br>Start a laxative with every opioid, and ask about constipation routinely. | <span class="study-source-link"><a href="?chapter=87#p1377">Ch. 87, p. 1377</a>, <a href="?chapter=69#p1075">Ch. 69, p. 1075</a>, <a href="?chapter=87#p1355">Ch. 87, p. 1355</a></span> · <span class="exam-chip">2021</span> |
-| End-stage frailty | With 4 or 5 criteria and low albumin and low cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1049">p. 1049</a></span> |
-| Resuscitation in hospital after 65 | 17% survive to discharge, and 7% are discharged home. | <span class="study-source-link"><a href="?chapter=67#p1053">p. 1053</a></span> |
 | Best time in hospice | The highest-quality outcomes tend to occur after more than 30 days. | <span class="study-source-link"><a href="?chapter=67#p1047">p. 1047</a></span> |
+
+### Prognosis and wishes
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Survival estimates by clinicians | They tend to overestimate survival 3 to 5 times. Prognostic indices may do better. | <span class="study-source-link"><a href="?chapter=67#p1051">p. 1051</a></span> |
 | Surprise question | Would a death in the next year surprise you? If not, discuss the goals of care. | <span class="study-source-link"><a href="?chapter=67#p1052">p. 1052</a></span> |
+| Resuscitation in hospital after 65 | 17% survive to discharge, and 7% are discharged home. | <span class="study-source-link"><a href="?chapter=67#p1053">p. 1053</a></span> |
+
+### Advanced dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (at most 2 weeks): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
+| Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
 | Pain treatment for agitation | In one nursing-home dementia trial, stepwise analgesia cut agitation by 17% on average. | <span class="study-source-link">Husebo, BMJ, 2011</span> |
+
+### Frailty
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| End-stage frailty | With 4 or 5 criteria and low albumin and low cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1049">p. 1049</a></span> |
+
+### Symptoms
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%): 89% or 59 mmHg. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Constipation with opioids | It occurs in 41% to 94% of users.<br>Start a laxative with every opioid, and ask about constipation routinely. | <span class="study-source-link"><a href="?chapter=87#p1377">Ch. 87, p. 1377</a>, <a href="?chapter=69#p1075">Ch. 69, p. 1075</a>, <a href="?chapter=87#p1355">Ch. 87, p. 1355</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, pp. 1071, 1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, pp. 1355, 1377</a>; Temel 2010; Husebo 2011 (BMJ); Warden 2003 (PAINAD)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-8b2cfa55422f88f802142d29,mcq-caa086c8705cdeb3606c5536,mcq-795f2687afa4d5918ddb65de,mcq-d0c122ff80001a3a8a9c3490,mcq-541d754d4b0be259fbc19247,mcq-a7281baa9e47a1ae8a80819e,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc,mcq-e30d5b23a9f65b0c495739e2">Asked 10x · 2026, 2025, 2023, 2022, 2021, 2020</a></p>
@@ -376,7 +410,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 | **Voluntary stopping of eating and drinking (VSED)** | Voluntary, deliberate refusal of food and fluids by a competent, capacitated person with the primary intention of hastening death |
 | **Palliative sedation** | Lowering a terminally ill patient's consciousness with sedatives, if needed until death, intending not to hasten death but to relieve otherwise intractable, intolerable suffering |
 
-- **Jurisdictional note:** Legal permissibility of these practices varies widely by jurisdiction; Israeli statutory rules on withdrawing treatment, nutrition/hydration, and symptom relief are detailed in the Israeli context section above.
+- **Jurisdictional note:** Legal permissibility of these practices varies widely by jurisdiction; Israeli statutory rules on withdrawing treatment, nutrition/hydration, and symptom relief are detailed in the Israeli context section.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 126–129, 132–134</p>
 
@@ -406,7 +440,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 
 ### מסגרת חוק החולה הנוטה למות ומזון ונוזלים כצורך חיוני
 
-אותם כללים כמו למעלה, תחת He eats less and less, וכאן עם מספרי הסעיפים וההחלטות.
+אותם כללים כמו למעלה, תחת Eating less in advanced dementia: hand, tube, law, וכאן עם מספרי הסעיפים וההחלטות.
 
 קביעה של **חולה הנוטה למות** (סעיף **8(א)**) דורשת בעיה רפואית חשוכת מרפא ותוחלת חיים של עד **6 חודשים** אף אם יינתן טיפול רפואי. קביעה של **חולה בשלב סופי** (סעיף **8(ב)**) דורשת כשל של כמה מערכות חיוניות ותוחלת חיים של עד **שבועיים** אף אם יינתן טיפול רפואי. דמנציה כשלעצמה אינה מספיקה לקביעה; המנדט של מותב הוועדה הארצית ([המלצות מ־11.8.2016, ז׳ אב תשע״ו](https://www.gov.il/he/pages/peg-dementia)) חל על חולה עם קיהיון (דמנציה) שהוגדר כך לפי [חוק החולה הנוטה למות, התשס״ו-2005](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) (עמ׳ 1–2). העיקרון המנחה בחוק הוא ש**מזון ונוזלים אינם טיפול במחלה חשוכת המרפא אלא צורך חיוני לקיום החיים**, והחוק מקנה זכות שווה לחיים לחולה כשיר ולחולה דמנטי כאחד (סעיף **2** — מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים; עמ׳ 2–3).
 

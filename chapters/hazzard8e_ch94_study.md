@@ -4,7 +4,9 @@
 
 Aging remodels hematopoietic stem cells (HSCs) and their bone marrow microenvironment, blunting stress-induced blood production, promoting clonal hematopoiesis, and driving immunosenescence. Because normal aging alone does not lower baseline hemoglobin, anemia in an older adult warrants a structured evaluation for treatable nutritional, inflammatory, renal, and marrow causes before individualized therapy.
 
-## Anemia in the older adult
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Anemia in old age: definition and how common
 
 ### Burden and hemoglobin stability with normal aging
 
@@ -19,19 +21,11 @@ Even mild anemia is associated with worse late-life outcomes. It is linked to a 
 
 **Normal aging does not lower baseline hemoglobin.** Mean hemoglobin remains unchanged across age, sex, and race once secondary causes are excluded. These include iron deficiency anemia (IDA), elevated creatinine, and elevated erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP).
 
-### Acute postoperative blood loss
+<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025; WHO 2024 haemoglobin cutoffs guideline</p>
 
-<span id="ch94s-postoperative"></span>Acute bleeding stresses limited aged marrow reserve. Acute hemorrhage unfolds in three phases (Harrison 22e):
+<div hidden data-reader-metadata="part" data-part="Types"></div>
 
-- Initial hypovolemia with stable hemoglobin
-- Hemodilution from extravascular fluid shifts and intravenous (IV) fluids
-- Marrow recovery with reticulocytosis
-
-Iron deficiency develops only when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
-
-**Exam:** a man of 75 without other diseases has anemia after the fixation of a hip fracture. What is the most likely cause? Isolated normocytic anemia right after hip fixation points to postoperative blood loss. For example, as in this man, hemoglobin may be 8.5 g/dL with a mean corpuscular volume (MCV) of 88 fL. Normal ferritin, iron, vitamin B12, folate, leukocytes, and platelets support this diagnosis. Wrong: myelodysplastic syndrome (MDS), anemia of chronic disease and iron deficiency. A continuing hemoglobin drop warrants evaluating ongoing hemorrhage.
-
-### Causes
+## Causes of anemia in old age
 
 Cause distributions vary across cohorts. Roughly one-third to nearly half of late-life anemia remains unexplained:
 
@@ -47,7 +41,19 @@ Cause distributions vary across cohorts. Roughly one-third to nearly half of lat
 | Chronic kidney disease (CKD) | 4%–8% | Relative EPO deficiency; almost always present when estimated glomerular filtration rate (eGFR) <30 mL/min/1.73 m² (Harrison 22e) |
 | Malignant hematologic disorder | 0%–2% | Requires bone marrow biopsy |
 
-### Anemia of inflammation
+## Acute postoperative blood loss
+
+<span id="ch94s-postoperative"></span>Acute bleeding stresses limited aged marrow reserve. Acute hemorrhage unfolds in three phases (Harrison 22e):
+
+- Initial hypovolemia with stable hemoglobin
+- Hemodilution from extravascular fluid shifts and intravenous (IV) fluids
+- Marrow recovery with reticulocytosis
+
+Iron deficiency develops only when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
+
+**Exam:** a man of 75 without other diseases has anemia after the fixation of a hip fracture. What is the most likely cause? Isolated normocytic anemia right after hip fixation points to postoperative blood loss. For example, as in this man, hemoglobin may be 8.5 g/dL with a mean corpuscular volume (MCV) of 88 fL. Normal ferritin, iron, vitamin B12, folate, leukocytes, and platelets support this diagnosis. Wrong: myelodysplastic syndrome (MDS), anemia of chronic disease and iron deficiency. A continuing hemoglobin drop warrants evaluating ongoing hemorrhage.
+
+## Anemia of inflammation
 
 <span id="ch94s-iron-restriction"></span>Proinflammatory IL-6 induces hepatic hepcidin, which degrades ferroportin and traps iron in macrophages and enterocytes. Concurrently, tumor necrosis factor-α (TNF-α) and interferon-γ (IFN-γ) suppress EPO synthesis and marrow responsiveness.
 
@@ -61,13 +67,15 @@ The typical laboratory signature reflects iron sequestration. Key diagnostic fin
 
 **Exam:** a man of 92 with sepsis and deep pressure injuries has low iron and high ferritin. Which anemia is it, and how is it treated? During acute infection, low serum iron and high ferritin reflect inflammatory sequestration rather than empty stores. For example, as in this man, methicillin-resistant *Staphylococcus aureus* (MRSA) sepsis can raise CRP to 158 mg/L. Controlling the underlying infection and inflammation is the primary treatment, not IV iron. Credited: anemia of chronic disease, which gets better only with the infection. Wrong too: erythropoietin for MDS, and no diagnosis without a bone marrow examination.
 
-### Unexplained anemia of the elderly
+## Unexplained anemia of the elderly
 
 **Unexplained anemia of the elderly (UAE)** is strictly a diagnosis of exclusion. Clinicians must first rule out nutritional, inflammatory, renal, and hematologic causes.
 
 In smaller studies with more extensive work-up, a significant portion have insufficient EPO production despite preserved renal excretory function. The mechanism remains unknown. Clonal hematopoiesis is only slightly more common in anemic older adults and does not explain most UAE. Occult marrow stress on aged HSCs may contribute.
 
-### Diagnostic evaluation
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Work-up of anemia: which tests first
 
 Hazzard structures anemia evaluation into two laboratory tiers. Bone marrow sampling is added when indicated:
 
@@ -100,7 +108,9 @@ In anyone, investigate further, endoscopy included, when anemia does not respond
 
 **Pernicious anemia:** start with cobalamin injections, above all with severe anemia or neuropathy; large daily oral doses of cyanocobalamin are an alternative. The treatment is lifelong<span class="study-source-link"> (Harrison 22e, p. 789, 2025)</span>.
 
-### Management
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Iron for anemia, oral and intravenous
 
 **Age-adjusted, quality-of-life-centered care** tailors every regimen to comorbidities, side effects, and practical treatment burden. For a frail older adult, even a weekly clinic visit for an injection can markedly impair quality of life.
 
@@ -108,7 +118,7 @@ Oral iron suffices for most patients with IDA; the Israeli Medical Association (
 
 IV iron is effective when oral iron causes intolerance or fails. First check adherence, malabsorption, and ongoing blood loss. Hazzard lists iron sucrose, ferric gluconate, and ferric carboxymaltose as generally well tolerated, though the IMA warns that ferric carboxymaltose can cause hypophosphatemia. The IMA advises avoiding IV iron during active infection.
 
-### Erythropoiesis-stimulating agents and renal anemia
+## Erythropoiesis-stimulating agents and renal anemia
 
 **Erythropoiesis-stimulating agents (ESAs)** are widely used in end-stage renal disease (ESRD)-related anemia and MDS with moderate-to-severe anemia; luspatercept can replace them as the first drug in lower-risk MDS that needs transfusions<span class="study-source-link"> (Lancet Haematology, 2024)</span>. Evidence in other anemias, including UAE, remains limited.
 
@@ -125,8 +135,7 @@ IV iron is effective when oral iron causes intolerance or fails. First check adh
 
 Conversely, monitor an asymptomatic older man with stable CKD. With creatinine 2.1 mg/dL, hemoglobin 11.1 g/dL, and ferritin 354 ng/mL, neither ESA nor IV iron is indicated. Hemoglobin exceeds the initiation range and ferritin is replete.
 
-
-### Red-cell transfusion
+## Red-cell transfusion
 
 Blood transfusion is the most effective therapy for acute symptomatic anemia. Association for the Advancement of Blood & Biotherapies (AABB) thresholds are **7 g/dL generally** and 8 g/dL for end-organ ischemia.
 
@@ -142,7 +151,7 @@ In asymptomatic chronic hemolytic anemia at hemoglobin 6 g/dL, targeting 7 g/dL 
 
 > Current practice (not the book): Exam: transfuse at hemoglobin 7 g/dL, or at 8 g/dL with symptoms of end-organ ischemia. Now: in acute myocardial infarction, below 10 g/dL. <span class="study-source-link">— AABB, 2025</span>
 
-<p class="section-sources">Sources: <a href="?chapter=94#p1474">Hazzard p. 1474</a>, <a href="?chapter=94#p1479">1479</a>–<a href="?chapter=94#p1480">1480</a>; Harrison 22e pp. 450, 765, 789, 807; Halm et al. 2004; KDIGO 2026; IMA 2025; Carson et al., JAMA, 2023; Pagano et al., Ann Intern Med, 2025; WHO 2024 haemoglobin cutoffs guideline</p>
+<div hidden data-reader-metadata="part" data-part="Aging marrow"></div>
 
 ## Hallmarks of the aged hematopoietic system
 
@@ -283,20 +292,42 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Kidney anemia | Below an eGFR of 30 mL/min, anemia from too little erythropoietin is almost always present. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
-| Erythropoietin drug (ESA) in kidney disease | Without dialysis, start in most patients at hemoglobin 8.5 to 10.0 g/dL.<br>Keep hemoglobin below 11.5 g/dL, to avoid stroke and thrombosis. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+| Anemia in the older adult | Hemoglobin below 13 g/dL in men and 12 g/dL in women.<br>Aging alone does not lower it. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
+| How common anemia is | Over 10% from age 65 and over 20% from age 85. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Causes of anemia in late life | Unexplained in 34% to 44%.<br>Iron deficiency 12% to 20%, inflammation 6% to 20%, myelodysplasia 9% to 16%, kidney disease 4% to 8%. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a></span> |
 | Anemia after hip fracture surgery | Hemoglobin falls by 2.8 ± 1.6 g/dL on average.<br>Acute blood loss gives normocytic anemia. Iron runs out only if bleeding is protracted. | <span class="exam-chip">2022</span> |
 | Anemia of inflammation | Treating the underlying disease controls it, rather than giving iron. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
-| Transfusion thresholds | 7 g/dL in general. 8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery. 8 in orthopedic surgery or cardiovascular disease. Now 10 in acute myocardial infarction. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
+| Kidney anemia | Below an eGFR of 30 mL/min, anemia from too little erythropoietin is almost always present. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Iron deficiency thresholds | Ferritin below 30 ng/mL.<br>In inflammation: below 100 with transferrin saturation (TSAT) below 20%.<br>Men and postmenopausal women: endoscopy. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
-| Anemia in the older adult | Hemoglobin below 13 g/dL in men and 12 g/dL in women.<br>Aging alone does not lower it. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
-| Starting iron in CKD with anemia | **Without dialysis or on peritoneal dialysis:** ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 ng/mL with TSAT below 25%.<br>**On hemodialysis:** ferritin 500 ng/mL or less and TSAT 30% or less. | <span class="study-source-link">KDIGO 2026</span> · <span class="exam-chip">2022</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Oral iron dose | 30 to 80 mg of elemental iron. Give iron salts every other day. | <span class="study-source-link">IMA 2025, <a href="?chapter=94#p1480">p. 1480</a></span> |
-| Causes of anemia in late life | Unexplained in 34% to 44%.<br>Iron deficiency 12% to 20%, inflammation 6% to 20%, myelodysplasia 9% to 16%, kidney disease 4% to 8%. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a></span> |
+| Starting iron in CKD with anemia | **Without dialysis or on peritoneal dialysis:** ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 ng/mL with TSAT below 25%.<br>**On hemodialysis:** ferritin 500 ng/mL or less and TSAT 30% or less. | <span class="study-source-link">KDIGO 2026</span> · <span class="exam-chip">2022</span> |
+| Erythropoietin drug (ESA) in kidney disease | Without dialysis, start in most patients at hemoglobin 8.5 to 10.0 g/dL.<br>Keep hemoglobin below 11.5 g/dL, to avoid stroke and thrombosis. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+| Transfusion thresholds | 7 g/dL in general. 8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery. 8 in orthopedic surgery or cardiovascular disease. Now 10 in acute myocardial infarction. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
+
+### Aging marrow
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Clonal hematopoiesis (CHIP) | A myeloid mutation in at least 2% of alleles with normal blood counts.<br>The risk of myeloid cancer is 10-fold. | <span class="study-source-link"><a href="?chapter=94#p1475">p. 1475</a></span> |
-| How common anemia is | Over 10% from age 65 and over 20% from age 85. | <span class="study-source-link"><a href="?chapter=94#p1479">p. 1479</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard pp. 1473–1480</a>; Harrison 22e, pp. 765–769, 807; Halm et al. (2004); IMA (2025); KDIGO (2026); AABB (2023, 2025)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5967f5970f29d909cde6fe19,mcq-e3641c7ad953ca3a3d403746,mcq-b64b2a93425c5569d9a155e6,mcq-e8b485ecde3675dc9786a734">Asked 4x · 2024, 2022, 2020</a></p>

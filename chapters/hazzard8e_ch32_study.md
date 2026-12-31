@@ -6,7 +6,9 @@ The oral cavity coordinates eating, speech, sensation, host defense, and social 
 
 Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are not inevitable results of healthy aging; they reflect dental disease, systemic illness, medications, and barriers to daily hygiene and care. Routine oral screening—always removing dentures first—prompt biopsy of nonhealing lesions, adaptive daily hygiene, and evidence-based coordination with dental teams prevent pain, aspiration, and late-stage oral cancer.
 
-## Essential functions of the oral cavity and local infections
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Essential functions of the oral cavity
 
 **Six specialized tissue groups** coordinate eating, speech, social interaction, and host defense. Teeth and the periodontium handle chewing and bone regeneration. Taste buds mediate taste and defense, while oral mucosa supports swallowing and speech. Facial and masticatory muscles control jaw posture and chewing.
 
@@ -26,32 +28,19 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 - Dry mucosa, slipping dentures, or pharyngeal transfer
 - Avoided foods, prolonged meals, frequent liquid sips, or denture discomfort
 
-### Local oral infections
-
-**Local infections of the mouth**
-
-| Infection type | Classic presentation | Management notes |
-| :--- | :--- | :--- |
-| Pseudomembranous candidiasis | Soft white or yellow plaques that wipe off, leaving red mucosa | Topical or systemic antifungals |
-| Hyperplastic candidiasis | Firm white keratotic plaques that cannot be scraped off | Antifungal therapy and biopsy if persistent |
-| Erythematous candidiasis | Painful red mucosa, smooth bald tongue, inflammation under dentures | Antifungals plus denture disinfection |
-| Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
-| Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
-| Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
-| Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Supportive care and antiviral therapy if severe |
-| Recurrent herpes simplex virus | Lip, hard palate, or attached gingiva burning prodrome, then crusting ulcers | Topical or systemic antiviral therapy |
-| Herpes zoster | Unilateral vesicles along ophthalmic, maxillary, or mandibular trigeminal branches | Early systemic antiviral therapy |
-| Cytomegalovirus | Mononucleosis-like illness, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis | Evaluate immune status |
-| Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
-| Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
-
-Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. The alternative is nystatin suspension (100&nbsp;000 units/mL), 4 to 6 mL 4 times daily<span class="study-source-link"> (IDSA, 2016)</span>.
-
-For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
-
-**Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
-
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">pp. 453–454</a>, <a href="?chapter=32#p458">p. 458</a>; Harrison 22e, pp. 261–266 (management notes); Infectious Diseases Society of America candidiasis guideline, 2016</p>
+
+## Oral health, quality of life, and disparities
+
+**Twenty teeth** represent the minimum threshold for a functional dentition. Poor general health and poor oral health reinforce each other. Together they drive tooth loss, oral pain, embarrassment, and food avoidance. Oral pain occurs more often with arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and low or no vision.
+
+Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
+
+Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care; separately, dental preparation before oncology or oncologic antiresorptive therapy is covered at any age. Details: <a href="?chapter=32s&amp;focus=full#ch32s-israeli-dental">Israeli context</a>.
+
+<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a> · Israel National Health Insurance Law (1994), Second Schedule, Part Two, s. 11</p>
+
+<div hidden data-reader-metadata="part" data-part="Teeth and gums"></div>
 
 ## Tooth loss and dental caries
 
@@ -92,7 +81,7 @@ Periodontal disease is more common in older adults and destroys tissue in episod
 
 Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
 
-### Systemic links and aspiration risk
+### Periodontitis: systemic links and aspiration risk
 
 Untreated periodontitis has been reported to interfere with glycemic control in diabetes. It is also associated with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
 
@@ -124,6 +113,8 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p456">pp. 456–457</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Saliva and taste"></div>
 
 ## Salivary glands, hypofunction, and xerostomia
 
@@ -192,6 +183,33 @@ Olfaction can be measured with the University of Pennsylvania Smell Identificati
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p457">pp. 457–459</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Mouth lesions"></div>
+
+## Local oral infections
+
+**Local infections of the mouth**
+
+| Infection type | Classic presentation | Management notes |
+| :--- | :--- | :--- |
+| Pseudomembranous candidiasis | Soft white or yellow plaques that wipe off, leaving red mucosa | Topical or systemic antifungals |
+| Hyperplastic candidiasis | Firm white keratotic plaques that cannot be scraped off | Antifungal therapy and biopsy if persistent |
+| Erythematous candidiasis | Painful red mucosa, smooth bald tongue, inflammation under dentures | Antifungals plus denture disinfection |
+| Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
+| Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
+| Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
+| Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Supportive care and antiviral therapy if severe |
+| Recurrent herpes simplex virus | Lip, hard palate, or attached gingiva burning prodrome, then crusting ulcers | Topical or systemic antiviral therapy |
+| Herpes zoster | Unilateral vesicles along ophthalmic, maxillary, or mandibular trigeminal branches | Early systemic antiviral therapy |
+| Cytomegalovirus | Mononucleosis-like illness, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis | Evaluate immune status |
+| Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
+| Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
+
+Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. The alternative is nystatin suspension (100&nbsp;000 units/mL), 4 to 6 mL 4 times daily<span class="study-source-link"> (IDSA, 2016)</span>.
+
+For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
+
+**Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
+
 ## Oral mucosa, vesiculobullous diseases, and oral cancer
 
 Three distinct soft-tissue types line the oral cavity. Clinicians should recognize each normal mucosal region:
@@ -253,6 +271,8 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p459">pp. 459–461</a>; Harrison 22e, pp. 411–413 (pemphigoid); Kridin and Bergman, JAMA Dermatol 2019; Yarom et al., J Clin Oncol 2019; Anastasilakis et al., J Clin Endocrinol Metab 2022</p>
 
+<div hidden data-reader-metadata="part" data-part="Jaw and chewing"></div>
+
 ## Oral motor function and temporomandibular disorders
 
 Animal studies suggest age-related oral motor shifts involve neuromuscular transmission rather than muscle contractility. **Dentition status, not chronological age**, drives chewing efficiency. Older adults with intact natural teeth chew only slightly slower. By contrast, edentulism, missing teeth, and removable dentures reduce chewing performance.
@@ -277,15 +297,7 @@ Start with reversible conservative measures. Options include analgesics, anti-in
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p461">pp. 461–462</a></p>
 
-## Oral health, quality of life, and disparities
-
-**Twenty teeth** represent the minimum threshold for a functional dentition. Poor general health and poor oral health reinforce each other. Together they drive tooth loss, oral pain, embarrassment, and food avoidance. Oral pain occurs more often with arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and low or no vision.
-
-Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
-
-Under Israel's National Health Insurance Law, residents aged **72 years and older** receive broad dental coverage through health maintenance organizations. Benefits include preventive, restorative, and prosthetic care; separately, dental preparation before oncology or oncologic antiresorptive therapy is covered at any age. Details: <a href="?chapter=32s&amp;focus=full#ch32s-israeli-dental">Israeli context</a>.
-
-<p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p453">p. 453</a>, <a href="?chapter=32#p462">pp. 462–464</a> · Israel National Health Insurance Law (1994), Second Schedule, Part Two, s. 11</p>
+<div hidden data-reader-metadata="part" data-part="Dental care"></div>
 
 ## Nondental oral screening, referral, and dental premedication
 
@@ -344,19 +356,46 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
-| Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
+| Working dentition | At least 20 teeth are needed for a functional dentition. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
+
+### Teeth and gums
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p458">p. 458</a>, <a href="?chapter=32#p466">p. 466</a></span> |
+
+### Saliva and taste
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Salivary flow in Sjögren criteria | Unstimulated flow of 0.1 mL/min or less scores 1 point. | <span class="study-source-link">ACR/EULAR criteria, 2016</span> |
+| Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a></span> |
+
+### Mouth lesions
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or miconazole 50 mg once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days. | <span class="study-source-link">IDSA 2016</span> |
+| Jaw osteonecrosis | From drugs: jawbone that stays exposed for more than 8 weeks. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
+| Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
+| Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
+
+### Jaw and chewing
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Narrow mouth opening with pain | Under 40 mm between the incisors suggests a temporomandibular disorder. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
+
+### Dental care
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Clindamycin is no longer recommended. | <span class="study-source-link">ESC 2023, AHA 2026</span> |
 | Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
-| Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a></span> |
-| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p458">p. 458</a>, <a href="?chapter=32#p466">p. 466</a></span> |
-| Jaw osteonecrosis | From drugs: jawbone that stays exposed for more than 8 weeks. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
-| Working dentition | At least 20 teeth are needed for a functional dentition. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
-| Narrow mouth opening with pain | Under 40 mm between the incisors suggests a temporomandibular disorder. | <span class="study-source-link"><a href="?chapter=32#p462">p. 462</a></span> |
-| Salivary flow in Sjögren criteria | Unstimulated flow of 0.1 mL/min or less scores 1 point. | <span class="study-source-link">ACR/EULAR criteria, 2016</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>

@@ -4,7 +4,74 @@
 
 Cancer is primarily a disease of older adults, yet age alone is no reliable guide to life expectancy, functional reserve or complications of treatment. Before systemic therapy, do a comprehensive geriatric assessment (CGA) and act on what it finds. Ask about symptoms early and routinely.
 
-## Before treatment: assess the patient, not the age
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common cancer is with age, why, and survival
+
+Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65 (MoH, "Cancer in older women and men" page, 09.10.2024).
+
+**Seven possible reasons why cancer is more common with age**
+
+- **Longer exposure** to carcinogens: a cancer needs many steps, and these take time.
+- **Susceptibility:** aging cells may react more to carcinogens, but the data contradict each other.
+- **DNA repair** works less well in old cells.
+- **Oncogenes** may become more active, and **tumor-suppressor genes** less.
+- **Telomeres,** the ends of the chromosomes, lose about 1% a year from age 30. This may lead to genetic instability.
+- **Senescent cells** no longer divide, but they cause inflammation around them, and this can promote a tumor.
+- **Immune surveillance** is weaker. In humans the evidence is mostly circumstantial.
+
+**Five-year survival** declines with age for most cancers, possibly because of other diseases and poorer tolerance of treatment.
+
+Frailty and heart disease are described in some survivors, mostly of childhood cancer. Caregiver burden goes with more deaths and admissions of the patient.
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a>; <a href="?chapter=88#p1383">Hazzard pp. 1383</a>, <a href="?chapter=88#p1384">1384</a></p>
+
+## Cancers in old age: risk factors and behavior
+
+### Risk factors for prostate and esophageal cancer
+
+**Prostate cancer** has only three undisputed risk factors: older age, African-American race and **family history**. The risk rises 2.5-fold with one affected first-degree relative, and is greatest when he was diagnosed before age 65<span class="study-source-link"> (Harrison 22e, p. 695)</span>.
+
+The suspected diet is **high** in fat. Finasteride and dutasteride (5α-reductase inhibitors) lowered overall risk in trials. They may raise the risk of more serious cancers, so are not approved for prevention.
+
+**Esophageal adenocarcinoma** goes with chronic reflux and **Barrett esophagus**, but may arise without Barrett. **Squamous cell carcinoma** goes with alcohol and tobacco, and less commonly with achalasia<span class="study-source-link"> (Harrison 22e, p. 642)</span>. Long PPI treatment has not been shown to raise the risk in Barrett esophagus.
+
+More: [Prostate Cancer](?chapter=90s&focus=full), [Gastrointestinal Malignancies](?chapter=92s&focus=full).
+
+### Acute leukemia (AML): why the outlook is poor
+
+Other diseases and limited function lower tolerance, and the leukemia itself is more resistant:
+
+- A preceding **myelodysplastic syndrome (MDS)** or another blood disorder<span class="study-source-link"> (Harrison 22e, p. 828)</span> is **more** frequent.
+- Poor-prognosis karyotypes (**5q−, 7q−**) are **more** frequent.
+- Resistance proteins such as MDR1 are **more** expressed.
+- The blasts are **less** prone to apoptosis after cytarabine and daunorubicin.
+- The ras, src and TNF pathways are **more** expressed in the marrow, which may explain part of the worse survival.
+
+Everything is more, only apoptosis is less. More: [Hematologic Malignancies](?chapter=95s&focus=full).
+
+### Other cancers and late diagnosis
+
+For most cancers, the stage at diagnosis does not differ consistently by age.
+
+**What differs in older patients**
+
+| Cancer | In older patients |
+| --- | --- |
+| Lung cancer | Greater proportion of older patients present with **localized** disease |
+| Malignant melanoma | Presents with deeper local invasion and worse survival even when localized |
+| Breast cancer | More often **estrogen receptor (ER)-positive**, with slower doubling times, yet survival is lower.<br>In some studies, distant spread at diagnosis is more frequent. |
+| Uterine, cervical cancer | May present later |
+| Thyroid cancer | Appears more aggressive.<br>A larger share is **anaplastic carcinoma**. |
+
+Do not put new loss of appetite, weight loss or decline down to mood or social change, or accept **anemia** because it is common. How far to look depends on the patient's other diseases, not on age alone.
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1385">Hazzard pp. 1385–1386</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>, <a href="?chapter=90#p1409">Ch. 90 pp. 1409–1410</a>, <a href="?chapter=92#p1449">Ch. 92 p. 1449</a>, <a href="?chapter=95#p1488">Ch. 95 p. 1488</a>; Harrison 22e, pp. 642, 695, 828</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68050a5cca6b5c86ca5a1754,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 3x · 2025, 2021, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Geriatric assessment before cancer treatment: screens and toxicity scores
 
 An older patient fell, now depends on his daughter, and his cancer has been staged. Next comes a **CGA**, before treatment is chosen.
 
@@ -72,7 +139,7 @@ To estimate chemotherapy toxicity, use CARG or CRASH instead<span class="study-s
 
 Early breast cancer has its own score from age 65, CARG-BC ([Breast Disease](?chapter=89s&focus=full)).
 
-### Acting on the findings
+### Acting on the geriatric assessment
 
 Acting on the findings can make severe toxicity rarer:
 
@@ -96,212 +163,18 @@ All along, go back to the goals of the patient and the caregiver.
 
 **In Israel**, the assessment is in the health basket<span class="study-source-link"> (Ministry of Health, 2023)</span>. When to refer: see [the referral in Israel](#geriatric-referral-in-israel).
 
-### If surgery is planned
+<p class="section-sources">Sources: <a href="?chapter=88#p1382">Hazzard p. 1382</a>, <a href="?chapter=88#p1387">1387–1389</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=8#p122">Ch. 8 pp. 122–123</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a>, <a href="?chapter=89#p1403">Ch. 89 p. 1403</a>; Harrison 22e, pp. 503, 555, 557–558; ASCO geriatric oncology guidelines, 2018 and 2023; ASCO palliative care guideline, 2024; Hurria et al. J Clin Oncol 2011; Extermann et al. Cancer 2012; Mohile et al. Lancet 2021 (GAP70+ trial); Li et al. JAMA Oncol 2021 (GAIN trial); Shahrokni et al. JAMA Netw Open 2020; ESPEN clinical nutrition in surgery guideline, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">Ministry of Health, geriatric consultation, 2023</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Cancer surgery: timing, comanagement and nutrition
 
 It is often better to operate before an emergency, when complications are more common. Even in advanced colorectal cancer, a hemicolectomy may prevent an emergency operation for perforation or obstruction.
 
 In one retrospective cohort from age 75, adjusted 90-day mortality was 4.3% with geriatric comanagement, against 8.9% without<span class="study-source-link"> (Shahrokni, 2020)</span>.
 
 After losing more than 10% to 15% of weight within 6 months, give nutrition before surgery, even if this postpones it. Consider 10 to 14 days, by mouth or tube rather than parenterally whenever feasible<span class="study-source-link"> (ESPEN, 2025)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1382">Hazzard p. 1382</a>, <a href="?chapter=88#p1387">1387–1389</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=8#p122">Ch. 8 pp. 122–123</a>, <a href="?chapter=26#p365">Ch. 26 p. 365</a>, <a href="?chapter=55#p820">Ch. 55 p. 820</a>, <a href="?chapter=89#p1403">Ch. 89 p. 1403</a>; Harrison 22e, pp. 503, 555, 557–558; ASCO geriatric oncology guidelines, 2018 and 2023; ASCO palliative care guideline, 2024; Hurria et al. J Clin Oncol 2011; Extermann et al. Cancer 2012; Mohile et al. Lancet 2021 (GAP70+ trial); Li et al. JAMA Oncol 2021 (GAIN trial); Shahrokni et al. JAMA Netw Open 2020; ESPEN clinical nutrition in surgery guideline, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/">Ministry of Health, geriatric consultation, 2023</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d197b64bdd5cccc4cb77d9b4">Asked 1x · 2022</a></p>
-
-## Still nauseated, constipated or eating little
-
-**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**, in place of the metoclopramide.
-
-For nausea of advanced cancer, give metoclopramide or **haloperidol** first, then olanzapine or methotrimeprazine<span class="study-source-link"> (MASCC, 2021)</span>. Harrison finds low-dose olanzapine very effective here, and the older drugs less so<span class="study-source-link"> (22e, p. 509)</span>.
-
-**Look for constipation.** It can cause nausea<span class="study-source-link"> (Harrison 22e, p. 82)</span>, and ondansetron can constipate<span class="study-source-link"> (ondansetron label)</span>. If you find it, give a laxative.
-
-Always prevent and treat **constipation** and severe obstipation using stool softeners and laxatives. Vincristine, vinblastine, thalidomide and opioids can cause it.
-
-Antiemetics are given routinely **before** chemotherapy to prevent nausea, not only to treat it. For highly emetogenic chemotherapy, some guidelines combine four drugs: a 5-HT₃ antagonist, dexamethasone, an NK₁ antagonist and olanzapine<span class="study-source-link"> (Harrison 22e, pp. 509, 575)</span>.
-
-**Which antiemetic is which**
-
-| Class | Agents | Clinical note |
-| --- | --- | --- |
-| Benzamides | **Metoclopramide** | Useful when the stomach empties slowly.<br>It can cause irreversible tardive dyskinesia, particularly in older patients.<br>**Stop it before haloperidol or olanzapine:** together they bring more movement disorders. |
-| Butyrophenones | **Haloperidol** | For nausea from drugs, toxins or metabolic disturbances. It acts at the chemoreceptor trigger zone. |
-| Benzodiazepines | Lorazepam | For anticipatory nausea, before the chemotherapy. |
-| Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron | From age 65, palonosetron worked better than the other two before moderately emetogenic chemotherapy. |
-
-Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cool, clear drinks and low-fat food, salty rather than sweet.
-
-When he eats little, look for easily treated causes:
-
-- gastritis
-- oral candidiasis
-- constipation
-- pain
-- nausea
-
-If a drug is needed for cancer anorexia, olanzapine 2.5 mg at bedtime is the first choice<span class="study-source-link"> (Harrison 22e, p. 509)</span>. Without depression, mirtazapine is no better than placebo for appetite<span class="study-source-link"> (Hunter et al., 2021)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, pp. 82, 297–299, 509, 575; MASCC antiemetics in advanced cancer guideline, 2021; ondansetron label (FDA), 2024; Hunter et al., <em>J Pain Symptom Manage</em> 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
-
-## Depressed, and has cancer: which drug
-
-Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂, calcium, and LFTs.
-
-**He sleeps and eats well.** Give an **SSRI**, such as sertraline, above all with ischemic heart disease, a conduction defect, an enlarged prostate or uncontrolled glaucoma.
-
-**He sleeps badly and eats little.** Consider **mirtazapine**. In depressed cancer patients, mirtazapine treats mood, appetite, and sleep with minimal side effects. **Exam:** reasonable for a depressed lung cancer patient who eats little. It is second-line, so change to it also when an SSRI fails.
-
-**Antidepressants by line**
-
-| Line | Agents | Older-adult considerations |
-| --- | --- | --- |
-| First-line | **SSRIs**: sertraline, citalopram | The book also lists fluoxetine and paroxetine.<br>Beers says to avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
-| Second-line | **Mirtazapine**, venlafaxine (SNRI), bupropion | Venlafaxine can take away the appetite.<br>Bupropion can cause insomnia. |
-| Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with an enlarged prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
-
-**Depression** affects 17% to 25% of cancer patients, above all with lung cancer, older age, poor function, advanced disease or pain, and in unmarried men and severely ill women.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1392">Hazzard p. 1392</a>, <a href="?chapter=60#p930">Ch. 60 p. 930</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Effexor XR (venlafaxine) label (FDA), 2023; Wellbutrin XL (bupropion) label (FDA), 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3f018bbcbb31f1f29b15dfb4,mcq-1d48795cfd7c82a0d2603459">Asked 2x · 2025, 2024</a></p>
-
-## Tired or in pain, and when to bring in palliative care
-
-**Palliative care** relieves symptoms of cancer and its treatment, alongside active treatment. Refer patients with an advanced solid tumor or hematologic malignancy early<span class="study-source-link"> (ASCO, 2024)</span>. Early palliative care can improve **survival** as well as quality of life (<a href="?chapter=67s&amp;focus=full">Palliative care</a>). In one trial 63% lived a year when it started early, against 48% when it started later.
-
-Older adults often underreport symptoms, so ask early and routinely. Asking and treating can lengthen survival by “upwards of 5 months” without changing cancer treatment.
-
-In **fatigue**, first treat reversible contributors:
-
-- Deconditioning, pain, depression, and poor nutrition.
-- Anemia (treat with iron, vitamin B₁₂, folate, or transfusions).
-- Medications and metabolic disorders.
-- Hypothyroidism from immunotherapy<span class="study-source-link"> (ASCO, 2024)</span>. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
-
-Increasing **physical activity and exercise** is among the most effective treatments. Cognitive behavioral therapy and mindfulness also help<span class="study-source-link"> (ASCO, 2024)</span>. <a href="?chapter=69s&amp;focus=full">More on fatigue</a>.
-
-> Current practice (not the book): Exam: drugs for cancer fatigue include antidepressants, modafinil, corticosteroids and methylphenidate. Now: no antidepressant or modafinil for fatigue alone, no routine methylphenidate; corticosteroids may be offered at the end of life. <span class="study-source-link">— ASCO and Society for Integrative Oncology, 2024</span>
-
-**Pain** is easily undertreated in older patients, because staff underestimate it, expect them to tolerate it well, or wrongly doubt that opioids help (<a href="?chapter=68s&amp;focus=full">Pain</a>).
-
-### Near the end of life
-
-Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort and hasten death. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
-
-Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough.
-
-In an immunocompromised patient, white plaques that scrape off, with painful swallowing, suggest **esophageal** candidiasis<span class="study-source-link"> (IDSA, 2016)</span>. Give oral fluconazole. Nystatin treats only the mouth<span class="study-source-link"> (Harrison 22e, pp. 1723 and 2513)</span>.
-
-**In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Israel Dying Patient Law, 2005, sections 16 and 17; Bakitas et al., ENABLE III, 2015</p>
-
-## Which cancer, which risk, and how it behaves in old age
-
-### Risk factors that were asked
-
-**Prostate cancer** has only three undisputed risk factors: older age, African-American race and **family history**. The risk rises 2.5-fold with one affected first-degree relative, and is greatest when he was diagnosed before age 65<span class="study-source-link"> (Harrison 22e, p. 695)</span>.
-
-The suspected diet is **high** in fat. Finasteride and dutasteride (5α-reductase inhibitors) lowered overall risk in trials. They may raise the risk of more serious cancers, so are not approved for prevention.
-
-**Esophageal adenocarcinoma** goes with chronic reflux and **Barrett esophagus**, but may arise without Barrett. **Squamous cell carcinoma** goes with alcohol and tobacco, and less commonly with achalasia<span class="study-source-link"> (Harrison 22e, p. 642)</span>. Long PPI treatment has not been shown to raise the risk in Barrett esophagus.
-
-More: [Prostate Cancer](?chapter=90s&focus=full), [Gastrointestinal Malignancies](?chapter=92s&focus=full).
-
-### Acute leukemia (AML): why the outlook is poor
-
-Other diseases and limited function lower tolerance, and the leukemia itself is more resistant:
-
-- A preceding **myelodysplastic syndrome (MDS)** or another blood disorder<span class="study-source-link"> (Harrison 22e, p. 828)</span> is **more** frequent.
-- Poor-prognosis karyotypes (**5q−, 7q−**) are **more** frequent.
-- Resistance proteins such as MDR1 are **more** expressed.
-- The blasts are **less** prone to apoptosis after cytarabine and daunorubicin.
-- The ras, src and TNF pathways are **more** expressed in the marrow, which may explain part of the worse survival.
-
-Everything is more, only apoptosis is less. More: [Hematologic Malignancies](?chapter=95s&focus=full).
-
-### Other cancers and late diagnosis
-
-For most cancers, the stage at diagnosis does not differ consistently by age.
-
-**What differs in older patients**
-
-| Cancer | In older patients |
-| --- | --- |
-| Lung cancer | Greater proportion of older patients present with **localized** disease |
-| Malignant melanoma | Presents with deeper local invasion and worse survival even when localized |
-| Breast cancer | More often **estrogen receptor (ER)-positive**, with slower doubling times, yet survival is lower.<br>In some studies, distant spread at diagnosis is more frequent. |
-| Uterine, cervical cancer | May present later |
-| Thyroid cancer | Appears more aggressive.<br>A larger share is **anaplastic carcinoma**. |
-
-Do not put new loss of appetite, weight loss or decline down to mood or social change, or accept **anemia** because it is common. How far to look depends on the patient's other diseases, not on age alone.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1385">Hazzard pp. 1385–1386</a>, <a href="?chapter=88#p1393">1393</a>, <a href="?chapter=85#p1322">Ch. 85 p. 1322</a>, <a href="?chapter=90#p1409">Ch. 90 pp. 1409–1410</a>, <a href="?chapter=92#p1449">Ch. 92 p. 1449</a>, <a href="?chapter=95#p1488">Ch. 95 p. 1488</a>; Harrison 22e, pp. 642, 695, 828</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-68050a5cca6b5c86ca5a1754,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 3x · 2025, 2021, 2020</a></p>
-
-## Whom to screen for cancer
-
-Encourage screening when life expectancy exceeds the **time to benefit**, do not offer it when it is shorter, and let preferences decide when they are similar.
-
-The time to benefit is about **10 years** for mammography (11 in trials, for one death fewer among 1,000 women) and colorectal screening. For PSA, over 10 years. In Israel, life expectancy at 65 is 23.0 years for women and 20.2 for men<span class="study-source-link"> (CBS, 2026)</span>.
-
-When life expectancy is under 5 years or disability is severe, screening may cause net harm.
-
-**Israeli Ministry of Health cancer screening guidelines**
-
-| Cancer | Guidance |
-| --- | --- |
-| Breast | Mammography every two years, more often in a risk group. The health basket covers ages **50–74**. |
-| Colorectal | Annual fecal occult blood testing (FOBT) from age **50 to 75**; refer positive tests for colonoscopy |
-| Lung | Health basket: low-dose CT at ages **60–74** with at least 20 pack-years, smoking now or stopped within 15 years.<br>Repeat every two years if normal. |
-| Prostate (not the Ministry) | American societies: individual decision at ages 55–69, weighing life expectancy (typically above 10–15 years), no screening above 70.<br>Hazzard's authors: no routine screening in older men. |
-
-**Who benefits: the exam's four patients**
-
-| The patient | Screen? | Because |
-| --- | --- | --- |
-| Woman of 72 with diabetes | Breast: **yes** | No BRCA mutation is needed. Judge the years she has left. |
-| Independent man of 90 | Prostate: no | He is above 70. |
-| Both parents had pancreatic cancer | Pancreas: not credited | Expert criterion: at least one first-degree **and** one second-degree relative, on the same side of the family; father and mother are two sides<span class="study-source-link"> (CAPS, 2020)</span>. |
-| Woman of 77, end-stage heart failure | Colon: no | Screening suits those with over 10 years to live. |
-
-More: [Prevention and Screening](?chapter=11s&focus=full).
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard p. 1384</a>, <a href="?chapter=11#p158">Ch. 11 p. 158</a>, <a href="?chapter=11#p160">160–161</a>, <a href="?chapter=11#p164">164</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Ministry of Health, periodic checkups in older adults, 2026</a>; Ministry of Health circular 1/2026 (low-dose CT lung cancer screening); Israel Central Bureau of Statistics, Senior Citizen Month, 2026; Goggins et al., Gut 2020 (CAPS pancreatic surveillance recommendations)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ad6d7a87fc32ca548731a09f">Asked 1x · 2022</a></p>
-
-## Hormonal treatment: what to tell and what to check
-
-### Prostate cancer
-
-**Before androgen-deprivation therapy (ADT)**, tell him about:
-
-- Anemia and memory decline; ADT is also linked to later dementia<span class="study-source-link"> (Jayadevappa et al., JAMA Netw Open 2019)</span>.
-- Weight gain and fluid retention, diabetes and more cardiovascular events. **Exam:** a fall in blood pressure was a wrong choice.
-- Osteoporosis (2%–3% annual initial bone loss).
-- Impotence, hot flashes, and breast tenderness.
-
-ADT causes anemia, not polycythemia. It is **not a cure**, although measurable disease shrinks in over 50% of patients<span class="study-source-link"> (Harrison 22e, pp. 701–702; <a href="?chapter=90#p1416">chapter 90</a>)</span>.
-
-### Breast cancer
-
-About 70% to 80% of the breast tumors in older patients are **ER-positive**. So tamoxifen and aromatase inhibitors are used widely.
-
-Tamoxifen increases thromboembolism and stroke risk. Use caution in patients with severe venous insufficiency, hypertension, or atrial fibrillation.
-
-The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the risk of osteoporosis and fractures. Assess her fracture risk, and recommend exercise, calcium and vitamin D.
-
-**Add an osteoporosis drug** for:
-
-- a T-score below **−2.0**
-- a T-score below **−1.5** with one additional risk factor
-- two or more risk factors, only when bone density was not measured
-
-Yearly zoledronic acid is contraindicated below a creatinine clearance of 35 mL/min, and oral bisphosphonates in achalasia. When neither can be given, consider denosumab every 6 months and check calcium before each dose<span class="study-source-link"> (NOGG, 2024; <a href="?chapter=51">chapter 51</a>)</span>.
-
-With a clearance below 35 mL/min, check calcium again within two weeks after the first denosumab dose. Do not stop denosumab without another drug to follow, because vertebral fractures can come.
-
-<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=90#p1417">Ch. 90 p. 1417</a>; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019; NOGG osteoporosis guideline (UK), 2024; Reclast (zoledronic acid) label (FDA), 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
 
 ## Radiation: what it harms, early and late
 
@@ -388,6 +261,40 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=43#p641">Ch. 43 p. 641</a>; Harrison 22e, pp. 564–565, 580; KDIGO CKD guideline, 2024; methotrexate label (FDA), 2025; Herceptin (trastuzumab) label (EMA), 2025; ASCO chemotherapy-induced peripheral neuropathy guideline, 2020; capecitabine label (FDA), 2026; febrile neutropenia guideline of the German infectious diseases working party (AGIHO), 2025; IDSA guideline on neutropenic patients with cancer, 2010</p>
 
+## Hormonal treatment: what to tell and what to check
+
+### Androgen deprivation in prostate cancer
+
+**Before androgen-deprivation therapy (ADT)**, tell him about:
+
+- Anemia and memory decline; ADT is also linked to later dementia<span class="study-source-link"> (Jayadevappa et al., JAMA Netw Open 2019)</span>.
+- Weight gain and fluid retention, diabetes and more cardiovascular events. **Exam:** a fall in blood pressure was a wrong choice.
+- Osteoporosis (2%–3% annual initial bone loss).
+- Impotence, hot flashes, and breast tenderness.
+
+ADT causes anemia, not polycythemia. It is **not a cure**, although measurable disease shrinks in over 50% of patients<span class="study-source-link"> (Harrison 22e, pp. 701–702; <a href="?chapter=90#p1416">chapter 90</a>)</span>.
+
+### Tamoxifen and aromatase inhibitors in breast cancer
+
+About 70% to 80% of the breast tumors in older patients are **ER-positive**. So tamoxifen and aromatase inhibitors are used widely.
+
+Tamoxifen increases thromboembolism and stroke risk. Use caution in patients with severe venous insufficiency, hypertension, or atrial fibrillation.
+
+The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the risk of osteoporosis and fractures. Assess her fracture risk, and recommend exercise, calcium and vitamin D.
+
+**Add an osteoporosis drug** for:
+
+- a T-score below **−2.0**
+- a T-score below **−1.5** with one additional risk factor
+- two or more risk factors, only when bone density was not measured
+
+Yearly zoledronic acid is contraindicated below a creatinine clearance of 35 mL/min, and oral bisphosphonates in achalasia. When neither can be given, consider denosumab every 6 months and check calcium before each dose<span class="study-source-link"> (NOGG, 2024; <a href="?chapter=51">chapter 51</a>)</span>.
+
+With a clearance below 35 mL/min, check calcium again within two weeks after the first denosumab dose. Do not stop denosumab without another drug to follow, because vertebral fractures can come.
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1390">Hazzard p. 1390</a>, <a href="?chapter=90#p1417">Ch. 90 p. 1417</a>; Harrison 22e, pp. 701–702; Jayadevappa et al., JAMA Netw Open 2019; NOGG osteoporosis guideline (UK), 2024; Reclast (zoledronic acid) label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6ae30a391bf09c01f274cc21">Asked 1x · 2022</a></p>
+
 ## Immunotherapy and transplantation
 
 In an unresectable or metastatic solid tumor, deficient DNA mismatch repair can make pembrolizumab an option after progression on prior treatment when no satisfactory alternative remains<span class="study-source-link"> (Harrison 22e, p. 560; Keytruda Qlex label)</span>.
@@ -410,25 +317,130 @@ Checkpoint inhibitors can harm almost any organ. Severe events are no more frequ
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard p. 1391</a>; Harrison 22e, pp. 559–560, 754; SITC immune checkpoint inhibitor adverse events guideline, 2021; Keytruda Qlex (pembrolizumab) label (FDA), 2026</p>
 
-## How common it is, and what comes after
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-Age is the single most important risk factor for developing cancer. According to the Israeli Ministry of Health (MoH), about **60%** of cancers occur after age 65 (MoH, "Cancer in older women and men" page, 09.10.2024).
+## Whom to screen for cancer
 
-**Seven possible reasons why cancer is more common with age**
+Encourage screening when life expectancy exceeds the **time to benefit**, do not offer it when it is shorter, and let preferences decide when they are similar.
 
-- **Longer exposure** to carcinogens: a cancer needs many steps, and these take time.
-- **Susceptibility:** aging cells may react more to carcinogens, but the data contradict each other.
-- **DNA repair** works less well in old cells.
-- **Oncogenes** may become more active, and **tumor-suppressor genes** less.
-- **Telomeres,** the ends of the chromosomes, lose about 1% a year from age 30. This may lead to genetic instability.
-- **Senescent cells** no longer divide, but they cause inflammation around them, and this can promote a tumor.
-- **Immune surveillance** is weaker. In humans the evidence is mostly circumstantial.
+The time to benefit is about **10 years** for mammography (11 in trials, for one death fewer among 1,000 women) and colorectal screening. For PSA, over 10 years. In Israel, life expectancy at 65 is 23.0 years for women and 20.2 for men<span class="study-source-link"> (CBS, 2026)</span>.
 
-**Five-year survival** declines with age for most cancers, possibly because of other diseases and poorer tolerance of treatment.
+When life expectancy is under 5 years or disability is severe, screening may cause net harm.
 
-Frailty and heart disease are described in some survivors, mostly of childhood cancer. Caregiver burden goes with more deaths and admissions of the patient.
+**Israeli Ministry of Health cancer screening guidelines**
 
-<p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard p. 1381</a>, <a href="?chapter=88#p1393">1393</a>; <a href="?chapter=88#p1383">Hazzard pp. 1383</a>, <a href="?chapter=88#p1384">1384</a></p>
+| Cancer | Guidance |
+| --- | --- |
+| Breast | Mammography every two years, more often in a risk group. The health basket covers ages **50–74**. |
+| Colorectal | Annual fecal occult blood testing (FOBT) from age **50 to 75**; refer positive tests for colonoscopy |
+| Lung | Health basket: low-dose CT at ages **60–74** with at least 20 pack-years, smoking now or stopped within 15 years.<br>Repeat every two years if normal. |
+| Prostate (not the Ministry) | American societies: individual decision at ages 55–69, weighing life expectancy (typically above 10–15 years), no screening above 70.<br>Hazzard's authors: no routine screening in older men. |
+
+**Who benefits: the exam's four patients**
+
+| The patient | Screen? | Because |
+| --- | --- | --- |
+| Woman of 72 with diabetes | Breast: **yes** | No BRCA mutation is needed. Judge the years she has left. |
+| Independent man of 90 | Prostate: no | He is above 70. |
+| Both parents had pancreatic cancer | Pancreas: not credited | Expert criterion: at least one first-degree **and** one second-degree relative, on the same side of the family; father and mother are two sides<span class="study-source-link"> (CAPS, 2020)</span>. |
+| Woman of 77, end-stage heart failure | Colon: no | Screening suits those with over 10 years to live. |
+
+More: [Prevention and Screening](?chapter=11s&focus=full).
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1384">Hazzard p. 1384</a>, <a href="?chapter=11#p158">Ch. 11 p. 158</a>, <a href="?chapter=11#p160">160–161</a>, <a href="?chapter=11#p164">164</a>; <a href="https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/">Ministry of Health, periodic checkups in older adults, 2026</a>; Ministry of Health circular 1/2026 (low-dose CT lung cancer screening); Israel Central Bureau of Statistics, Senior Citizen Month, 2026; Goggins et al., Gut 2020 (CAPS pancreatic surveillance recommendations)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ad6d7a87fc32ca548731a09f">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Fatigue, pain, and when to start palliative care
+
+**Palliative care** relieves symptoms of cancer and its treatment, alongside active treatment. Refer patients with an advanced solid tumor or hematologic malignancy early<span class="study-source-link"> (ASCO, 2024)</span>. Early palliative care can improve **survival** as well as quality of life (<a href="?chapter=67s&amp;focus=full">Palliative care</a>). In one trial 63% lived a year when it started early, against 48% when it started later.
+
+Older adults often underreport symptoms, so ask early and routinely. Asking and treating can lengthen survival by “upwards of 5 months” without changing cancer treatment.
+
+In **fatigue**, first treat reversible contributors:
+
+- Deconditioning, pain, depression, and poor nutrition.
+- Anemia (treat with iron, vitamin B₁₂, folate, or transfusions).
+- Medications and metabolic disorders.
+- Hypothyroidism from immunotherapy<span class="study-source-link"> (ASCO, 2024)</span>. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
+
+Increasing **physical activity and exercise** is among the most effective treatments. Cognitive behavioral therapy and mindfulness also help<span class="study-source-link"> (ASCO, 2024)</span>. <a href="?chapter=69s&amp;focus=full">More on fatigue</a>.
+
+> Current practice (not the book): Exam: drugs for cancer fatigue include antidepressants, modafinil, corticosteroids and methylphenidate. Now: no antidepressant or modafinil for fatigue alone, no routine methylphenidate; corticosteroids may be offered at the end of life. <span class="study-source-link">— ASCO and Society for Integrative Oncology, 2024</span>
+
+**Pain** is easily undertreated in older patients, because staff underestimate it, expect them to tolerate it well, or wrongly doubt that opioids help (<a href="?chapter=68s&amp;focus=full">Pain</a>).
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, p. 1723; ASCO palliative care guideline, 2024; Temel et al., N Engl J Med 2010 (early palliative care in lung cancer); ASCO and Society for Integrative Oncology cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Israel Dying Patient Law, 2005, sections 16 and 17; Bakitas et al., ENABLE III, 2015</p>
+
+## Nausea, constipation and poor appetite in cancer
+
+**Exam:** advanced cancer, no constipation, nausea despite ondansetron and metoclopramide. Answer: **haloperidol**, in place of the metoclopramide.
+
+For nausea of advanced cancer, give metoclopramide or **haloperidol** first, then olanzapine or methotrimeprazine<span class="study-source-link"> (MASCC, 2021)</span>. Harrison finds low-dose olanzapine very effective here, and the older drugs less so<span class="study-source-link"> (22e, p. 509)</span>.
+
+**Look for constipation.** It can cause nausea<span class="study-source-link"> (Harrison 22e, p. 82)</span>, and ondansetron can constipate<span class="study-source-link"> (ondansetron label)</span>. If you find it, give a laxative.
+
+Always prevent and treat **constipation** and severe obstipation using stool softeners and laxatives. Vincristine, vinblastine, thalidomide and opioids can cause it.
+
+Antiemetics are given routinely **before** chemotherapy to prevent nausea, not only to treat it. For highly emetogenic chemotherapy, some guidelines combine four drugs: a 5-HT₃ antagonist, dexamethasone, an NK₁ antagonist and olanzapine<span class="study-source-link"> (Harrison 22e, pp. 509, 575)</span>.
+
+**Which antiemetic is which**
+
+| Class | Agents | Clinical note |
+| --- | --- | --- |
+| Benzamides | **Metoclopramide** | Useful when the stomach empties slowly.<br>It can cause irreversible tardive dyskinesia, particularly in older patients.<br>**Stop it before haloperidol or olanzapine:** together they bring more movement disorders. |
+| Butyrophenones | **Haloperidol** | For nausea from drugs, toxins or metabolic disturbances. It acts at the chemoreceptor trigger zone. |
+| Benzodiazepines | Lorazepam | For anticipatory nausea, before the chemotherapy. |
+| Serotonin (5-HT₃) antagonists | Ondansetron, **palonosetron**, dolasetron | From age 65, palonosetron worked better than the other two before moderately emetogenic chemotherapy. |
+
+Nonpharmacologic care includes hydration, avoiding food odors, and smaller frequent meals. Offer cool, clear drinks and low-fat food, salty rather than sweet.
+
+When he eats little, look for easily treated causes:
+
+- gastritis
+- oral candidiasis
+- constipation
+- pain
+- nausea
+
+If a drug is needed for cancer anorexia, olanzapine 2.5 mg at bedtime is the first choice<span class="study-source-link"> (Harrison 22e, p. 509)</span>. Without depression, mirtazapine is no better than placebo for appetite<span class="study-source-link"> (Hunter et al., 2021)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1391">Hazzard pp. 1391–1392</a>; Harrison 22e, pp. 82, 297–299, 509, 575; MASCC antiemetics in advanced cancer guideline, 2021; ondansetron label (FDA), 2024; Hunter et al., <em>J Pain Symptom Manage</em> 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
+
+## Depression in cancer: which drug
+
+Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂, calcium, and LFTs.
+
+**He sleeps and eats well.** Give an **SSRI**, such as sertraline, above all with ischemic heart disease, a conduction defect, an enlarged prostate or uncontrolled glaucoma.
+
+**He sleeps badly and eats little.** Consider **mirtazapine**. In depressed cancer patients, mirtazapine treats mood, appetite, and sleep with minimal side effects. **Exam:** reasonable for a depressed lung cancer patient who eats little. It is second-line, so change to it also when an SSRI fails.
+
+**Antidepressants by line**
+
+| Line | Agents | Older-adult considerations |
+| --- | --- | --- |
+| First-line | **SSRIs**: sertraline, citalopram | The book also lists fluoxetine and paroxetine.<br>Beers says to avoid paroxetine, which is strongly anticholinergic<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
+| Second-line | **Mirtazapine**, venlafaxine (SNRI), bupropion | Venlafaxine can take away the appetite.<br>Bupropion can cause insomnia. |
+| Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with an enlarged prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
+
+**Depression** affects 17% to 25% of cancer patients, above all with lung cancer, older age, poor function, advanced disease or pain, and in unmarried men and severely ill women.
+
+<p class="section-sources">Sources: <a href="?chapter=88#p1392">Hazzard p. 1392</a>, <a href="?chapter=60#p930">Ch. 60 p. 930</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Effexor XR (venlafaxine) label (FDA), 2023; Wellbutrin XL (bupropion) label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3f018bbcbb31f1f29b15dfb4,mcq-1d48795cfd7c82a0d2603459">Asked 2x · 2025, 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Food, fluids and comfort near the end of life
+
+Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort and hasten death. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
+
+Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough.
+
+In an immunocompromised patient, white plaques that scrape off, with painful swallowing, suggest **esophageal** candidiasis<span class="study-source-link"> (IDSA, 2016)</span>. Give oral fluconazole. Nystatin treats only the mouth<span class="study-source-link"> (Harrison 22e, pp. 1723 and 2513)</span>.
+
+**In Israel**, the Dying Patient Act forbids withholding food and fluids from a dying patient without legal capacity. In the <a href="?chapter=67s&amp;focus=full">final stage</a>, food may be withheld under set conditions, but fluids go on unless they cause suffering or harm.
 
 ## Book quirks
 
@@ -443,23 +455,45 @@ Frailty and heart disease are described in some survivors, mostly of childhood c
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Screening and life expectancy | Benefit takes about 10 years for breast and colorectal cancer, over 10 for PSA.<br>With under 5 years of life expectancy, or severe nursing-home disability, benefit is unlikely. | <span class="study-source-link"><a href="?chapter=11#p158">Ch. 11, p. 158</a>, <a href="?chapter=11#p160">p. 160</a></span> · <span class="exam-chip">2022</span> |
-| Antidepressant for a patient with cancer | First choice: a selective serotonin reuptake inhibitor (SSRI).<br>Mirtazapine helps mood, appetite and sleep together.<br>Beers: avoid paroxetine, which is anticholinergic. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Nausea in advanced cancer | First choice: metoclopramide or haloperidol.<br>Then olanzapine or methotrimeprazine. | <span class="study-source-link">MASCC, 2021</span> · <span class="exam-chip">2024</span> |
-| Androgen deprivation in prostate cancer | First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%.<br>It is linked to later dementia<span class="study-source-link"> (Jayadevappa, 2019)</span>. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
-| Leukemia in older adults: poor prognosis | In acute myeloid leukemia (AML), a preceding myelodysplastic syndrome is frequent.<br>So are the poor karyotypes 5q− and 7q−. | <span class="study-source-link"><a href="?chapter=88#p1385">p. 1385</a></span> · <span class="exam-chip">2025</span> |
-| Barrett esophagus | A risk factor for adenocarcinoma of the esophagus.<br>About 0.4% to 0.5% a year turn into cancer. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
 | Family risk of prostate cancer | The risk rises 2.5-fold with one affected first-degree relative, and is greatest when he was diagnosed before age 65.<br>About 10% is hereditary: BRCA1/2, HOXB13 or ATM. | <span class="study-source-link">Harrison 22e, p. 695, <a href="?chapter=90#p1409">Ch. 90, p. 1409</a></span> · <span class="exam-chip">2020</span> |
+| Barrett esophagus | A risk factor for adenocarcinoma of the esophagus.<br>About 0.4% to 0.5% a year turn into cancer. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
+| Leukemia in older adults: poor prognosis | In acute myeloid leukemia (AML), a preceding myelodysplastic syndrome is frequent.<br>So are the poor karyotypes 5q− and 7q−. | <span class="study-source-link"><a href="?chapter=88#p1385">p. 1385</a></span> · <span class="exam-chip">2025</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Screens that call for a full assessment | G8: 14 or less, out of 17.<br>Groningen Frailty Indicator (GFI): 4 or more.<br>Vulnerable Elders Survey (VES-13): 3 or more. | <span class="study-source-link"><a href="?chapter=88#p1389">p. 1389</a></span> |
 | CARG chemotherapy toxicity score | 0 to 5 points: 30% severe toxicity.<br>6 to 9 points: 52%. 10 to 19 points: 83%. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
 | CRASH chemotherapy toxicity score | Low score: 7% hematologic and 33% nonhematologic toxicity.<br>High score: 100% and 93%. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
 | Acting on the geriatric assessment | Severe toxicity fell by about 20 percentage points in one trial.<br>It fell by 10.1 points in another. | <span class="study-source-link"><a href="?chapter=88#p1388">p. 1388</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Androgen deprivation in prostate cancer | First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%.<br>It is linked to later dementia<span class="study-source-link"> (Jayadevappa, 2019)</span>. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
 | Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Without a bone density: 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening and life expectancy | Benefit takes about 10 years for breast and colorectal cancer, over 10 for PSA.<br>With under 5 years of life expectancy, or severe nursing-home disability, benefit is unlikely. | <span class="study-source-link"><a href="?chapter=11#p158">Ch. 11, p. 158</a>, <a href="?chapter=11#p160">p. 160</a></span> · <span class="exam-chip">2022</span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Asking about symptoms | Routine assessment and treatment can lengthen survival by upwards of 5 months. | <span class="study-source-link"><a href="?chapter=88#p1391">p. 1391</a></span> |
-| How common depression is with cancer | 17% to 25% have it, most often with lung cancer and in older patients.<br>Check thyroid, vitamin B12, calcium and liver tests first. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Cancer pain and fatigue | Pain: 50% to 90% of patients with advanced disease.<br>Fatigue: 40% to 90% during treatment. Exercise helps.<br>Fatigue after treatment: 19% to 80%. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> |
+| Nausea in advanced cancer | First choice: metoclopramide or haloperidol.<br>Then olanzapine or methotrimeprazine. | <span class="study-source-link">MASCC, 2021</span> · <span class="exam-chip">2024</span> |
+| How common depression is with cancer | 17% to 25% have it, most often with lung cancer and in older patients.<br>Check thyroid, vitamin B12, calcium and liver tests first. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Antidepressant for a patient with cancer | First choice: a selective serotonin reuptake inhibitor (SSRI).<br>Mirtazapine helps mood, appetite and sleep together.<br>Beers: avoid paroxetine, which is anticholinergic. | <span class="study-source-link"><a href="?chapter=88#p1392">p. 1392</a></span> · <span class="exam-chip">2025, 2024</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1381">Hazzard pp. 1381–1393</a>; <a href="?chapter=11#p158">Ch. 11</a>; <a href="?chapter=90#p1409">Ch. 90</a>; Harrison 22e, pp. 642, 695, 702</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1d48795cfd7c82a0d2603459,mcq-68050a5cca6b5c86ca5a1754,mcq-3f018bbcbb31f1f29b15dfb4,mcq-765f7737231c2578f2a85a38,mcq-6ae30a391bf09c01f274cc21,mcq-ad6d7a87fc32ca548731a09f,mcq-7edac86c45eaf0d742915980,mcq-b6010174acb8db2434926ba0">Asked 8x · 2025, 2024, 2022, 2021, 2020</a></p>

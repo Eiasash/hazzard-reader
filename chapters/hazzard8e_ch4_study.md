@@ -6,13 +6,9 @@
 
 Study summary of Chapter 4; the book and the full chapter are the reference.
 
-## Interpreting a smaller social network
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-Socioemotional selectivity theory starts from a person's perception of remaining time. When time feels limited, emotionally meaningful ties and present-oriented goals take priority over new contacts. A smaller network can reflect deliberate selection rather than distressing loss. Ask whether the person has the relationships they want and someone to turn to for help.
-
-Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
-
-## Chronological age, social time and resilience
+## Definition of old age, ageism and life course
 
 No single biological threshold defines old age, although pension systems fix one: in Israel, **67** for men and 62 rising to 65 for women by birth year (National Insurance Institute, 2026). Same-age adults vary widely in aging biomarkers. Accelerated aging can reflect social determinants like adverse childhood events and poverty.
 
@@ -38,7 +34,15 @@ Figure 4-2 links socioeconomic status, race, ethnicity, and gender with social r
 
 Causal pathways remain debated and reciprocal. Chronic stress alters neuroendocrine and immune regulation, while worsening health reduces social contact. Low social activity predicts later illness, though adding contacts alone may not reverse established disease.
 
-## Network structure, emotional connection and giving as well as receiving
+<div hidden data-reader-metadata="part" data-part="Social ties"></div>
+
+## Interpreting a smaller social network
+
+Socioemotional selectivity theory starts from a person's perception of remaining time. When time feels limited, emotionally meaningful ties and present-oriented goals take priority over new contacts. A smaller network can reflect deliberate selection rather than distressing loss. Ask whether the person has the relationships they want and someone to turn to for help.
+
+Ask whether a smaller network reflects deliberate choice or barriers like lost transport or illness. A patient blocked by inaccessible transport needs very different help from someone choosing quiet time with a spouse.
+
+## Social network, loneliness and mutual support
 
 Social integration describes participation in relationships and roles. Social ties help directly and buffer stress. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
 
@@ -75,7 +79,9 @@ Assess reciprocity as well as unmet needs. Older adults receiving help often sti
 
 Caregiving relationships can be both protective and exhausting. Spouses or adult children may sacrifice sleep, work, or health. Ask about task intensity, duration, choice, and backup help without assuming affection replaces outside support.
 
-## Stress, mood and age-group comparisons
+<div hidden data-reader-metadata="part" data-part="Stress and mood"></div>
+
+## Chronic stress, caregivers' health and personality
 
 Distinguish a discrete event from ongoing strain. Losing a spouse is an event, whereas financial insecurity, nighttime caregiving, or social exclusion sustains chronic stress. Prolonged stress can overwhelm regulation and harm physical health and decision-making.
 
@@ -88,6 +94,16 @@ Chronic caregiving stress measurably impairs immune and cardiovascular health. O
 - Higher rates of infectious disease, hypertension, cardiovascular disease, and mortality
 
 Five-factor personality traits (openness, conscientiousness, extraversion, agreeableness, and neuroticism) stay relatively stable into old age. Still, functional decline can erode mastery or optimism. Enduring negative affect increases morbidity and mortality. Positive affect links to lower morbidity, less pain, and greater longevity.
+
+## Life transitions and caregiving strain
+
+Retirement alters income, daily structure, identity, and relationships. Outcomes depend on choice, good health, and adequate income. Most retirees feel about the same, and some feel worse for a while and then recover. Voluntary exit from a strenuous job brings relief, whereas illness-forced retirement removes income, routine, and competence at once.
+
+Widowhood similarly involves losing a companion, driver, shared income, and social bridge. Grief does not equal depressive disorder, yet severe persistent distress or functional decline warrants specific care. Complicated grief develops in an estimated 9% to 25% of bereaved older people. Targeted psychotherapy works better than standard therapy. Volunteering also aids adjustment, despite fewer confidants.
+
+Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred. Assess support, finances, depressive symptoms, and burden. Extended-family norms may cushion grandparents who raise grandchildren on low incomes.
+
+Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
 
 ## Late-life depression and emotional trajectories
 
@@ -126,7 +142,9 @@ A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severi
 
 These findings prompt mood and support screening and guide clinical conversations without assuming a patient's inner state from a disability score. A patient with fewer chances to help others may still feel satisfied with support received. **Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. Under selection, optimization, and compensation, someone unable to walk to a site can mentor using adapted transport. The valued goal persists even when the method changes.
 
-## Aging in place and environments that make participation possible
+<div hidden data-reader-metadata="part" data-part="Home and activity"></div>
+
+## Aging in place: home, neighborhood and services
 
 **Aging in place** describes a preference or outcome rather than a specific service. Remaining at home depends on both dwelling accessibility and neighborhood supports. An interior handrail makes a bathroom usable, yet an unsafe street still blocks shopping and social contact. Assess both the home and the surrounding community before assuming a patient's preference is feasible.
 
@@ -144,17 +162,9 @@ Volunteering offers purpose, social contact, cognitive stimulation, and physical
 
 Lifelong learning supports identity and social contact outside paid work. Ask whether the patient wants new knowledge, peer contact, teaching roles, or a reason to leave home. Sensory access, cost, transport, and disability accommodations determine whether a class is truly accessible. Judge engagement by personal fulfillment rather than the number of scheduled activities.
 
-## Life transitions and caregiving strain
+<div hidden data-reader-metadata="part" data-part="Assessment and decisions"></div>
 
-Retirement alters income, daily structure, identity, and relationships. Outcomes depend on choice, good health, and adequate income. Most retirees feel about the same, and some feel worse for a while and then recover. Voluntary exit from a strenuous job brings relief, whereas illness-forced retirement removes income, routine, and competence at once.
-
-Widowhood similarly involves losing a companion, driver, shared income, and social bridge. Grief does not equal depressive disorder, yet severe persistent distress or functional decline warrants specific care. Complicated grief develops in an estimated 9% to 25% of bereaved older people. Targeted psychotherapy works better than standard therapy. Volunteering also aids adjustment, despite fewer confidants.
-
-Raising grandchildren or caring for an ill spouse can restore purpose while adding financial, legal, and physical strain. Ask which caregiving tasks feel rewarding, which are unsustainable, and whether the caregiver's own health is being deferred. Assess support, finances, depressive symptoms, and burden. Extended-family norms may cushion grandparents who raise grandchildren on low incomes.
-
-Never treat family devotion as an unlimited resource. Revisit support plans after every major transition, such as when one partner loses the ability to drive.
-
-## Decisions, valuation of life and the comprehensive assessment
+## Medical decisions, valuation of life and psychosocial assessment
 
 Communication barriers, not apathy, often limit participation in medical decisions. Hearing loss, inaccessible handouts, fatigue, cognitive impairment, or relatives speaking for the patient can silence their voice. Ask what the patient understands, how involved they wish to be, and whether they have adequate information. Involving family can reflect patient preference, yet clinicians must still hear the patient's own goals.
 
@@ -183,6 +193,8 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard p. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Pitfalls"></div>
+
 ## Psychosocial assessment pitfalls
 
 - Living alone, having few contacts, and feeling lonely are distinct clinical observations.
@@ -193,14 +205,32 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 ## Key numbers
 
+### Basics
+
+
+### Social ties
+
+
+### Stress and mood
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Complicated grief | It develops in an estimated 9% to 25% of bereaved older people.<br>Targeted psychotherapy works better than standard therapy. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 | Depression in late life | Compared with younger adults, it often brings more chronicity, relapse, treatment resistance and suicide risk.<br>Check cognition. | <span class="study-source-link"><a href="?chapter=4#p67">p. 67</a></span> |
 | Depressed mood in older women with a disability | Share with a Geriatric Depression Scale above 13.<br>By disability: 13% with a moderate limitation, 16% with ADL difficulty and no help, 29% with personal help.<br>By age: 19% at 65 to 74, 17% at 75 to 84, 14% from 85. | <span class="study-source-link">p. 72, p. 73</span> |
-| Death risk in very old age | 8% to 10% a year from age 85, over 30% from 90.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
-| Complicated grief | It develops in an estimated 9% to 25% of bereaved older people.<br>Targeted psychotherapy works better than standard therapy. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 | Life satisfaction | It is lowest at ages 40 to 50, when depressed mood is highest. | <span class="study-source-link"><a href="?chapter=4#p72">p. 72</a></span> |
+
+### Home and activity
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | When a nursing facility pays off | It can be more cost-effective when 24-hour care or advanced medical technology is needed. | <span class="study-source-link"><a href="?chapter=4#p76">p. 76</a></span> |
+
+### Assessment and decisions
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Death risk in very old age | 8% to 10% a year from age 85, over 30% from 90.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 

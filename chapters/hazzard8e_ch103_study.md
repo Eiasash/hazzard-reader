@@ -4,6 +4,46 @@
 
 Fibromyalgia is pain all over the body with poor sleep, fatigue and distress. Myofascial pain syndrome is pain in one region, with trigger points in taut muscle bands. Both are common in older adults, are often confused with each other, and often come together.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Who gets fibromyalgia, and what comes with it
+
+About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% of men<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. By the 1990 criteria it is most frequent at ages 60 to 79. The ratio of women to men is about 3 to 1 in the population and about 8 to 1 in the clinic<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
+
+The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
+
+**What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
+
+**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, systemic lupus erythematosus (SLE) and rheumatoid arthritis (RA).
+
+**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
+
+Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
+
+## Why the pain arises, and the criteria since 1990
+
+- **1990:** widespread pain for at least 3 months, with tenderness at 11 or more of 18 tender points on examination.
+- **2010 and 2011:** no tender points. Painful areas and other symptoms are scored. With a symptom score of 9 or more, a widespread pain index (WPI) of 3 to 6 was enough. The pain could not be explained by another disorder.
+- **2016:** adds generalized pain in at least 4 of 5 regions and drops the exclusion of other disorders. The authors suggest that this reduces misdiagnosis of regional pain syndromes.
+- **2019 (AAPT):** pain in at least 6 of 9 regions, with moderate to severe sleep problems or fatigue. Both the pain and the fatigue or sleep problem must last at least 3 months.
+
+The 9 regions are the head, each arm, each leg, the chest, the abdomen, the upper back, and the lower back with the buttocks.
+
+**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Painful stimuli that repeat hurt more and more (windup), and the body's own inhibition of pain is weaker.
+
+**What may set it off:** an injury or acute pain, an infection (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis) or stress. **Who is prone to it:** women, people with a trauma early in life, and those with pain or mood disorders in the family. Brothers and sisters of a patient get it 14 times as often.
+
+**Myofascial pain has four explanations:**
+
+- **Integrated:** an injury or overuse leaves the muscle without energy, so it stays contracted.
+- **Neurogenic:** no injury. Another disease, such as irritable bowel or osteoarthritis, irritates the nerves.
+- **Cinderella:** in light work that goes on and on, the small fibers start first and rest last.
+- **Shift:** the fibers of the posture muscles take turns, and their time to rest gets too short.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1654">Hazzard p. 1654</a>, <a href="?chapter=103#p1656">1656</a>, <a href="?chapter=103#p1657">1657</a>; <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Fibromyalgia"></div>
+
 ## Pain all over: is it fibromyalgia
 
 **Patients report pain "all over," usually moderate to severe, alongside fatigue, unrefreshing sleep, and cognitive complaints.** Pain fluctuates over time, rarely resolves completely, and is often worst in the morning and evening. Stress, cold weather, illness, and unaccustomed exertion worsen symptoms.
@@ -38,23 +78,9 @@ To remember: **seven and five, or four and nine**. Many painful places need fewe
 
 The gold standard is clinical evaluation by a specialist, and Hazzard's authors advise against making the diagnosis with a screening tool. The self-report form of the criteria is valid for research, not for the diagnosis of an individual patient<span class="study-source-link"> (Wolfe, 2016)</span>.
 
-### Who gets it
-
-About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% of men<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. By the 1990 criteria it is most frequent at ages 60 to 79. The ratio of women to men is about 3 to 1 in the population and about 8 to 1 in the clinic<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
-
-The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
-
-**What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
-
-**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, systemic lupus erythematosus (SLE) and rheumatoid arthritis (RA).
-
-**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
-
-Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
-
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1650">1650</a>, <a href="?chapter=103#p1656">1656</a>; Harrison 22e, pp. 2963–2964; Wolfe et al., revised fibromyalgia criteria, 2016</p>
 
-## How the patient sleeps
+## Sleep in fibromyalgia
 
 <a id="p1649"></a>
 
@@ -78,7 +104,7 @@ In one large epidemiologic study, better restorative sleep correlated with resol
 <p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard pp. 1646</a>, <a href="?chapter=103#p1649">1649</a>; Harrison 22e, p. 2963</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-70ad7b8acd5368cde6d6a062">Asked 1x · 2025</a></p>
 
-## What else it can be: feel the joints
+## Other diseases and drugs that cause widespread pain
 
 <span data-practice-ids="mcq-43d3ae241be228fcb29b8779" data-reader-metadata="exam"></span>In fibromyalgia the worst symptoms are often axial, and **the joints themselves are not involved**. The patient feels pain in the joints and soft tissues, and over half report a sensation of swelling, but you find no synovitis. Morning stiffness is short, generally under 30 minutes.
 
@@ -115,7 +141,42 @@ Symptoms typically begin within weeks to months of exposure and resolve when the
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1644">Hazzard pp. 1644</a>, <a href="?chapter=103#p1646">1646–1647</a>, <a href="?chapter=103#p1650">1650–1651</a>; Harrison 22e, pp. 2963, 2965</p>
 
-## Which drug first
+## Fibromyalgia without drugs: exercise, talking therapy, treatment steps
+
+**What to offer besides drugs**
+
+| The patient | What to offer |
+| :--- | :--- |
+| Can exercise | Aerobic exercise for **20 minutes, 2 to 3 times a week**. In a review of trials it improved pain, function, aerobic capacity and well-being.<br>Fit it to his abilities and symptoms. Start low and advance slowly<span class="study-source-link"> (Harrison 22e, p. 2965)</span>. |
+| Has a flare of pain after exertion | Change the exercise and the daily routine, but do not stop them. |
+| Finds ordinary physical therapy hard | Water aerobics may help. |
+| Is deconditioned | Strength training helps, though its evidence is weaker than for aerobic exercise. |
+| Thinks the worst of every pain (catastrophizes) | Cognitive behavioral therapy (CBT), also by video or internet if travel is hard. |
+| Sleeps badly or is under stress | Meditation and other mindfulness therapy may improve sleep, stress and the severity of symptoms. |
+| Prefers complementary treatment | Consider tai chi, yoga or acupuncture. Trials of acupuncture were positive, but none was only in older adults. |
+
+CBT works best in one program with education and exercise.
+
+The book checks **25-hydroxyvitamin D** routinely in every older adult, because deficiency carries other risks too, such as falls and osteoporosis. In a patient with fibromyalgia and a deficiency, repletion may reduce pain and improve function.
+
+### The steps of treatment
+
+The book's algorithm (<a href="?chapter=103#book-figure-103-2">Figure 103-2</a>) runs in this order. The target at each check is **at least 30% less pain and significantly better function**.
+
+1. Treat a sleep or mood disorder, or refer the patient. Stop or change a drug that causes fatigue, if feasible.
+2. Explain fibromyalgia and agree on goals. Aim at better function and quality of life rather than no pain at all<span class="study-source-link"> (Harrison 22e, p. 2965)</span>.
+3. Ask whether he is able and willing to do aerobic exercise.
+   - **Yes:** refer him to physical therapy.
+   - **Unsure:** refer him for a stress test if he has coronary disease, symptoms or risk factors. If it is negative, he starts to exercise. If it is positive, the heart is treated first and then he exercises.
+   - **No:** go straight to CBT, with or without drugs.
+4. If exercise reaches the target, continue it indefinitely. If not, add CBT, with or without drugs.
+5. If CBT reaches the target, continue it, and consider tapering the drugs when the response lasts. If not, refer him to a multidisciplinary pain program.
+
+Measure pain and function with the Fibromyalgia Impact Questionnaire (FIQ, <a href="?chapter=103#book-figure-103-3">Figure 103-3</a>). Its 20 questions take a few minutes and cover daily tasks, pain, fatigue and mood over the past week.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard pp. 1649</a>, <a href="?chapter=103#p1652">1652–1655</a>; Harrison 22e, p. 2965</p>
+
+## First drug for fibromyalgia
 
 <span data-exam-ids="mcq-a84c59a354c18de39d822ccd" data-reader-metadata="exam"></span>
 
@@ -145,7 +206,7 @@ Experts advise fitting the treatment to the patient's most bothersome symptoms. 
 <p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653</a>; Harrison 22e, p. 2965; <a href="https://pubmed.ncbi.nlm.nih.gov/27377815/">EULAR, Macfarlane 2017</a>; AGS Beers Criteria, 2023; clonazepam label (FDA), 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a84c59a354c18de39d822ccd">Asked 1x · 2026</a></p>
 
-## Which drug when something stands in the way
+## Fibromyalgia drugs: doses, kidney limits, cautions
 
 <span data-practice-ids="mcq-7e5d1b21c5417d83da1eb47e" data-reader-metadata="exam"></span>
 
@@ -200,44 +261,11 @@ Hormones have no routine place: growth hormone, thyroid hormone, dehydroepiandro
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653–1654</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, p. 2965; AGS Beers Criteria, 2023; Cymbalta label (FDA), 2023; Savella label (FDA), 2025; Effexor XR label (FDA), 2023; Lyrica label (FDA), 2025; Neurontin label (FDA), 2022; Neurontin label (UK), 2026; cyclobenzaprine label (FDA), 2026; tramadol label (FDA), 2025; citalopram label (Israel), 2021; MHRA, 2011; Chiew and Isbister, serotonin toxicity, 2025</p>
 
-## Exercise, talking therapy and follow-up
-
-**What to offer besides drugs**
-
-| The patient | What to offer |
-| :--- | :--- |
-| Can exercise | Aerobic exercise for **20 minutes, 2 to 3 times a week**. In a review of trials it improved pain, function, aerobic capacity and well-being.<br>Fit it to his abilities and symptoms. Start low and advance slowly<span class="study-source-link"> (Harrison 22e, p. 2965)</span>. |
-| Has a flare of pain after exertion | Change the exercise and the daily routine, but do not stop them. |
-| Finds ordinary physical therapy hard | Water aerobics may help. |
-| Is deconditioned | Strength training helps, though its evidence is weaker than for aerobic exercise. |
-| Thinks the worst of every pain (catastrophizes) | Cognitive behavioral therapy (CBT), also by video or internet if travel is hard. |
-| Sleeps badly or is under stress | Meditation and other mindfulness therapy may improve sleep, stress and the severity of symptoms. |
-| Prefers complementary treatment | Consider tai chi, yoga or acupuncture. Trials of acupuncture were positive, but none was only in older adults. |
-
-CBT works best in one program with education and exercise.
-
-The book checks **25-hydroxyvitamin D** routinely in every older adult, because deficiency carries other risks too, such as falls and osteoporosis. In a patient with fibromyalgia and a deficiency, repletion may reduce pain and improve function.
-
-### The steps of treatment
-
-The book's algorithm (<a href="?chapter=103#book-figure-103-2">Figure 103-2</a>) runs in this order. The target at each check is **at least 30% less pain and significantly better function**.
-
-1. Treat a sleep or mood disorder, or refer the patient. Stop or change a drug that causes fatigue, if feasible.
-2. Explain fibromyalgia and agree on goals. Aim at better function and quality of life rather than no pain at all<span class="study-source-link"> (Harrison 22e, p. 2965)</span>.
-3. Ask whether he is able and willing to do aerobic exercise.
-   - **Yes:** refer him to physical therapy.
-   - **Unsure:** refer him for a stress test if he has coronary disease, symptoms or risk factors. If it is negative, he starts to exercise. If it is positive, the heart is treated first and then he exercises.
-   - **No:** go straight to CBT, with or without drugs.
-4. If exercise reaches the target, continue it indefinitely. If not, add CBT, with or without drugs.
-5. If CBT reaches the target, continue it, and consider tapering the drugs when the response lasts. If not, refer him to a multidisciplinary pain program.
-
-Measure pain and function with the Fibromyalgia Impact Questionnaire (FIQ, <a href="?chapter=103#book-figure-103-3">Figure 103-3</a>). Its 20 questions take a few minutes and cover daily tasks, pain, fatigue and mood over the past week.
-
-### When treatment fails
+## When fibromyalgia treatment fails
 
 First check that the drug was prescribed, that the dose is enough and that he takes it. If the pain persists, a specialist may help by adjusting the drugs, or with a procedure for another painful condition. A patient with a severe mood disorder often fails the usual treatment and may benefit from psychiatric care alongside.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard pp. 1649</a>, <a href="?chapter=103#p1652">1652–1655</a>; Harrison 22e, p. 2965</p>
+<div hidden data-reader-metadata="part" data-part="Myofascial pain"></div>
 
 ## Pain in one region: myofascial pain
 
@@ -249,7 +277,9 @@ In one study 95.5% of people over 60 with chronic low back pain had it.
 
 MPS can occur alone or alongside temporomandibular joint dysfunction, visceral pain syndromes, radiculopathy, and fibromyalgia. When a patient with fibromyalgia also has trigger points, treat them too.
 
-### History and palpation
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643</a>, <a href="?chapter=103#p1654">1654</a>, <a href="?chapter=103#p1656">1656–1664</a>; <a href="?chapter=46#p697">Ch. 46 p. 697</a>; Harrison 22e, p. 121</p>
+
+## Myofascial pain: history and palpation
 
 **What the patient tells you**
 
@@ -299,7 +329,7 @@ Needling, surface EMG, thermography and ultrasound all have drawbacks, and none 
 
 The original criteria also count age over 50 and ESR ≤ 45 mm/h.
 
-### Common places and what they imitate
+## Myofascial pain: common places and what they imitate
 
 **Where the pain is, and which muscle to press**
 
@@ -318,7 +348,7 @@ The original criteria also count age over 50 and ESR ≤ 45 mm/h.
 
 In cervicogenic headache there are no signs of cervical radiculopathy. A block of the facet joint, cervical nerve or medial branch confirms the diagnosis.
 
-### Treatment: three prongs
+## Treatment of myofascial pain
 
 **Treat what keeps the pain going, treat the trigger point, and build a home exercise program.** The first phase controls the pain by deactivating the trigger points. The second, deep conditioning, may include stretching, strengthening, orthotics and mobilization of joints and nerves.
 
@@ -367,30 +397,6 @@ For acupuncture, laser, ultrasound and transcutaneous electrical nerve stimulati
 - Core strengthening treats paraspinal pain and also lowers the risk of future vertebral compression fractures.
 - Stretching and rolling self-massage are first learned under a therapist experienced in MPS.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643</a>, <a href="?chapter=103#p1654">1654</a>, <a href="?chapter=103#p1656">1656–1664</a>; <a href="?chapter=46#p697">Ch. 46 p. 697</a>; Harrison 22e, p. 121</p>
-
-## Background: the criteria over the years, and the mechanism
-
-- **1990:** widespread pain for at least 3 months, with tenderness at 11 or more of 18 tender points on examination.
-- **2010 and 2011:** no tender points. Painful areas and other symptoms are scored. With a symptom score of 9 or more, a WPI of 3 to 6 was enough. The pain could not be explained by another disorder.
-- **2016:** adds generalized pain in at least 4 of 5 regions and drops the exclusion of other disorders. The authors suggest that this reduces misdiagnosis of regional pain syndromes.
-- **2019 (AAPT):** pain in at least 6 of 9 regions, with moderate to severe sleep problems or fatigue. Both the pain and the fatigue or sleep problem must last at least 3 months.
-
-The 9 regions are the head, each arm, each leg, the chest, the abdomen, the upper back, and the lower back with the buttocks.
-
-**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Painful stimuli that repeat hurt more and more (windup), and the body's own inhibition of pain is weaker.
-
-**What may set it off:** an injury or acute pain, an infection (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis) or stress. **Who is prone to it:** women, people with a trauma early in life, and those with pain or mood disorders in the family. Brothers and sisters of a patient get it 14 times as often.
-
-**Myofascial pain has four explanations:**
-
-- **Integrated:** an injury or overuse leaves the muscle without energy, so it stays contracted.
-- **Neurogenic:** no injury. Another disease, such as irritable bowel or osteoarthritis, irritates the nerves.
-- **Cinderella:** in light work that goes on and on, the small fibers start first and rest last.
-- **Shift:** the fibers of the posture muscles take turns, and their time to rest gets too short.
-
-<p class="section-sources">Sources: <a href="?chapter=103#p1654">Hazzard p. 1654</a>, <a href="?chapter=103#p1656">1656</a>, <a href="?chapter=103#p1657">1657</a>; <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
-
 ## Book quirks
 
 - Hazzard p. 1644 prints the 1990 ACR criteria sensitivity and specificity reversed (81% sensitive and 88% specific instead of 88.4% and 81.1%).
@@ -400,20 +406,27 @@ The 9 regions are the head, each arm, each leg, the chest, the abdomen, the uppe
 
 ## Key numbers
 
+### Basics
+
+
+### Fibromyalgia
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Now 30 mg for 1 week, then 60 mg.<br>Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
-| Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
 | Fibromyalgia criteria | Widespread pain in at least 4 of 5 regions, for at least 3 months.<br>Widespread pain index 7 or more with symptom severity 5 or more, or index 4 to 6 with severity 9 or more.<br>In 2010 and 2011 the lower range was 3 to 6. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a>, <a href="?chapter=103#p1646">p. 1646</a></span> |
-| Gabapentinoids for fibromyalgia | Pregabalin: 150 to 300 mg a day, at most 450.<br>Gabapentin: 100 to 600 mg/day. The maximum is 1800 mg a day.<br>Reduce both below a CrCl of 60. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Tramadol | 50 to 100 mg every 6 hours as needed. Over 75, at most 300 mg a day.<br>Below a CrCl of 30: only immediate-release, every 12 hours, at most 200 mg a day. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, FDA tramadol label, 2025</span> |
-| Venlafaxine dose | 75 to 100 mg a day.<br>Reduce the daily dose by 25% to 50% at a CrCl of 30 to 89. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Citalopram maximum | At most 20 mg a day above age 60, because of QT prolongation.<br>In the Israeli label this limit starts above age 65. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> |
-| QT limit for a tricyclic | Do not start or continue it above a QTc of 500 ms, or after a rise of 60 ms or more. | <span class="study-source-link"><a href="?chapter=103#p1647">p. 1647</a></span> |
 | Older and newer criteria | Oldest: at least 11 of 18 tender points on examination.<br>Newest: pain in at least 6 of 9 regions, with moderate to severe fatigue or sleep disturbance, both for at least 3 months. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a>, <a href="?chapter=103#p1646">p. 1646</a></span> |
 | Self-report survey score | A total of 13 or more: sensitivity 96.6% and specificity 91.8%.<br>The scale runs from 0 to 31. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a></span> |
 | Steroid myopathy to exclude | Linked to high doses, at the equivalent of 30 mg of prednisone a day. | <span class="study-source-link"><a href="?chapter=103#p1646">p. 1646</a></span> |
+| Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
+| Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Now 30 mg for 1 week, then 60 mg.<br>Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
+| Venlafaxine dose | 75 to 100 mg a day.<br>Reduce the daily dose by 25% to 50% at a CrCl of 30 to 89. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| Gabapentinoids for fibromyalgia | Pregabalin: 150 to 300 mg a day, at most 450.<br>Gabapentin: 100 to 600 mg/day. The maximum is 1800 mg a day.<br>Reduce both below a CrCl of 60. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| QT limit for a tricyclic | Do not start or continue it above a QTc of 500 ms, or after a rise of 60 ms or more. | <span class="study-source-link"><a href="?chapter=103#p1647">p. 1647</a></span> |
+| Citalopram maximum | At most 20 mg a day above age 60, because of QT prolongation.<br>In the Israeli label this limit starts above age 65. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> |
+| Tramadol | 50 to 100 mg every 6 hours as needed. Over 75, at most 300 mg a day.<br>Below a CrCl of 30: only immediate-release, every 12 hours, at most 200 mg a day. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, FDA tramadol label, 2025</span> |
+
+### Myofascial pain
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a> · Wolfe et al., J Rheumatol 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>

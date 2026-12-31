@@ -6,6 +6,8 @@
 
 **Read his drug list twice:** once for the drugs that cause the disease, and once for the proton pump inhibitor (PPI) that nobody has stopped.
 
+<div hidden data-reader-metadata="part" data-part="Reflux"></div>
+
 ## Reflux: what does an old patient feel?
 
 **Heartburn becomes rare. Symptoms that do not point to the esophagus become common.**
@@ -47,7 +49,7 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1318</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>; ACG, 2022; Harrison 22e, pp. 642, 2510, 2512</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dd84ab2a8a962111bd9b32b2">Asked 1x · 2021</a></p>
 
-## Which of his drugs makes the reflux worse?
+## Drugs that make reflux worse
 
 **Exam:** a woman of 86 has had heartburn for months in spite of a high-dose PPI. She takes an NSAID, aspirin, prednisone, amlodipine and valsartan. Which drug weakens the lower sphincter? **Amlodipine.** The first three hurt the lining.
 
@@ -119,6 +121,8 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1318">Hazzard pp. 1318–1321</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>, <a href="?chapter=85#p1324">p. 1324</a>; ACG, 2022; Israeli Pramin label, 2024.</p>
 
+<div hidden data-reader-metadata="part" data-part="Long PPI use"></div>
+
 ## A PPI for years: what harm, and who can stop?
 
 **Exam:** a woman of 80 takes aspirin, esomeprazole and alendronate, and has C. difficile diarrhea. **The PPI raised her risk.** Aspirin and alendronate do not.
@@ -166,7 +170,9 @@ The figure shows possible mechanisms. More admissions for pneumonia are not show
 <p class="section-sources">Sources: <a href="?chapter=85#p1322">Hazzard pp. 1322–1324</a>; kidney: <a href="?chapter=83#p1287">p. 1287</a>; AGA, 2022; clopidogrel and pantoprazole labels.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5148c45e20a14edc6b3c205b,mcq-df7467a91c55e65d07e6d730,mcq-0cd4f4f46a752c02ded1a842">Asked 3x · 2022, 2021</a></p>
 
-## An ulcer that hardly hurts
+<div hidden data-reader-metadata="part" data-part="Ulcer"></div>
+
+## Peptic ulcer: signs, causes and treatment
 
 **Above 60 only one in three has the typical pain.** The others have a vague abdominal pain. Nausea, vomiting, no appetite or weight loss may be all there is, and sometimes bleeding is the first sign.
 
@@ -297,7 +303,9 @@ Two of these together count as well:
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard pp. 1329–1331</a>, <a href="?chapter=85#p1334">p. 1334</a>; Harrison 22e, pp. 318, 2521.; <a href="?chapter=85#p1325">Hazzard p. 1325</a></p>
 
-## He vomits blood or his stool is black
+<div hidden data-reader-metadata="part" data-part="Bleeding"></div>
+
+## Upper gastrointestinal bleeding: first steps, endoscopy and scores
 
 **Or he only faints.** In old age the first sign may be a faint, a fall in pressure when he stands, chest pain, a stroke or TIA, or delirium.
 
@@ -378,7 +386,7 @@ In a trial 1% died within 8 weeks when aspirin was given back at once, and 13% w
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1331">Hazzard pp. 1331–1335</a>; ACG, 2021; ACG–CAG, 2022; Harrison 22e, pp. 317–319, 954.; <a href="?chapter=105#p1686">Ch. 105 p. 1686</a></p>
 
-## Cirrhosis: varices or an ulcer?
+## Bleeding in cirrhosis: varices or an ulcer
 
 **More than half of the bleeds in cirrhosis do not come from varices.** Only endoscopy tells.
 
@@ -415,7 +423,9 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1332">Hazzard pp. 1332–1334</a>; Baveno VIII, 2026; Harrison 22e, pp. 319, 2633, 2714</p>
 
-## Iron does not help, or vitamin B12 is low: atrophic gastritis
+<div hidden data-reader-metadata="part" data-part="Atrophic gastritis"></div>
+
+## Atrophic gastritis: iron fails, or vitamin B12 is low
 
 **Think of it** when iron tablets do not help, or when vitamin B12 is low: it is found in about 20% to 30% of these patients. Nearly half of the patients feel nothing. The others are full early or have reflux without acid, and then often get a PPI that they do not need.
 
@@ -438,25 +448,44 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 ## Key numbers
 
+### Reflux
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Reflux disease symptoms with age | Heartburn falls from 76% of patients at a mean age of 37 to 24% at 88.<br>Vomiting becomes more common. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a>, <a href="?chapter=85#p1317">p. 1317</a>, <a href="?chapter=85#p1318">p. 1318</a></span> · <span class="exam-chip">2021</span> |
+| Trial of acid suppression for diagnosis | Sensitivity 78%, specificity 54%. In older adults, do endoscopy first. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a></span> |
 | Drugs that weaken the sphincter | Calcium channel blockers (amlodipine), nitrates, theophylline, benzodiazepines and tricyclics. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> · <span class="exam-chip">2024</span> |
 | Drugs that injure the esophagus | Aspirin, NSAIDs, potassium, iron, steroids and alendronate. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> |
-| Harm from a proton pump inhibitor | Fractures after 1 year or longer, more with multiple daily doses.<br>C. difficile infection about doubles. Magnesium falls, and the kidney can fail.<br>Not worse COPD, and no more cancer in Barrett esophagus. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1323">p. 1323</a>, <a href="?chapter=83#p1287">p. 1287</a></span> · <span class="exam-chip">2022, 2021</span> |
-| Length of the acid-suppression course | Nonerosive reflux disease: 4 to 8 weeks.<br>Esophagitis: 8 to 12 weeks, in Los Angeles C and D with a double dose.<br>Duodenal ulcer: at least 4 weeks. Gastric ulcer: at least 8.<br>Now indefinitely after a bleeding ulcer without H. pylori or NSAIDs. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1330">p. 1330</a></span> |
 | Los Angeles grades of esophagitis | Within one fold: A breaks up to 5 mm, B longer.<br>C: breaks that join folds, less than 75% of the circumference. D: at least 75%. | <span class="study-source-link"><a href="?chapter=85#p1318">p. 1318</a></span> |
-| Trial of acid suppression for diagnosis | Sensitivity 78%, specificity 54%. In older adults, do endoscopy first. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a></span> |
+| Length of the acid-suppression course | Nonerosive reflux disease: 4 to 8 weeks.<br>Esophagitis: 8 to 12 weeks, in Los Angeles C and D with a double dose.<br>Duodenal ulcer: at least 4 weeks. Gastric ulcer: at least 8.<br>Now indefinitely after a bleeding ulcer without H. pylori or NSAIDs. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1330">p. 1330</a></span> |
 | Stopping maintenance treatment | In older patients with esophagitis, stopping at 6 months cuts remission at 1 year from 95% to 33%.<br>A hiatus hernia over 3 cm predicts a need for long-term treatment. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a>, <a href="?chapter=85#p1321">p. 1321</a></span> |
-| Book triple therapy for H. pylori | A proton pump inhibitor, clarithromycin 500 mg and amoxicillin 1 g, each twice daily, for at least 7 days.<br>Clarithromycin only if local resistance is below 15%. | <span class="study-source-link"><a href="?chapter=85#p1328">p. 1328</a>, <a href="?chapter=85#p1329">p. 1329</a></span> |
+
+### Long PPI use
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Harm from a proton pump inhibitor | Fractures after 1 year or longer, more with multiple daily doses.<br>C. difficile infection about doubles. Magnesium falls, and the kidney can fail.<br>Not worse COPD, and no more cancer in Barrett esophagus. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1323">p. 1323</a>, <a href="?chapter=83#p1287">p. 1287</a></span> · <span class="exam-chip">2022, 2021</span> |
+
+### Ulcer
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | H. pylori and ulcer signs after 60 | The rapid urease test loses sensitivity.<br>Only a third have typical ulcer pain. | <span class="study-source-link"><a href="?chapter=85#p1326">p. 1326</a>, <a href="?chapter=85#p1327">p. 1327</a></span> |
+| Book triple therapy for H. pylori | A proton pump inhibitor, clarithromycin 500 mg and amoxicillin 1 g, each twice daily, for at least 7 days.<br>Clarithromycin only if local resistance is below 15%. | <span class="study-source-link"><a href="?chapter=85#p1328">p. 1328</a>, <a href="?chapter=85#p1329">p. 1329</a></span> |
 | Test for H. pylori cure | At least 1 month after treatment ends.<br>And after 2 weeks without a proton pump inhibitor. | <span class="study-source-link"><a href="?chapter=85#p1327">p. 1327</a>, ACG 2024</span> |
 | Preventing an NSAID ulcer | A proton pump inhibitor has a number needed to treat of 3.<br>Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | <span class="study-source-link"><a href="?chapter=85#p1330">p. 1330</a></span> |
+
+### Bleeding
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours. Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | High-risk bleeding ulcer | Forrest rebleeding risk: 55% if active, 43% with a visible vessel, 5% with a clean base.<br>After hemostasis: 80 mg bolus, then 8 mg/h IV for 72 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
-| Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
 | Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, <a href="?chapter=85#p1335">p. 1335</a>; Harrison 22e, p. 319; ACG 2021</span> |
+| Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
 | Bleeding in cirrhosis | Over 50% of upper gastrointestinal bleeding in cirrhosis is nonvariceal.<br>Varices can bleed when the hepatic venous pressure gradient exceeds 12 mmHg. | <span class="study-source-link"><a href="?chapter=85#p1332">p. 1332</a></span> |
+
+### Atrophic gastritis
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a>; Harrison 22e, p. 319</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b9c4a66523aee26652ec01e3,mcq-5148c45e20a14edc6b3c205b,mcq-0cd4f4f46a752c02ded1a842,mcq-dd84ab2a8a962111bd9b32b2,mcq-df7467a91c55e65d07e6d730">Asked 5x · 2024, 2022, 2021</a></p>

@@ -4,6 +4,140 @@
 
 A patient with decision-making capacity decides on their own care; when capacity is lost, the law decides who speaks for the patient and how. General medicolegal principles appear below; Israeli board exam questions test Israeli statutes, taught in full in the [Israeli context section](?chapter=26s&focus=full#ch26-israeli-context).
 
+<div hidden data-reader-metadata="part" data-part="Consent"></div>
+
+## Informed consent
+
+**Valid consent is a conversation.** Informed consent puts patient autonomy into shared decision-making. Treating without effective consent creates civil liability, usually in negligence and rarely in battery.
+
+A valid decision requires three elements: it must be voluntary, informed, and made by a capable decision maker. Elicit questions, verify understanding, and document the discussion because consent is a process rather than a signature.
+
+**Informed consent disclosures and legal standards**
+
+| Consent disclosure or standard | Details |
+| --- | --- |
+| Required disclosures | Diagnosis or problem, expected benefits, foreseeable risks (likelihood and severity), reasonable alternatives, and risks of refusal |
+| Consider also disclosing | Complementary alternatives, cost implications, clinician track record or financial incentives, and medical uncertainty |
+| Disclosure standards | Professional custom (reasonable practitioner) versus patient materiality (what a reasonable patient finds relevant) |
+
+**Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent, spoken or written, suits intrusive or riskier care; spoken consent is usually legally adequate, but for particularly intrusive or risky interventions consider a separate signed form.
+
+**Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments (surgery except minor surgery, catheterization of blood vessels, dialysis, ionizing radiation treatment, in vitro fertilization and chemotherapy) require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
+
+**Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2).
+
+The committee must be convinced that the care is expected to improve the patient's condition substantially, and that the patient is likely to consent afterwards.
+
+<p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3)</p>
+
+<div hidden data-reader-metadata="part" data-part="Capacity"></div>
+
+## Decisional capacity
+
+**A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. No single cognitive screening cut-off score determines capacity; screening results only prompt a closer assessment.
+
+**Five questions for assessing functional decisional capacity**
+
+| Functional capacity assessment (5 questions) | What to evaluate |
+| --- | --- |
+| 1. Expressing a choice | Can the patient communicate a clear preference? |
+| 2. Explaining reasons | Can the patient state reasons for that choice? |
+| 3. Logical reasoning | Does the patient reason logically from factually accurate premises? |
+| 4. Personal appreciation | Does the patient appreciate that risks and benefits apply personally? |
+| 5. Practical grasp | Does the patient understand the practical implications of each option? |
+
+**How to read the five functional capacity questions (Table 26-4)**
+
+- **Progressive depth (1 → 5):** starts with communicating a choice (1) and giving reasons (2), then verifies logical reasoning from accurate facts (3), personal appreciation of risks/benefits (4), and practical grasp of each option (5).
+- **Clinical & exam rule:** judge capacity for **one decision at one time** during the patient's most lucid period — a choice others dislike is still valid if all five steps hold, and cognitive screens cannot substitute for this assessment.
+
+**Capacity belongs to one decision, at one time.** Judge capacity specifically rather than globally, recognizing that partial capacity with support is possible. Capacity fluctuates with time of day, acute illness, surroundings, people present, and medications. Hold discussions at the most lucid time, and defer non-urgent choices during reversible impairment like uremic confusion.
+
+**Algorithm — functional assessment of decisional capacity (pp. 365–366)**
+
+```flow
+Help the patient to be as clear as possible: choose the time of day and the place, and treat acute illness and drug effects -> Ask the 5 questions about this decision: does the patient make a choice, give reasons, reason logically, see what it means personally, and understand the practical side?
+Does the patient have the capacity for this decision, alone or with support?
+yes: Decide together with the patient, who is informed and free to choose, and write down the talk
+no: Get informed consent from an authorized surrogate, who decides as the patient would (substituted judgment). Keep the patient involved
+```
+
+**Israeli support and guardianship rules.** A court may appoint a [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant for an adult who can, with support, make his or her own decisions. The assistant helps the person obtain and understand information. The assistant does not make decisions in the person's name.
+
+For [guardianship in long-term hospitalization (Ministry of Health (MoH) circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06), MoH rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine to write the expert medical certificate. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152–153</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Surrogates"></div>
+
+## Advance planning, surrogates and guardianship
+
+**Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity; the patient should be told when a springing proxy takes effect so that they can protest.
+
+**Substituted judgment guides surrogates.** Whenever realistically feasible, surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would, based on the patient's own preferences and values to the extent these can be ascertained. Still, even close relatives often fail to predict a patient's wishes accurately.
+
+Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
+
+**Workflow — surrogate decision-making hierarchy and guardianship escalation (pp. 366–367)**
+
+```flow
+The patient lacks the capacity for a certain decision. Look for a proxy directive (health care power of attorney) and an instruction directive
+Is there a valid proxy directive, or a lawful surrogate in the family, without a conflict that cannot be settled?
+yes: Tell the patient if the agent's authority starts now, and decide as the patient would, by the patient's values and earlier directives
+no: First try mediation or an ethics consultation, and ask a court for a guardian only as a last resort
+```
+
+קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
+
+**Israeli surrogate decision-making instruments and activation rules**
+
+| Israeli instrument | Scope and signing | Activation and limits |
+| --- | --- | --- |
+| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activation goes through the Administrator General and takes about 3 business days, with an urgent exception in hospital.<br>The agent may not be a paid medical, social, nursing, or rehabilitation caregiver, even a relative.<br>A paid housing provider is also barred, unless a relative. |
+| Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
+| Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
+| Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | excluded from Dying Patient Act (§57) |
+| Advance directives for a guardian (§35א) | signed before a lawyer | — |
+
+**Actionable end-of-life orders.** Clear medical orders make honoring a seriously ill patient's wishes far more likely than informal statements. In Israel, end-of-life directives and proxies are governed separately by the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p366">Hazzard p. 366–367</a>; Harrison 22e, p. 88; Israeli Legal Capacity and Guardianship Law §§32ב–35א; Patient's Rights Law §§14א–14ג; Dying Patient Act §57</p>
+
+<div hidden data-reader-metadata="part" data-part="Confidentiality"></div>
+
+## Confidentiality and its exceptions
+
+**Privacy and safety can create competing duties.** Clinicians owe a fiduciary duty of confidentiality, so verify the recipient, purpose, and legal basis first. Sharing relevant details within the care team is implicitly permitted to maintain continuity. In fact, communication failures among treating providers can themselves ground negligence claims.
+
+<span id="ch26-confidentiality-exceptions"></span>
+
+**Five legal exceptions to patient confidentiality**
+
+| Confidentiality exception (5 categories) | Clinical and legal application |
+| --- | --- |
+| 1. Care-team operations | Routine sharing among treating clinicians, payers, and quality auditors |
+| 2. Patient permission (waiver) | Release to authorized health-care surrogates or other named recipients |
+| 3. Danger to third parties | Severe sensory or cognitive impairment in an active driver; loaded firearms at home |
+| 4. Reporting statutes | Suspected elder mistreatment, domestic violence, infectious diseases, births, and deaths |
+| 5. Legal process | A judge's court order compels disclosure, unlike an administrative clerk subpoena |
+
+**Algorithm — evaluating disclosure of confidential patient information (pp. 367–368)**
+
+```flow
+Keep all sensitive information about the patient secret
+Is there a legal exception: the care team, the patient's consent, danger to others, a duty to report, or a judge's court order?
+yes: Give only the information that matters, to the person who may receive it. A judge's court order must be obeyed, while a subpoena from a clerk alone is not enough
+no: Do not disclose. Disclosure can lead to a civil suit or to sanctions on the license
+```
+
+**Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
+
+Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report chronic or permanent conditions that impair driving or risk sudden loss of control; for acute or temporary conditions, warn the patient not to drive until stable and document instead. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
+
+<p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5)</p>
+
+<div hidden data-reader-metadata="part" data-part="Malpractice"></div>
+
 ## Regulation and malpractice
 
 **The law applies to older patients in full.** Rules developed for younger adults govern older persons with equal force, and chronological age never diminishes legal rights. Health professionals are regulated through licensure standards, public-payment conditions, and civil malpractice liability. Criminal law may punish particularly egregious, intentional misconduct such as patient abuse or billing fraud.
@@ -45,141 +179,39 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 <p class="section-sources">Sources: <a href="?chapter=26#p363">Hazzard p. 363–364</a> (Table 26-2)</p>
 
-## Informed consent
-
-**Valid consent is a conversation.** Informed consent puts patient autonomy into shared decision-making. Treating without effective consent creates civil liability, usually in negligence and rarely in battery.
-
-A valid decision requires three elements: it must be voluntary, informed, and made by a capable decision maker. Elicit questions, verify understanding, and document the discussion because consent is a process rather than a signature.
-
-**Informed consent disclosures and legal standards**
-
-| Consent disclosure or standard | Details |
-| --- | --- |
-| Required disclosures | Diagnosis or problem, expected benefits, foreseeable risks (likelihood and severity), reasonable alternatives, and risks of refusal |
-| Consider also disclosing | Complementary alternatives, cost implications, clinician track record or financial incentives, and medical uncertainty |
-| Disclosure standards | Professional custom (reasonable practitioner) versus patient materiality (what a reasonable patient finds relevant) |
-
-**Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent, spoken or written, suits intrusive or riskier care; spoken consent is usually legally adequate, but for particularly intrusive or risky interventions consider a separate signed form.
-
-**Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments (surgery except minor surgery, catheterization of blood vessels, dialysis, ionizing radiation treatment, in vitro fertilization and chemotherapy) require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
-
-**Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2).
-
-The committee must be convinced that the care is expected to improve the patient's condition substantially, and that the patient is likely to consent afterwards.
-
-<p class="section-sources">Sources: <a href="?chapter=26#p364">Hazzard p. 364–365</a> (Table 26-3)</p>
-
-## Decisional capacity
-
-**A choice others dislike can still be valid.** When a patient lacks capacity, obtain informed consent from an authorized surrogate while keeping the patient involved. Capacity is a clinical judgment, whereas competence is a legal finding made by a court. No single cognitive screening cut-off score determines capacity; screening results only prompt a closer assessment.
-
-**Five questions for assessing functional decisional capacity**
-
-| Functional capacity assessment (5 questions) | What to evaluate |
-| --- | --- |
-| 1. Expressing a choice | Can the patient communicate a clear preference? |
-| 2. Explaining reasons | Can the patient state reasons for that choice? |
-| 3. Logical reasoning | Does the patient reason logically from factually accurate premises? |
-| 4. Personal appreciation | Does the patient appreciate that risks and benefits apply personally? |
-| 5. Practical grasp | Does the patient understand the practical implications of each option? |
-
-**How to read the five functional capacity questions (Table 26-4)**
-
-- **Progressive depth (1 → 5):** starts with communicating a choice (1) and giving reasons (2), then verifies logical reasoning from accurate facts (3), personal appreciation of risks/benefits (4), and practical grasp of each option (5).
-- **Clinical & exam rule:** judge capacity for **one decision at one time** during the patient's most lucid period — a choice others dislike is still valid if all five steps hold, and cognitive screens cannot substitute for this assessment.
-
-**Capacity belongs to one decision, at one time.** Judge capacity specifically rather than globally, recognizing that partial capacity with support is possible. Capacity fluctuates with time of day, acute illness, surroundings, people present, and medications. Hold discussions at the most lucid time, and defer non-urgent choices during reversible impairment like uremic confusion.
-
-**Algorithm — functional assessment of decisional capacity (pp. 365–366)**
-
-```flow
-Help the patient to be as clear as possible: choose the time of day and the place, and treat acute illness and drug effects -> Ask the 5 questions about this decision: does the patient make a choice, give reasons, reason logically, see what it means personally, and understand the practical side?
-Does the patient have the capacity for this decision, alone or with support?
-yes: Decide together with the patient, who is informed and free to choose, and write down the talk
-no: Get informed consent from an authorized surrogate, who decides as the patient would (substituted judgment). Keep the patient involved
-```
-
-**Israeli support and guardianship rules.** A court may appoint a [Supported Decision-Making](?chapter=laws&lawCard=ima-2026-10#law-card-ima-2026-10) assistant for an adult who can, with support, make his or her own decisions. The assistant helps the person obtain and understand information. The assistant does not make decisions in the person's name.
-
-For [guardianship in long-term hospitalization (Ministry of Health (MoH) circular 10/2006)](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06), MoH rules allow specialists in geriatrics, psychiatry, neurology, family medicine, or internal medicine to write the expert medical certificate. See also [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent), [urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09), and [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07).
-
-<p class="section-sources">Sources: <a href="?chapter=26#p365">Hazzard p. 365–366</a> (Table 26-4), <a href="?chapter=10#p152">p. 152–153</a></p>
-
-## Advance planning, surrogates and guardianship
-
-**Plan before incapacity.** Capable patients can combine a proxy directive (naming an agent) with an instruction directive (recording treatment wishes). Oral directives are theoretically valid, but written documents ensure families and clinicians honor them. Proxy instruments start immediately or at incapacity; the patient should be told when a springing proxy takes effect so that they can protest.
-
-**Substituted judgment guides surrogates.** Whenever realistically feasible, surrogates should apply substituted judgment rather than a generic best-interests standard. They must choose as the patient would, based on the patient's own preferences and values to the extent these can be ascertained. Still, even close relatives often fail to predict a patient's wishes accurately.
-
-Court guardianship is a last resort when no lawful surrogate exists or families irreconcilably disagree. Pursue guardianship only after exhausting mediation or institutional ethics consultation.
-
-**Workflow — surrogate decision-making hierarchy and guardianship escalation (pp. 366–367)**
-
-```flow
-The patient lacks the capacity for a certain decision. Look for a proxy directive (health care power of attorney) and an instruction directive
-Is there a valid proxy directive, or a lawful surrogate in the family, without a conflict that cannot be settled?
-yes: Tell the patient if the agent's authority starts now, and decide as the patient would, by the patient's values and earlier directives
-no: First try mediation or an ethics consultation, and ask a court for a guardian only as a last resort
-```
-
-קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
-
-**Israeli surrogate decision-making instruments and activation rules**
-
-| Israeli instrument | Scope and signing | Activation and limits |
-| --- | --- | --- |
-| Enduring power of attorney (*ייפוי כוח מתמשך*) | Personal, medical, and/or property; signed before a specially trained lawyer | Activation goes through the Administrator General and takes about 3 business days, with an urgent exception in hospital.<br>The agent may not be a paid medical, social, nursing, or rehabilitation caregiver, even a relative.<br>A paid housing provider is also barred, unless a relative. |
-| Medical power of attorney (*ייפוי כוח רפואי*) | Health matters only; signed before one physician, social worker, nurse, psychologist, or lawyer | Valid for medical decisions when patient loses capacity |
-| Temporary decision-maker (*מקבל החלטות זמני*) | Urgent non-psychiatric medical care (§§14א–14ג, 2024) | Suspended 24 hours by intent to seek guardianship; excluded from Dying Patient Act (§57) |
-| Court guardianship (§§33–35א) | Appointed only when no enduring power of attorney or less restrictive option suffices | excluded from Dying Patient Act (§57) |
-| Advance directives for a guardian (§35א) | signed before a lawyer | — |
-
-**Actionable end-of-life orders.** Clear medical orders make honoring a seriously ill patient's wishes far more likely than informal statements. In Israel, end-of-life directives and proxies are governed separately by the [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04).
-
-<p class="section-sources">Sources: <a href="?chapter=26#p366">Hazzard p. 366–367</a>; Harrison 22e, p. 88; Israeli Legal Capacity and Guardianship Law §§32ב–35א; Patient's Rights Law §§14א–14ג; Dying Patient Act §57</p>
-
-## Confidentiality and its exceptions
-
-**Privacy and safety can create competing duties.** Clinicians owe a fiduciary duty of confidentiality, so verify the recipient, purpose, and legal basis first. Sharing relevant details within the care team is implicitly permitted to maintain continuity. In fact, communication failures among treating providers can themselves ground negligence claims.
-
-<span id="ch26-confidentiality-exceptions"></span>
-
-**Five legal exceptions to patient confidentiality**
-
-| Confidentiality exception (5 categories) | Clinical and legal application |
-| --- | --- |
-| 1. Care-team operations | Routine sharing among treating clinicians, payers, and quality auditors |
-| 2. Patient permission (waiver) | Release to authorized health-care surrogates or other named recipients |
-| 3. Danger to third parties | Severe sensory or cognitive impairment in an active driver; loaded firearms at home |
-| 4. Reporting statutes | Suspected elder mistreatment, domestic violence, infectious diseases, births, and deaths |
-| 5. Legal process | A judge's court order compels disclosure, unlike an administrative clerk subpoena |
-
-**Algorithm — evaluating disclosure of confidential patient information (pp. 367–368)**
-
-```flow
-Keep all sensitive information about the patient secret
-Is there a legal exception: the care team, the patient's consent, danger to others, a duty to report, or a judge's court order?
-yes: Give only the information that matters, to the person who may receive it. A judge's court order must be obeyed, while a subpoena from a clerk alone is not enough
-no: Do not disclose. Disclosure can lead to a civil suit or to sanctions on the license
-```
-
-**Israeli statutory reporting duties.** Patient's Rights Law §20 defines the confidentiality exceptions. Penal Law §368D mandates reporting suspected harm to a helpless person. Follow the [elder-mistreatment procedure (MoH circular 22/2003)](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12).
-
-Traffic Ordinance §12B requires reporting patients aged 16 or older to the Medical Institute for Road Safety (*מרב״ד*). Report chronic or permanent conditions that impair driving or risk sudden loss of control; for acute or temporary conditions, warn the patient not to drive until stable and document instead. See the [driver health-reporting obligation (MoH circular 6/2023)](?chapter=laws&lawCard=ima-2026-13#law-card-ima-2026-13).
-
-<p class="section-sources">Sources: <a href="?chapter=26#p367">Hazzard p. 367–368</a> (Table 26-5)</p>
-
 ## Key numbers
+
+### Consent
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Driving report to the road institute | Dementia with impaired judgment in an active driver, whatever the test score.<br>Respiratory failure that needs oxygen while driving. | <span class="study-source-link">Traffic Ordinance §12B, MoH Circular 6/2023</span> · <span class="exam-chip">2026, 2023</span> |
-| Medical power of attorney | Signed before a doctor, nurse, social worker, psychologist or lawyer.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026, 2025</span> |
-| What a decision supporter may do | Helps the person to get and understand information.<br>Never decides or consents instead of the person. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026</span> |
-| Medical certificate for a guardian | A specialist in geriatrics, psychiatry, neurology, family medicine or internal medicine. | <span class="study-source-link">MoH Circular 6/2023</span> · <span class="exam-chip">2021</span> |
 | Emergency without consent | Major surgery, dialysis or chemotherapy: three physicians approve, unless urgency prevents it. | <span class="study-source-link">Patient's Rights Law §15(3)</span> |
+
+### Capacity
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Capacity: what to assess | Communicating a choice, giving reasons, reasoning from true facts, appreciating consequences and understanding practical implications. | <span class="study-source-link"><a href="?chapter=26#p365">p. 365</a></span> |
+| What a decision supporter may do | Helps the person to get and understand information.<br>Never decides or consents instead of the person. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026</span> |
+
+### Surrogates
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Medical power of attorney | Signed before a doctor, nurse, social worker, psychologist or lawyer.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026, 2025</span> |
+| Medical certificate for a guardian | A specialist in geriatrics, psychiatry, neurology, family medicine or internal medicine. | <span class="study-source-link">MoH Circular 6/2023</span> · <span class="exam-chip">2021</span> |
+
+### Confidentiality
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | When confidentiality gives way | A credible danger to others, a duty to report, and a judge's court order. | <span class="study-source-link"><a href="?chapter=26#p367">p. 367</a></span> |
+| Driving report to the road institute | Dementia with impaired judgment in an active driver, whatever the test score.<br>Respiratory failure that needs oxygen while driving. | <span class="study-source-link">Traffic Ordinance §12B, MoH Circular 6/2023</span> · <span class="exam-chip">2026, 2023</span> |
+
+### Malpractice
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Proving malpractice | Duty, breach, damage and causation, each as more likely than not. | <span class="study-source-link"><a href="?chapter=26#p362">p. 362</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=26#p361">Hazzard pp. 361–368</a>; <a href="?chapter=law#law-marvad-6-2023">Israel MoH Circular 6/2023 &amp; Traffic Ordinance §12B</a>; <a href="?chapter=law#law-mr-10-2006">MoH Circular 10/2006 §9.3.1</a>; <a href="?chapter=law#law-urgent-poa">MoH &amp; Administrator General joint letter (7 Aug 2023) &amp; Legal Capacity and Guardianship Law §32יט</a>; <a href="?chapter=law#law-informed-consent">Patient's Rights Law 1996 §15(3)</a></p>

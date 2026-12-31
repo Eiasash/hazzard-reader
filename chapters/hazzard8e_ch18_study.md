@@ -4,7 +4,9 @@
 
 A transition of care occurs whenever clinical responsibility moves between locations or between different levels of care within the same facility. **Transitional care** is the structured set of interdisciplinary actions that ensures coordination and continuity across those handoffs—preventing older adults with multimorbidity, functional limitations, or cognitive impairment from "falling through the cracks."
 
-## System fragmentation, adverse outcomes, and rehospitalization risk
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Fragmented care, harms after discharge, and rehospitalization risk
 
 Within one hospital, patients move from the emergency department (ED) to the intensive care unit (ICU) or general ward. Monitoring intensity and clinical teams shift at each move.
 
@@ -34,39 +36,7 @@ Poorly managed transitions cause predictable, measurable harms. The main ones ar
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard p. 249–250</a>, <a href="?chapter=18#p252">p. 252–254</a>; Forster et al. 2003 (19%, 66% adverse drug events, preventable and ameliorable shares)</p>
 
-## Post-acute and long-term care clinical continuum
-
-Matching medical acuity, rehabilitation potential, nursing needs, and overnight home support to setting capacity is essential. **Poorly matched placement can raise rehospitalization risk** in both directions. An under-resourced setting risks clinical deterioration and loss of family confidence. An overly intensive setting triggers another handoff via rapid step-down transfer.
-
-**Top to bottom:** acuity, physician presence and therapy intensity fall from the complex-care hospital (daily physician) through inpatient rehabilitation (intense therapy) and the post-acute nursing ward (24-hour nursing, limited therapy) to the nursing home (24-hour supportive care for chronic impairment).
-
-**Post-acute and long-term care settings by acuity**
-
-| Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical patient |
-| --- | --- | --- |
-| Extended complex-care hospital | Multidisciplinary team; daily physician visits | Clinically complex problems needing extended care (e.g. prolonged mechanical ventilation) |
-| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician visits at least 3 days a week. | Acute orthopedic or neurologic injury, needs intensive therapy at least 3 hours a day, 5 days a week |
-| Post-acute nursing ward | 24-hour nursing; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | Major ADL deficits after a hospital stay |
-| Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care | Chronic physical or mental impairment needing regular care not available in the community |
-
-**Community settings**
-
-| Care setting | Staffing and clinical scope | Typical patient |
-| --- | --- | --- |
-| Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
-| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training;<br>minimal licensed nursing;<br>no physician on staff | Wide spectrum of needs with little professional nursing on site |
-| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU);<br>nursing or physician on call 24 hours a day, 7 days a week;<br>no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
-
-**How to read the post-acute and long-term care acuity continuum**
-
-- **Community settings:** home health gives intermittent visits without 24-hour custodial care; assisted living has minimal licensed nursing and no physician on staff; hospice has a clinician on call but no continuous custodial care at home.
-- **Placement rule:** match the setting to acuity, therapy needs and overnight support; a mismatch in either direction can raise rehospitalization.
-
-Facility names and funding rules vary widely across countries. Before discharge, verify actual staffing, pharmacy access, equipment, and overnight caregiving.
-
-<p class="section-sources">Sources: <a href="?chapter=18#p251">Hazzard p. 251–252</a>.</p>
-
-## Drivers of care gaps and the patient-caregiver perspective
+## Why discharges fail: communication gaps and unprepared patients
 
 Three systemic weaknesses turn routine discharges into clinical failures:
 
@@ -103,6 +73,42 @@ Third, **delayed and incomplete inter-provider communication** leaves receiving 
 Modern National Institute for Health and Care Excellence (NICE) guidelines recommend assigning a single **discharge coordinator**. This coordinator anchors accountability across care settings.
 
 <p class="section-sources">Sources: <a href="?chapter=18#p252">Hazzard p. 252–255</a>; Kripalani et al. 2007; NICE NG27, 2015</p>
+
+<div hidden data-reader-metadata="part" data-part="Care settings"></div>
+
+## Post-acute and long-term care settings: who fits where
+
+Matching medical acuity, rehabilitation potential, nursing needs, and overnight home support to setting capacity is essential. **Poorly matched placement can raise rehospitalization risk** in both directions. An under-resourced setting risks clinical deterioration and loss of family confidence. An overly intensive setting triggers another handoff via rapid step-down transfer.
+
+**Top to bottom:** acuity, physician presence and therapy intensity fall from the complex-care hospital (daily physician) through inpatient rehabilitation (intense therapy) and the post-acute nursing ward (24-hour nursing, limited therapy) to the nursing home (24-hour supportive care for chronic impairment).
+
+**Post-acute and long-term care settings by acuity**
+
+| Care setting (highest to lowest acuity) | Staffing and clinical scope | Typical patient |
+| --- | --- | --- |
+| Extended complex-care hospital | Multidisciplinary team; daily physician visits | Clinically complex problems needing extended care (e.g. prolonged mechanical ventilation) |
+| Intensive inpatient rehabilitation | Multidisciplinary registered nurse (RN), occupational therapy (OT), physical therapy (PT), speech therapy (ST), and social work (SW) team; physician visits at least 3 days a week. | Acute orthopedic or neurologic injury, needs intensive therapy at least 3 hours a day, 5 days a week |
+| Post-acute nursing ward | 24-hour nursing; limited therapy; higher patient-to-RN ratios than acute wards; intermittent physician visits | Major ADL deficits after a hospital stay |
+| Institutional long-term care (nursing home) | 24-hour supportive RN and certified nursing assistant (CNA) care | Chronic physical or mental impairment needing regular care not available in the community |
+
+**Community settings**
+
+| Care setting | Staffing and clinical scope | Typical patient |
+| --- | --- | --- |
+| Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
+| Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training;<br>minimal licensed nursing;<br>no physician on staff | Wide spectrum of needs with little professional nursing on site |
+| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU);<br>nursing or physician on call 24 hours a day, 7 days a week;<br>no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
+
+**How to read the post-acute and long-term care acuity continuum**
+
+- **Community settings:** home health gives intermittent visits without 24-hour custodial care; assisted living has minimal licensed nursing and no physician on staff; hospice has a clinician on call but no continuous custodial care at home.
+- **Placement rule:** match the setting to acuity, therapy needs and overnight support; a mismatch in either direction can raise rehospitalization.
+
+Facility names and funding rules vary widely across countries. Before discharge, verify actual staffing, pharmacy access, equipment, and overnight caregiving.
+
+<p class="section-sources">Sources: <a href="?chapter=18#p251">Hazzard p. 251–252</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Safe discharge"></div>
 
 ## High-quality transitional care and discharge communication
 
@@ -173,7 +179,7 @@ Document full regimen details and adherence patterns during the interview. Recor
 - Patient understanding of indications, weekly missed doses, and pillbox use
 - Allergy and adverse drug reaction (ADR) history
 
-### Five sequential reconciliation steps
+### Medication reconciliation in five steps
 
 Execute **five core steps** in sequence at every care transition:
 
@@ -186,6 +192,8 @@ Execute **five core steps** in sequence at every care transition:
 To prevent postdischarge drift, check every medicine at each transition for its **stop date**, for example a temporary inpatient course. Also check hold parameters, required monitoring laboratory tests, and held medicines that should be restarted.
 
 <p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257</a>; Harrison 22e (medication review at care transitions)</p>
+
+<div hidden data-reader-metadata="part" data-part="Programs"></div>
 
 ## Evidence-based transitional care models
 
@@ -213,6 +221,8 @@ Nursing-home residents frequently undergo burdensome, potentially avoidable hosp
 Data suggest the tools can decrease rehospitalizations in engaged facilities that implement them fully. At one site, on-site nurse practitioners (NPs) implementing core INTERACT components were associated with 30% fewer all-cause hospitalizations. In a randomized trial, training and support in the tools alone did not lower hospitalizations or emergency visits<span class="study-source-link"> (Kane et al., 2017)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=18#p257">Hazzard p. 257–259</a>, <a href="?chapter=18#p261">p. 261</a>; Coleman et al. 2006; Naylor et al. 2004; Kind et al. 2012; Jack et al. 2009; Hansen et al. 2013; Harrison 22e, p. 3896; Kane et al. 2017; <a href="https://pubmed.ncbi.nlm.nih.gov/28757334/">Rantz et al. <em>JAMDA</em> 2017</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Dementia, last months"></div>
 
 ## Cognitive impairment and end-of-life transitions
 
@@ -246,16 +256,36 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What goes wrong after discharge | 1 in 5 has an adverse event within 3 weeks.<br>30% to 50% have medication errors or discrepancies.<br>About a third leave with pending tests not passed on. |  |
+| Discharge summary gaps | Often missing: code status, diet, warfarin instructions and tests still pending. | <span class="study-source-link">p. 254, p. 256</span> |
+| Admission orders | In a nursing facility, hospital orders may direct care for up to 30 days. |  |
+
+### Care settings
+
+
+### Safe discharge
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | What a safe discharge needs | Plan early with patient and caregiver.<br>Teach drugs, follow-up, warning signs and whom to call.<br>Hand over in writing and by voice. | <span class="study-source-link">p. 255, p. 257</span> |
-| Discharge summary gaps | Often missing: code status, diet, warfarin instructions and tests still pending. | <span class="study-source-link">p. 254, p. 256</span> |
 | Medication reconciliation | Use 3 sources: patient and caregiver, past records, community pharmacy and other prescribers.<br>Then list, compare, decide and tell. | <span class="study-source-link"><a href="?chapter=18#p257">p. 257</a></span> |
-| What goes wrong after discharge | 1 in 5 has an adverse event within 3 weeks.<br>30% to 50% have medication errors or discrepancies.<br>About a third leave with pending tests not passed on. |  |
+
+### Programs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Cutting early readmission | Care Transitions Intervention, Transitional Care Model: about one-third fewer.<br>The effect lasts up to 180 days.<br>Avoidable: a median 27.1%, with a range of 5% to 79%. |  |
-| Dementia and the last months | With dementia, the risk of rehospitalization is about 40% higher.<br>In the last 6 months of life, over 80% have at least one transition, and about a third have four or more. |  |
 | INTERACT in nursing homes | At one site with on-site nurse practitioners, hospitalizations fell by 30%. |  |
-| Admission orders | In a nursing facility, hospital orders may direct care for up to 30 days. |  |
+
+### Dementia, last months
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Dementia and the last months | With dementia, the risk of rehospitalization is about 40% higher.<br>In the last 6 months of life, over 80% have at least one transition, and about a third have four or more. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=18#p249">Hazzard pp. 249–260</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21444623/">van Walraven et al. <em>CMAJ</em> 2011</a></p>
 

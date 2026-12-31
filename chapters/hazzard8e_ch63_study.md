@@ -4,7 +4,9 @@
 
 To tell these diseases apart, ask for the **earliest symptom**, whether in thinking, behavior or movement. Late in the course they look alike. Ask both the patient and a reliable informant.
 
-## Which disease is it: ask what came first
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Telling the diseases apart: first symptom and scan
 
 **The first symptom**
 
@@ -36,7 +38,26 @@ If falls, stiffness or autonomic failure came first, see the look-alikes of Park
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–984</a>, <a href="?chapter=63#p986">986–987</a>, <a href="?chapter=63#p989">989</a>, <a href="?chapter=63#p991">991</a>, <a href="?chapter=63#p993">993</a>, <a href="?chapter=57#p862">Ch. 57 p. 862</a>, <a href="?chapter=57#p873">873</a>, <a href="?chapter=57#p876">876</a>, <a href="?chapter=59#p908">Ch. 59 p. 908</a>; Harrison 22e, pp. 196–197, 3497, 3530–3531</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-67b7012b2c6b8397c06e1497,mcq-7892555b8057c689d6d7f8d4">Asked 2x · 2025, 2021</a></p>
 
-## He sees people, has good and bad days: Lewy body dementia
+## Proteins and genes behind these diseases
+
+Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**, less than 10% **FUS**.
+
+**Exam:** the answer for bvFTD was **tau**.
+
+- **Tau alone:** some bvFTD, most nonfluent aphasia, Pick disease, supranuclear palsy, corticobasal degeneration.
+- **TDP-43:** often semantic aphasia, some bvFTD, amyotrophic lateral sclerosis (ALS).
+- **Amyloid with tau:** Alzheimer disease, usually logopenic aphasia.
+- **Alpha-synuclein:** Parkinson disease, Lewy body disease (cortical bodies lack dense core and pale halo), multiple system atrophy.
+
+- ***C9orf72***, a hexanucleotide repeat, is the major familial cause of frontotemporal dementia, ALS or both.
+- Also familial: ***MAPT*** (tau, mean about age 52) and ***GRN*** (progranulin). ***GRN*** usually begins later, sometimes with one hemisphere massively shrunken. *VCP* is rare, with muscle disease and early Paget disease of bone.
+
+<p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard p. 984</a>, <a href="?chapter=63#p986">986–988</a>, <a href="?chapter=63#p990">990–991</a>, <a href="?chapter=63#p993">993</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bdc90ebe3c1c31ceaf06284d">Asked 1x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Lewy body dementia"></div>
+
+## Lewy body dementia: signs and diagnosis
 
 In **dementia with Lewy bodies (DLB)** attention, visuospatial skills and executive function often suffer early. Memory is at first better kept than in Alzheimer disease.
 
@@ -79,7 +100,7 @@ Low dopamine transporter uptake is **78%** sensitive and **90%** specific agains
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=57#p871">Ch. 57 p. 871</a>; McKeith et al. DLB Consortium fourth consensus report, 2017; Harrison 22e, p. 3493</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-11cd4c7df5f06368806ea398">Asked 7x · 2025, 2024, 2023, 2022, 2020</a></p>
 
-## What to give in Lewy body dementia, and what never
+## Treatment of Lewy body dementia, and forbidden drugs
 
 **Drug by complaint**
 
@@ -104,7 +125,7 @@ Cholinesterase inhibitors also treat <a href="?chapter=59s&amp;focus=full">Alzhe
 <p class="section-sources">Sources: <a href="?chapter=63#p983">Hazzard pp. 983–984</a>, <a href="?chapter=44#p655">Ch. 44 p. 655</a>, <a href="?chapter=59#p911">Ch. 59 pp. 911–912</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; Harrison 22e, p. 3493; McKeith et al. DLB Consortium fourth consensus report, 2017; NICE NG97 dementia guideline, 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b6e0367710cf1836980a73db,mcq-4de2f99d12c0f96618a8056a,mcq-9643bbe4c185d5b5e3955d8b">Asked 3x · 2025, 2023</a></p>
 
-## He has Parkinson disease: will he get dementia
+## Dementia in Parkinson disease
 
 Dementia before the motor signs, or within 1 year of them, is DLB. Dementia **more than 1 year** after them is **Parkinson disease dementia**.
 
@@ -117,7 +138,9 @@ Donepezil or rivastigmine helps thinking in <a href="?chapter=61s&amp;focus=full
 <p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard pp. 984–985</a>, <a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a>, <a href="?chapter=61#p942">942</a>, <a href="?chapter=61#p946">946</a>, <a href="?chapter=61#p948">948</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-127a926990dd25ce35544cb7,mcq-98b49863a810b2eb913c19a8">Asked 2x · 2024, 2022</a></p>
 
-## Stiff, slow, falling: Parkinson disease or a look-alike
+<div hidden data-reader-metadata="part" data-part="Parkinson look-alikes"></div>
+
+## Look-alikes of Parkinson disease
 
 In **Parkinson disease** the tremor is at rest, the start is often one-sided, and [levodopa](?chapter=61s&focus=full) helps well. Test **saccades in all four directions**.
 
@@ -172,7 +195,9 @@ In CBD clonazepam may help myoclonus, and botulinum toxin occasionally a dystoni
 <p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p985">985–986</a>, <a href="?chapter=63#p991">991–993</a>, <a href="?chapter=61#p939">Ch. 61 pp. 939–941</a>; Harrison 22e, pp. 3487–3488, 3492, 3533, 3537, 3547; Wenning et al., MDS diagnostic criteria for MSA, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-300e85c3df241e45f364fa87,mcq-09dd973c12abe37ee635c2e7,mcq-4856c7ff9699788b6989204c">Asked 4x · 2026, 2024, 2023, 2020</a></p>
 
-## Rude, craving sweets, normal MMSE: frontotemporal dementia
+<div hidden data-reader-metadata="part" data-part="Frontotemporal dementia"></div>
+
+## Behavioral variant frontotemporal dementia
 
 **Behavioral variant frontotemporal dementia (bvFTD)** begins with a change in personality and is the **most common dementia before age 60**.
 
@@ -203,7 +228,7 @@ Depression is uncommon. Delusions can be grandiose.
 <p class="section-sources">Sources: <a href="?chapter=63#p982">Hazzard p. 982</a>, <a href="?chapter=63#p989">989</a>, <a href="?chapter=63#p991">991</a>; Rascovsky et al. International bvFTD Criteria, 2011; NICE NG97 dementia guideline, 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-39daaaaa01ff78a8a4d73bcf,mcq-1c14df9a7f211b844a328592">Asked 2x · 2022, 2020</a></p>
 
-## He loses words: which aphasia
+## Primary progressive aphasias
 
 Three **primary progressive aphasias**:
 
@@ -213,7 +238,9 @@ Three **primary progressive aphasias**:
 
 <p class="section-sources">Sources: <a href="?chapter=63#p987">Hazzard pp. 987–988</a>, <a href="?chapter=63#p993">993</a></p>
 
-## Wasted and stiff: amyotrophic lateral sclerosis
+<div hidden data-reader-metadata="part" data-part="Amyotrophic lateral sclerosis"></div>
+
+## Signs and treatment of amyotrophic lateral sclerosis
 
 **Amyotrophic lateral sclerosis (ALS)** combines **upper and lower motor neuron** signs: wasting and fasciculations with spasticity and brisk reflexes. Sensation, bladder, bowel and, until very late, eye movements are spared.
 
@@ -230,7 +257,9 @@ Up to **45%** develop **pseudobulbar affect** (uncontrolled laughing or crying).
 
 <p class="section-sources">Sources: <a href="?chapter=60#p932">Ch. 60 p. 932</a>; <a href="?chapter=63#p991">Hazzard p. 991</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=31#p447">447</a>, <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>; Harrison 22e, pp. 3521, 3524; EAN ALS guideline (Van Damme et al.), 2024; Turner, Gold Coast ALS criteria, 2022</p>
 
-## A blow to the head: the first day and the weeks after
+<div hidden data-reader-metadata="part" data-part="Head injury"></div>
+
+## Head injury: first day and the weeks after
 
 An injury is mild with a first Glasgow Coma Scale (GCS) of **13 to 15**, unconsciousness under **30 minutes** and post-traumatic amnesia under **24 hours**.
 
@@ -248,6 +277,8 @@ Persistent vomiting, or a GCS 1 point lower for at least **30 minutes**, needs u
 
 <p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard pp. 994–995</a>; Harrison 22e, pp. 2999, 3571, 3572, 3575; NICE NG232 head injury guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-14a74b272deb47e84ad4ed44">Asked 1x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Seizures"></div>
 
 ## First seizure in old age
 
@@ -272,23 +303,6 @@ Side effects to weigh: dizziness, falls, poor thinking and bone loss.
 
 <p class="section-sources">Sources: <a href="?chapter=63#p994">Hazzard p. 994</a>; Harrison 22e, pp. 185, 746, 3414, 3423; Acharya &amp; Acharya, epilepsy in the elderly, 2014; Keppra (levetiracetam) label (FDA), 2026; AGS Beers Criteria, 2023</p>
 
-## Which protein, which gene
-
-Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**, less than 10% **FUS**.
-
-**Exam:** the answer for bvFTD was **tau**.
-
-- **Tau alone:** some bvFTD, most nonfluent aphasia, Pick disease, supranuclear palsy, corticobasal degeneration.
-- **TDP-43:** often semantic aphasia, some bvFTD, ALS.
-- **Amyloid with tau:** Alzheimer disease, usually logopenic aphasia.
-- **Alpha-synuclein:** Parkinson disease, Lewy body disease (cortical bodies lack dense core and pale halo), multiple system atrophy.
-
-- ***C9orf72***, a hexanucleotide repeat, is the major familial cause of frontotemporal dementia, ALS or both.
-- Also familial: ***MAPT*** (tau, mean about age 52) and ***GRN*** (progranulin). ***GRN*** usually begins later, sometimes with one hemisphere massively shrunken. *VCP* is rare, with muscle disease and early Paget disease of bone.
-
-<p class="section-sources">Sources: <a href="?chapter=63#p984">Hazzard p. 984</a>, <a href="?chapter=63#p986">986–988</a>, <a href="?chapter=63#p990">990–991</a>, <a href="?chapter=63#p993">993</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bdc90ebe3c1c31ceaf06284d">Asked 1x · 2024</a></p>
-
 ## Book quirks
 
 - Prose misprints probable DLB as "1 supportive feature" instead of "1 suggestive feature", and the criteria table lists RBD as suggestive while text counts it among core features.
@@ -298,26 +312,53 @@ Nearly half of frontotemporal degeneration has **tau**, about as much **TDP-43**
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glucose scan of the brain (FDG-PET) | Frontal lobes low: behavioral frontotemporal dementia.<br>Temporoparietal and posterior cingulate low: Alzheimer disease.<br>Occipital low, cingulate spared: Lewy bodies.<br>Amyloid imaging helps to tell the first two apart, above all under age 70. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, <a href="?chapter=63#p989">p. 989</a>, Harrison 22e, p. 197</span> · <span class="exam-chip">2021</span> |
+| Protein in frontotemporal lobar degeneration (FTLD) | Tau in nearly half of cases, TAR DNA-binding protein 43 in about as many.<br>Pick disease usually has three-repeat tau. Supranuclear palsy has four-repeat tau. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a></span> · <span class="exam-chip">2024</span> |
+
+### Lewy body dementia
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Probable dementia with Lewy bodies (DLB) | Dementia with two core features, or with one core and at least one suggestive feature.<br>Now it is two core features, or one core plus an indicative biomarker. | <span class="study-source-link"><a href="?chapter=63#p983">p. 983</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2025, 2022</span> |
 | Core features of Lewy body dementia | Fluctuating cognition, recurrent visual hallucinations, spontaneous parkinsonism.<br>Now also REM sleep behavior disorder.<br>Systematized delusions and repeated falls are only supportive. | <span class="study-source-link"><a href="?chapter=63#p983">p. 983</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
-| First drug in Lewy body dementia | A cholinesterase inhibitor, such as donepezil.<br>Levodopa waits until fluctuations and hallucinations are under control.<br>Never typical antipsychotics. Atypical ones only cautiously, for intolerable behavior. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, Harrison 22e, p. 3493</span> · <span class="exam-chip">2025, 2023</span> |
-| Clues to multiple system atrophy (MSA) | Early, severe autonomic failure with parkinsonism or ataxia.<br>Stridor at night is frequent. Cognition is relatively spared early. | <span class="study-source-link"><a href="?chapter=63#p985">p. 985</a>, <a href="?chapter=63#p986">p. 986</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
-| Behavioral variant frontotemporal dementia | Possible with 3 of 6 features, such as early disinhibition, apathy or craving for sweets.<br>The most common dementia before age 60. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p987">p. 987</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
-| Progressive supranuclear palsy | Early backward falls and vertical gaze palsy. Failing to look down is more specific than up.<br>Imaging: atrophy of the dorsal midbrain. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p992">p. 992</a>, <a href="?chapter=63#p993">p. 993</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Predictors of dementia in Parkinson disease | Possible ones: bradykinesia, older age at motor onset, onset on both sides, no prominent tremor, and a fading response to levodopa. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, <a href="?chapter=63#p985">p. 985</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Rapid eye movement sleep behavior disorder | In 85% of dementia with Lewy bodies, 60% of multiple system atrophy and 15% of Parkinson disease.<br>Suggestive in the book's table, now a core feature. | <span class="study-source-link"><a href="?chapter=63#p983">p. 983</a>, <a href="?chapter=63#p984">p. 984</a>; DLB consensus, 2017</span> · <span class="exam-chip">2025</span> |
 | MMSE in Lewy body dementia | The Mini-Mental State Examination (MMSE) can swing by up to 50% from day to day.<br>Over a year it commonly drops by 4 to 5 points, against 3 in Alzheimer disease. | <span class="study-source-link"><a href="?chapter=63#p983">p. 983</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2023</span> |
-| Orthostatic fall in multiple system atrophy | The older criteria ask for a systolic fall of 30 mmHg, the current ones for 20.<br>In practice 20 systolic or 10 diastolic is enough unless the heart rate rises as it should. | <span class="study-source-link"><a href="?chapter=63#p986">p. 986</a>; MDS criteria, 2022</span> · <span class="exam-chip">2024, 2023, 2020</span> |
-| Types of multiple system atrophy | Parkinsonism leads in 80% (MSA-P), cerebellar signs in about 20% (MSA-C).<br>Only about one-third respond to levodopa, and only early on. | <span class="study-source-link"><a href="?chapter=63#p985">p. 985</a>, <a href="?chapter=63#p986">p. 986</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
-| Drugs in frontotemporal dementia | A selective serotonin reuptake inhibitor may ease craving and compulsions.<br>No cholinesterase inhibitor, unless logopenic aphasia is proven to be Alzheimer disease. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p991">p. 991</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Glucose scan of the brain (FDG-PET) | Frontal lobes low: behavioral frontotemporal dementia.<br>Temporoparietal and posterior cingulate low: Alzheimer disease.<br>Occipital low, cingulate spared: Lewy bodies.<br>Amyloid imaging helps to tell the first two apart, above all under age 70. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, <a href="?chapter=63#p989">p. 989</a>, Harrison 22e, p. 197</span> · <span class="exam-chip">2021</span> |
+| First drug in Lewy body dementia | A cholinesterase inhibitor, such as donepezil.<br>Levodopa waits until fluctuations and hallucinations are under control.<br>Never typical antipsychotics. Atypical ones only cautiously, for intolerable behavior. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, Harrison 22e, p. 3493</span> · <span class="exam-chip">2025, 2023</span> |
 | Lewy body or Parkinson disease dementia | Dementia more than 1 year after the motor signs is Parkinson disease dementia (PDD).<br>Dementia first, or within 1 year of them, means dementia with Lewy bodies. | <span class="study-source-link"><a href="?chapter=57#p870">Ch. 57 p. 870</a>, <a href="?chapter=61#p939">Ch. 61 p. 939</a></span> |
-| Protein in frontotemporal lobar degeneration (FTLD) | Tau in nearly half of cases, TAR DNA-binding protein 43 in about as many.<br>Pick disease usually has three-repeat tau. Supranuclear palsy has four-repeat tau. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p990">p. 990</a></span> · <span class="exam-chip">2024</span> |
-| Postconcussive syndrome | It follows 30% to 80% of brain injuries, and severity of the injury does not directly predict it.<br>Symptoms usually resolve but may persist indefinitely. | <span class="study-source-link"><a href="?chapter=63#p995">p. 995</a></span> · <span class="exam-chip">2024</span> |
-| Concussion, or mild head injury | First Glasgow Coma Scale 13 to 15.<br>From 9 to 12 the injury is moderate, below 9 severe.<br>Unconsciousness under 30 minutes, amnesia under 24 hours. | <span class="study-source-link"><a href="?chapter=63#p994">p. 994</a></span> |
+| Predictors of dementia in Parkinson disease | Possible ones: bradykinesia, older age at motor onset, onset on both sides, no prominent tremor, and a fading response to levodopa. | <span class="study-source-link"><a href="?chapter=63#p984">p. 984</a>, <a href="?chapter=63#p985">p. 985</a></span> · <span class="exam-chip">2024, 2022</span> |
+
+### Parkinson look-alikes
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Clues to multiple system atrophy (MSA) | Early, severe autonomic failure with parkinsonism or ataxia.<br>Stridor at night is frequent. Cognition is relatively spared early. | <span class="study-source-link"><a href="?chapter=63#p985">p. 985</a>, <a href="?chapter=63#p986">p. 986</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
+| Types of multiple system atrophy | Parkinsonism leads in 80% (MSA-P), cerebellar signs in about 20% (MSA-C).<br>Only about one-third respond to levodopa, and only early on. | <span class="study-source-link"><a href="?chapter=63#p985">p. 985</a>, <a href="?chapter=63#p986">p. 986</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
+| Orthostatic fall in multiple system atrophy | The older criteria ask for a systolic fall of 30 mmHg, the current ones for 20.<br>In practice 20 systolic or 10 diastolic is enough unless the heart rate rises as it should. | <span class="study-source-link"><a href="?chapter=63#p986">p. 986</a>; MDS criteria, 2022</span> · <span class="exam-chip">2024, 2023, 2020</span> |
+| Progressive supranuclear palsy | Early backward falls and vertical gaze palsy. Failing to look down is more specific than up.<br>Imaging: atrophy of the dorsal midbrain. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p992">p. 992</a>, <a href="?chapter=63#p993">p. 993</a></span> · <span class="exam-chip">2026, 2025</span> |
+
+### Frontotemporal dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Behavioral variant frontotemporal dementia | Possible with 3 of 6 features, such as early disinhibition, apathy or craving for sweets.<br>The most common dementia before age 60. | <span class="study-source-link"><a href="?chapter=63#p982">p. 982</a>, <a href="?chapter=63#p987">p. 987</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
+| Drugs in frontotemporal dementia | A selective serotonin reuptake inhibitor may ease craving and compulsions.<br>No cholinesterase inhibitor, unless logopenic aphasia is proven to be Alzheimer disease. | <span class="study-source-link"><a href="?chapter=63#p987">p. 987</a>, <a href="?chapter=63#p991">p. 991</a></span> · <span class="exam-chip">2023, 2020</span> |
+
+### Amyotrophic lateral sclerosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Amyotrophic lateral sclerosis (ALS) | Upper and lower motor neurons are lost together.<br>Only 50% survive 3 years. Riluzole extends survival. | <span class="study-source-link"><a href="?chapter=63#p991">p. 991</a></span> |
+
+### Head injury
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Concussion, or mild head injury | First Glasgow Coma Scale 13 to 15.<br>From 9 to 12 the injury is moderate, below 9 severe.<br>Unconsciousness under 30 minutes, amnesia under 24 hours. | <span class="study-source-link"><a href="?chapter=63#p994">p. 994</a></span> |
+| Postconcussive syndrome | It follows 30% to 80% of brain injuries, and severity of the injury does not directly predict it.<br>Symptoms usually resolve but may persist indefinitely. | <span class="study-source-link"><a href="?chapter=63#p995">p. 995</a></span> · <span class="exam-chip">2024</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=63#p981">Hazzard pp. 981–995</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-547eebb19117759411a47609,mcq-e5b559956f7d5143d12a8b45,mcq-220af0ce42a5a8e6b5aa8ccc,mcq-b6e0367710cf1836980a73db,mcq-67b7012b2c6b8397c06e1497,mcq-127a926990dd25ce35544cb7,mcq-300e85c3df241e45f364fa87,mcq-14a74b272deb47e84ad4ed44,mcq-bdc90ebe3c1c31ceaf06284d,mcq-8ebd24e88685391b550381e3,mcq-703cfc1d9afec925dcee40fd,mcq-4de2f99d12c0f96618a8056a,mcq-09dd973c12abe37ee635c2e7,mcq-9643bbe4c185d5b5e3955d8b,mcq-98b49863a810b2eb913c19a8,mcq-39daaaaa01ff78a8a4d73bcf,mcq-5bf331fde8ae2c6f9f86f24b,mcq-75f20a243f65f847ffef005f,mcq-7892555b8057c689d6d7f8d4,mcq-4856c7ff9699788b6989204c,mcq-1c14df9a7f211b844a328592,mcq-11cd4c7df5f06368806ea398">Asked 22x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

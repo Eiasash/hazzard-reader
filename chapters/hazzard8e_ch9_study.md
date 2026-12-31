@@ -6,7 +6,9 @@
 
 **The exam gives a finding and asks for the place:** the kind of aphasia after a stroke, the reflex that belongs to the frontal lobe, the nerve that belongs to the face, the grade of a weak arm.
 
-## Is it age or disease
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Age or disease: what the examination shows
 
 **What the examination shows**
 
@@ -33,7 +35,9 @@
 
 <p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard p. 135</a>; <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p140">140</a>, <a href="?chapter=9#p142">142–148</a>; <a href="?chapter=9#book-table-9-1">Table 9-1</a>.</p>
 
-## Is he awake
+<div hidden data-reader-metadata="part" data-part="Alertness and thinking"></div>
+
+## Alertness: from lethargy to coma, and delirium
 
 Write this down first. Drowsiness makes every test result worse, and it is never age.
 
@@ -56,7 +60,50 @@ Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;
 
 <p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
-## He does not speak, or speaks wrongly
+## Memory and thinking: what each bedside test tells
+
+**Exam:** the MoCA item that tests **abstract thinking** asks what two things share, such as an apple and an orange.
+
+| The test | Normal | When it fails, think of |
+| --- | --- | --- |
+| **Digits forward** | 7. Under 5 is abnormal. | **Attention.** After a sudden change: delirium. |
+| **Digits backward** | 5. Under 3 is abnormal. | Executive function, when forward is normal |
+| **10 words after a delay** | 5 or more | **Memory.** Then give him a cue. |
+| **Animals in 1 minute** | About 18. Under 14 is abnormal. | Something is wrong, but not what: words, planning or speed |
+| **Drawing a clock** | All the numbers inside, two hands of different length | A tiny circle: bad **planning**. Half of it empty: **neglect**. |
+| **What time is it?** (no watch) | Within 1 hour | Orientation |
+| **What do two things share?** | He names the group. | Abstraction, worst in frontal disease. Schooling counts too. |
+
+**Does the cue help?** Then the word was stored and he only could not find it: frontal lobe or basal ganglia. If it does not help, the word was never stored: hippocampus and thalamus.
+
+**Which side of the frontal lobe?** He names things well but finds few animals: the left dorsolateral part. He finds many words but draws the same two designs again and again: the right one.
+
+**He forgot his wedding but knows this week's appointments:** that is a psychogenic memory loss. In a brain disease the new goes first and the old stays longest.
+
+**Ask the family.** On the AD8 they answer 8 questions about change. **Two changes are enough** for formal testing, even if he names enough animals. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia.
+
+The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
+
+**Cognitive screening tools, administration times, and key biases**
+
+| Screening tool | Time | Key features and biases |
+| --- | --- | --- |
+| **Mini-Cog** | 2–4 min | Three-word recall plus clock drawing; minimal language or education bias |
+| **Montreal Cognitive Assessment (MoCA)** | 10–15 min | Detects mild cognitive impairment; education bias at ≤12 school years |
+| **Mini-Mental State Examination (MMSE)** | 7–10 min | Subject to age, education, language, and ceiling biases |
+
+A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
+
+The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairment. Highly educated patients may pass it although they are ill.
+
+**Two more short tests.** The Memory Impairment Screen takes 4 minutes and tests only memory. The GPCOG takes 2 to 5 minutes with the patient and 1 to 3 with the family. How well each one finds dementia: [cognitive tests side by side](?chapter=8s&focus=full).
+
+<p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).; Stroke Rehabilitation Clinician Handbook, 2020</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-969d468917902ea022b54f50">Asked 1x · 2026</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Speech"></div>
+
+## Aphasia and mutism: which kind, and where
 
 **Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three.
 
@@ -115,48 +162,9 @@ What differs from Broca aphasia:
 <p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137–140</a>; <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 187, 202.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6885558109e8e77f5cee7a87,mcq-2784f21c9ce37ffb19273f5d,mcq-f8e2b002ef51e8ed9620074a,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
-## What each bedside test tells you
+<div hidden data-reader-metadata="part" data-part="Behavior"></div>
 
-**Exam:** the MoCA item that tests **abstract thinking** asks what two things share, such as an apple and an orange.
-
-| The test | Normal | When it fails, think of |
-| --- | --- | --- |
-| **Digits forward** | 7. Under 5 is abnormal. | **Attention.** After a sudden change: delirium. |
-| **Digits backward** | 5. Under 3 is abnormal. | Executive function, when forward is normal |
-| **10 words after a delay** | 5 or more | **Memory.** Then give him a cue. |
-| **Animals in 1 minute** | About 18. Under 14 is abnormal. | Something is wrong, but not what: words, planning or speed |
-| **Drawing a clock** | All the numbers inside, two hands of different length | A tiny circle: bad **planning**. Half of it empty: **neglect**. |
-| **What time is it?** (no watch) | Within 1 hour | Orientation |
-| **What do two things share?** | He names the group. | Abstraction, worst in frontal disease. Schooling counts too. |
-
-**Does the cue help?** Then the word was stored and he only could not find it: frontal lobe or basal ganglia. If it does not help, the word was never stored: hippocampus and thalamus.
-
-**Which side of the frontal lobe?** He names things well but finds few animals: the left dorsolateral part. He finds many words but draws the same two designs again and again: the right one.
-
-**He forgot his wedding but knows this week's appointments:** that is a psychogenic memory loss. In a brain disease the new goes first and the old stays longest.
-
-**Ask the family.** On the AD8 they answer 8 questions about change. **Two changes are enough** for formal testing, even if he names enough animals. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia.
-
-The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
-
-**Cognitive screening tools, administration times, and key biases**
-
-| Screening tool | Time | Key features and biases |
-| --- | --- | --- |
-| **Mini-Cog** | 2–4 min | Three-word recall plus clock drawing; minimal language or education bias |
-| **Montreal Cognitive Assessment (MoCA)** | 10–15 min | Detects mild cognitive impairment; education bias at ≤12 school years |
-| **Mini-Mental State Examination (MMSE)** | 7–10 min | Subject to age, education, language, and ceiling biases |
-
-A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
-
-The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairment. Highly educated patients may pass it although they are ill.
-
-**Two more short tests.** The Memory Impairment Screen takes 4 minutes and tests only memory. The GPCOG takes 2 to 5 minutes with the patient and 1 to 3 with the family. How well each one finds dementia: [cognitive tests side by side](?chapter=8s&focus=full).
-
-<p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).; Stroke Rehabilitation Clinician Handbook, 2020</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-969d468917902ea022b54f50">Asked 1x · 2026</a></p>
-
-## He sees things that are not there
+## Hallucinations and delusions: which disease
 
 **Exam:** an old man with macular degeneration and a cataract sees people and animals in his flat. **He knows that they are not real,** he is clear, and the examination is normal: **Charles Bonnet syndrome**, not dementia.
 
@@ -186,7 +194,7 @@ Of all eye patients 10.2% have a Charles Bonnet syndrome.
 <p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148</a>; Dinarvand et al., Diseases 2026. More: <a href="?chapter=61s&amp;focus=full">Parkinson Disease</a> on the criteria of dementia with Lewy bodies.; Christoph et al., Charles Bonnet meta-analysis, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b636980ea067e5dc8b2d57c5">Asked 1x · 2025</a></p>
 
-## His character has changed
+## Changed character and mood: where, and which disease
 
 **Three places in the frontal lobe**
 
@@ -209,6 +217,8 @@ Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives
 **Neglected clothes** fit dementia, delirium, frontal lobe disease, schizophrenia or a depression with psychosis. **Loud, showy ones** fit mania or frontal lobe disease.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>, <a href="?chapter=9#p142">142</a>; <a href="?chapter=9#book-table-9-2">Table 9-2</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Face, eyes, ears"></div>
 
 ## The face, the eyes and the ears
 
@@ -323,44 +333,9 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 <p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 163, 222, 234, 3380, 3554–3555; Demerol prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2424f3d42a504ae0a13087cd,mcq-ff32d387904a513e1d0cd5a1">Asked 2x · 2024</a></p>
 
-## He shakes or cannot keep still
+<div hidden data-reader-metadata="part" data-part="Limbs and gait"></div>
 
-**Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
-
-With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
-
-About half of the patients have relatives with it.
-
-**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
-
-**When does it shake**
-
-| When | What |
-| --- | --- |
-| **At rest,** like rolling a pill. It stops when the hand moves. | **Parkinson disease**, or a drug |
-| **When he holds something or moves.** A little alcohol helps. | **Essential tremor**, or a drug |
-| **Worst just before the target,** coarse | **Cerebellum** |
-
-> Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
-
-**Abnormal movement signs, key features, and common causes**
-
-| Movement sign | Key feature | Common causes |
-| --- | --- | --- |
-| **Myoclonus** | Lightning-fast brief muscle jerks | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob disease |
-| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, encephalopathy, bacterial infection |
-| **Chorea** | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drugs |
-| **Ballismus** | Large-amplitude flinging movements | Subthalamic nucleus lesions |
-| **Dystonia** | Sustained twisting contractions, may be painful | Primary, infarcts or drug-induced |
-| **Dyskinesia** | Abnormal movements against his will, slow or fast | Drugs, Huntington disease, Parkinson disease, or no known cause |
-| **Athetosis** | Slow writhing movements | Huntington disease, infarcts |
-| **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
-| **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
-
-<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard p. 137</a>, <a href="?chapter=9#p146">146–147</a>; <a href="?chapter=9#book-table-9-3">Table 9-3</a>; Bhatia et al., Mov Disord 2018; Harrison 22e, p. 3509.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c1a3dda929d99ddfdddc6b5c">Asked 1x · 2021</a></p>
-
-## An arm or a leg is weak
+## Weakness: the strength grades, and where the lesion is
 
 **Exam:** after a stroke the arm lifts against gravity but not against your hand, and in the leg there is no movement at all: **arm 3/5, leg 0/5**. Put your hand on the muscle first: a flicker without movement is 1/5.
 
@@ -419,7 +394,52 @@ About half of the patients have relatives with it.
 <p class="section-sources">Sources: <a href="?chapter=9#p147">Hazzard pp. 147–148</a>; Harrison 22e, p. 208.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c9d51b9f2f9b51f0a157938b">Asked 1x · 2025</a></p>
 
-## He walks badly
+## Feeling, and the parietal lobe
+
+Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
+
+**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
+
+Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
+
+## Tremor and other abnormal movements
+
+**Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
+
+With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
+
+About half of the patients have relatives with it.
+
+**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
+
+**When does it shake**
+
+| When | What |
+| --- | --- |
+| **At rest,** like rolling a pill. It stops when the hand moves. | **Parkinson disease**, or a drug |
+| **When he holds something or moves.** A little alcohol helps. | **Essential tremor**, or a drug |
+| **Worst just before the target,** coarse | **Cerebellum** |
+
+> Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
+
+**Abnormal movement signs, key features, and common causes**
+
+| Movement sign | Key feature | Common causes |
+| --- | --- | --- |
+| **Myoclonus** | Lightning-fast brief muscle jerks | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob disease |
+| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, encephalopathy, bacterial infection |
+| **Chorea** | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drugs |
+| **Ballismus** | Large-amplitude flinging movements | Subthalamic nucleus lesions |
+| **Dystonia** | Sustained twisting contractions, may be painful | Primary, infarcts or drug-induced |
+| **Dyskinesia** | Abnormal movements against his will, slow or fast | Drugs, Huntington disease, Parkinson disease, or no known cause |
+| **Athetosis** | Slow writhing movements | Huntington disease, infarcts |
+| **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
+| **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
+
+<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard p. 137</a>, <a href="?chapter=9#p146">146–147</a>; <a href="?chapter=9#book-table-9-3">Table 9-3</a>; Bhatia et al., Mov Disord 2018; Harrison 22e, p. 3509.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c1a3dda929d99ddfdddc6b5c">Asked 1x · 2021</a></p>
+
+## Gait: what you see, and what it is
 
 **Exam:** she falls again and again, walks with her feet wide apart, looks at them, and loses her balance when she looks away: **diabetic neuropathy**. Her eyes replace the feeling that she lost.
 
@@ -444,20 +464,12 @@ About half of the patients have relatives with it.
 
 **The cerebellum** misses the target (**dysmetria**), and quick turns of the hand become irregular (**dysdiadochokinesia**). The muscles are soft and the speech is slurred.
 
-### Feeling, and the parietal lobe
-
-Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
-
-**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
-
-Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
-
-### At the end: the vessels
-
-**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
-
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>; <a href="?chapter=9#p146">Hazzard pp. 146–148</a>; <a href="?chapter=9#book-table-9-12">Table 9-12</a>; Harrison 22e, p. 3613.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
+
+## The vessels: what to check at the end
+
+**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
 
 ## Book quirks
 
@@ -476,17 +488,40 @@ Two more tests of the parietal lobe: read a number that you write in his palm (g
 
 ## Key numbers
 
+### Basics
+
+
+### Alertness and thinking
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
+| Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
+| Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
+| Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
+
+### Speech
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
+
+### Behavior
+
+
+### Face, eyes, ears
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
+| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
+
+### Limbs and gait
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Muscle strength grades | 0: no contraction. 1: flicker. 2: moves only without gravity.<br>3: against gravity, not against resistance.<br>4: against resistance. 5: normal. | <span class="study-source-link"><a href="?chapter=9#p146">p. 146</a></span> · <span class="exam-chip">2025</span> |
-| Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
-| Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
-| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
-| Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
-| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
-| Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
-| Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a>; Harrison 22e pp. 3380, 3555</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

@@ -8,6 +8,8 @@ Two realities anchor this chapter: because geriatricians' backgrounds and traini
 
 Understanding how demographic pressure, training pathways, clinical settings, standardized assessments, and national policies fit together lets a clinician compare systems without misreading denominators or mistaking a policy title for bedside access.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Global population aging and the decline of the disease model
 
 ### Increasing life expectancy, falling fertility and population projections
@@ -114,6 +116,8 @@ Use the same kind of standardized tool, such as interRAI, at home, in hospital a
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–181</a>, <a href="?chapter=13#p189">p. 189</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Training and workforce"></div>
+
 ## International survey: training, certification and workforce
 
 ### Survey design, income coverage and limitations
@@ -177,6 +181,8 @@ Even where national ratios appear high, **geographic maldistribution** persists.
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Where they work"></div>
+
 ## Geriatrics practice settings and clinical collaboration
 
 ### Sites of practice and long-term care staffing
@@ -219,6 +225,8 @@ Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a
 Syndrome-specific outpatient clinics concentrate expertise while primary care continues broader management. General geriatrics is the most common outpatient service, alongside dementia, falls/balance/mobility, incontinence, and other specialized clinics [p. 186].
 
 <p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186–188</a>, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Payment and policy"></div>
 
 ## Payment, eligibility and national policy initiatives
 
@@ -275,13 +283,28 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Most geriatricians | Israel, Argentina, Belgium and Portugal report the most for their older population. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
-| Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
-| Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
 | Growth of the older population | It tripled over the past 50 years.<br>It is projected to more than triple again over the next 50. | <span class="study-source-link"><a href="?chapter=13#p179">p. 179</a></span> |
+
+### Training and workforce
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Certified training in geriatrics | Required in 55 of 63 surveyed countries.<br>Often 1 to 4 years after internal or family medicine. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+| Most geriatricians | Israel, Argentina, Belgium and Portugal report the most for their older population. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+
+### Where they work
+
+
+### Payment and policy
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
+| Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 

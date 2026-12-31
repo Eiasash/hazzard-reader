@@ -6,7 +6,9 @@ Lung cancer is predominantly a disease of older adults (median age at diagnosis 
 
 Optimal geriatric care combines precise tissue, staging, and molecular profiling with comprehensive geriatric assessment (CGA), weighing curative local options, oral targeted therapies, and immunotherapy against organ reserve, competing comorbidities, and early integration of palliative care.
 
-## Epidemiology, risk factors, and screening
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Epidemiology and risk factors
 
 ### Epidemiology
 
@@ -24,36 +26,11 @@ Non-tobacco exposures also increase lung cancer risk. Prior chest radiation ther
 - Air pollution and diesel exhaust
 - Cooking or heating smoke
 
-### Low-dose computed tomography (LDCT) screening
-
-Two landmark randomized trials proved that **LDCT screening** lowers lung cancer mortality in high-risk adults. Both trials also demonstrated substantial false-positive rates:
-
-**Lung cancer screening trials and mortality outcomes**
-
-| Trial | Population and protocol | Mortality outcomes and false positives |
-| --- | --- | --- |
-| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | **20%** lung cancer mortality reduction (16% in updated analysis),<br>**6.7%** all-cause mortality reduction,<br>number needed to screen (NNS) = **303** (303 people screened to prevent one lung cancer death, after 12.3-year follow-up);<br>**23.3%** average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
-| NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%);<br>10.4% average false-positive rate per round.<br>Lung Imaging Reporting and Data System (Lung-RADS) criteria may give a somewhat lower false-positive rate than NLST's |
-
-Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Weigh benefits and harms with each older adult in a **shared decision** before screening; screening differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:
-- Higher false-positive rates and biopsy or surgical complications
-- Competing mortality, lead-time bias, and overdiagnosis
-
-> Current practice (not the book): Exam: yearly LDCT at ages 55 to 80 with 30 pack-years. Now: in Israel, ages 60 to 74 with 20 pack-years. A normal scan is repeated every two years. <span class="study-source-link">— Ministry of Health circular 1/2026</span>
-
-### Israeli context
-
-בעקבות ממצאי הפיילוט (TIGAR) אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
-
-**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**.
-
-בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים.
-
 <p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1422</a>; Bray et al. (GLOBOCAN 2022), <em>CA Cancer J Clin</em>, 2024; <a href="https://www.gov.il/he/pages/national-screening-programs-field?chapterIndex=4">Ministry of Health, national screening programs</a>; Maya et al. <em>Lung Cancer</em> 2026.</p>
 
-## Pathology, clinical presentation, and paraneoplastic syndromes
+<div hidden data-reader-metadata="part" data-part="Types"></div>
 
-### Histologic classification
+## Histologic classification
 
 Lung cancer comprises **non–small-cell lung cancer (NSCLC; up to 85%)** and small-cell lung cancer (SCLC; <15%). This histologic distinction dictates therapy. The International Association for the Study of Lung Cancer (IASLC) partners with thoracic and respiratory societies for classification. Their schema integrates immunohistochemistry, genetics, and molecular profiling:
 
@@ -65,6 +42,11 @@ Lung cancer comprises **non–small-cell lung cancer (NSCLC; up to 85%)** and sm
 | Squamous cell carcinoma | Second most common NSCLC; central endobronchial lesion that may cavitate, causing lobar collapse, postobstructive pneumonia, or hemoptysis | p40/p63+; relatively late distant spread |
 | Other World Health Organization (WHO) subtypes | Large-cell, adenosquamous, sarcomatoid, and carcinoid tumors | Less prevalent histologies managed by subtype and stage |
 | Small-cell lung cancer (SCLC) | Strongest smoking association; rapidly growing central masses | Highly chemo- and radiosensitive initially, but relapses rapidly with an aggressive course |
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
+
+## Clinical presentation and paraneoplastic syndromes
+
 
 ### Primary and mediastinal presentations
 
@@ -99,6 +81,8 @@ Lambert–Eaton myasthenic syndrome (LEMS) targets presynaptic P/Q-type voltage-
 Squamous cell carcinoma causes humoral hypercalcemia via **parathyroid hormone–related peptide (PTHrP)**. Hypertrophic pulmonary osteoarthropathy causes periostitis and clubbing in 1%–10%, predominantly with adenocarcinoma. Hypercoagulability also commonly causes venous thromboembolism (VTE) in advanced lung cancer.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1422">Hazzard pp. 1422–1424</a>, <a href="?chapter=91#p1431">1431</a>; Harrison 22e, Chaps. 83 and 459 (immunohistochemistry, hypercalcemia, osteoarthropathy, Lambert–Eaton details).</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Diagnostic evaluation, staging, and molecular markers
 
@@ -172,6 +156,24 @@ Standard multigene **next-generation sequencing (NGS)** guides advanced NSCLC th
 Test earlier stages for *EGFR* and *ALK* too, because the result decides which drug is given around surgery<span class="study-source-link"> (Harrison 22e, p. 625, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423</a>–<a href="?chapter=91#p1425">1425</a>; Harrison 22e, Chap. 83 (TNM size cut-offs, operability thresholds).</p>
+
+## Comprehensive geriatric assessment (CGA)
+
+Chronological age, Eastern Cooperative Oncology Group (ECOG) PS, and physician gestalt oversimplify physiologic reserve and risk under- or overtreatment. **Comprehensive geriatric assessment (CGA)** guides safer care by evaluating:
+- Comorbidity
+- Polypharmacy
+- Nutrition
+- Cognition
+- Physical function
+- Psychosocial support
+
+The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard overall survival (OS) with lower toxicity.
+
+In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity.
+
+Do a geriatric assessment in every patient over 65 with cancer, and treat the deficits it finds when systemic therapy is given<span class="study-source-link"> (ASCO, 2023)</span>.
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Non–small-cell lung cancer: early-stage and stage III management
 
@@ -290,13 +292,13 @@ Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older
 
 ## Small-cell lung cancer
 
-### Presentation and staging
+### Presentation and staging of small-cell lung cancer
 
 SCLC (`<15%` of lung cancers) grows rapidly and usually presents symptomatically. **All SCLC patients need brain imaging at staging**, preferably MRI. Although highly chemo- and radiosensitive initially, SCLC relapses frequently and becomes refractory. Common presentations include chest pain, dyspnea, hemoptysis, SVC syndrome, SIADH, and brain metastases.
 
 SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC). **LS-SCLC** (35%–40% of cases) fits within one radiation port up to stage IIIB. Treated LS-SCLC achieves 12–18 months median OS and 10%–15% 5-year OS. ES-SCLC (stage IVA–B, 60%–65%) has 8–12 months treated median OS and `≤2%` 5-year OS.
 
-### First-line systemic and combined-modality therapy
+### First-line treatment of small-cell lung cancer
 
 Chemotherapy alone can occasionally cure small-cell lung cancer<span class="study-source-link"> (Harrison 22e, p. 558, Table 78-3)</span>. **Platinum plus etoposide** is the systemic backbone in both LS- and ES-SCLC. Carboplatin may substitute for cisplatin when poorly tolerated. Standard LS-SCLC therapy uses early concurrent chemoradiation, improving control and survival over sequential therapy despite more esophagitis.
 
@@ -316,7 +318,36 @@ Sensitive relapse (`>3 months`) retains good responsiveness to **platinum plus e
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1423">Hazzard pp. 1423, 1425</a>, <a href="?chapter=91#p1431">1431–1432</a></p>
 
-## Palliative care, supportive care, and geriatric assessment
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Low-dose computed tomography (LDCT) screening
+
+Two landmark randomized trials proved that **LDCT screening** lowers lung cancer mortality in high-risk adults. Both trials also demonstrated substantial false-positive rates:
+
+**Lung cancer screening trials and mortality outcomes**
+
+| Trial | Population and protocol | Mortality outcomes and false positives |
+| --- | --- | --- |
+| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | **20%** lung cancer mortality reduction (16% in updated analysis),<br>**6.7%** all-cause mortality reduction,<br>number needed to screen (NNS) = **303** (303 people screened to prevent one lung cancer death, after 12.3-year follow-up);<br>**23.3%** average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
+| NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%);<br>10.4% average false-positive rate per round.<br>Lung Imaging Reporting and Data System (Lung-RADS) criteria may give a somewhat lower false-positive rate than NLST's |
+
+Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Weigh benefits and harms with each older adult in a **shared decision** before screening; screening differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:
+- Higher false-positive rates and biopsy or surgical complications
+- Competing mortality, lead-time bias, and overdiagnosis
+
+> Current practice (not the book): Exam: yearly LDCT at ages 55 to 80 with 30 pack-years. Now: in Israel, ages 60 to 74 with 20 pack-years. A normal scan is repeated every two years. <span class="study-source-link">— Ministry of Health circular 1/2026</span>
+
+## Lung cancer screening in Israel
+
+בעקבות ממצאי הפיילוט (TIGAR) אושרה הכנסת סקר LDCT ל**סל שירותי הבריאות בישראל** עבור אוכלוסייה בסיכון גבוה בגילאי **65–74** החל מ**ספטמבר 2025**, עם הרחבה לגילאי **60–74 בשנת 2026** ([Maya et al. *Lung Cancer* 2026](https://pubmed.ncbi.nlm.nih.gov/42456639/)).
+
+**תכנית תיג"ר (TIGAR) והכנסת בדיקת סקר LDCT לסל הבריאות בישראל.** בשנים **2021–2024** הוביל משרד הבריאות בישראל, בשיתוף כל ארבע קופות החולים, את פיילוט **תיג"ר (TIGAR)** הארצי לגילוי מוקדם של סרטן הריאה באמצעות CT חזה במינון קרינה נמוך (LDCT) בפענוח לפי **Lung-RADS**.
+
+בקרב **5,395** נבדקים בסיכון גבוה (שיעור היענות **50.5%** מבין הזכאים) אותרו **63 מקרי סרטן ריאה (1.2%)**, מהם **57.9% בשלבים מוקדמים (שלב I–II)** הניתנים לטיפול קורטיבי, עם שיעור תוצאות חיוביות־כוזבות של 8.4% (בקטגוריות 3 ומעלה) ו־0.7% (בקטגוריות חשד גבוה) וללא סיבוכים פולשניים חמורים מיידיים.
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Palliative care and supportive care
 
 ### Early palliative care in metastatic NSCLC
 
@@ -338,22 +369,6 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 - Corticosteroids for cancer-related fatigue (outperforming usual care and methylphenidate)
 - Opioids, nonsteroidal anti-inflammatory drugs (NSAIDs), and gabapentin (taxane neuropathy) for pain, plus bisphosphonates for bone metastases
 
-### Comprehensive geriatric assessment (CGA)
-
-Chronological age, Eastern Cooperative Oncology Group (ECOG) PS, and physician gestalt oversimplify physiologic reserve and risk under- or overtreatment. **Comprehensive geriatric assessment (CGA)** guides safer care by evaluating:
-- Comorbidity
-- Polypharmacy
-- Nutrition
-- Cognition
-- Physical function
-- Psychosocial support
-
-The phase III ESOGIA trial (Elderly Selection on Geriatric Index Assessment) studied stage IV NSCLC at age `≥70` years. CGA-directed allocation (carboplatin doublet, docetaxel, or supportive care) matched standard OS with lower toxicity.
-
-In a prospective Cancer and Leukemia Group B (CALGB) study (`>500` adults `>65` years), self-administered CGA predicted toxicity. It outperformed physician-rated PS for predicting chemotherapy toxicity.
-
-Do a geriatric assessment in every patient over 65 with cancer, and treat the deficits it finds when systemic therapy is given<span class="study-source-link"> (ASCO, 2023)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 
 ## Book quirks
@@ -373,19 +388,47 @@ Do a geriatric assessment in every patient over 65 with cancer, and treat the de
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Age and stage at diagnosis | Median age 71 years. About 75% are already stage III or IV. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
+
+### Types
+
+
+### Signs
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Lambert-Eaton syndrome | Proximal weakness, depressed reflexes, dry mouth and orthostasis, with small-cell lung cancer.<br>About 85% have P/Q-type calcium-channel antibodies. | <span class="study-source-link">Harrison 22e, Chap. 459</span> · <span class="exam-chip">2026</span> |
-| Treatment in old age | Age alone does not rule out chemotherapy. Fit patients get 4 to 6 cycles of a platinum doublet.<br>From 70, concurrent chemoradiation still helps selected fit patients. | <span class="study-source-link">p. 1427, p. 1431</span> |
-| Screening with low-dose CT | Now in Israel: 60 to 74 with 20 pack-years, every two years.<br>Book: yearly at 55 to 80 with 30 pack-years.<br>Both: current smokers, or quit 15 years ago or less. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a>, MOH circular 1/2026</span> |
-| Early palliative care | Median survival 11.6 against 8.9 months with standard care.<br>69% on palliative chemotherapy did not understand it was very unlikely to cure. | <span class="study-source-link">p. 1432, p. 1433</span> |
+
+### Diagnosis
+
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Early stage, not operable | Stereotactic body radiotherapy: local control over 92%.<br>Fit patients get lobectomy. Now: a limited resection for a small peripheral node-negative tumor. | <span class="study-source-link"><a href="?chapter=91#p1425">p. 1425</a>, Altorki, NEJM 2023</span> |
 | Durvalumab in stage III | After concurrent chemoradiation: 10 mg/kg every 2 weeks for 12 months. | <span class="study-source-link"><a href="?chapter=91#p1427">p. 1427</a></span> |
 | Pembrolizumab alone | For metastatic non-small-cell cancer without a driver: programmed death-ligand 1 (PD-L1) of 50% or more. | <span class="study-source-link"><a href="?chapter=91#p1430">p. 1430</a></span> |
-| Relapse of small-cell cancer | After more than 3 months it is sensitive: give platinum and etoposide again.<br>Before 3 months it is resistant. Now: tarlatamab. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a>, Mountzios, NEJM 2025</span> |
+| Treatment in old age | Age alone does not rule out chemotherapy. Fit patients get 4 to 6 cycles of a platinum doublet.<br>From 70, concurrent chemoradiation still helps selected fit patients. | <span class="study-source-link">p. 1427, p. 1431</span> |
 | Cranial irradiation | Limited-stage small-cell cancer: 3-year survival gain of 5.4%. Late cognitive decline is a concern. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a></span> |
+| Relapse of small-cell cancer | After more than 3 months it is sensitive: give platinum and etoposide again.<br>Before 3 months it is resistant. Now: tarlatamab. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a>, Mountzios, NEJM 2025</span> |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening with low-dose CT | Now in Israel: 60 to 74 with 20 pack-years, every two years.<br>Book: yearly at 55 to 80 with 30 pack-years.<br>Both: current smokers, or quit 15 years ago or less. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a>, MOH circular 1/2026</span> |
 | Screening trial results | NLST cut lung cancer deaths by 20%, and NELSON by 24% in men.<br>In NLST, 25% were aged 65 to 74, and under 1% were 75 or older. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
-| Age and stage at diagnosis | Median age 71 years. About 75% are already stage III or IV. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Early palliative care | Median survival 11.6 against 8.9 months with standard care.<br>69% on palliative chemotherapy did not understand it was very unlikely to cure. | <span class="study-source-link">p. 1432, p. 1433</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1421">Hazzard pp. 1421–1433</a>; Harrison 22e, Chap. 459; Ministry of Health national screening programs, 2025; Maya et al. <em>Lung Cancer</em> 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c74de0a0c671ce548b7cd01d">Asked 1x · 2026</a></p>

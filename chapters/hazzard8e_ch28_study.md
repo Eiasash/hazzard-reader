@@ -4,6 +4,8 @@
 
 Older adults are markedly more sensitive to anesthetics, opioids, and neuromuscular blockers than younger adults and experience perioperative delirium and cognitive decline far more often than cardiopulmonary complications. Safe geriatric anesthesia combines individualized technique selection, careful titration of anesthetic depth and blood pressure, objective verification of neuromuscular recovery, multicomponent delirium prevention, and clear perioperative goals-of-care and cardiac-device planning.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Anesthetic modalities, monitoring, and blood pressure targets
 
 Population aging increases the number of older adults needing invasive and minimally invasive procedures. Safe care starts with individualized risk stratification and shared decisions among geriatricians, anesthesiologists, and surgeons. No single anesthetic modality lowers mortality or delirium. Base selection on medical history, surgical risks, and patient preferences.
@@ -44,6 +46,8 @@ In general, keep BP within **20%** of baseline. Maintain mean arterial pressure 
 Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (<a href="?chapter=28#p392">p. 392</a>).
 
 <p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–385</a>, <a href="?chapter=28#p388">388</a>, <a href="?chapter=28#p392">392</a> (<a href="?chapter=28#book-figure-28-1">Figure 28-1</a>).</p>
+
+<div hidden data-reader-metadata="part" data-part="Drugs"></div>
 
 ## Intravenous anesthetics, opioids, and neuromuscular blockers
 
@@ -86,6 +90,8 @@ Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reve
 
 <p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard pp. 385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>).</p>
 
+<div hidden data-reader-metadata="part" data-part="Regional and sedation"></div>
+
 ## Regional anesthesia, anticoagulation, and monitored sedation
 
 ### Regional blocks and hip fracture evidence
@@ -113,6 +119,8 @@ Minor procedures include colonoscopy, transesophageal echocardiography (TEE), an
 Match airway management to procedure length and patient tolerance. GA may be the better choice when patients cannot cooperate, prefer not to stay awake, or need a longer procedure.
 
 <p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p388">388–389</a>; ASRA guidelines, fourth edition, 2018, and fifth edition, 2026</p>
+
+<div hidden data-reader-metadata="part" data-part="Delirium and cognition"></div>
 
 ## Perioperative neurocognitive disorders, delirium, and cognitive dysfunction
 
@@ -198,7 +206,7 @@ In patients at increased risk (for example, preexisting dementia), consider mini
 - A study matched 7,500 patients aged 66 or older with GA to as many with regional anesthesia. It found no difference in dementia up to 5 years after surgery.
 - Sevoflurane without surgery (59 volunteers, 40–80 years) never raised tau, neurofilament light (NF-L), or glial fibrillary acidic protein (GFAP). Instead, these markers of neuronal injury were lower 5 hours after anesthesia.
 
-### Consensus guidelines and perioperative medication precautions
+### Delirium prevention guidelines and perioperative drug precautions
 
 None of the **major guidelines** recommends a drug to prevent POD. These panels are the American Geriatrics Society (AGS), the American College of Surgeons (ACS), and the European Society of Anesthesiologists (ESA). They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
 
@@ -224,6 +232,8 @@ None of the **major guidelines** recommends a drug to prevent POD. These panels 
 <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">Haloperidol for dangerous agitation</a> starts lower than the dose for nausea after surgery. Haloperidol prolongs the QT interval, most of all when given intravenously, a route that is not approved<span class="study-source-link"> (US haloperidol injection label, 2026)</span>. Record an ECG and correct electrolytes before the first dose, and do not give it in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (MHRA, 2021)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=28#p389">Hazzard pp. 389–392</a> (<a href="?chapter=28#book-table-28-2">Table 28-2</a>, <a href="?chapter=28#book-table-28-3">Table 28-3</a>, <a href="?chapter=28#book-table-28-4">Table 28-4</a>); Evered et al. Br J Anaesth 2018; <a href="https://pubmed.ncbi.nlm.nih.gov/30721296/">Wildes et al. JAMA 2019</a>; Meyer-Massetti et al. J Hosp Med 2010 (intravenous haloperidol); AGS Beers Criteria, 2023; Table 28-3 panel years: AGS 2015, ACS 2012, ESA 2017, ASA Brain Health Initiative 2018, Sixth POQI 2020</p>
+
+<div hidden data-reader-metadata="part" data-part="Heart procedures"></div>
 
 ## Cardiac procedures common to older adults
 
@@ -276,6 +286,8 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 
 <p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p392">392–395</a>, <a href="?chapter=28#p395">395–396</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Resuscitation orders"></div>
+
 ## Allow Natural Death orders and ethical tenets
 
 Surgeries near the end of life are common, making proactive code-status planning essential. **Automatic suspension of an Allow Natural Death (AND) or Do Not Resuscitate (DNR) order is unacceptable** and betrays autonomy. Four ethical tenets guide perioperative care:
@@ -309,17 +321,42 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Blood pressure during surgery | Stay within 20% of the patient's baseline.<br>Mean arterial pressure at least 65 mmHg.<br>Even 10 minutes with a systolic below 100 mmHg goes with cardiac events. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
+
+### Drugs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Opioids | At 80 years and older, cut the dose by 50%.<br>Fentanyl is 100 times as potent as morphine. | <span class="study-source-link"><a href="?chapter=28#p386">p. 386</a></span> |
-| Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
 | Muscle relaxants | Before extubation the train-of-four ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
-| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
 | Pain drugs to watch | Gabapentin: lower the dose when the glomerular filtration rate is under 60 mL/min.<br>Anti-inflammatory drugs: the bleeding risk rises over age 75. | <span class="study-source-link"><a href="?chapter=28#p392">p. 392</a></span> |
-| Cognitive decline after surgery | Up to 30 days: delayed neurocognitive recovery.<br>Then up to 12 months: postoperative neurocognitive disorder. | <span class="study-source-link"><a href="?chapter=28#p389">p. 389</a></span> |
-| Allow Natural Death order | Never suspend it automatically. Discuss it again just before surgery. | <span class="study-source-link"><a href="?chapter=28#p395">p. 395</a></span> |
+| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
+
+### Regional and sedation
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Nerve block duration | A regional block usually lasts 8 to 12 hours. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
+| Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
+
+### Delirium and cognition
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Cognitive decline after surgery | Up to 30 days: delayed neurocognitive recovery.<br>Then up to 12 months: postoperative neurocognitive disorder. | <span class="study-source-link"><a href="?chapter=28#p389">p. 389</a></span> |
+
+### Heart procedures
+
+
+### Resuscitation orders
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Allow Natural Death order | Never suspend it automatically. Discuss it again just before surgery. | <span class="study-source-link"><a href="?chapter=28#p395">p. 395</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=28#p383">Hazzard pp. 383–396</a>; ESAIC neuromuscular blockade guideline, 2023; American Society of Regional Anesthesia and Pain Medicine (ASRA) guidelines, 2018 and 2026; AGS Beers Criteria, 2023</p>
 

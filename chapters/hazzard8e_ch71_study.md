@@ -6,7 +6,9 @@ Older adults are living longer with multiple chronic conditions, so most hospice
 
 Serious-illness communication is a longitudinal clinical skill that aligns treatments with what matters most to each patient (function, comfort, and family support), using structured frameworks (ASK–TELL–ASK, NURSE, and SPIKES), age-appropriate sensory and cognitive adaptations, and disciplined surrogate decision-making.
 
-## Rationale, communication gaps, and provider barriers
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## End-of-life talks: benefits, gaps and barriers
 
 Advance care planning (ACP) is an ongoing process rather than a one-time legal form. It clarifies and shares personal values, life goals, and care preferences across stages of health.
 
@@ -40,6 +42,8 @@ In that cohort (332 patient–caregiver pairs), EOL talks were associated with l
 American Society of Clinical Oncology (ASCO) guidelines also recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
 
 <p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard p. 1089–1090</a>; Wright et al. <em>JAMA</em> 2008.</p>
+
+<div hidden data-reader-metadata="part" data-part="The talk"></div>
 
 ## Six-step approach to serious-illness communication
 
@@ -84,9 +88,7 @@ Summarize the plan, invite questions, promise that you will not leave the patien
 
 <p class="section-sources">Sources: <a href="?chapter=71#p1090">Hazzard p. 1090–1092</a>.</p>
 
-## Age-specific communication barriers, supportive networks, and surrogate decision-making
-
-### Sensory and cognitive barriers
+## Sensory and cognitive barriers to communication
 
 Age-related sensory loss, working-memory decline, and slower processing shape communication with older adults. Psychosocial stressors such as lost autonomy or identity also affect visits. Clinicians often spend less time and act more paternalistically. Older patients may dismiss treatable pain as normal aging. Older patients may also withhold symptoms such as pain because they take them as normal for their age.
 
@@ -98,6 +100,50 @@ Optimize the room for lip-reading and clear audio. Use these practical steps dur
 - Provide pocket-talkers or ensure hearing aids are in place.
 
 Declining working memory impairs processing of embedded clauses. Break information into short, standalone sentences and verify comprehension with ASK–TELL–ASK.
+
+<div hidden data-reader-metadata="part" data-part="Bad news"></div>
+
+## Delivering difficult news (SPIKES and GUIDE)
+
+Difficult news drastically and negatively alters a patient's view of their future. It includes new diagnoses, poor prognosis, disease progression, poor outcomes, and medical mistakes. In older adults, it also covers losing independence, such as stopping driving or leaving a longtime home.
+
+Across studies, **75%–90%** of patients want to know difficult news. However, preferences and reactions vary across individuals. Key influences include culture, ethnicity, religion, personality, coping skills, social support, and prior illness experiences.
+
+Skillful delivery can increase satisfaction and lower patient anxiety and depression. Poor delivery can worsen patient outcomes and harm clinicians. It can cause short-term anxiety and long-term regret, sense of failure, and burnout.
+
+Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
+
+**SPIKES: six steps for difficult news**
+
+| Step | Clinical action |
+| --- | --- |
+| P: Prepare (P-SPIKES) | Prepare mentally before entering the room. |
+| S: Setup | Arrange a private seated space, gather collateral clinical details, and check your own emotional state. |
+| P: Perception | Use ASK–TELL–ASK to assess baseline understanding and clarify misconceptions. |
+| I: Invitation | Confirm how much detail the patient wants and whether they want news shared directly or with someone else. |
+| K: Knowledge | Deliver news plainly without jargon (such as computed tomography [CT] progression or unsafe vision for driving), then **pause silently for 10–15 seconds**. |
+| E: Empathize | Use NURSE statements, resist premature reassurance, and consider *"I wish"* statements (*"I wish I had better news"*). |
+| S: Summarize and Strategize | Summarize clinical facts and next steps, reaffirm nonabandonment, and ask the patient to summarize in their own words. |
+
+The VitalTalk GUIDE framework offers a concise alternative roadmap. GUIDE stands for Get ready, Understand, Inform, Demonstrate empathy, and Equip for next steps. Both tools prioritize plain language and explicit empathy.
+
+## Discussing prognosis in multimorbidity
+
+Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, a life-limiting illness, needing help with ≥1 instrumental activity of daily living [IADL]). Among those whose physician had never discussed prognosis, **over half wanted to discuss it** (60%; the other 40% did not want to).
+
+Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
+
+Combine clinical judgment with prognostic indexes such as ePrognosis. Six practical strategies help frame prognostic uncertainty clearly:
+- Acknowledge openly that 100% accuracy is impossible (weather-forecast analogy).
+- Validate frustration around uncertainty with NURSE statements.
+- Give time ranges (days to weeks, weeks to months, months to years) rather than single-date false precision.
+- Anchor estimates to similar patient populations rather than predicting one individual's exact course.
+- Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
+- After addressing emotion, gently refocus on what can be done now.
+
+<div hidden data-reader-metadata="part" data-part="Surrogates"></div>
+
+## Caregivers, surrogates and the law
 
 ### Caregivers and surrogate decision-making
 
@@ -138,47 +184,12 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 | Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** (§32יז(ב)) | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
 | Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage **≤2 weeks** (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding or non-renewal of cyclic treatment (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if they cause suffering or harm (§§16–17). |
 
-### Discussing prognosis in multimorbidity
-
-Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, a life-limiting illness, needing help with ≥1 instrumental activity of daily living [IADL]). Among those whose physician had never discussed prognosis, **over half wanted to discuss it** (60%; the other 40% did not want to).
-
-Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
-
-Combine clinical judgment with prognostic indexes such as ePrognosis. Six practical strategies help frame prognostic uncertainty clearly:
-- Acknowledge openly that 100% accuracy is impossible (weather-forecast analogy).
-- Validate frustration around uncertainty with NURSE statements.
-- Give time ranges (days to weeks, weeks to months, months to years) rather than single-date false precision.
-- Anchor estimates to similar patient populations rather than predicting one individual's exact course.
-- Ask open-ended questions about QoL, quantity-versus-quality trade-offs, and hopes.
-- After addressing emotion, gently refocus on what can be done now.
-
 <p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003.</p>
 
-## Special situations: difficult news, tube feeding in advanced dementia, and end-of-life preferences
+<div hidden data-reader-metadata="part" data-part="End of life"></div>
 
-### Delivering difficult news (SPIKES and GUIDE)
+## Tube feeding in advanced dementia, and end-of-life preferences
 
-Difficult news drastically and negatively alters a patient's view of their future. It includes new diagnoses, poor prognosis, disease progression, poor outcomes, and medical mistakes. In older adults, it also covers losing independence, such as stopping driving or leaving a longtime home.
-
-Across studies, **75%–90%** of patients want to know difficult news. However, preferences and reactions vary across individuals. Key influences include culture, ethnicity, religion, personality, coping skills, social support, and prior illness experiences.
-
-Skillful delivery can increase satisfaction and lower patient anxiety and depression. Poor delivery can worsen patient outcomes and harm clinicians. It can cause short-term anxiety and long-term regret, sense of failure, and burnout.
-
-Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental preparation. Each step structures delivery from setup through follow-up:
-
-**SPIKES: six steps for difficult news**
-
-| Step | Clinical action |
-| --- | --- |
-| P: Prepare (P-SPIKES) | Prepare mentally before entering the room. |
-| S: Setup | Arrange a private seated space, gather collateral clinical details, and check your own emotional state. |
-| P: Perception | Use ASK–TELL–ASK to assess baseline understanding and clarify misconceptions. |
-| I: Invitation | Confirm how much detail the patient wants and whether they want news shared directly or with someone else. |
-| K: Knowledge | Deliver news plainly without jargon (such as computed tomography [CT] progression or unsafe vision for driving), then **pause silently for 10–15 seconds**. |
-| E: Empathize | Use NURSE statements, resist premature reassurance, and consider *"I wish"* statements (*"I wish I had better news"*). |
-| S: Summarize and Strategize | Summarize clinical facts and next steps, reaffirm nonabandonment, and ask the patient to summarize in their own words. |
-
-The VitalTalk GUIDE framework offers a concise alternative roadmap. GUIDE stands for Get ready, Understand, Inform, Demonstrate empathy, and Equip for next steps. Both tools prioritize plain language and explicit empathy.
 
 ### Tube feeding in advanced dementia
 
@@ -237,18 +248,40 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Talk about end of life | 61% to 91% of older adults want it.<br>Only 2% to 29% of frail older adults have had it. | <span class="study-source-link"><a href="?chapter=71#p1089">p. 1089</a></span> |
+| Advance directive visits | In one study the physician spoke 70% of the time.<br>Values were explored in detail in under 33% of visits. |  |
+
+### The talk
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Serious illness talk | 6 steps: prepare, clarify, educate, respond, guide and summarize. | <span class="study-source-link"><a href="?chapter=71#p1090">p. 1090</a></span> |
-| Silence after bad news | Pause in silence for 10 to 15 seconds. |  |
-| Who decides for the patient | First the written advance directive, then substituted judgment, then best interest. | <span class="study-source-link"><a href="?chapter=71#p1093">p. 1093</a></span> |
-| Dying patient and final stage | Dying: incurable, with at most 6 months to live despite treatment.<br>Final stage: several vital systems have failed, with at most 2 weeks to live. |  |
-| How long each paper is valid | Advance directive: at most 5 years, renewable.<br>Medical power of attorney not filed with the Administrator General: 1 year.<br>Temporary decision maker: 6 months. |  |
-| Talk about end of life | 61% to 91% of older adults want it.<br>Only 2% to 29% of frail older adults have had it. | <span class="study-source-link"><a href="?chapter=71#p1089">p. 1089</a></span> |
+
+### Bad news
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Wanting to know the truth | In studies, 75% to 90% of patients want to know difficult news.<br>Of frail patients with no prior talk, over half want the prognosis. Ask permission first. |  |
-| Home hospice in the basket | A home palliative team is available 24 hours a day. |  |
+| Silence after bad news | Pause in silence for 10 to 15 seconds. |  |
+
+### Surrogates
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Age of medical capacity | From 17 years, under the Dying Patient Act. |  |
-| Advance directive visits | In one study the physician spoke 70% of the time.<br>Values were explored in detail in under 33% of visits. |  |
+| How long each paper is valid | Advance directive: at most 5 years, renewable.<br>Medical power of attorney not filed with the Administrator General: 1 year.<br>Temporary decision maker: 6 months. |  |
+| Who decides for the patient | First the written advance directive, then substituted judgment, then best interest. | <span class="study-source-link"><a href="?chapter=71#p1093">p. 1093</a></span> |
+
+### End of life
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Dying patient and final stage | Dying: incurable, with at most 6 months to live despite treatment.<br>Final stage: several vital systems have failed, with at most 2 weeks to live. |  |
+| Home hospice in the basket | A home palliative team is available 24 hours a day. |  |
 
 <p class="section-sources">Sources: <a href="?chapter=71#p1089">Hazzard pp. 1089–1095</a>; Patient's Rights Law 1996; Legal Capacity Law 1962; Dying Patient Law 2005; Ministry of Health Circular 30/2009.</p>
 

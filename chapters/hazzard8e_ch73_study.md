@@ -6,7 +6,9 @@
 
 **Age itself does not cause disease.** It uses up the reserve, so the old heart fails sooner under stress, and a disease that has begun gets worse faster.
 
-## Is it age or disease
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Age or disease: the criteria and the echo report
 
 **When a change may be called age.** It has to meet all four:
 
@@ -46,9 +48,32 @@ In the report write "delayed relaxation" or "normal for age", not "impaired rela
 
 ![Figure 73-3: Normal 18-year-old versus 84-year-old heart showing chamber shortening, aortic dilation, sigmoid septum, and left atrial dilation (p. 1121)](hazzard8e_ch73_figure-73-3_p1121.webp)
 
-### The valves
+<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
 
-**The mild leaks** probably come from the valve rings, which get wider with age. By age 80, 90% of healthy people have leaks of several valves, the aortic valve first and most.
+## What age changes inside the heart
+
+**Exam:** in the old heart **collagen builds up between the muscle cells, as diffuse fibrosis**. The three wrong choices each turned a line of this table around.
+
+**The parts of the heart, and what age does to them**
+
+| Part | What age does |
+| --- | --- |
+| **Collagen between the cells** | It about doubles and is more cross-linked. It lies in fine strands everywhere, unlike the patches after an infarction. Not every study found this in healthy people. |
+| **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress.<br>A brown pigment (lipofuscin) fills up to 10% of the cell in very old hearts. |
+| **Sinus node** | It loses most of its pacemaker cells (90% by age 70 in the text of the book, 75% in its table), and **fat** takes their place. |
+| **AV node** | It loses only a few cells. It gets **fibrosis**, like the His bundle and the left anterior fascicle. |
+| **Calcium store of the muscle cell** (sarcoplasmic reticulum) | It takes up and holds **less** calcium, so the muscle relaxes more slowly. In the young heart 90% of the calcium goes in and out of this store. |
+| **Beta-receptors** | More norepinephrine in the blood, and a weaker answer to it |
+
+<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a">Asked 1x · 2026</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Valves and septum"></div>
+
+## Heart valves: age or disease
+
+**The mild valve leaks of old age** probably come from the valve rings, which get wider with age. By age 80, 90% of healthy people have leaks of several valves, the aortic valve first and most.
 
 **Aortic sclerosis** is a thick valve without significant narrowing. It is common in old age but not harmless: cardiovascular mortality is 1.5 times higher. The jet is slower than 2.5 m/s<span class="study-source-link"> (Harrison 22e, p. 2038)</span>. The American guideline draws the line at 2 m/s, where mild stenosis begins<span class="study-source-link"> (ACC/AHA, 2020)</span>.
 
@@ -58,13 +83,13 @@ In the report write "delayed relaxation" or "normal for age", not "impaired rela
 
 **Heavy calcium in the mitral annulus** is probably disease. Up to 40% of women over 90 have it, four women for each man. Look for AV block and bundle branch block beside it. The valve often leaks a little and is rarely narrow.
 
-### The septum between the atria, and a stroke
+## Atrial septum, patent foramen ovale and stroke
 
 A thin, very mobile septum is not age. Look with color Doppler and **agitated saline** for an atrial septal aneurysm, a patent foramen ovale (PFO) or an atrial septal defect.
 
 About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old age the opening is larger. A clot from a vein can pass through it and cause a stroke **in old age too**. So agitated saline is often used after an atypical stroke, also in older patients.
 
-### Fat and calcium that mislead
+## Fat and calcium in the heart that mislead
 
 **Fat around the heart** lies on the right ventricle and in the groove between atria and ventricles, above all in women and in obesity. On the echo its stripes look like a **pericardial effusion**. People with more of this fat more often have atrial fibrillation and heart failure with preserved ejection fraction (HFpEF).
 
@@ -74,8 +99,7 @@ About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old
 
 Calcium in the aortic cusps, the mitral annulus and the coronary arteries often comes together in old age, and in end-stage renal failure. In the old the calcium metabolism is normal.
 
-<p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
+<div hidden data-reader-metadata="part" data-part="ECG and pulse"></div>
 
 ## The ECG, the pulse and extra beats
 
@@ -93,7 +117,9 @@ The heart's own rate, with both nerves blocked, falls by 5 to 6 beats a minute e
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1122</a>, <a href="?chapter=73#p1125">1125</a>, <a href="?chapter=73#p1117">1117</a>; <a href="?chapter=27#p375">Hazzard ch. 27, p. 375</a>; Harrison 22e, p. 1872; European Society of Cardiology syncope guidelines, 2018.</p>
 
-## Breathless, with swollen legs
+<div hidden data-reader-metadata="part" data-part="Filling and failure"></div>
+
+## Stiff ventricle: filling, heart failure and amyloid
 
 **Exam:** a man of 83 gets breathless on effort and his legs swell. Two changes of the old heart can explain it, because both can stiffen the ventricle: **fibrosis of the heart muscle** and **amyloid** in it. Wider coronary arteries and lost conduction fibers do not.
 
@@ -122,7 +148,9 @@ When you suspect it, first exclude light-chain amyloidosis with serum free light
 <p class="section-sources">Sources: <a href="?chapter=73#p1117">Hazzard pp. 1117–1118</a>, <a href="?chapter=73#p1121">1121</a>, <a href="?chapter=73#p1123">1123–1126</a>; Harrison 22e, pp. 1883, 2023, 2027; European Society of Cardiology heart failure guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f6a934085589d01c76d9730c,mcq-d852902c476364b525be2fb0">Asked 2x · 2025, 2023</a></p>
 
-## On effort: the stress test, and why he tires
+<div hidden data-reader-metadata="part" data-part="Exercise"></div>
+
+## Exercise: the stress test and oxygen use
 
 **Reading the stress test**
 
@@ -140,6 +168,8 @@ When you suspect it, first exclude light-chain amyloidosis with serum free light
 **Training still helps in old age.** It raises VO₂max by 15% or more, mainly because more blood reaches the legs. Intense training for up to 2 years made the ventricle less stiff in middle age, but not in old age. Planned weight loss lowers the filling pressure of the left heart by about 20%.
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1121">Hazzard pp. 1121–1123</a>, <a href="?chapter=73#p1125">1125–1129</a>; <a href="?chapter=73#book-table-73-3">Table 73-3</a>; <a href="?chapter=76#p1178">Hazzard p. 1178</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Arteries"></div>
 
 ## Stiff arteries and the wide pulse pressure
 
@@ -161,24 +191,6 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>, <a href="?chapter=73#p1129">1129–1131</a>; <a href="?chapter=73#book-table-73-4">Table 73-4</a>.</p>
 
-## Inside the old heart: what the exam turns around
-
-**Exam:** in the old heart **collagen builds up between the muscle cells, as diffuse fibrosis**. The three wrong choices each turned a line of this table around.
-
-**The parts of the heart, and what age does to them**
-
-| Part | What age does |
-| --- | --- |
-| **Collagen between the cells** | It about doubles and is more cross-linked. It lies in fine strands everywhere, unlike the patches after an infarction. Not every study found this in healthy people. |
-| **Muscle cells** | Up to half may be lost. Those that stay get **larger**, not smaller, and differ more in size. The largest are the most vulnerable to stress.<br>A brown pigment (lipofuscin) fills up to 10% of the cell in very old hearts. |
-| **Sinus node** | It loses most of its pacemaker cells (90% by age 70 in the text of the book, 75% in its table), and **fat** takes their place. |
-| **AV node** | It loses only a few cells. It gets **fibrosis**, like the His bundle and the left anterior fascicle. |
-| **Calcium store of the muscle cell** (sarcoplasmic reticulum) | It takes up and holds **less** calcium, so the muscle relaxes more slowly. In the young heart 90% of the calcium goes in and out of this store. |
-| **Beta-receptors** | More norepinephrine in the blood, and a weaker answer to it |
-
-<p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1118</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a">Asked 1x · 2026</a></p>
-
 ## Book quirks
 
 - Hazzard states sarcoplasmic reticulum Ca²⁺-ATPase (SERCA) content declines in old human hearts, then names increased SR Ca-ATPase activity in old rat hearts as partial compensation on p. 1117: different species and measures, not a contradiction.
@@ -188,26 +200,50 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Normal aging or disease | Normal: mild, central leaks of several valves, with leaflets normal for age.<br>Disease: atheroma of the coronary arteries, always. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
-| Stiffness of heart and aorta | The left ventricle gets stiffer and relaxes more slowly in diastole.<br>Aortic compliance falls, impedance rises and pulse pressure widens. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a>, <a href="?chapter=73#p1123">p. 1123</a>, <a href="?chapter=73#p1131">p. 1131</a></span> · <span class="exam-chip">2025, 2022, 2021</span> |
-| Myocardial interstitial collagen | It about doubles in the old heart on magnetic resonance imaging (MRI). The link with healthy aging is still debated. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026, 2023</span> |
-| ECG changes with age | On the electrocardiogram (ECG), PR, QRS and QT prolong, and the axis deviates to the left. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Left atrial size | It increases between ages 30 and 70.<br>A frankly large atrium before 70 may reflect disease, and after 70 it can be age alone. | <span class="study-source-link"><a href="?chapter=73#p1118">p. 1118</a></span> · <span class="exam-chip">2024</span> |
-| Valve regurgitation by age 80 | 90% of apparently healthy people had leaks of several valves, the aortic earliest and most. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021</span> |
-| Senile cardiac amyloid | It is found in more than 90% of hearts over 90 and is uncommon before 60.<br>Heavy deposits can progress to heart failure. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2023</span> |
-| Pacemaker cells of the sinus node | By age 70, 90% are lost, with most replaced by fat.<br>Another figure in the book is 75%.<br>The atrioventricular node shows only modest loss and fibrosis. | <span class="study-source-link"><a href="?chapter=73#p1116">p. 1116</a>, <a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026</span> |
-| Number of cardiomyocytes | It may fall by 50% across the lifespan. The cells that remain are larger and more variable in size. | <span class="study-source-link"><a href="?chapter=73#p1116">p. 1116</a></span> · <span class="exam-chip">2026</span> |
-| Calcium cycling in the old heart | Reuptake into the sarcoplasmic reticulum falls almost 50% in old rats and mice.<br>Old human hearts have less of the calcium pump (SERCA). | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026</span> |
-| Maximum heart rate | It is predicted by 208 − (0.7 × age).<br>Intrinsic heart rate falls by 5 to 6 beats a minute each decade. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> |
-| Ectopy in healthy old people | Atrial premature beats reach 88% on 24-hour monitoring, with no extra cardiac risk over a decade.<br>Over 80, more than half have ventricular ectopy on exercise testing. | <span class="study-source-link"><a href="?chapter=73#p1122">p. 1122</a></span> |
-| Normal diastolic filling for age | Delayed relaxation and a fourth heart sound after 75 can be normal.<br>Pseudonormal or restrictive filling points more to disease. | <span class="study-source-link"><a href="?chapter=73#p1123">p. 1123</a></span> |
 | Wall-motion abnormality | It is always abnormal, never age alone. | <span class="study-source-link"><a href="?chapter=73#p1124">p. 1124</a></span> |
-| Maximal oxygen consumption with age | On average it falls about 3% to 8% per decade.<br>The fall speeds up, to more than 20% per decade after 70. | <span class="study-source-link"><a href="?chapter=73#p1125">p. 1125</a></span> |
+| Left atrial size | It increases between ages 30 and 70.<br>A frankly large atrium before 70 may reflect disease, and after 70 it can be age alone. | <span class="study-source-link"><a href="?chapter=73#p1118">p. 1118</a></span> · <span class="exam-chip">2024</span> |
+| Myocardial interstitial collagen | It about doubles in the old heart on magnetic resonance imaging (MRI). The link with healthy aging is still debated. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026, 2023</span> |
+| Number of cardiomyocytes | It may fall by 50% across the lifespan. The cells that remain are larger and more variable in size. | <span class="study-source-link"><a href="?chapter=73#p1116">p. 1116</a></span> · <span class="exam-chip">2026</span> |
+| Pacemaker cells of the sinus node | By age 70, 90% are lost, with most replaced by fat.<br>Another figure in the book is 75%.<br>The atrioventricular node shows only modest loss and fibrosis. | <span class="study-source-link"><a href="?chapter=73#p1116">p. 1116</a>, <a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026</span> |
+| Calcium cycling in the old heart | Reuptake into the sarcoplasmic reticulum falls almost 50% in old rats and mice.<br>Old human hearts have less of the calcium pump (SERCA). | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2026</span> |
+
+### Valves and septum
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Valve regurgitation by age 80 | 90% of apparently healthy people had leaks of several valves, the aortic earliest and most. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> · <span class="exam-chip">2022, 2021</span> |
 | Aortic valve sclerosis | Thickening without significant hemodynamic effect, found in 26% of one older cohort.<br>It still carries a 1.5-fold higher cardiovascular mortality. | <span class="study-source-link"><a href="?chapter=73#p1119">p. 1119</a></span> |
 | Gross mitral annular calcification | Up to 40% of hearts from women over 90, and likely a disease.<br>It often comes with AV block, bundle-branch block and modest mitral regurgitation. | <span class="study-source-link"><a href="?chapter=73#p1119">p. 1119</a></span> |
 | Patent foramen ovale (PFO) | **Hazzard:** about 35% of normal hearts under age 30 and 20% at age 80.<br>The opening tends to be larger in older adults.<br>**Harrison:** about 15% in the general population. | <span class="study-source-link"><a href="?chapter=73#p1120">p. 1120</a></span> |
+
+### ECG and pulse
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| ECG changes with age | On the electrocardiogram (ECG), PR, QRS and QT prolong, and the axis deviates to the left. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Maximum heart rate | It is predicted by 208 − (0.7 × age).<br>Intrinsic heart rate falls by 5 to 6 beats a minute each decade. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a></span> |
+| Ectopy in healthy old people | Atrial premature beats reach 88% on 24-hour monitoring, with no extra cardiac risk over a decade.<br>Over 80, more than half have ventricular ectopy on exercise testing. | <span class="study-source-link"><a href="?chapter=73#p1122">p. 1122</a></span> |
+
+### Filling and failure
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Stiffness of heart and aorta | The left ventricle gets stiffer and relaxes more slowly in diastole.<br>Aortic compliance falls, impedance rises and pulse pressure widens. | <span class="study-source-link"><a href="?chapter=73#p1121">p. 1121</a>, <a href="?chapter=73#p1123">p. 1123</a>, <a href="?chapter=73#p1131">p. 1131</a></span> · <span class="exam-chip">2025, 2022, 2021</span> |
+| Normal diastolic filling for age | Delayed relaxation and a fourth heart sound after 75 can be normal.<br>Pseudonormal or restrictive filling points more to disease. | <span class="study-source-link"><a href="?chapter=73#p1123">p. 1123</a></span> |
+| Senile cardiac amyloid | It is found in more than 90% of hearts over 90 and is uncommon before 60.<br>Heavy deposits can progress to heart failure. | <span class="study-source-link"><a href="?chapter=73#p1117">p. 1117</a></span> · <span class="exam-chip">2023</span> |
+
+### Exercise
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Maximal oxygen consumption with age | On average it falls about 3% to 8% per decade.<br>The fall speeds up, to more than 20% per decade after 70. | <span class="study-source-link"><a href="?chapter=73#p1125">p. 1125</a></span> |
+
+### Arteries
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1116">Hazzard pp. 1116–1131</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9cd512aa5d4da9861ca5104a,mcq-f6a934085589d01c76d9730c,mcq-16df878cdfb1631a3395a00d,mcq-d852902c476364b525be2fb0,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 7x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

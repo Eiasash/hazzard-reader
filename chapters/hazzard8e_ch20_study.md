@@ -6,6 +6,8 @@ Clinical plans for older adults often fail not because the medical regimen is wr
 
 Geriatric social work spans the continuum from community living to end-of-life care: core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Key roles for geriatric social workers
 
 ### Terminology, core skills, and framing the referral
@@ -88,6 +90,8 @@ Before treating service refusal as poor insight, explore stigma, prior instituti
 As **mediators**, arbitrators, and advocates, social workers uncover core issues behind family or team disagreements. They turn abstract debates over "independence" into concrete discussions of meals or transport. They facilitate guardianship mediation or advocate at hearings to preserve autonomy. They challenge premature nursing home placement before feasible home care is explored, without promising unsafe outcomes.
 
 <p class="section-sources">Sources: <a href="?chapter=20#p277">Hazzard p. 277–279</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Where they work"></div>
 
 ## Where social workers practice
 
@@ -177,6 +181,14 @@ Both current and bereaved caregivers have higher mortality than people who are n
 
 <p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a>; Harrison 22e, pp. 86–87</p>
 
+## Social workers in team-based care models
+
+Gerontologically trained social workers are integral to interprofessional geriatric care. They identify, evaluate, prioritize, and arrange support services. Integrated, value-based models include patient-centered medical homes and population health management. In these models, social workers address the **social determinants of health** that drive clinical needs and costs.
+
+<p class="section-sources">Sources: <a href="?chapter=20#p285">Hazzard p. 285</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Whom they help"></div>
+
 ## Vulnerable populations and barriers to care
 
 ### Racial, ethnic, and cultural diversity
@@ -230,9 +242,9 @@ Although older adults visit physicians frequently, they are **less likely to dis
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a></p>
 
-## Abuse, neglect, cognitive impairment, mental health, and substance misuse
+<div hidden data-reader-metadata="part" data-part="Problems they handle"></div>
 
-### Elder abuse and neglect (Hazzard and the Yon meta-analysis, 2017)
+## Elder abuse and neglect (Hazzard and the Yon meta-analysis, 2017)
 
 Elder mistreatment frequently comes to light in healthcare settings. Hazzard reports mistreatment in up to **10%** of community-dwelling older adults each year. [<a href="?chapter=48#p720">p. 720</a>] A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in the table below.
 
@@ -260,6 +272,9 @@ Does the older adult have decision-making capacity (p. 284)?
 yes: Respect voluntary acceptance or refusal of help while addressing power imbalances and protection strategies (p. 284)
 no: Engage local authorities and protective personnel in safety planning for an adult lacking capacity (p. 284)
 ```
+
+## Cognitive impairment, mental illness, and substance misuse
+
 
 ### Cognitive impairment and dementia
 
@@ -318,21 +333,30 @@ Social workers identify concrete exposures and harms. They explore the pain, iso
 
 <p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a> · <a href="?chapter=20#book-table-20-4">Table 20-4</a>; <a href="?chapter=48#p720">Chapter 48, p. 720</a>, <a href="?chapter=48#p722">p. 722</a>; Yon et al., <em>Lancet Glob Health</em> 2017</p>
 
-## Evolving team-based care models
-
-Gerontologically trained social workers are integral to interprofessional geriatric care. They identify, evaluate, prioritize, and arrange support services. Integrated, value-based models include patient-centered medical homes and population health management. In these models, social workers address the **social determinants of health** that drive clinical needs and costs.
-
-<p class="section-sources">Sources: <a href="?chapter=20#p285">Hazzard p. 285</a></p>
-
 ## Key numbers
+
+### Basics
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Temporary decision maker in Israel | For urgent treatment, when the patient cannot consent and has no proxy or guardian.<br>The hospital social worker may certify one, with the director's approval.<br>Valid for 6 months. | <span class="study-source-link">Patient's Rights Act</span> |
+
+### Where they work
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Nursing in long-term settings | Skilled nursing facilities and some assisted-living facilities have nurses round the clock, but no 1:1 care. | <span class="study-source-link"><a href="?chapter=20#p280">p. 280</a></span> |
+| Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |
+
+### Whom they help
+
+
+### Problems they handle
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | How common mental illness is | Dementia: about 7%. Depression: 5%, but up to 44% in the homebound and isolated.<br>Anxiety: about 5%, very often with depression.<br>Substance use disorders: about 4%. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
 | Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
-| Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |
-| Nursing in long-term settings | Skilled nursing facilities and some assisted-living facilities have nurses round the clock, but no 1:1 care. | <span class="study-source-link"><a href="?chapter=20#p280">p. 280</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 

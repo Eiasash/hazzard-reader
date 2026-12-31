@@ -8,7 +8,9 @@ Most older adults who develop functional disability prefer to age in place rathe
 
 Selecting an effective model requires matching medical acuity, functional dependence, cognitive safety, informal caregiver capacity, and local service availability.
 
-## Scope and spectrum of home- and community-based care
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Home and community care: terms and models
 
 ### Community preference and care terminology
 
@@ -83,6 +85,8 @@ Check the fit again when health, function or the support of the caregiver change
 
 <p class="section-sources">Sources: <a href="?chapter=17#p237">Hazzard pp. 237–241</a>, <a href="?chapter=17#p243">p. 243</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Who gets it"></div>
+
 ## Who receives home- and community-based care
 
 Target populations span the frailty spectrum across community settings. Preventive home visits and geriatric assessments tend to target relatively robust, functionally independent older adults. Continuing care retirement communities (CCRCs) support robust residents through progressive decline. In contrast, home-based primary care (HBPC) serves frailer, impaired patients.
@@ -92,6 +96,8 @@ Post-acute home health, rehabilitation at home, and Hospital at Home (HaH) may b
 Formal care becomes more likely as dependence in activities of daily living (ADLs) increases. Greater dependence in instrumental activities of daily living (IADLs) has the same effect. Among people with dementia, unmarried people are more likely to receive paid care. Paid care is also more common in advanced dementia than in dementia overall.
 
 <p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard p. 241</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Team and payment"></div>
 
 ## Caregivers, interdisciplinary teams, and care delivery
 
@@ -116,6 +122,12 @@ Interdisciplinary leadership shifts substantially across home-based models:
 | **Preventive home visits** | Trained "health visitors" or community health workers | Conducts routine preventive home screening |
 
 <p class="section-sources">Sources: <a href="?chapter=17#p241">Hazzard pp. 241–243</a>.</p>
+
+## Value-based payment and integrated team trends
+
+Social, cognitive, and functional risk factors matter, and a significant share of health spending on frail older adults is preventable. This recognition accelerated **value-based payment** models tying incentives to quality and outcomes rather than volume. It also expanded interdisciplinary home medical, nursing, and social-work teams. These teams focus on patient-centered goals rather than single-disease management.
+
+<div hidden data-reader-metadata="part" data-part="Results"></div>
 
 ## Effectiveness of home-based care models
 
@@ -146,7 +158,7 @@ In one retrospective study of rehabilitation-eligible patients, home-based post-
 
 A comparative review found similar clinical outcomes between assisted living and nursing home residents. However, harms differed between home- and community-based services recipients and nursing home residents, and cost evidence remained insufficient.
 
-### Targeting, the woodwork effect, and late-loss ADLs
+### Targeting home services: woodwork effect and late-loss ADLs
 
 Cost-effectiveness depends heavily on targeting home services to high-risk populations. In theory, broad LTSS availability creates a **moral hazard ("woodwork") effect**. Impaired adults may substitute paid services for unpaid family care and raise program costs.
 
@@ -170,7 +182,9 @@ Economic findings from single-payer systems do not translate directly to fragmen
 
 <p class="section-sources">Sources: <a href="?chapter=17#p243">Hazzard pp. 243–245</a>, <a href="?chapter=17#p247">p. 247</a> (Stall 2014; Valluru 2019; Gomes 2013; Caplan 2012; Shepperd 2016; Le Berre 2017; Gregg 2019; Augustine et al. 2020; Huss 2008; Szanton 2018; Samus 2014; Wysocki 2015).</p>
 
-## Telehealth, remote monitoring, and emerging delivery trends
+<div hidden data-reader-metadata="part" data-part="Remote care"></div>
+
+## Telehealth and remote monitoring
 
 ### Telemedicine and virtual care
 
@@ -198,10 +212,6 @@ Intermittent and continuous **remote patient monitoring** typically pairs wirele
 - Chronic obstructive pulmonary disease (COPD) and home dialysis
 - Diabetes and Parkinson disease
 
-### Value-based payment and integrated team trends
-
-Social, cognitive, and functional risk factors matter, and a significant share of health spending on frail older adults is preventable. This recognition accelerated **value-based payment** models tying incentives to quality and outcomes rather than volume. It also expanded interdisciplinary home medical, nursing, and social-work teams. These teams focus on patient-centered goals rather than single-disease management.
-
 <p class="section-sources">Sources: <a href="?chapter=17#p245">Hazzard pp. 245–246</a> (Totten 2019).</p>
 
 ## Book quirks
@@ -210,18 +220,35 @@ Social, cognitive, and functional risk factors matter, and a significant share o
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Mental disability (נכה נפש) | A daily-life disability from chronic mental illness such as schizophrenia.<br>It is not nursing or cognitively frail. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
+| Home hospice | For the last 6 months of life. | <span class="study-source-link"><a href="?chapter=17#p238">p. 238</a></span> |
+
+### Who gets it
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Frail patient (תשוש) | Walks, is oriented, and needs partial help in daily activities. Dialysis or leg ulcers do not change it.<br>The Welfare Ministry handles the placement. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2025</span> |
 | Cognitively frail (תשוש נפש) | Walks, has severe cognitive decline, and needs safety supervision at all hours of the day.<br>The Mini-Mental State Examination score alone does not settle it. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2022, 2020</span> |
 | Nursing patient (סיעודי) | Chronic illness that needs long medical follow-up, plus bed or wheelchair, incontinence, or walking only with difficulty. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
+| Mental disability (נכה נפש) | A daily-life disability from chronic mental illness such as schizophrenia.<br>It is not nursing or cognitively frail. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
 | Complex nursing | A permanent nursing or cognitively frail patient with a heavy care need.<br>Pressure injury stage 3 or 4. Stage 2 or less fits a standard nursing ward.<br>Suction or inhalations more than once a day. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Who approves the status | The hospital geriatrician recommends. Only the district geriatrician approves a code.<br>Chronic ventilation: a respiratory intensive care or lung specialist. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2023, 2022, 2021, 2020</span> |
-| Who pays in a nursing ward | A code depends on the income of the patient and also of the children.<br>The health fund pays drugs, urine bags, specialist visits and hearing aids. | <span class="study-source-link">MoH circular 8/2018</span> · <span class="exam-chip">2023, 2022, 2020</span> |
 | Registered with social services | About 30% of older people, the exam answer.<br>Now 16.3%. Since 2019, people with the care benefit are not registered automatically. | <span class="exam-chip">2020</span> |
+
+### Team and payment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Who pays in a nursing ward | A code depends on the income of the patient and also of the children.<br>The health fund pays drugs, urine bags, specialist visits and hearing aids. | <span class="study-source-link">MoH circular 8/2018</span> · <span class="exam-chip">2023, 2022, 2020</span> |
+
+### Results
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Home programs that help | Transitional care: fewer readmissions, emergency visits and deaths in the 30 days after discharge.<br>Preventive home visits: lower mortality under age 77, with no benefit over 80. | <span class="study-source-link"><a href="?chapter=17#p243">p. 243</a>, <a href="?chapter=17#p244">p. 244</a></span> |
-| Home hospice | For the last 6 months of life. | <span class="study-source-link"><a href="?chapter=17#p238">p. 238</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a>; Ministry of Health, procedure 0.2.1 (2019) and circular 4/2010; Brookdale, 2018 and 2025; Edgar et al. 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

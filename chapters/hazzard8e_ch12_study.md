@@ -6,6 +6,8 @@ An aging population with complex multimorbidity and a constrained health care wo
 
 Age-Friendly Health Systems (AFHS) pair high-functioning interprofessional teams with four evidence-based elements—the **4Ms**: **What Matters, Medication, Mentation, and Mobility**—delivered together as a set across every setting and care transition to improve patient experience, population health, and value.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Interprofessional teams and the Age-Friendly Health Systems movement
 
 ### The Triple Aim, the AFHS framework, and team outcomes
@@ -35,7 +37,7 @@ High-functioning teams excel across two pillars: operational function and team r
 
 ## The 4Ms framework as an integrated set
 
-### Shifting from disease to function across handoffs
+### The 4Ms: core practices and use at handoffs
 
 An AFHS delivers the **4Ms as an integrated set** across every setting (<a href="?chapter=12#book-figure-12-2">Figure 12-2</a>). Implementing them together shifts focus from isolated diseases to function, wellness, and capabilities. It also reduces team cognitive load and prevents contradictory care plans.
 
@@ -54,7 +56,9 @@ Checking four boxes records activity but does not prove anyone adjusted treatmen
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 
-## What Matters
+<div hidden data-reader-metadata="part" data-part="The four Ms"></div>
+
+## What Matters: the patient's goals and wishes
 
 ### Aligning everyday priorities and reducing treatment burden
 
@@ -100,7 +104,7 @@ Language barriers, low literacy, distrust, past trauma, and cultural norms can d
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–174</a> · <a href="?chapter=12#book-table-12-1">Table 12-1</a></p>
 
-## Medication
+## Medication: safe prescribing and stopping drugs
 
 ### Medication overload, adherence barriers, and age-friendly prescribing
 
@@ -143,7 +147,7 @@ In the D-PRESCRIBE trial, educating patients and prescribers stopped target drug
 
 <p class="section-sources">Sources: <a href="?chapter=12#p174">Hazzard p. 174–175</a></p>
 
-## Mentation
+## Mentation: delirium, dementia and depression
 
 ### Distinguishing the three Ds and person-centered dementia care
 
@@ -205,7 +209,7 @@ no: If a slow decline limits ADL, look for dementia and give person-centered car
 
 <p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a></p>
 
-## Mobility
+## Mobility: safe movement and preventing falls
 
 ### Safe daily movement, chronic illness, and fall prevention
 
@@ -217,7 +221,9 @@ Preventing loss combines vision and hearing exams, medication review, and balanc
 
 <p class="section-sources">Sources: <a href="?chapter=12#p176">Hazzard p. 176</a></p>
 
-## Measuring value and health-system implementation
+<div hidden data-reader-metadata="part" data-part="Results"></div>
+
+## Results and implementation of Age-Friendly care
 
 ### Clinical outcomes, preventive visits, and program evaluation
 
@@ -264,14 +270,23 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | The 4Ms of age-friendly care | What Matters, Medication, Mentation and Mobility.<br>They work as a set in every setting and handoff. | <span class="study-source-link"><a href="?chapter=12#p172">p. 172</a></span> |
+
+### The four Ms
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Polypharmacy | About 20% of older adults take 10 or more drugs.<br>It is a risk factor for delirium after emergency admission. | <span class="study-source-link">p. 174, p. 175</span> |
+| Who the Beers Criteria are for | Patients 65 or older.<br>Not in hospice or at the end of life. | <span class="study-source-link">AGS Beers 2023</span> |
 | Drugs Beers says not to start | Aspirin for primary prevention. A sulfonylurea as first or second line.<br>Warfarin when a direct oral anticoagulant is possible.<br>Baclofen with an eGFR below 60 mL/min. | <span class="study-source-link">AGS Beers 2023</span> |
 | Delirium onset and rescreening | It starts over hours to days and fluctuates.<br>In Hartford's program, screening was repeated 3 times a day. | <span class="study-source-link">p. 175, p. 177</span> |
 | Depression screening | Screen every year and whenever there are symptoms.<br>Persistent depressive disorder needs at least 2 years of symptoms. | <span class="study-source-link"><a href="?chapter=12#p176">p. 176</a></span> |
-| Polypharmacy | About 20% of older adults take 10 or more drugs.<br>It is a risk factor for delirium after emergency admission. | <span class="study-source-link">p. 174, p. 175</span> |
-| Who the Beers Criteria are for | Patients 65 or older.<br>Not in hospice or at the end of life. | <span class="study-source-link">AGS Beers 2023</span> |
+
+### Results
 
 <p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a>; American Geriatrics Society Beers Criteria, 2023</p>
 

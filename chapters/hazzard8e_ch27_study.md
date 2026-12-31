@@ -6,102 +6,9 @@
 
 Before surgery answer four things: is the heart ready, which drugs must stop, how frail is he, and what does he hope for?
 
-## The heart: go, test or wait
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-Heart disease causes **25% to 30%** of all deaths around surgery. Count one point for each of six things (**Revised Cardiac Risk Index**):
-
-- **A big operation:** in the chest, in the abdomen, or on a large vessel (not the carotid)
-- **Ischemic heart disease**
-- **Heart failure**
-- **An earlier stroke or TIA**
-- **Diabetes treated with insulin**
-- **Creatinine above 2.0 mg/dL**
-
-**Risk of a major cardiac event:**
-
-- **0 points:** 0.4%
-- **1 point:** 0.9%
-- **2 points:** 7%
-- **3 or more:** about 11%
-
-Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
-
-**Exam:** a stroke 5 years ago raises his risk of a cardiac event after surgery, also when the ejection fraction is normal.
-
-Above age 65 the risk of a new stroke around the operation is higher too.
-
-**METs** measure what he can do. Four METs are climbing a flight of stairs, walking up a hill, or fast walking on the level.
-
-**Go, test or wait**
-
-| The patient | What to do |
-|---|---|
-| **Needs the operation at once** | Go. |
-| **Has an acute coronary syndrome** | Treat it first, and put off the elective operation. |
-| **Has a risk below 1%, or climbs stairs without trouble (4 METs)** | Go, without any test. |
-| **Has a higher risk, and cannot exert himself or you cannot tell** | **Stress imaging with a drug**, such as dobutamine echo, but only if the result changes what you do. |
-
-**Exam:** severe arthritis of the hip keeps him from walking, so choose dobutamine echo and not a treadmill.
-
-Do not open a coronary artery only to make the operation safer. An ejection fraction below 40% raises the risk of death, and heart failure with a normal ejection fraction is a risk too.
-
-**Now:** in heart disease, from age 65, or from 45 with symptoms, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>
-
-## Which drugs to stop, and when
-
-**Before and after the operation**
-
-| The drug | Before | After |
-|---|---|---|
-| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
-| **Warfarin** | Book: leave out 4 doses. Now: stop 5 days before. On the morning the INR must be below 1.5. | When the bleeding has stopped |
-| **Clopidogrel, prasugrel, ticagrelor** | Clopidogrel 5 to 7 days before, prasugrel 7 to 10 days, ticagrelor 3 to 5 days. | Start again soon. |
-| **Aspirin** | After a stent: go on, unless a bleed would be a catastrophe. No stent: only if the heart risk is greater than the bleeding risk (AHA/ACC, 2026). | Go on. |
-| **SGLT2 inhibitor** | Stop 3 days before, ertugliflozin 4 days: danger of ketoacidosis with a normal glucose. | When he eats again |
-| **GLP-1 agonist** | Weekly dose: stop more than 1 week before. Daily dose: 1 day. Now: at low risk of slow stomach emptying he may go on (ADA, 2027). | When he eats again |
-| **Other glucose-lowering tablets** | No glucose-lowering tablets on the morning of surgery. | See **Glucose** under What the old body cannot bear. |
-| **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. If a beta-blocker is newly needed, start it more than 7 days before.<br>No clonidine to protect the heart. | Go on. |
-| **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation. In heart failure go on. | For blood pressure: start again as soon as clinically reasonable<span class="study-source-link"> (AHA/ACC, 2026)</span>. In heart failure: Go on. |
-
-**Warfarin needs no stop** for a cataract, a simple tooth extraction or a skin biopsy.
-
-**Bridge warfarin with heparin (LMWH) only at a high risk of clots:**
-
-- **A mechanical mitral valve**
-- **A mechanical aortic valve with another risk,** such as atrial fibrillation or earlier strokes
-- **Atrial fibrillation with a stroke or TIA in the last 3 months**
-- **A fresh clot,** when the operation cannot wait
-
-A mechanical aortic valve without other risks needs no bridge. Neither does atrial fibrillation without a recent stroke or TIA.
-
-**LMWH:** stop it 24 hours before. Book: think of it again 24 to 48 hours after, by the bleeding risk. Now: after an operation with a high bleeding risk a full dose waits 48 to 72 hours<span class="study-source-link"> (ASRA, 2026)</span>.
-
-**After a DVT or pulmonary embolism** put off an elective operation for at least **3 months**.
-
-If his INR is usually above 3.0, it takes longer to fall. **The INR is still too high:** vitamin K, 1 mg IV or 2.5 mg by mouth, works within 24 hours. When it must be fast, the exam gives fresh frozen plasma. Now it is four-factor prothrombin complex with vitamin K.
-
-**After a coronary balloon or stent: how long an elective operation waits**
-
-| He had | He waits |
-|---|---|
-| **A balloon only** | 14 days |
-| **A bare-metal stent** | 30 days |
-| **A drug-eluting stent, stable disease** | 6 months |
-| **A drug-eluting stent for an acute coronary syndrome** | 12 months |
-
-**The operation cannot wait that long:** it may be considered from 3 months after a drug-eluting stent, if waiting is the greater danger.
-
-A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis.
-
-**Exam:** a stent 2 years ago and a planned knee replacement: to stop clopidogrel 5 to 7 days before or to go on with it were both accepted.
-
-<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard p. 380</a>; <a href="?chapter=75#p1162">Ch. 75, p. 1162</a>; Harrison 22e, pp. 944, 952–953, 3908–3909; PAUSE, 2019; CHEST, 2022; AHA/ACC, 2023, 2024 and 2026; ASRA, 2026.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-14024c36301bd94117cfdcb6,mcq-0bc3f87851eec6c1dbe14f6a">Asked 2x · 2024, 2022</a></p>
-
-## What the old body cannot bear
+## Aging organs and their complications around surgery
 
 **From the old organ to the complication**
 
@@ -132,7 +39,19 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 <p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard pp. 374–376</a>; <a href="?chapter=27#book-table-27-3">Table 27-3</a>; Harrison 22e, p. 3909; KDIGO, 2024; ADA, 2027.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-f065ded45c3214b7bc02b061">Asked 3x · 2026, 2025, 2024</a></p>
 
-## How frail is he
+<div hidden data-reader-metadata="part" data-part="Before surgery"></div>
+
+## Goals of the patient and the five Ms
+
+**Ask what matters to him:** often it is a good life more than a long one. Do not promise to "fix it". Tell him that recovery takes longer than in the young, perhaps with rehabilitation and help at home, and arrange the help before.
+
+Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
+
+**The five Ms** put it in order: what **matters** most, **mind**, **mobility**, **medication**, and **multimorbidity** (heart, lungs, nutrition, support). A geriatrician and the surgeon should share the care from the day the operation is planned.
+
+<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>; <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
+
+## Frailty and function before surgery: questions and scales
 
 **What to ask before surgery**
 
@@ -188,7 +107,104 @@ STS and EuroSCORE II estimate the risk of dying in a heart operation.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Ch. 8 p. 121</a>, <a href="?chapter=42#p622">Ch. 42 p. 622</a>, <a href="?chapter=75#p1152">Ch. 75 p. 1152</a>; <a href="?chapter=27#p372">Hazzard pp. 372–374</a>, <a href="?chapter=27#p378">p. 378</a>; <a href="?chapter=27#book-table-27-2">Table 27-2</a>; <a href="?chapter=42#p621">Ch. 42, p. 621</a>; NICE CG100.; Harrison 22e, p. 2581</p>
 
-## After the operation
+## Heart risk before surgery: go, test or wait
+
+Heart disease causes **25% to 30%** of all deaths around surgery. Count one point for each of six things (**Revised Cardiac Risk Index**):
+
+- **A big operation:** in the chest, in the abdomen, or on a large vessel (not the carotid)
+- **Ischemic heart disease**
+- **Heart failure**
+- **An earlier stroke or TIA**
+- **Diabetes treated with insulin**
+- **Creatinine above 2.0 mg/dL**
+
+**Risk of a major cardiac event:**
+
+- **0 points:** 0.4%
+- **1 point:** 0.9%
+- **2 points:** 7%
+- **3 or more:** about 11%
+
+Prediabetes, a right bundle branch block and mild mitral regurgitation give no point.
+
+**Exam:** a stroke 5 years ago raises his risk of a cardiac event after surgery, also when the ejection fraction is normal.
+
+Above age 65 the risk of a new stroke around the operation is higher too.
+
+**METs** measure what he can do. Four METs are climbing a flight of stairs, walking up a hill, or fast walking on the level.
+
+**Go, test or wait**
+
+| The patient | What to do |
+|---|---|
+| **Needs the operation at once** | Go. |
+| **Has an acute coronary syndrome** | Treat it first, and put off the elective operation. |
+| **Has a risk below 1%, or climbs stairs without trouble (4 METs)** | Go, without any test. |
+| **Has a higher risk, and cannot exert himself or you cannot tell** | **Stress imaging with a drug**, such as dobutamine echo, but only if the result changes what you do. |
+
+**Exam:** severe arthritis of the hip keeps him from walking, so choose dobutamine echo and not a treadmill.
+
+Do not open a coronary artery only to make the operation safer. An ejection fraction below 40% raises the risk of death, and heart failure with a normal ejection fraction is a risk too.
+
+**Now:** in heart disease, from age 65, or from 45 with symptoms, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>
+
+## Drugs before and after surgery: stop or continue
+
+**Before and after the operation**
+
+| The drug | Before | After |
+|---|---|---|
+| **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
+| **Warfarin** | Book: leave out 4 doses. Now: stop 5 days before. On the morning the INR must be below 1.5. | When the bleeding has stopped |
+| **Clopidogrel, prasugrel, ticagrelor** | Clopidogrel 5 to 7 days before, prasugrel 7 to 10 days, ticagrelor 3 to 5 days. | Start again soon. |
+| **Aspirin** | After a stent: go on, unless a bleed would be a catastrophe. No stent: only if the heart risk is greater than the bleeding risk (AHA/ACC, 2026). | Go on. |
+| **SGLT2 inhibitor** | Stop 3 days before, ertugliflozin 4 days: danger of ketoacidosis with a normal glucose. | When he eats again |
+| **GLP-1 agonist** | Weekly dose: stop more than 1 week before. Daily dose: 1 day. Now: at low risk of slow stomach emptying he may go on (ADA, 2027). | When he eats again |
+| **Other glucose-lowering tablets** | No glucose-lowering tablets on the morning of surgery. | See **Glucose** under Aging organs and their complications around surgery. |
+| **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. If a beta-blocker is newly needed, start it more than 7 days before.<br>No clonidine to protect the heart. | Go on. |
+| **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation. In heart failure go on. | For blood pressure: start again as soon as clinically reasonable<span class="study-source-link"> (AHA/ACC, 2026)</span>. In heart failure: Go on. |
+
+**Warfarin needs no stop** for a cataract, a simple tooth extraction or a skin biopsy.
+
+**Bridge warfarin with heparin (LMWH) only at a high risk of clots:**
+
+- **A mechanical mitral valve**
+- **A mechanical aortic valve with another risk,** such as atrial fibrillation or earlier strokes
+- **Atrial fibrillation with a stroke or TIA in the last 3 months**
+- **A fresh clot,** when the operation cannot wait
+
+A mechanical aortic valve without other risks needs no bridge. Neither does atrial fibrillation without a recent stroke or TIA.
+
+**LMWH:** stop it 24 hours before. Book: think of it again 24 to 48 hours after, by the bleeding risk. Now: after an operation with a high bleeding risk a full dose waits 48 to 72 hours<span class="study-source-link"> (ASRA, 2026)</span>.
+
+**After a DVT or pulmonary embolism** put off an elective operation for at least **3 months**.
+
+If his INR is usually above 3.0, it takes longer to fall. **The INR is still too high:** vitamin K, 1 mg IV or 2.5 mg by mouth, works within 24 hours. When it must be fast, the exam gives fresh frozen plasma. Now it is four-factor prothrombin complex with vitamin K.
+
+**After a coronary balloon or stent: how long an elective operation waits**
+
+| He had | He waits |
+|---|---|
+| **A balloon only** | 14 days |
+| **A bare-metal stent** | 30 days |
+| **A drug-eluting stent, stable disease** | 6 months |
+| **A drug-eluting stent for an acute coronary syndrome** | 12 months |
+
+**The operation cannot wait that long:** it may be considered from 3 months after a drug-eluting stent, if waiting is the greater danger.
+
+A stent closes most easily in the first 4 to 6 weeks. Clopidogrel irreversibly blocks platelet P2Y12 receptors, and enoxaparin cannot substitute for it against stent thrombosis.
+
+**Exam:** a stent 2 years ago and a planned knee replacement: to stop clopidogrel 5 to 7 days before or to go on with it were both accepted.
+
+<p class="section-sources">Sources: <a href="?chapter=27#p380">Hazzard p. 380</a>; <a href="?chapter=75#p1162">Ch. 75, p. 1162</a>; Harrison 22e, pp. 944, 952–953, 3908–3909; PAUSE, 2019; CHEST, 2022; AHA/ACC, 2023, 2024 and 2026; ASRA, 2026.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-14024c36301bd94117cfdcb6,mcq-0bc3f87851eec6c1dbe14f6a">Asked 2x · 2024, 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="After surgery"></div>
+
+## Care after surgery: pain, delirium, heart, blood, memory
 
 **Every morning**
 
@@ -269,7 +285,9 @@ The score is for medical (nonsurgical) inpatients. This scoring has been compuls
 <p class="section-sources">Sources: <a href="?chapter=96#p1522">Ch. 96, p. 1522</a>; Harrison 22e, p. 953.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-15cb6cf6f024d61f71bb1c94">Asked 1x · 2021</a></p>
 
-## The emergency, and the inflamed gallbladder
+<div hidden data-reader-metadata="part" data-part="Emergency surgery"></div>
+
+## Emergency surgery and acute cholecystitis
 
 Old patients die most often after an **emergency** operation, because the disease shows late and looks unusual. So do not prepare him too long: while you do, a planned operation can become an emergency.
 
@@ -279,16 +297,6 @@ Old patients die most often after an **emergency** operation, because the diseas
 
 <p class="section-sources">Sources: <a href="?chapter=27#p376">Hazzard p. 376</a>; <a href="?chapter=86#p1346">Ch. 86, p. 1346</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-79233eb27b6824ea7b609f8d">Asked 1x · 2021</a></p>
-
-## How to talk about it
-
-**Ask what matters to him:** often it is a good life more than a long one. Do not promise to "fix it". Tell him that recovery takes longer than in the young, perhaps with rehabilitation and help at home, and arrange the help before.
-
-Ask the surgeon what the result will be, and speak openly about a possible stoma. After orthopedic surgery patients with good support at home do better at 6 months.
-
-**The five Ms** put it in order: what **matters** most, **mind**, **mobility**, **medication**, and **multimorbidity** (heart, lungs, nutrition, support). A geriatrician and the surgeon should share the care from the day the operation is planned.
-
-<p class="section-sources">Sources: <a href="?chapter=27#p374">Hazzard p. 374</a>; <a href="?chapter=27#p371">Hazzard p. 371</a>, <a href="?chapter=27#p376">pp. 376–378</a>; <a href="?chapter=27#book-table-27-4">Table 27-4</a>.</p>
 
 ## Book quirks
 
@@ -301,23 +309,35 @@ Ask the surgeon what the result will be, and speak openly about a possible stoma
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
-| Revised Cardiac Risk Index | 1 point each: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes.<br>And creatinine above 2.0 mg/dL. | <span class="study-source-link">Harrison 22e, p. 3905</span> · <span class="exam-chip">2021</span> |
-| Stress test before surgery | None at low risk, or if stable at 4 metabolic equivalents or more.<br>Elevated risk, poor or unknown capacity: consider drug stress imaging if it would change care. | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
-| Clopidogrel before surgery | After coronary stenting: stop 5 to 7 days before, or continue in selected patients.<br>Keep aspirin unless bleeding would be catastrophic. | <span class="study-source-link"><a href="?chapter=27#ch27-clopidogrel">AHA/ACC guideline</a></span> · <span class="exam-chip">2022</span> |
-| Cardiac risk after surgery | A history of stroke predicts major cardiac events.<br>Ejection fraction below 40% raises mortality.<br>Heart failure with a preserved fraction raises events too. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2023</span> |
 | Cardiac death and timing | The heart causes an estimated 25% to 30% of all perioperative deaths.<br>Half of complications come within 3 weeks. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a>, <a href="?chapter=27#p376">p. 376</a></span> · <span class="exam-chip">2020</span> |
-| Padua score for clots | For medical inpatients: 4 or more is high risk.<br>3 points each: earlier venous thromboembolism, immobility 3 days or more, thrombophilia, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
-| Padua: 2 points or 1 point | 2 points: trauma or surgery in the last month.<br>1 point: age 70 or more, heart or lung failure, acute infarction or stroke, acute infection or rheumatic disease, obesity, hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
-| Surgery after a vein clot | After deep vein thrombosis or pulmonary embolism, put off elective surgery for at least 3 months. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+
+### Before surgery
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Weight and function before surgery | Loss of more than 10% in 6 months or 5% in 1 month calls for a full nutritional assessment.<br>Dependence in one daily activity: 75% greater odds of death. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p374">p. 374</a></span> |
+| Fried frailty | 3 or more of 5: weight loss, weak grip, exhaustion, slow walking, low activity. | <span class="study-source-link"><a href="?chapter=27#p372">p. 372</a>], [<a href="?chapter=42#p619">pp. 619–621</a></span> |
+| Revised Cardiac Risk Index | 1 point each: high-risk surgery, ischemic heart disease, heart failure, cerebrovascular disease, insulin-treated diabetes.<br>And creatinine above 2.0 mg/dL. | <span class="study-source-link">Harrison 22e, p. 3905</span> · <span class="exam-chip">2021</span> |
+| Cardiac risk after surgery | A history of stroke predicts major cardiac events.<br>Ejection fraction below 40% raises mortality.<br>Heart failure with a preserved fraction raises events too. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2023</span> |
+| Stress test before surgery | None at low risk, or if stable at 4 metabolic equivalents or more.<br>Elevated risk, poor or unknown capacity: consider drug stress imaging if it would change care. | <span class="study-source-link">[AHA/ACC guideline, 2026](?chapter=27#ch27-stress-imaging)</span> · <span class="exam-chip">2022</span> |
+| Stopping a direct anticoagulant | A direct oral anticoagulant (DOAC) is stopped 1 to 4 days before surgery, with no bridging.<br>Bleeding risk, clot risk and renal function set the number of days.<br>Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Stopping warfarin | With an INR goal of 2.0 to 3.0, hold four doses, so that the INR falls below 1.5.<br>Now: stop 5 days before. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
 | Heparin bridge for warfarin | Bridge while the INR is below 2.0: a mechanical mitral valve, an aortic one with another risk, atrial fibrillation with a stroke or TIA in the last 3 months, or surgery that cannot wait after a clot.<br>Stop low-molecular-weight heparin 24 hours before. Consider it again 24 to 48 hours after.<br>Now: a full dose waits 48 to 72 hours when the bleeding risk is high. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Reversing warfarin | Vitamin K, 1 mg intravenously or 2.5 mg by mouth, works within 24 hours.<br>Urgent: the exam gives fresh frozen plasma. Now four-factor prothrombin complex concentrate. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
-| Fried frailty | 3 or more of 5: weight loss, weak grip, exhaustion, slow walking, low activity. | <span class="study-source-link"><a href="?chapter=27#p372">p. 372</a>], [<a href="?chapter=42#p619">pp. 619–621</a></span> |
-| Weight and function before surgery | Loss of more than 10% in 6 months or 5% in 1 month calls for a full nutritional assessment.<br>Dependence in one daily activity: 75% greater odds of death. | <span class="study-source-link"><a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p373">p. 373</a>, <a href="?chapter=27#p374">p. 374</a></span> |
+| Surgery after a vein clot | After deep vein thrombosis or pulmonary embolism, put off elective surgery for at least 3 months. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
+| Clopidogrel before surgery | After coronary stenting: stop 5 to 7 days before, or continue in selected patients.<br>Keep aspirin unless bleeding would be catastrophic. | <span class="study-source-link"><a href="?chapter=27#ch27-clopidogrel">AHA/ACC guideline</a></span> · <span class="exam-chip">2022</span> |
+
+### After surgery
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Transfusion after surgery | Keep it for patients with symptoms, and possibly for a hemoglobin below 7 g/dL.<br>Now 8 g/dL in orthopedic surgery or cardiovascular disease, and 7.5 in cardiac surgery. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
+| Padua score for clots | For medical inpatients: 4 or more is high risk.<br>3 points each: earlier venous thromboembolism, immobility 3 days or more, thrombophilia, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Padua: 2 points or 1 point | 2 points: trauma or surgery in the last month.<br>1 point: age 70 or more, heart or lung failure, acute infarction or stroke, acute infection or rheumatic disease, obesity, hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=27#p372">Hazzard pp. 372</a>–<a href="?chapter=27#p376">376</a>, <a href="?chapter=27#p379">379</a>–<a href="?chapter=27#p380">380</a> · <a href="?chapter=27#ch27-rcri">RCRI teaching</a> · <a href="?chapter=27#ch27-stress-imaging">Stress imaging teaching</a> · <a href="?chapter=27#ch27-clopidogrel">Clopidogrel teaching</a> · <a href="?chapter=42#p619">pp. 619–621</a> · <a href="?chapter=86#p1346">p. 1346</a> · <a href="?chapter=96#p1522">p. 1522</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-10f0de0773043fed8129feaf,mcq-18b0ad7f9e472a626caf7cbe,mcq-db66212cedd8f17c624ba1ed,mcq-14024c36301bd94117cfdcb6,mcq-368d1c6ff706583ac2c3f156,mcq-0bc3f87851eec6c1dbe14f6a,mcq-7b6cc300fca7b2feb736490d,mcq-79233eb27b6824ea7b609f8d,mcq-77f06f1660813e299868c240,mcq-15cb6cf6f024d61f71bb1c94,mcq-c69b8e39936a3e480b518b24">Asked 12x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

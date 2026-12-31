@@ -6,6 +6,8 @@
 
 **Breathlessness is not aging:** look for its cause. The lung disease of old age that the exam asks here is **idiopathic pulmonary fibrosis (IPF)**. Nintedanib and pirfenidone slow it. Long treatment with prednisone does harm.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## What age changes in the lung
 
 **What the tests measure.** He breathes in as deep as he can and blows out hard until nothing more comes: all of this air is the **FVC**, and what comes in the first second is the **FEV1**. **DLCO** uses a trace of carbon monoxide to show how well gas passes into the blood.
@@ -45,6 +47,18 @@
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1231</a>; <a href="?chapter=81#p1237">Ch. 81, pp. 1237–1238</a>; Harrison 22e, p. 2253; Sharma &amp; Goodwin, Clin Interv Aging, 2006.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b51ad3fe1826ffb8741047b1,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
+## Why the lung ages, and COVID-19 in old age
+
+**Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring. What they release has a name, the senescence-associated secretory phenotype (SASP).
+
+**What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
+
+**COVID-19 shows both halves of the old defense.** Few T and B cells clear the virus slowly, and the innate defense floods the lung. Shadows on both sides can go on to acute respiratory distress syndrome (ARDS), clotting in the small vessels (DIC) and failure of many organs.
+
+<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1232</a>; <a href="?chapter=3#p50">Ch. 3, pp. 50, 56–57</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Short of breath: which test, and what it says
 
 **Do not blame the age.** Think of the airways, the lung tissue, the vessels, the muscles, the chest wall, the heart and the blood.
@@ -78,6 +92,8 @@
 | DLCO is low, volumes and ratio are normal | Anemia, the **vessels of the lung** (pulmonary hypertension, emboli), and in a smoker early emphysema |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard pp. 1230–1231</a>; <a href="?chapter=81#p1242">Ch. 81, pp. 1242</a>, <a href="?chapter=81#p1243">1243</a>; Harrison 22e, pp. 2205–2207, 2262; GOLD, 2027; ATS and ERS spirometry standard, 2019; ATS and ERS statement on fibrosis with emphysema, 2022.</p>
+
+<div hidden data-reader-metadata="part" data-part="Pulmonary fibrosis"></div>
 
 ## Idiopathic pulmonary fibrosis: when to think of it
 
@@ -157,9 +173,9 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 **Oxygen:** at least 15 hours a day when the saturation at rest is 88% or less (the book asks for 16 hours in COPD), and for walking when it falls to 88% or less. The other limits: <a href="?chapter=81s&amp;focus=full#home-oxygen">Who gets oxygen at home</a>. Who needs more than 3 L/min while he walks outside gets portable liquid oxygen<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262–2263, 2283; NICE quality standard on IPF, 2015; PANTHER-IPF, 2012; EME-TIPAC, 2020; ATS, ERS, JRS and ALAT guideline, 2022; ATS home oxygen guideline, 2020; nintedanib label, 2025; pirfenidone label, 2026.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-541d754d4b0be259fbc19247,mcq-91b98ca785a73e91ef64d8b4">Asked 4x · 2026, 2025, 2022, 2021</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-86b262840f3c7de29023078e,mcq-541d754d4b0be259fbc19247">Asked 3x · 2026, 2025, 2022</a></p>
 
-## IPF: how it goes on
+## IPF: course, and what to do when worse
 
 **About half of the patients are alive after 3 to 5 years,** and treatment slows the disease but does not halt it. FVC and DLCO at the diagnosis, after 6 and after 12 months show how fast it goes. The walking distance at the diagnosis does not tell the future.
 
@@ -174,16 +190,18 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 
 **In an acute exacerbation** give oxygen, and look for an infection, a clot and heart failure. Prednisone in a high dose for a short time is often given here, without proof that it helps. The harm above is that of months.
 
-### Other scarring lung diseases
+<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262, 2265; NICE guideline on IPF; Korean guideline on interstitial lung disease, 2026; British Society for Rheumatology, 2026; ATS, ERS, JRS and ALAT guideline, 2022.</p>
+
+## Other scarring lung diseases
 
 **Other scarring lung diseases** that get worse despite treatment get nintedanib too. Worse means two of three within a year, with no other cause: the symptoms, the CT, the lung function. For the lung function that is a loss of 5 points of predicted FVC or 10 points of predicted DLCO<span class="study-source-link"> (ATS, ERS, JRS and ALAT, 2022)</span>.
 
 - **Rheumatoid arthritis, mostly scars:** an antifibrotic, and no prednisone for the lung. The drugs for the joints go on.
 - **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is better tolerated. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262, 2265; NICE guideline on IPF; Korean guideline on interstitial lung disease, 2026; British Society for Rheumatology, 2026; ATS, ERS, JRS and ALAT guideline, 2022.</p>
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-## Protecting the old lung
+## Protecting the lung: smoking, vaccines, weight, rehabilitation
 
 **What helps, and why**
 
@@ -202,16 +220,6 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229, 1232–1233</a>; Ministry of Health vaccine guide 330, May 2025, and 380, August 2026.</p>
 
-## Why the lung ages, and what a virus shows
-
-**Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring. What they release has a name, the senescence-associated secretory phenotype (SASP).
-
-**What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
-
-**COVID-19 shows both halves of the old defense.** Few T and B cells clear the virus slowly, and the innate defense floods the lung. Shadows on both sides can go on to acute respiratory distress syndrome (ARDS), clotting in the small vessels (DIC) and failure of many organs.
-
-<p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1232</a>; <a href="?chapter=3#p50">Ch. 3, pp. 50, 56–57</a>.</p>
-
 ## Book quirks
 
 - Hazzard states that cilia line "the alveoli and bronchi" (p. 1230), whereas alveoli lack ciliated cells and are lined by type I and type II pneumocytes (motile cilia line conducting airways).
@@ -222,12 +230,27 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
+| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year, starting from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
+
+### Diagnosis
+
+
+### Pulmonary fibrosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. So do slow breathlessness and fine crackles on both sides. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
 | Diarrhea with nintedanib | About 62%, against 18% with placebo.<br>Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
-| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year, starting from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
 | Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
 

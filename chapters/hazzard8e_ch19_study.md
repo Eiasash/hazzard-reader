@@ -8,6 +8,8 @@ Older adults with multiple chronic conditions are especially vulnerable to exces
 
 There is no single silver bullet: each model has strengths and drawbacks, and measurement burden and risk adjustment remain unresolved challenges (p263, p274–275).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Defining value-based care and low-value care
 
 ### The value equation and fee-for-service incentives
@@ -18,7 +20,7 @@ Improving value can target either side, though both usually require attention to
 
 Value-based care arose in response to traditional **fee-for-service (FFS)** payment. Under FFS, clinicians and hospitals receive a fixed sum per service. Providers bear no financial risk for poor outcomes and face incentives for excess care. Multimorbid older adults face high risk of overtesting, overtreatment, and avoidable complications.
 
-### Unit of analysis and patient goals
+### Judging value: unit of analysis and patient goals
 
 Judging value depends on the unit of analysis and the patient's goals. Early hospital discharge may lower inpatient costs while shifting urgent expenses onto families. It can also trigger an emergency readmission. Likewise, a costlier therapy that restores independent walking beats a cheaper improvement in an asymptomatic lab marker.
 
@@ -37,7 +39,11 @@ Between these poles, cost alone does not define value. An expensive treatment ca
 
 **Low-value care** offers little or no benefit and risks patient harm. It also creates unnecessary out-of-pocket costs or wastes limited health resources. Substantial health spending funds these low-value services. Health systems must simultaneously expand high-value care and curtail low-value care.
 
-### Choosing Wisely and avoiding low-value care in older adults
+<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); <a href="?chapter=99#p1571">Chapter 99, p. 1571</a>; American Geriatrics Society feeding tubes position statement, 2014; <a href="https://pubmed.ncbi.nlm.nih.gov/34689441/">Israeli National Diabetes Council guidelines for older people, <em>Harefuah</em> 2021</a>; Israel national community quality indicators (QICH), 2025 data.</p>
+
+<div hidden data-reader-metadata="part" data-part="Care to avoid"></div>
+
+## Choosing Wisely and avoiding low-value care in older adults
 
 Choosing Wisely unites **over 90** medical societies to identify low-value practices clinicians should avoid. These lists are a useful first step, though broader system interventions are needed to improve value. The American Geriatrics Society (AGS) updates recommendations at [AGS Choosing Wisely, current list](https://www.healthinaging.org/choosing-wisely).
 
@@ -75,7 +81,7 @@ yes: Give the care, and watch the benefit that the patient feels and the side ef
 no: Avoid care of low value: feeding tubes in dementia, benzodiazepines as the first choice, antibiotics for bacteria in the urine without urinary symptoms, and physical restraints. Use an alternative that fits
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–264</a> (also p. 265, pp. 273–274); <a href="?chapter=99#p1571">Chapter 99, p. 1571</a>; American Geriatrics Society feeding tubes position statement, 2014; <a href="https://pubmed.ncbi.nlm.nih.gov/34689441/">Israeli National Diabetes Council guidelines for older people, <em>Harefuah</em> 2021</a>; Israel national community quality indicators (QICH), 2025 data.</p>
+<div hidden data-reader-metadata="part" data-part="How it works"></div>
 
 ## Core elements of value-based care models
 
@@ -228,6 +234,8 @@ Hospital programs have been linked to fewer readmissions and modestly better pat
 
 <p class="section-sources">Sources: <a href="?chapter=19#p267">Hazzard pp. 267–272</a> (also p. 265).</p>
 
+<div hidden data-reader-metadata="part" data-part="Measuring quality"></div>
+
 ## Quality measurement and implementation in geriatric care
 
 ### Donabedian's framework: structure, process, and outcomes
@@ -340,14 +348,29 @@ Risk-adjustment algorithms typically incorporate age, sex, and documented chroni
 
 ## Key numbers
 
+### Basics
+
+
+### Care to avoid
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Glucose target in old age | In most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.<br>At 75, hypoglycemia now may offset fewer complications later. | <span class="study-source-link">p. 264, p. 273</span> |
 | Choosing Wisely in geriatrics | The American Geriatrics Society lists 10 practices to avoid in older adults. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
-| Readmission as a measure | Readmission within 30 days of discharge is counted as a sign of poor health. | <span class="study-source-link"><a href="?chapter=19#p273">p. 273</a></span> |
-| Bundle payment | One payment for the whole episode, up to 90 days after discharge. | <span class="study-source-link"><a href="?chapter=19#p265">p. 265</a></span> |
+| Glucose target in old age | In most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.<br>At 75, hypoglycemia now may offset fewer complications later. | <span class="study-source-link">p. 264, p. 273</span> |
+
+### How it works
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Parts of value-based models | Shared financial risk, quality measures, care coordination and population health. | <span class="study-source-link"><a href="?chapter=19#p264">p. 264</a></span> |
+| Bundle payment | One payment for the whole episode, up to 90 days after discharge. | <span class="study-source-link"><a href="?chapter=19#p265">p. 265</a></span> |
+
+### Measuring quality
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Quality frameworks | Donabedian: structure, process and outcome.<br>The Consolidated Framework for Implementation Research has 5 domains. | <span class="study-source-link"><a href="?chapter=19#p272">p. 272</a>, <a href="?chapter=19#p274">p. 274</a></span> |
+| Readmission as a measure | Readmission within 30 days of discharge is counted as a sign of poor health. | <span class="study-source-link"><a href="?chapter=19#p273">p. 273</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=19#p263">Hazzard pp. 263–275</a></p>
 

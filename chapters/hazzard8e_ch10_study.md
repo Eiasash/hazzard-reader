@@ -6,6 +6,8 @@ Every clinician must be able to evaluate decision-making capacity for common cli
 
 Capacity is task-specific and potentially time-limited, resting on four patient abilities—understanding, appreciation, reasoning, and expressing a choice—while respecting autonomy and invoking surrogate or assent-based shared decision making only when capacity is genuinely impaired.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Autonomy, paternalism, and the four elements of capacity
 
 **Autonomy** is self-determination in medical care. Real-world choices also involve emotion and personal or community relationships. Autonomy is bounded by three main factors:
@@ -64,57 +66,7 @@ Inconsistency with prior choices is a **red flag** for cognitive illness, psychi
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151–152</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>), <a href="?chapter=10#p154">p. 154</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3cb7ddba4d5a84d56620fbae">Asked 1x · 2024</a></p>
 
-## Guardianship, informal management, and scope of protection
-
-Formal **guardianship** divides into guardianship of finance and guardianship of person. Guardianship of finance covers money and property. Guardianship of person covers safety, medical care, living arrangements, and support services. There are movements toward limited guardianship restricted to domains of demonstrated incapacity.
-
-Not every incapacitated adult requires judicial action. Informal family care management is common, though no statistics exist. Formal adjudication is often unnecessary when a financial **power of attorney (POA)** or health care POA exists. Concerned parties must also agree on the plan.
-
-Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
-
-### Israeli alternatives to guardianship
-
-Under Israeli law, adults aged 18 years or older are presumed capable unless restricted by law or court ruling. Courts appoint a **guardian** only as a last resort when three conditions hold:
-
-- Rights or needs would suffer without protection
-- No enduring POA is deposited
-- No less-restrictive alternative suffices
-
-Any guardianship order must minimize scope and duration. Courts must respect advance guardianship directives. Urgent guardianship must never be sought solely to refuse life-prolongation under the Dying Patient Act.
-
-**Israeli legal mechanisms for surrogate decision-making**
-
-| Israeli mechanism | Eligibility & execution | Scope, activation & limits |
-| :--- | :--- | :--- |
-| Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
-| Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity;<br>full POA signed before trained lawyer without proxy present;<br>medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives) |
-| Enduring POA: when it is valid | deposit with Administrator General is a precondition for entry into force (§32יז(א));<br>an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)) | routine approval ~3 business days;<br>inactive reminder every 3 years;<br>barred under Dying Patient Act: it does not give the proxy power there, that needs its own document;<br>2024 Amendment 21 sets 60-day review for restricted property/fees;<br>2026 Amendment 24 affirms payment-account authority |
-| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection);<br>specialist documents urgency and incapacity → social worker verifies the papers and the consent → hospital director (or health plan district physician) signs;<br>valid 6 months with re-verification before care and discharge;<br>24-hour stay on court notice (if someone gives notice of going to court, the approval is suspended for 24 hours);<br>expires immediately on guardianship filing or POA activation |
-
-### When the power of attorney comes into force
-
-An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration, with a specialist opinion unless the POA sets another test, never sole proxy discretion. The patient resumes deciding if capacity returns.
-
-Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards:
-
-- The treating physicians judge that the patient cannot give informed consent.
-- The treatment fits the patient's wishes in the POA.
-- The proxy shows the POA and commits to seek its confirmation as soon as possible. All joint proxies (when several were appointed together) must consent and commit in writing to seek confirmation.
-- A copy and the commitment are kept in the record.
-
-Clinicians must attach formal approval within 5 days or document any delay.
-
-### What a decision supporter may and may not do
-
-A court-appointed **supporter** obtains medical information, explains options plainly, and accompanies the patient to care. Implementing already-made choices requires an explicit request and documented agency authorization. The supporter never decides or signs for surgery, directives, or general banking. Third parties cannot require the supporter's presence or approval.
-
-Supporters must hold documented meetings at least monthly (or as the court orders) to track ongoing support. They must also fulfill three key statutory duties:
-
-- Report cognitive decline that prevents supported decisions
-- Avoid any illegal acts
-- Seek prior court approval for transactions involving themselves or relatives
-
-<p class="section-sources">Sources: <a href="?chapter=10#p152">Hazzard p. 152–153</a>; Israeli Legal Capacity and Guardianship Law 1962, ss. 2, 32א–35א, 47א, 67ב, 74א (Amendments 21 [2024] & 24 [2026]); Supported Decision-Making Regulations 2024 (K.T. 11262); Joint Ministry of Health & Administrator General Directive (07.08.2023); Patient's Rights Law 1996, Amendment 16 (ss. 14א–14ג, 2024).</p>
+<div hidden data-reader-metadata="part" data-part="Assessment"></div>
 
 ## Neurocognitive processes, assessment tools, and voluntarism
 
@@ -167,6 +119,8 @@ Clinicians themselves can exert subtle or blatant coercion. Narrative ethics hel
 
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153–154</a>; Sessums et al., JAMA 2011 (incapacity rates, capacity tools); Grisso et al., Psychiatr Serv 1997; Drane, JAMA 1984.</p>
 
+<div hidden data-reader-metadata="part" data-part="Capacity by task"></div>
+
 ## Task-specific capacities: medical decisions, self-care, and finances
 
 Decisional incapacity is task-specific, so deficits in one domain do not predict incapacity in another. **Medical decisions**, especially treatment consent or refusal, often trigger the first capacity evaluation.
@@ -193,7 +147,7 @@ Six First-Schedule procedures require **written consent** under Israeli law. If 
 - In vitro fertilization
 - Chemotherapy for malignancy
 
-### Self-care, home safety, and finances
+### Capacity for self-care and home safety
 
 Self-care and home safety evaluations must distinguish eccentricity or denial from dangerous cognitive impairment. Gross short-term memory loss can pose problems for day-to-day function. Subtle **frontal lobe dysfunction** impairs the ability to plan, initiate, monitor, and self-correct. This deficit poses a high safety risk.
 
@@ -220,11 +174,11 @@ Clinicians can evaluate problem-solving systematically at the bedside. A **struc
 
 **Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money are usually sufficient to warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
 
-With adequate insight and a reliable helper, a financial POA suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
+With adequate insight and a reliable helper, a financial power of attorney (POA) suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
 
 <p class="section-sources">Sources: <a href="?chapter=10#p154">Hazzard p. 154</a></p>
 
-## Legal documents, temporary incapacity, assent, and research consent
+## Capacity for wills, health proxies, directives, and research
 
 Capacity thresholds vary across legal instruments. Clinicians should document the specific instrument evaluated rather than giving a blanket judgment. **Testamentary capacity**, or making or revising a will, is often retained after ongoing financial management is lost.
 
@@ -245,7 +199,11 @@ For a will, recalling what the person is doing with the estate and expressing so
 - **Higher thresholds:** instructional advance directives demand abstract future reasoning, and clinical research carries the **highest** capacity threshold (plus private voluntarism check and assent).
 - **Israeli legal trap:** the Dying Patient Act applies only to terminal illness (≤6 months), whereas acute non-terminal ICU/surgical incapacity uses enduring/medical POA — and a medical-only POA is invalid under the Dying Patient Act.
 
-### Transient incapacity, surrogates, and research consent
+<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153</a>, <a href="?chapter=10#p154">p. 154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p. 366</a>, <a href="?chapter=72#p1102">Ch 72 pp. 1102–1103</a>).</p>
+
+<div hidden data-reader-metadata="part" data-part="Without capacity"></div>
+
+## Transient incapacity, surrogates, and research consent
 
 Incapacity may be transient or uncertain, as in delirium or after a recent stroke. Seek an interim solution—an informal surrogate, durable POA for health affairs, or temporary guardian (in Israel: a guardian, an activated POA, or a temporary medical decision-maker, see the table of Israeli legal mechanisms)—while clarifying the prognosis for decisional capacity. Follow known prior wishes, or err toward **aggressive protection of life or continued function** until clarity emerges.
 
@@ -263,7 +221,61 @@ no: While things are unclear and acute, protect life and function. Otherwise dec
 The surrogate gives informed consent, and the patient gives assent, so that present comfort and cooperation are respected
 ```
 
-### Treatment without consent and the Dying Patient Act
+## Guardianship, informal management, and scope of protection
+
+Formal **guardianship** divides into guardianship of finance and guardianship of person. Guardianship of finance covers money and property. Guardianship of person covers safety, medical care, living arrangements, and support services. There are movements toward limited guardianship restricted to domains of demonstrated incapacity.
+
+Not every incapacitated adult requires judicial action. Informal family care management is common, though no statistics exist. Formal adjudication is often unnecessary when a financial **power of attorney (POA)** or health care POA exists. Concerned parties must also agree on the plan.
+
+Court appointment provides judicial oversight, though appointed surrogates vary widely in suitability. Family closeness alone never guarantees knowledge of prior wishes, freedom from conflict, or practical competence. Capacity often goes unchallenged when informal supports cover daily needs. It may surface only during a complex decision or safety crisis.
+
+<p class="section-sources">Sources: <a href="?chapter=10#p152">Hazzard p. 152–153</a>; Israeli Legal Capacity and Guardianship Law 1962, ss. 2, 32א–35א, 47א, 67ב, 74א (Amendments 21 [2024] & 24 [2026]); Supported Decision-Making Regulations 2024 (K.T. 11262); Joint Ministry of Health & Administrator General Directive (07.08.2023); Patient's Rights Law 1996, Amendment 16 (ss. 14א–14ג, 2024).</p>
+
+<div hidden data-reader-metadata="part" data-part="Israeli law"></div>
+
+## Israeli alternatives to guardianship
+
+Under Israeli law, adults aged 18 years or older are presumed capable unless restricted by law or court ruling. Courts appoint a **guardian** only as a last resort when three conditions hold:
+
+- Rights or needs would suffer without protection
+- No enduring POA is deposited
+- No less-restrictive alternative suffices
+
+Any guardianship order must minimize scope and duration. Courts must respect advance guardianship directives. Urgent guardianship must never be sought solely to refuse life-prolongation under the Dying Patient Act.
+
+**Israeli legal mechanisms for surrogate decision-making**
+
+| Israeli mechanism | Eligibility & execution | Scope, activation & limits |
+| :--- | :--- | :--- |
+| Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
+| Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity;<br>full POA signed before trained lawyer without proxy present;<br>medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives) |
+| Enduring POA: when it is valid | deposit with Administrator General is a precondition for entry into force (§32יז(א));<br>an undeposited medical-only POA is valid for 1 year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)) | routine approval ~3 business days;<br>inactive reminder every 3 years;<br>barred under Dying Patient Act: it does not give the proxy power there, that needs its own document;<br>2024 Amendment 21 sets 60-day review for restricted property/fees;<br>2026 Amendment 24 affirms payment-account authority |
+| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA; priority goes to person named in unactivated POA or advance directives | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection);<br>specialist documents urgency and incapacity → social worker verifies the papers and the consent → hospital director (or health plan district physician) signs;<br>valid 6 months with re-verification before care and discharge;<br>24-hour stay on court notice (if someone gives notice of going to court, the approval is suspended for 24 hours);<br>expires immediately on guardianship filing or POA activation |
+
+## When the power of attorney comes into force
+
+An enduring **POA** activates only when the principal cannot understand the specific issue despite accommodations. Age, malignancy, or unaided hearing loss alone never triggers activation. Activation requires notifying designees and filing a declaration, with a specialist opinion unless the POA sets another test, never sole proxy discretion. The patient resumes deciding if capacity returns.
+
+Urgent non-delayable hospital care allows immediate proxy consent under specific safeguards:
+
+- The treating physicians judge that the patient cannot give informed consent.
+- The treatment fits the patient's wishes in the POA.
+- The proxy shows the POA and commits to seek its confirmation as soon as possible. All joint proxies (when several were appointed together) must consent and commit in writing to seek confirmation.
+- A copy and the commitment are kept in the record.
+
+Clinicians must attach formal approval within 5 days or document any delay.
+
+## What a decision supporter may and may not do
+
+A court-appointed **supporter** obtains medical information, explains options plainly, and accompanies the patient to care. Implementing already-made choices requires an explicit request and documented agency authorization. The supporter never decides or signs for surgery, directives, or general banking. Third parties cannot require the supporter's presence or approval.
+
+Supporters must hold documented meetings at least monthly (or as the court orders) to track ongoing support. They must also fulfill three key statutory duties:
+
+- Report cognitive decline that prevents supported decisions
+- Avoid any illegal acts
+- Seek prior court approval for transactions involving themselves or relatives
+
+## Treatment without consent and the Dying Patient Act
 
 Israel's Patient's Rights Law permits treatment without consent in three specific settings. Clinicians must document which legal pathway applies:
 
@@ -279,8 +291,6 @@ Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a c
 
 An *adam karov* is a devoted relative or close friend with ongoing contact with the patient. Their declaration states the patient's wish not to prolong life.
 
-<p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard p. 151</a>, <a href="?chapter=10#p153">p. 153</a>, <a href="?chapter=10#p154">p. 154</a>–<a href="?chapter=10#p155">155</a> (<a href="?chapter=26#p366">Ch 26 p. 366</a>, <a href="?chapter=72#p1102">Ch 72 pp. 1102–1103</a>).</p>
-
 ## Book quirks
 
 - Hazzard p. 153 prints "rehearsed or consolidated materials" when defining immediate memory, which describes long-term rather than immediate registration.
@@ -288,15 +298,31 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2026, 2024, 2022, 2021, 2020</span> |
 | The four elements of capacity | Understanding, appreciation, reasoning and expressing a choice. | <span class="study-source-link"><a href="?chapter=10#p152">p. 152</a></span> · <span class="exam-chip">2024</span> |
+
+### Assessment
+
+
+### Capacity by task
+
+
+### Without capacity
+
+
+### Israeli law
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist.<br>Not deposited, it is valid for 1 year. If activated in that year, it stays valid. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2020</span> |
-| What a decision supporter may do | Get medical information, explain the options and accompany the patient.<br>Never decide or sign.<br>Meet the person at least once a month. | <span class="study-source-link">Ministry of Justice, supporter role</span> · <span class="exam-chip">2026</span> |
-| Dying patient without directives | Dying means an incurable illness with at most 6 months to live.<br>The physician weighs a close person's declaration of what the patient wanted. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
+| When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2026, 2024, 2022, 2021, 2020</span> |
 | Temporary medical decision maker | For urgent care that is not an emergency. Valid for 6 months.<br>First the spouse, then an adult child, a parent, an adult sibling. | <span class="study-source-link">Patient's Rights Act</span> |
+| What a decision supporter may do | Get medical information, explain the options and accompany the patient.<br>Never decide or sign.<br>Meet the person at least once a month. | <span class="study-source-link">Ministry of Justice, supporter role</span> · <span class="exam-chip">2026</span> |
 | Emergency without consent | Major surgery, dialysis or chemotherapy: three physicians approve, unless the emergency does not allow it.<br>If the patient cannot sign: two witnesses. | <span class="study-source-link">Patient's Rights Act</span> |
+| Dying patient without directives | Dying means an incurable illness with at most 6 months to live.<br>The physician weighs a close person's declaration of what the patient wanted. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Legal Capacity and Guardianship Law 1962; Supported Decision-Making Regulations 2024; Patient's Rights Law 1996; Dying Patient Act 2005; Administrator General service page (enduring POA entry into force); Joint Ministry of Health & Administrator General Directive (07.08.2023)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9976242ecf825d241593f4bd,mcq-ecd64ab60c729ac9474151bc,mcq-3cb7ddba4d5a84d56620fbae,mcq-e72e8a76b8db84bd613defc5,mcq-b548e0a478043a7ca7d21e89,mcq-34851c7f12c60ea021445215,mcq-30ca809d5327e7a3f40fa96f,mcq-46770db589a259ce0b35d4b0,mcq-25977eff884454c1df2ec0a8">Asked 9x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>

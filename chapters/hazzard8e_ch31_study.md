@@ -4,6 +4,8 @@
 
 Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared airway and foodway, so normal aging narrows functional reserve without making an older adult's swallow inherently impaired; dysphagia emerges when acute illness, neurologic disease, or medications exhaust that reserve (p437, p442).
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Dysphagia, presbyphagia, and aspiration
 
 **Dysphagia** is difficulty swallowing from impaired oral preparation or bolus transit to the esophagus and stomach. Presbyphagia describes normal age-related swallowing changes in healthy older adults without inherent impairment. Acute illness or certain medications can push a vulnerable adult from presbyphagia to overt dysphagia. Distinguishing dysphagia, presbyphagia, and globus prevents misdiagnosis and overtreatment.
@@ -26,7 +28,58 @@ Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluatio
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
 
-## Etiologies, neuromuscular mimics, and dysphagia-inducing medications
+## How a normal swallow works
+
+Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
+
+**Normal swallowing phases across oral and pharyngeal subsystems**
+
+| Subsystem | Key phases and mechanisms (<a href="?chapter=31#book-figure-31-3">Figure 31-3</a>, <a href="?chapter=31#book-figure-31-4">Figure 31-4</a>) |
+| :--- | :--- |
+| **Horizontal (oral cavity)** | Largely volitional preparatory phase (lip/buccal containment, enzymatic saliva lubrication, chewing into a cohesive bolus) and oral transport phase (tongue grooves and seals propel the bolus posteriorly without gravity) |
+| **Vertical (pharynx, larynx, tongue dorsum)** | Gravity assists as sequential linguapalatal contact and descending pharyngeal constrictors propel the bolus; tight velopharyngeal closure prevents nasal leakage and builds positive driving pressure |
+
+Airway protection spans **three levels of sphincteric closure**: the aryepiglottic folds, false vocal folds, and true vocal folds. The true vocal folds serve as "the last line of defense." Suprahyoid, thyrohyoid, and pharyngeal elevator muscles lift the hyolaryngeal complex upward and forward. Together with tongue-base retraction, this movement shields the laryngeal vestibule and routes the bolus laterally around the airway.
+
+The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal swallowing, UES relaxation and opening occur before the bolus reaches the hypopharynx. Opening requires four criteria:
+- Muscle tone relaxation
+- Tissue compliance
+- Hyolaryngeal traction force
+- Bolus pulsion force
+
+**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
+
+```flow
+In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
+The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
+The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
+```
+
+### Neural and muscular coordination
+
+Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-31-2">Table 31-2</a>). The cerebrum, midbrain, paired brainstem centers, and cranial nerve (CN) pathways coordinate it. A normal swallow takes 2 seconds or less. It engages chewing muscles and 26 pairs of striated pharyngeal and laryngeal muscles (<a href="?chapter=31#book-figure-31-5">Figure 31-5</a>).
+
+<a href="?chapter=31#book-table-31-2">Table 31-2</a> covers masseter, temporalis, and pterygoid (CN V), facial (CN VII), and lingual (CN XII) muscles. Pharyngeal muscles rely on CN IX and X. Efferent motor fibers run in the cranial nerves and the ansa cervicalis.
+
+<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
+
+## Senescent swallowing and functional reserve
+
+Healthy aging narrows oropharyngeal functional reserve without causing overt dysphagia by itself. Stressors such as central nervous system (CNS)-altering medications, nasogastric (NG) tubes, tracheostomy, or frailty overwhelm this reserve. <a href="?chapter=31#book-figure-31-6">Figure 31-6</a> shows how **sarcopenia** and aging lead to presbyphagia. Presbyphagia combined with stroke or dementia raises the risk of dysphagia, with dehydration, malnutrition, pneumonia, and readmission.
+
+In adults **older than 65**, key pharyngeal events start later than in adults younger than 45. These delayed events include laryngeal vestibule closure, maximal hyolaryngeal excursion, and UES opening. Healthy older adults generally avoid airway invasion, yet they compensate less effectively under demanding conditions.
+
+Oral events may uncouple from the pharyngeal response (<a href="?chapter=31#book-figure-31-7">Figure 31-7</a>). Material can then pool in the valleculae and pyriform sinuses beside an open airway.
+
+### Functional reserve and central changes
+
+Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**. Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
+
+Centrally, slower swallowing correlates with **periventricular white-matter hyperintensities (PVHs)** along corticobulbar tracts, and cerebral atrophy may also contribute. Peripherally, facial, masticatory, and lingual muscles undergo age-related losses in strength and contraction speed. A slower yet coordinated swallow in healthy older adults may represent compensatory motor-unit recruitment rather than neurologic deterioration.
+
+<p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
+
+## Causes of dysphagia and risk factors for aspiration
 
 ### Age-related cofactors and aspiration risk factors
 
@@ -56,36 +109,10 @@ Between **50% and 75%** of patients with recent acute stroke develop eating and 
 
 Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling nasogastric (NG) tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
 
-### Myasthenia gravis: fatigable chewing and diplopia
+<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-5ca3f594502cdce2347b4070">Asked 3x · 2026, 2025, 2023</a></p>
 
-<a href="?chapter=31#book-table-31-3">Table 31-3</a> lists **myasthenia gravis (MG)** among neurologic causes of dysphagia. Fatigable jaw weakness while chewing tough foods such as meat suggests a neuromuscular junction (NMJ) disorder. Accompanying signs include ptosis, diplopia, nasal dysarthria, dysphagia, and proximal limb weakness.
-
-Symptoms worsen late in the day and improve with rest. Deep tendon reflexes and sensation remain preserved. Weakness generalizes in about 85% of cases.
-
-Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassay first. If negative, test for anti-muscle-specific tyrosine kinase (MuSK) and lipoprotein receptor-related protein 4 (LRP4) antibodies. Test LRP4 only when the picture and the nerve tests are clear for myasthenia, because it has a low specificity.
-
-**Myasthenia gravis autoantibodies, sensitivity, and diagnostic notes**
-
-| Antibody | Positivity in MG | Clinical note |
-| :--- | :--- | :--- |
-| **Anti-AChR** | ~85% generalized; 50% ocular | First-line radioimmunoassay |
-| **Anti-MuSK** | ~40% of AChR-negative generalized (10% overall) | Check if AChR-negative |
-| **Anti-LRP4** | 1%–3% overall (~2% of AChR-negative generalized) | Check if AChR-negative |
-
-### Electrophysiologic testing, imaging, and MG mimics
-
-Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
-
-An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries.
-
-Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
-
-Several autoimmune disorders mimic MG bulbar or ocular weakness. So do Lambert-Eaton syndrome, hyperthyroidism, botulism, an intracranial mass, oculopharyngeal dystrophy, mitochondrial myopathy, and drug-induced or congenital myasthenia<span class="study-source-link"> (Harrison 22e, p. 3627)</span>. Targeted serology and cerebrospinal fluid testing help exclude them:
-- Miller Fisher syndrome (anti-GQ1b immunoglobulin G [IgG] in >90%)
-- Multiple sclerosis (oligoclonal bands in >90%)
-- Anti-N-methyl-D-aspartate (NMDA) receptor encephalitis
-
-### Medications that impair swallowing
+## Medications that impair swallowing
 
 More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href="?chapter=31#book-table-31-5">Table 31-5</a>). Amitriptyline causes anticholinergic xerostomia that impairs bolus formation. Antipsychotics can also delay bulbar neuromuscular responses through extrapyramidal effects.
 
@@ -105,8 +132,50 @@ Taking pills lying down or with too little water can cause pill esophagitis. Com
 - Potassium chloride and ferrous sulfate
 - Nonsteroidal anti-inflammatory drugs (NSAIDs) and bisphosphonates
 
-<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-5ca3f594502cdce2347b4070">Asked 4x · 2026, 2025, 2023</a></p>
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Myasthenia gravis: fatigable chewing and diplopia
+
+<a href="?chapter=31#book-table-31-3">Table 31-3</a> lists **myasthenia gravis (MG)** among neurologic causes of dysphagia. Fatigable jaw weakness while chewing tough foods such as meat suggests a neuromuscular junction (NMJ) disorder. Accompanying signs include ptosis, diplopia, nasal dysarthria, dysphagia, and proximal limb weakness.
+
+Symptoms worsen late in the day and improve with rest. Deep tendon reflexes and sensation remain preserved. Weakness generalizes in about 85% of cases.
+
+Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassay first. If negative, test for anti-muscle-specific tyrosine kinase (MuSK) and lipoprotein receptor-related protein 4 (LRP4) antibodies. Test LRP4 only when the picture and the nerve tests are clear for myasthenia, because it has a low specificity.
+
+**Myasthenia gravis autoantibodies, sensitivity, and diagnostic notes**
+
+| Antibody | Positivity in MG | Clinical note |
+| :--- | :--- | :--- |
+| **Anti-AChR** | ~85% generalized; 50% ocular | First-line radioimmunoassay |
+| **Anti-MuSK** | ~40% of AChR-negative generalized (10% overall) | Check if AChR-negative |
+| **Anti-LRP4** | 1%–3% overall (~2% of AChR-negative generalized) | Check if AChR-negative |
+
+## Myasthenia gravis: nerve tests, imaging and mimics
+
+Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
+
+An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries.
+
+Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
+
+Several autoimmune disorders mimic MG bulbar or ocular weakness. So do Lambert-Eaton syndrome, hyperthyroidism, botulism, an intracranial mass, oculopharyngeal dystrophy, mitochondrial myopathy, and drug-induced or congenital myasthenia<span class="study-source-link"> (Harrison 22e, p. 3627)</span>. Targeted serology and cerebrospinal fluid testing help exclude them:
+- Miller Fisher syndrome (anti-GQ1b immunoglobulin G [IgG] in >90%)
+- Multiple sclerosis (oligoclonal bands in >90%)
+- Anti-N-methyl-D-aspartate (NMDA) receptor encephalitis
+
+## Zenker diverticulum and achalasia
+
+Two esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration.
+
+Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
+
+In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
+
+**Pneumatic dilation is only for a patient fit for surgery:** it perforates the esophagus in 1.9%, and a perforation may need surgical repair.
+
+Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
 
 ## Warning signs, history, and localizing the swallow failure
 
@@ -134,21 +203,11 @@ Symptom timing, location, and bolus consistency localize the **swallowing failur
 | **Esophageal (solids only)** | Substernal sticking seconds after swallowing; neck or chest pain, heartburn | Intermittent: lower esophageal (Schatzki) ring or eosinophilic esophagitis; progressive: peptic stricture or carcinoma |
 | **Esophageal (solids + liquids)** | Substernal sticking with both consistencies | Neuromuscular or motility disorder |
 
-### Zenker diverticulum and achalasia
-
-Two additional esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration.
-
-Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
-
-In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
-
-**Pneumatic dilation is only for a patient fit for surgery:** it perforates the esophagus in 1.9%, and a perforation may need surgical repair.
-
-Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
-
 <p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e, p. 294 (Zenker diverticulum) and p. 2508 (achalasia); American College of Gastroenterology achalasia guideline (Vaezi et al., 2020).; ACG achalasia guideline, 2020</p>
 
-## Screening, the team, and assessment tools
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Swallow screening, the team, and assessment scales
 
 Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**.
 
@@ -213,6 +272,8 @@ Treat the mechanism that you found, with postures, a changed diet and exercises
 
 <p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Treatment: compensation, diet modification, and rehabilitation
 
 Adherence to thickened liquids and swallowing exercises is often poor due to limited insight, misaligned goals, or inadequate education. Patient-reported scales (SWAL-QOL, EAT-10, SSQ, MDADI) help tailor care to patient priorities. **Compensatory** management modifies bolus flow, diet, posture, or equipment without altering biology. Rehabilitative therapy improves muscle or neural function, and both approaches may be combined.
@@ -255,25 +316,6 @@ In Israel, write the texture as a level (0–7) of the International Dysphagia D
 
 <p class="section-sources">Sources: <a href="?chapter=31#p449">Hazzard pp. 449–450</a>; Logemann et al. (<em>J Speech Lang Hear Res</em> 2008); Robbins et al. (<em>Ann Intern Med</em> 2008); Gillman et al. (<em>Dysphagia</em> 2017); ESPEN geriatric nutrition guideline (2022).</p>
 
-## Prevention, oral hygiene, and aspiration pneumonia
-
-Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
-
-**Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
-
-### Oral care trials and medication-associated microaspiration
-
-Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia. Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
-
-A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
-
-Medication choice alters microaspiration risk, which rises with male sex, dementia, COPD, **antipsychotics**, and proton pump inhibitors (PPIs). Avoid sedatives and antipsychotics, and restrict PPIs to clear indications because gastric achlorhydria promotes bacterial overgrowth.
-
-An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
-
 ## Oral versus nonoral intake and feeding tubes in advanced dementia
 
 Deciding between oral feeding and enteral nutrition cannot rely solely on swallowing mechanics or instrumental findings. Clinicians must weigh **autonomy**, dignity, self-respect, and QOL, placing the competent patient's wishes before the family's. Because nonoral feeding carries major harms in frail older adults, behavioral, dietary, and environmental strategies are often preferred.
@@ -307,56 +349,26 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (pp. 430–431); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
 
-## How a normal swallow works
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
+## Prevention, oral hygiene, and aspiration pneumonia
 
-**Normal swallowing phases across oral and pharyngeal subsystems**
+Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
 
-| Subsystem | Key phases and mechanisms (<a href="?chapter=31#book-figure-31-3">Figure 31-3</a>, <a href="?chapter=31#book-figure-31-4">Figure 31-4</a>) |
-| :--- | :--- |
-| **Horizontal (oral cavity)** | Largely volitional preparatory phase (lip/buccal containment, enzymatic saliva lubrication, chewing into a cohesive bolus) and oral transport phase (tongue grooves and seals propel the bolus posteriorly without gravity) |
-| **Vertical (pharynx, larynx, tongue dorsum)** | Gravity assists as sequential linguapalatal contact and descending pharyngeal constrictors propel the bolus; tight velopharyngeal closure prevents nasal leakage and builds positive driving pressure |
+**Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
 
-Airway protection spans **three levels of sphincteric closure**: the aryepiglottic folds, false vocal folds, and true vocal folds. The true vocal folds serve as "the last line of defense." Suprahyoid, thyrohyoid, and pharyngeal elevator muscles lift the hyolaryngeal complex upward and forward. Together with tongue-base retraction, this movement shields the laryngeal vestibule and routes the bolus laterally around the airway.
+### Oral care trials and medication-associated microaspiration
 
-The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal swallowing, UES relaxation and opening occur before the bolus reaches the hypopharynx. Opening requires four criteria:
-- Muscle tone relaxation
-- Tissue compliance
-- Hyolaryngeal traction force
-- Bolus pulsion force
+Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia. Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
 
-**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
+A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
 
-```flow
-In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
-The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
-The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
-```
+Medication choice alters microaspiration risk, which rises with male sex, dementia, COPD, **antipsychotics**, and proton pump inhibitors (PPIs). Avoid sedatives and antipsychotics, and restrict PPIs to clear indications because gastric achlorhydria promotes bacterial overgrowth.
 
-### Neural and muscular coordination
+An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
 
-Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-31-2">Table 31-2</a>). The cerebrum, midbrain, paired brainstem centers, and cranial nerve (CN) pathways coordinate it. A normal swallow takes 2 seconds or less. It engages chewing muscles and 26 pairs of striated pharyngeal and laryngeal muscles (<a href="?chapter=31#book-figure-31-5">Figure 31-5</a>).
-
-<a href="?chapter=31#book-table-31-2">Table 31-2</a> covers masseter, temporalis, and pterygoid (CN V), facial (CN VII), and lingual (CN XII) muscles. Pharyngeal muscles rely on CN IX and X. Efferent motor fibers run in the cranial nerves and the ansa cervicalis.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
-
-## Senescent swallowing and functional reserve
-
-Healthy aging narrows oropharyngeal functional reserve without causing overt dysphagia by itself. Stressors such as central nervous system (CNS)-altering medications, nasogastric (NG) tubes, tracheostomy, or frailty overwhelm this reserve. <a href="?chapter=31#book-figure-31-6">Figure 31-6</a> shows how **sarcopenia** and aging lead to presbyphagia. Presbyphagia combined with stroke or dementia raises the risk of dysphagia, with dehydration, malnutrition, pneumonia, and readmission.
-
-In adults **older than 65**, key pharyngeal events start later than in adults younger than 45. These delayed events include laryngeal vestibule closure, maximal hyolaryngeal excursion, and UES opening. Healthy older adults generally avoid airway invasion, yet they compensate less effectively under demanding conditions.
-
-Oral events may uncouple from the pharyngeal response (<a href="?chapter=31#book-figure-31-7">Figure 31-7</a>). Material can then pool in the valleculae and pyriform sinuses beside an open airway.
-
-### Functional reserve and central changes
-
-Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**. Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
-
-Centrally, slower swallowing correlates with **periventricular white-matter hyperintensities (PVHs)** along corticobulbar tracts, and cerebral atrophy may also contribute. Peripherally, facial, masticatory, and lingual muscles undergo age-related losses in strength and contraction speed. A slower yet coordinated swallow in healthy older adults may represent compensatory motor-unit recruitment rather than neurologic deterioration.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
 
 ## Book quirks
 
@@ -367,17 +379,39 @@ Centrally, slower swallowing correlates with **periventricular white-matter hype
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
+| Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
+| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
+| Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
+| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+
+### Types
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, pp. 3627–3628</span> · <span class="exam-chip">2025, 2023</span> |
-| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
-| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+
+### Signs
+
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
 | Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
-| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
-| Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
-| Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
+
+### Prevention
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3628 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>

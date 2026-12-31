@@ -6,31 +6,7 @@
 
 At rest the old kidney keeps water, salt and potassium in balance. Under load it fails: dehydration, too much fluid, acute illness. So estimate the filtration in every old patient.
 
-## The creatinine: how much filtration is left
-
-**Exam:** a woman of 79 goes from 0.8 to 1.1 mg/dL within a year, without complaints. This is not age: her muscle has shrunk, so the creatinine should have stayed stable. An eGFR of 51.1 is stage 3a (45 to 59), not stage 2.
-
-**A rise of 0.3 mg/dL within 48 hours is acute kidney injury,** also when the result is still inside the normal range<span class="study-source-link"> (KDIGO, 2012)</span>. A meal of cooked meat or fish can raise it for some hours too, so repeat the test at least 12 hours after such a meal<span class="study-source-link"> (KDIGO, 2024)</span>.
-
-**The first rise costs the most.** Clearance and creatinine lie on a curve, not on a straight line. From 0.8 to 1.5 mg/dL he loses far more filtration than from 1.5 to 3, or from 3 to 5.5.
-
-**Cockcroft-Gault** gives the clearance in mL/min: (140 − age) × weight in kg ÷ (72 × creatinine in mg/dL). Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL.
-
-**Which estimate for whom**
-
-| The method | Use it for | Its weakness |
-|---|---|---|
-| **Cockcroft-Gault** | Doses of drugs | Probably too high in frail women with little muscle |
-| **MDRD** | The older automatic eGFR | Made from people of 18 to 70, never tested in the very old or frail |
-| **CKD-EPI** | Today's automatic eGFR, more accurate than MDRD | It still needs the creatinine, and so the muscle. |
-| **Cystatin C** | A patient with little muscle: it does not depend on it.<br>A protein that all cells make at a steady rate and the kidney filters. | Best used together with creatinine. After an amputation in a healthy person use it alone. |
-| **24-hour urine** | **Exam:** the most reliable routine test in the very old and frail | A little too high, because the tubule adds creatinine |
-| **Iothalamate clearance** | The gold standard | Too expensive for every day |
-
-**Now:** creatinine and cystatin C together, or a measured filtration when the decision needs precision. Timed urine is only the last resort<span class="study-source-link"> (KDIGO, 2024)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; KDIGO, 2024.; Harrison 22e, p. 339</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-3000a3b52a1c7be7af13bd6b">Asked 2x · 2025, 2020</a></p>
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## What age does to the kidney, and what it never does
 
@@ -58,7 +34,101 @@ About 5% to 10% lose filtration fast without another disease. Hypertension and d
 <p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1274</a>; Harrison 22e, pp. 2413–2414.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ed04f987b65bb44e392ebaeb,mcq-644ec3dbed6cc9d59591d245,mcq-03e515ea1394f1b7d0176064,mcq-9d2304f27d614fa4907fbfd2">Asked 4x · 2024, 2023, 2022, 2020</a></p>
 
-## The potassium is high
+## Why the old kidney scars
+
+He is born with about 1 million nephrons in each kidney and makes no new ones. The **podocytes** that cover the filter cannot divide. When they are lost, the bare membrane scars, and in the end the whole glomerulus is gone.
+
+**Hyperfiltration** is too much pressure in the glomeruli that are left. That it harms them is only a hypothesis, and it is not a part of normal aging. An ACE inhibitor widens the vessel after the glomerulus and so lowers this pressure. It slows a kidney disease, but nobody knows whether it slows normal aging.
+
+**In rats it is different:** the kidney grows for life and protein in the urine is normal. Eating a third less stops the aging of their kidney. In people neither fewer calories nor less protein is proved to do that.
+
+Kidney failure is a disease of old age: new cases peak from 80 to 84. After giving one kidney away, people lost no filtration faster over 20 years.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard p. 1267</a>, <a href="?chapter=82#p1271">pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Kidney function"></div>
+
+## The creatinine: how much filtration is left
+
+**Exam:** a woman of 79 goes from 0.8 to 1.1 mg/dL within a year, without complaints. This is not age: her muscle has shrunk, so the creatinine should have stayed stable. An eGFR of 51.1 is stage 3a (45 to 59), not stage 2.
+
+**A rise of 0.3 mg/dL within 48 hours is acute kidney injury,** also when the result is still inside the normal range<span class="study-source-link"> (KDIGO, 2012)</span>. A meal of cooked meat or fish can raise it for some hours too, so repeat the test at least 12 hours after such a meal<span class="study-source-link"> (KDIGO, 2024)</span>.
+
+**The first rise costs the most.** Clearance and creatinine lie on a curve, not on a straight line. From 0.8 to 1.5 mg/dL he loses far more filtration than from 1.5 to 3, or from 3 to 5.5.
+
+**Cockcroft-Gault** gives the clearance in mL/min: (140 − age) × weight in kg ÷ (72 × creatinine in mg/dL). Multiply by 0.85 for women, and divide µmol/L by 88.4 to get mg/dL.
+
+**Which estimate for whom**
+
+| The method | Use it for | Its weakness |
+|---|---|---|
+| **Cockcroft-Gault** | Doses of drugs | Probably too high in frail women with little muscle |
+| **MDRD** | The older automatic eGFR | Made from people of 18 to 70, never tested in the very old or frail |
+| **CKD-EPI** | Today's automatic eGFR, more accurate than MDRD | It still needs the creatinine, and so the muscle. |
+| **Cystatin C** | A patient with little muscle: it does not depend on it.<br>A protein that all cells make at a steady rate and the kidney filters. | Best used together with creatinine. After an amputation in a healthy person use it alone. |
+| **24-hour urine** | **Exam:** the most reliable routine test in the very old and frail | A little too high, because the tubule adds creatinine |
+| **Iothalamate clearance** | The gold standard | Too expensive for every day |
+
+**Now:** creatinine and cystatin C together, or a measured filtration when the decision needs precision. Timed urine is only the last resort<span class="study-source-link"> (KDIGO, 2024)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1268">Hazzard pp. 1268–1269</a>; <a href="?chapter=82#book-figure-82-1">Figure 82-1</a>; KDIGO, 2024.; Harrison 22e, p. 339</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-3000a3b52a1c7be7af13bd6b">Asked 2x · 2025, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Chronic kidney disease"></div>
+
+## Chronic kidney disease: stage it, refer, protect
+
+**It is chronic** when damage (mostly proteinuria) or a low filtration lasts **3 months or more**. So repeat a single low value. Small kidneys on an ultrasound prove it at once<span class="study-source-link"> (KDIGO, 2024)</span>.
+
+**The stages**
+
+| The stage | Filtration, mL/min/1.73 m² | What it means |
+|---|---|---|
+| **1** | 90 or more | Only with damage, such as proteinuria |
+| **2** | 60 to 89 | Only with damage |
+| **3a and 3b** | 45 to 59, and 30 to 44 | Look for the complications. |
+| **4** | 15 to 29 | **Refer** to a nephrologist, and talk about dialysis. |
+| **5** | Below 15, or dialysis | Kidney failure |
+
+**Add the albumin** in the urine: A1 is a ratio to creatinine below 30 mg/g, A2 is 30 to 300, A3 above 300 mg/g. Confirm 30 or more in the first urine of the morning<span class="study-source-link"> (KDIGO, 2024)</span>. In a light patient with little muscle the ratio reads too high.
+
+**Refer also**<span class="study-source-link"> (KDIGO, 2024)</span>:
+
+- **The filtration falls** by more than 20% and stays down, or by more than 30% after starting an ACE inhibitor, an ARB or an SGLT2 inhibitor.
+- **The blood pressure** stays high on 4 drugs.
+- **The potassium** stays abnormal.
+- **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
+- **The albumin** stays high: above 700 mg/g, or from 300 mg/g with hematuria. The book names no number.
+
+**Complications:** hypertension, anemia, more cardiovascular disease and death, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy, depression, and impaired function and well-being.
+
+**Protect what is left**
+
+| What | The target | Take care |
+|---|---|---|
+| **Blood pressure** | Systolic below 120 mm Hg, with an ACE inhibitor or an ARB. | Never both. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
+| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. |
+| **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the full ACE inhibitor or ARB | Only with a normal potassium |
+| **Protein** | 0.8 g/kg a day in stages 3 to 5. | More in frailty or sarcopenia. Not above 1.3 g/kg if the disease may progress. |
+| **Poisons** | No NSAID by mouth, no aminoglycoside. For a painful knee diclofenac gel is safer than tablets, but take care in severe kidney disease. | Fit the dose and the interval of every drug to the kidney. |
+
+**Pause the SGLT2 inhibitor** when he vomits, eats almost nothing or has an operation: danger of ketoacidosis.
+
+**After starting an ACE inhibitor or an ARB** the creatinine may rise. Go on, unless it rises by more than 30% within 4 weeks<span class="study-source-link"> (KDIGO, 2024)</span>.
+
+Treat blood lipids, glucose and overweight too.
+
+**Contrast for CT, exam:** take great care to avoid it in renal impairment.
+
+**Now:** the risk is very small above an eGFR of 30. Give saline first in acute kidney injury or below 30 without dialysis, and consider it from 30 to 44 in a patient at high risk<span class="study-source-link"> (ACR and NKF, 2020)</span>.
+
+**What is at stake:** on dialysis he dies four to five times as often as others of his age, and has ten times their risk of a cardiovascular event. A transplant, even from an old donor, is better than dialysis, and healthy patients in their late sixties and early seventies are accepted.
+
+<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard p. 1269</a>, <a href="?chapter=82#p1276">pp. 1276–1277</a>; <a href="?chapter=82#book-table-82-1">Table 82-1</a>; <a href="?chapter=82#book-table-82-2">Table 82-2</a>; Harrison 22e, p. 3386; KDIGO, 2024; ACR and NKF, 2020.</p>
+
+<div hidden data-reader-metadata="part" data-part="High potassium"></div>
+
+## High potassium (hyperkalemia): signs, causes and treatment
 
 **First: is it real?** In a patient who looks well think of a false value: hemolysis in the tube, **very many platelets**, very many white cells, or a disease of the red cells. Measure the potassium in **plasma**.
 
@@ -124,7 +194,9 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 <p class="section-sources">Sources: <a href="?chapter=82#p1271">Hazzard p. 1271</a>; Harrison 22e, pp. 358, 361, 368; UKKA, 2026; KDIGO, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f7f1da57f641c281b8dd1d40,mcq-a048ac58a4684acecde15357,mcq-99459c812e2b52319571977f,mcq-4ad821566fb38aba47438d71">Asked 4x · 2025, 2024</a></p>
 
-## The potassium is low
+<div hidden data-reader-metadata="part" data-part="Low potassium"></div>
+
+## Low potassium (hypokalemia): signs, causes and treatment
 
 **Think of it** (below 3.5 mmol/L) in **weakness, ileus, polyuria**, fatigue or an arrhythmia, above all when he takes a diuretic such as **furosemide**.
 
@@ -152,68 +224,6 @@ He may feel nothing, or be weak and tired, with bradycardia and weak reflexes. P
 <p class="section-sources">Sources: <a href="?chapter=82#p1270">Hazzard pp. 1270–1271</a>; Harrison 22e, pp. 356, 1874.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a1aa8dc766d2c3afb2e30713,mcq-8af38ea7cc6ef7cd16c20dde">Asked 2x · 2024, 2023</a></p>
 
-## Chronic kidney disease: stage it, refer, protect
-
-**It is chronic** when damage (mostly proteinuria) or a low filtration lasts **3 months or more**. So repeat a single low value. Small kidneys on an ultrasound prove it at once<span class="study-source-link"> (KDIGO, 2024)</span>.
-
-**The stages**
-
-| The stage | Filtration, mL/min/1.73 m² | What it means |
-|---|---|---|
-| **1** | 90 or more | Only with damage, such as proteinuria |
-| **2** | 60 to 89 | Only with damage |
-| **3a and 3b** | 45 to 59, and 30 to 44 | Look for the complications. |
-| **4** | 15 to 29 | **Refer** to a nephrologist, and talk about dialysis. |
-| **5** | Below 15, or dialysis | Kidney failure |
-
-**Add the albumin** in the urine: A1 is a ratio to creatinine below 30 mg/g, A2 is 30 to 300, A3 above 300 mg/g. Confirm 30 or more in the first urine of the morning<span class="study-source-link"> (KDIGO, 2024)</span>. In a light patient with little muscle the ratio reads too high.
-
-**Refer also**<span class="study-source-link"> (KDIGO, 2024)</span>:
-
-- **The filtration falls** by more than 20% and stays down, or by more than 30% after starting an ACE inhibitor, an ARB or an SGLT2 inhibitor.
-- **The blood pressure** stays high on 4 drugs.
-- **The potassium** stays abnormal.
-- **The calculated risk** of kidney failure within 5 years reaches 3% to 5%.
-- **The albumin** stays high: above 700 mg/g, or from 300 mg/g with hematuria. The book names no number.
-
-**Complications:** hypertension, anemia, more cardiovascular disease and death, disturbed calcium and phosphorus with bone disease, poor nutrition, neuropathy, depression, and impaired function and well-being.
-
-**Protect what is left**
-
-| What | The target | Take care |
-|---|---|---|
-| **Blood pressure** | Systolic below 120 mm Hg, with an ACE inhibitor or an ARB. | Never both. Less strict in frailty, falls, orthostatic hypotension or a very short life ahead. |
-| **SGLT2 inhibitor** | From an eGFR of 20: with diabetes, heart failure, or albumin of 200 mg/g or more. | Go on with it below 20, until dialysis. |
-| **Finerenone** | Type 2 diabetes, eGFR above 25, and albumin above 30 mg/g in spite of the full ACE inhibitor or ARB | Only with a normal potassium |
-| **Protein** | 0.8 g/kg a day in stages 3 to 5. | More in frailty or sarcopenia. Not above 1.3 g/kg if the disease may progress. |
-| **Poisons** | No NSAID by mouth, no aminoglycoside. For a painful knee diclofenac gel is safer than tablets, but take care in severe kidney disease. | Fit the dose and the interval of every drug to the kidney. |
-
-**Pause the SGLT2 inhibitor** when he vomits, eats almost nothing or has an operation: danger of ketoacidosis.
-
-**After starting an ACE inhibitor or an ARB** the creatinine may rise. Go on, unless it rises by more than 30% within 4 weeks<span class="study-source-link"> (KDIGO, 2024)</span>.
-
-Treat blood lipids, glucose and overweight too.
-
-**Contrast for CT, exam:** take great care to avoid it in renal impairment.
-
-**Now:** the risk is very small above an eGFR of 30. Give saline first in acute kidney injury or below 30 without dialysis, and consider it from 30 to 44 in a patient at high risk<span class="study-source-link"> (ACR and NKF, 2020)</span>.
-
-**What is at stake:** on dialysis he dies four to five times as often as others of his age, and has ten times their risk of a cardiovascular event. A transplant, even from an old donor, is better than dialysis, and healthy patients in their late sixties and early seventies are accepted.
-
-<p class="section-sources">Sources: <a href="?chapter=82#p1269">Hazzard p. 1269</a>, <a href="?chapter=82#p1276">pp. 1276–1277</a>; <a href="?chapter=82#book-table-82-1">Table 82-1</a>; <a href="?chapter=82#book-table-82-2">Table 82-2</a>; Harrison 22e, p. 3386; KDIGO, 2024; ACR and NKF, 2020.</p>
-
-## Why the old kidney scars
-
-He is born with about 1 million nephrons in each kidney and makes no new ones. The **podocytes** that cover the filter cannot divide. When they are lost, the bare membrane scars, and in the end the whole glomerulus is gone.
-
-**Hyperfiltration** is too much pressure in the glomeruli that are left. That it harms them is only a hypothesis, and it is not a part of normal aging. An ACE inhibitor widens the vessel after the glomerulus and so lowers this pressure. It slows a kidney disease, but nobody knows whether it slows normal aging.
-
-**In rats it is different:** the kidney grows for life and protein in the urine is normal. Eating a third less stops the aging of their kidney. In people neither fewer calories nor less protein is proved to do that.
-
-Kidney failure is a disease of old age: new cases peak from 80 to 84. After giving one kidney away, people lost no filtration faster over 20 years.
-
-<p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard p. 1267</a>, <a href="?chapter=82#p1271">pp. 1271–1275</a>; <a href="?chapter=82#book-figure-82-2">Figure 82-2</a>.</p>
-
 ## Book quirks
 
 - Table 82-1 prints stage 1 chronic kidney disease as glomerular filtration rate >90 rather than ≥90 mL/min/1.73 m², leaving exactly 90 uncovered (p. 1269).
@@ -221,26 +231,48 @@ Kidney failure is a disease of old age: new cases peak from 80 to 84. After givi
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Kidney mass with age | It declines after the fourth decade, chiefly the cortex.<br>The medulla is relatively spared. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
+| Renal blood flow and resistance | Flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.<br>Resistance rises in both afferent and efferent arterioles. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
+| Filtration decline with age | About 30% stay stable.<br>Most lose about 10% per decade after the fourth decade.<br>Another 5% to 10% decline faster. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2022</span> |
+| Glomeruli on biopsy in old age | Basement membrane thickening and sclerosis.<br>By age 50, every autopsy without known kidney disease showed some sclerosis. | <span class="study-source-link"><a href="?chapter=82#p1272">p. 1272</a></span> · <span class="exam-chip">2023</span> |
+| Living kidney donors later in life | Over more than 20 years, donors showed no faster decline. | <span class="study-source-link"><a href="?chapter=82#p1274">p. 1274</a></span> · <span class="exam-chip">2023</span> |
+
+### Kidney function
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Serum creatinine in normal aging | It should stay about the same, because muscle mass falls with filtration.<br>A rising or high-normal value means real loss. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2025</span> |
 | Creatinine against filtration | The curve is hyperbolic: filtration falls most steeply at low creatinine values.<br>A rise from 0.8 to 1.5 mg/dL costs far more than a late rise. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2020</span> |
-| Filtration decline with age | About 30% stay stable.<br>Most lose about 10% per decade after the fourth decade.<br>Another 5% to 10% decline faster. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2022</span> |
-| Renal blood flow and resistance | Flow falls about 10% per decade, from 600 to 300 mL/min/1.73 m² by the ninth decade.<br>Resistance rises in both afferent and efferent arterioles. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
-| Kidney mass with age | It declines after the fourth decade, chiefly the cortex.<br>The medulla is relatively spared. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> · <span class="exam-chip">2024, 2022, 2020</span> |
-| Glomeruli on biopsy in old age | Basement membrane thickening and sclerosis.<br>By age 50, every autopsy without known kidney disease showed some sclerosis. | <span class="study-source-link"><a href="?chapter=82#p1272">p. 1272</a></span> · <span class="exam-chip">2023</span> |
-| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis.<br>The calcium works in 1 to 3 minutes and lasts 30 to 60. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
-| Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
-| Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
-| Hypokalemia: cutoff and frequency | Below 3.5 mmol/L in serum.<br>It is reported in 21% of hospital patients.<br>On diuretics or a low-potassium diet, up to 5% of older adults have it. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Cockcroft–Gault formula | [(140 − age) × kg] ÷ (72 × creatinine in mg/dL), × 0.85 in women.<br>It probably overestimates in frail women. | <span class="study-source-link"><a href="?chapter=82#p1268">[p. 1268</a>]</span> |
+| Estimating filtration in the very old | Exam: 24-hour urine creatinine clearance is most reliable, though it always overestimates.<br>Now: estimated filtration (eGFR) from creatinine plus cystatin C. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a>, <a href="?chapter=82#p1269">p. 1269</a>, KDIGO 2024</span> |
+
+### Chronic kidney disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Chronic kidney disease: duration and stages | Damage or low function for 3 months or more.<br>Stage 1: 90 or more. Stage 2: 60 to 89. Both need kidney damage.<br>Stage 3A: 45 to 59. Stage 3B: 30 to 44. | <span class="study-source-link"><a href="?chapter=82#p1269">p. 1269</a></span> · <span class="exam-chip">2025</span> |
 | Stages that need referral | Stage 4, 15 to 29 mL/min/1.73 m²: refer to a nephrologist.<br>Stage 5: below 15, or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1269">p. 1269</a></span> |
-| Living kidney donors later in life | Over more than 20 years, donors showed no faster decline. | <span class="study-source-link"><a href="?chapter=82#p1274">p. 1274</a></span> · <span class="exam-chip">2023</span> |
-| Estimating filtration in the very old | Exam: 24-hour urine creatinine clearance is most reliable, though it always overestimates.<br>Now: estimated filtration (eGFR) from creatinine plus cystatin C. | <span class="study-source-link"><a href="?chapter=82#p1268">p. 1268</a>, <a href="?chapter=82#p1269">p. 1269</a>, KDIGO 2024</span> |
-| Cockcroft–Gault formula | [(140 − age) × kg] ÷ (72 × creatinine in mg/dL), × 0.85 in women.<br>It probably overestimates in frail women. | <span class="study-source-link"><a href="?chapter=82#p1268">[p. 1268</a>]</span> |
-| Working up low potassium | A urine potassium above 40 mmol/L suggests renal loss.<br>Oral replacement is safest. IV: 10 to 20 mmol at a time, and recheck.<br>When severe, consider avoiding dextrose. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> |
 | Protecting the kidney in chronic kidney disease | Systolic below 120 mmHg. Kidney Diseases says 120 to 130.<br>Use an ACE inhibitor or an angiotensin receptor blocker.<br>Avoid aminoglycosides, NSAIDs and contrast. | <span class="study-source-link"><a href="?chapter=82#p1275">p. 1275</a>, <a href="?chapter=82#p1276">p. 1276</a>, <a href="?chapter=83#p1279">Ch. 83, p. 1279</a></span> |
 | Contrast in renal impairment | Now the risk is low above an eGFR of 30.<br>Below 30, hydrate the patient well first. | <span class="study-source-link">Harrison 22e, p. 3386</span> |
+
+### High potassium
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
+| Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
+| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis.<br>The calcium works in 1 to 3 minutes and lasts 30 to 60. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
+
+### Low potassium
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hypokalemia: cutoff and frequency | Below 3.5 mmol/L in serum.<br>It is reported in 21% of hospital patients.<br>On diuretics or a low-potassium diet, up to 5% of older adults have it. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Working up low potassium | A urine potassium above 40 mmol/L suggests renal loss.<br>Oral replacement is safest. IV: 10 to 20 mmol at a time, and recheck.<br>When severe, consider avoiding dextrose. | <span class="study-source-link"><a href="?chapter=82#p1270">p. 1270</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=82#p1267">Hazzard pp. 1267–1276</a>; <a href="?chapter=82#book-figure-82-1">Figures 82-1</a> and <a href="?chapter=82#book-figure-82-2">82-2</a>; <a href="?chapter=82#book-table-82-1">Tables 82-1</a> and <a href="?chapter=82#book-table-82-2">82-2</a>; Harrison 22e, p. 361</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-379839aaebec0e3a1494bbd7,mcq-a1aa8dc766d2c3afb2e30713,mcq-9d2304f27d614fa4907fbfd2,mcq-f7f1da57f641c281b8dd1d40,mcq-8af38ea7cc6ef7cd16c20dde,mcq-03e515ea1394f1b7d0176064,mcq-644ec3dbed6cc9d59591d245,mcq-ed04f987b65bb44e392ebaeb,mcq-3000a3b52a1c7be7af13bd6b">Asked 9x · 2025, 2024, 2023, 2022, 2020</a></p>

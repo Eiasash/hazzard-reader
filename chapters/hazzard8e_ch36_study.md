@@ -4,7 +4,9 @@
 
 Gynecologic problems in older women are common and often go unspoken: lifetime risk of a gynecologic cancer (excluding breast cancer) is over 5%, and pelvic floor symptoms bother at least 40% of women aged 70 to 79 (<a href="?chapter=36#p527">p. 527</a>).
 
-The chapter moves through the body in the order of a pelvic examination, from the breast and vulva to the vagina, cervix, uterus, ovaries, urethra and pelvic floor, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
+The chapter moves through the body from menopause to the vulva, vagina, cervix, uterus, ovaries, pelvic floor, urethra and breast, and one idea runs through it: a symptom such as bleeding, itching, discharge or pain is examined at its source and given a diagnosis, not assumed to be estrogen deficiency.
+
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## The gynecologic visit
 
@@ -43,64 +45,51 @@ Annual external inspection is probably useful, and an initial internal examinati
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–529, 536–537</a>.</p>
 
-## Benign breast disease
+<div hidden data-reader-metadata="part" data-part="Menopause"></div>
 
-### The breast lump
+## Menopause and hormone therapy
 
-Begin clinical breast examination by inspecting for asymmetry, erythema, swelling, and nipple or areolar bulging or retraction. Palpate the axillary, supraclavicular, and infraclavicular lymph nodes. Document any lump by size, clock-face position from the areolar border, consistency, and character.
+### Menopause
 
-**Clinical examination alone cannot distinguish benign from malignant or solid from cystic masses.** Age is a consistent risk factor for malignancy. Refer every discrete lump to a breast specialist with diagnostic mammography and ultrasound. If you cannot feel a lump the woman found, obtain further consultation; if both of you agree nothing is palpable now, reassess in 2 months.
+Menopause is **12 months** of amenorrhea after ovulation ceases, or after bilateral oophorectomy, chemotherapy, or radiation. Perimenopause begins roughly 4 years earlier with irregular cycles and fluctuating estrogen. Postmenopausal estradiol typically falls below 20 pg/mL (73 pmol/L). Meanwhile, follicle-stimulating hormone (FSH) is most often above 70 mU/mL (70 IU/L).
 
-### Breast pain
+Common menopausal symptoms span vasomotor, genitourinary, and neurocognitive domains. Patients frequently report these symptoms:
 
-Mastalgia has a **66%** prevalence and is higher in women nearing menopause than in premenopausal women. Cyclic pain is typically bilateral, diffuse, and worst in the late luteal phase before menopause. Noncyclic pain is often focal from a simple cyst, though breast cancer occasionally presents as localized pain.
+- Hot flushes, night sweats, and sleep disturbance
+- Vaginal atrophy and urinary incontinence
+- Mood symptoms, cognitive complaints, and perimenopausal migraines
 
-**Breast pain alone is not an indication for diagnostic mammography.** Persistent focal pain accompanies cancer in 1% to 3% of patients, mostly younger women. Such focal pain warrants imaging or referral if concerning. Pain perceived in the breast often arises from extramammary sources:
+### Systemic hormone therapy: risks and the age question
 
-- Musculoskeletal: costochondritis (Tietze syndrome), cervical radiculopathy, or intercostal neuralgia
-- Vascular or skin: Mondor disease or herpes zoster
-- Visceral: angina, cholecystitis, or hiatal hernia
+Estrogen remains the most effective therapy for vasomotor symptoms. Use of systemic hormone therapy (HT) has been complicated by the results of the Women's Health Initiative (WHI). The WHI examined postmenopausal women aged 50 to 79.
 
-Palpation separates breast from chest-wall tenderness. If findings are negative and screening is current, offer reassurance and follow-up.
+**In the WHI, systemic estrogen alone raised stroke risk with a relative risk of 1.39.** Estrogen plus progestin raised coronary events (1.28), breast cancer (1.26), and pulmonary embolism (2.13). Absolute risks were much lower in younger, recently menopausal women.
 
-When pain disrupts sleep, exercise, or intimacy, start with a supportive brassiere. Add nonsteroidal anti-inflammatory drugs (NSAIDs) or acetaminophen as needed. Danazol and tamoxifen carry substantial side effects and target cyclic pain, making them poor fits after menopause.
+Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
 
-### Nipple discharge and breast inflammation
+> Current practice (not the book): Exam: starting systemic hormone therapy after 65 is contraindicated. Now: from 60, or over 10 years after menopause, decide individually and with caution; avoid it when breast cancer or cardiovascular risk is moderate or high. <span class="study-source-link">— Harrison 22e, p. 3148, 2025; NAMS, 2022</span>
 
-Clarify whether nipple discharge is spontaneous or expressed, and unilateral or bilateral. Check for single-duct versus multiduct origin, bloody versus serous fluid, and any subareolar mass. **Pathologic discharge is spontaneous, single-duct, and bloody or serous.**
+Decisions about systemic HT and low-dose local vaginal estrogen are separate. Risks from one route should not be extrapolated to the other.
 
-Without other findings, pathologic discharge carries roughly a 2% malignancy risk in young women and 20% in older women. Benign intraductal papillomas cause most cases. Refer all bloody or recurrent spontaneous discharge.
+### Stopping hormone therapy and nonhormonal options
 
-Bilateral, expressed, non-bloody multiduct discharge does not indicate cancer. Duct ectasia is the most common cause of blood-stained discharge from multiple ducts; a thick gray or green discharge may also indicate it. Check serum prolactin if galactorrhea is suspected, and inspect the skin because eczema can imitate nipple discharge.
+Four randomized trials totaling fewer than **300 women** compared abrupt cessation with gradual tapering. Tapering regimens lasted 2 weeks, 4 weeks, 4 months, or 6 months. Overall discontinuation rates were similar, though abrupt stopping caused worse symptoms. Roughly half tolerate sudden cessation, doing better with ongoing clinical support for up to 3 years.
 
-Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usually from *Staphylococcus aureus*. Diabetes and long-term-care residence increase risk for methicillin-resistant *Staphylococcus aureus* (MRSA). Most abscesses resolve with drainage and antibiotics. Refer persistent inflammation to exclude these conditions:
+Unless urgent cessation is needed, taper systemic HT gradually. Lower the dose every few months and eventually drop one weekly dose per month.
 
-- Inflammatory breast carcinoma or metastatic lung cancer
-- Granulomatosis with polyangiitis or sarcoidosis
+Nonhormonal options in Hazzard include **paroxetine**, clonidine, and gabapentin. Each agent carries significant adverse effects in older adults.
 
-<p class="section-sources">Sources: <a href="?chapter=36#p529">Hazzard pp. 529–530</a>.</p>
+> Current practice (not the book): Exam: paroxetine is the only FDA-approved nonhormonal drug for hot flushes, and clonidine also works. Now: fezolinetant is approved too, and the evidence for clonidine is inconsistent. <span class="study-source-link">— Harrison 22e, p. 3143, 2025</span>
 
-## Pelvic pain
+### New vasomotor symptoms in an older woman
 
-### Gynecologic versus nongynecologic pain
+New vasomotor symptoms years after menopause warrant a detailed history of timing, flushing, sweating, medications, and supplements. Exclude systemic causes like thyroid dysfunction. Hormonal hot flushes do not abruptly begin years after estrogen loss.
 
-**Strictly gynecologic causes of acute or chronic pelvic pain are uncommon in older women except with advanced malignancy.** After menopause, the ovaries shrink to almond size and rarely form painful cysts or undergo torsion. Benign ovarian cysts usually remain asymptomatic until they grow large. Gynecologic cancer more often causes vague abdominal or pelvic fullness than pain.
+When a hormonal cause remains uncertain, a trial of **transdermal** estrogen for 1 to 3 months can be informative. Bypassing hepatic first-pass metabolism minimizes vascular risk.
 
-Older women rarely have the chronic pelvic pain (**6 months or more**) typical of the reproductive years; chronic pain more often comes from the gastrointestinal and musculoskeletal systems. For acute pain, a nongynecologic cause is likelier than gynecologic infection or neoplasm:
+<p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a></p>
 
-- Constipation or diverticulitis
-- Herpes zoster
-- Pelvic insufficiency fracture
-
-### Abdominal wall and pelvic examination
-
-First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pelvic exam from external structures to the urethra, bladder, and pelvic floor muscles. With abdominal tenderness, assess cervical, uterine, and adnexal tenderness vaginally before adding abdominal palpation. Repeat the exam at follow-up if unclear, and consider bladder pain syndrome, also called interstitial cystitis (IC).
-
-Pelvic organ prolapse (POP) or synthetic mesh repairs can also produce chronic pain.
-
-Myofascial pain with lower abdominal trigger points occurs in **30%** of patients with chronic abdominal pain and often mimics visceral disease. A positive Carnett test shows increased point tenderness when tensing the abdominal wall during a partial sit-up. This finding supports an abdominal-wall source without fully excluding internal pathology. Treating trigger points first helps clarify the diagnosis.
-
-<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527, 530–531, 541</a>.</p>
+<div hidden data-reader-metadata="part" data-part="Vulva and vagina"></div>
 
 ## Vulvar disorders
 
@@ -199,7 +188,7 @@ The vagina is rarely an isolated source of pain unless the woman is sexually act
 
 ## Vaginal disorders
 
-### Discharge and infection
+### Vaginal discharge and infection
 
 Symptoms of vaginitis, vaginosis, and vulvar disorders overlap, and findings often contradict history. **Any brown or red vaginal discharge requires endometrial evaluation.** Starting estrogen or fitting a pessary can cause benign white discharge from epithelial turnover. By contrast, rare malodorous purulent discharge suggests an enterovaginal fistula.
 
@@ -245,7 +234,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 **With low-dose local regimens, progestins and routine endometrial surveillance are unnecessary.** However, individual absorption varies, and any brown or red discharge requires endometrial evaluation. Systemic exposure is low rather than zero, and systemic therapy decisions are weighed separately.
 
-### After breast cancer, and alternatives to estrogen
+### Vaginal symptoms after breast cancer, and alternatives to estrogen
 
 **Women with a history of breast cancer should try nonhormonal therapies first.** Regular moisturizers, coital lubricants, and frequent sexual activity often relieve mild symptoms. Oral estrogen is contraindicated during breast cancer treatment.
 
@@ -270,7 +259,9 @@ Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, 
 
 <p class="section-sources">Sources: <a href="?chapter=36#p533">Hazzard pp. 533–536</a>; NICE guideline NG23 (2024, recs 1.5.5, 1.5.10, 1.5.11); NAMS 2020 GSM position statement</p>
 
-## The cervix
+<div hidden data-reader-metadata="part" data-part="Cervix"></div>
+
+## Cervical cancer and when to stop screening
 
 ### Examination and cervical cancer
 
@@ -284,7 +275,7 @@ Radical hysterectomy is the primary treatment for early-stage disease; radiation
 
 > Current practice (not the book): Exam: radiation for locally advanced cervical cancer, with chemotherapy added for palliation; now: radiation together with cisplatin, aiming at cure. <span class="study-source-link">— ESGO/ESTRO/ESP, 2023; Harrison 22e, p. 713, 2025</span>
 
-### When to stop screening
+### When to stop cervical screening
 
 Hazzard's screening schedule uses cytology plus HPV cotesting every 5 years after age 30.
 
@@ -300,7 +291,7 @@ Key Clinical Point 2 and text use age 65 or older for stopping cervical screenin
 
 Adequate negative screening means 3 consecutive negative cytologies or 2 negative HPV cotests within 10 years. The latest test must be within 5 years. Women lacking adequate prior screening continue until criteria are met; the Israeli health basket covers screening at ages 25 to 65, and one test from 65 on if none was done in the past 10 years<span class="study-source-link"> (National Health Insurance Law, 2026; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>.
 
-### Screening exceptions and hysterectomy
+### Cervical screening: exceptions, and after hysterectomy
 
 Age alone never defines low risk. Low-risk status excludes women with any of these factors:
 
@@ -325,6 +316,8 @@ no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. Wi
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Uterus"></div>
+
 ## The uterus and postmenopausal bleeding
 
 ### Benign uterus and endometrial cancer
@@ -336,7 +329,7 @@ Endometrial cancer is the most common gynecologic malignancy in developed nation
 - Risk factors: obesity, early menarche, late menopause, diabetes, and nulliparity
 - Protective factors: pregnancy, lactation, hormonal contraceptives, and continuous progestin therapy
 
-### Type II disease, Lynch syndrome, and prognosis
+### Endometrial cancer: type II, Lynch syndrome, treatment, prognosis
 
 Type II cancers, including clear cell and papillary serous, behave far more aggressively. **Papillary serous carcinoma accounts for only 10% of uterine cancers but causes 40% of uterine cancer deaths.**
 
@@ -366,7 +359,7 @@ Postmenopausal bleeding affects up to 20% of women. Endometrial hyperplasia or n
 | Gastrointestinal & systemic | Rectal polyp, rectal prolapse, hemorrhoids, hematochezia; coagulopathy, cirrhosis, anticoagulants, estrogen |
 | Rare | Fallopian tube or ovarian cancer, metastatic nongynecologic cancer, endometriosis |
 
-### Diagnostic workup
+### Workup of postmenopausal bleeding
 
 Inspect the vulva, vagina, and cervix, and perform cytology or HPV cotesting if due. Biopsy abnormal cervical lesions and add bimanual and rectal exams. **Regardless of other findings, postmenopausal bleeding mandates endometrial biopsy or transvaginal ultrasound.**
 
@@ -379,6 +372,8 @@ Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
 <p class="section-sources">Sources: <a href="?chapter=36#p537">Hazzard pp. 527, 537–539</a>; ACOG Clinical Practice Update on postmenopausal bleeding, 2026; Harrison 22e, p. 714; <a href="https://www.rcpi.ie/Portals/0/Document%20Repository/Institute%20of%20Obstetricians%20and%20Gynaecologists/National%20Clinical%20Guidelines/2023/Full%20guidelines/IOG_NCG_Assessment%20and%20Management%20of%20Postmenopausal%20Bleeding%20%28PMB%29_2023.pdf">Irish guideline on postmenopausal bleeding, recommendations 13–15 and section 2.6 (2023)</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Ovary"></div>
 
 ## Adnexal masses and ovarian cancer
 
@@ -411,7 +406,7 @@ About 25% of ovarian cancers carry germline mutations. These include breast canc
 
 **Transvaginal ultrasound and CA-125 perform poorly for screening low-risk women.** However, both help exclude ovarian cancer when abdominal, pelvic, gastrointestinal, or urinary symptoms arise. Sustained symptoms or an incidental mass represent diagnostic evaluation rather than screening.
 
-### Pathology and surgery
+### Ovarian cancer: pathology and surgery
 
 Most epithelial ovarian malignancies appear to arise in the fallopian tube or endometrium rather than the ovarian cortex. Type I tumors include low-grade serous, endometrioid, clear cell, mucinous, and Brenner types and grow slowly. Type II tumors include high-grade serous and endometrioid types and behave aggressively.
 
@@ -423,69 +418,11 @@ Most women with ovarian cancer warrant surgery, even at advanced age, for stagin
 
 <p class="section-sources">Sources: <a href="?chapter=36#p539">Hazzard pp. 527, 539–540</a> · Harrison 22e pp. 710, 712, 2025</p>
 
-## Menopause and hormone therapy
-
-### Menopause
-
-Menopause is **12 months** of amenorrhea after ovulation ceases, or after bilateral oophorectomy, chemotherapy, or radiation. Perimenopause begins roughly 4 years earlier with irregular cycles and fluctuating estrogen. Postmenopausal estradiol typically falls below 20 pg/mL (73 pmol/L). Meanwhile, follicle-stimulating hormone (FSH) is most often above 70 mU/mL (70 IU/L).
-
-Common menopausal symptoms span vasomotor, genitourinary, and neurocognitive domains. Patients frequently report these symptoms:
-
-- Hot flushes, night sweats, and sleep disturbance
-- Vaginal atrophy and urinary incontinence
-- Mood symptoms, cognitive complaints, and perimenopausal migraines
-
-### Systemic hormone therapy: risks and the age question
-
-Estrogen remains the most effective therapy for vasomotor symptoms. Use of systemic hormone therapy (HT) has been complicated by the results of the Women's Health Initiative (WHI). The WHI examined postmenopausal women aged 50 to 79.
-
-**In the WHI, systemic estrogen alone raised stroke risk with a relative risk of 1.39.** Estrogen plus progestin raised coronary events (1.28), breast cancer (1.26), and pulmonary embolism (2.13). Absolute risks were much lower in younger, recently menopausal women.
-
-Hazzard considers initiating systemic HT after age **65** contraindicated. Continuing prior therapy should be individualized at the lowest effective dose and never used solely for disease prevention. Add progestin whenever the uterus is intact. Given stroke and cardiovascular associations, most women older than 65 choose to discontinue systemic therapy.
-
-> Current practice (not the book): Exam: starting systemic hormone therapy after 65 is contraindicated. Now: from 60, or over 10 years after menopause, decide individually and with caution; avoid it when breast cancer or cardiovascular risk is moderate or high. <span class="study-source-link">— Harrison 22e, p. 3148, 2025; NAMS, 2022</span>
-
-Decisions about systemic HT and low-dose local vaginal estrogen are separate. Risks from one route should not be extrapolated to the other.
-
-### Stopping hormone therapy and nonhormonal options
-
-Four randomized trials totaling fewer than **300 women** compared abrupt cessation with gradual tapering. Tapering regimens lasted 2 weeks, 4 weeks, 4 months, or 6 months. Overall discontinuation rates were similar, though abrupt stopping caused worse symptoms. Roughly half tolerate sudden cessation, doing better with ongoing clinical support for up to 3 years.
-
-Unless urgent cessation is needed, taper systemic HT gradually. Lower the dose every few months and eventually drop one weekly dose per month.
-
-Nonhormonal options in Hazzard include **paroxetine**, clonidine, and gabapentin. Each agent carries significant adverse effects in older adults.
-
-> Current practice (not the book): Exam: paroxetine is the only FDA-approved nonhormonal drug for hot flushes, and clonidine also works. Now: fezolinetant is approved too, and the evidence for clonidine is inconsistent. <span class="study-source-link">— Harrison 22e, p. 3143, 2025</span>
-
-### New vasomotor symptoms in an older woman
-
-New vasomotor symptoms years after menopause warrant a detailed history of timing, flushing, sweating, medications, and supplements. Exclude systemic causes like thyroid dysfunction. Hormonal hot flushes do not abruptly begin years after estrogen loss.
-
-When a hormonal cause remains uncertain, a trial of **transdermal** estrogen for 1 to 3 months can be informative. Bypassing hepatic first-pass metabolism minimizes vascular risk.
-
-<p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a></p>
-
-## Urethral and bladder disorders
-
-### Urethral lesions and diverticulum
-
-**A urethral caruncle is a soft, polypoid red mass protruding from the 6 o'clock urethral meatus** (<a href="?chapter=36#book-figure-36-2">Figure 36-2</a>). Often asymptomatic, it represents incomplete mucosal prolapse, may bleed with irritation, and typically shrinks or resolves with topical estrogen. Complete circumferential urethral prolapse responds similarly, with referral reserved for persistent pain or bleeding.
-
-Urethral carcinoma is firm or hard on palpation and may bleed, extending toward the bladder neck or vagina. Treatment is primarily surgical, with radiation reserved for selected or palliative cases. Uncommon female urethral strictures require surgical excision and reconstruction rather than dilation. **No evidence supports routine urethral dilation for UTIs or voiding dysfunction in most women.**
-
-A urethral diverticulum causes the classic triad of **dysuria, dyspareunia, and dribbling incontinence**, sometimes with recurrent UTIs. Preoperative MRI best distinguishes it from Gartner duct cysts, Skene duct cysts, or ectopic ureteroceles. Surgical excision with reconstruction is standard, and 6% to 9% harbor malignancy, most often adenocarcinoma.
-
-### Interstitial cystitis
-
-Interstitial cystitis (IC), or painful bladder syndrome, causes lifelong urinary urgency, frequency, and pelvic pain. It is typically diagnosed in the 30s or 40s. **Pain worsening with bladder filling and relieved temporarily by voiding separates IC from overactive bladder.**
-
-In older women with persistent symptoms and negative cultures, perform cystoscopy with hydrodistension. This excludes bladder cancer, carcinoma in situ, infection, and stones. Refer refractory cases to urology.
-
-<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard p. 541</a>.</p>
+<div hidden data-reader-metadata="part" data-part="Pelvis and bladder"></div>
 
 ## Pelvic organ prolapse
 
-### Compartments and symptoms
+### Prolapse: types, risk factors and symptoms
 
 Pelvic floor symptoms bother at least **40%** of women aged 70 to 79. Prevalence exceeds 50% in women 80 or older. Symptoms of bulge, pelvic or low-back pressure, and mucosal bleeding worsen late in the day and during straining.
 
@@ -512,7 +449,7 @@ Several mechanical and tissue factors weaken pelvic support. Major risk factors 
 
 When hydronephrosis is suspected in complete prolapse, check blood urea nitrogen, serum creatinine, and renal ultrasound. Severe apical or anterior prolapse can kink the ureters and threaten renal function.
 
-### Examination and grading
+### Prolapse: examination and grading
 
 <a href="?chapter=36#book-table-36-6">Table 36-6</a> links prolapse symptoms with examination and treatment. Use a single-blade speculum to depress the posterior wall for anterior inspection, then reverse it for the posterior compartment.
 
@@ -533,7 +470,7 @@ The Baden-Walker system grades prolapse relative to the vaginal midpoint and int
 - **POP-Q grid:** a three-by-three record of the anterior wall (Aa, Ba) and cervix or cuff (C); genital hiatus, perineal body, and total vaginal length; posterior wall (Ap, Bp) and posterior fornix (D). A wide hiatus and a short vagina predict pessary failure.
 - **Use the stage:** a ring pessary usually fits stage II or III; stage IV usually needs a Gellhorn.
 
-### Observation, referral, and local care
+### Prolapse: observation, referral, and local care
 
 Base management on symptom bother, overall health, and patient goals (<a href="?chapter=36#book-table-36-6">Table 36-6</a>). **Refer promptly for nonhealing ulcerations, bleeding, elevated postvoid residual causing recurrent UTIs, or hydronephrosis.** Without those red flags or significant bother, observation and reassurance suffice.
 
@@ -541,7 +478,7 @@ Base management on symptom bother, overall health, and patient goals (<a href="?
 
 Pelvic floor exercises work best before prolapse extends past the introitus; for symptomatic stage I or II, consider a supervised program of at least 16 weeks first<span class="study-source-link"> (NICE, 2019)</span>.
 
-### Pessaries
+### Pessaries for prolapse
 
 Silicone pessaries effectively manage POP and stress incontinence. A wide genital hiatus and short vaginal length predict fitting failure. **Most women with stage II or III prolapse succeed with a ring pessary.** Stage IV prolapse usually requires a space-filling Gellhorn pessary.
 
@@ -555,7 +492,7 @@ Pessaries require regular monitoring for local and urinary side effects. Watch c
 
 > Current practice (not the book): Exam: women who cannot care for their pessary may need follow-up within 1 to 3 months. Now: a clinic visit and removal at least every 6 months. <span class="study-source-link">— NICE, 2019</span>
 
-### Surgery
+### Surgery for prolapse
 
 Surgery is tailored to the prolapsing compartment and sexual goals. Reconstructive procedures restore anatomy through several routes:
 
@@ -570,6 +507,85 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 <p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard pp. 527, 541–545</a>; NICE guideline NG123 (2019, recs 1.7.3, 1.7.5) · Bump et al., Am J Obstet Gynecol 1996 (credited under Hazzard Figure 36-7; not read here; the 1 cm and 2 cm stage limits above are not in the book text)</p>
 
+## Urethral and bladder disorders
+
+### Urethral lesions and diverticulum
+
+**A urethral caruncle is a soft, polypoid red mass protruding from the 6 o'clock urethral meatus** (<a href="?chapter=36#book-figure-36-2">Figure 36-2</a>). Often asymptomatic, it represents incomplete mucosal prolapse, may bleed with irritation, and typically shrinks or resolves with topical estrogen. Complete circumferential urethral prolapse responds similarly, with referral reserved for persistent pain or bleeding.
+
+Urethral carcinoma is firm or hard on palpation and may bleed, extending toward the bladder neck or vagina. Treatment is primarily surgical, with radiation reserved for selected or palliative cases. Uncommon female urethral strictures require surgical excision and reconstruction rather than dilation. **No evidence supports routine urethral dilation for UTIs or voiding dysfunction in most women.**
+
+A urethral diverticulum causes the classic triad of **dysuria, dyspareunia, and dribbling incontinence**, sometimes with recurrent UTIs. Preoperative MRI best distinguishes it from Gartner duct cysts, Skene duct cysts, or ectopic ureteroceles. Surgical excision with reconstruction is standard, and 6% to 9% harbor malignancy, most often adenocarcinoma.
+
+### Interstitial cystitis
+
+Interstitial cystitis (IC), or painful bladder syndrome, causes lifelong urinary urgency, frequency, and pelvic pain. It is typically diagnosed in the 30s or 40s. **Pain worsening with bladder filling and relieved temporarily by voiding separates IC from overactive bladder.**
+
+In older women with persistent symptoms and negative cultures, perform cystoscopy with hydrodistension. This excludes bladder cancer, carcinoma in situ, infection, and stones. Refer refractory cases to urology.
+
+<p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard p. 541</a>.</p>
+
+## Pelvic pain
+
+### Gynecologic versus nongynecologic pain
+
+**Strictly gynecologic causes of acute or chronic pelvic pain are uncommon in older women except with advanced malignancy.** After menopause, the ovaries shrink to almond size and rarely form painful cysts or undergo torsion. Benign ovarian cysts usually remain asymptomatic until they grow large. Gynecologic cancer more often causes vague abdominal or pelvic fullness than pain.
+
+Older women rarely have the chronic pelvic pain (**6 months or more**) typical of the reproductive years; chronic pain more often comes from the gastrointestinal and musculoskeletal systems. For acute pain, a nongynecologic cause is likelier than gynecologic infection or neoplasm:
+
+- Constipation or diverticulitis
+- Herpes zoster
+- Pelvic insufficiency fracture
+
+### Abdominal wall and pelvic examination
+
+First examine the abdomen, back, bony pelvis, and hips. Next, perform a slow pelvic exam from external structures to the urethra, bladder, and pelvic floor muscles. With abdominal tenderness, assess cervical, uterine, and adnexal tenderness vaginally before adding abdominal palpation. Repeat the exam at follow-up if unclear, and consider bladder pain syndrome, also called interstitial cystitis (IC).
+
+Pelvic organ prolapse (POP) or synthetic mesh repairs can also produce chronic pain.
+
+Myofascial pain with lower abdominal trigger points occurs in **30%** of patients with chronic abdominal pain and often mimics visceral disease. A positive Carnett test shows increased point tenderness when tensing the abdominal wall during a partial sit-up. This finding supports an abdominal-wall source without fully excluding internal pathology. Treating trigger points first helps clarify the diagnosis.
+
+<p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527, 530–531, 541</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Breast"></div>
+
+## Benign breast disease
+
+### The breast lump
+
+Begin clinical breast examination by inspecting for asymmetry, erythema, swelling, and nipple or areolar bulging or retraction. Palpate the axillary, supraclavicular, and infraclavicular lymph nodes. Document any lump by size, clock-face position from the areolar border, consistency, and character.
+
+**Clinical examination alone cannot distinguish benign from malignant or solid from cystic masses.** Age is a consistent risk factor for malignancy. Refer every discrete lump to a breast specialist with diagnostic mammography and ultrasound. If you cannot feel a lump the woman found, obtain further consultation; if both of you agree nothing is palpable now, reassess in 2 months.
+
+### Breast pain
+
+Mastalgia has a **66%** prevalence and is higher in women nearing menopause than in premenopausal women. Cyclic pain is typically bilateral, diffuse, and worst in the late luteal phase before menopause. Noncyclic pain is often focal from a simple cyst, though breast cancer occasionally presents as localized pain.
+
+**Breast pain alone is not an indication for diagnostic mammography.** Persistent focal pain accompanies cancer in 1% to 3% of patients, mostly younger women. Such focal pain warrants imaging or referral if concerning. Pain perceived in the breast often arises from extramammary sources:
+
+- Musculoskeletal: costochondritis (Tietze syndrome), cervical radiculopathy, or intercostal neuralgia
+- Vascular or skin: Mondor disease or herpes zoster
+- Visceral: angina, cholecystitis, or hiatal hernia
+
+Palpation separates breast from chest-wall tenderness. If findings are negative and screening is current, offer reassurance and follow-up.
+
+When pain disrupts sleep, exercise, or intimacy, start with a supportive brassiere. Add nonsteroidal anti-inflammatory drugs (NSAIDs) or acetaminophen as needed. Danazol and tamoxifen carry substantial side effects and target cyclic pain, making them poor fits after menopause.
+
+### Nipple discharge and breast inflammation
+
+Clarify whether nipple discharge is spontaneous or expressed, and unilateral or bilateral. Check for single-duct versus multiduct origin, bloody versus serous fluid, and any subareolar mass. **Pathologic discharge is spontaneous, single-duct, and bloody or serous.**
+
+Without other findings, pathologic discharge carries roughly a 2% malignancy risk in young women and 20% in older women. Benign intraductal papillomas cause most cases. Refer all bloody or recurrent spontaneous discharge.
+
+Bilateral, expressed, non-bloody multiduct discharge does not indicate cancer. Duct ectasia is the most common cause of blood-stained discharge from multiple ducts; a thick gray or green discharge may also indicate it. Check serum prolactin if galactorrhea is suspected, and inspect the skin because eczema can imitate nipple discharge.
+
+Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usually from *Staphylococcus aureus*. Diabetes and long-term-care residence increase risk for methicillin-resistant *Staphylococcus aureus* (MRSA). Most abscesses resolve with drainage and antibiotics. Refer persistent inflammation to exclude these conditions:
+
+- Inflammatory breast carcinoma or metastatic lung cancer
+- Granulomatosis with polyangiitis or sarcoidosis
+
+<p class="section-sources">Sources: <a href="?chapter=36#p529">Hazzard pp. 529–530</a>.</p>
+
 ## Book quirks
 
 - Text on p531 expands ISSVD as "International Society for the Study of Vulvar Diseases", whereas Table 36-2 on p532 uses "International Society for the Study of Vulvovaginal Disease".
@@ -579,18 +595,53 @@ Treat rectal prolapse surgically by reduction, fixation, or excision. Prescribe 
 
 ## Key numbers
 
+### Basics
+
+
+### Menopause
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Signs of menopause | 12 months without periods. FSH is then most often above 70 mU/mL.<br>Vaginal pH above 4.5 in the genitourinary syndrome of menopause. | <span class="study-source-link"><a href="?chapter=36#p527">p. 527</a>, <a href="?chapter=36#p534">p. 534</a></span> |
+| Systemic hormone therapy after 65 | Starting it is contraindicated. Now it is an individual decision, with caution. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a>, NICE NG23</span> |
+
+### Vulva and vagina
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Lichen sclerosus | A topical steroid for 4 weeks or longer. Now a potent one, then maintenance.<br>Inspect at least once a year: the vulvar cancer risk is up to 4% to 5%. | <span class="study-source-link"><a href="?chapter=36#p533">p. 533</a>, EuroGuiDerm, 2024</span> |
+| Long-lasting vulvar or pelvic pain | Vulvodynia: unexplained vulvar pain for 3 months or more.<br>Chronic pelvic pain: 6 months or more. The cause is seldom purely gynecologic, except in advanced cancer. | <span class="study-source-link"><a href="?chapter=36#p530">p. 530</a>, <a href="?chapter=36#p533">p. 533</a></span> |
+| Vaginal estradiol | Tablet of 10 μg: nightly for 2 weeks, then twice weekly.<br>Estring ring: it releases 7.5 μg a day. Replace it every 90 days. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a></span> |
+
+### Cervix
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Stopping cervical screening | Age 65 or older and low risk. Needed: 3 negative Pap tests in a row or 2 cotests in 10 years, the latest within 5.<br>After a high-grade lesion: go on for 25 years or more. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a>, <a href="?chapter=36#p537">p. 537</a></span> |
+
+### Uterus
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bleeding after menopause | Endometrium 4 mm or less: biopsy may be deferred. Prefer biopsy in older women or with recurrent bleeding.<br>Now deferral is only for a single bleed without strong risk factors. | <span class="study-source-link"><a href="?chapter=36#p538">p. 538</a>, ACOG, 2026</span> |
+
+### Ovary
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Ovarian cyst after menopause | Simple, under 10 cm, no symptoms, normal CA-125: repeat ultrasound and CA-125 in 3 to 6 months. Now not if one-sided and up to 3 cm.<br>Larger, complex or high CA-125: refer urgently. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a></span> |
-| Stopping cervical screening | Age 65 or older and low risk. Needed: 3 negative Pap tests in a row or 2 cotests in 10 years, the latest within 5.<br>After a high-grade lesion: go on for 25 years or more. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a>, <a href="?chapter=36#p537">p. 537</a></span> |
-| Systemic hormone therapy after 65 | Starting it is contraindicated. Now it is an individual decision, with caution. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a>, NICE NG23</span> |
-| Lichen sclerosus | A topical steroid for 4 weeks or longer. Now a potent one, then maintenance.<br>Inspect at least once a year: the vulvar cancer risk is up to 4% to 5%. | <span class="study-source-link"><a href="?chapter=36#p533">p. 533</a>, EuroGuiDerm, 2024</span> |
-| Vaginal estradiol | Tablet of 10 μg: nightly for 2 weeks, then twice weekly.<br>Estring ring: it releases 7.5 μg a day. Replace it every 90 days. | <span class="study-source-link"><a href="?chapter=36#p536">p. 536</a></span> |
+
+### Pelvis and bladder
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Pessary follow-up | Less mobile or cognitively impaired patients may need close review every 1 to 3 months.<br>Now remove the pessary at least every 6 months. | <span class="study-source-link"><a href="?chapter=36#p545">p. 545</a>, NICE NG123, 2019</span> |
+
+### Breast
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Breast lump or discharge | A lump that neither of you can feel: reassess in 2 months.<br>Spontaneous bloody or serous discharge from a single duct: cancer risk about 20%. | <span class="study-source-link"><a href="?chapter=36#p529">p. 529</a>, <a href="?chapter=36#p530">p. 530</a></span> |
-| Signs of menopause | 12 months without periods. FSH is then most often above 70 mU/mL.<br>Vaginal pH above 4.5 in the genitourinary syndrome of menopause. | <span class="study-source-link"><a href="?chapter=36#p527">p. 527</a>, <a href="?chapter=36#p534">p. 534</a></span> |
-| Long-lasting vulvar or pelvic pain | Vulvodynia: unexplained vulvar pain for 3 months or more.<br>Chronic pelvic pain: 6 months or more. The cause is seldom purely gynecologic, except in advanced cancer. | <span class="study-source-link"><a href="?chapter=36#p530">p. 530</a>, <a href="?chapter=36#p533">p. 533</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=36#p527">Hazzard pp. 527–545</a> · NICE guideline NG123, 2019 (pessary removal interval, not in Hazzard)</p>
 

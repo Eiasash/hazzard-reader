@@ -6,6 +6,8 @@ Geroscience investigates how fundamental biological mechanisms of aging drive su
 
 For clinicians caring for older adults, mastering applied clinical geroscience serves two daily purposes: understanding how future aging-directed clinical trials are designed and interpreted, and counseling patients safely about repurposed drugs, dietary regimens, and commercial "anti-aging" therapies ahead of rigorous human proof.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## The geroscience hypothesis and hallmarks of aging
 
 The **geroscience hypothesis** states that shared aging mechanisms drive susceptibility to multiple chronic diseases. Advancing age is the single greatest risk factor for death across most chronic diseases (<a href="?chapter=40#book-figure-40-2">Figure 40-2</a>). Major affected chronic conditions include:
@@ -92,7 +94,9 @@ Interventions aimed at a downstream pathway such as inflammation have at times s
 
 <p class="section-sources">Sources: <a href="?chapter=40#p595">Hazzard pp. 595–597</a></p>
 
-## Preclinical evidence and early human translational studies
+<div hidden data-reader-metadata="part" data-part="Drugs and diet"></div>
+
+## Anti-aging drugs and diets: animal and early human studies
 
 Preclinical studies establish proof-of-concept for pharmacologic geroscience. In mice, low-dose **rapamycin** (an mTOR inhibitor) extends both lifespan and healthspan. Senolytics such as dasatinib plus quercetin (D+Q) clear harmful senescent cells and increase lifespan. In preclinical models, D+Q also improves:
 
@@ -134,6 +138,8 @@ Senescent cells resist programmed cell death by upregulating **senescent cell an
 | TAME (Targeting Aging with Metformin) | Metformin trial in older adults | Designed to forge a regulatory pathway that accepts aging biology as a target for drug development |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p597">Hazzard pp. 597–599</a>, <a href="?chapter=40#p602">p. 602</a>; Pignolo et al. <em>Trends Mol Med</em> 2020</p>
+
+<div hidden data-reader-metadata="part" data-part="Trials"></div>
 
 ## Translational geroscience and clinical trial design
 
@@ -187,6 +193,8 @@ Take in different kinds of older people, and group them by function, comorbiditi
 
 <p class="section-sources">Sources: <a href="?chapter=40#p598">Hazzard pp. 598–601</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Biomarkers"></div>
+
 ## Biomarkers of aging for clinical trials
 
 Because lifespan and multimorbidity endpoints take years to accrue, biomarkers are sought for shorter trials. Ideal biomarkers change over brief timeframes, identify promising candidates, and reflect shifts in underlying aging biology.
@@ -226,6 +234,8 @@ Four major classes of candidate aging biomarkers are currently under study. Each
 | Epigenetic clocks | Calibrate DNA methylation patterns to chronologic age, phenotypes, or biomarkers | Detect age-related disease, **predict mortality**, and flag people physiologically older than their age;<br>a few small studies suggest methylation can change with an intervention (CALERIE calorie restriction slowed DunedinPACE but not PhenoAge or GrimAge — Waziry et al., *Nat Aging*, 2023) |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p601">Hazzard pp. 601–602</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Counseling"></div>
 
 ## Counseling patients on anti-aging therapies and field barriers
 
@@ -268,15 +278,37 @@ Geriatricians must build **geroscience fluency** today to counsel patients accur
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hallmarks of aging | The updated list has twelve, more than the pillars Hazzard describes. | <span class="study-source-link"><a href="?chapter=40#p593">p. 593</a>, López-Otín 2023</span> |
+| Predictors of three syndromes | Slow chair stands, weak arms, poor vision and hearing, anxiety or depression.<br>They predict incontinence, falls and dependence. | <span class="study-source-link"><a href="?chapter=40#p596">p. 596</a></span> |
+
+### Drugs and diet
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Calorie restriction | In rodents, up to 40% longer life, without malnutrition.<br>CALERIE prescribed 25% restriction in nonobese adults.<br>The restriction achieved was 11.7%. | <span class="study-source-link">p. 594, p. 599</span> |
+| Mouse lifespan trials | 7 of 26 drugs lengthened life, and so did rapamycin with metformin. | <span class="study-source-link"><a href="?chapter=40#p598">p. 598</a></span> |
+
+### Trials
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Geroscience trial designs | Healthspan trials follow a slow decline.<br>Resilience trials test an acute stress, such as 30-day survival after myocardial infarction. | <span class="study-source-link">p. 600, p. 601</span> |
+
+### Biomarkers
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Validating an aging biomarker | There are 6 steps.<br>The last needs an accepted outcome and an intervention proven to change it. | <span class="study-source-link"><a href="?chapter=40#p601">p. 601</a></span> |
+
+### Counseling
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Drugs approved against aging | None. Counsel patients against unproven commercial regimens. | <span class="study-source-link"><a href="?chapter=40#p603">p. 603</a></span> |
-| Predictors of three syndromes | Slow chair stands, weak arms, poor vision and hearing, anxiety or depression.<br>They predict incontinence, falls and dependence. | <span class="study-source-link"><a href="?chapter=40#p596">p. 596</a></span> |
-| Calorie restriction | In rodents, up to 40% longer life, without malnutrition.<br>CALERIE prescribed 25% restriction in nonobese adults.<br>The restriction achieved was 11.7%. | <span class="study-source-link">p. 594, p. 599</span> |
-| Mouse lifespan trials | 7 of 26 drugs lengthened life, and so did rapamycin with metformin. | <span class="study-source-link"><a href="?chapter=40#p598">p. 598</a></span> |
-| Geroscience trial designs | Healthspan trials follow a slow decline.<br>Resilience trials test an acute stress, such as 30-day survival after myocardial infarction. | <span class="study-source-link">p. 600, p. 601</span> |
-| Hallmarks of aging | The updated list has twelve, more than the pillars Hazzard describes. | <span class="study-source-link"><a href="?chapter=40#p593">p. 593</a>, López-Otín 2023</span> |
-| Validating an aging biomarker | There are 6 steps.<br>The last needs an accepted outcome and an intervention proven to change it. | <span class="study-source-link"><a href="?chapter=40#p601">p. 601</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=40#p593">Hazzard pp. 593–602</a>; López-Otín et al., <em>Cell</em>, 2023; Ravussin et al., <em>J Gerontol A</em>, 2015</p>
 

@@ -6,7 +6,37 @@ This page covers breathlessness, constipation and fatigue, especially in advance
 
 In breathlessness his own report is the measure, measures without drugs stand beside the drugs, and oxygen helps mainly the hypoxic patient<span class="study-source-link"> (<a href="?chapter=69#p1073">pp. 1073–1074</a>)</span>. Treatment follows what he and his caregivers value<span class="study-source-link"> (<a href="?chapter=69#p1075">p. 1075</a>)</span>.
 
-## He is breathless: ask him, then find the cause
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common the symptoms are, and in which disease
+
+In a national survey, 28% of older adults had three or more of six symptoms, pain among them. In another survey, fatigue was the commonest nonpain symptom (48%). After it came weakness (39%), depression (37%), constipation and anxiety (36% each), breathlessness (35%) and poor appetite (17%).
+
+The share of patients with a symptom that restricts them rose from 27% about 5 months before death to 57% in the last month. In the first half of the last year it was about 20%.
+
+The Edmonton Symptom Assessment Scale rates 9 symptoms from 0 to 10.
+
+Two other tools:
+
+- **Memorial Symptom Assessment Scale:** 32 symptoms. For each it asks whether he has it, how severe it is and how much it troubles him.
+- **Brief Symptom Inventory:** 10 symptoms, developed in 1000 older people at home.
+
+**Top three symptoms by serious chronic condition**
+
+| Condition | Top three symptoms (prevalence) |
+| --- | --- |
+| Cancer | Pain (84%), fatigue (69%), anorexia (66%) |
+| Congestive heart failure (CHF) | Breathlessness (88%), fatigue (88%), pain (75%) |
+| COPD | Breathlessness (97%), fatigue (88%), dry mouth (85%) |
+| CKD | Fatigue (88%), sleep disturbance (82%), anorexia (55%) |
+| Dementia | Breathlessness (46%), constipation (40%), pain (39%) |
+| Acquired immunodeficiency syndrome (AIDS) | Fatigue (73%), pain (69%), dry mouth (54%) |
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1072</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Breathlessness"></div>
+
+## Breathlessness: ask him, then find the cause
 
 **The patient's self-report is the measure.** Dyspnea does not always correlate with hypoxia, hypercarbia, or tachypnea.
 
@@ -35,7 +65,44 @@ Three mechanisms are often the cause. Neurologic disorders cause breathlessness 
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1072">Hazzard pp. 1072–1074</a>, <a href="?chapter=76#p1173">Ch. 76 pp. 1173</a>, <a href="?chapter=76#p1177">1177</a>, <a href="?chapter=76#p1182">1182</a>; Harrison 22e, p. 83; ESC heart failure guideline, 2021</p>
 
-## Oxygen, or only moving air
+## Breathlessness grades, and who gets pulmonary rehabilitation
+
+The Medical Research Council (MRC) scale grades how far breathlessness limits him.
+
+**MRC dyspnea grades by provoking physical activity**
+
+| MRC grade | Activity provoking breathlessness |
+| --- | --- |
+| Grade 1 | Strenuous exercise only |
+| Grade 2 | Hurrying on level ground or walking up a slight hill |
+| Grade 3 | Walking slower than peers, or stopping after 1.6 km or 15 minutes |
+| Grade 4 | Stopping after about 91 m or a few minutes on level ground |
+| Grade 5 | Too breathless to leave the house or breathless when undressing |
+
+The modified scale (mMRC) is the MRC grade minus 1. In COPD, an mMRC of 2 or more marks “more breathlessness”<span class="study-source-link"> (GOLD, 2027)</span>.
+
+In COPD, offer **pulmonary rehabilitation** to a patient who feels disabled by the disease, usually from **MRC grade 3**. It does not suit a patient who cannot walk, has unstable angina or had a recent myocardial infarction<span class="study-source-link"> (NICE NG115)</span>. <a href="?chapter=81s&amp;focus=full">Pulmonary rehabilitation in COPD</a>.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>; Harrison 22e, p. 268; GOLD, 2027; NICE COPD guideline NG115, 2019</p>
+
+## Breathlessness without drugs: fan, breathing and pacing
+
+**Nonpharmacologic measures are first-line therapy alongside drugs.** They have few side effects and can spare him another drug, so do not wait until drugs have failed. Opioids can dull the mind, and some patients will not accept that.
+
+A fan blowing air across the face<span class="study-source-link"> (Li et al., 2026)</span>, or an open window, can ease breathlessness. These can also help:
+
+- Pursed-lip breathing and prolonged exhalation
+- Posture modification and pacing
+- Mindfulness, relaxation, guided imagery, and distraction
+- Managing his anxiety
+
+In COPD, teach him to breathe out **long and slowly** through pursed lips, to keep air from being trapped.
+
+Hazzard counts music and relaxation among the helpful measures, whereas GOLD finds too few data to recommend them in COPD<span class="study-source-link"> (GOLD, 2027)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262–1264</a>; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026</p>
+
+## Oxygen for breathlessness, or only moving air
 
 **In a study of patients without hypoxia, air through a nasal cannula eased breathlessness as well as oxygen.**
 
@@ -89,44 +156,7 @@ In advanced COPD he gets instead, where appropriate:
 <p class="section-sources">Sources: <a href="?chapter=44#p649">Ch. 44 p. 649</a>; <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>, <a href="?chapter=81#p1257">Ch. 81 pp. 1257</a>, <a href="?chapter=81#p1262">1262</a>, <a href="?chapter=81#p1264">1264</a>; Nava et al., Lancet Oncol, 2013; Li et al., medication guideline for end-of-life palliative care, 2026; Harrison 22e, p. 2276; Hazzard p. 649</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-07d5f0df11465a7265260599">Asked 2x · 2024, 2021</a></p>
 
-## Fan, breathing and pacing: from the first day
-
-**Nonpharmacologic measures are first-line therapy alongside drugs.** They have few side effects and can spare him another drug, so do not wait until drugs have failed. Opioids can dull the mind, and some patients will not accept that.
-
-A fan blowing air across the face<span class="study-source-link"> (Li et al., 2026)</span>, or an open window, can ease breathlessness. These can also help:
-
-- Pursed-lip breathing and prolonged exhalation
-- Posture modification and pacing
-- Mindfulness, relaxation, guided imagery, and distraction
-- Managing his anxiety
-
-In COPD, teach him to breathe out **long and slowly** through pursed lips, to keep air from being trapped.
-
-Hazzard counts music and relaxation among the helpful measures, whereas GOLD finds too few data to recommend them in COPD<span class="study-source-link"> (GOLD, 2027)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262–1264</a>; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026</p>
-
-## How far can he walk: the MRC grade, and who gets pulmonary rehabilitation
-
-The Medical Research Council (MRC) scale grades how far breathlessness limits him.
-
-**MRC dyspnea grades by provoking physical activity**
-
-| MRC grade | Activity provoking breathlessness |
-| --- | --- |
-| Grade 1 | Strenuous exercise only |
-| Grade 2 | Hurrying on level ground or walking up a slight hill |
-| Grade 3 | Walking slower than peers, or stopping after 1.6 km or 15 minutes |
-| Grade 4 | Stopping after about 91 m or a few minutes on level ground |
-| Grade 5 | Too breathless to leave the house or breathless when undressing |
-
-The modified scale (mMRC) is the MRC grade minus 1. In COPD, an mMRC of 2 or more marks “more breathlessness”<span class="study-source-link"> (GOLD, 2027)</span>.
-
-In COPD, offer **pulmonary rehabilitation** to a patient who feels disabled by the disease, usually from **MRC grade 3**. It does not suit a patient who cannot walk, has unstable angina or had a recent myocardial infarction<span class="study-source-link"> (NICE NG115)</span>. <a href="?chapter=81s&amp;focus=full">Pulmonary rehabilitation in COPD</a>.
-
-<p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>; Harrison 22e, p. 268; GOLD, 2027; NICE COPD guideline NG115, 2019</p>
-
-## Still breathless: the opioid, and what to add
+## Opioids for breathlessness, and what to add
 
 Refractory dyspnea persists at rest or minimal exertion despite optimal disease therapy. A **low-dose opioid** may then help. It lowers the sensitivity of the respiratory center.
 
@@ -142,7 +172,7 @@ The active metabolites of morphine, morphine-3-glucuronide and morphine-6-glucur
 
 **Exam:** morphine as the treatment of choice for pain was a wrong choice in a woman with cardiorenal syndrome. Hydromorphone suits poor kidney function better<span class="study-source-link"> (Ham's 8e, ch. 32)</span>. <a href="?chapter=68s&amp;focus=full">Choosing an opioid</a>.
 
-### Anxiety near death
+### Breathlessness with anxiety near death
 
 When anxiety still drives the breathlessness near death despite an opioid, a low dose of **lorazepam** may be added for a short time<span class="study-source-link"> (Li et al., 2026)</span>. A benzodiazepine is not the first drug, and without anxiety it is not given<span class="study-source-link"> (Harrison)</span>.
 
@@ -150,7 +180,9 @@ It may ease anxiety, but it does not reliably relieve breathlessness itself<span
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1074">Hazzard p. 1074</a>, <a href="?chapter=28#p386">Ch. 28 p. 386</a>, <a href="?chapter=81#p1263">Ch. 81 pp. 1263–1264</a>; Harrison 22e, p. 83; Ham's 8e, ch. 32; Ekström et al., JAMA, 2022; GOLD, 2027; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
 
-## Comfort care only: ask about constipation every day
+<div hidden data-reader-metadata="part" data-part="Constipation"></div>
+
+## Constipation in palliative care: ask every day
 
 **Exam:** a woman of 87 with advanced heart failure and kidney failure refuses dialysis and wants comfort care only.
 
@@ -164,18 +196,14 @@ Any patient who needs an opioid every day starts a **stimulant laxative**, such 
 
 If only liquid stool leaks, suspect overflow around impacted stool and **examine the rectum first**. Constipation can also cause nausea. <a href="?chapter=87s&amp;focus=full">Overflow and impaction</a>.
 
-### What stays and what stops
-
-An intravenous diuretic relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
-
-In the last days of life, avoid tests that are unlikely to change his care, unless there is a clinical need<span class="study-source-link"> (NICE NG31, 2015)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=69#p1075">Hazzard p. 1075</a>, <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>, <a href="?chapter=81#p1262">Ch. 81 pp. 1262</a>, <a href="?chapter=81#p1264">1264</a>, <a href="?chapter=87#p1363">Ch. 87 p. 1363</a>; Harrison 22e, pp. 82–83; NICE care of dying adults guideline NG31, 2015</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-436c68e83cfd3b4ab7732abc">Asked 1x · 2021</a></p>
 
-## He is tired: what to look for, what helps, what harms
+<div hidden data-reader-metadata="part" data-part="Fatigue"></div>
 
-### What to look for
+## Fatigue: causes, what helps, what harms
+
+### Fatigue: what to look for
 
 New fatigue in older adults can atypically signal a recent myocardial infarction (MI) or heart failure.
 
@@ -205,7 +233,7 @@ Mortality over 10 years was one and a half times to almost twice as high in pati
 
 The Brief Fatigue Inventory has nine questions and scores fatigue and its daily impact over the past 24 hours, mainly in cancer.
 
-### What helps and what does not
+### Fatigue: what helps and what does not
 
 **First treat what can be reversed,** such as anemia or an infection. Stop a drug that makes him tired if he can do without it<span class="study-source-link"> (Harrison 22e, p. 84)</span>.
 
@@ -234,6 +262,8 @@ When he is also depressed, an antidepressant may help. **Avoid strongly antichol
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1073</a>; Harrison 22e, pp. 83–84; ASCO–SIO cancer fatigue guideline, 2024; SITC immune checkpoint inhibitor adverse events guideline, 2021; Li et al., medication guideline for end-of-life palliative care, 2026; AGS Beers Criteria, 2023</p>
 
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
 ## Several illnesses: what to weigh, and what he wants
 
 Nonsteroidal anti-inflammatory drugs (NSAIDs) often worsen heart failure or hypertension. Opioids may deepen confusion in cognitive impairment.
@@ -259,31 +289,11 @@ Explain the benefits, harms and what is unknown. Some want the doctor to decide,
 
 <p class="section-sources">Sources: <a href="?chapter=52#p788">Ch. 52 p. 788</a>; <a href="?chapter=69#p1074">Hazzard pp. 1074–1075</a>; AGS Beers Criteria, 2023; Hazzard p. 788</p>
 
-## How common, and in which disease
+## Comfort care: what stays and what stops
 
-In a national survey, 28% of older adults had three or more of six symptoms, pain among them. In another survey, fatigue was the commonest nonpain symptom (48%). After it came weakness (39%), depression (37%), constipation and anxiety (36% each), breathlessness (35%) and poor appetite (17%).
+An intravenous diuretic relieves breathlessness from pulmonary edema in heart failure. In advanced COPD, inhalers and other treatments that relieve symptoms continue.
 
-The share of patients with a symptom that restricts them rose from 27% about 5 months before death to 57% in the last month. In the first half of the last year it was about 20%.
-
-The Edmonton Symptom Assessment Scale rates 9 symptoms from 0 to 10.
-
-Two other tools:
-
-- **Memorial Symptom Assessment Scale:** 32 symptoms. For each it asks whether he has it, how severe it is and how much it troubles him.
-- **Brief Symptom Inventory:** 10 symptoms, developed in 1000 older people at home.
-
-**Top three symptoms by serious chronic condition**
-
-| Condition | Top three symptoms (prevalence) |
-| --- | --- |
-| Cancer | Pain (84%), fatigue (69%), anorexia (66%) |
-| Congestive heart failure (CHF) | Breathlessness (88%), fatigue (88%), pain (75%) |
-| COPD | Breathlessness (97%), fatigue (88%), dry mouth (85%) |
-| CKD | Fatigue (88%), sleep disturbance (82%), anorexia (55%) |
-| Dementia | Breathlessness (46%), constipation (40%), pain (39%) |
-| Acquired immunodeficiency syndrome (AIDS) | Fatigue (73%), pain (69%), dry mouth (54%) |
-
-<p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1072</a></p>
+In the last days of life, avoid tests that are unlikely to change his care, unless there is a clinical need<span class="study-source-link"> (NICE NG31, 2015)</span>.
 
 ## Book quirks
 
@@ -291,15 +301,30 @@ Two other tools:
 
 ## Key numbers
 
+### Basics
+
+
+### Breathlessness
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Long-term oxygen in COPD | Resting oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
-| Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
-| Asking about constipation | Ask every day in palliative care. | <span class="study-source-link">December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
-| Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Study results are mixed. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
-| Morphine in renal impairment | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | MRC breathlessness grades 1 to 3 | 1: only on strenuous exercise. 2: hurrying on level ground or up a slight hill.<br>3: walks slower than most people, or stops after 15 minutes at own pace. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | MRC breathlessness grades 4 and 5 | **MRC 4:** stops after a few minutes on level ground.<br>**MRC 5:** too breathless to leave home or undress comfortably.<br>On the modified scale these are **mMRC 3 and 4**, respectively. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| Long-term oxygen in COPD | Resting oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
+| Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Study results are mixed. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+| Morphine in renal impairment | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
+
+### Constipation
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Asking about constipation | Ask every day in palliative care. | <span class="study-source-link">December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
+
+### Fatigue
+
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1075</a>; <a href="?chapter=81#p1256">Hazzard p. 1256</a>; <a href="?chapter=81#p1264">p. 1264</a>; Harrison 22e, p. 82 (bowel-habit history; neither book gives an inquiry frequency); Nava et al., Lancet Oncol, 2013; December 2021 exam, Q46 (palliative constipation inquiry: accepted answer is daily inquiry) and Q47 (noninvasive ventilation in a patient with metastatic lung cancer and COPD, SpO2 92%: accepted answer is that it can relieve symptoms)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e5cd34f012ab932c14a4736,mcq-04041334b8bb59711f917744,mcq-d0c122ff80001a3a8a9c3490,mcq-07d5f0df11465a7265260599,mcq-436c68e83cfd3b4ab7732abc">Asked 5x · 2024, 2022, 2021</a></p>

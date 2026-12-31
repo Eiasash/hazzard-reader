@@ -6,13 +6,15 @@ Age-related vision loss climbs sharply after age 75 and compromises reading, mob
 
 Distinguishing expected optical and neural aging from treatable eye disease, evaluating real-world task performance alongside acuity and contrast, and pairing task-specific aids with guided rehabilitation and environmental adaptations preserve independence from community living through palliative care.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Epidemiology and functional impact
 
-### Prevalence with aging
+### Prevalence of visual impairment with aging
 
 Visual impairment rises steeply after **75 years** of age, and its prevalence is projected to keep rising. After age 85, **1 in 4** older adults are visually impaired. Without assistive devices and rehabilitation, they cannot read, drive, recognize faces, or manage daily tasks.
 
-### Functional burden and hospital outcomes
+### Vision loss: functional burden and hospital outcomes
 
 Vision loss ranks **third** among chronic causes of needing help with activities of daily living (ADLs). Only arthritis and heart disease rank higher. Roughly 60% of visually impaired community-dwelling older adults have at least one other impairment:
 - Hearing loss
@@ -87,6 +89,8 @@ Evaluate fall-prone older adults for separate near and distance glasses. Single-
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a>; Lord et al. 2002 (odds ratio); Haran et al. 2010 (VISIBLE)</p>
 
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
 ## Prevalent age-related causes of visual impairment
 
 ### Four leading ocular causes
@@ -141,6 +145,8 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA and LUCERNE, 2022; PULSAR, 2024; OAKS and DERBY, 2023</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Geriatrician's role, referral criteria, and assessments
 
@@ -205,9 +211,11 @@ Specialists also teach nonvisual strategies whenever vision becomes unsafe or in
 
 <p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a>; Israel State Comptroller 2026 (care at home)</p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Vision rehabilitation, low-vision devices, and reading training
 
-### Learning principles, safety, and ergonomics
+### Low-vision training: learning principles, safety, and ergonomics
 
 Rehabilitation applies **andragogy** (adult learning principles), and successful device use depends on instructional intensity. Specialized therapy achieves better functional gains than optical prescription alone. Clinicians should loan devices for a home trial before finalizing prescriptions.
 
@@ -250,9 +258,11 @@ In another study of macular loss, a PRL below the scotoma went with faster readi
 
 <p class="section-sources">Sources: <a href="?chapter=33#p478">Hazzard p. 478–482</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
 ## Accessible environments and room orientation
 
-### Matching adjustments, lighting, and shadows
+### Home adjustments, lighting, and shadows for low vision
 
 Environmental adjustments should match the underlying visual deficit. For **central vision loss**, enlarge targets, move closer, or magnify. For peripheral field loss with intact acuity, minify (reverse telescope), step back, or use field-enhancement mirrors.
 
@@ -339,15 +349,32 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
-| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
-| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
-| Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
-| Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
-| Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
 | How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. In one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
+| Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
+| Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
+| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
+| Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
+
+### Treatment
+
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>

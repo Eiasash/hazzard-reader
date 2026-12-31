@@ -6,6 +6,8 @@
 
 **Bradycardia** gets a pacemaker when it gives symptoms or when the block lies below the node. A patient with a **low ejection fraction** (35% or less) may get a defibrillator, but not in the first 40 days after an infarction.
 
+<div hidden data-reader-metadata="part" data-part="Atrial fibrillation"></div>
+
 ## Atrial fibrillation: does he need an anticoagulant
 
 **What he may feel:** palpitations, fatigue, dizziness, breathlessness, chest discomfort or less strength for effort. The first sign can also be heart failure or a faint.
@@ -90,7 +92,7 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 | **Dabigatran** | 150 mg twice a day. 110 mg twice a day from age 80, with verapamil, or when he bleeds easily. **Exam:** a lower dose at 15 to 30 mL/min. **Now:** in Israel never below 30. It causes more gastrointestinal bleeding. |
 | **Warfarin** | An INR of 2 to 3, also for mitral stenosis. A mechanical mitral valve, or a mechanical aortic valve with AF, needs 2.5 to 3.5. |
 
-### Kidney, liver and other drugs
+### Anticoagulants with kidney disease, liver disease and other drugs
 
 **Never dabigatran together with** dronedarone, cyclosporine, or ketoconazole or itraconazole by mouth.
 
@@ -106,7 +108,7 @@ Against warfarin, apixaban 5 mg twice a day gave 21% fewer strokes and emboli an
 
 **Warfarin clashes with** amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim with sulfamethoxazole, SSRIs and NSAIDs. Measure the INR in the same laboratory.
 
-### He bleeds, or the INR is too high
+### Bleeding on an anticoagulant, or a high INR
 
 Without bleeding, hold warfarin at an INR of 3.5 to 10, until the INR is back in range. Above 10 think of vitamin K by mouth<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
@@ -116,7 +118,7 @@ A long aPTT without anti-Xa activity points to dabigatran; a normal aPTT does no
 
 **After gastrointestinal bleeding** he may start again once the cause is treated and the benefit is weighed anew.
 
-### Around a procedure, and when he cannot take it
+### Pacemaker procedure on warfarin, and closing the atrial appendage
 
 **A pacemaker is put in or changed while he takes warfarin:** at a stroke risk of 5% a year or more go on with warfarin. Stopping it for a heparin bridge brings more bleeding into the pocket.
 
@@ -178,6 +180,27 @@ During a heart operation the surgeon can treat the AF too (Cox maze).
 <p class="section-sources">Sources: <a href="?chapter=77#p1200">Hazzard pp. 1200–1202</a>; <a href="?chapter=77#book-table-77-6">Table 77-6</a>; Harrison 22e, pp. 1947–1949, 1969; ACC/AHA, 2023; Beers, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2f108a771e027a49d0986f2e,mcq-cdc9bd78706bb7538460a9ec,mcq-f2071d46927ab12d9f43632b,mcq-ce1f4898cb83cd323c5be97e">Asked 4x · 2026, 2024, 2022</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Other fast rhythms"></div>
+
+## Fast rhythms other than atrial fibrillation
+
+**What to do in fast rhythms other than AF**
+
+| The rhythm | What to do |
+|---|---|
+| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then an IV beta-blocker or IV diltiazem. In old age it is mostly AV nodal reentry.<br>Atrial tachycardia and a circuit through an extra pathway come next. |
+| **SVT, unstable, or adenosine fails** | Cardiovert at once. |
+| **With pre-excitation (delta wave)** | Ibutilide or procainamide IV. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
+| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
+| **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
+| **Torsades de pointes** | Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
+| **Extra beats, short runs without symptoms** | Look for coronary disease and a reduced ejection fraction. In a healthy heart they are harmless. |
+| **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
+
+<p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard p. 1206</a>; <a href="?chapter=77#book-table-77-10">Table 77-10</a>; Harrison 22e, p. 1969.</p>
+
+<div hidden data-reader-metadata="part" data-part="Slow rhythms"></div>
+
 ## The slow heart: who gets a pacemaker
 
 **First take away the cause:** a drug, ischemia, a disturbed potassium. If he cannot live without the drug, he gets the pacemaker.
@@ -217,7 +240,18 @@ A block that gets worse on exercise lies below the node.
 
 In sinus node disease a pacemaker relieves the symptoms and improves the quality of life.
 
-### Resynchronization (CRT) in heart failure
+<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930, 1982; ESC, 2025</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80487577b314a49f9eb9ccb2,mcq-bbdf22cee53921218b095602">Asked 2x · 2023, 2022</a></p>
+
+## Heart block after a catheter valve (TAVR)
+
+**After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of these blocks, of either kind, may go away before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
+
+**Pace before discharge** when a high-grade AV block with symptoms or instability does not go away. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
+
+<div hidden data-reader-metadata="part" data-part="Resynchronization and defibrillator"></div>
+
+## Resynchronization (CRT) in heart failure
 
 **The NYHA class** tells how much heart failure limits him: I no symptoms in ordinary activity, II symptoms in ordinary activity, III already in less than ordinary activity, IV at rest ([Heart Failure](?chapter=76s&focus=full#nyha-class)).
 
@@ -233,15 +267,6 @@ In sinus node disease a pacemaker relieves the symptoms and improves the quality
 In ischemic heart disease it may help even in NYHA I, with an ejection fraction below 30%, left bundle branch block and a QRS of 150 ms or more.
 
 **It does not help** without left bundle branch block when the QRS is below 150 ms in NYHA I or II, or when he has less than 1 year to live.
-
-### After a catheter valve (TAVR)
-
-**After a catheter valve (TAVR)** 19% to 55% get a new left bundle branch block and 10% a high-grade block. Half of these blocks, of either kind, may go away before discharge. Of those with the new bundle branch block up to 30% get the high-grade block only at home, so watch them.
-
-**Pace before discharge** when a high-grade AV block with symptoms or instability does not go away. A right bundle branch block before the operation warns you. So do a dilated left ventricle, a valve large for the outflow tract and a new left bundle branch block.
-
-<p class="section-sources">Sources: <a href="?chapter=77#p1195">Hazzard pp. 1195–1200</a>; <a href="?chapter=77#book-table-77-3">Table 77-3</a>; <a href="?chapter=77#book-table-77-4">Table 77-4</a>; <a href="?chapter=77#book-table-77-5">Table 77-5</a>; <a href="?chapter=77#book-figure-77-1b">Fig. 77-1B</a>; <a href="?chapter=77#book-figure-77-4b">Fig. 77-4B</a>; <a href="?chapter=77#book-figure-77-4c">Fig. 77-4C</a>; <a href="?chapter=77#book-figure-77-4d">Fig. 77-4D</a>; Harrison 22e, pp. 1927, 1930, 1982; ESC, 2025</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80487577b314a49f9eb9ccb2,mcq-bbdf22cee53921218b095602">Asked 2x · 2023, 2022</a></p>
 
 ## The defibrillator (ICD)
 
@@ -267,24 +292,9 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 <p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard pp. 1206–1207</a>; ESC, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eea29e0984ea5088b834d159">Asked 1x · 2023</a></p>
 
-## Other fast hearts
+<div hidden data-reader-metadata="part" data-part="Syncope"></div>
 
-**What to do in fast rhythms other than AF**
-
-| The rhythm | What to do |
-|---|---|
-| **Regular and narrow (SVT), stable** | Vagal maneuver, then **adenosine**, then an IV beta-blocker or IV diltiazem. In old age it is mostly AV nodal reentry.<br>Atrial tachycardia and a circuit through an extra pathway come next. |
-| **SVT, unstable, or adenosine fails** | Cardiovert at once. |
-| **With pre-excitation (delta wave)** | Ibutilide or procainamide IV. **Never** a beta-blocker, diltiazem, verapamil, digoxin or amiodarone. |
-| **SVT that comes back** | Beta-blocker or diltiazem, or ablation, which works in 85% to 95%. With a delta wave none of these drugs: ablation, or flecainide or propafenone in a healthy heart.<br>Major complications of the ablation: below 2% to 3%. |
-| **Atrial flutter** | Anticoagulant as in AF. Ablation works in more than 90%.<br>One large circuit in the right atrium, often together with AF. Slowing the heart and cardioversion can work too. |
-| **Torsades de pointes** | Magnesium 1 to 2 g IV. Stop the drug that prolongs the QT, and put the potassium right. |
-| **Extra beats, short runs without symptoms** | Look for coronary disease and a reduced ejection fraction. In a healthy heart they are harmless. |
-| **Multifocal atrial tachycardia** | Irregular like AF, but with P waves of **at least three shapes** and a flat line between them. Treat the underlying disease and correct what is disturbed in the blood<span class="study-source-link"> (Harrison p. 1946)</span>. |
-
-<p class="section-sources">Sources: <a href="?chapter=77#p1206">Hazzard p. 1206</a>; <a href="?chapter=77#book-table-77-10">Table 77-10</a>; Harrison 22e, p. 1969.</p>
-
-## The faint: when is it the heart
+## Syncope: cardiac, orthostatic, vasovagal or carotid sinus
 
 **Think of the heart** when there was no warning, when he fainted on exertion or lying down, when he is an older man with heart disease, had few faints before, or lost a relative to sudden death.
 
@@ -320,21 +330,41 @@ The massage is positive in up to 30% of older people with unexplained falls. Wit
 
 ## Key numbers
 
+### Atrial fibrillation
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| When to anticoagulate in atrial fibrillation | CHA₂DS₂-VASc score of 2 or more in men, 3 or more in women. Now sex does not count: 2 or more.<br>A score of 4 means about 4.0% stroke risk a year.<br>Ablation of the AV node does not end the need. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
 | CHA₂DS₂-VASc points | 1 point each: heart failure, hypertension, diabetes, age 65 to 74, female, vascular disease.<br>2: age 75 or more, prior stroke or transient ischemic attack.<br>Stroke risk a year: 0% at 0 points, 2.2% at 2, 4.0% at 4, 9.8% at 6, 15.2% at 9. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2024</span> |
-| Apixaban dose if nonvalvular | 5 mg twice daily.<br>2.5 mg with 2 of: age 80 or more, weight 60 kg or less, creatinine 1.5 mg/dL or more.<br>Israel: 2.5 mg also at a clearance of 15 to 29 mL/min alone. | <span class="study-source-link"><a href="?chapter=77#p1205">p. 1205</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2025, 2023, 2020</span> |
+| When to anticoagulate in atrial fibrillation | CHA₂DS₂-VASc score of 2 or more in men, 3 or more in women. Now sex does not count: 2 or more.<br>A score of 4 means about 4.0% stroke risk a year.<br>Ablation of the AV node does not end the need. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a>, <a href="?chapter=77#p1203">p. 1203</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
 | Valvular atrial fibrillation | Warfarin, whatever the score.<br>Moderate to severe mitral stenosis: INR 2 to 3.<br>Mechanical mitral valve, or mechanical aortic valve with fibrillation: INR 2.5 to 3.5. | <span class="study-source-link"><a href="?chapter=77#p1203">[p. 1203</a>], <a href="?chapter=75#p1161">[p. 1161</a>]</span> · <span class="exam-chip">2024, 2023</span> |
-| Rhythm drug in heart failure | Low ejection fraction or heart failure: amiodarone or dofetilide.<br>No dronedarone and no class Ic drugs. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2026, 2024</span> |
 | HAS-BLED bleeding score | 1 each: hypertension, abnormal liver, abnormal kidneys, stroke, bleeding, labile INR, over 65, antiplatelet or NSAID, alcohol.<br>0 to 2 is low risk, 3 to 9 high. | <span class="study-source-link"><a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2025</span> |
+| Apixaban dose if nonvalvular | 5 mg twice daily.<br>2.5 mg with 2 of: age 80 or more, weight 60 kg or less, creatinine 1.5 mg/dL or more.<br>Israel: 2.5 mg also at a clearance of 15 to 29 mL/min alone. | <span class="study-source-link"><a href="?chapter=77#p1205">p. 1205</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2025, 2023, 2020</span> |
 | Apixaban below a clearance of 15 | The book allows it below a creatinine clearance (CrCl) of 15 mL/min.<br>Now in Israel: not recommended below 15 or on dialysis. | <span class="study-source-link"><a href="?chapter=77#p1203">p. 1203</a>, Israeli apixaban guide, 2026</span> · <span class="exam-chip">2024</span> |
 | Heart rate in atrial fibrillation | Few symptoms: aim for 80 to 110 bpm at rest.<br>Ejection fraction below 40%: no diltiazem or verapamil. Mortality is higher. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a></span> · <span class="exam-chip">2024</span> |
-| Defibrillator after infarction | Wait over 40 days, or 90 after revascularization.<br>Then ejection fraction 35% or less in NYHA class II to III, or below 30% in class I, on full drug treatment. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> · <span class="exam-chip">2023</span> |
+| Rhythm drug in heart failure | Low ejection fraction or heart failure: amiodarone or dofetilide.<br>No dronedarone and no class Ic drugs. | <span class="study-source-link"><a href="?chapter=77#p1201">p. 1201</a>, <a href="?chapter=77#p1202">p. 1202</a></span> · <span class="exam-chip">2026, 2024</span> |
+
+### Other fast rhythms
+
+
+### Slow rhythms
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | AV block: when to pace | Acquired Mobitz II, high-grade or third-degree block, not reversible or physiologic.<br>Book: if symptomatic. Now: even without symptoms. | <span class="study-source-link"><a href="?chapter=77#p1195">p. 1195</a>, <a href="?chapter=77#p1198">p. 1198</a>, <a href="?chapter=77#p1199">p. 1199</a></span> |
-| Heart failure: who gains from CRT | Cardiac resynchronization therapy (CRT) works best with: ejection fraction 35% or less, sinus rhythm, left bundle branch block, QRS 150 ms or more, and NYHA class II, III or ambulatory IV.<br>Less sure: another block with a QRS of 150 ms or more, or of 120 to 149 ms in NYHA III or IV. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
 | Heavy right ventricular pacing | Pacing 40% of the time or more raised heart failure admissions 2.6-fold.<br>Resynchronize in AV block with ejection fraction below 50% and expected pacing above 40%. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
 | Block after transcatheter valve | New left bundle branch block (LBBB) in 19% to 55%, high-degree block in 10%.<br>In up to 30% with new bundle block, high-degree block comes after discharge. | <span class="study-source-link"><a href="?chapter=77#p1200">p. 1200</a></span> |
+
+### Resynchronization and defibrillator
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Heart failure: who gains from CRT | Cardiac resynchronization therapy (CRT) works best with: ejection fraction 35% or less, sinus rhythm, left bundle branch block, QRS 150 ms or more, and NYHA class II, III or ambulatory IV.<br>Less sure: another block with a QRS of 150 ms or more, or of 120 to 149 ms in NYHA III or IV. | <span class="study-source-link"><a href="?chapter=77#p1199">p. 1199</a></span> |
+| Defibrillator after infarction | Wait over 40 days, or 90 after revascularization.<br>Then ejection fraction 35% or less in NYHA class II to III, or below 30% in class I, on full drug treatment. | <span class="study-source-link"><a href="?chapter=77#p1206">p. 1206</a></span> · <span class="exam-chip">2023</span> |
+
+### Syncope
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Orthostatic hypotension | A sustained fall of 20 mmHg systolic or 10 diastolic within 3 minutes of standing.<br>Delayed: after 3 minutes. Initial: within 15 seconds. | <span class="study-source-link"><a href="?chapter=77#p1193">p. 1193</a>, <a href="?chapter=77#p1193">p. 1193</a>, <a href="?chapter=77#p1194">p. 1194</a></span> |
 | Carotid sinus syndrome | On carotid massage, a pause of 3 seconds or more or a fall of 50 mmHg, with syncope.<br>No massage with a bruit, or a TIA, stroke or infarction within 3 months. | <span class="study-source-link"><a href="?chapter=77#p1195">p. 1195</a></span> |
 

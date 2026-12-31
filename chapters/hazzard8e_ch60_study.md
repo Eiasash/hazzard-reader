@@ -6,7 +6,29 @@ Neuropsychiatric symptoms (NPS), also called behavioral and psychological sympto
 
 **Exclude delirium first.** Then find the trigger with **DICE (Describe, Investigate, Create, Evaluate)** and start non-drug care. A drug comes after that, for severe symptoms, and an antipsychotic for severe and dangerous ones. If an antipsychotic brings no clear response in 4 weeks, taper and stop it.
 
-## Is it the dementia, delirium or depression
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Behavioral symptoms: how common, how harmful
+
+Almost **98%** of patients with Alzheimer disease have NPS. They occur at **every stage** of dementia, even before the cognitive decline, and become more severe as it advances. Depression, apathy, and anxiety are the most common NPS in dementia.
+
+Patients with NPS have higher mortality and move faster from mild to severe dementia. NPS also worsen quality of life and the burden on the caregiver. Difficult behavior and psychosis are among the strongest reasons for moving to a nursing home.
+
+- **Psychosis:** Delusions and hallucinations occur in **20% to 30%** of patients with Alzheimer disease (AD), and in **over 50%** of those with **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)**. In AD, hallucinations come mostly in moderate to severe dementia, and are more often seen than heard.
+- **Depression:** Up to **50%** of patients with dementia become depressed at some point. In Alzheimer disease the risk is higher with older age, female sex, past depression and less education.
+
+Apathy goes with dopamine and noradrenaline, depression with serotonin and noradrenaline, psychosis with dopamine, and agitation with all three.
+
+### Mild behavioral impairment
+
+New neuropsychiatric symptoms late in life that last **over 6 months** in someone without dementia, with no other psychiatric disorder to explain them, are called **mild behavioral impairment (MBI)**. MCI (mild cognitive impairment) may be present as well.
+
+<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#p923">p. 923</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; criteria of mild behavioral impairment (Ismail et al.), 2016</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Behavior change: is it dementia, delirium or depression
 
 **What a change in behavior points to**
 
@@ -52,7 +74,9 @@ For agitation without psychosis, the Cohen-Mansfield Agitation Inventory is anot
 <p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard p. 919</a>; <a href="?chapter=60#p920">Hazzard pp. 920–924</a>, <a href="?chapter=60#p926">p. 926</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; <a href="?chapter=60#book-table-60-2">Table 60-2</a>; <a href="?chapter=60#book-table-60-3">Table 60-3</a>; <a href="?chapter=58#p888">Ch. 58, pp. 888–889</a>; <a href="?chapter=87#p1363">ch. 87, pp. 1363–1364</a>; psychosis criteria, 2020, and depression criteria of Alzheimer disease; APA antipsychotics-in-dementia guideline, 2016 (Cohen-Mansfield Agitation Inventory); <a href="?chapter=106#p1705">ch. 106, p. 1705</a>; <a href="?chapter=44#p652">ch. 44, p. 652</a>; NICE NG128 on stroke, 2019; Ham's 8e ch. 17 (urinary retention) and ch. 49 (asymptomatic bacteriuria)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9fd00abfaa6396324e34c1d1">Asked 1x · 2024</a></p>
 
-## Find the trigger first: DICE
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Care without drugs: find the trigger with DICE
 
 Non-drug care comes **first** for almost all BPSD, and **DICE** gives it an order.
 
@@ -113,7 +137,7 @@ Otherwise, unless there is an emergency, a drug comes in only when non-drug care
 
 The AGS Beers Criteria (not Hazzard) accept antipsychotics for **schizophrenia, bipolar disorder and Parkinson disease psychosis**, as an add-on in major depression, and for short-term use against nausea. Routine agitation in dementia, long-term use against nausea and prevention of delirium are not on the list.
 
-### How to give it
+### How to give a drug for behavior
 
 These rules hold for every drug you give for behavior.
 
@@ -132,7 +156,7 @@ If delirium brings dangerous agitation and non-drug measures have failed, a shor
 
 **No haloperidol in Parkinson disease, dementia with Lewy bodies or a known long QT, nor beside another drug that prolongs the QT interval**<span class="study-source-link"> (MHRA, 2021)</span>.
 
-### What it brings and what it risks
+### Benefit and risks of antipsychotics
 
 In the **CATIE-AD** trial atypical antipsychotics brought only a **modest** benefit and **no gain in function**. Over 36 weeks cognition worsened as much as in 1 year on placebo.
 
@@ -142,7 +166,7 @@ In the **CATIE-AD** trial atypical antipsychotics brought only a **modest** bene
 
 If the QTc passes **500 ms**, stop the drug and get a cardiology review at once. Above 440 ms in a man or 470 ms in a woman, consider a lower dose or another drug, and repeat the ECG<span class="study-source-link"> (British Heart Rhythm Society, 2019)</span>.
 
-### When to stop it
+### When to stop an antipsychotic
 
 If there is no significant response after **4 weeks at an adequate dose, taper and stop**. Check the symptoms at least **every month while tapering** and for at least **4 months after stopping**. Keep every antipsychotic time-limited, because the symptoms may resolve. If it works, still attempt a gradual taper within 4 months of starting, unless earlier tapers brought a relapse<span class="study-source-link"> (American Psychiatric Association, 2016)</span>.
 
@@ -267,24 +291,6 @@ For at least 4 weeks he starts less and shows less interest or feeling, without 
 <p class="section-sources">Sources: <a href="?chapter=60#p930">Hazzard pp. 930–931</a>, <a href="?chapter=59#p911">p. 911</a>; Harrison 22e, p. 3019; lithium carbonate label, 2026; AGS Beers Criteria, 2023 (Table 5, lithium interactions); Dolphin et al., apathy in Alzheimer disease, 2023; Mintzer et al., JAMA Neurology, 2021 (methylphenidate)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a783600c347387919b4a077a">Asked 1x · 2021</a></p>
 
-## How common, how harmful
-
-Almost **98%** of patients with Alzheimer disease have NPS. They occur at **every stage** of dementia, even before the cognitive decline, and become more severe as it advances. Depression, apathy, and anxiety are the most common NPS in dementia.
-
-Patients with NPS have higher mortality and move faster from mild to severe dementia. NPS also worsen quality of life and the burden on the caregiver. Difficult behavior and psychosis are among the strongest reasons for moving to a nursing home.
-
-- **Psychosis:** Delusions and hallucinations occur in **20% to 30%** of patients with Alzheimer disease (AD), and in **over 50%** of those with **dementia with Lewy bodies (DLB) or Parkinson disease dementia (PDD)**. In AD, hallucinations come mostly in moderate to severe dementia, and are more often seen than heard.
-- **Depression:** Up to **50%** of patients with dementia become depressed at some point. In Alzheimer disease the risk is higher with older age, female sex, past depression and less education.
-
-Apathy goes with dopamine and noradrenaline, depression with serotonin and noradrenaline, psychosis with dopamine, and agitation with all three.
-
-### Mild behavioral impairment
-
-New neuropsychiatric symptoms late in life that last **over 6 months** in someone without dementia, with no other psychiatric disorder to explain them, are called **mild behavioral impairment (MBI)**. MCI (mild cognitive impairment) may be present as well.
-
-<p class="section-sources">Sources: <a href="?chapter=60#p919">Hazzard pp. 919–921</a>, <a href="?chapter=60#p923">p. 923</a>; <a href="?chapter=60#book-table-60-1">Table 60-1</a>; criteria of mild behavioral impairment (Ismail et al.), 2016</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-482e5db0580ad7a0c6dcd21c">Asked 1x · 2024</a></p>
-
 ## Book quirks
 
 - Delirium text prints "oral or intravenous" for risperidone, whereas the dosing table lists oral only and no intravenous risperidone exists.
@@ -295,25 +301,35 @@ New neuropsychiatric symptoms late in life that last **over 6 months** in someon
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common these symptoms are | Alzheimer disease (AD): almost 98% have some.<br>Psychosis: 20% to 30% in AD, over 50% with Lewy bodies.<br>Depression: up to 50%. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a>, <a href="?chapter=60#p923">p. 923</a></span> |
+| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia, with no other psychiatric disorder to explain them. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
+
+### Diagnosis
+
+
+### Treatment
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | First steps for dementia behavior | Exclude delirium first.<br>Then DICE: Describe, Investigate, Create, Evaluate.<br>Investigate: pain, constipation, hidden anticholinergics. | <span class="study-source-link"><a href="?chapter=60#p924">p. 924</a></span> · <span class="exam-chip">2025, 2024, 2022</span> |
 | Drugs early for behavior in dementia | Only for clear-cut major depression, psychosis that causes harm or may well do so, or aggression that causes or risks harm. | <span class="study-source-link"><a href="?chapter=60#p925">p. 925</a></span> · <span class="exam-chip">2026, 2023</span> |
-| When to stop an antipsychotic | No significant response after 4 weeks at an adequate dose: taper and stop.<br>If it works: try a taper within 4 months of starting, unless an earlier taper brought a relapse (APA, 2016).<br>Check at least monthly while tapering, and for at least 4 months after stopping. | <span class="study-source-link"><a href="?chapter=60#p927">p. 927</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Dangerous agitation in delirium after non-drug care failed, every 6 hours as needed | Haloperidol 0.25 to 0.5 mg by mouth or vein.<br>Olanzapine 2.5 mg by mouth, or 1.25 to 2.5 mg into the muscle.<br>Quetiapine 12.5 to 25 mg by mouth. Risperidone 0.25 to 0.5 mg by mouth.<br>No haloperidol in Parkinson disease, dementia with Lewy bodies or a long QT, nor beside another drug that prolongs the QT interval. | <span class="study-source-link"><a href="?chapter=60#p923">p. 923</a></span> |
 | Antipsychotics and death in dementia | All carry a boxed warning. The risk is highest soon after the start and rises with the dose.<br>In cohort studies haloperidol carried a higher risk than risperidone, olanzapine or quetiapine. | <span class="study-source-link"><a href="?chapter=60#p927">p. 927</a>, <a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2024, 2021</span> |
+| When to stop an antipsychotic | No significant response after 4 weeks at an adequate dose: taper and stop.<br>If it works: try a taper within 4 months of starting, unless an earlier taper brought a relapse (APA, 2016).<br>Check at least monthly while tapering, and for at least 4 months after stopping. | <span class="study-source-link"><a href="?chapter=60#p927">p. 927</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Daily antipsychotic dose in dementia | Risperidone 0.25 to 1 mg. Olanzapine 2.5 to 10 mg. Aripiprazole 5 to 10 mg.<br>Quetiapine 12.5 to 150 mg. Haloperidol 0.5 to 5 mg.<br>Clozapine 6.25 to 75 mg. Pimavanserin 34 mg. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> |
+| Antipsychotic side effects | Haloperidol can cause seizures.<br>Olanzapine and quetiapine are anticholinergic at higher doses.<br>Risperidone gives movement effects that rise with the dose. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Hallucinations with Lewy bodies | Try donepezil. Avoid dopamine blockers.<br>If needed: clozapine or quetiapine; in Parkinson disease also pimavanserin. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2025</span> |
+| First-line drug for late-life depression | A selective serotonin reuptake inhibitor (SSRI).<br>Sertraline: 25 to 200 mg a day.<br>In dementia: little or no gain over placebo. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a></span> · <span class="exam-chip">2026, 2023</span> |
 | Citalopram and escitalopram limits | Citalopram at most 20 mg a day, for the QT interval. Escitalopram 5 to 10 mg.<br>In the book above age 60, in the UK and Israeli labels above 65.<br>Neither beside another drug that prolongs the QT interval. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a>; Israeli leaflets 2021; MHRA 2011</span> · <span class="exam-chip">2024, 2022</span> |
 | Paroxetine in older adults | Avoid it. It is anticholinergic and can cause delirium and urinary retention. | <span class="study-source-link">p. 929, p. 930</span> · <span class="exam-chip">2025, 2024</span> |
-| First-line drug for late-life depression | A selective serotonin reuptake inhibitor (SSRI).<br>Sertraline: 25 to 200 mg a day.<br>In dementia: little or no gain over placebo. | <span class="study-source-link"><a href="?chapter=60#p929">p. 929</a></span> · <span class="exam-chip">2026, 2023</span> |
-| Hallucinations with Lewy bodies | Try donepezil. Avoid dopamine blockers.<br>If needed: clozapine or quetiapine; in Parkinson disease also pimavanserin. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a>, <a href="?chapter=63#p984">p. 984</a></span> · <span class="exam-chip">2025</span> |
-| Benzodiazepines in dementia | The first drug to reduce, and by a taper: they cloud thinking and lead to delirium and falls.<br>In dementia only for an emergency with a risk of harm, or when other drugs have failed.<br>Beers accepts one for seizures, REM sleep behavior disorder, withdrawal and severe generalized anxiety. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
-| Antidepressants and low sodium | SSRIs, serotonin and norepinephrine reuptake inhibitors, tricyclics and, less often, mirtazapine can cause it.<br>The exam gave bupropion and mirtazapine the lowest risk. | <span class="study-source-link"><a href="?chapter=60#p930">p. 930</a>, AGS Beers 2023</span> · <span class="exam-chip">2024</span> |
-| Lithium toxicity from other drugs | Thiazides, loop diuretics, ACE inhibitors, angiotensin receptor blockers and anti-inflammatory drugs can bring it on.<br>Avoid the pair, or check the lithium level often. | <span class="study-source-link">lithium label, 2026, AGS Beers</span> · <span class="exam-chip">2021</span> |
-| Antipsychotic side effects | Haloperidol can cause seizures.<br>Olanzapine and quetiapine are anticholinergic at higher doses.<br>Risperidone gives movement effects that rise with the dose. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Daily antipsychotic dose in dementia | Risperidone 0.25 to 1 mg. Olanzapine 2.5 to 10 mg. Aripiprazole 5 to 10 mg.<br>Quetiapine 12.5 to 150 mg. Haloperidol 0.5 to 5 mg.<br>Clozapine 6.25 to 75 mg. Pimavanserin 34 mg. | <span class="study-source-link"><a href="?chapter=60#p928">p. 928</a></span> |
-| Dangerous agitation in delirium after non-drug care failed, every 6 hours as needed | Haloperidol 0.25 to 0.5 mg by mouth or vein.<br>Olanzapine 2.5 mg by mouth, or 1.25 to 2.5 mg into the muscle.<br>Quetiapine 12.5 to 25 mg by mouth. Risperidone 0.25 to 0.5 mg by mouth.<br>No haloperidol in Parkinson disease, dementia with Lewy bodies or a long QT, nor beside another drug that prolongs the QT interval. | <span class="study-source-link"><a href="?chapter=60#p923">p. 923</a></span> |
 | Mirtazapine and bupropion doses | Mirtazapine 7.5 mg a day, up to 30 to 45 mg.<br>Bupropion XL 150 to 450 mg a day. Not with seizures or psychosis. | <span class="study-source-link">p. 929, p. 930</span> |
-| How common these symptoms are | Alzheimer disease (AD): almost 98% have some.<br>Psychosis: 20% to 30% in AD, over 50% with Lewy bodies.<br>Depression: up to 50%. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a>, <a href="?chapter=60#p923">p. 923</a></span> |
-| Mild behavioral impairment | New symptoms late in life that last over 6 months in someone without dementia, with no other psychiatric disorder to explain them. | <span class="study-source-link"><a href="?chapter=60#p919">p. 919</a></span> |
+| Antidepressants and low sodium | SSRIs, serotonin and norepinephrine reuptake inhibitors, tricyclics and, less often, mirtazapine can cause it.<br>The exam gave bupropion and mirtazapine the lowest risk. | <span class="study-source-link"><a href="?chapter=60#p930">p. 930</a>, AGS Beers 2023</span> · <span class="exam-chip">2024</span> |
+| Benzodiazepines in dementia | The first drug to reduce, and by a taper: they cloud thinking and lead to delirium and falls.<br>In dementia only for an emergency with a risk of harm, or when other drugs have failed.<br>Beers accepts one for seizures, REM sleep behavior disorder, withdrawal and severe generalized anxiety. | <span class="study-source-link"><a href="?chapter=60#p931">p. 931</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
+| Lithium toxicity from other drugs | Thiazides, loop diuretics, ACE inhibitors, angiotensin receptor blockers and anti-inflammatory drugs can bring it on.<br>Avoid the pair, or check the lithium level often. | <span class="study-source-link">lithium label, 2026, AGS Beers</span> · <span class="exam-chip">2021</span> |
 
 Table 60-4 (p. 924): the steps of DICE (Describe, Investigate, Create, Evaluate).
 

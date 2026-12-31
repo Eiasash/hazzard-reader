@@ -4,96 +4,26 @@
 
 Delirium is an acute, fluctuating disorder of **attention and awareness** signaling underlying illness. Confirm baseline from an informant, treat the precipitants, and start with care without drugs. Drugs are only for symptoms that would interrupt needed treatment, endanger the patient or others, or cause intractable distress.
 
-## Is it delirium
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-The DSM-5 criteria:
+## Why delirium happens, and how common it is
 
-- disturbed **attention and awareness**
-- acute onset, over **hours to days**, waxing and waning over 24 hours
-- an additional cognitive deficit
-- not better explained by dementia, and not in coma
-- an underlying medical cause, or several
+**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. In sepsis, inflammation in the body sets off inflammation in the brain and impairs its blood flow. Delirium and dementia share low acetylcholine, inflammation and low brain metabolism. **Exam:** norepinephrine suppression was wrong.
 
-**Inattention is the hallmark.** Disorientation and memory loss are common but not central. The patient:
+Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
 
-- loses the thread of the conversation
-- struggles with commands of several steps
-- cannot repeat **5 digits forward or 3 backward**, or fails the months backward
+**How often, by place**
 
-Illusions or hallucinations occur in about **15%** of cases, so a patient without them can still be delirious.
+- intensive care: 16% to 82%
+- surgical wards: 8% to 58%
+- nursing homes and postacute care: up to 48%
+- emergency department: 8% to 27%
+- end of life: up to 83%
 
-**Hypoactive delirium** is the more common subtype in older adults and carries a **poorer overall prognosis**. The quiet, sleepy patient seems depressed or tired, and is often missed.
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a>, <a href="?chapter=58#p890">890</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8">Asked 1x · 2025</a></p>
 
-Hyperactive delirium brings agitation. Mixed delirium swings between the two.
-
-Some patients show only part of the picture, above all while a delirium is resolving. This partial (subsyndromal) delirium also worsens the long-term outcome.
-
-**Delirium or another diagnosis**
-
-| Diagnosis | Onset, attention, alertness | Memory, speech, perception |
-|---|---|---|
-| Delirium | Acute, then waxing and waning<br>Attention impaired, consciousness **altered**, from lethargic to hyperalert | Memory commonly impaired, disoriented<br>Delusions common<br>Hallucinations usually **visual** |
-| Dementia | Insidious, over weeks to months, and unrelenting<br>Attention usually intact and consciousness normal, both until the end stage | Memory prominently impaired<br>Speech sparse, with aphasia and anomia<br>Delusions common<br>Hallucinations sometimes |
-| Depression | Acute or insidious, and variable<br>Attention decreased, consciousness normal | Memory usually normal<br>Speech normal, but often slow<br>Delusions uncommon<br>Hallucinations rare |
-| Acute psychosis | Acute and episodic<br>Attention variable, consciousness **normal** | Memory and orientation usually normal<br>Delusions common<br>Hallucinations usually **auditory** and more complex |
-
-**Two look-alikes with normal attention**
-
-- **Charles Bonnet syndrome:** a patient with severe sight loss sees formed images, such as faces or animals, and often knows that they are not real.
-- **Transient global amnesia:** for hours he keeps nothing new in mind, but he is alert and knows who he is. It clears within 24 hours.
-
-### When you cannot tell
-
-**Delirium is diagnosed at the bedside**, even when no cause is clear yet and brain CT is normal.
-
-If the diagnosis stays uncertain, **manage him as delirious** and search for precipitants until you know more, because it may threaten life. An antidepressant with anticholinergic activity could worsen a missed delirium.
-
-Without delirium features, look for depression, acute psychosis or another psychiatric disorder.
-
-**Do not diagnose dementia during delirium**, even a resolving one. **Exam:** refer him for cognitive assessment after recovery, even if the family noticed no decline.
-
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–880</a>, <a href="?chapter=58#p883">883</a>, <a href="?chapter=58#p885">885–886</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a>; Ham's 8e, p. 209</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-951c823a478f4026c20d4bad,mcq-13dba157a8b968526f8555b0,mcq-179fc62f1a0fa33f6358d88b,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-ce0328117dbe2b4d9dd6b779,mcq-a68f3e9d6b27e3350372761f">Asked 7x · 2026, 2025, 2021, 2020</a></p>
-
-## CAM, 4AT and UB-2: what the result means
-
-If you notice signs of delirium, use the 4AT. In critical care or the recovery room after surgery use the CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) instead<span class="study-source-link"> (NICE, 2023)</span>. A positive screen is only the first step.
-
-The **Confusion Assessment Method (CAM)** needs **an acute onset with fluctuation, and inattention**, plus either **disorganized thinking or altered consciousness**. Normal alertness therefore does not exclude it.
-
-Disorganized thinking shows as incoherent speech or illogical ideas. The exam's patient believed his ward was a hotel.
-
-The **CAM-ICU** looks for the same four features with tasks that need no speech, so it also works in a ventilated patient.
-
-The **Ultra-Brief CAM (UB-CAM)** starts with the **UB-2**: the day of the week, then the months backward from December. One mistake leads to the 3-minute diagnostic CAM (3D-CAM). The 3D-CAM is a short interview that checks the same four features by the same rule.
-
-**RADAR** is the nurse's screen while giving medicines. It is positive with drowsiness, trouble following instructions or slowed movements<span class="study-source-link"> (Voyer et al., 2015)</span>.
-
-**The 4 A's Test (4AT), 0 to 12 points**
-
-| Item | Score |
-|---|---|
-| Alertness | Normal: 0<br>Clearly abnormal: **4** |
-| AMT4 | Age, date of birth, place, year<br>No mistake: 0<br>1 mistake: 1<br>2 or more, or untestable: 2 |
-| Months backward | 7 or more correct: 0<br>Fewer, or refuses: 1<br>Untestable: 2 |
-| Acute change or fluctuation | New in the past 2 weeks and still evident in the past 24 hours: **4** |
-
-A total of **4 or more** suggests possible delirium, and **1 to 3** possible cognitive impairment.
-
-**Two tests, one patient**
-
-| The patient | CAM | 4AT |
-|---|---|---|
-| Inattentive, onset unknown | Cannot be completed: ask someone who knows him | Below 4 does not exclude delirium |
-| Lucid morning after a confused night | Negative if attention is intact | Positive: fluctuation alone scores 4 |
-| Sudden confusion on top of dementia | Positive with inattention and disorganized thinking | Positive: acute change alone scores 4 |
-
-End-stage dementia itself impairs attention and alertness. Find out what changed from baseline, and how fast.
-
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–886</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a>; NICE Delirium Guideline CG103, 2023; Voyer et al., RADAR validation, 2015; Harrison 22e, p. 2298</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-e0b0fade0816cdb5edd41071,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501">Asked 4x · 2026, 2024</a></p>
-
-## What brought it on: drugs first
+## Causes of delirium: drugs, risk factors, hospital triggers
 
 Delirium is usually multifactorial, so treating one trigger alone often fails.
 
@@ -179,7 +109,98 @@ Delirium is often the **only sign of a life-threatening illness**, such as sepsi
 <p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=29#p402">Ch. 29 p. 402</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2300745d4729a76c5c6eaf36,mcq-af7e2902ab0c68c1979a7e51,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 6x · 2023, 2021, 2020</a></p>
 
-## Which tests
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Is it delirium
+
+The DSM-5 criteria:
+
+- disturbed **attention and awareness**
+- acute onset, over **hours to days**, waxing and waning over 24 hours
+- an additional cognitive deficit
+- not better explained by dementia, and not in coma
+- an underlying medical cause, or several
+
+**Inattention is the hallmark.** Disorientation and memory loss are common but not central. The patient:
+
+- loses the thread of the conversation
+- struggles with commands of several steps
+- cannot repeat **5 digits forward or 3 backward**, or fails the months backward
+
+Illusions or hallucinations occur in about **15%** of cases, so a patient without them can still be delirious.
+
+**Hypoactive delirium** is the more common subtype in older adults and carries a **poorer overall prognosis**. The quiet, sleepy patient seems depressed or tired, and is often missed.
+
+Hyperactive delirium brings agitation. Mixed delirium swings between the two.
+
+Some patients show only part of the picture, above all while a delirium is resolving. This partial (subsyndromal) delirium also worsens the long-term outcome.
+
+**Delirium or another diagnosis**
+
+| Diagnosis | Onset, attention, alertness | Memory, speech, perception |
+|---|---|---|
+| Delirium | Acute, then waxing and waning<br>Attention impaired, consciousness **altered**, from lethargic to hyperalert | Memory commonly impaired, disoriented<br>Delusions common<br>Hallucinations usually **visual** |
+| Dementia | Insidious, over weeks to months, and unrelenting<br>Attention usually intact and consciousness normal, both until the end stage | Memory prominently impaired<br>Speech sparse, with aphasia and anomia<br>Delusions common<br>Hallucinations sometimes |
+| Depression | Acute or insidious, and variable<br>Attention decreased, consciousness normal | Memory usually normal<br>Speech normal, but often slow<br>Delusions uncommon<br>Hallucinations rare |
+| Acute psychosis | Acute and episodic<br>Attention variable, consciousness **normal** | Memory and orientation usually normal<br>Delusions common<br>Hallucinations usually **auditory** and more complex |
+
+**Two look-alikes with normal attention**
+
+- **Charles Bonnet syndrome:** a patient with severe sight loss sees formed images, such as faces or animals, and often knows that they are not real.
+- **Transient global amnesia:** for hours he keeps nothing new in mind, but he is alert and knows who he is. It clears within 24 hours.
+
+### When the diagnosis stays uncertain
+
+**Delirium is diagnosed at the bedside**, even when no cause is clear yet and brain CT is normal.
+
+If the diagnosis stays uncertain, **manage him as delirious** and search for precipitants until you know more, because it may threaten life. An antidepressant with anticholinergic activity could worsen a missed delirium.
+
+Without delirium features, look for depression, acute psychosis or another psychiatric disorder.
+
+**Do not diagnose dementia during delirium**, even a resolving one. **Exam:** refer him for cognitive assessment after recovery, even if the family noticed no decline.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–880</a>, <a href="?chapter=58#p883">883</a>, <a href="?chapter=58#p885">885–886</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a>; Ham's 8e, p. 209</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-951c823a478f4026c20d4bad,mcq-13dba157a8b968526f8555b0,mcq-179fc62f1a0fa33f6358d88b,mcq-dfc6865b46f8f70ea32d00cb,mcq-dbb934b7ace8c448489dcf01,mcq-ce0328117dbe2b4d9dd6b779,mcq-a68f3e9d6b27e3350372761f">Asked 7x · 2026, 2025, 2021, 2020</a></p>
+
+## CAM, 4AT and UB-2: what the result means
+
+If you notice signs of delirium, use the 4AT. In critical care or the recovery room after surgery use the CAM-ICU or the Intensive Care Delirium Screening Checklist (ICDSC) instead<span class="study-source-link"> (NICE, 2023)</span>. A positive screen is only the first step.
+
+The **Confusion Assessment Method (CAM)** needs **an acute onset with fluctuation, and inattention**, plus either **disorganized thinking or altered consciousness**. Normal alertness therefore does not exclude it.
+
+Disorganized thinking shows as incoherent speech or illogical ideas. The exam's patient believed his ward was a hotel.
+
+The **CAM-ICU** looks for the same four features with tasks that need no speech, so it also works in a ventilated patient.
+
+The **Ultra-Brief CAM (UB-CAM)** starts with the **UB-2**: the day of the week, then the months backward from December. One mistake leads to the 3-minute diagnostic CAM (3D-CAM). The 3D-CAM is a short interview that checks the same four features by the same rule.
+
+**RADAR** is the nurse's screen while giving medicines. It is positive with drowsiness, trouble following instructions or slowed movements<span class="study-source-link"> (Voyer et al., 2015)</span>.
+
+**The 4 A's Test (4AT), 0 to 12 points**
+
+| Item | Score |
+|---|---|
+| Alertness | Normal: 0<br>Clearly abnormal: **4** |
+| AMT4 | Age, date of birth, place, year<br>No mistake: 0<br>1 mistake: 1<br>2 or more, or untestable: 2 |
+| Months backward | 7 or more correct: 0<br>Fewer, or refuses: 1<br>Untestable: 2 |
+| Acute change or fluctuation | New in the past 2 weeks and still evident in the past 24 hours: **4** |
+
+A total of **4 or more** suggests possible delirium, and **1 to 3** possible cognitive impairment.
+
+**Two tests, one patient**
+
+| The patient | CAM | 4AT |
+|---|---|---|
+| Inattentive, onset unknown | Cannot be completed: ask someone who knows him | Below 4 does not exclude delirium |
+| Lucid morning after a confused night | Negative if attention is intact | Positive: fluctuation alone scores 4 |
+| Sudden confusion on top of dementia | Positive with inattention and disorganized thinking | Positive: acute change alone scores 4 |
+
+End-stage dementia itself impairs attention and alertness. Find out what changed from baseline, and how fast.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–886</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a>; NICE Delirium Guideline CG103, 2023; Voyer et al., RADAR validation, 2015; Harrison 22e, p. 2298</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-e0b0fade0816cdb5edd41071,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501">Asked 4x · 2026, 2024</a></p>
+
+## Tests to find the cause of delirium
 
 Simultaneously confirm delirium, look for its causes, rule out the life-threatening ones, and manage the symptoms safely.
 
@@ -211,6 +232,8 @@ The EEG alone does not settle it: it misses **17%** of delirious patients and is
 
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p882">882</a>, <a href="?chapter=58#p884">884–885</a>, <a href="?chapter=58#p887">887</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; Harrison 22e, pp. 85, 185, 191, 737, 3409, 3417, 3531</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc0464bd4d984c0b0a739fe8,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-ac5dbf93b93126b7b23d4967,mcq-64427e17545bbfb4d2df9118">Asked 5x · 2024, 2022, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Care without drugs, and prevention
 
@@ -303,7 +326,9 @@ In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, 
 <p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard pp. 887–889</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>; NICE Delirium Guideline CG103, 2023; AGS Postoperative Delirium Guideline, 2015; SCCM ICU Pain, Agitation and Delirium Guideline (PADIS) update, 2025; British Heart Rhythm Society, QT prolongation on antipsychotics, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
 
-## Can he consent
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Consent to treatment during delirium
 
 Capacity fluctuates with the delirium. Return during a **lucid interval** and check that he can:
 
@@ -321,6 +346,23 @@ Neither a delirium diagnosis nor Mini-Cog settles capacity. When a decision cann
 <p class="section-sources">Sources: <a href="?chapter=58#p889">Hazzard pp. 889–890</a>, <a href="?chapter=10#p151">Ch. 10 pp. 151–153</a>, <a href="?chapter=10#p155">155</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-48b3e914fdc09c76a0914ec8">Asked 1x · 2022</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Course and outlook after delirium
+
+Symptoms typically last a month or more, and as few as 20% of patients have recovered fully at 6 months. Cognition can suffer for up to a year.
+
+Delirium predicts nursing home placement and, in medical inpatients, death within **12 months** of admission, above all without dementia<span class="study-source-link"> (McCusker, 2002)</span>. **Exam:** nursing home risk "only with dementia" was wrong.
+
+Delirium can speed up an existing dementia. After delirium, a new dementia is more likely.
+
+Delirium may be the first sign of an underlying dementia: **consider assessing cognition after recovery**.
+
+Of patients admitted to postacute care with delirium, over 50% were still delirious at 1 month. Persistent delirium carries higher mortality. Only those who cleared within **2 weeks** regained their earlier function.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–884</a>, <a href="?chapter=58#p890">890</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a>; Ham's 8e, p. 209</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-d764e07a9fdb51c47a768144">Asked 2x · 2026, 2022</a></p>
+
 ## Delirium at the end of life
 
 1. Agree with the patient and family how far to investigate, and whether **alertness or comfort** matters more.
@@ -337,38 +379,6 @@ The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or s
 <p class="section-sources">Sources: <a href="?chapter=58#p890">Hazzard p. 890</a>; European Association for Palliative Care, Palliative Sedation Framework, 2024; Israel Ministry of Health Palliative Sedation Circular 04/2015</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9">Asked 2x · 2026, 2025</a></p>
 
-## What happens afterwards
-
-Symptoms typically last a month or more, and as few as 20% of patients have recovered fully at 6 months. Cognition can suffer for up to a year.
-
-Delirium predicts nursing home placement and, in medical inpatients, death within **12 months** of admission, above all without dementia<span class="study-source-link"> (McCusker, 2002)</span>. **Exam:** nursing home risk "only with dementia" was wrong.
-
-Delirium can speed up an existing dementia. After delirium, a new dementia is more likely.
-
-Delirium may be the first sign of an underlying dementia: **consider assessing cognition after recovery**.
-
-Of patients admitted to postacute care with delirium, over 50% were still delirious at 1 month. Persistent delirium carries higher mortality. Only those who cleared within **2 weeks** regained their earlier function.
-
-<p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–884</a>, <a href="?chapter=58#p890">890</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a>; Ham's 8e, p. 209</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-d764e07a9fdb51c47a768144">Asked 2x · 2026, 2022</a></p>
-
-## Why it happens, and how common it is
-
-**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. In sepsis, inflammation in the body sets off inflammation in the brain and impairs its blood flow. Delirium and dementia share low acetylcholine, inflammation and low brain metabolism. **Exam:** norepinephrine suppression was wrong.
-
-Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
-
-**How often, by place**
-
-- intensive care: 16% to 82%
-- surgical wards: 8% to 58%
-- nursing homes and postacute care: up to 48%
-- emergency department: 8% to 27%
-- end of life: up to 83%
-
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a>, <a href="?chapter=58#p890">890</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8">Asked 1x · 2025</a></p>
-
 ## Book quirks
 
 - Onset is listed as hours to days in the differential table vs hours to weeks in the evaluation algorithm.
@@ -376,36 +386,53 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change that began in the past 2 weeks and is still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
-| What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
-| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
-| Confusion Assessment Method (CAM) | Sensitivity is 94% to 100%.<br>Specificity is 90% to 95%.<br>Its ultra-brief form starts with the day of the week and the months backward. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> |
-| Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
-| Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
-| Lumbar puncture, brain imaging and EEG | Probably indicated in fewer than 5% to 10% of cases.<br>Lumbar puncture is for fever with suspected meningitis or encephalitis. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2020</span> |
 | Drugs as a cause | Drugs contribute to 30% or more of cases.<br>Anticholinergics raise the risk 5- to 12-fold.<br>Any psychoactive drug raises it fourfold, two or more fivefold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
+| What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Confusion Assessment Method (CAM) | Sensitivity is 94% to 100%.<br>Specificity is 90% to 95%.<br>Its ultra-brief form starts with the day of the week and the months backward. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> |
 | Ultra-Brief CAM (UB-CAM) | Ask for the day of the week and the months backward.<br>A mistake leads to the 3-minute diagnostic CAM. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> |
-| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Other antipsychotics | The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
-| Delirium at the end of life | It occurs in more than 80% of patients. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a></span> |
-
-Table 58-3 (p. 884): the delirium screening tests side by side, with their steps and scoring.
-
-![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change that began in the past 2 weeks and is still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Lumbar puncture, brain imaging and EEG | Probably indicated in fewer than 5% to 10% of cases.<br>Lumbar puncture is for fever with suspected meningitis or encephalitis. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2020</span> |
 
 Table 58-4 (p. 886): delirium against dementia, depression and acute psychosis, feature by feature.
 
 ![Table 58-4: Differential diagnosis of altered mental status (p. 886)](hazzard8e_ch58_table58-4_p886.webp)
 
+Table 58-3 (p. 884): the delirium screening tests side by side, with their steps and scoring.
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+
 Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting doses; benzodiazepines stay first choice for seizures and for alcohol or drug withdrawal.
 
 ![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Other antipsychotics | The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
+| Delirium at the end of life | It occurs in more than 80% of patients. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a></span> |
+| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

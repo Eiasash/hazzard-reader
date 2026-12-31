@@ -6,7 +6,29 @@ Late-life depression is **not normal aging**. With age new depression is not mor
 
 Often he does not say that he is sad. He **misses visits and tablets and neglects his home**, and blames his illness. Ask whether anything still gives him pleasure, and whether he has hope.
 
-## How do I read his PHQ-9
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common depression is, and what old age brings
+
+About **5%** of older adults have major depression, fewer than in other age groups. It goes with disability, cognitive impairment, harder control of his other diseases and pain, and higher mortality. Poor health deepens the depression in return.
+
+Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling. If chronic depression limits his personal and social life, consider regular contact with a **trained volunteer**, added to his drug or psychotherapy<span class="study-source-link"> (NICE, 2022)</span>.
+
+**Act, Belong, Commit** does not replace treatment. It is a simple framework for the clinic:
+
+- **Act:** do something, such as physical activity, reading or a hobby.
+- **Belong:** do something together with other people, such as a book club.
+- **Commit:** do something meaningful, such as volunteer work.
+
+**Erikson's stages of life**
+
+Erikson: midlife sets generativity against stagnation (care). Later life sets ego integrity against despair (wisdom).
+
+<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1009</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Patient Health Questionnaire (PHQ-9): how to read it
 
 The **total** of the Patient Health Questionnaire-9 (PHQ-9) shows the severity, the **count of symptoms** the provisional diagnosis.
 
@@ -34,7 +56,7 @@ A last question asks how much these problems disturb his daily life.
 |---|---|---|
 | **None, or only on several days** | No depressive disorder | **Exam:** look for another cause and follow. |
 | **One to four, without item 1 or 2**, and daily life suffers | "Other" in the book: not major and not minor depression | Reassure, support him, and tell him to call if it gets worse. |
-| **Two to four, with item 1 or 2** | Minor depression | No drug: [Does he need a drug at all](?chapter=65s&focus=full#does-he-need-a-drug-at-all). |
+| **Two to four, with item 1 or 2** | Minor depression | No drug: [Who needs an antidepressant](?chapter=65s&focus=full#who-needs-an-antidepressant). |
 | **Three to four with low mood, for 2 years** | Probable dysthymia | An antidepressant, psychotherapy or both. |
 | **Five or more, with item 1 or 2** | Major depression | If moderate, he chooses psychotherapy, an antidepressant or both. If severe, include the antidepressant. |
 
@@ -82,7 +104,7 @@ Prolonged grief is more likely in women, older or less educated people, after lo
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1019">1019</a>; <a href="?chapter=4#p80">Ch. 4 p. 80</a>; <a href="?chapter=9#p136">Ch. 9 p. 136</a>; <a href="?chapter=53#p801">Ch. 53 p. 801</a>; <a href="?chapter=59#p900">Ch. 59 p. 900</a>, <a href="?chapter=59#p905">905</a>; <a href="?chapter=60#p921">Ch. 60 p. 921</a>, <a href="?chapter=60#p923">923</a>, <a href="?chapter=60#p931">931</a>; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; <a href="?chapter=88#p1392">Ch. 88 p. 1392</a>; Ham's 8e, pp. 221, 223–224, 226; Dolphin et al., apathy in Alzheimer disease, 2023; Treml et al., prolonged grief in ICD-11 and DSM-5-TR, 2024; Kersting et al., prevalence of complicated grief, 2011; Shear et al., complicated grief in older adults, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5b7cd8474f47b3387f03b012,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5">Asked 3x · 2022, 2021</a></p>
 
-## Is he in danger
+## Suicide risk: what to ask, when to act
 
 **Ask every depressed older patient directly about suicide** (asking does not plant the idea):
 
@@ -138,7 +160,9 @@ Tricyclics, except lofepramine, are the most dangerous antidepressants in overdo
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1013">1013</a>, <a href="?chapter=65#p1018">1018</a>; <a href="?chapter=66#p1030">Ch. 66 pp. 1030–1031</a>; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8ba7d7954ed6189c4c1f69cc">Asked 1x · 2023</a></p>
 
-## Does he need a drug at all
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Who needs an antidepressant
 
 Food, housing, safety and critical medicines usually come first: call the social worker today.
 
@@ -171,7 +195,7 @@ How much: supervised exercise of low to moderate intensity, 30 to 40 minutes, 3 
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard pp. 1008–1009</a>, <a href="?chapter=65#p1011">1011–1012</a>, <a href="?chapter=65#p1014">1014–1015</a>; <a href="?chapter=60#p925">Ch. 60 p. 925</a>; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-853f055b351088b453cad3a1">Asked 4x · 2026, 2025, 2024</a></p>
 
-## Which drug, and which one not for him
+## Which antidepressant, and which one to avoid
 
 Before an antidepressant, ask about any past **mania**. In bipolar depression start no antidepressant, and refer him.
 
@@ -209,7 +233,7 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 <p class="section-sources">Sources: <a href="?chapter=60#p929">Hazzard Ch. 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=103#p1653">Ch. 103 p. 1653</a>; Harrison 22e, pp. 1956, 3517, 3666; AGS Beers Criteria, 2023; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024; citalopram (Celexa) label (FDA), 2023; mirtazapine (Remeron) label (FDA), 2025; citalopram and escitalopram labels (Israel), 2021; MHRA, citalopram and escitalopram and the QT interval, 2011; Medsafe, neuroleptic malignant syndrome or serotonin syndrome, 2012; <a href="?chapter=66#p1024">Ch. 66 p. 1024</a>; Ham's 8e, p. 224; <a href="?chapter=65#p1014">Hazzard pp. 1014–1015</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4641bad3c4f4169ea022ed51,mcq-241d17b10ca8797e300714dc,mcq-77b00818873a0ab6f67a6a08,mcq-05456f388b60d0b72b35923e">Asked 4x · 2024, 2022, 2020</a></p>
 
-## He takes it and is not better
+## When the antidepressant does not help
 
 **Response:** the score has fallen by at least 50%. **Remission:** a PHQ-9 of 4 or less<span class="study-source-link"> (CANMAT, 2024)</span>. Still treat what is left, such as poor sleep.
 
@@ -243,7 +267,7 @@ Afterwards an antidepressant, and sometimes maintenance ECT, helps prevent relap
 <p class="section-sources">Sources: <a href="?chapter=65#p1014">Hazzard p. 1014</a>; American Psychiatric Association, What Is Electroconvulsive Therapy (ECT)?, 2026; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e7a9b86ecadd6d67e6f524b1,mcq-c58814aafe2a948f65c12bd7">Asked 2x · 2025, 2024</a></p>
 
-## Stopping the drug: how long, how, and is it withdrawal
+## Stopping the antidepressant: how long, how, and withdrawal
 
 Treatment may be needed for at least **6 months** after remission (NICE). Continue **indefinitely** only after several episodes or a true relapse after stopping. Otherwise consider tapering once he is well or an adequate trial failed.
 
@@ -266,7 +290,9 @@ Withdrawal can also bring chills, flu-like signs, an upset stomach and numbness.
 <p class="section-sources">Sources: <a href="?chapter=65#p1008">Hazzard p. 1008</a>, <a href="?chapter=65#p1015">1015–1016</a>; Harrison 22e, p. 3659; NICE depression in adults guideline NG222, 2022; CANMAT depression guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-50ec9e1a09b76ec99af22266">Asked 1x · 2024</a></p>
 
-## Who treats him
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Who treats depression, and when to refer
 
 **Collaborative care** has the best record of any system-level approach. The family doctor prescribes, a care manager follows the patient, and a psychiatrist advises them. But in real practice under half responded and under a third remitted at 6 months.
 
@@ -282,24 +308,6 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1012">Hazzard p. 1012</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=65#p1018">1018–1019</a></p>
 
-## How common it is, and what old age brings
-
-About **5%** of older adults have major depression, fewer than in other age groups. It goes with disability, cognitive impairment, harder control of his other diseases and pain, and higher mortality. Poor health deepens the depression in return.
-
-Living alone by choice is no problem in itself. **Isolation** is few contacts, **loneliness** is a feeling. If chronic depression limits his personal and social life, consider regular contact with a **trained volunteer**, added to his drug or psychotherapy<span class="study-source-link"> (NICE, 2022)</span>.
-
-**Act, Belong, Commit** does not replace treatment. It is a simple framework for the clinic:
-
-- **Act:** do something, such as physical activity, reading or a hobby.
-- **Belong:** do something together with other people, such as a book club.
-- **Commit:** do something meaningful, such as volunteer work.
-
-**Erikson's stages of life**
-
-Erikson: midlife sets generativity against stagnation (care). Later life sets ego integrity against despair (wisdom).
-
-<p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1009</a></p>
-
 ## Book quirks
 
 - Printed PHQ-9 diagnostic table labels major depression Moderate at 15–19 and Severe at 20, writes 5 instead of ≥5 symptoms, and allows drugs for minor depression after one or more months without improvement, whereas prose states no benefit.
@@ -309,26 +317,33 @@ Erikson: midlife sets generativity against stagnation (care). Later life sets eg
 
 ## Key numbers
 
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Major or minor depression | Major: 5 or more symptoms on the Patient Health Questionnaire (PHQ-9).<br>Minor: 2 to 4. No drug.<br>Both need item 1 or 2. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Which PHQ-9 answers count | A symptom counts on more than half the days. Item 9, thoughts of self-harm, counts if present at all.<br>Function must be impaired too. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a></span> · <span class="exam-chip">2025, 2024</span> |
 | PHQ-9 total score | A score of 10 or more has a sensitivity of 88% and a specificity of 88% for major depression.<br>Mild from 5, moderate from 10, moderately severe from 15, severe from 20. | <span class="study-source-link">Kroenke, 2001, <a href="?chapter=65#p1012">p. 1012</a>; Kroenke, 2001</span> · <span class="exam-chip">2026, 2020</span> |
-| Selective serotonin reuptake inhibitor (SSRI): dose limits | Daily, over age 60.<br>Escitalopram: start with 5 mg, at most 10 mg.<br>Sertraline: start with 25 mg, at most 200 mg. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> · <span class="exam-chip">2022</span> |
-| Citalopram and the QT interval | Start with 5 to 10 mg a day. Over age 60, at most 20 mg: more prolongs it.<br>UK and Israeli labels now: over 65, escitalopram too. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>; MHRA 2011; Israeli leaflets 2021</span> · <span class="exam-chip">2022</span> |
-| Response to ECT | With electroconvulsive therapy (ECT), over 80% respond and over 60% reach remission, in most studies.<br>ECT is safe, with few side effects. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Paroxetine in an older patient | Avoid it. It is anticholinergic and may cause delirium.<br>In the exam, citalopram was preferred over it. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>, <a href="?chapter=60#p930">Ch. 60, p. 930</a></span> · <span class="exam-chip">2024, 2022</span> |
-| When an antidepressant works | Most take 6 to 8 weeks to show a measurable effect.<br>No improvement at all by 4 weeks: raise the dose or switch<span class="study-source-link"> (CANMAT, 2024)</span>.<br>The placebo response is large, especially in less severe depression. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Antidepressants in dementia | Their usefulness is questionable.<br>Continue one only if the benefit is measurable. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
-| Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
-| Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
-| Tolerated drug, no full response | Sertraline: raise it gradually from 50 to 100 mg a day, judge after some weeks.<br>Escitalopram with a partial gain: from 5 to 10 mg. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2022, 2020</span> |
-| Tramadol with an antidepressant | Avoid it with an SSRI, venlafaxine or mirtazapine: together they can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a>, <a href="?chapter=103#p1653">Ch. 103, p. 1653</a></span> · <span class="exam-chip">2020</span> |
+| Cornell Scale in dementia | A score of 6 or more has a sensitivity of 93% and a specificity of 97% for depression. | <span class="study-source-link"><a href="?chapter=8#p123">Ch. 8, p. 123</a></span> |
 | Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death. Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
 | Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
-| How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
+| Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
 | When to use a suicide checklist | PHQ-9 item 9 of 1 or more.<br>Montgomery-Asberg scale item 10 of 3 or more.<br>Quick Inventory self-report item 12 of 1 or more.<br>These are the suicide items of the three scales. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> |
-| Cornell Scale in dementia | A score of 6 or more has a sensitivity of 93% and a specificity of 97% for depression. | <span class="study-source-link"><a href="?chapter=8#p123">Ch. 8, p. 123</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Antidepressants in dementia | Their usefulness is questionable.<br>Continue one only if the benefit is measurable. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
+| Selective serotonin reuptake inhibitor (SSRI): dose limits | Daily, over age 60.<br>Escitalopram: start with 5 mg, at most 10 mg.<br>Sertraline: start with 25 mg, at most 200 mg. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> · <span class="exam-chip">2022</span> |
+| Citalopram and the QT interval | Start with 5 to 10 mg a day. Over age 60, at most 20 mg: more prolongs it.<br>UK and Israeli labels now: over 65, escitalopram too. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>; MHRA 2011; Israeli leaflets 2021</span> · <span class="exam-chip">2022</span> |
+| Paroxetine in an older patient | Avoid it. It is anticholinergic and may cause delirium.<br>In the exam, citalopram was preferred over it. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a>, <a href="?chapter=60#p930">Ch. 60, p. 930</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Tramadol with an antidepressant | Avoid it with an SSRI, venlafaxine or mirtazapine: together they can bring on serotonin syndrome. | <span class="study-source-link"><a href="?chapter=68#p1061">Ch. 68, p. 1061</a>, <a href="?chapter=103#p1653">Ch. 103, p. 1653</a></span> · <span class="exam-chip">2020</span> |
+| When an antidepressant works | Most take 6 to 8 weeks to show a measurable effect.<br>No improvement at all by 4 weeks: raise the dose or switch<span class="study-source-link"> (CANMAT, 2024)</span>.<br>The placebo response is large, especially in less severe depression. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Tolerated drug, no full response | Sertraline: raise it gradually from 50 to 100 mg a day, judge after some weeks.<br>Escitalopram with a partial gain: from 5 to 10 mg. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2022, 2020</span> |
+| Response to ECT | With electroconvulsive therapy (ECT), over 80% respond and over 60% reach remission, in most studies.<br>ECT is safe, with few side effects. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
+| How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate); American Psychiatric Association (2026), What Is Electroconvulsive Therapy (ECT)? (typical course 2–3 times/wk, 6–12 treatments; Hazzard p. 1014 prints "three to six treatments per week for 2 to 4 weeks")</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

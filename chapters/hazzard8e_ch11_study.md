@@ -6,7 +6,9 @@
 
 **The papers ask three things:** how many years a screen needs, with which test you begin, and which vaccine is for whom.
 
-## Will he live long enough
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Time to benefit: will he live long enough
 
 **Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time (the times here are how long he has left to live): an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
 
@@ -41,6 +43,8 @@ In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for me
 
 <p class="section-sources">Sources: <a href="?chapter=11#p159">Hazzard p. 159</a>; <a href="?chapter=11#p158">Hazzard pp. 157–161, 163–165</a>; <a href="?chapter=65#p1014">Ch. 65, p. 1014</a>; Chen 2022; Central Bureau of Statistics, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96c14291d2e808ba8a7b3d45">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Screening"></div>
 
 ## Which screen, and until when
 
@@ -97,6 +101,8 @@ Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At le
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>; <a href="?chapter=8#p119">Ch. 8, p. 119</a>; <a href="?chapter=99#p1561">Ch. 99, p. 1561</a>; Ministry of Health, 2024 and 2026; COLONPREV (Lancet 2025); British Society of Gastroenterology, 2021. More on PSA: <a href="?chapter=90s">Summary of Prostate Cancer</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-754300e4e14e133ec8506c3d">Asked 2x · 2024, 2020</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Vaccines"></div>
+
 ## Which vaccine for whom
 
 **Exam:** a very old man enters a nursing ward, and nobody knows whether he ever had a pneumococcal vaccine. **When in doubt, you may give it again.** He is not too old for it, and he need not have had pneumonia.
@@ -149,7 +155,9 @@ The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
 <p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p61">p. 61</a>; Ministry of Health immunization guides, 2025 and 2026; CDC adult schedule, 2025; MMWR 2018 (zoster), 2020 (meningococcus); DiazGranados 2014.; Dooling et al., MMWR 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-4022e7f03af5b3eaeb7ba769,mcq-d99b606239fb4820b0b484db">Asked 4x · 2023, 2022, 2020</a></p>
 
-## His drug list and his habits
+<div hidden data-reader-metadata="part" data-part="Drugs and habits"></div>
+
+## Drug list and habits: what to ask and do
 
 **Exam:** a very old woman with a clear head takes venlafaxine, mirtazapine, quetiapine and clonazepam every day. The exam puts **clonazepam first** to reduce or stop. That she is alert today does not protect her: it brings falls, fractures and delirium. After weeks of use take it down slowly.
 
@@ -192,7 +200,9 @@ Social ties act on health through habits, through the mind, and through stress h
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=11#p165">Hazzard pp. 165–169</a>; <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; <a href="?chapter=30#p406">Ch. 30, p. 406</a>; AGS Beers Criteria, 2023; Izquierdo 2025.; PHQ and GAD-7 instruction manual</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
-## He lives in a nursing home or is very ill
+<div hidden data-reader-metadata="part" data-part="Nursing home"></div>
+
+## Prevention in the nursing home and severe illness
 
 **No mammography and no tighter glucose. Yes to the influenza vaccine.** The screen helps too late, the vaccine helps this winter.
 
@@ -212,25 +222,44 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Life expectancy and cancer screening | Consider screening mainly when life expectancy exceeds 10 years.<br>Below 10 years, colorectal screening brings no benefit. | <span class="study-source-link"><a href="?chapter=11#p157">p. 157</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Benzodiazepine on a long drug list | The exam put clonazepam first to reduce or stop. The Beers Criteria say avoid, without an order.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=68#p1065">Ch. 68, p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
-| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2020</span> |
-| Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=8#p119">Ch. 8, p. 119</a></span> · <span class="exam-chip">2024</span> |
-| Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1729">Ch. 107, p. 1729</a></span> · <span class="exam-chip">2020</span> |
-| Diabetes screening after 65 | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=99#p1561">Ch. 99, p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
-| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a>, <a href="?chapter=11#p163">p. 163</a></span> |
-| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a></span> |
-| Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: pressure and statins | Antihypertensives: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a>, <a href="?chapter=65#p1014">Ch. 65, p. 1014</a></span> |
+
+### Screening
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a>, <a href="?chapter=11#p163">p. 163</a></span> |
+| Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
+| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a></span> |
+| Diabetes screening after 65 | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=99#p1561">Ch. 99, p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
+| Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=8#p119">Ch. 8, p. 119</a></span> · <span class="exam-chip">2024</span> |
+
+### Vaccines
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
 | High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> |
+| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1729">Ch. 107, p. 1729</a></span> · <span class="exam-chip">2020</span> |
 | Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
+
+### Drugs and habits
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Benzodiazepine on a long drug list | The exam put clonazepam first to reduce or stop. The Beers Criteria say avoid, without an order.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=68#p1065">Ch. 68, p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
 | Weight loss to work up | Unintended loss of 5% or more in 6 to 12 months needs evaluation. | <span class="study-source-link"><a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
 | Underweight after 70 | A body mass index (BMI) below 19 goes with higher mortality than one above 35. | <span class="study-source-link"><a href="?chapter=11#p169">p. 169</a></span> |
 | Drinking above moderate | More than 7 drinks a week, or binge drinking. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
+
+### Nursing home
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>

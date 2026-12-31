@@ -4,7 +4,9 @@
 
 An old body may keep its balance at rest and lose it under a small stress. This page helps with what follows: low and high sodium, too little or too much volume, cold and heat.
 
-## Fine at rest, fails under a small stress
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Homeostenosis: steady at rest, failing under stress
 
 **Homeostenosis** is a gradual narrowing of the capacity to keep the body in balance, so stresses that would normally be no difficulty overwhelm it. It touches many systems. Reserve falls with age and does not rise.
 
@@ -36,9 +38,64 @@ In type 2 diabetes a high glucose seldom gives the classic symptoms. It may show
 <p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–576</a>, <a href="?chapter=39#p580">580–582</a>, <a href="?chapter=39#p584">584</a>, <a href="?chapter=39#p586">586</a>, <a href="?chapter=39#p588">588–589</a>, <a href="?chapter=99#p1566">Ch. 99 p. 1566</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-e3d703443b76b9de6cb9b9b3,mcq-0f379d4cc1e8545a79a292fb">Asked 3x · 2026, 2025, 2020</a></p>
 
-## Low sodium: read the urine before you blame the drug
+## Words to know: resilience, reserve, allostatic load
 
-### Severe symptoms first
+- **Resilience** is keeping normal function under a stress, or regaining it quickly and completely. When it is overcome, recovery may be slow or leave new disability, or the patient may die.
+- **Reserve** is what comes into play when resilience is overwhelmed. Its loss may show, for example, as falling dopamine release in the brain.
+- **Allostatic load** is the wear and tear of repeated or chronic stress. It can reset the set point, so the next stress makes decompensation more likely.
+- **Variability** can rise with age while **complexity** falls: blood pressure varies more, but its pattern over time is less complex.
+- **Heterogeneity** rises: old people differ from each other more than young ones, for example in gait speed and blood pressure.
+- **The organs answer less:** receptors are fewer or weaker, so the answer comes later and is smaller.
+- **Negative feedback weakens:** norepinephrine is higher at rest, and stress hormones are switched off less well.
+
+<p class="section-sources">Sources: <a href="?chapter=39#p576">Hazzard p. 576</a>, <a href="?chapter=39#p578">578–580</a>; <a href="?chapter=39#p582">Hazzard p. 582</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Low and high sodium"></div>
+
+## Low sodium: grades, and how common
+
+A serum sodium **below 135 mmol/L** is hyponatremia. Mild: 130–135, moderate: 125–129, profound: below 125<span class="study-source-link"> (European guideline)</span>. Correcting mild cases without symptoms has unclear benefit.
+
+Chronic hyponatremia (≥48 hours by the European guideline) may look quiet at 120–125 mmol/L, whereas <115 mmol/L is virtually always symptomatic.
+
+**How often:** about 10% of old people at home, and 25% to 50% in a hospital or an institution. With it go more deaths, falls, osteoporosis, fractures, readmissions and moves into long-term care.
+
+## Low sodium: causes, tests and treatment
+
+
+### Is the low sodium real
+
+First verify true hypotonicity: a measured serum osmolality **below 275 mOsm/kg**<span class="study-source-link"> (European guideline)</span>. Hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison adds 1.6 to 2.4 mmol/L<span class="study-source-link"> (p. 350)</span>.
+
+Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality. Look for and treat high triglycerides or myeloma. A blood gas analyzer gives the true sodium; a repeated laboratory test repeats the error<span class="study-source-link"> (European guideline)</span>.
+
+### Low sodium: urine osmolality first
+
+**SIADH** is the syndrome of inappropriate ADH secretion. The body makes too much ADH, the hormone that holds back water, so the kidney cannot get rid of water and the sodium is diluted.
+
+**Low sodium: cause and treatment**
+
+| Cause | What you find | What to do |
+|---|---|---|
+| Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself.<br>After beer or poor food it can rise **too fast** with saline or a normal diet: check the sodium often. |
+| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure, cerebral salt wasting.<br>Hypotension, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
+| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as under Severe low sodium.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
+| Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
+
+SIADH is the leading cause in older adults. It comes from drugs (SSRIs, NSAIDs, haloperidol), lung or brain disease, cancer, or hypotonic fluids after surgery. But its urine is not dilute.
+
+**Before you call it SIADH,** think of secondary adrenal failure and hypothyroidism: there too the volume looks normal<span class="study-source-link"> (Harrison 22e, p. 350)</span>. Hypothyroidism rarely lowers sodium unless it is severe<span class="study-source-link"> (European guideline)</span>.
+
+**Exam:** Confused on escitalopram, urine osmolality 95, urine sodium 13: she drank too much. Low urine sodium fits dehydration and low solute intake. Dilute urine does not fit dehydration. SIADH from the drug was a wrong choice too: its urine is not dilute.
+
+Concentrated urine is not always SIADH: gut losses concentrate it too and need 0.9% saline.
+
+> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: symptoms determine urgency. For stable SIADH below 130 mmol/L, try fluid restriction first, then urea or a low-dose loop diuretic with salt. The European guideline advises against vaptans. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, pp. 350–351, 2025</span>
+
+<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard pp. 586–587</a>; Harrison 22e, pp. 347, 350–351; European hyponatraemia guideline, 2014</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a607490c61c3576b8a25b473">Asked 1x · 2021</a></p>
+
+## Severe low sodium: treatment, and how fast
 
 Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and repeat it until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once, but only when you are sure that the low sodium caused it. In mild hyponatremia (130 to 135 mmol/L) it rarely did<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
 
@@ -54,47 +111,19 @@ If the urine pours after saline (above 100 mL/hour), check the sodium every 2 ho
 
 **Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
 
-### Is it real
+## High sodium: who gets it, how it shows
 
-First verify true hypotonicity: a measured serum osmolality **below 275 mOsm/kg**<span class="study-source-link"> (European guideline)</span>. Hyperglycemia pulls water outward and lowers measured sodium despite high osmolality. Hazzard adds **1.5 mmol/L** sodium per 100 mg/dL (5.6 mmol/L) glucose above 100 mg/dL. Harrison adds 1.6 to 2.4 mmol/L<span class="study-source-link"> (p. 350)</span>.
+Look for reduced thirst, no access to water, severe diarrhea or uncontrolled diabetes. Acute high sodium can be silent, or cause weakness, irritability, lethargy, seizures or coma.
 
-Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with normal osmolality. Look for and treat high triglycerides or myeloma. A blood gas analyzer gives the true sodium; a repeated laboratory test repeats the error<span class="study-source-link"> (European guideline)</span>.
+**How often:** in 0.3% to 8.9% of nursing home residents, and in up to 30% of them during a stay in hospital. It is much rarer than low sodium. When it comes slowly, the symptoms are milder.
 
-### Urine osmolality first
+## High sodium: what the urine tells
 
-**SIADH** is the syndrome of inappropriate ADH secretion. The body makes too much ADH, the hormone that holds back water, so the kidney cannot get rid of water and the sodium is diluted.
+Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access.
 
-**Low sodium: cause and treatment**
+Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg means the kidney likely loses water. Excess urine glucose can cause osmotic diuresis. Urine at 300 to 800 mOsm/kg can mean an osmotic diuresis or partial diabetes insipidus. A large volume below 300 points to diabetes insipidus, sometimes after a head injury<span class="study-source-link"> (Yun, 2023)</span>. It is now termed arginine vasopressin deficiency or resistance<span class="study-source-link"> (Harrison, p. 3016)</span>.
 
-| Cause | What you find | What to do |
-|---|---|---|
-| Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself.<br>After beer or poor food it can rise **too fast** with saline or a normal diet: check the sodium often. |
-| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure, cerebral salt wasting.<br>Hypotension, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
-| SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
-| Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
-
-SIADH is the leading cause in older adults. It comes from drugs (SSRIs, NSAIDs, haloperidol), lung or brain disease, cancer, or hypotonic fluids after surgery. But its urine is not dilute.
-
-**Before you call it SIADH,** think of secondary adrenal failure and hypothyroidism: there too the volume looks normal<span class="study-source-link"> (Harrison 22e, p. 350)</span>. Hypothyroidism rarely lowers sodium unless it is severe<span class="study-source-link"> (European guideline)</span>.
-
-**Exam:** Confused on escitalopram, urine osmolality 95, urine sodium 13: she drank too much. Low urine sodium fits dehydration and low solute intake. Dilute urine does not fit dehydration. SIADH from the drug was a wrong choice too: its urine is not dilute.
-
-Concentrated urine is not always SIADH: gut losses concentrate it too and need 0.9% saline.
-
-> Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: symptoms determine urgency. For stable SIADH below 130 mmol/L, try fluid restriction first, then urea or a low-dose loop diuretic with salt. The European guideline advises against vaptans. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, pp. 350–351, 2025</span>
-
-### Grades
-
-A serum sodium **below 135 mmol/L** is hyponatremia. Mild: 130–135, moderate: 125–129, profound: below 125<span class="study-source-link"> (European guideline)</span>. Correcting mild cases without symptoms has unclear benefit.
-
-Chronic hyponatremia (≥48 hours by the European guideline) may look quiet at 120–125 mmol/L, whereas <115 mmol/L is virtually always symptomatic.
-
-**How often:** about 10% of old people at home, and 25% to 50% in a hospital or an institution. With it go more deaths, falls, osteoporosis, fractures, readmissions and moves into long-term care.
-
-<p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard pp. 586–587</a>; Harrison 22e, pp. 347, 350–351; European hyponatraemia guideline, 2014</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a607490c61c3576b8a25b473">Asked 1x · 2021</a></p>
-
-## High sodium: is the pressure low?
+## High sodium: water deficit and the first fluid
 
 Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium / 140 − 1)**.
 
@@ -113,22 +142,12 @@ Hazzard estimates water deficit (L) as **0.45 × weight (kg) × (measured sodium
 
 Hazzard limits the sodium fall to approximately 8 to 10 mmol/L per 24 hours<span class="study-source-link"> (also <a href="?chapter=H56s">Harrison 56</a>)</span>. Adjust fluid rates using serial sodium checks and ongoing losses. A faster fall risks cerebral edema<span class="study-source-link"> (Harrison, p. 353)</span>.
 
-### The urine
-
-Intact kidneys produce low-volume, concentrated urine (<20 mL/hour and >600 mOsm/kg), indicating extrarenal loss or poor access.
-
-Polyuria (>50–100 mL/hour) or urine osmolality ≤300 mOsm/kg means the kidney likely loses water. Excess urine glucose can cause osmotic diuresis. Urine at 300 to 800 mOsm/kg can mean an osmotic diuresis or partial diabetes insipidus. A large volume below 300 points to diabetes insipidus, sometimes after a head injury<span class="study-source-link"> (Yun, 2023)</span>. It is now termed arginine vasopressin deficiency or resistance<span class="study-source-link"> (Harrison, p. 3016)</span>.
-
-### Who gets it
-
-Look for reduced thirst, no access to water, severe diarrhea or uncontrolled diabetes. Acute high sodium can be silent, or cause weakness, irritability, lethargy, seizures or coma.
-
-**How often:** in 0.3% to 8.9% of nursing home residents, and in up to 30% of them during a stay in hospital. It is much rarer than low sodium. When it comes slowly, the symptoms are milder.
-
 <p class="section-sources">Sources: <a href="?chapter=39#p587">Hazzard pp. 587–588</a>, <a href="?chapter=99#p1585">Ch. 99 p. 1585</a>; Harrison 22e, pp. 353, 3016, 3217; Yun et al., hypernatremia, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-8d25a66a3df7ec66e248a685">Asked 1x · 2025</a></p>
 
-## Is he short of volume, or overloaded
+<div hidden data-reader-metadata="part" data-part="Salt and volume"></div>
+
+## Volume: too little or too much
 
 The serum sodium can be normal while salt and volume are missing.
 
@@ -149,7 +168,7 @@ If he is stable and suspicion is high, consider fasting morning cortisol, renin 
 
 Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. Primary adrenal insufficiency lacks cortisol too and requires both glucocorticoid and mineralocorticoid replacement<span class="study-source-link"> (<a href="?chapter=97#p1531">chapter 97</a>)</span>.
 
-### Swollen legs
+### Edema: too much salt
 
 Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a systemic cause; a local one, such as venous insufficiency, gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
 
@@ -167,7 +186,9 @@ Fludrocortisone can cause hypertension and low potassium with alkalosis<span cla
 
 <p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, pp. 347, 2381; fludrocortisone label (FDA), 2026</p>
 
-## Found on the floor, cold
+<div hidden data-reader-metadata="part" data-part="Cold and heat"></div>
+
+## Hypothermia: stages, causes and treatment
 
 Hypothermia is a core temperature **below 35°C** on a low-reading tympanic, rectal, or esophageal thermometer.
 
@@ -198,7 +219,7 @@ Basal temperature does not change.
 
 Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 
-### Causes
+### Causes of hypothermia
 
 - **Illness:** severe infection, hypoglycemia, malnutrition.
 - **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics. Also barbiturates and anesthetics.
@@ -208,7 +229,7 @@ Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 
 Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroid disease or a neck scar may be the only clue. Neck irradiation can cause hypothyroidism. After pituitary surgery measure free T4 too.
 
-### Treatment
+### Treatment of hypothermia
 
 **At once**
 
@@ -236,7 +257,7 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 <p class="section-sources">Sources: <a href="?chapter=39#p582">Hazzard pp. 582–584</a>, <a href="?chapter=98#p1552">Ch. 98 p. 1552</a>; Harrison 22e, pp. 3769–3771; Paal et al., accidental hypothermia, 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-28f16301f638acf0121222dd">Asked 1x · 2025</a></p>
 
-## Too hot: is it heatstroke
+## Heatstroke and heat exhaustion
 
 **Heatstroke** is a core temperature **above 40°C** with hot, dry skin and delirium, seizures or coma. Harrison's textbook uses 40.5°C as the limit. Moist skin does not exclude it: after heat, a temperature this high with a disturbed brain is enough to start cooling<span class="study-source-link"> (Harrison 22e, pp. 3774–3775)</span>.
 
@@ -258,7 +279,9 @@ Anticholinergics can block sweating, for example those for urge incontinence. Di
 
 <p class="section-sources">Sources: <a href="?chapter=39#p585">Hazzard p. 585</a>; Harrison 22e, pp. 3774–3775</p>
 
-## What tips him over: a meal, bed rest, a new drug
+<div hidden data-reader-metadata="part" data-part="Standing, bed rest, drugs"></div>
+
+## Falling pressure, bed rest and drugs that harm
 
 Significant **orthostatic hypotension** is rare in healthy older adults, so look for a drug, volume loss or disease<span class="study-source-link"> (<a href="?chapter=39#book-table-39-6">Table 39-6</a>)</span>. The classic form is a sustained fall of at least 20 mm Hg systolic or 10 mm Hg diastolic within 3 minutes of standing<span class="study-source-link"> (<a href="?chapter=45">chapter 45</a>)</span>.
 
@@ -276,18 +299,6 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 
 <p class="section-sources">Sources: <a href="?chapter=39#p585">Hazzard p. 585</a>, <a href="?chapter=39#p579">579</a>, <a href="?chapter=39#p589">589–590</a>, <a href="?chapter=45#p668">Ch. 45 p. 668</a>, <a href="?chapter=45#p672">672</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a></p>
 
-## Background: the words for it
-
-- **Resilience** is keeping normal function under a stress, or regaining it quickly and completely. When it is overcome, recovery may be slow or leave new disability, or the patient may die.
-- **Reserve** is what comes into play when resilience is overwhelmed. Its loss may show, for example, as falling dopamine release in the brain.
-- **Allostatic load** is the wear and tear of repeated or chronic stress. It can reset the set point, so the next stress makes decompensation more likely.
-- **Variability** can rise with age while **complexity** falls: blood pressure varies more, but its pattern over time is less complex.
-- **Heterogeneity** rises: old people differ from each other more than young ones, for example in gait speed and blood pressure.
-- **The organs answer less:** receptors are fewer or weaker, so the answer comes later and is smaller.
-- **Negative feedback weakens:** norepinephrine is higher at rest, and stress hormones are switched off less well.
-
-<p class="section-sources">Sources: <a href="?chapter=39#p576">Hazzard p. 576</a>, <a href="?chapter=39#p578">578–580</a>; <a href="?chapter=39#p582">Hazzard p. 582</a></p>
-
 ## Book quirks
 
 - On page 580, Hazzard mistakenly refers to Table 39-1 as "Figure 39-1".
@@ -300,24 +311,46 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | What homeostenosis means | The range of challenges a person can absorb narrows.<br>Resting values may look normal until stress shows the low reserve. | <span class="study-source-link"><a href="?chapter=39#p575">p. 575</a>, <a href="?chapter=39#p580">p. 580</a></span> · <span class="exam-chip">2026</span> |
-| Hypothermia after a fall | Core temperature below 35 °C.<br>Exam: at age 93 the main factor was weaker shivering. Basal temperature does not change. | <span class="study-source-link"><a href="?chapter=39#p581">p. 581</a>, <a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> · <span class="exam-chip">2025</span> |
-| High sodium with low blood pressure | First 0.9% saline, to restore intravascular volume.<br>Hypotonic fluid follows once the volume status is established. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
-| Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water IV. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+
+### Low and high sodium
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
+| Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
 | Low sodium with very dilute urine | Urine osmolality of 100 mOsm/kg or less: antidiuretic hormone (ADH) is suppressed.<br>Think of water excess or low solute intake. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, European hyponatraemia guideline, 2014</span> · <span class="exam-chip">2021</span> |
 | How fast to correct sodium | Low sodium: raise it by no more than 8 mmol/L in the first 24 hours.<br>High sodium: lower it by no more than about 8 to 10 mmol/L in 24 hours. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p588">p. 588</a></span> |
+| Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
+| Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water IV. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+| High sodium with low blood pressure | First 0.9% saline, to restore intravascular volume.<br>Hypotonic fluid follows once the volume status is established. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
+
+### Salt and volume
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| BUN to creatinine ratio | Above 20:1 suggests volume depletion, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
+| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia, unless the urine is dilute or there is edema (heart failure, cirrhosis). Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p589">p. 589</a></span> |
+| Aldosterone deficiency alone | Fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
+
+### Cold and heat
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hypothermia after a fall | Core temperature below 35 °C.<br>Exam: at age 93 the main factor was weaker shivering. Basal temperature does not change. | <span class="study-source-link"><a href="?chapter=39#p581">p. 581</a>, <a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> · <span class="exam-chip">2025</span> |
 | Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if unstable, very old, confused, or cold from an illness.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
 | Severe hypothermia | Mortality is above 50%, worse with age and comorbidity.<br>Below 30°C insulin does not work. | <span class="study-source-link"><a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
 | Heatstroke | Core temperature above 40°C with failure of the central nervous system. | <span class="study-source-link"><a href="?chapter=39#p585">p. 585</a></span> |
+
+### Standing, bed rest, drugs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1194">Ch. 77, p. 1194</a></span> |
-| Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
-| Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
-| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia, unless the urine is dilute or there is edema (heart failure, cirrhosis). Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p589">p. 589</a></span> |
-| Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
-| BUN to creatinine ratio | Above 20:1 suggests volume depletion, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
-| Aldosterone deficiency alone | Fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
 | Muscle loss in bed | Muscle mass falls by up to 5% a week.<br>Strength may fall nearly 40% by 6 weeks. | <span class="study-source-link"><a href="?chapter=39#p590">p. 590</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–590</a></p>
