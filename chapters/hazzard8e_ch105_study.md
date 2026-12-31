@@ -10,10 +10,12 @@ In an older patient with suspected infection, **tachypnea** and altered consciou
 
 Common atypical signs:
 
-- Altered mental state or behavior, and falls
+- Altered mental state or behavior, falls, dizziness and loss of consciousness
 - Functional decline and weakness
 - Worsening chronic disease
 - Anorexia, dehydration, or incontinence
+
+Missing fever, hypoxemia or respiratory symptoms do not rule out pneumonia.
 
 ### Chest X-ray, ultrasound or CT
 
@@ -21,7 +23,7 @@ Examination alone is unreliable, so confirm with a chest X-ray. Initial radiogra
 
 Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
 
-Tap the fluid beside a pneumonia. **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+Tap a significant effusion beside a pneumonia (by tradition at least 10 mm). **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
 
 CT is usually kept for an atypical X-ray or no response to treatment.
 
@@ -131,7 +133,7 @@ CURB-65 and this index do not answer that well. **1 major or 3 minor** criteria 
 - **R** respiratory rate of 30 or more, below age 50 of 25 or more: 1
 - **T** tachycardia of 125 or more: 1
 - **C** confusion: 1
-- **O** oxygen low, PaO₂ below 60 mm Hg or a saturation of 90% or less (below age 50: 70 mm Hg, 93%): 2
+- **O** oxygen low, PaO₂ below 60 mm Hg or a saturation of 90% or less, or PaO₂/FiO₂ below 250 (below age 50: 70 mm Hg, 93%, 333): 2
 - **P** arterial pH below 7.35: 2
 
 Up to 2 points the risk is low, 3 or 4 moderate, 5 or 6 high.
@@ -170,9 +172,9 @@ With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, wh
 | Think of | The patient has | What helps you decide |
 | --- | --- | --- |
 | *Pseudomonas aeruginosa* | Severe COPD with **FEV₁ below 35%** predicted<br>COPD with **more than 4 antibiotic courses** in the last year<br>Bronchiectasis with earlier colonization<br>Feeding by nasogastric tube<br>Admission to intensive care<br>Earlier colonization with *Pseudomonas* | Bronchiectasis by itself is already a reason to suspect it. |
-| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where it gives 1 point and only in a woman. |
+| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where it gives 1 point and only in a woman. In hospital-acquired pneumonia it is a risk factor for *S. aureus* (Table 105-1). |
 | MRSA | **Care for bedsores or wounds**<br>Earlier colonization<br>All four together: serious illness, recent hospitalization, earlier IV antibiotics, living in an institution<br>Superinfection during an influenza epidemic | Suspect it also when infiltrates on both sides have cavities, primarily in severe disease. |
-| *Enterobacteriaceae* and anaerobes | Functional dependence<br>Dysphagia, reflux or vomiting<br>Stroke or dementia<br>Poor oral hygiene | Dependence goes with more gram-negative colonization. |
+| *Enterobacteriaceae* and anaerobes | Functional dependence<br>Dysphagia, reflux or vomiting<br>Stroke or dementia<br>Periodontal disease or poor oral hygiene | Dependence goes with more gram-negative colonization. |
 | *Legionella pneumophila* | Chronic steroid treatment<br>Hematologic cancer<br>Cooling towers or air conditioning<br>Contaminated water<br>Earlier *Legionella* cases in the hospital | A recent hotel stay raises the risk<span class="study-source-link"> (Harrison 22e, p. 1024)</span>. |
 
 The Shorr score for MRSA gives 2 points for recent hospitalization or intensive care, and 1 point each for age below 30 or above 79, earlier IV antibiotics, dementia, cerebrovascular disease, diabetes in a woman, and a residential care home. A total of **1 or less is low risk**.
@@ -187,8 +189,10 @@ The Shorr score for MRSA gives 2 points for recent hospitalization or intensive 
 | Steroid treatment | *S. aureus*, *Aspergillus*, *Legionella* |
 | Alcohol intoxication | *S. pneumoniae*, *Klebsiella pneumoniae*, anaerobes, *S. aureus* |
 | Prison | *S. pneumoniae*, *Mycobacterium tuberculosis* |
-| Bird contact | *Chlamydophila psittaci*<br>After contact with rabbits: *Coxiella burnetii* |
+| Bird contact | *Chlamydophila psittaci*<br>After contact with rabbits: *Coxiella burnetii* (Hazzard and the exam). In fact *Francisella tularensis*<span class="study-source-link"> (Harrison 22e, p. 1024)</span> |
 | Bat contact | *Histoplasma capsulatum* |
+
+The whole list is Table 105-3 on the Book page.
 
 ### Pneumonia that began in hospital
 
@@ -352,11 +356,11 @@ Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia doe
 
 **Exam:** 5 to 7 days are enough. Treat longer for *Legionella*, resistant gram-negative bacilli or MRSA. Fever over 72 hours, more than one sign of instability, inadequate first cover or complications may also lengthen it.
 
-**Now:** once community-acquired pneumonia is stable, less than 5 days (at least 3) is suggested if nonsevere, 5 days or more if severe. A nursing home or recent hospital stay, chronic lung disease, *S. aureus*, *Pseudomonas*, *Legionella*, empyema or abscess argue against the short course<span class="study-source-link"> (ATS, 2025)</span>.
+**Now:** once community-acquired pneumonia is stable, less than 5 days (at least 3) is suggested if nonsevere, 5 days or more if severe. A nursing home or recent hospital stay, chronic lung disease, *S. aureus*, *Pseudomonas*, *Legionella*, bacteremia, empyema, abscess, pregnancy or recent antibiotics argue against the short course<span class="study-source-link"> (ATS, 2025)</span>.
 
 **Hospital-acquired or ventilator-associated:** 7 days<span class="study-source-link"> (IDSA/ATS, 2016)</span>.
 
-**Lung abscess after aspiration (foul sputum, a cavity with a fluid level):** ampicillin-sulbactam IV, then amoxicillin-clavulanate by mouth once he is stable<span class="study-source-link"> (Harrison p. 1035)</span>.
+**Lung abscess after aspiration (foul sputum, a cavity with a fluid level):** ampicillin-sulbactam IV, then amoxicillin-clavulanate by mouth once he is stable; or clindamycin. Go on until imaging shows that it has cleared, 3 to 14 weeks<span class="study-source-link"> (Harrison p. 1035)</span>.
 
 ### Treatment failure
 
@@ -426,12 +430,12 @@ A healthy infected adult has a **5% to 10%** lifetime risk of active disease. Of
 **What else wakes the infection up**
 
 - Diabetes, dialysis, smoking, significant weight loss
-- Head and neck cancer, gastrectomy
+- Head and neck cancer, gastrectomy, jejunoileal bypass
 - Corticosteroids, tumor necrosis factor (TNF) inhibitors, organ transplantation
 
 ### How it looks in old age
 
-- **Symptoms:** cough, weight loss, fever or night sweats<span class="study-source-link"> (Harrison 22e, p. 1387)</span>. They may be few and go unnoticed for weeks to months.
+- **Symptoms:** cough, weight loss, fever or night sweats<span class="study-source-link"> (Harrison 22e, p. 1387)</span>. They may be few and go unnoticed for weeks to months. In old age fever, night sweats and cough are less common; dizziness, general pain or mental dullness may come instead.
 - **Lungs:** often in the middle or lower lobes, sometimes on both sides, with fewer cavities. Empyema, pneumothorax and massive hemoptysis are dangerous complications.
 - **Outside the lungs:** most often the lymph nodes. Miliary tuberculosis and tuberculous meningitis are also more common in old age.
 
@@ -506,6 +510,7 @@ Give isoniazid, rifampin, pyrazinamide and ethambutol for **2 months**, then iso
 
 - Extend continuation to 7 months (9 months total) if pyrazinamide is omitted.
 - Do the same after a cavity on the first X-ray **and** a positive culture at 2 months.
+- With only one of the two, decide case by case: prolong it in diabetes, HIV, immunosuppression, extensive lung disease, silicosis, or a smoker.
 
 A sputum culture still positive after **4 to 5 months** means treatment failure.
 
@@ -791,7 +796,7 @@ Dyspnea alone | 40% | Nursing-home residents</code></pre>
 
 <div lang="he" dir="rtl">
 <p>החל מפברואר 2025 הוחלף חיסון PCV13 במנה יחידה של <strong>PCV20</strong> לכלל בני 65 ומעלה, וכן מגיל 18 במצבי סיכון מוגדרים כולל מחלת ריאה כרונית. החיסון ניתן ללא צורך במנת PPV23 נוספת, וגם למי שחוסנו בעבר ב־PCV13 או ב־PPV23 לפחות שנה לאחר המנה הקודמת.</p>
-<p>במניעת אספירציה בהאכלה יש להקפיד על הערכת בליעה רב־מקצועית, האכלה בישיבה זקופה ובדיקת שאריות מזון בחלל הפה. יש להימנע משכיבה שטוחה למשך כ־<strong>20 דקות</strong> לאחר הארוחה.</p>
+<p>במניעת אספירציה בהאכלה יש להקפיד על הערכת בליעה רב־מקצועית, האכלה בישיבה זקופה ובדיקת שאריות מזון בחלל הפה. יש להימנע משכיבה למשך כ־<strong>20 דקות</strong> לאחר הארוחה (לפי Hazzard ובמבחן: שעתיים).</p>
 <p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/pneumonia-vaccine/">משרד הבריאות — חיסון נגד דלקת ריאות (תדריך 330, מאי 2025)</a> · הנחיות בטיחות בהאכלה, משרד הבריאות</p>
 </div>
 

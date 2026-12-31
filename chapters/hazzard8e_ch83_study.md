@@ -24,10 +24,10 @@ In hospital, acute tubular necrosis (ATN) and interstitial nephritis are common.
 
 **Before the kidney (prerenal)**
 
-- **Diarrhea, vomiting or bleeding:** he loses fluid.
+- **Diarrhea, vomiting, bleeding or a fistula:** he loses fluid.
 - **Advanced liver disease:** albumin is low, so the vessels are underfilled, even with edema.
 - **Malnutrition or nephrotic syndrome:** albumin is low here too.
-- **Heart failure:** output is low, even with leg and pulmonary edema.
+- **Heart failure, acute infarction, arrhythmia, tamponade or valve disease:** output is low, even with leg and pulmonary edema.
 - **Septic shock:** fluid moves out of the effective circulation.
 - **Diuretics, loss of salt, or too little to drink:** he is volume-depleted.
 - **ACE inhibitors, NSAIDs and cyclosporine:** the kidney can no longer regulate its own blood flow.
@@ -40,17 +40,17 @@ If his renal arteries are already diseased, a little fluid loss or a slightly lo
 - **Acute pyelonephritis:** the kidney itself is infected.
 - **Hemolytic-uremic syndrome:** it injures the small renal vessels.
 - **Hypercalcemia,** for example from calcitriol: the renal vessels constrict.
-- **Myeloma:** its proteins block the tubules.
-- **Glomerulonephritis and vasculitis:** they injure the glomeruli and the small vessels.
+- **Myeloma:** its proteins block the tubules. Urates and sulfonamides block them too.
+- **Glomerulonephritis, vasculitis, scleroderma and serum sickness:** they injure the glomeruli and the small vessels.
 - **Interstitial nephritis,** usually from a drug. Leukemia, lymphoma and sarcoidosis can infiltrate the same tissue.
 - **Tubular toxins:** aminoglycosides, contrast, intravenous immunoglobulin, heavy metals and organic solvents.
-- **A blocked vessel:** atheroembolic disease, or a clot in the vena cava.
+- **A blocked vessel:** atheroembolic disease, an arterial aneurysm, or a clot in the vena cava.
 
 **After the kidney (postrenal)**
 
 - **Large prostate or neuropathic bladder:** the bladder does not empty.
 - **Fecal impaction:** it presses on the ureter from outside.
-- **In the ureter:** a stone, a blood clot, or a sloughed papilla (in diabetes or after analgesics).
+- **In the ureter:** a stone, a blood clot, a fungus ball, or a sloughed papilla (in diabetes or after analgesics).
 - **Around the ureter:** retroperitoneal fibrosis.
 - **Bladder and urethra:** cancer, a stone, a clot, a stricture or phimosis.
 
@@ -582,7 +582,7 @@ Refer to nephrology for **CKD stages 4 to 5 (GFR below 30 mL/min/1.73 m²)** or 
 - Severe albuminuria that persists (A3, above 300 mg/g). Now: above 700 mg/g, or from 300 with hematuria<span class="study-source-link"> (KDIGO, 2024)</span>
 - Urinary red-cell casts, even before 3 months prove CKD: acute glomerulonephritis may need treatment on another timeline<span class="study-source-link"> (KDIGO, 2024)</span>
 - Refractory hypertension or persistent potassium abnormalities
-- Recurrent stones or hereditary kidney disease
+- Recurrent or extensive stones, or hereditary kidney disease
 
 <p class="section-sources">Sources: <a href="?chapter=83#p1278">Hazzard pp. 1278–1280</a>, <a href="?chapter=83#p1290">1290</a>; <a href="?chapter=82#p1268">Ch. 82 p. 1268</a>; KDIGO CKD guideline, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-3000a3b52a1c7be7af13bd6b">Asked 1x · 2020</a></p>
@@ -644,7 +644,7 @@ Renal artery stenosis explains 2% to 3% of all hypertension, but perhaps 40% of 
 
 Suspect renal artery stenosis with:
 
-- hypertension that starts after age 50 or resists treatment
+- hypertension that starts after age 50 (above all diastolic), accelerates or resists treatment
 - diffuse atherosclerosis with a low GFR
 - a creatinine rise days to weeks after starting an ACE inhibitor or ARB
 - unexplained, worsening azotemia with bland sediment and proteinuria below 1 g/day
@@ -834,7 +834,7 @@ no: do not start; stop above 12 g/dL for clot or stroke risk</code></pre>
 
 סעיף 23 מחייב את הרופא האחראי להבטיח שייעשה כל שניתן להקל כאב וסבל של חולה נוטה למות, **אף בסיכון סביר לחייו**. החובה כוללת תרופות, משככי כאבים, טיפול פסיכולוגי, סיעודי וסביבתי ודאגה לרווחת המשפחה.
 
-אדם כשיר רשאי להשאיר **הנחיות רפואיות מקדימות** או למנות מיופה כוח בכתב בפני 2 עדים חסרי אינטרס (לאחר מידע רפואי לפי סעיף 32). תוקף המסמכים הוא 5 שנים וניתן להאריכו לתקופות נוספות של עד 5 שנים (סעיפים 30–39).
+אדם כשיר רשאי להשאיר **הנחיות רפואיות מקדימות** או למנות מיופה כוח בכתב בפני 2 עדים חסרי אינטרס (הנחיות: לאחר מידע רפואי לפי סעיף 32). תוקף המסמכים הוא 5 שנים וניתן להאריכו לתקופות נוספות של עד 5 שנים (סעיפים 30–39).
 
 במחלוקת הפונה לוועדה מוסדית (סעיפים 45–47), שומרים על חיי המטופל באמצעי לא רציף ככל הניתן (סעיף 22), ומטפל המתנגד מטעמי מצפון או שיקול דעת מעביר את הטיפול לאחר (סעיף 56).
 

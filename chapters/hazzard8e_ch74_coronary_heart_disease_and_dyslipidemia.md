@@ -138,7 +138,7 @@ When stress testing is indicated, guidelines recommend exercise ECG as a first s
 | | | | Negative | 63 |
 | Female, non-anginal CP | 45 | 5 | Positive | 12 |
 | | | | Negative | 3 |
-| No RF | 75 | 35 | Positive | 62 |
+| Female, non-anginal CP, no RF | 75 | 35 | Positive | 62 |
 | | | | Negative | 18 |
 
 CAD, coronary artery disease; CP, chest pain; RF, risk factor.

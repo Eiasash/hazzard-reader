@@ -61,7 +61,7 @@ Figure 80-1 (p. 1230): normal lung aging compared with a reduced peak and an acc
 4. **DLCO** when he is more breathless than his spirometry explains, or when the total capacity is low although his muscles are strong.
 5. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain X-ray rarely names the disease.
 
-**Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Inhaled steroids go on. **Weigh the risk first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and with a pneumothorax or an unstable heart<span class="study-source-link"> (ATS and ERS, 2019)</span>.
+**Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Inhaled steroids go on. **Weigh the risk first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and, among others, with a pneumothorax, an unstable heart, coughing of blood, or suspected tuberculosis<span class="study-source-link"> (ATS and ERS, 2019)</span>.
 
 Indacaterol, vilanterol and olodaterol are stopped 36 hours before.
 
@@ -78,9 +78,9 @@ Indacaterol, vilanterol and olodaterol are stopped 36 hours before.
 | Low FRC, normal TLC | **Obesity** |
 | Emphysema, and the ratio turns normal while DLCO falls | **Fibrosis has joined it:** CT |
 
-**DLCO is low, volumes and ratio are normal:** think of anemia and of the vessels of the lung (pulmonary hypertension, emboli).
+**DLCO is low, volumes and ratio are normal:** think of anemia and of the vessels of the lung (pulmonary hypertension, emboli), and in a smoker of early emphysema.
 
-<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard pp. 1230–1231</a>; <a href="?chapter=81#p1242">Ch. 81, p. 1242</a>; Harrison 22e, pp. 2205–2207, 2262; GOLD, 2027; ATS and ERS spirometry standard, 2019; ATS and ERS statement on fibrosis with emphysema, 2022.</p>
+<p class="section-sources">Sources: <a href="?chapter=80#p1230">Hazzard pp. 1230–1231</a>; <a href="?chapter=81#p1242">Ch. 81, pp. 1242</a>, <a href="?chapter=81#p1243">1243</a>; Harrison 22e, pp. 2205–2207, 2262; GOLD, 2027; ATS and ERS spirometry standard, 2019; ATS and ERS statement on fibrosis with emphysema, 2022.</p>
 
 ## Idiopathic pulmonary fibrosis: when to think of it
 
@@ -133,7 +133,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | **Antibiotics as prevention** | No gain. |
 | **Oxygen** | When the saturation is 88% or less. He can then do more. It is not proved to lengthen life in IPF. |
 | **Palliative care** | **Early, at any stage:** symptoms, support and information. |
-| **Lung transplantation** | Refer suitable patients to be judged. Age alone does not rule it out, but serious other diseases and frailty do. |
+| **Lung transplantation** | Refer suitable patients to be judged. Age alone does not rule it out, but serious other diseases can, and frailty raises the risk. |
 | **Acid blockers, reflux surgery** | For reflux only, not for the lung. |
 
 **Exam:** palliative care joins early (2022). Prednisone with azathioprine and N-acetylcysteine brought more deaths and more hospital stays.
@@ -145,7 +145,8 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 - **The first exacerbation** came later with it in one of two trials.
 - **Diarrhea** in 62% of patients, against 18% with placebo. Give fluids and loperamide at the first sign and watch the weight. If it goes on, 100 mg twice a day. Stop when he does not tolerate that either, or when severe diarrhea goes on.
 - **Bleeding:** watch him closely when he also takes a full anticoagulant, such as apixaban.
-- **Liver:** test it before the start, regularly in the first 3 months, and later from time to time. Stop the drug when ALT is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them. Between 3 and 5 times without signs, pause it or give 100 mg twice a day.
+- **Liver:** test it before the start, regularly in the first 3 months, and later from time to time. Stop the drug when ALT or AST is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them.
+  - Between 3 and 5 times without signs, pause it or give 100 mg twice a day.
 
 **Pirfenidone,** 801 mg three times a day, reached over 2 weeks:
 
@@ -192,7 +193,7 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | What | Why and how |
 |---|---|
 | **No smoke, no dirty air** | They damage the lung and speed up the loss. Who stops smoking slows it again, the earlier the better. |
-| **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent. |
+| **Vaccines** | **Exam:** influenza, COVID-19, and pneumococcus with the 13-valent vaccine and 6 to 12 months later the 23-valent<span class="study-source-link"> (<a href="?chapter=11#p165">Ch. 11, p. 165</a>)</span>. |
 | **Less abdominal fat** | The diaphragm moves more easily. |
 | **A straight spine** | Vertebral fractures make the chest smaller. **Treat the osteoporosis,** also when the back does not hurt. |
 | **A treated heart** | Lung and heart work together: treat heart failure. |
@@ -227,9 +228,9 @@ Figure 80-2 (p. 1232): what idiopathic pulmonary fibrosis looks like on CT, with
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
-| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
+| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. Slow breathlessness and fine crackles on both sides fit it, but heart failure has crackles too<span class="study-source-link"> (Harrison 22e, p. 2326)</span>. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
 | Diarrhea with nintedanib | About 62%, against 18% with placebo.<br>Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
-| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, <a href="?chapter=81#p1238">Ch. 81, p. 1238</a></span> |
+| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
 | Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
 | Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
 

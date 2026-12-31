@@ -361,7 +361,7 @@ Monitoring of prostate-specific antigen (PSA) and performance of DRE to detect p
 
 Ovarian failure (menopause) is universal in older women. As serum estrogen concentrations decrease with ovarian failure, the classic symptoms and signs of menopause ensue. Clinical management of menopause symptoms is discussed in Chapter 36 and effects on sexual function in older women in Chapter 35. Menopausal hormone loss results in a rapid decline in bone mineral density during the first 3 to 5 years, followed by a slower decline in bone mineral density after estrogen production has reached a nadir. The most important systemic endocrine effect of menopause is the increased risk of osteoporosis and low-trauma fractures. It is essential to query women 65 years or older about a history of low-trauma fracture, family history of low-trauma fracture, personal history of height loss greater than or equal to 4 inches (10 cm), and other risk factors for osteoporotic fracture. Osteoporosis is reviewed extensively in Chapter 51.
 
-> Current practice (not the book): Exam: ask about a height loss of 4 inches or more; now: image the spine at a height loss of 4 cm or more. <span class="study-source-link">— [BHOF, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/)</span>
+> Current practice (not the book): Exam: ask about a height loss of 4 inches or more; now: image the spine at a height loss of 4 cm or more from the height in youth, or 2 cm or more from the last measured height. <span class="study-source-link">— [BHOF, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9546973/)</span>
 
 ## Calcium, Parathyroid, And Vitamin D
 

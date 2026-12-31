@@ -52,7 +52,7 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
-Up to 20% of patients in hospital get a delirium. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
+Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82%. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
@@ -242,8 +242,8 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **One is large, does not react,** and the lid hangs | **Pressure on the third nerve,** for example from an aneurysm. Image him now. |
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
-| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
-| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also antihistamines, LSD, and Parinaud syndrome (a lesion of the dorsal midbrain) |
+| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia (below 28 °C they are large and fixed), barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
+| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (they can do both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
 **Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.
 
@@ -255,7 +255,7 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 - the fourth (trochlear) moves the superior oblique
 - the third (oculomotor) moves all the others
 
-**Ptosis** can also come from a muscle disease: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, hypothyroidism. Diabetes and vasculitis can cause it too.
+**Ptosis** can be there from birth. It can also come from a muscle disease: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, hypothyroidism. Diabetes and vasculitis can cause it too.
 
 **Nystagmus types and their typical localization or causes**
 
@@ -282,9 +282,9 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **A noise in the ear that you hear too** with the stethoscope comes from a vessel or a muscle: a carotid bruit, a vascular malformation, a glomus tumor. If only he hears it, the ear or its nerve is ill.
 
-**Vertigo, ear or brain?** In an ear disease the nystagmus is horizontal and beats to one side only. If it is vertical, or changes its direction when he looks to the other side, the brain is ill.
+**Vertigo, ear or brain?** In an ear disease the nystagmus is horizontal, or horizontal and turning, and beats to one side only. In benign positional vertigo it is briefly vertical and turning at the same time. If it is purely vertical, or changes its direction when he looks to the other side, the brain is ill.
 
-**Nausea does not clear the brain:** a stroke of the brain stem or cerebellum makes him vomit too. An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+**Nausea does not clear the brain:** a stroke of the brain stem or cerebellum makes him vomit too (the book: a central lesion usually comes without vertigo or nausea). An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
 
 **The tongue points to its weak side.** If it is also thin and twitches, the nerve on that side is ill. **Hoarse and choking:** the vagus nerve. A weaker gag reflex alone is age.
 
@@ -293,7 +293,7 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 - in the face, set off by a touch: trigeminal neuralgia
 - in the throat or tonsils, set off by hot or cold food: glossopharyngeal neuralgia
 
-<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 168, 3380, 3554–3555; Demerol prescribing information.</p>
+<p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 163, 222, 234, 3380, 3554–3555; Demerol prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2424f3d42a504ae0a13087cd,mcq-ff32d387904a513e1d0cd5a1">Asked 2x · 2024</a></p>
 
 ## He shakes or cannot keep still
@@ -321,10 +321,11 @@ About half of the patients have relatives with it.
 | Movement sign | Key feature | Common causes |
 | --- | --- | --- |
 | **Myoclonus** | Lightning-fast brief muscle jerks | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob disease |
-| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, infection |
+| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, encephalopathy, bacterial infection |
 | **Chorea** | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drugs |
 | **Ballismus** | Large-amplitude flinging movements | Subthalamic nucleus lesions |
-| **Dystonia** | Sustained, often painful twisting contractions | Primary or drug-induced |
+| **Dystonia** | Sustained twisting contractions, may be painful | Primary, infarcts or drug-induced |
+| **Dyskinesia** | Abnormal movements against his will, slow or fast | Drugs, Huntington disease, Parkinson disease, or no known cause |
 | **Athetosis** | Slow writhing movements | Huntington disease, infarcts |
 | **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
 | **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
@@ -456,7 +457,7 @@ Two more tests of the parietal lobe: read a number that you write in his palm (g
 | Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
 | Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
 | Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
-| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a></span> |
+| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
 | Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
 | Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
 

@@ -26,7 +26,7 @@ Falls score 1 for 1 to 3 and 2 for 4 or more.
 
 Few people without sarcopenia are positive (specificity about 95%). A positive result is a reason to measure the grip, not yet the diagnosis. A negative one does not exclude sarcopenia, because SARC-F finds mostly the severe cases. If you see the signs, measure the grip all the same.
 
-Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing home. It is not proved that screening everybody helps. One guideline advises it weakly, from age 65, once a year and after a major illness<span class="study-source-link"> (ICFSR, 2018)</span>.
+Use it where many have it: geriatric clinic, hospital, rehabilitation, nursing home. It is not proved that screening is worth its cost, neither for everybody nor in these places. One guideline advises it weakly, from age 65, once a year and after a major illness<span class="study-source-link"> (ICFSR, 2018)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=49#p734">Hazzard p. 734</a>; <a href="?chapter=51#p771">Ch. 51, p. 771</a>; EWGSOP2, 2019; ICFSR, 2018.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-59f85952926fe582c920abfa">Asked 1x · 2024</a></p>
@@ -59,7 +59,7 @@ The ten items of the Barthel index and the eighteen of the FIM stand in [Rehabil
 
 **Which test for the mass?** DXA has the most evidence and shows the bone density too. BIA works at the bedside, but every device and every population needs its own equation. If he already has a CT or MRI, for example for cancer, the psoas or thigh muscle can be measured on it. Low mass alone predicts little.
 
-Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss.
+Without a machine, measure the calf with a tape: a thin calf speaks for muscle loss. The European limit is 31 cm<span class="study-source-link"> (EWGSOP2, 2019)</span>, the newer one 33 cm in men and 32 cm in women<span class="study-source-link"> (GLIM, 2025)</span>.
 
 **Gait speed** over 4 to 6 m is a vital sign in old age: a loss of 0.1 m/s already predicts a worse course. The **SPPB** (0 to 12 points) adds three standing positions and five chair rises. Below 10 points there is a risk of disability. Other purposes have other limits: <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
 
@@ -68,7 +68,7 @@ Without a machine, measure the calf with a tape: a thin calf speaks for muscle l
 | The group | Low grip, men and women | What else it needs |
 |---|---|---|
 | **Europe (EWGSOP2)**, used here | Below 27 and 16 kg | Low mass or poor muscle quality |
-| **Asia (AWGS)** | Below 28 and 18 kg | Low mass. Low gait speed is below 1.0 m/s. |
+| **Asia (AWGS)** | Below 28 and 18 kg | Low mass with a weak grip or a slow gait (2019). Low gait speed is below 1.0 m/s. |
 | **SDOC** | Below 35.5 and 20 kg | A slow gait. It leaves the mass out. |
 
 **Poor muscle quality** means little force for the size of the muscle, or fat inside it. It is not yet defined well enough for daily use.
@@ -117,9 +117,9 @@ Without a machine, measure the calf with a tape: a thin calf speaks for muscle l
 
 **How to train:** move against weights or elastic bands, arms and legs, **at least twice a week**. A physiotherapist starts it, and later he trains alone or in a group. Allow close to **3 months** before you judge the result.
 
-**Older adults recover more slowly than young ones,** so leave a day between sessions for the same muscles<span class="study-source-link"> (Hazzard p. 824)</span>.
+**Older adults recover more slowly than young ones,** so leave a day between sessions for the same muscles<span class="study-source-link"> (Hazzard pp. 824–825)</span>.
 
-**How heavy:** 60% to 80% of the most he can lift once. Then raise the load step by step.
+**How heavy:** 60% to 80% of the most he can lift once. Begin at about 40% to 50% until he masters the movement. Then raise the load step by step.
 
 **Strong enough but too slow?** Then train **power**. Check first for bad hips or knees, orthostatic hypotension and poor balance. He learns the movement slowly for about 2 weeks, then lifts as fast as he can and lowers under control<span class="study-source-link"> (ICFSR, 2025)</span>.
 
@@ -147,9 +147,9 @@ All targets in one place: <a href="?chapter=30s&amp;focus=full#protein-purpose">
 
 **Look for the cause** with a comprehensive geriatric assessment. Most patients have more than one.
 
-- **Disease:** heart failure, COPD, cancer, arthritis, diabetes, low testosterone, liver, kidney or nerve disease
+- **Disease:** heart failure, COPD, cancer, arthritis, osteoporosis, diabetes, low testosterone, liver, kidney or nerve disease
 - **Too little movement:** a sedentary life, bed rest
-- **Too little food:** poor appetite, little protein, malabsorption
+- **Too little food:** poor appetite, mouth problems, little protein, too few micronutrients, malabsorption
 - **From medicine:** corticosteroids, a stay in hospital, an order to rest
 
 If none is found and it came slowly, it is **primary**, from age. With a cause it is **secondary**.
@@ -201,7 +201,7 @@ A **motor unit** is one motor neuron with all the muscle fibers it drives.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| What diagnoses sarcopenia | Strength first: reduced handgrip strength with low lean mass.<br>Low physical performance grades the severity. | <span class="study-source-link">p. 730, p. 734</span> · <span class="exam-chip">2021</span> |
+| What diagnoses sarcopenia | Strength first: reduced handgrip strength with low lean mass.<br>Low physical performance grades the severity. | <span class="study-source-link">p. 732, p. 734</span> · <span class="exam-chip">2021</span> |
 | Grip and gait cutoffs (EWGSOP2) | The revised European definition (EWGSOP2): grip below 27 kg in men and 16 kg in women.<br>Gait speed of 0.8 m/s or less. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> · <span class="exam-chip">2023, 2021</span> |
 | Test for strength, mass and performance | Strength: handgrip.<br>Mass: X-ray absorptiometry (DXA) or bioelectrical impedance (BIA).<br>Performance: gait speed or the Short Physical Performance Battery (SPPB). | <span class="study-source-link">p. 734, p. 735</span> · <span class="exam-chip">2024, 2023</span> |
 | Resistance exercise | Train arms and legs at least twice a week, with weights or elastic bands.<br>Expect an objective gain after close to 3 months.<br>Aerobic exercise alone has no effect on sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> · <span class="exam-chip">2024, 2020</span> |
@@ -211,11 +211,11 @@ A **motor unit** is one motor neuron with all the muscle fibers it drives.
 | Short Physical Performance Battery score | Score 0 to 12: a 4-m walk, 5 chair rises and 3 balance stands.<br>Below 10 means a risk of disability, 8 or less severe sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Protein in illness | Up to 1.5 g per kg a day in disease.<br>Acute illness or major surgery: 1.5 g/kg or more. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg.<br>Severe stress or sepsis: up to 1.8 g/kg.<br>The book gives 1.4 to 1.8 g/kg there. Injury or illness, in another table: 1.2 to 1.4 g/kg. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=30#p415">Ch. 30, p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Gait speed limits | Above 1.2 m/s is desired. Below 1.0 m/s there is a risk of disability.<br>Below 0.6 m/s is slow, below 0.4 very slow. | <span class="study-source-link"><a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
-| A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a></span> |
+| A gain that matters | Gait speed up by 0.1 m/s, or SPPB up by 1 point.<br>A change of 0.05 m/s is small but still meaningful. | <span class="study-source-link"><a href="?chapter=49#p738">p. 738</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 | Drugs for sarcopenia | None is approved.<br>Testosterone may add muscle in men below 200 to 300 ng/dL, but function does not seem to improve. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a>, <a href="?chapter=49#p738">p. 738</a></span> |
 | Vitamin D for muscle | It has not been shown to improve muscle function in sarcopenia.<br>It may help in a severe deficiency. | <span class="study-source-link"><a href="?chapter=49#p737">p. 737</a></span> |
 | Fried frailty phenotype | Three or more of five criteria mean frail, 1 to 2 prefrail, 0 robust.<br>Weight loss, weak grip and slow walking are shared with sarcopenia. | <span class="study-source-link"><a href="?chapter=49#p736">p. 736</a>, <a href="?chapter=42#p621">Ch. 42, p. 621</a></span> |
-| Timed Up and Go test | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
+| Timed Up and Go test | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility and over 30 suggests a need for help.<br>**Geriatric assessment:** over 12 seconds calls for evaluation.<br>**Osteoporosis chapter:** not done in 14 seconds means a risk of falls. | <span class="study-source-link"><a href="?chapter=8#p121">Ch. 8, p. 121</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a>, <a href="?chapter=51#p771">Ch. 51, p. 771</a></span> |
 | Asian and SDOC grip and gait cutoffs | Asian group (AWGS): grip below 28 kg in men, 18 in women, gait below 1.0 m/s.<br>Sarcopenia Definition and Outcomes Consortium (SDOC): below 35.5 and 20 kg. | <span class="study-source-link"><a href="?chapter=49#p735">p. 735</a></span> |
 | Muscle and strength loss with age | After 40, about 8% of mass is lost per decade.<br>After 50, strength falls faster, about 3% to 4% a year. | <span class="study-source-link"><a href="?chapter=49#p729">p. 729</a></span> |
 | How common sarcopenia is | Community, with function: about 10% to 15%.<br>By mass alone: up to 40%.<br>Over 20% in hospital and over 40% in nursing homes. | <span class="study-source-link"><a href="?chapter=49#p732">p. 732</a>, <a href="?chapter=49#p733">p. 733</a></span> |

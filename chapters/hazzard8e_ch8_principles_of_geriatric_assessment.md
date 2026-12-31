@@ -118,7 +118,7 @@ Malnutrition is a global term that encompasses many different nutritional proble
 - **What it is for:** office screens for hearing loss in older adults, compared by how long they take and by likelihood ratios for mild (25–30 dB or more) and moderate (over 40 dB) loss.
 - **Reading the ratios:** a positive likelihood ratio above about 3 makes loss clearly more likely when the test fails; a negative ratio near 0 nearly excludes loss when the test is passed.
 - **The tests:** AudioScope (1–2 min; 60 dB pretone, then 500, 1000, 2000 and 4000 Hz at 40 dB): positive 3.1–5.8, negative 0.05 for loss over 40 dB; single question "Do you think you have a hearing loss?" (under 1 min): positive 2.5–3.0, negative 0.26–0.40; whisper test (1 min; 3–6 words whispered 15–61 cm from the ear, fail if fewer than half repeated): positive 5.1, negative 0.03; Hearing Handicap Inventory for the Elderly (2 min): positive 3.1–3.5, negative 0.43–0.52.
-- **Exam trap:** the whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
+- **Exam trap:** the AudioScope is the most accurate of these tests. The whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
 - **Memory hook:** "**Whisper wipes it out**": a passed whisper test all but excludes hearing loss.
 
 <a id="p120"></a>**[p. 120]**
@@ -223,7 +223,7 @@ Because the prevalence of Alzheimer disease, other dementias, and cognitive impa
 - **What it is for:** chooses a brief cognitive screen by time, accuracy and bias; a screen raises or lowers the probability of dementia and is not the diagnosis.
 - **The screens:** Mini-Cog 2–4 min (sensitivity 76%, specificity 89%; little education or language bias); Montreal Cognitive Assessment (MoCA) 10–15 min (94%, 94%; built for mild cognitive impairment, education bias at 12 years of schooling or less); Brief Alzheimer Screen under 5 min (92%, 97%; misses mild cognitive impairment); Memory Impairment Screen 4 min (87%, 97%; verbal only); Mini-Mental State Examination 7–10 min (88%, 94%; age, education, language and ceiling bias); General Practitioner Assessment of Cognition (GPCOG) patient 2–5 min plus informant 1–3 min (96%, 62%); Rowland Universal Dementia Assessment Scale (RUDAS) 10 min (89%, 98%; culturally and linguistically diverse populations).
 - **What a result means:** an abnormal screen leads to fuller testing of memory, language, visuospatial and executive function, not straight to a diagnosis.
-- **Exam trap:** for suspected mild cognitive impairment use the MoCA, not the MMSE or Brief Alzheimer Screen; for low education or another language prefer the Mini-Cog, Memory Impairment Screen or RUDAS.
+- **Exam trap:** for suspected mild cognitive impairment use the MoCA, not the MMSE or Brief Alzheimer Screen; for low education or another language prefer the Mini-Cog, Memory Impairment Screen or RUDAS (adjust the cube drawing for schooling).
 - **Memory hook:** **MoCA** for **Mild** (cognitive impairment), **Mini-Cog** for **Minutes** (2–4), **RUDAS** for **Rest of the world** (any language).
 
 receive more in-depth evaluation of memory, language, visual–spatial, and executive function.
@@ -269,7 +269,7 @@ Effective preventative strategies for decreasing frailty have been identified in
 <p data-content-block="how-to-read"><strong>How to read the Clinical Frailty Scale</strong></p>
 
 - **What it is for:** a clinician's 9-level judgement of fitness and frailty from function (Rockwood, version 2.0), used to guide care and prognosis in older adults.
-- **The levels:** 1 very fit; 2 fit, no active disease; 3 managing well, problems controlled; 4 very mild frailty, independent but slowed up or symptom-limited; 5 mild frailty, needs help with higher instrumental activities (finances, transport, heavy housework); 6 moderate frailty, needs help with all outside activities, housekeeping, stairs and bathing; 7 severe frailty, completely dependent for personal care but stable; 8 very severe frailty, approaching end of life, may not recover from a minor illness; 9 terminally ill, life expectancy under 6 months, not otherwise severely frail.
+- **The levels:** 1 very fit; 2 fit, no active disease; 3 managing well, problems controlled; 4 very mild frailty, independent but slowed up or symptom-limited; 5 mild frailty, needs help with higher instrumental activities (finances, transport, heavy housework); 6 moderate frailty, needs help with all outside activities, housekeeping and bathing, often has problems with stairs; 7 severe frailty, completely dependent for personal care but stable; 8 very severe frailty, approaching end of life, typically cannot recover from a minor illness; 9 terminally ill, life expectancy under 6 months, not otherwise severely frail.
 - **In dementia:** the degree of frailty generally follows the degree of dementia: mild dementia usually 5, moderate 6, severe 7 (Rockwood, Clinical Frailty Scale version 2.0 guidance).
 - **Exam trap:** the scale rates the person's baseline function, not age or diagnosis; level 9 is for terminal illness without severe frailty.
 - **Memory hook:** "**4 slows, 5 shops, 6 showers, 7 stays dependent**": help with shopping marks 5, help with bathing marks 6.

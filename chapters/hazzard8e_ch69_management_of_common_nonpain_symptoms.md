@@ -93,7 +93,7 @@ Physiologic mechanisms of dyspnea often fall under three categories: increased r
 - **The grades:** 1 breathless only with strenuous exercise; 2 short of breath when hurrying on the level or walking up a slight hill; 3 walks slower than most people on the level, or stops after about 1.6 km (a mile) or after 15 minutes at own pace; 4 stops for breath after about 91 m (100 yards) or a few minutes on the level; 5 too breathless to leave the house, or breathless when undressing.
 - **Modified scale:** the modified MRC (mMRC) used in chronic obstructive pulmonary disease (COPD) guidelines numbers the same grades 0–4 (MRC minus 1); mMRC 2 or more (MRC 3 or more) marks a higher symptom burden.
 - **Exam trap:** a sedentary patient can score low because he avoids exertion; ask which activities he has given up so severity is not underestimated.
-- **Memory hook:** MRC climbs from **sport** to **sofa**: 1 strenuous exercise, 2 hurrying or a slight hill, 3 slower than peers, 4 stops after about 100 m, 5 too breathless to leave the house; take away 1 for mMRC.
+- **Memory hook:** MRC climbs from **sport** to **sofa**: 1 strenuous exercise, 2 hurrying or a slight hill, 3 slower than peers, 4 stops after about 91 m (100 yards), 5 too breathless to leave the house; take away 1 for mMRC.
 
 One of the most common assessment tools is the Medical Research Council (MRC) breathlessness scale. First published in the 1950s, the MRC scale characterizes, through five statements, a range of disability caused by level of breathlessness (Table 69-1). It correlates well with other dyspnea scales and with other direct measures of function, such as walking speed.
 
