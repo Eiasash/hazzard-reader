@@ -88,7 +88,9 @@ Evidence for preventing or delaying cognitive decline supports five modifiable a
 - Managing hypertension
 - Addressing hearing loss
 
-Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025). Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
+Ask what prompted the worry. Distinguish future-risk anxiety from a current cognitive complaint needing formal evaluation. An estimated 25% to 50% of dementia cases in developed countries go undiagnosed, so the Israeli Ministry of Health regards its own dementia counts as an underestimate (Brookdale 2025).
+
+Review which supplements the patient takes, expected benefits, and any cost or interaction concerns. Remember that a normal brief cognitive test alone rarely resolves unspoken fear.
 
 ### Sexual health
 
@@ -254,7 +256,9 @@ Older adults with chronic illness or impaired mobility face heightened risks dur
 - Enrollment in local emergency alerts
 - A shared evacuation and contact plan
 
-For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source** and a plan for a power cut longer than a day. Verify transport plans and accessible written emergency instructions. Is the patient signed up for local emergency alerts, with an evacuation plan that family or friends know? Confirm who can step in if routine household support is disrupted.
+For patients using essential electric medical equipment, a medication refill does not address power loss. Ask explicitly whether the patient has an **alternative power source** and a plan for a power cut longer than a day.
+
+Verify transport plans and accessible written emergency instructions. Is the patient signed up for local emergency alerts, with an evacuation plan that family or friends know? Confirm who can step in if routine household support is disrupted.
 
 ### Pets
 

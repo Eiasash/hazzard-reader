@@ -131,7 +131,9 @@ no: Stop supplements of low value, and do not add new ones
 
 ### Vitamin D and magnesium
 
-**Vitamin D.** Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in <a href="?chapter=43s&amp;focus=full#what-prevents-the-next-fall-at-home">Chapter 43</a>: in the community vitamin D does not improve function or prevent falls, even in a patient who is deficient. It may reduce falls in residential care residents, who commonly have deficiency. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
+**Vitamin D.** Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in <a href="?chapter=43s&amp;focus=full#what-prevents-the-next-fall-at-home">Chapter 43</a>: in the community vitamin D does not improve function or prevent falls, even in a patient who is deficient. It may reduce falls in residential care residents, who commonly have deficiency.
+
+Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
 
 > Current practice (not the book): Israeli Ministry of Health: Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient. Endocrine Society: From age 75, daily vitamin D may lower mortality and needs no blood test first. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Daily doses of vitamin D</a>. <span class="study-source-link">— Israeli Ministry of Health, 2023; Endocrine Society, 2024</span>
 
@@ -143,7 +145,9 @@ Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older ad
 
 ### Fish oil (omega-3 fatty acids)
 
-Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fatty acids from salmon, anchovies, and sardines. Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions, but high doses may raise the risk of atrial fibrillation<span class="study-source-link"> (MHRA, 2024)</span>. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
+Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fatty acids from salmon, anchovies, and sardines. Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit.
+
+Fish oil is inexpensive with few interactions, but high doses may raise the risk of atrial fibrillation<span class="study-source-link"> (MHRA, 2024)</span>. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
 
 > Current practice (not the book): Exam: consider fish oil, 1000 to 2000 mg/day of EPA plus DHA, to prevent cardiovascular disease. Now: do not; only icosapent ethyl, added to a statin when triglycerides stay raised, lowers the risk. <span class="study-source-link">— NICE, 2023; Harrison 22e, p. 2100, 2025</span>
 
@@ -269,7 +273,9 @@ Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known
 
 ### Saw palmetto
 
-**Saw palmetto** (*Serenoa repens*) is used for symptomatic benign prostatic hyperplasia (BPH). It likely has no effect on prostate size or serum prostate-specific antigen (PSA). A 2011 trial (320 to 960 mg/day) and a 2012 Cochrane review (32 RCTs) showed no benefit over placebo. By contrast, a 2018 meta-analysis examined the hexanic extract Permixon (320 mg/day). It reported urinary gains comparable to tamsulosin and short-term 5-α-reductase inhibitors.
+**Saw palmetto** (*Serenoa repens*) is used for symptomatic benign prostatic hyperplasia (BPH). It likely has no effect on prostate size or serum prostate-specific antigen (PSA).
+
+A 2011 trial (320 to 960 mg/day) and a 2012 Cochrane review (32 RCTs) showed no benefit over placebo. By contrast, a 2018 meta-analysis examined the hexanic extract Permixon (320 mg/day). It reported urinary gains comparable to tamsulosin and short-term 5-α-reductase inhibitors.
 
 Some studies note safe adjunctive use with conventional drugs, selenium, or lycopene. Mild dizziness, headache, and gastrointestinal upset are uncommon. Rare case reports describe viral-hepatitis-like liver enzyme elevations that resolve in 1 to 3 months.
 

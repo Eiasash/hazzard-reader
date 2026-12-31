@@ -260,7 +260,9 @@ Elder mistreatment frequently comes to light in healthcare settings. Hazzard rep
 
 A single red flag prompts structured evaluation without prematurely assigning intent. Disability, poverty, caregiver overload, self-neglect, and deliberate harm produce overlapping signs. Document objective findings, clarify needed help, and **interview the older adult alone** free of intimidation. Detection may take several contacts, and complaints from cognitively impaired adults require serious attention.
 
-Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. In Israel: דיווח חובה לפקיד סעד או למשטרה ([נוהל 22/03](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)), when there is reason to believe that a person who cannot care for their own needs, health or safety (חסר ישע) was harmed by whoever is responsible for them (Penal Law, section 368ד). Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
+Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. In Israel: דיווח חובה לפקיד סעד או למשטרה ([נוהל 22/03](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)), when there is reason to believe that a person who cannot care for their own needs, health or safety (חסר ישע) was harmed by whoever is responsible for them (Penal Law, section 368ד).
+
+Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
 
 **Algorithm — evaluating suspected elder abuse or neglect (p. 283)**
 

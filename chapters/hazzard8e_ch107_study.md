@@ -14,7 +14,9 @@
 
 **Exam:** a picture of blisters in groups on red skin. What raises the risk? **Lupus.** Not a man's sex, not Asian origin, and not interferon-gamma, which strengthens the defense.
 
-**Who gets it:** old people, and everybody with impaired cellular immunity: HIV, lymphoma, leukemia, a transplant, lupus, drugs that suppress the immune system. Stress and an injury also raise the risk. It is a little more common in women and in White people. In 100 people 30 get it once in their life, and of those who reach 85 up to 50.
+**Who gets it:** old people, and everybody with impaired cellular immunity: HIV, lymphoma, leukemia, a transplant, lupus, drugs that suppress the immune system.
+
+Stress and an injury also raise the risk. It is a little more common in women and in White people. In 100 people 30 get it once in their life, and of those who reach 85 up to 50.
 
 **How often:** above age 65 about 10 to 14 people in 1000 get it each year.
 

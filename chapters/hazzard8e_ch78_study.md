@@ -58,7 +58,9 @@ An angiography comes only when somebody plans to open the artery.
 
 **An anticoagulant in full dose for PAD alone does harm**<span class="study-source-link"> (ACC/AHA, 2024)</span>. He takes it only for another reason, such as atrial fibrillation.
 
-**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.** In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs one (a statin) at any age, and so does diabetes up to 75.
+**Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.**
+
+In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs one (a statin) at any age, and so does diabetes up to 75.
 
 **Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
 
@@ -113,7 +115,9 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 > Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
-**That trial (CREST-2) counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years. With a stent it was 2.8% instead of 6.0% with drugs alone. With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone (1245 patients in these two groups together).
+**That trial (CREST-2) counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years. With a stent it was 2.8% instead of 6.0% with drugs alone.
+
+With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone (1245 patients in these two groups together).
 
 **Which stenosis gets a procedure**
 

@@ -89,7 +89,9 @@ Under Israel's Legal Capacity and Guardianship Law (1962), adults age 18 years o
 
 A medical-only power of attorney not deposited with the Administrator General stays valid for 1 year. It remains active if invoked within that year.
 
-For urgent hospital care, when the patient cannot consent and the power of attorney has not yet come into force, clinicians may temporarily rely on the document (the power of attorney that is shown) and proxy commitment (to act to bring it into force). Confirmation that it is in force usually arrives within 3 business days; after 5 days, attach it or document the delay.
+For urgent hospital care, when the patient cannot consent and the power of attorney has not yet come into force, clinicians may temporarily rely on the document (the power of attorney that is shown) and proxy commitment (to act to bring it into force).
+
+Confirmation that it is in force usually arrives within 3 business days; after 5 days, attach it or document the delay.
 
 <div hidden data-reader-metadata="part" data-part="Telling the truth"></div>
 
@@ -165,7 +167,15 @@ Under section 21, clinicians cannot stop **continuous** life-sustaining treatmen
 
 Per the Israel Medical Association (2020), they may also disable future implantable cardioverter-defibrillator (ICD) shocks per the patient's wishes while pacing continues.
 
-Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable dying patient with significant suffering who is not yet in the final stage, and for whom it was determined under section 5 that he does not want his life prolonged, treatment of the incurable problem is withheld, but “accompanying treatment” is not: routine treatments for background diseases, palliative treatment, and food and fluids, even artificially<span class="study-source-link"> (Dying Patient Act, 2005, section 16)</span>. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
+Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids.
+
+For an incapable dying patient with significant suffering who is not yet in the final stage, and for whom it was determined under section 5 that he does not want his life prolonged, treatment of the incurable problem is withheld, but “accompanying treatment” is not<span class="study-source-link"> (Dying Patient Act, 2005, section 16)</span>:
+
+- Routine treatments for background diseases
+- Palliative treatment
+- Food and fluids, even artificially
+
+For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
 <div hidden data-study-aid="CASES framework and surrogacy" data-reader-metadata="study-aid"></div>
 

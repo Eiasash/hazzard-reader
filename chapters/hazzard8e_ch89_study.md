@@ -348,7 +348,9 @@ Detecting a cancer is immediate, yet preventing one breast cancer death per 1,00
 
 In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
-In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves. In Israel the Ministry of Health recommends a breast self-examination at home once a month.
+In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit.
+
+Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves. In Israel the Ministry of Health recommends a breast self-examination at home once a month.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison 22e, p. 634 (20% to 25% mortality reduction); Lee et al., BMJ 2013 (10.7 years); Walter and Schonberg, JAMA 2014.</p>
 
@@ -460,7 +462,9 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר בשל מחלת שד שפירה או קרובת משפחה מדרגה ראשונה שחלתה בסרטן השד. נשאיות של שינוי פתוגני בגנים BRCA1/2 ושל תסמונות תורשתיות ידועות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר, בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
 
-בשאלת הבחינה מ־2020 אישה בת 84 מבקשת הפניה לממוגרפיה. בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש.
+בשאלת הבחינה מ־2020 אישה בת 84 מבקשת הפניה לממוגרפיה. בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק.
+
+אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש.
 
 אנשים שיש להם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה צריכים לקבל ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/).
 

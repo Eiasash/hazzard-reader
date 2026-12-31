@@ -335,7 +335,9 @@ Start with CPAP. If central events go on, oxygen at night may be added. Many pat
 | After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
 | He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
 
-**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024). It is not normal aging or dementia behavior, so an antipsychotic is wrong. Forgetting did not exclude REM sleep behavior disorder: sleepwalking and sleep terror rarely begin in old age.
+**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024).
+
+It is not normal aging or dementia behavior, so an antipsychotic is wrong. Forgetting did not exclude REM sleep behavior disorder: sleepwalking and sleep terror rarely begin in old age.
 
 **Kicks on a sleep study are not yet a disease.** Periodic limb movement disorder (PLMD) needs at least 15 an hour, and disturbed sleep or sleepiness by day that nothing else explains better. Restless legs, REM sleep behavior disorder, narcolepsy and untreated sleep apnea must be excluded first<span class="study-source-link"> (AASM, 2025)</span>, so treat the apnea before counting kicks again.
 

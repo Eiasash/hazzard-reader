@@ -194,7 +194,7 @@ Judge the potential for rehabilitation when the acute illness has resolved. A pa
 
 ### In Israel: cooperation decides
 
-This is the rule the exam papers ask most: what delays or bars the transfer is that the patient cannot cooperate.
+The rule the exam papers ask most: what delays or bars the transfer is that the patient cannot cooperate.
 
 **In Israel**, the Ministry of Health circular<span class="study-source-link"> (4/2009, section 5.2)</span> weighs as a contraindication an acute, severe problem that prevents the effort of rehabilitation, such as a severe acute infection, delirium, an acute cardiac state or deep vein thrombosis (DVT). When the acute event is over, the patient is assessed again.
 

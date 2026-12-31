@@ -126,7 +126,9 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 
 **Found by chance on CT:** changes in at least 5% of a lung zone on both sides, also when he lies prone, are an **interstitial lung abnormality**. Measure FVC, TLC and DLCO even when he feels well<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
-**The abnormality is a disease** when he coughs or is breathless from it, when FVC, TLC or DLCO is below normal, when it grows, when scars fill 5% of the lungs or more, or when the CT shows the pattern of IPF, however small. Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
+**The abnormality is a disease** when he coughs or is breathless from it, when FVC, TLC or DLCO is below normal, when it grows, when scars fill 5% of the lungs or more, or when the CT shows the pattern of IPF, however small.
+
+Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 **In the family:** when two relatives have scarred lungs, offer a CT to their parents, brothers, sisters and children from age 50<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 

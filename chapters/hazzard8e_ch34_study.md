@@ -144,7 +144,9 @@ title: Prevalence of significant age-related hearing loss by age (%)
 
 <span id="ch34-study-genetics" data-exam-ids="mcq-db9b505b636e803c1bb580ce" data-reader-metadata="exam"></span>Family studies show closer hearing thresholds in blood relatives than in spouses, estimating **about 55% heritability**. Family history appeared more predictive in women and for flat loss, though population heritability cannot assign an individual's loss to genes. Age-related hearing loss (ARHL) is highly polygenic, probably with no single major determining gene.
 
-Deficits begin subtly in the late 30s to early 40s in men, and women match men in later decades. Inherited vulnerability interacts with diabetes, vascular disease, noise, smoking, and ototoxic drugs. Aminoglycosides such as streptomycin, gentamicin, and kanamycin destroy hair cells from base to apex, mimicking sensorineural presbycusis. Ask for a timeline of exposures alongside family history instead of assuming one etiology.
+Deficits begin subtly in the late 30s to early 40s in men, and women match men in later decades. Inherited vulnerability interacts with diabetes, vascular disease, noise, smoking, and ototoxic drugs.
+
+Aminoglycosides such as streptomycin, gentamicin, and kanamycin destroy hair cells from base to apex, mimicking sensorineural presbycusis. Ask for a timeline of exposures alongside family history instead of assuming one etiology.
 
 Ask about speech understanding in noise rather than audibility alone. Ask whether speech becomes unintelligible in groups and whether the patient avoids social gatherings. The short Hearing Handicap Inventory for the Elderly (HHIE-S) measures perceived everyday difficulty. A gradual bilateral history supports a presumptive diagnosis once other causes are excluded.
 
@@ -174,7 +176,9 @@ Central auditory processing adds a temporal demand. Rapid speech requires parsin
 
 Audiograms plot frequency from 250 to 8000 Hz horizontally and decibel intensity downward. Normal thresholds sit at 0–25 dB, and mild loss sits at 25–30 dB (Hazzard; the WHO average counts as mild from 20 dB). Thresholds of **70 dB or higher** render average speech inaudible without amplification or an implant.
 
-Figure 34-5 contrasts three classic audiogram patterns. In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies. Panel B (64-year-old man) shows a broad flat loss tied to metabolic support failure. Panel C (32-year-old man) shows an isolated left **45-dB notch at 4 kilohertz (kHz)**. This pattern typifies unilateral noise exposure such as target shooting. In Hazzard's sloping example, low frequencies stay audible while high-frequency thresholds drop sharply.
+Figure 34-5 contrasts three classic audiogram patterns. In Figure 34-5, panel A (62-year-old man) slopes bilaterally at high frequencies. Panel B (64-year-old man) shows a broad flat loss tied to metabolic support failure.
+
+Panel C (32-year-old man) shows an isolated left **45-dB notch at 4 kilohertz (kHz)**. This pattern typifies unilateral noise exposure such as target shooting. In Hazzard's sloping example, low frequencies stay audible while high-frequency thresholds drop sharply.
 
 Pure-tone detection, tympanometry, word recognition, and speech-in-noise testing answer different clinical questions. A flat loss suggests metabolic dysfunction, whereas a unilateral notch points to noise exposure rather than aging.
 
@@ -205,7 +209,9 @@ Results differed in a prespecified analysis of higher-risk participants. In that
 
 Digital hearing aids tailored to the audiogram improve hearing and speech discrimination. However, they do not regenerate cochlear hair cells. Ask which listening situations the patient wants to recover before fitting a device. Then reassess real-world performance in those exact settings. Reassess real-world goals like conversation, telephone use, and alarms because many users stop after short use.
 
-A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 plots unaided versus aided thresholds in one listener. It shows near-normal recovery through **about 3000 Hz** with no rescue of higher-frequency thresholds. When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly. An implant converts sound into electrical pulses delivered to the auditory nerve.
+A digital hearing aid delivers frequency-specific amplification to surviving sensory cells. Figure 34-6 plots unaided versus aided thresholds in one listener. It shows near-normal recovery through **about 3000 Hz** with no rescue of higher-frequency thresholds.
+
+When aids no longer provide adequate benefit, cochlear implants bypass damaged hair cells to stimulate the auditory nerve directly. An implant converts sound into electrical pulses delivered to the auditory nerve.
 
 Hazzard cites cochlear implant benefit when sentence recognition falls **below 60%** in the poorer ear in quiet or noise. That percent-correct score is separate from the decibel threshold: refer to an implant center when the four-frequency pure-tone average (PTA4) is generally 60 dB or higher and speech stays unclear with aids<span class="study-source-link"> (Lin, N Engl J Med, 2024)</span>.
 
@@ -239,7 +245,9 @@ Permanent hair-cell loss limits spontaneous recovery. In mice, seemingly transie
 
 Animal models illuminate distinct mechanisms but do not settle human treatment. Gerbils model strial blood-flow decline, whereas mouse strains vary in sensory-loss onset. Oxidative and mitochondrial changes are documented associations, not proof that antioxidants prevent presbycusis.
 
-Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Regular exercise and a healthy diet may help too. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks. Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care. Regenerative hair-cell therapy remains investigational because new cells must integrate precisely and form functional synapses.
+Practical prevention focuses on reducing avoidable noise, smoking, and ototoxic exposures. Regular exercise and a healthy diet may help too. Although estrogen therapy appeared protective and progesterone replacement detrimental in postmenopausal women, systemic hormone therapy carries serious vascular and cancer risks.
+
+Vitamin supplements, antioxidants, and hair-cell regeneration have **no established clinical role** in routine presbycusis care. Regenerative hair-cell therapy remains investigational because new cells must integrate precisely and form functional synapses.
 
 Prevention evidence remains limited. In a Dutch trial, **3 years of folic acid** slightly helped low-frequency thresholds without halting high-frequency presbycusis.
 

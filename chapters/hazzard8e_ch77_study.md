@@ -298,7 +298,9 @@ In ischemic heart disease it may help even in NYHA I, with an ejection fraction 
 
 **Think of the heart** when there was no warning, when he fainted on exertion or lying down, when he is an older man with heart disease, had few faints before, or lost a relative to sudden death.
 
-**Orthostatic hypotension** is a fall of 20 mm Hg systolic or 10 diastolic within 3 minutes of standing. An initial form comes within 15 seconds and passes, a delayed one after 3 minutes. It is found in 30% of people over 75. Stop the drug that lowers the pressure, such as a diuretic or a vasodilator, give salt and fluids, then midodrine or fludrocortisone.
+**Orthostatic hypotension** is a fall of 20 mm Hg systolic or 10 diastolic within 3 minutes of standing. An initial form comes within 15 seconds and passes, a delayed one after 3 minutes. It is found in 30% of people over 75.
+
+Stop the drug that lowers the pressure, such as a diuretic or a vasodilator, give salt and fluids, then midodrine or fludrocortisone.
 
 **Three kinds of vasovagal faint**
 

@@ -96,7 +96,9 @@ Without the correction for height, the limits of limb muscle are 20 kg in men an
 
 **Exam:** a weak grip together with low lean mass defines sarcopenia. DXA and BIA measure mass, not strength, and the grip measures strength, not mass. The SPPB is a test for sarcopenia.
 
-**Tests that look alike:** the Barthel index measures basic daily tasks such as washing and dressing. The FIM measures how much help he needs in rehabilitation, and the Timed Up and Go how he moves. The Timed Up and Go is a general measure of physical performance, which the European definition also accepts for the severity of sarcopenia (20 s or more, as in the table).
+**Tests that look alike:** the Barthel index measures basic daily tasks such as washing and dressing. The FIM measures how much help he needs in rehabilitation, and the Timed Up and Go how he moves.
+
+The Timed Up and Go is a general measure of physical performance, which the European definition also accepts for the severity of sarcopenia (20 s or more, as in the table).
 
 - **Barthel index:** 10 items, 0 to 100 points, and 100 is full independence.
 - **FIM:** 18 items with 1 to 7 points each, so 126 is the best result.

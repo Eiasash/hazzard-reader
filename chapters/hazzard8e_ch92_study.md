@@ -392,7 +392,9 @@ Risk factors include human papillomavirus (HPV), receptive anal intercourse, smo
 ## Emergencies during cancer treatment
 
 - **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool. Harrison stops at 16 mg in 24 hours<span class="study-source-link"> (Harrison 22e, p. 576)</span>. The irinotecan label does not recommend these doses for more than 48 hours in a row, because of the risk of paralytic ileus<span class="study-source-link"> (irinotecan label, 2022)</span>. If this does not stop it, consider octreotide<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool. Harrison stops at 16 mg in 24 hours<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
+
+  The irinotecan label does not recommend these doses for more than 48 hours in a row, because of the risk of paralytic ileus<span class="study-source-link"> (irinotecan label, 2022)</span>. If this does not stop it, consider octreotide<span class="study-source-link"> (Harrison 22e, p. 576)</span>.
 - **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
 - **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
 

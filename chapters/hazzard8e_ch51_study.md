@@ -473,7 +473,9 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 
 <a id="dxa-in-israel"></a>**זכאות מול המלצה.** סל הבריאות מממן בדיקת צפיפות עצם אחת לחמש שנים מעל גיל 60, ובמצבים המפורטים בפסקה הבאה גם לפני כן. משרד הבריאות ממליץ על בדיקת סקר מגיל 65.
 
-In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate). It covers it at any age, as often as needed, after 3 months or more of a glucocorticoid or with a disease that raises the risk of osteoporosis<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
+In Israel the health basket covers DXA every **5 years** over age 60, and every 2 years over age 50 with an existing fracture, an osteoporotic fracture in a first-degree relative, BMI below 19, or treatment with alendronate, risedronate, or raloxifene (in men, alendronate).
+
+It covers it at any age, as often as needed, after 3 months or more of a glucocorticoid or with a disease that raises the risk of osteoporosis<span class="study-source-link"> (National Health Insurance Law, second schedule, 2026)</span>.
 
 **בדיקת סקר בגיל המבוגר.** בדף הבדיקות התקופתיות של משרד הבריאות מומלצת בדיקת צפיפות עצם אחת לחמש שנים מגיל 65. השירות כרוך בהשתתפות עצמית לפי תנאי הביקור במכון, וזו המלצה לבדיקת סקר באוכלוסייה.
 

@@ -312,7 +312,9 @@ Midodrine, fludrocortisone and droxidopa can all raise the pressure when he lies
 
 **LSVT LOUD** trains his soft voice, which sounds normal to him. Send him to a speech therapist when he has dysphagia. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
 
-**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. **The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
+**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. **The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down.
+
+Twelve seconds or more means a risk of falling. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
 
 A neurologist should follow him too, because that is linked to lower mortality. Start **palliative care** when he needs a wheelchair, swallows worse or plans to enter a nursing home. Talk about his goals before a feeding tube.
 

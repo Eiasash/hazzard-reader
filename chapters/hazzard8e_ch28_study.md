@@ -41,7 +41,9 @@ Preventing both excessive depth and awareness protects frail organs. Avoiding ex
 
 ### Blood pressure targets and normothermia
 
-In general, keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. However, in older patients, particularly those with preexisting hypertension, target MAP well above 65 mm Hg. Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
+In general, keep BP within **20%** of baseline. Maintain mean arterial pressure (MAP) ≥65 mm Hg and systolic blood pressure (SBP) ≥100 mm Hg. However, in older patients, particularly those with preexisting hypertension, target MAP well above 65 mm Hg.
+
+Even brief periods (≥10 minutes) at SBP <100 mm Hg or MAP <60–70 mm Hg are associated with adverse cardiac events.
 
 Maintaining normothermia and avoiding excessive BP fluctuations belong to the standard perioperative bundle (<a href="?chapter=28#p392">p. 392</a>).
 

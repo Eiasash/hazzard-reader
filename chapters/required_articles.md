@@ -512,7 +512,9 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 
 Hospice criteria (survival under 6 months) need **both**:
 
-- **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a). The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
+- **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a).
+
+  The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
 - **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
 
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
@@ -547,7 +549,7 @@ In the terminal stage (at most two weeks to live), if he suffers significantly a
 
 ### When should a resident go to hospital?
 
-It depends on the goal of care the proxy chose:
+Hospital or not depends on the goal of care the proxy chose:
 
 - **Comfort:** relieve symptoms; transfer rarely, as for hip fracture or unavailable palliative care.
 - **Middle road:** antibiotics in the nursing home, least invasive route.

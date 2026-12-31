@@ -178,7 +178,9 @@ Check baseline and periodic **creatine kinase (CK)** and creatinine on sonidegib
 
 Before any checkpoint inhibitor, including cemiplimab for BCC that progresses on a Hedgehog inhibitor<span class="study-source-link"> (Harrison 22e, p. 608, 2025)</span>, screen carefully for autoimmune disease and solid-organ transplant rejection risk.
 
-Within 5 years of a keratinocyte carcinoma, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk. Regular clinician skin exams, sun protection, and monthly self-checks are essential. For SCC, check the scar for recurrence and the regional lymph nodes, closely in the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
+Within 5 years of a keratinocyte carcinoma, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk. Regular clinician skin exams, sun protection, and monthly self-checks are essential.
+
+For SCC, check the scar for recurrence and the regional lymph nodes, closely in the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-18c32735090147ca21409515">Asked 1x · 2023</a></p>
 

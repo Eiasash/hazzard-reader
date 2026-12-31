@@ -231,7 +231,9 @@ Suppose a dehydrated patient with dementia arrives with hypernatremia, renal imp
 
 **Resident-to-resident aggression is now the larger institutional concern.** Safeguards since the 1970s include criminal background checks, independent complaint review, and restraint minimization. Failing to implement a reasonable care plan may constitute neglect or abuse.
 
-Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it. Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
+Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it.
+
+Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
 Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
 

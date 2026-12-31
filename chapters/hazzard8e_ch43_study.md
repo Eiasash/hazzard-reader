@@ -335,7 +335,7 @@ The risk is 0% with none of these factors and 100% with six or more.
 | **In hospital** | Combinations of:<br>Supervised exercise and balance training<br>Education of patients and staff<br>Medication review and vitamin D<br>Environmental review, walking aids and hip protectors | In subacute hospitals, balance and mobility training alone can also prevent falls. In acute hospitals the effect of exercise alone is not known. |
 | **In a care home** | A multidisciplinary team treats the risk factors, and the staff are trained. | Single measures have generally not been shown to work. |
 
-These programs seem to work better when the team gives the treatment itself than when it refers the patient to routine services.
+Fall programs seem to work better when the team gives the treatment itself than when it refers the patient to routine services.
 
 **For the care-home resident**
 

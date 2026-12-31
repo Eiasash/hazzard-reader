@@ -484,7 +484,7 @@ From about **70 years** of age, endarterectomy tended to give better results tha
 
 Asymptomatic stenosis means no ipsilateral stroke or TIA within 6 months. A smoker should stop, but that is not the whole treatment. A statin lowers the risk of stroke even when LDL is not high.
 
-> Current practice (not the book): Exam: in asymptomatic stenosis above 70% to 80%, endarterectomy is generally advised when life expectancy is more than 5 years (chapter 78 of Hazzard). Hazzard's chapter on stroke decides case by case. Now: in severe stenosis, adding a stent to intensive medical treatment lowered the 4-year risk of a stroke on that side, or of a stroke or death around the procedure. Adding endarterectomy gave no significant benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
+> Current practice (not the book): Exam: in asymptomatic stenosis above 70% to 80%, endarterectomy is generally advised when life expectancy is more than 5 years (chapter 78 of Hazzard). Hazzard's chapter on stroke decides case by case.<br><br>Now: in severe stenosis, adding a stent to intensive medical treatment lowered the 4-year risk of a stroke on that side, or of a stroke or death around the procedure. Adding endarterectomy gave no significant benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
 ### Intracranial stenosis
 

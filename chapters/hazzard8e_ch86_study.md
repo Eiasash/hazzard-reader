@@ -355,7 +355,9 @@ Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Pr
 
 ```flow
 Confirm the diagnosis with amylase or lipase at 3 times the upper limit or more. Lipase is more sensitive and stays high longer -> Measure triglycerides on admission, before the fluids lower them
-Start bowel rest (now, in mild acute pancreatitis: start oral feeding within 24 to 48 hours; in severe disease unable to eat, use enteral rather than parenteral nutrition), pain relief and IV fluids (when given within the first 72 hours of presentation, they can improve outcomes). If alcohol is the cause, offer treatment for it. If there are no gallstones and no heavy drinking, look for a pancreatic tumor with imaging
+Start bowel rest (now, in mild acute pancreatitis: start oral feeding within 24 to 48 hours; in severe disease unable to eat, use enteral rather than parenteral nutrition), pain relief and IV fluids (when given within the first 72 hours of presentation, they can improve outcomes).
+
+If alcohol is the cause, offer treatment for it. If there are no gallstones and no heavy drinking, look for a pancreatic tumor with imaging
 Did gallstones cause it, and is there ascending cholangitis or a lasting blockage of the bile duct?
 yes: Do an urgent ERCP with sphincterotomy, and take the stones out
 no: Do not do an urgent ERCP routinely. Do not give preventive antibiotics in sterile necrosis. Keep imipenem and drainage for infected necrosis that CT has proven

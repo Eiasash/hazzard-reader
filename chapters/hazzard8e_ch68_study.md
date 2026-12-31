@@ -30,7 +30,9 @@ Of older patients with chronic pain, 60% to 70% have it at more than one site, a
 
 **Allodynia** is pain from what should not hurt, such as clothing or a cool breeze: touch nerves have been rewired to the pain pathways. **Hyperalgesia** is too much pain from a pinprick or heat, because the threshold of the pain receptors is lower. Allodynia is **central** sensitization, hyperalgesia **peripheral** sensitization.
 
-Pain that lasts or returns for **more than 3 months** is chronic. Fibromyalgia, nonspecific low back pain and complex regional pain syndrome are **primary** pain, a disease of their own. Other neuropathic pain, cancer pain and pain after surgery are secondary. Pain from a disease of the joints and muscles, of the head or face, or of the inner organs is secondary too.
+Pain that lasts or returns for **more than 3 months** is chronic. Fibromyalgia, nonspecific low back pain and complex regional pain syndrome are **primary** pain, a disease of their own.
+
+Other neuropathic pain, cancer pain and pain after surgery are secondary. Pain from a disease of the joints and muscles, of the head or face, or of the inner organs is secondary too.
 
 **High-impact chronic pain** limits life or work on most days, or every day, of the past 6 months.
 

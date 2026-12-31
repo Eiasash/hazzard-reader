@@ -52,7 +52,9 @@ An AFHS delivers the **4Ms as an integrated set** across every setting (<a href=
 
 Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. A related framework, the "5Ms of geriatrics," adds multicomplexity to mentation, medication, mobility, and matters most. Social determinants of health are a further, separate consideration.
 
-Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted. Discharge planning then unites all four elements. The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
+Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted.
+
+Discharge planning then unites all four elements. The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 

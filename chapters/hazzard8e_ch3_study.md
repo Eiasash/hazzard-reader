@@ -181,7 +181,9 @@ Recombinant adjuvanted vaccine, age 50 or older | 97% | p. 61
 Recombinant adjuvanted vaccine, age 70 or older | 90% | p. 61
 ```
 
-**Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis. Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers, whereas the cited mouse experiments measured lifespan rather than vaccine response: rapamycin administration to mice late in life resulted in significant lifespan extension (14% for female and 9% extension for male mice).
+**Experimental interventions target metabolic and senescent pathways.** Target of rapamycin complex 1 (TORC1) integrates nutrient signals for protein synthesis.
+
+Low-dose TORC1 inhibition improved influenza vaccine antibody responses in older volunteers, whereas the cited mouse experiments measured lifespan rather than vaccine response: rapamycin administration to mice late in life resulted in significant lifespan extension (14% for female and 9% extension for male mice).
 
 Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while senolytics aim to reduce senescent cell burden. Genome-wide, single-cell, metabolic, and microbiome studies are investigating why immune aging differs across individuals of the same age.
 

@@ -104,8 +104,12 @@ Multimorbidity is highly prevalent in older adults. Poorer intrinsic health driv
 Older adults vary widely in health and function. <a href="?chapter=25#book-figure-25-1">Figure 25-1</a> divides clinical decision making across three trajectories:
 
 1. **Younger or fit, functional older adults with few chronic conditions**: these patients closely resemble single-disease randomized controlled trial (RCT) participants. Disease-based guidelines apply as consistent with care preferences, aiming to prolong life with few trade-offs.
-2. **Older adults with rising conditions, impaired function, and high treatment burden**: this middle group has no imminent life-limiting illness. Neither single-disease nor palliative guidelines fit well. Diverse short- and intermediate-term goals require Patient Priorities Care (PPC) and Current Care Planning to weigh trade-offs. PPC aligns clinical decisions with what an older adult desires and is willing and able to do (see <a href="#patient-priorities-care">Patient Priorities Care</a> below). "Current Care Planning" is only a label in the book's Figure 25-1.
-3. **Advanced disease (may be in the last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief. Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
+2. **Older adults with rising conditions, impaired function, and high treatment burden**: this middle group has no imminent life-limiting illness. Neither single-disease nor palliative guidelines fit well. Diverse short- and intermediate-term goals require Patient Priorities Care (PPC) and Current Care Planning to weigh trade-offs.
+
+   PPC aligns clinical decisions with what an older adult desires and is willing and able to do (see <a href="#patient-priorities-care">Patient Priorities Care</a> below). "Current Care Planning" is only a label in the book's Figure 25-1.
+3. **Advanced disease (may be in the last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief.
+
+   Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
 
 ### Why single-disease trials do not generalize to multimorbidity
 

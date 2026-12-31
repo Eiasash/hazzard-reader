@@ -247,7 +247,7 @@ The book's treatment table counts day 5 itself as late.
 
 ### Health care–associated pneumonia and resistant organisms
 
-**It is called HCAP with one of these**
+**What is called HCAP**
 
 **Exam:** Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets **one** of these criteria:
 

@@ -135,7 +135,9 @@ For the attack itself a short-acting nitrate. A long-acting nitrate can be added
 
 **Bypass rather than a stent:** left main stenosis, an ejection fraction below 35% with viable myocardium, or diabetes with several stenosed arteries. With several stenosed arteries more patients are alive 5 years after a bypass than after a stent, and fewer have events.
 
-**What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%. The risk to die from the procedure is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
+**What a bypass costs from age 75:** a stroke in 3% to 6%, with a stent in fewer than 1%.
+
+The risk to die from the procedure is two- to threefold higher than with a stent. It depends less on his age than on his illnesses: about 2% for a healthy man in his eighties, up to nearly 30% with many risk factors.
 
 **He fears a stroke more than a second procedure:** then a stent fits him better. Do not promise him that it protects his memory. Up to half of the patients test worse when they leave after a bypass. Half of these recover within 6 months, and in many the loss comes back later. But one study found no difference from patients after angioplasty.
 

@@ -51,7 +51,9 @@ Cause distributions vary across cohorts. Roughly one-third to nearly half of lat
 
 Iron deficiency develops only when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
 
-**Exam:** a man of 75 without other diseases has anemia after the fixation of a hip fracture. What is the most likely cause? Isolated normocytic anemia right after hip fixation points to postoperative blood loss. For example, as in this man, hemoglobin may be 8.5 g/dL with a mean corpuscular volume (MCV) of 88 fL. Normal ferritin, iron, vitamin B12, folate, leukocytes, and platelets support this diagnosis. Wrong: myelodysplastic syndrome (MDS), anemia of chronic disease and iron deficiency. A continuing hemoglobin drop warrants evaluating ongoing hemorrhage.
+**Exam:** a man of 75 without other diseases has anemia after the fixation of a hip fracture. What is the most likely cause? Isolated normocytic anemia right after hip fixation points to postoperative blood loss.
+
+For example, as in this man, hemoglobin may be 8.5 g/dL with a mean corpuscular volume (MCV) of 88 fL. Normal ferritin, iron, vitamin B12, folate, leukocytes, and platelets support this diagnosis. Wrong: myelodysplastic syndrome (MDS), anemia of chronic disease and iron deficiency. A continuing hemoglobin drop warrants evaluating ongoing hemorrhage.
 
 ## Anemia of inflammation
 

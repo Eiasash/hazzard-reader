@@ -330,7 +330,7 @@ Defer colonoscopy acutely to avoid perforation, and leave it out with signs of p
 
 ### Severity and management of colon ischemia
 
-This staging of colon ischemia guides fluid resuscitation, antibiotics, and surgical timing.
+Staging of colon ischemia guides fluid resuscitation, antibiotics, and surgical timing.
 
 **Colon ischemia severity and management (ACG criteria use low sodium and a high white cell count)**
 
@@ -371,7 +371,9 @@ Abrupt severe pain after months of cramps following meals and weight loss sugges
 
 ### Mechanical obstruction
 
-Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater (in obstruction; toxic megacolon of colitis: the transverse or right colon is wider than 6 cm, with loss of haustration). The cecum, with the colon's largest radius, has the highest wall tension and is most prone to ischemia and perforation. Common mechanical causes include:
+Most colonic obstructions in older adults are mechanical. **Megacolon** means a cecal diameter of 12 cm or greater (in obstruction; toxic megacolon of colitis: the transverse or right colon is wider than 6 cm, with loss of haustration).
+
+The cecum, with the colon's largest radius, has the highest wall tension and is most prone to ischemia and perforation. Common mechanical causes include:
 - Malignancy and volvulus.
 - Stricture and adhesions.
 - Fecal impaction and intussusception.

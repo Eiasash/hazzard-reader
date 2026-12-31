@@ -372,7 +372,7 @@ Of patients admitted to postacute care with delirium, over 50% were still deliri
 
 The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or subcutaneously.
 
-> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. The first dose of midazolam is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation. Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
+> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. The first dose of midazolam is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation.<br><br>Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
 
 **In Israel**, midazolam sedation is for a dying patient whom other palliative treatment did not relieve enough. A specialist trained in palliative medicine recommends it. The patient consents. If he cannot and had not refused it, his proxy or guardian does, or doctors may decide under the Patient's Rights Law<span class="study-source-link"> (Circular 04/2015)</span>.
 

@@ -204,7 +204,9 @@ It must not be irritable bowel syndrome (IBS), and loose stools are rare without
 
 > Current practice (not the book): Exam: symptoms for at least 12 weeks in the last 12 months. Now: symptoms in the last 3 months that began at least 6 months before diagnosis. <span class="study-source-link">— Rome Foundation, Rome V criteria, 2026</span>
 
-**IBS with constipation needs pain** at least 1 day a week for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome V criteria, 2026</span>), with two or more of these: a link to defecation, rarer stools, harder stools. Over 25% of stools are types 1 and 2, under 25% types 6 and 7. In older people, diagnose it only by exclusion and after many years of symptoms.
+**IBS with constipation needs pain** at least 1 day a week for 3 months (now pain or discomfort on at least 3 days a month<span class="study-source-link">; Rome V criteria, 2026</span>), with two or more of these: a link to defecation, rarer stools, harder stools.
+
+Over 25% of stools are types 1 and 2, under 25% types 6 and 7. In older people, diagnose it only by exclusion and after many years of symptoms.
 
 ### The X-ray
 

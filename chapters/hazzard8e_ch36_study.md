@@ -29,7 +29,9 @@ The examination clarifies anatomy, uncovers early or unspoken problems, and dete
 
 The **American College of Obstetricians and Gynecologists (ACOG)** uniquely advises continuing annual external genitalia inspection beyond age 65. This inspection is especially helpful in cognitive impairment.
 
-Diethylstilbestrol (DES) was synthesized in 1938. An estimated 5 to 10 million pregnant women worldwide took it, in some European countries until the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters. In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade. ACOG also advises indefinite annual internal pelvic exams for DES daughters, even after hysterectomy.
+Diethylstilbestrol (DES) was synthesized in 1938. An estimated 5 to 10 million pregnant women worldwide took it, in some European countries until the early 1980s. Breast cancer risk rises in both exposed mothers and daughters exposed in utero, known as DES daughters.
+
+In DES daughters, vaginal clear cell adenocarcinoma and cervical neoplasia risk continues into the fifth decade. ACOG also advises indefinite annual internal pelvic exams for DES daughters, even after hysterectomy.
 
 ### Examining women with cognitive impairment
 
@@ -240,7 +242,9 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 Women on aromatase inhibitors who are given estrogen may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
 
-Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. Ospemifene is contraindicated in known, suspected, or past breast cancer. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
+Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>.
+
+Ospemifene is contraindicated in known, suspected, or past breast cancer. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
 
 > Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated. <span class="study-source-link">— NICE, 2024; Harrison 22e, p. 3145, 2025</span>
 

@@ -197,7 +197,7 @@ On a T2 MRI, a disc that blots out the bright CSF is severe stenosis.
 
 ## Chronic back pain: exercise, mood and drugs
 
-This is about **chronic** back pain, not a fresh fracture (see Fracture of a vertebra or the sacrum).
+**Chronic** back pain is meant here, not a fresh fracture (see Fracture of a vertebra or the sacrum).
 
 Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
 

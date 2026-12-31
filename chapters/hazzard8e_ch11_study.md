@@ -10,7 +10,9 @@
 
 ## Time to benefit: will he live long enough
 
-**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time (the times here are how long he has left to live): an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
+**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.**
+
+The others help in time (the times here are how long he has left to live): an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
 
 **How long it takes until it helps**
 

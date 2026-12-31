@@ -136,7 +136,9 @@ Ensure meticulous foot care and supportive, well-fitted footwear. Patients with 
 
 Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
 
-Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
+Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it.
+
+Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
 
 > Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
 

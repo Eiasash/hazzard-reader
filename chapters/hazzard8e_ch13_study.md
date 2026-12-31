@@ -175,7 +175,9 @@ Density per 100,000 aged 65 or older spans over two orders of magnitude in <a hr
 - Americas: Brazil, Chile, Guatemala
 - Asia and Africa: India, Indonesia, Korea, South Africa, Thailand
 
-Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older (whereas the underlying 2013 report cited a British Geriatrics Society minimum of 1 whole-time-equivalent consultant per 50,000 total population, about 25 per 100,000 aged >75). That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
+Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older (whereas the underlying 2013 report cited a British Geriatrics Society minimum of 1 whole-time-equivalent consultant per 50,000 total population, about 25 per 100,000 aged >75).
+
+That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
 
 Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
 

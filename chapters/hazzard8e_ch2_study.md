@@ -185,7 +185,9 @@ Different measurements often capture sequential stages on one causal pathway rat
 
 Table 2-7 compares behavioral factors between middle-aged and older adults. Older adults report less current smoking and binge drinking, but more former smoking, routine checkups and immunization. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
 
-Physical activity, smoking, alcohol, and nutrition shape later-life health alongside socioeconomic resources. Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment. Marginalization, neighborhood design, and social ties shape disability and survival. Clinicians must address both individual risks and environmental barriers.
+Physical activity, smoking, alcohol, and nutrition shape later-life health alongside socioeconomic resources. Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate.
+
+Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment. Marginalization, neighborhood design, and social ties shape disability and survival. Clinicians must address both individual risks and environmental barriers.
 
 Racial and ethnic comparisons reflect lifelong exposures, migration histories, and healthcare barriers rather than group identity. In clinical care, ask what concrete obstacle limits participation. In population research, define exposures and denominators clearly. That separates social barriers from age structure and survival bias.
 
@@ -213,7 +215,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ### הסדרי מגורים, מוסדות, שירותי רווחה ומצב כלכלי ותעסוקתי
 
-<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. צורת המגורים השכיחה ביותר היא זוג ללא ילדים: 48.9% (2022). כ־24% מבני 65 ומעלה גרו לבד: כ־32% מהנשים לעומת כ־14% מהגברים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
+<span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. צורת המגורים השכיחה ביותר היא זוג ללא ילדים: 48.9% (2022).<br><br>כ־24% מבני 65 ומעלה גרו לבד: כ־32% מהנשים לעומת כ־14% מהגברים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
 
 בשנת 2025 היו כ־201,200 בני 65 ומעלה רשומים בשירותי הרווחה, ולכ־90% מהם נזקקות מוגדרת. בשנת 2015 היו כ־30% רשומים במחלקות לשירותים חברתיים, לפני העברת גמלת הסיעוד לביטוח הלאומי. בסוף 2022 היו רשומים 16.4% מבני 65 ומעלה. בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה. <span id="ch2s-il-income" data-practice-ids="mcq-b43997ccbaf4ab24fb543218 mcq-53129c84f608ac807da5bc14" data-reader-metadata="exam"></span>שיעור מקבלי השלמת ההכנסה ירד מ־27.0% ב־2005 ל־19.7% ב־2018 ול־17.3% ב־2024.
 

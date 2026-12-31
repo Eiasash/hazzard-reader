@@ -191,7 +191,9 @@ Ask for his wishes in good time. Older adults starting dialysis in intensive car
 
 ### Protecting the kidney before contrast
 
-First ask whether contrast can be avoided; give it when the study's benefit is worth the risk. The risk is higher with old age, CKD, diabetes, heart failure, volume depletion or other nephrotoxins. In these patients stop nephrotoxins, hydrate with intravenous isotonic saline, and choose a low- or iso-osmolar contrast agent. Give the fluid only without severe heart failure or congestion<span class="study-source-link"> (IMA, 2023)</span>.
+First ask whether contrast can be avoided; give it when the study's benefit is worth the risk. The risk is higher with old age, CKD, diabetes, heart failure, volume depletion or other nephrotoxins.
+
+In these patients stop nephrotoxins, hydrate with intravenous isotonic saline, and choose a low- or iso-osmolar contrast agent. Give the fluid only without severe heart failure or congestion<span class="study-source-link"> (IMA, 2023)</span>.
 
 > Current practice (not the book): Exam: isotonic saline before contrast in any of these higher-risk patients; now: before intravenous contrast only with AKI or eGFR below 30 off dialysis, and consider it at 30 to 44 in a high-risk patient. <span class="study-source-link">— ACR–NKF, 2020</span>
 

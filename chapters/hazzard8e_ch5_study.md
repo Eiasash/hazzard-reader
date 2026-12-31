@@ -14,7 +14,9 @@ The female survival advantage recurs across all 41 Human Mortality Database coun
 
 Over that span, Swedish life expectancy dipped as low as 18 years in famine or epidemic years and has risen to 83 years today. Women outlived men in every single year both at birth and at age 50.
 
-Life expectancy summarizes group mortality. It does not predict how long any individual will live. Group-level patterns never guarantee that every woman outlives every man. They also cannot isolate the exact biological share of the gap. When interpreting mortality data, always specify the population, calendar period, and starting age. Compare older men and women using conditional survival at their current age rather than life expectancy at birth.
+Life expectancy summarizes group mortality. It does not predict how long any individual will live. Group-level patterns never guarantee that every woman outlives every man. They also cannot isolate the exact biological share of the gap.
+
+When interpreting mortality data, always specify the population, calendar period, and starting age. Compare older men and women using conditional survival at their current age rather than life expectancy at birth.
 
 Period life expectancy applies one calendar year's age-specific death rates to a hypothetical life course. In Israel in 2025, it was **81.4 years** for men and 85.9 years for women (Central Bureau of Statistics (CBS) release 344/2026).
 
@@ -22,7 +24,9 @@ Life expectancy at age 50 removes infant mortality and early events like militar
 
 ## Early deaths and the female majority in old age
 
-Figure 5-1 shows why starting age matters when early-life mortality is high. In Sweden's 1773 famine, period life expectancy (that year's death rates) at birth was 18 years, yet the age-50 sex gap by the same rates was **1 year**. About half of all deaths occurred before age 5. Most adults who survived childhood lived into their 40s and 50s. Historical life expectancy at birth therefore reflects infant and childhood mortality more than adult survival.
+Figure 5-1 shows why starting age matters when early-life mortality is high. In Sweden's 1773 famine, period life expectancy (that year's death rates) at birth was 18 years, yet the age-50 sex gap by the same rates was **1 year**.
+
+About half of all deaths occurred before age 5. Most adults who survived childhood lived into their 40s and 50s. Historical life expectancy at birth therefore reflects infant and childhood mortality more than adult survival.
 
 By cohort tracking (people born in 1773, until all had died), 1773 life expectancy at birth was 39 years for women and 36 for men. At age 50, that 1773 cohort had 21 versus 19 remaining years.
 
@@ -68,7 +72,9 @@ By contrast, Russia and former Soviet Union countries carry the world's largest 
 
 ## Smoking, alcohol and biology behind the sex gap
 
-Changing smoking patterns drove much of the gap's historical rise and fall. Hormones alone cannot explain these national trends. Smoking and alcohol explain large international divergences with long lag times between exposure and death. Russia's 1985 vodka restrictions cut production, banned morning sales, and abruptly shrank the sex gap. Later liberalization widened the gap again. Renewed alcohol restrictions since 2006 shrank it once more.
+Changing smoking patterns drove much of the gap's historical rise and fall. Hormones alone cannot explain these national trends. Smoking and alcohol explain large international divergences with long lag times between exposure and death.
+
+Russia's 1985 vodka restrictions cut production, banned morning sales, and abruptly shrank the sex gap. Later liberalization widened the gap again. Renewed alcohol restrictions since 2006 shrank it once more.
 
 Figure 5-4 links delayed smoking mortality to lung cancer and respiratory deaths. After World War II, Japanese life expectancy rose nearly 5 years per decade. Very low female smoking helps explain why Japan's sex gap has not closed. Japan's sex gap stabilized near **7.5 years** in the 2000s.
 
@@ -122,9 +128,13 @@ Across 31 European studies in Figure 5-5, female Alzheimer disease prevalence di
 
 ## Health-survival paradox: women live longer with more limitations
 
-The **health-survival paradox** highlights that survival and daily function are separate clinical outcomes. Women commonly outlive men yet report more chronic physical problems, symptoms, and functional difficulty. They also use health services more often. Years lived with disability capture both prevalence and severity across life, not only final dependent years. Avoiding an early fatal myocardial infarction can leave more years lived with osteoarthritis or back pain.
+The **health-survival paradox** highlights that survival and daily function are separate clinical outcomes. Women commonly outlive men yet report more chronic physical problems, symptoms, and functional difficulty. They also use health services more often.
 
-Figure 5-6 compares walking, bending, and stair-climbing limitations across high-, middle-, and low-income countries, including Jamaica, Malaysia, and Bangladesh. Consistent patterns across diverse settings argue against a single country's reporting style as the sole cause. Still, survey responses, built environments, and daily task demands differ locally. Sex alone does not predict an individual patient's health. Examine every patient directly to identify which activity is impaired and why. Check directly for osteoarthritis, chronic pain, autoimmune disease and trouble with movement.
+Years lived with disability capture both prevalence and severity across life, not only final dependent years. Avoiding an early fatal myocardial infarction can leave more years lived with osteoarthritis or back pain.
+
+Figure 5-6 compares walking, bending, and stair-climbing limitations across high-, middle-, and low-income countries, including Jamaica, Malaysia, and Bangladesh. Consistent patterns across diverse settings argue against a single country's reporting style as the sole cause.
+
+Still, survey responses, built environments, and daily task demands differ locally. Sex alone does not predict an individual patient's health. Examine every patient directly to identify which activity is impaired and why. Check directly for osteoarthritis, chronic pain, autoimmune disease and trouble with movement.
 
 Two leading hypotheses for this paradox have mixed empirical support, and there is a third clue:
 
