@@ -263,6 +263,14 @@ Hazzard Table 34-2 (p. 494) assigns /p/ to 1000–2000 Hz, whereas the running t
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hearing aid use | Only 10% to 30% of eligible older adults keep wearing an aid.<br>Compliance stays near 15% even where aids are free. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a></span> |
+| Which hearing aid | Over the counter: generally up to about 60 dB.<br>Prescription: about 20 to 90 dB. | <span class="study-source-link">Lin, NEJM 2024</span> |
+| Cochlear implant evaluation | Speech stays unclear despite fitted hearing aids, and the four-frequency average (PTA4) is 60 dB or higher.<br>Hazzard: sentence score below 60% in the poorer ear. Harrison: 40% or less with the best aids. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, Lin, NEJM 2024, Harrison 22e, p. 250</span> · <span class="exam-chip">2026</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -283,14 +291,6 @@ Hazzard Table 34-2 (p. 494) assigns /p/ to 1000–2000 Hz, whereas the running t
 | When to refer hearing loss | Sudden sensorineural loss: ideally within 3 days after onset, for early glucocorticoids. NICE: seen within 24 hours if it began in the past 30 days.<br>Also ear drainage, abnormal otoscopy, vertigo, unremitting tinnitus, or fluctuating or asymmetric loss. | <span class="study-source-link">Lin, NEJM 2024, NICE NG98</span> |
 | Hearing number (PTA4): WHO grades | Better-ear average at 500, 1000, 2000 and 4000 Hz.<br>Normal under 20 dB,<br>mild from 20,<br>moderate from 35,<br>moderately severe from 50,<br>severe from 65,<br>profound from 80,<br>complete from 95. | <span class="study-source-link">Lin, NEJM 2024</span> · <span class="exam-chip">2026</span> |
 | Audiogram levels in Hazzard | Normal is about 0 to 25 dB. 25 to 30 dB suggests mild loss.<br>At 70 dB or more, average speech is inaudible without aids or an implant. | <span class="study-source-link"><a href="?chapter=34#p496">p. 496</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Hearing aid use | Only 10% to 30% of eligible older adults keep wearing an aid.<br>Compliance stays near 15% even where aids are free. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a></span> |
-| Which hearing aid | Over the counter: generally up to about 60 dB.<br>Prescription: about 20 to 90 dB. | <span class="study-source-link">Lin, NEJM 2024</span> |
-| Cochlear implant evaluation | Speech stays unclear despite fitted hearing aids, and the four-frequency average (PTA4) is 60 dB or higher.<br>Hazzard: sentence score below 60% in the poorer ear. Harrison: 40% or less with the best aids. | <span class="study-source-link"><a href="?chapter=34#p499">p. 499</a>, Lin, NEJM 2024, Harrison 22e, p. 250</span> · <span class="exam-chip">2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=34#p489">Hazzard pp. 489–501</a>; Lin, <em>N Engl J Med</em>, 2024 (WHO PTA4 hearing-loss grades and cochlear-implant/sudden-loss guidance)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69,mcq-ca570710752bad38efb708ba,mcq-db9b505b636e803c1bb580ce">Asked 3x · 2026, 2025, 2024</a></p>

@@ -313,19 +313,6 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ## Key numbers
 
-### Basics
-
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Prostate symptom score (IPSS) | 0 to 7 is mild, 8 to 19 moderate, 20 to 35 severe.<br>From 8, consider surgery if drugs fail. | <span class="study-source-link"><a href="?chapter=38#p559">p. 559</a>, <a href="?chapter=38#p568">p. 568</a></span> |
-| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Exam: peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. Now: even above 15 mL/s does not<span class="study-source-link"> (EAU, 2026)</span>. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
-| Nocturia and nocturnal polyuria | Almost 80% of older men have nocturia.<br>Polyuria means that a third or more of the 24-hour urine is passed during sleeping hours. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
-| Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
-| Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -336,6 +323,18 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, and screening makes sense: Exam: biopsy. Now: MRI first<span class="study-source-link"> (EAU, 2026; Harrison 22e, p. 697)</span>. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
 | Tadalafil for urinary symptoms | 5 mg a day. Creatinine clearance 30 to 50: start with 2.5 mg; below 30: not daily<span class="study-source-link"> (label, 2026)</span>. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
 | Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
+
+### Basics
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prostate symptom score (IPSS) | 0 to 7 is mild, 8 to 19 moderate, 20 to 35 severe.<br>From 8, consider surgery if drugs fail. | <span class="study-source-link"><a href="?chapter=38#p559">p. 559</a>, <a href="?chapter=38#p568">p. 568</a></span> |
+| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Exam: peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. Now: even above 15 mL/s does not<span class="study-source-link"> (EAU, 2026)</span>. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Nocturia and nocturnal polyuria | Almost 80% of older men have nocturia.<br>Polyuria means that a third or more of the 24-hour urine is passed during sleeping hours. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, p. 703</a>; Proscar label, 2026; EAU male LUTS guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e2d127b4b2b341b7154a9425,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-7c2dad0adf8d1917ff506524">Asked 3x · 2024, 2022, 2020</a></p>

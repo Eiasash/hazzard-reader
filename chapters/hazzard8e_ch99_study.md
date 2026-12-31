@@ -845,19 +845,6 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Glucose in normal aging | Fasting glucose rises only slightly, but after a glucose load glucose **returns to normal much more slowly**. | <span class="study-source-link"><a href="?chapter=99#p1563">p. 1563</a></span> · <span class="exam-chip">2026</span> |
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Diagnosis: cutoffs for diabetes and prediabetes | Diabetes: A1C (HbA1c) of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
-| Screening after age 65 | Fasting glucose or A1C every 2 to 3 years, every year at high risk. | <span class="study-source-link"><a href="?chapter=99#p1561">p. 1561</a></span> · <span class="exam-chip">2024</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -877,6 +864,19 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, bedtime and hemoglobin A1C targets with and without drugs that cause hypoglycemia.
 
 ![Table 99-6: Conceptual framework for considering overall health and patient values in determining clinical targets in adults aged 65 and older (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glucose in normal aging | Fasting glucose rises only slightly, but after a glucose load glucose **returns to normal much more slowly**. | <span class="study-source-link"><a href="?chapter=99#p1563">p. 1563</a></span> · <span class="exam-chip">2026</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Diagnosis: cutoffs for diabetes and prediabetes | Diabetes: A1C (HbA1c) of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
+| Screening after age 65 | Fasting glucose or A1C every 2 to 3 years, every year at high risk. | <span class="study-source-link"><a href="?chapter=99#p1561">p. 1561</a></span> · <span class="exam-chip">2024</span> |
 
 ### Prevention
 

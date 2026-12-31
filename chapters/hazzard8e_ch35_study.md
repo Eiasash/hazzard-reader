@@ -309,6 +309,17 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Vaginal dryness without hormones | Moisturizer 2 to 3 times a week.<br>After breast cancer this comes first. | <span class="study-source-link"><a href="?chapter=35#p522">p. 522</a></span> |
+| Local estrogen for vaginal dryness | Insert or tablet, 4 µg or 10 µg: daily for 2 weeks, then twice weekly.<br>Ring of 7.5 µg. It is replaced every 90 days.<br>Conjugated estrogens cream: 0.5 to 1 g (0.5 g is the moderate dose, from 1 g on it counts as higher), 1 to 3 times a week. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a></span> |
+| Ospemifene by mouth | 60 mg daily with food.<br>Boxed warning: deep vein thrombosis, stroke and endometrial cancer.<br>Avoid ospemifene after breast cancer, deep vein thrombosis, pulmonary embolism, stroke or myocardial infarction. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a>, FDA label</span> |
+| Vaginal prasterone (DHEA) | 6.5 mg once daily. Insert at bedtime.<br>Avoid with undiagnosed bleeding.<br>After breast cancer prasterone is unstudied<span class="study-source-link"> (label)</span>, and Harrison lists it as contraindicated. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a>, FDA label</span> |
+| Flibanserin | 100 mg at bedtime.<br>Stop at 8 weeks without benefit.<br>**Now:** for women under 65, no longer only before menopause<span class="study-source-link"> (label, 2025)</span>. Not indicated at age 65 or older.<br>Per Hazzard, neither flibanserin nor bremelanotide is approved for postmenopausal women (p. 523). | <span class="study-source-link">FDA label</span> |
+| Bremelanotide | Premenopausal only. 1.75 mg subcutaneously at least 45 minutes before sex.<br>At most 1 dose a day and 8 a month. | <span class="study-source-link">FDA label</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -321,19 +332,7 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 |---|---|---|
 | Female sexual disorders (DSM-5) | At least about 6 months, with personal distress.<br>Interest or arousal disorder: 3 or more of 6 symptoms.<br>Orgasmic disorder: marked delay, infrequency, absence, or reduced intensity on about 75%–100% of occasions.<br>Pain disorder: one or more persistent or recurrent difficulties. | <span class="study-source-link"><a href="?chapter=35#p519">p. 519</a>, <a href="?chapter=35#p520">p. 520</a></span> |
 
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Vaginal dryness without hormones | Moisturizer 2 to 3 times a week.<br>After breast cancer this comes first. | <span class="study-source-link"><a href="?chapter=35#p522">p. 522</a></span> |
-| Local estrogen for vaginal dryness | Insert or tablet, 4 µg or 10 µg: daily for 2 weeks, then twice weekly.<br>Ring of 7.5 µg. It is replaced every 90 days.<br>Conjugated estrogens cream: 0.5 to 1 g (0.5 g is the moderate dose, from 1 g on it counts as higher), 1 to 3 times a week. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a></span> |
-| Ospemifene by mouth | 60 mg daily with food.<br>Boxed warning: deep vein thrombosis, stroke and endometrial cancer.<br>Avoid ospemifene after breast cancer, deep vein thrombosis, pulmonary embolism, stroke or myocardial infarction. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a>, FDA label</span> |
-| Vaginal prasterone (DHEA) | 6.5 mg once daily. Insert at bedtime.<br>Avoid with undiagnosed bleeding.<br>After breast cancer prasterone is unstudied<span class="study-source-link"> (label)</span>, and Harrison lists it as contraindicated. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a>, FDA label</span> |
-| Flibanserin | 100 mg at bedtime.<br>Stop at 8 weeks without benefit.<br>**Now:** for women under 65, no longer only before menopause<span class="study-source-link"> (label, 2025)</span>. Not indicated at age 65 or older.<br>Per Hazzard, neither flibanserin nor bremelanotide is approved for postmenopausal women (p. 523). | <span class="study-source-link">FDA label</span> |
-| Bremelanotide | Premenopausal only. 1.75 mg subcutaneously at least 45 minutes before sex.<br>At most 1 dose a day and 8 a month. | <span class="study-source-link">FDA label</span> |
-
 ### Prevention
-
 
 ### Follow-up
 

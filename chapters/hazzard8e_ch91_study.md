@@ -395,24 +395,6 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Age and stage at diagnosis | Median age 71 years. About 75% are already stage III or IV. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
-
-### Types
-
-
-### Signs
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Lambert-Eaton syndrome | Proximal weakness, depressed reflexes, dry mouth and orthostasis, with small-cell lung cancer.<br>About 85% have P/Q-type calcium-channel antibodies. | <span class="study-source-link">Harrison 22e, Chap. 459</span> · <span class="exam-chip">2026</span> |
-
-### Diagnosis
-
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -423,6 +405,22 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 | Treatment in old age | Age alone does not rule out chemotherapy. Fit patients get 4 to 6 cycles of a platinum doublet.<br>From 70, concurrent chemoradiation still helps selected fit patients. | <span class="study-source-link">p. 1427, p. 1431</span> |
 | Cranial irradiation | Limited-stage small-cell cancer: 3-year survival gain of 5.4%. Late cognitive decline is a concern. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a></span> |
 | Relapse of small-cell cancer | After more than 3 months it is sensitive: give platinum and etoposide again.<br>Before 3 months it is resistant. Now: tarlatamab. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a>, Mountzios, NEJM 2025</span> |
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Age and stage at diagnosis | Median age 71 years. About 75% are already stage III or IV. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
+
+### Types
+
+### Signs
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Lambert-Eaton syndrome | Proximal weakness, depressed reflexes, dry mouth and orthostasis, with small-cell lung cancer.<br>About 85% have P/Q-type calcium-channel antibodies. | <span class="study-source-link">Harrison 22e, Chap. 459</span> · <span class="exam-chip">2026</span> |
+
+### Diagnosis
 
 ### Prevention
 

@@ -421,6 +421,17 @@ Treat it also when it began as a reaction to the fracture: treating mild depress
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Hip fracture surgery: how soon | **Exam:** operate within 48 hours of the fracture if feasible.<br>**Observational evidence:** surgery within 24 hours of admission was associated with lower mortality.<br>**Now:** operate on the day of admission or the day after<span class="study-source-link"> (NICE CG124, 2023)</span>.<br>Using a walker before the fracture does not exclude surgery. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a>, <a href="?chapter=53#p797">p. 797</a>; hours: Bhandari 2017</span> · <span class="exam-chip">2022, 2020</span> |
+| Apixaban and spinal anesthesia | For atrial fibrillation, at any dose: stop apixaban at least 72 hours before a neuraxial block. General anesthesia avoids that wait, and mortality is the same. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a>; hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
+| Delirium after repair | It affects up to 60% of patients. The chapter on perioperative care gives up to 50%, from one study.<br>Proactive geriatric consultation cut it by a third and, in one study, severe delirium by half. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795; Ch. 27, p. 379</a></span> |
+| First steps and catheter | Get the patient up on the day of surgery if possible, and by day 1 at the latest. Remove the urinary catheter the morning after surgery. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a></span> · <span class="exam-chip">2020</span> |
+| Preventing clots after surgery | Continue for 21 to 31 days after hip fracture surgery, counted from the operation.<br>Ham's gives 10 to 35 days, 35 if possible. NICE<span class="study-source-link"> (2018)</span>: a month. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024</span> |
+| Pressure ulcers | Stage II or more in about 5% within 21 days of the fracture. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -437,18 +448,6 @@ Treat it also when it began as a reaction to the fracture: treating mild depress
 | Subtrochanteric fracture | It lies within 5 cm below the lesser trochanter. It is fixed with an intramedullary nail. | <span class="study-source-link"><a href="?chapter=53#p794">p. 794</a>; nail: Bhandari 2017</span> · <span class="exam-chip">2020</span> |
 
 ### Diagnosis
-
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Hip fracture surgery: how soon | **Exam:** operate within 48 hours of the fracture if feasible.<br>**Observational evidence:** surgery within 24 hours of admission was associated with lower mortality.<br>**Now:** operate on the day of admission or the day after<span class="study-source-link"> (NICE CG124, 2023)</span>.<br>Using a walker before the fracture does not exclude surgery. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795</a>, <a href="?chapter=53#p797">p. 797</a>; hours: Bhandari 2017</span> · <span class="exam-chip">2022, 2020</span> |
-| Apixaban and spinal anesthesia | For atrial fibrillation, at any dose: stop apixaban at least 72 hours before a neuraxial block. General anesthesia avoids that wait, and mortality is the same. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a>; hold: American Society of Regional Anesthesia and Pain Medicine, fifth edition, 2026</span> · <span class="exam-chip">2025</span> |
-| Delirium after repair | It affects up to 60% of patients. The chapter on perioperative care gives up to 50%, from one study.<br>Proactive geriatric consultation cut it by a third and, in one study, severe delirium by half. | <span class="study-source-link"><a href="?chapter=53#p795">p. 795; Ch. 27, p. 379</a></span> |
-| First steps and catheter | Get the patient up on the day of surgery if possible, and by day 1 at the latest. Remove the urinary catheter the morning after surgery. | <span class="study-source-link"><a href="?chapter=53#p797">p. 797</a></span> · <span class="exam-chip">2020</span> |
-| Preventing clots after surgery | Continue for 21 to 31 days after hip fracture surgery, counted from the operation.<br>Ham's gives 10 to 35 days, 35 if possible. NICE<span class="study-source-link"> (2018)</span>: a month. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> · <span class="exam-chip">2024</span> |
-| Pressure ulcers | Stage II or more in about 5% within 21 days of the fracture. | <span class="study-source-link"><a href="?chapter=53#p801">p. 801</a></span> |
 
 ### Prevention
 

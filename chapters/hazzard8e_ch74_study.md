@@ -402,18 +402,6 @@ Measure lipoprotein(a) once in every adult<span class="study-source-link"> (ACC/
 
 ## Key numbers
 
-### Basics
-
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first.<br>Now no test only up to 5%, and catheterization first above 85%<span class="study-source-link"> (ESC, 2024)</span>. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |
-| Exercise ECG as the first test | A normal resting ECG, able to exercise, and no earlier stent or bypass: exercise ECG first.<br>Now CT angiography or stress imaging first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a>, <a href="?chapter=74#p1139">p. 1139</a>, ESC 2024</span> · <span class="exam-chip">2023</span> |
-| When stress testing needs imaging | A paced rhythm, an abnormal resting ECG, or an earlier stent or bypass.<br>Unable to exercise: drug stress imaging. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Repeat stress test without new symptoms | Not before 2 years after coronary angioplasty (PCI), or 5 after bypass surgery.<br>A change in symptoms is a reason to test again. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -427,6 +415,17 @@ Measure lipoprotein(a) once in every adult<span class="study-source-link"> (ACC/
 | Creatinine clearance in acute coronary syndrome | Calculate it in every patient from age 75.<br>A fall of 10 mL/min raises in-hospital mortality as much as 10 more years of age. | <span class="study-source-link"><a href="?chapter=74#p1147">p. 1147</a></span> |
 | Ramipril or beta-blocker after a myocardial infarction | Mildly reduced ejection fraction and bradycardia: add ramipril, not a beta-blocker.<br>A beta-blocker helps most in the first year. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a></span> · <span class="exam-chip">2020</span> |
 | Ramipril for high cardiovascular risk | The dose tested was 10 mg a day.<br>After 5 years, coronary death was 26% lower. The benefit was greater from age 65. | <span class="study-source-link"><a href="?chapter=74#p1143">p. 1143</a></span> · <span class="exam-chip">2020</span> |
+
+### Basics
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pretest probability and testing | Above 20% to 70%: stress testing helps most.<br>Higher: catheterization can come first.<br>Now no test only up to 5%, and catheterization first above 85%<span class="study-source-link"> (ESC, 2024)</span>. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a></span> |
+| Exercise ECG as the first test | A normal resting ECG, able to exercise, and no earlier stent or bypass: exercise ECG first.<br>Now CT angiography or stress imaging first. | <span class="study-source-link"><a href="?chapter=74#p1137">p. 1137</a>, <a href="?chapter=74#p1139">p. 1139</a>, ESC 2024</span> · <span class="exam-chip">2023</span> |
+| When stress testing needs imaging | A paced rhythm, an abnormal resting ECG, or an earlier stent or bypass.<br>Unable to exercise: drug stress imaging. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Repeat stress test without new symptoms | Not before 2 years after coronary angioplasty (PCI), or 5 after bypass surgery.<br>A change in symptoms is a reason to test again. | <span class="study-source-link"><a href="?chapter=74#p1138">p. 1138</a></span> · <span class="exam-chip">2024</span> |
 
 ### Prevention
 

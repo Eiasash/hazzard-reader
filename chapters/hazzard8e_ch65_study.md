@@ -336,19 +336,6 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 
 ## Key numbers
 
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Major or minor depression | Major: 5 or more symptoms on the Patient Health Questionnaire (PHQ-9).<br>Minor: 2 to 4. No drug.<br>Both need item 1 or 2 (little interest, or low mood). | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Which PHQ-9 answers count | A symptom counts on more than half the days. Item 9, thoughts of self-harm, counts if present at all.<br>Function must be impaired too. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a></span> · <span class="exam-chip">2025, 2024</span> |
-| PHQ-9 total score | A score of 10 or more has a sensitivity of 88% and a specificity of 88% for major depression.<br>Mild from 5, moderate from 10, moderately severe from 15, severe from 20. | <span class="study-source-link">Kroenke, 2001, <a href="?chapter=65#p1012">p. 1012</a>; Kroenke, 2001</span> · <span class="exam-chip">2026, 2020</span> |
-| Cornell Scale in dementia | A score of 6 or more has a sensitivity of 93% and a specificity of 97% for depression. | <span class="study-source-link"><a href="?chapter=8#p123">Ch. 8, p. 123</a></span> |
-| Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death.<br>Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
-| Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
-| Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
-| When to use a suicide checklist | These are the suicide items of the three scales:<br>PHQ-9 item 9 of 1 or more.<br>Montgomery-Asberg scale item 10 of 3 or more.<br>Quick Inventory self-report item 12 of 1 or more. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -364,6 +351,19 @@ In a **nursing home**, offer choices, meaningful activity and company, and reduc
 | Response to ECT | With electroconvulsive therapy (ECT), over 80% respond and over 60% reach remission, in most studies. CANMAT<span class="study-source-link"> (2024)</span>: 65% to 75% respond.<br>ECT is safe, with few side effects. | <span class="study-source-link"><a href="?chapter=65#p1014">p. 1014</a></span> · <span class="exam-chip">2025, 2024</span> |
 | Stopping an SSRI suddenly | Insomnia, vivid dreams, dizziness, sweating, chills and shock-like sensations. | <span class="study-source-link"><a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2024</span> |
 | How to taper an antidepressant | SSRI, serotonin-norepinephrine reuptake inhibitor or mirtazapine: 2 to 4 weeks. Tricyclic: several months.<br>Now: stepwise, over weeks or months.<br>Withdrawal despite a long taper: consider fluoxetine 20 mg once. | <span class="study-source-link"><a href="?chapter=65#p1016">p. 1016</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Major or minor depression | Major: 5 or more symptoms on the Patient Health Questionnaire (PHQ-9).<br>Minor: 2 to 4. No drug.<br>Both need item 1 or 2 (little interest, or low mood). | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a>, <a href="?chapter=65#p1012">p. 1012</a>, <a href="?chapter=65#p1015">p. 1015</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Which PHQ-9 answers count | A symptom counts on more than half the days. Item 9, thoughts of self-harm, counts if present at all.<br>Function must be impaired too. | <span class="study-source-link"><a href="?chapter=65#p1011">p. 1011</a></span> · <span class="exam-chip">2025, 2024</span> |
+| PHQ-9 total score | A score of 10 or more has a sensitivity of 88% and a specificity of 88% for major depression.<br>Mild from 5, moderate from 10, moderately severe from 15, severe from 20. | <span class="study-source-link">Kroenke, 2001, <a href="?chapter=65#p1012">p. 1012</a>; Kroenke, 2001</span> · <span class="exam-chip">2026, 2020</span> |
+| Cornell Scale in dementia | A score of 6 or more has a sensitivity of 93% and a specificity of 97% for depression. | <span class="study-source-link"><a href="?chapter=8#p123">Ch. 8, p. 123</a></span> |
+| Prolonged grief | It develops in 9% to 25% of older bereaved people.<br>Hazzard: 6 or 12 months after the death.<br>Now at least 12 months (DSM-5-TR) or 6 months (ICD-11).<br>The exam's risk factor was female sex. | <span class="study-source-link"><a href="?chapter=4#p80">Ch. 4, p. 80</a>; DSM-5-TR; ICD-11</span> · <span class="exam-chip">2022</span> |
+| Depression in cancer | It affects 17% to 25% of patients.<br>It is strongly related to pain. | <span class="study-source-link"><a href="?chapter=88#p1392">Ch. 88, p. 1392</a></span> · <span class="exam-chip">2021</span> |
+| Suicide risk in depression | Higher with a previous attempt, male sex, insomnia, caregiving stress, isolation, substance use, hopelessness and chronic pain. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> · <span class="exam-chip">2023</span> |
+| When to use a suicide checklist | These are the suicide items of the three scales:<br>PHQ-9 item 9 of 1 or more.<br>Montgomery-Asberg scale item 10 of 3 or more.<br>Quick Inventory self-report item 12 of 1 or more. | <span class="study-source-link"><a href="?chapter=65#p1013">p. 1013</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=65#p1007">Hazzard pp. 1007–1019</a>; <a href="?chapter=4#p80">Ch. 4, p. 80</a>; <a href="?chapter=8#p123">Ch. 8, p. 123</a>; <a href="?chapter=60#p929">Ch. 60, pp. 929–930</a>; <a href="?chapter=66#p1024">Ch. 66, p. 1024</a>; <a href="?chapter=68#p1061">Ch. 68, p. 1061</a>; <a href="?chapter=88#p1392">Ch. 88, p. 1392</a>; PHQ-9 and PHQ-2 instruction manual (Pfizer): severity bands from cutpoints 5, 10, 15, 20 (Figure 65-2, p. 1011, prints 15–19 as moderate); American Psychiatric Association (2026), What Is Electroconvulsive Therapy (ECT)? (typical course 2–3 times/wk, 6–12 treatments; Hazzard p. 1014 prints "three to six treatments per week for 2 to 4 weeks")</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d06be14df3b5c357b755243d,mcq-2375b0f8bb50a6874cdcb40d,mcq-80f153dd89506d38a83cdd6b,mcq-8d11851067332e73d676c0a9,mcq-e7a9b86ecadd6d67e6f524b1,mcq-4641bad3c4f4169ea022ed51,mcq-50ec9e1a09b76ec99af22266,mcq-853f055b351088b453cad3a1,mcq-c58814aafe2a948f65c12bd7,mcq-92a6c079601ca0714a4342c5,mcq-8ba7d7954ed6189c4c1f69cc,mcq-241d17b10ca8797e300714dc,mcq-efa1a6064be7ba2a539f8ad4,mcq-5b7cd8474f47b3387f03b012,mcq-77b00818873a0ab6f67a6a08,mcq-4b2eecbd346cf984c3b9e3ed,mcq-6592a4a2447a4a4222a125e5,mcq-a699e7fd3c5f532783da5870,mcq-05456f388b60d0b72b35923e,mcq-d999fc66e84432d68688a775">Asked 20x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -484,17 +484,6 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 
 ## Key numbers
 
-### Basics
-
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Confirming the diagnosis | At least 9 office readings over 3 visits, or out-of-office monitoring. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> |
-| Blood pressure categories | Normal: below 120 and below 80 mmHg. Elevated: 120 to 129 and below 80.<br>Stage 1: 130 to 139 or 80 to 89. Stage 2: 140 or more, or 90 or more. | <span class="study-source-link"><a href="?chapter=79#p1221">p. 1221</a></span> · <span class="exam-chip">2023</span> |
-| When to look for a secondary cause | Over 90% have essential hypertension, mostly systolic.<br>Mainly diastolic hypertension, above all if abrupt: evaluate for renal artery disease.<br>Exam example: 150/110 mmHg. The book gives no cut-off. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023</span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -509,6 +498,16 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 | Effect of each lifestyle change | Weight, exercise, salt or alcohol: each lowers systolic pressure by about 5 mmHg. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a></span> |
 | First drug by condition | After an infarction with left ventricular dysfunction, heart failure or an anterior infarct: an ACE inhibitor.<br>Osteoporosis favors a thiazide, which improves bone density. | <span class="study-source-link"><a href="?chapter=74#p1143">Ch. 74, p. 1143</a>, <a href="?chapter=79#p1226">p. 1226</a></span> · <span class="exam-chip">2022</span> |
 | Hypertensive encephalopathy | Exam: lower to 160/110 within minutes to 2 hours with intravenous nitroprusside.<br>Now labetalol or nicardipine: lower the mean pressure by no more than 20% to 25% over several hours. | <span class="study-source-link">BIHS, 2023</span> · <span class="exam-chip">2022</span> |
+
+### Basics
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Confirming the diagnosis | At least 9 office readings over 3 visits, or out-of-office monitoring. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> |
+| Blood pressure categories | Normal: below 120 and below 80 mmHg. Elevated: 120 to 129 and below 80.<br>Stage 1: 130 to 139 or 80 to 89. Stage 2: 140 or more, or 90 or more. | <span class="study-source-link"><a href="?chapter=79#p1221">p. 1221</a></span> · <span class="exam-chip">2023</span> |
+| When to look for a secondary cause | Over 90% have essential hypertension, mostly systolic.<br>Mainly diastolic hypertension, above all if abrupt: evaluate for renal artery disease.<br>Exam example: 150/110 mmHg. The book gives no cut-off. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023</span> |
 
 ### Follow-up
 

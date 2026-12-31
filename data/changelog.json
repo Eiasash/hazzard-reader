@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1133",
+      "date": "2026-12-31",
+      "changes": [
+        "Revision: on 34 pages Treatment, with the doses, stands first again. The other parts follow in the same order as before."
+      ]
+    },
+    {
       "version": "v1132",
       "date": "2026-12-31",
       "changes": [

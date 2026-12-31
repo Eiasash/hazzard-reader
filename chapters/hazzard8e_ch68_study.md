@@ -297,23 +297,6 @@ Then the law orders it (Dying Patient Act, 2005). Treat pain, breathlessness and
 
 ## Key numbers
 
-### Types
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Nociceptive or neuropathic pain | Nociceptive: tissue injury, inflammation, arthritis, ischemia such as angina.<br>Neuropathic: postherpetic neuralgia, phantom limb pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a></span> · <span class="exam-chip">2026</span> |
-| Bursitis or arthritis | Bursitis hurts on active movement, not on passive movement.<br>Arthritis limits and hurts both. | <span class="study-source-link">Harrison 22e, p. 2938</span> · <span class="exam-chip">2024</span> |
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Pain scale when cognition declines | Iowa Pain Thermometer or Colored Analog Scale.<br>Severe dementia: Pain Assessment in Advanced Dementia (PAINAD).<br>Avoid the 100 mm Visual Analog Scale. | <span class="study-source-link"><a href="?chapter=68#p1059">p. 1059</a></span> · <span class="exam-chip">2026, 2023</span> |
-
-Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale, including which ones suit cognitive decline.
-
-![Table 68-3: Unidimensional scales for pain measurement (p. 1059)](hazzard8e_ch68_table68-3_p1059.webp)
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -332,6 +315,23 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 | Follow-up on an opioid | See the patient 1 to 4 weeks after starting, and then at least every 3 months.<br>Think twice above 50 morphine mg equivalents (MME) a day, and avoid more than 90. **Now:** 50 is a guidepost, not a hard limit<span class="study-source-link"> (CDC, 2022)</span>. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
 | Opioid-induced hyperalgesia | A higher dose often brings more pain. Taper or stop the opioid.<br>Higher risk: chronic pain treated with opioids, high doses of potent opioids, a history of opioid use disorder. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2025</span> |
 | Opioids in obstructive lung disease | Give them with caution, and watch the breathing.<br>After surgery, oxygen can hide hypoventilation. If the risk is high, monitor end-tidal carbon dioxide, especially for 24 hours. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Nociceptive or neuropathic pain | Nociceptive: tissue injury, inflammation, arthritis, ischemia such as angina.<br>Neuropathic: postherpetic neuralgia, phantom limb pain. | <span class="study-source-link"><a href="?chapter=68#p1056">p. 1056</a></span> · <span class="exam-chip">2026</span> |
+| Bursitis or arthritis | Bursitis hurts on active movement, not on passive movement.<br>Arthritis limits and hurts both. | <span class="study-source-link">Harrison 22e, p. 2938</span> · <span class="exam-chip">2024</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pain scale when cognition declines | Iowa Pain Thermometer or Colored Analog Scale.<br>Severe dementia: Pain Assessment in Advanced Dementia (PAINAD).<br>Avoid the 100 mm Visual Analog Scale. | <span class="study-source-link"><a href="?chapter=68#p1059">p. 1059</a></span> · <span class="exam-chip">2026, 2023</span> |
+
+Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale, including which ones suit cognitive decline.
+
+![Table 68-3: Unidimensional scales for pain measurement (p. 1059)](hazzard8e_ch68_table68-3_p1059.webp)
 
 ### Prognosis
 

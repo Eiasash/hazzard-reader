@@ -407,6 +407,20 @@ Delirium can speed up an existing dementia. After delirium, a new dementia is mo
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
+| Who must not get haloperidol | Avoid antipsychotics in Parkinson disease and Lewy body dementia.<br>A long QTc rules haloperidol out: above 440 ms in a man or 470 ms in a woman.<br>Not beside another drug that prolongs the QT interval either<span class="study-source-link"> (MHRA, 2021)</span>. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. The first dose is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>]</span> · <span class="exam-chip">2026, 2025</span> |
+| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, intravenously only with ECG monitoring, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Benzodiazepines | They worsen delirium. Treatment of choice only for seizures and alcohol or medication withdrawal. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> · <span class="exam-chip">2024</span> |
+| Other antipsychotics | The start: quetiapine 12.5 mg, olanzapine 2.5 mg, risperidone 0.25 to 0.5 mg.<br>The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg.<br>The chapter on behavioral symptoms repeats the start dose every 6 hours as needed<span class="study-source-link"> (Ch. 60, p. 923)</span>, which can pass these maximums. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -439,20 +453,6 @@ Table 58-3 (p. 884): the delirium screening tests side by side, with their steps
 Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting doses; benzodiazepines stay first choice for seizures and for alcohol or drug withdrawal.
 
 ![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
-| Who must not get haloperidol | Avoid antipsychotics in Parkinson disease and Lewy body dementia.<br>A long QTc rules haloperidol out: above 440 ms in a man or 470 ms in a woman.<br>Not beside another drug that prolongs the QT interval either<span class="study-source-link"> (MHRA, 2021)</span>. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
-| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. The first dose is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>]</span> · <span class="exam-chip">2026, 2025</span> |
-| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, intravenously only with ECG monitoring, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Benzodiazepines | They worsen delirium. Treatment of choice only for seizures and alcohol or medication withdrawal. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> · <span class="exam-chip">2024</span> |
-| Other antipsychotics | The start: quetiapine 12.5 mg, olanzapine 2.5 mg, risperidone 0.25 to 0.5 mg.<br>The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg.<br>The chapter on behavioral symptoms repeats the start dose every 6 hours as needed<span class="study-source-link"> (Ch. 60, p. 923)</span>, which can pass these maximums. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
 
 ### Prognosis
 

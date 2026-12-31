@@ -277,6 +277,12 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Suspected abuse: ward or home | If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9</span> · <span class="exam-chip">2026, 2023</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -295,12 +301,6 @@ The social worker forwards the report with a recommendation to the police. Polic
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Elder Abuse Suspicion Index (EASI) | Five questions for the patient and one for the physician. A yes to any of questions 2 to 6 raises concern.<br>Sensitivity 0.47, specificity 0.75, tested with intact cognition. | <span class="study-source-link"><a href="?chapter=48#p722">p. 722</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Suspected abuse: ward or home | If hospital care is needed, admit for at least 24 hours.<br>Do not discharge before a safe solution. | <span class="study-source-link">MoH circular 22/03, s. 9</span> · <span class="exam-chip">2026, 2023</span> |
 
 ### Follow-up
 

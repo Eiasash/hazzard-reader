@@ -362,6 +362,20 @@ A neurologist should follow him too, because that is linked to lower mortality. 
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| First drug over age 70 | In Parkinson disease (PD), levodopa is the safer first drug.<br>Avoid antimuscarinics (trihexyphenidyl, benztropine) in patients older than 70. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2024</span> |
+| Wearing-off | An adequate dose of levodopa lasts less than 6 hours.<br>**Give levodopa more often, or add a COMT inhibitor.**<br>Over half of patients develop fluctuations or dyskinesias after 5 years of levodopa. | <span class="study-source-link"><a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p944">p. 944</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Peak-dose dyskinesia | Dance-like movements when he moves best.<br>**Make each dose smaller**, if needed at shorter intervals. Or add amantadine. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2024</span> |
+| Entacapone, for wearing-off | Entacapone 200 mg goes with each dose of levodopa, or only with the dose before a fixed off time. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a></span> |
+| Amantadine, against dyskinesia | Amantadine starts at 100 mg twice daily. Against dyskinesia it is usually 300 to 400 mg a day.<br>Give less amantadine from age 65 and in poor kidney function. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a>, amantadine label</span> |
+| When tablets fail | With six or more doses of levodopa a day that do not hold, consider duodenal infusion or deep brain stimulation.<br>The exam credited the pump for disabling peak-dose dyskinesia with good movement. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
+| Drugs for psychosis in Parkinson disease | First cut the drugs, in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor<span class="study-source-link"> (German guideline, 2024)</span>.<br>Then, by the book, quetiapine, at first 25 mg at bedtime, or pimavanserin 34 mg a day.<br>If they fail or the hallucinations frighten him: clozapine.<br>Now: clozapine comes first, quetiapine only without cognitive impairment<span class="study-source-link"> (German guideline, 2024)</span>.<br>Clozapine needs weekly blood counts. It causes agranulocytosis in about 1% to 2%. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage, with limited effect.<br>Now: not in mild cognitive impairment, only in dementia<span class="study-source-link"> (German guideline, 2024)</span>. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p948">p. 948</a></span> · <span class="exam-chip">2025</span> |
+| Drugs for dream enactment (acting out dreams, REM sleep behavior disorder) | Melatonin first, as in Sleep Disorders and the exam.<br>Melatonin has fewer side effects.<br>Then clonazepam 0.5 to 2 mg at bedtime, this chapter's mainstay. In Parkinson disease often from 0.25 mg.<br>Now: immediate-release melatonin, 3 to 15 mg (2023). The exam's Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=61#p947">p. 947</a>, <a href="?chapter=44#p655">Ch. 44, p. 655</a></span> · <span class="exam-chip">2024</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -382,20 +396,6 @@ In Table 61-4 more plus signs, up to (+++), stand for a stronger link with the d
 REM sleep behavior disorder, printed there as only supportive, is now a core feature of dementia with Lewy bodies.
 
 ![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| First drug over age 70 | In Parkinson disease (PD), levodopa is the safer first drug.<br>Avoid antimuscarinics (trihexyphenidyl, benztropine) in patients older than 70. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2024</span> |
-| Wearing-off | An adequate dose of levodopa lasts less than 6 hours.<br>**Give levodopa more often, or add a COMT inhibitor.**<br>Over half of patients develop fluctuations or dyskinesias after 5 years of levodopa. | <span class="study-source-link"><a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p944">p. 944</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Peak-dose dyskinesia | Dance-like movements when he moves best.<br>**Make each dose smaller**, if needed at shorter intervals. Or add amantadine. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2024</span> |
-| Entacapone, for wearing-off | Entacapone 200 mg goes with each dose of levodopa, or only with the dose before a fixed off time. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a></span> |
-| Amantadine, against dyskinesia | Amantadine starts at 100 mg twice daily. Against dyskinesia it is usually 300 to 400 mg a day.<br>Give less amantadine from age 65 and in poor kidney function. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a>, amantadine label</span> |
-| When tablets fail | With six or more doses of levodopa a day that do not hold, consider duodenal infusion or deep brain stimulation.<br>The exam credited the pump for disabling peak-dose dyskinesia with good movement. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
-| Drugs for psychosis in Parkinson disease | First cut the drugs, in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor<span class="study-source-link"> (German guideline, 2024)</span>.<br>Then, by the book, quetiapine, at first 25 mg at bedtime, or pimavanserin 34 mg a day.<br>If they fail or the hallucinations frighten him: clozapine.<br>Now: clozapine comes first, quetiapine only without cognitive impairment<span class="study-source-link"> (German guideline, 2024)</span>.<br>Clozapine needs weekly blood counts. It causes agranulocytosis in about 1% to 2%. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2026, 2021</span> |
-| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage, with limited effect.<br>Now: not in mild cognitive impairment, only in dementia<span class="study-source-link"> (German guideline, 2024)</span>. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p948">p. 948</a></span> · <span class="exam-chip">2025</span> |
-| Drugs for dream enactment (acting out dreams, REM sleep behavior disorder) | Melatonin first, as in Sleep Disorders and the exam.<br>Melatonin has fewer side effects.<br>Then clonazepam 0.5 to 2 mg at bedtime, this chapter's mainstay. In Parkinson disease often from 0.25 mg.<br>Now: immediate-release melatonin, 3 to 15 mg (2023). The exam's Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=61#p947">p. 947</a>, <a href="?chapter=44#p655">Ch. 44, p. 655</a></span> · <span class="exam-chip">2024</span> |
 
 ### Follow-up
 
