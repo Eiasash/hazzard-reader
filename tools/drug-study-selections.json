@@ -938,7 +938,7 @@
     ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
   ],
   "etodolac": [
-    ["22s", "line", "", "an NSAID (etodolac),", "as in the table.", "A prescribing cascade"]
+    ["22s", "line", "", "Exam: an NSAID (etodolac),", null, "A prescribing cascade"]
   ],
   "etomidate": [
     ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
