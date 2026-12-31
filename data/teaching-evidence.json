@@ -6466,12 +6466,6 @@
       "sha256": "bfc386d180f01ac3b328440cfd2a20cdf1a49a601741322df3e08f8c8237186d",
       "source": "guidelines/FDA-2025-Andexxa-safety-communication-US-sales-end.html"
     },
-    "flashcard/ch77-study-recall-13@e4770a07029f1782c9438bfe82ef5e38b67c3f9f7ade5085a77d20835c104cc6": {
-      "firstSix": "If andexanet is unavailable the results",
-      "locator": "p. 954",
-      "sha256": "7b2da19eebd7b97727a01bf317e11d7afdfc78f35c4df9e8d93008e0398c5000",
-      "source": "Harrison 22e"
-    },
     "flashcard/ch77-study-recall-15@355891a50d8e6bea6fb33fcdd0725354b6c15fe1e1c0aa7610b56f6b9bbc7bff": {
       "firstSix": "Prevention of Sudden Cardiac Death Indications",
       "locator": "p. 1206",
@@ -7341,12 +7335,6 @@
       "locator": "p. 1342",
       "firstSix": "The antimitochondrial M2 antibody is a",
       "sha256": "311eac58053816fa9cb3bab85ba183014079eaed7bf65cc5524d6a751d73eafc"
-    },
-    "flashcard/ch86-study-3@5c1a5105eb4ed40de63d318f32647b526640e371c2b42d43fde9b79349bd2e4f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1342",
-      "firstSix": "A small minority of patients may",
-      "sha256": "3076b3cd216d722bc11fc28cb737e133807fd5103ceaad540840d9868e273c94"
     },
     "flashcard/ch87-study-recall-10@19a852ed117705975591f767d391f1252946bc16af676892d0eb0f88a1c9d5c1": {
       "firstSix": "For patients with ACPO who are",
@@ -1025763,8 +1025751,8 @@
       "change": "815b4365c25ee141e7e51d20eb1869c1e3c010e5c984f1cfaefae7c97c4aa7f4"
     },
     "flashcard/ch77-study-recall-13": {
-      "change": "596773cfb74b8d5372e5a5147b7b81476b73565844990b59b7bd73f959162e61",
-      "issue": "fix-agy-2412/ch77-study-recall-13"
+      "issue": "coordinator/v1134",
+      "change": "89da593c824575ebc2eb6650ebf7d1760930dbb3e3dc8dbe1aeff036546b1b12"
     },
     "flashcard/ch77-study-recall-15": {
       "change": "7c16b8d005e404f1a87bb759e60e068e61de13f3c87b1be9d015c6824286abfd",
@@ -1026071,8 +1026059,8 @@
       "issue": "caveats-2512/s1/ch85-study-20"
     },
     "flashcard/ch86-study-3": {
-      "issue": "r2-pg5#53",
-      "change": "48ea7ec8eb1a182bc60b28ca66c7c2c4f767a0b2aa0f953cb614ab9349f63ac1"
+      "issue": "coordinator/v1134",
+      "change": "9ab330a3e23fbf48f584dc2df0be352cde65aaa3d425d0a4db0275ed6d76ae6a"
     },
     "flashcard/ch87-outlet": {
       "issue": "r2-fc#69",
