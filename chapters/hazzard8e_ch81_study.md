@@ -43,7 +43,7 @@ The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak brea
 |---|---|---|
 | GOLD | FEV₁/FVC below **0.70** after a bronchodilator | Mild: 80% of predicted or more<br>Moderate: 50% to below 80%<br>Severe: 30% to below 50%<br>Very severe: below 30% |
 | GLI, in Hazzard | Z-score of FEV₁/FVC below **–1.64**<br>Covers ages up to 95 | Z-score of FEV₁<br>Mild: –1.64 or higher<br>Moderate: below –1.64, down to –2.55<br>Severe: below –2.55 |
-| ERS and ATS | FEV₁/FVC below the lower limit of normal, the fifth percentile | Z-score of FEV₁<br>Mild: –1.65 to –2.5<br>Moderate: –2.51 to –4<br>Severe: below –4.1 |
+| ERS and ATS | FEV₁/FVC below the lower limit of normal, the fifth percentile | Z-score of FEV₁<br>Mild: –1.65 to –2.5<br>Moderate: –2.51 to –4<br>Severe: below –4.1<br>In Hazzard, by percent of predicted: 70% or more mild, 50% to 69% moderate, below 50% severe |
 
 A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
 
@@ -94,7 +94,8 @@ The diagnosis is clinical, so first rule out what imitates it:
 - heart failure
 - pneumothorax<span class="study-source-link"> (GOLD, 2027)</span>
 - sepsis or anemia
-- tracheobronchomalacia
+- pulmonary hypertension with cor pulmonale
+- tracheobronchomalacia or vocal cord dysfunction
 
 In an autopsy study of 43 older patients hospitalized for a flare, the causes of death included heart failure in 37%, pneumonia in 28% and pulmonary embolism in 21%.
 
@@ -192,13 +193,13 @@ If MRSA is a concern, also send a nasal swab and a sputum culture.
 
 **Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
 
-- breathlessness of 5 or more on a scale (VAS)
+- breathlessness of 5 or more on a scale of 0 to 10 (VAS)
 - 24 or more breaths a minute
 - a pulse of 95 or more
 - a saturation below 92% on room air, or a fall of more than 3%
 - a CRP of 10 mg/L or more
 
-With fewer it is mild. In a severe flare CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
+With fewer it is mild. In a severe flare the PaO₂ is 60 mm Hg or less, or CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
 
 Without pneumonia or bronchiectasis the course is typically 3 to 7 days. Bronchiectasis may need 10 to 14. At home, 5 days or less are advised now<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -252,7 +253,7 @@ The program is supervised endurance and strength training, with education, pacin
 
 ### Vaccines
 
-Annual influenza vaccination cuts exacerbations, and Israel accepts any available vaccine that suits the patient's age and medical history<span class="study-source-link"> (Ministry of Health, August 2026)</span>.
+Annual influenza vaccination cuts exacerbations, and Israel accepts any available vaccine that suits the patient's age and medical history<span class="study-source-link"> (Ministry of Health, August 2026)</span>. For older adults the book favors the high-dose vaccine.
 
 The older pneumococcal vaccines are the 13-valent conjugate (PCV13) and the 23-valent polysaccharide (PPSV23, Pneumovax). The book gives both after age 65, and PPSV23 to every adult with COPD. The exam does not repeat them every 5 years.
 
@@ -292,7 +293,7 @@ At each visit use the **5 A's**: ask, advise, assess, assist, arrange.
 | When he is low | The limit | What to know |
 |---|---|---|
 | At rest | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | At least **16 hours a day** |
-| At rest, with a complication | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
+| With a complication: at rest, on effort or asleep | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
 | On exertion | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | Not for 16 hours a day, only for the effort<br>Only if oxygen improves his saturation and his breathlessness or exercise capacity |
 | Asleep | PaO₂ at most 55 mm Hg or SpO₂ at most 88% for more than 5 minutes<br>Or a fall of more than 10 mm Hg or 5% with symptoms | Only for the night<br>Symptoms: disrupted sleep, morning headache, impaired cognition |
 
@@ -312,7 +313,7 @@ At each visit use the **5 A's**: ask, advise, assess, assist, arrange.
 
 | The patient has | When | What you do |
 |---|---|---|
-| A recent flare with hypercapnic respiratory failure | PaCO₂ still above 53 mm Hg 2 to 4 weeks after discharge | Consider adding noninvasive ventilation (NIV) to his oxygen. It can delay readmission and lower the risk of death over 12 months. |
+| A recent flare with hypercapnic respiratory failure | PaCO₂ still above 53 mm Hg 2 to 4 weeks after discharge | Consider adding noninvasive ventilation (NIV) to his oxygen. It can delay readmission and lower the risk of death over 12 months (the book). In the trial this held for readmission or death together. |
 | Stable COPD | PaCO₂ at least 50 mm Hg by day<br>Or hypoventilation for more than 5 minutes in sleep, despite oxygen at 2 L/min or more<br>Or earlier hypercapnic failure that needed ventilation | Consider NIV at night. It can ease breathlessness. Any gain in survival is very slight. |
 | COPD with sleep apnea | PaCO₂ at most 52.5 mm Hg (7.0 kPa) | Continuous positive airway pressure (CPAP) first<span class="study-source-link"> (NICE NG202)</span> |
 | COPD with sleep apnea and night hypoventilation | PaCO₂ above 52.5 mm Hg (7.0 kPa) | Consider NIV, usually bilevel (BPAP), instead of CPAP<span class="study-source-link"> (NICE NG202)</span> |
@@ -377,8 +378,8 @@ If he sees poorly, mark the rescue inhaler.
 **Which drug is which**
 
 - **SABA:** albuterol (salbutamol).
-- **LAMA:** tiotropium, umeclidinium, aclidinium, glycopyrrolate.
-- **LABA:** formoterol, indacaterol, olodaterol, vilanterol.
+- **LAMA:** tiotropium, umeclidinium, aclidinium, glycopyrrolate, revefenacin.
+- **LABA:** salmeterol, formoterol, arformoterol, indacaterol, olodaterol, vilanterol.
 
 Watch the heart in the first 30 days after starting a LABA or LAMA.
 
@@ -397,7 +398,7 @@ Never give ICS alone in COPD. A patient who also has asthma always needs an ICS<
 | mMRC grade | When he is breathless |
 |---|---|
 | **0** | Only with strenuous exercise |
-| **1** | Walking up a slight hill |
+| **1** | Hurrying on level ground, or walking up a slight hill |
 | **2** | Walks slower than his peers, or stops to rest at his own pace |
 | **3** | Stops after 100 m or a few minutes on level ground |
 | **4** | Too breathless to leave the house, or breathless when dressing |
@@ -426,7 +427,7 @@ When flares go on despite LABA+LAMA and eosinophils are below 100, a steroid wou
 **The theophylline level**
 
 - **Rises** with ciprofloxacin, cimetidine, heart failure, cirrhosis and hypothyroidism.
-- **Falls** with smoking, carbamazepine, phenytoin, phenobarbital and hyperthyroidism.
+- **Falls** with smoking, cabbage and broccoli, charbroiled meat, carbamazepine, phenytoin, phenobarbital and hyperthyroidism.
 
 ### Harms of the inhaled steroid
 
@@ -494,7 +495,7 @@ When a chest radiograph shows a very dark area with few lung markings, use chest
 | Bullectomy | Breathlessness and one bulla that fills more than a third of a hemithorax and presses on good lung<span class="study-source-link"> (GOLD, 2027)</span>. | Show the bulla on CT first. |
 | Volume reduction surgery | Ideally severe upper-lobe emphysema with trapped air, FEV₁ below 50%.<br>Still limited after full drugs and rehabilitation, and long off tobacco.<br>No chronic bronchitis, extreme weight, other unstable illness or regular systemic steroids.<br>Trapped air here means a residual volume above 150% to 200% of predicted. | No surgery when FEV₁ or DLCO is below 20% predicted and emphysema is homogeneous. Mortality is higher. |
 | Endobronchial valves | Severe emphysema, also homogeneous, with complete fissures and no collateral ventilation. | Pneumothorax in up to 30%, usually within the first 3 days after placement<span class="study-source-link"> (Harrison 22e, p. 2258, 2025)</span>. |
-| Lung transplant | Decline despite full treatment and rehabilitation, and long off tobacco.<br>FEV₁ and DLCO below 25%, BODE above 5.<br>PaCO₂ above 50 or PaO₂ below 60 mm Hg, pulmonary hypertension or cor pulmonale.<br>In the past year, an admission with acute high CO₂ or at least 3 severe flares. | Age over 65 is a relative contraindication.<br>Median survival is 5 to 6 years.<br>Not with a BMI above 35 kg/m², recent cancer or active tuberculosis. |
+| Lung transplant | Decline despite full treatment and rehabilitation, and long off tobacco.<br>FEV₁ and DLCO below 25%, BODE above 5.<br>PaCO₂ above 50 or PaO₂ below 60 mm Hg, pulmonary hypertension or cor pulmonale.<br>In the past year, an admission with acute high CO₂ or at least 3 severe flares. | Age over 65 is a relative contraindication.<br>Median survival is 5 to 6 years.<br>Not with a BMI above 35 kg/m², recent cancer or active tuberculosis.<br>Nor with another unstable illness, too little social support, treatment not taken, a bleeding disorder that cannot be corrected, or a badly deformed spine or chest wall. |
 
 BODE scores body mass index (BMI), obstruction, dyspnea, and exercise. Obstruction is the FEV₁, dyspnea the grade of breathlessness, and exercise the distance walked in 6 minutes. The higher the score, the worse the prognosis.
 
@@ -521,6 +522,7 @@ Continue the inhalers that relieve him. Consider stopping other drugs when the g
 **How often the symptoms come**
 
 - breathlessness: 94%
+- depression, and anxiety: more than 90% each
 - fatigue or weakness: 68%
 - poor appetite: 67%
 - pain: 54%

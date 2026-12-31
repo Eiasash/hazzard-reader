@@ -66,7 +66,9 @@ Fewer than half of the dyspneic patients with advanced cancer are hypoxemic.
 
 Those with high carbon dioxide gained the most relief. With the mask, 11% stopped, mainly because of mask intolerance and anxiety.
 
-**Advanced COPD does not rule out the mask.** In selected patients, BiPAP can improve quality of life and prolong life. In stable COPD with high carbon dioxide, any gain in survival is very slight.
+**Advanced COPD does not rule out the mask.** In selected patients, BiPAP can improve quality of life and prolong life.
+
+In stable COPD with high carbon dioxide, any gain in survival is very slight. But when PaCO₂ is still above about 52 mm Hg 2 to 4 weeks after a flare, fewer patients with BiPAP at home are readmitted or die within a year<span class="study-source-link"> (<a href="?chapter=81#p1257">Ch. 81, p. 1257</a>; Harrison 22e, p. 2276)</span>.
 
 CPAP is for obstructive sleep apnea, when he has it. It gives one constant pressure that holds the airway open. BiPAP pushes harder when he breathes in, to bring the carbon dioxide down.
 
@@ -192,7 +194,7 @@ The history and examination decide the tests. Possible causes are:
 - Anemia or electrolyte abnormalities
 - Infection, occult hepatitis or HIV
 - Hypothyroidism, dehydration or a side effect of a drug<span class="study-source-link"> (Harrison 22e, p. 83)</span>
-- On a checkpoint inhibitor for cancer, the thyroid or the adrenal: test TSH, free T4 and morning cortisol<span class="study-source-link"> (SITC, 2021)</span>
+- On a checkpoint inhibitor for cancer, the thyroid or the adrenal: test TSH, free T4, morning cortisol and ACTH, the blood count and a metabolic panel<span class="study-source-link"> (SITC, 2021)</span>
 - Occult malignancy or polymyalgia rheumatica
 - Less often, hypogonadism
 
@@ -290,7 +292,7 @@ Two other tools:
 |---|---|---|
 | Long-term oxygen in COPD | Resting oxygen pressure at most 55 mmHg or saturation at most 88%.<br>At most 59 mmHg or 89% with cor pulmonale, heart failure, pulmonary hypertension or erythrocytosis. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
 | Noninvasive ventilation | May relieve dyspnea in selected advanced-cancer patients with acute respiratory failure, most in hypercapnic ones. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a>, Nava et al., Lancet Oncol, 2013</span> · <span class="exam-chip">2021</span> |
-| Asking about constipation | Ask every day in palliative care. | <span class="study-source-link"><a href="?chapter=69#p1071">p. 1071</a>, December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
+| Asking about constipation | Ask every day in palliative care. | <span class="study-source-link">December 2021 exam, Q46</span> · <span class="exam-chip">2021</span> |
 | Refractory breathlessness | Treat the cause first: a beta-agonist for COPD, a diuretic for heart failure.<br>Opioids may then help. Study results are mixed. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | Morphine in renal impairment | Morphine-3-glucuronide accumulates and is neurotoxic: hyperalgesia, allodynia and myoclonus. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
 | MRC breathlessness grades 1 to 3 | 1: only on strenuous exercise. 2: hurrying on level ground or up a slight hill.<br>3: walks slower than most people, or stops after 15 minutes at own pace. | <span class="study-source-link"><a href="?chapter=69#p1074">p. 1074</a></span> |
@@ -364,7 +366,7 @@ Two other tools:
 - **בקהילה (סעיף 5):** כל קופת חולים מחויבת להפעיל **מערך פליאטיבי ייעודי לבית המטופל הזמין 24 שעות ביממה** (הוספיס בית) ושירותי ייעוץ פליאטיבי בכל מחוז.
 - **בבתי חולים ובמוסדות סיעודיים (סעיפים 4, 7–8):** בבתי חולים כלליים וגריאטריים נדרשים שירות אשפוזי, אמבולטורי וייעוץ על ידי **צוות ייעודי רב־מקצועי** (רופא, אחות, פסיכולוג ועובדת סוציאלית); מוסדות סיעודיים ושיקומיים מחויבים להערכת כאב ולמענה לצרכים פיזיים ונפשיים, לאספקת אופיואידים ולשימוש בייעוץ פליאטיבי, ובמוסד עם סיעוד מורכב יוכשר הצוות הפליאטיבי.
 - **אוכלוסיית יעד שאינה מוגבלת לאונקולוגיה (סעיף 6):** לצד סרטן עם מצוקה גופנית/נפשית ניכרת בכל שלב, הזכאות כוללת במפורש **אי־ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת וחולים מחוסרי הכרה**.
-- **חובת הקלת סבל (חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23):** מחייבת הקלה מרבית על כאב וסבל גם כאשר הטיפול כרוך בסיכון סביר לחיי המטופל.
+- **חובת הקלת סבל (חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23):** מחייבת הקלה מרבית על כאב וסבל גם כאשר הטיפול כרוך בסיכון סביר לחיי המטופל, בכפוף לרצונו.
 
 **שימוש בהוספיס בית וטיפול בתסמינים שאינם כאב בישראל (מחקרי עוקבה שעברו ביקורת עמיתים).**
 - **מעבר בעשור האחרון לדמנציה ולהוספיס בית שאינו אונקולוגי (2014–2023):** מבין **25,673** מטופלים בהוספיס הבית של צבר רפואה, שיעור חולי הסרטן ירד מ־**88.6%** ב־2014 ל־**57.8%** ב־2023, בעוד קבלות בגין **דמנציה** עלו מ־**0%** ל־**19.6%**. משך השהייה החציוני עלה מ־**20 ל־35 ימים**, והארוך ביותר נצפה בדמנציה ובמחלות נוירודגנרטיביות. שחרור בעודם בחיים בקבוצת הדמנציה עלה מ־**12.2% ל־20%**<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/42136049/">J Palliat Med, 2026</a>)</span>.

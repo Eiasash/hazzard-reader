@@ -62,7 +62,7 @@ In septic shock at age 65 or older, aim first for a mean arterial pressure of 60
 
 Give full initial and loading doses promptly, then adjust maintenance for renal or hepatic function and interactions.
 
-Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. In renal impairment the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min, give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#kidney-doses-and-drug-dangers">Chapter 105</a>)</span>.
+Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. In renal impairment the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min (the label, 2023: 11 to 29), give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#kidney-doses-and-drug-dangers">Chapter 105</a>)</span>.
 
 ### The organism is susceptible and he does not improve
 
@@ -82,7 +82,7 @@ The book counts pneumonia within 10 to 14 days after discharge as hospital-acqui
 
 Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRSA) pneumonia but is ineffective for CDI. Oral vancomycin is barely absorbed, so it does not treat the lung.
 
-**Now:** A hospital stay alone is no reason for such breadth. With IV antibiotics in the last 90 days it is one, if the pneumonia is severe<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
+**Now:** A hospital stay alone is no reason for such breadth. With IV antibiotics in the last 90 days it is one, if the pneumonia is severe and this is a proven risk in your hospital. Take cultures and a nasal MRSA test, and narrow<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
 Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This chapter also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
 
@@ -92,10 +92,10 @@ Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapte
 
 | The infection | First drugs | What decides |
 |---|---|---|
-| Severe hospital-acquired pneumonia | Intravenous vancomycin plus cefepime, piperacillin-tazobactam or meropenem | Linezolid can substitute for vancomycin.<br>Not severe, low MRSA risk: the same without vancomycin, or levofloxacin alone. |
+| Severe hospital-acquired pneumonia | Intravenous vancomycin plus cefepime, piperacillin-tazobactam or meropenem | Linezolid can substitute for vancomycin.<br>Not severe, low MRSA risk: the same without vancomycin, or levofloxacin alone.<br>Legionella suspected: add azithromycin or levofloxacin. |
 | Urinary sepsis with a catheter | From the community: a third-generation cephalosporin such as ceftriaxone, plus ampicillin or vancomycin.<br>Caught in hospital: vancomycin plus a third-generation cephalosporin or a fluoroquinolone. | Cover enterococci and exchange catheter early. |
 | Bacterial meningitis | Ampicillin, ceftriaxone and vancomycin.<br>Dexamethasone with or before them. | Ampicillin is for *Listeria*, after age 50 or with comorbid disease.<br>Severe penicillin allergy: vancomycin, aztreonam and trimethoprim-sulfamethoxazole (TMP-SMX). |
-| Abdominal infection | Ampicillin-sulbactam plus gentamicin, or piperacillin-tazobactam, or a carbapenem | Surgery: nearly always for ischemic colitis or an abscess, rarely for diverticulitis. |
+| Abdominal infection | Ampicillin-sulbactam plus gentamicin, or piperacillin-tazobactam, or a carbapenem, or ampicillin with gentamicin and metronidazole.<br>With a serious beta-lactam allergy: tigecycline | Surgery: nearly always for ischemic colitis or an abscess, rarely for diverticulitis. |
 | Infected venous catheter | Vancomycin.<br>Immunocompromised: add cefepime or ceftazidime. | Septic thrombophlebitis needs surgery. |
 | Severe surgical wound infection | Vancomycin plus a third-generation cephalosporin, piperacillin-tazobactam or a carbapenem | Reopen and explore the wound. |
 | Acute sinusitis | Rarely needed.<br>Beyond 10 days: amoxicillin-clavulanate. | Penicillin allergy without anaphylaxis: oral cephalosporin.<br>Refractory: levofloxacin. |
@@ -234,7 +234,7 @@ One exception: after multiple recurrences, vancomycin 125 mg daily may be consid
 
 Fever of unknown origin (FUO) means fever above 38.3 °C for **at least 3 weeks**, undiagnosed after 1 week of evaluation. **Exam:** that a week of fever is enough in older adults was a wrong choice.
 
-> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: at least twice over that time, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
+> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: 38.3 °C or more at least twice over that time, in a patient who is not immunocompromised, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
 
 ### Causes in older adults
 
@@ -277,7 +277,7 @@ Infections lead in these older adults and in non-Western cohorts, whereas noninf
 
 ### Giant cell arteritis behind the fever
 
-When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. The first imaging test is now ultrasound of the temporal and axillary arteries where expertise exists, with MRI as an alternative<span class="study-source-link"> (EULAR, 2023)</span>.
+When the **ESR is elevated**, consider temporal artery biopsy even without cranial symptoms or physical findings. The first imaging test is now ultrasound of the temporal and axillary arteries where expertise exists, with FDG-PET or MRI as an alternative<span class="study-source-link"> (EULAR, 2023)</span>.
 
 PET/CT can diagnose most cases of GCA, but **a negative scan does not exclude it**. Some authors then skip the biopsy. From age 55 it is still advised<span class="study-source-link"> (Harrison 22e, p. 153, 2025)</span>, and it is the safe answer. In small studies the arteries of the head took up the tracer in 64% to 82% of the patients.
 
@@ -327,8 +327,8 @@ Function decides the strategy, never age alone.
 |---|---|---|
 | Debridement, implant kept | Within one of the time limits.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
 | One-step exchange | Past one limit or both.<br>Highly susceptible organism. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
-| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant. |
-| Suppression | Both limits passed.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
+| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant.<br>Then antibiotics until the cultures from the operating room are negative. |
+| Suppression | Both limits passed.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | Debridement, then 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
 | Palliative care | Any symptom duration.<br>To avoid sepsis or relieve pain. | Lifelong oral.<br>Consider amputation. |
 
 ### The heart valve
@@ -470,7 +470,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 | Sepsis: when to start antibiotics | Septic shock or probable sepsis: ideally within 1 hour.<br>Possible sepsis without shock: within 3 hours if concern persists. | <span class="study-source-link">Surviving Sepsis Campaign, 2026</span> |
 | First dose in a serious infection | Do not "start low, go slow". Give the full first dose promptly, then adjust the later doses. | <span class="study-source-link"><a href="?chapter=104#p1667">p. 1667</a></span> |
 | Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>A transesophageal echo finds 45% more than a transthoracic one. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
-| Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable.<br>If the patient will not walk again, the book does not ask for a stable implant. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
+| Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable and the organism is sensitive to a well-absorbed tablet.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable.<br>If the patient will not walk again, the book does not ask for a stable implant. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1676</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · <a href="?chapter=105#p1693">Hazzard pp. 1693–1694</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-c8b02247f79a908e51cd5f6b,mcq-cb2418301a941a2746f83dca,mcq-9314de1137fde9d2d0386670,mcq-69627e46d0dee853a8d53e0e,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-80b1b47e42e14b119b805b9f,mcq-863336ec5faa197f470aa3e6,mcq-2f8468da786ef8f8b77c15fe,mcq-4022e7f03af5b3eaeb7ba769">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -513,7 +513,7 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 | Suspected syndrome | Clinical category | Minimum criteria |
 | --- | --- | --- |
 | **Urinary tract infection** | Fever, no catheter | At least one of: new or worsening urgency, frequency, suprapubic pain, gross hematuria, CVA tenderness, or urinary incontinence |
-| **Urinary tract infection** | Fever, chronic indwelling catheter | New CVA tenderness *and* rigors without other cause, *or* new-onset delirium |
+| **Urinary tract infection** | Fever, chronic indwelling catheter | New CVA tenderness *and* rigors without other cause, *or* new-onset delirium (Hazzard p. 1706 gives the same Loeb criteria as any one of fever, rigors, new delirium or flank tenderness) |
 | **Respiratory tract infection** | High fever (>38.9 °C) | Respiratory rate >25 breaths/min *or* productive cough |
 | **Respiratory tract infection** | Fever ≤38.9 °C | Cough *plus* at least one of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
 | **Respiratory tract infection** | Afebrile with COPD | New or increased cough *and* purulent sputum production |

@@ -32,7 +32,7 @@ Loss of grammar is not normal aging. Test hearing before blaming comprehension. 
 
 The average 85-year-old learns and recalls about half the list items of age 18<span class="study-source-link"> (Harrison 22e, p. 194)</span>. Teach him to group items by category: it narrows the age gap in recall, and some older adults do it less. As reactions slow, watch his driving.
 
-In one study older adults more often failed to correct a judgment of someone that proved partly false<span class="study-source-link"> (Chen, 2000)</span>; an earlier one did not find it<span class="study-source-link"> (Hess, 1994)</span>. **Exam:** being influenced by a **first impression** was credited as normal aging.
+In one study older adults more often failed to correct a judgment of someone that proved partly false<span class="study-source-link"> (Chen, 2000)</span>; an earlier one did not find it<span class="study-source-link"> (Hess, 1994)</span>. **Exam:** being influenced by a **first impression** was credited as normal aging. The question was cancelled and every choice credited.
 
 <p class="section-sources">Sources: <a href="?chapter=57#p854">Hazzard pp. 854–856</a>, <a href="?chapter=57#p862">862</a>, <a href="?chapter=57#p867">867</a>, <a href="?chapter=57#p869">869</a>; Harrison 22e, p. 194; Chen and Blanchard-Fields, correcting social judgments, 2000; Hess and Pullen, impression change, 1994</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8e48e83c0431ef1068a73da5,mcq-2c222ff05e233d6a6fe09f61,mcq-337fb16dd9a502a6454e5030">Asked 3x · 2026, 2024, 2022</a></p>
@@ -107,7 +107,7 @@ Once impairment is proven, these are recommended: a blood count, a metabolic pan
 | **Uncontrolled hypertension** | It may impair speed, attention, planning, verbal fluency, drawing and sometimes memory. | Lower the pressure gradually and monitor it.<br>If it was high for years, sudden sharp lowering may starve the brain of blood. |
 | **Type 2 diabetes** | **Complex attention** most often: he cannot handle several streams of information, or attend when something competes.<br>**Verbal memory**: he has trouble taking in new verbal information. | Treating the diabetes may improve his thinking (<a href="?chapter=99s&amp;focus=full">glucose goals</a>). |
 | **Chronic kidney disease** | Early stage: speed and attention<br>Moderate stage: memory and planning<br>End stage: memory and visuospatial skills<br>Any stage: language may decline | Dialysis or a transplant often improves or steadies thinking.<br>Between 10% and 40% of these patients have cognitive impairment. |
-| **COPD** | Memory, attention, abstraction and speed, probably from low oxygen | Oxygen helps thinking modestly.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">Home oxygen</a> is for a resting saturation of **88% or less**, or a PaO2 of 55 mm Hg or less. |
+| **COPD** | Memory, attention, abstraction and speed, probably from low oxygen | Oxygen helps thinking modestly.<br><a href="?chapter=81s&amp;focus=full#home-oxygen">Home oxygen</a> is for a resting saturation of **88% or less**, or a PaO2 of 55 mm Hg or less. With heart failure or cor pulmonale, pulmonary hypertension or a hematocrit above 55% it is up to 89% or 59 mm Hg. |
 | **Sleep apnea** | Attention, memory and planning.<br>In old age this link may be weak or absent, but the risk of later dementia is higher. | CPAP may improve some aspects of thinking in some patients. |
 | **Recent heart surgery** | Attention, speed, memory and visuospatial skills, straight after the operation.<br>Decline is reported in 30% to 70% at discharge, and 15% to 25% are still impaired at 12 months. | Thinking often steadies or improves over about 12 months.<br>Keep checking it, because some patients decline further. |
 | **Low vitamin B12 or folate** | The pattern varies, and the evidence is mixed | Replace what is low.<br>A benefit for thinking is not widely shown, and the effects of low B12 may persist.<br>Vitamin D supplements have no clear benefit either. |
@@ -115,7 +115,7 @@ Once impairment is proven, these are recommended: a blood count, a metabolic pan
 
 **After heart surgery** the risk is higher with older age, cerebrovascular or neurodegenerative disease, a long bypass time, manipulation of the ascending aorta and brain hyperthermia.
 
-**Coronary artery disease** first slows attention, speed and planning, and later memory and fluency. The evidence that cardiac rehabilitation and exercise improve thinking is limited.
+**Coronary artery disease** first slows attention and speed. Reasoning, verbal memory, vocabulary and fluency suffer too, and visuospatial function may decline most over time. The evidence that cardiac rehabilitation and exercise improve thinking is limited.
 
 In people with hypertension aged 50 or older, aiming for a systolic pressure **below 120** instead of below 140 mm Hg lowered mild cognitive impairment, though not dementia alone<span class="study-source-link"> (Harrison 22e, p. 3489, 2025)</span>. The goals for each patient stand under <a href="?chapter=79s&amp;focus=full#bp-comparison">Hypertension</a>.
 
@@ -149,7 +149,9 @@ In people with hypertension aged 50 or older, aiming for a systolic pressure **b
 
 In corticobasal syndrome memory usually holds early. In up to 30% of some series it is Alzheimer disease<span class="study-source-link"> (Harrison 22e, p. 3488)</span>.
 
-The frontotemporal group starts gradually, usually in the late 50s to early 60s. In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family. Three of six features make it **possible**. Functional decline with frontal or temporal atrophy makes it **probable**.
+The frontotemporal group starts gradually, usually in the late 50s to early 60s. In the behavioral variant the MMSE and even detailed tests can be normal early, so ask the family.
+
+Three of six features make it **possible**: disinhibition, apathy, loss of empathy, repetitive or compulsive behavior, craving sweets or putting things in the mouth, and executive loss with memory and visuospatial function spared. Functional decline with frontal or temporal atrophy makes it **probable**.
 
 Under age 65 the frontotemporal group is thought to be the second most common dementia. Up to 75% of proven cases also meet the criteria for probable Alzheimer disease.
 
@@ -204,9 +206,9 @@ In patients who respond to temporary CSF drainage, shunting improves gait at 3 m
 
 ## He has Parkinson disease and his thinking fails
 
-Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
+Give a **cholinesterase inhibitor**, donepezil or rivastigmine. It helps thinking at all stages, with limited effect. Now: not in mild cognitive impairment (Parkinson guideline, 2024). The rivastigmine patch is approved for mild to moderate dementia with Parkinson disease<span class="study-source-link"> (Exelon label)</span>.
 
-At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with it for 20 years or more, over 80% are expected to get dementia.
+At the diagnosis of Parkinson disease 10% to 30% already have cognitive impairment. Mild cognitive impairment affects about 30% to 40%. Of those who live with Parkinson disease for 20 years or more, over 80% are expected to get dementia.
 
 Levodopa and dopamine agonists treat movement and can bring hallucinations and confusion, agonists more often. Anticholinergics can also bring hallucinations. If levodopa or an agonist causes psychosis, **quetiapine or clozapine** can usually control it. Avoid other antipsychotics, because they more often worsen movement.
 

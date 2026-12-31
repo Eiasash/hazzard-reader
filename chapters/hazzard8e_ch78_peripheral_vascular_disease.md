@@ -154,7 +154,7 @@ with results eagerly awaited to clarify the best option for management of caroti
 
 > Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— [CREST-2, N Engl J Med, 2026](https://doi.org/10.1056/NEJMoa2508800)</span>
 
-> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now: from age 70. Within 14 days of symptoms, also endarterectomy at any age. <span class="study-source-link">— [ESVS, 2023](https://doi.org/10.1016/j.ejvs.2022.04.011)</span>
+> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now: after symptoms, from age 70. Within 14 days of symptoms, also endarterectomy at any age. <span class="study-source-link">— [ESVS, 2023](https://doi.org/10.1016/j.ejvs.2022.04.011)</span>
 
 ## AORTIC ANEURYSM
 
@@ -211,7 +211,7 @@ Data from Chaikof EL, Dalman RL, Eskandari MK, et al. The Society for Vascular S
 - **What it is for:** Society for Vascular Surgery 2018 intervals for repeat imaging of an abdominal aortic aneurysm (AAA) that is not yet large enough for repair.
 - **Intervals by maximum diameter:** 3.0–3.9 cm every 3 years; 4.0–4.9 cm every year; 5.0–5.4 cm every 6 months; all are weak recommendations on low-quality evidence.
 - **What it means:** repair is generally considered once the diameter exceeds 5 to 5.5 cm; new symptoms that may come from the aneurysm call for imaging at once, whatever the schedule.
-- **Exam trap:** the interval shortens as the aneurysm grows because rupture risk rises with diameter; an older adult with a small AAA needs follow-up imaging, not repair.
+- **Exam trap:** the interval shortens as the aneurysm grows because rupture risk rises with diameter; an older adult with a small AAA needs follow-up imaging, not repair, unless it grows by more than 0.5 cm in 6 months or hurts.
 - **Memory hook:** the AAA clock speeds up as it grows: **3** cm every **3** years, **4** cm every year, **5** cm every **6** months, and **5.5** cm (men) means repair.
 
 Additionally, these benefits allow expansion to candidates who would not tolerate an open procedure. In spite of these immediate perioperative benefits, numerous studies have documented similar quality of life, and similar long-term morbidity and mortality comparing the endovascular to open repair. The gain of 6 to 8 weeks of pain-free recovery and similar outcomes has led to the utilization of the endovascular approach as the first-line treatment in the geriatric population, with over 90% of patients now anatomically suitable for graft placement.

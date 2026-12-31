@@ -282,7 +282,7 @@ Anemia or renal disease explained by iron deficiency or stable diabetic nephropa
 
 ### Follow-up
 
-MGUS is found in 1% of people above age 50 and up to 10% above age 75.
+MGUS is found in about 3% in the book, and by Harrison in 1% of people above age 50 and up to 10% above age 75.
 
 The risk of myeloma rises with three findings: a protein other than IgG, an abnormal FLC ratio, and an M-protein above 15 g/L. With all three, 60% progress over 20 years, with none 5%. At higher risk, repeat the electrophoresis, blood count, creatinine and calcium **every 6 months**.
 
@@ -324,7 +324,7 @@ Multiple punched-out bone lesions suggest myeloma and warrant serum protein stud
 
 ### Myeloma drugs
 
-The stage comes from two blood tests (International Staging System):
+The **Revised** International Staging System, now in use, adds LDH and the high-risk chromosome changes t(4;14), t(14;16) and del(17p) to two blood tests. The older system has only the two tests:
 
 - **Stage I:** β2-microglobulin below 3.5 mg/L, and albumin 3.5 g/dL or more. Half are alive after 62 months.
 - **Stage II:** neither I nor III. Half are alive after 44 months.
@@ -421,7 +421,7 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 
 In Hazzard, blasts climb by tens: under **10%** is **C**hronic (**C**alm), **10% to 19%** is **A**ccelerated (**A**larm), **20%** or more is **B**last (**B**lown). Harrison starts the last two at 15% and 30%.
 
-Without so many blasts these also mean the accelerated phase: platelets below 100,000/µL, or above 1,000,000/µL in spite of treatment. Blasts outside the marrow mean the blast phase.
+Without so many blasts these also mean the accelerated phase: platelets below 100,000/µL, or above 1,000,000/µL in spite of treatment, basophils above 20%, a new chromosome change, or a growing spleen or white count on treatment. Blasts outside the marrow mean the blast phase.
 
 Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage.
 
@@ -533,7 +533,7 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 | Follicular lymphoma, symptoms or bulk | Rituximab with bendamustine, CHOP or CVP (CHOP without doxorubicin) | For control, not cure. |
 | Follicular lymphoma, frail | Rituximab alone, or low-dose radiation to the site that troubles him | May palliate effectively. |
 | Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
-| Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin | Protects older patients' lungs. |
+| Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin, with or without radiation by place and response | Protects older patients' lungs. |
 
 With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
 
@@ -543,9 +543,9 @@ With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid a
 
 - symptomatic splenomegaly
 - pleural effusion or ascites
-- B symptoms or low blood counts
+- B symptoms, or neutrophils below 1.0 × 10⁹/L or platelets below 100 × 10⁹/L
 - high LDH or a performance status of at least 1
-- high β2-microglobulin, or more than 5 × 10⁹/L lymphoma cells in the blood
+- β2-microglobulin of 3 mg/L or more, or more than 5 × 10⁹/L lymphoma cells in the blood
 
 Average survival can be longer than 15 years.
 
@@ -561,7 +561,7 @@ Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is poss
 
 The **International Prognostic Index (IPI)** gives 1 point for each of five signs:
 
-- age 60 or more
+- age above 60
 - high LDH
 - performance status 2 or more
 - stage III or IV
@@ -635,8 +635,8 @@ Lymphoma is associated with:
 | Diagnosing CLL | Chronic lymphocytic leukemia (CLL) needs monoclonal B lymphocytes of 5 × 10⁹/L or more on flow cytometry. | <span class="study-source-link"><a href="?chapter=95#p1490">p. 1490</a></span> · <span class="exam-chip">2020</span> |
 | Poor outlook in older adults with AML | Unfavorable cytogenetics and acute myeloid leukemia (AML) after MDS are more frequent.<br>Untreated, median survival is under 2 months. | <span class="study-source-link"><a href="?chapter=95#p1487">p. 1487</a></span> · <span class="exam-chip">2025</span> |
 | Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells ≥60%, light-chain ratio ≥100.<br>Or over 1 MRI lesion ≥5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |
-| Lymphoma translocations | Burkitt: t(8;14).<br>Follicular: t(14;18).<br>Mantle cell: t(11;14). | <span class="study-source-link"><a href="?chapter=95#p1493">p. 1493</a></span> · <span class="exam-chip">2023</span> |
-| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1504">p. 1504</a></span> · <span class="exam-chip">2021</span> |
+| Lymphoma translocations | Burkitt: t(8;14).<br>Follicular: t(14;18).<br>Mantle cell: t(11;14). | <span class="study-source-link"><a href="?chapter=95#p1494">p. 1494</a></span> · <span class="exam-chip">2023</span> |
+| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1505">p. 1505</a>; Harrison 22e, p. 892</span> · <span class="exam-chip">2021</span> |
 | Treating acute promyelocytic leukemia (APL) | Start all-trans retinoic acid (ATRA) at once on suspicion.<br>White cells 10,000/µL or less: add arsenic. Above: add an anthracycline. | <span class="study-source-link"><a href="?chapter=95#p1489">p. 1489</a></span> |
 | Smoldering myeloma | M-protein ≥30 g/L, urine ≥500 mg a day, or 10% to under 60% plasma cells, without CRAB damage.<br>Monitor every 3 to 6 months. About 50% progress within 5 years. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
 | Advanced Rai stages of CLL | Stage III: hemoglobin below 11 g/dL.<br>Stage IV: platelets below 100,000/µL. |  |

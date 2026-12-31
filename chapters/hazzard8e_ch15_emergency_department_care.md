@@ -139,7 +139,7 @@ ED nurse or physician judgment alone is inadequate to identify delirium accurate
 
 1. **Brief Confusion Assessment Method** (Administration time 2 minutes.) — **I. ALTERED MENTAL STATUS (AMS):** Acute; Fluctuating; None (RASS Score 0). If None, then No Delirium; if Acute or Fluctuating, then go to step 2.
 2. **II. INATTENTION:** Can you spell "lunch" backward? OR Can you name the months backward from December to July? If Correct or 1 Error, then No Delirium; if >1 Error or If Patient Agitated/Sedated, then go to step 3.
-3. **III. ALTERED LEVEL OF CONSCIOUSNESS — Richmond Agitation Sedation Scale (RASS):** if 0, then No Delirium; otherwise go to step 4.
+3. **III. ALTERED LEVEL OF CONSCIOUSNESS — Richmond Agitation Sedation Scale (RASS):** if 0, then No Delirium; otherwise go to step 4 (misprint: any score other than 0 makes bCAM positive; at 0 step 4 decides).
 4. **IV. DISORGANIZED THINKING:** Can you name the months backward from December to July?
    - Will a stone sink in water?
    - Are there fish in the sea?
@@ -292,7 +292,7 @@ As the proportion of older adults presenting to EDs increases in coming decades,
 - **What it is for:** compares the screens that try to pick out older ED patients at risk of return visits, functional decline, readmission or death, by how often they have been tested and how well they predict (positive likelihood ratio).
 - **How to read the numbers:** a positive likelihood ratio near 1 adds almost nothing, 2–5 helps a little; the most studied tools, Identification of Seniors at Risk (ISAR, 20 studies) and Triage Risk Screening Tool (TRST, 14 studies), range only about 0.7–1.6, while the Clinical Frailty Scale (30-day mortality, intensive care, admission) and newer tools such as Acutely Presenting Older Patient (APOP, 3.3) and Pro-Age (2.4) rest on single studies.
 - **What it means:** no ED vulnerability tool is accurate enough on its own to decide care; frailty judgement plus routine delirium and fall measures are the practical approach.
-- **Exam trap:** the most widely used screen (ISAR) is not the most accurate; its likelihood ratios hardly differ from 1.
+- **Exam trap:** the most studied screen (ISAR) is not the most accurate; its likelihood ratios hardly differ from 1.
 - **Memory hook:** pooled, ISAR, TRST and VIP have a positive likelihood ratio of **0.98 to 1.40**: a positive screen barely moves the risk.
 
 Frailty is an increased vulnerability to incomplete homeostasis after a physiological stressor. While early constructs of frailty failed to identify ED older adults at increased risk of preventable short-term adverse outcomes to the same extent as the instruments described in Table 15-4, the Clinical Frailty Scale appears to be a feasible, accurate, and reliable instrument to predict 30-day mortality. Whether the Clinical Frailty Scale can stratify older adults into higher or lower risk of return visits or functional decline, or if such identification can be linked to interventions that alter that trajectory, remains to be determined.

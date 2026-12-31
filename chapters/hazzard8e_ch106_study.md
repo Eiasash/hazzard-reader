@@ -108,8 +108,8 @@ A newer tool (AHRQ) accepts two of these signs without fever. Rigors and new del
 | Tool | No catheter | Catheter |
 |---|---|---|
 | **AHRQ** | Dysuria alone.<br>Fever with one urinary sign.<br>Two urinary signs without fever. | Fever, flank pain or another acute pain.<br>Rigors, a dramatic mental change, low blood pressure. |
-| **IOU, for cystitis** | Dysuria with gross hematuria, suprapubic pain or frequency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
-| **Delphi, for the frail** | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
+| **IOU, for cystitis** | Dysuria with gross hematuria, suprapubic pain, frequency or urgency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
+| **Delphi, for the frail** | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Flank pain with fever, rigors or clear delirium, and no other focus.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
 
 Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
 
@@ -253,7 +253,7 @@ A stable patient with mild to moderate illness and enough support can be treated
 
 **Still febrile after 4 or 5 days of treatment?** Think of an abscess in or around the kidney<span class="study-source-link"> (Harrison p. 1075)</span>.
 
-**Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison p. 1075)</span>.
+**Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison pp. 1075, 2453)</span>.
 
 ### The first drug
 
@@ -261,7 +261,7 @@ With fever and vomiting, start **IV ceftriaxone**. Never give nitrofurantoin, or
 
 At home you may start with a fluoroquinolone tablet alone. Before any other empiric tablet, give one dose of a **long-acting injected drug**, such as ceftriaxone or ertapenem. Where local fluoroquinolone resistance is above 10%, avoid this class, or give the injected dose before it too.
 
-**No fluoroquinolone** if she took one in the past 12 months<span class="study-source-link"> (IDSA, 2025)</span>, if resistant bacteria or side effects are likely, or after a tendon rupture<span class="study-source-link"> (ciprofloxacin label, 2025)</span>.
+**No fluoroquinolone** if she took one in the past 12 months<span class="study-source-link"> (IDSA, 2025)</span>, if resistant bacteria or side effects are likely, or after a tendon disorder, tendinitis or tendon rupture<span class="study-source-link"> (ciprofloxacin label, 2025)</span>.
 
 **After an earlier resistant culture**, avoid the drug that the organism resisted. Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices.
 
@@ -277,7 +277,7 @@ When she is better and the culture is back, change to a fluoroquinolone or TMP-S
 
 **Now:** in a patient who improves, 5 to 7 days of a fluoroquinolone or 7 days of another drug. With gram-negative bacteremia, 7 days whatever the drug. Count the days from the first day of an effective drug<span class="study-source-link"> (IDSA, 2025)</span>.
 
-Most of these studies left out catheters, severe sepsis, immunosuppression, abscess, chronic kidney disease and complete obstruction.
+Most of these studies left out catheters, severe sepsis, immunosuppression, abscess, chronic kidney disease, complete obstruction, bacterial prostatitis and urologic surgery.
 
 ## What the antibiotic can do to her
 
@@ -292,7 +292,7 @@ Most of these studies left out catheters, severe sepsis, immunosuppression, absc
 
 | She also takes | What happens, and what to do |
 |---|---|
-| **A sulfonylurea** | She is confused and sweating from hypoglycemia. Measure glucose at once.<br>Stop the sulfonylurea during the course. Metformin may continue with normal kidney function. |
+| **A sulfonylurea** | She is confused and sweating from hypoglycemia. Measure glucose at once.<br>Measure glucose more often during the course, and consider stopping the sulfonylurea. Metformin may continue with normal kidney function. |
 | **Warfarin** | The INR rises and she may bleed. Avoid the pair when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>Usually cut warfarin by at least 50% for the whole course. |
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
@@ -416,7 +416,7 @@ In a study of 25 nursing homes, a program against needless antibiotics for cysti
 | Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
 | Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
-| Staphylococcus aureus in the urine | Without a catheter, suspect spread from the blood and look for bacteremia. This includes methicillin-resistant strains. | <span class="study-source-link"><a href="?chapter=106#p1701">p. 1701</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2023</span> |
+| Staphylococcus aureus in the urine | Without a catheter, suspect spread from the blood and look for bacteremia. This includes methicillin-resistant strains. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2023</span> |
 | Bacteriuria without symptoms after a kidney transplant | **Exam and IDSA:** more than 1 month after transplant, do not screen or treat.<br>**Israeli hospital circular:** kidney recipients are an exception, with no time limit. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
 | Old catheter before a culture | Replace or remove a catheter that has been in place for over 2 weeks before you take the culture. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a></span> |
 | Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
@@ -446,7 +446,7 @@ Table 106-3 (p. 1705): surveillance definition of urinary tract infection in lon
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Pyuria cutoff and predictive value** | Defines pyuria as **≥10 WBCs per high-power field (hpf)**; notes poor specificity in older women | Sets pyuria at **≥10 WBCs per low-power field (lpf)**; **30%** of asymptomatic older adults have persistent pyuria, while a **negative urinalysis for pyuria is 99% predictive** that bacteriuria and UTI are absent |
+| **Pyuria cutoff and predictive value** | Defines pyuria as **≥10 WBCs per high-power field (hpf)**. Harrison notes its poor specificity | Sets pyuria at **≥10 WBCs per low-power field (lpf)**; **30%** of asymptomatic older adults have persistent pyuria, while a **negative urinalysis for pyuria is 99% predictive** that bacteriuria and UTI are absent |
 
 - **Non-UTI causes of pyuria:** Pyuria can also result from **nephrolithiasis** or adjacent bowel inflammation (**diverticulitis**, **inflammatory bowel disease**, or **intraabdominal abscess**).
 

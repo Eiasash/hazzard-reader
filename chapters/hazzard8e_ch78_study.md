@@ -165,7 +165,7 @@ The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. 
 | **Men** | Over 65 who ever smoked, over 55 with a relative who had one | 65 to 74 who smoke or ever smoked: in the basic basket |
 | **Women** | At 65 who ever smoked or have such a relative | Man or woman with a parent, sibling or child who had one: ask for a referral |
 
-ESC 2024 recommends screening first-degree relatives of AAA patients (especially siblings) once they are older than 50, and screening may be considered in men older than 75 and in women older than 75 who smoke or have hypertension.
+ESC 2024 recommends screening first-degree relatives of AAA patients (especially siblings) from 50, and screening may be considered in men from 75 and in women from 75 who smoke or have hypertension.
 
 In the exam answer by the book. In your clinic order by the Israeli column.
 
@@ -197,13 +197,13 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 | It | More likely with |
 | --- | --- |
-| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
+| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, atherosclerosis, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
 | Grows | High age, severe heart disease, an earlier stroke, smoking |
 | Ruptures | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
 
 **With a small aneurysm he goes on** walking, swimming and cycling: effort does not rupture it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
 
-**The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit or renal arteries that are involved.
+**The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit, renal arteries that are involved or a complex pelvic anatomy.
 
 **After it:** CT after 1 month, then ultrasound once a year if nothing leaks and it does not grow<span class="study-source-link"> (ACC/AHA, 2022)</span>.
 
@@ -238,7 +238,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 ## Book quirks
 
-- On p. 1209, Hazzard prints PAD prevalence as 15%–20% over age 70 in the text and Key Clinical Point 1 versus up to 20% over age 75 in the epidemiology paragraph.
+- Hazzard prints PAD prevalence [<a href="?chapter=78#p1209">p. 1209</a>] as 15%–20% over age 70 in the text, up to 20% in Key Clinical Point 1, versus up to 20% over age 75 in the epidemiology paragraph.
 - On p. 1210, Hazzard prints intermittent claudication progression to critical limb ischemia or amputation as both 10% over 10 years and 2.5% annually.
 - On p. 1210, Hazzard misprints magnetic resonance angiography (MRA) as 'magnetic resonance imaging (MRA)', corrected on p. 1213.
 - On p. 1211, Hazzard misprints cilostazol as a 'phosphodiesterase II' inhibitor instead of phosphodiesterase III.
@@ -251,16 +251,16 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Claudication: artery or spine | Arteries: it eases within 10 minutes of standing still.<br>Spine: it takes 15 minutes to hours to ease, and leaning forward relieves it. | <span class="study-source-link"><a href="?chapter=78#p1209">p. 1209</a></span> · <span class="exam-chip">2024, 2021</span> |
-| First treatment of claudication | Stop smoking.<br>Walk past the pain for as long as is safe: supervised, 30 minutes, three times a week.<br>Angioplasty of a short lesion only if conservative care fails. | <span class="study-source-link"><a href="?chapter=78#p1211">p. 1211</a></span> · <span class="exam-chip">2024, 2021</span> |
+| Claudication: artery or spine | Arteries: it eases within 10 minutes of standing still.<br>Spine: it takes 15 minutes to hours to ease, and leaning forward relieves it. | <span class="study-source-link"><a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2024, 2021</span> |
+| First treatment of claudication | Stop smoking.<br>Walk past the pain for as long as is safe: supervised, 30 minutes, three times a week.<br>Angioplasty of a short lesion only if conservative care fails. | <span class="study-source-link"><a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1211">p. 1211</a>, <a href="?chapter=78#p1212">p. 1212</a></span> · <span class="exam-chip">2024, 2021</span> |
 | Statin after 75 | With established peripheral arterial disease (PAD), treat at any age.<br>For primary prevention it is uncertain. | <span class="study-source-link"><a href="?chapter=74#p1141">Ch. 74, p. 1141</a></span> · <span class="exam-chip">2022</span> |
-| Carotid stenosis without symptoms | Endarterectomy at over 70% to 80% stenosis, with more than 5 years to live.<br>Now adding stenting to intensive drugs lowers stroke risk. Added endarterectomy showed no clear benefit. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a></span> · <span class="exam-chip">2021</span> |
+| Carotid stenosis without symptoms | Endarterectomy at over 70% to 80% stenosis, with more than 5 years to live.<br>Now adding stenting to intensive drugs lowers stroke risk. Added endarterectomy showed no clear benefit. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, <a href="?chapter=78#p1214">p. 1214</a></span> · <span class="exam-chip">2021</span> |
 | Carotid stenosis with symptoms | Below 50%, treat medically.<br>At 50% to 69%, weigh the small benefit. A frail patient gains less from surgery.<br>At 70% to 99%, aim for endarterectomy within 14 days after a TIA or nondisabling stroke.<br>Defer it after a disabling stroke or a large infarct. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, ESVS, 2023</span> · <span class="exam-chip">2023</span> |
-| Chronic venous disease | Hemosiderin staining of the lower legs: order venous duplex. Superficial reflux counts from 0.5 seconds.<br>Stockings: 20 to 30 mmHg for varicose veins, 30 to 40 for ulcers. Check the arteries first. | <span class="study-source-link"><a href="?chapter=78#p1217">p. 1217</a>, Harrison 22e, p. 2181</span> · <span class="exam-chip">2026</span> |
+| Chronic venous disease | Hemosiderin staining of the lower legs: order venous duplex. Superficial reflux counts from 0.5 seconds.<br>Stockings: 20 to 30 mmHg for varicose veins, 30 to 40 for ulcers. Check the arteries first. | <span class="study-source-link"><a href="?chapter=78#p1216">p. 1216</a>, <a href="?chapter=78#p1217">p. 1217</a>, Harrison 22e, p. 2181</span> · <span class="exam-chip">2026</span> |
 | Statin in diabetes, age 40 to 75 | No cardiovascular disease: at least a moderate-intensity statin, LDL below 100 mg/dL.<br>With another risk factor or 10-year risk of 10% or more: high intensity, below 70. | <span class="study-source-link">ADA Standards of Care, Section 10, 2027</span> · <span class="exam-chip">2022</span> |
 | Ankle-brachial index (ABI) | 0.90 or less is abnormal. 1.00 to 1.40 is normal.<br>Over 1.40 the arteries do not compress: use the toe-brachial index, abnormal at 0.70 or less. | <span class="study-source-link"><a href="?chapter=78#p1210">p. 1210</a>, 2024 American PAD guideline</span> |
-| Carotid surgery or stent in old age | Above 80, prefer endarterectomy over transfemoral stenting. Now, after symptoms, from age 70. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a>, ESVS, 2023</span> |
-| Accepted risk of carotid surgery | Stroke or death within 30 days: under 3% without symptoms, under 6% with symptoms. | <span class="study-source-link"><a href="?chapter=78#p1213">p. 1213</a></span> |
+| Carotid surgery or stent in old age | Above 80, prefer endarterectomy over transfemoral stenting. Now, after symptoms, from age 70. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, ESVS, 2023</span> |
+| Accepted risk of carotid surgery | Stroke or death within 30 days: under 3% without symptoms, under 6% with symptoms. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a></span> |
 | Abdominal aortic aneurysm: repair | Over 3 cm in men is an aneurysm (AAA).<br>Repair over 5.5 cm, or 5 cm in women. Repair too if it grows over 0.5 cm in 6 months.<br>New symptoms call for a new scan.<br>The usual growth is 0.1 to 0.4 cm a year. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
 | Aneurysm imaging intervals | 3.0 to 3.9 cm: every 3 years. 4.0 to 4.9 cm: every 12 months. 5.0 to 5.4 cm: every 6 months.<br>In women, every 6 months from 4.5 cm. | <span class="study-source-link"><a href="?chapter=78#p1215">p. 1215</a>, American aortic guideline, 2022</span> |
 | Follow-up after endovascular repair | CT at 1 month, then duplex every year if there is no endoleak and the sac has not grown. | <span class="study-source-link">American aortic guideline, 2022</span> |
@@ -294,7 +294,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **CEA vs stenting age threshold** | Prefers CEA over transfemoral CAS above age **80 years** | Prefers CEA over stenting above age **75 years** due to lower stroke risk, while listing **TCAR** as a high-risk option above age 75 |
-| **Asymptomatic carotid stenting (CREST-2)** | Does not establish routine asymptomatic stenting over medical therapy | Incorporates **CREST-2**, showing carotid stenting outperformed medical therapy alone for asymptomatic stenosis **≥70%**, with age alone no longer an exclusion criterion |
+| **Asymptomatic carotid stenting (CREST-2)** | Does not establish routine asymptomatic stenting over medical therapy | Incorporates **CREST-2**, showing carotid stenting outperformed medical therapy alone for asymptomatic stenosis **≥70%** |
 | **Asymptomatic repair threshold** | Considers asymptomatic CEA above **70%–80%** stenosis if 30-day risk **<3%** and life expectancy **>5 years** | States surgical correction for **70%–99%** asymptomatic stenosis and accepts 30-day stroke/death risk **≤3%** for **>60%** stenosis with life expectancy **>5 years** |
 
 - **Exam, imaging caveats, and surveillance:** Up to **90%** of patients with cerebrovascular disease have concurrent cardiovascular disease, and absence of a carotid bruit does **not** exclude significant stenosis. **MRA** tends to **overestimate** stenosis severity and is limited by cost, availability, and ferrous implants (though many centers now use MRI protocols for pacemakers and ICDs), so reserve it for suspected stroke with intracranial imaging or severe iodinated contrast allergy. Before a carotid intervention, most patients need both duplex and CT angiography. When CT angiography is not possible, two duplex scans are done by different examiners (Israeli Society for Vascular Surgery). <br><br>While the **USPSTF** advises against population screening, Ham's notes selected adults **>60 years** with risk factors (hypertension and CAD, current smoking, first-degree relative with stroke, or planned CABG) may be considered. After revascularization, obtain **postoperative duplex ultrasound within 30 days** (plus contralateral monitoring if >50% stenosis), followed typically by yearly duplex surveillance.

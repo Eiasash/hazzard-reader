@@ -71,7 +71,7 @@ In one model, three Ps feed insomnia. They are predisposing (anxiety), precipita
 
 **The next step of sleep restriction:** at 80% to 85% sleep efficiency, he goes to bed 15 minutes earlier. Repeat up to 8 hours, or what he needs.
 
-Sleep restriction can make him sleepier at first, so warn about driving and falls. With epilepsy, sleep restriction may be contraindicated<span class="study-source-link"> (Brazilian guideline, 2023)</span>. In older adults, cutting time in bed gradually may be safer<span class="study-source-link"> (Ham's 8e)</span>.
+Sleep restriction can make him sleepier at first, so warn about driving and falls. With epilepsy or bipolar disorder, sleep restriction may be contraindicated<span class="study-source-link"> (Brazilian guideline, 2023)</span>. In older adults, cutting time in bed gradually may be safer<span class="study-source-link"> (Ham's 8e)</span>.
 
 **Sleep hygiene, for bad sleep habits**
 
@@ -80,6 +80,7 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 - Regular hours.
 - No nap, or one a day of up to 30 minutes.
 - Exercise, not just before bed.
+- Time outdoors without sunglasses, best in the late afternoon.
 - A bath before bed, and tai chi, help some patients.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–658</a>, <a href="?chapter=44#p661">661–662</a>; Harrison 22e, p. 215; Ham's 8e, p. 356; AASM insomnia drug guideline (Sateia et al.), 2017; AASM chronic insomnia combination treatment guideline (Buysse et al.), 2026; Brazilian Sleep Association insomnia guideline, 2023</p>
@@ -173,6 +174,7 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Encourage exercise that suits him.
 - Keep nights dark and quiet, and match roommates by their sleep and wake times.
 - Check his drugs for those that sedate him or keep him awake.
+- Look for a sleep disorder, and treat it.
 
 **Hazzard:** melatonin at night and acupressure also look promising.
 
@@ -279,7 +281,7 @@ Moderate exercise, yoga, massage and pneumatic compression can be added.
 
 Check **serum ferritin** in every patient with RLS or PLMD, even when the hemoglobin is normal.
 
-> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. With ferritin above 75 and up to 100 µg/L, offer IV iron only. <span class="study-source-link">— AASM, 2025</span>
+> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption, though newer evidence suggests it in moderate to severe disease with a ferritin below 300. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. With ferritin above 75 and up to 100 µg/L, offer IV iron only. <span class="study-source-link">— AASM, 2025</span>
 
 In end-stage kidney disease, the guideline suggests IV iron sucrose when ferritin is below 200 ng/mL and transferrin saturation is below 20%<span class="study-source-link"> (AASM, 2025)</span>.
 
@@ -292,7 +294,7 @@ In end-stage kidney disease, the guideline suggests IV iron sucrose when ferriti
 | **Alpha-2-delta (α2δ) ligands: first** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin 300 mg<br>Lower the dose in kidney disease. |
 | **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
 | **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms |
-| **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg |
+| **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg; start with 2.5–5 mg in the evening<span class="study-source-link"> (Ham's 8e, p. 364)</span> |
 | **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
 
 **Exam:** magnesium is the drug that does not fit (2024). It is often suggested, as for leg cramps, but it is **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>.
@@ -374,7 +376,7 @@ CPAP modestly lowers blood pressure in hypertensive patients and supports sinus 
 
 A patient with minimal symptoms may decline. A **sleepy driver** must be urged to accept treatment and not to drive while sleepy.
 
-**In Israel**, daytime sleepiness from moderate or severe apnea is reported to the licensing institute. So is an AHI above 30 that is uncontrolled or judged risky by a sleep specialist ([Legal Issues](?chapter=26s&focus=full)).
+**In Israel**, daytime sleepiness from moderate or severe apnea is reported to the licensing institute. So is an AHI above 30 that is uncontrolled or judged risky by a sleep specialist, and any daytime sleepiness that treatment does not control, whatever its cause ([Legal Issues](?chapter=26s&focus=full)).
 
 **What goes wrong on CPAP**
 
@@ -393,7 +395,7 @@ A patient with minimal symptoms may decline. A **sleepy driver** must be urged t
 
 If he cannot tolerate CPAP, modest treatments together may be enough.
 
-**Hypnotics are avoided** in most patients with moderate to severe OSA. Avoid alcohol too.
+**Hypnotics are avoided** in most patients with moderate to severe OSA (Harrison). Hazzard counts possible early use of a hypnotic among the helps for getting used to the mask. Avoid alcohol too.
 
 **Instead of CPAP**
 
@@ -406,7 +408,7 @@ If he cannot tolerate CPAP, modest treatments together may be enough.
 | Asking for surgery | **Palate surgery (UPPP) or jaw advancement**<br>Surgery is less effective than CPAP. Jaw advancement works best, but many decline it. UPPP results vary. |
 | Overweight | **Weight loss**<br>It is the best prevention. |
 
-**Exam:** hypoglossal nerve stimulation for selected CPAP-intolerant patients with BMI below 32. No drug is approved for sleep apnea.
+**Exam:** hypoglossal nerve stimulation for selected CPAP-intolerant patients with moderate to severe apnea (AHI from 15) and BMI below 32. No drug is approved for sleep apnea.
 
 **Now:** such patients may have nerve stimulation up to BMI 40 and AHI 100, if the airway anatomy is suitable<span class="study-source-link"> (FDA, 2023; Harrison p. 2282)</span>. Tirzepatide 10 or 15 mg once a week, with diet and exercise, is approved for moderate-to-severe OSA in adults with obesity<span class="study-source-link"> (Zepbound label, 2026)</span>.
 
@@ -566,7 +568,7 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 - **Iron testing and supplementation protocol:** Obtain an **early morning fasting iron panel** (ferritin, iron, TIBC, % transferrin saturation) and hold oral iron **24–48 hours** before testing or retesting so results reflect baseline stores. <br><br>For oral therapy, give **ferrous sulfate 325 mg once daily** with **vitamin C 100–200 mg** on an empty stomach (twice-daily dosing raises **hepcidin**, reducing absorption and worsening constipation); recheck ferritin in **3–4 months** targeting **100 ng/mL**. Because iron effects take **1–3 months**, bridge with another agent if needed. <br><br>For IV iron (preferred at ferritin **75–100 ng/mL**), choose slower-releasing formulations (**ferric carboxymaltose**, **LMW iron dextran**, **ferumoxytol**) over IV iron sucrose or gluconate.
 
 <p class="hams-visual-caption" data-grouped-units="" data-reader-metadata="hams-label"><strong>RLS iron replacement protocol (From Ham's 8e, p. 364)</strong></p>
-<pre data-reader-metadata="hams-visual"><code class="language-flow">Oral iron absorbed (ferritin ≤75 ng/mL or TSAT <20%)?
+<pre data-reader-metadata="hams-visual"><code class="language-flow">Ferritin 75 to 100 ng/mL: IV iron only. Otherwise: oral iron absorbed (ferritin ≤75 ng/mL or TSAT <20%)?
 yes: Ferrous sulfate 325 mg once daily with fasting vitamin C 100–200 mg
 no: Slower-releasing IV iron (for ferritin 75–100 ng/mL, where oral iron is poorly absorbed)
 Recheck iron panel at 3–4 months (goal ferritin 100 ng/mL; clinical effect takes 1–3 months)</code></pre>

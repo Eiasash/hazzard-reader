@@ -42,7 +42,7 @@ Let him tap finger and thumb: the taps get smaller or slower. At rest his hand s
 - a normal dopamine transporter scan
 - another disease that explains the parkinsonism better
 
-**Red flags.** Most stand in the table above: a wheelchair within 5 years, early trouble with speech or swallowing, severe autonomic failure, more than one fall a year within 3 years, both sides alike. The others are:
+**Red flags.** Most stand in the table above: a wheelchair within 5 years, early trouble with speech or swallowing, severe autonomic failure within 5 years, more than one fall a year within 3 years, both sides alike. The others are:
 
 - no worsening at all in 5 years, unless treatment explains it
 - no nonmotor sign after 5 years
@@ -104,7 +104,8 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 | **Drugs** | Recent use of antipsychotics, metoclopramide, reserpine, valproate, lithium, flunarizine, cinnarizine | Stop the drug, an antipsychotic step by step. It clears within 6 months (Ham's). |
 | **Strokes** | The legs are slow, more than the arms. Many lacunar infarcts. | Little benefit from levodopa |
 | **Normal pressure hydrocephalus** | Feet that seem nailed to the floor, incontinence, dementia, large ventricles | Little benefit from levodopa. Next, a spinal tap test: a better walk after it supports the diagnosis. |
-| **Toxins and injury** | Carbon monoxide, manganese, encephalitis, head trauma | Ask about them. |
+| **Toxins and injury** | Carbon monoxide, manganese, MPTP, cyanide, encephalitis, head trauma | Ask about them. |
+| **Other diseases** | Brain tumor, Wilson disease, Huntington disease, Alzheimer disease | They are rare causes. |
 
 **Probable dementia with Lewy bodies** means dementia with two of four core features: parkinsonism, fluctuations, acting out dreams, and recurrent visual hallucinations. One is enough with an **indicative** biomarker: a reduced dopamine transporter scan, a sleep study that shows REM sleep without muscle paralysis, or a denervated heart on a MIBG scan. Acting out dreams can come many years before the rest.
 
@@ -132,7 +133,7 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 
 Both can lower the blood pressure on standing.
 
-**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. Give the agonist back at the lowest dose that helps. If it was stopped for gambling or shopping, these can return even at a low dose: watch him closely.
+**After an agonist is stopped**, anxiety, panic, sweating and pain that levodopa does not relieve are withdrawal. If the agonist was only left out, give it back; after a longer gap build the dose up again<span class="study-source-link"> (pramipexole label, 2026)</span>. If it was stopped for gambling, shopping or another harm, give the lowest dose that helps: these can return even at a low dose, so watch him closely.
 
 The rotigotine **patch** suits a patient who cannot swallow well or is stiff at night. Ergot agonists such as cabergoline and bromocriptine are not recommended, because they can cause fibrosis of the heart valves, lungs and retroperitoneum.
 
@@ -171,7 +172,11 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 
 **Entacapone:** add it to the dose that wears off too soon, not to one that already causes dyskinesia. If the morning dose starts too slowly, add immediate-release levodopa: the extended-release form starts slowly and lasts a little longer.
 
-**Amantadine** against dyskinesia: start with 100 mg twice daily and go up to 200 mg twice daily if needed. Give less from age 65 or with poor kidney function. At a creatinine clearance of 30 to 50 mL/min it is 200 mg on the first day, then 100 mg a day<span class="study-source-link"> (tablet label)</span>.
+**Amantadine** against dyskinesia: start with 100 mg twice daily and go up to 200 mg twice daily if needed. Give less from age 65 or with poor kidney function.
+
+- At a creatinine clearance of 30 to 50 mL/min it is 200 mg on the first day, then 100 mg a day.
+- At 15 to 29 it is 200 mg on the first day, then 100 mg every other day.
+- Below 15 it is 200 mg every 7 days<span class="study-source-link"> (tablet label)</span>.
 
 A few patients keep raising their levodopa beyond what they need to move, and finish their tablets too soon. This is **dopamine dysregulation**, an addiction to the drug.
 
@@ -215,7 +220,7 @@ Hallucinations from the drugs are mostly visual, mild and not frightening. Go st
 1. **Look for an acute cause:** delirium, infection, a metabolic problem. Go through all his drugs and stop those that confuse him, the newest first: anticholinergics such as oxybutynin, benzodiazepines, opioids.
 2. **Cut the Parkinson drugs** as far as his movement allows, in this order: anticholinergic, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor<span class="study-source-link"> (German Society of Neurology, 2024)</span>. **Levodopa comes last.**
 3. **If he still suffers, add quetiapine**, 25 mg at bedtime at first, or pimavanserin 34 mg once a day, which prolongs the QT interval.
-4. **If these fail or the hallucinations frighten him, give clozapine**, the strongest. It causes agranulocytosis in about 1% to 2%, so check his blood count every week. By the clozapine label (2025) it is every 2 weeks after 6 months, and every month after a year.
+4. **If these fail or the hallucinations frighten him, give clozapine**, the strongest. It causes agranulocytosis in about 1% to 2%, so check his blood count every week. By the clozapine label (2025) it is every 2 weeks after 6 months, and every month after a year, as long as the count stays normal.
 
 **Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
 
@@ -242,10 +247,10 @@ Hallucinations from the drugs are mostly visual, mild and not frightening. Go st
 | **Depression or anxiety** | Part of the disease. **Exam:** lowering the Parkinson drugs does **not** help it. | An SSRI, an SNRI, bupropion or nortriptyline (Beers avoids nortriptyline: it is anticholinergic), or cognitive behavioral therapy. If he cannot fall asleep: low-dose mirtazapine. If he acts out his dreams: bupropion, but not beside an MAO-B inhibitor (label), nor after seizures or psychosis. |
 | **Acting out dreams** | REM sleep behavior disorder. An antidepressant can bring it on, except bupropion: stop it if you can. Levodopa hardly helps. | Make the bedroom safe. **Melatonin first**, though it is weaker, then clonazepam 0.5 to 2 mg at bedtime, in PD often from 0.25 mg. If both fail, a rivastigmine patch, above all with cognitive impairment. |
 | **Orthostatic hypotension** | From the disease or from its drugs | Fluids, salt, head of the bed up, and by day an abdominal binder, which works better than stockings. Then midodrine, fludrocortisone or droxidopa. |
-| **Constipation** | Anticholinergics make it worse. | Fiber, dried fruit, macrogol |
+| **Constipation** | Anticholinergics make it worse. | Fiber, dried fruit, macrogol or lubiprostone |
 | **Drooling** | It can lead to aspiration. | Botulinum toxin into the salivary glands |
 | **Tired all day** | Fatigue is not sleepiness: look for depression and poor sleep. | Treat these. If he falls asleep by day, look at his Parkinson drugs. |
-| **Restless legs** | About twice as common in PD, but they do not predict it. Check his iron. | A long-acting agonist or levodopa, in a low dose. If these fail: gabapentin. On a few evenings a month: an extra dose of levodopa. |
+| **Restless legs** | About twice as common in PD, but they do not predict it. Check his iron. | A long-acting agonist or levodopa, in a low dose. If these fail: gabapentin or a low-dose opioid. Hazzard also names clonazepam; the sleep guidelines advise against it<span class="study-source-link"> (AASM, 2025; DGN, 2024)</span>. On a few evenings a month: an extra dose of levodopa. |
 
 **Now, for restless legs:** gabapentin or pregabalin first, and no regular agonist or levodopa, because the symptoms can get worse with time<span class="study-source-link"> (American Academy of Sleep Medicine, 2025)</span>. Whether this also happens in PD is not known.
 

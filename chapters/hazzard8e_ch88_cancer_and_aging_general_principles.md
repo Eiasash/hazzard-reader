@@ -209,7 +209,7 @@ ADLs, activities of daily living; GDS, Geriatric Depression Scale; IADL, instrum
 
 - **What it is for:** brief screens that pick out the older adult with cancer who needs a full comprehensive geriatric assessment (CGA) before treatment.
 - **The tools:** G8 (interview, 0–17, 2–3 minutes): 14 or less is a geriatric risk profile, over 14 none; Groningen Frailty Indicator (0–15): 4 or more is a risk profile; Vulnerable Elders Survey-13 (0–10, under 5 minutes): 3 or more is vulnerable; Senior Adult Oncology Program 2: one positive item leads to that specialist, several to a multidisciplinary geriatric referral; abbreviated CGA: Geriatric Depression Scale items 2 or more, any daily or instrumental activity impairment, or cognitive items 6 or less lead to the full test.
-- **What it means:** a positive screen means a full CGA, which then shapes the treatment plan; the screens do not predict chemotherapy toxicity (that is the CARG and CRASH scores).
+- **What it means:** a positive screen means a full CGA, which then shapes the treatment plan. Before systemic therapy every older patient gets the full assessment, also with a negative screen; the screens do not predict chemotherapy toxicity (that is the CARG and CRASH scores).
 - **Exam trap:** the score direction differs: on the G8 lower is worse, on the Groningen indicator and VES-13 higher is worse.
 - **Memory hook:** **G8** is the one where **G**oing low is bad (14 or less flags risk); on the GFI and VES-13 a **high** score is bad.
 

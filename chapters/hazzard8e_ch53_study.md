@@ -38,7 +38,7 @@ A break of the neck is graded by its **Garden type**. In types I and II the bone
 | Where it broke | What is done | The X-ray afterwards |
 |---|---|---|
 | **Femoral neck, not displaced** | Garden I or II, also when impacted: several screws or a sliding hip screw.<br>At the base of the neck, or for a vertical line: the sliding hip screw. | Several screws, or one large screw with a side plate |
-| **Femoral neck, displaced** | Garden III or IV, over age 60: usually **replacement**, with a cemented stem<span class="study-source-link"> (AAOS, 2021)</span>.<br>At 60 or younger: usually fixation. | A metal head and stem |
+| **Femoral neck, displaced** | Garden III or IV, over age 60 (the article's chart; the trials were in patients from 65): usually **replacement**, with a cemented stem<span class="study-source-link"> (AAOS, 2021)</span>.<br>At 60 or younger: usually fixation. | A metal head and stem |
 | **Between the trochanters, stable** | The **sliding hip screw** is more cost-effective. A nail gives similar function and is accepted too<span class="study-source-link"> (AAOS, 2021)</span>. | One large screw with a side plate, or a nail |
 | **Between the trochanters, unstable** | **Nail**, also for a reverse oblique line. In some trials patients walked better than with a sliding hip screw. | A nail in the shaft, with a screw into the head |
 | **Below the lesser trochanter** | **Nail**. Nonunion and repeat operations are fewer than with plates and screws. Deaths and function at 1 year are similar. | The same nail and screw |
@@ -108,7 +108,7 @@ Across 18 studies, orthogeriatric collaboration was associated with lower **in-h
 
 The relative risk of death was 0.60 in the hospital and 0.83 in the long term.
 
-Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>.
+Interdisciplinary care on a geriatric ward improved mobility, daily activities and quality of life more than usual orthopedic ward care<span class="study-source-link"> (NEJM, 2017)</span>. It did not lower delirium in the hospital.
 
 There are three models: a geriatric consultation or liaison service, a geriatric ward with an orthopedic consultant, or one integrated orthogeriatric unit.
 
@@ -141,6 +141,7 @@ Proactive geriatric consultation cuts overall delirium by one-third and halved s
 - oxygen and fluids
 - bowel, bladder and food
 - getting out of bed
+- complications after the operation, noise and light around him, and agitated delirium
 
 Give him his glasses and hearing aids. Prepare him and the family early: delirium frightens the unprepared.
 
@@ -322,7 +323,7 @@ A **fracture liaison service** makes sure of it: one coordinator sees that every
 
 Vitamin D deficiency is very common. Check the level in hospital if it was not measured recently, and **replete vitamin D** before starting a bisphosphonate.
 
-**Zoledronic acid** 5 mg is given IV once a year. In its trial it was started within 90 days of the repair, with vitamin D and calcium. Against placebo, new fractures fell by 35% and deaths by 28%<span class="study-source-link"> (Lyles et al., 2007)</span>.
+**Zoledronic acid** 5 mg is given IV once a year. Give it at least 2 weeks after the repair (European label). In its trial it was started within 90 days of the repair, with vitamin D and calcium. Against placebo, new fractures fell by 35% and deaths by 28%<span class="study-source-link"> (Lyles et al., 2007)</span>.
 
 Before each infusion correct dehydration and low calcium. Do not give it when creatinine clearance is **below 35 mL/min** or in acute renal impairment<span class="study-source-link"> (Reclast label)</span>.
 
@@ -347,6 +348,7 @@ Multidisciplinary fall-risk assessment with targeted interventions can reduce <a
 - vision
 - blood pressure on standing
 - gait and balance
+- nerves, muscles, joints and heart, by a targeted examination
 
 Exercise that includes **progressive-resistance training** appears most effective for function and quality of life after rehabilitation ends. Exercise at home helps modestly.
 

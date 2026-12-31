@@ -145,7 +145,7 @@ Axillary assessment Tumor size and axillary nodal status are the most consistent
 
 In older women, the role of assessing axillary nodes is quite controversial because of the risk of arm morbidity. If adjuvant chemotherapy is not a consideration because of physician or patient choice, the risk of axillary dissection is not worth its prognostic yield, regardless of the primary tumor size. It is generally acceptable to omit axillary assessment in older women (age 70 or older) with small (2 cm or less), clinically node-negative, ER-positive breast cancer, who will take adjuvant endocrine therapy for at least 5 years.
 
-> Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is grade 1–2 and HER2-negative — ASCO, 2025.
+> Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is 2 cm or less, grade 1–2 and HER2-negative — ASCO, 2025.
 
 Breast reconstruction For older women who have had a mastectomy, breast reconstruction represents another option for restoring body image. Many physicians, because of personal bias, are unlikely to discuss reconstruction with older patients. However, this procedure can be done safely in older patients and should be discussed, with subsequent surgical consultation if desired.
 
@@ -305,7 +305,7 @@ M, myelosuppression; N + V, nausea and vomiting.
 
 *[sic — the paclitaxel row lists mucositis twice, once as "MS (rare)"; Harrison 22e, p563, lists mucositis]*
 
-*[sic — Table 89-4 omits hemorrhagic cystitis under cyclophosphamide; Harrison 22e, p508]*
+*[sic — Table 89-4 prints cystitis under cyclophosphamide, not hemorrhagic; Harrison 22e, p563]*
 
 Older patients with metastatic disease, whose general health is otherwise satisfactory, display response and toxicity profiles to chemotherapy similar to those of their younger counterparts. Most cytotoxic drugs are metabolized in the liver with only a select few dependent on renal excretion (methotrexate, carboplatin, and cisplatin); major liver dysfunction probably is required to alter drug metabolism significantly. Chemotherapy-related myelosuppression is more common in older patients due to diminished bone marrow reserve with aging; nausea and vomiting are seen less frequently than they are in younger patients. Of importance,
 
