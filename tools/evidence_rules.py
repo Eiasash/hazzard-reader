@@ -556,6 +556,7 @@ def check(root, base, reader):
     # A sentence that stood word for word in an earlier release and that Eias named to be put back (29.12.2026). The key holds
     # the hash of the whole sentence, the entry its receipt and the case numbers that no source prints. Approved on main first.
     restored = allowed.get("restored", {})
+    no_fact, let_through = allowed.get("noFact", {}), []
     if set(data) != {"claims", "corrections"} or not all(isinstance(x, dict) for x in data.values()):
         return ["Invalid teaching-evidence.json structure"]
     issues = []
@@ -590,7 +591,12 @@ def check(root, base, reader):
                 issues.append(f"{key}: unrelated evidence change")
     for key, text in sorted(required.items()):
         if key not in current:
-            issues.append(f"{key}: missing sentence evidence")
+            # A pointer, a lead-in or a name states no fact, so no source can hold it. It passes only when the exact sentence
+            # stands in this list on main, and never with a number, a unit or a dose.
+            if no_fact.get(key) == digest(text) and not any(demanded(text)):
+                let_through.append(key)
+            else:
+                issues.append(f"{key}: missing sentence evidence")
             continue
         row = current[key]
         try:
@@ -603,4 +609,6 @@ def check(root, base, reader):
                 issues.append(f"{key}: unreadable source needs exact manual approval on main ({digest(row)})")
         except (KeyError, ValueError, TypeError, OSError) as error:
             issues.append(f"{key}: {error}")
+    if let_through:
+        print(f"without a receipt, named on main as no fact: {len(let_through)}")
     return issues
