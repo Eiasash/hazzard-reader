@@ -227,7 +227,7 @@ def steps(page, url):
     frame=control('#study-key-numbers .reading-table-frame')
     centre(frame.locator('.reading-table-subject').first)
     yield ('Open a table',
-           'Long tables show their first rows, and the button below them names the rest. Tap it, or the arrows beside the title for the full screen. There, Grid puts the columns side by side, Cards puts each row under the other, and + and - change the size.',
+           'On Summary and Revision a long table shows its first rows, and the button below it names the rest. Tap it, or the arrows beside the title for the full screen. There, Grid puts the columns side by side, Cards puts each row under the other, and + and - change the size.',
            313, [(frame.locator('.open-table').first,'left')])
 
     go('?chapter=76&chapterTop=1')
