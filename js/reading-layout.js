@@ -260,10 +260,7 @@ window.HazzardReading = (() => {
           const permitted=scope&&new Set([...scope.values()].map(e=>e.sitting.slice(0,4)));
           const display=[...years].filter(y=>!permitted||permitted.has(y));
           if(!display.length)continue;
-          const date=meta('small','reading-row-year',legal?'נשאל: ':'Asked in ');
-          date.dir=legal?'rtl':'ltr';date.lang=legal?'he':'en';
-          const digits=meta('bdi','',yearLabel(display));digits.dir='ltr';
-          date.append(digits);value.append(date);
+          value.append(yearMark(display,legal));
         }
       }
     }
@@ -1414,6 +1411,45 @@ window.HazzardReading = (() => {
       if(intro?.matches('p:not([hidden],.reading-source-former,.reading-tested-former)'))media.before(intro);
     }
   }
+  // An Exam paragraph with the Now paragraph behind it stands in the yellow box, like the pairs that a page writes in one
+  // note. A line that ends with a colon takes the list it opens into its box. The nodes move whole, with their marks.
+  function examBoxes(copy){
+    const text=node=>clean(HazzardChapterContent.sourceText(node));
+    const beyond=node=>{do node=node.nextElementSibling;while(node?.matches('[hidden],.reading-source-former,.reading-tested-former,[data-reader-metadata]'));return node;};
+    const listOf=node=>{const list=/:$/.test(text(node))&&beyond(node);return list&&list.matches('ul,ol')?[list]:[];};
+    for(const exam of copy.querySelectorAll('p')){
+      if(!exam.isConnected&&!copy.contains(exam)||!/^(?:Exam|בבחינה):/.test(text(exam))||
+        exam.closest('li,table,details:not(.study-current-practice),.note,.study-current-practice,.mistake-trap,.memory-hook,[hidden],[data-reader-metadata]'))continue;
+      const parts=[exam,...listOf(exam)],now=beyond(parts.at(-1)),pair=now?.matches('p')&&/^(?:Now|היום|כיום):/.test(text(now));
+      if(pair)parts.push(now,...listOf(now));
+      if(parts.length<2)continue;
+      const box=document.createElement('div'),he=rtl(exam);
+      box.className=pair?'study-current-practice':'exam-line';box.dir=he?'rtl':'ltr';
+      for(const key of ['readingFullOnly','readingQuickOnly'])if(exam.dataset[key]!==undefined)box.dataset[key]=exam.dataset[key];
+      exam.classList.remove('exam-line');exam.before(box);
+      if(pair){
+        const head=meta('div','hook-heading',he?'נוהג עדכני':'Current practice');head.dir=box.dir;
+        head.insertAdjacentHTML('afterbegin',HazzardIcon('warning'));box.append(head);
+      }else exam.querySelector('strong,b')?.classList.add('exam-word');
+      box.append(...parts);
+    }
+  }
+  // "Asked in 2024. Again in 2026." at the end of a hook's line is its year mark. The words stay in the text for saved marks.
+  function hookYears(root){
+    for(const line of root.querySelectorAll('li,.memory-aid-note,.memory-hook > summary strong')){
+      if(line.querySelector('li,.reading-row-year'))continue;
+      const hit=/(?:\s*(?:(?:Asked|Again) in \d{4}|נשאל בשנת \d{4})\.)+\s*$/u.exec(line.textContent);
+      if(!hit)continue;
+      const range=sliceContents(line,hit.index,hit.index+hit[0].length);
+      if(!range||!HazzardChapterContent.isProseRange(range))continue;
+      const words=document.createElement('span');words.hidden=true;words.append(range.extractContents());range.insertNode(words);
+      line.append(yearMark(hit[0].match(/\d{4}/g),/נשאל/u.test(hit[0])));
+    }
+  }
+  function yearMark(years,he){
+    const mark=meta('small','reading-row-year',he?'נשאל: ':'Asked in ');mark.dir=he?'rtl':'ltr';mark.lang=he?'he':'en';
+    const digits=meta('bdi','',yearLabel([...years]));digits.dir='ltr';mark.append(digits);return mark;
+  }
   function readingBoxes(root){
     for(const fold of root.querySelectorAll('details.study-current-practice')){
       const block=openBlock(fold,'div');
@@ -1683,6 +1719,7 @@ window.HazzardReading = (() => {
         hidden.hidden=true;part.before(hidden);hidden.append(part);
       }
     }
+    examBoxes(copy);
     if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
       readingBoxes(copy);
       // The page never waits for the list of questions, and opens without it when that list cannot be loaded.
@@ -1761,5 +1798,5 @@ window.HazzardReading = (() => {
     }
   }
 
-  return {compose,readingBoxes,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
+  return {compose,readingBoxes,hookYears,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
 })();

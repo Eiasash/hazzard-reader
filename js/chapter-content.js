@@ -1445,7 +1445,7 @@ function markLines(copy){
     if(!bold||!text.startsWith(plain(bold)))continue;
     if(/^(?:Exam|בבחינה):/.test(text)){
       const next=p.nextElementSibling;
-      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue;
+      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue; // examBoxes in js/reading-layout.js
       p.classList.add('exam-line');bold.classList.add('exam-word');
     }else if(text===plain(bold)&&!/(?:[.:]|\b(?:and|or|when|if|with|has|about))$/.test(text)&&text.split(' ').length<=9&&!p.previousElementSibling?.matches('h3,h4'))p.classList.add('reading-subtitle');
   }

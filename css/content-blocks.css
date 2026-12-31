@@ -251,8 +251,9 @@ body #reader #copy h1.chapter-canonical-title {
 }
 #copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
 /* What the exam wants, in the colour of the exam button. */
-#copy.reading-copy p.exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
-#copy p.exam-line .exam-word {color:var(--blue)}
+#copy.reading-copy .exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
+#copy .exam-line .exam-word {color:var(--blue)}
+#copy.reading-copy .exam-line > :last-child {margin-block-end:0}
 #copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
 :is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
