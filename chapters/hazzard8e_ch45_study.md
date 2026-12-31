@@ -205,7 +205,9 @@ Medicines are for severe OH or postprandial hypotension that persists. Most rais
 | Droxidopa | 100 to 600 mg up to three times daily | Norepinephrine precursor, for neurogenic OH. |
 | Pyridostigmine | 30 to 60 mg two or three times daily | Modest upright benefit without raising supine pressure |
 | Morning caffeine | 250 mg (2 cups brewed) | For severe orthostatic or postprandial hypotension |
-| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | For postprandial hypotension.<br>Small single-dose study only (Jansen, 1989), not a routine regimen |
+| Octreotide | 50 micrograms subcutaneously 30 minutes pre-meal | Small single-dose study only (Jansen, 1989), not a routine regimen |
+
+Octreotide in this table is for postprandial hypotension.
 
 <p class="section-sources">Sources: <a href="?chapter=45#p666">Hazzard pp. 666–668</a>, <a href="?chapter=45#p675">675</a>, <a href="?chapter=76#p1176">Ch. 76 p. 1176</a>, <a href="?chapter=77#p1194">Ch. 77 p. 1194</a>; Harrison 22e, pp. 3014, 3019, 3547–3548; Ham's 8e, pp. 380, 387; <a href="https://doi.org/10.1093/eurheartj/ehy037">ESC Syncope Guideline, 2018</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11067441/">American Heart Association statement on orthostatic hypotension in adults with hypertension, 2024</a>; Wieling, Lancet Neurol, 2022; Jansen, 1989; midodrine label (FDA), 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6391efa1061274125cfe4d1b,mcq-10be7c951b2f4755be8289f0,mcq-b83da14732e3306ed9970cce">Asked 3x · 2026, 2024</a></p>

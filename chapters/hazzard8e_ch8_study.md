@@ -45,7 +45,8 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 | Single question (< 1 min) | "Do you have difficulty hearing?" (or "Do you think you have a hearing loss?"); yes fails | Loss ≥ 25 or > 30 decibels (dB): 2.5 / 0.40; > 40 dB: 3.0 / 0.26 |
 | AudioScope 3 (1–2 min) | 60-dB pretone, then 500, 1,000, 2,000, and 4,000 hertz (Hz) at 40 dB; fail if missing 1,000 or 2,000 Hz in both ears or both in one ear | Loss ≥ 25 or > 30 dB: 3.1–5.8 / 0.20–0.40; > 40 dB: 3.4 / 0.05 |
 | Whispered voice (1 min) | Stand behind patient, occlude opposite ear, whisper 3–6 random items at 15–61 centimeters (cm); fail if < half repeated | Loss ≥ 25 or > 30 dB: 5.1 / 0.03 |
-| Questionnaires (2 min) | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | HHIE-S: loss ≥ 25 or > 30 dB: 3.5 / 0.52; > 40 dB: 3.1 / 0.43; less accurate for mild loss |
+| Questionnaires | Hearing Handicap Inventory for the Elderly–Screening Version (HHIE-S), Hearing Self-Assessment Questionnaire (HSAQ), Revised Five Minute test (10–15 items) | Less accurate for mild loss |
+| HHIE-S (2 min) | — | Loss ≥ 25 or > 30 dB: 3.5 / 0.52; > 40 dB: 3.1 / 0.43 |
 
 **How to read the simple tests of hearing loss**
 

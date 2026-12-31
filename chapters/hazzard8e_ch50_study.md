@@ -142,8 +142,7 @@ An energy-based seven-level scale spans from vigorous function to total transfer
 - **Level 3:** physical activity at a usual pace for at least 15 min like walking 1/2 mile (`2.5–3.5 METs`, limited duration of activity).
 - **Level 4** covers walking 1 block, often with a cane (`2.0–2.5 METs`).
 - **Level 5:** physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker (`< 2 METs`).
-- **Level 6** is indoor wheelchair use with independent transfers (`1.5 METs`).
-- **Level 7** needs transfer help (`1 MET`).
+- Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
 
 <p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
 

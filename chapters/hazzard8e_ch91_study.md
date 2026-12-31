@@ -128,7 +128,7 @@ Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SC
 
 | Staging or physiologic category | Criteria or threshold | Clinical outcome or implication |
 | --- | --- | --- |
-| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative; IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) | 5-year survival 68%–92% |
+| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative) | 5-year survival 68%–92% (IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) |
 | Stage II NSCLC | T2b N0 (`>4–≤5 cm`), T1a–T2b N1, or T3 N0 (`>5–≤7 cm` or chest wall invasion) | 5-year survival 53%–60% |
 | Stage III NSCLC | T3 N1–N3, T4 (`>7 cm` or mediastinal/great-vessel/spine invasion), or any N2–N3 | 5-year survival 13%–36% (IIIA, IIIB, IIIC) |
 | Stage IV NSCLC | M1a (contralateral lung or malignant effusion), M1b (single extrathoracic, IVA), or M1c (multiple extrathoracic, IVB) | 5-year survival `<10%` |
@@ -236,8 +236,8 @@ Drivers are usually mutually exclusive and enrich in light or never-smokers (`<1
 | --- | --- | --- |
 | *EGFR* exon 19 deletion or L858R | Osimertinib (also targets T790M resistance; FLAURA, 46.4% aged `≥65` years: ORR 80%, median PFS 18.9 vs 10.2 months, HR 0.46; median OS 38.6 vs 31.8 months, HR 0.80) | Dry skin, diarrhea, lymphopenia, thrombocytopenia, pneumonitis, cardiomyopathy, QTc prolongation |
 | *EGFR* exon 20 insertions | **give amivantamab with platinum-based chemotherapy, not osimertinib**<span class="study-source-link"> (Harrison 22e, p. 627, 2025)</span> | — |
-| *ALK* rearrangement (3%–7%) | **Alectinib, brigatinib or lorlatinib**<br>Alectinib (ALEX, 23% `≥65` years: ORR 82.9%, median PFS 34.8 vs 10.9 months, HR 0.43; `≥65` HR 0.45), brigatinib (ALTA-1L: ORR 71%, 12-month PFS 67% vs 43%), or lorlatinib (CROWN: 64% 5-year PFS) | Transaminitis, hyperbilirubinemia, diarrhea, bradycardia, visual symptoms, pneumonitis; hyperlipidemia and cognitive effects (lorlatinib) |
-| *ROS1* rearrangement (1%–2%) | **Crizotinib, entrectinib or repotrectinib**<br>Crizotinib (ORR 72%, median PFS 19.2 months), CNS-penetrant entrectinib (ORR 77%, median PFS 19.0 months), or repotrectinib | Edema, visual disturbance, bradycardia, dizziness, weight gain, elevated creatine kinase, pneumonitis |
+| *ALK* rearrangement (3%–7%) | Alectinib (ALEX, 23% `≥65` years: ORR 82.9%, median PFS 34.8 vs 10.9 months, HR 0.43; `≥65` HR 0.45), brigatinib (ALTA-1L: ORR 71%, 12-month PFS 67% vs 43%), or lorlatinib (CROWN: 64% 5-year PFS) | Transaminitis, hyperbilirubinemia, diarrhea, bradycardia, visual symptoms, pneumonitis; hyperlipidemia and cognitive effects (lorlatinib) |
+| *ROS1* rearrangement (1%–2%) | Crizotinib (ORR 72%, median PFS 19.2 months), CNS-penetrant entrectinib (ORR 77%, median PFS 19.0 months), or repotrectinib | Edema, visual disturbance, bradycardia, dizziness, weight gain, elevated creatine kinase, pneumonitis |
 | *BRAF* V600E (~2%) | **Dabrafenib plus trametinib, or encorafenib plus binimetinib**<br>Dabrafenib plus trametinib (49% `≥65` years: first-line ORR 63.9%, median PFS 10.8 months; pretreated ORR 68.4%) or encorafenib plus binimetinib | Fever, rash, hyperglycemia, hypophosphatemia, cardiomyopathy, uveitis, cutaneous squamous cell carcinoma |
 | *RET* fusion (1%–2%) | **Selpercatinib**<br>Selpercatinib (LIBRETTO: first-line ORR 85%, pretreated 64%) | Dry mouth, transaminitis, hypertension, diarrhea, fatigue |
 | *MET* exon 14 skipping (3%–5%) | **Capmatinib or tepotinib**<br>Capmatinib (GEOMETRY: first-line ORR 68%, pretreated 41%) or tepotinib | Peripheral edema, nausea, fatigue, dyspnea, interstitial lung disease (ILD), hepatotoxicity, photosensitivity |
@@ -255,7 +255,7 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 
 | Patient subgroup | Trial and regimen | Key efficacy and safety |
 | --- | --- | --- |
-| PD-L1 TPS `≥50%` (no *EGFR*/*ALK*) | **Pembrolizumab**<br>KEYNOTE-024: pembrolizumab (programmed cell death protein 1 [PD-1] inhibitor; 53.8% `≥65` years) vs platinum chemotherapy | ORR 45%, median PFS 10.3 vs 6.0 months (HR 0.50), median OS 30.0 vs 14.2 months (HR 0.60); severe adverse events (AEs) 27% vs 53% |
+| PD-L1 TPS `≥50%` (no *EGFR*/*ALK*) | KEYNOTE-024: pembrolizumab (programmed cell death protein 1 [PD-1] inhibitor; 53.8% `≥65` years) vs platinum chemotherapy | ORR 45%, median PFS 10.3 vs 6.0 months (HR 0.50), median OS 30.0 vs 14.2 months (HR 0.60); severe adverse events (AEs) 27% vs 53% |
 | Nonsquamous (any PD-L1) | KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed ± pembrolizumab (49.4% `≥65` years) | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3–4 AEs 67.2% vs 65.8% |
 | Nonsquamous (alternative) | **Carboplatin + paclitaxel + atezolizumab + bevacizumab**<br>IMpower150: carboplatin + paclitaxel + atezolizumab + bevacizumab | ORR 64%, median OS 19.2 vs 14.7 months (HR 0.78); bevacizumab adds hypertension, proteinuria, hemorrhage, thrombosis, impaired wound healing |
 | Squamous | **Carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab**<br>KEYNOTE-407: carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab (54.6% `≥65` years) | ORR 58%, median OS 15.9 vs 11.3 months (HR 0.64) |
@@ -328,7 +328,10 @@ Two landmark randomized trials proved that **LDCT screening** lowers lung cancer
 
 | Trial | Population and protocol | Mortality outcomes and false positives |
 | --- | --- | --- |
-| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | **20%** lung cancer mortality reduction (16% in updated analysis),<br>**6.7%** all-cause mortality reduction,<br>number needed to screen (NNS) = **303** (303 people screened to prevent one lung cancer death, after 12.3-year follow-up);<br>**23.3%** average false-positive rate per round (96.4% benign on work-up, 1.8% of cancer-free participants had an invasive procedure, 0.06% of false positives caused a major complication) |
+| National Lung Screening Trial (NLST) | Ages 55–74, ≥30 pack-years (current smokers or quit ≤15 years); 3 annual LDCT scans vs chest radiography | **20%** lung cancer mortality reduction (16% in updated analysis),<br>**6.7%** all-cause mortality reduction |
+| NLST: number needed to screen (NNS) | After a median follow-up of 12.3 years | **303** people screened to prevent one lung cancer death |
+| NLST: false positives | LDCT group | **23.3%** average false-positive rate per round;<br>96.4% of those who screened positive were false positives |
+| NLST: harm of the work-up | 3 screening rounds | 1.8% of cancer-free participants had an invasive procedure after a positive screen;<br>0.06% of false positives led to a major complication after an invasive procedure |
 | NELSON trial | High-risk adults; 4 LDCT rounds vs no screening | 24% lung cancer mortality reduction in men (95% confidence interval [CI], 6%–39%);<br>10.4% average false-positive rate per round.<br>Lung Imaging Reporting and Data System (Lung-RADS) criteria may give a somewhat lower false-positive rate than NLST's |
 
 Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 years. Weigh benefits and harms with each older adult in a **shared decision** before screening; screening differs from diagnostic evaluation of symptomatic patients. Key geriatric caveats include:

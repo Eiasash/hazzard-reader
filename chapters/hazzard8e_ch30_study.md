@@ -237,7 +237,7 @@ Then:
 
 Give concentrated supplements (1.5–2.0 kcal/mL) between meals so they do not displace mealtime food. Consider a standard daily multivitamin for all older adults with PEM.
 
-After a hip fracture, oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped. In undernourished patients tube feeding can improve nutrition and shorten the stay. On mortality the book contradicts itself: lower on p. 429, not better on p. 435<span class="study-source-link"> (pp. 429, 435)</span>.
+After a hip fracture, oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped. In undernourished patients tube feeding can improve nutrition and shorten the stay. On mortality the book contradicts itself: one page finds it lower with tube feeding, another finds no improvement<span class="study-source-link"> (pp. 429, 435)</span>.
 
 ### Appetite drugs: what not to give
 

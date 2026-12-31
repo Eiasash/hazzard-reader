@@ -136,7 +136,7 @@ In the nursing home, chronic urinary complaints and advanced dementia hide the u
 
 **Which sign allows an antibiotic (Loeb)**
 
-Loeb was made for the decision on an antibiotic, and the exam used it (see Catheter in place). The three other tools, below, are for comparison.
+Loeb was made for the decision on an antibiotic (see Catheter in place). The three other tools, below, are for comparison.
 
 **Without a catheter**, one of these, new or worse:
 

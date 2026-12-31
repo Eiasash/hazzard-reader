@@ -100,7 +100,7 @@ Look for these too:
 - hypercalcemia, thyroid or adrenal disease
 - renal or hepatic failure
 - dehydration, major surgery, trauma, an urgent admission, coma, or more than 10 days in the ICU
-- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>, and urinary retention: bladder scan
+- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
 
 Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
 

@@ -22,7 +22,7 @@ A valid decision requires three elements: it must be voluntary, informed, and ma
 
 **Implied and express consent.** Implied consent arises from behavior, such as extending an arm for blood pressure measurement. It is a valid form of consent rather than an exception. Express consent, spoken or written, suits intrusive or riskier care; spoken consent is usually legally adequate, but for particularly intrusive or risky interventions consider a separate signed form.
 
-**Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments (surgery except minor surgery, catheterization of blood vessels, dialysis, ionizing radiation treatment, in vitro fertilization and chemotherapy) require written consent, and §16(a) allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
+**Israeli written and non-consent rules.** Under Patient's Rights Law §§13–16, First Schedule treatments (surgery except minor surgery, catheterization of blood vessels, dialysis, ionizing radiation treatment, in vitro fertilization and chemotherapy) require written consent. §16(a) of the law allows appointing a proxy. Under §15(1), non-First-Schedule care may proceed without consent when the patient cannot consent. This exception applies only when no objection is known and surrogate consent is unobtainable.
 
 **Emergencies and refusal in Israel.** In a medical emergency under §15(3), First-Schedule care without consent requires three physicians unless urgency prevents that. When a refusing patient faces severe danger, an Ethics Committee may authorize care under §15(2).
 
@@ -441,7 +441,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 **נשימה ושינה:**
 
-- **אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה** (להבדיל מחמצן לילי בלבד, שבו מבררים את המצב בזמן נהיגה);
+- **אי־ספיקה נשימתית המצריכה שימוש בחמצן בזמן נהיגה**;
 - ישנוניות יתר יומית שאינה מאוזנת בטיפול;
 - ישנוניות יומית על רקע דום נשימה בשינה בינוני או קשה;
 - **דום נשימה בשינה חמור (AHI מעל 30)** כשהוא אינו מאוזן בטיפול (כגון CPAP), מלווה בישנוניות יומית או שמומחה שינה העריך סיכון בנהיגה;

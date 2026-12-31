@@ -171,7 +171,7 @@ A 2018 meta-analysis of 12 randomized controlled trials (RCTs) found CoQ10 reduc
 
 > Current practice (not the book): Exam: adding coenzyme Q10 is an option for statin muscle symptoms. Now: coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
 
-The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ejection fraction (HFrEF)**. Adjunctive CoQ10 100 mg three times daily cut death and hospitalization at 2 years. Treatment was safe and well tolerated. However, do not extrapolate this finding to heart failure with preserved ejection fraction (HFpEF) or asymptomatic prevention.
+The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ejection fraction (HFrEF)**. Adjunctive CoQ10 100 mg three times daily cut death and hospitalization at 2 years. Treatment was safe and well tolerated. However, do not extrapolate this finding to HFpEF or asymptomatic prevention.
 
 CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkinson disease, and kidney disease. Available data across these conditions remain limited and heterogeneous.
 

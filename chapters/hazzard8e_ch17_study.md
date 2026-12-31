@@ -6,7 +6,7 @@ All 16 official board-exam questions linked to this chapter test Israeli Ministr
 
 Most older adults who develop functional disability prefer to age in place rather than enter a nursing home, relying on an overlapping spectrum of community-based long-term services and supports (LTSS) and clinician-led home-based medical care (HBMC).
 
-Selecting an effective model requires matching medical acuity, functional dependence, cognitive safety, informal caregiver capacity, and local service availability.
+Selecting an effective model requires matching medical acuity, functional dependence, cognitive safety, informal caregiver capacity, and local service availability, while recognizing that all 16 linked Israeli board-exam questions test local functional classification, placement authority, financing, and community support rules consolidated in [Israeli context](#israeli-context).
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
@@ -305,7 +305,7 @@ Israeli long-term placement classifies older adults strictly by **permanent func
 
 | Classification | Core criteria | Pathway, authority, and funding |
 | --- | --- | --- |
-| **Frail** (*תשוש*) | Mild-to-moderate basic ADL (BADL) decline needing partial daily help; typical: mobile, continent, and oriented | Classified and funded via Welfare Ministry (*משרד הרווחה*) |
+| **Frail** (*תשוש*) | Mild-to-moderate basic ADL (BADL) decline needing partial daily help | Classified by the Welfare Ministry (*משרד הרווחה*); paid privately or via that ministry, with co-payment |
 | **Standard Nursing** (*סיעודי*) | Chronic illness needing prolonged medical follow-up plus bed/wheelchair confinement, sphincter incontinence, or pathological gait difficulty | Geriatrician defines; Ministry of Health district geriatrician (*גריאטר מחוזי*) approves "Code" funding (income-tested on patient and children) |
 | **Mentally Frail** (*תשוש נפש*) | Ambulatory with severe cognitive decline (memory, orientation, intellect) needing full ADL help and 24-hour safety supervision | Geriatrician defines; district geriatrician approves "Code"; bedbound dementia patients belong in Standard Nursing |
 | **Complex Nursing** (*סיעודי מורכב*) | Permanent Nursing or Mentally Frail baseline plus one of seven high-burden conditions such as tracheostomy, noninvasive bilevel positive airway pressure (BiPAP) ventilation, or stage 3–4 pressure injury | Geriatrician defines; funded by health fund (*קופת חולים*) with statutory co-payment |
@@ -323,12 +323,12 @@ Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires 
 
 במערכת הבריאות בישראל הסיווג התפקודי נקבע לפי המצב הקבוע של המטופל ולא לפי אירוע חריף חולף. חוזר מינהל הרפואה **26/2010** קובע במפורש כי **אדם לא יוגדר כסיעודי או כתשוש נפש אם מצבו התפקודי הוא זמני** — ולכן אין לסווג לצמיתות על סמך דליריום חריף.
 
-ההגדרות תפקודיות, כך שציון מספרי במבחן קוגניטיבי (כגון Mini-Mental State Examination [MMSE]) אינו קובע לבדו את הסיווג. אף נוהל אינו מתנה סיווג סיעודי בניסיון שיקום; ומגבלה קודמת בתפקוד אינה שוללת שיקום כשהרופא מעריך שניתן להחזיר את התפקוד הקודם או לשפרו במידה משמעותית (חוזר **4/2009**).
+ההגדרות תפקודיות, כך שציון מספרי במבחן קוגניטיבי (כגון Mini-Mental State Examination [MMSE]) אינו קובע לבדו את הסיווג. אף נוהל אינו מתנה סיווג סיעודי בניסיון שיקום; ומגבלה קודמת בתפקוד אינה שוללת שיקום כשהרופא מעריך שניתן להחזיר את התפקוד הקודם או לשפרו במידה משמעותית (חוזר **4/2009**, סעיף 5.2ב).
 
 - **מטופל תשוש:** ״אדם אשר מפאת תפקודו הירוד זקוק **לעזרה חלקית** בפעולות היומיום״ (בטבלת משרד הבריאות: ירידה קלה עד בינונית בתפקודי היום יום הבסיסיים).
 - את הסיווג קובע **משרד הרווחה** (מסלול המימון מפורט להלן). תמונה אופיינית בשאלות הבחינה (לא חלק מן ההגדרה): עזרה חלקית ברחצה ובלבוש אצל מי שנייד עם או בלי הליכון, עצמאי במעברים, שולט בסוגרים ומתמצא.
 - מורכבות רפואית לבדה אינה הופכת מטופל תשוש לסיעודי מורכב: אדם נייד ומתמצא הזקוק להמודיאליזה קבועה שלוש פעמים בשבוע, או הסובל מכיבים ורידיים עמוקים ברגליים עם פיברין והזנחה חברתית, אינו עומד בתנאי הבסיס של סיעודיות או תשישות נפש קבועה (וכיבים ורידיים אינם פצעי לחץ בדרגה 3–4).
-- **סיעודי או תשוש נפש:** הליכה עצמאית היא תנאי כניסה לתשוש נפש; מטופל דמנטי מרותק למיטה ולא שולט בסוגרים מתאים למחלקה סיעודית רגילה.
+- **סיעודי או תשוש נפש:** תשוש נפש הוא מטופל מתהלך; מטופל דמנטי מרותק למיטה ולא שולט בסוגרים מתאים למחלקה סיעודית רגילה.
 - **מטופל סיעודי:** הגדרה המחייבת את **שני התנאים המצטברים** הבאים:<br><br>**(א)** מצב בריאות ותפקוד ירודים עקב מחלה כרונית או ליקוי קבוע גופני או מנטלי, עם בעיות רפואיות הדורשות מעקב רפואי מיומן במסגרת רפואית לתקופה ממושכת; וגם<br><br>**(ב)** קיומו של אחד או יותר משלושה מצבים —<br><br>**(1)** ריתוק למיטה או לכיסא גלגלים,<br><br>**(2)** היעדר שליטה על הסוגרים, או<br><br>**(3)** הליכה בקושי רק עקב פתולוגיה או סיבוכי מחלות.
 - **מטופל תשוש נפש** (הגדרה לצורך השמה במחלקת תשושי נפש בלבד): **מטופל מתהלך** הסובל מירידה משמעותית בתפקוד המוח (זיכרון, התמצאות ואינטלקט) במידה שהוא זקוק לעזרה מלאה בפעולות היומיום (רחצה, הלבשה, אכילה ושימוש בשירותים עקב אי־שליטה בסוגרים), הכוונה בניידות ו**השגחה על בטיחותו בכל שעות היממה**.
 - הליכה עצמאית היא תנאי כניסה המעלה את סיכון השוטטות והאובדן (דוגמאות אופייניות: שוטטות ואי־יכולת לשוב הביתה, שריפה מכיריים, אכילת מזון מקולקל והזנחת רחצה); לעומת זאת מטופל דמנטי מרותק למיטה ולא שולט בסוגרים מתאים למחלקה סיעודית רגילה.
@@ -349,7 +349,7 @@ Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires 
 6. **מחלות ממאירות הדורשות טיפול אקטיבי** לרבות עירויי דם, ניקוזים פלאורליים, איזון כאב (לתקופת הטיפול האקטיבי עד לייצוב, כאשר בהמשך יוכל לשהות במחלקה סיעודית), מתן תרופות דרך הווריד, כימותרפיה או רדיותרפיה.
 7. **מחלות המצריכות עירויי דם חוזרים** לתקופה ממושכת בתדירות **העולה על פעם בחודש**, לאחר הבירור האבחנתי.
 
-**שש קבוצות מוחרגות שאינן מתאימות לסיעוד מורכב** (חוזר **4/2010**):<br><br>**(א)** ״מטופל סיעודי לא מורכב״ (משום שאינם ברשימת סעיף 4.3: פצע לחץ בדרגה **1–2**, צנתר שתן קבוע לבדו או ריתוק ממושך למיטה ללא עומס נוסף מתאימים למחלקה סיעודית רגילה);<br><br>**(ב)** מטופל **תת־אקוטי** שאינו סיעודי או תשוש נפש באופן קבוע אלא לאחר השלב החריף של מחלה פנימית פעילה (כגון אי־ספיקת לב לא יציבה, אי־ספיקה נשימתית כרונית שאינה מאוזנת או מחלה זיהומית) שעדיין זקוק לטיפול בבית חולים כללי לאיזון מחלתו;<br><br>**(ג)** מטופל **בעת תהליך גמילה** לאחר הנשמה ממושכת (עם טרכאוסטום);<br><br>**(ד)** **כל מטופל עם פוטנציאל שיקום**;<br><br>**(ה)** מטופל **הזקוק להנשמה ממושכת** (הנשמה מלאכותית במכשיר, מלאה או חלקית — לפי נוהל **0.2.1**, מונשם דרך טרכאוסטומיה שהועבר מבית חולים כללי לאחר שהות של **לפחות חודש** ולאחר **לפחות 3 ניסיונות גמילה** שלא צלחו, שמקומו במחלקה מורשית להנשמה ממושכת);<br><br>**(ו)** מטופל היכול להיות מטופל בביתו.
+**שש קבוצות מוחרגות שאינן מתאימות לסיעוד מורכב** (חוזר **4/2010**, סעיף **5**, עמ׳ 3):<br><br>**(א)** ״מטופל סיעודי לא מורכב״ (משום שאינם ברשימת סעיף 4.3: פצע לחץ בדרגה **1–2**, צנתר שתן קבוע לבדו או ריתוק ממושך למיטה ללא עומס נוסף מתאימים למחלקה סיעודית רגילה);<br><br>**(ב)** מטופל **תת־אקוטי** שאינו סיעודי או תשוש נפש באופן קבוע אלא לאחר השלב החריף של מחלה פנימית פעילה (כגון אי־ספיקת לב לא יציבה, אי־ספיקה נשימתית כרונית שאינה מאוזנת או מחלה זיהומית) שעדיין זקוק לטיפול בבית חולים כללי לאיזון מחלתו;<br><br>**(ג)** מטופל **בעת תהליך גמילה** לאחר הנשמה ממושכת (עם טרכאוסטום);<br><br>**(ד)** **כל מטופל עם פוטנציאל שיקום**;<br><br>**(ה)** מטופל **הזקוק להנשמה ממושכת** (הנשמה מלאכותית במכשיר, מלאה או חלקית — לפי נוהל **0.2.1** הגדרה **10**, עמ׳ 4, מונשם דרך טרכאוסטומיה שהועבר מבית חולים כללי לאחר שהות של **לפחות חודש** ולאחר **לפחות 3 ניסיונות גמילה** שלא צלחו, שמקומו במחלקה מורשית להנשמה ממושכת); ו־**(ו)** מטופל היכול להיות מטופל בביתו.
 
 **שלושה מטופלים עם טרכאוסטום:**
 

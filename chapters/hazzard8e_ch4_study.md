@@ -32,7 +32,7 @@ Cultural expectations vary around interdependence versus independent living. Ask
 
 Figure 4-2 links socioeconomic status, race, ethnicity, and gender with social resources and psychological factors. These shape health and quality of life through health behaviors and central nervous system and endocrine pathways.
 
-Causal pathways remain debated and reciprocal. Chronic stress alters neuroendocrine and immune regulation, while worsening health reduces social contact. Low social activity predicts later illness, though adding contacts alone may not reverse established disease.
+No directional arrows appear in Figure 4-2 because causal pathways remain debated and reciprocal. Chronic stress alters neuroendocrine and immune regulation, while worsening health reduces social contact. Low social activity predicts later illness, though adding contacts alone may not reverse established disease.
 
 <div hidden data-reader-metadata="part" data-part="Social ties"></div>
 
@@ -140,9 +140,9 @@ A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severi
 | Age 85+ | 14% | Purpose 76% |
 | Moderate instrumental activities of daily living (IADL) or extremity limitation | 13% | Helplessness 9.3%; purpose 80%; variety 70% |
 | Activities of daily living (ADL) difficulty, no help | 16% | Helplessness 6.8%; purpose 75% |
-| ADL difficulty, personal assistance | 29% | Helplessness 20%; purpose 72%; 75% satisfied with help received; 56% with help given; 51% with variety |
+| ADL difficulty, personal assistance | 29% | Purpose 72%; 75% satisfied with help received; 56% with help given; 51% with variety; helplessness 20% |
 
-These findings prompt mood and support screening and guide clinical conversations without assuming a patient's inner state from a disability score. A patient with fewer chances to help others may still feel satisfied with support received. **Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. Under selection, optimization, and compensation, someone unable to walk to a site can mentor using adapted transport. The valued goal persists even when the method changes.
+These findings guide clinical conversations without assuming a patient's inner state from a disability score. These patterns prompt mood and support screening without assuming how any individual feels. A patient with fewer chances to help others may still feel satisfied with support received. **Selection, optimization, and compensation** means choosing valued activities, investing limited energy, and working around losses. Under selection, optimization, and compensation, someone unable to walk to a site can mentor using adapted transport. The valued goal persists even when the method changes.
 
 <div hidden data-reader-metadata="part" data-part="Home and activity"></div>
 

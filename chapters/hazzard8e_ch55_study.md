@@ -15,7 +15,7 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 | Team member | Evaluates and treats | Also |
 |---|---|---|
 | **Occupational therapist (OT)** | Eating, upper-body dressing, grooming, ADLs | Home checks, assistive tech, splints |
-| **Physical therapist (PT)** | Motor control, range of motion (ROM), strength, balance, gait | Mobility aids, exercise, modalities, manual therapy |
+| **Physical therapist (PT)** | Motor control, ROM, strength, balance, gait | Mobility aids, exercise, modalities, manual therapy |
 | **Speech-language pathologist (SLP)** | Communication deficits and dysphagia | Diet textures and safe positioning |
 | **Prosthetist / orthotist** | Artificial limbs and orthotics | Braces, ankle-foot orthoses (AFOs), splints, shoe inserts |
 | **Nurse** | Self-care and home factors | Trains families and liaises with community services |

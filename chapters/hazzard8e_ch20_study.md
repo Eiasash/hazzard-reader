@@ -80,7 +80,7 @@ Different linkage roles address distinct levels of complexity. Information-and-r
 3. **Care planning**, anchoring goals in the older adult's own perception of needs and matching resources to those goals.
 4. **Implementation** by linking the patient to arranged services.
 5. **Monitoring** delivery from the patient's perspective, catching failures such as one-way transport, language mismatches, or missed therapy visits.
-6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan. Does ongoing care reveal changing needs or service gaps (p. 279)?
+6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan. Does ongoing care reveal changing needs or service gaps [p. 279]?
 7. **Outcome evaluation** to confirm whether the patient's goals were actually achieved.
 
 ### Addressing refusal, mediation, and advocacy
@@ -168,7 +168,7 @@ Hospice and palliative social workers practice across hospitals, nursing homes, 
 
 | Hospice setting | Staffing and access | Typical patient fit |
 | --- | --- | --- |
-| **Home** | Assess fears like overnight symptom control | Relies on independent function or caregiver support. Preferred by most patients (**80%** endorse wishing to die at home) |
+| **Home** | Relies on independent function or caregiver support; assess fears like overnight symptom control | Preferred by most patients (**80%** endorse wishing to die at home) |
 | **Assisted living and nursing homes** | **24-hour** nursing access in skilled nursing facilities and some assisted living facilities, without continuous **1:1** bedside support | Residents needing ongoing nursing-home-level support |
 | **General inpatient care** | Inpatient intensive symptom control | Aggressive pain control, uncontrolled nausea or vomiting, or severe dyspnea unsafe outside inpatient care |
 | **Hospice home (residence)** | — | Similar entry criteria to general inpatient care. Patients very near the end of life |
@@ -266,7 +266,7 @@ Reporting laws vary by jurisdiction, yet adults with **decision-making capacity*
 
 ```flow
 Recognize red flags (injuries, pressure wounds, withdrawal, sudden asset transfers) in community or institutional settings (p. 283)
-Interview the older adult alone, across multiple contacts if needed, and take complaints from cognitively impaired adults seriously (p. 283)
+Interview the older adult alone, across multiple contacts if needed, and take complaints from cognitively impaired adults seriously [p. 283]
 Report according to local reporting laws and evaluate risk of mistreatment (p. 284)
 Does the older adult have decision-making capacity (p. 284)?
 yes: Respect voluntary acceptance or refusal of help while addressing power imbalances and protection strategies (p. 284)

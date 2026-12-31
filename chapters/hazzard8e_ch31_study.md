@@ -107,7 +107,7 @@ Between **50% and 75%** of patients with recent acute stroke develop eating and 
 
 **Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, renal failure, an immunocompromised status, and cachexia. Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
 
-Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling nasogastric (NG) tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
+Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling NG tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
 
 <p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-5ca3f594502cdce2347b4070">Asked 3x · 2026, 2025, 2023</a></p>

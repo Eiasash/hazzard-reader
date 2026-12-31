@@ -211,10 +211,7 @@ Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a
 | --- | --- | --- |
 | Inpatient: orthopedics | ~63% | Most common named collaboration (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel C) |
 | Inpatient: other services | ~62% | Surgery, neurology, stroke, dermatology, psychiatry, rehabilitation, palliative care, COVID-19, comprehensive geriatric assessment (CGA) screening aged 75+ |
-| Inpatient: emergency | ~38% | — |
-| Inpatient: cancer | ~35% | — |
-| Inpatient: trauma | ~31% | — |
-| Inpatient: none reported | ~3% to 4% | — |
+| Inpatient: emergency / cancer / trauma | ~38% / ~35% / ~31% | None reported in ~3% to 4% |
 | Outpatient: general geriatrics | ~87% | Most common clinic (<a href="?chapter=13#book-figure-13-4">Figure 13-4</a>, panel A) |
 | Outpatient: dementia / falls / incontinence | ~69% / ~55% / ~29% | Falls clinics include balance and mobility |
 | Outpatient: other specialized / none | ~28% / ~5% | Frailty, polypharmacy, oncogeriatrics, geropsychiatry, osteoporosis, preoperation, movement disorders, day hospitals |
@@ -307,7 +304,7 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 ## Israeli context
 
-In the 63-country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training:
+In the country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training:
 
 - Either **2 years** after IM or FM residency or a **combined IM and geriatrics** track
 - Plus a **standardized certification examination**
@@ -317,9 +314,9 @@ Israel reports:
 - **20 certified programs**
 - **50** geriatricians trained per year
 - Non-physician geriatric certification listed as not applicable
-- **More than 100 geriatricians per 100,000 persons aged 65 or older** (placing Israel among four nations in the top band alongside Argentina, Belgium, and Portugal)
+- **More than 100 geriatricians per 100,000 persons aged 65 or older**
 
-In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 (105 per 100,000) people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
+In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
 
 People aged 65 or older accounted for **38.8%** of general hospital admissions in Israel in 2023. [Brookdale, 2025, p. 134](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)
 

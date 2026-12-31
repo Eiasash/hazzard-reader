@@ -4,7 +4,7 @@
 
 The aging gut keeps most of its secretory and absorptive reserve, but colonic motility, gut immunity, drug metabolism and visceral sensation change, so older adults get more constipation, diverticular disease, C. difficile infection, ischemia and lower gastrointestinal (GI) bleeding, and they often present with less pain and tenderness than the disease deserves.
 
-The organizing idea of the chapter is that a mild-looking older abdomen, which may lack guarding or marked tenderness, does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging".
+The organizing idea of the chapter is that a mild-looking older abdomen does not exclude perforation, ischemia or colitis, and that new symptoms are disease until proved otherwise, never "just aging". Older patients with gastrointestinal (GI) perforation or colitis may lack guarding or marked tenderness.
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
@@ -279,7 +279,7 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 
 Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, pp. 2408, 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
 
-Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>. Do not combine allopurinol with azathioprine at its usual dose: the result may be severe bone marrow suppression<span class="study-source-link"> (Harrison 22e, p. 3631)</span>.
+Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>. Do not combine allopurinol with azathioprine: the result may be severe bone marrow suppression<span class="study-source-link"> (Harrison 22e, p. 3631)</span>.
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 

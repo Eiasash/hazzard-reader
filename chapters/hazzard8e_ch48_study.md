@@ -219,7 +219,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 ## Suspected abuse in the emergency department
 
-**Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours, or take other immediate steps to protect him. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
+**Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
 
 **Finding a victim in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
 

@@ -29,10 +29,11 @@ Any domain can act at the individual, interpersonal, organizational, community, 
 A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
 
 - Individual level: fall-prevention education for a renter.
-- Interpersonal level: a neighbor clearing snow protects mobility.
-- Organizational level: lease terms and landlord rules; a landlord refusing step repairs creates risk.
+- Interpersonal and organizational levels: lease terms and landlord rules.
 - Community level: affordable housing supply.
 - Public policy level: patterns of homeownership.
+
+A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
 
 Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with community-based organizations (CBOs), document referrals, and verify whether help arrived.
 
@@ -124,7 +125,7 @@ Only afterward did the team meet his male partner and learn Marshall always iden
 
 ## Clinic and organization: social-needs screening and referral
 
-Clinicians can immediately adapt communication, arrange interpreters and qualified language services, and ask permission before involving relatives. Durable system change requires broader organizational investment.
+Clinicians can immediately adapt communication, arrange interpreters, and ask permission before involving relatives. Provide accessible communication and qualified language services without stereotyping. Durable system change requires broader organizational investment.
 
 - Workforce diversity
 - Implicit-bias and antiracism training
@@ -132,7 +133,7 @@ Clinicians can immediately adapt communication, arrange interpreters and qualifi
 - **Mental health integration**
 - Funded medical-social links
 
-Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks privately, which community-based organizations (CBOs) can realistically respond, and how referrals are documented and verified. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
+Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks privately, which CBOs can realistically respond, and how referrals are documented and verified. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
 
 **Algorithm — clinic social determinants screening and verified referral workflow (p. 102–104)**
 

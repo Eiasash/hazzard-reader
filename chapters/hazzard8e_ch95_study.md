@@ -211,7 +211,7 @@ Treat APL aggressively in older adults too, because a response is likely. Regime
 
 Suspect chronic lymphocytic leukemia (CLL) in a well patient with many mature lymphocytes and normal hemoglobin and platelets.
 
-**Exam:** A healthy man of 86 after a fall had 31.2 × 10³/µL white cells, 85% lymphocytes and 11% neutrophils. Discharge him to the hematology clinic. He needs no admission, marrow biopsy or G-CSF.
+**Exam:** A healthy man of 86 after a fall had 31.2 thousand white cells per µL, 85% lymphocytes and 11% neutrophils. Discharge him to the hematology clinic. He needs no admission, marrow biopsy or G-CSF.
 
 Because marked lymphocytosis lowers the neutrophil percentage, always calculate the absolute neutrophil count (ANC). For example, 11% neutrophils at a WBC of 31.2 × 10³/µL equals 3,432/µL, not neutropenia.
 

@@ -261,7 +261,7 @@ Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** durin
 **Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
 ```flow
-Changing or atypical pigmented lesion: perform full-thickness excisional biopsy of the whole lesion with margins of 2 mm, or deep saucerization, never superficial shave (pp. 1464, 1467)
+Changing or atypical pigmented lesion: perform full-thickness excisional biopsy of the whole lesion with margins of 2 mm, or deep saucerization, never superficial shave [pp. 1464, 1467]
 Confirm Breslow depth on permanent sections (p. 1467) -> Wide local excision to deep fat or fascia (p. 1467)
 High-risk stage IB (>1 mm or 0.76 to 1.0 mm with high-risk features) or stage II melanoma (p. 1468)?
 yes: Perform concurrent sentinel lymph node biopsy with wide excision; recommended above 1 mm, considered for 0.76–1.0 mm with high-risk features (p. 1468)

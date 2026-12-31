@@ -477,7 +477,7 @@ About half of the patients have relatives with it.
 - Table 9-3 prints rest tremor as 3–5 Hz and both action/postural and intention tremor as 10–15 Hz, whereas the chapter text calls cerebellar tremor coarse (pp. 137, 147).
 - Table 9-3 describes athetosis as predominantly proximal, whereas standard neurology references describe slow, predominantly distal writhing of the arms and hands (p. 137).
 - Chapter text states that nonfluent aphasias have few paraphasias, whereas Table 9-4 lists paraphasias as common in Broca and global aphasia and variable in transcortical motor and mixed transcortical aphasia (pp. 138–139).
-- Table 9-4 prints naming as good in transcortical sensory aphasia (p. 138), whereas Harrison 22e has it impaired, as in the other aphasias (Table 32-1, p. 201).
+- Table 9-4 prints naming as good in transcortical sensory aphasia<span class="study-source-link"> (p. 138)</span>, whereas Harrison has it impaired, as in the other aphasias, Table 32-1<span class="study-source-link"> (p. 201)</span>.
 - The chapter text refers to conduction aphasia as "conductive" aphasia (p. 140).
 - Hazzard prints "Rosenberg card" for the Rosenbaum near-vision card (p. 142).
 - Hazzard places trigeminal neuralgia trigger zones mainly in the mandibular division, whereas standard neurology references include both maxillary and mandibular divisions (p. 143).
