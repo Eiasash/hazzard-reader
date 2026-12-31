@@ -889,6 +889,11 @@ function presentChapter(copy,chapter,title,options={}){
      h1.append(display,subtitle);
    }
   h1.classList.add('chapter-canonical-title');
+  // A long pair of words parts after its slash, never before the bracket behind it.
+  for(const heading of copy.querySelectorAll(':scope > :is(h1,h2,h3)')){
+    const walker=document.createTreeWalker(heading,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+    for(const node of nodes)for(const hit of [...node.data.matchAll(/\p{L}\/(?=\p{L}{4})/gu)].reverse())node.splitText(hit.index+2).before(document.createElement('wbr'));
+  }
   let prevHeadingLevel=1;
   for(const heading of copy.querySelectorAll('h1,h2,h3,h4,h5,h6')){
     if(heading.closest('[data-reader-metadata]'))continue;
