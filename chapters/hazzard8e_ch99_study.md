@@ -512,7 +512,7 @@ Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular ri
 
 **To prevent a first event**, aspirin is not routine, because bleeding may outweigh the benefit.
 
-Years after a stent, without a new event, clopidogrel beside aspirin mostly adds bleeding. A second antithrombotic drug is considered when the ischemic risk is high and the bleeding risk is not<span class="study-source-link"> (ESC, 2024)</span>.
+Years after a stent, without a new event, do not add clopidogrel to aspirin<span class="study-source-link"> (ESC, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard pp. 1571–1572</a>, <a href="?chapter=99#p1586">p. 1586</a>, <a href="?chapter=79#p1222">Ch. 79 p. 1222</a>; Harrison 22e, pp. 3250–3251; ADA Standards of Care 2027, sections 10 and 13; ESC/EAS dyslipidaemia guideline, 2019; ESC chronic coronary syndromes guideline, 2024; Yourman et al., time to benefit of statins, 2021; Israeli position paper on hypertension in older adults, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2816a676311ac49e2dafcfb5,mcq-d7ff82fae1e71a1c17a2a0fe">Asked 2x · 2024, 2022</a></p>

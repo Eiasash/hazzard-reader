@@ -540,6 +540,8 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 
 <sup>a</sup>Society of Thoracic Surgeons Predicted Risk of Mortality.
 
+> STS-PROM row: low risk < 4% *and*, intermediate 4%–8% *or*, high > 8%; prohibitive = surgical risk of death or major morbidity > 50% (see crop for the frailty/organ-dysfunction/impediment rows).
+
 <p data-content-block="how-to-read"><strong>How to read the preoperative risk tiers for valve surgery</strong></p>
 
 - **What it is for:** grades surgical risk for an older adult considered for valve surgery from four elements: the Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM), frailty, major organ dysfunction that will not improve after surgery, and procedure-specific impediments.

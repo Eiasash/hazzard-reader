@@ -186,7 +186,7 @@ A severe rash and zoster of the eye also make it more likely.
 - **Tuberculosis:** for some weeks when CD4 is 50 or more. Below 50 start the HIV treatment as soon as possible<span class="study-source-link"> (Harrison 22e, p. 1597)</span>.
 - **Cryptococcal meningitis:** wait 4 to 6 weeks at any CD4, because earlier treatment raises mortality<span class="study-source-link"> (WHO, 2025)</span>.
 
-**Then:** after the first 6 to 12 months of treatment, when the virus cannot be found, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less.
+**Then:** after 6 to 12 months without virus, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less.
 
 **The treatment is for life.** It does not remove the virus. As long as the virus cannot be found, he does not pass it on by sex.
 

@@ -6,7 +6,7 @@ Nirav R. Bhatt, Bernardo Liberato
 
 > **Status.** Checked against the book.
 
-> **Source and method.** Printed pages 953-979, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
+> **Source and method.** Printed pages 953-980, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
 
 <a id="p953"></a>**[p. 953]**
 

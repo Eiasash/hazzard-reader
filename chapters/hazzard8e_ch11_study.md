@@ -148,7 +148,7 @@ Unlike those age-based vaccines, **meningococcal vaccination** in adults depends
 
 **Before a drug that weakens the immune system:** the first zoster dose at least a month earlier, and the second may follow after 4 weeks, never sooner. The pneumococcal vaccine at least 2 weeks earlier.
 
-**Influenza vaccine: an egg allergy is no obstacle.** It is forbidden after a severe allergic reaction to an influenza vaccine or to a part of it other than egg. Think twice when he had Guillain-Barré syndrome within 6 weeks after an earlier influenza vaccine. With a moderate or severe acute illness wait until he is well.
+**Influenza vaccine: an egg allergy is no obstacle.** Think twice only when he had Guillain-Barré syndrome within 6 weeks after an earlier influenza vaccine. With a moderate or severe acute illness wait until he is well.
 
 The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
 

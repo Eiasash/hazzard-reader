@@ -181,7 +181,7 @@ The outlook is worse in women, with RF and anti-CCP, high ESR or CRP, poor funct
 
 Yearly hospital admissions for infection, per 100 patients: about 9 without, 11 on up to 5 mg a day, 14 on up to 10 mg, 18 on more<span class="study-source-link"> (George, 2020)</span>.
 
-For few swollen joints, intra-articular steroid injections may be safer than oral glucocorticoids in poorly controlled diabetes, severe osteoporosis or heart failure. Assess [fracture risk](?chapter=51s&focus=full) as soon as possible after the start, when a steroid is taken for more than 3 months (ACR, 2022).
+For few swollen joints, intra-articular steroid injections may be safer than oral glucocorticoids in poorly controlled diabetes, severe osteoporosis or heart failure. From age 50, assess [fracture risk](?chapter=51s&focus=full) before 3 months or more of steroid.
 
 **Near the end of life** oral prednisone for relief may be a good option; a biologic only if it fails.
 

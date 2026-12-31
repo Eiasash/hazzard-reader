@@ -677,7 +677,7 @@ Alternative regimens for the treatment of TB disease due to susceptible strains 
 
 - b. For patients who cannot tolerate rifampin, isoniazid, and ethambutol may be given for 12 to 18 months, with pyrazinamide during at least the first 2 months. An agent may be added for the first 2 to 3 months in individuals with extensive disease or to shorten the overall treatment duration to 12 months.
 
-> **[sic]** The printed paragraph does not name the added agent; the CDC guideline of 2003 (MMWR 52, RR-11) has the same sentence with "injectable agent". Treatment must follow drug susceptibility, the site of disease and the specific regimen.
+> **[sic]** The printed paragraph does not name the added agent. Treatment must follow drug susceptibility, the site of disease and the specific regimen; a missing drug name cannot be inferred.
 
 - c. For patients who cannot tolerate pyrazinamide, isoniazid, and rifampin should be administered for 9 months (supplemented by ethambutol until isoniazid and rifampin susceptibility is demonstrated).
 

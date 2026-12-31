@@ -146,7 +146,7 @@ Above age 65 the risk of a new stroke around the operation is higher too.
 
 Do not open a coronary artery only to make the operation safer. An ejection fraction below 40% raises the risk of death, and heart failure with a normal ejection fraction is a risk too.
 
-**Now:** in heart disease, from age 65, or from 45 with symptoms, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
+**Now:** in heart disease or above age 65, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>

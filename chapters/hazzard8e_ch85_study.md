@@ -44,7 +44,7 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 
 **Barrett esophagus** is a change after reflux: the lower esophagus gets a lining like that of the bowel. It turns into cancer in 0.1% to 0.5% of patients a year.
 
-**Hoarse and it stays, above all a smoker or drinker:** to the ear, nose and throat specialist for laryngoscopy, because it can be cancer of the larynx<span class="study-source-link"> (Harrison p. 611)</span>.
+**Hoarse for more than 2 to 4 weeks, above all a smoker or drinker:** to the ear, nose and throat specialist for laryngoscopy, because it can be cancer of the larynx<span class="study-source-link"> (Harrison p. 611)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1318</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>; ACG, 2022; Harrison 22e, pp. 642, 2510, 2512</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-dd84ab2a8a962111bd9b32b2">Asked 1x · 2021</a></p>

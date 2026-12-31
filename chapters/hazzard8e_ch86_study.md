@@ -440,7 +440,7 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 |---|---|---|
 | Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
 | Pancreatic cyst fluid | Amylase above 250 U/L: pseudocyst.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
-| Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm.<br>50% for a main-duct papillary mucinous neoplasm, and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
+| Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm.<br>Up to 50% for a main-duct papillary mucinous neoplasm, and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7d142f5429d687f80e6f9eef,mcq-79233eb27b6824ea7b609f8d">Asked 2x · 2022, 2021</a></p>

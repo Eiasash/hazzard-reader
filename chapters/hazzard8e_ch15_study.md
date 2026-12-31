@@ -26,7 +26,7 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 | --- | --- | --- |
 | Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** | The newer yearbook gives the same figures of 2022 |
 | Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older | 283 at 65 to 74, 588 at 85 and older |
-| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 21.6% of the admissions, 5.3% of the population | 38.8%, and 12.7% of the population |
+| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 20.4% of the admissions, 5.3% of the population | 38.8%, and 12.7% of the population |
 | Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% | **Internal medicine**, 44.0%<br>Acute geriatrics 3.5% |
 | Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) | Bone marrow transplantation (18.1 days) and acute geriatrics (9.8 days)<br>General surgery 3.6 days |
 

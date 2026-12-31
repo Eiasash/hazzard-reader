@@ -52,7 +52,7 @@ Some **anticholinergic drugs are easy to miss**: metoclopramide, digoxin, furose
 
 An acute change usually needs a blood count, metabolic panel and liver tests. Add a chest X-ray for respiratory signs, CT or MRI for a new focal finding, EEG for suspected seizures, and lumbar puncture for suspected meningitis or encephalitis.
 
-Test the urine in delirium or with urinary signs, not for a change in behavior alone. Do **not** treat asymptomatic bacteriuria without urinary or systemic signs, except before an invasive urologic procedure (Hazzard and Ham's).
+Test the urine in delirium or with urinary signs, not for a change in behavior alone. Do **not** treat asymptomatic bacteriuria without urinary or systemic signs (Ham's, not Hazzard).
 
 **Sudden neglect of one side**, such as half a tray left untouched, is a suspected stroke: brain CT at once.
 

@@ -747,7 +747,7 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 | --- | --- | --- | --- | --- | --- |
 | **Donepezil** | 5 mg daily | 10 mg daily | 5 mg daily | 5, 10, 23 mg tablet, ODT, patch | Bradycardia, cardiac conduction disease |
 | **Galantamine IR** | 4 mg BID | 12 mg BID | 8 mg BID | 4, 8, 12 mg tablet, oral solution | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
-| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 16, 24 mg capsule | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
+| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 12, 24 mg tablet | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
 | **Rivastigmine oral** | 1.5 mg BID | 6 mg BID | 3 mg BID | 1.5, 3, 4.5, 6 mg tablet | Bradycardia, cardiac conduction disease |
 | **Rivastigmine patch** (preferred) | 4.6 mg daily | 9.5 mg daily | 9.5 mg daily | 4.6, 9.5, 13.3 mg patch | Bradycardia, cardiac conduction disease; adjust for hepatic impairment and low body weight |
 

@@ -39,7 +39,7 @@
 
 ## Alertness: from lethargy to coma, and delirium
 
-Write this down first. Drowsiness makes every test result worse, and it is never age.
+Write this down first. A drowsy patient cannot be tested, and drowsiness is never age.
 
 **Levels of arousal and their defining clinical features**
 
@@ -136,7 +136,7 @@ What differs from Broca aphasia:
 | **Transcortical motor** | Few words. **He understands.** | Supplementary motor area, or the front watershed zone |
 | **Transcortical sensory** | It flows. He does not understand. | Lower parietal lobe, or the rear watershed zone |
 | **Mixed transcortical** | Few words. He does not understand. | Watershed zones |
-| **Pure anomia** | It flows, he understands speech, the names are lost, and he may read and write badly. | Angular or supramarginal gyrus |
+| **Pure anomia** | It flows, he understands, only the names are lost. | Angular or supramarginal gyrus |
 | **Thalamic** | Few words. He does not understand. | Thalamus |
 
 **Mute, and the eyes are open**

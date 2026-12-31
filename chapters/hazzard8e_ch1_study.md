@@ -55,7 +55,7 @@ A **true aging change** meets four criteria:
 
 - Absent in the young
 - Increases with age
-- Universal in the very old
+- Nearly universal in the very old
 - Not caused by a specific disease
 
 **Normal organ aging changes across body systems**

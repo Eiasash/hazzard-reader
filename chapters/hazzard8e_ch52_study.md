@@ -100,7 +100,7 @@ These criteria serve studies: they classify, they do not make the diagnosis. The
 
 ![Figure 52-2: Hand X-ray with narrow DIP joints and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
-**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to a third of old people at a low titer<span class="study-source-link"> (Hazzard p. 1620)</span>, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
+**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
 **Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and IV antibiotics at once.
 
@@ -167,7 +167,7 @@ The book is also against modified shoes and manual therapy (knee and hip), ionto
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
 | **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
 | **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
-| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **For the heart** naproxen, or celecoxib up to 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
+| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
 | **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |

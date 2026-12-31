@@ -401,7 +401,7 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 - The printed text gives the peak invasive breast cancer incidence at ages 64 to 74 [<a href="?chapter=89#p1395">p. 1395</a>]. Figure 89-1 compares breast cancer incidence and mortality by age group and shows peak incidence at ages 65–74. [<a href="?chapter=89#p1396">p. 1396</a>] Figure 89-2 shows how age-adjusted breast cancer mortality changed from 2000 to 2018. [<a href="?chapter=89#p1397">p. 1397</a>]
 - On p. 1396, the text misclassifies exogenous postmenopausal estrogen replacement therapy under 'high endogenous hormone levels'.
-- The text states that trials show screening 'in women aged 50 through 75 improves survival', whereas another chapter found no fewer deaths at 70 to 74 [pp. 161, 1396, 1397].
+- On p. 1396–1397, the text states that trials show screening 'in women aged 50 through 75 improves survival', whereas Table 89-1 (p. 1398) calls screening after 75 unproven.
 - On p. 1397 and Table 89-1 (p. 1398), the screening life-expectancy threshold is phrased as 'at least 10 years', whereas Chapter 11 (p. 161) and the cited review specify more than 10 years.
 - On p. 1397, the text prefers core needle biopsy over fine-needle aspiration, whereas Figure 89-3 (p. 1398) still labels the box 'Core biopsy or FNA'.
 - On p. 1399, the text writes that classic lobular carcinoma in situ leads to 'infiltrating ductal cancer' rather than invasive breast cancer more generally.

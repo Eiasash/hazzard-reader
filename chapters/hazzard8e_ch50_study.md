@@ -235,7 +235,7 @@ Use caution in orthostatic hypotension, and avoid testing in three situations:
 A rapid bedside screen uses three validated tests, each taking under 2 minutes.
 
 1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s.
-   - A low count means a risk of falls: fewer than 14 stands in men and 12 in women at 60–64, 12 and 11 at 65–69, 12 and 10 at 70–74, 11 and 10 at 75–79, 10 and 9 at 80–84, 8 in both at 85–89, and 7 and 4 at 90–94.
+   - A low count means a risk of falls: fewer than 12 stands in men and 11 in women at 65–69, 11 and 10 at 75–79, and 8 in both at 85–89.
 2. **Four-Stage Balance Test:** Hold side-by-side, semi-tandem, tandem, and single-leg stances for 10 s each. Stop if a stage fails. Failing the tandem stance or any stage indicates increased fall risk.
 3. **4-m Usual Gait Speed:** Walk uninterrupted across a 2-m acceleration zone, 4-m timed zone, and 2-m deceleration zone. A speed under 0.8 m/s is considered slow by this article (Hazzard: under 0.6).
 

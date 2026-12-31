@@ -446,7 +446,7 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 
 ## Book quirks
 
-- The text prints the hypertension threshold [<a href="?chapter=79#p1220">p. 1220</a>] as "in excess of" 130/80 mm Hg, whereas Table 79-1 specifies 130/80 mm Hg or higher.
+- Pages 1219–1220 print the hypertension threshold as "in excess of" 130/80 mm Hg, whereas Table 79-1 specifies 130/80 mm Hg or higher.
 - Page 1222 omits "standing" when stating SPRINT excluded nearly 10% of candidates for low systolic blood pressure (the trial exclusion was standing systolic blood pressure below 110 mm Hg after 1 minute).
 - Figure 79-2 caption (p. 1224) misprints Joint National Committee 8 as "2013" (published 2014) and prints "SHEP Project" instead of SHEP.
 - Page 1224 misprints "trials" as "trails" when describing the 105-trial lifestyle meta-analysis.
