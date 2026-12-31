@@ -68256,32 +68256,6 @@
         }
       ]
     },
-    "study/62s/row/8f7b8e2155339da1e7cb@62e8a3eca66d7f389cdbf03943b4e36e68087479a14fb5a9b8647b0a8d2415de": {
-      "source": "Hazzard 8e",
-      "locator": "p. 973",
-      "firstSix": "There is also no clear evidence",
-      "sha256": "54f8185474c981c4ed6db539a4c88e4b4bd84658f6a560d671feb6981b4e0ffe"
-    },
-    "study/62s/row/8f7b8e2155339da1e7cb@bfdcc05bf517eafe0297c4bd14887d9eb10e86e9dc04c0497c5d7ddb3d702f99": {
-      "source": "Hazzard 8e",
-      "locator": "p. 973",
-      "firstSix": "Further this combination promoted harm leading",
-      "sha256": "8a447bd12c45fa19c08ed99822bd3a2e941c1809074e9696fcb0c0083c52f9a7",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 973",
-          "firstSix": "Longer-term DAPT with aspirin 325 mg",
-          "sha256": "0558c7ff5a636a8fd1f609f9643cc2879b90fa8fc6868a40743aa55f91120c51"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 973",
-          "firstSix": "Therefore dual antiplatelet therapy and anticoagulation",
-          "sha256": "c29c157439b17acfe4e15dca338bdecce410aa6628f8ec87845bf63586d7f9d4"
-        }
-      ]
-    },
     "study/62s/row/94a3b0736f85f35ca595@94a3b0736f85f35ca595cd433b70f50439b9fabc2095c1f757fc557f7391ebd6": {
       "source": "Hazzard 8e",
       "locator": "p. 960",
@@ -1022984,58 +1022958,6 @@
       "firstSix": "Prevalence of frailty in younger HIV-infected",
       "sha256": "13f9b6920fc1a0a45d4435197a80d53debd66eaa7ff7cba39425d7d338c76712"
     },
-    "study/42s/row/b0e7d54dfd80e31a4ead@6564ffaa1b3f23bc863754d086bc76ba3ce5a654851ac034540b0171f6cc77fc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Insulin resistance predicts incident frailty and",
-      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
-    },
-    "study/42s/row/b0e7d54dfd80e31a4ead@98e356ebfbc2abe933d1f4cc6251be056b566c2e49709d769980405e1434b849": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "In the CHS both frail and",
-      "sha256": "f8ffd7a3f86f21443a768c08517b5072b2078d55999592a738ea27b9f13f308e",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 628",
-          "firstSix": "Thus there is no doubt that",
-          "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 628",
-          "firstSix": "Insulin resistance predicts incident frailty and",
-          "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
-        }
-      ]
-    },
-    "study/42s/row/b0e7d54dfd80e31a4ead@e5288e7215a4bed899cfa6aa8ee199b8aac665097549ee458a388bc2566cee97": {
-      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-      "locator": "PDF p. 6",
-      "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
-      "sha256": "b312c98cf9d4f91fab7b6c02600dc187e076a772ab5a524976fcf13af9962b1d",
-      "also": [
-        {
-          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
-          "locator": "PDF p. 7",
-          "firstSix": "of hypoglycemia with less stringent goals",
-          "sha256": "c4a751d0b8ceb59f37461c5945bd6fce98ec8b650b608c47fe75d86a05bdeb9a"
-        }
-      ]
-    },
-    "study/42s/row/b0e7d54dfd80e31a4ead@f42159799129365a5d2eb6249d209fb199d5b71565267e1cfa7c9fd282189775": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Insulin resistance predicts incident frailty and",
-      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
-    },
-    "study/42s/row/b0e7d54dfd80e31a4ead@f5011440438394fdc07c868efb237b4573a1b0db67afd55a94c982cf75cd1ff3": {
-      "source": "Hazzard 8e",
-      "locator": "p. 628",
-      "firstSix": "Furthermore frail CHS participants were more",
-      "sha256": "c77f928703217d79cf29f47f13e9e1bbbed9d81c0fe6ca7fdd431c7dedd6ca57"
-    },
     "study/42s/row/f23934ba40c361c0be00@22fe593965bdca3f39d8143485f19c56ef846731db6811f0da8fddf28d33ba59": {
       "source": "guidelines/PMC9134787-Lai-2021-AASLD-malnutrition-frailty-sarcopenia-cirrhosis-guidance-fulltext.xml",
       "locator": "section: INTAKE-RELATED INTERVENTIONS",
@@ -1023100,112 +1023022,6 @@
       "firstSix": "Frail patients are started on dialysis",
       "sha256": "be9af66aa838942cb3dff06a4c0866684a193727f1812b55c5b80380d458a0e1"
     },
-    "study/60s/row/bacb57b5b1b2dcc732bf@0f7b7d1be52ac757ee5e165fdd874b73a37e2c0d07fcf7357be0f9251a212846": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "with a seizure disorder see Warnings",
-      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209"
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@17e04f4ae7968e14c680d46913b3a3cd17490a832e43ef4acf03036aebc7e958": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Limitations of Use AUVELITY is not",
-      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c"
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@2a941ac1e3d98a917a9a0a8fe54701e74d1c9fcc8b72dfd0a43e2ab2370f3ff6": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "On day 8 increase to AUVELITY",
-      "sha256": "926e4b6b20331360aaec6643e5b91cdae452973011a5dd690f0014895678f7dd"
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@6e46d18f6be2eabe455cd76e2909bd6029011de62e81fd9bc1f1401bef8d5a39": {
-      "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
-      "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
-      "firstSix": "More Press Announcements For Immediate Release",
-      "sha256": "9c635898cd1579d66bdc1f9d4ebfb5087176163ad9600d12434e18838533351f"
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@bbf49ee79efae04e5073615e0e0393fee2063714a484fcb422951601587b9b39": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "The recommended starting dose is AUVELITY",
-      "sha256": "3c214ef34a169def706683ed760835bff9da5a9b39b38af0b3966001b82551a5",
-      "also": [
-        {
-          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
-          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
-          "firstSix": "The drug is the first FDA-approved",
-          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
-        }
-      ]
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@c1f65c8c4ede1ae86ecf759954366ebf6cac89606d18f1c5607f23d73a3551b8": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "2.4 Dosage Recommendations in Patients with",
-      "sha256": "8ca6af8a05b740cd159b1aa76a12920348fa24e9e65528ca5c4dbd874190a16b",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "On day 8 increase to the",
-          "sha256": "f1538053196f0bf3a10889da435ce26462014e6145902a7308eb5f46e5a2c4a1"
-        }
-      ]
-    },
-    "study/60s/row/bacb57b5b1b2dcc732bf@eea52fc455e006d230ab151096c42475024b2d273b7acf096a929d3cb55369a1": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "On day 15 after starting AUVELITY",
-      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618"
-    },
-    "study/60s/row/f260cfdf8b1688d40de4@0f7b7d1be52ac757ee5e165fdd874b73a37e2c0d07fcf7357be0f9251a212846": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "with a seizure disorder see Warnings",
-      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209"
-    },
-    "study/60s/row/f260cfdf8b1688d40de4@2323d89a44e7f6e21b63e75162d4beddd20c515f0a16951f3421857fa5f89d42": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "On day 15 after starting AUVELITY",
-      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618",
-      "also": [
-        {
-          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
-          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
-          "firstSix": "The drug is the first FDA-approved",
-          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
-        }
-      ]
-    },
-    "study/60s/row/f260cfdf8b1688d40de4@5a16967ffffe81800ff862c8c0a91c29e9c67704fbb59e6f9f59c3d5d8d3d78e": {
-      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Increase the dosage on Days 8",
-      "sha256": "0769330c6e712215f9ad28d31e8219799a81716950536f1605d64264dcc7243b",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "The dosage can be increased to",
-          "sha256": "912de24dcc39e1da12223f7be182b4746f60b71283db42048885003da2d7b78e"
-        }
-      ]
-    },
-    "study/60s/row/f260cfdf8b1688d40de4@f93b554f3171719e14f899856256f87da6066931b2f5a20fe21eba660adcdb42": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Limitations of Use AUVELITY is not",
-      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
-          "locator": "section: indications_and_usage",
-          "firstSix": "1 INDICATIONS AND USAGE REXULTI is",
-          "sha256": "6a91a2ecfca1f06dc17b1312c149eacd00f5a4f4438e3097b29270624e18c14f"
-        }
-      ]
-    },
     "study/62s/sentence/0c45d7790f7703a237a5@0c45d7790f7703a237a5d4c7ddcf2b2e4afbc060c31888da750d7fa977c3111d": {
       "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
       "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
@@ -1023245,12 +1023061,6 @@
           "sha256": "d4ca0603f4f91939db52793348613a0e99985f74cf440b966d24109ee2efc8ce"
         }
       ]
-    },
-    "study/62s/sentence/932530df9792af114f21@932530df9792af114f21678b8dffa6c3cfd6b4314d8f6698814774f2549318b0": {
-      "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
-      "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
-      "firstSix": "The overall rate of major bleeding",
-      "sha256": "15cbd78ad02d768ef70a3e6ce74067898e13ec0cf95353476b3eccdc53dec6bc"
     },
     "study/71s/row/a9e57a19f45d8f1f5fe9@1deaa93d24f3f050f58985b22a7421d8fcac37fd7757569fd98df51539a93ce6": {
       "firstSix": "א13 לכך המטופל הסכמה מדעת לפי",
@@ -1023864,17 +1023674,277 @@
         }
       ]
     },
-    "study/62s/sentence/7f1e94dc3240b37c4e07@7f1e94dc3240b37c4e071fa5fba9906289ebc778a28558ac1012710c8d83d156": {
+    "study/42s/row/1368e3a9b737f164ca3a@6564ffaa1b3f23bc863754d086bc76ba3ce5a654851ac034540b0171f6cc77fc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "study/42s/row/1368e3a9b737f164ca3a@98e356ebfbc2abe933d1f4cc6251be056b566c2e49709d769980405e1434b849": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "In the CHS both frail and",
+      "sha256": "f8ffd7a3f86f21443a768c08517b5072b2078d55999592a738ea27b9f13f308e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Thus there is no doubt that",
+          "sha256": "40e6b0de7e9511cafb8eb0baf58f82a3c3f9fdd69fc82b10fa0617c27a7f623f"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 628",
+          "firstSix": "Insulin resistance predicts incident frailty and",
+          "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+        }
+      ]
+    },
+    "study/42s/row/1368e3a9b737f164ca3a@a6bf7ecb8fb3ae951575be8a4c071c333e9324efdf4efc15f112d4c492e136fb": {
+      "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+      "locator": "PDF p. 6",
+      "firstSix": "TREATMENT GOALS Recommendations 13.7a Older adults",
+      "sha256": "b312c98cf9d4f91fab7b6c02600dc187e076a772ab5a524976fcf13af9962b1d",
+      "also": [
+        {
+          "source": "guidelines/ADA-2027-S13-older-adults.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "of hypoglycemia with less stringent goals",
+          "sha256": "c4a751d0b8ceb59f37461c5945bd6fce98ec8b650b608c47fe75d86a05bdeb9a"
+        }
+      ]
+    },
+    "study/42s/row/1368e3a9b737f164ca3a@f42159799129365a5d2eb6249d209fb199d5b71565267e1cfa7c9fd282189775": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Insulin resistance predicts incident frailty and",
+      "sha256": "fec15b4afc5deeee60b7f3ec6975df564b5bf8428844402fc636b44569184176"
+    },
+    "study/42s/row/1368e3a9b737f164ca3a@f5011440438394fdc07c868efb237b4573a1b0db67afd55a94c982cf75cd1ff3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 628",
+      "firstSix": "Furthermore frail CHS participants were more",
+      "sha256": "c77f928703217d79cf29f47f13e9e1bbbed9d81c0fe6ca7fdd431c7dedd6ca57"
+    },
+    "study/60s/row/112cf85924702861c85e@17e04f4ae7968e14c680d46913b3a3cd17490a832e43ef4acf03036aebc7e958": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Limitations of Use AUVELITY is not",
+      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c"
+    },
+    "study/60s/row/112cf85924702861c85e@1e0555160d71f0cb0b03bb438587ace7d4bce40571dedf89c758d2470583bb6c": {
+      "source": "guidelines/PMC13674975-2026-review-dextromethorphan-bupropion-agitation-Alzheimer-DrugsInContext.md",
+      "locator": "section: Editorial",
+      "firstSix": "The investigators found that dextromethorphan/bupropion in",
+      "sha256": "c5b670f15014e68c281138f529f610196f2eb9df4825bd6b048cb74dc43ea961",
+      "also": [
+        {
+          "source": "guidelines/Axsome-2024-12-30-ADVANCE-2-ACCORD-2-topline-press-release-SEC.md",
+          "locator": "section: Press release",
+          "firstSix": "The ADVANCE-2 Phase 3 trial did",
+          "sha256": "81fc94f4eb2bd15ae45859d998dc9c1812ba32c62470a6d3d9478dc84f071179"
+        },
+        {
+          "source": "guidelines/PublicCitizen-WorstPills-2026-Auvelity-agitation-Alzheimer.md",
+          "locator": "section: Article",
+          "firstSix": "After five weeks the participants in",
+          "sha256": "88838e4c5aeff345c34ecf8b3824b7752cc37bc5bf7c7fcf879fb79a7ac21fde"
+        }
+      ]
+    },
+    "study/60s/row/112cf85924702861c85e@2a941ac1e3d98a917a9a0a8fe54701e74d1c9fcc8b72dfd0a43e2ab2370f3ff6": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "On day 8 increase to AUVELITY",
+      "sha256": "926e4b6b20331360aaec6643e5b91cdae452973011a5dd690f0014895678f7dd"
+    },
+    "study/60s/row/112cf85924702861c85e@58d2a8a0a2e276eec4798d4332e2779be227786f5e333994e817e454b9021e58": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "with a seizure disorder see Warnings",
+      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Intervention AUVELITY is contraindicated in patients",
+          "sha256": "0974dbc7b02751c086013b9db89312ad6b2a0b03abba8c834b90972c5bbf3f38"
+        }
+      ]
+    },
+    "study/60s/row/112cf85924702861c85e@6e46d18f6be2eabe455cd76e2909bd6029011de62e81fd9bc1f1401bef8d5a39": {
+      "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
+      "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
+      "firstSix": "More Press Announcements For Immediate Release",
+      "sha256": "9c635898cd1579d66bdc1f9d4ebfb5087176163ad9600d12434e18838533351f"
+    },
+    "study/60s/row/112cf85924702861c85e@90622fa68a6794e21172722d7f7c1e496133b05d5f7a8732555cac7ea53618d3": {
+      "source": "guidelines/PubMed-42908047-Widera-Covinsky-2026-JAGS-dextromethorphan-bupropion-avoid.md",
+      "locator": "section: Record",
+      "firstSix": "Widera and Covinsky Journal of the",
+      "sha256": "ede474e9ed15a6a774b7c75df5285d991de6e3778c97d7ef03ccb9e5b9a21298"
+    },
+    "study/60s/row/112cf85924702861c85e@ab11c75e7e480929395b173ac59b76c67ca481f5e2d9644a19b9e2b2cb5cb81e": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "In a short-term controlled study of",
+      "sha256": "7431ea2fe175a4aedf66f6bf939b526fecd2d412d2b8d4b253911f7dcd322be7"
+    },
+    "study/60s/row/112cf85924702861c85e@bbf49ee79efae04e5073615e0e0393fee2063714a484fcb422951601587b9b39": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The recommended starting dose is AUVELITY",
+      "sha256": "3c214ef34a169def706683ed760835bff9da5a9b39b38af0b3966001b82551a5",
+      "also": [
+        {
+          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
+          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
+          "firstSix": "The drug is the first FDA-approved",
+          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
+        }
+      ]
+    },
+    "study/60s/row/112cf85924702861c85e@c1f65c8c4ede1ae86ecf759954366ebf6cac89606d18f1c5607f23d73a3551b8": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "2.4 Dosage Recommendations in Patients with",
+      "sha256": "8ca6af8a05b740cd159b1aa76a12920348fa24e9e65528ca5c4dbd874190a16b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "On day 8 increase to the",
+          "sha256": "f1538053196f0bf3a10889da435ce26462014e6145902a7308eb5f46e5a2c4a1"
+        }
+      ]
+    },
+    "study/60s/row/112cf85924702861c85e@eea52fc455e006d230ab151096c42475024b2d273b7acf096a929d3cb55369a1": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "On day 15 after starting AUVELITY",
+      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618"
+    },
+    "study/60s/row/ba150bdc5db211208785@11c6e680993b06aa14ac337015e796bf87050f30dc123c9ca070e6f2235a8506": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "with a seizure disorder see Warnings",
+      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Intervention AUVELITY is contraindicated in patients",
+          "sha256": "0974dbc7b02751c086013b9db89312ad6b2a0b03abba8c834b90972c5bbf3f38"
+        }
+      ]
+    },
+    "study/60s/row/ba150bdc5db211208785@2323d89a44e7f6e21b63e75162d4beddd20c515f0a16951f3421857fa5f89d42": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "On day 15 after starting AUVELITY",
+      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618",
+      "also": [
+        {
+          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
+          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
+          "firstSix": "The drug is the first FDA-approved",
+          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
+        }
+      ]
+    },
+    "study/60s/row/ba150bdc5db211208785@5a16967ffffe81800ff862c8c0a91c29e9c67704fbb59e6f9f59c3d5d8d3d78e": {
+      "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Increase the dosage on Days 8",
+      "sha256": "0769330c6e712215f9ad28d31e8219799a81716950536f1605d64264dcc7243b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "The dosage can be increased to",
+          "sha256": "912de24dcc39e1da12223f7be182b4746f60b71283db42048885003da2d7b78e"
+        }
+      ]
+    },
+    "study/60s/row/ba150bdc5db211208785@8dfb68a4487c15d2d1848e9e8f7684bfeaf8ff2d5826de32fb761ed3fb2d4693": {
+      "source": "guidelines/PMC13674975-2026-review-dextromethorphan-bupropion-agitation-Alzheimer-DrugsInContext.md",
+      "locator": "section: Editorial",
+      "firstSix": "The investigators found that dextromethorphan/bupropion in",
+      "sha256": "c5b670f15014e68c281138f529f610196f2eb9df4825bd6b048cb74dc43ea961"
+    },
+    "study/60s/row/ba150bdc5db211208785@f93b554f3171719e14f899856256f87da6066931b2f5a20fe21eba660adcdb42": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Limitations of Use AUVELITY is not",
+      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Rexulti-brexpiprazole-2026-openFDA.json",
+          "locator": "section: indications_and_usage",
+          "firstSix": "1 INDICATIONS AND USAGE REXULTI is",
+          "sha256": "6a91a2ecfca1f06dc17b1312c149eacd00f5a4f4438e3097b29270624e18c14f"
+        }
+      ]
+    },
+    "study/62s/row/6722b175ec2612b25583@4b5c08ea592ee61ab98ee7dcc4828a3d6a5014d48a97a2ba30e57a04b25cc713": {
       "source": "Hazzard 8e",
       "locator": "p. 973",
       "firstSix": "There is also no clear evidence",
       "sha256": "54f8185474c981c4ed6db539a4c88e4b4bd84658f6a560d671feb6981b4e0ffe"
     },
-    "study/62s/sentence/c1d7dce5087eebe34fda@c1d7dce5087eebe34fdadd72eeba972ba93aeb6262304ad84315140fae0ec923": {
+    "study/62s/row/6722b175ec2612b25583@4e772169f42d327ffb27b39071cca181b857ff44b8bc31347963d73bfca505e1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 973",
+      "firstSix": "Further this combination promoted harm leading",
+      "sha256": "8a447bd12c45fa19c08ed99822bd3a2e941c1809074e9696fcb0c0083c52f9a7",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 973",
+          "firstSix": "Longer-term DAPT with aspirin 325 mg",
+          "sha256": "0558c7ff5a636a8fd1f609f9643cc2879b90fa8fc6868a40743aa55f91120c51"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 973",
+          "firstSix": "Therefore dual antiplatelet therapy and anticoagulation",
+          "sha256": "c29c157439b17acfe4e15dca338bdecce410aa6628f8ec87845bf63586d7f9d4"
+        }
+      ]
+    },
+    "study/62s/sentence/04a7a66319863dee3698@04a7a66319863dee3698966572c57e98e75f520970021cc5e388c65a1040ff28": {
       "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
       "locator": "section: Abstract",
       "firstSix": "Patients had at least one of",
       "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba"
+    },
+    "study/62s/sentence/32d0836b43d367d832c7@32d0836b43d367d832c75e5352f3935de7b7420cd3131e1daeaf0dba602eaabd": {
+      "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
+      "locator": "section: Abstract",
+      "firstSix": "Patients had at least one of",
+      "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba",
+      "also": [
+        {
+          "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
+          "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+          "firstSix": "Participants had a recent non-cardioembolic ischemic",
+          "sha256": "940f9b65c58d9656cd04090ce1b09431855be0a6ce39a564bf588607ea7314b3"
+        }
+      ]
+    },
+    "study/62s/sentence/f726f1bca1bb5190344f@f726f1bca1bb5190344fb8f43193ce958ab099a2f2fb5283dbf21d3827602924": {
+      "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
+      "locator": "section: Abstract",
+      "firstSix": "The incidence of major bleeding was",
+      "sha256": "7ad3c465840a1b00d92d3426249b415afc2dc603bf92168c0507ec7b82bafe6c",
+      "also": [
+        {
+          "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
+          "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+          "firstSix": "The overall rate of major bleeding",
+          "sha256": "15cbd78ad02d768ef70a3e6ce74067898e13ec0cf95353476b3eccdc53dec6bc"
+        }
+      ]
     }
   },
   "corrections": {
@@ -1060264,7 +1060334,7 @@
     },
     "study/42s": {
       "issue": "coordinator/v1133",
-      "change": "c829b92037bede9782c0f37ef610524649ccf63791d2e26a7c5c36fd9fc7849b"
+      "change": "430b082aaa0cba9363f97a781b5d1bbc26d56b091787b854d9b820d8d7c2a7d2"
     },
     "study/43s": {
       "issue": "coordinator/v1132",
@@ -1060352,7 +1060422,7 @@
     },
     "study/62s": {
       "issue": "coordinator/v1132",
-      "change": "fa3df37c87d1b5cc72c0cae711829b0d42275a8ea3da4a29d1350722d23bf3fe"
+      "change": "f25d6b95c9a95a34b8351a70eff9032ea54faf2adabbdbbd29bdbd1aa90b33b8"
     },
     "study/63s": {
       "issue": "coordinator/v1132",
