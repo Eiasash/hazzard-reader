@@ -80,7 +80,7 @@ Different linkage roles address distinct levels of complexity. Information-and-r
 3. **Care planning**, anchoring goals in the older adult's own perception of needs and matching resources to those goals.
 4. **Implementation** by linking the patient to arranged services.
 5. **Monitoring** delivery from the patient's perspective, catching failures such as one-way transport, language mismatches, or missed therapy visits.
-6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan.
+6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan. Does ongoing care reveal changing needs or service gaps (p. 279)?
 7. **Outcome evaluation** to confirm whether the patient's goals were actually achieved.
 
 ### Addressing refusal, mediation, and advocacy

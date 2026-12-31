@@ -112,7 +112,9 @@ Also possible: hypothyroidism, hyperparathyroidism, the stiff hand of diabetes, 
 
 ### Vaccines, by the drug she takes
 
-**Other vaccines than influenza: before the drug.** Best before the drug, above all before rituximab. No live vaccine on a biologic.
+**Influenza vaccine on methotrexate.** Never miss it. If the arthritis allows, stop methotrexate for **2 weeks** after the vaccine, which may improve the response<span class="study-source-link"> (ACR, 2022)</span>.
+
+**Other vaccines than influenza: before the drug.** Best before the drug, above all before rituximab. No live vaccine on a biologic. Around the other nonlive ones methotrexate goes on<span class="study-source-link"> (ACR, 2022)</span>.
 
 **Exam:** PCV13 for those who never had it.
 

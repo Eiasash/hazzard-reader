@@ -14,7 +14,7 @@ No single biological threshold defines old age, although pension systems fix one
 
 Perceptions of old age shift across adulthood (Figure 4-1). Young adults place the start of old age for women far earlier than older respondents do. Respondents in their 60s and 70s push it much later. Women set this threshold later than men at every respondent age.
 
-Cultural frameworks and life-course trajectories shape how old age is experienced. **Ageism** means assuming disability or vulnerability from age rather than actual competencies. Grouping older adults with children can promote infantilization and baby talk.
+Cultural frameworks and life-course trajectories shape how old age is experienced. **Ageism** means assuming disability or vulnerability from age rather than actual competencies. Grouping older adults with children can promote infantilization and baby talk. Culture, prior experience, biology, and resources shape aging and responses to loss.
 
 Education, work, migration, and hardship shape late-life resources. A finite lifespan, typically under 80 to 90 years, also shapes priorities. Cross-sectional studies compare distinct birth cohorts raised under different conditions. Observed age differences therefore do not automatically predict how younger adults will age.
 
@@ -44,7 +44,7 @@ Ask whether a smaller network reflects deliberate choice or barriers like lost t
 
 ## Social network, loneliness and mutual support
 
-Social integration describes participation in relationships and roles. Social ties help directly and buffer stress. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
+Social integration describes participation in relationships and roles. Social ties help directly and buffer stress. By contrast, **loneliness** is the subjective feeling that desired connection is missing. A person living alone can have dependable ties, while someone living with relatives still feels isolated. Low social activity and loneliness link to poorer health and function. In Israel, 26.6% of people aged 65+ feel lonely sometimes or often (women 32.2%, men 19.9%; Brookdale 2025, social survey 2022–2024).
 
 Loneliness carries broad medical and psychiatric morbidity. Population studies link it to higher risk of:
 - Cardiovascular illness and coronary heart disease
@@ -63,6 +63,8 @@ no: A smaller circle of close ties is normal and healthy (socioemotional selecti
 ```
 
 ## Family support
+
+Families remain central sources of long-term support.
 
 Figure 4-3 shows that support for an older parent depends on multiple levels beyond clinical need alone. Family size, geographic distance, earlier relationship quality, income, paid services, and cultural norms all shape care. Family ties span seven dimensions of solidarity: affective, conflict, associational, structural, normative, consensual, and functional. One view holds that formal services complement families rather than replacing them. Organizations handle technical tasks while relatives provide nontechnical support.
 

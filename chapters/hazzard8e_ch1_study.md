@@ -51,6 +51,8 @@ The key comparison is between young or middle-aged adults known to age at differ
 
 ## Normal organ aging changes across body systems
 
+Several past-exam questions filed under Chapter 1 come from organ-system chapters.
+
 A **true aging change** meets four criteria:
 
 - Absent in the young

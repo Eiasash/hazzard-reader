@@ -215,7 +215,7 @@ Candidate biomarkers must climb **six progressive validation criteria** (<a href
 
 - Step 1: Association with chronologic age for baseline screening.
 - Step 2: Association with long-term mortality for baseline prognosis.
-- Step 3: Association with multiple age-related conditions for broad aging relevance.
+- Step 3: Association with multiple age-related conditions for broad aging relevance. It goes with several conditions and outcomes of age.
 - Step 4: Sensitivity to change for longitudinal responsiveness during a trial.
 - Step 5: Association between biomarker change and change in outcome risk for clinical tracking.
 - Step 6: Evidence of mediation in effective interventions. In a treatment that works, the marker explains the effect on an accepted geroscience outcome. This requires an accepted geroscience outcome and an intervention proven to modify it.

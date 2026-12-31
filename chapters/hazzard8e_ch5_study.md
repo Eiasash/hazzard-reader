@@ -54,7 +54,7 @@ Where the largest absolute mortality gap falls varies across countries and cohor
 
 Researchers examined 1800–1935 birth cohorts across 13 developed countries. Excess male mortality at ages 40–90 widened sharply in late 19th- and early 20th-century cohorts. That surge was especially pronounced at ages 50–70.
 
-Lower male survival in early infancy occurs before adult behaviors take effect. This pattern supports a biological contribution without excluding environmental factors. Similar overall mortality during high-infection or maternal-death eras does not prove equal vulnerability across causes. Examine age patterns, historical context, and specific causes together before assuming an innate gap.
+Lower male survival in early infancy occurs before adult behaviors take effect. This pattern supports a biological contribution without excluding environmental factors. Similar overall mortality during high-infection or maternal-death eras does not prove equal vulnerability across causes. Examine age patterns, historical context, and specific causes together before assuming an innate gap. Behavior, environment, and culture modify a likely biological contribution.
 
 <div hidden data-reader-metadata="part" data-part="Trends and reasons"></div>
 
@@ -86,7 +86,7 @@ However, these men lived without modern hygiene, diets, and medical monitoring. 
 
 ## Geographic and socioeconomic disparities
 
-County-level analyses expose stark geographic disparities hidden by national averages. In some counties, survival stagnated or reversed while national figures rose. Inequality within one sex often exceeded the average gap between sexes. Education, income, and race or ethnicity further modify survival trends.
+County-level analyses expose stark geographic disparities hidden by national averages. In some counties, survival stagnated or reversed while national figures rose. Inequality within one sex often exceeded the average gap between sexes. Education, income, and race or ethnicity further modify survival trends. Income, education, race, behavior, and care access all interact with sex.
 
 Findings from one subgroup and era, such as less-educated women in specific cohorts, reflect local conditions. Never generalize those trends across all women or other health systems.
 
@@ -100,7 +100,7 @@ Women experience their first myocardial infarction roughly **8 years** later on 
 
 Men and women have a similar share of deaths from heart disease. Yet men's age-adjusted death rate is far higher. Later onset lowers women's age-specific risk, even though older presentation worsens post-infarct survival. A late-life infarct also leaves more cardiovascular-disease-free years than an early event.
 
-Men died at higher age-adjusted rates from nearly all top causes of death in both 1960 and 2017, only slightly so for stroke. Women resisted fatal infections like pneumonia, influenza, and tuberculosis; in Japan in 1960, men died of tuberculosis at twice women's age-adjusted rate.
+Men died at higher age-adjusted rates from nearly all top causes of death in both 1960 and 2017, only slightly so for stroke. Women resisted fatal infections like pneumonia, influenza, and tuberculosis; in Japan in 1960, men died of tuberculosis at twice women's age-adjusted rate. Women resist many fatal diseases better or develop them later.
 
 Men also died at higher rates from coronavirus disease 2019 (COVID-19) in 2020–2021. Similar male-biased mortality holds across the 28 European Union countries and Japan.
 

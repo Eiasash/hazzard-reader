@@ -48,6 +48,8 @@ In the report write "delayed relaxation" or "normal for age", not "impaired rela
 
 ![Figure 73-3: Normal 18-year-old versus 84-year-old heart showing chamber shortening, aortic dilation, sigmoid septum, and left atrial dilation (p. 1121)](hazzard8e_ch73_figure-73-3_p1121.webp)
 
+A is the heart of an 18-year-old. B is the heart of an 84-year-old man.
+
 <p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
 

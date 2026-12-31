@@ -499,6 +499,8 @@ Only **about 15% lack vascular invasion or distant metastases** at diagnosis and
 | Viremic among tested seropositives / treated with DAAs | **63.9%** / **80%** |
 | Sustained virologic response (SVR) among tested | **96.5%** (direct cost **₪14,426**/cured) |
 
+- Among 20,928 seropositives tested for RNA, **13,379 (63.9%)** were viremic; **10,711 (80%)** received DAA therapy, and **4,618 of 4,786 (96.5%)** with post-treatment RNA testing achieved sustained virologic response (SVR), at an estimated direct program cost of **₪14,426** per cured patient ([Emerg Infect Dis, 2024](https://pubmed.ncbi.nlm.nih.gov/39320161/)).
+
 <p class="section-sources">Sources: <a href="https://pubmed.ncbi.nlm.nih.gov/39320161/">Emerg Infect Dis 2024 (PMID:39320161, PMC11431911)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/39912989/">Adv Ther 2025 (PMID:39912989)</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH 2025 indicator framework (Nov 2026), slide 5</a></p>
 
 ## Test yourself

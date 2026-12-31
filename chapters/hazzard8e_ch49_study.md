@@ -164,6 +164,8 @@ Without a machine, measure the calf with a tape: a thin calf speaks for muscle l
 | **Other hormones, pioglitazone, ACE inhibitors** | No. Estrogen with progesterone, DHEA and growth hormone failed. SARMs did not convince. |
 | **Myostatin inhibitors** | Experimental: more muscle, less fat, little gain in function |
 
+**Testosterone** may raise muscle mass in men with levels below 200 to 300 ng/dL. That equals 6.9 to 10.4 nmol/L, but function does not seem to improve and side effects occur. Later trials found a stronger grip and better function by the patients' own report<span class="study-source-link"> (Harrison 22e, p. 3117)</span>.
+
 **How to train:** move against weights or elastic bands, arms and legs, **at least twice a week**. A physiotherapist starts it, and later he trains alone or in a group. Allow close to **3 months** before you judge the result.
 
 **Older adults recover more slowly than young ones,** so leave a day between sessions for the same muscles<span class="study-source-link"> (Hazzard pp. 824–825)</span>.

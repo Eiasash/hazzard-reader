@@ -59,6 +59,8 @@ Among older adults of color, racism often compounds ageism. Figure 6-3 illustrat
 
 ## Historical policies, housing and medical mistrust
 
+Colonialism, slavery, segregation, and discriminatory lending create lasting health effects.
+
 Historical policies shape present-day housing, environmental hazards, and family wealth. In one historical example, slavery, segregation, and state-sponsored lending bias blocked inherited wealth for African-American families across generations. Home equity is often the main source of family wealth. Redlining denied credit by neighborhood, while later reverse redlining steered high-cost loans to Black and Latinx neighborhoods.
 
 Segregated and restricted neighborhoods carry disproportionate environmental and infrastructure harms. Other historical policies also disrupt income, family ties, and trust.

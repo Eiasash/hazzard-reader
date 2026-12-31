@@ -360,6 +360,8 @@ It leaves only weak immunity, so he can get it again and again.
 
 ## Israeli context
 
+<p dir="rtl"><strong>חיסוני שפעת וקורונה בגיל המבוגר.</strong> משרד הבריאות ממליץ על חיסון עונתי נגד שפעת מדי שנה לכל אדם מגיל 65 ומעלה, והחיסון ניתן בקופות החולים ללא עלות (<a href="https://me.health.gov.il/older-adult/services-rights/vaccines/recommended-vaccines/right-for-me/">משרד הבריאות, ״איזה חיסונים מתאימים לי״, 29.01.2024</a>). בנוסף, משרד הבריאות ממליץ על חיסון נגד קורונה לבני 65 ומעלה ולדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, בין אם חוסנו או חלו בעבר ובין אם לא; מומלץ לתת אותו בסתיו ובמידת האפשר במקביל לחיסון נגד שפעת באתרי הזרקה שונים (בעונת 2026–2027 זמינים בישראל Spikevax LP.8.1 ו־Nuvaxovid XFG; <a href="https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf">משרד הבריאות, תדריך החיסונים: קורונה, נובמבר 2026, סעיפים 1.1, 2.1–2.2, 3.1–3.3 ו־5.1</a>).</p>
+
 <p dir="rtl"><strong>מבוגרים בקהילה ובמוסדות.</strong> בשנת 2025 כ־4% מבני 65 ומעלה בישראל גרו במוסדות. כשני שלישים מהם התגוררו בבתי אבות ובדיור מוגן. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1">למ״ס, 2026</a></p>
 
 ## Test yourself

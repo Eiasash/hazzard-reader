@@ -102,7 +102,7 @@ Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. 
 - Uterine cancer
 - Lung cancer
 
-Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. It restricts participation even though glasses or hearing aids could help many older adults.
+Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. Sensory loss impairs function and independence. It restricts participation even though glasses or hearing aids could help many older adults.
 
 <div hidden data-reader-metadata="part" data-part="Function and cognition"></div>
 
@@ -187,7 +187,7 @@ Different measurements often capture sequential stages on one causal pathway rat
 
 Table 2-7 compares behavioral factors between middle-aged and older adults. Older adults report less current smoking and binge drinking, but more former smoking, routine checkups and immunization. Because these are cross-sectional survivor comparisons, differences reflect quitting, cohort history, and differential mortality alongside age.
 
-Physical activity, smoking, alcohol, and nutrition shape later-life health alongside socioeconomic resources. Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment. Clinicians must address both individual risks and environmental barriers.
+Physical activity, smoking, alcohol, and nutrition shape later-life health alongside socioeconomic resources. Education, income, neighborhood safety, and social networks strongly shape health behaviors and residual disability. Environment outweighs genetics across the first eight decades, though single-behavior effects appear to attenuate late in life as multimorbidity and resource losses accumulate. Recommending outdoor walking fails when sidewalks are unsafe or transport is unaffordable. Conversely, accessible housing reduces disability for the same physical impairment. Marginalization, neighborhood design, and social ties shape disability and survival. Clinicians must address both individual risks and environmental barriers.
 
 Racial and ethnic comparisons reflect lifelong exposures, migration histories, and healthcare barriers rather than group identity. In clinical care, ask what concrete obstacle limits participation. In population research, define exposures and denominators clearly. That separates social barriers from age structure and survival bias.
 

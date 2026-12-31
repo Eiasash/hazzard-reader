@@ -295,6 +295,8 @@ Community and home care models all target high-risk older adults. Separate them 
 | **Community Aging in Place: Advancing Better Living for Elders (CAPABLE)** | Keeps office PCP | Time-limited home program by occupational therapist (OT), registered nurse (RN), and handyman |
 | **University of California, Los Angeles (UCLA) Alzheimer's and Dementia Care (ADC)** | Co-manages with PCP | Specialist-supervised NP leads health-system dementia co-management |
 
+By contrast, Guided Care embeds one specialized nurse inside primary care practices. The nurse delivers eight chronic care services.
+
 **Matching a community or home-based geriatric model (p. 200–203)**
 
 In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home. Does the patient keep a primary care physician in an office?

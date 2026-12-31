@@ -10,7 +10,7 @@ The organizing idea of the chapter is that a mild-looking older abdomen, which m
 
 ## Aging of the gastrointestinal tract
 
-**Why it matters.** Visceral sensitivity declines with age. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
+**Why it matters.** Visceral sensitivity declines with age. Clinicians can therefore underestimate ischemia or perforation. Diverticulitis behaves similarly and may show reduced rebound tenderness and a normal white blood cell (WBC) count.
 
 ### What aging changes and what it spares
 

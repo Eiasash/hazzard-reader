@@ -224,7 +224,7 @@ Psychosocial interventions improve function in older adults with schizophrenia o
 
 ## Normal grief, prolonged grief and depression
 
-In normal grief, self-worth is often preserved, and a longing to be reunited with the deceased is often normal. By contrast, specific red-flag symptoms should raise concern for a **major depressive episode (MDE)**:
+In normal grief, self-worth is often preserved, and a longing to be reunited with the deceased is often normal. By contrast, specific red-flag symptoms should raise concern for a **major depressive episode (MDE)**; well-defined or active suicidal thoughts always require a suicide-risk assessment and prompt treatment:
 - Pervasive hopelessness and helplessness
 - Guilt and worthlessness
 - Anhedonia
