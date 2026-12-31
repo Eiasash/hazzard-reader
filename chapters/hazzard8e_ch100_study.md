@@ -280,7 +280,7 @@ Without ultrasound, classification requires at least 4 of 6 points (68% sensitiv
 
 With suspected polymyalgia, treatment can usually wait until a specialist has confirmed the diagnosis<span class="study-source-link"> (EULAR, 2025)</span>. Suspected arteritis cannot wait: <a href="#suspected-giant-cell-arteritis-treat-today">treat today</a>.
 
-> Current practice (not the book): Exam: the lowest dose that works between 12.5 and 25 mg of prednisone a day, the higher one when relapse or long treatment is likely. Now: 15 to 25 mg a day. <span class="study-source-link">— EULAR, 2025</span>
+> Current practice (not the book): Exam: the lowest dose that works between 12.5 and 25 mg of prednisone a day, the higher one when relapse or long treatment is likely. Now: 15 to 25 mg a day (EULAR), or 12.5 to 15 mg, at most 25 (British guideline). <span class="study-source-link">— EULAR, 2025; BSR, 2026</span>
 
 ### Polymyalgia: the response to prednisone
 
@@ -293,7 +293,9 @@ Expect improvement by 2 weeks and near-complete response by 4 weeks.
 1. After a response, go down to **10 mg** a day within 4 to 8 weeks.
 2. From 10 mg, take off **1 mg every 4 weeks** while remission holds.
 
-The book also gives a slower way: when the ESR is normal and the symptoms are gone, usually after 4 to 8 weeks, take off 2.5 mg every 2 to 4 weeks down to 10 mg.
+The book also gives a slower way: when the ESR is normal and the symptoms are gone, usually after 4 to 8 weeks, take off 2.5 mg every 2 to 4 weeks down to 10 mg. The British guideline does the same, and from 10 mg takes off 1 mg every 4 to 8 weeks<span class="study-source-link"> (BSR, 2026)</span>.
+
+When steroids are likely to harm him, a faster way: 1 mg every 2 to 3 weeks, to be off prednisone within 6 months. Give a bisphosphonate from the start, unless it is contraindicated<span class="study-source-link"> (BSR, 2026)</span>.
 
 A course may take at least 12 to 18 months. The aim today is to stop within 1 year<span class="study-source-link"> (EULAR, 2025)</span>.
 

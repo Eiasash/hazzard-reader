@@ -155,7 +155,7 @@ With extensive comorbidity and limited life expectancy, agree on an individual g
 | --- | --- | --- |
 | Hypertension in the community | Systolic BP below 130 mm Hg. | AHA/ACC, 2025: below 130/80 mm Hg at every age.<br>ESC, 2024: 120 to 129 over 70 to 79 mm Hg below age 85. Above 85 or in frailty: more flexible, below 140. |
 | Heart failure with preserved ejection fraction | Below 130/90 mm Hg may be reasonable for most older adults who walk and live in the community. Adjust for frailty, falls and orthostatic symptoms. | AHA/ACC, 2025: the same goal as without heart failure. |
-| Chronic kidney disease | Systolic BP 120 to 130 mm Hg and diastolic BP below 90 mm Hg.<br>With diabetes and CKD: below 130/80 mm Hg. | KDIGO, 2024: systolic BP below 120 mm Hg if tolerated, measured with a standardized office technique (weak recommendation). |
+| Chronic kidney disease | Systolic BP 120 to 130 mm Hg and diastolic BP below 90 mm Hg.<br>With diabetes and CKD: below 130/80 mm Hg. | KDIGO, 2024: systolic BP below 120 mm Hg if tolerated, measured with a standardized office technique (weak recommendation).<br>ESC and ERA, 2026: 120 to 129 mm Hg if tolerated, from an eGFR of 30. |
 | Diabetes | Below 140/90 mm Hg for most older adults. | ADA, 2027: below 130/80 mm Hg if safe, and systolic below 120 encouraged with high cardiovascular or kidney risk. Below 140/90 mm Hg is allowed with poor health, short life expectancy or high risk of drug harm.<br><a href="?chapter=99s&amp;focus=full#diabetes-bp">Diabetes targets and exceptions</a>. |
 
 ### The Israeli goals
