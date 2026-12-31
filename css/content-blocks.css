@@ -201,7 +201,7 @@ body #reader #copy h1.chapter-canonical-title {
 #copy .memory-hook {margin-block:24px}
 #copy .memory-hook :is(.memory-aid-label,strong.hook-heading) {display:block;font:700 var(--sub-size)/var(--sub-line) var(--reading);color:var(--title)}
 #copy .memory-hook .hook-heading {margin-block:6px 0;padding:0;border:0;background:transparent}
-#copy .memory-hook-body > :is(ul,ol):first-child {margin-block-start:8px}
+#copy.reading-copy:not(.drug-index) .memory-hook-body > :is(ul,ol):not([hidden],table *):first-child {margin-block-start:8px}
 #copy .memory-hook .hook-heading strong {display:block;margin-block-start:var(--heading-gap);font:600 var(--page-size)/var(--page-line) var(--reading);color:var(--text)}
 #copy .reading-section-footer {margin:2px 0 0;padding:0;border:0}
 #copy a.reading-asked {

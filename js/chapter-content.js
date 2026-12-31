@@ -88,7 +88,7 @@ function smoothPageMarkers(copy){
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
  // Clinical measurements, addresses and abbreviations must remain LTR
  // even when an abbreviation link or inline code splits the authored run.
- const clinicalRun=/(?:https?:\/\/[^\s<>()]+|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
+ const clinicalRun=/(?:https?:\/\/[^\s<>()]*[^\s<>().,;:]|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
  function isolateClinicalRuns(root){
    const leaves=[root,...root.querySelectorAll('p,li,td,th,h1,h2,h3,h4,h5,h6')].filter(b=>
      !b.querySelector('p,li,td,th,h1,h2,h3,h4,h5,h6')&&(b.closest?.('[dir=rtl]')||textDir(b.textContent)==='rtl'));
@@ -498,7 +498,8 @@ function prepareChapterText(article,id,layout){
   const walker=proseWalker(article),nodes=[];
   while(walker.nextNode())if(!walker.currentNode.parentElement.closest('[dir=rtl],bdi,[data-reader-metadata]'))nodes.push(walker.currentNode);
   for(const node of nodes){
-    const matches=[...node.data.matchAll(/\([^()\n]*[\u0590-\u05ff][^()\n]*\)/gu)];
+    const section='\u00a7{1,2}\\s*\\d+[\u05d0-\u05ea]{0,3}(?:\\((?:\\d+|[\u05d0-\u05ea]{1,3})\\))*';
+    const matches=[...node.data.matchAll(new RegExp(section+'|\\([^()\\n\u00a7]*[\u0590-\u05ff][^()\\n\u00a7]*\\)','gu'))].filter(m=>/[\u0590-\u05ff]/u.test(m[0]));
     for(const m of matches.reverse()){
       let tail=node;
       if(m.index+m[0].length<node.length)node.splitText(m.index+m[0].length);
@@ -969,11 +970,13 @@ function isCitationAside(text){
   return wholeCitation.test(text)&&!/\u0000/.test(text);
 }
 function withoutCitationAsides(text,add){
-  return text.replace(citationAsides,(match,index)=>{
+  let left=false;
+  const shown=text.replace(citationAsides,(match,index)=>{
     if(!isCitationAside(match))return match;
-    add?.(match.slice(1,-1));
+    add?.(match.slice(1,-1));left=true;
     return /[ \t]/.test(text[index-1]||'')&&/[\p{L}\p{N}]/u.test(text[index+match.length]||'')?' ':'';
   }).split('\n').map(line=>line.trimEnd()).join('\n');
+  return left?shown.replace(/[ \t]+(?=[.,;:)\]](?:\s|$))/g,''):shown;
 }
 const sourceInText=new RegExp(String.raw`\b(?:${editionSource}(?:(?:,\s*|\s+)${printedLocator})*|(?:Harrison(?:['’]s)?|Ham['’]s)(?:\s*[,.:]\s*|\s+)${printedPage}|${etAlSource})`,'gu');
 function sizeStudyCitations(block,inNested,skip){
@@ -1178,7 +1181,7 @@ function layoutElement(tag,cls,text){
 function cleanSourceGaps(root){
   const selector='p,li,td,th,dd,dt,blockquote,figcaption,.mcq-option-rationale,.study-current-practice,.reader-guidance';
   const blocks=new Set();
-  for(const source of root.querySelectorAll('.reading-source-former')){
+  for(const source of root.querySelectorAll('.reading-source-former,.sic-note')){
     if(!isProseNode(source))continue;
     const block=source.closest(selector);
     if(block&&(block===root||root.contains(block)))blocks.add(block);

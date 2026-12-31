@@ -215,7 +215,11 @@ window.HazzardReading = (() => {
     }
   }
   const sourceLine=/^(?:Sources?|References?|מקור(?:ות)?)\s*:/iu;
-  const tested=/^(?:Tested|Asked|נשאל(?:ו)?)\s*:/i;
+  const tested=/^(?:Tested|Asked|נשאל(?:ו)?|שאלות בחינה(?: מקושרות)?)\s*:/i;
+  // The question button stands at the end of the subsection that answers it (Eias, 31.12.2026), never under an opening or
+  // closing section, which answers none. What belongs to no subsection waits in the chapter's Questions.
+  const subsection='h1,h2,h3,h4,p.reading-subtitle:not(.reading-table-subject)';
+  const teachesNothing=/^(?:Learning Objectives|Key Clinical Points|Introduction|Conclusions?|Summary|Acknowledge?ments?|Further Reading|Selected Websites)$/i;
   function askedYears(text){
     const years=new Set();
     for(const [,a,b=a] of text.matchAll(/(20\d{2})(?:\s*[-–—]\s*(20\d{2}))?/g)){
@@ -313,7 +317,8 @@ window.HazzardReading = (() => {
       }
       for(const badge of [node,...node.querySelectorAll('.exam-evidence')]){
         const ids=HazzardEvidence.badgeEntries(badge);
-        if(!ids?.length||lesson&&!article)continue;
+        // The Book has already given its questions to their subsections (prepareBook).
+        if(!ids?.length||lesson&&!article||container.closest('[data-reading-book]'))continue;
         for(const [id] of ids)exams.set(id,'');
         badge.classList.add('reading-tested-former');
       }
@@ -360,7 +365,7 @@ window.HazzardReading = (() => {
     for(const node of [...container.children]){
       if(!node.matches('pre:has(>code:is(.language-flow,.language-chart))')&&!HazzardChapterContent.isProseNode(node))continue;
       if(node.matches('.law-lessons')){flush();continue;}
-      if(node.matches('h1,h2,h3,h4')&&(!nodes.length||node.matches('h1,h2')||container.matches('.hams-notes'))){flush();nodes.push(node);continue;}
+      if(node.matches(subsection)){flush();nodes.push(node);continue;}
       if(node.matches('summary,[hidden],nav,.reading-section-footer,.reading-past-list'))continue;
       if(node.matches('details')&&!node.matches('.clinical-sources,.law-sources')){
         if(node.matches('.study-self-check'))sourceSections(node);
@@ -744,8 +749,12 @@ window.HazzardReading = (() => {
       }
       entries=new Map();
     }
+    let teaches=false;
     for(const block of [...copy.children]){
-      if(block.matches('h1,h2'))finishExams();
+      if(block.matches(subsection)){
+        finishExams();
+        if(block.matches('h1,h2'))teaches=block.matches('h2')&&!teachesNothing.test(clean(block.textContent));
+      }
       for(const marker of [block,...block.querySelectorAll('.exam-evidence,.section-practice')]){
         if(marker.matches('.exam-evidence')){
           for(const [id] of HazzardEvidence.badgeEntries(marker)||[])entries.set(id,'');
@@ -756,6 +765,7 @@ window.HazzardReading = (() => {
           marker.classList.add('reading-tested-former');
         }
       }
+      if(!teaches)entries=new Map();
       if(!block.matches('[hidden],[data-reader-metadata],.reading-tested-former,.chapter-nav'))last=block;
     }
     finishExams();
@@ -1753,10 +1763,27 @@ window.HazzardReading = (() => {
     if(end)end.before(practice);
     else copy.append(practice);
   }
+  // "(1) ... (6) maladaptive behavior (p. 1068).": the points have a line each and the source is hidden, so its full stop
+  // would stand alone, or open the next line. It is not drawn.
+  function looseStops(copy){
+    for(const block of new Set([...copy.querySelectorAll('.reading-ordinal-point')].map(point=>point.closest('p,li,td')))){
+      if(!block)continue;
+      const walker=HazzardChapterContent.proseWalker(block),nodes=[];
+      while(walker.nextNode())if(walker.currentNode.data.trim()&&!walker.currentNode.parentElement.closest('[hidden],[data-reader-metadata],.reading-source-former'))nodes.push(walker.currentNode);
+      for(let i=1;i<nodes.length;i++){
+        const stop=/^\s*[.,;]\s*/.exec(nodes[i].data);
+        if(!stop||!nodes[i-1].parentElement.closest('.reading-ordinal-point')||nodes[i].parentElement.closest('.reading-ordinal-point')===nodes[i-1].parentElement.closest('.reading-ordinal-point'))continue;
+        if(stop[0].length<nodes[i].length)nodes[i].splitText(stop[0].length);
+        const gap=document.createElement('span');gap.className='reading-cite-gap';gap.hidden=true;nodes[i].before(gap);gap.append(nodes[i]);
+      }
+    }
+  }
   async function compose(copy,ch){
+    looseStops(copy);
     openReadingSections(copy);
     applyDoseCorrections(copy);
     sicNotes(copy);
+    HazzardChapterContent.cleanSourceGaps(copy);
     editorialNotes(copy,copy.hasAttribute('data-reading-book'));
     for(const item of copy.querySelectorAll('li')){
       // "H. pylori" and "C. difficile" begin with a name, not with a printed letter.
@@ -1812,6 +1839,8 @@ window.HazzardReading = (() => {
     for(const hook of copy.querySelectorAll('.memory-hook')){
       group([...hook.querySelectorAll('a.reading-asked')],hook.querySelector('.memory-hook-body')||hook,true);
     }
+    // At the end of Revision one button is enough: each hook has the button of its own questions.
+    for(const link of copy.querySelectorAll('.study-numbers a.reading-asked'))if(!link.closest('.memory-hook'))link.remove();
     // A section owns every citation in its paragraphs and tables. Keep
     // the original landmarks in place for old addresses and notebook marks.
     let pending=[],last;
@@ -1827,7 +1856,7 @@ window.HazzardReading = (() => {
     for(const node of [...copy.children]){
       if(node.matches('[data-reading-quick-only]'))continue;
       // A section can open with a table that carries its title.
-      if(node.matches('h2,[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector('h2'))flush();
+      if(node.matches(subsection+',[data-reading-extra],.chapter-sources,.chapter-misprints')||node.matches('.reading-table-frame')&&node.querySelector(':scope > .reading-table-title > :is(h2,h3,h4)'))flush();
       if(node.matches('[hidden],.reading-source-former,.reading-tested-former,.read-inline-question,.reading-past-list'))continue;
       pending.push(...node.querySelectorAll('a.reading-asked'));
       last=node;
