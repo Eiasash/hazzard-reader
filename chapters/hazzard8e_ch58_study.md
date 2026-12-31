@@ -333,8 +333,8 @@ Haloperidol can cause extrapyramidal symptoms and acute dystonia.
 | Drug | Start, and 24-hour maximum | Watch for |
 |---|---|---|
 | **Quetiapine** | 12.5 mg, up to **25 mg** | Sedation, orthostatic hypotension |
-| **Olanzapine** | 2.5 mg, up to **10 mg** | Weight gain, high glucose |
-| **Risperidone** | 0.25 to 0.5 mg, up to **1.5 mg** | Extrapyramidal symptoms as the dose rises |
+| **Olanzapine** | 2.5 mg, up to **10 mg**.<br>By mouth or into the muscle, **never intravenously**<span class="study-source-link"> (label, 2026)</span>. The book's flowchart prints IV by mistake. | Weight gain, high glucose |
+| **Risperidone** | 0.25 to 0.5 mg, up to **1.5 mg**.<br>**By mouth only.** The injection is a depot for every two weeks, not for acute agitation<span class="study-source-link"> (label, 2025)</span>. The book's flowchart prints IM by mistake. | Extrapyramidal symptoms as the dose rises |
 
 ### Ventilated patients in the ICU
 
