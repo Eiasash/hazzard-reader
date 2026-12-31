@@ -263,7 +263,8 @@ body #reader #copy h1.chapter-canonical-title {
 #copy.reading-copy .exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
 #copy .exam-line .exam-word {color:var(--blue)}
 #copy.reading-copy .exam-line > :last-child {margin-block-end:0}
-#copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
+#copy .study-current-practice .hook-heading {margin-bottom:8px}
+#copy.reading-copy .study-current-practice > .note {margin:0;padding:0;border:0;background:none;font:inherit}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
 :is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap) :is(.note.reader-guidance,p:last-child:not([hidden])) {margin:0;padding:0;border:0;background:none;font:inherit}
@@ -324,8 +325,7 @@ body #reader #copy h1.chapter-canonical-title {
 /* Short cells in three columns or more: the columns stand closer before the table gives up its form. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.close-columns :is(td,th) {padding-inline:5px;letter-spacing:-.01em}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.close-columns thead th {font-size:var(--table-size)}
-/* A raised letter or number does not push its line apart. */
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(thead th,.row-band,.cell-value) sup {line-height:0}
+:is(#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(sup,sub) {line-height:0}
 /* A printed number is the mark of its line. No bullet stands before it. */
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid :is(td,th) ul:has(> li > ol:first-child) {
   padding-inline-start:0;
@@ -363,7 +363,7 @@ body #reader #copy h1.chapter-canonical-title {
   & tr > :is(td,th) {grid-column:1/-1;border-inline-start:0}
   & [data-field-break] {padding-block-start:8px;margin-block-start:8px;border-block-start:1px solid var(--grid-line)}
   & span[data-field-break] {display:block;margin-block:8px;padding:0;block-size:0}
-  & tr > [data-empty-detail] {display:none}
+  & tr > [data-empty-detail] {display:none!important}
   & :is(.row-name,.row-band),& tr[data-row-name]::before {
     border-inline:0;border-block-end:0;padding:7px 8px;
     background:var(--table-head);color:var(--title);font:700 var(--card-size)/1.35 var(--reading);
@@ -462,6 +462,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
     &::before {content:"•";position:absolute;inset-inline-start:0;color:var(--blue);font-weight:400}
   }
   & :is(td,th) ul ul > li::before {content:"–"}
+  & :is(.cell-line,li):is(.cell-numbered,.cell-lettered) {padding-inline-start:18px;text-indent:-18px;&::before {content:none}}
+  & :is(.cell-line,li).cell-lettered {margin-inline-start:18px}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .cell-line:last-child {margin-block-end:0}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid.visual-cards .cell-value > .cell-line.row-band {margin:-8px -8px 7px}
@@ -481,6 +483,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes {font:400 var(--type-small)/1.4 var(--ui)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .printed-notes :is(p,li,small,span) {font:inherit!important;line-height:inherit!important}
 #copy .reading-table-subject sup {font-size:.65em!important;vertical-align:super}
+/* A raised or lowered letter does not push the lines apart. */
+#copy :is(sup,sub) {line-height:0}
 #copy .reading-table-subject {font-weight:700!important}
 #copy li.printed-list-marker {list-style:none}
 

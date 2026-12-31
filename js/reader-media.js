@@ -729,8 +729,17 @@ function tableFromText(md,beforeRows,afterRows,number,chapter=reader.cid){
   if(!list)return null;
   return listTable(list,number);
 }
-// Turn line-start bullets into a list while retaining registered spans.
+// Turn line-start bullets into a list while retaining registered spans. A line that the print has numbered needs no dot.
 function cellList(cell){
+  linesOfCell(cell);
+  let numbered=false;
+  for(const line of cell.querySelectorAll('.cell-line,li')){
+    const mark=/^(?:(\d{1,2})|[a-zA-Z])[.)]\s+\S/.exec(tableText(line));
+    if(!mark||line.querySelector('li'))continue;
+    line.classList.add(mark[1]||!numbered?'cell-numbered':'cell-lettered');numbered||=!!mark[1];
+  }
+}
+function linesOfCell(cell){
   if(cell.querySelector('ul,ol,.cell-line'))return;
   if(!cell.querySelector('br')){
     if(/^[•◦▪]\s*/u.test(tableText(cell))){

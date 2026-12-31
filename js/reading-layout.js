@@ -1624,6 +1624,30 @@ window.HazzardReading = (() => {
       }
     }
   }
+  // What goes with a table or figure when it moves: its notes, caption and guide right behind it.
+  function mediaCompany(frame,label){
+    const company=[];
+    for(let node=frame.nextElementSibling;node;node=node.nextElementSibling){
+      const accessory=node.matches('.book-table-footnote,.book-media-caption,.caption-in-image,.reading-guidance-link,details.content-note.reading-guide')||
+        node._readingNoteOwner===frame||node._noteButton&&frame.contains(node._noteButton);
+      const named=node.matches('.note,.reader-guidance,details.content-note')&&node.textContent.toLowerCase().includes(label);
+      if(!accessory&&!named)break;
+      company.push(node);
+    }
+    return company;
+  }
+  // He looks for Figure 1 first: a neighbour with a smaller number stands before the larger one, as in the print.
+  function orderMedia(copy){
+    for(const kind of ['table','figure'])for(let moved=0;moved<12;moved++){
+      const frames=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-printed-object^="'+kind+'"]')]
+        .map(frame=>[frame,Number(/-(\d+)/.exec(frame.dataset.printedObject)?.[1])]).filter(([frame,n])=>n&&frame.parentElement===copy);
+      const at=frames.findIndex(([,n],i)=>i&&frames[i-1][1]>n&&frames[i-1][1]-n<=2);
+      if(at<0)break;
+      const [frame,n]=frames[at];let first=at-1;while(first>0&&frames[first-1][1]>n&&frames[first-1][1]-n<=2)first--;
+      const company=mediaCompany(frame,frame.dataset.printedObject);
+      frames[first][0].before(frame,...company);
+    }
+  }
   function placeBookMedia(copy,ch){
     if(!/^\d+$/.test(ch))return;
     for(const note of copy.querySelectorAll('.note.reader-guidance,.book-table-footnote,.book-media-caption')){
@@ -1688,15 +1712,7 @@ window.HazzardReading = (() => {
       let after=target;
       for(const {frame,label} of group){
         if(frame===after||frame.contains(after))continue;
-        const siblings=[];
-        const previous=frame.previousElementSibling;
-        for(let node=frame.nextElementSibling;node;node=node.nextElementSibling){
-          const accessory=node.matches('.book-table-footnote,.book-media-caption,.caption-in-image,.reading-guidance-link,details.content-note.reading-guide')||
-            node._readingNoteOwner===frame||node._noteButton&&frame.contains(node._noteButton);
-          const named=node.matches('.note,.reader-guidance,details.content-note')&&node.textContent.toLowerCase().includes(label);
-          if(!accessory&&!named)break;
-          siblings.push(node);
-        }
+        const previous=frame.previousElementSibling,siblings=mediaCompany(frame,label);
         const next=(siblings.at(-1)||frame).nextElementSibling;
         if(previous?.matches('p')&&next?.matches('p'))previous._mediaContinuation=next;
         after.after(frame,...siblings);after=siblings.at(-1)||frame;
@@ -1739,6 +1755,28 @@ window.HazzardReading = (() => {
     for(const sup of copy.querySelectorAll('.printed-notes sup')){
       const before=sup.previousSibling;
       if(/^[a-z*†‡§]$/.test(clean(sup.textContent))&&before?.nodeType===Node.TEXT_NODE&&/[.;)]\s*$/.test(before.data)&&/^\s*[A-Z<>≥≤(“]/.test(sup.nextSibling?.textContent||''))sup.before(document.createElement('br'));
+    }
+  }
+  // The words of the app inside the printed text wear one form (Eias, 31.12.2026): the yellow box that says
+  // so. A line that only names the page he is reading says nothing and is not drawn.
+  function appWords(copy){
+    let own=false;
+    for(const node of [...copy.children]){
+      if(node.matches('h1,h2')){own=/not from Hazzard/i.test(node.textContent);continue;}
+      if(own||node.hidden||!node.matches('p,.note')||node.matches('.study-current-practice,.mistake-trap,.dose-note-open,.book-media-caption,.caption-in-image')||node.querySelector('.dose-note-open,img,table'))continue;
+      const text=shownText(node).replace(/\s+/g,' ');
+      if(/^(?:Hazzard Ch\.?\s*\d+,?\s*(?:pp?\.?\s*\d+[\d–-]*|Tables?\s[\d\s,and-]+)\.?)$/i.test(text)){if(!node.querySelector('[data-marked]'))node.hidden=true;continue;}
+      const line=node.matches('p')?node:node.querySelector(':scope > p'),lead=line&&[...line.querySelectorAll('strong,b')].find(bold=>!bold.closest('[hidden],[data-reader-metadata]'));
+      // A printed run-in title has no full stop of its own ("Cognitive Impairment A Mini-Mental ..."). The app's opening has.
+      const opens=!!lead&&text.startsWith(clean(lead.textContent))&&!/^(?:Table|Figure)\s+\d/i.test(text);
+      const written=!!text&&(node.matches('.note')?opens:!!line.querySelector('.study-source-link')||
+        opens&&/[.:]$/.test(clean(lead.textContent))&&!!line.querySelector('[data-reader-metadata=exam][id^=ch],a[href^="http"]'));
+      if(!written)continue;
+      const box=document.createElement('div'),he=rtl(node),head=meta('div','hook-heading');
+      box.className='study-current-practice';box.dir=head.dir=he?'rtl':'ltr';box.lang=he?'he':'en';
+      head.append(he?'לא מן הספר':'Not in the book');
+      head.insertAdjacentHTML('afterbegin',HazzardIcon('warning'));
+      node.before(box);box.append(head,node);
     }
   }
   function placeOpenCorrections(copy,ch){
@@ -1846,7 +1884,7 @@ window.HazzardReading = (() => {
     }
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
-    if(book){bookNotes(copy);placeBookMedia(copy,ch);placeTableNotes(copy);placeOpenCorrections(copy,ch);}
+    if(book){bookNotes(copy);placeBookMedia(copy,ch);orderMedia(copy);placeTableNotes(copy);placeOpenCorrections(copy,ch);appWords(copy);}
     const hams=copy.querySelector(':scope > [data-reading-extra=hams]');
     if(hams){
       labelEnd(hams,'More on this from Ham’s Geriatrics');
