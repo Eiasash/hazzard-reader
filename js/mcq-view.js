@@ -29,7 +29,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     let track=dependencies.activeTrack;
      const params=new URL(location.href).searchParams;
      const attemptParams=new URLSearchParams(params);
-     for(const name of ['q','practiceResume','askedTitle','askedRelated','findText','quick4'])attemptParams.delete(name);
+     for(const name of ['q','practiceResume','askedTitle','findText','quick4'])attemptParams.delete(name);
      attemptParams.sort();
      // A Notebook note or highlight identifies the landing, not another attempt. Keep old routes readable.
      const notebookLink=bankMode&&!todayMode&&(params.has('errorNote')||params.has('answerHighlight'));
@@ -792,8 +792,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
        if(savedOnly)return 'Saved questions';
        if(weakTopic)return params.get('weakTopics')||'Weak spots practice';
        if(askedSet){
-         const label=params.get('askedRelated')==='1'?'Related questions':'Asked in exams';
-         return askedTitle?label+' · '+askedTitle:label;
+         return 'Asked in exams'+(askedTitle?' · '+askedTitle:'');
        }
       if(practiceSetRun&&params.get('setTitle'))return params.get('setTitle').slice(0,120);
       if(retrySession&&params.get('from')==='tutor')return 'Untimed test';
@@ -937,13 +936,19 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           const history=rawValue(LOG_KEY,validLog,emptyLog),attempts=emptyLog(),grades={};
           const byId=new Map(items.map(q=>[q.id,q]));
           // The phone can end after the grades are written and before the test is closed. Such a test is only
-          // closed now: the study record already holds every one of its answers, and they count once.
+          // closed now: the study record already holds every one of its answers, and they count once. The test carries the
+          // moment its hand-in began, so an answer given to the same question outside the test is never taken for its own.
+          const begun=draft.submitting;
           const chosen=Object.entries(draft.answers).filter(([rawId,state])=>state.checked&&byId.has(currentId(rawId)))
             .map(([rawId,state])=>({rawId,state,saved:previousAnswers[currentId(rawId)],event:history.items[currentId(rawId)]?.at(-1),
               scored:isScoredMockQuestion(byId.get(currentId(rawId)))}));
-          const counted=chosen.length>0&&chosen.every(({state,saved,event,scored})=>saved?.checked&&saved.at>state.at&&saved.selected===state.selected&&
-            (!scored||event?.[4]==='answer'&&event[0]*60000>=state.at-60000));
+          const counted=chosen.length>0&&begun&&chosen.every(({state,saved,event,scored})=>saved?.checked&&saved.at>=begun&&saved.selected===state.selected&&
+            (!scored||event?.[4]==='answer'&&event[0]*60000>=begun-60000));
           if(counted)for(const {rawId,saved,event,scored} of chosen)draft.answers[rawId]={...saved,...(scored?{timedEvent:event[3]}:{})};
+          if(!counted){
+            draft.submitting=Date.now();
+            HazzardStorage.setItem(PAPER_KEY,JSON.stringify({version:1,settings,paper:draft,at:draft.submitting}));
+          }
           for(const [rawId,state] of counted?[]:Object.entries(draft.answers)){
             const id=currentId(rawId),q=byId.get(id);
             if(!q||!state.checked)continue;
