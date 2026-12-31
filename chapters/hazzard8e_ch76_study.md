@@ -819,6 +819,23 @@ As the end nears, ask where the patient wants to spend his last days:
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
+| When a beta blocker must wait | Severe decompensated HF (but if he already takes it, continue unless he is poorly perfused)<span class="study-source-link"> (ESC, 2026)</span>, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease (asthma, not COPD)<span class="study-source-link"> (ESC, 2026)</span>, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
+| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 40 mg twice a day, fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms.<br>Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| Angiotensin receptor blockers (ARB): start and target | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
+| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an ACE inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
+| Aldosterone blockers (MRA: spironolactone, eplerenone): for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate (eGFR) above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
+| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
+| Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check the level after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
+| Heart failure (HF) with preserved ejection fraction (HFpEF): drugs | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Cardiac resynchronization therapy (CRT) | Biventricular pacing: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
+| Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -839,30 +856,12 @@ As the end nears, ask where the patient wants to spend his last days:
 
 ### Signs
 
-
 ### Diagnosis
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | B-type natriuretic peptide (BNP) | Below 100 pg/mL in a nonobese patient, active HF is much less likely.<br>Above 500 pg/mL, it is very likely if the clinical picture fits. | <span class="study-source-link"><a href="?chapter=76#p1174">p. 1174</a></span> |
 | NT-proBNP in acute dyspnea over age 74 | The level: heart failure is likely above 1800 pg/mL and unlikely below 300. | <span class="study-source-link">ESC, 2026</span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
-| When a beta blocker must wait | Severe decompensated HF (but if he already takes it, continue unless he is poorly perfused)<span class="study-source-link"> (ESC, 2026)</span>, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease (asthma, not COPD)<span class="study-source-link"> (ESC, 2026)</span>, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
-| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 40 mg twice a day, fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
-| When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms.<br>Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
-| Angiotensin receptor blockers (ARB): start and target | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
-| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an ACE inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
-| Aldosterone blockers (MRA: spironolactone, eplerenone): for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate (eGFR) above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
-| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
-| Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check the level after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
-| Heart failure (HF) with preserved ejection fraction (HFpEF): drugs | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Cardiac resynchronization therapy (CRT) | Biventricular pacing: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
-| Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
 
 ### Follow-up
 

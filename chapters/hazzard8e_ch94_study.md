@@ -310,6 +310,15 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Oral iron dose | 30 to 80 mg/day of elemental iron. Give iron salts every other day. | <span class="study-source-link">IMA 2025, <a href="?chapter=94#p1480">p. 1480</a></span> |
+| Starting iron in chronic kidney disease (CKD) with anemia | **Without dialysis or on peritoneal dialysis:** ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 ng/mL with TSAT below 25%.<br>**On hemodialysis:** ferritin 500 ng/mL or less and TSAT 30% or less.<br>Israel<span class="study-source-link"> (IMA, 2025)</span> has one limit for all CKD: ferritin below 500 with TSAT below 30%, for 1 to 3 months. | <span class="study-source-link">KDIGO 2026, IMA 2025</span> · <span class="exam-chip">2022</span> |
+| Erythropoietin drug (ESA) in kidney disease | Without dialysis, start in most patients at hemoglobin 8.5 to 10.0 g/dL. After a stroke, heart attack or clot, or with active cancer: start lower, or not at all.<br>Keep hemoglobin below 11.5 g/dL, to avoid stroke and thrombosis. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
+| Transfusion thresholds | 7 g/dL in general.<br>8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery.<br>8 in orthopedic surgery or cardiovascular disease.<br>Now: below 10 in acute myocardial infarction. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -331,15 +340,6 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Iron deficiency thresholds | Ferritin below 30 ng/mL; in old age Harrison puts the limit at 45 to 70.<br>In inflammation or chronic disease: below 100 ng/mL with transferrin saturation (TSAT) below 20%.<br>In heart failure also ferritin 100 to 300 with TSAT below 20%; ESC 2026 takes TSAT below 20% alone.<br>Men and postmenopausal women: endoscopy. | <span class="study-source-link">Harrison 22e, IMA 2025, ESC 2026</span> · <span class="exam-chip">2020</span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Oral iron dose | 30 to 80 mg/day of elemental iron. Give iron salts every other day. | <span class="study-source-link">IMA 2025, <a href="?chapter=94#p1480">p. 1480</a></span> |
-| Starting iron in chronic kidney disease (CKD) with anemia | **Without dialysis or on peritoneal dialysis:** ferritin below 100 ng/mL with TSAT below 40%.<br>Or ferritin 100 to below 300 ng/mL with TSAT below 25%.<br>**On hemodialysis:** ferritin 500 ng/mL or less and TSAT 30% or less.<br>Israel<span class="study-source-link"> (IMA, 2025)</span> has one limit for all CKD: ferritin below 500 with TSAT below 30%, for 1 to 3 months. | <span class="study-source-link">KDIGO 2026, IMA 2025</span> · <span class="exam-chip">2022</span> |
-| Erythropoietin drug (ESA) in kidney disease | Without dialysis, start in most patients at hemoglobin 8.5 to 10.0 g/dL. After a stroke, heart attack or clot, or with active cancer: start lower, or not at all.<br>Keep hemoglobin below 11.5 g/dL, to avoid stroke and thrombosis. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
-| Transfusion thresholds | 7 g/dL in general.<br>8 g/dL with symptoms of organ ischemia.<br>7.5 in cardiac surgery.<br>8 in orthopedic surgery or cardiovascular disease.<br>Now: below 10 in acute myocardial infarction. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a>, AABB 2023</span> |
 
 ### Aging marrow
 

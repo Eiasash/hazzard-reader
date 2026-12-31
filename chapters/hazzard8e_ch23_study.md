@@ -299,19 +299,6 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Key numbers
 
-### Basics
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
-
-### Diagnosis
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
-| Substance use disorder: criteria | Two or more of the DSM-5 criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
-
 ### Treatment
 
 | Measure | Value | Page / Asked |
@@ -324,6 +311,19 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all.<br>Creatinine clearance below 30 mL/min: 0.5 mg once daily, at most twice daily. On hemodialysis at most once daily. | <span class="study-source-link">FDA label</span> |
 | Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
+
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
+| Substance use disorder: criteria | Two or more of the DSM-5 criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
 
 ### Follow-up
 

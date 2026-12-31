@@ -419,6 +419,24 @@ In end-stage dementia, scheduled weekly enemas, alternating with constipating dr
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pelvic floor (Kegel) exercises | Three sets of 15 a day.<br>Hold each for 3 seconds at first, later for 10. | <span class="study-source-link"><a href="?chapter=47#p709">p. 709</a></span> · <span class="exam-chip">2021</span> |
+| Mirabegron | 25 to 50 mg a day. Not in uncontrolled hypertension (EMA: from 180 systolic or 110 diastolic).<br>It raises digoxin levels: start digoxin low, measure it. | <span class="study-source-link"><a href="?chapter=47#p712">p. 712</a>, EMA Betmiga</span> · <span class="exam-chip">2021</span> |
+| Antimuscarinics and dementia | Linked to 50% higher odds of dementia. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> |
+| Finasteride and dutasteride | Finasteride 5 mg a day, dutasteride 0.5 mg a day.<br>Both cause sexual dysfunction and can cause gynecomastia (the whole class)<span class="study-source-link"> (EAU, 2026)</span>.<br>The book names it for finasteride.<br>So did the exam in 2022: sexual dysfunction and gynecomastia were from finasteride. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Large residual on prostate drugs | Outlet obstructed, residual staying above 200 to 300 mL: he may need surgery or a catheter. | <span class="study-source-link"><a href="?chapter=47#p714">p. 714</a></span> · <span class="exam-chip">2024</span> |
+| Overactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility: an involuntary contraction empties less than a third of the bladder.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a>, <a href="?chapter=38#p562">Ch. 38, p. 562</a></span> · <span class="exam-chip">2024</span> |
+| Toileting by the clock or by prompting | Scheduled: every 2 to 3 hours by day.<br>Prompted: every 2 hours by day. It works well in 25% to 40% of nursing home residents. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Intermittent catheterization | Two to four or more times a day.<br>Keep the residual below about 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p715">p. 715</a></span> · <span class="exam-chip">2025</span> |
+| Taking out a catheter | No need to clamp it first.<br>The book: put it back if the residual is above 300 to 400 mL.<br>Now: drain from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (JAMA Netw Open, 2024; SHEA, 2022)</span>. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a>, <a href="?chapter=47#p715">p. 715</a></span> |
+
+Table 47-9: first treatments by type of incontinence<span class="study-source-link"> (p. 709)</span>.
+
+![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -443,24 +461,6 @@ Table 47-5 (p. 704): the types of persistent incontinence, with definition and c
 Table 47-4 (p. 703): how each drug class affects continence.
 
 ![Table 47-4: Medications that can potentially affect continence (p. 703)](hazzard8e_ch47_table47-4_p703.webp)
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Pelvic floor (Kegel) exercises | Three sets of 15 a day.<br>Hold each for 3 seconds at first, later for 10. | <span class="study-source-link"><a href="?chapter=47#p709">p. 709</a></span> · <span class="exam-chip">2021</span> |
-| Mirabegron | 25 to 50 mg a day. Not in uncontrolled hypertension (EMA: from 180 systolic or 110 diastolic).<br>It raises digoxin levels: start digoxin low, measure it. | <span class="study-source-link"><a href="?chapter=47#p712">p. 712</a>, EMA Betmiga</span> · <span class="exam-chip">2021</span> |
-| Antimuscarinics and dementia | Linked to 50% higher odds of dementia. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> |
-| Finasteride and dutasteride | Finasteride 5 mg a day, dutasteride 0.5 mg a day.<br>Both cause sexual dysfunction and can cause gynecomastia (the whole class)<span class="study-source-link"> (EAU, 2026)</span>.<br>The book names it for finasteride.<br>So did the exam in 2022: sexual dysfunction and gynecomastia were from finasteride. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Large residual on prostate drugs | Outlet obstructed, residual staying above 200 to 300 mL: he may need surgery or a catheter. | <span class="study-source-link"><a href="?chapter=47#p714">p. 714</a></span> · <span class="exam-chip">2024</span> |
-| Overactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility: an involuntary contraction empties less than a third of the bladder.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a>, <a href="?chapter=38#p562">Ch. 38, p. 562</a></span> · <span class="exam-chip">2024</span> |
-| Toileting by the clock or by prompting | Scheduled: every 2 to 3 hours by day.<br>Prompted: every 2 hours by day. It works well in 25% to 40% of nursing home residents. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Intermittent catheterization | Two to four or more times a day.<br>Keep the residual below about 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p715">p. 715</a></span> · <span class="exam-chip">2025</span> |
-| Taking out a catheter | No need to clamp it first.<br>The book: put it back if the residual is above 300 to 400 mL.<br>Now: drain from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (JAMA Netw Open, 2024; SHEA, 2022)</span>. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a>, <a href="?chapter=47#p715">p. 715</a></span> |
-
-Table 47-9: first treatments by type of incontinence<span class="study-source-link"> (p. 709)</span>.
-
-![Table 47-9: Primary treatments for different types of geriatric urinary incontinence (p. 709)](hazzard8e_ch47_table47-9_p709.webp)
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–717</a> · <a href="?chapter=47#p700">p. 700</a> · <a href="?chapter=47#p705">p. 705</a> · <a href="?chapter=47#p707">pp. 707–708</a> · <a href="?chapter=47#p711">pp. 711–716</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ec5cbb9f7b28b3e7733522d9,mcq-c6b6b0376463f87b97f47931,mcq-9dcabfcf87a03b3d498fce3d,mcq-b0830837aa5b57c0f1e2f3e2,mcq-44ea7b7d5de2b617e3e9bfed,mcq-911d970243b87dbe2fe1c675,mcq-d3016371143763c986f9973c,mcq-30f0309dc8329f9569c19e59,mcq-2e7dd4430690d60bc89b80f4,mcq-08d1f5a8c0d9c28af969b1a0,mcq-3452f8f6cfd764cc9e8162f6,mcq-01cdc59c55369cf2a42ea5c5,mcq-f29bfd95e2f83369c82a4b34,mcq-c2ee36b048f810572296abfe,mcq-e2d127b4b2b341b7154a9425,mcq-93174381fd654b82b0cca672,mcq-7b5f1873a64c120ce3892039,mcq-a77459f28aa5bea68b87e0b9,mcq-7fdc07afc2be6fd590641b66,mcq-c5345b7ff1fe72dfb2afcbb8,mcq-f9e01c5c473afd5df4957617,mcq-77e6ef73149271bca24a7601,mcq-16901cf73d684c18a48a5302,mcq-7c2dad0adf8d1917ff506524,mcq-d332a08b6fe7baa4d221260c">Asked 25x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

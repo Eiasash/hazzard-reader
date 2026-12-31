@@ -573,6 +573,25 @@ When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastr
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Side effects of cholinesterase inhibitors | Bradycardia, AV block, syncope and unintentional weight loss: stop the drug.<br>Nausea, anorexia, diarrhea: give it with food.<br>Disturbed sleep: a morning dose may help. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
+| Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD), after 3 months on 10 mg and only if strongly indicated. It must not be split, crushed or chewed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
+| Galantamine dose | 4, 8, 12 mg twice daily, at least 4 weeks per step.<br>Extended release: 8, 16, 24 mg every morning.<br>At most 16 mg a day at creatinine clearance 9 to 59 mL/min, and in moderate liver impairment. Avoid it below 9 and in severe liver impairment. | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a></span> |
+| Rivastigmine dose | Capsules: 1.5, 3, 4.5, 6 mg twice daily, at least 2 weeks per step, in Parkinson disease dementia at least 4.<br>Patch: 4.6, 9.5, 13.3 mg/24 h, at least 4 weeks per step (4 to 6 before the 9.5 patch in mild to moderate disease). | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a>, <a href="?chapter=59#p913">p. 913</a></span> |
+| Memantine dose | Steps, at least 1 week each: 5 mg once daily, then 5 mg twice daily, then 10 mg in the morning and 5 mg in the evening, then 10 mg twice daily.<br>Full dose: 10 mg twice daily, or 28 mg once daily in extended release.<br>With a creatinine clearance of 5 to 29 mL/min, 5 mg twice daily or 14 mg once daily.<br>It can cause headache. | <span class="study-source-link"><a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#p914">p. 914</a></span> |
+| Lecanemab: effect and harm | 0.45 points less decline on the Clinical Dementia Rating–Sum of Boxes over 18 months.<br>That is 27% less decline than on placebo.<br>Brain edema in 12.6% (placebo 1.7%) and bleeding in 17.3% (placebo 9.0%) on imaging. | <span class="study-source-link">Clarity AD 2023</span> · <span class="exam-chip">2025</span> |
+
+Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
+
+![Table 59-7: FDA-approved medications for the treatment of Alzheimer disease (p. 912)](hazzard8e_ch59_table59-7_p912.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 913)](hazzard8e_ch59_table59-7_p913.webp)
+
+![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 914)](hazzard8e_ch59_table59-x_p914.webp)
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -601,25 +620,6 @@ When a dying patient cannot eat enough by mouth, PEG is preferred to a nasogastr
 Table 59-2 (p. 896): the four criteria for mild cognitive impairment.
 
 ![Table 59-2: NIA-AA core clinical diagnostic criteria for mild cognitive impairment (p. 896)](hazzard8e_ch59_table59-2_p896.webp)
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Side effects of cholinesterase inhibitors | Bradycardia, AV block, syncope and unintentional weight loss: stop the drug.<br>Nausea, anorexia, diarrhea: give it with food.<br>Disturbed sleep: a morning dose may help. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
-| Donepezil dose | 5 mg once daily, and 10 mg after 4 to 6 weeks.<br>The 23 mg tablet is for moderate to severe Alzheimer disease (AD), after 3 months on 10 mg and only if strongly indicated. It must not be split, crushed or chewed. | <span class="study-source-link"><a href="?chapter=59#p911">p. 911</a>, <a href="?chapter=59#p912">p. 912</a></span> |
-| Galantamine dose | 4, 8, 12 mg twice daily, at least 4 weeks per step.<br>Extended release: 8, 16, 24 mg every morning.<br>At most 16 mg a day at creatinine clearance 9 to 59 mL/min, and in moderate liver impairment. Avoid it below 9 and in severe liver impairment. | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a></span> |
-| Rivastigmine dose | Capsules: 1.5, 3, 4.5, 6 mg twice daily, at least 2 weeks per step, in Parkinson disease dementia at least 4.<br>Patch: 4.6, 9.5, 13.3 mg/24 h, at least 4 weeks per step (4 to 6 before the 9.5 patch in mild to moderate disease). | <span class="study-source-link"><a href="?chapter=59#p912">p. 912</a>, <a href="?chapter=59#p913">p. 913</a></span> |
-| Memantine dose | Steps, at least 1 week each: 5 mg once daily, then 5 mg twice daily, then 10 mg in the morning and 5 mg in the evening, then 10 mg twice daily.<br>Full dose: 10 mg twice daily, or 28 mg once daily in extended release.<br>With a creatinine clearance of 5 to 29 mL/min, 5 mg twice daily or 14 mg once daily.<br>It can cause headache. | <span class="study-source-link"><a href="?chapter=59#p913">p. 913</a>, <a href="?chapter=59#p914">p. 914</a></span> |
-| Lecanemab: effect and harm | 0.45 points less decline on the Clinical Dementia Rating–Sum of Boxes over 18 months.<br>That is 27% less decline than on placebo.<br>Brain edema in 12.6% (placebo 1.7%) and bleeding in 17.3% (placebo 9.0%) on imaging. | <span class="study-source-link">Clarity AD 2023</span> · <span class="exam-chip">2025</span> |
-
-Aducanumab, in the last row of Table 59-7, was discontinued in 2024.
-
-![Table 59-7: FDA-approved medications for the treatment of Alzheimer disease (p. 912)](hazzard8e_ch59_table59-7_p912.webp)
-
-![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 913)](hazzard8e_ch59_table59-7_p913.webp)
-
-![Table 59-7 (continued): FDA-approved medications for the treatment of Alzheimer disease (p. 914)](hazzard8e_ch59_table59-x_p914.webp)
 
 ### Prevention
 

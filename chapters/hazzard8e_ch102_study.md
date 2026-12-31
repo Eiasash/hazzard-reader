@@ -346,8 +346,15 @@ After either fracture, start <a href="?chapter=51s&amp;focus=full">a bone drug</
 
 ## Key numbers
 
-### Basics
+### Treatment
 
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Surgery for spinal stenosis | In a large trial (SPORT), surgery was better from 3 months to 2 years.<br>Complications run from 1.8% to 18%. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
+| Course of a compression fracture | Pain typically resolves in 4 to 6 weeks. Harrison: severe pain usually resolves within 6 to 10 weeks<span class="study-source-link"> (22e, p. 3300)</span>, and up to 40% may keep chronic pain<span class="study-source-link"> (22e, p. 128)</span>.<br>Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. Avoid it after stopping denosumab. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a>, Harrison 22e, p. 3310</span> |
+
+### Basics
 
 ### Types
 
@@ -373,14 +380,6 @@ After either fracture, start <a href="?chapter=51s&amp;focus=full">a bone drug</
 | Sacral insufficiency fracture | About 50% had a preceding fall.<br>If X-rays are negative and suspicion is high: MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
 | Normal passive hip motion, lying down | Abduction 40°, flexion over 100°.<br>External rotation 50° to 60°, internal rotation 20°.<br>The ACR criteria for hip osteoarthritis [p. 1660] use other limits: internal rotation under 15° with flexion under 115°. | <span class="study-source-link"><a href="?chapter=102#p1634">p. 1634</a></span> |
 | MRI of a spine without pain | Over 60: degenerative disc disease in 93%, herniation in 36%, stenosis in 21%.<br>So never diagnose from imaging alone. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2021</span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Surgery for spinal stenosis | In a large trial (SPORT), surgery was better from 3 months to 2 years.<br>Complications run from 1.8% to 18%. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
-| Course of a compression fracture | Pain typically resolves in 4 to 6 weeks. Harrison: severe pain usually resolves within 6 to 10 weeks<span class="study-source-link"> (22e, p. 3300)</span>, and up to 40% may keep chronic pain<span class="study-source-link"> (22e, p. 128)</span>.<br>Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
-| Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. Avoid it after stopping denosumab. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a>, Harrison 22e, p. 3310</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1639</a> · <a href="?chapter=78#p1209">Hazzard Ch. 78, p. 1209</a> · <a href="?chapter=78#p1210">p. 1210</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7,mcq-9512d5398ddbd032e93d9aa1">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

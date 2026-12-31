@@ -551,6 +551,20 @@ After deflation alone a volvulus comes back in **45% to 71%** of patients<span c
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Impaction: what comes first | Large and hard in the rectum: clear it by hand.<br>Higher up and confirmed to obstruct: oil retention enemas, before any laxative by mouth. | <span class="study-source-link"><a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=87#p1378">p. 1378</a>, <a href="?chapter=87#p1379">p. 1379</a></span> |
+| Fiber and psyllium | Raise fiber slowly to 20 to 35 g a day, from 3 to 4 g.<br>Psyllium: 5 mL (1 teaspoon) up to 3 times a day. It may impact if fluids are low. | <span class="study-source-link"><a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1375">p. 1375</a></span> |
+| Laxative with the best evidence | Polyethylene glycol (PEG) is Level 1 in adults.<br>Lactulose and psyllium are Level 2.<br>The evidence for senna and bisacodyl is poor. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a></span> · <span class="exam-chip">2024</span> |
+| Lactulose and sorbitol | Sugars that are not absorbed. Colonic bacteria split lactulose.<br>15 to 30 mL once or twice daily. They act in 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> · <span class="exam-chip">2021</span> |
+| Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week.<br>Now: bisacodyl daily for 4 weeks or less, or as rescue. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
+| Polyethylene glycol dose | Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets a day.<br>In one trial 1 L (8 sachets) a day for 3 days resolved the impaction in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Laxative side effects | Senna: melanosis coli.<br>Oral mineral oil: lipoid pneumonia.<br>Phosphate enema: high phosphate in renal impairment. Now: no sodium phosphate enema in older adults.<br>Magnesium hydroxide: high magnesium. | <span class="study-source-link"><a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, Ham's 8e, 2027</span> · <span class="exam-chip">2024, 2023</span> |
+| Suppositories and enemas | Suppository: push it in far enough to stay. The right depth for a suppository is about 2.5 cm. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
+| Biofeedback for dyssynergia | In a single trial, 80% improved, versus 22% on laxatives.<br>It is not feasible in significant cognitive impairment. | <span class="study-source-link"><a href="?chapter=87#p1371">p. 1371</a></span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -576,20 +590,6 @@ After deflation alone a volvulus comes back in **45% to 71%** of patients<span c
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Constipation criteria | At least 2 of 6 features, more than 25% of the time, for at least 12 weeks in 12 months.<br>The features: two or fewer stools weekly, straining, hard stools, incomplete evacuation, sensation of blockage, manual maneuvers.<br>Now: the last 3 months, with onset at least 6 months before. | <span class="study-source-link"><a href="?chapter=87#p1354">p. 1354</a></span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Impaction: what comes first | Large and hard in the rectum: clear it by hand.<br>Higher up and confirmed to obstruct: oil retention enemas, before any laxative by mouth. | <span class="study-source-link"><a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=87#p1378">p. 1378</a>, <a href="?chapter=87#p1379">p. 1379</a></span> |
-| Fiber and psyllium | Raise fiber slowly to 20 to 35 g a day, from 3 to 4 g.<br>Psyllium: 5 mL (1 teaspoon) up to 3 times a day. It may impact if fluids are low. | <span class="study-source-link"><a href="?chapter=87#p1370">p. 1370</a>, <a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1375">p. 1375</a></span> |
-| Laxative with the best evidence | Polyethylene glycol (PEG) is Level 1 in adults.<br>Lactulose and psyllium are Level 2.<br>The evidence for senna and bisacodyl is poor. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a></span> · <span class="exam-chip">2024</span> |
-| Lactulose and sorbitol | Sugars that are not absorbed. Colonic bacteria split lactulose.<br>15 to 30 mL once or twice daily. They act in 24 to 48 hours. | <span class="study-source-link"><a href="?chapter=87#p1373">p. 1373</a>, <a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> · <span class="exam-chip">2021</span> |
-| Senna and bisacodyl dose | Senna 20 mg daily was safe over age 80. It acts in 8 to 12 hours.<br>Bisacodyl: 5 to 10 mg by mouth up to 3 times a week.<br>Now: bisacodyl daily for 4 weeks or less, or as rescue. | <span class="study-source-link"><a href="?chapter=87#p1372">p. 1372</a>, <a href="?chapter=87#p1373">p. 1373</a></span> |
-| Polyethylene glycol dose | Maintenance in high-risk patients, when senna with lactulose or sorbitol is not enough: half to two sachets a day.<br>Disimpaction, with no obstruction and a toilet in reach: 0.5 to 2 L or 2 to 3 sachets a day.<br>In one trial 1 L (8 sachets) a day for 3 days resolved the impaction in 89%. | <span class="study-source-link"><a href="?chapter=87#p1376">p. 1376</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
-| Laxative side effects | Senna: melanosis coli.<br>Oral mineral oil: lipoid pneumonia.<br>Phosphate enema: high phosphate in renal impairment. Now: no sodium phosphate enema in older adults.<br>Magnesium hydroxide: high magnesium. | <span class="study-source-link"><a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, Ham's 8e, 2027</span> · <span class="exam-chip">2024, 2023</span> |
-| Suppositories and enemas | Suppository: push it in far enough to stay. The right depth for a suppository is about 2.5 cm. It acts in 5 to 45 minutes.<br>Tap water, 500 mL, is the safest regular enema. No soapsuds. | <span class="study-source-link"><a href="?chapter=87#p1367">p. 1367</a>, <a href="?chapter=87#p1374">p. 1374</a>, <a href="?chapter=87#p1377">p. 1377</a>, <a href="?chapter=87#p1378">p. 1378</a></span> |
-| Biofeedback for dyssynergia | In a single trial, 80% improved, versus 22% on laxatives.<br>It is not feasible in significant cognitive impairment. | <span class="study-source-link"><a href="?chapter=87#p1371">p. 1371</a></span> |
 
 ### Follow-up
 

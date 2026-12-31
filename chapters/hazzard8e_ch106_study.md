@@ -454,6 +454,21 @@ Antimicrobial-coated catheters delay colonization, but in a trial two types did 
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
+| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
+| Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
+| Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
+| Pyelonephritis with vomiting | Start IV ceftriaxone, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
+| Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
+
+In the table below<span class="study-source-link"> (Table 106-6)</span> read trimethoprim-sulfamethoxazole as 160/800 mg, and 'long-standing' parenteral agent as 'long-acting'.
+
+![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -479,21 +494,6 @@ Table 106-3 (p. 1705): surveillance definition of urinary tract infection in lon
 For counting infections, not for deciding on an antibiotic: this table is the revised McGeer set<span class="study-source-link"> (Table 106-3, p. 1705)</span>.
 
 ![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
-| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
-| Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
-| Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
-| Pyelonephritis with vomiting | Start IV ceftriaxone, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
-| Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
-
-In the table below<span class="study-source-link"> (Table 106-6)</span> read trimethoprim-sulfamethoxazole as 160/800 mg, and 'long-standing' parenteral agent as 'long-acting'.
-
-![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
 
 ### Prevention
 

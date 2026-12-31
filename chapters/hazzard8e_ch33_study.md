@@ -374,6 +374,8 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 ## Key numbers
 
+### Treatment
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -395,9 +397,6 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 |---|---|---|
 | Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function.<br>In nursing homes, in one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a>, <a href="?chapter=33#p476">p. 476</a></span> |
 | Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
-
-### Treatment
-
 
 ### Follow-up
 

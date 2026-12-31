@@ -420,6 +420,16 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 
 ## Key numbers
 
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Chin tuck | 45 degrees, when the mouth and the throat are uncoupled. | <span class="study-source-link"><a href="?chapter=31#p449">p. 449</a></span> |
+| Chin-down posture or thickened liquids, 3 months | Pneumonia about as often with both: incidence 0.098 chin-down vs 0.116 thickened liquids (P = 0.53).<br>Dehydration 2% vs 6%: more with thickened liquids. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a>, Robbins 2008</span> |
+| Exercises with efficacy data | 8 weeks of tongue strengthening.<br>5 weeks of expiratory muscle strength training.<br>6 weeks of supine head-lift exercises. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a></span> |
+| Texture levels in Israel | Write the texture as an International Dysphagia Diet Standardisation Initiative (IDDSI) level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
+| Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
+
 ### Basics
 
 | Measure | Value | Page / Asked |
@@ -438,22 +448,11 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 
 ### Signs
 
-
 ### Diagnosis
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
-
-### Treatment
-
-| Measure | Value | Page / Asked |
-|---|---|---|
-| Chin tuck | 45 degrees, when the mouth and the throat are uncoupled. | <span class="study-source-link"><a href="?chapter=31#p449">p. 449</a></span> |
-| Chin-down posture or thickened liquids, 3 months | Pneumonia about as often with both: incidence 0.098 chin-down vs 0.116 thickened liquids (P = 0.53).<br>Dehydration 2% vs 6%: more with thickened liquids. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a>, Robbins 2008</span> |
-| Exercises with efficacy data | 8 weeks of tongue strengthening.<br>5 weeks of expiratory muscle strength training.<br>6 weeks of supine head-lift exercises. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a></span> |
-| Texture levels in Israel | Write the texture as an International Dysphagia Diet Standardisation Initiative (IDDSI) level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
-| Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
 
 ### Prevention
 
