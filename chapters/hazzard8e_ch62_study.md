@@ -506,7 +506,7 @@ After a large-artery or lacunar stroke with LDL above 100 mg/dL, atorvastatin **
 
 In a frail patient with a life expectancy of less than 5 years the benefit is uncertain, so decide together with him<span class="study-source-link"> (Ham's 8e, p. 622)</span>.
 
-**What the patient himself can do: the targets for good cardiovascular health in general (Life's Simple 7)**
+**What the patient himself can do: the targets**
 
 | What | Target |
 |---|---|

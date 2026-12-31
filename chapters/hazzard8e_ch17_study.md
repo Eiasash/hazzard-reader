@@ -2,7 +2,7 @@
 
 # Community-Based Long-Term Services and Support, and Home-Based Medical Care
 
-All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (ביטוח לאומי [BTL]) nursing benefits, and national older-adult service data: [Israeli context](#israeli-context).
+All 16 official board-exam questions linked to this chapter test Israeli Ministry of Health (MoH) functional classification, placement authority, institutional financing, health-fund obligations, National Insurance Institute (ביטוח לאומי [BTL]) nursing benefits, and national older-adult service data.
 
 Most older adults who develop functional disability prefer to age in place rather than enter a nursing home, relying on an overlapping spectrum of community-based long-term services and supports (LTSS) and clinician-led home-based medical care (HBMC).
 
@@ -311,7 +311,7 @@ Israeli long-term placement classifies older adults strictly by **permanent func
 | **Complex Nursing** (*סיעודי מורכב*) | Permanent Nursing or Mentally Frail baseline plus one of seven high-burden conditions such as tracheostomy, noninvasive bilevel positive airway pressure (BiPAP) ventilation, or stage 3–4 pressure injury | Geriatrician defines; funded by health fund (*קופת חולים*) with statutory co-payment |
 | **Psychiatric Disability** (*נכה נפש*) | Daily disability from mental illness (e.g. schizophrenia), independent BADLs, needing IADL or housing support | Excluded from nursing wards; eligible residents aged ≥18 years with ≥40% National Insurance disability use Mental Health Rehabilitation Basket (*סל שיקום*) |
 
-<p><a href="?chapter=16s#care-classification">Care classification, in chapter 16</a></p>
+<p><a href="?chapter=16s#care-classification">Care classification</a></p>
 
 Chronic hemodialysis or venous leg ulcers alone never qualify a mobile, oriented Frail patient for Complex Nursing. A Mini-Mental State Examination (MMSE) score alone never defines Mentally Frail placement, and independent ambulation is required.
 

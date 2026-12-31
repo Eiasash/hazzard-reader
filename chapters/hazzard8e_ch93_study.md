@@ -258,7 +258,7 @@ Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** durin
 
 > Current practice (not the book): Exam: after a positive sentinel node, completion lymph node dissection (CLND). Now: no routine dissection, but node checks by examination and ultrasound or CT every 4–6 months for about 3 years. <span class="study-source-link">— ESMO, 2025; Harrison 22e, p. 603, 2025</span>
 
-**Algorithm — melanoma biopsy and sentinel lymph node staging, by the book: AJCC 7th edition (p. 1467)**
+**Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
 
 ```flow
 Changing or atypical pigmented lesion: perform full-thickness excisional biopsy of the whole lesion with margins of 2 mm, or deep saucerization, never superficial shave (pp. 1464, 1467)

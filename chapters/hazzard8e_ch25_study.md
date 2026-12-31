@@ -121,7 +121,7 @@ In cardiovascular guidelines, fewer than **15%** of recommendations rest on the 
 
 Single-disease guidelines favor clinician-oriented process measures, such as lipid screening and high-density lipoprotein (HDL) control. They often miss the outcomes older adults prioritize. In contrast, emerging evidence links care centered on what matters to **decreased care burden and improved satisfaction**.
 
-**Algorithm — matching chronic disease management to health trajectory, in two questions (p. 349)**
+**Algorithm — matching chronic disease management to health trajectory (p. 349)**
 
 ```flow
 Look at the number of diseases, function, the burden of treatment and the prognosis

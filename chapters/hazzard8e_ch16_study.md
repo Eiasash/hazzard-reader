@@ -360,7 +360,7 @@ Circular 26/2010 governs functional status determination for adult general-hospi
 | **Subacute<br>(תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
 | **Chronic Ventilated<br>(מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
 
-**How to read Israeli inpatient long-term care (LTC) status tiers (Circular 26/2010)**
+**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
 
 - **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
 - **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.

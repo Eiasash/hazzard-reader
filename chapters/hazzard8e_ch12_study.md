@@ -52,7 +52,7 @@ An AFHS delivers the **4Ms as an integrated set** across every setting (<a href=
 
 Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. A related framework, the "5Ms of geriatrics," adds multicomplexity to mentation, medication, mobility, and matters most. Social determinants of health are a further, separate consideration.
 
-Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted (What Matters). Discharge planning then unites all four elements. The team stops sedating acute drugs (Medication) and checks home walking paths (Mobility). Clinicians also confirm caregiver support and flag attention changes needing urgent contact (Mentation).
+Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted. Discharge planning then unites all four elements. The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 
@@ -88,7 +88,7 @@ In Israel an enduring power of attorney does not cover decisions under the Dying
 
 ### Culturally appropriate conversations
 
-Language barriers, low literacy, distrust, past trauma, and cultural norms can derail goal discussions. <a href="?chapter=12#book-table-12-1">Table 12-1</a> outlines a **10-point checklist** (here joined in 7 rows) for culturally appropriate What Matters conversations.
+Language barriers, low literacy, distrust, past trauma, and cultural norms can derail goal discussions. <a href="?chapter=12#book-table-12-1">Table 12-1</a> outlines a **10-point checklist** for culturally appropriate What Matters conversations.
 
 **Culturally sensitive communication checklist for older adults**
 

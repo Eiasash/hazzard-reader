@@ -148,7 +148,7 @@ Three perioperative models target surgical older adults at complementary clinica
 
 ### Selecting a hospital-based geriatric care model
 
-Find hospitalized older adults at risk of functional decline, delirium or surgical complications (p. 194, 197–200). Does the patient need an urgent hip fracture operation or a high-risk planned operation?
+Find hospitalized older adults at risk of functional decline, delirium or surgical complications<span class="study-source-link"> (p. 194, 197–200)</span>. Does the patient need an urgent hip fracture operation or a high-risk planned operation?
 
 **Yes:**
 
@@ -297,7 +297,7 @@ Community and home care models all target high-risk older adults. Separate them 
 
 By contrast, Guided Care embeds one specialized nurse inside primary care practices. The nurse delivers eight chronic care services.
 
-**Matching a community or home-based geriatric model (p. 200–203)**
+**Matching a community or home-based geriatric model<span class="study-source-link"> (p. 200–203)</span>**
 
 In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home. Does the patient keep a primary care physician in an office?
 

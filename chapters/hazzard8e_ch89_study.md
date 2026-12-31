@@ -287,7 +287,7 @@ Hold trastuzumab for a substantial fall in ejection fraction. Unlike anthracycli
 
 Check the ejection fraction before trastuzumab, every 3 months during it, and every 6 months for 24 months after the last dose<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
 
-Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles; the six drugs above stand first:
+Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity profiles:
 
 **Characteristic toxicities of breast cancer chemotherapy agents**
 

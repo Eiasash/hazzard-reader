@@ -427,8 +427,8 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 ### Key Israeli benchmarks and statutory cutoffs
 
 - In Israel in 2025, people aged 65 or older accounted for **83.3%** of deaths. At age 65, mean remaining life expectancy was **20.2 years for men** and **23.0 years for women**. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=10)
-- **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage.
-- The PEG rule is for a dying patient with dementia. The age **80** noted as literature confounder is explained under “מגבלות הספרות” below.
+- **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage; age **80** noted as literature confounder.
+- The PEG rule is for a dying patient with dementia.
 
 ### הפעלת שירות פליאטיבי והוספיס בישראל
 

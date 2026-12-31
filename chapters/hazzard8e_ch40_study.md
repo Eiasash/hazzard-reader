@@ -19,7 +19,7 @@ The **geroscience hypothesis** states that shared aging mechanisms drive suscept
 
 Key terminology separates two distinct clinical goals (<a href="?chapter=40#book-table-40-1">Table 40-1</a>). **Healthspan** is the duration of healthy, active life before functional limitation and dependence occur. Lifespan is the normal duration of life for a species, typically expressed as median lifespan. Unlike healthspan, lifespan can include years lived with disability.
 
-Four core observations support the geroscience hypothesis (<a href="?chapter=40#book-table-40-2">Table 40-2</a>):
+Four core observations support the geroscience hypothesis (<a href="?chapter=40#book-table-40-2">Table 40-2</a>).
 
 1. Biological aging comprises distinct interacting hallmarks.
 2. Genetic and pharmacologic interventions can modify these hallmarks in animal models.
@@ -106,7 +106,7 @@ Preclinical studies establish proof-of-concept for pharmacologic geroscience. In
 
 The **National Institute on Aging (NIA)** runs the Interventions Testing Program (ITP) across three mouse sites. It uses genetically heterogeneous mice to test candidate drugs. Out of 26 drugs tested up to publication, 7 single agents extended lifespan. Combining rapamycin with metformin also produced synergistic gains.
 
-How to read the table below (<a href="?chapter=40#book-table-40-3">Table 40-3</a>): each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
+How to read the table below<span class="study-source-link"> (<a href="?chapter=40#book-table-40-3">Table 40-3</a>)</span>: each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
 
 **Interventions extending healthspan, lifespan, or both**
 

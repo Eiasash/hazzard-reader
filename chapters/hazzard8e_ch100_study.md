@@ -173,8 +173,6 @@ Keep prednisone 40 to 60 mg a day for **4 to 8 weeks**, until the symptoms are g
 
 > Current practice (not the book): Exam: taper slowly over months; therapy averages 2 years. Now: 15 to 20 mg/day within 2 to 3 months, aiming to stop within 12 to 18 months. <span class="study-source-link">— EULAR, 2025</span>
 
-Ill on prednisone, with fever, vomiting or low blood pressure: <a href="#ill-on-prednisone">the adrenals</a>.
-
 ### Relapse of giant cell arteritis
 
 Up to two-thirds relapse, more often with polymyalgia than with ischemia. **Raise the dose**, then try to wean again.

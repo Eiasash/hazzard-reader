@@ -215,7 +215,7 @@ Critically shortened, uncapped telomeres trigger two distinct pathways (<a href=
 
 ```flow
 Cells divide again and again without telomerase, or are damaged by ROS -> The telomeres, made of TTAGGG repeats, become critically short
-Are the checkpoints, such as p53, intact?
+Is p53 intact?
 yes: The DNA damage response induces permanent arrest: the cell stops dividing for good (senescence), and its mitochondria fail. This promotes bone marrow failure, pulmonary fibrosis, atherosclerosis and hepatic cirrhosis
 no: The bare chromosome ends fuse with each other. The genome becomes unstable, and the cell can turn malignant
 ```

@@ -82,7 +82,7 @@ Resolution of inflammation requires macrophages to clear dying neutrophils by ef
 
 ## Inflammaging and innate cell shifts
 
-**Other immune compartments shift in the opposite direction from neutrophil function.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age.
+**Other immune compartments shift in the opposite direction.** Resting plasma interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise with age.
 
 **Inflammaging describes higher resting IL-6, TNF-α, C-reactive protein (CRP), and clotting factors.** Multiple chronic stimuli sustain this low-grade inflammatory state. Proposed drivers include:
 

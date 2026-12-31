@@ -205,7 +205,7 @@ A severe rash and zoster of the eye also make it more likely.
 | **Anal cancer** | It is more common. In good health consider looking for it. From 35, treating a high-grade precancer lowers the risk. |
 | **Bowel cancer** | Screen when he will live 10 years. This chapter alone accepts 5 to 7. |
 | **Who decides for him** | Often a partner or a friend, not the family. Write the name down early. |
-| **Loneliness, hunger, sex.** What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
+| What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
 
 **New tablets make him gain weight,** and with it come hypertension, diabetes and a fatty liver. Advise food and movement on the first day.
 

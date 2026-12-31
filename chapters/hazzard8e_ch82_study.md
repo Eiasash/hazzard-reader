@@ -354,7 +354,7 @@ Age 70: &gt;40 mL/min/1.73 m² total GFR lost, while single-nephron GFR remains 
 
 בניתוח ממרכז ישראלי יחיד נכללו **612** גישות וסקולריות, מהן 196 במטופלים בני יותר מ־75 שנים. הגיל הממוצע בקבוצת בני יותר מ־75 היה **80.5 ± 4.3 שנים**. גיל מבוגר **לא** השפיע על שיעור הכישלון הראשוני של הגישה (`OR 1.5`, `p = 0.648`), בעוד פיסטולה עורקית־ורידית רדיוצפלית נשאה סיכון גבוה יותר לכישלון ראשוני (`OR 3.5`). **8%** מהמטופלים בני יותר מ־75 נפטרו לפני השימוש בגישה, ממצא התומך בתכנון אישי של הגישה הווסקולרית<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access, 2024</a>)</span>.
 
-לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו [פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context).
+לסקרי תזונה במכוני הדיאליזה בישראל ולכללי אי־חידוש טיפול מחזורי בסוף החיים לפי חוק החולה הנוטה למות, ראו <span class="study-source-link">[פרק 83 — הקשר ישראלי](?chapter=83s#israeli-context)</span>.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/reports/dialysis-in-israel-2024/he/files_publications_units_ICDC_dialysisinisrael2024.pdf">משרד הבריאות (מלב״ם), דו״ח מטופלי דיאליזה והשתלות כליה בישראל 2024 (2025), עמ׳ 5–6, 15</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 37–39, 103</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/35791072/">J Vasc Access 2024 (PMID:35791072)</a></p>
 
