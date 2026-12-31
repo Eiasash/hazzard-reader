@@ -487,7 +487,7 @@ function sentenceCaseHeading(text){
     const prefix=word.split('-')[0];
     const value=tableCaptionNames.get(word)||(keep?word:word.includes('-')&&tableCaptionInitials.has(prefix)?prefix+word.slice(prefix.length).toLowerCase():word.toLowerCase());
     return (offset===firstAt&&!keep?value[0].toUpperCase()+value.slice(1):value)+own;
-  }).replace(/(?<=\d)(?:ST|ND|RD|TH)(?![\p{L}\p{N}])/gu,end=>end.toLowerCase());
+  }).replace(/(?<=\d)(?:ST|ND|RD|TH)(?![\p{L}\p{N}])|(?<=\p{L})\((?:S|ES)\)/gu,end=>end.toLowerCase());
   return tableCaptionPhrases.reduce((line,[found,name])=>line.replace(found,name),plain);
 }
 function columnFootnote(cell){
@@ -2184,7 +2184,7 @@ function combineComparisons(root){
   first.querySelector('.reading-more-rows')?.remove();
   previewRows(first,table);
 }
-window.HazzardTables={placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
+window.HazzardTables={footer:readingMediaFooter,placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
   mount:mountTables,keyNumbers:keyNumberTable,mountFigure,revealRow,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
