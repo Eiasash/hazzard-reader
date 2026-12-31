@@ -22,7 +22,7 @@
 
 **The rash:** one side, one band. Red, blisters within 24 hours, dry crusts after 7 to 10 days, healed after 2 to 4 weeks. It sits most often on the trunk (T1 to L2) or the forehead (V1).
 
-In an old person it can be only a small patch without blisters. In immunosuppression new blisters come for more than a week. In others they stop after 1 to 4 days, at most after 7.
+In an old person it can be only a small patch, or a red rash without blisters. In immunosuppression new blisters come for more than a week. In others they stop after 1 to 4 days, at most after 7.
 
 **Sometimes the rash never comes** (zoster sine herpete), only the pain in one band.
 
@@ -109,7 +109,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 | How bad | What he gets, beside the antiviral drug |
 | --- | --- |
-| **Mild** | **Paracetamol, by the clock.** A nonsteroidal drug beside acyclovir or valacyclovir can harm the kidneys. |
+| **Mild** | **Paracetamol, by the clock.** The book also allows a nonsteroidal drug; beside acyclovir or valacyclovir it can harm the kidneys. |
 | **Moderate or severe** | An opioid such as oxycodone |
 | **Still not enough, and he is healthy** | Prednisone 60 mg/day on days 1 to 7, 30 mg/day on days 8 to 14, 15 mg/day on days 15 to 21. **Never without the antiviral drug.** |
 | **Still not enough, or no steroid for him** | Gabapentin or pregabalin **in place of the opioid,** at a lower dose in renal impairment. Or one epidural block. |
@@ -161,11 +161,11 @@ A severe rash and zoster of the eye also make it more likely.
 | **Blood, without a cause** | Low red or white cells, high liver enzymes, much protein |
 | **Skin and mouth** | **Zoster,** thrush |
 | **Nerves and mind** | A new neuropathy, a change of thinking |
-| **Lungs** | Bacterial pneumonia again and again, Pneumocystis, tuberculosis |
+| **Lungs** | Bacterial pneumonia again and again, Pneumocystis, tuberculosis, atypical mycobacteria |
 | **Tumors** | Lymphoma, Kaposi sarcoma, anal cancer |
 | **Every sexually transmitted disease** | Also in a long marriage |
 
-**Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injection drug use, a partner with HIV or of unknown state, men who have sex with men.
+**Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injection drug use, a partner with HIV, of unknown state or who injects drugs, men who have sex with men.
 
 **Which test:** the fourth-generation test, for antibodies and the p24 antigen. **Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** It turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
 
@@ -173,9 +173,14 @@ A severe rash and zoster of the eye also make it more likely.
 
 **Start the treatment as soon as you can, at any number of CD4 cells.** An HIV specialist chooses the drugs. Old people take the tablets better than young ones, but their CD4 cells recover more slowly. Mostly it is an integrase inhibitor with one or two nucleoside drugs (NRTI). Without treatment AIDS comes 8 to 12 years after the infection.
 
-**The exception: tuberculosis or cryptococcal meningitis.** Treat that infection first, for some weeks.
+**The exception: tuberculosis or cryptococcal meningitis.** Treat that infection first.
 
-**Then:** after 6 to 12 months without virus, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less. **The treatment is for life.** It does not remove the virus. As long as the virus cannot be found, he does not pass it on by sex.
+- **Tuberculosis:** for some weeks when CD4 is 50 or more. Below 50 start the HIV treatment as soon as possible<span class="study-source-link"> (Harrison 22e, p. 1597)</span>.
+- **Cryptococcal meningitis:** wait 4 to 6 weeks at any CD4, because earlier treatment raises mortality<span class="study-source-link"> (WHO, 2025)</span>.
+
+**Then:** after 6 to 12 months without virus, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less.
+
+**The treatment is for life.** It does not remove the virus. As long as the virus cannot be found, he does not pass it on by sex.
 
 **Two ways of aging with HIV:** some diseases come years earlier (accelerated): thin bones, falls, frailty, some cancers. Others are simply more common (accentuated), above all heart disease.
 
@@ -216,19 +221,19 @@ A severe rash and zoster of the eye also make it more likely.
 |---|---|---|
 | Oral antivirals for zoster | Acyclovir 800 mg five times daily for 7 days.<br>Or valacyclovir 1 g, or famciclovir 500 mg, every 8 hours.<br>Mild immune compromise: 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
 | Antiviral start window | Within 72 hours of the rash.<br>Later too in ophthalmic zoster, or while new vesicles form. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
-| When zoster needs intravenous acyclovir | Severe immune compromise or dissemination: 10 mg/kg every 8 hours for 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2022</span> |
+| When zoster needs intravenous acyclovir | Severe immune compromise or dissemination: 10 mg/kg every 8 hours for 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> · <span class="exam-chip">2022</span> |
 | Postherpetic neuralgia | Pain 90 days or more after the rash starts.<br>Likelier with prodromal or severe pain, a severe rash or ophthalmic zoster, not with an intercostal site. | <span class="study-source-link"><a href="?chapter=107#p1725">p. 1725</a></span> · <span class="exam-chip">2021</span> |
 | Shingrix doses | 2 doses, 2 to 6 months apart.<br>Recommended from age 50. | <span class="study-source-link"><a href="?chapter=107#p1729">p. 1729</a></span> · <span class="exam-chip">2020</span> |
-| Zoster vaccine efficacy | 97% at ages 50 to 69.<br>91% at 70 or older.<br>It prevents postherpetic neuralgia too.<br>In immunosuppression: 68% after a stem cell transplant, 87% in cancer of the blood, 91% in autoimmune disease. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a></span> · <span class="exam-chip">2020</span> |
-| Meningococcal vaccine in adults | Only for those with risk factors, unlike influenza, pneumococcal and zoster vaccines. | <span class="study-source-link"><a href="?chapter=107#p1730">p. 1730</a></span> · <span class="exam-chip">2022</span> |
+| Zoster vaccine efficacy | 97% at ages 50 to 69.<br>91% at 70 or older.<br>It prevents postherpetic neuralgia too.<br>In immunosuppression: 68% after a stem cell transplant, 87% in cancer of the blood, 91% in autoimmune disease. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a>, <a href="?chapter=107#p1730">p. 1730</a></span> · <span class="exam-chip">2020</span> |
+| Meningococcal vaccine in adults | Only for those with risk factors, unlike influenza, pneumococcal and zoster vaccines. | <span class="study-source-link">CDC schedule, 2025</span> · <span class="exam-chip">2022</span> |
 | Intravenous acyclovir and the kidneys | Creatinine clearance above 50: every 8 hours.<br>25 to 50: every 12 hours. 10 to 25: every 24 hours.<br>The label puts 25 in both bands. | <span class="study-source-link">acyclovir injection label</span> |
 | Oral antivirals and the kidneys | Valacyclovir every 12 hours at a creatinine clearance of 30 to 49.<br>Oral acyclovir every 8 hours at 10 to 25. | <span class="study-source-link">drug labels</span> |
 | Prednisone for acute zoster pain | A 21-day taper: 60, 30, then 15 mg/day, 7 days each, always with an antiviral.<br>It does not prevent postherpetic neuralgia. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a>, Harrison 22e, p. 1507</span> |
 | Zoster resistant to acyclovir | Foscarnet 40 mg/kg every 8 hours until healed. It harms the kidneys. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> |
 | Routine HIV screening | Once between ages 13 to 15 and 64 to 65. One college goes up to 75.<br>Test at any age when there is a clinical clue. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1723">p. 1723</a></span> |
 | Early HIV infection | HIV-1 RNA turns positive 5 to 7 days before p24 antigen. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a></span> |
-| HIV treatment and monitoring | Start antiretroviral therapy at any CD4 count. Best outcomes with CD4 above 500.<br>Once suppressed after 6 to 12 months: viral load every 6 months. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1721">p. 1721</a></span> |
-| Statins with HIV | Ages 40 to 75: give one even at low risk, such as pitavastatin 4 mg.<br>It cut major heart events (hazard ratio 0.65).<br>Protease inhibitors can raise atorvastatin levels by over 800%. | <span class="study-source-link"><a href="?chapter=107#p1722">p. 1722</a>, ESC/EAS 2025</span> |
+| HIV treatment and monitoring | Start antiretroviral therapy at any CD4 count. Best outcomes with CD4 above 500.<br>Once suppressed after 6 to 12 months, with CD4 above 350 to 500: viral load every 6 months, CD4 once a year or less. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1721">p. 1721</a></span> |
+| Statins with HIV | From 40 (the trial: 40 to 75): give one even at low risk, such as pitavastatin 4 mg.<br>It cut major heart events (hazard ratio 0.65).<br>Protease inhibitors can raise atorvastatin levels by over 800%. | <span class="study-source-link"><a href="?chapter=107#p1722">p. 1722</a>, ESC/EAS 2025</span> |
 | Aging with HIV | Age 50 marks aging. Biological age runs about 5 years ahead.<br>Screen for bone loss and frailty. | <span class="study-source-link"><a href="?chapter=107#p1721">p. 1721</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1730</a>; CDC Adult Immunization Schedule (2025, risk-based adult meningococcal MenACWY vaccination)</p>
@@ -302,7 +307,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Ophthalmic zoster antiviral route** | Systemic **oral** antivirals for uncomplicated ophthalmic zoster; IV acyclovir reserved for severe immune compromise or disseminated disease | Consider **IV antivirals** for all patients with **ocular involvement**, as well as immunosuppression, suspected meningitis, or sepsis (LOE D) |
+| **Ophthalmic zoster antiviral route** | Systemic **oral** antivirals for ophthalmic zoster, also with ocular involvement; IV acyclovir for severe immune compromise | Consider **IV antivirals** for all patients with **ocular involvement**, as well as immunosuppression, suspected meningitis, or sepsis (LOE D) |
 
 - **Complications overriding the 72-hour window:** Start systemic antivirals without delay regardless of rash duration when **neurologic complications** (e.g., Ramsay Hunt syndrome, meningoencephalitis) or **viral hepatitis** occur (LOE D).
 
@@ -325,7 +330,7 @@ A severe rash and zoster of the eye also make it more likely.
 | Route | Regimen | Level of evidence | 2015 NeuPSIG line | Key cautions and notes |
 | --- | --- | --- | --- | --- |
 | **Oral** | **Gabapentin, pregabalin** | A | First line | Side effects: dizziness, peripheral edema, sedation, weight gain;<br>adjust dose in renal insufficiency;<br>taper gradually over **7 days** when discontinuing |
-| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk);<br>taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk;<br>avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
+| **Oral** | **TCAs** (e.g., amitriptyline, desipramine, nortriptyline) | A | First line (Beers 2023: avoid in older adults) | Anticholinergic side effects (blurred vision, constipation, dry mouth, sedation, urinary retention, weight gain, fall risk);<br>taper gradually; avoid in cardiac arrhythmias, glaucoma, seizure disorder, or suicidal risk;<br>avoid concomitant tramadol, SSRIs, or SNRIs (serotonin syndrome risk) |
 | **Oral** | **SNRIs** (e.g., duloxetine, venlafaxine) | D | First line | Not studied specifically in PHN (efficacy extrapolated from other neuropathic pain); avoid concomitant TCAs (serotonin syndrome risk) |
 | **Oral** | **Opioids** | C | Third line | Controversial, mixed evidence; uncertain benefit-to-risk balance; long-term risks include potential diversion or abuse |
 | **Oral** | **Acetaminophen** | X | — | Generally considered ineffective for neuropathic pain (not comprehensively evaluated in RCTs) |

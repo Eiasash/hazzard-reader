@@ -56,7 +56,7 @@ Right-colon cancers typically ulcerate and bleed slowly, causing hypochromic, mi
 | **Colonoscopy** | **50%** lower cancer incidence.<br>One colonoscopy finds about 25% more advanced lesions than one stool blood test with sigmoidoscopy. | More perforation and bleeding than sigmoidoscopy |
 | **Flexible sigmoidoscopy** | **35%** lower cancer death at 70 or older<br>20% fewer cancers | Misses right-sided tumors |
 | **CT colonography** | In expert centers, sensitivity comparable to colonoscopy for polyps of **6 mm** or more | Bowel preparation, gas and a risk of perforation.<br>A polyp above 6 mm still needs colonoscopy. |
-| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death | Of people without symptoms 2% to 4% test positive<span class="study-source-link"> (Harrison 22e, p. 655)</span>.<br>**Of the positive tests 86% to 98% are not cancer.**<br>Up to half of the cancers give a negative test<span class="study-source-link"> (Harrison 22e, p. 655)</span>. |
+| **Stool blood test (FOBT)** | **15%–20%** lower colon-cancer death, in older adults 10%–16% | Of people without symptoms 2% to 4% test positive<span class="study-source-link"> (Harrison 22e, p. 655)</span>.<br>**Of the positive tests 86% to 98% are not cancer.**<br>Up to half of the cancers give a negative test<span class="study-source-link"> (Harrison 22e, p. 655)</span>. |
 | **Immunochemical stool test (FIT)** | Finds 73.8% of cancers, whatever the age<span class="study-source-link"> (USPSTF, 2021; the book prints FIT and stool DNA swapped)</span>. | A positive result needs colonoscopy |
 | **Stool DNA test** | Finds 92.3% of cancers | Not recommended at **85 or older** |
 | **Blood test (methylated septin 9)** | A test without stool or endoscopy | Not recommended: false positives rise with age. |
@@ -192,13 +192,13 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 
 **Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, bowel perforation, hypertension and poor wound healing.
 
-**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less. With warfarin check the INR more often, because patients have bled to death.
+**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established. With warfarin check the INR more often, because patients have bled to death.
 
 ### What cannot wait during treatment
 
 - **Fever with low neutrophils:** antibiotics within 1 hour.
-- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours.
-- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug; most patients need a steroid.
+- **Late diarrhea on irinotecan,** also in FOLFIRINOX: loperamide 4 mg with the first stool, then 2 mg every 2 hours until 12 hours without a stool, at most 16 mg in 24 hours.
+- **Diarrhea on pembrolizumab:** think of immune colitis. Withhold the drug, after a life-threatening (grade 4) colitis for good; most patients need a steroid.
 - **Jaundice with fever:** suspect an infection behind the block. It has to be drained; antibiotics alone are not enough.
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1452">Hazzard p. 1452</a>; <a href="?chapter=92#p1441">Hazzard pp. 1441–1445</a>; Harrison 22e, pp. 560, 562, 580, 654, 658, 674, 2320; Morris et al., JCO 2023 (ASCO mCRC guideline); André et al., NEJM 2020 (KEYNOTE-177); capecitabine label (FDA), 2026; Keytruda (pembrolizumab) label (FDA); NICE colorectal cancer guideline (NG151)</p>
@@ -261,7 +261,7 @@ In hepatocellular carcinoma (HCC), adults aged **75 or older** achieve similar 5
 - **Surgery:** in **selected** older adults, survival after resection is about as long as in younger ones. In one series of frailer old patients more died, 8% against 2%.
 - **Targeted tablets** (sorafenib) are for advanced disease. **Exam:** “better than surgery or TACE” was wrong.
 - **Ablation or embolization** is a reasonable alternative to resection.
-- **When is a biopsy needed?** In cirrhosis, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
+- **When is a biopsy needed?** In cirrhosis, in a nodule of 1 cm or more, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
 
 **Barcelona Clinic Liver Cancer (BCLC) stages**
 
@@ -343,7 +343,7 @@ Risk factors include human papillomavirus (HPV), receptive anal intercourse, smo
 
 ### Stomach
 
-Gastrectomy remains the only curative therapy, except for a very early tumor (2 cm or less, not deep, no nodes), which may be removed through the endoscope.
+Gastrectomy remains the only curative therapy, except for a very early tumor (2 cm or less, well or moderately differentiated, not deep, no nodes, no invasion of vessels), which may be removed through the endoscope.
 
 At 80 or older complications were as frequent as at 60 to 69 (23.2%). But twice as many needed rehabilitation after it.
 
@@ -392,16 +392,16 @@ At every stage, 5-year survival of colorectal cancer is lowest at 75 or older. F
 |---|---|---|
 | Colorectal cancer after prostate radiation | Curative radiation for localized prostate cancer raises the risk in the irradiated bowel by 70%. | <span class="study-source-link"><a href="?chapter=92#p1438">p. 1438</a></span> · <span class="exam-chip">2026</span> |
 | Barrett esophagus and adenocarcinoma | Chronic reflux leads to adenocarcinoma through Barrett esophagus. Squamous cancer comes from alcohol and tobacco.<br>About 0.4% to 0.5% a year progress. | <span class="study-source-link">Harrison 22e, p. 642</span> · <span class="exam-chip">2021</span> |
-| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. The one who was never screened gains most. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a>, Harrison 22e, p. 658</span> |
+| When colorectal screening may stop | An adenoma takes 5 to 10 years to become cancer. A shorter life expectancy may justify stopping.<br>USPSTF: individualize from 76 to 85, stop from 86. The one who was never screened gains most. | <span class="study-source-link"><a href="?chapter=92#p1439">p. 1439</a>, <a href="?chapter=92#p1440">p. 1440</a>; USPSTF, 2021</span> |
 | Colorectal screening in Israel | Fecal occult blood test once a year from 50 to 75. Colonoscopy if positive. | <span class="study-source-link">MoH, 2026</span> |
 | Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications.<br>Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
 | Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
 | Lymph nodes in colon resection | Examine at least 12, to avoid understaging. | <span class="study-source-link"><a href="?chapter=92#p1440">p. 1440</a></span> |
-| Adjuvant chemotherapy for colon cancer | Stage III, if oxaliplatin is given: for most, 3 months of it with capecitabine is enough.<br>In older adults it added no survival, and its neuropathy may increase falls. | <span class="study-source-link"><a href="?chapter=92#p1441">p. 1441</a>, André et al., 2020</span> |
+| Adjuvant chemotherapy for colon cancer | Stage III, if oxaliplatin is given: for most, 3 months of it with capecitabine is enough.<br>In older adults oxaliplatin added no survival, and its neuropathy may increase falls. | <span class="study-source-link"><a href="?chapter=92#p1441">p. 1441</a>, André et al., 2020</span> |
 | Bevacizumab and arterial clots | At 65 or older: 7.1% versus 2.3%.<br>With a prior thrombosis: 17.9%. | <span class="study-source-link"><a href="?chapter=92#p1444">p. 1444</a></span> |
 | Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
 | Anal chemoradiation | Women aged 65 or older can face a threefold risk of pelvic fracture. | <span class="study-source-link"><a href="?chapter=92#p1451">p. 1451</a></span> |
-| Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1435">p. 1435</a></span> · <span class="exam-chip">2025</span> |
+| Age at colorectal cancer diagnosis | Median 68 in men and 72 in women.<br>Nearly one-third are 80 or older. | <span class="study-source-link"><a href="?chapter=92#p1437">p. 1437</a></span> · <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=92#p1435">Hazzard pp. 1435–1452</a>; Harrison 22e p. 642 (Barrett progression); André et al. NEJM 2020; Kawaguchi et al. JCO 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e43d0fa9a584161a9b6e8a68,mcq-f9ddad4ce7003ed68fcf7bd8,mcq-20e54ddaf7f4529fefdbae47,mcq-f9a24fcda06002dc5dd9baca,mcq-7edac86c45eaf0d742915980">Asked 5x · 2026, 2025, 2024, 2023, 2021</a></p>

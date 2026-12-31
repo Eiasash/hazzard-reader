@@ -61,7 +61,7 @@ Jameton coined the term **moral distress** in 1984. It occurs when external or i
 | Root-cause domain | Key examples |
 | --- | --- |
 | **Clinical situations** | Non-beneficial treatment, prolonging dying, inadequate consent or analgesia, false hope, poor truth-telling, conflicting duties, or inappropriate resource use |
-| **Internal constraints** | Perceived powerlessness, self-doubt, low assertiveness, missed ethical alternatives, heightened moral sensitivity, and socialization to defer |
+| **Internal constraints** | Perceived powerlessness, self-doubt, low assertiveness, unseen ethical issues, not knowing alternative treatment plans, heightened moral sensitivity, and socialization to defer |
 | **External constraints** | Poor team communication, interprofessional (registered nurse to physician) or intraprofessional hierarchies, understaffing, conflicting policies, litigation pressure, and tolerated disruptive behavior |
 
 Distress may not fully return to baseline after a difficult episode. Instead, repeated events accumulate **moral residue** in a crescendo effect. Over time, this buildup can lead to burnout, leaving a position, or even leaving the profession.
@@ -156,7 +156,9 @@ Competence under the Act begins at **age 17 years**. For an incapacitated dying 
 - An institutional or national committee.
 - The responsible physician considering a close person's explicit statement, or else a close-person guardian's position.
 
-Under section 21, clinicians cannot stop **continuous** life-sustaining treatment if stopping could cause death. Examples include mechanical ventilation and continuous pacing. However, clinicians may withhold or not renew cyclic treatments, such as dialysis. Per the Israel Medical Association (2020), they may also disable future implantable cardioverter-defibrillator (ICD) shocks per the patient's wishes while pacing continues.
+Under section 21, clinicians cannot stop **continuous** life-sustaining treatment if stopping could cause death. Examples include mechanical ventilation and continuous pacing. However, when the patient does not want his life prolonged, clinicians may withhold or not renew cyclic treatments, such as dialysis.
+
+Per the Israel Medical Association (2020), they may also disable future implantable cardioverter-defibrillator (ICD) shocks per the patient's wishes while pacing continues.
 
 Even when competent patients decline life prolongation, clinicians reasonably urge accepting oxygen, nutrition, and fluids. For an incapable final-stage patient forgoing treatment, fluids continue unless they cause harm or suffering. For dying patients, emergency life-saving care applies unless refusal is documented. In the final stage, emergency life-saving treatment may be withheld unless wishes specify otherwise.
 
@@ -172,7 +174,7 @@ Severe, intolerable symptoms sometimes persist near the end of life despite skil
 
 | End-of-life option | Key definition and ethical or legal rule |
 | --- | --- |
-| **Palliative sedation** | Last-resort intentional lowering of consciousness to relieve intractable symptoms (agitated delirium, dyspnea, pain, nausea, uncontrolled bleeding, or myoclonus) in comfort-focused terminal patients |
+| **Palliative sedation** | Last-resort intentional lowering of consciousness to relieve intractable symptoms (agitated delirium, dyspnea, pain, nausea, vomiting, urinary retention from clots, gastrointestinal pain, uncontrolled bleeding, or myoclonus) in comfort-focused terminal patients |
 | **Voluntary stopping of eating and drinking (VSED)** | Voluntarily initiated by a capacitated person near the end of life; stopping eating and drinking by advance directive (SED by AD) in advanced dementia is contested |
 | **Physician aid in dying (PAD)** | Clinician supplies means or information and a capacitated patient self-administers lethal medication (also termed physician-assisted suicide [PAS]) |
 | **Euthanasia** | Another person, such as a clinician, intentionally administers a lethal agent to end life |
@@ -197,7 +199,7 @@ yes: Give a sedative at the lightest depth that works, for as long as the sympto
 no: Go on relieving symptoms without sedation. If the distress is only existential or spiritual, bring in mental health and spiritual care
 ```
 
-The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. If more than 10 mg an hour is needed, add levomepromazine or chlorpromazine. Propofol, best with an anesthesiologist, is the last step<span class="study-source-link"> (European Association for Palliative Care, 2024)</span>.
+The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. Above 60 years halve the first dose. If more than 10 mg an hour is needed, consider adding or changing to levomepromazine or chlorpromazine. Propofol, best with an anesthesiologist, is the last step<span class="study-source-link"> (European Association for Palliative Care, 2024)</span>.
 
 In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
 
@@ -245,7 +247,7 @@ Clinicians should assess sexual consent capacity systematically. Evaluate the re
 - Explaining expected reactions if contact ends.
 - Matching the resident's prior beliefs.
 
-Facilities must also evaluate the proposed partner's cognition, awareness of wishes, and freedom from coercion. Address family and staff concerns, and plan for cardiovascular safety and privacy. When confusion distresses a spouse, suggest mutually welcome **nonsexual intimacy** such as holding hands, touching, or massage.
+Facilities must also evaluate the proposed partner's cognition, awareness of wishes, and freedom from coercion. Address family and staff concerns, and plan for falls, infection, cardiovascular safety and privacy. When confusion distresses a spouse, suggest mutually welcome **nonsexual intimacy** such as holding hands, touching, or massage.
 
 <div hidden data-study-aid="Safety consent and triage" data-reader-metadata="study-aid"></div>
 
@@ -259,7 +261,7 @@ Age alone is an unjust triage criterion. Hazzard argues that **chronological age
 
 - Upper age cutoffs ignore individual short-term prognosis.
 - Predicted life expectancy penalizes disadvantaged groups.
-- "Life-years saved" and "fair innings" rely on contested value judgments.
+- "Life-years saved" judges by the age group and not by the person. "Fair innings" relies on contested value judgments.
 
 Crisis scores also differ in how they weight age. The Modified Sequential Organ Failure Assessment (MSOFA) omits age, while the 4C (Coronavirus Clinical Characterisation Consortium) mortality score weights age heavily. In rare physiological ties, non-age tools like the Clinical Frailty Scale are gaining acceptance. Clinicians must still hold unpressured advance care planning talks without urging older adults to refuse care.
 
@@ -287,12 +289,12 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Dying patient under the Israeli law | Incurable, with a life expectancy of at most 6 months, even with treatment.<br>Final stage: several vital systems have failed, and life expectancy is at most 2 weeks. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2025, 2023, 2022</span> |
-| What may be withheld or switched off | Cyclic treatment, such as dialysis, need not be renewed. In the final stage, high potassium may be left untreated.<br>Continuous pacing stays on. Future defibrillator shocks may be disabled. | <span class="study-source-link">Dying Patient Act, 2005, IMA, 2020</span> · <span class="exam-chip">2025, 2022</span> |
+| What may be withheld or switched off | Cyclic treatment, such as dialysis, need not be renewed when he does not want his life prolonged. In the final stage, high potassium may be left untreated, unless he is known to want treatment.<br>Continuous pacing stays on. Future defibrillator shocks may be disabled. | <span class="study-source-link">Dying Patient Act, 2005, IMA, 2020</span> · <span class="exam-chip">2025, 2022</span> |
 | Who declares the patient dying | The responsible physician. In hospital this is the department or unit director. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 | Dying patient without capacity | Order: advance directives, then a medical proxy, then a committee.<br>Without these, the responsible physician weighs what a close person states. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 | Decision-making capacity | It needs understanding, appreciation, reasoning and expressing a choice. | <span class="study-source-link"><a href="?chapter=10#p151">Ch. 10, p. 151</a>, <a href="?chapter=10#p152">Ch. 10, p. 152</a></span> · <span class="exam-chip">2024</span> |
 | SPIKES for breaking bad news | Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary. | <span class="study-source-link"><a href="?chapter=72#p1102">p. 1102</a></span> · <span class="exam-chip">2024</span> |
-| Request to stop dialysis | Check that the decision does not come from depression. | <span class="study-source-link"><a href="?chapter=72#p1100">p. 1100</a></span> · <span class="exam-chip">2023</span> |
+| Request to stop dialysis | Check that the decision does not come from depression. | <span class="study-source-link"><a href="?chapter=83#p1296">Ch. 83, p. 1296</a></span> · <span class="exam-chip">2023</span> |
 | Age of capacity under the Act | A person of 17 years or older can count as having capacity. | <span class="study-source-link">Dying Patient Act, 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=72#p1097">Hazzard pp. 1097–1110</a>; <a href="?chapter=10#p151">Ch. 10 pp. 151–152</a>; <a href="?chapter=83#p1296">Ch. 83 p. 1296</a>; Dying Patient Act 2005, ss. 3, 8, 34, 39; Traffic Ordinance s. 12B / MoH Circular 6/2023</p>
@@ -348,7 +350,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 ### Truthful disclosure and breaking bad news
 
 - **Historical shift in diagnostic disclosure:** Physician willingness to disclose a cancer diagnosis shifted dramatically from 10% in 1961 (90% nondisclosure) to **97%** in 1979, mirroring the modern shift toward truthful dementia disclosure.
-- **Ethical duty to disclose medical errors:** Preventable errors (errors of execution or planning, whether or not they cause an adverse event) occur more often in older adults—especially in nursing homes—due to complexity and polypharmacy. Open disclosure is an ethical obligation supporting respect, autonomy, and trust (with some evidence that transparent disclosure may also reduce liability payments). <br><br>Under AMA guidance, clinicians involved in an error should: (1) disclose the error, explain actual or potential harm, and share information needed for future care decisions; (2) acknowledge the error and express compassionate professional concern; (3) explain actions taken to prevent recurrence (without speculating on unproven causes); and (4) ensure continuity of care, including facilitating care transfer if trust is lost.
+- **Ethical duty to disclose medical errors:** Preventable errors (errors of execution or planning, whether or not they cause an adverse event) may occur more often in older adults—especially in nursing homes—due to complexity and polypharmacy. Open disclosure is an ethical obligation supporting respect, autonomy, and trust (with some evidence that transparent disclosure may also reduce liability payments). <br><br>Under AMA guidance, clinicians involved in an error should: (1) disclose the error, explain actual or potential harm, and share information needed for future care decisions; (2) acknowledge the error and express compassionate professional concern; (3) explain actions taken to prevent recurrence (without speculating on unproven causes); and (4) ensure continuity of care, including facilitating care transfer if trust is lost.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 32, 40</p>
 
@@ -398,8 +400,8 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 **שלושה קריטריוני טריאז׳** מנחים את ההקצאה <span class="study-source-link">(pp. 1372–1374)</span>:
 
-- **יכולת תפקודית טרום־תחלואה:** תפקודי ADL בסיסיים (אכילה, לבוש, רחצה, מעברים, שליטה ושירותים, ניידות); מצב של **ריתוק לכיסא או למיטה**, **פגיעה ניכרת ב־ADL בסיסי** או שהייה ב**מוסד סיעודי או סיעודי מורכב** מחייבים דיון בוועדת אד־הוק.
-- **תחלואה נלווית:** **תחלואה נלווית קשה** (אי־ספיקת לב, אי־ספיקת כליות כרונית, מחלת ריאות כרונית, סוכרת), **ממאירות מתקדמת**, או **דמנציה מתקדמת / אשפוז במחלקה לתשושי נפש**.
+- **יכולת תפקודית טרום־תחלואה:** תפקודי ADL בסיסיים (אכילה, לבוש, רחצה, מעברים, שליטה ושירותים, ניידות); מצב של **ריתוק לכיסא או למיטה**, **פגיעה ניכרת ב־ADL בסיסי** או שהייה ב**מוסד סיעודי או סיעודי מורכב**.
+- **תחלואה נלווית:** **תחלואה נלווית קשה** (אי־ספיקת לב, אי־ספיקת כליות כרונית, מחלת ריאות כרונית, סוכרת), **ממאירות מתקדמת**, או **דמנציה מתקדמת / אשפוז במחלקה לתשושי נפש**. קריטריון אחד לפחות מאחת משתי הרשימות מחייב דיון בוועדת אד־הוק.
 - **״גיל ביולוגי״ כשובר שוויון מייעץ בלבד:** **גיל כרונולוגי לבדו** נדחה במפורש כקריטריון יחיד, ו״גיל ביולוגי״ נלקח בחשבון אך ורק להבחנה בין מועמדים שווים בתפקוד ובתחלואה נלווית (תוך ציון מקרים גבוליים וזקנים מופלגים בני **85 שנים ומעלה**); יש להבחין בין הצעה היסטורית זו של הוועדה <span class="study-source-link">(2020)</span> לבין עמדת Hazzard השוללת גיל אף כשובר שוויון.
 
 **צוות טריאז׳ בית־חולימי בלתי־תלוי** — רצוי רופא טיפול נמרץ, גריאטר, רופא פליאטיבי ואחות בכירה — מפקח על הטריאז׳ <span class="study-source-link">(p. 1373)</span>; לאחר הטריאז׳ מחייב עקרון **עשיית הטוב** טיפול פליאטיבי פעיל ואנושי (הקלת קוצר נשימה, עירוי תת־עורי, סדציה פליאטיבית בעת הצורך) כדי שדיירי בתי אבות לא ייוותרו ללא מענה, בעוד עקרון **אי־גרימת נזק** (*Primum Non Nocere*) מגן על מטופלים שבריריים מאוד או עם דמנציה סופנית ממוות עקר על מכונת הנשמה <span class="study-source-link">(pp. 1373–1375)</span>.
@@ -409,7 +411,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 ### ספי חקיקה וטריאז׳ מרכזיים בישראל
 
 - קריטריוני הוועדה הישראלית ל־COVID-19 <span class="study-source-link">(Clarfield 2020)</span>: **תפקוד טרום־תחלואה** ו**תחלואה נלווית** תחילה, **גיל ביולוגי** רק כשובר שוויון מייעץ (מקרים גבוליים ובני **85 שנים ומעלה**); גיל כרונולוגי לבדו נדחה <span class="study-source-link">(Clarfield et al. JAGS 2020, pp. 1372–1374; נשאל 2020)</span>.
-- חוק החולה הנוטה למות <span class="study-source-link">(2005)</span>: חולה הנוטה למות — תוחלת חיים של **6 חודשים או פחות** <span class="study-source-link">(סעיף 8(א))</span>; חולה בשלב סופי — כשל של כמה מערכות חיוניות ותוחלת חיים של **שבועיים או פחות** <span class="study-source-link">(סעיף 8(ב))</span>. גיל הכשרות הוא **17 שנים ומעלה** <span class="study-source-link">(סעיף 3)</span>. הנחיות רפואיות מקדימות וייפוי כוח תקפים **5 שנים** <span class="study-source-link">(סעיפים 34, 39)</span>; הפסקת טיפול רציף אסורה, ואילו אי־חידוש טיפול מחזורי וניטרול שוקים ב־ICD מותרים <span class="study-source-link">(סעיף 21; הר״י 2020; נשאל יוני 2022, יוני 2023, יוני 2025)</span>.
+- חוק החולה הנוטה למות <span class="study-source-link">(2005)</span>: חולה הנוטה למות — תוחלת חיים של **6 חודשים או פחות** <span class="study-source-link">(סעיף 8(א))</span>; חולה בשלב סופי — כשל של כמה מערכות חיוניות ותוחלת חיים של **שבועיים או פחות** <span class="study-source-link">(סעיף 8(ב))</span>. גיל הכשרות הוא **17 שנים ומעלה** <span class="study-source-link">(סעיף 3)</span>. הנחיות רפואיות מקדימות וייפוי כוח תקפים **5 שנים** <span class="study-source-link">(סעיפים 34, 39)</span>.<br><br>הפסקת טיפול רציף אסורה, ואילו אי־חידוש טיפול מחזורי וניטרול שוקים ב־ICD מותרים כשהחולה אינו רוצה בהארכת חייו <span class="study-source-link">(סעיף 21; הר״י 2020; נשאל יוני 2022, יוני 2023, יוני 2025)</span>.
 - מקבל החלטות זמני <span class="study-source-link">(תיקון 16, 2024)</span>: תקף ל־**6 חודשים** לטיפול דחוף שאינו חירום תוך בדיקה מחדש של הכשירות לפני כל טיפול; **מוחרג** מענייני חוק החולה הנוטה למות <span class="study-source-link">(סעיף 57)</span>.
 
 <p dir="rtl"><strong>חוק החולה הנוטה למות, התשס״ו–2005 — הגדרות וסמכות הרופא האחראי (סעיפים 2–3, 6–8).</strong> בקביעת הטיפול הרפואי בחולה הנוטה למות, מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים (סעיף 2). <strong>חולה הנוטה למות</strong> (סעיף 8(א)) הוא מי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על <strong>שישה חודשים</strong>. <strong>חולה בשלב סופי</strong> (סעיף 8(ב)) הוא חולה הנוטה למות שכשלו כמה מערכות חיוניות בגופו ותוחלת חייו, אף עם טיפול, אינה עולה על <strong>שבועיים</strong>.</p>
@@ -426,19 +428,19 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <p dir="rtl"><strong>הימנעות מטיפול, מצבי חירום, טיפול רציף מול מחזורי וטיפול מקל (סעיפים 15–23; הר״י 2020).</strong> <strong>בעל כשרות</strong> שאינו רוצה בהארכת חיים (סעיף 15): מכבדים רצונו להימנע מטיפול, אך עושים מאמץ סביר לשכנעו לקבל חמצן, מזון ונוזלים (אף מלאכותית), טיפולים שגרתיים וטיפול מקל.</p>
 
-<p dir="rtl"><strong>חסר כשרות נוטה למות</strong> עם סבל משמעותי (סעיף 16): נמנעים מטיפול הקשור לבעיה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך <strong>אין להימנע מ״טיפול נלווה״</strong> (טיפולים שגרתיים למחלות רקע, טיפול מקל, מזון ונוזלים אף מלאכותית).</p>
+<p dir="rtl"><strong>חסר כשרות נוטה למות</strong> עם סבל משמעותי (סעיף 16): נמנעים מטיפול הקשור לבעיה חשוכת המרפא (כולל החייאה, הנשמה, דיאליזה, כימותרפיה והקרנות), אך <strong>אין להימנע מ״טיפול נלווה״</strong> (טיפולים שגרתיים למחלות רקע, טיפול מקל, מזון ונוזלים אף מלאכותית). התנאי: נקבע לגביו לפי סעיף 5 כי אינו רוצה בהארכת חייו.</p>
 
-<p dir="rtl"><strong>חסר כשרות בשלב סופי</strong> עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה ומזון, אך ממשיכים ב<strong>מתן נוזלים</strong> (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.</p>
+<p dir="rtl"><strong>חסר כשרות בשלב סופי</strong> עם סבל משמעותי (סעיף 17): נמנעים מכל טיפול לרבות טיפול נלווה ומזון, אך ממשיכים ב<strong>מתן נוזלים</strong> (אף מלאכותית) אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק. גם כאן התנאי: נקבע לגביו לפי סעיף 5 כי אינו רוצה בהארכת חייו.</p>
 
 <p dir="rtl"><strong>מצב חירום רפואי (סעיף 18):</strong> בחולה הנוטה למות חל סעיף 15(3) לחוק זכויות החולה (מותר לטפל ללא הסכמה; פעולה בתוספת הראשונה בחתימת שלושה רופאים כשאפשר) אלא אם ידוע שנקבע כדין רצונו להימנע; <strong>בשלב הסופי הכלל מתהפך</strong> — מותר להימנע מטיפול מציל חיים בחירום (כגון תיקון היפרקלמיה מסכנת חיים), אלא אם ידוע שנקבע כדין רצונו לקבלו.</p>
 
-<p dir="rtl"><strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21).<br><br>לעומת זאת מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי).</p>
+<p dir="rtl"><strong>פעולות אסורות ומותרות (סעיפים 19–21, 23):</strong> אסורה המתה במעשה (19), אסור סיוע להתאבדות (20), ואסורה <strong>הפסקת טיפול רציף</strong> העלולה להביא למוות (כגון ניתוק מהנשמה רציפה או הפסקת קיצוב במטופל תלוי־קוצב, סעיף 21).<br><br>לעומת זאת, כשהחולה אינו רוצה בהארכת חייו, מותר להימנע מחידוש <strong>טיפול מחזורי</strong> (כגון דיאליזה, או טיפול שתוכנן מראש להינתן במחזורים) או מטיפול רציף שנפסק שלא במכוון, ומותר <strong>לנטרל שוקים עתידיים של דפיברילטור מושתל (ICD)</strong> לפי רצון החולה תוך השארת הקיצוב פעיל (הר״י, יולי 2020: הליך לא כואב והפיך; במעבדה אלקטרופיזיולוגית או זמנית במגנט ייעודי).</p>
 
 <p dir="rtl">סעיף 23(א) מחייב לתת <strong>טיפול מקל</strong> לכאב ולסבל אף בסיכון סביר לחיים, אך מינון חורג שנועד להמית אסור (סעיף 19). <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000296">חוק החולה הנוטה למות, סעיפים 15–23</a> · <a href="https://www.ima.org.il/userfiles/image/Ne158_Defibrillator.pdf">נייר עמדה של הר״י, כיבוי דפיברילטור מושתל, יולי 2020</a>.</p>
 
 <div hidden data-study-aid="Israeli Dying Patient Act" data-reader-metadata="study-aid"></div>
 
-<p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות. לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
+<p dir="rtl"><strong>הסכמה מדעת, כשרות משפטית, תומך החלטות וייפוי כוח מתמשך.</strong> סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות.<br><br>חריג: בסכנה חמורה רשאי מטפל לטפל בניגוד לרצון המטופל אם ועדת האתיקה, לאחר ששמעה אותו, אישרה זאת בתנאי החוק (סעיף 15(2)). לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
 
 <p dir="rtl">תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות.</p>
 
@@ -446,7 +448,7 @@ During COVID-19, the **Israel Ad Hoc COVID-19 Committee** issued crisis triage g
 
 <p dir="rtl">לפי <strong>ההנחיה המשותפת של משרד הבריאות והאפוטרופוס הכללי (7.8.2023)</strong>, במקרים דחופים וחריגים כשהצוות מתרשם שהממנה אינו יכול להסכים והטיפול נחוץ בהקדם, ניתן להסתמך זמנית על הצגת ייפוי הכוח והתחייבות מיופה הכוח (או כולם יחד אם מונו יחדיו) לפעול להפעלתו; אישור מתקבל לרוב בתוך <strong>3 ימי עסקים</strong>, ולאחר <strong>5 ימים</strong> יש לצרף אישור או לתעד הסבר לעיכוב. <a href="https://www.gov.il/he/pages/zchuyot01">חוק זכויות החולה, סעיף 13</a> · <a href="https://main.knesset.gov.il/apps/legislation/main/laws/2000326">חוק הכשרות המשפטית והאפוטרופסות, סעיפים 2–3, 32א–32כא, 33א, 67ב</a>.</p>
 
-<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד:<br><br>(1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר);<br><br>(2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳);<br><br>(3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).</p>
+<p dir="rtl"><strong>מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006).</strong> תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>; אושר 15.1.2024; חוזר חטיבת הרפואה 15.2.2024) יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי) בבגיר שאינו מסוגל לתת הסכמה מדעת גם לאחר התאמות הנגשה וכאשר לא ידוע על אפוטרופוס רפואי, ייפוי כוח רפואי תקף או ייפוי כוח מתמשך מופקד:<br><br>(1) <strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר);<br><br>(2) <strong>עובד סוציאלי של המוסד</strong> מוודא היעדר ייפוי כוח או הנחיות לפי סעיף 35א ומברר הסכמה משפחתית לפי מדרג החוק (<strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם) ומחתים על הצהרה (נספח א׳);<br><br>(3) <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).<br><br>התנאי: המטופל לא הביע התנגדות לאותו אדם.</p>
 
 <p dir="rtl">האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57).</p>
 

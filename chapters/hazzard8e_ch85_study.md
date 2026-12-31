@@ -28,7 +28,7 @@
 
 **Few symptoms do not mean mild disease.** He feels acid and pain less, while the damage tends to be worse.
 
-**Why the damage is worse:** his esophagus moves less, its lower sphincter is weak and short, he has less saliva, his stomach empties slowly, and a hernia or a bent back lets the acid up. The acid itself is not raised. These changes of the aging esophagus are called **presbyesophagus**.
+**Why the damage is worse:** his esophagus moves less, its lower sphincter is weak and short, he has less saliva, his stomach empties slowly, a hernia or a bent back lets the acid up, bile comes up as well, and the lining renews itself poorly. The acid itself is not raised. These changes of the aging esophagus are called **presbyesophagus**.
 
 **Endoscopy first.** The book wants it early, as the first test in every old patient with suspected reflux. A PPI trial misleads: sensitivity 78%, specificity 54%. In chest pain that is not from the heart it is 80% and 74%.
 
@@ -91,13 +91,13 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 | **Rabeprazole** | 20 mg | 10 mg / 40 mg |
 | **Esomeprazole** | 40 mg | 20 mg / 80 mg |
 
-The standard doses do about the same. Esomeprazole 40 mg heals somewhat more in the first 4 weeks. Newer acid blockers such as vonoprazan heal better still<span class="study-source-link"> (Harrison 22e, p. 2511)</span>.
+The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 4 weeks, and at 8 weeks more than all but pantoprazole. Newer acid blockers such as vonoprazan heal better still<span class="study-source-link"> (Harrison 22e, p. 2511)</span>.
 
 **After esophagitis go down, do not stop.** Without the drug it comes back within a year in 70% to 90%. Above age 65 stopping after 6 months left 33% well at one year, against 95% who went on. Grade C or D needs a PPI for good<span class="study-source-link"> (ACG, 2022)</span>. So look for the lowest dose that holds him, and step him down from twice a day to once<span class="study-source-link"> (AGA, 2022)</span>.
 
 **No esophagitis, no Barrett esophagus, and the symptoms are gone:** try to stop it, or let him take it only when symptoms come<span class="study-source-link"> (ACG, 2022)</span>.
 
-**It comes back more often** in old age, with overweight, a long history, severe esophagitis at the start or a large hernia. A hernia above 3 cm speaks for long treatment.
+**It comes back more often** in old age, with overweight, a long history, a long delay before treatment, symptoms that persist after healing, a weak lower sphincter, a changed 24-hour pH curve, severe esophagitis at the start or a large hernia. A hernia above 3 cm speaks for long treatment.
 
 **He still has symptoms on a PPI**
 
@@ -112,7 +112,7 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more in 
 - **Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day. Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 - **Antacids:** salt, constipation, high calcium. They block the uptake of quinolones, tetracycline and azithromycin. Careful in kidney or liver disease.
 
-**Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration or severe dysphagia. It belongs in a center that does it often.
+**Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration, severe dysphagia or atypical symptoms. It belongs in a center that does it often.
 
 > Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
 
@@ -273,7 +273,7 @@ The dose: standard or half, as long as he takes the other drug.
 
 NSAIDs and aspirin block COX-1, the enzyme that protects the lining, and thromboxane A2, which makes the platelets stick. So they make the ulcer and then let it bleed.
 
-In intensive care a PPI prevents stress ulcers in patients at high risk: on a ventilator without tube feeding, with cirrhosis, platelets below 50 thousand or an INR above 1.5. Two of these together count as well: a ventilator with tube feeding, acute kidney injury, sepsis, shock<span class="study-source-link"> (Harrison 22e, p. 318)</span>.
+In intensive care a PPI prevents stress ulcers in patients at high risk: on a ventilator without tube feeding, with cirrhosis or portal hypertension, platelets below 50 thousand or an INR above 1.5. Two of these together count as well: a ventilator with tube feeding, acute kidney injury, sepsis, shock<span class="study-source-link"> (Harrison 22e, p. 318)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard pp. 1329–1331</a>, <a href="?chapter=85#p1334">p. 1334</a>; Harrison 22e, pp. 318, 2521.; <a href="?chapter=85#p1325">Hazzard p. 1325</a></p>
 
@@ -359,7 +359,7 @@ In a trial 1% died within 8 weeks when aspirin was given back at once, and 13% w
 
 **More than half of the bleeds in cirrhosis do not come from varices.** Only endoscopy tells.
 
-**Every patient with cirrhosis who bleeds from the upper gut** gets at once, before endoscopy, an antibiotic such as ceftriaxone and octreotide or terlipressin<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Fluids and blood come first here too, but give blood only up to a hemoglobin of 7 to 8 g/dL<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+**Every patient with cirrhosis who bleeds from the upper gut** gets at once, before endoscopy, an antibiotic such as ceftriaxone and octreotide or terlipressin<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Fluids and blood come first here too, but give blood only up to a hemoglobin of 7 to 8 g/dL, more with heart disease or while he still bleeds<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 **Endoscopy within 12 hours.** Here it does not wait for a stable circulation: when it stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
@@ -417,7 +417,7 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Reflux disease symptoms with age | Heartburn falls from 76% of patients at a mean age of 37 to 24% at 88.<br>Vomiting becomes more common. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="study-source-link"><a href="?chapter=85#p1315">p. 1315</a></span> · <span class="exam-chip">2021</span> |
+| Reflux disease symptoms with age | Heartburn falls from 76% of patients at a mean age of 37 to 24% at 88.<br>Vomiting becomes more common. Anemia rises from 0% to 21% and dysphagia from 0% to 12%. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a>, <a href="?chapter=85#p1317">p. 1317</a>, <a href="?chapter=85#p1318">p. 1318</a></span> · <span class="exam-chip">2021</span> |
 | Drugs that weaken the sphincter | Calcium channel blockers (amlodipine), nitrates, theophylline, benzodiazepines and tricyclics. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> · <span class="exam-chip">2024</span> |
 | Drugs that injure the esophagus | Aspirin, NSAIDs, potassium, iron, steroids and alendronate. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> |
 | Harm from a proton pump inhibitor | Fractures after 1 year or longer, more with multiple daily doses.<br>C. difficile infection about doubles. Magnesium falls, and the kidney can fail.<br>Not worse COPD, and no more cancer in Barrett esophagus. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1323">p. 1323</a>, <a href="?chapter=83#p1287">p. 1287</a></span> · <span class="exam-chip">2022, 2021</span> |
@@ -428,11 +428,11 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 | Book triple therapy for H. pylori | A proton pump inhibitor, clarithromycin 500 mg and amoxicillin 1 g, each twice daily, for at least 7 days.<br>Clarithromycin only if local resistance is below 15%. | <span class="study-source-link"><a href="?chapter=85#p1328">p. 1328</a>, <a href="?chapter=85#p1329">p. 1329</a></span> |
 | H. pylori and ulcer signs after 60 | The rapid urease test loses sensitivity.<br>Only a third have typical ulcer pain. | <span class="study-source-link"><a href="?chapter=85#p1326">p. 1326</a>, <a href="?chapter=85#p1327">p. 1327</a></span> |
 | Test for H. pylori cure | At least 1 month after treatment ends.<br>And after 2 weeks without a proton pump inhibitor. | <span class="study-source-link"><a href="?chapter=85#p1327">p. 1327</a>, ACG 2024</span> |
-| Preventing an NSAID ulcer | A proton pump inhibitor has a number needed to treat of 3.<br>Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | <span class="study-source-link"><a href="?chapter=85#p1329">p. 1329</a></span> |
+| Preventing an NSAID ulcer | A proton pump inhibitor has a number needed to treat of 3.<br>Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | <span class="study-source-link"><a href="?chapter=85#p1330">p. 1330</a></span> |
 | Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours. Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | High-risk bleeding ulcer | Forrest rebleeding risk: 55% if active, 43% with a visible vessel, 5% with a clean base.<br>After hemostasis: 80 mg bolus, then 8 mg/h IV for 72 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
-| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, ACG 2021</span> |
+| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, <a href="?chapter=85#p1335">p. 1335</a>; Harrison 22e, p. 319; ACG 2021</span> |
 | Bleeding in cirrhosis | Over 50% of upper gastrointestinal bleeding in cirrhosis is nonvariceal.<br>Varices can bleed when the hepatic venous pressure gradient exceeds 12 mmHg. | <span class="study-source-link"><a href="?chapter=85#p1332">p. 1332</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1315">Hazzard pp. 1315–1335</a>; Harrison 22e, p. 319</p>

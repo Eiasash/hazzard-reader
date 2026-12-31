@@ -159,7 +159,7 @@ Before diagnosing depression, exclude medical mimics. Check TSH, vitamin B₁₂
 | Second-line | **Mirtazapine**, venlafaxine (SNRI), bupropion | Venlafaxine can take away the appetite.<br>Bupropion can cause insomnia. |
 | Third-line | Nortriptyline, desipramine<br>Monoamine oxidase inhibitors (MAOIs) | The tricyclics are also used for severe melancholic depression, but can be hard to tolerate. Avoid them: with an enlarged prostate they may cause urinary retention.<br>MAOIs are limited by dietary and drug restrictions. |
 
-**Depression** affects 17% to 25% of cancer patients, above all with lung cancer, poor function, advanced disease or pain.
+**Depression** affects 17% to 25% of cancer patients, above all with lung cancer, older age, poor function, advanced disease or pain, and in unmarried men and severely ill women.
 
 <p class="section-sources">Sources: <a href="?chapter=88#p1392">Hazzard p. 1392</a>, <a href="?chapter=60#p930">Ch. 60 p. 930</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Effexor XR (venlafaxine) label (FDA), 2023; Wellbutrin XL (bupropion) label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3f018bbcbb31f1f29b15dfb4,mcq-1d48795cfd7c82a0d2603459">Asked 2x · 2025, 2024</a></p>
@@ -185,7 +185,7 @@ Increasing **physical activity and exercise** is among the most effective treatm
 
 ### Near the end of life
 
-Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
+Tell the family in advance: near death, neither food nor fluids are needed for comfort. **Intravenous fluids, total parenteral nutrition, and tube feedings do not prolong life** in dying patients, and may even increase discomfort and hasten death. Their adverse effects can include pulmonary congestion, pneumonia, edema, and inflammatory pain.
 
 Natural dehydration and ketosis correlate with analgesia, while xerostomia responds to oral swabs or ice chips; coat cracked lips with petroleum jelly and treat oral candidiasis with nystatin<span class="study-source-link"> (Harrison 22e, p. 91)</span>. If swallowing hurts, nystatin is not enough (see Radiation).
 
@@ -259,7 +259,7 @@ When life expectancy is under 5 years or disability is severe, screening may cau
 | --- | --- | --- |
 | Woman of 72 with diabetes | Breast: **yes** | No BRCA mutation is needed. Judge the years she has left. |
 | Independent man of 90 | Prostate: no | He is above 70. |
-| Both parents had pancreatic cancer | Pancreas: not credited | Expert criterion: at least one first-degree **and** one second-degree relative<span class="study-source-link"> (CAPS, 2020)</span>. |
+| Both parents had pancreatic cancer | Pancreas: not credited | Expert criterion: at least one first-degree **and** one second-degree relative, on the same side of the family; father and mother are two sides<span class="study-source-link"> (CAPS, 2020)</span>. |
 | Woman of 77, end-stage heart failure | Colon: no | Screening suits those with over 10 years to live. |
 
 More: [Prevention and Screening](?chapter=11s&focus=full).
@@ -361,8 +361,9 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 
 **At home, with antibiotics by mouth, only when all of this holds:**
 
-- The neutropenia will last 7 days or less, and the MASCC score is above 21.
-- ECOG 0 or 1, temperature below 39 °C, no dehydration, no COPD, no diabetes.
+- The neutropenia will last 7 days or less, and the MASCC score is above 21 (the German table; for IDSA 21 or more).
+- ECOG 0 or 1, mild symptoms, temperature below 39 °C, fewer than 24 breaths a minute, stable circulation, no sign of organ failure.
+- No dehydration, COPD, diabetes, blood loss or earlier fungal infection. Albumin is normal and his other diseases are under control.
 - He is fully conscious, takes his tablets, and had no fluoroquinolone as prevention.
 - He is not alone, answers the phone, is seen every day, and a cancer center is within 1 hour.
 
@@ -372,7 +373,7 @@ Admit him when the neutropenia will last more than 7 days, or when one of these 
 |---|---|
 | **5 each** | Few symptoms<br>No low blood pressure |
 | **4 each** | No COPD<br>A solid tumor, or no earlier fungal infection |
-| **3 each** | No dehydration<br>Fell ill at home |
+| **3 each** | No dehydration<br>Fell ill at home<br>Moderate symptoms (instead of the 5 for few) |
 | **2** | Age below 60 |
 
 **Danger signs**
@@ -488,7 +489,7 @@ Frailty and heart disease are described in some survivors, mostly of childhood c
 
 ### Geriatric assessment, toxicity prediction, and interventions
 
-- **Fried frailty phenotype:** **0 criteria** means robust, **1 or 2** prefrail and **3 to 5** frail.<br>Count unintentional weight loss of more than **4.5 kg (10 lb)** in the past year, weak grip, slow walking, low physical activity and exhaustion<span class="study-source-link"> (Hazzard, Table 42-3)</span>.<br>Ham’s oncology chapter describes difficulty starting movement. For the Fried score, use low physical activity.
+- **Fried frailty phenotype:** **0 criteria** means robust, **1 or 2** prefrail and **3 to 5** frail.<br>Count unintentional weight loss of more than **4.5 kg (10 lb)** in the past year, weak grip, slow walking, low physical activity and exhaustion<span class="study-source-link"> (Hazzard, Tables 42-2 and 42-3)</span>.<br>Ham’s oncology chapter describes difficulty starting movement. For the Fried score, use low physical activity.
 - **Cumulative impairment model:** it counts the impairments that a person has collected with age. The count goes with mortality, chemotherapy toxicity and institutionalization.
 - **Performance status:** good means **ECOG <2** on a scale of 0–5. It also means **KPS ≥80** on a scale of 0–100. On the KPS, 0 is death and 100 is normal activity. Both are subjective, and both leave out cognition and comorbidities.
 - **Full geriatric assessment:** done by a clinician, it can take up to **60 minutes**.

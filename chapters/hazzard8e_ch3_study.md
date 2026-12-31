@@ -13,7 +13,7 @@ Study summary of Chapter 3; the book and the full chapter are the reference.
 - Immunosenescence combines low-grade resting inflammation with weaker responses to acute stimuli, especially new antigens rather than recall memory.
 - Hematopoietic stem-cell numbers can rise while differentiation deteriorates, shifting output toward myeloid lineages over lymphoid progenitors.
 - Aging alters neutrophils, monocytes, dendritic cells, and natural killer cells, impairing acute clearance while allowing persistent inflammation.
-- Inflammaging associates with mortality and age-related disease, though observational links do not prove causality for every mediator.
+- Inflammaging associates with mortality and age-related disease, though a causal link has not yet been shown.
 
 **Adaptive immunity**
 
@@ -75,7 +75,7 @@ Natural killer (NK) cells destroy virus-infected and tumor cells, including via 
 | Pattern recognition receptor | Key ligands | Downstream pathway and products |
 | --- | --- | --- |
 | Surface Toll-like receptors (TLRs): TLR4, TLR5, TLR1/2, TLR2/6 | Gram-negative lipopolysaccharide (LPS), flagellin, microbial lipopeptides | Intracellular adaptors activate nuclear factor kappa B (NF-κB) for IL-6, TNF-α, and costimulation |
-| Endosomal TLRs: TLR3, TLR7, TLR8, TLR9 | Viral double-stranded ribonucleic acid (dsRNA), single-stranded RNA (ssRNA), unmethylated CG-rich DNA | Interferon regulatory factors (IRF3, IRF7) drive type I interferon |
+| Endosomal TLRs: TLR3, TLR7, TLR8, TLR9 | Viral double-stranded ribonucleic acid (dsRNA), single-stranded RNA (ssRNA), unmethylated CG-rich DNA | Interferon regulatory factors (IRF3, IRF7) drive type I interferon; NF-κB drives inflammatory cytokines |
 | Cytosolic RNA sensors: RIG-I (retinoic acid-inducible gene-I) and MDA-5 (melanoma differentiation antigen-5) | Intracellular viral RNA | Mitochondrial antiviral signaling protein (MAVS) drives type I interferon |
 | Cytosolic DNA sensors: cyclic GMP-AMP synthase (cGAS) | Viral or damaged-cell DNA | Stimulator of interferon genes (STING) induces type I interferon |
 | NLRP3 inflammasome | Microbial motifs, silica, asbestos, uric acid, extracellular adenosine triphosphate (ATP), necrotic cells | Adaptor protein specks activate caspase-1 to cleave immature interleukin-1β (IL-1β) and interleukin-18 (IL-18) |
@@ -129,7 +129,7 @@ Negative selection in the thymic medulla deletes high-affinity self-reactive clo
 
 ### Thymic involution and memory expansion
 
-Thymic involution narrows the naïve T-cell repertoire as adipose replaces FoxN1-regulated epithelium after puberty. Thymic T-cell generation falls to **about 10%** of infant capacity by young adulthood. Scant T-cell receptor excision circles (TRECs) confirm minimal thymic output in older adults. Peripheral division therefore maintains the T-cell pool.
+The thymus is largest in infancy and shrinks from childhood. Thymic involution narrows the naïve T-cell repertoire as adipose replaces FoxN1-regulated epithelium, particularly after puberty. Thymic T-cell generation falls to **about 10%** of infant capacity by young adulthood. Scant T-cell receptor excision circles (TRECs) confirm minimal thymic output in older adults. Peripheral division therefore maintains the T-cell pool.
 
 Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4+ and CD8+ memory expansions. In CMV-seronegative adults, Epstein-Barr virus (EBV), human herpesvirus 6 (HHV-6), or hepatitis C virus (HCV) may act similarly. Severe loss of TCR repertoire diversity is associated with shorter lifespan.
 
@@ -137,7 +137,7 @@ Repeated stimulation by latent cytomegalovirus (CMV) drives huge oligoclonal CD4
 
 | Adaptive compartment | Age-related change | Functional impact |
 | --- | --- | --- |
-| CD8+ T cells | Loss of costimulatory CD28; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired mitogen-induced proliferation; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
+| T cells | Loss of costimulatory CD28, mainly on CD8+ cells; blunted TCR tyrosine kinase and mitogen-activated protein (MAP) kinase signaling | Impaired mitogen-induced proliferation; worsened by phosphatases, ROS, and suppressor of cytokine signaling (SOCS) induced by TNF-α |
 | Helper, Treg, and tissue T cells | Likely subset-specific shifts in follicular help, immune restraint, and tissue-resident memory | Blood Treg numbers rise while inducible Treg development falls; net effect undetermined |
 | B cells | Preserved human marrow output; fewer circulating B cells, class-switched memory cells, and plasmablasts | Weaker vaccine responses despite rising autoantibodies; somatic hypermutation and class switching depend on activation-induced cytidine deaminase (AID) |
 
@@ -189,7 +189,7 @@ Metformin activates adenosine monophosphate (AMP) kinase to inhibit TORC1, while
 |---|---|---|
 | Neutrophils in old age | Chemotaxis falls, so fewer cells reach an infection.<br>They also engulf and kill less. | <span class="study-source-link"><a href="?chapter=3#p50">p. 50</a>, <a href="?chapter=3#p51">p. 51</a></span> · <span class="exam-chip">2021</span> |
 | High-dose flu vaccine | Against influenza-like illness, its relative efficacy over the standard dose was 24%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |
-| Zoster vaccine and age | Recombinant: 97% less zoster from age 50, and 90% less from age 70. Both trials together: 91%.<br>Live: protection fell from 64% at ages 60 to 69 to 18% over age 80. | <span class="study-source-link"><a href="?chapter=3#p61">p. 61</a></span> |
+| Zoster vaccine and age | Recombinant: 97% less zoster from age 50, and 90% less from age 70. Both trials together, age 70 or older: 91%.<br>Live: protection fell from 64% at ages 60 to 69 to 18% over age 80. | <span class="study-source-link"><a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1728">p. 1728</a></span> |
 | Monoclonal gammopathy | It affects up to 3% of people aged 50 or older, and 5% of those 70 or older. | <span class="study-source-link"><a href="?chapter=3#p58">p. 58</a></span> |
 | Thymus output of new T cells | By young adulthood it is about 10% of that in infancy. | <span class="study-source-link"><a href="?chapter=3#p55">p. 55</a></span> |
 | Rapamycin and vaccines | Experimental: low doses raised the antibody response to influenza vaccination by about 20%. | <span class="study-source-link"><a href="?chapter=3#p60">p. 60</a></span> |

@@ -124,7 +124,9 @@ Tumor markers and circulating tumor cells are not recommended for staging. Avoid
 
 **In situ disease carries two distinct implications.** Ductal carcinoma in situ (DCIS) stays within the ducts, and local therapy prevents invasive recurrence. Mastectomy cures nearly all patients, while lumpectomy plus breast radiation matches it for smaller lesions. Excision alone may suit lesions smaller than 2.5 cm with margins wider than 1 cm.
 
-Axillary dissection or sentinel lymph node biopsy (SLNB) finds metastases in under 1% of DCIS cases. Axillary staging is therefore generally omitted. Most DCIS is ER- and PR-positive, and tamoxifen lowers ipsilateral recurrence and contralateral cancer. Because tamoxifen does not improve survival, its use in older women is decided case by case.
+Axillary dissection or sentinel lymph node biopsy (SLNB) finds metastases in under 1% of DCIS cases. Axillary staging is therefore generally omitted. Most DCIS is ER- and PR-positive, and tamoxifen lowers ipsilateral recurrence and contralateral cancer.
+
+Because tamoxifen does not improve survival, its use in older women is decided case by case. In many of them the risks are likely to exceed the benefits.
 
 Classic LCIS is commoner before menopause and usually found incidentally on biopsy. It is nonpalpable, mammographically occult, and bilateral in 25% to 35% of cases. LCIS signals bilateral risk, as 20% to 40% later develop invasive cancer in either breast. Prefer close observation over aggressive surgery, considering tamoxifen case by case to markedly lower invasive risk.
 
@@ -149,7 +151,7 @@ Clinically suspicious axillary nodes require preoperative biopsy. A clinically n
 
 If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size. Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors of 2 cm or less treated with at least 5 years of endocrine therapy.
 
-> Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is grade 1–2 and HER2-negative. <span class="study-source-link">— ASCO, 2025</span>
+> Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is 2 cm or less, grade 1–2 and HER2-negative. <span class="study-source-link">— ASCO, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399–1400</a></p>
 
@@ -171,7 +173,7 @@ One trial studied women aged 70 and older on tamoxifen<span class="study-source-
 
 **Most older women with early breast cancer die of non-breast-cancer causes.** Noncancer illnesses drive most deaths in in situ and localized disease. Breast cancer dominates stage IV mortality. At age 67 and older, 10-year overall survival falls across stages versus ~49% in cancer-free controls:
 
-**Ten-year breast cancer survival by stage in older adults**
+**Ten-year overall survival by breast cancer stage in older adults**
 
 | Stage (age ≥67) | 10-year overall survival |
 | --- | --- |
@@ -183,8 +185,8 @@ One trial studied women aged 70 and older on tamoxifen<span class="study-source-
 
 **How to read 10-year breast cancer survival by stage (age ≥67)**
 
-- **Early stages vs cancer-free peers (~49%):** DCIS (~67%) and Stage I (~60%) show high 10-year survival because non-breast-cancer illnesses drive most deaths in localized disease.
-- **Advanced stages:** survival drops sharply in Stage II (~42%), Stage III (~18%), and Stage IV (~4% at 10 years, ~10% at 5 years), where breast cancer dominates mortality.
+- **Early stages vs cancer-free peers (~49%):** DCIS (~67%) and Stage I (~60%) show high 10-year survival. Illnesses other than breast cancer drive most deaths in localized disease.
+- **Advanced stages:** survival drops sharply in Stage II (~42%), Stage III (~18%), and Stage IV (~4% at 10 years, ~10% at 5 years). Only in stage IV does breast cancer dominate mortality.
 
 ```chart
 type: bar
@@ -196,7 +198,9 @@ Stage III (~) | 18% | p. 1401
 Stage IV (~) | 4% | p. 1401
 ```
 
-**Estimate benefit and tolerance separately.** Base treatment on tumor biology, stage, overall health, and patient preference rather than chronological age. Adjuvant chemotherapy improves survival in fit older women. Trials show efficacy at ages 50–70 and good tolerance in healthy patients older than 70.
+**Estimate benefit and tolerance separately.** Base treatment on tumor biology, stage, overall health, and patient preference rather than chronological age.
+
+Adjuvant chemotherapy improves survival in fit older women. It is for those in whom it adds at least a few percent of survival to the other treatment. Trials show efficacy at ages 50–70 and good tolerance in healthy patients older than 70.
 
 Oncotype Dx estimates chemotherapy benefit in hormone receptor-positive tumors, while PREDICT models survival with and without chemotherapy. The ePrognosis calculator estimates competing noncancer mortality. ASCO and the International Society of Geriatric Oncology (SIOG) provide geriatric oncology guidelines. The Cancer and Aging Research Group (CARG) also offers geriatric decision resources.
 
@@ -262,7 +266,7 @@ In a visceral crisis, where the tumor must shrink fast, a combination may be use
 
 **Protect bone and palliate focal symptoms.** Palliative radiation relieves localized symptomatic lesions in bone, brain, skin, or lymph nodes. Bisphosphonates or denosumab inhibit osteoclasts and substantially reduce skeletal-related events such as pathologic fractures. Before cancer-dose denosumab correct hypocalcemia, then give calcium and vitamin D and monitor calcium, especially in the first weeks<span class="study-source-link"> (Xgeva label, 2026)</span>. The risk of severe hypocalcemia is highest with creatinine clearance below 30 mL/min or on dialysis<span class="study-source-link"> (Xgeva label, 2026)</span>.
 
-**Chemotherapy tolerance in older adults.** Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so only major liver dysfunction alters metabolism. However, methotrexate, carboplatin, and cisplatin depend on renal excretion and need renal dose attention.
+**Chemotherapy tolerance in older adults.** Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so probably only major liver dysfunction alters metabolism significantly. However, methotrexate, carboplatin, and cisplatin depend on renal excretion and need renal dose attention.
 
 Older adults experience more myelosuppression because of reduced marrow reserve. They have less nausea and vomiting than younger patients. They also demonstrate better psychosocial adjustment.
 
@@ -404,10 +408,10 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 | Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
 | Positive sentinel nodes | 1 or 2: axillary dissection can be omitted.<br>3 or more: dissect. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
 | Radiation after mastectomy | Standard for tumors over 5 cm, or 4 or more positive nodes.<br>It cuts local recurrence by 70%. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| When the breast cannot be conserved | A mass over 5 cm, or tumors in 2 or more quadrants.<br>Tumor size is judged against breast size. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| When the breast cannot be conserved | A mass over 5 cm, tumors in 2 or more quadrants, earlier chest radiation, diffuse suspicious microcalcifications, or margins that stay positive.<br>Tumor size is judged against breast size. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
 | Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
 | Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
-| Scores before chemotherapy | Screen those older than 70 years. Use VES-13 or G8.<br>CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
+| Scores before chemotherapy | Screen those older than 70 years or with several illnesses. Use VES-13 or G8.<br>CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
 | Follow-up after breast cancer | Mammography every 1 to 2 years while life expectancy is at least 5 to 10 years.<br>On tamoxifen with an intact uterus: a yearly gynecologic exam. | <span class="study-source-link"><a href="?chapter=89#p1405">p. 1405</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>

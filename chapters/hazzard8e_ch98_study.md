@@ -59,9 +59,9 @@ Central disease is rare and comes with other pituitary or hypothalamic signs. If
 | Less TSH | High-dose prednisone, other corticosteroids or dopamine | The thyroid is healthy. |
 | Less TSH, perhaps disease | Octreotide, bexarotene | They can cause true central hypothyroidism. |
 | The gland itself | Lithium<br>Interferon-α, interleukin-2 | It releases more hormone or less.<br>Thalidomide: less.<br>**Exam:** Prednisone and lithium were both credited for lowering TSH secretion (Basic exam, 2025). |
-| More TBG | Estrogens, tamoxifen, acute hepatitis<br>Also raloxifene, methadone, fluorouracil, capecitabine, mitotane | Total T4 is high, free T4 and TSH normal. |
-| Less TBG | Androgens, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
-| Looser binding to TBG | High-dose furosemide or aspirin, heparin | Free T4 stays normal. |
+| More TBG | Estrogens, tamoxifen, acute hepatitis<br>Also raloxifene, methadone, heroin, clofibrate, fluorouracil, capecitabine, mitotane | Total T4 is high, free T4 and TSH normal. |
+| Less TBG | Androgens, anabolic steroids (danazol), glucocorticoids, nephrotic syndrome, chronic liver disease, severe illness | Total T4 is low, free T4 normal. |
+| Looser binding to TBG | High-dose furosemide or aspirin, heparin<br>Also phenytoin, carbamazepine, sulfonylureas, fenclofenac, meclofenamate | Free T4 stays normal. |
 | Less T4 becomes T3 | Amiodarone, propylthiouracil, corticosteroids | T3 is lower. |
 | False result | High-dose biotin | Tests read falsely high or low. If they do not fit the patient, repeat with a test biotin does not disturb, if available. |
 
@@ -111,7 +111,7 @@ A normal gland pauses and recovers (**Wolff-Chaikoff effect**). With Hashimoto t
 
 ### Cancer drugs
 
-Checkpoint inhibitors (pembrolizumab, nivolumab) and tyrosine kinase inhibitors (sunitinib) can cause a painless, destructive thyroiditis. He is thyrotoxic for weeks, then often hypothyroid. After a checkpoint inhibitor about **90%** do not recover full thyroid function. Repeat the tests every 4 to 6 weeks. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
+Checkpoint inhibitors (pembrolizumab, nivolumab) and tyrosine kinase inhibitors (sunitinib) can cause a painless, destructive thyroiditis. He is thyrotoxic for weeks, then often hypothyroid. Of those who become thyrotoxic on a checkpoint inhibitor about **90%** do not recover full thyroid function. Repeat the tests every 4 to 6 weeks. Before levothyroxine, test **morning cortisol**: his adrenal may fail too<span class="study-source-link"> (SITC, 2021)</span>.
 
 For severe thyrotoxic symptoms give a short course of propranolol, 20 to 40 mg three or four times daily<span class="study-source-link"> (Harrison 22e)</span>, not methimazole.
 
@@ -134,7 +134,7 @@ From age 80, TSH up to 7.5 mIU/L is normal without thyroid disease, although the
 
 In subclinical hypothyroidism, levothyroxine did not relieve fatigue or other symptoms in older patients. No randomized trial has tested clinical endpoints.
 
-When TSH is high, consider thyroid peroxidase (TPO) antibodies once, at any adult age. Raised antibodies suggest thyroid disease: weigh them before treating<span class="study-source-link"> (NICE, 2023)</span>.
+Hazzard does not ask for antibodies to diagnose hypothyroidism. Now: when TSH is high, consider thyroid peroxidase (TPO) antibodies once, at any adult age (NICE). Raised antibodies suggest thyroid disease: weigh them before treating<span class="study-source-link"> (NICE, 2023)</span>.
 
 **Under 65**, treat from TSH 7.0 mU/L. At 4.5 to 6.9, consider it with multiple symptoms, positive TPO antibodies, rising TSH, goiter or planned pregnancy. Without symptoms, test yearly.
 
@@ -248,7 +248,8 @@ For fever, sore throat or mouth ulcers, stop it and take an urgent blood count. 
 **Radioiodine** is preferred when overproduction persists.
 
 - **Before:** methimazole may help the old, also before surgery. Stop it 3 to 5 days before radioiodine; continue the beta blocker.
-- **For 5 days:** contact precautions. Plan the disposal of incontinence pads.
+- **For 5 days:** contact precautions. Plan the disposal of incontinence pads, and plan ahead if he has a caretaker or cares for small children.
+- **Not before 5 days after:** an antithyroid drug again, if needed.
 - **After:** test every 4 to 6 weeks until the replacement dose is stable.
 - **Still overactive:** full effect can take 2 to 3 months<span class="study-source-link"> (Harrison 22e)</span>. Consider methimazole until 6 months, then consider further treatment<span class="study-source-link"> (NICE, 2023)</span>.
 - **Result:** normal function after a toxic nodule; after Graves disease, hypothyroidism and possibly worse eye disease.
@@ -268,7 +269,7 @@ Every nodule, felt or found by chance, gets a **TSH** and a thyroid ultrasound, 
 - Taller-than-wide shape
 - Intranodular vascularity
 
-Cancer is found in 7% to 9% of nodules, more often in men. Neck radiation or other ionizing radiation in childhood raises the risk of nodules. Most are benign, but their cancer risk is increased.
+Cancer is found in 7% to 9% of nodules, more often in men. Neck radiation or other ionizing radiation in childhood raises the risk of nodules. Most are benign, but their cancer risk is increased; it declines from four decades after the exposure.
 
 **What does not raise the risk:** a patient with many nodules has the same risk as a patient with one. A nodule found by chance has the same risk as a palpable one of the same size.
 
