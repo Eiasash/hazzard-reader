@@ -59374,34 +59374,6 @@
       "firstSix": "Additional laboratory testing such as thyroid",
       "sha256": "46420b2a0f73cc4e778c8b98f79994bc0ca0d9352546fbe79f93aa5191d66f38"
     },
-    "study/58s/row/55b33f3a273ac48bbfae@55b33f3a273ac48bbfaec8b2a951158a858eb68439224583a38507764ef7542e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Alternatively an atypical antipsychotic may be",
-      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 928",
-          "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
-          "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
-        }
-      ]
-    },
-    "study/58s/row/5a101cab7368a6d5e123@5a101cab7368a6d5e123a5225cffa62e6314f4ed18229ea7c8760cd5261ee3f8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 889",
-      "firstSix": "Alternatively an atypical antipsychotic may be",
-      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 928",
-          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
-          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
-        }
-      ]
-    },
     "study/58s/row/5ac531cfb140f84842ca@5ac531cfb140f84842ca577f354c57392828c3dc9ff2a5bad8b2f8635bca2359": {
       "source": "Hazzard 8e",
       "locator": "p. 888",
@@ -92704,12 +92676,6 @@
       "locator": "PDF p. 30",
       "firstSix": "למטופל שחמת כבד מתקדמת ד",
       "sha256": "9a4fed6a42d832b0f7a39d028725898f8bdb9ed18dc5c957fa6f278974606004"
-    },
-    "study/83s/sentence/21c6558601ceb8d73ce6@21c6558601ceb8d73ce6685b1c86e48dfc6b2409a70f6af2dec7cf8ef4050d60": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 97",
-      "firstSix": "3.4 Blood pressure control The Work",
-      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
     },
     "study/83s/sentence/2307a6a27a972a2ae38e@2307a6a27a972a2ae38e2eda8226c6cc7f75f8f81275dbced8744e2f62260b88": {
       "source": "Harrison 22e",
@@ -189123,12 +189089,6 @@
       "firstSix": "Moderate Strong Antidepressants selected Mirtazipine SNRIs",
       "sha256": "a1fd6344fbe2ba64c73007a42eb784b8777daba014f28fd0616bdaf4a3863c15"
     },
-    "study/79s/row/cdb1144913da3db40965@4242450fa83f7e92ceb824ebe918139f276232757082cde9262c03f2f7a0acb0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1279",
-      "firstSix": "There are a number of guidelines",
-      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
-    },
     "study/79s/sentence/72633e81c1784ecf7eca@72633e81c1784ecf7eca16c4b90266f835c3b1b15cdc683d5ef84946ab1a8f3a": {
       "source": "Hazzard 8e",
       "locator": "p. 1226",
@@ -190829,12 +190789,6 @@
         }
       ]
     },
-    "study/79s/row/cdb1144913da3db40965@a32cc6ee62dfb5a962d60f27879001956f66d3505f5f2b7b81d9dd2a3ae24362": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1286",
-      "firstSix": "The blood pressure goal for patient",
-      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
-    },
     "study/79s/sentence/8289272a22a4abe660dd@8289272a22a4abe660dddc8126df1d5b3b864924bf2fa8d3c01c5b63e662cb3f": {
       "source": "guidelines/PubMed-32453368-Sheppard-2020-JAMA-OPTIMISE-antihypertensive-reduction-80plus-abstract.txt",
       "locator": "section: RESULTS",
@@ -190914,12 +190868,6 @@
           "sha256": "c68adf4ba776ff22479fcbdc7d2866ddf6af64a870004c031c309dad3d33cee8"
         }
       ]
-    },
-    "study/79s/row/cdb1144913da3db40965@e7daae31ac03a0f2be17a4da7ac655f409d4bd1366f811de735731d46c7d8111": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 97",
-      "firstSix": "3.4 Blood pressure control The Work",
-      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
     },
     "study/79s/row/f24ca548f33e848228e1@9683b27363f48e49f63ed379ac47638a1a95d0434b7e9386cec9bd3facbf1e97": {
       "source": "Hazzard 8e",
@@ -195294,20 +195242,6 @@
       "locator": "PDF p. 5",
       "firstSix": "In patients with new-onset GCA GC",
       "sha256": "2a26a692de6cdac7c5978b6476d06f6c8bae04a65720aa8663a9895c67da50e6"
-    },
-    "study/100s/sentence/9f38679b367676fbb41c@9f38679b367676fbb41ca70c6b3899f6af81d7068f18fb8dbe52ffbc7fa57d36": {
-      "source": "guidelines/EULAR-2025-PMR-and-large-vessel-vasculitis-recommendations-fulltext.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "In patients with new-onset PMR oral",
-      "sha256": "bd97b99ec728a85b8bc9a09c1e5a2cbeccd066f322ea8869a5f425c85a1e5da1",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1601",
-          "firstSix": "The minimum effective dose from a",
-          "sha256": "afac24954cba96031eec5bfac0d5c43e18211c661d455c9f8678e1b93f54d12f"
-        }
-      ]
     },
     "study/100s/sentence/e06d4eaa9a526de3f33c@e06d4eaa9a526de3f33c0e168b0d012c11e9453ea67da336579ef436373e4c57": {
       "source": "guidelines/PubMed-36351706-Ponte-2022-ACR-EULAR-GCA-classification-criteria-abstract.txt",
@@ -204358,12 +204292,6 @@
       "locator": "section: JH(12).",
       "firstSix": "A deprescribing protocol is proposed comprising",
       "sha256": "2d806b9991c6098b9d10f7e4cec6680ee6b593292098164d2b4d9083be5099b1"
-    },
-    "study/22s/sentence/640f4ab11b650f86bc65@640f4ab11b650f86bc650728244908064db569072f53323da89328f08cfed205": {
-      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
-      "locator": "section: TABLE 2",
-      "firstSix": "Note Aspirin is generally indicated for",
-      "sha256": "e90f2d9d97ab8365792202b990f3e8e3a168a954e40fe908d4737a8ebe85440c"
     },
     "study/22s/sentence/0a2fa3435aab72efc8e6@0a2fa3435aab72efc8e65b2cae40ffc057b2eed422d9bca5fa24dfd68d835c70": {
       "source": "Hazzard 8e",
@@ -982583,30 +982511,6 @@
       "firstSix": "Renal vein thrombosis should especially raise",
       "sha256": "e9220dabe0f07164bba4b7f56ed9a98c19d88f427bb1aee7a17fdbb0812841c0"
     },
-    "study/83s/row/64ddda4dddd3c4b71824@9d45f84fd472800a0d26393acac588edcb9ec2dbc8c5a15b3a732f4c6526b46d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1279",
-      "firstSix": "Combination of ACEI and ARB is",
-      "sha256": "f69e379c13d33502e9866c29e09f5c9d1c250a0e1c2bdf86f21de0b226981fa5"
-    },
-    "study/83s/row/64ddda4dddd3c4b71824@99f106d6d40aac7d53afd2ee9b5909891d9061bfe3513bc39737c2a91acdf9cd": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 43",
-      "firstSix": "3.4 Blood pressure control The Work",
-      "sha256": "780bedf5ece70c83b388f3ba168f1aec1f4499791ef2245794491d3cce7380b6"
-    },
-    "study/83s/row/64ddda4dddd3c4b71824@3fc3fb3d8b0a638325d2e85c361b1b904ff173004647e47a53a9323c2c086de5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1279",
-      "firstSix": "There are a number of guidelines",
-      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
-    },
-    "study/83s/row/64ddda4dddd3c4b71824@01e2d53ea41b881eb0d11f14af4b9086ac9029685232a3371a34ecdbe61e2748": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1286",
-      "firstSix": "The blood pressure goal for patient",
-      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
-    },
     "study/66s/sentence/103b6445fcd2d96d1bfd@103b6445fcd2d96d1bfdc692d48869bb114dd3f950cb0d1d58293d9cbec091ca": {
       "source": "Hazzard 8e",
       "locator": "p. 1036",
@@ -1023957,6 +1023861,684 @@
           "sha256": "940f9b65c58d9656cd04090ce1b09431855be0a6ce39a564bf588607ea7314b3"
         }
       ]
+    },
+    "question/mcq-7dd9867c9bb8c886e5e93bbc/option/0@52139aef5fd641f1c38fa89060ad650ecf0fc8c33171fbaa47a08964138ae987": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Myocardial infarction is now classified into",
+      "sha256": "c15e66701055c2509107b61a7b53924401afaecedc67628469cc56f496f1c86d"
+    },
+    "question/mcq-a51ab6842992792d49b949f4/option/2@3212cdeebe8d68a6ab26437f0ad5220d04851ee151948df9629c16d1867edeff": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Myocardial infarction is now classified into",
+      "sha256": "c15e66701055c2509107b61a7b53924401afaecedc67628469cc56f496f1c86d"
+    },
+    "study/100s/sentence/4dbc64f75326a379b741@4dbc64f75326a379b7419ac66fb92945360ff4cc56729828289539029b356b85": {
+      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "GRADE 2C SoA 95 Recommendation 4",
+      "sha256": "37a8d3fea7a88132cdaf20e90c4b7a587b3ecadf16bc0034e836d98aa83dfa4c"
+    },
+    "study/100s/sentence/5793df55aad6f10cad60@5793df55aad6f10cad60b9cb6b8627dafbbca50a4fbf9db641263cfaa854a883": {
+      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Graded from external evidence GRADE 1B",
+      "sha256": "c946e7d6707d17d4d8c3064df67142a246c55e748cda6b198dbbe9ec302c51ca"
+    },
+    "study/100s/sentence/c01baf9161ca96373500@c01baf9161ca963735004e4dfce994085c1450b1121d4d5ec8f37bd747ca4160": {
+      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Recommendation 2 Prescribe bisphosphonates for people",
+      "sha256": "dc8bc7606be24e6af871956d30ef08e5234f0e2089ed4704ba3c6ef604fd5d97"
+    },
+    "study/100s/sentence/e0fc9219abf86b869a85@e0fc9219abf86b869a855975a4bc4aedbc60342b8d0265262ae11458df5fa2fe": {
+      "source": "guidelines/BSR-2026-polymyalgia-rheumatica-treatment-guideline-keag502.pdf",
+      "locator": "PDF p. 10",
+      "firstSix": "Recommendation 1 Treat newly diagnosed PMR",
+      "sha256": "c503937dd38696003d327330eed02ec2bc67752bbfadf6dd3f4fd8a687d47863"
+    },
+    "study/11s/sentence/a53e79375d3d5bd33c61@a53e79375d3d5bd33c615745a0e6dd74f4066a6ff87ba802d60c1ddb3a4490f2": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "At 3 to 4 months dis",
+      "sha256": "87a6752ad19f0543b5c400d8c10492989e2cb7ce039a246f335a6995791b406e"
+    },
+    "study/11s/sentence/fa48acba1d2798e3dfd2@fa48acba1d2798e3dfd27717f6a2f9dc73ef0f8488ad1c039f2ca112294f9ccd": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 61",
+      "firstSix": "In adults 70 y of age",
+      "sha256": "2b4f52c049a9ed3ef84fe705eb2de0d220796560ab10fd1948f72296a65e07ac"
+    },
+    "study/22s/sentence/2ebf8ed9f4136fca1649@2ebf8ed9f4136fca164910546337db5798c7233b1bc1a81b4897f912d40e33b4": {
+      "source": "guidelines/PMC12478568-AGS-Beers-2023-fulltext.txt",
+      "locator": "section: TABLE 2",
+      "firstSix": "Note Aspirin is generally indicated for",
+      "sha256": "e90f2d9d97ab8365792202b990f3e8e3a168a954e40fe908d4737a8ebe85440c"
+    },
+    "study/22s/sentence/47235988e4c0e5485ef5@47235988e4c0e5485ef590248988e26c04587c14fa05c53307cd6f0a50015d1d": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "A meta-analysis found that ASPREE Aspirin",
+      "sha256": "5763bc44a875978234e77568971820983d9c30898a57eaf14b413d8986621d94"
+    },
+    "study/22s/sentence/77ffb97c626678f047dc@77ffb97c626678f047dcce7aa0e63026074b5f52ae95fe356df2878cd04ad47d": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 61",
+      "firstSix": "Deprescribing aspirin use in individuals at",
+      "sha256": "1bbafc4395c64afb8f73fb2afee8823de9078922e523119e54665b535d311844"
+    },
+    "study/22s/sentence/92414195368b3a90b6ec@92414195368b3a90b6ec027429dc153b46d508a1942593ad6444e81ef51539f4": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 59",
+      "firstSix": "In older adults it is reasonable",
+      "sha256": "2441cc8f65b44b522a8378ff38e7fd7b2d2e2fc5a895603551ee63a2f0a20a11",
+      "also": [
+        {
+          "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+          "locator": "PDF p. 59",
+          "firstSix": "In older adults with significant multimorbidity",
+          "sha256": "a871ad687730b65241139eaa77ae2f97bae95a652d3c137d8e8f54d76f8daa97"
+        }
+      ]
+    },
+    "study/22s/sentence/aa6acdde3e664f1231c0@aa6acdde3e664f1231c04ffa53a39d32820ed3a6d4f37ec3b32bba8c67bb84c8": {
+      "source": "guidelines/ACC-AHA-2026-Khera-primary-prevention-CVD-guideline-Circulation.pdf",
+      "locator": "PDF p. 61",
+      "firstSix": "In adults 70 y of age",
+      "sha256": "2b4f52c049a9ed3ef84fe705eb2de0d220796560ab10fd1948f72296a65e07ac"
+    },
+    "study/28s/sentence/1f6fb7e005e3ae9a241f@1f6fb7e005e3ae9a241feb529c40bd23411d9b952cad3efe5027cca502772565": {
+      "source": "guidelines/ASA-2025-Sieber-perioperative-care-older-adults-advisory-Anesthesiology-142-22.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Among older patients scheduled for inpatient",
+      "sha256": "961ad2f77758f0193a2ab4b64710ad3a7f0c22cc9d837bc5a4166f85ad9c345a"
+    },
+    "study/28s/sentence/1fa42a446cdcbdfc6905@1fa42a446cdcbdfc69055323f33e041e4bcccdf2c817c814510a1d22cafc95b6": {
+      "source": "guidelines/ASA-2025-Sieber-perioperative-care-older-adults-advisory-Anesthesiology-142-22.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Among older patients scheduled for inpatient",
+      "sha256": "961ad2f77758f0193a2ab4b64710ad3a7f0c22cc9d837bc5a4166f85ad9c345a"
+    },
+    "study/28s/sentence/af4a216f69bd145aac2a@af4a216f69bd145aac2ad14702f2ff9b8ea8eac1621420a99087d3ea951356e4": {
+      "source": "guidelines/ASA-2025-Sieber-perioperative-care-older-adults-advisory-Anesthesiology-142-22.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Among older patients scheduled for inpatient",
+      "sha256": "961ad2f77758f0193a2ab4b64710ad3a7f0c22cc9d837bc5a4166f85ad9c345a"
+    },
+    "study/51s/sentence/07c21d0b8cccd4b0e1c2@07c21d0b8cccd4b0e1c27ce6171fa8301374483dafa8febda993608708964b84": {
+      "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+      "locator": "PDF p. 26",
+      "firstSix": "not needed to inform a decision",
+      "sha256": "268d82c697915c41f127a0af4957437ea0c3d4e8233e9664ae4dfc27f5cee620"
+    },
+    "study/51s/sentence/8cf08d5e97d082871650@8cf08d5e97d082871650f78cd362df834d06aca3fb3d559bdb583a7c54a927f0": {
+      "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "a single major osteoporotic fragility fracture",
+      "sha256": "05af1f82037f314f20b537882907a0d88d6ce9e05780ded966e33f9aaf4f4365",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "a previous hip or vertebral fragility",
+          "sha256": "13ba2946b5ea932f05fae7f0daf130e195cc6a1790033414ca0754e3d705b61c"
+        },
+        {
+          "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "2 or more fragility fractures",
+          "sha256": "ad2e4f15f2b28b57427b3734310b2f6c8439f7a86cb39b40e9f8cce42494ec42"
+        }
+      ]
+    },
+    "study/51s/sentence/90633a0f169f54608987@90633a0f169f5460898771bdf5acc68792cc9ade626b0762e7c2c8a376b9617d": {
+      "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "1.4.2 Consider BMD measurement with a",
+      "sha256": "28513e2efad75d02f4af0e9d71e57e92f4e1ead54eabc46387660677717543d1",
+      "also": [
+        {
+          "source": "guidelines/NICE-NG259-2026-osteoporosis-risk-assessment.pdf",
+          "locator": "PDF p. 11",
+          "firstSix": "1.3 Risk prediction tools 1.3.1 Complete",
+          "sha256": "f29d952db96e775be7d0057bc043931d83837abf9699259cfd1695c12b59d3a4"
+        }
+      ]
+    },
+    "study/58s/row/2e347e253cc993084e11@869366c1aa82d95d579aeee64d611efa735cf32c6beb8259a6744d404c13733f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Alternatively an atypical antipsychotic may be",
+      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+          "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+          "sha256": "e28cde20ca802190bdec2535e56c0902b27160d7a44fb651904db72d70680bd8"
+        }
+      ]
+    },
+    "study/58s/row/2e347e253cc993084e11@aae56b276f124d0e0c5be28f1d040bd33a3feff606ad43b15218a5953bab0ba1": {
+      "source": "guidelines/FDA-label-Zyprexa-olanzapine-H2Pharma-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Do not administer intravenously or subcutaneously",
+      "sha256": "01185f1546ee02ae3ad8877288e115476fbc6f3dbd0a3e3d0ccdc9e6876128f2"
+    },
+    "study/58s/row/2e347e253cc993084e11@e38e2a3e29b663e53dcc649a453d5a18fd5761918d3399c611731da25a641772": {
+      "source": "Hazzard 8e",
+      "locator": "p. 887",
+      "firstSix": "Olanzapine 2.5 mg PO/sublingual/IM/IV Initial dose",
+      "sha256": "4daffa626da8bf9063a627b1571d8ce711db3f4fbf3414bf222c314ca3c4b1ce",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Zyprexa-olanzapine-H2Pharma-2026-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "Do not administer intravenously or subcutaneously",
+          "sha256": "01185f1546ee02ae3ad8877288e115476fbc6f3dbd0a3e3d0ccdc9e6876128f2"
+        }
+      ]
+    },
+    "study/58s/row/2e347e253cc993084e11@e84863b970cb4d0efc5c836c8307fd4ba42fd0e7fd5c5fe13bf97d35ca6db8cf": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Alternatively an atypical antipsychotic may be",
+      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "IM 2.5 10 mg Sedation anticholinergic",
+          "sha256": "267ca3374a3414f6f18bbe15455e70ee056019b454b1b2fb0b4ebb07cae3f7a4"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 882",
+          "firstSix": "Physiologic Elevated BUN/creatinine ratio Elevated serum",
+          "sha256": "d7765fa0e88d0e29fc2ec872ae1700af393503cc10c1ea67512da16bd9b140e2"
+        }
+      ]
+    },
+    "study/58s/row/b1f039e298a2f038561b@14976856c74cb564171d47e4f6f0e179808e1d3b4aa7982babe8807bb40909e7": {
+      "source": "guidelines/FDA-label-Risperdal-Consta-risperidone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "RISPERDAL CONSTA should be administered every",
+      "sha256": "eddc3fb5b9d2025242772767f5b0e860d92e6f6c464a27e233fb426018bf021c"
+    },
+    "study/58s/row/b1f039e298a2f038561b@5f85437b565b73c82fe38a082a4317ea4f210d32c6c923c036b627c529bd9808": {
+      "source": "Hazzard 8e",
+      "locator": "p. 887",
+      "firstSix": "Risperidone 0.25 mg PO/IM",
+      "sha256": "1e9e6977d09a07608e2ae2bfbb20421bd934ecc1b4d1340a9eb851fe2e80f5a9",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Risperdal-Consta-risperidone-openFDA.json",
+          "locator": "section: dosage_and_administration",
+          "firstSix": "RISPERDAL CONSTA should be administered every",
+          "sha256": "eddc3fb5b9d2025242772767f5b0e860d92e6f6c464a27e233fb426018bf021c"
+        }
+      ]
+    },
+    "study/58s/row/b1f039e298a2f038561b@ae4458cbf6171020a80df6f108155484b07561c91f9a2c03b2f9a4ced9f3b06e": {
+      "source": "guidelines/FDA-label-Risperdal-Consta-risperidone-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "RISPERDAL CONSTA should be administered every",
+      "sha256": "eddc3fb5b9d2025242772767f5b0e860d92e6f6c464a27e233fb426018bf021c"
+    },
+    "study/58s/row/b1f039e298a2f038561b@d95cdcd5f31ec116b888e410893cf0fa2573a4bcfce468f4e6a9fb32ee586444": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Alternatively an atypical antipsychotic may be",
+      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        },
+        {
+          "source": "guidelines/PMC10980662-2024-drug-induced-movement-disorders-fulltext.xml",
+          "locator": "section: Akathisia",
+          "firstSix": "For many patients akathisia symptoms improve",
+          "sha256": "c78a901451abcc292a0f54ea8cdde7bbff04f85730769a2a72dba07de696d0e3"
+        }
+      ]
+    },
+    "study/58s/row/b1f039e298a2f038561b@e025cf1d1de2dac53aa0f36ff9f62417e298b17540c0c1061c4fceb48f0630f5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 889",
+      "firstSix": "Alternatively an atypical antipsychotic may be",
+      "sha256": "1ad0628f1d79b47c4c1a368b6a457b2b2ea4678379b09fdefe447b2c34cba1cf",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Oral disintegrating tablets 0.25 1 mg",
+          "sha256": "62f8210f6df7993b41ea655006208b162e8b2e6bdc46c121624d538fe222bbcd"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 928",
+          "firstSix": "Tablet 12.5 150 mg Sedation orthostatic",
+          "sha256": "e28cde20ca802190bdec2535e56c0902b27160d7a44fb651904db72d70680bd8"
+        }
+      ]
+    },
+    "study/74s/sentence/086b23a7f5917cf42e64@086b23a7f5917cf42e647dc112f9aea9570a53cb5c98e9dfe22ababe39de441f": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 24",
+      "firstSix": "Clinicians should be aware that 1",
+      "sha256": "5597da412771a87784db7304188bd3903bdc6b94a636b6e1e82bc42ceb8033a3"
+    },
+    "study/74s/sentence/093df9bd410e2f0b687d@093df9bd410e2f0b687d02d8ee4cf68835f4d0f6f109f0522745dc3482f033e3": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Myocardial infarction is now classified into",
+      "sha256": "c15e66701055c2509107b61a7b53924401afaecedc67628469cc56f496f1c86d"
+    },
+    "study/74s/sentence/0e341f31aac67ca4bef6@0e341f31aac67ca4bef6004557def893699c7b2f539da1e5a3555cfb22c32217": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The previous numerical classification of myocardial",
+      "sha256": "c078db5af49cd25a4acd3b3956353e870314811e040f43e66b5de15654aef623"
+    },
+    "study/74s/sentence/2969394c399f350131da@2969394c399f350131dafcf925d3b757dd965ed53c3152479b4f3a05aa4559dc": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Secondary myocardial infarction is considered when",
+      "sha256": "bcaebaa5f57c3d6194753ab219c7208d282747426b29c93faf00d994db0930e1"
+    },
+    "study/74s/sentence/4e51a1b344949679f62c@4e51a1b344949679f62cc987f8770381e63163ebe5a5e60cbca87761e8bd0eae": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 13",
+      "firstSix": "Obstructive coronary artery disease defined as",
+      "sha256": "a4c0f3b17c40c47075f3fd3e77dffb9d59dc2935a27f6bf1a28284032f667833"
+    },
+    "study/74s/sentence/5c9ab18870e7ef122eda@5c9ab18870e7ef122eda72d4e66f7c8a407a982b32fe2317d61835614217c17d": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Procedure-related myocardial infarction is considered when",
+      "sha256": "50c09d7da256e2ddbd5a6d69ffb9fbf964944bd341df59df69c9cb4d14c84d69"
+    },
+    "study/74s/sentence/73ba6847386a6102b1bf@73ba6847386a6102b1bfde10edde619fdf60a6cf095a51891ffebdb204a2c547": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Primary myocardial infarction Includes all acute",
+      "sha256": "da8e6535e21ce81a6860208b9cf42e8c14cc0568c83ee1789125910342d073d5"
+    },
+    "study/74s/sentence/8e0f00ee9a3efad10b9c@8e0f00ee9a3efad10b9c4275346c70f08d876611f6892fcbd7007417c1954b53": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 25",
+      "firstSix": "to differentiate acute from chronic causes",
+      "sha256": "3d4549b9babab81f38de5846ded76bf4f1debdfb9a370e012d0a54e4d1fc34b5"
+    },
+    "study/74s/sentence/a9b23460467dc90cf9de@a9b23460467dc90cf9de840ae2636ef0562d9022f3508996852e6a65ff67bbbd": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1136",
+      "firstSix": "If the MI is due to",
+      "sha256": "4590e74e305f9e8c6a1c03b0eda4f4cb0cd4f299fd742a74fc916f8a1bcef851"
+    },
+    "study/79s/row/83a328438460b7d565c0@4242450fa83f7e92ceb824ebe918139f276232757082cde9262c03f2f7a0acb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "There are a number of guidelines",
+      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
+    },
+    "study/79s/row/83a328438460b7d565c0@a32cc6ee62dfb5a962d60f27879001956f66d3505f5f2b7b81d9dd2a3ae24362": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1286",
+      "firstSix": "The blood pressure goal for patient",
+      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
+    },
+    "study/79s/row/83a328438460b7d565c0@af4ff29fb72322f6c57b20c9db4f9082145f49b0db8f3ee3771d74818b8b6ae3": {
+      "source": "guidelines/ESC-ERA-2026-Damman-CVD-in-CKD-guideline-BP-recommendations-extract.md",
+      "locator": "section: Section 5.2.1, blood pressure targets, recommendation table",
+      "firstSix": "Class I Level A A systolic",
+      "sha256": "b45ef49f100963c064a3e7b0d434b6d84f01a4c20394fc51b9cbf83012db0dd7"
+    },
+    "study/79s/row/83a328438460b7d565c0@e7daae31ac03a0f2be17a4da7ac655f409d4bd1366f811de735731d46c7d8111": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "3.4 Blood pressure control The Work",
+      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642"
+    },
+    "study/80s/sentence/3047663968cb14ea3d1b@3047663968cb14ea3d1bc6314d2b164443c7262f1dd0de138cefa98fcaa467b9": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Patients with acute PE who are",
+      "sha256": "14e7ce47aa4cdda1eb22aad2e126c9405584efa0c7637feb916d840e6820fe54",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Early hospital discharge is generally recommended",
+          "sha256": "73f06a4c118ae120e00515ded3153735a1a24bb58c9180b8f7848bb7f8e46b77"
+        }
+      ]
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@01e2d53ea41b881eb0d11f14af4b9086ac9029685232a3371a34ecdbe61e2748": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1286",
+      "firstSix": "The blood pressure goal for patient",
+      "sha256": "ff2518d22d6e2e00437f20e65bfb5774799aaad5cbf2684db444576d110f5e56"
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@3fc3fb3d8b0a638325d2e85c361b1b904ff173004647e47a53a9323c2c086de5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "There are a number of guidelines",
+      "sha256": "b8633b976914d0fe8977f254cd9d4be469ea2cb6ff59d27e18b1d9b382b960e7"
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@56242e4493aab8c8f7da50c0fdf7c02251faf2de282ca86dca402ced72e8f417": {
+      "source": "guidelines/ESC-ERA-2026-Damman-CVD-in-CKD-guideline-BP-recommendations-extract.md",
+      "locator": "section: Section 5.2.1, blood pressure targets, recommendation table",
+      "firstSix": "Class I Level A A systolic",
+      "sha256": "b45ef49f100963c064a3e7b0d434b6d84f01a4c20394fc51b9cbf83012db0dd7"
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@99f106d6d40aac7d53afd2ee9b5909891d9061bfe3513bc39737c2a91acdf9cd": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 43",
+      "firstSix": "3.4 Blood pressure control The Work",
+      "sha256": "780bedf5ece70c83b388f3ba168f1aec1f4499791ef2245794491d3cce7380b6"
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@9d45f84fd472800a0d26393acac588edcb9ec2dbc8c5a15b3a732f4c6526b46d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1279",
+      "firstSix": "Combination of ACEI and ARB is",
+      "sha256": "f69e379c13d33502e9866c29e09f5c9d1c250a0e1c2bdf86f21de0b226981fa5"
+    },
+    "study/83s/row/56c4f85fc57e0c1b6fe0@b14e13f85ba31cdb55a56fd3663edce427c6d93d7288b46ce5a57b824a29866c": {
+      "source": "guidelines/ESC-ERA-2026-Damman-CVD-in-CKD-guideline-BP-recommendations-extract.md",
+      "locator": "section: Section 5.2.1, blood pressure targets, recommendation table",
+      "firstSix": "Class I Level C Individualized BP",
+      "sha256": "8e4bcf3a7f347ea10c3e9fe58c737257e2837a040fef20303cf4280e3c48b12b"
+    },
+    "study/83s/sentence/be40c5bf56f7c40200bd@be40c5bf56f7c40200bd9f3dbc7ebd5d22a1b9865c59c37025b60f1743701136": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 97",
+      "firstSix": "3.4 Blood pressure control The Work",
+      "sha256": "5fb8393f80955c65a06716a8336b21c98e2d078e145460c57539e0f1746cb642",
+      "also": [
+        {
+          "source": "guidelines/ESC-ERA-2026-Damman-CVD-in-CKD-guideline-BP-recommendations-extract.md",
+          "locator": "section: Section 5.2.1, blood pressure targets, recommendation table",
+          "firstSix": "Class I Level A A systolic",
+          "sha256": "b45ef49f100963c064a3e7b0d434b6d84f01a4c20394fc51b9cbf83012db0dd7"
+        }
+      ]
+    },
+    "study/96s/row/1d8803282921d6ddadb9@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/1d8803282921d6ddadb9@1ef7584601c1ec2f049a5ad3d9ca006d99aafabd6fda7f76aa21ec3e4b221574": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Advanced therapies including systemic throm bolysis",
+      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "In patients with acute PE in",
+          "sha256": "734907fcef25a60a969b691c2d0f8ccd32e8985364cabdcf051cd80a09cf9d2b"
+        }
+      ]
+    },
+    "study/96s/row/1d8803282921d6ddadb9@61254cd0d55586a0b1ff7acf648d7e0ac6cca1c214c36deab2464eda141d108a": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E1 Recurrent or persistent hypotension with",
+      "sha256": "04bc71e6c051b7429e356c7d400768d45fe4e0989bc0cb13a0db8adb683246fc"
+    },
+    "study/96s/row/1d8803282921d6ddadb9@7b8ff48b141e0e21b810db49a626e93753db24860d1dcfa9ff3a6178f50c30ee": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E2 Refractory cardiogenic shock or cardiac",
+      "sha256": "133b9f42b6e922161502dc8337b17144250faafd283039f8507896f5f2c708a3"
+    },
+    "study/96s/row/1d8803282921d6ddadb9@c3d45faa1afec061b2335243111a314c134faa58a7fd8b278e91455e8ea12a36": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E Cardiopulmonary Failure",
+      "sha256": "960268674fa1d59ce6884704739ea6c97c5d0b2df4cc1e2602dc15c30f2bf16f"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@09708e832008a561b08c6e01259c7339585fe4de4577a095d7cf652ef3f8a68f": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C3 Abnormal RV and at least",
+      "sha256": "fd5a4f75c5551687991300339e4bbeddfaea891f7b3ffe154578d479c112b3d5",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@0a428abc9181e138ed8260ca11ee015bd634fb65511eddec0c99bbcd8104013f": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with acute PE in",
+      "sha256": "17a11948d38fdac56f326fd0df4e868d4227622289b1c0d76b064b22d685d342"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@3bd859fb95bbbcf301b4b7da64731256a4d15cde382e03d5aa841ca787674dd8": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Symptomatic patients with acute PE and",
+      "sha256": "5cd20c912313837789b1f2841c8fa8314e7060e8dbd792a5f76e3192e61d7553"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@628188fdf4735baebe629bf1b1f731aeae1a77e1369997480c7b9dd61972d083": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C2 Abnormal RV or at least",
+      "sha256": "7fa18b403b0da453ef68507dda295d2d704746342f210e2fb9f33f78317ca04c",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@7885f82b6d067b68219f10e489a081ee495eee58d759d138458fbf39f61c5adf": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C1 Normal RV and normal biomarkers",
+      "sha256": "25e8073c5c1e579e75442705f0563d9cd973b06147aa5d49a7b9be13ee6161dc",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@a275c79cc1db6e9ac0bcfb70278594ab7392c71d903a2bc6d2ad0fb8fcf74748": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with acute PE in",
+      "sha256": "95e29728cffcafd378988f47f3f1875e0992c09b88da57218a7814fcacc67117"
+    },
+    "study/96s/row/3f9dc1f7693411512fa1@3f9dc1f7693411512fa152414fdeddce3c78822b8b88452eb09aea51e525c977": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Patients with acute PE who are",
+      "sha256": "14e7ce47aa4cdda1eb22aad2e126c9405584efa0c7637feb916d840e6820fe54"
+    },
+    "study/96s/row/5f3ba47d1fbb99ace655@5f3ba47d1fbb99ace655b6527e14283ae8027b5bd28b344f8a456f0c6fae3908": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Category B focuses on patients with",
+      "sha256": "22b1f0d9b864faa45cd475c6e5355df6618463e20a1da0a663f959a93ce42058",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "Early hospital discharge is generally recommended",
+          "sha256": "73f06a4c118ae120e00515ded3153735a1a24bb58c9180b8f7848bb7f8e46b77"
+        }
+      ]
+    },
+    "study/96s/row/eac48869a00eb4389a91@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/eac48869a00eb4389a91@1d499eb55086cb0cac6d6161e0baa58eedd088f8ae0a91b90e53f85ba29dc803": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "D2 Normotensive shock",
+      "sha256": "4646ae62e31c6c0005008f79d6bb74f66e151fb5cb0bc70f15aa320a1509cb6f",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Conversely Category D2 requires a marker",
+          "sha256": "49f98c08fdb78f8174093f9b73e7ab0df6ee321598ceac41e91b41ccc063d8fd"
+        }
+      ]
+    },
+    "study/96s/row/eac48869a00eb4389a91@4941a3b721362c7f7375432a6b2bcbd1d7f607c30d99524f510873898702ba82": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Advanced therapies including systemic throm bolysis",
+      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd"
+    },
+    "study/96s/row/eac48869a00eb4389a91@b53a4843864158c40158d8edca9bbaa46205c2665169f066f2cda257218739ca": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Category D focuses on pre-cardiopulmonary failure",
+      "sha256": "464040cf40167107cc1aa43d5df3052c14ad87f02a8c399cbb233bd3d1c05cb0"
+    },
+    "study/96s/row/eac48869a00eb4389a91@d6c00ca84e9312821c88642ff1f16241c1c02c04da8c9a93b440e2a0ebfc0acc": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Category D1 identifies patients with transient",
+      "sha256": "92898b89af9201851d203f6e4956502731a2909caa535f8ae2d245259a23129d"
+    },
+    "study/96s/sentence/037553d7c3f3aa061111@037553d7c3f3aa0611114d686fd312933b4359adb6219886d17e6476ae9bcae3": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "Category A-E and subcategory 1-3 designations",
+      "sha256": "6fd5d038360ab8251982431d4174acb3cc06352ebafeaf33bb17c9b0314ef40c"
+    },
+    "study/96s/sentence/3a663b090c39d9dd2909@3a663b090c39d9dd2909e39856a7ad64542eeda6c46cd94720928f787059c9ea": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In patients with acute PE who",
+      "sha256": "c9f53b75376853f7a831c078bb36b1508c7ec9101f119086f35f17eac3c1c428"
+    },
+    "study/96s/sentence/7e04b0e0d1de39641c9e@7e04b0e0d1de39641c9e01d06cb1f01c333cb33ef13dbd1c10a5264fc5d1339a": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "A new clinical classification scheme is",
+      "sha256": "837cbc570258372d2f9bd9801262a653ce8ae03eb8f2406773193a639f2cda67"
+    },
+    "study/96s/sentence/7f185d7b078c3c9bd2ae@7f185d7b078c3c9bd2aeff15a4b1d4b3cea5ae42bb31226ad78bc922127799c2": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 14",
+      "firstSix": "DOI 10.1161/CIR.0000000000001415 e990 Creager et al",
+      "sha256": "72f2946d987bf0831e39940332486f93337155255d1f9efc125d61921f758422",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 3",
+          "firstSix": "A new clinical classification scheme is",
+          "sha256": "837cbc570258372d2f9bd9801262a653ce8ae03eb8f2406773193a639f2cda67"
+        }
+      ]
+    },
+    "study/96s/sentence/98bb10cb39d64c11380e@98bb10cb39d64c11380eacbb598224f28a39a349e4aa2fa256e59e99ca7be0ec": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "In patients with acute PE who",
+      "sha256": "dfcbcd5010e5298e8eddd6314d53f2867d30785b567d1f6b3351f828283b0982"
+    },
+    "study/H15s/sentence/2fd190610bf6b6ee9bf2@2fd190610bf6b6ee9bf26dbaf3aa55d47ad5d83a102aea592ce608b5790c0b33": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Secondary myocardial infarction is considered when",
+      "sha256": "bcaebaa5f57c3d6194753ab219c7208d282747426b29c93faf00d994db0930e1"
+    },
+    "study/H15s/sentence/5c79ac92dc3d585f7751@5c79ac92dc3d585f7751670469f8550493a57c59d6733101f244fea897140db8": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "Primary myocardial infarction Includes all acute",
+      "sha256": "da8e6535e21ce81a6860208b9cf42e8c14cc0568c83ee1789125910342d073d5"
+    },
+    "study/H15s/sentence/710adf09cb7c02d9cfd4@710adf09cb7c02d9cfd49684b9f1304888c40074970af56572fcfc89711ccc40": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "The previous numerical classification of myocardial",
+      "sha256": "c078db5af49cd25a4acd3b3956353e870314811e040f43e66b5de15654aef623"
+    },
+    "study/H15s/sentence/a834a33d4f3872e739ad@a834a33d4f3872e739ad25a3ef6bb392aa5adfd25bca8bd0e881edd1b53ef57a": {
+      "source": "guidelines/ESC-ACC-AHA-WHF-2026-Fifth-Universal-Definition-MI-ehag101.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "Procedure-related myocardial infarction is considered when",
+      "sha256": "50c09d7da256e2ddbd5a6d69ffb9fbf964944bd341df59df69c9cb4d14c84d69"
     }
   },
   "corrections": {
@@ -1040398,7 +1040980,7 @@
     },
     "question/mcq-7dd9867c9bb8c886e5e93bbc": {
       "issue": "explback/mcq-7dd9867c9bb8c886e5e93bbc",
-      "change": "7eff9dbd62af611c6f3cdccf39947d8501045ddde0951988b5376abb13d43425"
+      "change": "8d52bc3ede3d3323d28c7c5a310986fc4b56e84c429511bd73db55bca31eb297"
     },
     "question/mcq-7de65b6035bfccb52beb4ddb": {
       "issue": "explback/mcq-7de65b6035bfccb52beb4ddb",
@@ -1044586,7 +1045168,7 @@
     },
     "question/mcq-a51ab6842992792d49b949f4": {
       "issue": "explback/mcq-a51ab6842992792d49b949f4",
-      "change": "6be8a93c5613384baeca1f5983169b164c0e8ca9fe123d4f05316817d4d27880"
+      "change": "e275eaa4b89ec6f4881abfce193e6c15d976f270dea486821d1133b72bec1ca0"
     },
     "question/mcq-a53283d094836c172413578e": {
       "issue": "explback/mcq-a53283d094836c172413578e",
@@ -1060170,7 +1060752,7 @@
     },
     "study/100s": {
       "issue": "coordinator/v1132",
-      "change": "1d4c12e0bdcb256606a2eec3493256cdb36920f80eddede1d5daef2a88c379c6"
+      "change": "be2eb3fc34c529b3afb8e545c936855e461b0673df56a2afda866c4f0ae7286b"
     },
     "study/101s": {
       "issue": "coordinator/v1132",
@@ -1060258,7 +1060840,7 @@
     },
     "study/22s": {
       "issue": "coordinator/v1132",
-      "change": "ff114737fc7bb8fdf59dc1d78474468321cafc0d05c8fba812295a645cd13e7a"
+      "change": "e21f22987a98205912be50ada6a31195f9fb09b464f047d851fa867ddb4eb407"
     },
     "study/23s": {
       "issue": "coordinator/v1133",
@@ -1060414,7 +1060996,7 @@
     },
     "study/58s": {
       "issue": "coordinator/v1133",
-      "change": "8c22c59479c29093fa1ad0dcd785653af3b62dd74341ae2d525ce69a2669dd08"
+      "change": "7031cee3b21ca7becc1ffbae046d8bd31fda128051e84388fa763ac04e006667"
     },
     "study/59s": {
       "issue": "coordinator/v1133",
@@ -1060506,7 +1061088,7 @@
     },
     "study/79s": {
       "issue": "coordinator/v1133",
-      "change": "4acc61b68c5ac1e4dfdc7ccb4f449ba8cbf86e677966480a8833d92a4a0ee7e7"
+      "change": "e9c670b7952374d3f5a5fe828a91697a275db85babbb42bdf1a296bb8f6030fd"
     },
     "study/7s": {
       "issue": "coordinator/v1132",
@@ -1060526,7 +1061108,7 @@
     },
     "study/83s": {
       "issue": "coordinator/v1132",
-      "change": "24c82de02f06a59bff510a1085e05acb085b0ded3f9ce3a430a457a80bcef1e6"
+      "change": "435d923938d2888086f16e5fb25489a95143cc4349273c7bbd1f22be1aef95c7"
     },
     "study/84s": {
       "issue": "coordinator/v1132",
