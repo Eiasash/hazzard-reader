@@ -214,6 +214,8 @@ In patients at increased risk (for example, preexisting dementia), consider mini
 
 None of the **major guidelines** recommends a drug to prevent POD. These panels are the American Geriatrics Society (AGS), the American College of Surgeons (ACS), and the European Society of Anesthesiologists (ESA). They also include the ASA Brain Health Initiative 2018 and Sixth Perioperative Quality Initiative (POQI) 2020. Their consensus, divergences, and medication precautions appear below.
 
+**Now:** for an inpatient operation it is reasonable to consider **dexmedetomidine**, to prevent delirium. Think of bradycardia and low blood pressure. The recommendation is conditional, on moderate evidence<span class="study-source-link"> (ASA, 2025)</span>.
+
 **Guideline panel consensus on postoperative delirium prevention interventions**
 
 | Intervention | Panel consensus | Divergences or specifics |

@@ -27,6 +27,8 @@ In outpatient practice, chest pain has a lifetime prevalence of **20–40%**, an
 
 Irreversible cardiomyocyte injury (MI) occurs after as little as **20 min** of severe ischemia (p. 102). Distinguish **type 1 MI** (acute coronary atherothrombosis) from **type 2 MI** (supply-demand imbalance—e.g., tachycardia, anemia, hypoxia, hypotension, severe aortic stenosis, hypertrophic or dilated cardiomyopathy) and from **nonischemic acute injury** (myocarditis, Takotsubo stress cardiomyopathy—which mimics STEMI with ST elevation and elevated biomarkers after emotional/physical stress) (pp. 102, 104).
 
+**Now:** names instead of numbers. **Primary** infarction: an acute coronary cause, with spasm, embolus and dissection. **Secondary** infarction: another acute illness starves the heart. **Procedure-related** infarction: within 30 days of a cardiac procedure<span class="study-source-link"> (Fifth Universal Definition, 2026)</span>.
+
 **Chest pain by cause**
 
 | Condition (Table 15-1, pp. 103–104) | Onset & duration | Quality & location | Key provoking/relieving & associated clues |
