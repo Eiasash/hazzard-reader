@@ -1968,9 +1968,9 @@ body #reader #copy .law-lessons-part {margin-block-end:18px}
 /* Keep a section heading with the first list, table or figure it introduces. */
 #copy.reading-copy :is(h2,h3,h4,p.reading-subtitle) + .reading-table-frame:not([hidden]) {margin-block-start:12px}
 #copy.reading-copy .study-numbers > h3[data-part] + .reading-table-frame:not([hidden]) {margin-block-start:0}
-/* The chapter's name stands over its first paragraph. The bar above takes it over when it has scrolled away. */
+/* The chapter's name stands over its first paragraph, its line clear of the letters' tails. The bar above takes it over when it has scrolled away. */
 body #reader #copy h1.chapter-canonical-title {
-  margin:2px 0 14px;padding:0;border-block-end:1px solid var(--line);color:var(--title);font:700 var(--name-size)/var(--name-line) var(--title-font);text-align:start;text-wrap:wrap;
+  margin:2px 0 14px;padding:0 0 .25em;border-block-end:1px solid var(--line);color:var(--title);font:700 var(--name-size)/var(--name-line) var(--title-font);text-align:start;text-wrap:wrap;
 }
 #chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
