@@ -2047,7 +2047,8 @@ function addTableControls(table,root,chapter,route,title,kind,counts,ordinal,gro
   const resolved=reading?(wrap._looseTitle?{caption:titleOf(wrap._looseTitle),source:wrap._looseTitle}:tableTitle(table,wrap,scan,above,chapter)):null;
   const caption=resolved?.caption||tableText(table.caption)||
     (above?.matches('h2,h3,h4,h5,h6,caption,figcaption,p:has(>strong:only-child),.review-printed-table-title')||isTableHeading(tableText(above))?titleOf(above):'');
-  const he=chapter==='law'||table.closest('[lang]')?.lang==='he';
+  // A table with a Hebrew name in an English page stands on the right, name and all.
+  const he=chapter==='law'||table.closest('[lang]')?.lang==='he'||/^[^A-Za-z]*[א-ת]/u.test(caption);
   const fallback=scan?table.alt:(he?'טבלה':'Table')+' '+(counts.size+1);
   const identity=scan?(table.dataset.src||table.getAttribute('src')):JSON.stringify([...table.rows].map(row=>[...row.cells].map(cell=>{
     const clone=cell.cloneNode(true);
