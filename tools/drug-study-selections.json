@@ -96,7 +96,7 @@
   ],
   "alfuzosin": [
     ["38s", "key", "Selective alpha-blockers", "Tamsulosin 0.4 to 0.8", "mg a day.", null],
-    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
   ],
   "alirocumab": [
     ["74s", "hook", "", "Ezetimibe gave its largest absolute", null, null]
@@ -571,7 +571,7 @@
   "clopidogrel": [
     ["74s", "row", "Clopidogrel", "300 to 600 mg,", null, "Acute coronary syndrome: dose"],
     ["74s", "row", "Clopidogrel", "Bleeds less than ticagrelor.", null, "Acute coronary syndrome: in old age"],
-    ["27s", "key", "Clopidogrel before surgery", "After coronary stenting: stop", null, null],
+    ["27s", "key", "Clopidogrel before surgery", "After coronary stenting: put", "in selected patients.", null],
     ["74s", "line", "", "From age 70, in", "he bleeds easily.", null]
   ],
   "clozapine": [
@@ -1948,7 +1948,7 @@
   ],
   "polyethylene-glycol": [
     ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null],
-    ["87s", "key", "Polyethylene glycol dose", "Maintenance in high-risk patients,", "3 sachets a day.", null],
+    ["87s", "key", "Polyethylene glycol dose", "Maintenance in high-risk patients,", "sachets of Movicol a day.", null],
     ["87s", "key", "Polyethylene glycol dose", "In one trial 1 L", "impaction in 89%.", null],
     ["84s", "hook", "", "Hazzard calls colonoscopy safe past", null, null]
   ],
@@ -2269,7 +2269,7 @@
   ],
   "silodosin": [
     ["38s", "key", "Selective alpha-blockers", "Tamsulosin 0.4 to 0.8", "mg a day.", null],
-    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min),", "Hypotension, dizziness, ejaculatory effects, intraoperative", null, "α1-Blockers · Key caveats and harms"]
   ],
   "simvastatin": [
     ["22s", "line", "", "combining simvastatin with amiodarone or", "to minimize myopathy risk.", "Key interactions"]
@@ -2297,7 +2297,7 @@
   "solifenacin": [
     ["47s", "row", "Antimuscarinic", "not recommended in severe liver", "mg if CrCl <30", "Solifenacin"],
     ["47s", "row", "Solifenacin", "5 to 10 mg", null, "Bladder: dose"],
-    ["47s", "row", "Solifenacin", "At most 5 mg in", "in Child-Pugh B.", "@"]
+    ["47s", "row", "Solifenacin", "At most 5 mg in", "(ketoconazole).", "@"]
   ],
   "sonidegib": [
     ["93s", "key", "Hedgehog pills for basal cell cancer", "For metastatic or inoperable locally", null, null]
@@ -2383,7 +2383,7 @@
   ],
   "tamsulosin": [
     ["38s", "key", "Selective alpha-blockers", "Tamsulosin 0.4 to 0.8 mg,", null, null],
-    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment),", "2–4 weeks; relaxes smooth muscle", null, "α1-Blockers · Speed and primary effect"]
+    ["38s", "row", "α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min),", "2–4 weeks; relaxes smooth muscle", null, "α1-Blockers · Speed and primary effect"]
   ],
   "tapentadol": [
     ["68s", "row", "Tapentadol", "50 mg every 4 to 6 hours", null, "@"],
