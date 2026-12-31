@@ -323,7 +323,7 @@
     ["95s", "row", "Bortezomib", "Once-weekly subcutaneous better tolerated than", null, "@"]
   ],
   "bosutinib": [
-    ["95s", "row", "Bosutinib", "Gastrointestinal (GI), hepatic, and renal toxicity", null, null]
+    ["95s", "row", "Bosutinib", "Harm: gastrointestinal (GI), hepatic, and renal toxicity", null, null]
   ],
   "bremelanotide": [
     ["35s", "key", "Bremelanotide", "Premenopausal only. 1.75 mg subcutaneously", null, null]
@@ -411,7 +411,7 @@
     ["89s", "hook", "", "Methotrexate causes mucositis and renal", null, null]
   ],
   "capmatinib": [
-    ["91s", "row", "MET exon 14 skipping (3%–5%)", "Capmatinib (GEOMETRY: first-line ORR 68%, pretreated 41%) or tepotinib", null, null]
+    ["91s", "row", "MET exon 14 skipping (3%–5%)", "Capmatinib (GEOMETRY:", "or tepotinib", null]
   ],
   "capsaicin": [
     ["68s", "key", "Capsaicin 0.075% cream", "A thin film on intact", null, null],
@@ -488,7 +488,7 @@
   "celecoxib": [
     ["68s", "row", "Celecoxib", "100 to 200 mg", null, "Pain: dose"],
     ["68s", "row", "Celecoxib", "It blocks only COX-2:", null, "@"],
-    ["52s", "line", "", "For the heart naproxen,", "in heart failure.", null]
+    ["52s", "row", "An infarction or a stroke", "For the heart naproxen,", "in heart failure.", null]
   ],
   "cemiplimab": [
     ["93s", "line", "", "Cemiplimab (LOE B) is approved", "months, or HHI intolerance.", null]
@@ -700,7 +700,7 @@
     ["65s", "line", "", "Secondary amines (nortriptyline and", "to guide dosing.", null]
   ],
   "desmopressin": [
-    ["38s", "line", "", "Desmopressin for nocturnal polyuria is", null, null]
+    ["38s", "line", "", "European urologists: Desmopressin for nocturnal polyuria is", null, null]
   ],
   "desvenlafaxine": [
     ["65s", "row", "Low sodium or falls", "Can worsen both: check", null, "SSRIs and SNRIs: low sodium or falls"]
@@ -750,7 +750,7 @@
     ["74s", "line", "", "Pharmacologic stress cautions: Dobutamine can", null, null]
   ],
   "disopyramide": [
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"]
+    ["76s", "row", "Class Ia and Ic antiarrhythmics", "Depress the heart muscle", null, "@"]
   ],
   "disulfiram": [
     ["23s", "key", "Disulfiram", "Generally avoid in older adults,", null, null],
@@ -938,7 +938,7 @@
     ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
   ],
   "etodolac": [
-    ["22s", "line", "", "Exam: an NSAID (etodolac),", null, "A prescribing cascade"]
+    ["22s", "line", "", "an NSAID (etodolac),", "as in the table.", "A prescribing cascade"]
   ],
   "etomidate": [
     ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
@@ -1375,7 +1375,7 @@
     ["89s", "hook", "", "Lapatinib and pertuzumab cause diarrhea,", null, null]
   ],
   "larotrectinib": [
-    ["91s", "row", "NTRK 1–3 fusion (<1%)", "Larotrectinib (ORR 75%, 12-month PFS", null, "Metastatic lung cancer · NTRK 1–3 fusion (<1%)"]
+    ["91s", "row", "NTRK 1–3 fusion (<1%)", "Larotrectinib (ORR 75%, 12-month PFS", "(ORR 57.4%)", "Metastatic lung cancer · NTRK 1–3 fusion (<1%)"]
   ],
   "lecanemab": [
     ["59s", "key", "Lecanemab: effect and harm", "0.45 points less decline on", null, null],
@@ -1535,7 +1535,7 @@
     ["H375s", "line", "", "mepolizumab 300 mg SC monthly", "(NOT for severe/life-threatening disease)", "EGPA management"]
   ],
   "mercaptopurine": [
-    ["84s", "row", "Azathioprine / 6-mercaptopurine", "3 mg/kg / 1.5", null, "+"],
+    ["84s", "row", "Azathioprine / 6-mercaptopurine", "6-mercaptopurine 1.5 mg/kg,", "(Harrison [p. 2565]).", "+"],
     ["84s", "line", "", "Before azathioprine or 6-mercaptopurine, check", null, null]
   ],
   "meropenem": [
@@ -1641,7 +1641,7 @@
   ],
   "milnacipran": [
     ["103s", "row", "Milnacipran 12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day.", "5 to 29: halve", null, "+"],
-    ["103s", "row", "Milnacipran 12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day.", "Avoid it in the", null, "@"]
+    ["103s", "row", "Milnacipran", "Avoid it in uncontrolled", null, "@"]
   ],
   "milrinone": [
     ["H316s", "row", "Milrinone (PDE-3 inodilator)", "50 μg/kg load →", null, "+"],
@@ -1740,7 +1740,7 @@
     ["79s", "row", "CCBs — dihydropyridines (amlodipine, felodipine, nicardipine, nifedipine)", "Peripheral edema, lightheadedness/dizziness, flushing, headaches", null, "+"]
   ],
   "nilotinib": [
-    ["95s", "row", "Nilotinib", "Arterial occlusion, QT prolongation,", null, "@"],
+    ["95s", "row", "Nilotinib", "Harm: arterial occlusion, QT prolongation,", null, "@"],
     ["95s", "line", "", "Second-generation agents (dasatinib, nilotinib,", null, null]
   ],
   "nimodipine": [
@@ -1850,7 +1850,7 @@
   "oseltamivir": [
     ["108s", "key", "Oseltamivir adult dose", "75 mg twice a day", null, null],
     ["108s", "hook", "", "A woman with asthma, exposed", null, null],
-    ["108s", "row", "Oseltamivir (oral)", "Renal (treatment): 30 mg twice", "at CrCl >10–30 mL/min", "Oseltamivir (oral) · Renal adjustment"]
+    ["108s", "row", "Oseltamivir (oral)", "Renal treatment at creatinine clearance", "at CrCl >10–30 mL/min: 30 mg once daily.", "Oseltamivir (oral) · Renal adjustment"]
   ],
   "osimertinib": [
     ["91s", "hook", "", "Osimertinib also blocks T790M. In", null, "Metastatic non–small-cell lung cancer"]
@@ -2122,7 +2122,7 @@
   ],
   "quinidine": [
     ["H247s", "row", "QT-prolonging drugs", "Class 1A (quinidine, procainamide)", "", null],
-    ["76s", "row", "Class Ia and Ic antiarrhythmics: quinidine, procainamide, disopyramide, flecainide, propafenone", "Depress the heart muscle", null, "@"]
+    ["76s", "row", "Class Ia and Ic antiarrhythmics", "Depress the heart muscle", null, "@"]
   ],
   "quinine": [
     ["96s", "line", "", "Quinine, vancomycin, piperacillin and", "are known culprits", "Low platelets from a drug"]
@@ -2167,7 +2167,7 @@
     ["108s", "hook", "", "Now: early outpatient nirmatrelvir–ritonavir or", null, null]
   ],
   "remifentanil": [
-    ["28s", "row", "Remifentanil", "Titratable analgesia with rapid offset", null, "@"],
+    ["28s", "row", "Remifentanil", "Ultra-short-acting infusion.", null, "@"],
     ["28s", "hook", "", "In kidney failure, morphine-6-glucuronide", null, null]
   ],
   "repaglinide": [
@@ -2301,7 +2301,7 @@
     ["61s", "row", "MAO-B inhibitor", "More dyskinesia beside levodopa.", null, "+"]
   ],
   "selpercatinib": [
-    ["91s", "row", "RET fusion (1%–2%)", "Selpercatinib (LIBRETTO: first-line ORR 85%, pretreated 64%)", null, "Non–small-cell lung cancer · RET fusion"],
+    ["91s", "row", "RET fusion (1%–2%)", "Selpercatinib (LIBRETTO:", "pretreated 64%)", "Non–small-cell lung cancer · RET fusion"],
     ["91s", "row", "RET fusion (1%–2%)", "Dry mouth, transaminitis, hypertension, diarrhea, fatigue", null, "RET fusion · Adverse effects"]
   ],
   "semaglutide": [
@@ -2431,7 +2431,7 @@
   ],
   "suvorexant": [
     ["44s", "row", "Either problem", "Orexin antagonists (DORAs) Suvorexant", null, null],
-    ["44s", "line", "", "Suvorexant is contraindicated in", "a strong one).", null]
+    ["44s", "line", "", "Suvorexant is contraindicated in", "impair driving.", null]
   ],
   "tacrolimus": [
     ["H56s", "line", "", "Other causes include epithelial sodium", "cyclosporine, tacrolimus and heparins.", "Impaired potassium excretion"]
@@ -2504,7 +2504,7 @@
   ],
   "thiamine": [
     ["76s", "hook", "", "Thiamine deficiency causes high-output", null, null],
-    ["23s", "key", "Alcohol withdrawal", "Benzodiazepines and thiamine, 50 to", null, null]
+    ["23s", "key", "Alcohol withdrawal", "Benzodiazepines and thiamine, 50 to", "by mouth.", null]
   ],
   "thiocolchicoside": [
     ["103s", "line", "", "Generally avoid nonsteroidal anti-inflammatory drugs", "thiocolchicoside in older adults.", "Myofascial pain treatment"]
