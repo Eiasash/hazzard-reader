@@ -2208,7 +2208,7 @@ body #reader #copy h1.chapter-canonical-title {
     color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:normal;
   }
   /* A quiet name at the side, its text beside it. */
-  &:not([data-key-number-grid],[data-omit-head]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
+  &:not([data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
     display:grid;grid-template-columns:var(--field-width,78px) minmax(0,1fr);column-gap:10px;align-items:baseline;
     & > * {grid-column:2;min-inline-size:0}
   }

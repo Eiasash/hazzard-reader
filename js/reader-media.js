@@ -609,7 +609,8 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
     previous?.matches('p:not([hidden],.section-sources,.study-question-row,.article-question)')&&
     !previous.querySelector('img,svg,button,.exam-chip')&&previous.previousElementSibling?.matches(heading)&&
     sameTitle(previous.previousElementSibling)?previous:null;
-  const shared=intro?.previousElementSibling||previous;
+  // A section title stays a section title. A table without a name of its own under it shows only its icon.
+  const near=intro?.previousElementSibling||previous,shared=near?.matches('h2')&&/s$/.test(reader.cid)?null:near;
   if(shared?.matches(heading+',p:has(>strong:only-child)')&&sameTitle(shared)&&
       !subject.matches('[data-marked],:has([data-marked])')){
     if(subject!==source){

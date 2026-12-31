@@ -1668,7 +1668,8 @@ window.HazzardReading = (() => {
     sicNotes(copy);
     editorialNotes(copy,copy.hasAttribute('data-reading-book'));
     for(const item of copy.querySelectorAll('li')){
-      if(/^\s*(?:\d+[.)]|[a-zA-Z][.)])\s+/.test(clean(item.textContent)))item.classList.add('printed-list-marker');
+      // "H. pylori" and "C. difficile" begin with a name, not with a printed letter.
+      if(/^\s*(?:\d+[.)]|[a-zA-Z][.)])\s+/.test(clean(item.textContent))&&!/^\s*[A-Z]\.\s+[a-z]{4}/.test(clean(item.textContent)))item.classList.add('printed-list-marker');
     }
     for(const label of copy.querySelectorAll('p[data-reader-metadata="exam"]'))if(/^Linked exam questions\s*·/i.test(label.textContent))label.hidden=true;
     for(const p of copy.querySelectorAll('p'))if(/\(see crop for /i.test(p.textContent)&&!p.querySelector('[data-marked]')){
