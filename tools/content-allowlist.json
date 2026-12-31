@@ -19105,6 +19105,7 @@
     "study/60s/row/57cef56579783715de03": "13138ca15d9e54cbdf3b34075560e0a8eb889f1ed4d2177d6544a67d05d2f968",
     "study/60s/row/5f82044f2c209a59a0d3": "4ece0fc6eccb1932382610759f784e887c2b147f9b5ea4e0bdc41fed0f19a016",
     "study/60s/row/672877402dc489abfbb3": "fca4ac4925696e42603d5145d42c2ab4c9a57a68bb0b46c427fd33a862c1199e",
+    "study/60s/row/674b9d02ddf76f687047": "5ef1b5d5e9c7a7bb25cc490056ee6bf0303bd86ffccaa594608e14e7245fd9ea",
     "study/60s/row/6bbf86ecd3ff15fd0fdd": "0d40fa6211c4743b7fef40c5597032275db533f02796f546f774faa48a7961ef",
     "study/60s/row/7005e8adca5704f11c29": "9447cface6f49dd7819f662ee80b6eb09fd5981cd4159c5c4ed2bf583aabaeb6",
     "study/60s/row/7730a3fe4cfcd73e18a9": "59ad8a004056749a6fa15a6f0d1f9b4a45ca322f94bd655054b847b269ba82f9",
@@ -19131,6 +19132,7 @@
     "study/60s/row/e2d555a189b5bee741c7": "b7eebf3058a3a1e86febebd9d087c6f6a83a6627bbd220d9596c6a947f8c3bcd",
     "study/60s/row/e9dbdbad99cd938717a6": "9e2d03163bad2b7b7d5aafd382f44b7e81111280b8b5c179f2a9241c10ca19e5",
     "study/60s/row/f0a31fb246449d8c729a": "fa033f1700827d6f2a472a67beccdb9eb0332b156ff141a94913927ac6024c42",
+    "study/60s/row/f215e3c9360a23569d6d": "467487c34c80c4dc2ab4d06a12bfe553de36944477d77422bda15b5e0442bcb1",
     "study/60s/row/f6685458a792d7ff5812": "3e7659c7b21fc71c0ecab74bb80376f4f4e67f324516f076c2ec17b8ccb65c1d",
     "study/60s/row/fea3a4fab04cadc1d21e": "8f1c9f9cdbfcfe2b19bab6a8191d4964872b54afa78ee6fe448da9bfe6fe6bf5",
     "study/60s/section/00c4abc85364ae32567e": "20335f3645cff06d8028c024d3f021839f75c45e78a898b65e6eb6c08cbc293a",
@@ -20030,6 +20032,7 @@
     "study/62s/sentence/171199b6f990b5ca4ecf": "b0a92dce102200c3a6412e00a3262474271ecadaa36b522618df41429496aaa8",
     "study/62s/sentence/1827342e18a4b3f61dea": "43af008831355a110734f405cbd7c6ebbc3ef793bb4bc08b5edb80dd2df31631",
     "study/62s/sentence/18f6886a02d647ee6b43": "9f32c0d3297e0721acb689812563eccbff41ee1ec84b50865af2cd673fc07e95",
+    "study/62s/sentence/1a742e6970fdd4de54bb": "f8b8f7fa639e33e661041c9bd02866d8ba7df7bfff692992b70fc5cc45760107",
     "study/62s/sentence/1b182d20c1a446c541b9": "491867b83ce97dabd5e68517bcca527c345539bb26c20b6e84525323ad863e5a",
     "study/62s/sentence/1b3cdd12227c1ab8005a": "66e3ffc2e34df884a5e5ef174cf13c8eb0736bf764da9cb98e58f340d96c29b3",
     "study/62s/sentence/1b4a049d5f75e503daf9": "d05bd21a41769c5de666ddd2924a38eb989d6c586fe88b0f9a89a4b36a383a5c",
@@ -20124,6 +20127,7 @@
     "study/62s/sentence/47e6078c26b3f4f5120a": "f757b9a80aed488c7cc8a2c0e25aa130c1bdc533d6d2419e035cfbe1bf47452a",
     "study/62s/sentence/48556acdbf6c62d49286": "ac484f55855d927f833b9a14029d72dac63bb05f8b47762172c0f39f491469f1",
     "study/62s/sentence/48f1ba56d9f6af9e831a": "56b769fd753e9fd52a3d665c6b898bd2730ad22a0fd80bd2d364885a569baaf3",
+    "study/62s/sentence/492aaa344b3b47ea2f58": "b69a464d83c637382b2231a8bdb119f60ac4867fcd71513cd5556fb76f1089a5",
     "study/62s/sentence/498f8ada050b1c64ce6a": "d785e9d2b6a1cee4a9b8f580e54e3929a3bb0be903c3dccad6a4aba66e89e449",
     "study/62s/sentence/49f6a76176fc3298fb9f": "f497c7af436fa6cf55f7e9291c6cd832f7c04bab95d474d91adb8add920afeef",
     "study/62s/sentence/4c1907ec33037cba5726": "aa8b8ceb58eedea29848628b77d76f62ccc2f56d13f8bd076c05aa172b189eff",
@@ -20281,6 +20285,7 @@
     "study/62s/sentence/91dc25b8e6f9a4c6dce4": "06536334768f068764e60e69d7ab7f34a283651a0de018614e68aa3dedd24fa0",
     "study/62s/sentence/9226232fbc9ba0e51e7e": "6a767007f7e7c0407f1ce74dc132c24115303c976e1397e550aeb4bc15f80d24",
     "study/62s/sentence/92960931b1ab07a82d1c": "d25da5b4e42078f26a8d691518d67b5d4722df8ad8a4049b283e2425abf6dff1",
+    "study/62s/sentence/932530df9792af114f21": "7a3016557c8e3a2b1509a216d348ec0cc1b2e37155982fb94ba5ff58e3fa1c0d",
     "study/62s/sentence/935cd289fa41ca1a2eb9": "c35ca666c2e158e61254fc32c4c11db80ff833638a03158c1c2e151af50af359",
     "study/62s/sentence/93ca53e2816f3b2f73f3": "313e43b712779cdaff505a48f92e183d7ba42ff784cd696d7dd88e5992b3d4cd",
     "study/62s/sentence/93e016a8f011febe7280": "9c4a935603ead5576e080c3fad29ff59a6bda2b7f9626d9f26573c2148d21da4",
@@ -20288,6 +20293,7 @@
     "study/62s/sentence/95616768632a74d4dcc3": "9b1300f1233323222009913e387d2445e0caeddbc06a85de90acf8cb5a6bd05c",
     "study/62s/sentence/9576de0499e4ce69bb2e": "1d752515024ce50a8b321315519b17b440b167a090062216996ffefc0ceb4351",
     "study/62s/sentence/958370a17c8443ec2132": "be93eefacf881608352bbf07ecc456c4898889dcee5a42653599e8c76b1caf36",
+    "study/62s/sentence/9615588eac9f19ae4204": "4f53f2e7cfc223b01a490075d71ec2bb18027e49c3f09b0819df58b631ffef05",
     "study/62s/sentence/96936ddbb665f5becea8": "4fa627380f1c93c75261ed4a2a0b799bd3ed1808bb2c6de7d46faf787cfb479b",
     "study/62s/sentence/96e090a7187432e539f0": "1ee5c38f307990232753980557fdcd97ac12d1b7a3015024986dc49b69257e2e",
     "study/62s/sentence/9722a61ab636be4834aa": "b4a8e85f275f9e2fe9a1d5981a8f8d3416ed1cd8923da0dc9f704f309c99733d",
@@ -31096,6 +31102,7 @@
     "study/99s/sentence/2f2585d7d623e790dfa4": "ebde2943a0cdb39ac59c928199641b2dc21b5392f496d7f58af9346247792d99",
     "study/99s/sentence/2fc649633bd3ef52d4a0": "245ab2222ff723104e2a2d06cfbc37b00b395b243c869347aa088a86ff47c869",
     "study/99s/sentence/2fde6d7db536f4d9a261": "06f5aa69d9107615356334d6e8deac34867d359356717278fc11e1e3caea62d4",
+    "study/99s/sentence/2ff62625f090ffb8e1c2": "422812ffa7883cc3ae828dead16f989a416efdc65e355ac9793513516404ff2b",
     "study/99s/sentence/30b2ed35019a146035b2": "9eae92a0ed643df7fcbb3f9cacbe25f171b7e12f8ea785b165bdb4273c5fc6f8",
     "study/99s/sentence/30f820099554c32bb1cd": "e6cbb99c736717bc5eaf21c1d37d277d56f4a464a8e326f94c003a1075f6478d",
     "study/99s/sentence/3102a9f197b733d31dce": "8af44573c313f53064c8c3c924b59dd415efedbc38e8cf10835d80e90cec0cab",
@@ -32423,6 +32430,7 @@
     "study/H314s/sentence/e50c871cc09ba6747e4e": "c3bd23f479143d0046a65d41b7ef4a776b63bb0a660eb22a3ac2b769839a31de",
     "study/H315s/sentence/30aac4060c1e8a052e1c": "233f2838d29139b32cb7c192320f90ed9f81884bddf4649af674a995866c44b4",
     "study/H315s/sentence/39b27a0f230b59027fbd": "b7c94eb580692bddafed63bcab38ac64a078b1d3497c2810c9b2ce998cb93cfa",
+    "study/H315s/sentence/4c0f4568ba5e942cd9d2": "21dbe3d30606c6d9544958de46902443721ab9738f39e2762428bd183f8b6bb5",
     "study/H315s/sentence/52ce732061b81e223aa6": "fcc34db78beec41a0a33747726d5f9b318548c0874ccc5e1a6fa175c2341c6cc",
     "study/H315s/sentence/5a0894fc9da3c65ca164": "5ea9d6449a24092e7f3327e148f7b86cb074b956cc34c9ad69e80e01020c2a33",
     "study/H315s/sentence/6dc035ebad5af5014137": "e857d060722ae02c72c2bc2d25d55202eeda371ba4280f0b2b3cdacc73f04827",
@@ -35124,6 +35132,7 @@
     "study/law/sentence/d4c16ca454c2f7a65119": "c18d196dc763a92ade30d8120d42168a93ede3dee0955c9c7a5783be4e40f356",
     "study/law/sentence/e0477a7abed7e8cacf19": "775de09ae9e02820d04665e1eded1d6e645becfe6c39a6221dd1fe6c9241fe1a",
     "study/law/sentence/e77a8375c63dbfc94e84": "d775153a1efa3fcd967f6c674bc5e11f3b601a764716626bb2f3dc778f8661d5",
+    "study/law/sentence/eef67d2414710dc08593": "8a7b03b7bd1290122202913c6ca6e588ebe52f93c9bb2cda813f158c539cd965",
     "study/law/sentence/f885105073910a58aa3f": "4553fa204033bb06ec27fdbd2bd59dc5b51a70d87f66b3e77008132866811ba3",
     "study/laws/columns/0ffed3a55ee3a05fe65c": "67c30d2d9fd3120abdccaa38817dc8d09f3ae1a765a96275bfccbfbfd31d8e83",
     "study/laws/columns/10e2e641f1a39fb6289d": "1e48c6d110d2fc73946faa5bd55e376aaed73e31274c6d99cd6209a668f4e6f0",
@@ -35593,6 +35602,7 @@
     "study/laws/sentence/22f29f5c0ff71821cbb0": "596f44ff37fb7553a23c3a0c2571b98f98cce9dbf4e2760322dff4a9444ed400",
     "study/laws/sentence/22f7f1a5dd5f8ec18ed6": "4a9bc20515eddafef5eb6d7683f168b0c077cfdc8287efe26a4698a64f28a787",
     "study/laws/sentence/23099fbcf142a2243f8d": "6168700db6361ba539624a5f1f9c409fe1129f1988d3837f502a1baffeb56a67",
+    "study/laws/sentence/23daa4ef182e502c326d": "0a9b0f7469358515a35c329c8487813350c8bfcad2c1b263ffa0f1e07bac146b",
     "study/laws/sentence/241224dd2b0e1d8becb0": "f3b9eb9ecdc340c9ca7f7f1f9754b269e3223db48bcb4ce4367950d42f0dd952",
     "study/laws/sentence/24605b7cf08afe9d2b9b": "09a1784207df5c9b6b1080be57b809a6146786162cbcb20898874be3f2605794",
     "study/laws/sentence/246e25eb3038863cea43": "3b0b5dee2db3f1beb313ae861acff25059a0d10f0e8c2bb3d751e6aa9227f36e",
@@ -36692,6 +36702,11 @@
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 3",
       "record": "893a4cc3612f05a1a82d847aed7728e332d3ed0c4fdd3dffe7b7bf5b1f04de0e"
+    },
+    "question/mcq-34586eb54c92e78d40ca0e18/trap@343e8b6f546d91bf2f5773a1c99d9f7c912f44bd0fb8f32803962fd84891631f": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "c2f6d958e934720c41cec153e7db5f659a56d3a2a7cb38a239830e28f3aaba72"
     },
     "question/mcq-34586eb54c92e78d40ca0e18/trap@724af4f7cbfcd9ec912424015737c6ad022f07073e5eecbe71628b18a5d4fc05": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
@@ -37848,6 +37863,16 @@
       "locator": "PDF p. 9",
       "record": "4981ecad51b72a4075924da7ea05f90aea96772d93a489ada98e4e258ddfc826"
     },
+    "question/mcq-8789f92501af10e8280afc49/option/1@069850f604d79dcd982cc1f44c3d20dd29aad764291cd83f0f0ddb51870da548": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 8",
+      "record": "2741393012bf5394eddb47fbc2a1cc2aa29fda272ac9e97d00cdbff16a0693a5"
+    },
+    "question/mcq-8789f92501af10e8280afc49/option/1@1c80dd60bab603d094bf3e1f7fc391b358e85b51931d2afe0c431a27a86e5001": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 6",
+      "record": "f79cd548a1f5d3b08389ffb1327dd2c00a2e6be3e8f116188e7e01c66ba3c865"
+    },
     "question/mcq-8789f92501af10e8280afc49/option/1@28fb5753954d6f5cc37521a8fdabc44b109c8dc895c01a3f1fec19a74add86dc": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 8",
@@ -38678,6 +38703,11 @@
       "locator": "PDF p. 9",
       "record": "f82df17dd5abee611649efaeda47e4e0ef4e5430b791d2d7da842e07460ad10c"
     },
+    "question/mcq-c8b8bd78ba431224f319d57f/opening@f340f68bbdeced26e65d15a92fdcab1e27e44bad0204879ba72770a4371e4df9": {
+      "source": "required-reading/9Procedurefortreatingelderly.pdf",
+      "locator": "PDF p. 9",
+      "record": "f82df17dd5abee611649efaeda47e4e0ef4e5430b791d2d7da842e07460ad10c"
+    },
     "question/mcq-c8b8bd78ba431224f319d57f/option/0@18523049024637b46f7e156548398f9e345eed790ca4bf0efab6b140d40413e5": {
       "source": "required-reading/9Procedurefortreatingelderly.pdf",
       "locator": "PDF p. 8",
@@ -38899,6 +38929,11 @@
       "record": "068bc726e506e0f229476f3e5e05b9f27b523f2f7a279297b1e879dfc8dd9665"
     },
     "question/mcq-d2ff40cf73dadddd2214f235/option/0@88fb35802ceba00a85a591ae96e6c45f616c33980a6112d1f6dd00c35e552c9b": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "p. 35",
+      "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
+    },
+    "question/mcq-d2ff40cf73dadddd2214f235/option/0@a43446451e3edb39a259bb2263db729f3674a64fae6c7b79bceb6b79c2614495": {
       "source": "law/shnaton-2024.pdf",
       "locator": "p. 35",
       "record": "7f6779b2dc85d65590c7cdacf03013fefbae496ad27f857768aaf6ba367be4aa"
