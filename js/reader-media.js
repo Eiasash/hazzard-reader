@@ -690,6 +690,13 @@ function tableFromText(md,beforeRows,afterRows,number,chapter=reader.cid){
 // Turn line-start bullets into a list while retaining registered spans. A line that the print has numbered needs no dot.
 function cellList(cell){
   linesOfCell(cell);
+  // A line in brackets belongs to the line before it: 126 mg/dL (7 mmol/L).
+  for(const line of cell.querySelectorAll('.cell-line,li')){
+    if(!line.previousElementSibling||!/^\((?![\da-z]{1,3}\))/.test(tableText(line)))continue;
+    line.classList.add('cell-aside');
+    const lines=[...line.parentElement.children].filter(node=>node.matches('.cell-line,li')),alone=lines.filter(node=>!node.matches('.cell-aside')).length===1;
+    for(const node of lines)node.classList.toggle('cell-alone',alone);
+  }
   let numbered=false;
   for(const line of cell.querySelectorAll('.cell-line,li')){
     const mark=/^(?:(\d{1,2})|[a-zA-Z])[.)]\s+\S/.exec(tableText(line));
@@ -2321,7 +2328,8 @@ function showTable(table,markId,switching=false){
   tableDialog.dir=getComputedStyle(table).direction;tableDialog.lang=table.closest('[lang]')?.lang||document.documentElement.lang;
   const record=tableRecords.get(table),head=tableDialog.firstElementChild;
   head.querySelector('.table-bookmark')?.remove();
-   head.querySelector('strong').textContent=viewerTableTitle(table);
+   const name=head.querySelector('strong');name.textContent=viewerTableTitle(table);
+   raiseNoteLetter(name,table.closest('.reading-table-frame')?.querySelector('.reading-table-subject'));
    tableDialog.setAttribute('aria-label',viewerTableTitle(table,true));
    if(record)head.querySelector('.table-close').before(tableBookmarkButton(record,tableDialog.lang==='he'));
   stage.replaceChildren(enlarged);if(!tableDialog.open)HazzardControls.viewer(tableDialog);

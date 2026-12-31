@@ -2110,6 +2110,7 @@ body #reader #copy h1.chapter-canonical-title {
   & :is(td,th) :is(p,li,span,a,bdi,small) {font:inherit;overflow-wrap:normal;word-break:normal;hyphens:none}
   & :is(td,th) img {max-inline-size:100%;height:auto}
   & :is(td,th) :is(ul,ol) {padding-inline-start:18px;margin:0}
+  & :is(td,th) :is(ul,ol,li,p) {line-height:var(--table-line)!important}
   & :is(td,th) > .row-band {display:block;margin:-8px -8px 8px;padding:7px 8px;border-bottom:1px solid var(--grid-line)}
 }
 /* The table that opens a fold of the same name stands right under that name. */
@@ -2208,7 +2209,8 @@ body #reader #copy h1.chapter-canonical-title {
 }
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-label-column]:not(.visual-cards) tr > :first-child {inline-size:33.333%}
 :is(#copy,#mcqViewport,#flashcardView) table.visual-grid[data-short-names]:not(.visual-cards) tr > :first-child {inline-size:calc(var(--name-em) * 1em + 13px);padding-inline-end:4px}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .cell-value>.row-band {display:block}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .cell-value > .row-band {display:block;&:not(.cell-line,:first-child) {margin-block-start:10px}&:not(.cell-line) {margin-block-end:6px}}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .cell-value .reading-paragraph-break {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) .reading-table-image-alias {display:inline-block;inline-size:0;overflow:hidden}
 #tableViewer table.visual-grid {margin:0;inline-size:100%}
 #tableViewer .table-scroll {padding-inline:12px}
@@ -2258,6 +2260,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
   & :is(td,th) ul ul > li::before {content:"–"}
   & :is(.cell-line,li):is(.cell-numbered,.cell-lettered) {padding-inline-start:18px;text-indent:-18px;&::before {content:none}}
   & :is(.cell-line,li).cell-lettered {margin-inline-start:18px}
+  & :is(.cell-line,li):is(.cell-aside,.cell-alone)::before {content:none}
+  & :is(.cell-line,li).cell-alone:not(.row-band,.cell-lead) {padding-inline-start:0;margin-block:0}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .cell-line:last-child {margin-block-end:0}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards .cell-value > .cell-line.row-band {margin:-8px -8px 7px}

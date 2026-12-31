@@ -366,7 +366,7 @@ window.HazzardSections = (() => {
       } else if (row.level === 3 && inSection && title && !row.heading.closest('.reading-table-title')) row.number = section + '.' + (++sub);
       if (!row.number) continue;
       const words = [...row.heading.children].find(node => node.textContent.trim() && !node.matches('[hidden],.sr-only,.pg,.book-heading-prefix,.book-heading-prior,.print-note'));
-      (words || (row.heading.dataset.part ? null : row.heading))?.setAttribute('data-number', row.number);
+      (row.heading.dataset.part ? words : row.heading)?.setAttribute('data-number', row.number);
     }
   }
 
