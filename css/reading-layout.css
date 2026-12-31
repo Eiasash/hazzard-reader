@@ -74,9 +74,6 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
 #copy figcaption>p>em:only-child {font-style:normal}
 #copy figure>.figure-words {margin-block:.5em 0}
 
-/* Allow room for outside list markers at every Hebrew reading size. */
-#copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
-
 #copy figure.study-diagram {max-inline-size:100%;box-sizing:border-box;margin-inline:auto}
 .study-diagram svg {
   display:block;width:100%;max-inline-size:100%;height:auto;margin:auto;

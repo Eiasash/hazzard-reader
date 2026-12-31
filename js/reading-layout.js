@@ -1782,12 +1782,6 @@ window.HazzardReading = (() => {
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
     if(book){bookNotes(copy);placeBookMedia(copy,ch);placeOpenCorrections(copy,ch);}
-    for(const grid of copy.querySelectorAll('.reading-definition-grid')){
-      const block=grid.closest('.reading-table-frame');
-      let head=block.previousElementSibling;
-      while(head&&!head.matches('h2,h3'))head=head.previousElementSibling;
-      if(head?.matches('h3'))head.dataset.sectionHeading='';
-    }
     const hams=copy.querySelector(':scope > [data-reading-extra=hams]');
     if(hams){
       labelEnd(hams,'More on this from Ham’s Geriatrics');

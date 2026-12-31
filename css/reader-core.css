@@ -806,9 +806,6 @@ body #reader #copy figcaption :is(p,blockquote) {margin:0;border:0;padding:0;bac
 #copy figcaption>p>em:only-child {font-style:normal}
 #copy figure>.figure-words {margin-block:.5em 0}
 
-/* Allow room for outside list markers at every Hebrew reading size. */
-#copy [dir=rtl] > :is(ul,ol) {padding-inline-start:1.5em}
-
 #copy figure.study-diagram {max-inline-size:100%;box-sizing:border-box;margin-inline:auto}
 .study-diagram svg {
   display:block;width:100%;max-inline-size:100%;height:auto;margin:auto;
@@ -889,8 +886,8 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --column-size: 15px; --column-line: 19px; --chapter-size: 22px; --chapter-line: 28px;
   --part-size: 24px; --part-line: 30px; --section-size: 21px; --section-line: 28px; --small-size: 19px; --small-line: 25px;
   --heading-gap: 16px; --row-title-size: 17px; --row-title-line: 23px;
-  --name-size: 26px; --name-line: 32px; --sub-size: 17px; --sub-line: 23px;
-  --field-size: 13px; --field-line: 19px; --table-name: Georgia,"Noto Serif","Noto Serif Hebrew",serif;
+  --name-line: 32px; --sub-size: 17px; --sub-line: 23px;
+  --field-size: 13px; --field-line: 19px;
   --gutter: 18px; --line-width: 1px; --radius: 8px;
 }
 :root[data-theme=dark] {  --page: #101417; --surface: #171f24; --title: #b9dced; --blue: #9acbf0;
@@ -905,14 +902,14 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --column-size: 15.5px; --column-line: 20px; --chapter-size: 23px; --chapter-line: 29px;
   --part-size: 25.5px; --part-line: 32px; --section-size: 22.5px; --section-line: 30px; --small-size: 20.5px; --small-line: 27px;
   --row-title-size: 18px; --row-title-line: 24px;
-  --name-size: 28px; --name-line: 34px; --sub-size: 18.5px; --sub-line: 25px;
+  --name-line: 34px; --sub-size: 18.5px; --sub-line: 25px;
   --field-size: 13.5px; --field-line: 20px;
 }
 :root[data-text-size=large] {  --page-size: 19.5px; --page-line: 29.5px; --table-size: 16px; --table-line: 22px;
   --column-size: 17px; --column-line: 22px; --chapter-size: 24px; --chapter-line: 30px;
   --part-size: 27.5px; --part-line: 34px; --section-size: 24.5px; --section-line: 32px; --small-size: 22.5px; --small-line: 29px;
   --row-title-size: 19px; --row-title-line: 25px;
-  --name-size: 30px; --name-line: 37px; --sub-size: 20.5px; --sub-line: 27px;
+  --name-line: 37px; --sub-size: 20.5px; --sub-line: 27px;
   --field-size: 14.5px; --field-line: 22px;
 }
 :root {
@@ -933,7 +930,12 @@ body #reader #copy :is(.section-sources,.reading-sources,.law-sources) :is(a,spa
   --menu-title-line:calc(var(--menu-title-size) * 1.4);
   --type-heading:var(--section-size); --type-subhead:var(--small-size);
   --type-title:var(--chapter-size); --chrome:var(--type-small); --chrome-strong:var(--type-body);
-  --row-min:48px; --tap-min:44px; --prose-gap:14px;
+  --row-min:48px; --tap-min:44px;
+  /* Reading pages (Eias, 31.12.2026, "B: book titles"): the name, the parts and the sections in the book font. */
+  --title-font:"Noto Serif","Noto Serif Hebrew",Georgia,serif;
+  --name-size:calc(var(--page-size) * 1.67); --title-size:calc(var(--page-size) * 1.36);
+  --table-name-size:calc(var(--page-size) * 1.13); --card-size:calc(var(--page-size) * 1.02);
+  --prose-gap:12px; --list-gap:14px; --point-gap:6px; --list-indent:20px;
 }
 :root[data-text-size=medium]{--fs:1.125}
 :root[data-text-size=large]{--fs:1.25}
@@ -1094,7 +1096,6 @@ body #panel [data-pane=practice] .practice-today>.today-overdue :is(a,button) {c
 #mcqViewport .result-details ul > li > span {overflow-wrap:anywhere}
 #mcqViewport .result-details ul > li > a {display:inline-flex;align-items:center;min-block-size:44px;white-space:nowrap;color:var(--muted);text-decoration:underline;text-underline-offset:.15em}
 #copy .hams-notes-link a {display:inline-block;background:var(--soft);border-radius:12px;padding:5px 10px;font:500 var(--type-small)/1.4 var(--ui)}
-body #reader #copy :is(ul,ol):is(:dir(rtl),:has(>li[dir=rtl]:first-child)){padding-inline-start:1.6em}
 
 #statsViewport .stats-arc{animation:home-ring-entry .7s ease-out}
 #statsViewport .topic-performance-row{display:grid;grid-template-columns:minmax(0,1fr);gap:3px;width:100%;padding:9px 0;border-bottom:1px solid var(--rule);text-decoration:none}
@@ -1741,8 +1742,6 @@ body #reader #copy[data-chapter-id^=law] blockquote {
 }
 body #reader #copy[data-chapter-id^=law] blockquote>p {font:inherit;margin:0}
 body #reader #copy[data-chapter-id^=law] blockquote>p+p {margin-block-start:.5em}
-body #reader #copy[data-chapter-id^=law] :is(ul,ol) {padding-inline-start:1.4em}
-body #reader #copy[data-chapter-id^=law] li {margin-block:.25em;text-align:start}
 body #reader #copy[data-chapter-id^=law] .law-source-directory li {margin:0;padding-block:3px}
 body #reader #copy #study-key-numbers .reading-past-list {display:none!important}
 
@@ -1985,38 +1984,52 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 #copy.reading-copy :is(p,li,dd,blockquote) {font:inherit}
 #copy.reading-copy:not(.drug-index) :is(h2,h3,h4,h5,h6):not(summary *, .sr-only) {
-  padding:0;margin:22px 0 6px;color:var(--title);background:none;border:0;
+  padding:0;margin:24px 0 5px;color:var(--title);background:none;border:0;
   font:700 var(--sub-size)/var(--sub-line) var(--reading);
   text-align:start;text-wrap:wrap;
 }
-#copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
-  font-size:var(--section-size);line-height:var(--section-line);margin-block:32px 10px;
+#copy.reading-copy:not(.drug-index) h2:not(summary *, .sr-only) {
+  margin-block:34px 8px;font:700 var(--title-size)/var(--section-line) var(--title-font);
 }
+/* The third rank of the print, under a subtitle. */
+#copy.reading-copy:not(.drug-index) :is(h4,h5,h6):not(summary *, .sr-only) {margin-block:18px 4px;font-size:var(--page-size)}
+/* The number of a section, the same as in the Sections list (js/reader-sections.js). It is drawn, never text. */
+#copy [data-number]::before {content:attr(data-number) "  ";white-space:pre;color:var(--muted);font-weight:600;unicode-bidi:isolate}
 /* One order: the name of a part stands on a full-width ground over its first section, and the same parts divide the Key numbers. */
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before,
-#copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only) {
-  display:block;margin:32px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
-  background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--reading);
+#copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only),
+#copy.reading-copy:not(.drug-index) h2.part-title:not(summary *, .sr-only),
+body #reader #copy .law-lessons-part {
+  display:block;margin:34px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
+  background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--title-font);
 }
+body #reader #copy .law-lessons-part {margin-block-end:18px}
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before {content:attr(data-part);margin-block:0 18px}
 /* A subtitle that stands right under its section title. */
-#copy.reading-copy:not(.drug-index) > :is(h2,h3[data-section-heading]) + :is(h3:not([data-section-heading]),h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:0}
-#copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:22px 6px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
+#copy.reading-copy:not(.drug-index) h2 + :is(h3,h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:14px}
+#copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:24px 5px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
 #copy.reading-copy p.reading-subtitle:not(.reading-table-subject) :is(strong,b) {font:inherit}
 #copy.reading-copy:not(.drug-index) > h1 + :is(h2,h3):not(summary *, .sr-only),
-#copy.reading-copy:not(.drug-index) .law-lessons > .law-lesson:first-child > h2:first-child {margin-block-start:0}
+#copy.reading-copy:not(.drug-index) .law-lessons > :is(.law-lesson:first-child,.law-lessons-part + .law-lesson) > h2:first-child {margin-block-start:0}
 /* Keep a section heading with the first list, table or figure it introduces. */
 #copy.reading-copy :is(h2,h3,h4) + .reading-table-frame:not([hidden]) {margin-block-start:0}
 /* The chapter's name stands over its first paragraph. The bar above takes it over when it has scrolled away. */
 body #reader #copy h1.chapter-canonical-title {
-  margin:2px 0 12px;padding:0;color:var(--title);font:700 var(--name-size)/var(--name-line) var(--reading);text-align:start;text-wrap:wrap;
+  margin:2px 0 14px;padding:0;border-block-end:1px solid var(--line);color:var(--title);font:700 var(--name-size)/var(--name-line) var(--title-font);text-align:start;text-wrap:wrap;
 }
 #chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
-#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
-  margin-block:12px var(--prose-gap);padding-inline-start:22px;list-style-position:outside;
+#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata],table *) {
+  margin-block:0 var(--list-gap);padding-inline-start:var(--list-indent);list-style-position:outside;
+  & > li {margin-block:0 var(--point-gap);padding-inline-start:4px}
+  & li > :is(ul,ol) {margin-block:var(--point-gap) 4px}
 }
-#copy.reading-copy li+li {margin-block-start:5px}
+#copy.reading-copy ul:not(table *) {
+  & > li {list-style-type:disc}
+  li > & > li {list-style-type:"–  "}
+  li li > & > li {list-style-type:circle}
+}
+#copy.reading-copy ol:not(table *) ol > li {list-style-type:lower-alpha}
 #copy.reading-copy li::marker {color:var(--blue)}
 #copy.reading-copy ol > li::marker {font-weight:700}
 #copy.reading-copy .book-bullets > li > p:not([hidden]) {margin-block:0}
@@ -2052,18 +2065,12 @@ body #reader #copy h1.chapter-canonical-title {
   &[open] > summary::after {content:"−"}
 }
 #copy .print-note {
-  --control-hit-height:0px;--control-hit-width:0px;
-  display:inline-block;position:relative;vertical-align:baseline;
-  inline-size:7px;block-size:1px;padding:0;border:0;background:none;
-  font:0/0 var(--ui);overflow:visible;cursor:pointer;
+  --control-hit-height:0px;--control-hit-width:0px;min-block-size:0;min-inline-size:0;
+  position:relative;margin:0;margin-inline-start:.4em;padding:0;border:0;background:none;color:var(--muted);
+  font:400 13px/1 var(--ui);text-decoration:underline;text-underline-offset:.16em;cursor:pointer;
 }
-#copy .print-note-inline {margin-inline-start:-4px}
-#copy .print-note-tail {white-space:nowrap}
-#copy .print-note::before {
-  content:"";position:absolute;inset-inline-start:1.5px;inset-block-end:7px;
-  inline-size:4px;block-size:4px;border-radius:50%;background:var(--blue);
-}
-#copy .print-note::after {content:"";position:absolute;inset:-16px -7px -4px}
+#copy .print-note::after {content:"";position:absolute;inset:-14px -8px}
+#copy .reading-media-footer .print-note {margin:0}
 #copy .reading-practice-chapter {
   display:flex;align-items:center;justify-content:center;gap:7px;min-height:44px;margin:24px 0 14px;
   border-radius:var(--radius);background:var(--next);font:700 13px/19px var(--ui);color:var(--title);
@@ -2093,8 +2100,9 @@ body #reader #copy h1.chapter-canonical-title {
 }
 #copy.reading-copy p + .study-current-practice:not([hidden]) {margin-top:10px}
 /* What the exam wants, in the colour of the exam button. */
-#copy.reading-copy p.exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
-#copy p.exam-line .exam-word {color:var(--blue)}
+#copy.reading-copy .exam-line:not([hidden]) {margin-block:0 var(--prose-gap);padding:9px 13px;border-radius:10px;background:color-mix(in srgb,var(--blue) 14%,transparent)}
+#copy .exam-line .exam-word {color:var(--blue)}
+#copy.reading-copy .exam-line > :last-child {margin-block-end:0}
 #copy .study-current-practice .hook-heading {margin-bottom:var(--heading-gap)}
 #copy .study-current-practice .hook-heading .ic {color:var(--amber)}
 :is(#copy,#mcqViewport,#flashcardView) .mistake-trap .trap-label {color:var(--wrong)}
@@ -2107,7 +2115,7 @@ body #reader #copy h1.chapter-canonical-title {
   & > .reading-table-title {display:flow-root;margin:0 0 8px;text-align:start}
   & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--text);
-    font:700 var(--small-size)/var(--small-line) var(--table-name);
+    font:700 var(--table-name-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
   & > :is(img,svg):not([hidden]) {display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--radius)}
@@ -2212,7 +2220,7 @@ body #reader #copy h1.chapter-canonical-title {
   &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);grid-column:1;
-    color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:normal;
+    color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:anywhere;
   }
   /* A quiet name at the side, its text beside it. */
   &:not([data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
@@ -2260,7 +2268,7 @@ body #reader #copy h1.chapter-canonical-title {
 }
 
 /* Use normal list and paragraph spacing around standalone reading boxes. */
-#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
+#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:calc(-4px - var(--list-indent))}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap):not([hidden],details) {margin-block-end:var(--prose-gap)}
 /* A trap of two paragraphs in one box: the first carries the class again and must not bring a second frame. */
 #copy.reading-copy .mistake-trap > p.mistake-trap:not([hidden],details,:last-child) {margin:0 0 var(--prose-gap);padding:0;border:0;background:none;font:inherit}
@@ -2358,7 +2366,7 @@ body #reader #copy .dose-note-open :is(p,span,li,a) {font:inherit!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact] {font-size:0!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .table-case-word[data-case=exact]::before {content:attr(data-shown);font-size:var(--column-size)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView) table.visual-grid .row-band {font-weight:700!important}
-body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
+body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-block-end:4px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
 
 #copy .bidi-clinical, .bidi-clinical code {font:inherit;unicode-bidi:isolate;direction:ltr}
 
@@ -2379,7 +2387,7 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 .bidi-clinical [data-bidi-edge],.bidi-clinical bdi[dir=ltr] {unicode-bidi:normal}
 .bidi-clinical [data-bidi-edge=start]::before,.bidi-clinical [data-bidi-edge=end]::after {content:none}
 :is(#copy,#mcqViewport,#flashcardView) li.mistake-trap,
-:is(#copy,#mcqViewport,#flashcardView) li:has(> .mistake-trap) {list-style:none;margin-inline-start:-22px}
+:is(#copy,#mcqViewport,#flashcardView) li:has(> .mistake-trap) {list-style:none;margin-inline-start:calc(-4px - var(--list-indent))}
 /* Two independent paired-column lists in one printed table. */
 :is(#copy,#tableViewer) .parallel-pair-list {display:grid;gap:0}
 :is(#copy,#tableViewer) .parallel-pair-list :is(.parallel-pair-heading,.parallel-pair-row) {display:grid;grid-template-columns:minmax(0,1fr) minmax(54px,27%);gap:8px;align-items:start;padding-block:7px}
@@ -2431,7 +2439,7 @@ body #reader #copy .dose-note-open::first-letter {text-transform:uppercase}
 .reader-section-link .section-exam-count {margin-inline-start:auto;padding-inline:5px;color:var(--accent);font-size:var(--type-label);font-weight:600}
 #copy .study-question-row:has(+.study-question-row){margin-block-end:0}
 #copy .study-question-row + .study-question-row {margin-block-start:0;border-block-start:0}
-#copy.reading-copy p.article-question:not([hidden]) {margin-block-end:4px;font-weight:600}
+#copy.reading-copy p.article-question:not([hidden]) {margin-block-end:4px;color:var(--muted)}
 #copy .related-article-questions {margin-block-end:var(--prose-gap)}
 #copy .related-article-questions > p {margin-block:0}
 
@@ -2762,13 +2770,19 @@ body #panel.list-sheet[data-current-pane="contents"][open] {
   & .section-picker-list > li > .reader-section-link.is-active {color:var(--section-blue);font-weight:700}
   & .section-group.is-current-group > .section-group-head .section-number,
   & .section-picker-list > li > .reader-section-link.is-active .section-number {color:var(--section-blue)}
+  & .section-picker-list:has(.section-number) > li > .reader-section-link:not(:has(.section-number)),
+  & .section-picker-list:has(.section-number) > li > .section-group-head > .reader-section-link:not(:has(.section-number)) {padding-inline-start:48px}
   & .section-group-children {margin:2px 0 8px;padding:0;margin-inline-start:29px}
+  & .section-picker-list > li > .section-group-children:has(.section-number) {margin-inline-start:0}
+  & .section-group-children .section-number {flex-basis:29px}
   & .section-group-children .reader-section-link {
     min-height:38px;padding:3px 16px 3px 19px;padding-inline:19px 16px;
     font:400 calc(14px * var(--fs,1))/1.3 var(--ui);background:transparent;
   }
   & .section-group-children .reader-section-link.is-active {border-radius:0;color:var(--section-blue);font-weight:600;background:transparent}
   & .section-part > span {display:block;padding:14px 18px 4px;color:var(--section-muted);font:600 calc(13px * var(--fs,1))/1.35 var(--ui)}
+  & .section-picker-list > .section-part-row > .reader-section-link,
+  & .section-picker-list > .section-part-row > .section-group-head > .reader-section-link {padding-inline-start:18px;color:var(--section-muted);font:600 calc(13px * var(--fs,1))/1.35 var(--ui)}
   & .section-extra-start::before {content:"";display:block;height:1px;background:var(--section-line);margin:8px 18px}
 }
 html[data-theme=dark] body #panel.list-sheet[data-current-pane="contents"][open] {

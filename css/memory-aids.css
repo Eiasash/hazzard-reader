@@ -3,8 +3,6 @@
 .reading-copy .memory-aid p{margin:6px 0}
 .reading-copy .memory-aid-cue{color:var(--ink)}
 .reading-copy .memory-aid-group{font-weight:600}
-.reading-copy .memory-aid ul{margin:6px 0;padding-inline-start:18px}
-.reading-copy .memory-aid li{margin:3px 0}
 .reading-copy .memory-aid-note{font:400 var(--type-label)/1.45 var(--ui)}
 .memory-aids button{min-height:44px}
 .cram-chapter .memory-aids{margin:12px 0}

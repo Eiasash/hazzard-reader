@@ -142,39 +142,52 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 #copy.reading-copy :is(p,li,dd,blockquote) {font:inherit}
 #copy.reading-copy:not(.drug-index) :is(h2,h3,h4,h5,h6):not(summary *, .sr-only) {
-  padding:0;margin:22px 0 6px;color:var(--title);background:none;border:0;
+  padding:0;margin:24px 0 5px;color:var(--title);background:none;border:0;
   font:700 var(--sub-size)/var(--sub-line) var(--reading);
   text-align:start;text-wrap:wrap;
 }
-#copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
-  font-size:var(--section-size);line-height:var(--section-line);margin-block:32px 10px;
+#copy.reading-copy:not(.drug-index) h2:not(summary *, .sr-only) {
+  margin-block:34px 8px;font:700 var(--title-size)/var(--section-line) var(--title-font);
 }
+/* The third rank of the print, under a subtitle. */
+#copy.reading-copy:not(.drug-index) :is(h4,h5,h6):not(summary *, .sr-only) {margin-block:18px 4px;font-size:var(--page-size)}
+/* The number of a section, the same as in the Sections list (js/reader-sections.js). It is drawn, never text. */
+#copy [data-number]::before {content:attr(data-number) "  ";white-space:pre;color:var(--muted);font-weight:600;unicode-bidi:isolate}
 /* One order: the name of a part stands on a full-width ground over its first section, and the same parts divide the Key numbers. */
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before,
 #copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only),
-#copy.reading-copy:not(.drug-index) h2.part-title:not(summary *, .sr-only) {
-  display:block;margin:32px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
-  background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--reading);
+#copy.reading-copy:not(.drug-index) h2.part-title:not(summary *, .sr-only),
+body #reader #copy .law-lessons-part {
+  display:block;margin:34px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
+  background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--title-font);
 }
+body #reader #copy .law-lessons-part {margin-block-end:18px}
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before {content:attr(data-part);margin-block:0 18px}
 /* A subtitle that stands right under its section title. */
-#copy.reading-copy:not(.drug-index) > :is(h2,h3[data-section-heading]) + :is(h3:not([data-section-heading]),h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:0}
-#copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:22px 6px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
+#copy.reading-copy:not(.drug-index) h2 + :is(h3,h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:14px}
+#copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:24px 5px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}
 #copy.reading-copy p.reading-subtitle:not(.reading-table-subject) :is(strong,b) {font:inherit}
 #copy.reading-copy:not(.drug-index) > h1 + :is(h2,h3):not(summary *, .sr-only),
-#copy.reading-copy:not(.drug-index) .law-lessons > .law-lesson:first-child > h2:first-child {margin-block-start:0}
+#copy.reading-copy:not(.drug-index) .law-lessons > :is(.law-lesson:first-child,.law-lessons-part + .law-lesson) > h2:first-child {margin-block-start:0}
 /* Keep a section heading with the first list, table or figure it introduces. */
 #copy.reading-copy :is(h2,h3,h4) + .reading-table-frame:not([hidden]) {margin-block-start:0}
 /* The chapter's name stands over its first paragraph. The bar above takes it over when it has scrolled away. */
 body #reader #copy h1.chapter-canonical-title {
-  margin:2px 0 12px;padding:0;color:var(--title);font:700 var(--name-size)/var(--name-line) var(--reading);text-align:start;text-wrap:wrap;
+  margin:2px 0 14px;padding:0;border-block-end:1px solid var(--line);color:var(--title);font:700 var(--name-size)/var(--name-line) var(--title-font);text-align:start;text-wrap:wrap;
 }
 #chapterHeader.name-on-page #chapterHeaderTitle {opacity:0}
 #copy.reading-copy p:not([hidden],.meta,.eyebrow) {margin-block:0 var(--prose-gap)}
-#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata]) {
-  margin-block:12px var(--prose-gap);padding-inline-start:22px;list-style-position:outside;
+#copy.reading-copy:not(.drug-index) :is(ul,ol):not(.rows,.exam-links,.law-source-list,[data-reader-metadata],table *) {
+  margin-block:0 var(--list-gap);padding-inline-start:var(--list-indent);list-style-position:outside;
+  & > li {margin-block:0 var(--point-gap);padding-inline-start:4px}
+  & li > :is(ul,ol) {margin-block:var(--point-gap) 4px}
 }
-#copy.reading-copy li+li {margin-block-start:5px}
+#copy.reading-copy ul:not(table *) {
+  & > li {list-style-type:disc}
+  li > & > li {list-style-type:"–  "}
+  li li > & > li {list-style-type:circle}
+}
+#copy.reading-copy ol:not(table *) ol > li {list-style-type:lower-alpha}
 #copy.reading-copy li::marker {color:var(--blue)}
 #copy.reading-copy ol > li::marker {font-weight:700}
 #copy.reading-copy .book-bullets > li > p:not([hidden]) {margin-block:0}
@@ -260,7 +273,7 @@ body #reader #copy h1.chapter-canonical-title {
   & > .reading-table-title {display:flow-root;margin:0 0 8px;text-align:start}
   & > .reading-table-title .reading-table-subject {
     display:inline;overflow-wrap:break-word;margin:0;padding:0;border:0;color:var(--text);
-    font:700 var(--small-size)/var(--small-line) var(--table-name);
+    font:700 var(--table-name-size)/var(--small-line) var(--reading);
     & :is(strong,b,em,a,p,span,bdi,cite,small) {font:inherit;color:inherit}
   }
   & > :is(img,svg):not([hidden]) {display:block;max-width:100%;height:auto;margin:0 auto;border-radius:var(--radius)}
@@ -413,7 +426,7 @@ body #reader #copy h1.chapter-canonical-title {
 }
 
 /* Use normal list and paragraph spacing around standalone reading boxes. */
-#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:-22px}
+#copy li:has(> :is(.mistake-trap,.study-current-practice):only-child) {list-style:none;margin-inline-start:calc(-4px - var(--list-indent))}
 #copy.reading-copy :is(.study-current-practice,.mistake-trap):not([hidden],details) {margin-block-end:var(--prose-gap)}
 /* A trap of two paragraphs in one box: the first carries the class again and must not bring a second frame. */
 #copy.reading-copy .mistake-trap > p.mistake-trap:not([hidden],details,:last-child) {margin:0 0 var(--prose-gap);padding:0;border:0;background:none;font:inherit}
@@ -532,7 +545,7 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 .bidi-clinical [data-bidi-edge],.bidi-clinical bdi[dir=ltr] {unicode-bidi:normal}
 .bidi-clinical [data-bidi-edge=start]::before,.bidi-clinical [data-bidi-edge=end]::after {content:none}
 :is(#copy,#mcqViewport,#flashcardView) li.mistake-trap,
-:is(#copy,#mcqViewport,#flashcardView) li:has(> .mistake-trap) {list-style:none;margin-inline-start:-22px}
+:is(#copy,#mcqViewport,#flashcardView) li:has(> .mistake-trap) {list-style:none;margin-inline-start:calc(-4px - var(--list-indent))}
 /* Two independent paired-column lists in one printed table. */
 :is(#copy,#tableViewer) .parallel-pair-list {display:grid;gap:0}
 :is(#copy,#tableViewer) .parallel-pair-list :is(.parallel-pair-heading,.parallel-pair-row) {display:grid;grid-template-columns:minmax(0,1fr) minmax(54px,27%);gap:8px;align-items:start;padding-block:7px}
@@ -584,7 +597,7 @@ body #reader #copy .dose-note-open::before {content:'Note';display:block;margin-
 .reader-section-link .section-exam-count {margin-inline-start:auto;padding-inline:5px;color:var(--accent);font-size:var(--type-label);font-weight:600}
 #copy .study-question-row:has(+.study-question-row){margin-block-end:0}
 #copy .study-question-row + .study-question-row {margin-block-start:0;border-block-start:0}
-#copy.reading-copy p.article-question:not([hidden]) {margin-block-end:4px;font-weight:600}
+#copy.reading-copy p.article-question:not([hidden]) {margin-block-end:4px;color:var(--muted)}
 #copy .related-article-questions {margin-block-end:var(--prose-gap)}
 #copy .related-article-questions > p {margin-block:0}
 

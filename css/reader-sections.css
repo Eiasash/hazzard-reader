@@ -67,6 +67,7 @@
     font:600 var(--type-label)/1.4 var(--ui);
   }
   #readerSectionOutline .section-nested button { font-weight: 400; }
+  #readerSectionOutline .section-number { flex: none; color: var(--muted); font-weight: 400; font-variant-numeric: tabular-nums; }
   #readerSectionOutline .reader-section-link { flex-wrap:wrap; column-gap:8px; row-gap:2px; }
   #readerSectionOutline .reader-section-link bdi { min-inline-size:0; overflow-wrap:normal; word-break:normal; }
   /* Only the section being read is filled; hover underlines, so two items never look current. */
