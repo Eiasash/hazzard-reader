@@ -775,8 +775,7 @@ window.HazzardReading = (() => {
   function arrangeSources(fold){
     const {textDir,formatSourceItem}=HazzardChapterContent;
     const direction=node=>textDir(clean(node.textContent));
-    fold.dir=direction(fold);
-    fold.firstElementChild.dir=fold.dir;
+    fold.dir=fold.firstElementChild.dir=direction(fold.firstElementChild);
     for(const row of fold.querySelectorAll(':scope > div:not([popover])'))row.dir=direction(row);
     for(const item of fold.querySelectorAll('.source-item'))formatSourceItem(item);
   }
@@ -1432,7 +1431,16 @@ window.HazzardReading = (() => {
           const part=at?node.splitText(at):node;
           if(remaining<part.length)part.splitText(remaining);
           const bold=document.createElement('strong');bold.className='practice-inline-label'+(/ and now/i.test(match[0])?' practice-both':'');
-          if(remaining===match[0].length&&/^now:/i.test(match[0]))part.before(document.createElement('br'));
+          if(remaining===match[0].length&&/^now:/i.test(match[0])){
+            const stop=nodes.slice(0,nodes.indexOf(node)+(at?1:0)).findLast(n=>n.data.trim()),end=stop?.data.match(/[;,](?=\s*$)/);
+            if(end){
+              const sign=end.index?stop.splitText(end.index):stop;if(sign.length>1)sign.splitText(1);
+              const shown=document.createElement('span'),printed=document.createElement('span');
+              shown.className='reader-symbol';shown.dataset.shown='.';printed.className='reader-symbol-original';
+              sign.before(shown);printed.append(sign);shown.append(printed);
+            }
+            part.before(document.createElement('br'));
+          }
           part.before(bold);bold.append(part);remaining-=part.length;
           if(!remaining)break;
           at=0;
@@ -1703,7 +1711,8 @@ window.HazzardReading = (() => {
     if(source){delete source.dataset.readingFullOnly;copy.append(source);}
     const quirks=copy.querySelector(':scope > [data-reading-extra=quirks]');
     if(quirks&&!quirks.querySelector('[data-marked]'))quirks.hidden=true;
-    for(const fold of copy.querySelectorAll('details[data-reading-extra=israel]'))openBlock(fold,'h2');
+    for(const fold of copy.querySelectorAll('details[data-reading-extra=israel]'))
+      openBlock(fold,'h2').firstElementChild.classList.add('part-title');
     for(const old of copy.querySelectorAll('.book-section-notes'))old.remove();
     readingBoxes(copy);
     const years=await sittings();

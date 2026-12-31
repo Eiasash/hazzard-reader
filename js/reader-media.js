@@ -1344,7 +1344,7 @@ function layoutGrid(table){
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
   // In the card form the column names stand small at the side, in a column as wide as their longest word.
-  const field=Math.max(0,...fields.flatMap(text=>text.split(/\s+/)).map(boldWidth));
+  const field=Math.max(0,...fields.flatMap(text=>text.split(/\s+|(?<=[/–-])/)).map(boldWidth));
   if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,8.6).toFixed(2)+' * var(--field-size) + 2px)');
   if(columns===2){
     const lengths=rows.filter(row=>row.cells.length===2).map(row=>[...row.cells].map(cell=>tableText(cell).length));
@@ -1566,16 +1566,15 @@ function previewRows(box,grid){
   const rows=[...grid.tBodies].flatMap(body=>[...body.rows]);
   const entries=rows.filter(row=>!row.hidden&&!row.hasAttribute('data-group-band')&&(!row.hasAttribute('data-table-heading-copy')||
     row.matches('[data-mark-key],[data-marked],.reading-revealed-target')||row.querySelector('[data-mark-key],[data-marked]')));
-  // On Summary and Revision up to twelve rows stand whole, and a longer table names what it hides: he took the first
-  // six rows for the whole table (Eias, 31.12.2026). A Book table keeps its count.
-  const study=/\ds$/.test(box.closest('#copy')?.dataset.chapterId||'');
-  if(entries.length<=(study?12:8))return;
-  const kept=study?8:6;
+  // Up to twelve rows stand whole, and a longer table names what it hides: he took the first six rows for the whole
+  // table. A printed table of the Book stands whole (Eias, 31.12.2026).
+  if(entries.length<=12||/^\d+$/.test(box.closest('#copy')?.dataset.chapterId||''))return;
+  const kept=8;
   const he=box.dir==='rtl';
   const hidden=[...new Set(entries.slice(kept).map(row=>tableText(row.cells[0]).replace(/\s+/g,' ').trim()).filter(Boolean))];
   let names='';
   for(const name of hidden){if(names&&names.length+name.length>110){names+=' …';break;}names+=(names?', ':'')+name;}
-  const all=study&&names?he?'עוד '+(entries.length-kept)+' שורות: '+names:'Show '+(entries.length-kept)+' more: '+names:
+  const all=names?he?'עוד '+(entries.length-kept)+' שורות: '+names:'Show '+(entries.length-kept)+' more: '+names:
     he?'הצגת כל '+entries.length+' השורות':'Show all '+entries.length+' rows';
   const less=he?'הצגת פחות שורות':'Show fewer rows';
   const more=visualAction(all,'reading-more-rows',()=>expand(!box.hasAttribute('data-expanded')));

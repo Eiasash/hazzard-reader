@@ -151,7 +151,8 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 }
 /* One order: the name of a part stands on a full-width ground over its first section, and the same parts divide the Key numbers. */
 #copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before,
-#copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only) {
+#copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only),
+#copy.reading-copy:not(.drug-index) h2.part-title:not(summary *, .sr-only) {
   display:block;margin:32px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
   background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--reading);
 }
@@ -369,7 +370,7 @@ body #reader #copy h1.chapter-canonical-title {
   &[data-columns="2"] tbody tr > [data-column]::before {content:none}
   & tr > [data-column]::before {
     display:block;content:attr(data-column);grid-column:1;
-    color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:normal;
+    color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui);overflow-wrap:anywhere;
   }
   /* A quiet name at the side, its text beside it. */
   &:not([data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {

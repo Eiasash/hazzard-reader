@@ -221,6 +221,9 @@ function readableBoundaries(text){
 function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
   const cuts=[];
   const sentences=window.HazzardHighlighter?.sentences;
+  // A new paragraph names its subject: it never opens with a word that points back.
+  const pointsBack=/^["“(\s]*(?:It|Its|This|These|Those|They|Their|Them|Such|However|Therefore|Thus|Then|Also|Similarly|Likewise|In (?:addition|fact|contrast|turn|this|these|such|either)|The (?:majority|former|latter|same)|Both|Each of|Neither|Moreover|Furthermore|Nevertheless|Nonetheless|Additionally|Consequently|For (?:example|instance))\b/u;
+  const words=part=>part.trim().split(/\s+/u).length;
   function split(part,offset){
     const total=lines(part);if(total<=limit)return;
     const ranges=sentences?.(part)||[...new Intl.Segmenter(undefined,{granularity:'sentence'}).segment(part)].map(s=>({text:s.segment,start:s.index}));
@@ -233,7 +236,8 @@ function readableCuts(text,lines,limit,book,safe=readableBoundaries(text)){
     if(book&&!candidates.some(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2)){
       candidates=[...part.matchAll(/;\s+(?=\S)/gu)].map(m=>m.index+m[0].length).filter(at=>safe(offset+at));
     }
-    candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2);
+    candidates=candidates.filter(at=>lines(part.slice(0,at))>=2&&lines(part.slice(at))>=2&&
+      (!book||words(part.slice(0,at))>=12&&words(part.slice(at))>=12&&!pointsBack.test(part.slice(at))));
     if(!candidates.length)return;
     const at=candidates.reduce((best,n)=>Math.abs(lines(part.slice(0,n))-total/2)<Math.abs(lines(part.slice(0,best))-total/2)?n:best);
     cuts.push(offset+at);split(part.slice(0,at),offset);split(part.slice(at),offset+at);

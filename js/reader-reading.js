@@ -159,7 +159,8 @@ function chapterNavigation(mcq){
     modes.append(questions);
   }
   if(harrison)return;
-  const sequence=isStudy?summaryChapters():orderedChapters;
+  // The electives stand last in the list of chapters. In the chain they keep the place of their number.
+  const sequence=[...isStudy?summaryChapters():orderedChapters].sort((a,b)=>(Number(a.number)||Infinity)-(Number(b.number)||Infinity)||0);
   if(currentMode==='questions'||copy.dataset.notLoaded)return;
   const next=sequence[sequence.indexOf(chapter)+1];
    HazzardReading.finish(copy,{next,readButton:readingToggle(cid),
