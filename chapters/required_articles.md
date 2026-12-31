@@ -528,7 +528,7 @@ Hospice criteria (survival under 6 months) need **both**:
 
 <div data-article-note></div>
 
-These criteria do not reliably predict survival over the next six months; offer palliative care when comfort is wanted.
+Offer palliative care when comfort is wanted, not by the six-month estimate.
 
 ### Eating problems and infections: the commonest complications
 
@@ -542,7 +542,7 @@ Feed by hand for comfort and contact with caregivers. Tube feeding is not recomm
 
 ### Antibiotics for pneumonia
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Antibiotics for pneumonia?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-afc59f4904977cff5ceae519"><span>December 2021 Q68</span> Longer life, or more comfort?</a></p>
 
 Antibiotic use was associated with longer survival but more discomfort. Survival averaged **273 days** longer, by any route. No randomized trials.
 
