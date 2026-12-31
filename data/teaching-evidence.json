@@ -1023726,104 +1023726,6 @@
       "firstSix": "Furthermore frail CHS participants were more",
       "sha256": "c77f928703217d79cf29f47f13e9e1bbbed9d81c0fe6ca7fdd431c7dedd6ca57"
     },
-    "study/60s/row/112cf85924702861c85e@17e04f4ae7968e14c680d46913b3a3cd17490a832e43ef4acf03036aebc7e958": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Limitations of Use AUVELITY is not",
-      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c"
-    },
-    "study/60s/row/112cf85924702861c85e@1e0555160d71f0cb0b03bb438587ace7d4bce40571dedf89c758d2470583bb6c": {
-      "source": "guidelines/PMC13674975-2026-review-dextromethorphan-bupropion-agitation-Alzheimer-DrugsInContext.md",
-      "locator": "section: Editorial",
-      "firstSix": "The investigators found that dextromethorphan/bupropion in",
-      "sha256": "c5b670f15014e68c281138f529f610196f2eb9df4825bd6b048cb74dc43ea961",
-      "also": [
-        {
-          "source": "guidelines/Axsome-2024-12-30-ADVANCE-2-ACCORD-2-topline-press-release-SEC.md",
-          "locator": "section: Press release",
-          "firstSix": "The ADVANCE-2 Phase 3 trial did",
-          "sha256": "81fc94f4eb2bd15ae45859d998dc9c1812ba32c62470a6d3d9478dc84f071179"
-        },
-        {
-          "source": "guidelines/PublicCitizen-WorstPills-2026-Auvelity-agitation-Alzheimer.md",
-          "locator": "section: Article",
-          "firstSix": "After five weeks the participants in",
-          "sha256": "88838e4c5aeff345c34ecf8b3824b7752cc37bc5bf7c7fcf879fb79a7ac21fde"
-        }
-      ]
-    },
-    "study/60s/row/112cf85924702861c85e@2a941ac1e3d98a917a9a0a8fe54701e74d1c9fcc8b72dfd0a43e2ab2370f3ff6": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "On day 8 increase to AUVELITY",
-      "sha256": "926e4b6b20331360aaec6643e5b91cdae452973011a5dd690f0014895678f7dd"
-    },
-    "study/60s/row/112cf85924702861c85e@58d2a8a0a2e276eec4798d4332e2779be227786f5e333994e817e454b9021e58": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 5",
-      "firstSix": "with a seizure disorder see Warnings",
-      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-          "locator": "PDF p. 13",
-          "firstSix": "Intervention AUVELITY is contraindicated in patients",
-          "sha256": "0974dbc7b02751c086013b9db89312ad6b2a0b03abba8c834b90972c5bbf3f38"
-        }
-      ]
-    },
-    "study/60s/row/112cf85924702861c85e@6e46d18f6be2eabe455cd76e2909bd6029011de62e81fd9bc1f1401bef8d5a39": {
-      "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
-      "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
-      "firstSix": "More Press Announcements For Immediate Release",
-      "sha256": "9c635898cd1579d66bdc1f9d4ebfb5087176163ad9600d12434e18838533351f"
-    },
-    "study/60s/row/112cf85924702861c85e@90622fa68a6794e21172722d7f7c1e496133b05d5f7a8732555cac7ea53618d3": {
-      "source": "guidelines/PubMed-42908047-Widera-Covinsky-2026-JAGS-dextromethorphan-bupropion-avoid.md",
-      "locator": "section: Record",
-      "firstSix": "Widera and Covinsky Journal of the",
-      "sha256": "ede474e9ed15a6a774b7c75df5285d991de6e3778c97d7ef03ccb9e5b9a21298"
-    },
-    "study/60s/row/112cf85924702861c85e@ab11c75e7e480929395b173ac59b76c67ca481f5e2d9644a19b9e2b2cb5cb81e": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 8",
-      "firstSix": "In a short-term controlled study of",
-      "sha256": "7431ea2fe175a4aedf66f6bf939b526fecd2d412d2b8d4b253911f7dcd322be7"
-    },
-    "study/60s/row/112cf85924702861c85e@bbf49ee79efae04e5073615e0e0393fee2063714a484fcb422951601587b9b39": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "The recommended starting dose is AUVELITY",
-      "sha256": "3c214ef34a169def706683ed760835bff9da5a9b39b38af0b3966001b82551a5",
-      "also": [
-        {
-          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
-          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
-          "firstSix": "The drug is the first FDA-approved",
-          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
-        }
-      ]
-    },
-    "study/60s/row/112cf85924702861c85e@c1f65c8c4ede1ae86ecf759954366ebf6cac89606d18f1c5607f23d73a3551b8": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 4",
-      "firstSix": "2.4 Dosage Recommendations in Patients with",
-      "sha256": "8ca6af8a05b740cd159b1aa76a12920348fa24e9e65528ca5c4dbd874190a16b",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-          "locator": "PDF p. 4",
-          "firstSix": "On day 8 increase to the",
-          "sha256": "f1538053196f0bf3a10889da435ce26462014e6145902a7308eb5f46e5a2c4a1"
-        }
-      ]
-    },
-    "study/60s/row/112cf85924702861c85e@eea52fc455e006d230ab151096c42475024b2d273b7acf096a929d3cb55369a1": {
-      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "On day 15 after starting AUVELITY",
-      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618"
-    },
     "study/60s/row/ba150bdc5db211208785@11c6e680993b06aa14ac337015e796bf87050f30dc123c9ca070e6f2235a8506": {
       "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
       "locator": "PDF p. 5",
@@ -1023918,20 +1023820,6 @@
       "firstSix": "Patients had at least one of",
       "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba"
     },
-    "study/62s/sentence/32d0836b43d367d832c7@32d0836b43d367d832c75e5352f3935de7b7420cd3131e1daeaf0dba602eaabd": {
-      "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
-      "locator": "section: Abstract",
-      "firstSix": "Patients had at least one of",
-      "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba",
-      "also": [
-        {
-          "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
-          "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
-          "firstSix": "Participants had a recent non-cardioembolic ischemic",
-          "sha256": "940f9b65c58d9656cd04090ce1b09431855be0a6ce39a564bf588607ea7314b3"
-        }
-      ]
-    },
     "study/62s/sentence/f726f1bca1bb5190344f@f726f1bca1bb5190344fb8f43193ce958ab099a2f2fb5283dbf21d3827602924": {
       "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
       "locator": "section: Abstract",
@@ -1023943,6 +1023831,130 @@
           "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
           "firstSix": "The overall rate of major bleeding",
           "sha256": "15cbd78ad02d768ef70a3e6ce74067898e13ec0cf95353476b3eccdc53dec6bc"
+        }
+      ]
+    },
+    "study/60s/row/711d84df5049c076a316@17e04f4ae7968e14c680d46913b3a3cd17490a832e43ef4acf03036aebc7e958": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Limitations of Use AUVELITY is not",
+      "sha256": "fbc3c95a73818fcc216092af6fab5a96681df502a13c873304855e8e1305768c"
+    },
+    "study/60s/row/711d84df5049c076a316@1e0555160d71f0cb0b03bb438587ace7d4bce40571dedf89c758d2470583bb6c": {
+      "source": "guidelines/PMC13674975-2026-review-dextromethorphan-bupropion-agitation-Alzheimer-DrugsInContext.md",
+      "locator": "section: Editorial",
+      "firstSix": "The investigators found that dextromethorphan/bupropion in",
+      "sha256": "c5b670f15014e68c281138f529f610196f2eb9df4825bd6b048cb74dc43ea961",
+      "also": [
+        {
+          "source": "guidelines/Axsome-2024-12-30-ADVANCE-2-ACCORD-2-topline-press-release-SEC.md",
+          "locator": "section: Press release",
+          "firstSix": "The ADVANCE-2 Phase 3 trial did",
+          "sha256": "81fc94f4eb2bd15ae45859d998dc9c1812ba32c62470a6d3d9478dc84f071179"
+        },
+        {
+          "source": "guidelines/PublicCitizen-WorstPills-2026-Auvelity-agitation-Alzheimer.md",
+          "locator": "section: Article",
+          "firstSix": "After five weeks the participants in",
+          "sha256": "88838e4c5aeff345c34ecf8b3824b7752cc37bc5bf7c7fcf879fb79a7ac21fde"
+        }
+      ]
+    },
+    "study/60s/row/711d84df5049c076a316@2a941ac1e3d98a917a9a0a8fe54701e74d1c9fcc8b72dfd0a43e2ab2370f3ff6": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "On day 8 increase to AUVELITY",
+      "sha256": "926e4b6b20331360aaec6643e5b91cdae452973011a5dd690f0014895678f7dd"
+    },
+    "study/60s/row/711d84df5049c076a316@58d2a8a0a2e276eec4798d4332e2779be227786f5e333994e817e454b9021e58": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 5",
+      "firstSix": "with a seizure disorder see Warnings",
+      "sha256": "50ec1c330f8d416475c84a4b035839a487eaa3c7ffa76ac022a260d38f562209",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 13",
+          "firstSix": "Intervention AUVELITY is contraindicated in patients",
+          "sha256": "0974dbc7b02751c086013b9db89312ad6b2a0b03abba8c834b90972c5bbf3f38"
+        }
+      ]
+    },
+    "study/60s/row/711d84df5049c076a316@6e46d18f6be2eabe455cd76e2909bd6029011de62e81fd9bc1f1401bef8d5a39": {
+      "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
+      "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
+      "firstSix": "More Press Announcements For Immediate Release",
+      "sha256": "9c635898cd1579d66bdc1f9d4ebfb5087176163ad9600d12434e18838533351f"
+    },
+    "study/60s/row/711d84df5049c076a316@90622fa68a6794e21172722d7f7c1e496133b05d5f7a8732555cac7ea53618d3": {
+      "source": "guidelines/PubMed-42908047-Widera-Covinsky-2026-JAGS-dextromethorphan-bupropion-avoid.md",
+      "locator": "section: Record",
+      "firstSix": "Widera and Covinsky Journal of the",
+      "sha256": "ede474e9ed15a6a774b7c75df5285d991de6e3778c97d7ef03ccb9e5b9a21298"
+    },
+    "study/60s/row/711d84df5049c076a316@a4735f583e2ee64ede8d505192c480da7cf78586141840e125f47d3392924e62": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "2.4 Dosage Recommendations in Patients with",
+      "sha256": "8ca6af8a05b740cd159b1aa76a12920348fa24e9e65528ca5c4dbd874190a16b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "On day 8 increase to the",
+          "sha256": "f1538053196f0bf3a10889da435ce26462014e6145902a7308eb5f46e5a2c4a1"
+        },
+        {
+          "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+          "locator": "PDF p. 19",
+          "firstSix": "AUVELITY is not recommended in patients",
+          "sha256": "9425d8dbe62e1355357e08b12ee218f5eb70aeab68fc66e4f3f9719532fbefb9"
+        }
+      ]
+    },
+    "study/60s/row/711d84df5049c076a316@ab11c75e7e480929395b173ac59b76c67ca481f5e2d9644a19b9e2b2cb5cb81e": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "In a short-term controlled study of",
+      "sha256": "7431ea2fe175a4aedf66f6bf939b526fecd2d412d2b8d4b253911f7dcd322be7"
+    },
+    "study/60s/row/711d84df5049c076a316@bbf49ee79efae04e5073615e0e0393fee2063714a484fcb422951601587b9b39": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "The recommended starting dose is AUVELITY",
+      "sha256": "3c214ef34a169def706683ed760835bff9da5a9b39b38af0b3966001b82551a5",
+      "also": [
+        {
+          "source": "guidelines/FDA-2026-04-30-Auvelity-AD-agitation-approval-press-release.html",
+          "locator": "section: FDA Approves First Non-Antipsychotic Drug to Treat Agitation Associated with Dementia",
+          "firstSix": "The drug is the first FDA-approved",
+          "sha256": "d32c6f7e3d60d4e83968014e0c950a41354f2f4778521a359cb356135b7b3972"
+        }
+      ]
+    },
+    "study/60s/row/711d84df5049c076a316@eea52fc455e006d230ab151096c42475024b2d273b7acf096a929d3cb55369a1": {
+      "source": "guidelines/FDA-label-Auvelity-dextromethorphan-bupropion-2026.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "On day 15 after starting AUVELITY",
+      "sha256": "843a31222224817e552bfaf7bd8163bdf748eae4c829a5b8ab90fb35e7162618"
+    },
+    "study/62s/sentence/05fcd588cfeb04ac7ab5@05fcd588cfeb04ac7ab57f55ae5c5363f4a770dddd53e90e34f4f4036fb01725": {
+      "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
+      "locator": "section: Abstract",
+      "firstSix": "Patients had at least one of",
+      "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba",
+      "also": [
+        {
+          "source": "guidelines/PubMed-41614533-2026-OCEANIC-STROKE-rationale-design-baseline.md",
+          "locator": "section: Abstract",
+          "firstSix": "Oral faCtor Eleven A iNhibitor asundexian",
+          "sha256": "5d9428b645251b0197095798d5d0a6c33be9b8c9f0453f9e3e4cab93f3d3fb32"
+        },
+        {
+          "source": "guidelines/FDA-2026-11-09-Sunharbo-asundexian-approval-bulletin.html",
+          "locator": "section: FDA Approves First Factor Xla Inhibitor to Help Prevent Stroke in Certain Adults at High Risk",
+          "firstSix": "Participants had a recent non-cardioembolic ischemic",
+          "sha256": "940f9b65c58d9656cd04090ce1b09431855be0a6ce39a564bf588607ea7314b3"
         }
       ]
     }
