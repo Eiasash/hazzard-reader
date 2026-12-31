@@ -689,6 +689,8 @@
     ["47s", "line", "", "Perianal dextranomer microspheres with hyaluronic", "injectables showed no benefit).", "Combination · Fecal incontinence"]
   ],
   "dextromethorphan": [
+    ["60s", "row", "Dextromethorphan with bupropion", "One tablet of 30/105 mg", null, null],
+    ["60s", "row", "Dextromethorphan with bupropion", "For agitation in Alzheimer disease", null, "@"],
     ["61s", "line", "", "Adjuncts and on-demand rescue: Rasagiline", null, null]
   ],
   "dextrose": [
