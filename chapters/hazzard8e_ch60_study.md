@@ -34,7 +34,7 @@ An acute change usually needs a blood count, metabolic panel and liver tests. Te
 
 **Evening unrest with rubbing of the legs** may be restless legs, which he cannot describe.
 
-Do **not** treat asymptomatic bacteriuria without urinary or systemic signs (Ham's, not Hazzard).
+Do **not** treat asymptomatic bacteriuria without urinary or systemic signs, except before an invasive urologic procedure (Hazzard and Ham's).
 
 The caregiver fills in the Neuropsychiatric Inventory-Questionnaire (**NPI-Q**): how severe each of 12 symptoms is, and how much it distresses the caregiver. For agitation without psychosis, the Cohen-Mansfield Agitation Inventory is another choice (APA guideline).
 
@@ -109,9 +109,9 @@ Otherwise, unless there is an emergency, a drug comes in only when non-drug care
 
 **Now the societies differ**, always after non-drug care has failed:
 
-- **American Geriatrics Society:** only if he may harm himself or others (Beers, 2023; alternatives to Beers, 2025).
+- **American Geriatrics Society:** only if nondrug care has failed, or he threatens substantial harm to himself or others, or both (Beers, 2023; alternatives to Beers, 2025).
 - **American Psychiatric Association (2016):** also if the symptoms are severe or distress him significantly.
-- **Algorithm of Cummings (2023):** also for severe agitation when everyone is safe. For mild to moderate agitation it names citalopram, at most 20 mg a day above age 60.
+- **Algorithm of Cummings (2023):** also for moderate to severe agitation when everyone is safe. For mild to moderate agitation it names citalopram, at most 20 mg a day above age 60.
 
 The AGS Beers Criteria (not Hazzard) accept antipsychotics for **schizophrenia, bipolar disorder and Parkinson disease psychosis**, as an add-on in major depression, and for short-term use against nausea. Routine agitation in dementia, long-term use against nausea and prevention of delirium are not on the list.
 
@@ -166,7 +166,7 @@ These patients are extremely sensitive to extrapyramidal side effects. Go in thi
 
 1. The drugs for Parkinson disease (anticholinergics, amantadine, dopaminergic agents and COMT inhibitors) can make hallucinations worse. If one of them was just added, stop that one first.
 2. Try a cholinesterase inhibitor such as **donepezil**, and avoid dopamine blockers. If he does not tolerate it, for example with a slow heart rate and fainting, consider memantine in dementia with Lewy bodies<span class="study-source-link"> (NICE NG97, 2018)</span>.
-3. If he still needs an antipsychotic, choose **quetiapine or clozapine**. In Parkinson disease psychosis pimavanserin is a third choice, approved only there. The Beers criteria accept only these three in Parkinson disease<span class="study-source-link"> (Beers, 2023)</span>. In dementia with Lewy bodies the book calls clozapine a good option.
+3. If he still needs an antipsychotic, choose **quetiapine or clozapine**. In Parkinson disease psychosis pimavanserin is another choice beside quetiapine, approved only there. The Beers criteria accept only these three in Parkinson disease<span class="study-source-link"> (Beers, 2023)</span>. In dementia with Lewy bodies the book calls clozapine a good option.
 
 <p class="section-sources">Sources: <a href="?chapter=60#p922">Hazzard pp. 922–923</a>, <a href="?chapter=60#p927">pp. 927–928</a>, <a href="?chapter=60#p932">p. 932</a>, <a href="?chapter=63#p984">ch. 63, p. 984</a>; <a href="?chapter=60#book-table-60-8">Table 60-8</a>; brexpiprazole label and Israeli leaflet, 2026; pimavanserin label, 2026; Reuben et al., JAMA Intern Med, 2024; NICE NG97, 2018 (rec 1.5.13); AGS Beers Criteria, 2023 (Table 3)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ea0e38022bf9d5645f8e014,mcq-274382e2c38144a8f8c22a15,mcq-d9dad11b70ff02c71e9f53e4,mcq-663fcbfa80f7875e874f04c2,mcq-b6e0367710cf1836980a73db">Asked 5x · 2025, 2024, 2022, 2021</a></p>
@@ -187,7 +187,7 @@ The Cornell Scale for Depression in Dementia or the Geriatric Depression Scale m
 |---|---|---|
 | **Sertraline** | 25 to 200 mg | **First choice**, above all with ischemic heart disease. |
 | **Citalopram** | 5 to 10 mg, at most 20 mg | **Long QT** above 20 mg.<br>At 30 mg it eased agitation in Alzheimer disease, but worsened cognition<span class="study-source-link"> (CitAD trial)</span>. |
-| **Escitalopram** | 5 mg, at most 10 mg | The QT interval gets longer with the dose.<br>**Exam:** the least anticholinergic, beside metoclopramide, amitriptyline and promethazine. |
+| **Escitalopram** | 5 mg, at most 10 mg | The QT interval gets longer with the dose.<br>**Exam:** less anticholinergic than metoclopramide, amitriptyline and promethazine. |
 | **Paroxetine** | Avoid | **Anticholinergic**: delirium and urinary retention.<br>After long use reduce it gradually, because stopping it brings withdrawal. |
 | **SNRIs** | Venlafaxine XR 37.5 mg, at most 225 mg.<br>Duloxetine 30 mg, at most 120 mg. | Venlafaxine raises the **blood pressure** with the dose. It sedates little.<br>Duloxetine helps neuropathic pain. Avoid it if creatinine clearance is below 30 mL/min.<br>In dementia their evidence is limited. |
 | **Mirtazapine** | 7.5 mg, at most 30 to 45 mg | **Sedation, more appetite and weight.**<br>It raises cholesterol and triglycerides and can prolong the QT interval.<br>Like bupropion, few sexual side effects. |
@@ -250,7 +250,7 @@ For insomnia, start with **cognitive behavioral therapy for insomnia (CBT-I)**, 
 
 - **Mood stabilizers:** **Valproate does not work** for agitation in dementia. It also causes sedation, ataxia and thrombocytopenia. Carbamazepine helped in one small trial after antipsychotics had failed; other trials found no benefit and more sedation, confusion and ataxia. It has many drug interactions and can harm the bone marrow.
 - **Cognitive enhancers:** Donepezil, galantamine and memantine modestly reduce new NPS. In moderate to severe Alzheimer disease one meta-analysis found both together better than either alone; the dementia chapter says that they are not. They suit chronic NPS, but they are not first-line for acute NPS of moderate or greater severity.
-- **Apathy:** For at least 4 weeks he starts less and shows less interest or feeling, without being sad. **Methylphenidate** reduced **apathy** in AD in 6- and 12-week trials. Modafinil did not. It can cause insomnia, poor appetite and cardiovascular effects; if it helps him, lower the dose first. Avoid stimulants in schizophrenia, bipolar disorder or impulse-control disorders.
+- **Apathy:** For at least 4 weeks he starts less and shows less interest or feeling, without being sad. **Methylphenidate** reduced **apathy** in AD in 6- and 12-week trials. Modafinil did not. Methylphenidate can cause insomnia, poor appetite and cardiovascular effects; if it helps him, lower the dose first. Avoid stimulants in schizophrenia, bipolar disorder or impulse-control disorders.
 
 <p class="section-sources">Sources: <a href="?chapter=60#p930">Hazzard pp. 930–931</a>, <a href="?chapter=59#p911">p. 911</a>; Harrison 22e, p. 3019; lithium carbonate label, 2026; AGS Beers Criteria, 2023 (Table 5, lithium interactions); Dolphin et al., apathy in Alzheimer disease, 2023; Mintzer et al., JAMA Neurology, 2021 (methylphenidate)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a783600c347387919b4a077a">Asked 1x · 2021</a></p>
@@ -352,7 +352,7 @@ no: Try exercise; in mild dementia also CBT or counseling</code></pre>
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **Quetiapine and aripiprazole dosing** | Quetiapine **12.5–150 mg/day**; aripiprazole **5–10 mg/day** | Quetiapine starts at **12.5–25 mg/day** (max **200 mg/day**); aripiprazole starts at **2 mg/day** (max **10 mg/day**) |
-| **Donepezil for behavior** | Modestly reduces new NPS | No significant improvement in behavioral symptoms |
+| **Donepezil for behavior** | Modestly reduces new NPS | No significant improvement in behavioral symptoms in one place, generally a small benefit in another<span class="study-source-link"> (pp. 174, 178)</span> |
 | **Depression in dementia** | Up to 50% at some point, any dementia | Major depression: more than 10% in Alzheimer disease, up to 50% in vascular dementia |
 
 - **Class preference and brexpiprazole:** When nonpharmacologic care fails and behavior poses genuine risk to the patient or caregivers (after excluding delirium and counseling on all-cause and stroke-related mortality), **atypical antipsychotics are preferred over typical agents**. **Brexpiprazole** is FDA-approved for agitation in Alzheimer's dementia (**0.5 mg/day** start, **2 mg/day** target, max **3 mg/day**; taper and stop if inadequate response at **4 weeks**).

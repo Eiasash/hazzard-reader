@@ -35,7 +35,7 @@ CHIP prevalence rises sharply with age, reaching 15% in the 70s and 20% in the 9
 
 The top mutated genes are *DNMT3A*, *TET2*, and *ASXL1*. They regulate chromatin epigenetics, yet most CHIP never progresses to MDS or AML.
 
-CHIP means such a mutation in at least 2% of alleles with normal blood counts; with a persistent unexplained cytopenia it becomes clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
+CHIP means such a mutation in at least 2% of alleles (4% for X-linked genes in men) with normal blood counts; with a persistent unexplained cytopenia it becomes clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
 
 ```chart
 type: bar
@@ -54,13 +54,13 @@ Single-cell sequencing shows that myeloid-restricted progenitors expand dramatic
 
 Concurrently, lymphoid precursors decline and cause lymphopenia. B cells and naïve T cells decrease. Meanwhile, regulatory T cells (Tregs) and senescent T cells expand.
 
-These shifts blunt vaccine responses. They also raise risks of new infections, autoimmunity, and latent viral reactivation. **About 25% of older adults have baseline lymphopenia**, which independently predicts mortality.
+These shifts blunt vaccine responses. They also raise risks of new infections, autoimmunity, and reactivation of latent infections. **About 25% of older adults have baseline lymphopenia**, which independently predicts mortality.
 
 <p class="section-sources">Sources: <a href="?chapter=94#p1473">Hazzard p. 1473</a>–<a href="?chapter=94#p1476">1476</a></p>
 
 ## Intrinsic mechanisms of hematopoietic stem cell aging
 
-Aged HSCs undergo progressive cell-intrinsic deterioration. Five key intracellular changes drive this decline:
+Aged HSCs undergo progressive cell-intrinsic deterioration. Key intracellular changes drive this decline, impaired autophagy among them:
 
 - Accumulated deoxyribonucleic acid (DNA) mutations
 - Epigenetic drift
@@ -108,7 +108,7 @@ Niche **mesenchymal stromal cells (MSCs)** secrete quiescence factors. They diff
 
 Sympathetic tone rises universally with age. Marrow noradrenaline can drive myeloid skewing via β-adrenergic receptors. **Inflammaging** is a chronic, low-grade inflammatory state triggered by noxious stimuli or chronic infections.
 
-Inflammaging may contribute to marrow dysfunction, CVD, and neurodegeneration, and chronic viral infections can trigger it. Key viral drivers include:
+Inflammaging may contribute to marrow dysfunction, CVD, autoimmune disorders, and neurodegeneration, and chronic viral infections can trigger it. Key viral drivers include:
 
 - Cytomegalovirus (CMV)
 - Epstein–Barr virus (EBV)
@@ -139,7 +139,7 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 
 ### Burden and hemoglobin stability with normal aging
 
-The WHO defines anemia as hemoglobin <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women. The WHO's 2024 guideline retained these adult cutoffs, with adjustments for smoking and altitude. In community-dwelling adults, anemia affects over 10% at age ≥65 years and over 20% at age ≥85 years.
+The WHO defines anemia as hemoglobin <13 g/dL (<130 g/L) in men and <12 g/dL (<120 g/L) in nonpregnant women. The WHO's 2024 guideline retained these cutoffs for adults of 15 to 65 years, with adjustments for smoking and altitude. In community-dwelling adults, anemia affects over 10% at age ≥65 years and over 20% at age ≥85 years.
 
 Even mild anemia is associated with worse late-life outcomes. It is linked to a higher risk of multiple complications:
 
@@ -194,7 +194,7 @@ During acute infection, low serum iron and high ferritin reflect inflammatory se
 
 **Unexplained anemia of the elderly (UAE)** is strictly a diagnosis of exclusion. Clinicians must first rule out nutritional, inflammatory, renal, and hematologic causes.
 
-In smaller studies with more extensive work-up, a significant portion have insufficient EPO production despite preserved renal excretory function. The mechanism remains unknown. Clonal hematopoiesis is only slightly more common in anemic older adults and does not explain most UAE. Occult marrow stress on aged HSCs likely contributes.
+In smaller studies with more extensive work-up, a significant portion have insufficient EPO production despite preserved renal excretory function. The mechanism remains unknown. Clonal hematopoiesis is only slightly more common in anemic older adults and does not explain most UAE. Occult marrow stress on aged HSCs may contribute.
 
 ### Diagnostic evaluation
 
@@ -210,7 +210,7 @@ Hazzard structures anemia evaluation into two laboratory tiers. Bone marrow samp
 
 Reticulocytes measure marrow output, whereas MCV reflects average cell size. MCV often stays normal in early iron deficiency, acute bleeding, inflammation, or CKD. Check iron stores and vitamin B12. When both are deficient, the mixture of small and large red cells can leave the MCV normal.
 
-Teardrop cells together with nucleated red cells suggest myelofibrosis with blood formation outside the marrow.
+Teardrop cells together with nucleated red cells suggest myelofibrosis with blood formation outside the marrow, or a marrow replaced by cancer or infection. Examine the marrow.
 
 **CKD does not exempt a patient from Tier 1 nutritional testing.** Check MMA and homocysteine when vitamin B12 levels are borderline. Note that MMA is also elevated in renal failure.
 
@@ -227,7 +227,7 @@ no: Order the second tests: EPO, copper, zinc, CRP, LDH, haptoglobin and serum e
 
 In anyone, investigate further, endoscopy included, when anemia does not respond to iron or hemoglobin falls quickly<span class="study-source-link"> (IMA, 2025)</span>.
 
-**Pernicious anemia:** start with cobalamin injections, above all with severe anemia or neuropathy; large daily oral doses of cyanocobalamin are an alternative<span class="study-source-link"> (Harrison 22e, p. 789, 2025)</span>.
+**Pernicious anemia:** start with cobalamin injections, above all with severe anemia or neuropathy; large daily oral doses of cyanocobalamin are an alternative. The treatment is lifelong<span class="study-source-link"> (Harrison 22e, p. 789, 2025)</span>.
 
 ### Management
 
@@ -280,7 +280,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 - Hazzard p. 1475 summary diagram prints 'myeloproliferative disease' as the consequence of clonal hematopoiesis, whereas the body text (pp. 1473, 1475) specifies myeloid malignancies (AML, MDS).
 - Hazzard pp. 1478–1480 diagram and comparison table footnotes print 'mesenchymal stem cells,' whereas the body text uses 'mesenchymal stromal cells.'
-- Hazzard p. 1480 comparison table prints young HSC repopulation capacity as 'brisk,' whereas the body text (p. 1474) emphasizes baseline quiescence with reserve under demand.
+- The comparison table prints young HSC self-renewal as 'brisk,' whereas the body text emphasizes baseline quiescence with reserve under demand [pp. 1474, 1480].
 
 ## Key numbers
 
@@ -411,7 +411,7 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 ### Red-cell transfusion
 
-- **Cardiovascular disease and hospitalized patients:** While inpatient guidelines generally favor restrictive thresholds (`<7–8 g/dL`), the **MINT trial** found a higher risk of MI or death with restrictive (`7–8 g/dL`) than liberal (`<10 g/dL`) transfusion in acute coronary syndrome. Ham's suggests a **liberal transfusion strategy** for hospitalized older adults with cardiovascular disease, alongside clinical status and quality-of-life impact.
+- **Cardiovascular disease and hospitalized patients:** While inpatient guidelines generally favor restrictive thresholds (`<7–8 g/dL`), the **MINT trial** found a higher risk of MI or death with restrictive (`7–8 g/dL`) than liberal (`<10 g/dL`) transfusion in acute coronary syndrome (not statistically significant). Ham's suggests a **liberal transfusion strategy** for hospitalized older adults with cardiovascular disease, alongside clinical status and quality-of-life impact.
 - **Outpatient transfusion:** No formal Hb criteria govern outpatient RBC transfusion, though observational studies and small randomized trials suggest transfusion for symptomatic anemia may improve quality of life.
 
 <p class="section-sources">Sources: Ham's 8e, p. 418</p>
@@ -428,9 +428,9 @@ AABB transfusion cutoff in general population | 7 | p. 1480
 
 **בחירת טיפול בברזל ובאריתרופואיטין בישראל.** ברזל פומי מתאים לרוב המטופלים (מינון יומי של לפחות **30 מ״ג** ועד **80 מ״ג** ברזל אלמנטלי): ההנחיה מבחינה בין **מלחי ברזל** (שניתן ליטול **אחת ליומיים לסירוגין**) לבין **ברזל סוכרוזומאלי** (שיש ליטול **פעם ביום**).
 
-ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**.
+ברזל תוך־ורידי מומלץ באי־סבילות גסטרואינטסטינלית, תת־ספיגה (כולל לאחר ניתוח בריאטרי), מחלות דלקתיות, אי ספיקת לב, אי ספיקת כליות, סרטן, דימום כרוני מהמעי או תגובה לא מספקת, ו**יש להימנע ממתן ברזל תוך־ורידי במהלך זיהום פעיל**.
 
-במחלת כליות כרונית ההנחיה ממליצה ככלל **לא להתחיל טיפול באריתרופואיטין כאשר ההמוגלובין מעל 10.0 גרם/ד״ל**, תוך התאמה אינדיבידואלית לתסמינים ולסיכוני שבץ, יתר לחץ דם וממאירות. [הנחיית הר״י, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
+במחלת כליות כרונית ההנחיה ממליצה ככלל **לא להתחיל טיפול באריתרופואיטין כאשר ההמוגלובין מעל 10.0 גרם/ד״ל**, תוך התאמה אינדיבידואלית לתסמינים ולסיכוני שבץ, יתר לחץ דם וממאירות. קשישים, למשל עם אי ספיקת לב, עשויים להרוויח באיכות החיים מהמוגלובין גבוה יותר. [הנחיית הר״י, עמ׳ 8–10 ו־12–13](https://ima-contentfiles.s3.amazonaws.com/Clinic_131Diagnosispreventionand.pdf).
 
 **בירור אנמיה חדשה בגיל המבוגר.** המערך ההמטולוגי במרכז הרפואי ת״א (איכילוב) מדגיש כי אנמיה חדשה בגיל מבוגר עשויה להיות ביטוי למחלה דלקתית או ממאירה, ובהתאם להקשר הקליני נעזרים בבדיקות הפטוגלובין וקומבס בחשד להמוליזה או בגסטרוסקופיה וקולונוסקופיה בחשד לאיבוד דם ממערכת העיכול. [איכילוב, אנמיה בגיל המבוגר – אבחון וטיפול](https://www.tasmc.org.il/health/hematology/anemia/).
 

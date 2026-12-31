@@ -257,7 +257,7 @@ SPRINT tested a systolic goal below 120 mm Hg in selected high-risk patients. Fr
 
 From age 75, treating 27 patients for 3.14 years prevents one event, and treating 41 prevents one death.
 
-The gain did not last: at 8.8 years there was no longer a benefit in mortality.
+The gain did not last: after the trial ended and the pressure had risen again, at 8.8 years there was no longer a benefit in mortality.
 
 SPRINT excluded patients with:
 
@@ -397,7 +397,7 @@ Once-daily drugs help him keep taking them. Control improves most with home read
 
 Screen for **primary aldosteronism** with plasma aldosterone, renin and their ratio in resistant hypertension, whatever the potassium<span class="study-source-link"> (AHA/ACC, 2025)</span>. The Endocrine Society suggests it in everyone with hypertension<span class="study-source-link"> (Endocrine Society, 2025)</span>.
 
-Correct a low potassium before the test. A beta-blocker can give a false positive ratio, and an ACE inhibitor or ARB a false negative one in milder cases<span class="study-source-link"> (Harrison 22e, p. 3061)</span>.
+Correct a low potassium before the test, and stop spironolactone or eplerenone at least 4 to 6 weeks before. A beta-blocker can give a false positive ratio, and an ACE inhibitor or ARB a false negative one in milder cases<span class="study-source-link"> (Harrison 22e, p. 3061)</span>.
 
 **Exam:** At 85 with repeated readings of 150/110, all four tests were accepted: renal artery duplex, urine catecholamines, a sleep study and dexamethasone suppression.
 
@@ -429,7 +429,7 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 
 ## Book quirks
 
-- Pages 1219–1220 print the hypertension threshold as "in excess of" 130/80 mm Hg, whereas Table 79-1 specifies 130/80 mm Hg or higher.
+- The text prints the hypertension threshold [<a href="?chapter=79#p1220">p. 1220</a>] as "in excess of" 130/80 mm Hg, whereas Table 79-1 specifies 130/80 mm Hg or higher.
 - Page 1222 omits "standing" when stating SPRINT excluded nearly 10% of candidates for low systolic blood pressure (the trial exclusion was standing systolic blood pressure below 110 mm Hg after 1 minute).
 - Figure 79-2 caption (p. 1224) misprints Joint National Committee 8 as "2013" (published 2014) and prints "SHEP Project" instead of SHEP.
 - Page 1224 misprints "trials" as "trails" when describing the 105-trial lifestyle meta-analysis.
@@ -442,9 +442,9 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| First treatment step | Stage 1 without diabetes: lifestyle change for 6 months.<br>Stage 2, from 140/90 mmHg: two drugs at reduced doses.<br>In Israel, from age 80 or in frailty: one drug. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a></span> · <span class="exam-chip">2023, 2025</span> |
-| First drug by condition | After an infarction with left ventricular dysfunction, heart failure or an anterior infarct: an ACE inhibitor.<br>Osteoporosis favors a thiazide, which improves bone density. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a>, <a href="?chapter=79#p1225">p. 1225</a></span> · <span class="exam-chip">2022</span> |
-| Hypertensive encephalopathy | Exam: lower to 160/110 within minutes to 2 hours with intravenous nitroprusside.<br>Now labetalol or nicardipine: lower the mean pressure by no more than 20% to 25% over several hours. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> · <span class="exam-chip">2022</span> |
+| First treatment step | Stage 1 without diabetes: lifestyle change for 6 months.<br>Stage 2, from 140/90 mmHg: two drugs at reduced doses.<br>In Israel, from age 80 or in frailty: one drug. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a>, <a href="?chapter=79#p1225">p. 1225</a>; Israeli position paper, 2026</span> · <span class="exam-chip">2023, 2025</span> |
+| First drug by condition | After an infarction with left ventricular dysfunction, heart failure or an anterior infarct: an ACE inhibitor.<br>Osteoporosis favors a thiazide, which improves bone density. | <span class="study-source-link"><a href="?chapter=74#p1143">Ch. 74, p. 1143</a>, <a href="?chapter=79#p1226">p. 1226</a></span> · <span class="exam-chip">2022</span> |
+| Hypertensive encephalopathy | Exam: lower to 160/110 within minutes to 2 hours with intravenous nitroprusside.<br>Now labetalol or nicardipine: lower the mean pressure by no more than 20% to 25% over several hours. | <span class="study-source-link">BIHS, 2023</span> · <span class="exam-chip">2022</span> |
 | When to look for a secondary cause | Mainly diastolic hypertension, above all if abrupt: evaluate for renal artery disease.<br>Exam example: 150/110 mmHg, no cut-off. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023</span> |
 | Benefit of intensive lowering | From age 60, treating 100 people for about 3 years prevents one major cardiovascular event.<br>In SPRINT, from age 75: 34% fewer such events and 33% fewer deaths. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a>, Chen et al., JAMA Intern Med, 2022</span> · <span class="exam-chip">2023</span> |
 | Blood pressure goal in older adults | Living in the community: systolic below 130 mmHg. Individualize for frailty, or many comorbidities with limited life expectancy. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
@@ -453,8 +453,8 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 | Israel: from age 80 | **Start:** systolic BP 140 to 160 mm Hg, depending on frailty and other illnesses.<br>Without CKD, heart disease or prior stroke, the text gives 160 mm Hg.<br>**Goal:** around 140 mm Hg.<br>Aim first for 140 to 150.<br>Then 130 to 139 if tolerated, with caution if diastolic is below 60. | <span class="study-source-link">Israeli position paper, 2026, pp. 4 and 8</span> |
 | HYVET trial | From age 80, trial goal 150/80 mm Hg. Death from stroke fell 39%, from any cause 21%, and heart failure 64%. | <span class="study-source-link">Beckett et al., NEJM, 2008</span> |
 | Confirming the diagnosis | At least 9 office readings over 3 visits, or out-of-office monitoring. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a></span> |
-| Effect of each lifestyle change | Weight, exercise, salt or alcohol: each lowers systolic pressure by about 5 mmHg. | <span class="study-source-link"><a href="?chapter=79#p1223">p. 1223</a></span> |
-| What treatment prevents | Active treatment lowers deaths by 12% to 25%, strokes by 35% and myocardial infarctions by 25%.<br>Over 90% have essential hypertension, mostly systolic. | <span class="study-source-link"><a href="?chapter=79#p1219">p. 1219</a>, <a href="?chapter=79#p1222">p. 1222</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Effect of each lifestyle change | Weight, exercise, salt or alcohol: each lowers systolic pressure by about 5 mmHg. | <span class="study-source-link"><a href="?chapter=79#p1224">p. 1224</a></span> |
+| What treatment prevents | Active treatment lowers deaths by 12% to 25%, strokes by 35% and myocardial infarctions by 25%.<br>Over 90% have essential hypertension, mostly systolic. | <span class="study-source-link"><a href="?chapter=79#p1222">p. 1222</a>, <a href="?chapter=79#p1223">p. 1223</a></span> · <span class="exam-chip">2023, 2020</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1219">Hazzard pp. 1219–1227</a>; Beckett et al., NEJM 2008 (HYVET); Chen et al., JAMA Intern Med 2022;182(6):660–667 (corrected); June 2023 Basic Q127 (150/110 mm Hg example); Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); Azizi &amp; Juraschek, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba95508abaa2e8c6c5b63ba6,mcq-7559bbef5d36d19293f61fdb,mcq-5c4353506d173329433ddcfd,mcq-7faf3ea2990c59570295210c,mcq-58097bd742d304c155cd4494,mcq-dac12cb3fa30972172b47803">Asked 6x · 2025, 2023, 2022, 2020</a></p>
@@ -562,7 +562,7 @@ Besides heart disease and stroke, hypertension raises the risk of kidney disease
 | --- | --- | --- | --- |
 | **Weight loss** | Maintain BMI <25 kg/m² | A | **5–20 mm Hg** per 10 kg weight loss |
 | **Physical activity** | At least 30 min/day (aerobic, interval, resistance, or isometric) | A | **~5 mm Hg** |
-| **Reduce salt intake** | Optimal <1.5 g/day; aim for at least <2.4 g/day (or 1 g reduction) | A | **~5 mm Hg** |
+| **Reduce salt intake** | Sodium: optimal <1.5 g/day; aim for at least <2.4 g/day (or 1 g reduction) | A | **~5 mm Hg** |
 | **Heart-healthy diet (e.g., DASH)** | Low-fat diet rich in fruits, vegetables, low-fat dairy, whole grains | A | **~11 mm Hg** |
 | **Potassium supplementation** | Preferably via diet (goal **3.5–5 g/day**). Text also cites a recommended intake of at least 4.7 g per day. | A | **~4 mm Hg** |
 | **Stop smoking** | — | A | **1–6 mm Hg** |

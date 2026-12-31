@@ -101,7 +101,7 @@ It counts only **within a few minutes** of a spontaneous void. A later scan is n
 
 - **Emptying:** below 100 mL without straining generally means adequate emptying. Interpret 100 to 200 mL with the symptoms. Above 200 mL is abnormal.
 - **Incontinence:** refer from 200 mL.
-- **Men with prostate symptoms:** above 250 to 300 mL, refer promptly to urology<span class="study-source-link"> (<a href="?chapter=38#p565">Ch. 38, p. 565</a>)</span>.
+- **Men with prostate symptoms:** above 250 to 300 mL (on another page of the book already above 200 mL), refer promptly to urology<span class="study-source-link"> (<a href="?chapter=38#p565">Ch. 38, p. 565</a>)</span>.
 - **Men taking bladder antimuscarinics:** avoid them above 150 mL<span class="study-source-link"> (European Association of Urology, 2026)</span>.
 
 ### The cough test
@@ -141,7 +141,7 @@ For everyone, cut back on caffeine and alcohol, and treat constipation. In women
 |---|---|---|
 | **Finasteride** | It blocks type II 5-alpha reductase, which turns testosterone **into dihydrotestosterone**, not the reverse. **Exam:** blocking estradiol was a wrong choice. The prostate shrinks by up to 30% in 6 months.<br>5 mg a day. | **Sexual dysfunction and breast growth**.<br>Finasteride and dutasteride lowered overall prostate cancer risk in trials. They may raise the risk of more serious cancers.<br>Suicidal thoughts, mostly at 1 mg for hair loss<span class="study-source-link"> (EMA, 2025)</span>.<br>Sexual dysfunction: 8 percentage points more than with placebo. |
 | **Dutasteride** | It blocks types I and II.<br>0.5 mg a day. | Sexual dysfunction. |
-| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg at bedtime.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
+| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg at bedtime.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg. Avoid them all if he falls often<span class="study-source-link"> (<a href="?chapter=47#p706">p. 706</a>)</span>.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
 | **Tadalafil** | It inhibits phosphodiesterase type 5.<br>5 mg daily.<br>Start with 2.5 mg at creatinine clearance 30 to 50. Avoid it below 30. | Postural hypotension, **flushing and headache**.<br>Never with nitrates, and not with an alpha blocker for the prostate<span class="study-source-link"> (FDA label, 2026)</span>. |
 
 For an overactive bladder in an older man, an alpha blocker **may be the better first drug**, alone or with a bladder relaxant.
@@ -233,7 +233,7 @@ A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually
 | Drug | Dose | What to watch |
 |---|---|---|
 | **Mirabegron** | 25 to 50 mg a day.<br>At most **25 mg** in Child-Pugh B or at an eGFR of 15 to 29.<br>Not in Child-Pugh C or at an eGFR below 15. | Mirabegron can raise blood pressure and heart rate.<br>Not at or above 180 mm Hg systolic or 110 diastolic: **either one is enough**.<br>It raises digoxin levels: start digoxin low and measure it. |
-| **Vibegron** | 75 mg a day. | No significant change of blood pressure<span class="study-source-link"> (label, 2025)</span>.<br>Not in severe kidney or liver disease.<br>It raises digoxin too: measure it. |
+| **Vibegron** | 75 mg a day. | No significant change of blood pressure<span class="study-source-link"> (label, 2025)</span>.<br>Hazzard: not in severe kidney or liver disease. The label (2025): not below an eGFR of 15, not in Child-Pugh C.<br>It raises digoxin too: measure it. |
 | **Oxybutynin, immediate-release** | 2.5 to 5 mg three times a day. | Not for frail older women<span class="study-source-link"> (NICE, 2019)</span>. |
 | **Oxybutynin patch** | 3.9 mg **a day**, changed twice a week. | Less dry mouth. |
 | **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
@@ -259,7 +259,7 @@ Take care with an antimuscarinic also in severe gastroesophageal reflux.
 
 **Vaginal estrogen** may help urgency and irritative symptoms in atrophic vaginitis. Give 0.5 to 1 g of cream nightly for 1 to 2 weeks, then two or three times a week, or a ring every 3 months. It often needs several months, and no form has proved better than another. **Exam:** a vaginal steroid ointment was a wrong choice.
 
-It is contraindicated after gynecologic cancer. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+It is contraindicated after gynecologic cancer. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (NICE NG23, 2024)</span>.
 
 **When drugs fail**
 
@@ -323,7 +323,7 @@ A chronic catheter raises the risk of bladder stones and bladder cancer.
 4. In retention, or when no more than **240 mL** comes in 8 hours although he drinks enough, measure the residual. Repeat every 6 to 8 hours until the residual is 200 mL or less. Teach him double voiding.
 5. **If it is above 300 to 400 mL**, put the catheter back, even without pain, and try again in a few days. One failed trial is no reason for a permanent catheter.
 
-If he voids more often than every 2 hours, measure the residual. If it is low and no reversible cause is found, a bladder relaxant may be tried.
+If he voids more often than every 2 hours, measure the residual. If it is low and no reversible cause is found, let him delay voiding as long as he can and teach him to empty completely. If the frequency goes on, a bladder relaxant may be tried.
 
 If voiding is still difficult after 1 to 2 weeks, look for other reversible causes, and if it goes on, consider a urologist. If the residual stays high after 3 to 4 weeks, consider urodynamics.
 
@@ -411,11 +411,11 @@ In the community about **35% of older women** and **22% of older men** leak urin
 | Mirabegron | 25 to 50 mg a day. Not in uncontrolled hypertension (EMA: from 180 systolic or 110 diastolic).<br>It raises digoxin levels: start digoxin low, measure it. | <span class="study-source-link"><a href="?chapter=47#p712">p. 712</a>, EMA Betmiga</span> · <span class="exam-chip">2021</span> |
 | Intermittent catheterization | Two to four or more times a day.<br>Keep the residual below about 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p715">p. 715</a></span> · <span class="exam-chip">2025</span> |
 | Taking out a catheter | No need to clamp it first.<br>Put it back if the residual is above 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a>, <a href="?chapter=47#p715">p. 715</a></span> |
-| Hyperactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2024</span> |
+| Hyperactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a>, <a href="?chapter=38#p562">Ch. 38, p. 562</a></span> · <span class="exam-chip">2024</span> |
 | Involuntary bladder contractions | They are found in 40% to 75% of older patients with incontinence. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2022</span> |
-| Large residual on prostate drugs | Outlet obstructed, residual staying above 200 to 300 mL: he may need surgery or a catheter. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> · <span class="exam-chip">2024</span> |
-| Antimuscarinics and dementia | Linked to 50% higher odds of dementia. | <span class="study-source-link"><a href="?chapter=47#p712">p. 712</a></span> |
-| Filling of the normal bladder | The first urge comes at 150 to 350 mL, and capacity is 300 to 600 mL.<br>Filling pressure stays at or below 15 cm H₂O. | <span class="study-source-link"><a href="?chapter=47#p700">p. 700</a></span> |
+| Large residual on prostate drugs | Outlet obstructed, residual staying above 200 to 300 mL: he may need surgery or a catheter. | <span class="study-source-link"><a href="?chapter=47#p714">p. 714</a></span> · <span class="exam-chip">2024</span> |
+| Antimuscarinics and dementia | Linked to 50% higher odds of dementia. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> |
+| Filling of the normal bladder | The first urge comes at 150 to 350 mL, and capacity is 300 to 600 mL.<br>Filling pressure stays at or below 15 cm H₂O. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> |
 
 Table 47-4 (p. 703): how each drug class affects continence.
 
@@ -588,7 +588,8 @@ Continue step-ups toward a maximum 4-hour daytime voiding interval</code></pre>
 - FI affects up to **15%** of older women and men; in long-term care, up to **81%** of residents in one report had symptoms of constipation and FI.
 - **Subtypes and loose-stool triggers:** Primary FI divides into **urgency FI** (strong urge, often loose stool), **passive FI** (leakage without sensation or post-bowel-movement seepage), and **overflow FI** (seepage around impaction in frail/LTC residents).
 - Loose-stool drug triggers include time-limited diarrhea from **metformin**, high-dose **PPIs**, **cholinesterase inhibitors**, **SSRIs**, **colchicine**, and **chemotherapy**; flora shifts from **antibiotics**; toxic drug levels (e.g., **digoxin**); OTC laxatives/NSAIDs; and **tube feedings**.
-- **Evaluation:** Ask using patient-friendly terms ("accidental bowel leakage") and the **Bristol Stool Form Scale**. Colonoscopy or endoscopy is not warranted unless alarm symptoms are present (hematochezia, positive FOBT, obstructive symptoms, weight loss of at least 4.5 kg, stool caliber change, new iron-deficiency anemia, family history of colon cancer/IBD). **2D/3D endoanal ultrasound** identifies internal or external anal sphincter defects, scarring, or thinning.
+- **Evaluation:** Ask using patient-friendly terms ("accidental bowel leakage") and the **Bristol Stool Form Scale**. Colonoscopy or endoscopy is not warranted unless alarm symptoms are present (hematochezia, positive FOBT, obstructive symptoms, weight loss of at least 4.5 kg, stool caliber change, new iron-deficiency anemia, family history of colon cancer/IBD). Also with constipation of acute onset, or severe constipation that does not respond to treatment.
+- **2D/3D endoanal ultrasound** identifies internal or external anal sphincter defects, scarring, or thinning.
 
 **The Bristol Stool Form Scale**
 

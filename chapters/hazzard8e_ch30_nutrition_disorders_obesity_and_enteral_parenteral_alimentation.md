@@ -573,7 +573,7 @@ be needed to perform this daily nutrient intake assessment, since accuracy often
 
 Protein-energy malnutrition (PEM) is present when insufficient energy and/or protein is available to meet metabolic demands. PEM may develop because of poor dietary protein or caloric intake, increased metabolic demands, or increased nutrient losses. Proposed clinical criteria from the Academy of Nutrition and Dietetics and the American Society for Parenteral and Enteral Nutrition to diagnose adult malnutrition are listed in Table 30-8.
 
-> Current practice (not the book): Exam: malnutrition needs at least 2 features of Table 30-8. Now: at least one of weight loss, low BMI, or low muscle mass, plus at least one cause: low intake or inflammation — GLIM, 2025; Harrison 22e, p. 2616, 2025.
+> Current practice (not the book): Exam: malnutrition needs at least 2 features of Table 30-8. Now: at least one of weight loss, low BMI, or low muscle mass, plus at least one cause: low intake, poor absorption or inflammation — GLIM, 2025; Harrison 22e, p. 2616, 2025.
 
 ### Epidemiology
 
@@ -649,7 +649,7 @@ Initial management of patients with PEM and/or weight loss should include a thor
 2. Adequate Caloric Intake? (Dietitian referral as needed to assess) — if No, then Adequate access to food?; if Yes, then Malabsorption.
 3. Adequate access to food? — if No, then Social factors; Assistance needs?; Meals on wheels; Daycare; if Yes, then Oral or swallowing problems?
 4. Oral or swallowing problems? — if Yes, then Dental/denture care; Other evaluation as indicated; if No, then Anorexia.
-5. Anorexia, then Depression? (if Yes, then Counseling; Antidepressants); Drugs? (if Yes, then Review/reduce alcohol use?); Disease? (if Yes, then Treat condition; Nutritional support?); Dysgeusia? (if Yes, then Poor oral health, drugs?; Zinc deficiency?).
+5. Anorexia, then Depression? (if Yes, then Counseling; Antidepressants); Drugs? (if Yes, then Review/reduce); Alcohol use?; Disease? (if Yes, then Treat condition; Nutritional support?); Dysgeusia? (if Yes, then Poor oral health, drugs?; Zinc deficiency?).
 6. Malabsorption — if Yes, then Treat specific cause; if No, then Altered metabolism/catabolism: Endocrinopathy? (thyroid, diabetes); Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease? (May also be associated with anorexia: Malignancy?; Infection? (endocarditis, TB); Advanced heart failure; Hypoxemic lung disease?).
 
 ### Management

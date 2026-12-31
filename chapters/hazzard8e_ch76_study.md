@@ -14,9 +14,9 @@ Exertional dyspnea, orthopnea, edema, bloating, and fatigue are classic HF sympt
 
 A patient who hardly moves, or who is limited by arthritis or a neuromuscular disease, may not report dyspnea. These may be the **first and only** signs:
 
-- Confusion or sleep disturbance
-- Anorexia, early satiety, nausea, or weight loss
-- Declining physical activity
+- Confusion, irritability or sleep disturbance
+- Anorexia, early satiety, nausea, abdominal discomfort, diarrhea or constipation, or weight loss
+- Malaise or declining physical activity
 
 So heart failure is missed in some patients, and in others it is blamed for a finding that has another cause.
 
@@ -148,7 +148,9 @@ If echocardiography cannot show the heart even with contrast, radionuclide angio
 | Ischemia that may be contributing to heart failure | Coronary angiography is acceptable |
 | Suspected ischemia or myocarditis | Troponin |
 | Possible sleep-disordered breathing | Sleep-apnea testing |
-| A suspected disease that would change treatment | Myocardial biopsy |
+| A suspected disease that would change treatment | Myocardial biopsy, never as a routine test |
+| A suspected rheumatologic disease, HIV or pheochromocytoma | The test for that disease |
+| Acute heart failure with symptoms that persist | Invasive hemodynamic monitoring, in selected patients |
 
 Angiography and the stress test are for patients who could undergo revascularization.
 
@@ -224,6 +226,7 @@ Hypertension and coronary heart disease cause **more than 70%** of cases. In old
 - **Infective endocarditis** can be cured with drugs. Suspect it with persistent fever and a prosthetic or diseased valve. Consider it with fever, recent dental work or another procedure, and a new or worse murmur. Absence of fever or a murmur does not exclude it.
 - **Hypertensive hypertrophic cardiomyopathy** affects mostly older women, often with a calcified mitral annulus. Diastolic dysfunction is often severe, and the outflow tract may be obstructed.
 - **Myocarditis** can follow immune checkpoint inhibitors.
+- **Nonischemic dilated cardiomyopathy** is mostly idiopathic or genetic, or comes from chronic alcohol abuse or cancer drugs (anthracyclines, trastuzumab).
 - **Pericardial disease:** an effusion occasionally looks like heart failure. Constrictive pericarditis, for example after tuberculosis or radiation, is a rare cause.
 - **Takotsubo cardiomyopathy** is acute heart failure, usually after physical or psychological stress and mostly in women.
 
@@ -520,7 +523,7 @@ Low potassium or magnesium, impaired kidneys and low body weight raise the risk.
 | The patient has | Add |
 |---|---|
 | **Sinus rhythm with a resting rate of 70/min or more**, ejection fraction 35% or less, on the highest dose he tolerates | Ivabradine. It lowers HF admissions, not cardiovascular deaths. |
-| **Fast atrial fibrillation** | Consider digoxin if he is stable<span class="study-source-link"> (ESC, 2026)</span>. In the book, diltiazem or verapamil only if other drugs fail. |
+| **Fast atrial fibrillation** | Consider digoxin if he is stable<span class="study-source-link"> (ESC, 2026)</span>. In the book, diltiazem or verapamil only if other drugs fail; now not at an ejection fraction below 40% (ACC/AHA, 2023). |
 | **Angina** not controlled by a nitrate | Amlodipine, which is neutral in reduced ejection fraction. |
 
 ### Anticoagulants and aspirin
@@ -880,7 +883,7 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 | **Hypertension** | Most HF drugs lower BP; target **<130/80 mm Hg**; avoid actively lowering below **120/70 mm Hg**, though lower values from tolerated GDMT should be continued |
 | **Hypotension** | Poor prognostic sign that frequently limits pharmacologic titration |
 | **Anemia** | Often linked to iron deficiency, hemodilution, or renal dysfunction/impaired erythropoiesis; consider IV iron for symptoms and transfusion in severe cases |
-| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized);<br>use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²);<br>**TZDs contraindicated in NYHA class III–IV HF** |
+| **Diabetes mellitus** | Worsens prognosis; general HbA1c goal **<7%** (individualized);<br>use SGLT2i in all HF with T2DM (contraindicated if eGFR <30 mL/min/m²; now below 20, ESC 2026);<br>**TZDs contraindicated in NYHA class III–IV HF** |
 | **Chronic kidney disease** | Exacerbated by hypotension and low renal perfusion;<br>limits drug doses and clearance and increases dehydration/electrolyte adverse effects;<br>optimize RAAS inhibitor therapy |
 | **Stroke** | Primarily related to preexisting hypertension, atherosclerosis, and AF |
 | **Dementia** | Impairs self-care and medication/lifestyle adherence; worsening HF can further impair cognition |

@@ -39,7 +39,7 @@
 
 **COVID-19:** RT-PCR from the back of the nose is the best test in the first days. A negative rapid or home antigen test does not rule out infection, least of all in an exposed person without symptoms: repeat it or send a molecular test<span class="study-source-link"> (Harrison 22e, p. 1540, 2025)</span>.
 
-Test at the first symptoms, or from 5 days after the contact.
+For COVID-19 test at the first symptoms, or from 5 days after the contact.
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard p. 1733</a>, <a href="?chapter=108#p1735">1735</a>, <a href="?chapter=108#p1737">1737</a>, <a href="?chapter=108#p1739">1739</a>; Harrison 22e, p. 1540.</p>
 
@@ -62,7 +62,7 @@ Test at the first symptoms, or from 5 days after the contact.
 
 | Agent | Treatment & prophylaxis dosing | Key cautions & renal adjustment |
 | :--- | :--- | :--- |
-| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min;<br>**30 mg** once daily at CrCl >10–30 mL/min (prophylaxis **30 mg** daily or every other day) |
+| **Oseltamivir** (oral) | Treatment: **75 mg** twice daily × 5 days (within 48 hours); prophylaxis: **75 mg** once daily | **70%–90%** prophylactic efficacy.<br>Renal (treatment): **30 mg** twice daily at creatinine clearance (CrCl) >30–60 mL/min;<br>**30 mg** once daily at CrCl >10–30 mL/min (prophylaxis: **30 mg** once daily at >30–60, **30 mg** every other day at >10–30) |
 | **Zanamivir** (inhaled) | Active against influenza A and B; **70%–90%** prophylactic efficacy<br>To treat: 10 mg twice daily for 5 days. To prevent: 10 mg once daily | Can provoke **bronchospasm**; **not recommended in asthma or COPD** |
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
@@ -85,7 +85,7 @@ Test at the first symptoms, or from 5 days after the contact.
 
 ### An outbreak in the nursing home
 
-It starts suddenly, and even trained nurses missed outbreaks. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, and include unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
+An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
 - **Every resident who is ill:** the treatment dose at once.
 - **Every well resident on a ward with cases, vaccinated or not:** the preventive dose, for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (CDC, 2026)</span>. Other wards only when residents or staff mix.
@@ -164,7 +164,9 @@ These are the ones an old patient often takes. The full list is longer, so check
 
 **In hospital frailty tells you more than age.** On the Clinical Frailty Scale it predicted the outcome better than age or other diseases alone.
 
-**On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range. He is most contagious at the very beginning, often before the first symptom. In one study up to 79% of the documented cases came from people who had no symptoms, or none yet.
+**On the ward:** masks, clean hands and protection for the eyes. It spreads by droplets and by fine particles in the air at close range.
+
+He is most contagious at the very beginning, often before the first symptom. In one study up to 79% of the documented cases came from infections that nobody had recorded (the book says: without symptoms, or before them).
 
 **In a nursing home** test residents and staff regularly, and keep those who are positive apart. By November 2020 this sector had 2% of the cases and over a quarter of the deaths.
 
@@ -178,7 +180,7 @@ These are the ones an old patient often takes. The full list is longer, so check
 
 **Gowns, gloves and clean hands can hold it back,** because it travels in large droplets and on things that were touched. Oseltamivir for the roommates does not.
 
-**It is not a children's disease.** Of old people with heart failure or lung disease 10% caught it in a study over four winters, and 16% of these went to hospital. In nursing homes an outbreak reaches 2% to 90% of the residents.
+**It is not a children's disease.** Of adults with heart failure or lung disease 10% caught it in a study over four winters, and 16% of these went to hospital. In nursing homes an outbreak reaches 2% to 90% of the residents.
 
 It leaves only weak immunity, so he can get it again and again.
 
@@ -206,7 +208,7 @@ It leaves only weak immunity, so he can get it again and again.
 
 **Give the influenza vaccine that is there today.** From age 65 the high-dose vaccine protects better. But if it is not there, do not send him away for it: he may not come back. In Israel the high-dose vaccine is licensed from age 60.
 
-**Vaccinate also** with a mild cold, a temperature below 38 °C, or an allergy to egg, even a severe one. Wait only when he has a moderate or severe acute illness, until he is well.
+**Vaccinate also** with a mild cold, a temperature below 38 °C, or an allergy to egg, even a severe one. Not after a severe allergic reaction to an influenza vaccine or to a part of it other than egg. Wait only when he has a moderate or severe acute illness, until he is well.
 
 **Enhanced vaccines work better in old age:** the high dose, with 4 times the antigen, and the one with the MF59 adjuvant. The recombinant one looks promising.
 

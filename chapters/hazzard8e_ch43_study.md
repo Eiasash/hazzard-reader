@@ -6,7 +6,11 @@ Falls signal interacting deficits across mobility, sensation, cognition, medicin
 
 ## He has just fallen: what now
 
-After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury. If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
+After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury.
+
+At any age he gets it within 1 hour with a GCS of 12 or less at first or below 15 after 2 hours, signs of a skull fracture, a seizure, a focal deficit, or more than one vomiting.
+
+If you suspect an injury of the cervical spine at this age, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
 
 He takes an anticoagulant, or an antiplatelet drug other than aspirin alone: **consider a head CT** within the same times even when none of these signs is present<span class="study-source-link"> (NICE NG232, 2023)</span>.
 
@@ -178,7 +182,7 @@ It is a sustained fall in pressure on standing, of at least **20 mm Hg systolic*
 | An older adult living at home | **Exercise** that strongly challenges balance | Well-designed programs lower falls by **23%**. Training of rapid steps lowers them by 52%. |
 | Tripped on a rug at home, or is at high risk of falling | **Home visit** by an occupational therapist | Intensive visits can lower falls by **39%** in high-risk groups and by 21% overall. |
 | Severe visual impairment that cannot be corrected | **Home visit** by an occupational therapist, to make the home safe | In one trial it lowered falls by 41%. |
-| Cataract | Expedited **surgery on the first eye** | It lowered falls by **34%**. Surgery on the second eye lowered them by 32%, which was not significant.<br>Afterwards change the lens power of the operated eye by less than 0.75 diopter in either direction. |
+| Cataract | Expedited **surgery on the first eye** | It lowered falls by **34%**. Surgery on the second eye lowered them by 32%, which was not significant.<br>Afterwards change the glasses for the operated eye by less than 0.75 diopter in either direction. |
 | Wears multifocals and is often outdoors | **Single-lens distance glasses** for outdoors, with counseling | They lowered falls by **40%**. In wearers who go out little, outdoor falls rose<span class="study-source-link"> (Haran, BMJ 2010)</span>. |
 | Foot problems or unsafe shoes | **Podiatry**: orthoses, safe shoes, foot and ankle exercises, routine foot care | It can lower falls by 23%. |
 
@@ -346,7 +350,7 @@ Falls are the leading cause of hospital admission for injury from age 65, and a 
 | Change of an antihypertensive | The risk of falls rises within 24 hours of a start or a change of dose.<br>Angiotensin-system blockers may protect. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> |
 | Exercise after a hospital stay | One home exercise program after discharge raised falls by 43%.<br>In subacute hospitals, balance and mobility programs prevented falls. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
 | Where people fall | About one quarter to one half of falls happen away from home.<br>A fall on stairs doubles the risk of injury. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a>, <a href="?chapter=43#p637">p. 637</a></span> |
-| Short Physical Performance Battery (SPPB) | It tests standing balance, rising from a chair and gait.<br>Each part scores 0 to 4, for a total of 12.<br>More is better. A total of 8 or less is poor. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Short Physical Performance Battery (SPPB) | It tests standing balance, rising from a chair and gait.<br>Each part scores 0 to 4, for a total of 12.<br>More is better. A total of 8 or less is poor (EWGSOP2, 2019). | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
 | How common falls are | Community: 32% to 40% from age 65, and 40% to 50% beyond age 75.<br>Care homes: 30% to 56%. Acute geriatric wards: up to 27%. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
 | Injury from falls | 10% to 15% of falls cause major injuries.<br>At age 65 and older, falls account for 14% of emergency admissions.<br>Minor injuries: 37% to 56% of falls. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
 
@@ -368,6 +372,7 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
+| **One mild fall in the past year, normal gait and balance** | Low risk: education and exercise, and a new look every year (World Falls Guidelines) | Any fall in the past year leads to the multifactorial assessment |
 | **Community fall rate** | Prospective community studies report falls in **32%–40%** of adults ≥65 years (no stated time frame) | About **25%** report a fall in the past year and **one-third** report mobility problems; serious injurious falls such as hip fracture carry mortality rates up to **20%–25%** |
 
 - **Leading cause of impaired mobility:** **Pain—especially arthritic pain**—is the single most common cause of reduced mobility and abnormal gait in older adults.
@@ -469,7 +474,7 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 | **History** | Obtain witnesses' reports and describe the area where the patient was found |
 | **History** | Check whether an assistive device or human assistance was being used |
 | **History** | Review all prescription and OTC medications taken in the past 24 hours and any recent illnesses |
-| **History (CT indicated)** | Check for anticoagulant, NSAID, aspirin, antiplatelet use, or known coagulopathy (head CT recommended) |
+| **History (CT indicated)** | Check for anticoagulant, NSAID, aspirin, antiplatelet use, or known coagulopathy (head CT recommended; NICE does not count aspirin alone) |
 | **History (CT indicated)** | Check for acute behavioral change, increasing confusion, lethargy, vomiting, or headache (head CT recommended) |
 | **Notification / verification** | Notify healthcare proxy if patient desires or lacks decision-making capacity |
 | **Notification / verification** | Verify advance directive: act per expressed wishes if present; otherwise transfer to ED, evaluate in clinic, or observe per provider recommendation |

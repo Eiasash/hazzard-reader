@@ -18,7 +18,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 ## Vision and hearing
 
-**Vision screening targets common, treatable impairment.** Cataract, age-related macular degeneration, diabetic retinopathy, glaucoma, and presbyopia all increase with age. They raise risks of falls, immobility, depression, and functional decline. Measure best-corrected visual acuity using the patient's glasses on a Snellen chart at 6 meters.
+**Vision screening targets common, treatable impairment.** Cataract, age-related macular degeneration, diabetic retinopathy, glaucoma, and presbyopia all increase with age. They raise risks of falls, immobility, depression, and functional and cognitive decline. Measure best-corrected visual acuity using the patient's glasses on a Snellen chart at 6 meters.
 
 **Act on a failed 20/40 screen.** Failing to read all letters on the 20/40 line warrants further evaluation. A home-printable telemedicine visual acuity test is also validated. In Israel, arrange an eye examination every other year to look for eye disease<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
 
@@ -38,10 +38,10 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 - **What it is for:** office screens for hearing loss in older adults, compared by how long they take and by likelihood ratios for mild (25–30 dB or more) and moderate (over 40 dB) loss.
 - **Reading the ratios:** a higher positive likelihood ratio makes hearing loss more likely when the test fails; a lower negative ratio makes loss less likely when the test is passed.
 - **The tests:** AudioScope (1–2 min; 60 dB pretone, then 500, 1000, 2000 and 4000 Hz at 40 dB): positive 3.1–5.8, negative 0.05 for loss over 40 dB; single question "Do you think you have a hearing loss?" (under 1 min): positive 2.5–3.0, negative 0.26–0.40; whisper test (1 min; 3–6 words whispered 15–61 cm from the ear, fail if fewer than half repeated): positive 5.1, negative 0.03; Hearing Handicap Inventory for the Elderly (2 min): positive 3.1–3.5, negative 0.43–0.52.
-- **Exam trap:** the whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
+- **Exam trap:** the AudioScope is the most accurate of these tests. The whisper test is the best "rule-out" (negative ratio 0.03), and the AudioScope the best for moderate loss (0.05); a failed screen leads to formal audiometry.
 - **Memory hook:** "**Whisper wipes it out**": a passed whisper test all but excludes hearing loss.
 
-**Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates. In Israel, hearing is tested as needed: the family physician examines first and refers to an ear, nose and throat specialist or an audiologist<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
+**Simple office hearing screens perform well.** A 2011 review compared asking about hearing and a 60-cm whisper test against questionnaires and tone-emitting otoscopes. Both simple checks detected hearing loss at similar rates. In Israel, hearing is tested as needed: the family physician examines first and refers, if needed, to an ear, nose and throat specialist<span class="study-source-link"> (Israeli Ministry of Health, 2026)</span>.
 
 ### Preventive screening and life expectancy
 
@@ -71,7 +71,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 **Ask directly about urinary leakage.** Urinary incontinence affects 11% to 34% of older men and 17% to 55% of older women. Patients often hide it out of embarrassment. The Women's Preventive Services Initiative (WPSI) recommends annual screening for women regardless of age, parity, or weight.
 
-**Use a two-question screen.** Ask about any urine loss in the past year. Then ask whether leakage occurred on at least 6 separate days. Answering yes to both identified incontinence in 79% of women and 76% of men in one study.
+**Use a two-question screen.** Ask about any urine loss in the past year. Then ask whether leakage occurred on at least 6 separate days. Of those who answered yes to both, 79% of women and 76% of men were incontinent in one study.
 
 **The 3 Incontinence Questions (3IQ) classify leakage type in women.** Developed for primary care, it asks about any leakage in the past 3 months. It also asks about triggers and the predominant leakage pattern.
 
@@ -87,7 +87,7 @@ Geriatric assessment extends the disease-oriented medical evaluation to cognitiv
 
 - Gait, balance, and lower-extremity strength
 - Orthostatic blood pressure, vision, and medications
-- Footwear, home safety, and fracture risk using the World Health Organization (WHO) Fracture Risk Assessment Tool (FRAX)
+- Feet and footwear, home safety, and fracture risk using the World Health Organization (WHO) Fracture Risk Assessment Tool (FRAX)
 
 **Algorithm — annual fall screening and multifactorial evaluation (p. 120)**
 
@@ -145,13 +145,13 @@ To sort older adults by fall risk, measure gait speed first; the Timed Up and Go
 
 **Watch for prescribing cascades.** A prescribing cascade starts a new drug to treat an unrecognized side effect of an existing drug. Before prescribing for any new symptom, review the medication list and consider stopping the culprit.
 
-The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications. Check the list also against the Screening Tool of Older Persons' Prescriptions (STOPP) and the Screening Tool to Alert to Right Treatment (START), and avoid anticholinergics, above all oxybutynin, in dementia<span class="study-source-link"> (STOPP/START version 3, 2023; AGS Beers Criteria, 2023)</span>.
+The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potentially inappropriate medications. Check the list also against the Screening Tool of Older Persons' Prescriptions (STOPP) and the Screening Tool to Alert to Right Treatment (START), and avoid anticholinergics, such as oxybutynin, tolterodine or trospium, in dementia<span class="study-source-link"> (STOPP/START version 3, 2023; AGS Beers Criteria, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121</a></p>
 
 ## Cognition and delirium
 
-**Assess cognition whenever impairment is suspected.** Dementia prevalence rises sharply with age. Evaluate promptly when a patient or informant reports memory or functional change. Brief screens shift dementia probability without establishing a diagnosis.
+**Assess cognition whenever impairment is suspected.** Dementia prevalence rises sharply with age. Evaluate promptly when a patient or informant reports memory or functional change. Brief screens shift dementia probability without establishing a diagnosis. For screening people without suspicion the evidence is insufficient, by the US Preventive Services Task Force in 2020 (<a href="?chapter=8#p121">p. 121</a>).
 
 **Follow abnormal screens with comprehensive testing.** Normal brief screens reduce dementia probability substantially, while abnormal results raise it. Abnormal screens require detailed testing of memory, language, visuospatial, and executive function.
 
@@ -163,7 +163,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 | Memory Impairment Screen (MIS; 4 min) | 87% / 97% | Little education bias. It tests verbal memory only. It does not test executive function or visuospatial skills. |
 | General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Little education bias; indeterminate score needs informant input; informant section alone has low specificity |
 | Brief Alzheimer Screen (BAS; under 5 min) | 92% / 97% | It needs no visual tasks.<br>Clinicians find the items hard to remember.<br>It is insensitive to mild cognitive impairment (MCI). |
-| Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase; affected by education and age |
+| Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase; affected by education, age, language and culture; highly educated patients can pass although impaired |
 | Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | It was designed for MCI. It requires paid certification. Schooling of 12 years or less biases the result. |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups; needs in-person testing and education adjustment for cube drawing |
 
@@ -180,7 +180,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 - Disorganized thinking
 - Altered consciousness
 
-**Use the Ultra-Brief 2-Item Screen (UB-2) for rapid delirium checks.** Ask the patient for the day of the week and months backward from December. Any error triggers a full delirium workup. Recheck cognition weeks after recovery.
+**Use the Ultra-Brief 2-Item Screen (UB-2) for rapid delirium checks.** Ask the patient for the day of the week and months backward from December. After any error go on with a longer interview, the 3-Minute Diagnostic Confusion Assessment Method (3D-CAM). Recheck cognition weeks after recovery.
 
 <p class="section-sources">Sources: <a href="?chapter=8#p121">Hazzard p. 121–123</a>; <a href="?chapter=8#book-table-8-4">Table 8-4</a>.</p>
 
@@ -188,7 +188,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 **Depression is common, underdiagnosed, and treatable.** Underreporting, atypical presentations, cognitive impairment, or Parkinson disease often mask affective disorders. Unrecognized depression is associated with more disability, morbidity, mortality, and health care use. Gather caregiver input when needed.
 
-**Screen with the Patient Health Questionnaire-2 (PHQ-2) and confirm with PHQ-9.** Ask about depressed mood and anhedonia over the past 2 weeks. Follow a positive PHQ-2 with the nine-item PHQ-9 to monitor severity. A PHQ-9 score of 10 or more has 88% sensitivity and 88% specificity for major depression.
+**Screen with the Patient Health Questionnaire-2 (PHQ-2) and go on with the PHQ-9.** Ask about depressed mood and anhedonia over the past 2 weeks. Follow a positive PHQ-2 with the nine-item PHQ-9 to monitor severity. A PHQ-9 score of 10 or more has 88% sensitivity and 88% specificity for major depression.
 
 **Use the Cornell Scale for Depression in Dementia.** Clinicians score this 19-item scale after interviewing both the patient and a caregiver or nurse. A Cornell score of 6 or more gives 93% sensitivity and 97% specificity for depression in dementia.
 
@@ -319,7 +319,7 @@ The American Geriatrics Society (AGS) updates the Beers Criteria to avoid potent
 
 **CGA is an interdisciplinary evaluation of frail older adults.** It evaluates physical health, function, cognition, mood, and socioenvironmental factors to uncover treatable problems. Early trials of multiweek inpatient and rehabilitation units improved survival, function, and home discharge.
 
-**Three steps are essential: targeting, assessment, and implementation.** Assessment alone fails without clinician and patient adherence. Programs range from inpatient CGA, geriatric evaluation and management (GEM), and rehabilitation units to consultation, comanagement, and community outreach. Shorter hospital stays have shifted many programs toward post-discharge care and primary or secondary prevention.
+**Three steps are essential: targeting, assessment, and implementation.** Assessment alone fails without clinician and patient adherence. Programs range from inpatient CGA, geriatric evaluation and management (GEM), and rehabilitation units to consultation, comanagement, and community outreach. Shorter hospital stays have shifted many programs toward post-discharge care. Many newer programs aim at primary and secondary prevention.
 
 **Target patients who can benefit from intervention.** Exclude patients who are too healthy or too sick. Examples include terminal illness, severe dementia, total dependence, or inevitable nursing-home placement. Selection often uses age, disability, multimorbidity, geriatric syndromes, psychosocial vulnerability, or high health care use.
 
@@ -354,8 +354,8 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | --- | --- | --- |
 | Inpatient ACE / GEM units (29 trials) | More living at home at 3–12 months (relative risk [RR] 1.06); fewer in nursing homes (RR 0.80) | Little or no change in mortality or dependence |
 | Surgical / hip-fracture comanagement (8–12 trials) | Fewer discharged to higher care level (RR 0.71); shorter stay, fewer complications | Mortality trend inconclusive; low-quality complication evidence |
-| Posthospital & emergency department (ED) transitions | Lower readmissions and repeat ED visits | No clear 24-week gain in function or depression |
-| Outpatient CGA | Some gains in care quality and functional decline | No survival, hospitalization, or nursing-home benefit |
+| Posthospital & emergency department (ED) transitions | Lower readmissions and repeat ED visits, but the evidence is inconsistent | No clear 24-week gain in function, depression or later acute visits |
+| Outpatient CGA | In some studies better care quality and less functional decline | No survival, hospitalization, or nursing-home benefit |
 | Preventive home visits (low-risk adults) | Reduced functional decline when clinical exam included; lower mortality at ages 73–78 | Aimed at primary/secondary prevention |
 
 **Specialty adaptations extend CGA beyond geriatric wards.** Geriatric comanagement of frail patients on nongeriatric wards has shown some promise, with shorter stays and improved function in meta-analyses. CGA now guides cardiology (transcatheter aortic valve replacement [TAVR] evaluation), orthopedics, preoperative care, and ED discharge. It is also used in stroke, heart failure, and oncology.
@@ -383,7 +383,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 | Cancer screening and life expectancy | Breast and colorectal screening may be most appropriate above 10 years of expected survival.<br>Mammography every other year stays cost-effective from 9.5 years. | <span class="study-source-link"><a href="?chapter=11#p161">Ch. 11, p. 161</a></span> · <span class="exam-chip">2024</span> |
 | Timed chair stands | Count full stands with the arms crossed. The count runs for 30 seconds.<br>Low at ages 80 to 84: under 10 for men, under 9 for women. | <span class="study-source-link">NEJM, 2021</span> · <span class="exam-chip">2023</span> |
 | Geriatric assessment before chemotherapy | From age 65, comprehensive geriatric assessment (CGA) identifies a higher risk of toxicity. | <span class="study-source-link"><a href="?chapter=88#p1388">Ch. 88, p. 1388</a></span> · <span class="exam-chip">2022</span> |
-| Falls question that predicts injury | Two or more falls in a year. Ask at the first visit and every year. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
+| Falls question that predicts injury | Two or more falls in a year. Ask at the first visit and every year. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a></span> |
 | Walking tests | Timed Up and Go: more than 12 seconds needs further evaluation.<br>Gait slower than 0.8 meters a second predicts recurrent falls. | <span class="study-source-link"><a href="?chapter=8#p121">p. 121</a></span> |
 | Frailty cutoffs | Physical phenotype: 3 or more of 5 is frail. 1 or 2 is prefrail.<br>Vulnerable Elders Survey (VES-13): 3 or more of 10 points means vulnerable. | <span class="study-source-link"><a href="?chapter=8#p125">p. 125</a>, <a href="?chapter=8#p126">p. 126</a></span> |
 | Weight loss that needs evaluation | Here: more than 4% in a year. Preventive Care and Nutrition: 5% or more in 6 to 12 months.<br>Nursing home: 5% in 30 days, or 10% in 180 days, gain or loss. | <span class="study-source-link"><a href="?chapter=8#p120">p. 120</a>, <a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
@@ -515,7 +515,7 @@ Monitor progress via CGA team or primary care (p. 130) -> Reevaluate and revise 
 
 ## Israeli context
 
-**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, ריבוי תרופות ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
+**מתי ואיך מפנים.** נפילות חוזרות, ירידה חדשה בתפקוד שאין לה הסבר, שש תרופות קבועות או יותר ואשפוזים חוזרים הם מצבים שבהם כדאי לשקול הערכה כוללנית. אפשר לקבל הפניה מרופאת המשפחה או מרופא המשפחה. השירות כלול בסל ובאחריות קופת החולים. לקראת הביקור מביאים סיכום רפואי ורשימת תרופות, תוצאות בדיקות עדכניות וסיכום הערכה קודמת אם יש. רצוי לצרף בן משפחה שמכיר את התפקוד ביום־יום. [משרד הבריאות, ״ייעוץ רפואי גריאטרי״, 18.12.2023, הסעיפים ״הערכה גריאטרית מקיפה״, ״איך להתכונן״ ו״המלצות״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
 
 **מה אמור לחזור לרופא המפנה.** הצוות בודק תפקוד, קוגניציה, מצב רוח, מצב חברתי וצרכים רפואיים וסיעודיים. לפי הצורך משלבים אנשי מקצוע נוספים או בודקים את סביבת הבית. הגריאטר מסכם את הממצאים ואת ההמלצות, משתף את המטופל ומשפחתו ומתאם עם הרופא הראשוני. המעקב כולל בירור אילו המלצות יושמו בפועל. [חוזר מנהל רפואה 12/2007, סעיפים 3.2, 4.3, 6–8.2](https://www.gov.il/BlobFolder/policy/mr12-2007/he/files_circulars_mr_mr12_2007.pdf) · [משרד הבריאות, ״מה כוללת ההערכה״ ו״המלצות ההערכה הגריאטרית המקיפה״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/geriatric-consultation/).
 

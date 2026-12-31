@@ -156,15 +156,16 @@ Evidence on ginkgo conflicts. Use caution with anticoagulants.
 | **Galantamine** | 4, 8, 12 mg twice daily.<br>Extended release: 8, 16, 24 mg every morning. | 4 |
 | **Rivastigmine capsules** | 1.5, 3, 4.5, 6 mg twice daily<br>(effective: 6 to 12 mg a day) | 2 |
 | **Rivastigmine patch** | 4.6, 9.5, 13.3 mg/24 h<br>(a new patch every 24 h) | 4<br>(4 to 6 before the 9.5 patch in mild to moderate disease) |
-| **Memantine** | 5 mg once daily, rising to 10 mg twice daily | 1 |
+| **Memantine** | 5 mg once daily,<br>then 5 mg twice daily,<br>then 10 mg in the morning, 5 mg in the evening,<br>then 10 mg twice daily | 1 |
 
 **Cholinesterase inhibitors:** the text suggests raising the dose about every **2 months**. The table gives the minimum wait for each drug, for example **4 to 6 weeks** for donepezil.
 
 - **Donepezil 23 mg:** in moderate to severe disease, after 3 months on 10 mg, if strongly indicated. Never split, crush or chew it. Below 55 kg it causes more nausea, vomiting and weight loss.
-- **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min. Avoid it below 9. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
+- **Galantamine:** with meals. At most **16 mg** a day at creatinine clearance 9 to 59 mL/min, and in moderate liver impairment. Avoid it below 9 and in severe liver impairment. From tablets to extended release, give the same daily dose: last tablet in the evening, capsule the next morning.
 - **Food:** galantamine and oral rivastigmine with meals, donepezil and memantine with or without.
 - **Memantine:** 5 mg twice daily at creatinine clearance 5 to 29 mL/min. After several missed days it may have to be restarted low and raised again by steps.
-- **Rivastigmine capsules to patch:** below 6 mg a day, use the 4.6 patch. At 6 to 12 mg, the 9.5 patch.
+- **Rivastigmine patch:** below 50 kg, or in mild to moderate liver impairment, consider a lower dose.
+- **Rivastigmine capsules to patch:** below 6 mg a day, use the 4.6 patch. At 6 to 12 mg, the 9.5 patch. Put on the first patch on the day after the last capsule.
 - **Rivastigmine capsules interrupted for more than 3 days:** restart at 1.5 mg twice a day and titrate again.
 - **Oral rivastigmine:** in moderate to severe kidney or mild to moderate liver impairment he may tolerate only lower doses.
 
@@ -220,6 +221,12 @@ ARIA causes no symptoms in about 80%. The others have headache, dizziness, visua
 
 Suspend the infusions with moderate or severe ARIA-E, or with moderate or severe symptoms, until it has resolved on MRI and the symptoms are gone.
 
+Suspend them also, until MRI shows that it is stable and the symptoms are gone, for:
+
+- ARIA-H with any symptom
+- moderate or severe ARIA-H without symptoms
+- a hemorrhage above 1 cm; in Europe this ends the treatment
+
 Most ARIA-E occurs early, within the first 7 doses. By 17 weeks 81% has resolved on MRI.
 
 Test the *APOE* genotype first: two ε4 copies are a danger. Repeat the MRI during treatment.
@@ -229,6 +236,8 @@ In Europe, neither antibody is given with<span class="study-source-link"> (Europ
 - two *APOE* ε4 copies
 - an anticoagulant
 - a previous intracranial hemorrhage, more than 4 microbleeds, superficial siderosis or vasogenic edema on MRI
+- a bleeding disorder that is not controlled
+- for donanemab also severe white matter disease or poorly controlled hypertension
 
 **Donanemab** slowed decline by 22% at 76 weeks, with ARIA-E in 24%. On placebo it was 2%.
 
@@ -338,7 +347,9 @@ The commonest complications are **eating problems (86%)**, febrile episodes (53%
 
 The late stages may bring falls, dysphagia, incontinence and immobility. Death commonly comes from pneumonia, urosepsis, dehydration, pressure sores, fractures or malnutrition.
 
-**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose<span class="study-source-link"> (Canadian consensus, 2022)</span>.
+**Consider stopping the cholinesterase inhibitor and memantine** when he can no longer engage meaningfully with people or take part in self-care [<a href="?chapter=59#p916">p. 916</a>]. Lower the dose by half every 4 weeks down to the starting dose, and stop after 4 weeks on that dose.
+
+Do not stop a cholinesterase inhibitor while psychosis, agitation or aggression is active, unless the drug made it worse<span class="study-source-link"> (Canadian consensus, 2022)</span>.
 
 ### Pneumonia: longer life or comfort
 
@@ -349,6 +360,12 @@ Residents given antibiotics for pneumonia lived **273 days longer** on average b
 In one study **67%** of nursing home residents with advanced dementia carried multidrug-resistant bacteria. Exposure to antibiotics was the strongest risk factor.
 
 When comfort is the goal, treat only the symptoms and agree on a do-not-hospitalize order in advance.
+
+**In Israel**, for a dying patient who is no longer competent:
+
+- He must still get routine treatment of intercurrent illnesses, antibiotics included, even against an earlier wish.
+- The law does not name pneumonia; an Israeli study reads it as included (Harpaz, 2024).
+- Antibiotics may be withheld only in the terminal stage (at most two weeks to live), if he both suffers significantly and did not want life prolonged.
 
 Asymptomatic bacteriuria alone does not justify antibiotics.
 
@@ -683,7 +700,7 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 | --- | --- | --- | --- | --- | --- |
 | **Donepezil** | 5 mg daily | 10 mg daily | 5 mg daily | 5, 10, 23 mg tablet, ODT, patch | Bradycardia, cardiac conduction disease |
 | **Galantamine IR** | 4 mg BID | 12 mg BID | 8 mg BID | 4, 8, 12 mg tablet, oral solution | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
-| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 12, 24 mg tablet | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
+| **Galantamine ER** (preferred) | 8 mg daily | 24 mg daily | 16 mg daily | 8, 16, 24 mg capsule | Bradycardia, cardiac conduction disease, ESKD, severe hepatic impairment (Child-Pugh >10; reduce in Child-Pugh 5–9) |
 | **Rivastigmine oral** | 1.5 mg BID | 6 mg BID | 3 mg BID | 1.5, 3, 4.5, 6 mg tablet | Bradycardia, cardiac conduction disease |
 | **Rivastigmine patch** (preferred) | 4.6 mg daily | 9.5 mg daily | 9.5 mg daily | 4.6, 9.5, 13.3 mg patch | Bradycardia, cardiac conduction disease; adjust for hepatic impairment and low body weight |
 

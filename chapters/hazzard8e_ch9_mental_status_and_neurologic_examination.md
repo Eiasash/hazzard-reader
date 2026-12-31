@@ -215,7 +215,7 @@ Aphasia is characterized by impairment in oral and/or written communication. Def
 
 <p data-content-block="how-to-read"><strong>How to read the characteristics of aphasias</strong></p>
 
-- **What it is for:** classifies an aphasia at the bedside, usually after a stroke, and localises the lesion from three findings: fluency, comprehension and repetition (naming is poor in almost all).
+- **What it is for:** classifies an aphasia at the bedside, usually after a stroke, and localises the lesion from three findings: fluency, comprehension and repetition (naming is poor in most, but good in transcortical sensory aphasia).
 - **How to read it:** nonfluent with good comprehension = Broca (inferior frontal); fluent with poor comprehension = Wernicke (superior temporal); fluent with good comprehension but impaired repetition = conduction (arcuate fasciculus); nonfluent with poor comprehension = global (middle cerebral artery territory); repetition preserved = a transcortical aphasia (motor, sensory or mixed, watershed areas).
 - **Other columns:** pure anomia (angular or supramarginal gyrus) is fluent with normal repetition and comprehension but poor naming, sometimes with Gerstmann syndrome; thalamic aphasia is nonfluent with preserved repetition.
 - **Exam trap:** repetition separates the groups: it is impaired in Broca, Wernicke, conduction and global aphasia and preserved in the transcortical aphasias; in Broca aphasia written comprehension is worse than spoken, in Wernicke aphasia it is better than spoken.

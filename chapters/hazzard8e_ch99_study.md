@@ -444,7 +444,7 @@ When results disagree, **repeat whichever test exceeded the cutoff**. If HbA1c i
 Conditions that shorten red blood cell survival falsely lower HbA1c. Check glucose directly in:
 
 - Acute or chronic blood loss and hemolysis
-- Hemoglobinopathies
+- Hemoglobinopathies, thalassemia, spherocytosis
 - Severe hepatic or renal disease
 
 Do the same in anemia and after a transfusion or erythropoietin<span class="study-source-link"> (ADA, 2027)</span>.
@@ -466,6 +466,7 @@ Consider testing **every year** in prediabetes and in anyone with any of these:
 - physical inactivity
 - glucocorticoid treatment, acanthosis nigricans or another condition with insulin resistance
 - antiretroviral treatment for HIV
+- high-risk ethnicity, such as African American, Latino or Asian
 
 With impaired fasting glucose (100 to 125 mg/dL), test annually even if HbA1c is normal<span class="study-source-link"> (Harrison 22e, pp. 3197–3198)</span>.
 
@@ -475,7 +476,8 @@ After an **organ transplant**, screen with an OGTT rather than HbA1c<span class=
 
 - **Drugs:** glucocorticoids, diuretics, beta-blockers, calcium channel blockers, estrogen and progesterone, phenytoin, NSAIDs, and antipsychotics such as clozapine and quetiapine.
 - **Also** alpha-adrenergic agonists, growth hormone, nicotinic acid, pentamidine, alcohol, caffeine and nicotine.
-- **Endocrine diseases:** Cushing syndrome, acromegaly, pheochromocytoma and aldosterone-producing tumors.
+- **Endocrine diseases:** Cushing syndrome, acromegaly, glucagonoma, pheochromocytoma and aldosterone-producing tumors.
+- **Diseases of the exocrine pancreas**
 - **Any acute illness:** stress hormones cause insulin resistance and hold back insulin secretion.
 
 ### Type 2 or type 1
@@ -550,7 +552,7 @@ Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular ri
 
 **To prevent a first event**, aspirin is not routine, because bleeding may outweigh the benefit.
 
-Years after a stent, without a new event, do not add clopidogrel to aspirin<span class="study-source-link"> (ESC, 2024)</span>.
+Years after a stent, without a new event, clopidogrel beside aspirin mostly adds bleeding. A second antithrombotic drug is considered when the ischemic risk is high and the bleeding risk is not<span class="study-source-link"> (ESC, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard pp. 1571–1572</a>, <a href="?chapter=99#p1586">p. 1586</a>, <a href="?chapter=79#p1222">Ch. 79 p. 1222</a>; Harrison 22e, pp. 3250–3251; ADA Standards of Care 2027, sections 10 and 13; ESC/EAS dyslipidaemia guideline, 2019; ESC chronic coronary syndromes guideline, 2024; Yourman et al., time to benefit of statins, 2021; Israeli position paper on hypertension in older adults, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2816a676311ac49e2dafcfb5,mcq-d7ff82fae1e71a1c17a2a0fe">Asked 2x · 2024, 2022</a></p>
@@ -753,7 +755,7 @@ For a community patient in short rehabilitation at a skilled nursing facility, a
 
 > Current practice (not the book): Exam: short-acting insulin right after the meal when intake is irregular; now: rapid-acting, not short-acting, insulin as soon as possible after the meal. <span class="study-source-link">— ADA, 2027</span>
 
-When a resident loses weight, look for dysphagia, a restrictive diet or occult infection.
+When a resident loses weight, look for depression, dysphagia, poor dentition, a restrictive diet or occult infection.
 
 ### Treatment at the end of life
 
@@ -803,7 +805,7 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 | HbA1c in poor health | **Exam:** below 8.5%, fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 8.0% to below 8.5%.<br>**Now:** avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
 | Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book. Now they are started from 20.<br>Chronic kidney disease by eGFR: stage 3 is 30 to 59, stage 4 is 15 to 29, stage 5 is below 15. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Simplifying mealtime insulin | In type 2 diabetes, at 10 units a dose or less, stop it and add a noninsulin drug.<br>Above 10 units a dose, halve it and add a noninsulin drug.<br>The basal insulin goes on. | <span class="study-source-link">ADA Standards of Care 2027, Section 13</span> · <span class="exam-chip">2023</span> |
-| Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.<br>All insulin in a day, in the end: 0.5 to 1.0 units/kg in a thin patient with type 1, 1.0 to 2.0 with insulin resistance. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
+| Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.<br>All insulin in a day, in the end: 0.5 to 1.0 units/kg in a thin patient with type 1, sometimes up to 1.0 to 2.0 with insulin resistance. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
 | Glucose at the end of life | On insulin or drugs that may cause hypoglycemia, keep it between 108 and 270 mg/dL.<br>From 350 mg/dL it may bring thirst, dehydration, infections, incontinence and falls. | <span class="study-source-link"><a href="?chapter=99#p1586">p. 1586</a></span> · <span class="exam-chip">2025</span> |
 | HbA1c in intermediate health | **Exam:** below 8.0%, fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to below 8.0%, fasting 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
 | Diagnosis | Diabetes: A1C of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |

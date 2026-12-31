@@ -18,7 +18,7 @@ A previously independent patient who becomes quiet, distractible, and slow to re
 - old age, male sex, little schooling
 - dementia, depression, renal impairment, cirrhosis, the end of life
 - he needs help in daily life, or he hardly moves
-- alcohol, many drugs, drugs that act on the brain
+- alcohol or substance abuse, many drugs, drugs that act on the brain
 - poor hearing or sight, dehydration, poor nutrition
 
 Clinician judgment alone misses delirium. The chapter favors the **brief Confusion Assessment Method (bCAM), Richmond Agitation-Sedation Scale (RASS), and 4 'A's Test (4AT)**.
@@ -111,7 +111,7 @@ Besides infection, medication changes and metabolic disorders, these can bring i
 - meningitis or encephalitis
 - hypothermia or hyperthermia
 - sodium or calcium out of range, thyroid disease, kidney or liver failure
-- a brain tumor, a very high blood pressure, serotonin syndrome, autoimmune encephalitis
+- a brain tumor, a very high blood pressure, serotonin syndrome, a paraneoplastic syndrome, autoimmune encephalitis
 
 Ward teams often use a different scale, so tell them clearly what you found and what you did.
 
@@ -247,7 +247,7 @@ Give every older patient simple, harmless measures against delirium and falls.
 - **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
 - A head injury and more than one vomit, a seizure, a focal sign, or a GCS below 15 after 2 hours: head CT within 1 hour.
 - **Also within 1 hour:** a GCS of 12 or less on arrival, a suspected open or depressed skull fracture, or any sign of a basal skull fracture: hemotympanum, bruising around both eyes, CSF from the ear or nose, or bruising behind the ear (Battle sign).
-- A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours.
+- A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours, or within the hour if he comes later.
 - **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 
 **Which bedside test fits his story**
@@ -267,7 +267,7 @@ Falls are often **multifactorial**<span class="study-source-link"> (<a href="?ch
 | Mechanism | Key factors |
 | --- | --- |
 | **Predisposing risks**, evidence-based | Disequilibrium<br>Degenerative joint or rheumatic disease<br>Dementia or Parkinson disease<br>Prior stroke or other motor deficit<br>Sedatives<br>Urinary incontinence |
-| **Predisposing risks**, from clinical experience | Vision loss, dysrhythmia, orthostatic hypotension<br>Malnutrition, frailty, alcohol<br>Poor footwear, loose clothing, pets, rugs or mats<br>Stairs, slippery floors, poor lighting<br>Walker or crutches, sit-to-stand transfers |
+| **Predisposing risks**, from clinical experience | Vision loss, dysrhythmia, orthostatic hypotension<br>Malnutrition, frailty, deconditioning, muscle wasting, alcohol<br>Poor footwear, foot sores, loose clothing, pets, rugs or mats<br>Stairs, slippery floors, poor lighting<br>Walker or crutches, sit-to-stand transfers |
 | **Impaired protective responses** | These turn a stumble into a fall:<br>Impaired reflexes, lack of handrails, cluttered furniture, diminished fall awareness, impaired proprioception, weak core strength |
 | **Injury-severity amplifiers** | Osteoporosis (fragility fractures)<br>Cervical spinal stenosis or degenerative disc disease (spinal cord contusion)<br>Cerebral atrophy (subdural hematoma)<br>Anticoagulants or antiplatelets (bleeding)<br>Muscle wasting ("long lies")<br>Reduced fat padding, fragile skin |
 
@@ -310,7 +310,7 @@ The Beers list generally applies to longer prescriptions in clinics and long-ter
 | --- | --- |
 | Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** |
 | Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older |
-| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 20.4% of the admissions, 5.3% of the population |
+| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 21.6% of the admissions, 5.3% of the population |
 | Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% |
 | Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) |
 
@@ -329,7 +329,7 @@ An **observation unit** is another option to hospital admission. It gives time t
 
 The geriatric model of emergency care looks at seven domains: function, cognition, comorbid disease, polypharmacy, social isolation, emotional status and bioethical considerations.
 
-<p class="section-sources">Sources: <a href="?chapter=15#p208">Hazzard pp. 208–209</a>, <a href="?chapter=15#p218">218</a>; Hwang et al. 2018 (transitional care nurses, 72-hour returns)</p>
+<p class="section-sources">Sources: <a href="?chapter=15#p208">Hazzard pp. 208–209</a>, <a href="?chapter=15#p218">218</a>, <a href="?chapter=15#p219">219</a>; Hwang et al. 2018 (transitional care nurses, 72-hour returns)</p>
 
 ## Book quirks
 
@@ -350,17 +350,17 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 |---|---|---|
 | Score on the 4AT | The 4 'A's Test (4AT): 4 or more, out of 12, is possible delirium.<br>1 to 3: possible cognitive impairment. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
 | How the 4AT scores | Clearly abnormal alertness: 4 points. Acute change in the last 2 weeks, still there in the last 24 hours: 4 points.<br>It takes 1 to 2 minutes. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Confusion Assessment Method (CAM) | Acute, fluctuating course and inattention, plus disorganized thinking or altered consciousness.<br>Disorientation is not enough. | <span class="study-source-link"><a href="?chapter=58#p884">Ch. 58, p. 884</a></span> · <span class="exam-chip">2024</span> |
+| Confusion Assessment Method (CAM) | Acute, fluctuating course and inattention, plus disorganized thinking or altered consciousness.<br>Disorientation is not enough. | <span class="study-source-link"><a href="?chapter=58#p880">Ch. 58, p. 880</a>, <a href="?chapter=58#p883">883</a></span> · <span class="exam-chip">2024</span> |
 | AMT4 questions | The Abbreviated Mental Test-4 asks age, date of birth, place and current year, never the name.<br>Any error: high dementia risk. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Suspected abuse or neglect | If he needs admission because of the harm: at least 24 hours, or other immediate protection.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
 | Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
 | Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
-| Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium.<br>Above 0: +1 restless, +2 agitated, +3 very agitated.<br>Below –2: –3 moderate sedation, –4 deep sedation, –5 unarousable. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> |
-| Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a></span> |
-| Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM makes delirium much more likely: 95.8% to 96.9% of patients without delirium test negative.<br>A negative one does not exclude it: the sensitivity is only 78% to 84%. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a></span> |
+| Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium.<br>Above 0: +1 restless, +2 agitated, +3 very agitated.<br>Below –2: –3 moderate sedation, –4 deep sedation, –5 unarousable. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a>; Han, 2015</span> |
+| Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>; Han, 2013</span> |
+| Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM makes delirium much more likely: 95.8% to 96.9% of patients without delirium test negative.<br>A negative one does not exclude it: the sensitivity is only 78% to 84%. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a>; Han, 2013</span> |
 | Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |
 | Senior Aid elder-abuse screen | It starts with the AMT4. Then 6 questions ask about the last 6 months.<br>Sensitivity 94.1%. | <span class="study-source-link">Platts-Mills et al., 2020</span> |
-| Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> |
+| Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a>; Kaeppeli, 2020</span> |
 | Falls after age 65 | A third fall each year, and half of those over 80.<br>Within 1 year of an emergency visit for a fall, 36% to 50% fall again, return or die. | <span class="study-source-link"><a href="?chapter=15#p213">p. 213</a></span> |
 | General risk screens | Identification of Seniors at Risk (ISAR): 6 questions, one asks about more than 3 drugs a day.<br>ISAR and triage screens do not separate high-risk from low-risk patients well. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> · <span class="exam-chip">2020</span> |
 | Older people's share of visits | In Israel, 23.3% of emergency visits are by people 65 and older.<br>22.2% of their visits are returns within 1 month. | <span class="study-source-link">Brookdale 2024</span> · <span class="exam-chip">2026</span> |
@@ -512,7 +512,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c040b7a76725684cad927088"><span>June 2023 Q66</span> Outcomes after ED delirium</a> <a class="study-source-link" href="?chapter=15#p209" aria-label="exam reference, p209">p209</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e3a98b6ee3b58c73a12e6ed4"><span>September 2024 Q18</span> Orientation on AMT4</a> <a class="study-source-link" href="?chapter=15#p210" aria-label="exam reference, p210">p210</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-e3a98b6ee3b58c73a12e6ed4"><span>September 2024 Q18</span> Orientation on AMT4</a> <a class="study-source-link" href="?chapter=15#p211" aria-label="exam reference, p211">p211</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b345342fb42d42167d25ca2b"><span>June 2023 Q95</span> The four AMT4 questions</a> <a class="study-source-link" href="?chapter=15#p211" aria-label="exam reference, p211">p211</a></p>
 

@@ -314,7 +314,7 @@ The detection of frailty and vulnerability by screening scales, such as Identifi
 | Systolic blood pressure < 90 mm Hg (11 points) | O: PaO<sub>2</sub> < 54 mm Hg or PaO<sub>2</sub>/FiO<sub>2</sub> < 250 mm Hg (6 points) |
 | Systolic blood pressure < 90 mm Hg (11 points) | 80: Age ≥ 80 (5 points) |
 
-Low risk: 0–1 (< 10 points); intermediate risk: 2 (10–19 points); high risk: 3–4 (> 20 points).
+SCAP (Table 105-5), low risk: 0–1 (< 10 points); intermediate risk: 2 (10–19 points); high risk: 3–4 (> 20 points).
 
 <p data-content-block="how-to-read"><strong>How to read SCAP</strong></p>
 
@@ -369,7 +369,7 @@ Clinical guidelines recommend the use of prognostic scales, mainly PSI and CURB-
 | **MINOR CRITERIA** |
 | Systolic blood pressure < 90 mm Hg requiring fluid<br>Multilobar involvement (≥ 2 lobes) or progression<br>Respiratory rate ≥ 30 bpm<br>Confusion<br>Urea ≥ 45 mg/dL<br>PaO<sub>2</sub>/FiO<sub>2</sub> ≤ 250<br>Leukopenia < 4000/mm<sup>3</sup><br>Thrombocytopenia < 100,000/mm<sup>3</sup><br>Hypothermia (temperature < 97°F or 36°C)<br>Metabolic acidosis<br>Lactate > 3 mmol/L or > 27 mg/dL<br>Hyponatremia<br>Hyperglycemia in nondiabetic<br>Alcohol intake |
 
-ICU admission if one major or three minor criteria are met.
+ATS/IDSA (Table 105-7): ICU admission if one major or three minor criteria are met.
 
 <p data-content-block="how-to-read"><strong>How to read the ATS/IDSA severe pneumonia criteria</strong></p>
 
@@ -677,7 +677,7 @@ Alternative regimens for the treatment of TB disease due to susceptible strains 
 
 - b. For patients who cannot tolerate rifampin, isoniazid, and ethambutol may be given for 12 to 18 months, with pyrazinamide during at least the first 2 months. An agent may be added for the first 2 to 3 months in individuals with extensive disease or to shorten the overall treatment duration to 12 months.
 
-> **[sic]** The printed paragraph does not name the added agent. Treatment must follow drug susceptibility, the site of disease and the specific regimen; a missing drug name cannot be inferred.
+> **[sic]** The printed paragraph does not name the added agent; the CDC guideline of 2003 (MMWR 52, RR-11) has the same sentence with "injectable agent". Treatment must follow drug susceptibility, the site of disease and the specific regimen.
 
 - c. For patients who cannot tolerate pyrazinamide, isoniazid, and rifampin should be administered for 9 months (supplemented by ethambutol until isoniazid and rifampin susceptibility is demonstrated).
 

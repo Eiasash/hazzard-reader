@@ -79,7 +79,7 @@ Below 50 kg the infusion is dosed by weight, 15 mg/kg every 6 hours.
 | **Meloxicam or diclofenac** | Meloxicam 7.5 to 15 mg a day, diclofenac at most 150 to 200 mg a day | Not for long-term use |
 | **Indomethacin or ketorolac** | **Avoid** | Gastrointestinal bleeding and acute kidney injury |
 
-Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Beside a nonselective NSAID give a proton pump inhibitor. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
+Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Beside a nonselective NSAID give a proton pump inhibitor, and beside celecoxib too when he takes aspirin. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
 
 **Exam:** celecoxib is easier on the organs, except for the heart.
 
@@ -101,7 +101,7 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 | **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.** Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1,200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
 | **Amitriptyline or nortriptyline** | **Avoid it**, even at 10 to 50 mg. | **Anticholinergic:** confusion, hallucinations, dry mouth, blurred vision, constipation, urinary retention, tachycardia. |
 | **Lidocaine patch or capsaicin 0.075%** | A small painful area, when he cannot take tablets | Only on intact skin. Capsaicin burns at first and needs 4 to 6 weeks to work. |
-| **Muscle relaxant** | For spasm only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen when the eGFR is below 60.<br>Tizanidine up to four times a day. Baclofen 5 to 10 mg, at most morning, noon and evening. |
+| **Muscle relaxant** | For spasm or spasticity only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen if possible, and always when the eGFR is below 60; never stop it suddenly.<br>Tizanidine up to four times a day, with caution in renal impairment. Baclofen 5 to 10 mg, at most morning, noon and evening. |
 | **Clonazepam** | 0.5 mg at bedtime, for burning mouth syndrome | Falls and confusion. After 30 days of daily use he may be dependent: taper it. |
 
 **SNRIs** (duloxetine, and venlafaxine at 37.5 to 75 mg a day) sedate little and are hardly anticholinergic. An SSRI does far less for pain. Taper an SNRI over 4 weeks: shock-like sensations, irritability and insomnia after a sudden stop are withdrawal.
@@ -134,7 +134,7 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 | **Oxycodone** | 5 to 10 mg every 4 to 6 hours | If he already takes paracetamol, give the single drug and not the combination tablet (Percocet). |
 | **Morphine** | 10 mg every 4 to 6 hours | Avoid it in poor kidney function: its metabolites build up. |
 | **Hydromorphone** | 1 to 2 mg every 3 to 4 hours | It suits poor kidney function better (Ham's). |
-| **Tramadol** | 25 to 50 mg every 4 to 6 hours, at most 300 mg a day | **Seizures**, serotonin syndrome, low sodium. Check the sodium when you start or change the dose. When creatinine clearance is below 30 mL/min: every 12 hours, at most 200 mg a day. |
+| **Tramadol** | 25 to 50 mg every 4 to 6 hours, at most 300 mg a day | **Seizures**, serotonin syndrome, low sodium. Avoid it with another serotonergic drug or after a seizure. Check the sodium when you start or change the dose. When creatinine clearance is below 30 mL/min: every 12 hours, at most 200 mg a day. |
 | **Codeine** | 15 to 60 mg every 4 hours, at most 360 mg a day | It works only after the liver turns it into morphine, and **fluoxetine** blocks that. |
 | **Fentanyl patch** | 25 mcg an hour, changed every 72 hours | **Never in a patient new to opioids**, and only for stable pain. Heat on the patch can cause an overdose. |
 | **Buprenorphine patch** | 5 mcg/h, changed every 7 days, at most 20 mcg/h | A partial agonist: it slows the breathing less than the others (Ham's). |
@@ -185,7 +185,9 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 In Israel, opioids for noncancer pain require a monitoring program that reviews misuse and continuity between prescribers<span class="study-source-link"> (Ministry of Health circular 9/2022)</span>.
 
-**Breathing:** the risk is highest with sleep apnea, obesity, COPD and benzodiazepines. COPD calls for caution, it does not forbid an opioid. Extra oxygen keeps the pulse oximeter normal although he breathes too little. So after surgery watch his end-tidal carbon dioxide, above all in the first 24 hours.
+**Breathing:** the risk is highest with sleep apnea, obesity, COPD and benzodiazepines, and in a patient new to opioids or already used to them. COPD calls for caution, it does not forbid an opioid.
+
+Extra oxygen keeps the pulse oximeter normal although he breathes too little. So after surgery watch his end-tidal carbon dioxide, above all in the first 24 hours.
 
 **After surgery** combine paracetamol, an NSAID, nerve blocks, lidocaine or ketamine, so that he needs less opioid. Badly treated pain delays healing and can become chronic.
 
@@ -207,7 +209,7 @@ In Israel, opioids for noncancer pain require a monitoring program that reviews 
 
 | The pain | The procedure | What to know |
 |---|---|---|
-| **Down the leg, or spinal stenosis** | Epidural steroid | It helps for weeks to months. Not with an anticoagulant, an infection or uncontrolled diabetes.<br>Nor with a bleeding disorder, immunosuppression or an allergy to what is injected. |
+| **Down the leg, or spinal stenosis** | Epidural steroid | It helps for weeks to months. Not with an anticoagulant, an infection or uncontrolled diabetes.<br>Nor with a bleeding disorder, immunosuppression, an allergy to what is injected, or a spine changed by surgery or from birth that makes it unsafe. |
 | **Back, worse on bending back and turning** | Block of the facet nerves | **80% relief** allows radiofrequency denervation. |
 | **Buttock, with positive sacroiliac tests** | Sacroiliac block | Here too 80% relief allows denervation.<br>The tests: FABER, distraction, compression, Gaenslen and thigh thrust. |
 | **Fresh vertebral fracture** | Pain drugs, a brace and physiotherapy. In hospital, injected calcitonin for up to 4 weeks. | Vertebroplasty is not advised now, and never with a bleeding tendency, a burst fracture or over 66% loss of height. |

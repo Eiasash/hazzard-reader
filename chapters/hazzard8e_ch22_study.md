@@ -10,7 +10,7 @@ An adverse drug effect belongs in the differential diagnosis of **virtually any 
 
 In a **prescribing cascade** the side effect of a drug is mistaken for a new disease, **and another drug is added to treat it**.
 
-Stopping, lowering or switching the first drug is not a cascade. Neither are two drugs from two separate chains: levodopa after risperidone, furosemide after amlodipine.
+Stopping, lowering or switching the first drug is not a cascade. Neither are levodopa and furosemide together: each ends a cascade of its own, after risperidone and after amlodipine.
 
 **Common prescribing cascades**
 
@@ -79,8 +79,8 @@ Check sodium when you start one of the drugs that lower it, or change its dose.
 
 **Clozapine:** count neutrophils weekly for the first 6 months. At 38.5 °C or more, interrupt it and check the count<span class="study-source-link"> (Clozaril label, 2025)</span>.
 
-- **Mild, 1,000 to 1,499/µL:** continue, and repeat the count within 24 hours.
-- **Moderate, 500 to 999/µL:** interrupt it.
+- **Mild, 1,000 to 1,499/µL:** continue, and repeat the count within 24 hours. Then count three times a week until 1,500.
+- **Moderate, 500 to 999/µL:** interrupt it, count daily, and call the hematologist.
 - **Severe, below 500/µL:** discontinue it.
 
 It can also cause sialorrhea, seizures, sustained tachycardia and anticholinergic effects.
@@ -134,7 +134,7 @@ The American Geriatrics Society names in it:
 | **Benzodiazepines** | **Avoid all.** The few accepted uses are listed below. |
 | **Z-drugs, barbiturates** | **Avoid all**, such as zolpidem, phenobarbital.<br>Safer: see insomnia, below. |
 | **First-generation antihistamines** | **Avoid**, such as diphenhydramine, hydroxyzine.<br>Safer: a newer one, such as fexofenadine.<br>Accepted: diphenhydramine in a severe allergic reaction. |
-| **Anticholinergic antidepressants** | **Avoid**, such as amitriptyline, nortriptyline, paroxetine, and doxepin above 6 mg a day.<br>Safer: low-dose doxepin. |
+| **Anticholinergic antidepressants** | **Avoid**, such as amitriptyline, nortriptyline, paroxetine, and doxepin above 6 mg a day.<br>Safer, for insomnia only: low-dose doxepin. |
 | **Benztropine, trihexyphenidyl** | **Avoid both.** There are more effective Parkinson drugs. |
 | **Muscle relaxants** | **Avoid**, such as cyclobenzaprine, methocarbamol, carisoprodol, orphenadrine.<br>For spasticity: baclofen or tizanidine, though both can harm. |
 | **Bladder antimuscarinics** | **Caution** with all. Oxybutynin has the best evidence of cognitive harm.<br>Safer: a beta-3 agonist. |
@@ -197,7 +197,7 @@ Do not **start warfarin** for nonvalvular atrial fibrillation or venous thromboe
 
 Long-term warfarin may continue, above all with time in range over **70%** and no adverse effects.
 
-Consider **apixaban** (no longer limited below 25 mL/min) or edoxaban. Dabigatran bleeds more than apixaban: give it with caution. Rivaroxaban does too: avoid it long term, unless, for example, he needs once-daily dosing.
+Consider **apixaban** (no longer limited below 25 mL/min; in Israel not recommended below 15 mL/min or on dialysis) or edoxaban. Dabigatran bleeds more than apixaban: give it with caution. Rivaroxaban does too: avoid it long term, unless, for example, he needs once-daily dosing.
 
 **Aspirin** for primary prevention: do not start it; consider stopping. Keep it after a vascular event.
 
@@ -471,7 +471,7 @@ With a life expectancy under 10 years, [screening](?chapter=11s&focus=full) for 
 
 ## Checking the whole list
 
-Review all his drugs before you add one, and yearly if he is vulnerable ([Israeli rule](#israeli-context)). Review them again with a new illness or a change of goals. Reconcile them at every transfer or discharge: drug changes there are a frequent source of errors.
+Review all his drugs before you add one, and yearly in chronic illness ([Israeli rule](#israeli-context)). Review them again with a new illness or a change of goals. Reconcile them at every transfer or discharge: drug changes there are a frequent source of errors.
 
 After transfer from hospital to a nursing home, **20%** of patients had an adverse reaction linked to drug changes. After discharge home it was 25% in another study, and half of these could have been prevented.
 
@@ -512,7 +512,7 @@ Neither is a law: weigh his preferences. The book has version 2 (114 criteria). 
 
 Prescribe the lowest dose that works. A low thiazide dose often lowers pressure as much as a high one, with fewer metabolic effects.
 
-- **Osteoarthritis:** gentle exercise, and weight loss if overweight. First a topical NSAID for the knee and hand, not the hip. Next, this chapter tries acetaminophen, while the [osteoarthritis chapter](?chapter=52s&focus=full)<span class="study-source-link"> (p. 787)</span> and ACR<span class="study-source-link"> (2026)</span> prefer an oral NSAID. Give it with caution: other illness can make it more toxic.
+- **Osteoarthritis:** gentle exercise, and weight loss if overweight. First a topical NSAID for the knee and hand, not the hip. Next, this chapter tries acetaminophen, while the [osteoarthritis chapter](?chapter=52s&focus=full)<span class="study-source-link"> (p. 787)</span> and ACR<span class="study-source-link"> (2026)</span> prefer an oral NSAID. Give the NSAID with caution: other illness can make it more toxic.
 - **Regular acetaminophen:** check liver enzymes, above all at 3 g a day.
 - **Neuropathic pain:** instead of a tricyclic, consider an SNRI, a gabapentinoid (not with an opioid), or topical lidocaine or capsaicin<span class="study-source-link"> (AGS, 2025)</span>.
 - **Bacteriuria without specific urinary symptoms:** do not treat. Screen for it and treat it before a urologic procedure with expected mucosal bleeding ([Urinary Tract Infections](?chapter=106s&focus=full)).

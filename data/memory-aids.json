@@ -604,7 +604,7 @@
             "title": "",
             "items": [
               "Human marrow seems to keep making B cells. Yet blood B cells, class-switched memory cells and plasmablasts decline.",
-              "Autoantibodies are more common, and in frailty the repertoire of B cells is smaller."
+              "Autoantibodies are more common, and the repertoire of B cells shrinks with age, most in frailty."
             ]
           }
         ],
@@ -1166,7 +1166,7 @@
           {
             "title": "",
             "items": [
-              "A leak: any leak this year, and leaks on several separate days.",
+              "A leak: any leak this year, and leaks on at least 6 separate days.",
               "The type: the Three Incontinence Questions (3IQ) are for women and ask about the last 3 months.",
               "Leaking mostly with physical activity is stress, mostly with the urge is urge, and about equally with both is mixed."
             ]
@@ -1208,7 +1208,7 @@
             "items": [
               "Full rises counted with the arms crossed: this is the chair stand test. Asked in 2023.",
               "Hold all four: feet together, semitandem, tandem, one leg, 10 seconds each.",
-              "Faster pace: each 0.1 meters/second gained links to 12% lower mortality (observational)."
+              "Faster pace: each 0.1 meters/second faster at the start goes with 12% lower mortality (observational)."
             ]
           }
         ],
@@ -1453,7 +1453,7 @@
           {
             "title": "",
             "items": [
-              "Years of symmetric hand tremor with head tremor and a normal exam otherwise: essential tremor. Give a beta-blocker, or primidone with asthma or bradycardia. Asked in 2021.",
+              "Years of symmetric hand tremor with head tremor and a normal exam otherwise: essential tremor. If it disturbs daily life give a beta-blocker, or primidone with asthma or bradycardia. Asked in 2021.",
               "Orbitofrontal damage disinhibits, dorsolateral damage distracts, and medial frontal damage causes apathy.",
               "Trap: the book's table gives intention tremor as 10 to 15 Hz. Now it is below 5 Hz."
             ]
@@ -5626,7 +5626,7 @@
           {
             "title": "",
             "items": [
-              "Without a documented deficiency, supplements prevent no heart disease, cancer or dementia. Beta-carotene, vitamin E and selenium can harm.",
+              "Without a documented deficiency, or a high risk of one, supplements prevent no heart disease, cancer or dementia. Beta-carotene, vitamin E and selenium can harm.",
               "Eye vitamins slightly slowed macular degeneration, but did not prevent it. Omega-3 added nothing."
             ]
           }
@@ -5686,7 +5686,7 @@
             "title": "",
             "items": [
               "Two of six criteria diagnose malnutrition: low intake, weight loss, muscle loss, fat loss, fluid accumulation, weak grip.",
-              "Now: one of weight loss, low BMI or low muscle, plus one cause, low intake or inflammation.",
+              "Now: one of weight loss, low BMI or low muscle, plus one cause, low intake, poor absorption or inflammation.",
               "Starvation often reverses with usual intake. Cachexia may not reverse with refeeding."
             ]
           }
@@ -5757,7 +5757,7 @@
             "items": [
               "For loss of appetite and weight in very old age, stop the drugs that reduce appetite. Asked in 2020.",
               "Advanced dementia: feed by hand, not by tube. Tubes add agitation, restraints and pressure ulcers without better survival.",
-              "Skip appetite stimulants and calorie shakes. Megestrol gave 1 extra weight gain per 12 treated and 1 extra death per 23, mostly in cancer and AIDS trials."
+              "Skip appetite stimulants and calorie shakes. Megestrol gave 1 extra weight gain per 12 treated and 1 extra death per 23, in trials in cancer, AIDS and other diseases."
             ]
           }
         ],
@@ -5850,7 +5850,7 @@
           {
             "title": "",
             "items": [
-              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay. Keep a nasal tube for those who still eat poorly.",
+              "Up to half of hip-fracture patients are malnourished. Oral supplements cut complications and stay. Keep a nasal tube for the severely malnourished who still eat poorly.",
               "In chronic obstructive pulmonary disease, 20% to 70% are malnourished. Oral support improves strength and lung function."
             ]
           }
@@ -6014,7 +6014,7 @@
           {
             "title": "",
             "items": [
-              "Mouth: the swallow cannot start. Throat: choking at once or a little later. Chest: food sticks behind the sternum seconds later.",
+              "Mouth: the swallow cannot start. Throat: choking at once, or after a long delay from residue. Chest: food sticks behind the sternum seconds later.",
               "Solids only means a mechanical cause: a ring if it comes and goes, a stricture or cancer if it gets worse.",
               "In a frail patient, depression or early parkinsonism can look the same: only weight loss and slow eating."
             ]
@@ -6032,7 +6032,7 @@
             "title": "",
             "items": [
               "Patients rarely volunteer it: probe with trigger words such as swallowing, chewing, moving food, coughing and choking.",
-              "Routine bedside screening is not supported for all inpatients aged 65 or older without stroke or Parkinson disease."
+              "Routine bedside screening is not supported for all inpatients aged 65 or older without stroke or Parkinson disease. In primary care some screening is still needed."
             ]
           }
         ],
@@ -6080,7 +6080,7 @@
           {
             "title": "",
             "items": [
-              "On the screen, honey-thick liquid stopped aspiration best. Yet pneumonia over 3 months was the same as with the chin-down posture.",
+              "On the screen, honey-thick liquid stopped aspiration best. Yet pneumonia over 3 months was highest with honey-thick liquid (15.0%); nectar and honey together did not differ significantly from the chin-down posture.",
               "Thickened liquids caused more dehydration.",
               "Free water between meals, after mouth care, was tested only in small groups who could walk and had intact cognition."
             ]
@@ -6157,7 +6157,7 @@
             "items": [
               "Tube feeding sometimes requires chemical or physical restraint. Asked in 2020.",
               "Offer careful hand feeding, not percutaneous tubes, in advanced dementia.",
-              "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated."
+              "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated; in the final stage only fluids."
             ]
           }
         ],
@@ -6289,7 +6289,7 @@
             "items": [
               "Relieve the denture or stop the suspect drug, and then biopsy any lesion that has not healed after 2 to 3 weeks.",
               "Jaw osteonecrosis is rare with osteoporosis doses. The risk is highest with high cancer doses plus a tooth extraction.",
-              "Check the teeth before any bone-modifying therapy."
+              "Check the teeth before cancer doses. In osteoporosis the checkup should not delay treatment."
             ]
           }
         ],
@@ -6342,7 +6342,7 @@
             "title": "",
             "items": [
               "The number of teeth, not age, decides how one chews.",
-              "Drooling usually means that the lips close weakly, not that there is too much saliva.",
+              "Drooling can come from lips that close weakly, and is then often taken for too much saliva.",
               "Phenothiazines can cause tardive dyskinesia of the mouth."
             ]
           }
@@ -6595,7 +6595,7 @@
             "title": "",
             "items": [
               "A relevant hereditary part is found in more than 50% of age-related hearing loss. Asked in 2024.",
-              "Risk factors are diabetes, vascular disease, noise, smoking, aminoglycosides and cisplatin.",
+              "Risk factors are diabetes, vascular disease, noise, smoking, aminoglycosides, cisplatin and industrial solvents.",
               "Estrogen appears protective, whereas postmenopausal progesterone replacement harms hearing."
             ]
           }
@@ -6649,7 +6649,7 @@
       },
       {
         "title": "Audiogram and central aging",
-        "mnemonic": "Slope is the commonest, strial is straight. A clean audiogram with poor speech points to the brain.",
+        "mnemonic": "Slope is the commonest, strial is straight. A clean audiogram with poor speech points to the nerve or the brain.",
         "page": "495–497",
         "groups": [
           {
@@ -6672,7 +6672,7 @@
             "title": "",
             "items": [
               "Digital hearing aids improve hearing up to about 3000 Hz. Only around 15% keep using them, even when free.",
-              "A cochlear implant needs a healthy auditory nerve. Age is no contraindication.",
+              "A cochlear implant needs enough working auditory nerve; most old patients have it. Age is no contraindication.",
               "Hearing loss is linked with cognitive decline, but no randomized trial proves that hearing aids prevent it."
             ]
           }
@@ -7745,7 +7745,7 @@
             "title": "",
             "items": [
               "With age renin rises less on standing and aldosterone tends to be lower, so the kidney saves sodium too slowly during a loss.",
-              "Hypotension that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium. In shock give hydrocortisone 100 mg before any test."
+              "Hypotension that answers to saline: check morning cortisol, renin and aldosterone, even without a high potassium. In shock give hydrocortisone 100 mg without waiting for any result."
             ]
           }
         ],
@@ -8209,7 +8209,7 @@
           {
             "title": "",
             "items": [
-              "Before a valve implantation through a catheter, use a Frailty Index after a comprehensive geriatric assessment. Asked in 2025.",
+              "Before a valve implantation through a catheter, a Frailty Index can be scored after a comprehensive geriatric assessment. Asked in 2025.",
               "Fried needs a grip test and a timed walk. The Clinical Frailty Scale is the clinician's overall impression.",
               "Edmonton was built for busy clinicians who may lack geriatric training."
             ]
@@ -9617,7 +9617,7 @@
             "title": "",
             "items": [
               "The diagnostic combination is reduced handgrip strength plus low lean mass. Asked in 2021.",
-              "The Sarcopenia Definition and Outcomes Consortium (SDOC), a North American consensus, leaves out lean mass by DXA, because it did not predict outcomes.",
+              "The Sarcopenia Definition and Outcomes Consortium (SDOC), an international expert panel, leaves out lean mass by DXA, because it did not predict outcomes.",
               "Trap: the original European Working Group (EWGSOP) definition set no cut-off points."
             ]
           }
@@ -9852,7 +9852,7 @@
             "title": "",
             "items": [
               "An older adult without other disease needs 1 to 1.2 g/kg of protein a day. Asked in 2024.",
-              "Trap: leucine and beta-hydroxy beta-methylbutyrate (HMB) helped only inside complete oral supplements. Their isolated effect is unknown."
+              "Trap: leucine and beta-hydroxy beta-methylbutyrate (HMB) were mostly tested inside complete oral supplements. Their isolated effect is unknown."
             ]
           }
         ],
@@ -10194,7 +10194,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Table 51-3, pp768–769",
+        "source": "Hazzard 8e, Table 51-3, pp768–769; Ch. 97, p. 1532",
         "tested": [
           {
             "sitting": "2025-Jun",
@@ -10622,7 +10622,7 @@
             "title": "",
             "items": [
               "A nondisplaced neck fracture (Garden I) keeps its head and gets internal fixation. Asked in 2021.",
-              "On the X-ray after surgery, a prosthetic head suggests an intracapsular fracture. A nail through the native head suggests an intertrochanteric fracture. Asked in 2023. Again in 2024.",
+              "On the X-ray after surgery, a prosthetic head suggests an intracapsular fracture. A nail in the shaft with a screw into the native head suggests an intertrochanteric fracture. Asked in 2023. Again in 2024.",
               "Trap: total hip replacement dislocates more often than hemiarthroplasty, not less."
             ]
           }
@@ -11106,7 +11106,7 @@
             "items": [
               "Multiple sclerosis needs a cool pool (below 32.2 °C).",
               "In claudication the patient walks until the pain starts. Peripheral Vascular Disease says: walk on past it, three times a week.",
-              "In stable heart failure, exercise improves quality of life and lowers mortality. Asked in 2023."
+              "Exam: in stable heart failure, exercise improves quality of life and lowers mortality. Asked in 2023. Now: no evidence of fewer deaths."
             ]
           }
         ],
@@ -11130,7 +11130,7 @@
             "items": [
               "A painful hemiplegic shoulder needs good positioning and early exercise against contractures. A sling is for a subluxed shoulder. Avoid overhead pulleys. Asked in 2020.",
               "Aspiration can be silent. No cough does not mean a safe swallow. Asked in 2020.",
-              "Trap: do not treat spasticity in the leg unless it is painful or disabling. The stiff leg helps the patient stand."
+              "Trap: do not treat spasticity in the leg unless it disturbs function and hurts. The stiff leg helps the patient stand."
             ]
           }
         ],
@@ -11227,7 +11227,7 @@
           {
             "title": "",
             "items": [
-              "After a posterior total hip replacement, sitting with the legs crossed is forbidden. Asked in 2024.",
+              "After a posterior total hip replacement, sitting with the legs crossed is forbidden. Asked in 2024. Now: not a routine rule after a replacement for osteoarthritis.",
               "The day after a hip replacement, the patient gets up with weight bearing as tolerated. Asked in 2023.",
               "Trap: the knee replacement, not the hip, needs hard early range-of-motion work."
             ]
@@ -11655,7 +11655,7 @@
             "title": "",
             "items": [
               "Lecanemab and donanemab need confirmed amyloid. Magnetic resonance imaging (MRI) watches for brain edema and hemorrhage.",
-              "Test for apolipoprotein E (APOE) ε4 before starting. The European label limits donanemab to noncarriers and heterozygotes."
+              "Test for apolipoprotein E (APOE) ε4 before starting. The European labels limit lecanemab and donanemab to noncarriers and heterozygotes."
             ]
           }
         ],
@@ -11825,7 +11825,7 @@
           {
             "title": "",
             "items": [
-              "Gradual decline with falls and new incontinence, and an MRI to match: put in a ventriculoperitoneal shunt. Asked in 2020.",
+              "Gradual decline with falls and new incontinence, and an MRI to match: a ventriculoperitoneal shunt, after a trial drainage of CSF. Asked in 2020.",
               "Syphilitic dementia can bring hallucinations, delusions, ataxia and cognitive decline. Asked in 2025.",
               "Trap: evidence that penicillin improves thinking in syphilitic dementia is limited."
             ]
@@ -11976,7 +11976,7 @@
             "title": "",
             "items": [
               "Without someone who knows the patient, the onset is unknown and the CAM cannot be completed. Asked in 2024.",
-              "Sudden confusion with inattention makes the CAM and the 4AT positive. In a lucid morning only the 4AT stays positive. Asked in 2024. Again in 2026.",
+              "Sudden confusion with inattention makes the 4AT positive. The CAM also needs disorganized thinking or altered alertness. In a lucid morning only the 4AT stays positive. Asked in 2024. Again in 2026.",
               "Delirium stays the diagnosis even when no clear cause is found. Asked in 2026."
             ]
           }
@@ -12488,7 +12488,7 @@
           {
             "title": "",
             "items": [
-              "Antibiotics for pneumonia may prolong survival, yet they add discomfort. Choose by the goals. Asked in 2021.",
+              "Antibiotics for pneumonia may prolong survival, yet they add discomfort. Choose by the goals; in Israel, for a dying patient who is no longer competent, only in the terminal stage. Asked in 2021.",
               "The commonest complications are eating problems and infections. Asked in 2022.",
               "Trap: stage 2 ulcers, cellulitis, FAST 6b or a low Mini-Mental score alone do not qualify."
             ]
@@ -12656,7 +12656,7 @@
             "items": [
               "Aggression that harms or risks harm is an indication for an antipsychotic. Asked in 2023.",
               "When non-drug care has failed and severe symptoms persist, give a low dose of an atypical antipsychotic for a short time. Asked in 2026.",
-              "Trap: distress alone does not qualify. An emergency with danger does not wait either."
+              "Trap: distress alone does not let a drug come before nondrug care. An emergency with danger does not wait either."
             ]
           }
         ],
@@ -12686,7 +12686,7 @@
               "Change one drug at a time. Use no long-acting injection unless a chronic psychotic disorder coexists.",
               "Antipsychotics raise cardiovascular death, and haloperidol can cause seizures. Limit the course: even when it works, try a taper within 4 months. Asked in 2021. Again in 2024.",
               "Beers accepts an antipsychotic for bipolar disorder or schizophrenia, not for routine behavior in dementia or to prevent delirium. Asked in 2020.",
-              "Now Beers (2023) allows one for behavior in dementia only when non-drug care failed or is impossible and he threatens substantial harm."
+              "Now Beers (2023) allows one for behavior in dementia only when non-drug care failed, or he threatens substantial harm, or both."
             ]
           }
         ],
@@ -13691,7 +13691,7 @@
             "title": "",
             "items": [
               "After a traumatic brain injury the risk of Parkinson disease was 44% higher than after an injury to another part of the body.",
-              "A longer career in contact sport was the best predictor of Lewy body disease in the neocortex. It went with parkinsonism and dementia."
+              "More than 8 years of contact sport best predicted Lewy body disease in the neocortex. It went with parkinsonism and dementia."
             ]
           }
         ],
@@ -13771,7 +13771,7 @@
           {
             "title": "",
             "items": [
-              "CT is justified above age 65, with a clotting disorder, 2 or more vomiting episodes, a seizure, or drugs or alcohol.",
+              "Harrison: CT is justified above age 65, with a clotting disorder, 2 or more vomiting episodes, a seizure, drugs or alcohol, or amnesia (more than 30 minutes back, or persisting after the injury).",
               "With a life-threatening bleed, give idarucizumab for dabigatran, or prothrombin complex concentrate for factor Xa inhibitors.",
               "A chronic subdural hematoma can hide on CT at 2 to 6 weeks. Do not give dexamethasone."
             ]
@@ -14184,7 +14184,7 @@
       },
       {
         "title": "Dementia pain and PAINAD",
-        "mnemonic": "Triggers first, tablets last; PAINAD spots silent pain.",
+        "mnemonic": "Triggers first, antipsychotics last; PAINAD spots silent pain.",
         "page": "1047–1048",
         "groups": [
           {
@@ -14363,7 +14363,7 @@
       },
       {
         "title": "Israeli dementia PEG law",
-        "mnemonic": "The dying are fed. In the final stage fluids go on. No new tube is placed then.",
+        "mnemonic": "The dying are fed. In the final stage fluids go on. No new PEG is placed then.",
         "groups": [
           {
             "title": "",
@@ -15040,7 +15040,7 @@
             "title": "",
             "items": [
               "Residents who have a palliative consult are admitted less often at the end of life. An earlier consult goes with almost 50% fewer burdensome transitions.",
-              "Uncertain prognosis, unknown wishes about transfer and changing staff stand in the way."
+              "Uncertain prognosis, unknown values and treatment wishes, and changing staff stand in the way."
             ]
           }
         ],
@@ -15056,7 +15056,7 @@
             "title": "",
             "items": [
               "Israel's Dying Patient Law requires relief of pain and suffering even at reasonable risk to life.",
-              "The law forbids active killing, assisted suicide and stopping continuous treatment. A cyclic treatment may be left unrenewed.",
+              "The law forbids active killing, assisted suicide and stopping continuous treatment. If the patient does not want his life prolonged, a cyclic treatment may be left unrenewed.",
               "If access depends on need, together with treatment of the disease, the support may last longer."
             ]
           }
@@ -15213,7 +15213,7 @@
             "items": [
               "SPIKES covers Setting, Perception, Invitation, Knowledge, Emotions, and Strategy and summary. Asked in 2024.",
               "Most people want to hear a diagnosis of dementia: 91% without cognitive impairment and 85% with it, in one review.",
-              "When the family asks you to hide it, first ask why. Then ask the patient directly. In advanced dementia, do not repeat the news."
+              "When the family asks you to hide it, first ask why. Then ask the patient directly. In advanced dementia, do not repeat the news over and over."
             ]
           }
         ],
@@ -15515,7 +15515,7 @@
       },
       {
         "title": "Resting hemodynamics, heart rate, and ectopy",
-        "mnemonic": "Rest holds, peak folds. Extra beats become common.",
+        "mnemonic": "At rest pulse and ejection fraction hold, peak folds. Extra beats become common.",
         "page": "1121–1124",
         "groups": [
           {
@@ -16906,7 +16906,7 @@
           {
             "title": "",
             "items": [
-              "At 165/90 in spite of diet and exercise, start amlodipine. Expect to need a second drug. Osteoporosis is no reason to avoid a thiazide. Asked in 2020. Again in 2025.",
+              "At 165/90 in spite of diet and exercise: at 85 start amlodipine, at 75 expect to need two drugs. Osteoporosis is no reason to avoid a thiazide. Asked in 2020. Again in 2025.",
               "The fall in pressure matters more than the drug, unless there is a compelling indication. From age 60, no first-line beta-blocker, central agent or direct vasodilator.",
               "A second drug on top of a thiazide works well. In Israel, from age 80 start with one drug and raise it slowly."
             ]
@@ -17953,7 +17953,7 @@
             ]
           }
         ],
-        "source": "Hazzard 8e, Key Clinical Points, Figure 83-1, pp. 1277–1279; Ch. 82, p. 1272",
+        "source": "Hazzard 8e, Key Clinical Points, Figure 83-1, pp. 1277–1279; Ch. 82, pp. 1268, 1272",
         "tested": [
           {
             "sitting": "2020",
@@ -18682,7 +18682,7 @@
           {
             "title": "",
             "items": [
-              "Older patients may first show syncope, angina, stroke, falls, or delirium.",
+              "Older patients may first show syncope, angina, stroke, a pressure that falls on standing, or delirium.",
               "Posterior duodenal ulcers erode the gastroduodenal artery. Ulcer bleeds on newer oral anticoagulants carry up to 12% mortality.",
               "Trap: cirrhosis does not prove varices. Over half of the bleeds have another source."
             ]
@@ -18870,7 +18870,7 @@
           {
             "title": "",
             "items": [
-              "Remove the gallbladder as prevention for a porcelain wall, a polyp of 1 cm or larger, or an abnormal duct junction.",
+              "Consider removing the gallbladder as prevention (controversial) for a porcelain wall, a polyp of 1 cm or larger, or an abnormal duct junction.",
               "Cholangiocarcinoma is hard to diagnose, because its few tumor cells sit inside a dense scar."
             ]
           }
@@ -19909,7 +19909,7 @@
           {
             "title": "",
             "items": [
-              "One or two very painful sites get palliative radiation. Widespread pain gets radioisotopes.",
+              "When opioids do not control it, one or two very painful sites get palliative radiation. Widespread pain gets radioisotopes.",
               "Start opioids low in older men and treat constipation from the start."
             ]
           }
@@ -20469,7 +20469,7 @@
           {
             "title": "",
             "items": [
-              "Vismodegib fits basal cell carcinoma, such as one on the lower eyelid or one recurring on the scalp. Asked in 2023.",
+              "Vismodegib fits basal cell carcinoma when surgery and radiation are not possible, such as one on the lower eyelid or one recurring on the scalp. Asked in 2023.",
               "Macrolides raise vismodegib levels and acid suppressors may lower them. Sonidegib needs creatine kinase checks.",
               "After a squamous cell carcinoma, follow closely in the first 2 years and teach self-examination of the lymph nodes."
             ]
@@ -20915,7 +20915,7 @@
           {
             "title": "",
             "items": [
-              "MGUS needs all three: IgG protein under 30 g/L, under 10% plasma cells and no CRAB damage. Asked in 2023.",
+              "MGUS needs all three: a monoclonal protein under 30 g/L, under 10% plasma cells and no CRAB damage. Asked in 2023.",
               "Anemia, high calcium and no spike on electrophoresis: test serum free light chains. Asked in 2025.",
               "A myeloma-defining biomarker can take the place of CRAB damage."
             ]
@@ -21107,7 +21107,7 @@
       },
       {
         "title": "VTE anticoagulants, dosing, and thrombolysis",
-        "mnemonic": "Apixaban and rivaroxaban run right away. Dabigatran and edoxaban are delayed by 5 days.",
+        "mnemonic": "Apixaban and rivaroxaban run right away. Dabigatran and edoxaban come after 5 days of injections.",
         "page": "1519–1521",
         "groups": [
           {
@@ -21567,7 +21567,7 @@
       {
         "title": "Overt and subclinical hyperthyroidism",
         "mnemonic": "Apathetic hyperthyroidism: fast pulse, fatigue, fading weight — apathy and constipation rise, sweat and tremor fade.",
-        "page": "1550–1551",
+        "page": "1549–1551",
         "groups": [
           {
             "title": "",
@@ -22008,7 +22008,7 @@
           }
         ],
         "revisionGroup": "Israeli context",
-        "source": "Israeli Ministry of Health: Type 2 Diabetes (09.10.2024) & Nutrition and Diabetes in Older Adults (24.11.2026)",
+        "source": "Israeli Ministry of Health: Type 2 Diabetes (09.10.2024) & Nutrition and Diabetes in Older Adults (26.11.2026)",
         "page": null,
         "tested": []
       }
@@ -22339,7 +22339,7 @@
             "title": "",
             "items": [
               "Before an anti-TNF drug, do a Mantoux test for latent tuberculosis. Asked in 2024.",
-              "Trap: now give a JAK inhibitor only after weighing heart, cancer and clot risks, highest from age 65 and in smokers."
+              "Trap: now give a JAK inhibitor only after weighing heart, cancer and clot risks. From age 65, in smokers and with heart or cancer risk, only when no other drug suits."
             ]
           }
         ],
@@ -22810,7 +22810,7 @@
       },
       {
         "title": "Gabapentinoids and tramadol",
-        "mnemonic": "Start gabapentinoids low. Lower the dose of both below a creatinine clearance of 60.",
+        "mnemonic": "Start gabapentinoids low. Lower the dose of pregabalin and gabapentin below a creatinine clearance of 60.",
         "page": "1649, 1653",
         "groups": [
           {
@@ -22835,7 +22835,7 @@
             "title": "",
             "items": [
               "Start with education and regular aerobic exercise. In a flare change the routine, do not stop it.",
-              "Deconditioned patients may be up to thirty percent weaker, so water aerobics, strength training, tai chi, yoga, or acupuncture can help.",
+              "Deconditioned patients may be up to thirty percent weaker, so strength training helps. Water aerobics, tai chi, yoga, or acupuncture can help too.",
               "If exercise fails or is refused, add cognitive-behavioral therapy, with or without drugs. Then comes a multidisciplinary pain program."
             ]
           }
@@ -22854,7 +22854,7 @@
             "items": [
               "Regional pain comes from taut muscle bands, which may hold a tender, irritable nodule: the trigger point.",
               "In one study, prevalence reached 95.5% in adults over 60 with chronic low back pain.",
-              "Four hypotheses: an energy crisis after trauma, bombardment of the dorsal horn, overworked small \"Cinderella\" fibers, and too few changes of posture."
+              "Four hypotheses: an energy crisis after trauma, bombardment of the dorsal horn, overworked small \"Cinderella\" fibers, and too little time to relax for the fibers of the posture muscles."
             ]
           }
         ],
@@ -22975,7 +22975,7 @@
       },
       {
         "title": "Prosthetic joint infections",
-        "mnemonic": "Sixty days split skin from seeding: before that, an infected artificial joint got it from the skin. Later it comes through the blood. Function, not age, decides on surgery.",
+        "mnemonic": "Sixty days split skin from seeding: before that, an infected artificial joint got it from the skin. Later it comes through the blood. Staphylococci lead in both. Function, not age, decides on surgery.",
         "page": "1668, 1671, 1673–1675",
         "groups": [
           {
@@ -22997,7 +22997,7 @@
             "title": "",
             "items": [
               "Severe pneumonia soon after C. difficile: vancomycin and piperacillin-tazobactam IV. Oral vancomycin was accepted too. Asked in 2023.",
-              "Cystitis: no nitrofurantoin below creatinine clearance 30 mL/min. No trimethoprim-sulfamethoxazole below 15 mL/min."
+              "Cystitis: no nitrofurantoin below creatinine clearance 30 mL/min. Trimethoprim-sulfamethoxazole: a lower dose at 15 to 29 mL/min, none below 15."
             ]
           }
         ],
@@ -23168,7 +23168,7 @@
             "items": [
               "Cooling towers signal Legionella, and influenza precedes Staphylococcus aureus.",
               "Long-term steroids suggest Aspergillus, and birds Chlamydophila psittaci.",
-              "Trap: rabbits carry Francisella tularensis. For Coxiella burnetii, think of sheep and goats."
+              "Trap: rabbits carry Francisella tularensis, though Hazzard prints Coxiella burnetii. For Coxiella burnetii, think of sheep and goats."
             ]
           }
         ],
@@ -23234,7 +23234,7 @@
             "title": "",
             "items": [
               "Count the diastolic: 60 mmHg or less scores a point even when the systolic is normal. Asked in 2022. Again in 2026.",
-              "A CURB-65 of 1 means under 2% mortality, and home care if there is support. Asked in 2024.",
+              "A CURB-65 of 1 means low mortality, 0.7% to 2.1% (the 2024 answer says under 2%), and home care if there is support. Asked in 2024.",
               "A high score on arrival still calls for admission, even after quick improvement. Asked in 2023."
             ]
           }
@@ -24414,7 +24414,7 @@
           {
             "title": "",
             "items": [
-              "כשחולה כשיר מסרב, מכבדים את רצונו ומנסים לשכנע לקבל מזון ונוזלים.",
+              "כשחולה כשיר מסרב, מכבדים את רצונו ומנסים לשכנע אותו לקבל חמצן, מזון ונוזלים, טיפול שגרתי במחלות אחרות וטיפול מקל.",
               "בחולה שאינו כשיר, סובל סבל משמעותי ונקבע שאינו רוצה בהארכת חייו, ממשיכים מזון ונוזלים עד לשלב הסופי. בשלב הסופי ממשיכים בנוזלים אלא אם הרופא האחראי קבע שהם גורמים סבל או נזק.",
               "בשלב הסופי כשלו כמה מערכות חיוניות ונותרו עד שבועיים גם עם טיפול. בחירום בשלב זה מותר להימנע מטיפול מציל חיים אלא אם ידוע שנקבע שרצונו לקבלו.",
               "ייפוי כוח לפי חוק החולה הנוטה למות נפרד מייפוי כוח מתמשך. העדים אינם מיופי הכוח ואין להם עניין בממנה.",

@@ -6,7 +6,7 @@ Su-Hua Sha, Kara C. Schvartz-Leyzac, Jochen Schacht
 
 > **Status.** Checked against the book.
 
-> **Source and method.** Printed pages 489-502, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
+> **Source and method.** Printed pages 489-501, from the marked 8th-edition copy (PDF page = printed page + 34). Prose follows its text layer; tables and figures are source-page crops. The book is canonical.
 
 <a id="p489"></a>**[p. 489]**
 

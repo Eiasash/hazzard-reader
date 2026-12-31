@@ -525,7 +525,7 @@ Operative mortality varies based on the procedure. Mitral valve repair is associ
 
 ### Endocarditis Prophylaxis
 
-Although there is surprisingly a dearth of data supporting or refuting the use of antibiotic prophylaxis for patients
+Although there is surprisingly a dearth of data supporting or refuting the use of antibiotic prophylaxis for patients with valvular disease, the American Heart Association recommends antibiotic coverage for a variety of dental and surgical procedures.
 
 ![Table 75-12](hazzard8e_ch75_table75-12_p1160.webp)
 
@@ -540,8 +540,6 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 
 <sup>a</sup>Society of Thoracic Surgeons Predicted Risk of Mortality.
 
-> STS-PROM row: low risk < 4% *and*, intermediate 4%–8% *or*, high > 8%; prohibitive = surgical risk of death or major morbidity > 50% (see crop for the frailty/organ-dysfunction/impediment rows).
-
 <p data-content-block="how-to-read"><strong>How to read the preoperative risk tiers for valve surgery</strong></p>
 
 - **What it is for:** grades surgical risk for an older adult considered for valve surgery from four elements: the Society of Thoracic Surgeons Predicted Risk of Mortality (STS-PROM), frailty, major organ dysfunction that will not improve after surgery, and procedure-specific impediments.
@@ -551,8 +549,6 @@ Although there is surprisingly a dearth of data supporting or refuting the use o
 - **Memory hook:** "**4, 8, 50**": under **4**% low, up to **8**% intermediate, over **8**% high, over **50**% prohibitive; the **worst** box wins.
 
 <a id="p1161"></a>**[p. 1161]**
-
-with valvular disease, the American Heart Association recommends antibiotic coverage for a variety of dental and surgical procedures.
 
 Prophylactic antibiotics are recommended for patients with prosthetic cardiac valves, prior endocarditis, cardiac transplants with abnormal valves, and complex congenital repairs or defects (**Table 75-13**). Standard antibiotic prophylaxis is orally administered, penicillin-based, and given 1 hour before the procedure, but other regimens may be needed (see **Table 75-14**). Patients with repaired valves usually do not require endocarditis prophylaxis as the incidence of infective endocarditis is estimated to be very low. Patients at risk of endocarditis should be covered for dental procedures that involve manipulation of gingival tissue, the periapical region of teeth, or perforation of the oral mucosa. <span id="ch75-nondental-procedures" data-reader-metadata="exam"></span>Nondental procedures in absence of active infection do not require prophylaxis.
 
@@ -605,7 +601,7 @@ Direct-acting oral anticoagulation agents are not approved for anticoagulation a
 
 The risk of thromboembolism for anticoagulated patients with mechanical valves is approximately 1% to 2% per year. The risk is lower in bioprosthetic valves (0.7%), and lower in patients with aortic prosthetic valves compared to mitral valves, regardless of the type of prosthetic valve implanted.
 
-Hemorrhagic complications are more likely if the INR is greater than 5. Patients with an INR between 5 and 10 can be treated by holding warfarin and administration of 1 to 2.5 mg of oral vitamin K. However, the INR should be monitored daily until the INR is below 5, at which time
+Hemorrhagic complications are more likely if the INR is greater than 5. Patients with an INR between 5 and 10 can be treated by holding warfarin and administration of 1 to 2.5 mg of oral vitamin K. However, the INR should be monitored daily until the INR is below 5, at which time warfarin can be reinitiated at adjusted doses.
 
 ![Table 75-15](hazzard8e_ch75_table75-15_p1161.webp)
 
@@ -629,7 +625,7 @@ INR, international normalized ratio.
 
 <a id="p1162"></a>**[p. 1162]**
 
-warfarin can be reinitiated at adjusted doses. Of note, it is often harder to manage anticoagulation in the older patient as a result of polypharmacy in this patient population. An acute reduction in the INR for patients who are actively bleeding may be achieved by administering intravenous fresh frozen plasma. Vitamin K can also help reduce a dangerously high INR, but complicates reanticoagulation.
+Of note, it is often harder to manage anticoagulation in the older patient as a result of polypharmacy in this patient population. An acute reduction in the INR for patients who are actively bleeding may be achieved by administering intravenous fresh frozen plasma. Vitamin K can also help reduce a dangerously high INR, but complicates reanticoagulation.
 
 > Current practice (not the book): Exam: INR 5–10 without bleeding, hold warfarin and give oral vitamin K 1–2.5 mg; bleeding, fresh frozen plasma. Now: without bleeding, only hold warfarin; major bleeding, four-factor prothrombin complex plus vitamin K — ESC/EACTS valvular heart disease guideline, 2025.
 

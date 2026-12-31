@@ -45,7 +45,7 @@ Above age 65 the risk of a new stroke around the operation is higher too.
 
 Do not open a coronary artery only to make the operation safer. An ejection fraction below 40% raises the risk of death, and heart failure with a normal ejection fraction is a risk too.
 
-**Now:** in heart disease or above age 65, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
+**Now:** in heart disease, from age 65, or from 45 with symptoms, BNP and troponin make the estimate better before a big operation<span class="study-source-link"> (AHA/ACC, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=27#p375">Hazzard p. 375</a>; <a href="?chapter=27#p374">Hazzard p. 374</a>, <a href="?chapter=27#p376">p. 376</a>; Harrison 22e, pp. 3905–3906; AHA/ACC, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77f06f1660813e299868c240,mcq-368d1c6ff706583ac2c3f156,mcq-7b6cc300fca7b2feb736490d,mcq-c69b8e39936a3e480b518b24">Asked 4x · 2023, 2022, 2021, 2020</a></p>
@@ -59,9 +59,9 @@ Do not open a coronary artery only to make the operation safer. An ejection frac
 | **DOAC:** rivaroxaban, apixaban, dabigatran | **No heparin bridge.** Book: stop 1 to 4 days before. Now: 1 day before a low and 2 days before a high bleeding risk, longer in renal impairment. | After 1 day, or after 2 to 3 days when the bleeding risk is high |
 | **Warfarin** | Book: leave out 4 doses. Now: stop 5 days before. On the morning the INR must be below 1.5. | When the bleeding has stopped |
 | **Clopidogrel, prasugrel, ticagrelor** | Clopidogrel 5 to 7 days before, prasugrel 7 to 10 days, ticagrelor 3 to 5 days. | Start again soon. |
-| **Aspirin** | Go on, unless a bleed would be a catastrophe. | Go on. |
+| **Aspirin** | After a stent: go on, unless a bleed would be a catastrophe. No stent: only if the heart risk is greater than the bleeding risk (AHA/ACC, 2026). | Go on. |
 | **SGLT2 inhibitor** | Stop 3 days before, ertugliflozin 4 days: danger of ketoacidosis with a normal glucose. | When he eats again |
-| **GLP-1 agonist** | Weekly dose: stop more than 1 week before. Daily dose: 1 day. | When he eats again |
+| **GLP-1 agonist** | Weekly dose: stop more than 1 week before. Daily dose: 1 day. Now: at low risk of slow stomach emptying he may go on (ADA, 2027). | When he eats again |
 | **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. | Go on. |
 | **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation. In heart failure go on. | Go on. |
 
@@ -138,9 +138,9 @@ No routine spirometry or chest X-ray before surgery. They may help in COPD or as
 
 | Ask about | The warning | What it brings |
 |---|---|---|
-| **Walking** | He walks slowly. | Death in hospital, complications, discharge to a facility |
+| **Walking** | He walks slowly (shown before heart surgery). | Death in hospital, complications, discharge to a facility |
 | **Daily tasks** | He needs help with 1 basic task. | 75% higher odds of death |
-| **Falls** | 1 fall in the last 6 months | A complication, readmission, an institution |
+| **Falls** | 1 fall in the last 6 months (shown before planned bowel or heart surgery) | A complication, readmission, an institution |
 | **Weight** | More than 10% lost in 6 months, or 5% in 1 month | Delirium, infection, slow healing |
 | **Memory** | A poor Mini-Cog, dementia, an earlier delirium | Delirium, a longer stay, more deaths up to 4.5 years later |
 | **Mood** | Depression, anxiety, PTSD | A longer stay. Depression brings delirium, PTSD a wild awakening. |
@@ -158,7 +158,9 @@ Weigh every patient, also the obese one, and ask what he eats: in hospital 86% a
 
 **Which frailty scale?** The **Clinical Frailty Scale**, 9 steps that a doctor, nurse, therapist or social worker can judge, tells who may die or not go home. **FRAIL** (fatigue, stairs, walking, illnesses, weight) tells of delirium and of danger in an emergency. The Edmonton scale tells of complications.
 
-The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index counts 30 or more deficits. By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
+The Risk Analysis Index looks up to 1 year ahead, and the Frailty Index looks at 30 or more health items and gives the share that is impaired.
+
+By Fried, 3 of 5 signs are frail and 1 or 2 prefrail: weight loss, weak grip, exhaustion, slow walk, little activity. A frailty score makes the surgical scores (ASA, STS, EuroSCORE II) better.
 
 **What each frailty scale counts**
 
@@ -206,10 +208,11 @@ STS and EuroSCORE II estimate the risk of dying in a heart operation.
 - strict long bed rest, as with an unstable spine or a broken pelvis
 - exact urine output in a critically ill patient
 - comfort at the end of life
+- urologic surgery, as the surgeon orders
 
 **Delirium** comes in 10% to 15% after general surgery, 30% after heart surgery and up to 50% after a hip fracture. It comes and goes, so ask the nurses and the family. First family visits, orientation, sleep and no tubes that bind him.
 
-Give an antipsychotic only when he endangers himself or others and this has failed, at the lowest dose for the shortest time. It does not shorten the delirium. A short-acting benzodiazepine is only for alcohol withdrawal. No chlorpromazine and no thioridazine.
+Give an antipsychotic only when he endangers himself or others and this has failed, at the lowest dose for the shortest time. It does not shorten the delirium. A short-acting benzodiazepine is only for alcohol or benzodiazepine withdrawal. No chlorpromazine and no thioridazine.
 
 The antipsychotics in the book are risperidone, haloperidol, olanzapine and quetiapine.
 
@@ -220,7 +223,7 @@ The antipsychotics in the book are risperidone, haloperidol, olanzapine and quet
 **Infarction:** opioids can hide the pain, so an ST change counts.
 
 - **Exam:** without known coronary disease look for it only when there are signs. It is mostly a clot in a coronary artery, so consider opening it.
-- **Now:** after a big operation measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, hypotension and tachycardia. Angiography is for ST elevation, or when a plaque has probably torn.
+- **Now:** after a big operation one may measure troponin at 24 and 48 hours, in heart disease or from age 65 with risk factors. Mostly the heart gets too little oxygen: first treat anemia, hypotension and tachycardia. Angiography is for ST elevation, or when a plaque has probably torn.
 
 Such myocardial injury is found after about 20% of noncardiac operations. About 10% of these patients die within 30 days.
 
@@ -247,7 +250,7 @@ Frequent ventricular ectopic beats or nonsustained ventricular tachycardia are c
 |---|---|
 | **3 each** | Active cancer, an earlier clot, 3 days or more in bed, thrombophilia |
 | **2** | Surgery or trauma within the last month |
-| **1 each** | Age 70 or more, heart or lung failure, infarction or stroke, infection or rheumatic disease, BMI above 30, hormones |
+| **1 each** | Age 70 or more, heart or lung failure, acute infarction or stroke, acute infection or rheumatic disease, BMI above 30, hormones |
 
 **Exam:** a patient of 71, one day after an operation for colon cancer, has the highest score: 3 for cancer, 2 for surgery and 1 for age make 6. A quick count: one item of 3 and one item of 1 already make 4.
 
@@ -286,7 +289,7 @@ For anxiety and pain the book advises exercise as far as he can, deep breathing,
 ## Book quirks
 
 - The surgical table prints the Edmonton Frail Scale as "17 deficits", but the scale has 9 domains scored 0–17. [pp. 373, 621]
-- Table 27-3 prints "↓ Half-life of drugs cleared by the kidney" even though reduced renal clearance lengthens drug half-life, as stated in the renal text (p. 375).
+- Table 27-3 prints "↓ Half-life of drugs cleared by the kidney" even though reduced renal clearance lengthens drug half-life, while the renal text [<a href="?chapter=27#p376">p. 376</a>] speaks of more drug toxicity.
 - Table 27-3 prints "arteriovenous blocks" instead of "atrioventricular blocks," which the accompanying prose uses correctly (p. 375).
 - The infection text prints Clostridioides difficile under its former name, Clostridium difficile (p. 376).
 - The delirium text groups risperidone, olanzapine, and quetiapine with haloperidol as "high-potency" antipsychotics despite differences in receptor occupancy and potency (p. 379).
@@ -303,7 +306,7 @@ For anxiety and pain the book advises exercise as far as he can, deep breathing,
 | Cardiac risk after surgery | A history of stroke predicts major cardiac events.<br>Ejection fraction below 40% raises mortality.<br>Heart failure with a preserved fraction raises events too. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a></span> · <span class="exam-chip">2023</span> |
 | Cardiac death and timing | The heart causes an estimated 25% to 30% of all perioperative deaths.<br>Half of complications come within 3 weeks. | <span class="study-source-link"><a href="?chapter=27#p375">p. 375</a>, <a href="?chapter=27#p376">p. 376</a></span> · <span class="exam-chip">2020</span> |
 | Padua score for clots | For medical inpatients: 4 or more is high risk.<br>3 points each: earlier venous thromboembolism, immobility 3 days or more, thrombophilia, active cancer. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
-| Padua: 2 points or 1 point | 2 points: trauma or surgery in the last month.<br>1 point: age 70 or more, heart or lung failure, infarction or stroke, infection or rheumatic disease, obesity, hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
+| Padua: 2 points or 1 point | 2 points: trauma or surgery in the last month.<br>1 point: age 70 or more, heart or lung failure, acute infarction or stroke, acute infection or rheumatic disease, obesity, hormones. | <span class="study-source-link"><a href="?chapter=96#p1522">Ch. 96, p. 1522</a></span> · <span class="exam-chip">2021</span> |
 | Surgery after a vein clot | After deep vein thrombosis or pulmonary embolism, put off elective surgery for at least 3 months. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |
 | Stopping warfarin | With an INR goal of 2.0 to 3.0, hold four doses, so that the INR falls below 1.5.<br>Now: stop 5 days before. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> |
 | Heparin bridge for warfarin | Bridge while the INR is below 2.0: a mechanical mitral valve, an aortic one with another risk, atrial fibrillation with a stroke or TIA in the last 3 months, or surgery that cannot wait after a clot.<br>Stop low-molecular-weight heparin 24 hours before. Consider it again 24 to 48 hours after.<br>Now: a full dose waits 48 to 72 hours when the bleeding risk is high. | <span class="study-source-link"><a href="?chapter=27#p380">p. 380</a></span> · <span class="exam-chip">2024</span> |

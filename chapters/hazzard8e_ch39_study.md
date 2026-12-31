@@ -67,7 +67,7 @@ Severe hyperlipidemia or hyperproteinemia causes apparent hyponatremia with norm
 | Cause | What you find | What to do |
 |---|---|---|
 | Excess water or low solute intake | Urine osmolality is **100 mOsm/kg or less**.<br>With tea and toast or beer it may reach the low 200s, with urine sodium below 20. | It may correct itself.<br>After beer or poor food it can rise **too fast** with saline or a normal diet: check the sodium often. |
-| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure.<br>Hypotension, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
+| Loss of salt and water | Gut losses, sweating, diuretics (above all thiazides), salt-losing kidney, primary adrenal failure, cerebral salt wasting.<br>Hypotension, orthostasis, weight loss.<br>**Urine sodium:** low, below 20 to 40 mmol/L, after gut losses or sweating. A diuretic, a salt-losing kidney or adrenal failure keeps it higher.<br>After gut losses the urine is concentrated, above 450 mOsm/kg. | **0.9% saline**<br>In adrenal failure hydrocortisone too. |
 | SIADH | Urine osmolality is **above 100 mOsm/kg** and urine sodium above 30 mmol/L.<br>No edema, dehydration or recent diuretic.<br>Normal adrenals, thyroid, pituitary and kidneys. | **Severe symptoms:** 3% saline, as above.<br>**Stable:** stop the drug behind it. Below 130 mmol/L, restrict fluid first. |
 | Fluid overload | Heart failure, cirrhosis, nephrotic syndrome.<br>Hypertension, peripheral or pulmonary edema.<br>The urine sodium can be low here too. | High-dose loop diuretic and water restriction |
 
@@ -151,7 +151,7 @@ Isolated mineralocorticoid deficiency responds to fludrocortisone 0.1 mg daily. 
 
 ### Swollen legs
 
-Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a local cause: venous insufficiency gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
+Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a systemic cause; a local one, such as venous insufficiency, gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
 
 ### Drugs that hold salt
 
@@ -163,7 +163,7 @@ These may contribute to fluid overload, even without heart failure:
 - Calcineurin inhibitors
 - Steroids with mineralocorticoid effects, such as prednisone, which can raise glucose
 
-Fludrocortisone can cause hypertension and low potassium with alkalosis<span class="study-source-link"> (<a href="?chapter=45">chapter 45</a>)</span>.
+Fludrocortisone can cause hypertension and low potassium with alkalosis<span class="study-source-link"> (fludrocortisone label, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p588">Hazzard pp. 588–589</a>, <a href="?chapter=97#p1531">Ch. 97 p. 1531</a>, <a href="?chapter=99#p1560">Ch. 99 p. 1560</a>, <a href="?chapter=99#p1580">1580</a>; Harrison 22e, pp. 347, 2381; fludrocortisone label (FDA), 2026</p>
 
@@ -188,9 +188,9 @@ Basal temperature does not change.
 
 | Core temperature | What you find | What you do |
 |---|---|---|
-| 32–35°C (early) | Fatigue, slowed gait, slurred speech, confusion, cool skin | Insulation and a warm room generally suffice; active external heat risks vasodilation and shock.<br>**Unstable, very old, confused, or cold from an illness:** today, active warming (see Now, below). |
-| 28 to <32°C (advanced) | Cold, cyanotic skin, falling mental status and reflexes, hypopnea, bradycardia, cold diuresis, J (Osborn) waves, atrial or ventricular arrhythmias | Active core rewarming |
-| <28°C (near death) | Absent reflexes, fixed pupils, apnea | Active core rewarming<br>Resuscitation may be required |
+| 32–35°C (early) | Fatigue, lethargy, apathy, slowed gait, slurred speech, confusion, cool skin | Insulation and a warm room generally suffice; active external heat risks vasodilation and shock.<br>**Unstable, very old, confused, or cold from an illness:** today, active warming (see Now, below). |
+| 28 to <32°C (advanced) | Cold, cyanotic skin, falling mental status and reflexes, hypopnea, bradycardia, cold diuresis, J (Osborn) waves, atrial or ventricular arrhythmias, slow pupils, hypotension and collapse | Active core rewarming |
+| <28°C (near death) | Unresponsive, very cold skin, absent reflexes, fixed pupils, apnea, ventricular fibrillation | Active core rewarming<br>Resuscitation may be required |
 
 **Memory hook:** below 35 insulate, below 32 warm the core, below 28 he looks dead.
 
@@ -203,6 +203,7 @@ Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 - **Illness:** severe infection, hypoglycemia, malnutrition.
 - **Drugs:** alcohol, benzodiazepines, opioids, antidepressants, neuroleptics. Also barbiturates and anesthetics.
 - **Surroundings:** immobility in a cold or air-conditioned room.
+- **Social:** self-neglect, poor judgment, no money for heating.
 - **Brain:** damage to the hypothalamus by a stroke, an injury, a tumor or anoxia.
 
 Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroid disease or a neck scar may be the only clue. Neck irradiation can cause hypothyroidism. After pituitary surgery measure free T4 too.
@@ -216,8 +217,8 @@ Measure **TSH** in every patient: myxedema coma may be the cause. Earlier thyroi
 - **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
 - **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
-- **When to stop resuscitation in the cold:** a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
-- **When he has survived the first hours:** watch for pneumonia, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
+- **When to stop resuscitation in the cold:** these may end it before he is warm (33°C): a core below 10 to 12°C, a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
+- **When he has survived the first hours:** watch for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 
@@ -234,7 +235,7 @@ Rhabdomyolysis, DIC and acute renal failure are more common in the exertional he
 
 Anticholinergics can block sweating, for example those for urge incontinence. Diuretics can deplete volume, and neuroleptics carry a rare risk of **neuroleptic malignant syndrome**.
 
-**Who is at risk:** patients with heart failure, diabetes, COPD or alcoholism, and those without air conditioning.
+**Who is at risk:** patients with heart failure, diabetes, COPD or alcoholism, the frail, the disabled, those who live alone, those with dementia or psychiatric illness, and those without air conditioning.
 
 - Undress him, cool the skin with cold water or ice packs, and move him somewhere cooler.
 - Monitor core temperature continuously. Stop cooling at about **38 to 39°C**: it goes on falling<span class="study-source-link"> (Harrison 22e, p. 3775)</span>.
@@ -266,7 +267,7 @@ In old age, antidopaminergic drugs more often cause **parkinsonian rigidity**, p
 - **Variability** can rise with age while **complexity** falls: blood pressure varies more, but its pattern over time is less complex.
 - **Heterogeneity** rises: old people differ from each other more than young ones, for example in gait speed and blood pressure.
 - **The organs answer less:** receptors are fewer or weaker, so the answer comes later and is smaller.
-- **Negative feedback weakens:** stress hormones are higher at rest and are switched off less well.
+- **Negative feedback weakens:** norepinephrine is higher at rest, and stress hormones are switched off less well.
 
 A urinary tract infection may present as delirium and be missed unless you look for it.
 
@@ -294,17 +295,17 @@ In heart failure with kidney disease the advice pulls in two directions: diuresi
 | Free water deficit in liters | 0.45 × weight in kg × (sodium/140 − 1).<br>Stable circulation: oral water if under 3 L with a safe swallow, otherwise 5% dextrose in water IV. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2025</span> |
 | Low sodium with very dilute urine | Urine osmolality of 100 mOsm/kg or less: antidiuretic hormone (ADH) is suppressed.<br>Think of water excess or low solute intake. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, European hyponatraemia guideline, 2014</span> · <span class="exam-chip">2021</span> |
 | How fast to correct sodium | Low sodium: raise it by no more than 8 mmol/L in the first 24 hours.<br>High sodium: lower it by no more than about 8 to 10 mmol/L in 24 hours. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p588">p. 588</a></span> |
-| Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if unstable, very old, confused, or cold from an illness.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a></span> |
+| Stages of hypothermia | 28 to below 32°C: advanced. Rewarm the core actively.<br>Now: forced-air blankets above 32°C too if unstable, very old, confused, or cold from an illness.<br>Below 28°C: apnea, fixed pupils and absent reflexes can mimic death. | <span class="study-source-link"><a href="?chapter=39#p582">p. 582</a>, <a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
 | Severe hypothermia | Mortality is above 50%, worse with age and comorbidity.<br>Below 30°C insulin does not work. | <span class="study-source-link"><a href="?chapter=39#p583">p. 583</a>, <a href="?chapter=39#p584">p. 584</a></span> |
-| Heatstroke | Core temperature above 40°C with failure of the central nervous system. | <span class="study-source-link"><a href="?chapter=39#p584">p. 584</a></span> |
-| Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1193">Ch. 77, p. 1193</a></span> |
+| Heatstroke | Core temperature above 40°C with failure of the central nervous system. | <span class="study-source-link"><a href="?chapter=39#p585">p. 585</a></span> |
+| Orthostatic hypotension | A fall of at least 20 mmHg systolic or 10 diastolic within 3 minutes of standing. | <span class="study-source-link"><a href="?chapter=77#p1194">Ch. 77, p. 1194</a></span> |
 | Low sodium: the cutoffs | Below 135 mmol/L is hyponatremia.<br>Below 115 it is virtually always symptomatic. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p587">p. 587</a></span> |
 | Sodium when glucose is high | Add 1.5 mmol/L to the sodium for every 100 mg/dL of glucose above 100. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a></span> |
-| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia, unless the urine is dilute or there is edema (heart failure, cirrhosis). Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p586">p. 586</a>, <a href="?chapter=39#p589">p. 589</a></span> |
+| Urine clues to volume depletion | Urine sodium of 20 mmol/L or less, or fractional excretion below 1%.<br>In low sodium, below 20 to 40 suggests hypovolemia, unless the urine is dilute or there is edema (heart failure, cirrhosis). Old kidneys, diuretics and salt-losing kidneys may hide these. | <span class="study-source-link"><a href="?chapter=39#p587">p. 587</a>, <a href="?chapter=39#p589">p. 589</a></span> |
 | Urine when sodium is high | Above 600 mOsm/kg, and little of it: water lost outside the kidney, or poor access to water.<br>Over 50 to 100 mL an hour, or 300 mOsm/kg or less: the kidney is losing water. | <span class="study-source-link"><a href="?chapter=39#p588">p. 588</a></span> |
 | BUN to creatinine ratio | Above 20:1 suggests volume depletion, but it misleads with low muscle mass. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
 | Aldosterone deficiency alone | Fludrocortisone 0.1 mg daily. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
-| Muscle loss in bed | Muscle mass falls by up to 5% a week.<br>Strength may fall nearly 40% by 6 weeks. | <span class="study-source-link"><a href="?chapter=39#p589">p. 589</a></span> |
+| Muscle loss in bed | Muscle mass falls by up to 5% a week.<br>Strength may fall nearly 40% by 6 weeks. | <span class="study-source-link"><a href="?chapter=39#p590">p. 590</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=39#p575">Hazzard pp. 575–590</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c7f1796411e5742b15b4aea,mcq-8d25a66a3df7ec66e248a685,mcq-28f16301f638acf0121222dd,mcq-e3d703443b76b9de6cb9b9b3,mcq-a607490c61c3576b8a25b473">Asked 5x · 2026, 2025, 2021</a></p>

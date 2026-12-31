@@ -47,7 +47,7 @@ You need the X-ray only when the picture is unclear or to see how bad it is. In 
 - normal inflammatory markers, a negative rheumatoid factor and synovial fluid that fits osteoarthritis
 - osteophytes on the X-ray
 
-These criteria serve studies: they classify, they do not make the diagnosis.
+These criteria serve studies: they classify, they do not make the diagnosis. They are only for patients with symptoms, and not for secondary osteoarthritis.
 
 ![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and a joint effusion](hazzard8e_ch52_figure52-1.webp)
 
@@ -55,7 +55,7 @@ These criteria serve studies: they classify, they do not make the diagnosis.
 
 ![Figure 52-2: Hand X-ray with narrow DIP joints and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
-**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
+**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to a third of old people at a low titer<span class="study-source-link"> (Hazzard p. 1620)</span>, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
 **Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and IV antibiotics at once.
 
@@ -108,7 +108,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 | **Cane** | Knee and hip | The handle stands at the wrist of the hanging arm, the height of the greater trochanter. |
 | **Knee brace** | A knee that gives way to the side | Better than an elastic sleeve. A stable knee needs none. |
 | **Thumb splint** | Pain at the thumb base | Stiff or neoprene |
-| **Heat or cold** | Knee, hip and **hand** | At most 20 minutes each time. Paraffin bath for the hand. |
+| **Heat or cold** | Knee, hip and **hand** | At most 20 minutes each time. No cold with arterial disease, loss of sensation or Raynaud. Paraffin bath for the hand. |
 | **Tai chi** | Knee and hip | It may improve balance and prevent falls. |
 | **Rocker sole** | Base of the big toe | It takes the pressure off. |
 
@@ -134,7 +134,7 @@ The book also gives a weaker yes to balance training, to kinesiotape, and to a b
 
 **It does not help:** TENS and wedged insoles. Acupuncture gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
 
-The book is also against modified shoes, manual therapy, iontophoresis and pulsed vibration.
+The book is also against modified shoes and manual therapy (knee and hip), iontophoresis (hand) and pulsed vibration (knee).
 
 **Exam:** the guideline is against massage for the knee and the hip.
 
@@ -153,7 +153,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
 | **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
 | **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
-| **An infarction or a stroke** | NSAID tablets raise the risk, diclofenac most of all. The gel first, then duloxetine. |
+| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction). |
 | **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |
@@ -164,7 +164,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 
 **No NSAID works better than another.** Start with the lowest dose. After a few weeks raise it, or change the drug.
 
-**For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
+**For the heart** naproxen, or celecoxib up to 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
 
 **Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
 
@@ -176,7 +176,7 @@ The book is also against modified shoes, manual therapy, iontophoresis and pulse
 
 **Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
 
-**Duloxetine comes before tramadol:** 30 mg a day for 1 week, then 60 mg. Not below an eGFR of 30, not in chronic liver disease, and not together with tramadol.
+**Duloxetine comes before tramadol:** 30 mg a day for 1 week, then 60 mg. Not below an eGFR of 30, not in chronic liver disease or with heavy drinking, and not together with tramadol.
 
 **Avoid duloxetine after falls or a fracture,** unless nothing safer is left. Take care with epilepsy and beside an SSRI. Measure the blood pressure.
 
@@ -186,7 +186,7 @@ It is a weak opioid that also blocks the reuptake of serotonin and norepinephrin
 
 **Tramadol can lower the sodium,** mostly in the first week. Doses in renal impairment: [Pain](?chapter=68s).
 
-**Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol at once.
+**Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol and the other drug at once.
 
 **Exam:** tramadol when NSAIDs are forbidden or the rest failed. A stronger opioid such as oxycodone only when everything else failed, for example when he cannot or will not have the operation: the lowest dose for the shortest time.
 
@@ -194,7 +194,7 @@ It is a weak opioid that also blocks the reuptake of serotonin and norepinephrin
 
 **Opioids in old people** bring confusion, falls, constipation and a bladder that does not empty.
 
-**These do not help:** glucosamine and chondroitin, tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers. Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes.
+**These do not help:** glucosamine and chondroitin (in the book chondroitin has a weak yes for the hand; now no, ACR 2026), tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers, IL-1 blockers, hydroxychloroquine, colchicine, vitamin D and fish oil. Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes.
 
 Creams with salicylate may be added, but hardly any studies support them.
 
