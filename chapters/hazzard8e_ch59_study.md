@@ -423,7 +423,7 @@ For behavioral symptoms start **without drugs**, by **DICE** (Describe, Investig
 
 Quetiapine is among the antipsychotics with the least evidence. Valproate, carbamazepine and trazodone do not work for agitation<span class="study-source-link"> (Reuben et al., 2024)</span>.
 
-**Which drug, when agitation threatens his safety:** <a href="?chapter=60#p928">Ch. 60, p. 928</a>. The antipsychotics with their doses also stand on this page, in Ham's table “Antipsychotics used for BPSD and prescribing considerations”.
+**Which drug, when agitation threatens his safety:** see <a href="?chapter=60s&amp;focus=full">Behavioral Symptoms of Dementia</a>. The antipsychotics with their doses also stand on this page, in Ham's table “Antipsychotics used for BPSD and prescribing considerations”.
 
 At home he may need, for example, a stove timer and help with bathing. If he makes errors with his medicines, use a pill box that a relative helps to fill. In diabetes, a relative may need to watch the insulin injection and the meal. Once he can no longer say what to do in an emergency, he needs **24-hour supervision** [<a href="?chapter=59#p916">p. 916</a>].
 

@@ -198,7 +198,7 @@ Platelets may work poorly even when their count is normal.
 
 - A recent hospital stay, commonest in a first VTE
 - Recent **surgery**, above all hip or knee replacement and hip fracture repair
-- **Cancer**, four- to sevenfold ; some of its drugs add to it (lenalidomide, cisplatin, asparaginase)
+- **Cancer**, four- to sevenfold; some of its drugs add to it (lenalidomide, cisplatin, asparaginase)
 - Immobility, acute infection or an earlier VTE
 - Worsening heart failure, chronic lung or kidney disease, inflammatory bowel disease, obesity, a central venous catheter
 - **Hormones after menopause**, nearly threefold, most in the first year; **tamoxifen**
