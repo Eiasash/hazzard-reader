@@ -1024274,25 +1024274,137 @@
         }
       ]
     },
-    "study/96s/row/3f69605c90c51e43196e@0655625d28d6c970c6b4d4d6ba893a86bc60781cd5c3f97ab21be9a1f863070f": {
+    "study/96s/row/1d8803282921d6ddadb9@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/1d8803282921d6ddadb9@1ef7584601c1ec2f049a5ad3d9ca006d99aafabd6fda7f76aa21ec3e4b221574": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Category D focuses on pre-cardiopulmonary failure",
-      "sha256": "464040cf40167107cc1aa43d5df3052c14ad87f02a8c399cbb233bd3d1c05cb0",
+      "locator": "PDF p. 3",
+      "firstSix": "Advanced therapies including systemic throm bolysis",
+      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "In patients with acute PE in",
+          "sha256": "734907fcef25a60a969b691c2d0f8ccd32e8985364cabdcf051cd80a09cf9d2b"
+        }
+      ]
+    },
+    "study/96s/row/1d8803282921d6ddadb9@61254cd0d55586a0b1ff7acf648d7e0ac6cca1c214c36deab2464eda141d108a": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E1 Recurrent or persistent hypotension with",
+      "sha256": "04bc71e6c051b7429e356c7d400768d45fe4e0989bc0cb13a0db8adb683246fc"
+    },
+    "study/96s/row/1d8803282921d6ddadb9@7b8ff48b141e0e21b810db49a626e93753db24860d1dcfa9ff3a6178f50c30ee": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E2 Refractory cardiogenic shock or cardiac",
+      "sha256": "133b9f42b6e922161502dc8337b17144250faafd283039f8507896f5f2c708a3"
+    },
+    "study/96s/row/1d8803282921d6ddadb9@c3d45faa1afec061b2335243111a314c134faa58a7fd8b278e91455e8ea12a36": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "E Cardiopulmonary Failure",
+      "sha256": "960268674fa1d59ce6884704739ea6c97c5d0b2df4cc1e2602dc15c30f2bf16f"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@09708e832008a561b08c6e01259c7339585fe4de4577a095d7cf652ef3f8a68f": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C3 Abnormal RV and at least",
+      "sha256": "fd5a4f75c5551687991300339e4bbeddfaea891f7b3ffe154578d479c112b3d5",
       "also": [
         {
           "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
           "locator": "PDF p. 15",
-          "firstSix": "Category D1 identifies patients with transient",
-          "sha256": "92898b89af9201851d203f6e4956502731a2909caa535f8ae2d245259a23129d"
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
         }
       ]
     },
-    "study/96s/row/3f69605c90c51e43196e@4941a3b721362c7f7375432a6b2bcbd1d7f607c30d99524f510873898702ba82": {
+    "study/96s/row/31cd750333dab7fb69d0@0a428abc9181e138ed8260ca11ee015bd634fb65511eddec0c99bbcd8104013f": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with acute PE in",
+      "sha256": "17a11948d38fdac56f326fd0df4e868d4227622289b1c0d76b064b22d685d342"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@3bd859fb95bbbcf301b4b7da64731256a4d15cde382e03d5aa841ca787674dd8": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
       "locator": "PDF p. 3",
-      "firstSix": "Advanced therapies including systemic throm bolysis",
-      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd"
+      "firstSix": "Symptomatic patients with acute PE and",
+      "sha256": "5cd20c912313837789b1f2841c8fa8314e7060e8dbd792a5f76e3192e61d7553"
+    },
+    "study/96s/row/31cd750333dab7fb69d0@628188fdf4735baebe629bf1b1f731aeae1a77e1369997480c7b9dd61972d083": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C2 Abnormal RV or at least",
+      "sha256": "7fa18b403b0da453ef68507dda295d2d704746342f210e2fb9f33f78317ca04c",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@7885f82b6d067b68219f10e489a081ee495eee58d759d138458fbf39f61c5adf": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "C1 Normal RV and normal biomarkers",
+      "sha256": "25e8073c5c1e579e75442705f0563d9cd973b06147aa5d49a7b9be13ee6161dc",
+      "also": [
+        {
+          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+          "locator": "PDF p. 15",
+          "firstSix": "Biomark ers include cardiac troponin I/T",
+          "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a"
+        }
+      ]
+    },
+    "study/96s/row/31cd750333dab7fb69d0@a275c79cc1db6e9ac0bcfb70278594ab7392c71d903a2bc6d2ad0fb8fcf74748": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "In patients with acute PE in",
+      "sha256": "95e29728cffcafd378988f47f3f1875e0992c09b88da57218a7814fcacc67117"
     },
     "study/96s/row/3f9dc1f7693411512fa1@3f9dc1f7693411512fa152414fdeddce3c78822b8b88452eb09aea51e525c977": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
@@ -1024314,57 +1024426,57 @@
         }
       ]
     },
-    "study/96s/row/5fd961c3895936b50486@0a428abc9181e138ed8260ca11ee015bd634fb65511eddec0c99bbcd8104013f": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "In patients with acute PE in",
-      "sha256": "17a11948d38fdac56f326fd0df4e868d4227622289b1c0d76b064b22d685d342"
+    "study/96s/row/eac48869a00eb4389a91@157ed033d01b2af37d7ff85419730e011cee66000313c4820343c0160b91c035": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1515",
+      "firstSix": "In patients presenting with a first",
+      "sha256": "3a71bb699e9a3373a4c952a3546c60760621dbf87f9c1a3d443dfa1ec491a2aa",
+      "also": [
+        {
+          "source": "subspecialty/2021_paper.pdf",
+          "locator": "PDF p. 9",
+          "firstSix": "בן75 מטופל באשפוז יום עקב אי",
+          "sha256": "9da41c7a160a7fad2825b63f84b1d88a6ca442eb37bef152f4432e4a25e67d05"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1522",
+          "firstSix": "Respiratory and/or cardiac failure 1 Acute",
+          "sha256": "ef294a857eed01c79598cbce034ad8b97cfaf3a41b9e9c1c390556b90ac503dd"
+        }
+      ]
     },
-    "study/96s/row/5fd961c3895936b50486@200290948bf017dd44bac380529bee90066e2cc25f76308d7181bb402445d78b": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 15",
-      "firstSix": "Biomark ers include cardiac troponin I/T",
-      "sha256": "458b3ac306d74c6fb858603fc604ace37eb5c224888abdd24909b42004049e0a",
+    "study/96s/row/eac48869a00eb4389a91@1d499eb55086cb0cac6d6161e0baa58eedd088f8ae0a91b90e53f85ba29dc803": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-Figure-2-typed.md",
+      "locator": "section: AHA/ACC Acute PE Clinical Categories",
+      "firstSix": "D2 Normotensive shock",
+      "sha256": "4646ae62e31c6c0005008f79d6bb74f66e151fb5cb0bc70f15aa320a1509cb6f",
       "also": [
         {
           "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
           "locator": "PDF p. 15",
-          "firstSix": "Abnormal RV size or function is",
-          "sha256": "72206da5bad995d72af2aa86bb1c8207fcdd405c5eb3f67de0c8db05c554be6a"
+          "firstSix": "Conversely Category D2 requires a marker",
+          "sha256": "49f98c08fdb78f8174093f9b73e7ab0df6ee321598ceac41e91b41ccc063d8fd"
         }
       ]
     },
-    "study/96s/row/5fd961c3895936b50486@3bd859fb95bbbcf301b4b7da64731256a4d15cde382e03d5aa841ca787674dd8": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Symptomatic patients with acute PE and",
-      "sha256": "5cd20c912313837789b1f2841c8fa8314e7060e8dbd792a5f76e3192e61d7553"
-    },
-    "study/96s/row/5fd961c3895936b50486@a275c79cc1db6e9ac0bcfb70278594ab7392c71d903a2bc6d2ad0fb8fcf74748": {
-      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "In patients with acute PE in",
-      "sha256": "95e29728cffcafd378988f47f3f1875e0992c09b88da57218a7814fcacc67117"
-    },
-    "study/96s/row/b067b3a9b13f89f91974@1ef7584601c1ec2f049a5ad3d9ca006d99aafabd6fda7f76aa21ec3e4b221574": {
+    "study/96s/row/eac48869a00eb4389a91@4941a3b721362c7f7375432a6b2bcbd1d7f607c30d99524f510873898702ba82": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
       "locator": "PDF p. 3",
       "firstSix": "Advanced therapies including systemic throm bolysis",
-      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd",
-      "also": [
-        {
-          "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "In patients with acute PE in",
-          "sha256": "734907fcef25a60a969b691c2d0f8ccd32e8985364cabdcf051cd80a09cf9d2b"
-        }
-      ]
+      "sha256": "f6e524c141f1c31a005f04188a66d268b32c50e725f69141d1de6c7fd99f6dbd"
     },
-    "study/96s/row/b067b3a9b13f89f91974@9fff95a0feb72bd4d95c6a7f10bc34526dd0a92f5f2213c530cfd6aa24a93d91": {
+    "study/96s/row/eac48869a00eb4389a91@b53a4843864158c40158d8edca9bbaa46205c2665169f066f2cda257218739ca": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
-      "locator": "PDF p. 3",
-      "firstSix": "Symptomatic patients with acute PE and",
-      "sha256": "5cd20c912313837789b1f2841c8fa8314e7060e8dbd792a5f76e3192e61d7553"
+      "locator": "PDF p. 15",
+      "firstSix": "Category D focuses on pre-cardiopulmonary failure",
+      "sha256": "464040cf40167107cc1aa43d5df3052c14ad87f02a8c399cbb233bd3d1c05cb0"
+    },
+    "study/96s/row/eac48869a00eb4389a91@d6c00ca84e9312821c88642ff1f16241c1c02c04da8c9a93b440e2a0ebfc0acc": {
+      "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
+      "locator": "PDF p. 15",
+      "firstSix": "Category D1 identifies patients with transient",
+      "sha256": "92898b89af9201851d203f6e4956502731a2909caa535f8ae2d245259a23129d"
     },
     "study/96s/sentence/037553d7c3f3aa061111@037553d7c3f3aa0611114d686fd312933b4359adb6219886d17e6476ae9bcae3": {
       "source": "guidelines/AHA-ACC-2026-Creager-acute-pulmonary-embolism-guideline-Circulation.pdf",
