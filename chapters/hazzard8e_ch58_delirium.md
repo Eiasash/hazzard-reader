@@ -64,7 +64,7 @@ Predisposing factors for delirium include preexisting cognitive impairment or de
 
 ![Table 58-1: Predisposing and precipitating factors for delirium from validated predictive models (p. 882)](hazzard8e_ch58_table58-1.webp)
 
-**Table 58-1 — Predisposing and precipitating factors for delirium from validated predictive models**  *(printed 882)*
+<span data-exam-ids="mcq-b14f606286b7110d9c822ade" data-exam-read-page="882" data-reader-metadata="exam"></span><span id="exam-mcq-2300745d4729a76c5c6eaf36" data-exam-ids="mcq-2300745d4729a76c5c6eaf36" data-exam-read-page="882" data-reader-metadata="exam"></span>**Table 58-1 — Predisposing and precipitating factors for delirium from validated predictive models**  *(printed 882)*
 
 | |
 |---|
@@ -73,35 +73,6 @@ Predisposing factors for delirium include preexisting cognitive impairment or de
 | **Precipitating factors** |
 | • Drugs (polypharmacy, psychoactive medications, sedatives, hypnotics)<br>• Use of physical restraints<br>• Indwelling bladder catheter<br>• Physiologic<br>• Elevated BUN/creatinine ratio<br>◦ Elevated serum urea<br>◦ Abnormal serum albumin<br>◦ Abnormal sodium, glucose or potassium<br>◦ Metabolic acidosis<br>• Infection<br>• Iatrogenic complications<br>• Major surgical procedure (eg, aortic aneurysm repair, noncardiac thoracic surgery, and neurosurgery)<br>• Trauma admission<br>• Urgent admission<br>• Coma<br>• ICU stay > 10 days |
 
-*Predisposing factors*
-- <span data-exam-ids="mcq-b14f606286b7110d9c822ade" data-exam-read-page="882" data-reader-metadata="exam"></span>Dementia or cognitive impairment
-- Comorbidity/severity of illness
-- Depression
-- Vision and/or hearing impairment
-- Functional impairment
-- History of transient ischemia or stroke
-- History of alcohol abuse
-- History of hypertension
-- Carotid artery disease
-- History of delirium
-- Age > 70
-*Precipitating factors*
-- Drugs (polypharmacy, psychoactive medications, sedatives, hypnotics)
-- Use of physical restraints
-- Indwelling bladder catheter
-- Physiologic
-    - Elevated BUN/creatinine ratio
-    - Elevated serum urea
-    - <span id="exam-mcq-2300745d4729a76c5c6eaf36" data-exam-ids="mcq-2300745d4729a76c5c6eaf36" data-exam-read-page="882" data-reader-metadata="exam"></span>Abnormal serum albumin
-    - Abnormal sodium, glucose or potassium
-    - Metabolic acidosis
-- Infection
-- Iatrogenic complications
-- Major surgical procedure (eg, aortic aneurysm repair, noncardiac thoracic surgery, and neurosurgery)
-- Trauma admission
-- Urgent admission
-- Coma
-- ICU stay > 10 days
 
 ### Precipitating Factors
 

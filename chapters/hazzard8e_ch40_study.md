@@ -19,7 +19,7 @@ The **geroscience hypothesis** states that shared aging mechanisms drive suscept
 
 Key terminology separates two distinct clinical goals (<a href="?chapter=40#book-table-40-1">Table 40-1</a>). **Healthspan** is the duration of healthy, active life before functional limitation and dependence occur. Lifespan is the normal duration of life for a species, typically expressed as median lifespan. Unlike healthspan, lifespan can include years lived with disability.
 
-Four core observations support the geroscience hypothesis (<a href="?chapter=40#book-table-40-2">Table 40-2</a>).
+Four core observations support the geroscience hypothesis<span class="study-source-link"> (<a href="?chapter=40#book-table-40-2">Table 40-2</a>)</span>:
 
 1. Biological aging comprises distinct interacting hallmarks.
 2. Genetic and pharmacologic interventions can modify these hallmarks in animal models.
@@ -45,9 +45,9 @@ Hazzard defines **eight interrelated hallmarks** or pillars of biological aging 
 
 **The newer list has twelve hallmarks**
 
-- genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis
-- disabled macroautophagy, deregulated nutrient-sensing, mitochondrial dysfunction, cellular senescence
-- stem cell exhaustion, altered intercellular communication, chronic inflammation, dysbiosis
+- Genomic instability, telomere attrition, epigenetic alterations, loss of proteostasis
+- Disabled macroautophagy, deregulated nutrient-sensing, mitochondrial dysfunction, cellular senescence
+- Stem cell exhaustion, altered intercellular communication, chronic inflammation, dysbiosis
 
 Model-organism studies prove that biological aging is malleable across diverse species. Lifespan can be extended experimentally in:
 
@@ -112,7 +112,7 @@ How to read the table below<span class="study-source-link"> (<a href="?chapter=4
 
 | Category | Representative Interventions |
 |---|---|
-| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin; senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
+| Healthspan plus lifespan | Caloric restriction, food-clocking or ketogenic diets;<br>exercise; rapamycin; 17-α-estradiol;<br>angiotensin-converting enzyme (ACE) inhibitors and angiotensin II receptor blockers (ARBs);<br>metformin (alone it did not extend lifespan in the program); senolytics (dasatinib, quercetin, navitoclax, fisetin, others) |
 | Healthspan alone | Flavonoids, resveratrol and sirtuin activators; SASP inhibitors (ruxolitinib, rapamycin, metformin) |
 | Lifespan alone | Acarbose, NDGA (median lifespan only), protandim, methionine restriction, aspirin (median lifespan only), salicylic acid |
 | Emerging candidates | Anti-growth differentiation factor 8 (anti-GDF8), growth differentiation factor 11 (GDF11), anti-activin A, cluster of differentiation 38 (CD38) inhibitors, nicotinamide adenine dinucleotide (NAD) mimetics, humanins, protein aggregation inhibitors |

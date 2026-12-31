@@ -186,7 +186,9 @@ Keep the blood pressure within 20% of baseline and the body temperature normal, 
 
 TIVA versus volatile agents (including xenon) made no difference to POD, and the effect of regional versus GA on POD remains inconclusive. Adjuvant gabapentin or ketamine also fails to prevent POD. Intraoperative **dexmedetomidine** lowered POD in three noncardiac meta-analyses, with potential bradycardia. Evidence for dexmedetomidine in cardiac surgery remains insufficient.
 
-Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested cognitively vulnerable older patients may benefit from less time in burst suppression. So pEEG is worth considering with preexisting PND, or when rapid emergence is the goal, but not for routine prevention.
+Unlike smaller trials, ENGAGES (1,232 adults ≥60 years) showed no POD drop with electroencephalography guidance. POD rates were 26.0% versus 23.0% (P = .22). ADAPT-2 suggested cognitively vulnerable older patients may benefit from less time in burst suppression. So the book considers pEEG with preexisting PND, or when rapid emergence is the goal, but not for routine prevention.
+
+Now: EEG guidance of depth is suggested to lower the risk of POD, a weak recommendation<span class="study-source-link"> (ESAIC, 2023)</span>.
 
 Counsel patients that POD and long-term POCD appear to be **distinct entities**. In one study, cognitive decline set in at 12 months after surgery in patients with delirium, and at 36 months in those without it.
 
@@ -194,7 +196,7 @@ In another cohort of 560 noncardiac surgery patients, 24% had POD. Among those w
 
 ### Long-term dementia risk and surgical extent
 
-In patients at increased risk (for example, preexisting dementia), consider minimally invasive or less extensive procedures, or surgery linked to functional improvement (cataract surgery) or to lower dementia risk (carotid endarterectomy, abdominal aortic aneurysm repair).
+In patients at increased risk (for example, preexisting dementia), consider minimally invasive or less extensive procedures, or surgery linked to functional improvement (cataract surgery). The book adds surgery linked to lower dementia risk (carotid endarterectomy, abdominal aortic aneurysm repair). But a carotid stenosis without symptoms is not operated on to prevent cognitive decline<span class="study-source-link"> (ESVS, 2023)</span>.
 
 **Surgery**
 
@@ -216,10 +218,10 @@ None of the **major guidelines** recommends a drug to prevent POD. These panels 
 
 | Intervention | Panel consensus | Divergences or specifics |
 | --- | --- | --- |
-| Preoperative cognitive screening | Recommended by every panel |  |
+| Preoperative cognitive screening | Recommended by every panel | No difference between the panels |
 | Multicomponent nonpharmacologic care | Recommended by AGS, ACS, ESA, Sixth POQI (ASA: not applicable) | Orientation, early return of dentures and sensory aids, mobilization, sleep-wake preservation, pain control, early catheter removal, hydration, nutrition, staff education |
 | Medication avoidance | AGS, ACS and Sixth POQI avoid AGS Beers Criteria drugs | ESA recommends judicious benzodiazepine use |
-| Intraoperative strategies |  | Processed EEG: recommended (AGS, ESA, ASA) vs unable to recommend (POQI);<br>regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI);<br>cerebral perfusion: recommended (ESA, ASA) |
+| Intraoperative strategies | The panels differ | Processed EEG: recommended (ESA, ASA) vs may be used, evidence insufficient (AGS; the book's table says recommended) vs unable to recommend (POQI);<br>regional anesthesia: consider (AGS, ACS) vs unable to recommend (ASA, POQI);<br>cerebral perfusion: recommended (ESA, ASA) |
 
 **Geriatric perioperative medication thresholds, precautions, and avoided drugs**
 
@@ -227,7 +229,7 @@ None of the **major guidelines** recommends a drug to prevent POD. These panels 
 | --- | --- | --- |
 | Postoperative nausea and vomiting (PONV) | Ondansetron 4 mg IV every 6 hours;<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours;<br>metoclopramide 5 mg IV once;<br>propofol or aprepitant | Avoid dexamethasone (especially >4 mg);<br>avoid when possible: diphenhydramine, hydroxyzine, lorazepam, prochlorperazine, scopolamine. |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | Limit in gastrointestinal (GI) bleeding or peptic ulcer disease (PUD) risk, age >75 years (Beers 2023), steroids, or antithrombotics | Avoid ketorolac (GI bleed, PUD, acute kidney injury); indomethacin has highest CNS toxicity |
-| CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min; avoid in end-stage renal disease | Avoid benzodiazepines, meperidine (normeperidine causes delirium and naloxone-refractory seizures), anticholinergics, and routine steroids or antipsychotics; avoid opioid–gabapentinoid co-use (Beers 2023) |
+| CNS, renal, and anticholinergic drugs | Reduce gabapentin if glomerular filtration rate (GFR) / creatinine clearance <60 mL/min.<br>In end-stage renal disease the book avoids it, while the label gives a small dose by creatinine clearance and an extra dose after hemodialysis. | Avoid benzodiazepines, meperidine and anticholinergics.<br>Meperidine risks delirium, and its metabolite normeperidine causes seizures that naloxone does not reverse.<br>Avoid routine steroids or antipsychotics, because they can bring on delirium.<br>Avoid an opioid with a gabapentinoid, except when changing from the opioid to it or using it to lower the opioid dose<span class="study-source-link"> (Beers 2023)</span> |
 
 > Current practice (not the book): Exam: for nausea after surgery, metoclopramide 5 mg IV once. Now: avoid metoclopramide except gastroparesis. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
@@ -327,7 +329,7 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Blood pressure during surgery | Stay within 20% of the patient's baseline.<br>Mean arterial pressure at least 65 mmHg.<br>Even 10 minutes with a systolic below 100 mmHg goes with cardiac events. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
+| Blood pressure during surgery | Stay within 20% of the patient's baseline.<br>Mean arterial pressure at least 65 mmHg.<br>Even 10 minutes with a systolic below 100 mmHg goes with cardiac events.<br>Now: mean at least 60 to 65 mmHg, or systolic at least 90<span class="study-source-link"> (AHA/ACC, 2026)</span>. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
 
 ### Drugs
 
@@ -336,14 +338,14 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 | Opioids | At 80 years and older, cut the dose by 50%.<br>Fentanyl is 100 times as potent as morphine. | <span class="study-source-link"><a href="?chapter=28#p386">p. 386</a></span> |
 | Muscle relaxants | Before extubation the train-of-four ratio is above 0.9 on quantitative monitoring.<br>In kidney disease use cisatracurium, not pancuronium. |  |
 | Pain drugs to watch | Gabapentin: lower the dose when the glomerular filtration rate is under 60 mL/min.<br>Anti-inflammatory drugs: the bleeding risk rises over age 75. | <span class="study-source-link"><a href="?chapter=28#p392">p. 392</a></span> |
-| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
+| Nausea after surgery | Ondansetron 4 mg IV every 6 hours.<br>**For nausea:** haloperidol 0.5 to 1 mg every 6 hours. If IV, monitor the ECG. Never in Parkinson disease or dementia with Lewy bodies.<br>Avoid dexamethasone above 4 mg because of delirium risk. | <span class="study-source-link"><a href="?chapter=28#p391">p. 391</a></span> |
 
 ### Regional and sedation
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Nerve block duration | A regional block usually lasts 8 to 12 hours. | <span class="study-source-link"><a href="?chapter=28#p388">p. 388</a></span> |
-| Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
+| Before a spinal or epidural | Apixaban at a high dose: stop at least 72 hours before, longer than the 1 to 2 days before surgery without a block. Low prophylactic dose: 36 hours.<br>Clopidogrel: stop 5 to 7 days before. | <span class="study-source-link">ASRA 2025</span> |
 
 ### Delirium and cognition
 
@@ -370,21 +372,21 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 
 מטופלים שאותרו בסיכון מוגבר לדליריום בתר-ניתוחי, שבריריות או ירידה תפקודית מופנים להערכה גריאטרית **בתחומים האלה**:
 
-1. מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications)
-2. הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט)
-3. איתור חרדה ודיכאון
-4. תפקוד/ניידות ונפילות
-5. תזונה
-6. תמיכה סוציאלית
+1. מחלות רקע וריבוי תרופות/תרופות ברות-סיכון (potentially inappropriate medications).
+2. הערכה קוגניטיבית וסיכון לדליריום (בדגש על מודעות, תובנה ושיפוט).
+3. איתור חרדה ודיכאון.
+4. תפקוד/ניידות ונפילות.
+5. תזונה.
+6. תמיכה סוציאלית.
 7. ודיון במטרות הטיפול כולל הסבר על **הנחיות מקדימות והמלצה למילוי ייפוי כוח מתמשך**.
 
 בסיום ההערכה מומלץ **דיון רב-צוותי** בהשתתפות מומחים מכירורגיה, גריאטריה, **הרדמה**, אונקולוגיה ותחומים נוספים לפי הצורך.
 
 תכנית ההכנה לניתוח כוללת:
 
-- צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן
-- השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12)
-- שיחה עם המטופל ומשפחתו על הטיפול המוצע והשלכותיו, ושיחה עם המשפחה והסבר על דליריום לאחר הניתוח
+- צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן.
+- השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12).
+- שיחה עם המטופל ומשפחתו על הטיפול המוצע והשלכותיו, ושיחה עם המשפחה והסבר על דליריום לאחר הניתוח.
 - ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
 
 לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בניתוחי ושט/קיבה/לבלב/ראש-צוואר, עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.

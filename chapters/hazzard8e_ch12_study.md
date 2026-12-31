@@ -52,9 +52,9 @@ An AFHS delivers the **4Ms as an integrated set** across every setting (<a href=
 
 Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. A related framework, the "5Ms of geriatrics," adds multicomplexity to mentation, medication, mobility, and matters most. Social determinants of health are a further, separate consideration.
 
-Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted.
+Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted (What Matters).
 
-Discharge planning then unites all four elements. The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
+Discharge planning then unites all four elements. The team stops sedating acute drugs (Medication) and checks home walking paths (Mobility). Clinicians also confirm caregiver support and flag attention changes needing urgent contact (Mentation).
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 
@@ -125,14 +125,14 @@ By the Beers Criteria<span class="study-source-link"> (American Geriatrics Socie
 
 **Do not start:**
 
-- aspirin for primary prevention
-- a sulfonylurea as first- or second-line therapy
-- warfarin in atrial fibrillation or venous thromboembolism, when a direct oral anticoagulant is possible
+- Aspirin for primary prevention
+- A sulfonylurea as first- or second-line therapy
+- Warfarin in atrial fibrillation or venous thromboembolism, when a direct oral anticoagulant is possible
 
 **Avoid:**
 
-- long-term rivaroxaban in atrial fibrillation or venous thromboembolism, because apixaban is safer
-- baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min
+- Long-term rivaroxaban in atrial fibrillation or venous thromboembolism, because apixaban is safer
+- Baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min
 
 **Remember:** opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
 
@@ -186,7 +186,7 @@ The **Tailored, Family-Involved Hospital Elder Life Program (t-HELP)** improves 
 
 ### Preventing and treating delirium: today's practice
 
-Within 24 hours of admission, look for what could cause delirium in each at-risk patient and fit the prevention to it<span class="study-source-link"> (National Institute for Health and Care Excellence [NICE], 2023)</span>. Do not use antipsychotics to prevent or shorten delirium; consider haloperidol, usually for 1 week or less, only if distress or danger persists after de-escalation, and with extra caution in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (NICE, 2023; APA, 2025)</span>.
+Within 24 hours of admission, look for what could cause delirium in each at-risk patient and fit the prevention to it<span class="study-source-link"> (National Institute for Health and Care Excellence [NICE], 2023)</span>. Do not use antipsychotics to prevent or shorten delirium; consider haloperidol, usually for 1 week or less, only if distress or danger persists after de-escalation<span class="study-source-link"> (NICE, 2023; APA, 2025)</span>. Never in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (MHRA, 2021)</span>.
 
 ### Screening and following up on depression
 

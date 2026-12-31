@@ -49,7 +49,7 @@ Across all ages, the two life-saving bedside reflexes are **checking the periphe
 
 ## Thrombotic microangiopathies (TTP, HUS) and thrombocytosis
 
-- **MAHA laboratory hallmark (p. 924):** Microangiopathic hemolytic anemia combines **thrombocytopenia**, **schistocytes** on peripheral smear (Fig. 120-1D), and **hemolysis** (**↑LDH, ↑unconjugated bilirubin, ↓haptoglobin**, negative Coombs test). **PT and aPTT are characteristically NORMAL in TTP and HUS**, distinguishing them from **DIC** (where factor/fibrinogen consumption prolongs PT and often aPTT) (p. 924).
+**MAHA laboratory hallmark (p. 924):** Microangiopathic hemolytic anemia combines **thrombocytopenia**, **schistocytes** on peripheral smear (Fig. 120-1D), and **hemolysis** (**↑LDH, ↑unconjugated bilirubin, ↓haptoglobin**, negative Coombs test). **PT and aPTT are characteristically NORMAL in TTP and HUS**, distinguishing them from **DIC** (where factor/fibrinogen consumption prolongs PT and often aPTT) (p. 924).
 
 **TTP, HUS and DIC**
 
@@ -67,7 +67,7 @@ Across all ages, the two life-saving bedside reflexes are **checking the periphe
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In a patient with acute confusion, fever, severe thrombocytopenia, schistocytes, high LDH, negative Coombs test, and <strong>normal PT/aPTT</strong>, initiate <strong>daily therapeutic plasma exchange (with adjunct glucocorticoids) immediately</strong>—do not wait 3 days for the ADAMTS13 result, do not give IVIG alone (ITP), and do not substitute FFP infusion without exchange (pp. 924–925).</p></div>
 
-- **Thrombocytosis (pp. 925–926):** Almost always due to (1) **iron deficiency**, (2) **reactive thrombocytosis** (inflammation, cancer, infection—**no clearly increased thrombotic risk**), or (3) a **myeloproliferative neoplasm** (essential thrombocythemia, polycythemia vera) or rare **5q− MDS**. Paradoxically, extreme platelet counts (**>1.5 million/μL**, typically MPN) increase **bleeding risk** via **acquired VWD** (platelet binding and clearance of VWF) (p. 926).
+**Thrombocytosis (pp. 925–926):** Almost always due to (1) **iron deficiency**, (2) **reactive thrombocytosis** (inflammation, cancer, infection—**no clearly increased thrombotic risk**), or (3) a **myeloproliferative neoplasm** (essential thrombocythemia, polycythemia vera) or rare **5q− MDS**. Paradoxically, extreme platelet counts (**>1.5 million/μL**, typically MPN) increase **bleeding risk** via **acquired VWD** (platelet binding and clearance of VWF) (p. 926).
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 120, pp. 924–926; Ch. 121, p. 934 (DIC management); Figure 120-4.</p>
 

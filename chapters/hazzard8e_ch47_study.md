@@ -2,19 +2,21 @@
 
 # Incontinence
 
-Leakage comes from a bladder that stores badly, empties badly, or both. First look for what can be removed: a drug, impacted stool, infection, atrophic vaginitis, excess urine or delirium. Every patient gets a history, examination and urinalysis. The residual is for those at risk of retention.
+Leakage comes from a bladder that stores badly, empties badly, or both. First look for what can be removed: a drug, impacted stool, infection, atrophic vaginitis, excess urine or delirium. Every patient gets a history, examination and urinalysis. The residual (the urine left after voiding) is for those at risk of retention.
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-## How common incontinence is, and what it does
+## How common incontinence is, who gets it, and what it does
 
-In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage happens every day in about 12% of the women and 5% of the men in the community. Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment.
+In the community about **35% of older women** and **22% of older men** leak urine, in nursing homes nearly **60%**. Leakage happens every day in about 12% of the women and 5% of the men in the community.
 
-<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699</a>, <a href="?chapter=43#p634">Ch. 43 p. 634</a></p>
+Earlier births, vaginal or cesarean, are linked to incontinence in women, less so after age 65. Obesity, weak muscles and hysterectomy also predispose to it.
+
+Leakage raises the risk of falls. Ask: many are embarrassed and unaware of treatment.
+
+<p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard p. 699</a>, <a href="?chapter=47#p701">701</a>, <a href="?chapter=43#p634">Ch. 43 p. 634</a></p>
 
 ## How the bladder works, and what age changes
-
-<span data-exam-ids="mcq-a77459f28aa5bea68b87e0b9" data-reader-metadata="exam"></span>The feeling of fullness travels in sensory nerves to the spinal cord.
 
 **Easily confused: sympathetic, parasympathetic or somatic control of the bladder**
 
@@ -24,7 +26,7 @@ In the community about **35% of older women** and **22% of older men** leak urin
 | **Parasympathetic (S2–S4)** | Empties: contracts the detrusor (cholinergic) | Antimuscarinics block it; cholinesterase inhibitors can cause urgency |
 | **Somatic (S2–S4)** | Holds: pelvic floor and external sphincter | Pelvic floor (Kegel) exercises |
 
-Stroke and Parkinson disease can take away the brain's brake on voiding and cause urgency incontinence.
+<span data-exam-ids="mcq-a77459f28aa5bea68b87e0b9" data-reader-metadata="exam"></span>The feeling of fullness travels in sensory nerves to the spinal cord. Stroke and Parkinson disease can take away the brain's brake on voiding and cause urgency incontinence.
 
 **The normal bladder in numbers**
 
@@ -41,11 +43,10 @@ Stroke and Parkinson disease can take away the brain's brake on voiding and caus
 
 - The residual **rises**.
 - The functional capacity **falls**, perhaps because of involuntary contractions.
-- **Involuntary contractions** are found in **40% to 75%** of older patients with incontinence; the exam accepts "most". They are also found in 5% to 10% of older women without leaks and in up to one-third of older men with few or no symptoms.
+- **Involuntary contractions** are found in **40% to 75%** of older patients with incontinence; the exam accepts "most".
+  - They are also found in 5% to 10% of older women without leaks and in up to one-third of older men with few or no symptoms.
 - In women, the closing pressure of the urethra falls.
 - In older women, **poor vaginal support** goes with obstructive symptoms more than with leakage or urgency.
-
-Earlier births, vaginal or cesarean, are linked to incontinence in women, less so after age 65. Obesity, weak muscles and hysterectomy also predispose to it.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p699">Hazzard pp. 699–701</a>, <a href="?chapter=47#p704">704</a>, <a href="?chapter=47#p707">707</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7fdc07afc2be6fd590641b66,mcq-a77459f28aa5bea68b87e0b9,mcq-30f0309dc8329f9569c19e59,mcq-44ea7b7d5de2b617e3e9bfed">Asked 4x · 2025, 2023, 2022</a></p>
@@ -54,7 +55,7 @@ Earlier births, vaginal or cesarean, are linked to incontinence in women, less s
 
 ## Types of incontinence, by what precedes the leak
 
-**Five types**
+**Five types of incontinence: what the patient says, and where to start**
 
 | Type | The patient says | Why, and where to start |
 |---|---|---|
@@ -64,15 +65,13 @@ Earlier births, vaginal or cesarean, are linked to incontinence in women, less s
 | **Functional** | He does not reach the toilet in time. | Cognition or mobility is impaired.<br>Start with help to the toilet. |
 | **Mixed** | She leaks with a cough and also after an urge. | Start with what bothers her most. |
 
-A small stress leak that does not bother her may need no treatment.
+### Overactive bladder, cord lesions, combinations, dribbling after the void
 
 An **overactive bladder** can be dry: urgency, sometimes frequency and nocturia. It is treated like urgency incontinence.
 
 In cord lesions **above the sacral level**, such as multiple sclerosis, the sphincter can tighten as the bladder contracts. This is **detrusor-sphincter dyssynergia**. It leads to retention and is treated like overflow.
 
-In nursing homes the commonest combination is **urgency with functional**: a sudden urge plus impaired mobility or cognition. Among older women it is urgency with stress.
-
-With functional leakage the bladder is often overactive as well. Only a trial of treatment may show which of the two matters more.
+In nursing homes the commonest combination is **urgency with functional**: a sudden urge plus impaired mobility or cognition. Among older women it is urgency with stress. With functional leakage the bladder is often overactive as well. Only a trial of treatment may show which of the two matters more.
 
 A small wet patch just after a void, when the bladder seems empty, is urine left in the urethra. Teach him to milk it out<span class="study-source-link"> (NICE CG97)</span>.
 
@@ -102,7 +101,7 @@ In every sudden leakage think of a **high residual**. Sudden retention may mean 
 
 When a drug causes retention, **stop that drug first** if feasible. An alpha blocker usually does not help. **Exam:** stop oxybutynin, not tamsulosin, which relaxes the outlet.
 
-**The other causes**
+**The other reversible causes**
 
 - **Delirium, lines, bed rails and immobility:** this leakage is likely to clear with the illness. Examine further if it lasts weeks.
 - **Infection with symptoms** is treated. In women, new urgency with dysuria needs a culture, even with negative nitrite<span class="study-source-link"> (NICE NG123)</span>.
@@ -110,15 +109,19 @@ When a drug causes retention, **stop that drug first** if feasible. An alpha blo
 - **Atrophic vaginitis and urethritis:** patchy erythema, friable mucosa, inflamed urethral caruncle.
 - **Excess urine:** high glucose or **high calcium, not low**. In the diary large voids suggest polyuria.
 - **Excess urine at night** (nocturnal polyuria, a third or more of the 24-hour urine): heart failure or **venous insufficiency with edema, not arterial disease**. Treat the edema. Compression stockings, raised legs and less salt help.
-- **Sleep apnea** also adds urine at night: treat it. Desmopressin is only for nocturnal polyuria without a treatable cause, never in older patients with low sodium (<a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>).
+- **Sleep apnea** also adds urine at night: treat it.
+
+Avoid desmopressin in older patients, also for nocturnal polyuria: it can lower the sodium dangerously<span class="study-source-link"> (AGS Beers Criteria, 2023; STOPP version 3, 2023)</span>. European urologists give a low dose from age 65 only with sodium checks, and never with low sodium <span class="study-source-link">(EAU, 2026; <a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>)</span>.
 
 ### Impacted stool
 
 It can press on the bladder outlet and cause reflex bladder contractions: a high residual or urgency. Fluid leaks around it and looks like diarrhea. Examine the rectum. If it is empty or the abdomen is swollen, look for stool on an X-ray.
 
-**Give laxatives**, not loperamide<span class="study-source-link"> (NICE CG49)</span>. **Exam:** not antibiotics. A rectal tube is for a sigmoid volvulus (may show a gas-filled "coffee bean").
-
 If the rectum is loaded, empty it from below first. If enemas fail, exclude obstruction and give oral polyethylene glycol, with a toilet near. Then keep the bowel regular (<a href="?chapter=87s&amp;focus=full">Constipation</a>).
+
+**Give laxatives**, not loperamide<span class="study-source-link"> (NICE CG49)</span>. **Exam:** a woman with dementia had diarrhea, little urine and a swollen abdomen. Laxatives were credited, not antibiotics.
+
+A rectal tube is for a sigmoid volvulus (may show a gas-filled "coffee bean").
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701–703</a>, <a href="?chapter=47#p705">705</a>, <a href="?chapter=47#p708">708</a>, <a href="?chapter=47#p713">713–714</a>, <a href="?chapter=47#p717">717</a>, <a href="?chapter=38#p561">Ch. 38 pp. 561–562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>, <a href="?chapter=87#p1363">Ch. 87 pp. 1363–1365</a>, <a href="?chapter=87#p1379">Ch. 87 p. 1379</a>; Harrison 22e, pp. 273, 2592–2593, 3378; AGS Beers Criteria, 2023; IDSA asymptomatic bacteriuria guideline, 2019; NICE guideline NG123 (urinary incontinence in women), 2019; NICE guideline CG148 (urinary incontinence in neurological disease), 2012; NICE guideline CG49 (faecal incontinence), 2007; AUA/SUFU overactive bladder guideline, 2024; European Association of Urology, male lower urinary tract symptoms, 2026; NHS, how to take furosemide, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-77e6ef73149271bca24a7601,mcq-c2ee36b048f810572296abfe,mcq-2e7dd4430690d60bc89b80f4,mcq-d3016371143763c986f9973c,mcq-b0830837aa5b57c0f1e2f3e2,mcq-9dcabfcf87a03b3d498fce3d,mcq-c6b6b0376463f87b97f47931,mcq-ec5cbb9f7b28b3e7733522d9">Asked 8x · 2026, 2025, 2024, 2021</a></p>
@@ -131,21 +134,23 @@ Every patient gets a **urinalysis**, and symptoms of obstruction call for the **
 - **Examine** the abdomen, rectum, genitals and lumbosacral nerves, and look at mobility and mental status.
 - **After a sudden start** add a urine culture, glucose or calcium when they fit.
 
-In women the 3IQ questionnaire helps to tell stress from urge<span class="study-source-link"> (Brown, 2006)</span>.
+In women the 3IQ questionnaire helps to tell stress from urge<span class="study-source-link"> (Brown, 2006)</span>. It has three questions about the last 3 months:
 
-It has three questions about the last 3 months: did you leak, was it with effort, with an urge or with neither, and which of these most often. The last answer names the type.
+- did you leak,
+- was it with effort, with an urge or with neither, and
+- which of these most often.
+
+The last answer names the type.
 
 **Only selected patients need urodynamics or cystoscopy.** Cystoscopy is for hematuria, urethral stricture, bladder cancer or suspected radiation injury.
 
 ### Residual urine after voiding
 
-Measure it in diabetic neuropathy or other neurologic disease, with trouble in voiding, after an earlier retention, or with anticholinergic drugs.
+Measure it in diabetic neuropathy or other neurologic disease, with trouble in voiding, after an earlier retention, or with anticholinergic drugs. Harrison measures it in most older patients who leak, above all in men<span class="study-source-link"> (Harrison 22e, p. 3891)</span>.
 
 It counts only **within a few minutes** of a spontaneous void. A later scan is not accurate.
 
 **Acute retention** is a painful bladder that can be felt, and no urine passes. In **chronic retention** it does not hurt, and it can still be felt after he has voided. The hand finds only a large bladder, about 500 mL or more.
-
-**Much urine after the catheter:** replace less than he passes. With hypotension or disturbed electrolytes give more fluid<span class="study-source-link"> (Harrison p. 2457)</span>.
 
 <span id="pvr-purpose"></span>**What does the postvoid residual (PVR) decide?**
 
@@ -164,15 +169,15 @@ The patient **stands** (the most sensitive position) with a comfortably full bla
 
 ### When to refer
 
-To a urologist or gynecologist, also for:
+To a urologist or gynecologist: incontinence with a residual from 200 mL (above), also for:
 
-- **at least 3 red blood cells per high-power field** without infection
-- two or more symptomatic urinary infections in 12 months
-- pelvic or lower urinary tract surgery or radiation in the past **6 to 12 months**
-- a cystocele that descends the whole vagina on coughing
-- gross enlargement of the prostate, or a hard or asymmetric lobe
-- symptoms that still bother after a good trial of treatment
-- a 14-French straight catheter that passes with difficulty or not at all
+- **At least 3 red blood cells per high-power field** without infection
+- Two or more symptomatic urinary infections in 12 months
+- Pelvic or lower urinary tract surgery or radiation in the past **6 to 12 months**
+- A cystocele that descends the whole vagina on coughing
+- Gross enlargement of the prostate, or a hard or asymmetric lobe
+- Symptoms that still bother after a good trial of treatment
+- A 14-French straight catheter that passes with difficulty or not at all
 
 Before stress surgery in a woman, do urodynamics for an unclear type, mixed leakage with mainly urge, difficult voiding, anterior or apical prolapse, or earlier stress surgery<span class="study-source-link"> (NICE NG123)</span>.
 
@@ -187,6 +192,8 @@ For everyone, cut back on caffeine and alcohol, and treat constipation. In women
 
 ## Stress incontinence: pelvic floor exercises first
 
+A small stress leak that does not bother her may need no treatment.
+
 Start with supervised **pelvic floor (Kegel) exercises** for at least 3 months<span class="study-source-link"> (NICE, women, 2019)</span>.
 
 - An example is three sets of 15 a day, each squeeze building up from 3 to 10 seconds.
@@ -194,17 +201,18 @@ Start with supervised **pelvic floor (Kegel) exercises** for at least 3 months<s
 - Biofeedback helps a patient who bears down instead of squeezing.
 - Vaginal or rectal **electrical stimulation** helps a patient who cannot find the muscles at all.
 
-- **Exam:** bladder enlargement was a wrong choice.
+**Exam:** for a woman who leaks with a cough or a sneeze, these exercises were credited. Bladder enlargement was a wrong choice.
 
 After prostatectomy, leakage often resolves in the first year. Until it is clear that it will not, give exercises and avoid more surgery. Newer guidance allows surgery for bothersome leakage from 6 months if conservative treatment fails<span class="study-source-link"> (AUA/GURS/SUFU, 2024)</span>.
 
 **When exercises are not enough**
 
-- Pseudoephedrine tightens the urethra, but is contraindicated in hypertension and cardiovascular disease. Duloxetine is only second-line, for those who prefer a drug to surgery.
-- Doses: pseudoephedrine 30 to 60 mg TID, duloxetine 30 to 60 mg a day.
-- In women the synthetic mid-urethral sling gives the best subjective results. Men get an artificial sphincter or a sling.
+- Pseudoephedrine, 30 to 60 mg TID, tightens the urethra, but is contraindicated in hypertension and cardiovascular disease.
+- Duloxetine, 30 to 60 mg a day, is only second-line, for those who prefer a drug to surgery.
+- In women the synthetic mid-urethral sling gives the best subjective results.
 - A fascial sling and the Burch operation also have high rates of early success. Collagen injected beside the urethra is an outpatient alternative.
-- A penile clamp is for a man after prostatectomy who does not want surgery or cannot have it. He must be able to take it off every 2 hours.
+- Men get an artificial sphincter or a sling.
+- A penile clamp is for a man after prostatectomy who does not want surgery or cannot have it. He must be able to take it off every 2 hours. NICE advises against offering it<span class="study-source-link"> (CG97, 2015)</span>.
 - In prolapse a <a href="?chapter=36s&amp;focus=full#pessaries-for-prolapse">pessary</a> may help.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p702">Hazzard pp. 702</a>, <a href="?chapter=47#p709">709–710</a>, <a href="?chapter=47#p712">712–714</a>, <a href="?chapter=47#p716">716</a>; NICE guideline NG123 (urinary incontinence in women), 2019; AUA/GURS/SUFU guideline on incontinence after prostate treatment, 2024</p>
@@ -214,42 +222,40 @@ After prostatectomy, leakage often resolves in the first year. Until it is clear
 
 Start with **bladder training** for at least 6 weeks<span class="study-source-link"> (NICE, women, 2019)</span>: a diary, pelvic floor exercises and ways to hold back the urge. It needs motivation and intact cognition, and works as well as drugs. About three-fourths of patients report improvement.
 
-If that is not enough, consider a drug and go on training. If the drug does little in **2 to 4 weeks** or is not tolerated, change to another. In most studies drugs cut the number of leaks by **60% to 70%** in selected older adults.
+If that is not enough, consider a drug and go on training. The book gives each new drug **2 to 4 weeks**.
 
-A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually tried first<span class="study-source-link"> (AUA/SUFU, 2024)</span>. The others are antimuscarinics.
+**Now:** judge it after **4 to 8 weeks**<span class="study-source-link"> (AUA/SUFU, 2024)</span>. If it does little by then, or is not tolerated, change to another. In most studies drugs cut the number of leaks by **60% to 70%** in selected older adults.
+
+A **beta-3 agonist**, mirabegron or vibegron, relaxes the bladder and is usually tried first<span class="study-source-link"> (AUA/SUFU, 2024)</span>. Hazzard uses neither beta-3 agonist in uncontrolled hypertension. The others are antimuscarinics. **Exam:** for urgency by day and night in a healthy woman, mirabegron was credited, and a vaginal steroid ointment was a wrong choice.
 
 **Antimuscarinics** cause dry mouth, constipation, blurred vision and delirium. Observational studies link them, by dose and duration, to **50% higher odds of dementia**. Their labels forbid them in **uncontrolled narrow-angle glaucoma**. Once it is treated, they need extreme caution and an ophthalmologist's advice<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
 
+> Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
+
 Take care with an antimuscarinic also in severe gastroesophageal reflux.
+
+**Avoid an antimuscarinic beside potassium tablets:** the bowel moves slowly, the tablet stays in one place and can cause an ulcer<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+
+**Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
 
 **Drugs for urgency**
 
 | Drug | Dose | What to watch |
 |---|---|---|
-| **Mirabegron** | 25 to 50 mg a day.<br>At most **25 mg** in Child-Pugh B or at an eGFR of 15 to 29.<br>Not in Child-Pugh C or at an eGFR below 15. | Mirabegron can raise blood pressure and heart rate.<br>Not at or above 180 mm Hg systolic or 110 diastolic: **either one is enough**.<br>It raises digoxin levels: start digoxin low and measure it. |
+| **Mirabegron** | 25 to 50 mg a day.<br>At most **25 mg** in Child-Pugh B or at an eGFR of 15 to 29.<br>Not in Child-Pugh C or at an eGFR below 15. | Mirabegron can raise blood pressure and heart rate.<br>Not at or above 180 mm Hg systolic or 110 diastolic: **either one is enough**.<br>It raises digoxin levels: start digoxin low and measure it.<br>Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (label of the European Medicines Agency, EMA)</span>. |
 | **Vibegron** | 75 mg a day. | No significant change of blood pressure<span class="study-source-link"> (label, 2025)</span>.<br>Hazzard: not in severe kidney or liver disease. The label (2025): not below an eGFR of 15, not in Child-Pugh C.<br>It raises digoxin too: measure it. |
 | **Oxybutynin, immediate-release** | 2.5 to 5 mg three times a day. | Not for frail older women<span class="study-source-link"> (NICE, 2019)</span>. |
 | **Oxybutynin patch** | 3.9 mg **a day**, changed twice a week. | Less dry mouth. |
 | **Trospium** | 20 mg twice a day.<br>Above age 75 or at a creatinine clearance below 30: 20 mg at bedtime.<br>Label: for age alone, only if it is poorly tolerated. | Empty stomach, more than 1 hour before a meal. |
-| **Solifenacin** | 5 to 10 mg a day. | Lower dose in severe kidney disease or reduced liver function. |
+| **Solifenacin** | 5 to 10 mg a day. | At most **5 mg** in severe kidney disease (creatinine clearance 30 or below) or in Child-Pugh B. **Not in Child-Pugh C**<span class="study-source-link"> (European label)</span>. |
 | **Tolterodine** | 1 to 2 mg twice a day.<br>Extended release: 4 mg a day. | Lower dose in severe kidney disease or reduced liver function.<br>Extended release: less dry mouth. |
-| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day.<br>Darifenacin 7.5 to 15 mg a day. | The same side effects as all antimuscarinics (above).<br>Darifenacin: lower dose in reduced liver function. |
-
-Hazzard uses neither beta-3 agonist in uncontrolled hypertension.
-
-**Child-Pugh** grades chronic liver disease by bilirubin, albumin, INR, ascites and encephalopathy: A is preserved function, B moderate and C severe dysfunction.
-
-Mirabegron also slows the breakdown of drugs that need CYP2D6. Take care with flecainide, propafenone and tricyclics such as imipramine<span class="study-source-link"> (label of the European Medicines Agency, EMA)</span>.
+| **Fesoterodine or darifenacin** | Fesoterodine 4 to 8 mg a day, at most **4 mg** at a creatinine clearance below 30 (Ham's 8e).<br>Darifenacin 7.5 to 15 mg a day. | The same side effects as all antimuscarinics (above).<br>Darifenacin: lower dose in reduced liver function, and not in severe liver impairment (Ham's 8e). |
 
 Any bladder relaxant can, rarely, cause retention, above all in an obstructed man, in diabetes or with a weak bladder. Measure the residual in these patients, and watch for retention.
 
-**Avoid an antimuscarinic beside potassium tablets:** the bowel moves slowly, the tablet stays in one place and can cause an ulcer<span class="study-source-link"> (AUA/SUFU, 2024)</span>.
+**Vaginal estrogen** may help urgency and irritative symptoms in atrophic vaginitis. Give 0.5 to 1 g of cream nightly for 1 to 2 weeks, then two or three times a week, or a ring every 3 months. It often needs several months, and no form has proved better than another.
 
-> Current practice (not the book): Exam: in dementia a bladder antimuscarinic may be given if the patient is followed for delirium; now: avoid it in dementia or chronic cognitive impairment. <span class="study-source-link">— STOPP/START version 3, 2023; AGS Beers Criteria, 2023</span>
-
-**Vaginal estrogen** may help urgency and irritative symptoms in atrophic vaginitis. Give 0.5 to 1 g of cream nightly for 1 to 2 weeks, then two or three times a week, or a ring every 3 months. It often needs several months, and no form has proved better than another. **Exam:** a vaginal steroid ointment was a wrong choice.
-
-It is contraindicated after gynecologic cancer. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#vaginal-symptoms-after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (NICE NG23, 2024)</span>.
+Vaginal estrogen is contraindicated after gynecologic cancer. After breast cancer, start without hormones. If that fails, decide on a low dose <a href="?chapter=36s&amp;focus=full#vaginal-symptoms-after-breast-cancer-and-alternatives-to-estrogen">with her oncologist</a>, above all if she takes an aromatase inhibitor<span class="study-source-link"> (NICE NG23, 2024)</span>.
 
 **When drugs fail**
 
@@ -268,33 +274,33 @@ When a procedure works, stop the tablets<span class="study-source-link"> (AUA/SU
 
 ## Enlarged prostate: which drug, and when to operate
 
-**Which one first:** an alpha blocker starts to act in 2 to 4 weeks. Finasteride or dutasteride is for an enlarged prostate, for example above 30 mL, and acts slowly: relief may take 6 to 10 months, so it does not help a man who wants rapid relief or has a short life expectancy. More: <a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>.
+**Which one first:** an alpha blocker starts to act in 2 to 4 weeks.
+
+Finasteride or dutasteride is for an enlarged prostate, for example above 30 mL, and acts slowly: relief may take 6 to 10 months, so it does not help a man who wants rapid relief or has a short life expectancy. More: <a href="?chapter=38s&amp;focus=full">Benign Prostate Disorders</a>.
+
+For an overactive bladder in an older man, an alpha blocker **may be the better first drug**, alone or with a bladder relaxant.
 
 **Prostate drugs**
 
 | Drug | What it does, and the dose | What goes wrong |
 |---|---|---|
-| **Finasteride** | It blocks type II 5-alpha reductase, which turns testosterone **into dihydrotestosterone**, not the reverse. **Exam:** blocking estradiol was a wrong choice. The prostate shrinks by up to 30% in 6 months.<br>5 mg a day. | **Sexual dysfunction and breast growth**.<br>Finasteride and dutasteride lowered overall prostate cancer risk in trials. They may raise the risk of more serious cancers.<br>Suicidal thoughts, mostly at 1 mg for hair loss<span class="study-source-link"> (EMA, 2025)</span>.<br>Sexual dysfunction: 8 percentage points more than with placebo. |
-| **Dutasteride** | It blocks types I and II.<br>0.5 mg a day. | Sexual dysfunction. |
-| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg at bedtime.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg. Avoid them all if he falls often<span class="study-source-link"> (<a href="?chapter=47#p706">p. 706</a>)</span>; STOPP (2023) still allows silodosin.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
-| **Tadalafil** | It inhibits phosphodiesterase type 5.<br>5 mg daily.<br>Start with 2.5 mg at creatinine clearance 30 to 50. Avoid it below 30. | Postural hypotension, **flushing and headache**.<br>Never with nitrates, and not with an alpha blocker for the prostate<span class="study-source-link"> (FDA label, 2026)</span>. |
-
-For an overactive bladder in an older man, an alpha blocker **may be the better first drug**, alone or with a bladder relaxant.
+| **Finasteride** | It blocks type II 5-alpha reductase, which turns testosterone **into dihydrotestosterone**, not the reverse.<br>**Exam:** blocking estradiol was a wrong choice.<br>The prostate shrinks by up to 30% in 6 months.<br>5 mg a day. | **Sexual dysfunction and breast growth**.<br>Sexual dysfunction: 8 percentage points more than with placebo.<br>Finasteride and dutasteride lowered overall prostate cancer risk in trials. They may raise the risk of more serious cancers.<br>Suicidal thoughts, mostly at 1 mg for hair loss<span class="study-source-link"> (EMA, 2025)</span>. |
+| **Dutasteride** | It blocks types I and II.<br>0.5 mg a day. | Sexual dysfunction.<br>Breast growth too: 1% to 2% on this drug class<span class="study-source-link"> (EAU, 2026)</span>. |
+| **Alpha blockers** | Tamsulosin: 0.4 to 0.8 mg a day.<br>Alfuzosin: 10 mg a day, within an hour of a meal<span class="study-source-link"> (Hazzard p. 566)</span>; the drug table says at bedtime<span class="study-source-link"> (p. 713)</span>.<br>Silodosin: 4 to 8 mg a day, or 4 mg if creatinine clearance is 30 to 50.<br>Nonselective: doxazosin, terazosin, prazosin. | Postural hypotension, less with the first three (selective), but more with tamsulosin 0.8 mg. Avoid them all if he falls often<span class="study-source-link"> (<a href="?chapter=47#p706">p. 706</a>)</span>; STOPP (2023) still allows silodosin.<br><a href="?chapter=38s&amp;focus=full#1-blockers-for-rapid-relief">Floppy iris</a> in cataract surgery. |
+| **Tadalafil** | It inhibits phosphodiesterase type 5.<br>5 mg daily.<br>Start with 2.5 mg at creatinine clearance 30 to 50. Avoid it below 30. | Postural hypotension, **flushing and headache**.<br>Never with nitrates.<br>With an alpha blocker for the prostate the blood pressure may fall: the FDA label (2026) advises against it, European urologists allow it<span class="study-source-link"> (EAU, 2026)</span>. |
 
 ### When to operate
 
 A man still always wet and slow to start on an alpha blocker may be **obstructed**. Confirm the residual and evaluate him for surgery.
 
-With an obstructed outlet and a residual constantly **above 200 to 300 mL**, an alpha blocker usually fails, and he may need surgery or a catheter, also on finasteride.
+With an obstructed outlet and a residual constantly **above 200 to 300 mL**, an alpha blocker usually fails, and he may need surgery or a catheter, also on finasteride. No single residual volume decides.
 
 Surgery is also considered for:
 
-- complete acute retention, particularly if spontaneous
-- recurrent symptomatic infections from residual urine
-- hydronephrosis from residual urine, which is drained now<span class="study-source-link"> (NICE CG97)</span>
-- a bladder stone (not a kidney stone), or visible bleeding that resists treatment<span class="study-source-link"> (EAU, 2026)</span>
-
-No single residual volume decides.
+- Complete acute retention, particularly if spontaneous
+- Recurrent symptomatic infections from residual urine
+- Hydronephrosis from residual urine, which is drained now<span class="study-source-link"> (NICE CG97)</span>
+- A bladder stone (not a kidney stone), or visible bleeding that resists treatment<span class="study-source-link"> (EAU, 2026)</span>
 
 Obstructive symptoms, such as a weak stream, often respond to surgery better than irritative ones, such as urgency.
 
@@ -302,7 +308,7 @@ Obstructive symptoms, such as a weak stream, often respond to surgery better tha
 
 An involuntary contraction empties **less than a third** of the bladder (detrusor hyperactivity with impaired contractility, DHIC).
 
-Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#urodynamic-tests-before-prostate-surgery">consider urodynamics</a> to find it. **Exam:** not before alpha blockers in a woman.
+Before prostate surgery in a frail older man, especially with a **neurologic disease such as Parkinson disease or spinal cord injury**, <a href="?chapter=38s&amp;focus=full#urodynamic-tests-before-prostate-surgery">consider urodynamics</a> to find it. **Exam:** asked when to look for this bladder, a man with a neurologic disease before prostate surgery was credited. A woman before alpha blockers was a wrong choice.
 
 <p class="section-sources">Sources: <a href="?chapter=47#p701">Hazzard pp. 701</a>, <a href="?chapter=47#p703">703</a>, <a href="?chapter=47#p709">709</a>, <a href="?chapter=47#p713">713–715</a>, <a href="?chapter=38#p562">Ch. 38 p. 562</a>, <a href="?chapter=38#p566">Ch. 38 p. 566</a>; European Association of Urology, male lower urinary tract symptoms, 2026; NICE guideline CG97 (lower urinary tract symptoms in men), 2010; AGS Beers Criteria, 2023; European Medicines Agency finasteride and dutasteride review, 2025; Cialis (tadalafil) label (FDA), 2026; <a href="?chapter=38#p567">Ch. 38 p. 567</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c5345b7ff1fe72dfb2afcbb8,mcq-e2d127b4b2b341b7154a9425,mcq-f29bfd95e2f83369c82a4b34,mcq-01cdc59c55369cf2a42ea5c5,mcq-3452f8f6cfd764cc9e8162f6">Asked 5x · 2024, 2022</a></p>
@@ -332,17 +338,11 @@ At night you can look in every hour or two and take only a patient who is awake.
 
 ## Catheters: which one, and how to avoid infection
 
-**Intermittent catheterization comes first** when the bladder does not contract, as after a spinal cord injury or in diabetes. If the patient's hands cannot do it, a trained caregiver does.
+**Intermittent catheterization comes first** when the bladder does not contract, as after a spinal cord injury or in diabetes. It causes fewer symptomatic infections than a chronic catheter, shown mostly in younger paraplegic patients.
 
-It causes fewer symptomatic infections than a chronic catheter, shown mostly in younger paraplegic patients.
+If the patient's hands cannot do it, a trained caregiver does. Catheterize two to four or more times a day, to keep the residual below about **300 to 400 mL**. Shorten any interval that gives more.
 
-Catheterize two to four or more times a day, to keep the residual below about **300 to 400 mL**. Shorten any interval that gives more.
-
-To prevent infection with a **chronic catheter**:
-
-- **No continuous preventive antibiotic.**
-- **No routine urine culture**, except before a urologic procedure. Almost all these patients have bacteria in the urine.
-- **No change at fixed intervals.** Change the catheter for a reason, such as infection or obstruction.
+**Much urine after the catheter:** replace less than he passes. With hypotension or disturbed electrolytes give more fluid<span class="study-source-link"> (Harrison p. 2457)</span>.
 
 **Which catheter for which patient**
 
@@ -350,14 +350,22 @@ To prevent infection with a **chronic catheter**:
 |---|---|---|
 | **Retention** | Intermittent | In a nursing home it can be very hard to run. |
 | **Retention that cannot be corrected** | Chronic indwelling, urethral or suprapubic | Only when it causes overflow leakage, symptomatic infections or kidney damage, **and** intermittent catheterization is not practical. |
-| **A wound kept wet by urine** | Chronic indwelling | When the wound or pressure sore heals poorly. |
+| **A wound kept wet by urine** | Chronic indwelling | When the wound or pressure sore heals poorly.<br>In Israel: from grade 3, at the buttocks or perineum, when the urine delays healing<span class="study-source-link"> (circular 39/2014)</span>. |
 | **Terminal illness or severe impairment** | Chronic indwelling | When changing bed and clothes is uncomfortable or disruptive.<br>The patient's own preference counts too. |
-| **Intractable leakage without retention** | Condom catheter | Only for a man who is extremely dependent or in palliative care.<br>Data suggest it brings more symptomatic infections than pads. |
+| **Intractable leakage without retention** | Condom catheter | The book: only for a man who is extremely dependent or in palliative care.<br>In Israel it may be used in any man without obstruction or retention<span class="study-source-link"> (circular 39/2014)</span>.<br>Data suggest it brings more symptomatic infections than pads. |
 | **Unstable circulation** | Temporary indwelling | Rarely justified: to follow the hourly urine output.<br>Remove it as soon as possible. |
 
 A chronic catheter raises the risk of bladder stones and bladder cancer.
 
 ### Care of the catheter
+
+To prevent infection with a **chronic catheter**:
+
+- **No continuous preventive antibiotic.**
+- **No routine urine culture**, except before a urologic procedure. Almost all these patients have bacteria in the urine.
+- **No change at fixed intervals.** Change the catheter for a reason, such as infection or obstruction.
+
+**Handling and daily care**
 
 - Clean the hands immediately before and after any handling of the catheter.
 - Use the smallest suitable bore, and secure the catheter.
@@ -375,7 +383,7 @@ A chronic catheter raises the risk of bladder stones and bladder cancer.
 2. Treat a urinary tract infection if there is one.
 3. Toilet every 2 hours by day and evening, and every 4 hours at night. Write down each void.
 4. In retention, or when no more than **240 mL** comes in 8 hours although he drinks enough, measure the residual. Repeat every 6 to 8 hours until the residual is 200 mL or less. Teach him double voiding.
-5. **If it is above 300 to 400 mL**, put the catheter back, even without pain, and try again in a few days. One failed trial is no reason for a permanent catheter.
+5. **If it is above 300 to 400 mL**, the book puts the catheter back, even without pain, and tries again in a few days. **Now:** drain from 300 mL with symptoms, and without symptoms only from 500 mL<span class="study-source-link"> (JAMA Netw Open, 2024; SHEA, 2022)</span>. One failed trial is no reason for a permanent catheter.
 
 If he voids more often than every 2 hours, measure the residual. If it is low and no reversible cause is found, let him delay voiding as long as he can and teach him to empty completely. If the frequency goes on, a bladder relaxant may be tried.
 
@@ -388,13 +396,13 @@ If voiding is still difficult after 1 to 2 weeks, look for other reversible caus
 
 Of older patients in institutions who often leak urine, **30% to 50%** also leak stool at times. Besides impacted stool, the causes are too many laxatives, dementia, stroke, spinal cord disease and damage to the anal sphincter.
 
-**When it is not impacted stool**
+**When it is not impacted stool: other causes of stool leakage**
 
 | Think of | The patient has | What to do |
 |---|---|---|
 | **Metformin** | Watery stool on immediate release | Extended release may help |
 | **Diabetic autonomic neuropathy** | Night diarrhea, leakage, fast resting pulse, postural drop | Exclude other causes |
-| **Hyperosmotic tube feeding** | Diarrhea | Dilute it or run it slowly: sometimes helps |
+| **Hyperosmotic tube feeding** | Diarrhea | First exclude infection, above all *Clostridioides difficile* (Nutrition). Then run it slowly or dilute it: sometimes helps |
 | **Toilet out of reach** | Feels the urge, cannot get there | Prompt help, simple clothes, toileting equipment |
 | **Weak sphincter** | Low tone on examination, able to take part | Biofeedback, exercises or surgery, guided by endoanal ultrasound |
 
@@ -415,9 +423,9 @@ In end-stage dementia, scheduled weekly enemas, alternating with constipating dr
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Nerves of the bladder | Sympathetic (T11 to L2): it stores.<br>Somatic (S2 to S4): it holds the pelvic floor.<br>Parasympathetic (S2 to S4): it empties. | <span class="study-source-link"><a href="?chapter=47#p700">p. 700</a>, <a href="?chapter=47#p701">p. 701</a></span> |
-| Filling of the normal bladder | The first urge comes at 150 to 350 mL, and capacity is 300 to 600 mL.<br>Filling pressure stays at or below 15 cm H₂O. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> |
-| Involuntary bladder contractions | They are found in 40% to 75% of older patients with incontinence. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2022</span> |
+| Nerves of the bladder | Sympathetic (T11 to L2): it stores.<br>Somatic (S2 to S4): it holds the pelvic floor.<br>Parasympathetic (S2 to S4): it empties. | <span class="study-source-link"><a href="?chapter=47#p700">p. 700</a>, <a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2025, 2023</span> |
+| Filling of the normal bladder | The first urge comes at 150 to 350 mL, and capacity is 300 to 600 mL.<br>Filling pressure stays at or below 15 cm H₂O.<br>Voiding takes less than 2 minutes. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2025</span> |
+| Involuntary bladder contractions | They are found in 40% to 75% of older patients with incontinence; the exam accepts "most". | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a></span> · <span class="exam-chip">2022</span> |
 
 ### Types
 
@@ -430,7 +438,7 @@ Table 47-5 (p. 704): the types of persistent incontinence, with definition and c
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Postvoid residual (PVR) | **Emptying:** below 100 mL without straining is usually adequate.<br>Interpret 100 to 200 mL with symptoms.<br>**Incontinence:** refer from 200 mL.<br>**Men with prostate symptoms:** above 250 to 300 mL calls for prompt referral. | <span class="study-source-link"><a href="?chapter=47#p703">p. 703</a>, <a href="?chapter=47#p707">p. 707</a>, <a href="?chapter=47#p708">p. 708</a>, <a href="?chapter=38#p565">Ch. 38, p. 565</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Postvoid residual (PVR) | **Emptying:** below 100 mL without straining is usually adequate.<br>Interpret 100 to 200 mL with symptoms.<br>**Incontinence:** refer from 200 mL.<br>**Men with prostate symptoms:** above 250 to 300 mL calls for prompt referral. | <span class="study-source-link"><a href="?chapter=47#p703">p. 703</a>, <a href="?chapter=47#p707">p. 707</a>, <a href="?chapter=47#p708">p. 708</a>, <a href="?chapter=38#p565">Ch. 38, p. 565</a></span> · <span class="exam-chip">2026, 2025, 2021</span> |
 
 Table 47-4 (p. 703): how each drug class affects continence.
 
@@ -443,12 +451,12 @@ Table 47-4 (p. 703): how each drug class affects continence.
 | Pelvic floor (Kegel) exercises | Three sets of 15 a day.<br>Hold each for 3 seconds at first, later for 10. | <span class="study-source-link"><a href="?chapter=47#p709">p. 709</a></span> · <span class="exam-chip">2021</span> |
 | Mirabegron | 25 to 50 mg a day. Not in uncontrolled hypertension (EMA: from 180 systolic or 110 diastolic).<br>It raises digoxin levels: start digoxin low, measure it. | <span class="study-source-link"><a href="?chapter=47#p712">p. 712</a>, EMA Betmiga</span> · <span class="exam-chip">2021</span> |
 | Antimuscarinics and dementia | Linked to 50% higher odds of dementia. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> |
-| Finasteride and dutasteride | Finasteride 5 mg a day, dutasteride 0.5 mg a day.<br>Both cause sexual dysfunction. Finasteride also causes gynecomastia. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Finasteride and dutasteride | Finasteride 5 mg a day, dutasteride 0.5 mg a day.<br>Both cause sexual dysfunction and can cause gynecomastia (the whole class)<span class="study-source-link"> (EAU, 2026)</span>.<br>The book names it for finasteride.<br>So did the exam in 2022: sexual dysfunction and gynecomastia were from finasteride. | <span class="study-source-link"><a href="?chapter=47#p713">p. 713</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Large residual on prostate drugs | Outlet obstructed, residual staying above 200 to 300 mL: he may need surgery or a catheter. | <span class="study-source-link"><a href="?chapter=47#p714">p. 714</a></span> · <span class="exam-chip">2024</span> |
-| Hyperactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a>, <a href="?chapter=38#p562">Ch. 38, p. 562</a></span> · <span class="exam-chip">2024</span> |
-| Toileting by the clock | Scheduled: every 2 to 3 hours by day.<br>Prompted: every 2 hours by day. It works well in 25% to 40% of nursing home residents. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Overactive but weak bladder (DHIC) | Detrusor hyperactivity with impaired contractility: an involuntary contraction empties less than a third of the bladder.<br>Before prostate surgery in a frail older man, especially with neurologic disease, consider urodynamics. | <span class="study-source-link"><a href="?chapter=47#p701">p. 701</a>, <a href="?chapter=38#p562">Ch. 38, p. 562</a></span> · <span class="exam-chip">2024</span> |
+| Toileting by the clock or by prompting | Scheduled: every 2 to 3 hours by day.<br>Prompted: every 2 hours by day. It works well in 25% to 40% of nursing home residents. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Intermittent catheterization | Two to four or more times a day.<br>Keep the residual below about 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p715">p. 715</a></span> · <span class="exam-chip">2025</span> |
-| Taking out a catheter | No need to clamp it first.<br>Put it back if the residual is above 300 to 400 mL. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a>, <a href="?chapter=47#p715">p. 715</a></span> |
+| Taking out a catheter | No need to clamp it first.<br>The book: put it back if the residual is above 300 to 400 mL.<br>Now: drain from 300 mL with symptoms, from 500 mL without<span class="study-source-link"> (JAMA Netw Open, 2024; SHEA, 2022)</span>. | <span class="study-source-link"><a href="?chapter=47#p711">p. 711</a>, <a href="?chapter=47#p715">p. 715</a></span> |
 
 Table 47-9: first treatments by type of incontinence<span class="study-source-link"> (p. 709)</span>.
 
@@ -470,7 +478,7 @@ Table 47-9: first treatments by type of incontinence<span class="study-source-li
 | --- | --- | --- |
 | **Urinary incontinence prevalence** | Community: approximately **35%** women, **22%** men; nursing homes approaching **60%** | Community adults over **65**: **15%–30%** (up to **50%** of older women); nursing homes up to **70%** |
 
-- **Age-related bladder changes:** Maximum detrusor voiding contraction averages **30%** weaker in older women and **12%** weaker in older men. In women, bladder capacity declines when detrusor overactivity is present, but not in its absence. More recent data link detrusor overactivity to **frailty** rather than chronological age alone.
+**Age-related bladder changes:** Maximum detrusor voiding contraction averages **30%** weaker in older women and **12%** weaker in older men. In women, bladder capacity declines when detrusor overactivity is present, but not in its absence. More recent data link detrusor overactivity to **frailty** rather than chronological age alone.
 
 <figure><img src="hams8e_ch37_figure-37-1_0d0648fb.webp" alt="Figure 37.1"><figcaption>Physiology of micturition (Ham's 8e, Fig. 37.1, p. 391)</figcaption></figure>
 
@@ -478,7 +486,7 @@ Table 47-9: first treatments by type of incontinence<span class="study-source-li
 
 ### Reversible causes and medications worsening continence
 
-- **Additional comorbid contributors:** **Vitamin B12 deficiency** can impair bladder sensation and cause detrusor underactivity via peripheral neuropathy. **Asthma and COPD** trigger stress UI through chronic cough, and **sleep apnea** causes nocturia and occasionally UI.
+**Additional comorbid contributors:** **Vitamin B12 deficiency** can impair bladder sensation and cause detrusor underactivity via peripheral neuropathy. **Asthma and COPD** trigger stress UI through chronic cough, and **sleep apnea** causes nocturia and occasionally UI.
 
 **Medications commonly associated with urinary incontinence**
 
@@ -571,7 +579,7 @@ Continue step-ups toward a maximum 4-hour daytime voiding interval</code></pre>
 - **Bladder training (LOE B):** First-line for urge, stress, and mixed UI (including postprostatectomy UI), but sustained benefit requires routine practice. When urge hits, stand still or sit, perform pelvic floor contractions, and breathe slowly until the wave subsides before walking to void.
 - **PFMT protocol:** Ham's details isolated **6–8 s** holds (no buttock/abdomen/thigh contraction), **8–12** reps/set, **3 sets** starting **3–4×/week** for at least **15–20 weeks**, progressing across sitting, standing, and walking and alternating fast and slow squeezes.
 - **Prompted voiding (dementia / LTC):** Best 3-day trial responders void **≤4 times** per 12-hour day and follow prompts **≥75%** of the time; if leakage does not drop after 3 days, stop and switch to check-and-change. *Differs from Hazzard:* Ham's states non-prompted habit training and scheduled voiding are ineffective and should be avoided.
-- **Lifestyle targets:** Moderate total fluid intake to about **950 to 1,900 mL daily** spread across the day and sharply limit fluids after supper for nocturia. **Weight loss** reduces all UI types (SUI, UUI, mixed) and is the only **LOE A** behavioral intervention. **Smoking** (notably >20 cigarettes/day) is now linked to all UI types, not only SUI.
+- **Lifestyle targets:** Ham's moderates total fluid intake to about **950 to 1,900 mL daily**, spread across the day, and sharply limits fluids after supper for nocturia. ESPEN<span class="study-source-link"> (2022)</span> offers an older woman at least **1.6 L** of drinks a day and a man **2.0 L**, unless an illness requires otherwise.<br><br>**Weight loss** reduces all UI types (SUI, UUI, mixed) and is the only **LOE A** behavioral intervention. **Smoking** (notably >20 cigarettes/day) is now linked to all UI types, not only SUI.
 - **Frail older adults and LTC:** Mobility exercise reduces UI; pair absorbent products with routine skin inspection, prompt changing, and barrier creams to prevent incontinence-associated dermatitis (IAD).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 396–398</p>
@@ -635,9 +643,15 @@ Continue step-ups toward a maximum 4-hour daytime voiding interval</code></pre>
 
 </div>
 
-## Israeli context
+## Israeli context: when incontinence must be assessed
 
-**חוזר מינהל האחיות 248/2025 (אי־שליטה תפקודית):** אומדן בקבלה באשפוז אקוטי (ותוך 72 שעות באשפוז ממושך/תת־אקוטי), בשינוי מצב, אחת לשנה ובשחרור; לבני 65+ בקהילה אומדן שנתי; לאחר שחרור עם צנתר שתן חדש — אומדן בקהילה תוך **10 ימים**. ההתערבות כוללת הנגשת שירותים ותאורה, תזמון התרוקנות, יומן, מעקב שארית שתן בחשד לאצירה ותיעוד במכתב השחרור.
+**אי־שליטה תפקודית:**<span class="study-source-link"> (חוזר מינהל האחיות 248/2025)</span>
+
+- אומדן בקבלה באשפוז אקוטי (ותוך 72 שעות באשפוז ממושך/תת־אקוטי), בשינוי מצב, אחת לשנה ובשחרור.
+- לבני 65+ בקהילה מומלץ אומדן שנתי.
+- לאחר שחרור עם צנתר שתן חדש — אומדן בקהילה תוך **10 ימים**.
+
+ההתערבות כוללת הנגשת שירותים ותאורה, תזמון התרוקנות, יומן, מעקב שארית שתן בחשד לאצירה ותיעוד במכתב השחרור.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/nd248-2025/he/files_circulars_nd_nd248-2025.pdf#page=2">חוזר מינהל האחיות 248/2025, משרד הבריאות (02.11.2025), עמ׳ 2–4</a> · <a href="https://www.gov.il/BlobFolder/policy/nd248-2025/he/files_circulars_nd_nd248-2025.pdf#page=3">טבלת אומדן אי־שליטה, עמ׳ 3</a></p>
 

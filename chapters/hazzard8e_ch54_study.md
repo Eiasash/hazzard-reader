@@ -6,7 +6,7 @@ Older adults retain the physiologic capacity to improve aerobic fitness, skeleta
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-## Aging, Mortality Benefits, and Sedentary Behavior
+## Aging, mortality benefits, and sedentary behavior
 
 Much of the decline attributed to aging reflects disuse, lifestyle, disease, and genetics rather than aging alone.
 
@@ -27,7 +27,7 @@ More breaks in sitting are associated with better physical function independent 
 
 <p class="section-sources">Sources: <a href="?chapter=54#p805">Hazzard pp. 805–806</a>.</p>
 
-## Aging Physiology: Aerobic Reserve, Muscle Power, and the Functional Threshold
+## Aging physiology: aerobic reserve, muscle power, and the functional threshold
 
 Maximal or peak oxygen consumption (VO₂max or VO₂peak) declines faster with age (Figure 54-1). This drop exceeds **20% per decade** from age 70 onward. Lower maximal heart rate and impaired skeletal-muscle oxygen extraction from muscle loss appear to drive this decline.
 
@@ -53,7 +53,7 @@ The overall hazard ratio (HR) was **0.82** (95% confidence interval [CI] 0.69–
 
 <div hidden data-reader-metadata="part" data-part="Prescription"></div>
 
-## Exercise Prescription, Progression, and Adherence
+## Exercise prescription, progression, and adherence
 
 Core exercise prescriptions (<a href="?chapter=54#book-table-54-3">Table 54-3</a>) span four complementary domains. For frequent fallers or mobility-limited patients, aerobic exercise alone is not enough: combine strength training with balance exercises<span class="study-source-link"> (World Falls Guidelines, 2022)</span>, such as progressively narrower stances, dynamic movements (tandem walk, circle turns), heel and toe stands, and standing with eyes closed.
 
@@ -77,7 +77,7 @@ Many older adults cannot reach 150 minutes/week of activity. When this target is
 - Judge effort relative to personal fitness level.
 - Account for how chronic conditions alter safe physical activity.
 
-In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits. They may be needed after stroke, in heart failure (HF), or in chronic lung disease, where harder exercise is not tolerated.
+In very frail adults, strength or balance training may need to precede aerobic exercise. Sustained low-intensity programs still deliver major cardiovascular and metabolic benefits, and improve adherence. They may be needed after stroke, in heart failure (HF), or in chronic lung disease, where harder exercise is not tolerated.
 
 Specific **written exercise prescriptions** boost activity in sedentary adults better than generic advice, especially with activity trackers. Six strategies help curb exercise recidivism (giving up the exercise program):
 
@@ -120,7 +120,7 @@ In <a href="?chapter=75s&amp;focus=full#as-severity">severe AS</a>, evaluate the
 
 > Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
 
-## Risks, Diabetes Precautions, and Pre-Exercise Screening
+## Risks, diabetes precautions, and pre-exercise screening
 
 **Soft-tissue overuse injuries** are by far the most common exercise injuries and likely increase with age. Eccentric loading (lowering weights) may raise muscle injury risk; warm-ups, cool-downs, stretching, and slow progression reduce it.
 
@@ -130,32 +130,35 @@ Vigorous exertion transiently increases sudden cardiac death during exercise, es
 
 In diabetes, insulin sensitivity stays improved for **24–48 hours** after vigorous exercise, causing delayed hypoglycemia risk (mainly with insulin or secretagogues). In type 1 diabetes, delay exercise if blood glucose exceeds 14 mmol/L (250 mg/dL) with ketones, and give carbohydrate first if it is below 5.0 mmol/L (90 mg/dL)<span class="study-source-link"> (Harrison 22e, p. 3206, 2025)</span>.
 
-Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure.
+Ensure meticulous foot care and supportive, well-fitted footwear. Patients with **proliferative retinopathy** should avoid anaerobic (isometric) exercise such as power lifting, because the Valsalva maneuver raises ocular and systemic pressure. Hard aerobic or resistance exercise and jumping are out too, also in severe nonproliferative retinopathy: the eye may bleed or the retina detach<span class="study-source-link"> (ADA, 2016 and 2027)</span>.
 
 ### Pre-exercise screening and medication review
 
 Routine pre-exercise stress testing for all adults >60 is costly and unsupported. Asymptomatic individuals starting moderate exercise do not require routine stress testing. Follow **"start low and go slow"** and review medications beforehand.
 
-Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it.
+Patients should tell their clinician before starting, because medications or doses may need adjusting; the clinician can tailor the program and support it. Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>.
 
-Beta-blockers blunt the heart rate, so on these drugs judge intensity by perceived exertion (Borg scale), not by the pulse<span class="study-source-link"> (ICFSR, 2025)</span>. Borg scale of 6 to 20. Aerobic work: 12 to 14. Resistance work: 15 to 18<span class="study-source-link"> (ICFSR, 2025)</span>.
+Borg scale of 6 to 20<span class="study-source-link"> (ICFSR, 2025)</span>:
+
+- **Aerobic work:** 12 to 14.
+- **Resistance work:** 15 to 18, but below 15 in heart failure.
 
 > Current practice (not the book): Exam: no screening for an asymptomatic person starting moderate exercise. Now: medical clearance first for an inactive person with cardiovascular, metabolic or kidney disease, even without symptoms. <span class="study-source-link">— ACSM, 2015; ICFSR, 2025</span>
 
 **Algorithm — pre-exercise safety screening and diabetes precautions (p. 809, 813–814)**
 
 ```flow
-First look for a reason in the heart not to exercise: unstable angina, uncontrolled hypertension or arrhythmia, a recent MI, severe aortic stenosis, acute pericarditis or decompensated HF
+First look for a reason in the heart not to exercise: unstable angina, uncontrolled hypertension or arrhythmia, a recent MI (now: rehabilitation starts in hospital), severe aortic stenosis, acute pericarditis or decompensated HF
 Does the patient have any of these, or unstable symptoms?
 yes: Do not start the training yet. Evaluate the patient first
-no: An adult without symptoms who starts moderate exercise needs no routine stress test. Review the drugs, start low and go slow. Warn a diabetic patient that hypoglycemia can come 24 to 48 hours later, and speak about foot care. With proliferative retinopathy, the patient must avoid the Valsalva maneuver
+no: An adult without symptoms who starts moderate exercise needs no routine stress test. Review the drugs, start low and go slow. -> Warn a diabetic patient that hypoglycemia can come at any time in the next 24 to 48 hours, also in the first night, and speak about foot care. With proliferative retinopathy, the patient must avoid the Valsalva maneuver and hard aerobic or strength work
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=54#p813">Hazzard pp. 813–814</a>; Harrison 22e, p. 3206; ICFSR consensus (Izquierdo et al.), 2025; Riebe et al., Med Sci Sports Exerc 2015 (pre-exercise screening)</p>
 
 <div hidden data-reader-metadata="part" data-part="Exercise by disease"></div>
 
-## Cardiovascular Disease and Hypertension
+## Cardiovascular disease and hypertension
 
 Aerobic fitness and activity inversely predict cardiovascular disease (CVD) death. Their predictive strength matches blood pressure (BP), obesity, smoking, or diabetes. For coronary heart disease (CHD), short bouts equal longer sessions when total energy matches.
 
@@ -166,7 +169,7 @@ Even low-to-moderate activity lowers CVD death without extra benefit from vigoro
 | Condition | Recommended approach | Key clinical outcomes |
 | --- | --- | --- |
 | Stable coronary artery disease (CAD) | Combined aerobic and strength training | Improves aerobic capacity; outperformed percutaneous coronary intervention (PCI) in one trial for fitness and event-free survival |
-| Chronic heart failure (HF) | Supervised aerobic exercise | Associated with **35%** lower mortality and 28% fewer readmissions; exercise training was safe in the HF-ACTION trial |
+| Chronic heart failure (HF) | Supervised aerobic exercise | Exam: associated with **35%** lower mortality and 28% fewer readmissions. Now: fewer admissions, but no evidence of fewer deaths<span class="study-source-link"> (Cochrane, 2024)</span>. Exercise training was safe in the HF-ACTION trial |
 | Peripheral arterial disease (PAD) | Supervised walking program that gradually increases speed and distance, as the initial noninvasive approach (<a href="?chapter=54#book-table-54-1">Table 54-1</a>); current dose at least 3 times/week, 30 minutes or more, for ≥12 weeks | Intensity set by claudication pain; extends absolute claudication distance (ACD); resistance data remain insufficient |
 
 ### Cardiac and lipid adaptations
@@ -193,7 +196,7 @@ In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg
 
 <p class="section-sources">Sources: <a href="?chapter=54#p807">Hazzard pp. 807–808</a>, <a href="?chapter=54#p809">809</a>; O'Connor et al. (HF-ACTION), <em>JAMA</em>, 2009; European Society of Cardiology peripheral arterial guideline, 2024</p>
 
-## Obesity, Osteoporosis, and Cancer
+## Obesity, osteoporosis, and cancer
 
 ### Obesity and weight loss
 
@@ -233,15 +236,17 @@ After cancer diagnosis, exercise is associated with better surgical outcomes, fe
 
 <p class="section-sources">Sources: <a href="?chapter=54#p810">Hazzard pp. 810–811</a>; Bone Health and Osteoporosis Foundation (BHOF) Clinician's Guide, 2022; ICFSR consensus (Izquierdo et al.), 2025</p>
 
-## Mood, Cognition, Sleep, Parkinson Disease, and Stroke
+## Mood, cognition, sleep, Parkinson disease, and stroke
 
 ### Depressed mood
 
-Low physical activity independently predicts new depressive symptoms. Structured mixed exercise programs modestly reduce clinical depression severity, appearing comparable to **behavioral or pharmacologic therapy**. Proposed mechanisms include endorphins, monoamines, social engagement, and self-efficacy.
+Low physical activity independently predicts new depressive symptoms. Structured mixed exercise programs modestly reduce clinical depression severity, appearing comparable to **behavioral or pharmacologic therapy**. The book's depression chapter<span class="study-source-link"> (p. 1014)</span> says that exercise does not appear to treat it; now it is a first-line treatment of mild depression<span class="study-source-link"> (CANMAT, 2024)</span>. Proposed mechanisms include endorphins, monoamines, social engagement, and self-efficacy.
 
 ### Impaired cognition
 
-Higher physical activity predicts lower dementia risk in longitudinal cohorts. Aerobic training shows moderate gains in cognitively normal adults (8 of 11 trials positive, tracking VO₂max gains). A 16-trial dementia meta-analysis was also positive, though heterogeneity was high. **Mixed training** gives the largest cognitive effects, strongest in executive control; animal studies point to neuroplasticity, brain-derived neurotrophic factor, and neurogenesis.
+Higher physical activity predicts lower dementia risk in longitudinal cohorts. Aerobic training shows moderate gains in cognitively normal adults (8 of 11 trials positive, tracking VO₂max gains).
+
+A 16-trial dementia meta-analysis was also positive, though heterogeneity was high. But the good trials in people with dementia did not improve cognition or function<span class="study-source-link"> (Lancet Commission, 2024)</span>. **Mixed training** gives the largest cognitive effects, strongest in executive control; animal studies point to neuroplasticity, brain-derived neurotrophic factor, and neurogenesis.
 
 ### Sleep disorders
 
@@ -299,14 +304,14 @@ Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditio
 | Sudden death in active men | Their overall risk is only 30% of that in sedentary men. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
 | Type 1 diabetes: glucose before exercise | Above 14 mmol/L (250 mg/dL) with ketones, delay the exercise.<br>Below 5.0 mmol/L (90 mg/dL), take carbohydrate first. | <span class="study-source-link">Harrison 22e, p. 3206</span> |
 | Low glucose after exercise in diabetes | After vigorous exercise insulin sensitivity stays raised for 24 to 48 hours. Hypoglycemia can come late, within this window. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
-| Effort when a beta-blocker blunts the pulse | Judge it on the Borg scale of 6 to 20.<br>Aerobic work: 12 to 14. Resistance work: 15 to 18. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
+| Effort when a beta-blocker blunts the pulse | Judge it on the Borg scale of 6 to 20.<br>Aerobic work: 12 to 14. Resistance work: 15 to 18, but below 15 in heart failure. | <span class="study-source-link"><a href="?chapter=54#p813">p. 813</a></span> |
 
 ### Exercise by disease
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Strength training and the heart | Cardiovascular deaths were fewest at 1 to 50 minutes a week. The curve may be J-shaped. | <span class="study-source-link"><a href="?chapter=54#p807">p. 807</a></span> |
-| Chronic heart failure | Supervised aerobic training: 35% lower mortality and 28% fewer readmissions. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
+| Chronic heart failure | Exam: supervised aerobic training: 35% lower mortality and 28% fewer readmissions.<br>Now: fewer admissions, no evidence of fewer deaths<span class="study-source-link"> (Cochrane, 2024)</span>. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
 | Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: about 3 mmHg overall, less in hypertension. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
 | Weight target to prevent diabetes | 7% weight loss with exercise, in the Diabetes Prevention Program. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
 | Bone after menopause | Exercise adds 1% to 3% on average, up to 5% against controls. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |

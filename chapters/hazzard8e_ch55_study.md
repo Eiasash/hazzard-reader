@@ -15,12 +15,12 @@ Complex disability requires an interdisciplinary team with clear roles and pract
 | Team member | Evaluates and treats | Also |
 |---|---|---|
 | **Occupational therapist (OT)** | Eating, upper-body dressing, grooming, ADLs | Home checks, assistive tech, splints |
-| **Physical therapist (PT)** | Motor control, ROM, strength, balance, gait | Mobility aids, exercise, modalities, manual therapy |
+| **Physical therapist (PT)** | Motor control, range of motion (ROM), strength, balance, gait. | Mobility aids, exercise, modalities, manual therapy |
 | **Speech-language pathologist (SLP)** | Communication deficits and dysphagia | Diet textures and safe positioning |
 | **Prosthetist / orthotist** | Artificial limbs and orthotics | Braces, ankle-foot orthoses (AFOs), splints, shoe inserts |
 | **Nurse** | Self-care and home factors | Trains families and liaises with community services |
 | **Physician / advanced practice provider (APP)** | Medical complexity | Directs medical management and team care |
-| **Supportive specialists** | Meds, nutrition, coping, cognition, leisure | Pharmacist, dietician, social worker, psychologist/neuropsychologist, recreation therapist, chaplain |
+| **Supportive specialists:** Pharmacist, dietician, social worker, psychologist/neuropsychologist, recreation therapist, chaplain | Meds, nutrition, coping, cognition, leisure | Pharmacist: medication regimen, dosage and interactions.<br>Dietician: nutritional status and diet.<br>Social worker: family and home care factors, psychosocial factors, counseling.<br>Psychologist/neuropsychologist: tests of brain function, counseling.<br>Recreation therapist: leisure skills and social roles.<br>Chaplain: spiritual support. |
 
 ### Disability models
 
@@ -33,9 +33,7 @@ Nagi's disablement model, the first, dates from the 1960s. It runs in a line of 
 
 The World Health Organization followed in 1980 with the International Classification of Impairments, Disabilities, and Handicaps (ICIDH), which the World Health Assembly never endorsed.
 
-In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model.
-
-A health condition (a disease, disorder, injury or aging) meets environmental factors, which are physical, social and attitudinal, and personal factors such as sex, fitness and coping.
+In 2001 the World Health Organization replaced the line with the International Classification of Functioning, Disability and Health (ICF), a dynamic, biopsychosocial model. A health condition (a disease, disorder, injury or aging) meets environmental factors, which are physical, social and attitudinal, and personal factors such as sex, fitness and coping.
 
 The ICF names three domains of function: body functions and structures, activity, which is carrying out a task, and participation, which is using it in real life. Under the ICF model, **disability means decline at any level**.
 
@@ -46,7 +44,7 @@ Consider an older woman with knee osteoarthritis and a hip fracture living alone
 
 <div hidden data-reader-metadata="part" data-part="Assessment"></div>
 
-## Tests of function: Barthel Index, Functional Independence Measure (FIM)
+## Tests of function: office tests, Barthel Index, Functional Independence Measure (FIM)
 
 Brief office tests screen range of motion (ROM), strength, balance, and activities of daily living (ADLs). A failed test is followed by fuller testing.
 
@@ -63,9 +61,11 @@ Brief office tests screen range of motion (ROM), strength, balance, and activiti
 | Romberg test (eyes closed) | Proprioception | Balance without visual input |
 | Life-Space Assessment | 4-week home and community mobility | Nonphysical barriers (emotional, socioeconomic) |
 
-The Short Physical Performance Battery (SPPB) combines gait speed, five chair rises, and three standing stances. Each of the three parts gives up to 4 points, so 12 is the best score. It predicts falls, nursing home placement, and mortality. A score below 10 points signals a risk of disability. A total of 8 or less is poor performance.
-
 A gait speed below 1.0 m/s signals a risk of future disability.
+
+The Short Physical Performance Battery (SPPB) combines gait speed, five chair rises, and three standing stances. Each of the three parts gives up to 4 points, so 12 is the best score. It predicts falls, nursing home placement, and mortality.
+
+A score below 10 points signals a risk of disability. A total of 8 or less is poor performance.
 
 ### Barthel Index and FIM
 
@@ -93,7 +93,7 @@ Both scales score daily life item by item, and in both a high score is good.
 | **Moving** (2) | Walking or wheelchair, stairs |
 | **Cognitive** (5) | Comprehension, expression, social interaction, problem solving, memory |
 
-<span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>**Exam:** The Barthel Index describes what a patient “can do.” The Functional Independence Measure (FIM) describes the **burden of care** by recording the type and amount of help needed.
+<span data-exam-ids="mcq-610da062dae0a19d869b2ef7" data-reader-metadata="exam"></span>**Exam:** The Barthel Index describes what a patient “can do.” The Functional Independence Measure (FIM) describes the **burden of care** by recording the type and amount of help needed (2020).
 
 **Now:** Score the Barthel Index from the patient’s actual performance. Someone who needs supervision is not fully independent.
 
@@ -108,27 +108,27 @@ Both scales score daily life item by item, and in both a high score is good.
 
 ### Reading a FIM sheet
 
-Level 6 is modified independence: the patient needs a device or extra time. Level 5 is supervision or setup.
+Always inspect **individual FIM items** rather than relying solely on the total score.
 
 **The seven levels of a FIM item**
 
 | Level | The help he needs |
 |---|---|
 | **7** | None: no helper, no device, in a reasonable time |
-| **6** | No helper, but a device, more time, or a safety risk |
-| **5** | A helper who stands by, cues or sets things up, without touching him |
+| **6** | Modified independence. No helper, but a device, more time, or a safety risk |
+| **5** | Supervision or setup. A helper who stands by, cues or sets things up, without touching him |
 | **4** | Only a touch: he does 75% or more himself |
 | **3** | More than a touch: he does 50% to 74% |
 | **2** | He does 25% to 49% |
 | **1** | He does less than 25%, or needs two helpers |
 
-Always inspect **individual FIM items** rather than relying solely on the total score. Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
+Walking at level 6 with low problem solving (2) and memory (3) still requires safety supervision.
 
 Conversely, intact self-care, transfers, and cognition with walking and stairs at 1 suggest physical precautions. An example is non-weight-bearing after an acetabular fracture.
 
-The FIM is validated in adults over age 80.
+### What the FIM score predicts
 
-Its motor subscore predicts the length of stay, and the FIM score goes with the hours of care needed and predicts where the patient is discharged. It predicts how much help and supervision a patient needs better than the Sickness Impact Profile (SIP) and the Short Form-36 (SF-36).
+The FIM is validated in adults over age 80. Its motor subscore predicts the length of stay, and the FIM score goes with the hours of care needed and predicts where the patient is discharged. It predicts how much help and supervision a patient needs better than the Sickness Impact Profile (SIP) and the Short Form-36 (SF-36).
 
 Postdischarge self-report matches clinician ratings when cognition is intact. Caregiver proxies agree closely on motor and total scores, but less on cognition.
 
@@ -137,9 +137,9 @@ Postdischarge self-report matches clinician ratings when cognition is intact. Ca
 Because FIM scores actual performance rather than capacity, four practical pitfalls arise.
 
 - **Safety policies.** A patient who walks alone in his room but must be supervised at night under the ward's fall policy scores 5. No-lift policies may lower the score too.
-- **Full distance.** The full walking distance is **50 m (150 ft)**. Scores above 2 usually require the full distance. For stairs, the usual requirement is **12–14 steps**. A shorter supervised walk can score 2. Fewer than 4 steps scores 1.
+- **Full distance.** The full walking distance is **50 m (150 ft)**. Scores above 2 usually require the full distance. A shorter supervised walk can score 2. For stairs, the usual requirement is **12–14 steps**. Fewer than 4 steps scores 1.
 - **Two ways to score 5.** The patient can cover the full distance with supervision. Alternatively, the patient can manage a shorter household distance independently, with or without a device. For walking, the minimum is **15 m**. On stairs, use the FIM household exception in the IRF-PAI manual: **4 to 6 steps** up and down independently, with or without a device.
-- **Bladder management** uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. Inconsistent training impairs cross-facility comparisons.
+- **Training.** Inconsistent training impairs cross-facility comparisons.
 
 **How single items are scored**
 
@@ -147,8 +147,9 @@ Because FIM scores actual performance rather than capacity, four practical pitfa
 |---|---|
 | **Eating** | Opening containers, cutting meat, buttering bread or pouring a drink for him is setup: **5**. Blenderized food or an adapted fork without a helper: **6**. |
 | **Bathing** | The body from the neck down, without the back, is divided into areas of **10% each**. A patient who does 75% or more himself scores **4**. |
+| **Bladder management** | It uses the lower of the assistance and accident-frequency scores. One urinal spill in 7 days scores **5** for frequency, even at night. Assistance scores **1** if the patient performs under **25%** of bladder tasks over 3 days. |
 | **Bowel** | The lower of two scores counts, help and accidents. A regular laxative, suppository or enema gives **6 at most**, but prunes do not count. One accident in 7 days gives **5**. |
-| **Walking** | With a helper every score above 2 needs the full **50 m**. So a patient who walks a few meters with maximal help on admission, and most of the way with supervision at discharge, scores 2 both times. Write the distance beside the score. |
+| **Walking** | With a helper every score above 2 needs the full **50 m**. So a patient who walks 15 m or more with maximal help on admission, and most of the way with supervision at discharge, scores 2 both times. Less than 15 m scores 1<span class="study-source-link"> (FIM manual, 2012)</span>. Write the distance beside the score. |
 | **Problem solving** | Routine problems: he solves 50% to 74% of them for **3**, 25% to 49% for **2**. Complex problems count only for **6 and 7**. |
 
 <p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard p. 820</a>, <a href="?chapter=55#book-table-55-1">Table 55-1</a>, <a href="?chapter=55#ch55-fim-safety">FIM scoring note</a>, <a href="?chapter=50#p743">Ch. 50 p. 743</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a> · Cournan, Rehabil Nurs 2011, pp. 112–115 · Barthel Index scoring guidelines, Acta Medica Philippina 2024, Appendix A, PDF p. 10 · IRF-PAI training manual 2012, pp. III-9, III-25–28, III-41, III-45, H-2</p>
@@ -162,9 +163,9 @@ Start with the cause of the disability. Cause dictates treatment: knee osteoarth
 
 Ask whether the decline came suddenly or slowly, and whether shortness of breath or pain on weight bearing stops him. Note how he functioned and where he lived before, which aids he uses and how much help he gets.
 
-Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money.
+Screen cognition and mood, for example with the Montreal Cognitive Assessment (MoCA) and the Geriatric Depression Scale (GDS), and ask about motivation, social support and money. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
 
-Set the goals together with the patient and the family, around the tasks he values. Mild cognitive impairment may first show during rehabilitation, when the patient cannot learn to use a new aid.
+Set the goals together with the patient and the family, around the tasks he values.
 
 ### What makes rehabilitation wait
 
@@ -176,7 +177,7 @@ Judge the potential for rehabilitation when the acute illness has resolved. A pa
 |---|---|
 | Delirium or an altered level of consciousness | He cannot cooperate or learn. |
 | Hemodynamic instability | Some kinds of exercise may be unsafe. |
-| An occult fracture or a bony metastasis | Weight bearing or resistance exercise could cause a fracture or worsen it. |
+| An occult fracture or a bony metastasis | Weight bearing or resistance exercise could cause a fracture or worsen it.<br>Now: a known metastasis does not bar exercise. First assess the fracture risk with the treating team, then fit the exercise to the lesion<span class="study-source-link"> (International Bone Metastases Exercise Working Group, 2022)</span>. |
 | An acute infection, such as cystitis or pneumonia | It may cause confusion, fatigue or hypotension. |
 | An acute skin or joint infection | It may cause fatigue, pain or muscle splinting. |
 | An acute inflammatory disease, rheumatologic or neuromuscular | Resistive exercises may impair recovery. |
@@ -189,22 +190,25 @@ Judge the potential for rehabilitation when the acute illness has resolved. A pa
 | **Cognitive impairment** | Goals may be more limited. Build on skills the patient still has, with training that needs no carry-over between sessions. |
 | **Chronic obstructive pulmonary disease (COPD) on home oxygen** | He may not tolerate more than 5 minutes of therapy at a time. Give frequent short walks instead of hour-long sessions. |
 | **Long-standing disability or earlier rehabilitation** | Aim at ways to compensate, or at treating deconditioning. After earlier rehabilitation for the same problem, gains may be limited unless there is a new decline. |
-| **Low motivation or terminal illness** | With low motivation, set clear goals in measurable steps. In terminal illness, ease discomfort and the caregiver's burden. |
-| **Severity, social or cultural limits, or malnutrition** | Extremely mild disability may not need rehabilitation.<br>Extremely severe disability may gain very little.<br>Lack of a caregiver, money problems or cultural beliefs may rule out some techniques.<br>Malnutrition limits gains until it is corrected. |
+| **Low motivation** | With low motivation, set clear goals in measurable steps. |
+| **Terminal illness** | In terminal illness, ease discomfort and the caregiver's burden. |
+| **Severity of the disability** | Extremely mild disability may not need rehabilitation.<br>Extremely severe disability may gain very little. |
+| **Social or cultural limits** | Lack of a caregiver, money problems or cultural beliefs may rule out some techniques. |
+| **Malnutrition** | Malnutrition limits gains until it is corrected. |
 
 ### In Israel: cooperation decides
 
 The rule the exam papers ask most: what delays or bars the transfer is that the patient cannot cooperate.
 
-**In Israel**, the Ministry of Health circular<span class="study-source-link"> (4/2009, section 5.2)</span> weighs as a contraindication an acute, severe problem that prevents the effort of rehabilitation, such as a severe acute infection, delirium, an acute cardiac state or deep vein thrombosis (DVT). When the acute event is over, the patient is assessed again.
+In Israel, the Ministry of Health circular<span class="study-source-link"> (4/2009, section 5.2)</span> weighs as a contraindication an **acute, severe problem that prevents the effort of rehabilitation**, such as a severe acute infection, delirium, an acute cardiac state or deep vein thrombosis (DVT). When the acute event is over, the patient is assessed again.
 
-**In Israel**, earlier limitations of function are no contraindication when the doctor judges that the patient can return to his earlier function or improve significantly. Rehabilitation is given in cognitive decline too, on condition that he can cooperate at a level that allows it<span class="study-source-link"> (section 5.2)</span>.
+In Israel, **earlier limitations of function are no contraindication** when the doctor judges that the patient can return to his earlier function or improve significantly. Rehabilitation is given **in cognitive decline too, on condition that he can cooperate** at a level that allows it<span class="study-source-link"> (section 5.2)</span>.
 
 In Israel these neither prevent nor delay the referral<span class="study-source-link"> (section 5.3)</span>:
 
-- a pressure ulcer that does not prevent the rehabilitation treatment
-- a temporary limit, such as an order to delay weight bearing after surgery
-- feeding by tube or gastrostomy that does not prevent the rehabilitation treatment
+- A pressure ulcer that does not prevent the rehabilitation treatment
+- A temporary limit, such as an order to delay weight bearing after surgery
+- Feeding by tube or gastrostomy that does not prevent the rehabilitation treatment
 
 ### Inpatient ward or home
 
@@ -251,10 +255,10 @@ Do the strength training **before** the aerobic exercise of the same session. Cy
 |---|---|---|
 | **COPD with symptoms despite optimal drugs** | Exercise three times a week or more, up to moderate breathlessness. Strengthening the arms eases bathing and grooming. | Better exercise capacity, less breathlessness and a better quality of life. Supervised programs do better than unsupervised ones, and severe disease gains the most. |
 | **After myocardial infarction, stenting or bypass surgery, or stable angina** | Exercise with monitoring and control of risk factors. | At low risk it is safe, with fewer hospital admissions and a better quality of life. A home program does as well as a center. |
-| **Heart failure** | Start only when the patient has been clinically stable, with controlled fluid status, for at least 3 to 4 weeks. | Peak oxygen consumption rises by 15% to 30%.<br>Shortness of breath, daily activities, anxiety, depression and well-being each improve by 15% to 50%.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%. Now no evidence of fewer deaths.<br>Left ventricular function is not harmed. |
-| **Claudication** | Walk until the pain begins, rest and walk again. Treadmill walking does more than strength training. A structured home program also works. | The distance walked before the pain grows. |
+| **Heart failure** | Start only when the patient has been clinically stable, with controlled fluid status, for at least 3 to 4 weeks. Now: after a decompensation, consider cardiac rehabilitation as soon as safely possible<span class="study-source-link"> (ESC, 2026)</span>. | Peak oxygen consumption rises by 15% to 30%.<br>Shortness of breath, daily activities, anxiety, depression and well-being each improve by 15% to 50%.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%. Now no evidence of fewer deaths.<br>Left ventricular function is not harmed. |
+| **Claudication** | Walk until the pain begins, rest and walk again. The exam<span class="study-source-link"> (2024)</span> and the American guideline<span class="study-source-link"> (2024)</span> go further: walk on into at least moderate pain, then rest. Treadmill walking does more than strength training. A structured home program also works. | The distance walked before the pain grows. |
 | **Parkinson disease** | Resistive and flexibility exercises. Cues such as a beat to walk to, a walking stick or marks to see. Treadmill training. “Training Big”, with repeated high-amplitude movements. | Exercise improved gait speed, balance and freezing. Cues can improve gait and reduce freezing for some patients. The long-term benefit is still unknown. |
-| **Osteoarthritis of the knee or hip** | Strengthening exercises. With weight loss they do more than weight loss alone. Leave out an exercise that hurts. | Less pain and better function. The hip gains less than the knee. |
+| **Osteoarthritis of the knee or hip** | Strengthening exercises. With weight loss they do more than weight loss alone. Leave out an exercise that hurts (Hazzard). NICE<span class="study-source-link"> (2022)</span>: pain may rise at first, and regular exercise still helps. | Less pain and better function. The hip gains less than the knee. |
 | **Sarcopenia and deconditioning** | Resistance at 60% to 80% of one-repetition maximum (1RM), two to three times a week. Some add low-intensity, high-velocity training at least once a week, against the loss of power. | More muscle mass and strength. Sarcopenia from aging may not be reversible, but the other causes of decline improve with exercise. |
 
 > Current practice (not the book): Exam: a walking program for claudication needs at least 6 months. Now: 12 weeks of supervised sessions, 30 to 45 minutes each, at least three times a week. <span class="study-source-link">— Harrison 22e, p. 2174, 2025</span>
@@ -263,7 +267,9 @@ In heart failure, training widens the vessels of working muscle, lowers sympathe
 
 > Current practice (not the book): Exam: exercise training in stable heart failure improves quality of life and lowers mortality. Now: trials show no evidence of fewer deaths. Hospital admissions probably fall, and quality of life may improve. <span class="study-source-link">— Cochrane review, 2024</span>
 
-In Parkinson disease, exercises that keep the spine extended, started early, may limit the flexed posture and protect breathing. After rehabilitation, move the patient into a community exercise program.
+In Parkinson disease, exercises that keep the spine extended, started early, may limit the flexed posture and protect breathing.
+
+After rehabilitation, move the patient into a community exercise program.
 
 <p class="section-sources">Sources: <a href="?chapter=55#p823">Hazzard p. 823–825</a>, <a href="?chapter=55#p829">829–832</a> · Harrison 22e, p. 2174</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7edc67e3460bd7dcaca620c0">Asked 1x · 2023</a></p>
@@ -287,7 +293,9 @@ These treatments are used mainly against pain, and work together with exercise, 
 
 ## Canes, walkers and wheelchairs
 
-Devices used incorrectly can lead to falls. So an aid is prescribed, the patient and the caregiver are taught to use it, and a home visit by the physical or occupational therapist can show whether it is safe there. When a patient falls using a rollator, first watch how they **steer, brake, and lock** it safely.
+Devices used incorrectly can lead to falls. So an aid is prescribed, the patient and the caregiver are taught to use it, and a home visit by the physical or occupational therapist can show whether it is safe there.
+
+When a patient falls using a rollator, first watch how they **steer, brake, and lock** it safely.
 
 ### The cane and the stairs
 
@@ -307,26 +315,30 @@ On stairs the patient goes “up with the good and down with the bad”. Going u
 | Stroke with hemiparesis | Four-point (quad) cane | It allows greater weight bearing than a straight cane. Its wide base may not fit on a stair. |
 | Hip fracture when the leg may not bear weight, or an amputated leg before the prosthesis | Pick-up walker, without wheels | It is very stable and allows walking without weight on the leg. It must be lifted at each step, which needs arm strength and makes the gait slow. |
 | Deconditioning, Parkinson disease | Two-wheeled walker | The gait is smoother and faster than with a pick-up walker. It is more stable than a walker with four wheels. |
-| Heart or lung disease with breathlessness, or peripheral neuropathy with balance difficulty | Rollator, with four wheels | It has a seat for resting and large wheels for outdoors. It is less stable than the other walkers, and the patient must be able to work its hand brakes. It is used with caution in a patient with an unsteady gait or significant cognitive impairment<span class="study-source-link"> (Ham's 8e, p. 145)</span>. |
+| Heart or lung disease with breathlessness, or peripheral neuropathy with balance difficulty | Rollator, with four wheels | It has a seat for resting and large wheels for outdoors. A rollator can carry portable oxygen. It is less stable than the other walkers, and the patient must be able to work its hand brakes. It is used with caution in a patient with an unsteady gait or significant cognitive impairment<span class="study-source-link"> (Ham's 8e, p. 145)</span>. |
 | Cannot walk and has cognitive impairment, or a low spinal cord injury with good endurance | Manual wheelchair | It is lighter than a power chair and folds for the car. It needs the arms and some endurance, or someone to push. |
 | High spinal cord injury, multiple sclerosis, amyotrophic lateral sclerosis, several amputated limbs | Power wheelchair | Its controls do not need intact arms. The patient must be able to drive it safely. |
 | Significant heart or lung disease | Scooter | It may be more acceptable to the patient than a power wheelchair. He must work the controls with his arms. |
 
 <figure><img src="hams8e_ch15_figure-15-2_43f5fe55.webp" alt="Figure 15.2"><figcaption>Two-wheeled rolling walker and four-wheeled rollator with seat and hand brakes (Ham's 8e, Fig. 15.2, p. 141)</figcaption></figure>
 
-A rollator can carry portable oxygen. The Merry Walker, with bars all around and a seat, gives the most support and is used in institutions for severe deficits of balance and coordination.
+The Merry Walker, with bars all around and a seat, gives the most support and is used in institutions for severe deficits of balance and coordination.
 
-### Wheelchair, bathroom and orthosis
+### Wheelchair: for whom
 
 A wheelchair is for the patient who can no longer walk safely or whose walking endurance is low. Removable arm and foot rests make transfers easier and safer, and fixed foot rests can contribute to falls.
 
+A wheelchair given to a patient who can still walk may discourage walking, weaken him and raise the risk of falling. Most power chairs are hard to maneuver inside a home.
+
 **Transfer from a wheelchair:** if the arms give way, train the elbow extensors (triceps).
 
-A wheelchair given to a patient who can still walk may discourage walking, weaken him and raise the risk of falling. Most power chairs are hard to maneuver inside a home.
+### Aids for the bathroom and for daily life
 
 In the bathroom, grab bars near the toilet and the shower or tub should be considered for every older adult. A raised toilet seat helps the patient who cannot rise from a low seat, and a bedside commode the one who needs more. A tub bench helps him in and out of the tub, and a shower chair is for the patient who cannot stand for a shower.
 
 The occupational therapist chooses the aids for dressing and eating. The speech and language pathologist advises on aids for communication.
+
+### Ankle-foot orthosis and shoe inserts
 
 An ankle-foot orthosis (AFO) prevents foot drop when the muscles that lift the foot are weak or paretic. Shoe inserts relieve pain or protect an insensitive foot.
 
@@ -352,20 +364,22 @@ A heel cushion is for a heel spur, a scaphoid pad for a flattened arch, and a **
 - **Middle cerebral artery (MCA)** infarction is the most common ischemic stroke, and the usual picture of internal carotid artery atherothrombosis.
 - **The cortical MCA branches** supply two-thirds (2/3) of the lateral hemispheric surface, temporal pole, primary face and upper-extremity sensorimotor cortex, and dominant Broca and Wernicke language areas.
 - **Unlike ACA stroke, MCA occlusion** affects the contralateral face and arm more than the leg, paired with contralateral sensory loss, contralateral homonymous hemianopsia, aphasia in dominant (left) lesions, and visuospatial perceptual deficits including left neglect in nondominant (right) lesions.
-- **Superior division** (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right, whereas <br>**inferior division (M2)** infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
+- **Superior division** (M1) infarction causes contralateral sensorimotor hemiparesis with expressive (Broca) aphasia on the left or visuospatial perceptual disorders on the right.
+- **Inferior division (M2)** infarction produces superior quadrantanopsia or homonymous hemianopsia with Wernicke aphasia on the left or left visual neglect on the right<span class="study-source-link"> (Handbook Ch. 1, p. 7)</span>.
 
-**The labels M1 (superior division) and M2 (inferior division) are those of the Stroke Rehabilitation Clinician Handbook.** Elsewhere M1 is the trunk before it divides, and both divisions are M2<span class="study-source-link"> (Harrison 22e, p. 3429)</span>. A report of an M1 occlusion therefore means the trunk, and the whole territory is at risk.
+**M1 or M2 in a CT report:** The labels M1 (superior division) and M2 (inferior division) are those of the Stroke Rehabilitation Clinician Handbook. Elsewhere M1 is the trunk before it divides, and both divisions are M2<span class="study-source-link"> (Harrison 22e, p. 3429)</span>. A report of an M1 occlusion therefore means the trunk, and the whole territory is at risk.
 
 ### Posterior cerebral artery
 
 - **Posterior cerebral artery (PCA)** trunks arise as terminal branches of the basilar artery in 70% of people, from one basilar and the opposite carotid in 20% to 25%, and directly from the carotid system in 5% to 10%.
 - **Cortical PCA occlusion** causes contralateral homonymous hemianopsia, with dominant lesions causing alexia without agraphia, memory loss and color anomia, and nondominant lesions causing topographic disorientation and prosopagnosia, the failure to recognize faces.
-- **Thalamogeniculate occlusion** (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain, while <br>**bilateral PCA infarction** causes cortical blindness with intact pupillary reflexes and severe amnesia.
+- **Thalamogeniculate occlusion** (thalamic syndrome) causes contralateral hemisensory loss, transient hemiparesis, mild involuntary movements, and intense, persistent burning pain.
+- **Bilateral PCA infarction** causes cortical blindness with intact pupillary reflexes and severe amnesia.
 
 ### Lacunar infarcts
 
 - **Lacunar infarcts** are small noncortical lesions (up to 1.5–2 cm) from occlusion of a single penetrating artery [<a href="?chapter=62#p960">p. 960</a>]. They result from hypertensive lipohyalinosis occluding these small arteries. Because they lie below the cortex, they spare language, attention to both sides and the visual fields.
-- **The four classic lacunar syndromes** are **pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), **pure sensory stroke** (thalamus), **dysarthria–clumsy hand** (upper pons) and **ataxic hemiparesis** (upper pons).
+- **The four classic lacunar syndromes** are **pure motor hemiparesis** (posterior limb of the internal capsule or lower pons), **pure sensory stroke** (thalamus), **dysarthria–clumsy hand** (upper pons or genu of the internal capsule) and **ataxic hemiparesis** (upper pons or internal capsule).
 
 ### Brainstem: the nerve gives the level
 
@@ -387,7 +401,7 @@ In the table, "none listed" means that the source gives no sign for this side. I
 | **Parinaud** (tectum) | None listed | Paralysis of upward gaze |
 | **Cerebellar stroke** | Limb ataxia | Vertigo. The patient may occasionally become comatose. |
 
-### Aphasia, apraxia and neglect
+### Aphasia: fluency, understanding, repetition
 
 Communication disorders including **aphasia** affect one-third of stroke survivors. Prognosis is worse with older age or delayed treatment. Besides speech therapy, train the family in supported communication<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
@@ -415,6 +429,8 @@ Repetition sorts them: it fails in Broca, Wernicke, conduction and global aphasi
 
 Never classify aphasia by word-error style alone. **Nonfluent speech with intact comprehension and poor repetition** defines Broca aphasia even if neologisms occur.
 
+### The kinds of apraxia
+
 **Apraxia** is inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension.
 
 - **Ideomotor apraxia:** Left-hemisphere lesion where movement on command fails.
@@ -423,6 +439,8 @@ Never classify aphasia by word-error style alone. **Nonfluent speech with intact
 - **Dressing apraxia:** Either hemisphere, the right more often than the left.
 - **Verbal apraxia:** Typically accompanies Broca aphasia.
 - **Gait apraxia:** Localizes to the frontal lobes.
+
+### Right hemisphere: neglect and anosognosia
 
 The right hemisphere dominates visuospatial orientation, constructional praxis, and judgment in over 90% of people; it also directs attention to both visual fields. Right strokes cause unilateral neglect in 42% (versus 8% left; median recovery 9 weeks).
 
@@ -441,28 +459,34 @@ Organized interdisciplinary inpatient rehabilitation, or care in a stroke unit, 
 
 | When | What to expect and do |
 |---|---|
-| Within 72 hours | A patient who could not walk at first but regains sitting balance and some voluntary movement of the leg has a 98% chance of walking independently within 6 months. Unable to sit for 30 seconds and unable to contract the leg, the chance is 27%. |
+| Within 72 hours | A patient who could not walk at first but regains sitting balance and some voluntary movement of the leg has a 98% chance of walking independently within 6 months.<br>Unable to sit for 30 seconds and unable to contract the leg, the chance is 27%. |
 | First month | Urinary incontinence affects 50% to 70%. By 6 months the rate is back to that of the general population.<br>Now: 25% at hospital discharge and 16% after 1 year<span class="study-source-link"> (AHA/ASA, 2026)</span>. |
 | First 1 to 3 months | Most of the neurological recovery comes now. Ham's places most of the gain in the first 2 months. |
-| After that | Recovery may go on much more slowly, for up to a year. Ham's adds that gains still come with continued exercise programs at home and in the community. Only about 10% of patients with a moderate or severe stroke recover fully. |
+| After that | Recovery may go on much more slowly, for up to a year.<br>Ham's adds that gains still come with continued exercise programs at home and in the community.<br>Only about 10% of patients with a moderate or severe stroke recover fully. |
 
 ### Training the arm and walking
 
 Functional recovery is the return of tasks, often through learned compensating movements, and training should be task-specific: in a trial it gave a shorter stay than the Bobath approach. A hemiplegic gait costs 50% to 67% more energy than normal walking at the same speed.
 
-In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. In a Cochrane review it improved arm function more than conventional treatment. At 6 months the difference was no longer significant. Constraint therapy is considered for a patient who can extend the wrist by 20° and the fingers by 10°<span class="study-source-link"> (NICE, 2023)</span>.
+In constraint-induced movement therapy (CIMT) the stronger arm is held in a cast or mitt, so that the weak arm must practice daily tasks, typically for 4 to 6 hours a day. Constraint therapy is considered for a patient who can extend the wrist by 20° and the fingers by 10°<span class="study-source-link"> (NICE, 2023)</span>.
+
+In a Cochrane review constraint therapy improved arm function more than conventional treatment. At 6 months the difference was no longer significant.
 
 When the hand is immobile **from weakness or high tone**, a wrist or hand splint can keep the palm open. A trained professional fits it, and the family learns to check the skin.
 
-Treadmill training, with or without body-weight support, helps most those who can already walk.
+Treadmill training, with or without body-weight support, helps most those who can already walk. Now: for them light to moderate treadmill training is no better than practicing walking on the floor<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-### Swallowing, bladder and shoulder
+### Swallowing after a stroke
 
 Dysphagia puts the patient at risk of aspiration, and the aspiration can be silent in up to a third of the patients with dysphagia. A patient who does not cough has therefore not been shown to swallow safely.
 
+### The bladder and the catheter
+
 **Urinary incontinence:** Use timed voiding and check the postvoid residual.
 
-A patient admitted to rehabilitation with an indwelling urinary catheter should have it removed within 24 hours after it was placed: prompt removal can reduce the risk of catheter-associated urinary tract infections<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+A patient admitted to rehabilitation with an indwelling urinary catheter should have it removed promptly, within 24 hours after it was placed where this is still possible: prompt removal can reduce the risk of catheter-associated urinary tract infections<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+
+### Hemiplegic shoulder pain
 
 Hemiplegic shoulder pain affects 34% to 84% of patients after a stroke. The American guideline counts 22% to 47%<span class="study-source-link"> (AHA/ASA, 2026)</span>. The main risks are advanced age and the change in muscle tone. Treat it with positioning that keeps the joint from subluxing, and with early range-of-motion exercises against contracture and spasticity. Electrical stimulation may ease the pain for up to 6 months after the treatment.
 
@@ -470,7 +494,9 @@ For a subluxed shoulder a sling or another positioning device is reasonable<span
 
 <figure><img src="hams8e_ch15_figure-15-6_d4e40339.webp" alt="Figure 15.6"><figcaption>GivMohr supportive sling for hemiplegic shoulder subluxation without internal-rotation contracture (Ham's 8e, Fig. 15.6, p. 145)</figcaption></figure>
 
-Taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can be added<span class="study-source-link"> (AHA/ASA, 2026)</span>. Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+Taping, a suprascapular nerve block, a steroid injection, or botulinum toxin in a spastic shoulder can be added<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+
+Avoid overhead pulley exercises, which can harm the shoulder<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 When someone else moves the weak arm, stop at 90°, unless the scapula turns upward and the upper arm turns outward<span class="study-source-link"> (Canadian Stroke Best Practice, 2025)</span>.
 
@@ -486,6 +512,8 @@ The Stroke Rehabilitation Clinician Handbook describes **seven Brunnstrom stages
 6. Spasticity disappears, and individual joint movements become possible. Coordination and movement patterns are near normal. Rapid complex movements are still difficult.
 7. Normal movement.
 
+### Treating spasticity: whom and how
+
 Spasticity of the leg is generally not treated unless it impairs function and causes significant pain, because it may help the patient bear weight on the leg while standing. The main reason to treat is an equinovarus foot.
 
 Treatment goes in steps.
@@ -494,9 +522,10 @@ Treatment goes in steps.
 2. An injection of botulinum toxin A, which cleaves synaptosomal-associated protein 25 (SNAP-25), or of phenol.
    - The toxin starts to work within 3 to 7 days. The effect may last up to 6 months.
    - Ham's gives the effect only 12 weeks and says that the injections are repeated.
-   - The dose should be no larger than 600 U, to prevent side effects and antibodies (the handbook's limit, product not named).
+   - The dose should be no larger than 600 U, to prevent side effects and antibodies (the handbook's limit, product not named). For Botox the label allows no more than 400 units in all within 3 months.
    - Units are not the same between the products: for the arm NICE allows up to 1,000 units of Dysport and 400 of Xeomin.
-3. Oral baclofen, tizanidine or dantrolene, which sedate. Then baclofen into the spinal canal, or tendon surgery.
+3. Oral baclofen, tizanidine or dantrolene, which sedate. No baclofen when the eGFR is below 60<span class="study-source-link"> (AGS Beers, 2023)</span>.
+4. Then baclofen into the spinal canal, or tendon surgery.
 
 ### Depression after a stroke
 
@@ -504,7 +533,9 @@ Poststroke depression (PSD) affects 15% to 70% of patients in Hazzard, and up to
 
 Screen every patient early, between 3 days and 3 months after the stroke. Screen again at 3 and 6 months, and later in life. Antidepressants are not recommended for routine prevention<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
-Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may work sooner than antidepressants, and strong social support helps. For anxiety after stroke avoid regular benzodiazepines, which raise the risk of falls, cognitive impairment, and death<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+Treat with a selective serotonin reuptake inhibitor (SSRI). Methylphenidate may work sooner than antidepressants, but it is not for a patient with known cardiovascular disease or arrhythmia<span class="study-source-link"> (Hazzard, p. 1073)</span>. Strong social support helps.
+
+For anxiety after stroke avoid regular benzodiazepines, which raise the risk of falls, cognitive impairment, and death<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 **Depression screens after a stroke**
 
@@ -527,7 +558,7 @@ Mobilize early after a hip fracture, to prevent the complications of bed rest su
 
 After the repair the patient walks with an aid. How much weight the leg can take depends on the stability of the fracture. If possible, allow weight bearing as tolerated rather than “touchdown” weight bearing, which older patients often find hard to do.
 
-**Exam:** a question applied the same rule to the day after an uncomplicated hip replacement: mobilize as early as possible, with weight bearing as tolerated.
+**Exam:** a question applied the same rule to the day after an uncomplicated hip replacement: mobilize as early as possible, with weight bearing as tolerated (2023).
 
 The blood supply of the femoral head runs through the neck, so a femoral neck fracture often needs a hemiarthroplasty or a total arthroplasty. That opens the joint capsule and can lead to dislocation.
 
@@ -553,11 +584,13 @@ Phantom limb pain affects 60% to 80% of patients after a lower limb amputation. 
 
 A transtibial amputee spends much less energy on walking than a transfemoral one. Ham's gives the cost: 40% more energy than normal below the knee, and up to 100% more above it<span class="study-source-link"> (Ham's 8e, p. 146)</span>.
 
+### Who gets a prosthesis
+
 A prosthesis should at least be considered whatever the age. There are no firm criteria. What counts is how he walked before, whether his medical state meets the physical demand of a prosthesis, whether he can learn new skills, and whether he is motivated to walk.
 
-The level of walking he is likely to reach decides the parts: walking at home needs a simpler knee than walking in the community.
-
 Before the prosthesis the patient trains for strength and endurance. A patient who is not independent in basic skills such as transfers and dressing is usually a poor candidate. With severe dementia or advanced heart or lung disease a prosthesis may not be practical.
+
+The level of walking he is likely to reach decides the parts: walking at home needs a simpler knee than walking in the community.
 
 <p class="section-sources">Sources: <a href="?chapter=55#p829">Hazzard p. 829–832</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a> · Ham's 8e, pp. 140–141, 146</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7c8fa25ec27c548ea01bc678,mcq-ae0d624a5184f046705b0afe">Asked 2x · 2024, 2023</a></p>
@@ -576,7 +609,8 @@ Before the prosthesis the patient trains for strength and endurance. A patient w
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Five timed chair rises | They test the leg strength needed for walking and stairs. Gait speed tests dynamic balance. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a></span> · <span class="exam-chip">2026</span> |
+| Five timed chair rises | They test the leg strength needed for walking and stairs. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a></span> · <span class="exam-chip">2026</span> |
+| Gait speed | Gait speed tests dynamic balance.<br>A gait speed below 1.0 m/s signals a risk of future disability. | <span class="study-source-link"><a href="?chapter=55#p820">p. 820</a>, <a href="?chapter=50#p744">Ch. 50, p. 744</a></span> |
 | Barthel Index | It has 10 items, each scored 0, 5, 10 or 15.<br>Full points: transfers and walking 15 each, bathing and grooming 5 each, the other six 10 each.<br>The total runs from 0 to 100, and 100 means independent in every task. | <span class="study-source-link"><a href="?chapter=50#p743">Ch. 50, p. 743</a></span> |
 | Functional Independence Measure (FIM) | It has 18 items, 13 motor and 5 cognitive.<br>Each item is scored 1 to 7, so the total runs from 18 to 126.<br>Level 5 is supervision or setup. Level 6 is modified independence. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM</a>; Cournan (2011); FIM manual (2012); <a href="?chapter=50#p743">Ch. 50, p. 743</a></span> · <span class="exam-chip">2026, 2021</span> |
 
@@ -584,8 +618,8 @@ Before the prosthesis the patient trains for strength and endurance. A patient w
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Inpatient rehabilitation after a stroke or neurological injury | The rule in Israel is a FIM below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
-| Inpatient rehabilitation for other reasons | The leg may not bear weight, unless the patient or proxy chooses community care.<br>There is no support at home. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> · <span class="exam-chip">2025, 2022</span> |
+| Inpatient rehabilitation after a stroke or neurological injury | The rule in Israel is a FIM below 75, or a Barthel below 16. That Barthel is the version scored 0 to 20. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
+| Inpatient rehabilitation for other reasons | An inpatient ward, and not the community, when at least one of these holds.<br>The leg may not bear weight (he is not allowed to), unless the patient or proxy chooses community care.<br>There is no support at home. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> · <span class="exam-chip">2025, 2022</span> |
 | Deadlines for the rehabilitation referral | The hospital tells the health fund and the family at least 2 working days before discharge.<br>The fund answers within 2 working days at the latest. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 | Length of inpatient rehabilitation | At least 14 days in orthopedic rehabilitation.<br>At least 25 days after a neurological injury. | <span class="study-source-link"><a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></span> |
 
@@ -593,9 +627,9 @@ Before the prosthesis the patient trains for strength and endurance. A patient w
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Load for strength training | Load the muscle at 60% to 80% of one-repetition maximum, two to three times a week.<br>Beginners start at about 40% to 50%.<br>Check the bones first. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p832">p. 832</a></span> |
-| Checks around exercise | Check vital signs, and glucose in diabetes, before and after exercise.<br>Ask how the patient feels 24 hours later. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |
-| Cardiac rehabilitation in heart failure | Start after at least 3 to 4 weeks of stable fluid status.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%. Now no evidence of fewer deaths. | <span class="study-source-link"><a href="?chapter=55#p830">p. 830</a></span> · <span class="exam-chip">2023</span> |
+| Load for strength training | Load the muscle at 60% to 80% of one-repetition maximum, two to three times a week.<br>Beginners start at about 40% to 50%.<br>Check the bones first: in osteoporosis the resistance may have to be lower. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a>, <a href="?chapter=55#p832">p. 832</a></span> |
+| Checks around exercise | Check vital signs, and glucose in diabetes, before and after exercise.<br>Ask how the patient feels 24 hours later: severe muscle soreness and general fatigue mean that the load was too much. | <span class="study-source-link"><a href="?chapter=55#p824">p. 824</a>, <a href="?chapter=55#p825">p. 825</a></span> |
+| Cardiac rehabilitation in heart failure | Start after at least 3 to 4 weeks of stable fluid status.<br>Now: after a decompensation, as soon as safely possible<span class="study-source-link"> (ESC, 2026)</span>.<br>Quality of life can improve as early as 2 months.<br>Deaths and admissions together fall by 28%, and deaths by 29%.<br>Now no evidence of fewer deaths. | <span class="study-source-link"><a href="?chapter=55#p830">p. 830</a></span> · <span class="exam-chip">2023</span> |
 | Which cane for whom | A straight cane helps balance and unloads a weak or painful leg. It goes in the opposite hand.<br>A four-point cane takes more weight. It suits hemiparesis after a stroke. | <span class="study-source-link"><a href="?chapter=55#p827">p. 827</a>, <a href="?chapter=55#p828">p. 828</a></span> · <span class="exam-chip">2026, 2022, 2020</span> |
 | Which walker for whom | Pick-up walker: no weight bearing, or before a prosthesis.<br>Two-wheeled walker: Parkinson disease.<br>Rollator: breathlessness from heart or lung disease. | <span class="study-source-link"><a href="?chapter=55#p828">p. 828</a></span> · <span class="exam-chip">2025, 2024, 2023</span> |
 
@@ -608,6 +642,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Walking again after a stroke | Cannot walk at first, but sits and moves the leg within 72 hours: 98% walk alone within 6 months.<br>Can neither sit for 30 seconds nor move the leg: 27%. | <span class="study-source-link">Stroke Rehabilitation Clinician Handbook (2020)</span> |
+| Apraxia | Inability to perform learned purposeful movement despite intact strength, sensation, coordination, and comprehension. | <span class="study-source-link">Stroke Rehabilitation Clinician Handbook (2020)</span> · <span class="exam-chip">2024</span> |
 | Silent aspiration after a stroke | Aspiration may be silent in up to a third of patients with dysphagia. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 | Hemiplegic shoulder pain | It affects 34% to 84% of patients after stroke.<br>There is some evidence that electrical stimulation eases it for up to 6 months. | <span class="study-source-link"><a href="?chapter=55#p831">p. 831</a></span> · <span class="exam-chip">2020</span> |
 
@@ -616,7 +651,8 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Mobilization after hip surgery | Start on the day of surgery if possible, and by day 1 after it at the latest.<br>How much weight the leg can take depends on how stable the fracture is.<br>If possible, allow weight bearing as tolerated. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a></span> · <span class="exam-chip">2023</span> |
-| After a posterolateral hip replacement | At first, patients may need to avoid bending the hip beyond 90°, crossing the legs, and rolling them in or out. Now not routine after replacement for osteoarthritis.<br>A raised toilet seat helps during the first months. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a></span> · <span class="exam-chip">2024</span> |
+| After a posterolateral hip replacement | At first, patients may need to avoid bending the hip beyond 90°, crossing the legs, and rolling them in or out.<br>Now not routine after replacement for osteoarthritis.<br>A raised toilet seat helps during the first months. | <span class="study-source-link"><a href="?chapter=55#p832">p. 832</a></span> · <span class="exam-chip">2024</span> |
+| After an amputation | Phantom limb pain affects 60% to 80% of patients after a lower limb amputation. About 10% of those who have it rate it as disabling.<br>A transtibial amputee spends much less energy on walking than a transfemoral one. | <span class="study-source-link"><a href="?chapter=55#p830">p. 830</a>, <a href="?chapter=55#p831">p. 831</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=55#p820">Hazzard pp. 820–821</a>, <a href="?chapter=55#p824">824–828</a>, <a href="?chapter=55#p829">829–832</a>, <a href="?chapter=50#p743">Ch. 50, p. 743</a>, <a href="?chapter=53#p797">Ch. 53, p. 797</a>, <a href="?chapter=laws&amp;lawCard=ima-2026-15#law-card-ima-2026-15">IMA FIM card</a>, Cournan (2011), FIM Training Manual (2012), <a href="?chapter=laws&amp;lawCard=ima-2026-03#law-card-ima-2026-03">MoH Circular 4/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5323c51583402673a5d61738,mcq-042c42b64a6aa877df1f6c7b,mcq-cb821058a8ec2093841fd0cb,mcq-e494106a09620abcbc2a7e06,mcq-1bbe7663ed422d20fc60e429,mcq-2bf17228f99344b4887b156b,mcq-403fd909d8963b5766ac33df,mcq-b68a3e95e9873facb2f5f6cc,mcq-9bbc0fdb792de2dfb28c9eb8,mcq-f8e2b002ef51e8ed9620074a,mcq-de35ec8f8613614fad033467,mcq-92187e5ab10d4fe7ecd14771,mcq-7c8fa25ec27c548ea01bc678,mcq-94046bbc8c7e9ec313c279d7,mcq-f6c1d45922e1027bb5ab4324,mcq-87d97d9a7a60602c31a10797,mcq-04094d640ab7256b38fe0c81,mcq-ae0d624a5184f046705b0afe,mcq-7edc67e3460bd7dcaca620c0,mcq-2f6126281b7935fddb54098c,mcq-1c216c76c7ca78a420618afe,mcq-76c3fe4d0034388d48825975,mcq-f36a867b1cc82a728769c382,mcq-93ed9b58f5e9451decd9ae85,mcq-fda71abd73e488940f33d8a8,mcq-6ba05d11f3ef3af2f94b0786,mcq-584efd4ae05bbe5c48d0409f,mcq-d77dd3b1ab1dbb492058f5df,mcq-e9726c2e2313e5408517930a,mcq-f7cdd68518d6671b51791c12,mcq-ef77c3f440fa29a46ca59282,mcq-0a63b1fdce0707c8e2c49e60,mcq-bcae0dab35a2e9279066d221,mcq-9e41920180218015f9a52e2c,mcq-610da062dae0a19d869b2ef7">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -628,7 +664,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Defining rehabilitation and disability frameworks
 
-- **Expanded geriatric scope:** In older adults, rehabilitation extends beyond recovery from acute illness or injury to address **age-related debility** and proactive **prehabilitation** to prevent functional decline.
+**Expanded geriatric scope:** In older adults, rehabilitation extends beyond recovery from acute illness or injury to address **age-related debility** and proactive **prehabilitation** to prevent functional decline.
 
 **WHO disability framework applied to hip fracture and stroke (Tables 15.3 and 15.5)**
 
@@ -642,7 +678,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Evaluation, functional outcome measures, and rehabilitation potential
 
-- **Comprehensive functional assessment domains:** Alongside premorbid and current function, Ham's highlights **bowel and bladder assessment** (dysfunction disrupts therapy and worsens dependence), early **home architectural review** (entry steps/handrails, ground-floor bedroom/bath availability, wheelchair ramp and doorway/bathroom widths), and **perception of impairment**—asking the patient directly why they cannot mobilize can reveal an occult treatable barrier (such as acute gouty knee pain mistaken for hospital deconditioning).
+**Comprehensive functional assessment domains:** Alongside premorbid and current function, Ham's highlights **bowel and bladder assessment** (dysfunction disrupts therapy and worsens dependence), early **home architectural review** (entry steps/handrails, ground-floor bedroom/bath availability, wheelchair ramp and doorway/bathroom widths), and **perception of impairment**—asking the patient directly why they cannot mobilize can reveal an occult treatable barrier (such as acute gouty knee pain mistaken for hospital deconditioning).
 
 **Comprehensive functional assessment checklist (Tables 15.4 and 15.6)**
 
@@ -656,7 +692,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 | **Perception of impairment** | Verify whether the patient's experienced barrier matches the presumed diagnosis or uncovers an unrecognized treatable condition |
 | **Rehabilitation goals** | Align short- and long-term patient-centered goals (e.g., prosthetic walking vs wheelchair independence) with therapy focus, equipment, and care setting |
 
-- **Functional Assessment Standardized Items (FASI):** A formal assessment tool that scores **13 items** (**7 self-care** and **6 mobility**) from **1 (dependent)** to **6 (independent)**, yielding a total score of **13–78** (higher = greater independence).
+**Functional Assessment Standardized Items (FASI):** A formal assessment tool that scores **13 items** (**7 self-care** and **6 mobility**) from **1 (dependent)** to **6 (independent)**, yielding a total score of **13–78** (higher = greater independence).
 
 **Functional Assessment Standardized Items — domains and tasks (Table 15.2)**
 
@@ -735,8 +771,8 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 ### Stroke rehabilitation
 
-- **Blood pressure, antidepressants, and the oldest patients:** After an ischemic stroke the blood-pressure goal is still debated, but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable.
-- In a meta-analysis, selective serotonin reuptake inhibitors (SSRIs) improved poststroke depression, anxiety, motor function, cognition and dependence. This held for **citalopram** but not for **fluoxetine**. The AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span> differs: it does not recommend antidepressants to prevent poststroke depression.
+- **Blood pressure, antidepressants, and the oldest patients:** During the acute hospital stay for an ischemic stroke the blood-pressure goal is still debated (in the long term: below 130/80 mm Hg), but a **systolic pressure above 200 mmHg** can keep the patient from therapy, and lowering it cautiously is reasonable.
+- In a meta-analysis, selective serotonin reuptake inhibitors (SSRIs) improved poststroke depression, anxiety, motor function, cognition and dependence. This held for **citalopram** but not for **fluoxetine**. The AHA/ASA guideline <span class="study-source-link">(Richards et al., 2026)</span> differs: it does not recommend antidepressants to prevent poststroke depression, and it notes that the trials with a low risk of bias found no gain in recovery.
 - In patients **over 85**, earlier dependence, hemiplegia and cognitive impairment predict dependence in daily activities. For them a longer, less intense program in a subacute unit often fits better.
 - **Unilateral gait progression, tone patterns, and orthotics:**
   - Hemiparetic gait training often progresses from a **fixed handrail** to a **hemiwalker** (wide base of support, though bulky and harder to advance) and then to a **quad cane** or **single-point cane**.
@@ -747,7 +783,7 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 - For aphasia, SLPs use **melodic intonation therapy** (melody/rhythm for spoken output), **visual action therapy** (hand gestures), and picture/symbol boards or mobile-app devices in severe cases.
 - **Spasticity grading and hemiplegic shoulder pain:** Spasticity is an upper motor neuron syndrome defined as a **velocity-dependent increase in stretch reflexes** causing muscle overactivity, pain, positioning/movement barriers, contractures, and pressure injuries.
 - The differential for poststroke shoulder pain includes **subluxation, bursitis/tendinitis, adhesive capsulitis, and neurogenic pain / reflex sympathetic dystrophy**.
-- Oral antispasticity drugs (**baclofen**, **tizanidine**, **diazepam**) carry CNS sedation and fall risks.
+- Oral antispasticity drugs (**baclofen**, **tizanidine**, **diazepam**) carry CNS sedation and fall risks. In old age avoid diazepam, and avoid baclofen when the eGFR is below 60<span class="study-source-link"> (AGS Beers, 2023)</span>.
 
 **Modified Ashworth Scale for spasticity grading (Table 15.7)**
 
@@ -790,6 +826,8 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 - **בחירה כתובה בקהילה חרף התוויה לאשפוז:** מעקב שבועי לפחות.
 - **לאחר 6 חודשים:** רופא המשפחה מעריך את התפקוד עם הצוות השיקומי.
 
+**הגדרה, אחריות והסכמה**
+
 שיקום תפקודי הוא טיפול רפואי הניתן בידי צוות רב־מקצועי באחריות רופא מומחה בגריאטריה או מומחה בשיקום, ברוח סיווג ה־ICF (2001). האחריות למתן השיקום מעוגנת בחוק ביטוח בריאות ממלכתי (תשנ״ד־1994, התוספת השנייה) וחלה על **קופת החולים**. חוק ביטוח סיעוד מופיע בחוזר רק כשירות מסייע בקהילה בסיום השיקום.
 
 הטיפול ניתן רק לאחר הסכמה מדעת ויידוע מלא על הזכויות, לפי חוק זכויות החולה (תשנ״ו־1996).
@@ -800,11 +838,13 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 - **שיקום עצב־שריר:** לאחר פגיעה בחוט השדרה, בעצבים היקפיים, בחיבור עצב־שריר או בשרירים.
 - **ירידה תפקודית עקב מחלה (Deconditioning):** לאחר ריתוק למיטה, מחלה חריפה או אשפוז ממושך.
 
+**הערכה, החלטה ואי־הפניה**
+
 ההערכה התפקודית מתחילה בראשית האשפוז החריף וכוללת הערכה כוללנית לקראת שחרור. **מומחה בגריאטריה או בשיקום** מבית החולים קובע את הצורך והיעדים עם הצוות הרב־מקצועי, המטופל והמשפחה בהחלטה מנומקת ומתועדת.
 
-ההחלטה מועברת לקופה ולמשפחה לפחות 2 ימי עבודה לפני השחרור, ומומחה הקופה משיב מיידית ולא יאוחר מ־2 ימי עבודה.
-
 כל סטייה מחייבת נימוק ותוכנית חלופית, ואי־הפניה מחייבת יידוע על זכויות פנייה בקופה, לנציבת קבילות הציבור במשרד הבריאות ולבית הדין לעבודה. במחלוקת פונים להערכה שיקומית באשפוז או לחוות דעת נוספת ממומחה מוסכם.
+
+**אשפוז, קהילה וסיום השיקום**
 
 האשפוז מתקיים במחלקות שיקום כללי או גריאטריה שיקומית עם מדידה השוואתית בקבלה ובשחרור (כגון FIM). משך האשפוז המזערי הוא **לפחות 14 יום** בשיקום אורתופדי ולפחות 25 יום בשיקום נוירולוגי, וקיצורו מחייב נימוק תפקודי מתועד.
 
@@ -820,11 +860,15 @@ Table 55-5 (p. 828): which cane, walker or wheelchair suits which patient.
 
 הביטוח הלאומי מסייע בגמלת סיעוד בקהילה, ואפשר להגיש את התביעה לפני אשפוז מתוכנן או במהלך האשפוז, ואילו השיקום הרפואי מתנהל במסלול בית החולים וקופת החולים.
 
-במחלקות סיעודיות ותשושי נפש הפיזיותרפיסט מתאים אביזרי ניידות וישיבה ומדריך דייר וצוות, וקלינאי התקשורת מתעד הערכת בליעה ומדריך לגבי מרקמי מזון ואכילה בטוחה. בהערכת פיזיותרפיה מתעדים ניידות, תפקוד, השתתפות ומטרות משותפות. בביקור בית בודקים **נגישות, מדרגות, מעברים, אביזרים ויכולת מטפלים עיקריים**.
+במחלקות סיעודיות ותשושי נפש הפיזיותרפיסט מתאים אביזרי ניידות וישיבה ומדריך דייר וצוות, וקלינאי התקשורת מתעד הערכת בליעה ומדריך לגבי מרקמי מזון ואכילה בטוחה.
+
+בהערכת פיזיותרפיה מתעדים ניידות, תפקוד, השתתפות ומטרות משותפות.
+
+בביקור בית בודקים **נגישות, מדרגות, מעברים, אביזרים ויכולת מטפלים עיקריים**.
 
 ### נתונים בישראל
 
-- **מגורים לבד ומוגבלות תפקודית:** בשנת 2025 גרו לבדם כ־24% (כ־292,000) מבני 65 ומעלה בישראל; לפני שיקום בית יש לברר מי יסייע במעברים, בארוחות ובתרגול בין הביקורים. בסקר החברתי 2024 דיווחו 37.4% מבני 65+ על מגבלה תפקודית חמורה.
+- **מגורים לבד ומוגבלות תפקודית:** בשנת 2025 גרו לבדם כ־24% (כ־292,000) מבני 65 ומעלה בישראל; לפני שיקום בית יש לברר מי יסייע במעברים, בארוחות ובתרגול בין הביקורים. בסקר החברתי 2022–2024 דיווחו 27.5% מבני 65 ומעלה בקהילה על קושי רב או חוסר יכולת ללכת או לעלות במדרגות, ו־37.4% מבני 75 ומעלה.
 - **טיפול ביתי ושיעורי שיקום:** כ־95% מהזקנים תלויי הטיפול בישראל מטופלים בביתם. בסקר ישראלי בשנים 2009–2010 קיבלו 56.5% משורדי שבץ ו־73.5% משורדי שבר ירך שיקום באשפוז, אך תיעוד חסר בשחרור הקשה להבחין בין אי־הפניה לאי־מימוש.
 - **פערי היצע וכוח אדם:** נתוני ברוקדייל לשנים 2010–2020 במחלקות לגריאטריה פעילה (שיקום, סיעוד מורכב תומך, תת־חריפה והנשמה ממושכת) הצביעו על פערי היצע גאוגרפיים וקושי בגיוס כוח אדם.
 

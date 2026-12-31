@@ -12,15 +12,13 @@ A **fall** means that a person comes to rest on the ground or another lower leve
 
 Prospective community studies report falls in **32% to 40%** of adults aged 65 and older. Beyond age 75 the rate is 40% to 50%, and in care homes 30% to 56%. In hospital the rate runs from 2% in general hospitals to 27% on acute geriatric wards.
 
-Roughly **10% to 15%** of falls cause major injuries. Another **37% to 56%** cause minor ones. A fall without injury can still leave a strong fear of falling. The patient may then avoid daily activities and become less mobile and more frail.
+Roughly **10% to 15%** of falls cause major injuries. Another **37% to 56%** cause minor ones. Falls are the leading cause of hospital admission for injury from age 65, and a main reason for needing institutional care.
 
-Falls are the leading cause of hospital admission for injury from age 65, and a main reason for needing institutional care.
+A fall without injury can still leave a strong fear of falling. The patient may then avoid daily activities and become less mobile and more frail.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard p. 633</a></p>
 
 ## Risk factors for falls, by strength of evidence
-
-After a fall at night, think of urinary urgency and frequency, neuropathy and poor lighting. A fall shortly after standing up suggests orthostatic hypotension<span class="study-source-link"> (Ham's 8e, p. 270)</span>.
 
 The table grades each risk factor by the strength of the evidence from prospective cohort studies. Strong means consistently found in high-quality studies. Moderate means usually but not always found. Weak means found only now and then.
 
@@ -32,8 +30,8 @@ The table grades each risk factor by the strength of the evidence from prospecti
 | **Strong** | Depression<br>Fear of falling<br>A psychoactive drug<br>Four or more drugs | Depression and the antidepressant that treats it each count. |
 | **Strong** | Muscle weakness<br>Poor reaction time<br>Impaired gait and mobility<br>Difficulty standing up, transferring, leaning or reaching<br>Slow voluntary stepping, or poor recovery after a push | Unsteadiness in quiet standing has only moderate evidence. |
 | **Strong** | Reduced peripheral sensation<br>Reduced visual contrast sensitivity | Diabetes counts through neuropathy, and vitamin B12 deficiency through lost position sense. |
-| **Moderate** | Female sex<br>Living alone<br>Inactivity<br>Incontinence | Living alone is most likely confounded by sex and age. |
-| **Moderate** | Acute illness<br>Arthritis or foot problems<br>Dizziness<br>Reduced acuity or visual field loss<br>An antihypertensive just started or changed in dose | Dizziness has stronger evidence than vestibular disorders. |
+| **Moderate** | Female sex<br>Living alone<br>Inactivity<br>Incontinence | Living alone is most likely confounded by sex and age.<br>Incontinence matters even more in care homes. |
+| **Moderate** | Acute illness<br>Arthritis or foot problems<br>Dizziness<br>Unsteadiness in quiet standing<br>Reduced acuity or visual field loss<br>An antihypertensive just started or changed in dose | Dizziness has stronger evidence than vestibular disorders. |
 | **Weak** | Orthostatic hypotension<br>Vestibular disorders or reduced vestibular function | Community studies did not find them strong. Orthostatic hypotension may still matter in Parkinson disease. |
 | **Weak** | Home hazards<br>Poor footwear<br>Unsuitable glasses | Hazards outside the home have little or no evidence. |
 | **Little or none** | Alcohol | Large cohorts found no link, perhaps because heavy drinkers underreport or decline to join. |
@@ -43,11 +41,11 @@ The table grades each risk factor by the strength of the evidence from prospecti
 
 The surroundings play a part in **35% to 45%** of the falls that cause injury. Hazards at home matter most in frail people.
 
-In the community women fall more than men. This is attributed to more women living alone and being underweight. They also use more psychotropic drugs and have lower muscle strength. Osteoporosis makes their fractures more likely. In hospitals and care homes, men fall at least as often as women.
+In hospitals and care homes, men fall at least as often as women. In the community women fall more than men. This is attributed to more women living alone and being underweight. They also use more psychotropic drugs and have lower muscle strength. Osteoporosis makes their fractures more likely.
 
-When alcohol came before the fall, traumatic brain injury is twice as prevalent in these emergency presentations. Long heavy drinking also causes osteoporosis, cerebellar atrophy and peripheral neuropathy.
+When alcohol came before the fall that brought the patient to the emergency department, traumatic brain injury is twice as prevalent in these emergency presentations. Long heavy drinking also causes osteoporosis, cerebellar atrophy and peripheral neuropathy.
 
-<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–636</a> (<a href="?chapter=43#book-table-43-1">Table 43-1</a>); <a href="?chapter=45#p670">Ch. 45 pp. 670–671</a>; Ham's 8e, p. 270</p>
+<p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–636</a> (<a href="?chapter=43#book-table-43-1">Table 43-1</a>); <a href="?chapter=45#p670">Ch. 45 pp. 670–671</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-172d42c25d100b9c49976bb4,mcq-ea5d2390c7896a41cfa7e3a6,mcq-8bb3225a8c4eb0919527c5c1,mcq-5324b8a6225029bff2dabcee">Asked 4x · 2024, 2023, 2021, 2020</a></p>
 
 ## Drugs that raise the risk of falls
@@ -62,54 +60,64 @@ When alcohol came before the fall, traumatic brain injury is twice as prevalent 
 | Benzodiazepines<br>Z-drugs such as zolpidem<br>Antipsychotics | **Yes** | Z-drugs cause harms similar to those of benzodiazepines, including falls and fractures<span class="study-source-link"> (Beers, 2023)</span>. |
 | Anticholinergics | **Yes** | After a fall or a fracture, avoid these and the psychoactive drugs above unless there is no safer alternative<span class="study-source-link"> (Beers, 2023)</span>. |
 | Diuretics such as furosemide<br>Antiarrhythmics such as amiodarone | **Yes** | Suspect them in a fall on the way to the toilet at night. Both can cause dizziness.<br>A diuretic just started or changed in dose: the risk stays raised until day 21. Long-term use of a diuretic does not raise it<span class="study-source-link"> (Kahlaee, 2018)</span>. |
-| Alpha-blockers such as terazosin | **Possibly** | They can lower the blood pressure on standing. |
+| Alpha-blockers such as terazosin | **Possibly** | They can lower the blood pressure on standing.<br>If he falls again and again, stop them; for the prostate only silodosin may stay<span class="study-source-link"> (STOPP version 3, 2023)</span>. |
 | Any antihypertensive just started or changed in dose | **Yes, at first** | The risk rises in the next **24 hours**, so ask what changed before the fall. With diuretics it stays raised until day 21. Long-term use does not raise it<span class="study-source-link"> (Kahlaee, 2018)</span>. |
 | Angiotensin-system blockers such as valsartan | **No** | There is evidence that they protect against falls. |
-| Anticoagulants such as **apixaban** | **No** | **Exam:** they were the drug that does not raise the risk of falling. Falls can make their bleeding complications more likely. |
+| Anticoagulants such as **apixaban** | **No** | **Exam:** a man of 83 on amiodarone, furosemide, apixaban and escitalopram fell on his way to the toilet at night.<br>Apixaban was the one of the four that does not raise the risk of falling. Falls can make their bleeding complications more likely. |
 
-When a patient has taken aspirin, valsartan, mirabegron and escitalopram for years, the **escitalopram** is the one that raises his risk of falls.
+**Exam:** When a patient has taken aspirin, valsartan, mirabegron and escitalopram for years, the **escitalopram** is the one that raises his risk of falls.
 
-After a fall avoid opioids too, **except for severe acute pain**, such as a fresh fracture: then the lowest dose that works, for a short time.
+After a fall or a fracture, avoid anticholinergics and the psychoactive drugs above unless there is no safer alternative<span class="study-source-link"> (Beers, 2023)</span>. After a fall avoid opioids too, **except for severe acute pain**, such as a fresh fracture: then the lowest dose that works, for a short time.
 
 **Neuropathic pain after falls:** when it sits in one place, capsaicin cream avoids tablets that make him drowsy. Below a creatinine clearance of 30 mL/min avoid duloxetine.
 
-### Orthostatic hypotension
+<p class="section-sources">Sources: <a href="?chapter=43#p634">Hazzard pp. 634–636</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Harrison 22e, p. 180; Kahlaee et al., antihypertensives and falls, 2018</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3929e741ee0d01c333a58865,mcq-4cd9324a98a56ce5a20d1d9d">Asked 2x · 2025, 2020</a></p>
+
+## Orthostatic hypotension: a weak risk factor for falls
 
 Orthostatic hypotension is a sustained fall in blood pressure on standing, of at least **20 mm Hg systolic** or at least **10 mm Hg diastolic**. A systolic fall of only 10 mm Hg does not count.
 
-**Exam:** among the risk factors for falls it is a **weak** one.
+**Exam:** a woman of 96 has several risk factors for falls: which has the **weakest** link with falls? Orthostatic hypotension was credited. The link of old age, a past stroke or cognitive decline is stronger.
 
-<p class="section-sources">Sources: <a href="?chapter=43#p634">Hazzard pp. 634–636</a>; <a href="?chapter=74#p1147">Ch. 74 p. 1147</a>; <a href="?chapter=45#p673">Ch. 45 p. 673</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Harrison 22e, p. 180; Kahlaee et al., antihypertensives and falls, 2018</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3929e741ee0d01c333a58865,mcq-4cd9324a98a56ce5a20d1d9d">Asked 2x · 2025, 2020</a></p>
+<p class="section-sources">Sources: <a href="?chapter=45#p667">Ch. 45 pp. 667–668</a>; <a href="?chapter=43#p635">Hazzard p. 635</a> (<a href="?chapter=43#book-table-43-1">Table 43-1</a>)</p>
 
 <div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## After a fall: head CT, injuries and delirium
 
-After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury.
+### Head CT after a head injury: who gets it, and how fast
 
 **CT within 1 hour at any age**: he gets it with any one of these<span class="study-source-link"> (NICE NG232, 2023)</span>:
 
-- a GCS of 12 or less at first
-- a GCS below 15 after 2 hours
-- signs of a skull fracture
-- a seizure
-- a focal deficit
-- more than one vomiting
+- A GCS of 12 or less at first
+- A GCS below 15 after 2 hours
+- Signs of a skull fracture
+- A seizure
+- A focal deficit
+- More than one vomiting
 
-If you suspect an injury of the cervical spine from age 65, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
+After a head injury with loss of consciousness or amnesia, a patient aged 65 or over gets a head CT within 8 hours, or within the hour if he arrives more than 8 hours after the injury.
 
 He takes an anticoagulant, or an antiplatelet drug other than aspirin alone: **consider a head CT** within the same times even when none of these signs is present<span class="study-source-link"> (NICE NG232, 2023)</span>.
 
+If you suspect an injury of the cervical spine from age 65, CT of the neck is done within 1 hour<span class="study-source-link"> (NICE NG232, 2023)</span>.
+
+### After a long time on the floor
+
 Lying on the floor for **more than an hour** is associated with dehydration, kidney failure, pneumonia and skin damage. A patient who could not get up after a fall should practice rising from the floor, one movement at a time<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
-After a fall on the ward, look for injuries and for what brought the fall on, such as a new illness or delirium<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. If the patient became slow or inattentive in the hours or days before, test for **delirium** with the 4AT<span class="study-source-link"> (NICE CG103, 2023)</span>. A 4AT of 4 or more points, out of 12, suggests delirium. What the 4AT asks: [Delirium](?chapter=58s&focus=full).
+### What brought the fall on
 
-<p class="section-sources">Sources: NICE guideline NG232 (head injury, 2023); World Falls Guidelines, Age Ageing 2022; <a href="?chapter=58#p884">Ch. 58 p. 884</a></p>
+After a fall on the ward, look for injuries and for what brought the fall on, such as a new illness or delirium<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
-## Level of fall risk, and what each needs
+After a fall at night, think of urinary urgency and frequency, neuropathy and poor lighting. A fall shortly after standing up suggests orthostatic hypotension<span class="study-source-link"> (Ham's 8e, p. 270)</span>.
 
-### Falls in the past year
+If the patient became slow or inattentive in the hours or days before, test for **delirium** with the 4AT<span class="study-source-link"> (NICE CG103, 2023)</span>. A 4AT of 4 or more points, out of 12, suggests delirium. What the 4AT asks: [Delirium](?chapter=58s&focus=full).
+
+<p class="section-sources">Sources: NICE guideline NG232 (head injury, 2023); World Falls Guidelines, Age Ageing 2022; <a href="?chapter=58#p884">Ch. 58 p. 884</a>; Ham's 8e, p. 270</p>
+
+## Level of fall risk (low, intermediate, high), and what each needs
 
 Ask community-dwelling adults about falls in the **past 12 months**. Also check their balance and mobility.
 
@@ -129,14 +137,6 @@ Ask community-dwelling adults about falls in the **past 12 months**. Also check 
 
 ## Timed tests: what a slow time means
 
-### Timed Up and Go
-
-The **Timed Up and Go (TUG)** is a simple screen that shows who needs an assessment of balance and gait. A slow time calls for that assessment. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
-
-**Exam:** The power of the TUG to predict falls in the community is limited, and no cut-point could be recommended. More than **12 seconds** calls for further evaluation<span class="study-source-link"> (Hazzard, p. 121)</span>.
-
-**Now:** Gait speed is preferred. The alternative is a TUG of more than 15 seconds, with mixed evidence<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
-
 **Tests of fall risk in the community**
 
 | The test | What he does | The result |
@@ -145,6 +145,16 @@ The **Timed Up and Go (TUG)** is a simple screen that shows who needs an assessm
 | Alternate Step Test | Places his feet in turn on an 18-cm step, eight steps as fast as possible | **More than 10 seconds** is impaired. |
 | Sit to Stand Test | Rises from a chair five times as fast as possible | **More than 12 seconds** is impaired. |
 | Short Physical Performance Battery (SPPB) | Standing balance, chair rise ability, and gait | 0–4 per test, total score 12 |
+
+### Timed Up and Go
+
+The **Timed Up and Go (TUG)** is a simple screen that shows who needs an assessment of balance and gait. A slow time calls for that assessment. <a href="?chapter=50s&amp;focus=full#walking-cutoffs">Walking tests by purpose</a>.
+
+**Exam:** The power of the TUG to predict falls in the community is limited, and no cut-point could be recommended. More than **12 seconds** calls for further evaluation<span class="study-source-link"> (Hazzard, p. 121)</span>.
+
+**Now:** Gait speed is preferred: below 0.8 m/s marks a raised fall risk. The alternative is a TUG of more than 15 seconds, with mixed evidence<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
+
+### Alternate Step Test, Sit to Stand Test and SPPB
 
 In the SPPB more points are better. A total of **8 or less** out of 12 is poor performance. A score below 10 points signals a risk of disability. What it measures: [Muscle Aging and Sarcopenia](?chapter=49s&focus=full).
 
@@ -155,22 +165,25 @@ In that study, with a cut-off of 10 seconds for the Alternate Step Test, sensiti
 ### Scores that do not measure fall risk
 
 - **Barthel Index:** independence in daily tasks.
+  - The **Barthel Index** has 10 items of basic self-care and mobility, 0 to 100 points in all, and 100 is full independence.
 - **Functional Independence Measure (FIM):** how much help he needs.
+  - The **FIM** has 18 items, 13 motor and 5 cognitive. Each gets 1 (total help) to 7 (complete independence), so 126 is the best result.
 - **Fried criteria:** frailty, when at least three of these five are present: slow gait, low activity, unintentional weight loss, exhaustion and weakness.
 - **T-score:** the risk of fracture.
+  - A **T-score** compares the patient's bone density with that of young adults. At −2.5 or below it is osteoporosis.
 
-The **Barthel Index** has 10 items of basic self-care and mobility, 0 to 100 points in all, and 100 is full independence. The **FIM** has 18 items, 13 motor and 5 cognitive. Each gets 1 (total help) to 7 (complete independence), so 126 is the best result. The items stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
-
-A **T-score** compares the patient's bone density with that of young adults. At −2.5 or below it is osteoporosis.
+The items of the Barthel Index and of the FIM stand in [Rehabilitation](?chapter=55s&focus=full#barthel-index-and-fim).
 
 <div hidden data-study-aid="Timed Up and Go" data-reader-metadata="study-aid"></div>
 
 <p class="section-sources">Sources: <a href="?chapter=43#p637">Hazzard p. 637</a> (<a href="?chapter=43#book-table-43-2">Table 43-2</a>); <a href="?chapter=8#p121">Ch. 8 p. 121</a>; <a href="?chapter=55#p827">Ch. 55 p. 827</a>; Hazzard pp. 759, 1193; World Falls Guidelines, Age Ageing 2022; Tiedemann et al., Age Ageing 2008; <a href="?chapter=49#p735">Ch. 49 p. 735</a>; <a href="?chapter=51#p759">Ch. 51 pp. 759</a>, <a href="?chapter=51#p760">760</a>; European consensus on sarcopenia (EWGSOP2), 2019; Inpatient rehabilitation and the FIM, 2011; FIM instrument manual, 2012</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-a95e9c5ca09aca36f108c948,mcq-041747d2188be93271d452d3">Asked 3x · 2026, 2024, 2023</a></p>
 
-## Examining gait, vision and strength
+## Examining gait, vision, strength and attention
 
 ### Gait patterns
+
+With age the walk becomes slower, with **shorter and wider steps**. This pattern predicts falls. The steps also vary more in time, and both feet stay on the ground longer (double support).
 
 **What his walk tells you**
 
@@ -179,13 +192,9 @@ A **T-score** compares the patient's bone density with that of young adults. At 
 | **Wide base**<br>Often looks down at his feet<br>Loses balance when he looks away<br>Does poorly in the dark<br>May take high steps and slap his feet down | Sensory ataxia | Lost position sense in the feet, as in **diabetic neuropathy** or vitamin B12 deficiency |
 | Shuffling, festination and freezing<br>Narrow base, flexed posture, low arm swing | Parkinsonian gait | Parkinson disease |
 | One leg swings outward, with the ankle in spastic equinovarus | Circumduction on one side | A lesion of one side of the brain, such as a stroke |
-| Both legs are stiff and cross each other | Scissoring | Cervical cord myelopathy |
-
-Compression of a single cervical root is something else: besides neck pain it commonly gives pain, sensory loss or weakness in the shoulder or arm.
+| Both legs are stiff and cross each other | Scissoring | Cervical cord myelopathy<br>Compression of a single cervical root is something else: besides neck pain it commonly gives pain, sensory loss or weakness in the shoulder or arm. |
 
 In the **Romberg test** he stands with his feet together and his eyes closed. A positive test suggests a loss of position sense, a vestibular disorder or both. If the fault is in position sense, he can correct himself with his eyes open.
-
-With age the walk becomes slower, with **shorter and wider steps**. This pattern predicts falls. The steps also vary more in time, and both feet stay on the ground longer (double support).
 
 ### Vision
 
@@ -193,22 +202,28 @@ Among visual deficits, **reduced contrast sensitivity** has strong evidence as a
 
 Poor contrast sensitivity and depth perception make him more likely to misjudge obstacles. So test both, and not only acuity<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
-### Strength and attention
+### Strength
 
 Weak knee extension raises the risk of falls. In care homes, weak ankle dorsiflexion is a major risk factor as well.
+
+### Walking and attention
 
 Walking is not fully automatic in older age: keeping balance takes extra thought. Older people who fall also do poorly on tests of **executive function and attention**. For executive function you can use part B of the Trail Making Test<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=43#p635">Hazzard pp. 635–636</a> (<a href="?chapter=43#book-table-43-1">Table 43-1</a>); <a href="?chapter=9#p147">Ch. 9 pp. 147–148</a>; Harrison 22e, pp. 130, 179; Gait, falls and Parkinson disease (required article, 2020), Table 4</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1075f6c0fed2b86a8c672639,mcq-7a1406b4b7eebfa0139f33f4">Asked 2x · 2023, 2021</a></p>
 
-## Falls that recur without a cause
+## Falls that recur without a cause in gait or balance: carotid sinus, arrhythmia
 
 A patient with recurrent falls and no obvious problem of balance or mobility can benefit from a specialist assessment. For unexplained falls, the further cardiovascular assessment is the same as for syncope, in addition to the multifactorial assessment<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
 
-One cause is cardioinhibitory **carotid sinus hypersensitivity**: carotid sinus massage stops the heart for 3 seconds or longer. When the patient also has unexplained dizziness, syncope or falls, a **pacemaker** reduces drop attacks, syncope and falls. A positive carotid sinus massage without symptoms does not call for a pacemaker.
+One cause is cardioinhibitory **carotid sinus hypersensitivity**: carotid sinus massage stops the heart for 3 seconds or longer.
+
+When the patient also has unexplained dizziness, syncope or falls, a **pacemaker** reduces drop attacks, syncope and falls. A positive carotid sinus massage without symptoms does not call for a pacemaker.
 
 A **carotid bruit** is something else. It does not make this diagnosis, and it forbids the test. Carotid sinus massage is also not done with carotid occlusion or heart block, or after a recent stroke or myocardial infarction.
+
+**Now:** a 2026 consensus no longer counts a bruit or stenosis as forbidding it, but the stroke risk is weighed first; a TIA or stroke in the past 3 months still forbids it.
 
 When you suspect an arrhythmia, for example because palpitations come before the falls, record long enough to catch a spell. A Holter suits events that come almost daily. For rarer ones, monitor for at least twice the usual interval between the events<span class="study-source-link"> (Harrison 22e, p. 161)</span>.
 
@@ -227,7 +242,7 @@ When you suspect an arrhythmia, for example because palpitations come before the
 | Severe visual impairment that cannot be corrected | **Home visit** by an occupational therapist, to make the home safe | In one trial it lowered falls by 41%. |
 | Cataract | Expedited **surgery on the first eye** | It lowered falls by **34%**. Surgery on the second eye lowered them by 32%, which was not significant.<br>Afterwards change the glasses for the operated eye by less than 0.75 diopter in either direction. |
 | Wears multifocals and is often outdoors | **Single-lens distance glasses** for outdoors, with counseling | They lowered falls by **40%**. In wearers who go out little, outdoor falls rose<span class="study-source-link"> (Haran, BMJ 2010)</span>. |
-| At home, with several risk factors | **A program that treats several risk factors at once:**<br>Medication adjustment<br>Home safety changes<br>Exercise<br>Education | **Exam:** tailored programs lowered the fall rate by 23% overall.<br>**This was compared with usual care or attention control**<span class="study-source-link"> (Cochrane review, 2018)</span>.<br>**Compared with advice or education alone:** no extra benefit. The fall rate was probably slightly higher<span class="study-source-link"> (Cochrane review, 2026)</span>.<br>Two very large trials within existing general practice services did not significantly reduce falls or fractures. |
+| At home, with several risk factors | **A program that treats several risk factors at once:**<br>Medication adjustment<br>Home safety changes<br>Exercise<br>Education | **Exam:** tailored programs lowered the fall rate by 23% overall. This was compared with usual care or attention control<span class="study-source-link"> (Cochrane review, 2018)</span>.<br>**Compared with advice or education alone:** no extra benefit. The fall rate was probably slightly higher<span class="study-source-link"> (Cochrane review, 2026)</span>.<br>Two very large trials within existing general practice services did not significantly reduce falls or fractures. |
 | Foot problems or unsafe shoes | **Podiatry**: orthoses, safe shoes, foot and ankle exercises, routine foot care | It can lower falls by 23%. |
 
 **What sounds right but does not prevent falls by itself**
@@ -240,12 +255,11 @@ When you suspect an arrhythmia, for example because palpitations come before the
 | Stopping a drug that raises fall risk | On its own this did not significantly lower falls over 6 to 12 months. |
 | Another hypnotic, such as zolpidem | Z-drugs also carry a risk of falls, confusion and fracture. |
 | Psychological treatment of fear alone | Most of these programs have not prevented falls. |
+| Hearing aids | Hearing aids are not on the book's list of what prevents falls. **Now:** in one trial, hearing aids with counseling lowered reported falls by 27% over 3 years<span class="study-source-link"> (Goman, 2025)</span>. |
 | A walker after a trip on a rug | **Exam:** it was a wrong choice, because the hazard stays. A walker is for a patient who needs more support than a cane gives. |
 | Tighter glucose control | Hypoglycemia is associated with more falls in older patients with diabetes. |
 
 ![Figure 43-4: Simulated street scene showing how bifocal lenses blur ground-level hazards (p. 640)](hazzard8e_ch43_figure43-4.webp)
-
-Hearing aids are not on the book's list of what prevents falls. **Now:** in one trial, hearing aids with counseling lowered reported falls by 27% over 3 years<span class="study-source-link"> (Goman, 2025)</span>.
 
 ### Exercise
 
@@ -269,10 +283,10 @@ Give frail patients closer supervision or a smaller group<span class="study-sour
 
 Exercise alone also works in Parkinson disease and in cognitive impairment. It does not lower falls in two groups:
 
-- long-term stroke survivors
-- patients recently discharged from hospital, in whom one home program **raised falls by 43%**; they may need education or other measures added to the exercise
+- Long-term stroke survivors. **Now:** after a stroke, balance exercises or tai chi are advised to lower falls<span class="study-source-link"> (AHA/ASA, 2026)</span>
+- Patients recently discharged from hospital, in whom one home program **raised falls by 43%**; they may need education or other measures added to the exercise
 
-### The home visit
+### The home visit by an occupational therapist
 
 The therapist looks for hazards, sets the priorities together with the patient, and follows up the changes. Typical changes are removing loose rugs and clutter, fitting grab bars and lighting the hall at night<span class="study-source-link"> (Ham's 8e, p. 274)</span>.
 
@@ -280,22 +294,22 @@ Removing hazards is not enough, because the effect seems to depend also on safer
 
 Offer the program to people at higher risk of falling; it did not lower falls in people not selected for risk<span class="study-source-link"> (Cochrane review, 2023)</span>.
 
-### Hypnotics and other drugs
+### Hypnotics and other drugs: review, insomnia, stopping a benzodiazepine
 
 Review his drugs, for example with the STOPPFall list of drugs that raise fall risk<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. Better still, do not start a centrally acting drug.
 
-For insomnia, avoid benzodiazepines, z-drugs, or other psychotropics, unless there is a clear pattern of addiction or the patient could not complete a withdrawal program.
+For insomnia, avoid benzodiazepines, z-drugs, or other psychotropics. The book leaves them only to a patient with a clear pattern of addiction, or who could not complete a withdrawal program. **Now:** if treatment without drugs fails, doxepin 3 or 6 mg, ramelteon or an orexin antagonist for a short time may be safer<span class="study-source-link"> (AGS, 2025)</span>.
 
 For insomnia, consider treatment without drugs. A patient who cannot fall asleep within about 20 minutes gets out of bed and returns only when able to sleep.
 
 Do not stop a benzodiazepine abruptly in a patient who is likely to be dependent. After a past withdrawal seizure, consider a taper in hospital. A patient who cannot tolerate further cuts can stay on the lower dose<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
-**If withdrawal comes during the change to a longer-acting drug**, go back to the first drug and taper that one.
+**Do not change an older patient to a longer-acting benzodiazepine before the taper:** the old liver clears it more slowly<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>. If withdrawal comes during such a change, go back to the first drug and taper that one.
 
 ### Vitamin D: at home, for bone, and in a care home
 
 - **At home:** It does not improve function or prevent falls, even in a patient who is deficient.
-- **For bone:** Recommend vitamin D daily to a patient at risk of deficiency, not to everyone<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. NICE advises it for bone and muscle health, not to lower falls<span class="study-source-link"> (NICE NG249, 2025)</span>.
+- **For bone:** Recommend vitamin D daily to a patient at risk of deficiency, but not to everyone to prevent falls<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. From age 75 it is suggested daily without a blood test, because it may lower mortality<span class="study-source-link"> (Endocrine Society, 2024)</span>. NICE advises it for bone and muscle health, not to lower falls<span class="study-source-link"> (NICE NG249, 2025)</span>.
 - **In a care home:** it may reduce falls in residential care residents, who commonly have deficiency.
 
 ### If fear of falling remains
@@ -307,7 +321,7 @@ If fear of falling remains after strength and balance exercises, consider cognit
 
 ## Preventing falls in hospital and in care homes
 
-### Who is at risk
+### Who is at risk, and the CaHFRiS screen for care homes
 
 Inpatients aged **65 and over**, and those aged 50 to 64 with underlying risks such as a recent stroke, are assumed to be at risk of falls. They automatically get a multifactorial assessment and interventions.
 
@@ -326,9 +340,9 @@ The risk is 0% with none of these factors and 100% with six or more.
 
 > Current practice (not the book): Exam: use tools with good predictive accuracy, and CaHFRiS to estimate a care-home resident's risk. Now: no prediction tools; fully assess every inpatient and resident aged 65 or over, or 50 to 64 with a risk factor. <span class="study-source-link">— NICE NG249, 2025</span>
 
-### What prevents falls in hospital and care homes
+### Programs that treat several risk factors at once
 
-**Programs that treat several risk factors at once**
+**In hospital and in a care home: what the program contains**
 
 | Where the patient is | What the program contains | What to know |
 |---|---|---|
@@ -358,12 +372,15 @@ Fall programs seem to work better when the team gives the treatment itself than 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How common falls are | Community: 32% to 40% from age 65, and 40% to 50% beyond age 75.<br>Care homes: 30% to 56%. Acute geriatric wards: up to 27%. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
-| Injury from falls | 10% to 15% of falls cause major injuries.<br>At age 65 and older, falls account for 14% of emergency admissions.<br>Minor injuries: 37% to 56% of falls. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
+| How common falls are | Community: 32% to 40% from age 65, and 40% to 50% beyond age 75.<br>Care homes: 30% to 56%.<br>Acute geriatric wards: up to 27%. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
+| Injury from falls | 10% to 15% of falls cause major injuries.<br>Minor injuries: 37% to 56% of falls.<br>At age 65 and older, falls account for 14% of emergency admissions. | <span class="study-source-link"><a href="?chapter=43#p633">p. 633</a></span> |
 | Where people fall | About one quarter to one half of falls happen away from home.<br>A fall on stairs doubles the risk of injury. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a>, <a href="?chapter=43#p637">p. 637</a></span> |
+| Risk factors, strong evidence | Advanced age, a history of falls, limits in daily activities, dementia or impaired cognition, stroke, Parkinson disease<br>Depression, fear of falling, a psychoactive drug, four or more drugs<br>Muscle weakness, poor reaction time, impaired gait and mobility, difficulty standing up, transferring, leaning or reaching, slow voluntary stepping, poor recovery after a push<br>Reduced peripheral sensation, reduced visual contrast sensitivity | <span class="study-source-link"><a href="?chapter=43#p635">p. 635</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
+| Risk factors, weak or no evidence | **Weak:** orthostatic hypotension, vestibular disorders or reduced vestibular function, home hazards, poor footwear, unsuitable glasses<br>**Little or none:** alcohol, NSAIDs, hazards outside the home | <span class="study-source-link"><a href="?chapter=43#p635">p. 635</a></span> · <span class="exam-chip">2021, 2020</span> |
 | Number of drugs | Four or more raise the risk of falls, with strong evidence. | <span class="study-source-link"><a href="?chapter=43#p635">p. 635</a></span> · <span class="exam-chip">2024</span> |
 | Psychoactive drugs | Benzodiazepines, antidepressants and antipsychotics raise the risk of falls two- to threefold.<br>They double the risk of hip fracture. | <span class="study-source-link"><a href="?chapter=43#p634">p. 634</a></span> · <span class="exam-chip">2025, 2024, 2020</span> |
-| Change of an antihypertensive | The risk of falls rises within 24 hours of a start or a change of dose.<br>Angiotensin-system blockers may protect. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> |
+| Change of an antihypertensive | The risk of falls rises within 24 hours of a start or a change of dose. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> |
+| Drugs that do not raise the risk | Angiotensin-system blockers such as valsartan may protect.<br>Anticoagulants such as apixaban do not raise it, but falls can make their bleeding complications more likely. | <span class="study-source-link"><a href="?chapter=43#p636">p. 636</a></span> · <span class="exam-chip">2025, 2020</span> |
 
 Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, from strong to little or none.
 
@@ -374,22 +391,25 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Screening in the community | Ask every older adult about falls in the past 12 months, and check balance and mobility. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
-| Timed Up and Go (TUG) | **Prediction:** no single cutoff reliably predicts community falls.<br>**Assessment:** over 12 seconds prompts evaluation.<br>**World Falls Guidelines:** over 15 seconds flags higher risk. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2026, 2023</span> |
-| Step test and chair test | Alternate Step Test: more than 10 seconds for eight steps is impaired.<br>Sit to Stand Test: more than 12 seconds for five rises is impaired.<br>Neither foresees well who will fall more than once: sensitivity 0.69 and 0.66, specificity 0.56 and 0.55<span class="study-source-link"> (Tiedemann, 2008)</span>. | <span class="study-source-link">[<a href="?chapter=43#p637">p. 637</a>]</span> · <span class="exam-chip">2024</span> |
+| Orthostatic hypotension | Systolic fall of at least 20 mm Hg, or diastolic of at least 10 mm Hg, on standing.<br>A systolic fall of only 10 mm Hg does not count.<br>Among the risk factors for falls it is a weak one. | <span class="study-source-link"><a href="?chapter=43#p635">p. 635</a>, <a href="?chapter=45#p667">Ch. 45, p. 667</a></span> · <span class="exam-chip">2024, 2021</span> |
+| Timed Up and Go (TUG) | **Prediction:** no single cutoff reliably predicts community falls.<br>**Assessment:** over 12 seconds prompts evaluation.<br>**World Falls Guidelines:** gait speed is preferred, below 0.8 m/s marks a raised fall risk. A TUG over 15 seconds flags higher risk. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a>, <a href="?chapter=8#p121">Ch. 8, p. 121</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2026, 2023</span> |
+| Step test and chair test | Alternate Step Test: more than 10 seconds for eight steps is impaired.<br>Sit to Stand Test: more than 12 seconds for five rises is impaired.<br>The book credits both with good predictive accuracy for falls.<br>In the study behind the cut-offs: Neither foresees well who will fall more than once: Alternate Step Test sensitivity 0.69 and specificity 0.56, Sit to Stand Test 0.66 and 0.55<span class="study-source-link"> (Tiedemann, 2008)</span>. | <span class="study-source-link">[<a href="?chapter=43#p637">p. 637</a>]</span> · <span class="exam-chip">2024</span> |
 | Short Physical Performance Battery (SPPB) | It tests standing balance, rising from a chair and gait.<br>Each part scores 0 to 4, for a total of 12.<br>More is better. A total of 8 or less is poor (EWGSOP2, 2019). | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Falls risk in hospital inpatients | It is assumed in everyone aged 65 and older, and at 50 to 64 with a risk factor such as a recent stroke.<br>They all get a full assessment. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Care home: the six risk items (CaHFRiS) | Mini-Mental State score below 17<br>impulsivity<br>poor standing balance<br>walking frame<br>a fall in the past year<br>and antidepressants and/or hypnotics or anxiolytics. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Care home: CaHFRiS, risk within 6 months | 0% with none of these items, 100% with six or more. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
 
 ### Prevention
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Exercise in the community | It cuts falls by 23%.<br>It works best with a strong challenge to balance and three or more hours a week.<br>Rapid stepping training cut falls by 52%. | <span class="study-source-link"><a href="?chapter=43#p638">p. 638</a></span> · <span class="exam-chip">2023</span> |
-| Exercise after a hospital stay | One home exercise program after discharge raised falls by 43%.<br>In subacute hospitals, balance and mobility programs prevented falls. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
+| Exercise after a hospital stay | One home exercise program after discharge raised falls by 43%. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
+| Exercise in hospital | In subacute hospitals, balance and mobility programs prevented falls. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
 | Home safety by an occupational therapist | Intensive visits can cut falls by 21%.<br>In high-risk groups they can cut them by 39%. | <span class="study-source-link"><a href="?chapter=43#p640">p. 640</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Cataract surgery | On the first eye it cuts falls by 34%.<br>On the second eye the reduction was similar (32%) but not significant. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025, 2021</span> |
-| Distance glasses outdoors | Single-lens glasses cut falls by 40% in active outdoor wearers of multifocals.<br>In one trial, vision assessment with treatment raised falls by about 50%. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025</span> |
-| Falls risk in hospital inpatients | It is assumed in everyone aged 65 and older, and at 50 to 64 with a risk factor such as a recent stroke.<br>They all get a full assessment. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
-| Care home: the six risk items | Mini-Mental State score below 17, impulsivity, poor standing balance, walking frame, a fall in the past year, and antidepressants and/or hypnotics or anxiolytics. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
-| Care home: risk within 6 months | 0% with none of these items, 100% with six or more. | <span class="study-source-link"><a href="?chapter=43#p637">p. 637</a></span> |
+| Distance glasses outdoors | Single-lens glasses cut falls by 40% in active outdoor wearers of multifocals. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> · <span class="exam-chip">2025</span> |
+| Other glasses | Multifocal or bifocal glasses blur hazards at ground level.<br>In one trial, vision assessment with treatment raised falls by about 50%. | <span class="study-source-link"><a href="?chapter=43#p639">p. 639</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=43#p633">Hazzard pp. 633–641</a> (<a href="?chapter=43#book-table-43-1">Tables 43-1</a>–<a href="?chapter=43#book-table-43-3">43-3</a>); <a href="?chapter=45#p669">Ch. 45, pp. 669–670</a>, <a href="?chapter=45#p675">p. 675</a>; <a href="?chapter=74#p1147">Ch. 74, p. 1147</a>; Tiedemann et al., Age Ageing, 2008 (sensitivity/specificity for ≥2 falls in 12 months at ≥10 s and ≥12 s).; <a href="?chapter=49#p735">Ch. 49 p. 735</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2fdd846e83242323d98210d5,mcq-3929e741ee0d01c333a58865,mcq-ebb48fc2c1941aee8ce92d21,mcq-a95e9c5ca09aca36f108c948,mcq-ff953c4f5cde2966a8ac98cc,mcq-172d42c25d100b9c49976bb4,mcq-041747d2188be93271d452d3,mcq-e71329f82512960352dd33a0,mcq-1075f6c0fed2b86a8c672639,mcq-ea5d2390c7896a41cfa7e3a6,mcq-c24f583e2f83fe771a93990b,mcq-8bb3225a8c4eb0919527c5c1,mcq-57c4cc79fa07a7e570f0a73b,mcq-7a1406b4b7eebfa0139f33f4,mcq-4cd9324a98a56ce5a20d1d9d,mcq-5324b8a6225029bff2dabcee">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -416,8 +436,8 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 ### Risk factors for falls
 
 - **How balance works:** Position sense travels by fast Ia and Ib fibers in the dorsal columns to the cerebellum. The vestibular system senses the position and acceleration of the head through cranial nerve VIII. Vision is the third sense that keeps us upright.
-- In the brain, the frontal cortex plans, starts and carries out movement. The basal ganglia help to start and suppress it, the cerebellum corrects errors, and the brainstem helps to hold posture.
-- The corticospinal and vestibulospinal tracts carry the messages to the muscles.
+  - In the brain, the frontal cortex plans, starts and carries out movement. The basal ganglia help to start and suppress it, the cerebellum corrects errors, and the brainstem helps to hold posture.
+  - The corticospinal and vestibulospinal tracts carry the messages to the muscles.
 - **Additional drug and metabolic culprits:** Review **anticonvulsants**, **opioids**, **over-the-counter older antihistamines**, and orthostasis-provoking agents (**alpha-blockers**, **nitrates**, **diuretics**). In diabetic patients taking **metformin**, remember **vitamin B12 deficiency** as a reversible cause of peripheral neuropathy.
 - **Footwear hazards:** Open-heeled shoes (flip-flops, open-heeled slippers) demand more coordination and increase falls, and worn-down soles increase slipping; recommend well-fitting, supportive (laced or Velcroed) shoes with good traction.
 - **Acute rise in falls as an atypical illness clue:** A sudden increase in fall frequency can signal an unrelated acute condition (such as acute appendicitis or a subdural hematoma), often accompanied by delirium—warranting a broad, delirium-style workup.
@@ -435,8 +455,8 @@ Table 43-1 (p. 635): every fall risk factor with the strength of its evidence, f
 - **Annual three-question screen:** Ask every older adult yearly (or after any fall): (1) *Have you fallen in the last year?*, (2) *Do you worry about falling?*, and (3) *Do you feel unsteady when standing or walking?* A "yes" to any item triggers multifactorial risk assessment (Fig. 27.1).
 - **Mandatory screens even without reported symptoms:** Measure **orthostatic BP** in every faller regardless of dizziness (asymptomatic orthostasis still precipitates falls) and administer a brief standardized **cognitive test** (MMSE, Mini-Cog, or MoCA) even when no memory loss is reported, so caregivers can be engaged for history and follow-through.
 - **Focused neurological and visual exam pearls:** **Tandem gait** is frequently abnormal in Parkinsonism, vestibular disorders, and peripheral neuropathy—not only cerebellar disease.
-- On the **pull test** (shoulders pulled firmly backward from a comfortable stance with a spotter behind), multiple backward steps or falling signals Parkinsonian postural instability.
-- **Visual field confrontation** is insensitive; refer to ophthalmology for suspected field defects or corrected visual acuity **worse than 20/40**.
+  - On the **pull test** (shoulders pulled firmly backward from a comfortable stance with a spotter behind), multiple backward steps or falling signals Parkinsonian postural instability.
+  - **Visual field confrontation** is insensitive; refer to ophthalmology for suspected field defects or corrected visual acuity **worse than 20/40**.
 - **Targeted ancillary testing and specialist referrals:**
   - *Peripheral neuropathy:* Check vitamin B12, fasting glucose or HbA1c, and SPEP with serum free light chains or UPEP (plus thiamine if suspected).
   - *Neuroimaging and syncope workup:* Image the brain for acute/subacute gait change, vascular Parkinsonism, or suspected **normal-pressure hydrocephalus (NPH)**—noting NPH often presents without the full classic triad, with gait impairment as the most common feature (confirm with pre-/post-lumbar puncture gait assessment).
@@ -484,7 +504,7 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 | **Gait** | Shuffling, en bloc turn, festination, bradykinesia | Parkinsonism (primary, vascular, drug-induced, or "Parkinson plus" disorder) |
 | **Gait** | Wide-based, cautious, "magnetic" gait with toes pointed outward | Frontal dysfunction mimicking Parkinsonian gait, normal-pressure hydrocephalus, cerebrovascular disease, vitamin B12 deficiency |
 | **Gait** | Steppage gait | Foot drop from peripheral neuropathy, radiculopathy, or stroke |
-| **Gait** | Trendelenburg gait | Contralateral hip abductor weakness from nerve entrapment, radiculopathy, or CNS lesion |
+| **Gait** | Trendelenburg gait | Weak hip abductors of the leg he stands on; the pelvis drops on the other side. From nerve entrapment, radiculopathy, or CNS lesion |
 | **Gait** | Circumduction | Stiff knee, spastic knee extensors from a CNS lesion |
 | **Gait** | Antalgic gait | Painful lower extremity |
 
@@ -500,9 +520,9 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 | **Rapid assessment** | Assess for bleeding, skin bruising, or edema |
 | **Rapid assessment** | Assess for injury (leg deformity, inability to move) |
 | **Rapid assessment** | Immobilize cervical spine before moving if any head injury is suspected |
-| **Secondary assessment** | Measure vital signs: sitting and standing BP, pulse, respirations, pulse oximetry, temperature, pain scale |
+| **Secondary assessment** | Measure vital signs: BP lying and standing (this Ham's list says sitting and standing), pulse, respirations, pulse oximetry, temperature, pain scale |
 | **Secondary assessment** | Check blood glucose |
-| **Secondary assessment** | Perform neurologic checks hourly × 4, then every 4 hours × 24 hours |
+| **Secondary assessment** | Perform neurologic checks hourly × 4, then every 4 hours × 24 hours.<br>**After a head injury** more often: every half hour until the GCS is 15 and for 2 hours more, then hourly for 4 hours, then every 2 hours<span class="study-source-link"> (NICE NG232, 2023)</span> |
 | **History** | Assess communication and obtain the patient's description of the fall |
 | **History** | Obtain witnesses' reports and describe the area where the patient was found |
 | **History** | Check whether an assistive device or human assistance was being used |
@@ -524,15 +544,15 @@ no: Nighttime falls -&gt; check urgency, neuropathy, lighting; new unsteadiness 
 | **Hospital and care-home evidence** | Programs that combine exercise, education, medication review, vitamin D, changes to the environment, walking aids and hip protectors reduce falls. | For almost every single intervention in nursing homes or hospitals, a Cochrane review found no evidence of an effect, including bed alarms, medication review and physiotherapy, mostly because the studies were of low quality.<br>Vitamin D does appear to lower falls in nursing-home residents, who are often deficient.<br>A broad **program to prevent delirium** may also lower falls in hospital. |
 
 - **Treating orthostatic hypotension:** Stop the drugs that cause it, or switch to another class. If it follows meals, give smaller meals more often. Compression stockings may ease symptoms a little.
-- **Fludrocortisone** can cause hypokalemia, leg edema and possibly worse heart failure.
-- **Midodrine**, an α1-agonist, can cause urinary retention in men.
-- **Droxidopa** is a norepinephrine prodrug; like fludrocortisone and midodrine, it raises the blood pressure when the patient lies down.
-- Midodrine lowers the number of vasovagal faints, but neither stockings nor drugs have been shown to **decrease falls**.
+  - **Fludrocortisone** can cause hypokalemia, leg edema and possibly worse heart failure. Do not give it in heart failure<span class="study-source-link"> (Ham's 8e, ch. 36)</span>.
+  - **Midodrine**, an α1-agonist, can cause urinary retention in men.
+  - **Droxidopa** is a norepinephrine prodrug; like fludrocortisone and midodrine, it raises the blood pressure when the patient lies down.
+  - Midodrine lowers the number of vasovagal faints, but neither stockings nor drugs have been shown to **decrease falls**.
 - **Assistive devices and orthotics:** Inspect fit, wear, and hand placement (borrowed devices are often mis-sized); set cane and walker handles to the **height of the break of the wrist**.
-- A **cane** adds proprioceptive ground feedback (helpful in neuropathy) and offloads a weak or painful limb.
-- **Front-wheeled walkers** are most common in geriatrics; **four-wheeled walkers** suit easily fatigued patients needing a seat or oxygen transport, but roll easily and require brake mastery—making them less appropriate for very unstable patients or dementia.
-- Use an **ankle-foot orthosis (AFO)** for foot drop (maintains dorsiflexion) and shoe inserts/orthotic shoes for plantar fasciitis or foot deformity.
-- **Osteoarthritis pain and deprescribing:** For OA-related gait impairment, use PT-directed or aquatic exercise, weight loss, **topical NSAIDs** (fewer systemic risks than oral NSAIDs), or short-term corticosteroid/hyaluronic acid injections; scheduled acetaminophen has questioned efficacy for knee/hip OA, and **opioids and tramadol** offer little to no benefit over nonopioid therapy or placebo for pain or function.
+  - A **cane** adds proprioceptive ground feedback (helpful in neuropathy) and offloads a weak or painful limb.
+  - **Front-wheeled walkers** are most common in geriatrics; **four-wheeled walkers** suit easily fatigued patients needing a seat or oxygen transport, but roll easily and require brake mastery—making them less appropriate for very unstable patients or dementia.
+  - Use an **ankle-foot orthosis (AFO)** for foot drop (maintains dorsiflexion) and shoe inserts/orthotic shoes for plantar fasciitis or foot deformity.
+- **Osteoarthritis pain and deprescribing:** For OA-related gait impairment, use PT-directed or aquatic exercise, weight loss, or **topical NSAIDs** (fewer systemic risks than oral NSAIDs). A corticosteroid injection can help for the short term. Ham's also offers hyaluronic acid; NICE and the ACR advise against it<span class="study-source-link"> (NICE, 2022; ACR, 2026)</span>.<br><br>Scheduled acetaminophen has questioned efficacy for knee/hip OA, and **opioids and tramadol** offer little to no benefit over nonopioid therapy or placebo for pain or function.
 - **Toileting, osteoporosis, and wearable alerts:** In facilities, prompt residents to the toilet every **2–3 hours** during the day and consider absorbent briefs to reduce anxious rushing. Use elevated fall risk as a trigger to screen and treat **osteoporosis**, and consider wearable **emergency response / accelerometer fall-detection systems** for patients living alone.
 - **Avoid routine hospital mobility restriction:** Bed rest and mobility restriction intended to prevent inpatient falls cause muscle atrophy and lasting **post-discharge mobility loss**; any restriction must be well justified and monitored for early discontinuation.
 

@@ -18,7 +18,7 @@
 
 ## Etiologic spectrum and geriatric red flags
 
-- **Four broad categories & frequency (pp. 315–316; Table 50-1):** Most UWL falls into **(1) malignancy**, **(2) chronic inflammatory or infectious disease**, **(3) metabolic disorders**, or **(4) psychiatric disorders**, frequently **multifactorial**. Across cohorts, **~1/4 (25%)** is malignant, **~1/3 (33%)** is nonmalignant organic disease, and the remainder stems from **psychiatric illness, medications, or idiopathic causes (up to 25%)** (p. 315).
+**Four broad categories & frequency (pp. 315–316; Table 50-1):** Most UWL falls into **(1) malignancy**, **(2) chronic inflammatory or infectious disease**, **(3) metabolic disorders**, or **(4) psychiatric disorders**, frequently **multifactorial**. Across cohorts, **~1/4 (25%)** is malignant, **~1/3 (33%)** is nonmalignant organic disease, and the remainder stems from **psychiatric illness, medications, or idiopathic causes (up to 25%)** (p. 315).
 
 **Causes of weight loss**
 

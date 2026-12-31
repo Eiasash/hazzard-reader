@@ -10,15 +10,13 @@
 
 <div hidden data-reader-metadata="part" data-part="Zoster"></div>
 
-## Is it zoster
+## Is it zoster: who gets it, pain and rash, when to test
 
 **Exam:** a picture of blisters in groups on red skin. What raises the risk? **Lupus.** Not a man's sex, not Asian origin, and not interferon-gamma, which strengthens the defense.
 
-**Who gets it:** old people, and everybody with impaired cellular immunity: HIV, lymphoma, leukemia, a transplant, lupus, drugs that suppress the immune system.
+**Who gets it:** old people, and everybody with impaired cellular immunity: HIV, lymphoma, leukemia, a transplant, lupus, drugs that suppress the immune system. Stress and an injury also raise the risk. Zoster is a little more common in women and in White people.
 
-Stress and an injury also raise the risk. It is a little more common in women and in White people. In 100 people 30 get it once in their life, and of those who reach 85 up to 50.
-
-**How often:** above age 65 about 10 to 14 people in 1000 get it each year.
+**How often:** above age 65 about 10 to 14 people in 1000 get it each year. In 100 people 30 get it once in their life, and of those who reach 85 up to 50.
 
 **He did not catch it from anybody.** But who never had chickenpox can catch chickenpox from his blisters.
 
@@ -26,7 +24,9 @@ Stress and an injury also raise the risk. It is a little more common in women an
 
 **The rash:** one side, one band. Red, blisters within 24 hours, dry crusts after 7 to 10 days, healed after 2 to 4 weeks. It sits most often on the trunk (T1 to L2) or the forehead (V1).
 
-In an old person it can be only a small patch, or a red rash without blisters. In immunosuppression new blisters come for more than a week. In others they stop after 1 to 4 days, at most after 7.
+**In an old person** the rash can be only a small patch, or a red rash without blisters.
+
+**How long new blisters come:** In immunosuppression new blisters come for more than a week. In others they stop after 1 to 4 days, at most after 7.
 
 **Sometimes the rash never comes** (zoster sine herpete), only the pain in one band.
 
@@ -39,11 +39,13 @@ In an old person it can be only a small patch, or a red rash without blisters. I
 
 ## Zoster of the eye, the face and the brain
 
-**The eye:** untreated it can go blind. Blisters on the tip or the side of the nose mean that the eye is probably involved. In the weeks and months after it a stroke can follow: think of it when the other side of the body gets weak.
+**The eye:** untreated it can go blind. Blisters on the tip or the side of the nose (**Hutchinson sign**) mean that the eye is probably involved. The virus can bring glaucoma, an ulcer on an insensitive cornea, uveitis, optic neuritis and a scarred lid.
 
-Blisters on the tip of the nose are the **Hutchinson sign**. The virus can bring glaucoma, an ulcer on an insensitive cornea, uveitis, optic neuritis and a scarred lid.
+In the weeks and months after zoster of the eye **a stroke can follow:** think of it when the other side of the body gets weak.
 
 **Facial palsy, with blisters in the ear or on the palate:** Ramsay Hunt syndrome. He can be dizzy and hear badly. Here **prednisone is added to the antiviral drug,** so that the face moves again. A painful Bell palsy in an old person strongly suggests zoster.
+
+**The brain:** fever with confusion or a seizure may be encephalitis. Intravenous acyclovir at once: table "Who gets what antiviral drug" below.
 
 **A weak arm or leg on the side of the band** can come from the virus too: it harms the muscles beside the band.
 
@@ -55,23 +57,23 @@ Blisters on the tip of the nose are the **Hutchinson sign**. The virus can bring
 
 **Exam:** a frail old woman with chronic lymphocytic leukemia, **not treated for it,** with a dense patch on one side and spots over the whole back. She gets **intravenous acyclovir, 10 mg/kg every 8 hours.** This equals 700 mg for a 70 kg adult.
 
-The leukemia and the spread are each a reason for the intravenous route. Prednisone can spread the virus further.
+**In the second case** the tablet and prednisone are wrong. The leukemia and the spread are each a reason for the intravenous route. Prednisone can spread the virus further.
 
-**Who gets what**
+**Who gets what antiviral drug, and by which route**
 
 | The patient | The drug |
 | --- | --- |
 | **Severe immunosuppression:** a transplant, cancer, above all lymphoma and leukemia. **Also when the rash is a single dermatome** | **Intravenous acyclovir, 10 mg/kg every 8 hours,** 7 to 10 days |
-| **Disseminated zoster:** blisters far from the dermatome | The same, intravenously |
+| **Disseminated zoster:** blisters far from the dermatome | The same (acyclovir 10 mg/kg every 8 hours), intravenously |
 | **Immunocompetent, rash for less than 72 hours** | One of these by mouth for 7 days: acyclovir 800 mg 5 times a day, valacyclovir 1 g or famciclovir 500 mg 3 times a day |
-| **More than 72 hours** | New blisters still come: the same tablets as in the row above (acyclovir, valacyclovir or famciclovir). All dry, no eye: nobody tested them (the tablets) so late, treat the pain. |
-| **Eye, or another nerve of the head** | The same tablets (acyclovir, valacyclovir or famciclovir), in the eye also after 72 hours. Eye pain, impaired vision or blisters on the nose: ophthalmologist **today.** Facial palsy: prednisone with the tablets. |
+| **More than 72 hours** | New blisters still come: the same tablets as in the row above (acyclovir, valacyclovir or famciclovir).<br>All dry, no eye: nobody tested the tablets so late, treat the pain. |
+| **Eye, or another nerve of the head** | The same tablets (acyclovir, valacyclovir or famciclovir), in the eye and in facial palsy also after 72 hours.<br>Eye pain, impaired vision or blisters on the nose: ophthalmologist **today.**<br>Facial palsy: prednisone with the tablets. |
 | **Mild immunosuppression** | The same tablets (acyclovir, valacyclovir or famciclovir) for 7 to 10 days |
 | **Fever with confusion or a seizure** | It may be encephalitis: **intravenous acyclovir at once,** within 6 hours |
 
 **The exam's tablet was acyclovir.** For an old patient the other two are easier, because he takes them less often and absorbs them better.
 
-**The virus is resistant to acyclovir** (rare in immunocompetent patients): intravenous foscarnet, 40 mg/kg every 8 hours until healed. It is often nephrotoxic, so he gets saline before and after each dose, and a lower dose in renal impairment.
+### Antiviral dose in renal impairment
 
 **First look at the kidneys.** Too much acyclovir or valacyclovir makes him confused, restless or hallucinating, and harms the kidneys.
 
@@ -82,7 +84,7 @@ The leukemia and the spread are each a reason for the intravenous route. Prednis
 | **Acyclovir, intravenous** | Above 50 | 10 mg/kg every 8 hours |
 | **Acyclovir, intravenous** | 25 to 50 | 10 mg/kg every 12 hours |
 | **Acyclovir, intravenous** | 10 to 25 | 10 mg/kg every 24 hours |
-| **Acyclovir, intravenous** | Below 10 | half of it (half of 10 mg/kg), every 24 hours |
+| **Acyclovir, intravenous** | Below 10 | half of 10 mg/kg, every 24 hours |
 | **Acyclovir, by mouth** | Above 25 | 800 mg 5 times a day |
 | **Acyclovir, by mouth** | 10 to 25 | 800 mg every 8 hours |
 | **Acyclovir, by mouth** | Below 10 | 800 mg every 12 hours |
@@ -91,22 +93,32 @@ The leukemia and the spread are each a reason for the intravenous route. Prednis
 | **Valacyclovir** | 10 to 29 | 1 g every 24 hours |
 | **Valacyclovir** | Below 10 | 500 mg every 24 hours |
 
+Intravenous acyclovir at 25: The label puts 25 in both bands.
+
 Famciclovir also needs a lower dose in renal impairment: look it up.
 
 **Intravenous acyclovir** runs over 1 hour, never as a bolus, with enough fluid by mouth or infusion. In obesity dose it by the ideal weight.
+
+**The virus is resistant to acyclovir** (rare in immunocompetent patients): intravenous foscarnet, 40 mg/kg every 8 hours until healed. It is often nephrotoxic, so he gets saline before and after each dose, and a lower dose in renal impairment.
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1727">Hazzard pp. 1727–1728</a>, Table 107-1; Harrison 22e, pp. 224, 852, 1485–1486, 1507; European encephalitis guideline, 2026; labels of acyclovir and valacyclovir.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ac1abd6998b64fa59be16762,mcq-c6b00b5d138b700320dd560b">Asked 2x · 2023, 2022</a></p>
 
 ## Zoster pain and postherpetic neuralgia
 
-**Exam:** all of these make lasting pain more likely, except one. Pain before the rash: yes. Severe pain: yes. Old age: yes. **The place on the chest (intercostal nerve): no.**
+**Exam:** all of these make lasting pain more likely, except one. Pain before the rash: yes. Severe pain: yes. Old age: yes. **The place on the chest (intercostal nerve): no.** A severe rash and zoster of the eye also make lasting pain more likely.
 
-A severe rash and zoster of the eye also make it more likely.
+### The pain that stays
 
 **Postherpetic neuralgia** is pain 90 days or more after the rash began. A bed sheet or the wind can hurt him (allodynia). He stops washing, sleeps badly, eats less and sees nobody.
 
 **What prevents it:** the vaccine. Antiviral tablets within 72 hours make the pain shorter. **Prednisone and an epidural block do not prevent it.**
+
+**The pain that stays: No amitriptyline and no nortriptyline** (not for the pain now either): they dry him out, make him sleepy, and the pressure falls when he stands up<span class="study-source-link"> (Beers, 2023)</span>. A patch of lidocaine may help the pain that stays.
+
+**Which drug for the pain that stays:** <a href="?chapter=68s">Summary of Pain Management</a> and the table from Ham's below (at the end of the page, open "More on this from Ham's Geriatrics").
+
+### The first weeks: skin and pain
 
 **The skin:** keep it clean and dry, so that no bacteria come on top. Cool compresses or calamine ease it and dry the blisters.
 
@@ -116,7 +128,7 @@ A severe rash and zoster of the eye also make it more likely.
 | --- | --- |
 | **Mild** | **Paracetamol, by the clock.** The book also allows a nonsteroidal drug; beside acyclovir or valacyclovir it can harm the kidneys. |
 | **Moderate or severe** | An opioid such as oxycodone |
-| **Still not enough, and he is healthy** | Prednisone 60 mg/day on days 1 to 7, 30 mg/day on days 8 to 14, 15 mg/day on days 15 to 21. **Never without the antiviral drug.** |
+| **Still not enough, and he is healthy** | Prednisone<br>60 mg/day on days 1 to 7<br>30 mg/day on days 8 to 14<br>15 mg/day on days 15 to 21.<br>**Never without the antiviral drug.** |
 | **Still not enough, or no steroid for him** | Gabapentin or pregabalin **in place of the opioid,** at a lower dose in renal impairment. Or one epidural block. |
 
 **An opioid and pregabalin or gabapentin together** can stop his breathing.
@@ -124,10 +136,6 @@ A severe rash and zoster of the eye also make it more likely.
 **For pain alone** prednisone may not suit him when he has osteoporosis, diabetes or hypertension, and in immunosuppression it can spread the virus. In facial palsy it is given so that the face moves again: weigh it there.
 
 **He gets pregabalin and now he sways, sleeps by day and his ankles swell?** It is the drug.
-
-**The pain that stays: No amitriptyline and no nortriptyline** (not for the pain now either): they dry him out, make him sleepy, and the pressure falls when he stands up<span class="study-source-link"> (Beers, 2023)</span>. A patch of lidocaine may help the pain that stays.
-
-**Which drug for the pain that stays:** <a href="?chapter=68s">Summary of Pain Management</a> and the table from Ham's below.
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1725">Hazzard pp. 1725–1728</a>; Harrison 22e, p. 1507; Forbes 2016; AGS Beers Criteria, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e2f476b23df1d76c68961d12">Asked 1x · 2021</a></p>
@@ -140,8 +148,9 @@ A severe rash and zoster of the eye also make it more likely.
 
 | The question | The answer |
 | --- | --- |
-| **From which age** | From 50. In Israel the basket pays from 65 when he has no background disease. |
-| **How many doses** | 2, with 2 to 6 months between them. The second is late? Just give it, never start again.<br>Together with the influenza, pneumococcal or Tdap vaccine it may be given too. |
+| **From which age** | From 50. In Israel the basket pays from 65 when he has no background disease.<br>In immunosuppression, now: Israel recommends it from age 18. |
+| **How many doses** | 2, with 2 to 6 months between them. The second is late? Just give it, never start again. |
+| **With other vaccines** | Together with the influenza, pneumococcal or Tdap vaccine it may be given too. |
 | **How well it protects** | 97% at ages 50 to 69.<br>**91% from age 70** in the two trials combined.<br>90% in frail adults.<br>In immunosuppression: 68% after a stem cell transplant, 87% in cancer of the blood, 91% in autoimmune disease. |
 | **Who must not get it** | Only who had a severe allergic reaction to it or to a part of it |
 | **He has a cold** | Give it. From 38 °C wait. |
@@ -150,9 +159,13 @@ A severe rash and zoster of the eye also make it more likely.
 
 > Current practice (not the book): Exam: in immunocompromised adults, decide on the recombinant zoster vaccine (RZV, Shingrix) case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
-**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, fatigue or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second. The arm hurts in 78%, muscle pain and fatigue come in 45% each, headache in 38%, fever in 21%.
+**Tell him before:** one in six cannot do his usual work for 1 to 3 days, from pain in the arm, fatigue or fever. Old and frail people feel it less. His reaction to the first dose is a poor guide to how he will feel after the second.
 
-**It lasts:** in the years 6 to 11 after it the vaccine still prevented 80% of zoster in people vaccinated from 50, and 73% in those vaccinated from 70. The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
+**How often:** The arm hurts in 78%, muscle pain and fatigue come in 45% each, headache in 38%, fever in 21%.
+
+The label warns of Guillain-Barré syndrome in the 42 days after vaccination; this is not a contraindication<span class="study-source-link"> (Shingrix label, 2026)</span>.
+
+**It lasts:** in the years 6 to 11 after it the vaccine still prevented 80% of zoster in people vaccinated from 50, and 73% in those vaccinated from 70.
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1728">Hazzard pp. 1728–1730</a>; Ministry of Health, zoster vaccine guide, April 2026; Strezova 2025; Shingrix label, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d99b606239fb4820b0b484db">Asked 1x · 2020</a></p>
@@ -175,43 +188,59 @@ A severe rash and zoster of the eye also make it more likely.
 
 **Every sexually transmitted disease:** test for HIV. Also in a long marriage.
 
-**Without any sign:** at least once in life up to 65, by some up to 75. Every year with a risk: injection drug use, a partner with HIV, of unknown state or who injects drugs, men who have sex with men.
+**Without any sign:** at least once in life up to 65, by some up to 75.
 
-**Which test:** the fourth-generation test, for antibodies and the p24 antigen. **Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** It turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
+**Every year with a risk:**
+
+- Injection drug use
+- A partner with HIV, of unknown state or who injects drugs
+- Men who have sex with men
+
+**Which test:** the fourth-generation test, for antibodies and the p24 antigen.
+
+**Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** The viral load turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
 
 **Positive?** A second test confirms it and tells HIV-1 from HIV-2. A quick test or a home kit sees only antibodies and misses more.
 
-**Start the treatment as soon as you can, at any number of CD4 cells.** An HIV specialist chooses the drugs. Old people take the tablets better than young ones, but their CD4 cells recover more slowly. Mostly it is an integrase inhibitor with one or two nucleoside drugs (NRTI). Without treatment AIDS comes 8 to 12 years after the infection.
+**He is at risk but not infected:** tablets before contact (PrEP) protect him. They were hardly tested in old people, and harm may be greater.
+
+### HIV treatment: when, with what, and the controls
+
+**Start the treatment as soon as you can, at any number of CD4 cells.** Without treatment AIDS comes 8 to 12 years after the infection. Old people take the tablets better than young ones, but their CD4 cells recover more slowly.
+
+**Which drugs:** An HIV specialist chooses the drugs. Mostly it is an integrase inhibitor with one or two nucleoside drugs (NRTI).
 
 **The exception: tuberculosis or cryptococcal meningitis.** Treat that infection first.
 
-- **Tuberculosis:** for some weeks when CD4 is 50 or more. Below 50 start the HIV treatment within 2 weeks of the tuberculosis drugs, but not in tuberculous meningitis<span class="study-source-link"> (Harrison 22e, p. 1420)</span>.
-- **Cryptococcal meningitis:** wait 4 to 6 weeks at any CD4, because earlier treatment raises mortality<span class="study-source-link"> (WHO, 2025)</span>.
+- **Tuberculosis:** for some weeks when CD4 is 50 or more, then add the HIV drugs to its treatment. Below 50 start the HIV treatment within 2 weeks of the tuberculosis drugs, but not in tuberculous meningitis<span class="study-source-link"> (Harrison 22e, p. 1420)</span>.
+- **Cryptococcal meningitis:** wait 4 to 6 weeks with the HIV drugs at any CD4, because earlier treatment raises mortality<span class="study-source-link"> (WHO, 2025)</span>.
 
-**Then:** after 6 to 12 months without virus, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less.
+**Then, in every patient, the controls:** after the first 6 to 12 months of treatment, when the virus cannot be found, and with CD4 cells above 350 to 500, the viral load every 6 months and the CD4 cells once a year or less.
+
+Harrison checks the CD4 cells every 3 to 6 months for the first 2 years<span class="study-source-link"> (22e, p. 1590)</span>.
 
 **The treatment is for life.** It does not remove the virus. As long as the virus cannot be found, he does not pass it on by sex.
+
+**New tablets against HIV make him gain weight,** and with it come hypertension, diabetes and a fatty liver. Advise food and movement on the first day.
+
+### Aging with HIV
 
 **Two ways of aging with HIV:** some diseases come years earlier (accelerated): thin bones, falls, frailty, some cancers. Others are simply more common (accentuated), above all heart disease.
 
 **The M's** put his care in order: Mind, Multimorbidity, Medications, Mobility, what Matters most to him, and as the sixth what is Modifiable.
 
-**From 50 on he counts as old**
+**From 50 on he counts as old: what to look at with HIV**
 
 | Look at | Why, and what to do |
 | --- | --- |
-| **Thinking** | Almost a fivefold risk. The MMSE misses it: take the **MoCA,** and ask about depression and alcohol. |
+| **Thinking** | Almost a fivefold risk of cognitive impairment. The MMSE misses it: take the **MoCA,** and ask about depression and alcohol. |
 | **His drugs** | A protease inhibitor raises atorvastatin by over 800%. Check every new drug, and vitamins too (HIV-druginteractions.org). |
 | **Heart** | From 40 a statin even at a low risk. **Pitavastatin 4 mg** disturbs the HIV drugs least. |
 | **Falls and bones** | At 45 to 65 he falls as often as others above 65. Train his strength, measure his bones. |
 | **Anal cancer** | It is more common. In good health consider looking for it. From 35, treating a high-grade precancer lowers the risk. |
 | **Bowel cancer** | Screen when he will live 10 years. This chapter alone accepts 5 to 7. |
 | **Who decides for him** | Often a partner or a friend, not the family. Write the name down early. |
-| What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
-
-**New tablets make him gain weight,** and with it come hypertension, diabetes and a fatty liver. Advise food and movement on the first day.
-
-**He is at risk but not infected:** tablets before contact (PrEP) protect him. They were hardly tested in old people, and harm may be greater.
+| **Loneliness, hunger, sex.** What can be changed | Nearly 60% of old people with HIV are lonely, and hunger is up to six times more common. Ask also about safe sex. |
 
 <p class="section-sources">Sources: <a href="?chapter=107#p1719">Hazzard pp. 1719–1724</a>, Figure 107-1; EACS 2024; REPRIEVE 2023; Palefsky 2022; ESC/EAS, 2025; Harrison 22e, pp. 1563, 1616.</p>
 
@@ -231,23 +260,23 @@ A severe rash and zoster of the eye also make it more likely.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Antiviral start window | Within 72 hours of the rash.<br>Later too in ophthalmic zoster, or while new vesicles form. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
+| Antiviral start window | Within 72 hours of the rash.<br>Later too in ophthalmic zoster, in facial palsy (Ramsay Hunt), or while new vesicles form. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
 | Oral antivirals for zoster | Acyclovir 800 mg five times daily for 7 days.<br>Or valacyclovir 1 g, or famciclovir 500 mg, every 8 hours.<br>Mild immune compromise: 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
-| Oral antivirals and the kidneys | Valacyclovir every 12 hours at a creatinine clearance of 30 to 49.<br>Oral acyclovir every 8 hours at 10 to 25. | <span class="study-source-link">drug labels</span> |
+| Oral antivirals and the kidneys | Valacyclovir every 12 hours at a creatinine clearance of 30 to 49.<br>At 10 to 29: 1 g every 24 hours. Below 10: 500 mg every 24 hours.<br>Oral acyclovir every 8 hours at 10 to 25.<br>Below 10: 800 mg every 12 hours. | <span class="study-source-link">drug labels</span> |
 | When zoster needs intravenous acyclovir | Severe immune compromise or dissemination: 10 mg/kg every 8 hours for 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> · <span class="exam-chip">2022</span> |
-| Intravenous acyclovir and the kidneys | Creatinine clearance above 50: every 8 hours.<br>25 to 50: every 12 hours. 10 to 25: every 24 hours.<br>The label puts 25 in both bands. | <span class="study-source-link">acyclovir injection label</span> |
+| Intravenous acyclovir and the kidneys | Creatinine clearance above 50: every 8 hours.<br>25 to 50: every 12 hours. 10 to 25: every 24 hours.<br>Below 10: half of 10 mg/kg, every 24 hours.<br>The label puts 25 in both bands. | <span class="study-source-link">acyclovir injection label</span> |
 | Zoster resistant to acyclovir | Foscarnet 40 mg/kg every 8 hours until healed. It harms the kidneys. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> |
 | Prednisone for acute zoster pain | A 21-day taper: 60, 30, then 15 mg/day, 7 days each, always with an antiviral.<br>It does not prevent postherpetic neuralgia. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a>, Harrison 22e, p. 1507</span> |
 | Postherpetic neuralgia | Pain 90 days or more after the rash starts.<br>Likelier with prodromal or severe pain, a severe rash or ophthalmic zoster, not with an intercostal site. | <span class="study-source-link"><a href="?chapter=107#p1725">p. 1725</a></span> · <span class="exam-chip">2021</span> |
 | Shingrix doses | 2 doses, 2 to 6 months apart.<br>Recommended from age 50. | <span class="study-source-link"><a href="?chapter=107#p1729">p. 1729</a></span> · <span class="exam-chip">2020</span> |
 | Zoster vaccine efficacy | 97% at ages 50 to 69.<br>91% at 70 or older.<br>It prevents postherpetic neuralgia too.<br>In immunosuppression: 68% after a stem cell transplant, 87% in cancer of the blood, 91% in autoimmune disease. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a>, <a href="?chapter=107#p1730">p. 1730</a></span> · <span class="exam-chip">2020</span> |
-| Meningococcal vaccine in adults | Only for those with risk factors, unlike influenza, pneumococcal and zoster vaccines. | <span class="study-source-link">CDC schedule, 2025</span> · <span class="exam-chip">2022</span> |
+| Meningococcal vaccine in adults (asked beside the zoster vaccine) | Only for those with risk factors, unlike influenza, pneumococcal and zoster vaccines. | <span class="study-source-link">CDC schedule, 2025</span> · <span class="exam-chip">2022</span> |
 
 ### HIV
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Routine HIV screening | Once between ages 13 to 15 and 64 to 65. One college goes up to 75.<br>Test at any age when there is a clinical clue. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1723">p. 1723</a></span> |
+| Routine HIV screening | Once between ages 13 and 64 (CDC) or 15 and 65 (USPSTF). One college goes up to 75.<br>Test at any age when there is a clinical clue. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1723">p. 1723</a></span> |
 | Early HIV infection | HIV-1 RNA turns positive 5 to 7 days before p24 antigen. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a></span> |
 | HIV treatment and monitoring | Start antiretroviral therapy at any CD4 count. Best outcomes with CD4 above 500.<br>Once suppressed after 6 to 12 months, with CD4 above 350 to 500: viral load every 6 months, CD4 once a year or less. | <span class="study-source-link"><a href="?chapter=107#p1720">p. 1720</a>, <a href="?chapter=107#p1721">p. 1721</a></span> |
 | Aging with HIV | Age 50 marks aging. Biological age runs about 5 years ahead.<br>Screen for bone loss and frailty. | <span class="study-source-link"><a href="?chapter=107#p1721">p. 1721</a></span> |
@@ -264,13 +293,13 @@ A severe rash and zoster of the eye also make it more likely.
 ### HIV in older adults: who is affected and why
 
 - **Higher progression after late diagnosis:** Because HIV is diagnosed later in older adults, more progress to AIDS or death (**53%**) compared with younger patients (**39%**).
-- **PrEP efficacy, regimens, and monitoring:** PrEP is **99% effective** in sexually active adults with multiple partners and inconsistent condom use, and **74% effective** in people who inject drugs and share equipment. Options include daily **tenofovir-based oral regimens** (emtricitabine/tenofovir disoproxil fumarate or emtricitabine/tenofovir alafenamide) or **every-other-month injectable cabotegravir**. Screen patients taking PrEP for **HIV, other sexually transmitted infections, and renal function every 3 months**.
+- **PrEP efficacy, regimens, and monitoring:** PrEP is **99% effective** in sexually active adults with multiple partners and inconsistent condom use, and **74% effective** in people who inject drugs and share equipment. Options include daily **tenofovir-based oral regimens** (emtricitabine/tenofovir disoproxil fumarate or emtricitabine/tenofovir alafenamide) or **every-other-month injectable cabotegravir**.<br><br>Now also lenacapavir, an injection twice a year<span class="study-source-link"> (EACS, 2026)</span>. Screen patients taking PrEP for **HIV, other sexually transmitted infections, and renal function every 3 months**.
 
 <p class="section-sources">Sources: Ham's 8e, p. 552</p>
 
 ### Starting and monitoring antiretroviral therapy
 
-- **Stopping opportunistic-infection prophylaxis:** Once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.
+- **Stopping opportunistic-infection prophylaxis:** Ham's: once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.<br><br>Harrison stops sooner, with the virus suppressed: *Pneumocystis* and toxoplasmosis after 3 months above 200. After toxoplasmic encephalitis it takes 6 months above 200; for *Mycobacterium avium* complex it stops at any CD4 count<span class="study-source-link"> (22e, pp. 1596, 1597, 1609, 1803)</span>.
 - **Severe Pneumocystis pneumonia, trimethoprim-sulfamethoxazole not tolerated:** pentamidine IV, or clindamycin with primaquine if G6PD is normal<span class="study-source-link"> (Harrison p. 1734)</span>.
 - **Medication-change coordination:** Because polypharmacy amplifies drug-interaction risk in older adults, consult the HIV specialist whenever any change in co-medications is planned.
 
@@ -307,7 +336,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 ### Complications outside the skin
 
-- **Expanded ophthalmic signs and sequelae:** **Hutchinson sign** encompasses zoster involving either the **nasal tip or nasal sidewall**, and together with eye redness strongly suggests herpes zoster ophthalmicus (LOE C). Beyond uveitis and glaucoma, ocular sequelae include **blepharitis, conjunctivitis, keratitis, corneal scarring, neurotrophic keratopathy** (predisposing to corneal abrasions, ulcers, and persistent epithelial defects), and **necrotizing retinitis**.
+**Expanded ophthalmic signs and sequelae:** **Hutchinson sign** encompasses zoster involving either the **nasal tip or nasal sidewall**, and together with eye redness strongly suggests herpes zoster ophthalmicus (LOE C). Beyond uveitis and glaucoma, ocular sequelae include **blepharitis, conjunctivitis, keratitis, corneal scarring, neurotrophic keratopathy** (predisposing to corneal abrasions, ulcers, and persistent epithelial defects), and **necrotizing retinitis**.
 
 <p class="section-sources">Sources: Ham's 8e, p. 504</p>
 
@@ -326,7 +355,7 @@ A severe rash and zoster of the eye also make it more likely.
 | --- | --- | --- |
 | **Ophthalmic zoster antiviral route** | Systemic **oral** antivirals for ophthalmic zoster, also with ocular involvement; IV acyclovir for severe immune compromise | Consider **IV antivirals** for all patients with **ocular involvement**, as well as immunosuppression, suspected meningitis, or sepsis (LOE D) |
 
-- **Complications overriding the 72-hour window:** Start systemic antivirals without delay regardless of rash duration when **neurologic complications** (e.g., Ramsay Hunt syndrome, meningoencephalitis) or **viral hepatitis** occur (LOE D).
+**Complications overriding the 72-hour window:** Start systemic antivirals without delay regardless of rash duration when **neurologic complications** (e.g., Ramsay Hunt syndrome, meningoencephalitis) or **viral hepatitis** occur (LOE D).
 
 **Antiviral treatment options for acute uncomplicated zoster in immunocompetent patients**
 
@@ -340,7 +369,7 @@ A severe rash and zoster of the eye also make it more likely.
 
 ### Pain: analgesics, corticosteroids and adjuvants
 
-- **Refractory PHN procedures:** In severe, refractory PHN, consider referral to a pain or neurosurgery clinic to evaluate **sympathetic nerve block**, **spinal cord stimulators**, or other interventional options (LOE C).
+**Refractory PHN procedures:** In severe, refractory PHN, consider referral to a pain or neurosurgery clinic to evaluate **sympathetic nerve block**, **spinal cord stimulators**, or other interventional options (LOE C).
 
 **Selected treatment options for postherpetic neuralgia (PHN)**
 

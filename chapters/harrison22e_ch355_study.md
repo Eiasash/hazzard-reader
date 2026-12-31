@@ -27,7 +27,7 @@ Identify the cause even when the complications look similar. Specific treatment 
 
 <p data-content-block="how-to-read"><strong>How to calculate the alcoholic hepatitis discriminant function (DF)</strong></p>
 
-- **Formula [pp. 2709–2710]:** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − upper limit of control PT, in seconds)**. Restrict glucocorticoids to **DF >32 without infection**; stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
+**Formula [pp. 2709–2710]:** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − upper limit of control PT, in seconds)**. Restrict glucocorticoids to **DF >32 without infection**; stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not confuse <strong>chronic HCV infection (~80%)</strong> with <strong>HCV progression to cirrhosis (~20–30% over 20–30 years)</strong>, or underestimate <strong>AMA sensitivity in PBC (~95%, not 20–40%)</strong>. Positive AMA with cholestasis establishes PBC (biopsy optional unless AMA-negative or overlap suspected), whereas <strong>MRCP</strong> is diagnostic for <strong>PSC</strong> (pp. 2710–2712).</p></div>
 

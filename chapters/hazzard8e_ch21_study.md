@@ -223,8 +223,8 @@ Ageism encompasses stereotypes, prejudice, and discrimination toward older adult
 | Category | Forms observed in daily life |
 | :--- | :--- |
 | Exposure to ageist messages (2 forms) | Jokes about old age or older people; messages portraying older adults or aging as unattractive or undesirable |
-| Interpersonal ageism (5 forms) | Assuming difficulty with phones or computers, hearing or seeing, or remembering or understanding;<br>assuming the person does nothing valuable;<br>insisting on helping with tasks they can do alone |
-| Internalized ageism (2 forms) | Believing that feeling lonely, depressed, sad, or worried is simply part of getting older |
+| Interpersonal ageism | Assuming difficulty with phones or computers.<br>Assuming difficulty hearing or seeing.<br>Assuming difficulty remembering or understanding.<br>Assuming the person does nothing valuable.<br>Insisting on helping with tasks they can do alone. |
+| Internalized ageism (2 forms) | Believing that feeling lonely is simply part of getting older;<br>believing that feeling depressed, sad, or worried is simply part of getting older |
 
 The first two rows count things that happen to the person sometimes or often; internalized ageism counts beliefs the person agrees with.
 
@@ -315,7 +315,7 @@ In Israel, 91.6% of older adults are satisfied with their home and 88.6% with th
 
 ## Book quirks
 
-- In Sexual health, the prose on p. 290 reverses the denominator wording printed on Figure 21-3 (p. 291).
+In Sexual health, the prose on p. 290 reverses the denominator wording printed on Figure 21-3 (p. 291).
 
 ## Key numbers
 

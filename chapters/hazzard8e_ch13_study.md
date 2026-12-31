@@ -179,7 +179,7 @@ Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 
 
 That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
 
-Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
+Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved. Close the gaps in rural areas and smaller hospitals, and link the places of care. Where geriatricians are few, train more of them, and train other professions in geriatrics.
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
 

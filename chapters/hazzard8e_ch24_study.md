@@ -211,7 +211,7 @@ Vitamin E comprises eight lipid-soluble antioxidants: α-, β-, γ-, and δ-toco
 
 ### Glucosamine and chondroitin
 
-The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against both (glucosamine and chondroitin) for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
+The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against glucosamine and chondroitin for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
 
 > Current practice (not the book): Exam: no glucosamine or chondroitin for osteoarthritis, except chondroitin for the hand, a conditional recommendation. Now: strongly against both, for the hand as well as the knee and hip. <span class="study-source-link">— ACR, 2026</span>
 
@@ -263,13 +263,15 @@ Typical dosing is 300 to 900 mg extract (0.8% valerenic acid) or 2 to 3 g dried 
 
 ### Black cohosh
 
+A 2012 Cochrane review analyzed 16 RCTs of black cohosh (median 40 mg a day, mean 23 weeks). It found insufficient high-quality evidence for menopausal symptoms, though newer trials reported composite gains over placebo.
+
+Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known drug interactions. However, **safety beyond 6 months is unknown**. Exercise caution whenever estrogen is contraindicated, such as in breast cancer history. Hepatotoxicity concerns lack strong evidence.
+
+The best-studied product is Remifemin, a 20-mg tablet containing 1 mg of 27-deoxyactein. Typical dosing is 1 to 2 tablets daily.
+
 **Black cohosh** (*Cimicifuga racemosa* or *Actaea racemosa*) contains triterpene glycosides (actein, cimicifugoside, 27-deoxyactein). It also contains fatty acids, caffeic and isoferulic acids, and isoflavones. Rather than acting as a phytoestrogen on luteinizing hormone (LH) receptors, it appears centrally active.
 
 Central neuromodulation via dopaminergic, GABAergic, and serotonergic pathways may be the mechanism. Its serotonergic effect may widen the thermoregulatory zone, as selective serotonin reuptake inhibitors (SSRIs) do.
-
-A 2012 Cochrane review analyzed 16 RCTs (median 40 mg/day, mean 23 weeks). It found insufficient high-quality evidence for menopausal symptoms, though newer trials reported composite gains over placebo. The best-studied product is Remifemin, a 20-mg tablet containing 1 mg of 27-deoxyactein. Typical dosing is 1 to 2 tablets daily.
-
-Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known drug interactions. However, **safety beyond 6 months is unknown**. Exercise caution whenever estrogen is contraindicated, such as in breast cancer history. Hepatotoxicity concerns lack strong evidence.
 
 ### Saw palmetto
 
@@ -492,7 +494,7 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 בנוסף נדרשת הדרכת מטופלים כרוניים על חשיבות יידוע הרופא והרוקח לפני התחלת כל תוסף או תכשיר ללא מרשם (סעיף ו׳2).
 
-**שימוש בתוספי תזונה וצמחי מרפא (DHS), אינטראקציות ותת־תיעוד במאושפזים בישראל.** שלושה מחקרי שאלונים במרכז רפואי אקדמי ציבורי בחיפה מדגימים עד כמה שכיח — ונדיר בתיעוד — השימוש ב־HDS בקרב מאושפזים בישראל:
+**שימוש בתוספי תזונה וצמחי מרפא (HDS), אינטראקציות ותת־תיעוד במאושפזים בישראל.** שלושה מחקרי שאלונים במרכז רפואי אקדמי ציבורי בחיפה מדגימים עד כמה שכיח — ונדיר בתיעוד — השימוש ב־HDS בקרב מאושפזים בישראל:
 - **שימוש יומיומי גבוה ופער בתיעוד<span class="study-source-link"> (2020)</span>:** במחקר פרוספקטיבי נבדקו 267 מאושפזים ב־3 מחלקות פנימיות בחיפה. מביניהם, **50.6%** נטלו HDS מדי יום. רובם (**53.7%**) נטלו יותר מתכשיר אחד. השימוש היה שכיח יותר במטופלים מבוגרים (`OR 1.02`, `p = 0.034`).
 - דיווח לרופאים נעשה ב־**42%** מהמטופלים, לרוב ביוזמת המטופל (**82.1%**). אף שדווח לרופאים על **41.8%** מהתכשירים, רק **11.9%** תועדו ברשומה הרפואית. תיעוד ויטמינים ומינרלים (**17.7%**) היה גבוה משמעותית מתיעוד צמחי מרפא (**2.9%**)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med, 2020</a>)</span>.
 - **אינטראקציות פוטנציאליות בין תרופות לתוספים<span class="study-source-link"> (2017)</span>:** מבין 927 מאושפזים שענו לשאלון, 458 (**49%**) דיווחו על שימוש ב־HDS. ל־**47%** מהמשתמשים (215) הייתה לפחות אינטראקציה פוטנציאלית אחת במהלך האשפוז. מבין האינטראקציות, **15%** היו בעלות משמעות קלינית פוטנציאלית. גיל מבוגר (`p = 0.002`) ומספר גבוה יותר של תרופות או תוספים נקשרו לאינטראקציות פוטנציאליות. הרופאים תיעדו רק **16.5%** מהתוספים שהיו מעורבים באינטראקציות<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med, 2017</a>)</span>.

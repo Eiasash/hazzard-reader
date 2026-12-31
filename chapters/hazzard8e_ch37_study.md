@@ -81,7 +81,7 @@ ED requires high arterial flow and shares key risk factors with cardiovascular d
 | **Chronic renal failure** | Causes ED via vascular disease and autonomic neuropathy;<br>many men with end-stage renal disease (ESRD) are severely hypogonadal.<br>Neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure. |
 | **Hypoxemic COPD** | Chronic obstructive pulmonary disease (COPD) with low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide; oxygen therapy may improve erectile function in some hypoxemic men. |
 | **Non-testosterone endocrine** | Hypercortisolemia, hypothyroidism (delayed ejaculation), and hyperthyroidism (premature ejaculation) are associated with low libido and ED. Normalizing thyroid status often improves function, taking up to 6 months after achieving a euthyroid state. |
-| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED,<br>whereas **2026 European Association of Urology (EAU) guidelines** find no proof it raises unassisted recovery.<br>**Pelvic radiation** causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
+| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED,<br>whereas **2026 European Association of Urology (EAU) guidelines** find no proof it raises unassisted recovery.<br><br>**Pelvic radiation** causes ED in up to 36% (Hazzard).<br>After radiation for prostate cancer: 34% at 1 year, 57% at 5.5 years<span class="study-source-link"> (EAU, 2026)</span>, up to 80% in Harrison<span class="study-source-link"> (22e, p. 756)</span>.<br><br>Peyronie disease (cavernosal fibrosis) impairs mechanics. |
 | **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight.<br>Smoking impairs smooth muscle and accelerates atherosclerosis;<br>heavy alcohol (> 3 drinks/day) is linked to ED. |
 | **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially selective serotonin reuptake inhibitors [SSRIs], venlafaxine, and tricyclics). |
 
@@ -123,7 +123,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 **Algorithm — evaluation and stepped management of erectile dysfunction (p. 551)**
 
 ```flow
-Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates?
+Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates, nicorandil, riociguat or vericiguat?
 yes: Do not give a PDE-5 inhibitor
 no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with alpha-blockers. Sildenafil and vardenafil need an empty stomach
 If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
@@ -170,7 +170,9 @@ Hazzard requires both of the following for a diagnosis of hypogonadism:
 
 Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
 
-Active prostate or breast cancer is a contraindication to testosterone. Use caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>. A baseline hematocrit of 48–50% calls for assessment, while **54% or more** rules out starting therapy — Maccabi and European Association of Urology (EAU), 2026.
+Active prostate or breast cancer is a contraindication to testosterone. Use caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>.
+
+Baseline hematocrit: Harrison does not start testosterone at **50% or more**<span class="study-source-link"> (22e, p. 3121)</span>. The European Association of Urology (EAU, 2026) calls 48–50% a relative and **54% or more** an absolute contraindication; between the two Harrison's limit holds: do not start.
 
 ### Trial evidence and limits of testosterone benefit
 
@@ -188,7 +190,7 @@ yes: This is hypogonadism. Testosterone improves libido, activity and ED modestl
 no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
 ```
 
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; Harrison 22e, p. 3121; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
 
 <div hidden data-reader-metadata="part" data-part="Dementia and consent"></div>
 
@@ -260,7 +262,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 ### Sexuality, sexual physiology, and aging men
 
-- **Longitudinal cohort patterns (ELSA):** In the English Longitudinal Study of Ageing (>6,200 adults aged 50–90), **39%** of sexually active men reported erectile dysfunction (ED), and unlike women, men became more concerned about sexual health as they aged. Erectile problems increase **10-fold** as men enter their sixties, yet erectile failure reflects age-associated disease or treatment rather than healthy aging itself.
+**Longitudinal cohort patterns (ELSA):** In the English Longitudinal Study of Ageing (>6,200 adults aged 50–90), **39%** of sexually active men reported erectile dysfunction (ED), and unlike women, men became more concerned about sexual health as they aged. Erectile problems increase **10-fold** as men enter their sixties, yet erectile failure reflects age-associated disease or treatment rather than healthy aging itself.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 286–287</p>
 
@@ -268,7 +270,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 - **Primary care prevalence and IIEF-5 grading:** In a convenience sample of male primary care patients, ED affected **40%–60%** by age 70, most of whom had never discussed it with their clinician.
 - The **IIEF-5** grades severity across five domains (erectile function, orgasmic function, sexual desire, intercourse satisfaction, overall satisfaction): **1–7** severe ED, **8–11** moderate ED, **12–16** mild–moderate ED, **17–21** mild ED, and **22–25** no ED.
-- **Medication burden and antihypertensive hierarchy:** Medication adverse effects may account for up to **25%** of all ED cases. Among antihypertensives, **clonidine** and **spironolactone** carry higher ED incidence, whereas **ACE inhibitors** and **ARBs** carry lower rates. Additional culprits beyond Hazzard's list include **antipsychotics** (typical and atypical), **fibrates** (and possibly statins), **acid-suppressing drugs** (**cimetidine**, **omeprazole**), and over-the-counter **antihistamines**.
+- **Medication burden and antihypertensive hierarchy:** Medication adverse effects may account for up to **25%** of all ED cases. Among antihypertensives, **clonidine** and **spironolactone** carry higher ED incidence, whereas **ACE inhibitors** and **ARBs** carry lower rates.<br><br>Additional culprits beyond Hazzard's list include **antipsychotics** (typical and atypical), **fibrates** (Ham's adds possibly statins, but in meta-analyses statins improved erections: EAU, 2026), **acid-suppressing drugs** (**cimetidine**, **omeprazole**), and over-the-counter **antihistamines**.
 - **Endocrine share and psychogenic terminology:** Fewer than **5%** of ED cases are caused by endocrine disorders (hypogonadism, hypothyroidism, hyperprolactinemia). Psychogenic ED correlates inversely with age, and what was formerly termed widower syndrome is now framed under **prolonged grief disorder (PGD)**.
 
 <p class="section-sources">Sources: Ham's 8e, p. 287</p>
@@ -318,8 +320,8 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 | --- | --- | --- |
 | **Morning total testosterone cutoff** | Cites trial cutoffs of **≤300 ng/dL** (meta-analysis), **<275 ng/dL** (Testosterone Trials), and **<10.5 nmol/L** (EMAS) | Morning fasting total testosterone **<264 ng/dL** remaining <264 ng/dL on **1–2 repeat tests** suggests hypogonadism |
 
-- **Androgen role, target level, and monitoring:** Even men with castrate testosterone levels can attain erections from vigorous direct penile stimulation, whereas fantasy-driven erections and **libido** are more androgen-dependent—so measure testosterone primarily when low libido is present.
-- Replacement formulations include intramuscular injections (testosterone enanthate or cypionate) and transdermal patches or gels, dosed to a mid-normal serum level of about **450 ng/dL**. <br><br>Obtain a **baseline PSA** before therapy; because elevations in **PSA or hematocrit** typically appear within the **first 6 months**, monitor both **every 3 months during the first year** while watching for polycythemia, prostate enlargement, and fluid retention.
+- **Androgen role, target level, and monitoring:** Even men with castrate testosterone levels can attain erections from vigorous direct penile stimulation. Fantasy-driven erections and **libido** are more androgen-dependent, so Ham's measures testosterone mainly when libido is low. Harrison<span class="study-source-link"> (22e, p. 3158)</span> and the European urologists<span class="study-source-link"> (EAU, 2026)</span> measure it in every man with erectile dysfunction.
+- Replacement formulations include intramuscular injections (testosterone enanthate or cypionate) and transdermal patches or gels, dosed to a mid-normal serum level of about **450 ng/dL**.<br><br>Obtain a **baseline PSA** before therapy. Because elevations in **PSA or hematocrit** typically appear within the **first 6 months**, Ham's monitors both **every 3 months during the first year**. Watch for polycythemia, prostate enlargement, and fluid retention.<br><br>Endocrine Society, 2018, and Harrison: hematocrit before, at 3 to 6 months, then yearly. PSA only if he chose screening, at age 55 to 69, or 40 to 69 at a higher risk of prostate cancer<span class="study-source-link"> (Endocrine Society, 2018)</span>.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 287, 289</p>
 
@@ -421,6 +423,6 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 <details class="study-self-check" data-check-key="37s:15"><summary>What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?</summary>
 
-<strong>Symptoms plus low morning testosterone on at least two occasions</strong> (<a href="?chapter=37#p552">p. 552</a>). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. A baseline hematocrit of 48–50% needs assessment. Do not start at 54% or higher (Maccabi and EAU, 2026).
+<strong>Symptoms plus low morning testosterone on at least two occasions</strong> (<a href="?chapter=37#p552">p. 552</a>). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. Do not start at a baseline hematocrit of 50% or more (Harrison). The EAU (2026) calls 48–50% a relative and 54% or more an absolute contraindication.
 
 </details>

@@ -25,9 +25,7 @@
 | **DLCO** | **Falls** | Capillaries are lost. Most air is at the top, most blood at the base. |
 | **Oxygen in the blood** | **Falls** | From 100 mmHg at 18 to 24 years to 89 mmHg from 65. Carbon dioxide stays normal. |
 
-**How fast:** FEV1 falls by 25 to 30 mL a year, starting from age 35 to 40, and by up to 60 mL a year after 70<span class="study-source-link"> (Sharma, 2006)</span>.
-
-**In the tissue and the defense**
+**In the tissue and the defense (immune system) of the lung**
 
 | What | With age |
 |---|---|
@@ -36,9 +34,11 @@
 | **Naive T cells** | Fall. A new pathogen meets a weak response, and innate immunity answers with too much inflammation. |
 | **Cilia** | Move less, so mucus and bacteria stay longer. |
 
-**Exam:** less elastin was right. Fewer memory T cells, faster cilia and a higher DLCO were wrong (2026).
+**Exam:** on what is true of breathing with age, less elastin was right. Fewer memory T cells, faster cilia and a higher DLCO were wrong (2026).
 
-**Exam:** "the total capacity falls" was wrong, and the falling ratio was right (2024). The chapter on COPD lets the total capacity fall, this chapter keeps it.
+**Exam:** on spirometry in the old, "the total capacity falls" was wrong, and the falling ratio was right (2024). The chapter on COPD lets the total capacity fall, this chapter keeps it.
+
+**How fast:** FEV1 falls by 25 to 30 mL a year, starting from age 35 to 40, and by up to 60 mL a year after 70<span class="study-source-link"> (Sharma, 2006)</span>.
 
 **Many people never feel it.** Whoever starts from a low peak in youth reaches the limit of symptoms earlier, and much COPD begins that way. Smoke, dirty air and repeated injuries make the slope steeper.
 
@@ -47,11 +47,13 @@
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1231</a>; <a href="?chapter=81#p1237">Ch. 81, pp. 1237–1238</a>; Harrison 22e, p. 2253; Sharma &amp; Goodwin, Clin Interv Aging, 2006.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b51ad3fe1826ffb8741047b1,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df">Asked 5x · 2026, 2024, 2023, 2022</a></p>
 
-## Why the lung ages, and COVID-19 in old age
+## Why the lung ages
 
 **Senescent cells** no longer divide, and they do not die either: their apoptosis falls. At first what they release calms the defense and helps wounds to heal. When it goes on, it keeps up inflammation and scarring. What they release has a name, the senescence-associated secretory phenotype (SASP).
 
-**What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
+**Senescence. What brings a cell there:** oxidative stress, short telomeres, damaged DNA, inflammation and mitochondrial stress. Telomeres are the caps of the DNA. They get shorter with each division, and some families are born with short ones.
+
+### COVID-19, and the defense in old age
 
 **COVID-19 shows both halves of the old defense.** Few T and B cells clear the virus slowly, and the innate defense floods the lung. Shadows on both sides can go on to acute respiratory distress syndrome (ARDS), clotting in the small vessels (DIC) and failure of many organs.
 
@@ -73,11 +75,23 @@
 2. **DLCO** when he is more breathless than his spirometry explains, or when the total capacity is low although his muscles are strong.
 3. **High-resolution CT** when crackles, a low total capacity or a low DLCO point to the lung tissue. A plain X-ray rarely names the disease.
 
-**Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden: salbutamol 4 to 6 hours, ipratropium 12, formoterol or salmeterol 24, tiotropium 36 to 48. Indacaterol, vilanterol and olodaterol are stopped 36 hours before. Inhaled steroids go on.
+**Before a spirometry for the diagnosis** he stops his bronchodilators, or a reversible obstruction stays hidden. How long before the test:
 
-**Weigh the risk of a spirometry first** in the first 4 weeks after an operation on brain, chest or abdomen, in the first week after an infarction or an eye operation, and, among others, with a pneumothorax, an unstable heart, coughing of blood, or suspected tuberculosis<span class="study-source-link"> (ATS and ERS, 2019)</span>.
+- Salbutamol: 4 to 6 hours
+- Ipratropium: 12 hours
+- Formoterol or salmeterol: 24 hours
+- Indacaterol, vilanterol or olodaterol: 36 hours
+- Tiotropium: 36 to 48 hours
 
-**What the pattern says**
+Inhaled steroids go on.
+
+**Weigh the risk of a spirometry first:**
+
+- in the first 4 weeks after an operation on brain, chest or abdomen
+- in the first week after an infarction or an eye operation
+- and, among others, with a pneumothorax, an unstable heart, coughing of blood, or suspected tuberculosis<span class="study-source-link"> (ATS and ERS, 2019)</span>.
+
+**What the pattern of the lung tests says**
 
 | What you find | Think of |
 |---|---|
@@ -101,12 +115,16 @@
 
 IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most common interstitial lung disease, and more common after 60. About 50 to 200 in 100,000 people have it. The diagnosis often comes late.
 
+**IPF: how to recognize it**
+
 - **He tells you:** slowly more breathless on effort, a dry cough.
 - **You hear** fine crackles at both bases. In advanced disease the oxygen is low, and he may have cyanosis or clubbing.
 - **Lung function:** TLC and DLCO are low. FEV1 and FVC fall together, so the ratio does not fall.
 - **CT decides:** fine lines and **honeycombing** under the pleura, worst at the bases, with bronchi pulled wide (traction bronchiectasis). The name of this pattern is usual interstitial pneumonia (UIP).
 
 ![Figure 80-2: Idiopathic pulmonary fibrosis on CT scan (p. 1232)](hazzard8e_ch80_figure-80-2_p1232.webp)
+
+**Against IPF** speak much ground glass, many small nodules, and disease that is worst in the upper lungs.
 
 **Before you call it idiopathic**
 
@@ -120,15 +138,21 @@ IPF turns the lung tissue slowly into scar, and nobody knows why. It is the most
 | Patches near the pleura that move from scan to scan | **Organizing pneumonia.** Prednisone helps when no drug, infection or other disease explains it. |
 | A smoker with thick bronchial walls and small nodules | **Smoking-related disease.** Stop smoking first. |
 
-**Against IPF** speak much ground glass, many small nodules, and disease that is worst in the upper lungs.
-
 **Refer him to a lung specialist.** The team there settles the diagnosis together.
+
+### Without complaints: a chance finding, and the family of a patient
 
 **Found by chance on CT:** changes in at least 5% of a lung zone on both sides, also when he lies prone, are an **interstitial lung abnormality**. Measure FVC, TLC and DLCO even when he feels well<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
-**The abnormality is a disease** when he coughs or is breathless from it, when FVC, TLC or DLCO is below normal, when it grows, when scars fill 5% of the lungs or more, or when the CT shows the pattern of IPF, however small.
+**The abnormality is a disease** in each of these cases:
 
-Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
+- when he coughs or is breathless from it
+- when FVC, TLC or DLCO is below normal
+- when it grows
+- when scars fill 5% of the lungs or more
+- or when the CT shows the pattern of IPF, however small.
+
+Then refer him. If none of this is there, repeat the CT after 2 to 3 years. Think of 12 months when the risk is high: older age, smoking, lung fibrosis in the family, a connective tissue disease, or scars on the CT.
 
 **In the family:** when two relatives have scarred lungs, offer a CT to their parents, brothers, sisters and children from age 50<span class="study-source-link"> (American Thoracic Society, 2025)</span>.
 
@@ -141,7 +165,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 | The treatment | What it does |
 |---|---|
-| **Nintedanib or pirfenidone** | **Slows** the loss of lung function. It does not mend the scar or ease the breathlessness now. It may lengthen life. |
+| **Nintedanib or pirfenidone** (antifibrotics) | **Slows** the loss of lung function. It does not mend the scar or ease the breathlessness now. It may lengthen life. |
 | **Prednisone, azathioprine and the like for months** | **Harm:** more illness and more deaths. |
 | **Antibiotics as prevention** | No gain. |
 | **Oxygen** | When the saturation is 88% or less. He can then do more. It is not proved to lengthen life in IPF. |
@@ -151,14 +175,16 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 **Exam:** palliative care joins early (2022). Prednisone with azathioprine and N-acetylcysteine brought more deaths and more hospital stays.
 
-**Exam:** diarrhea and nausea are side effects of these drugs, and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it. In the trials 21% stopped nintedanib because of side effects (15% on placebo) and 14.6% pirfenidone (9.6% on placebo).
+**Exam:** diarrhea and nausea are side effects of these drugs (nintedanib and pirfenidone), and not rarely a reason to stop them (2025). The drugs slow the disease, they do not halt it. In the trials 21% stopped nintedanib because of side effects (15% on placebo) and 14.6% pirfenidone (9.6% on placebo).
 
-**Nintedanib,** 150 mg twice a day:
+**Nintedanib,** 150 mg twice a day. **The first exacerbation** came later with it in one of two trials.
 
-- **The first exacerbation** came later with it in one of two trials.
+**What to watch with nintedanib:**
+
 - **Diarrhea** in 62% of patients, against 18% with placebo. Give fluids and loperamide at the first sign and watch the weight. If it goes on, 100 mg twice a day. Stop when he does not tolerate that either, or when severe diarrhea goes on.
 - **Bleeding:** watch him closely when he also takes a full anticoagulant, such as apixaban.
-- **Liver:** test it before the start, regularly in the first 3 months, and later from time to time. Stop the drug when ALT or AST is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them.
+- **Liver:** test it before the start, regularly in the first 3 months, and later from time to time.
+  - Stop the drug when ALT or AST is above 3 times the upper limit with jaundice or other signs of liver injury, or above 5 times without them.
   - Between 3 and 5 times without signs, pause it or give 100 mg twice a day.
 
 **Pirfenidone,** 801 mg three times a day, reached over 2 weeks:
@@ -166,11 +192,12 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 - **Rash in the sun:** sunscreen every day and clothes that cover the skin.
 - **14 days or more without it:** begin again with the 2 weeks of rising doses. After a shorter gap he goes on with his dose.
 - **Ciprofloxacin 750 mg twice a day** raises its level: 534 mg three times a day.
-- **Liver:** test it before the start, monthly for 6 months, then every 3 months. Stop the drug for good when ALT is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
+- **Liver:** test it before the start, monthly for 6 months, then every 3 months.
+  - Stop the drug for good when ALT is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
 
 **Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
 
-**When comfort matters more to him** than slowing the disease, he can stop. Tell him what he gives up. He needs no other drug in its place.
+**When comfort matters more to him** than slowing the disease, he can stop the antifibrotic. Tell him what he gives up. He needs no other drug in its place.
 
 **Oxygen:** at least 15 hours a day when the saturation at rest is 88% or less (the book asks for 16 hours in COPD), and for walking when it falls to 88% or less. The other limits: <a href="?chapter=81s&amp;focus=full#home-oxygen">Who gets oxygen at home</a>. Who needs more than 3 L/min while he walks outside gets portable liquid oxygen<span class="study-source-link"> (American Thoracic Society, 2020)</span>.
 
@@ -179,7 +206,9 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 ## IPF: course, and what to do when worse
 
-**About half of the patients are alive after 3 to 5 years,** and treatment slows the disease but does not halt it. FVC and DLCO at the diagnosis, after 6 and after 12 months show how fast it goes. The walking distance at the diagnosis does not tell the future.
+**About half of the patients are alive after 3 to 5 years,** and treatment slows the disease but does not halt it.
+
+**Follow-up of the disease.** FVC and DLCO at the diagnosis, after 6 and after 12 months show how fast it goes. The walking distance at the diagnosis does not tell the future.
 
 **When he gets worse**
 
@@ -190,13 +219,15 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 | Cough after meals, sour fluid when he lies down | **Reflux.** Treat it. |
 | Fever and new shadows while he takes immunosuppressants | **Infection first:** lavage of the lung before more drugs. |
 
-**In an acute exacerbation** give oxygen, and look for an infection, a clot and heart failure. Prednisone in a high dose for a short time is often given here, without proof that it helps. The harm above is that of months.
+**In an acute exacerbation** give oxygen, and look for an infection, a clot and heart failure. Prednisone in a high dose for a short time is often given here, without proof that it helps. The harm above, in the table of treatments, is that of months of prednisone.
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1231">Hazzard p. 1231</a>; Harrison 22e, pp. 2262, 2265; NICE guideline on IPF; Korean guideline on interstitial lung disease, 2026; British Society for Rheumatology, 2026; ATS, ERS, JRS and ALAT guideline, 2022.</p>
 
-## Other scarring lung diseases
+## Other scarring lung diseases: when to give nintedanib
 
-**Other scarring lung diseases** that get worse despite treatment get nintedanib too. Worse means two of three within a year, with no other cause: the symptoms, the CT, the lung function. For the lung function that is a loss of 5 points of predicted FVC or 10 points of predicted DLCO<span class="study-source-link"> (ATS, ERS, JRS and ALAT, 2022)</span>.
+Other scarring lung diseases that get worse despite treatment **get nintedanib too**.
+
+**Worse means** two of three within a year, with no other cause: the symptoms, the CT, the lung function. For the lung function that is a loss of 5 points of predicted FVC or 10 points of predicted DLCO<span class="study-source-link"> (ATS, ERS, JRS and ALAT, 2022)</span>.
 
 - **Rheumatoid arthritis, mostly scars:** an antifibrotic, and no prednisone for the lung. The drugs for the joints go on.
 - **Systemic sclerosis:** mycophenolate works as well as cyclophosphamide and is better tolerated. More than 10 mg of prednisone a day can bring on a renal crisis in a patient at high risk of one. When he gets worse, repeat the CT at once.
@@ -216,7 +247,9 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 | **A treated heart** | Lung and heart work together: treat heart failure. |
 | **Rehabilitation** | After an acute illness, for every old patient with a chronic heart or lung disease. He recovers slowly, and often not in full. |
 
-**Vaccines now, in Israel:** against pneumococcus one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later. RSV once, possible from age 60, or from 18 with a disease such as COPD.
+**Vaccines now, in Israel:** against pneumococcus one dose of the 20-valent instead of both, from 65, or from 18 with a chronic lung disease. Who had an older vaccine gets it too, at least a year later.
+
+**Respiratory syncytial virus (RSV), in Israel:** RSV once, possible from age 60, or from 18 with a disease such as COPD.
 
 **Abdominal obesity, breathless on the stairs, and normal tests of lung and heart:** the treatment is to lose some weight and train his strength, so that he keeps his muscle. It is not an inhaler.
 
@@ -236,8 +269,9 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Lung volumes with normal aging | Rise: residual volume and functional residual capacity.<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
-| What normal aging takes from the lung | FEV1 falls 25 to 30 mL/year, starting from age 35 to 40, and up to 60 after age 70.<br>Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
+| Lung volumes with normal aging | Rise: residual volume (RV) and functional residual capacity (FRC).<br>Fall: forced expiratory volume in 1 second (FEV1), forced vital capacity (FVC) a little less, their ratio, and gas transfer (DLCO).<br>Stay: total lung capacity (TLC). | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a></span> · <span class="exam-chip">2024, 2023, 2022</span> |
+| What normal aging takes from the lung: FEV1 | FEV1 falls 25 to 30 mL/year, starting from age 35 to 40, and up to 60 after age 70. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
+| What normal aging takes from the lung: oxygen in the blood | Mean arterial oxygen tension is 100 mmHg at ages 18 to 24 and 89 mmHg at 65 or older. | <span class="study-source-link">Sharma, 2006; <a href="?chapter=81#p1237">Ch. 81, pp. 1237</a>, <a href="?chapter=81#p1238">1238</a></span> |
 
 ### Diagnosis
 
@@ -246,15 +280,17 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years.<br>Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. Slow breathlessness and fine crackles on both sides fit it, but heart failure has crackles too<span class="study-source-link"> (Harrison 22e, p. 2326)</span>. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
-| Diarrhea with nintedanib | About 62%, against 18% with placebo.<br>Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
+| Idiopathic pulmonary fibrosis (IPF) | It is more common after age 60.<br>An estimated 50% are alive at 3 to 5 years. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> |
+| IPF: how to recognize it | Around 90% saturation in room air with a normal echocardiogram points to it, not to heart failure. Slow breathlessness and fine crackles on both sides fit it, but heart failure has crackles too<span class="study-source-link"> (Harrison 22e, p. 2326)</span>. | <span class="study-source-link"><a href="?chapter=80#p1231">p. 1231</a>, Harrison 22e, p. 2262</span> · <span class="exam-chip">2026, 2025, 2021</span> |
+| Diarrhea with nintedanib | About 62%, against 18% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
+| Stopping nintedanib because of side effects | Side effects made 21% stop it, against 15% with placebo. | <span class="study-source-link">nintedanib (Ofev) label, 2025</span> · <span class="exam-chip">2025</span> |
 
 ### Prevention
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Pneumococcal vaccine | From age 65, or from 18 with lung disease.<br>Exam: the 13-valent vaccine, then the 23-valent.<br>Now in Israel: one dose of the 20-valent instead of both. Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
-| Respiratory syncytial virus vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
+| Pneumococcal vaccine | Exam: the 13-valent vaccine, then the 23-valent, 6 to 12 months later.<br>Now in Israel: one dose of the 20-valent instead of both.<br>From age 65, or from 18 with lung disease.<br>Who had an older vaccine gets it too, at least a year later. | <span class="study-source-link">Ministry of Health vaccine guide 330, May 2025</span> |
+| Respiratory syncytial virus (RSV) vaccine in Israel | One dose can be given from age 60, by shared decision.<br>From 18 to 59, it is for chronic disease at high risk, such as chronic obstructive pulmonary disease (COPD). | <span class="study-source-link">Ministry of Health vaccine guide 380, August 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=80#p1229">Hazzard pp. 1229–1233</a>; <a href="?chapter=81#p1238">Chapter 81, p. 1238</a>; Harrison 22e, p. 2262; Sharma &amp; Goodwin, Clin Interv Aging 2006; nintedanib (Ofev) label, 2025; Ministry of Health pneumococcal vaccine guide 330, May 2025; Ministry of Health RSV vaccine guide 380, August 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d8222a690714331a4dd2ad76,mcq-b51ad3fe1826ffb8741047b1,mcq-86b262840f3c7de29023078e,mcq-e2505429368dfde81cea15ac,mcq-122d9fc74517c768b3d882c2,mcq-5687d58f50abb0a5affaee3d,mcq-72e3ae0b41e7da23ee8ad9df,mcq-91b98ca785a73e91ef64d8b4">Asked 8x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>
@@ -272,7 +308,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 | --- | --- | --- |
 | **Rate of age-related lung function decline** | FEV₁ falls about **30 mL/year** [[p. 1237](?chapter=81#p1237)]. Sharma &amp; Goodwin cite **25–30 mL/year** from ages 35–40, doubling to **60 mL/year** after age 70. | Alveolar lung function declines from the fourth decade at roughly **35–50 mL/year** |
 
-- **Blunted hypercapnic response and symptom burden:** Aging alters airway reactivity and reduces sensitivity to hypercapnia, impairing exercise tolerance and delaying recognition of obstructive exacerbations. Roughly **1 in 4** older adults report daytime- and sleep-related rhinitis and dyspnea, and **>30%** report cough overall.
+**Blunted hypercapnic response and symptom burden:** Aging alters airway reactivity and reduces sensitivity to hypercapnia, impairing exercise tolerance and delaying recognition of obstructive exacerbations. Roughly **1 in 4** older adults report daytime- and sleep-related rhinitis and dyspnea, and **>30%** report cough overall (Ham's text; its table below says 9%).
 
 **Physiologic changes in the respiratory system associated with aging**
 
@@ -299,7 +335,9 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 - **Geriatric rhinitis and rhinosinusitis:** Age-related nasal cartilage changes lengthen the nose and droop the tip, narrowing nasal airflow ("geriatric rhinitis"); total IgE falls with age, though atopic disease still occurs. <br><br>Rhinosinusitis is classified as **acute (<4 weeks)**, **subacute (4–12 weeks)**, and **chronic (>12 weeks)**. **Chronic rhinosinusitis (CRS)** affects **10%** of the general population and requires **≥2** symptoms for >12 weeks (nasal discharge, congestion/obstruction, facial pain/pressure, or reduced/lost smell). <br><br>Although nasal polyps peak at age **≥60 years**, older CRS patients more often report **loss of smell** and less rhinorrhea or obstruction; **60%** of CRS-with-polyps patients also have asthma (closely linked to severe eosinophilic late-onset asthma), nasal mucosal *Staphylococcus aureus* colonization reaches **73.2%**, otitis media is significantly linked to CRS in adults >50, and 2-year post-resection polyp recurrence is lower in older than younger adults (**11.6% vs 28.2%**).
 - **Common causes of rhinitis in older adults (Ham's Box 55.1):** Allergic, vasomotor, gustatory, nonallergic with eosinophilia, sleep apnea–treatment related, atrophic, systemic diseases (e.g., hypothyroidism), and medication-related (nasal decongestant cessation, aspirin especially with nasal polyps, erectile dysfunction drugs, antidepressants, antihypertensives).
-- **Rhinosinusitis and allergic rhinitis management:** Suspected viral rhinosinusitis (clear discharge) is managed with analgesics and **saline irrigation** (safe and effective vs placebo); reserve antibiotics for symptoms lasting **>7 days** or worsening. Topical intranasal decongestants should be used cautiously and only briefly in older adults (especially with hypertension or BPH). <br><br>For CRS, use saline irrigation and topical nasal steroids (more effective than saline, but risk epistaxis). <br><br>First-line allergic rhinitis therapy combines environmental control, intranasal glucocorticoids, and judicious **second-generation oral antihistamines** (watch anticholinergic effects; intranasal antihistamines may be combined with intranasal steroids); do **not** use oral leukotriene receptor antagonists as primary therapy.
+- **Rhinosinusitis and allergic rhinitis management:** Suspected viral rhinosinusitis (clear discharge) is managed with analgesics and **saline irrigation** (safe and effective vs placebo). Reserve antibiotics for symptoms lasting **10 days** or more, for worsening, or for a severe case.
+
+  Severe means fever above 38.9 °C with purulent discharge or nasal pain for at least 3 to 4 days in a row<span class="study-source-link"> (Hazzard p. 1672; Harrison 22e, p. 256)</span>. Ham's gives them after **more than 7 days**.<br><br>Topical intranasal decongestants should be used cautiously and only briefly in older adults (especially with hypertension or BPH).<br><br>For CRS, use saline irrigation and topical nasal steroids (more effective than saline, but risk epistaxis).<br><br>First-line allergic rhinitis therapy combines environmental control, intranasal glucocorticoids, and judicious **second-generation oral antihistamines** (watch anticholinergic effects; intranasal antihistamines may be combined with intranasal steroids); do **not** use oral leukotriene receptor antagonists as primary therapy.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 599–601, 603–604; <a href="?chapter=81#p1237">Hazzard Ch. 81, p. 1237</a>; Sharma &amp; Goodwin, Clin Interv Aging 2006</p>
 
@@ -317,12 +355,12 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 ### Pulmonary function tests, airflow, lung volumes and gas transfer
 
-- **PFT feasibility, timing, and interpretation:** Valid spirometry requires a tight mouthpiece seal and at least a **6-second** forced exhalation; **10%–20%** of older adults cannot complete valid maneuvers due to cognitive or physical limits. Standard PFTs take **15–30 minutes**, and Ham's recommends repeating them at least **annually** in chronic pulmonary disease (though cost-effectiveness data are lacking). <br><br>Interpret results using **age-specific z-scores** rather than fixed percentage cutoffs; a significant bronchodilator response is defined as a **≥10%** post-bronchodilator increase in FEV₁ or FVC. Respiratory muscle strength can be assessed via **maximal voluntary ventilation (MVV)**, **maximal inspiratory pressure (MIP)**, and **maximal expiratory pressure (MEP)**.
+- **PFT feasibility, timing, and interpretation:** Valid spirometry requires a tight mouthpiece seal and blowing until no more air comes. Ham's asks for at least **6 seconds**, ATS and ERS set no minimum time<span class="study-source-link"> (ATS and ERS, 2019)</span>. **10%–20%** of older adults cannot complete valid maneuvers due to cognitive or physical limits.<br><br>Standard PFTs take **15–30 minutes**, and Ham's recommends repeating them at least **annually** in chronic pulmonary disease (though cost-effectiveness data are lacking).<br><br>Interpret results using **age-specific z-scores** rather than fixed percentage cutoffs; a significant bronchodilator response is defined as a rise of FEV₁ or FVC after the bronchodilator by **≥10%** of the predicted value, not of his own first value: from 60% to 70% of predicted<span class="study-source-link"> (Harrison 22e, p. 2222)</span>.<br><br>Respiratory muscle strength can be assessed via **maximal voluntary ventilation (MVV)**, **maximal inspiratory pressure (MIP)**, and **maximal expiratory pressure (MEP)**.
 - **6-minute walk test (6MWT) and aging chest radiograph:** Use a measured straight corridor (comfortable shoes; walk—not run—as far as possible in 6 minutes while continuously monitoring heart rate and SpO₂, plus end-test SpO₂, dyspnea, fatigue, and distance) to evaluate treatment response and exertional oxygen needs. Because of respiratory muscle weakness and lower lung compliance, chest radiographs in normal older adults without COPD commonly show **increased lucency and diaphragmatic flattening**.
 
 <figure><img src="hams8e_ch55_figure-55-3_4d0bd3a7.webp" alt="Figure 55.3"><figcaption>Pulmonary function test interpretation algorithm using lower limits of normal (LLN; each decision box tests whether the index exceeds LLN) and hemoglobin-adjusted DLCO (Ham's 8e, Fig. 55.3, p. 603)</figcaption></figure>
 
-- **Pulmonary embolism (PE) evaluation and treatment (pulmonary vascular correlate):** D-dimer rises with age, lowering specificity in older adults; **age-adjusted D-dimer** improves utility in suspected PE, though it is less helpful in hospitalized patients or those with cancer or prior VTE. Assess pretest probability first with **Wells criteria** or the Geneva score; **CT pulmonary angiography (CTPA)** has largely replaced V/Q scanning (false positives occur in low pretest probability and false negatives in high pretest probability). <br><br>Select low-mortality-risk PE patients (**PESI class I–II** or **sPESI = 0**, with normal BP, no oxygen/pain-control need, no serious cardiopulmonary/hepatic/renal/cancer comorbidity, normal mental status, and no bleeding risk) can initiate **outpatient therapy**. Fixed-dose **DOACs** (apixaban, dabigatran, rivaroxaban) are preferred over warfarin for most patients (use caution in renal impairment and weight extremes), whereas **low-molecular-weight heparin** is recommended for cancer-associated PE.
+**Pulmonary embolism (PE) evaluation and treatment (pulmonary vascular correlate):** D-dimer rises with age, lowering specificity in older adults; **age-adjusted D-dimer** improves utility in suspected PE, though it is less helpful in hospitalized patients or those with cancer or prior VTE.<br><br>Assess pretest probability first with **Wells criteria** or the Geneva score; **CT pulmonary angiography (CTPA)** has largely replaced V/Q scanning (false positives occur in low pretest probability and false negatives in high pretest probability).<br><br>Select low-mortality-risk PE patients (**PESI class I–II** or **sPESI = 0**, with normal BP, no oxygen/pain-control need, no serious cardiopulmonary/hepatic/renal/cancer comorbidity, normal mental status, and no bleeding risk) can initiate **outpatient therapy**.<br><br>Fixed-dose **DOACs** (apixaban, dabigatran, rivaroxaban) are preferred over warfarin for most patients (use caution in renal impairment and weight extremes), whereas Ham's recommends **low-molecular-weight heparin** for cancer-associated PE. Now: a DOAC or low-molecular-weight heparin<span class="study-source-link"> (ASH, 2021)</span>; with an active gastrointestinal cancer favor the heparin<span class="study-source-link"> (Harrison 22e, p. 2163)</span>.
 
 **Wells clinical prediction score for pulmonary embolism**
 
@@ -336,7 +374,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 | **Hemoptysis** | 1.0 |
 | **Malignancy treatment (within 6 months) or palliative** | 1.0 |
 
-- **Wells PE probability bands:** **<2** = low probability; **2–6** = moderate probability; **>6** = high probability.
+**Wells PE probability bands:** **<2** = low probability; **2–6** = moderate probability; **>6** = high probability.
 
 **Asthma that gets worse:** read the drug list first. Beta-blockers can close the bronchi even as eye drops<span class="study-source-link"> (Harrison p. 2221)</span>. In asthma with nasal polyps that aspirin sets off, avoid aspirin and NSAIDs. Paracetamol and coxibs are generally tolerated<span class="study-source-link"> (Harrison p. 2227)</span>.
 
@@ -344,11 +382,11 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 | Therapy | Use | Effectiveness | Side effects | Examples |
 | --- | --- | --- | --- | --- |
-| **Short-acting β-adrenergic agonist (SABA)** | Rescue medication | Bronchodilator; effect may be reduced in older adults | Tachycardia, hypokalemia | Albuterol |
+| **Short-acting β-adrenergic agonist (SABA)** | Rescue medication. Now: in asthma not alone, but together with an ICS; preferred is ICS/formoterol as the reliever, by GINA<span class="study-source-link"> (Harrison 22e, pp. 2224, 2226)</span> | Bronchodilator; effect may be reduced in older adults | Tachycardia, hypokalemia | Albuterol |
 | **Inhaled corticosteroid (ICS)** | Maintenance / controller cornerstone | Reduces hospitalizations and mortality; may not be effective in neutrophilic-driven asthma | Candidiasis, hoarseness; osteoporosis and cataracts after many years of use | Beclometasone, budesonide, ciclesonide, fluticasone, mometasone, triamcinolone |
 | **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol, olodaterol |
 | **Long-acting muscarinic antagonist (LAMA)** | Add-on therapy to ICS/LABA | Effective bronchodilator useful in asthma–COPD overlap syndrome | Well tolerated in older adults | Tiotropium |
-| **Leukotriene receptor antagonist (LRA)** | Controller medication; not as effective as ICS | Improves symptoms, though less than in younger patients | Safe agent | Montelukast |
+| **Leukotriene receptor antagonist (LRA)** | Controller medication; not as effective as ICS | Improves symptoms, though less than in younger patients | Well tolerated, but linked to suicidal thoughts<span class="study-source-link"> (Harrison 22e, p. 2225)</span> | Montelukast |
 | **Anti-IgE** | Atopic asthma unresponsive to ICS/LABA and/or LAMA | Reduces exacerbations and ED visits; may be effective at advanced age | Adrenal insufficiency, increased risk of parasitic infections | Omalizumab |
 | **Biologics (anti-IL-5/5R, anti-IL-4R)** | Refractory asthma in selected patients | May be effective in select older atopic patients | Weigh risks and benefits | Mepolizumab, dupilumab |
 | **Systemic corticosteroids** | Acute exacerbations uncontrolled with ICS | — | Diabetes, weight gain, osteoporosis, glaucoma, myopathy | — |
@@ -407,8 +445,8 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 
 - **Aspiration prevention and oral care:** Oropharyngeal dysphagia increases with age (especially with neurologic disease, sedating drugs, or feeding tubes); poor oral care increases **gram-negative aspiration pneumonia** risk, and recurrent aspiration can remodel airways into **bronchiectasis**.
 - **Smoking cessation and vaping:** Use the **three-step model** (Ask, Advise with pharmacotherapy [NRT, varenicline, or bupropion] and behavioral support, Connect to post-visit support). Quitting "cold turkey" may outperform gradual reduction, yet 6-month abstinence is only **22%**; even multimodal strategies succeed in roughly **1 in 4** attempts, making repeated offers essential. Do **not** recommend **vaping** for cessation in older adults due to limited trial data and reports of acute lung injury.
-- **Vaccination updates:** Annual influenza vaccination lowers influenza infection by roughly **50%**. **RSV** vaccination is recommended for all adults **≥75 years** and high-risk adults aged **60–74 years** (may not require annual repeats). **Two COVID-19 doses** separated by roughly **4 months** are recommended for adults **≥65 years**. For pneumococcal vaccination, Ham's notes **PCV20 or PCV15** (and PPSV23 1 year later if immunocompetent, or **8 weeks** later if immunocompromised).
-- **Lung cancer care and screening:** Two-thirds of new lung cancer diagnoses occur in adults **>65 years**, and **80%** of lung cancer deaths occur at age **≥61 years**, yet older adults are less likely to be enrolled in trials or receive oncology referral, chemotherapy/immunotherapy, or surgery. Because ECOG and Karnofsky scores miss cognitive impairment and IADL loss, NCCN recommends a **Comprehensive Geriatric Assessment (CGA)** in older patients with cancer. <br><br>In **NLST** (~50,000 asymptomatic smokers aged 55–74 with ≥30 pack-years who quit ≤15 years prior), low-dose CT achieved a **20%** relative mortality reduction despite a **96%** false-positive rate for nonmalignant nodules. Based on subsequent data, **USPSTF** recommends annual low-dose CT screening for asymptomatic adults aged **50–80 years** with **≥20 pack-years** who currently smoke or quit within **15 years** and have no life-limiting comorbidity (note: Ham's printed Table 55.8 retains the earlier 55–77 year / ≥30 pack-year cutoffs).
+- **Vaccination updates:** Annual influenza vaccination lowers influenza infection by roughly **50%**. **RSV** vaccination is recommended for all adults **≥75 years** and high-risk adults aged **60–74 years** (may not require annual repeats).<br><br>Now in Israel, against RSV: one dose possible from 60, by shared decision, or from 18 with a high-risk disease. **Two COVID-19 doses** separated by roughly **4 months** are recommended for adults **≥65 years**.<br><br>Now in Israel, against COVID-19: one dose a year from 65; two doses, 6 months apart, from 75, or from 65 in an institution. For pneumococcal vaccination, Ham's notes **PCV20 or PCV15** (and PPSV23 1 year later if immunocompetent, or **8 weeks** later if immunocompromised). After PCV20 no PPSV23 is needed<span class="study-source-link"> (CDC, 2026)</span>. Now in Israel: one dose of PCV20.
+- **Lung cancer care and screening:** Two-thirds of new lung cancer diagnoses occur in adults **>65 years**, and **80%** of lung cancer deaths occur at age **≥61 years**, yet older adults are less likely to be enrolled in trials or receive oncology referral, chemotherapy/immunotherapy, or surgery.<br><br>Because ECOG and Karnofsky scores miss cognitive impairment and IADL loss, NCCN recommends a **Comprehensive Geriatric Assessment (CGA)** in older patients with cancer.<br><br>In **NLST** (~50,000 asymptomatic smokers aged 55–74 with ≥30 pack-years who quit ≤15 years prior), low-dose CT achieved a **20%** relative reduction in lung cancer mortality. But **96%** of the positive scans were no cancer: false alarms in 23.3% of the scans in a round<span class="study-source-link"> (Hazzard p. 1422)</span>.<br><br>Based on subsequent data, **USPSTF** recommends annual low-dose CT screening for asymptomatic adults aged **50–80 years** with **≥20 pack-years** who currently smoke or quit within **15 years** and have no life-limiting comorbidity (note: Ham's printed Table 55.8 retains the earlier 55–77 year / ≥30 pack-year cutoffs).<br><br>Now in Israel, lung screening: ages 60 to 74 with ≥20 pack-years, smoking now or quit within 15 years, every two years if normal<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 **Lung cancer screening criteria (Ham's Table 55.8)**
 
@@ -425,7 +463,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years.
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>שיקום ריאות בקהילה.</strong> משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה (לרבות לפני או אחרי ניתוח בטן או חזה), חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה, מושתלי ריאה וחולי ברונכיאקטזיות עם שתי התלקחויות בשנה או התלקחות אחת שהצריכה אשפוז. זכאים גם מטופלים עם סיבוכים נשימתיים לאחר זיהום ריאתי, כמו קורונה, שהצריך הנשמה וטיפול נמרץ, או שלאחר אשפוז נמצאו אצלם ערך FVC60% וכושר דיפוזיה נמוך מ-50%.</p>
+<p><strong>שיקום ריאות בקהילה.</strong> משרד הבריאות כולל פיברוזיס ריאתי בין המצבים המזכים בשיקום לפי ההתוויות. קבוצות נוספות כוללות חולי COPD בדרגה בינונית או קשה (לרבות לפני או אחרי ניתוח בטן או חזה), חולים עם יתר לחץ דם ריאתי עורקי, ממתינים להשתלת ריאה, מושתלי ריאה וחולי ברונכיאקטזיות עם שתי התלקחויות בשנה או התלקחות אחת שהצריכה אשפוז. זכאים גם מטופלים עם סיבוכים נשימתיים לאחר זיהום ריאתי, כמו קורונה, שהצריך הנשמה וטיפול נמרץ, או שלאחר אשפוז נמצאו אצלם ערך FVC של 60% וכושר דיפוזיה נמוך מ-50%.</p>
 
 <p>הסדנאות כלולות בסל וממומנות על ידי הקופה, לעיתים עם השתתפות עצמית סמלית. אפשר לבקש הפניה מרופא המשפחה או מרופא מומחה. גם סדנה המתקיימת בבית חולים יכולה להיות אמבולטורית. <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/">משרד הבריאות, שיקום ריאות, 08.12.2026, ״זכאות לשיקום ריאות״ ו״קבלת השירות״</a>.</p>
 <p><strong>מה קורה בשיקום.</strong> הצוות מעריך את תפקודי הריאה, מרחק ההליכה ואיכות החיים. בהתאם לתוצאות הוא מתאים אימון אירובי ואימון התנגדות בפיקוח ומשלב הדרכה על התלקחות, תזונה ותמיכה נפשית. תוכנית טיפוסית כוללת שניים עד שלושה מפגשים בשבוע במשך שמונה עד שנים עשר שבועות. בהערכה החוזרת מתאימים את העומס להתקדמות ולתסמינים. <a href="https://me.health.gov.il/rehabilitation/exercise-rights/rehabilitation-in-various-situations/pulmonary-rehablitation/">משרד הבריאות, ״תוכנית הטיפול המקיפה בשיקום ריאות״ ו״קבלת השירות״</a>.</p>

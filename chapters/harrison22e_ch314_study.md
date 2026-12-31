@@ -10,9 +10,9 @@ Shock results most commonly from impaired oxygen delivery in circulatory failure
 
 - **Cellular shift to anaerobic metabolism (pp. 2310, 2313):** Without sufficient oxygen, mitochondria cannot oxidize pyruvate in the Krebs cycle; lactate dehydrogenase converts pyruvate to **lactate** with minimal ATP yield. Because ATP-dependent ion pumps (e.g., Na⁺/K⁺ ATPase) consume **20–80%** of cellular energy, ATP depletion disrupts osmotic, ionic, and intracellular pH homeostasis, permitting **Ca²⁺ influx** that activates calcium-dependent phospholipases and proteases—triggering cell swelling, cell death, and inflammatory/microvascular cascades.
 - **Determinants of oxygen delivery (p. 2310):**
-  - `DO₂ = CO × CaO₂ = (HR × SV) × CaO₂`
-  - `SV ∝ (Preload × Contractility) / SVR`
-  - <span id="oxygen-content"></span>**Arterial oxygen content in shock:** `CaO₂ (mL/dL) = (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003)`
+  - `DO₂ = CO × CaO₂ = (HR × SV) × CaO₂`.
+  - `SV ∝ (Preload × Contractility) / SVR`.
+  - <span id="oxygen-content"></span>**Arterial oxygen content in shock:** `CaO₂ (mL/dL) = (Hb × 1.34 × SaO₂) + (PaO₂ × 0.003)`.
   - **Which constants?** For the ICU example use 1.39 for hemoglobin-bound oxygen and 0.0031 for dissolved oxygen. Keep the pair given in the question.
 - **Three progressive stages of shock (p. 2311):**
   1. **Compensated shock (preshock):** compensation keeps BP up, with no overt signs of significant organ dysfunction. In early sepsis, heart rate and CO rise. In early hemorrhage, SVR and heart rate rise. Labs may already show a mild rise in creatinine, troponin or lactate.
@@ -59,7 +59,7 @@ Early recognition is the first principle of shock care (Table 314-3, p. 2312). N
   3. **Skin:** Cold, clammy, mottled skin and delayed **capillary refill time (CRT)**.
 - **Bedside risk scores (p. 2313):**
   - **Shock Index (SI = HR / SBP):** Normal **0.5–0.7**; **SI >0.9** is more sensitive than HR or BP alone for identifying critical bleeding/transfusion need in hemorrhagic shock and predicts postintubation hypotension.
-  - **qSOFA.** Give a point for each finding. Count systolic pressure **≤100 mm Hg**, respiratory rate **≥22/min** and altered mentation (GCS <15). With suspected infection, **2 or more points** signal a higher risk of death or a prolonged ICU stay. [pp. 2291, 2313, 2320]
+  - **qSOFA.** Give a point for each finding. Count systolic pressure **≤100 mm Hg**, respiratory rate **≥22/min** and altered mentation (GCS <15). With suspected infection, **2 or more points** signal a higher risk of death or a prolonged ICU stay. [pp. 2291, 2313, 2320].
 - **Initial diagnostic panel (Table 314-4, p. 2313):** **Lactate** (hyperlactemia + **pH <7.35** = lactic acidosis; **serial lactates** track response to therapy), renal/liver tests (FENa/FEUrea for hypovolemia; ↑ALP suggests biliary sepsis), cardiac enzymes (ischemia, myocarditis, PE), CBC with differential (**initial Hb/Hct may be normal in active hemorrhage**), PT/PTT/INR, pregnancy test, urinalysis/sediment (+ blood, urine, sputum cultures), ABG (if hypoxemic; VBG assesses acidosis alone), **ECG** (arrhythmia, STEMI, **S₁Q₃T₃** in PE, **low voltage + electrical alternans** in tamponade), and **CXR** (pneumonia, pulmonary edema cephalization/septal thickening, pneumothorax; neither sensitive nor specific for PE -> chest CTA).
 - **Point-of-care ultrasound (POCUS; pp. 2313–2314):** Structured protocols (**RUSH, ACES, SESAME**) evaluate LV/RV size and function, pericardial tamponade, **IVC collapsibility** (collapsible at end-expiration in spontaneous breathing suggests low volume), pleural space (more sensitive than CXR for PTX), free abdominal fluid, and proximal DVT. Limitations: operator-dependent, does not replace formal echocardiography, and a 2018 international RCT (273 ED patients) found **no improvement in 30-day survival, fluid volume, or ICU/hospital LOS**.
 

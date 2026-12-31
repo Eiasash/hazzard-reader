@@ -78,7 +78,7 @@ Because up to **two-thirds** of patients require testing beyond history and exam
 | **Heart rate & hemodynamics** | — | **HR >85% predicted maximum**; **excessively high BP or hypotension** during exercise |
 | **Metabolic & cardiac markers** | — | **Early anaerobic threshold**;<br>**falling oxygen pulse** (oxygen consumption / HR, reflecting stroke volume);<br>**ischemic ECG changes** |
 
-*(CPET can also point toward a peripheral extraction deficit or metabolic/neuromuscular disease, p. 271.)*
+*(CPET can also point toward a peripheral extraction deficit or metabolic/neuromuscular disease.) [p. 271]*
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>CPET split: “V-D-H-B” (Lung) vs “H-A-B-O-I” (Heart)</strong></summary><div class="memory-hook-body"><ul><li><strong>Respiratory limitation:</strong> Maximal <strong>V</strong>entilation reached, ↑ <strong>D</strong>ead space, <strong>H</strong>ypoxemia, or <strong>B</strong>ronchospasm (p. 271).</li><li><strong>Cardiovascular limitation:</strong> <strong>H</strong>R &gt;85% predicted max, early <strong>A</strong>naerobic threshold, abnormal <strong>B</strong>P (too high or drops), falling <strong>O</strong>₂ pulse (stroke volume), or <strong>I</strong>schemic ECG changes (p. 271).</li></ul></div></details>
 

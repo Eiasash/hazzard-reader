@@ -39,7 +39,7 @@ Early metrics still miss long-term disability after discharge. A brief hospital 
 
 Chronological age alone cannot predict surgical risk or determine operative candidacy. Appropriately selected older patients can benefit from even high-risk operations. Frailty reflects physiologic decline and heightened vulnerability to stressors. **Frailty predicts perioperative morbidity and mortality better than age alone.**
 
-Preoperative frailty assessment should be comprehensive, efficient, and standardized. Importantly, frailty does not correlate with chronological age. It also may not correlate with the American Society of Anesthesiologists (ASA) physical status score.
+Preoperative frailty assessment should be comprehensive, efficient, and standardized. Importantly, age alone does not tell who is frail, although frailty becomes more common with age<span class="study-source-link"> (Harrison 22e, p. 3893)</span>. It also may not correlate with the American Society of Anesthesiologists (ASA) physical status score.
 
 Across cohorts and instruments, frail patients have higher in-hospital, 30-day, 90-day, and 1-year mortality. They also experience more complications, longer stays, and higher institutional discharge rates.
 
@@ -124,6 +124,8 @@ Older adults achieve better surgical outcomes within geriatric-focused health sy
 - Mentation
 - Mobility
 
+Multicomplexity is implicit in this patient population and not a separate M<span class="study-source-link"> (<a href="?chapter=29#p400">p. 400</a>)</span>.
+
 ## Geriatric co-management and tailored recovery pathways
 
 **Geriatric co-management is associated with shorter length of stay and fewer postoperative complications and deaths in older surgical patients.** The most established model is orthogeriatric care for hip fractures, structured in three ways:
@@ -152,7 +154,9 @@ Affected patients also experience longer hospital stays, more readmissions, and 
 
 Before surgery look for the risk factors: older age, comorbidity, and a Mini-Mental State Examination score below 25<span class="study-source-link"> (ESAIC, 2023)</span>. Confirming baseline cognition with an informant is essential. Give multicomponent nondrug prevention to every patient at risk, and no drug for routine prevention<span class="study-source-link"> (ESAIC, 2023)</span>.
 
-If nondrug measures fail to control delirium, use low-dose haloperidol for a short time; avoid benzodiazepines except in alcohol withdrawal<span class="study-source-link"> (ESAIC, 2023)</span>.
+If nondrug measures fail and the patient is in severe distress or a danger to himself or others, use low-dose haloperidol for a short time<span class="study-source-link"> (ESAIC, 2023; AGS, 2015)</span>.
+
+Take an ECG first, and never give it in Parkinson disease, dementia with Lewy bodies or a long QT<span class="study-source-link"> (MHRA, 2021)</span>. Avoid benzodiazepines except in alcohol or benzodiazepine withdrawal<span class="study-source-link"> (AGS, 2015)</span>.
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 
@@ -265,8 +269,8 @@ Minimally invasive surgery does not guarantee better long-term QOL. In laparosco
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Delirium after surgery | The most common complication, in up to half of patients.<br>Simple changes in care prevent up to 40%.<br>Even alone, it makes readmission within 30 days 2.3 times as likely. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
-| Drugs for postoperative delirium | No drug for routine prevention.<br>If nondrug measures fail: low-dose haloperidol for a short time. No benzodiazepines, except in alcohol withdrawal. | <span class="study-source-link">ESAIC 2023</span> |
+| Delirium after surgery | The most common complication, in up to half of patients.<br>After heart surgery the book gives 30% in one chapter<span class="study-source-link"> (p. 379)</span> and 15% pooled in another<span class="study-source-link"> (p. 389)</span>.<br>Simple changes in care prevent up to 40%.<br>Even alone, it makes readmission within 30 days 2.3 times as likely. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
+| Drugs for postoperative delirium | No drug for routine prevention.<br>If nondrug measures fail and he is in severe distress or a danger: low-dose haloperidol for a short time, after an ECG. Never in Parkinson disease, dementia with Lewy bodies or a long QT.<br>No benzodiazepines, except in alcohol or benzodiazepine withdrawal. | <span class="study-source-link">ESAIC 2023, AGS 2015, MHRA 2021</span> |
 | Cognitive decline after cancer surgery | At 3 months, from age 65: 12%.<br>Over age 75 or with major surgery: 18%. With a lower MMSE as well: 37%.<br>Major surgery meant anesthesia over 210 minutes. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
 
 ### Recovery

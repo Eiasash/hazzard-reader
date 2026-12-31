@@ -110,7 +110,7 @@ Sample mediastinal nodes for a tumor in the inner third of the lung even when im
 
 ### Anatomic staging and brain imaging
 
-Staging begins with chest and abdominal CT covering the liver and adrenal glands. **Positron emission tomography/computed tomography (PET/CT)** mainly evaluates mediastinal (N2) nodes in potentially resectable early NSCLC. It covers stages I–II and select IIIA disease, rarely helping if CT already shows metastases.
+Staging begins with chest and abdominal CT covering the liver and adrenal glands. **Positron emission tomography/computed tomography (PET/CT)** mainly evaluates mediastinal (N2) nodes in potentially resectable early NSCLC. It covers stages I–II and select IIIA disease, rarely helping if CT already shows metastases (book). Harrison prefers PET/CT for staging every NSCLC, and does it in SCLC too<span class="study-source-link"> (22e, p. 620)</span>.
 
 Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SCLC, stage III–IV NSCLC, or neurologic symptoms.
 
@@ -128,7 +128,7 @@ Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SC
 
 | Staging or physiologic category | Criteria or threshold | Clinical outcome or implication |
 | --- | --- | --- |
-| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative) | 5-year survival 68%–92% (IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`) |
+| Stage I NSCLC | T1a–T2a N0 M0 (`≤4 cm`, node-negative; IA1 `≤1 cm`, IA2 `>1–≤2 cm`, IA3 `>2–≤3 cm`, IB `>3–≤4 cm`). | 5-year survival 68%–92%. |
 | Stage II NSCLC | T2b N0 (`>4–≤5 cm`), T1a–T2b N1, or T3 N0 (`>5–≤7 cm` or chest wall invasion) | 5-year survival 53%–60% |
 | Stage III NSCLC | T3 N1–N3, T4 (`>7 cm` or mediastinal/great-vessel/spine invasion), or any N2–N3 | 5-year survival 13%–36% (IIIA, IIIB, IIIC) |
 | Stage IV NSCLC | M1a (contralateral lung or malignant effusion), M1b (single extrathoracic, IVA), or M1c (multiple extrathoracic, IVB) | 5-year survival `<10%` |
@@ -212,7 +212,9 @@ After resection of *ALK*-positive disease at stages IB to IIIA, give alectinib f
 
 ### Stage III management and consolidation immunotherapy
 
-Tumors with chest wall invasion (T3) and limited or no nodal disease warrant surgical evaluation for local control. Mediastinal nodal (N2) disease usually precludes upfront surgery and requires PET/CT plus EBUS or mediastinoscopy staging. Selected lobectomy (not pneumonectomy) patients after chemoradiation reach 2–3 years median OS vs 12–18 months with definitive chemoradiation alone.
+Tumors with chest wall invasion (T3) and limited or no nodal disease warrant surgical evaluation for local control. Mediastinal nodal (N2) disease usually precludes upfront surgery and requires PET/CT plus EBUS or mediastinoscopy staging.
+
+Selected lobectomy (not pneumonectomy) patients after chemoradiation reach 2–3 years median OS vs 12–18 months with definitive chemoradiation alone (book). In a randomized trial the added surgery brought no survival gain<span class="study-source-link"> (Harrison 22e, p. 626)</span>.
 
 In unresectable stage IIIA/IIIB NSCLC, fitter patients are offered **concurrent chemoradiation**; in subset analyses its modest gain over sequential therapy was still seen in select adults aged `≥70` years. Acute esophagitis and neutropenia occur more often with concurrent therapy. Consolidation cytotoxic chemotherapy may not benefit older adults.
 
@@ -234,10 +236,10 @@ Drivers are usually mutually exclusive and enrich in light or never-smokers (`<1
 
 | Driver alteration (frequency) | Matched regimen and trial outcomes | Key toxicities to monitor |
 | --- | --- | --- |
-| *EGFR* exon 19 deletion or L858R | Osimertinib (also targets T790M resistance; FLAURA, 46.4% aged `≥65` years: ORR 80%, median PFS 18.9 vs 10.2 months, HR 0.46; median OS 38.6 vs 31.8 months, HR 0.80) | Dry skin, diarrhea, lymphopenia, thrombocytopenia, pneumonitis, cardiomyopathy, QTc prolongation |
+| *EGFR* exon 19 deletion or L858R | **Osimertinib**.<br>Osimertinib also targets T790M resistance.<br>FLAURA (46.4% aged `≥65` years): ORR 80%, median PFS 18.9 vs 10.2 months, HR 0.46; median OS 38.6 vs 31.8 months, HR 0.80. | Dry skin, diarrhea, lymphopenia, thrombocytopenia, pneumonitis, cardiomyopathy, QTc prolongation. |
 | *EGFR* exon 20 insertions | **give amivantamab with platinum-based chemotherapy, not osimertinib**<span class="study-source-link"> (Harrison 22e, p. 627, 2025)</span> | — |
-| *ALK* rearrangement (3%–7%) | Alectinib (ALEX, 23% `≥65` years: ORR 82.9%, median PFS 34.8 vs 10.9 months, HR 0.43; `≥65` HR 0.45), brigatinib (ALTA-1L: ORR 71%, 12-month PFS 67% vs 43%), or lorlatinib (CROWN: 64% 5-year PFS) | Transaminitis, hyperbilirubinemia, diarrhea, bradycardia, visual symptoms, pneumonitis; hyperlipidemia and cognitive effects (lorlatinib) |
-| *ROS1* rearrangement (1%–2%) | Crizotinib (ORR 72%, median PFS 19.2 months), CNS-penetrant entrectinib (ORR 77%, median PFS 19.0 months), or repotrectinib | Edema, visual disturbance, bradycardia, dizziness, weight gain, elevated creatine kinase, pneumonitis |
+| *ALK* rearrangement (3%–7%) | **Alectinib, brigatinib or lorlatinib**.<br>Alectinib (ALEX, 23% `≥65` years): ORR 82.9%, median PFS 34.8 vs 10.9 months, HR 0.43; `≥65` HR 0.45.<br>Brigatinib (ALTA-1L): ORR 71%, 12-month PFS 67% vs 43%.<br>Lorlatinib (CROWN): PFS 64% at 60 months. | Transaminitis, hyperbilirubinemia, diarrhea, bradycardia, visual symptoms, pneumonitis; hyperlipidemia and cognitive effects (lorlatinib). |
+| *ROS1* rearrangement (1%–2%) | **Crizotinib, entrectinib or repotrectinib**.<br>Crizotinib: ORR 72%, median PFS 19.2 months.<br>Entrectinib (CNS-penetrant): ORR 77%, median PFS 19.0 months. | Edema, visual disturbance, bradycardia, dizziness, weight gain, elevated creatine kinase, pneumonitis. |
 | *BRAF* V600E (~2%) | **Dabrafenib plus trametinib, or encorafenib plus binimetinib**<br>Dabrafenib plus trametinib (49% `≥65` years: first-line ORR 63.9%, median PFS 10.8 months; pretreated ORR 68.4%) or encorafenib plus binimetinib | Fever, rash, hyperglycemia, hypophosphatemia, cardiomyopathy, uveitis, cutaneous squamous cell carcinoma |
 | *RET* fusion (1%–2%) | **Selpercatinib**<br>Selpercatinib (LIBRETTO: first-line ORR 85%, pretreated 64%) | Dry mouth, transaminitis, hypertension, diarrhea, fatigue |
 | *MET* exon 14 skipping (3%–5%) | **Capmatinib or tepotinib**<br>Capmatinib (GEOMETRY: first-line ORR 68%, pretreated 41%) or tepotinib | Peripheral edema, nausea, fatigue, dyspnea, interstitial lung disease (ILD), hepatotoxicity, photosensitivity |
@@ -255,8 +257,8 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 
 | Patient subgroup | Trial and regimen | Key efficacy and safety |
 | --- | --- | --- |
-| PD-L1 TPS `≥50%` (no *EGFR*/*ALK*) | KEYNOTE-024: pembrolizumab (programmed cell death protein 1 [PD-1] inhibitor; 53.8% `≥65` years) vs platinum chemotherapy | ORR 45%, median PFS 10.3 vs 6.0 months (HR 0.50), median OS 30.0 vs 14.2 months (HR 0.60); severe adverse events (AEs) 27% vs 53% |
-| Nonsquamous (any PD-L1) | KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed ± pembrolizumab (49.4% `≥65` years) | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3–4 AEs 67.2% vs 65.8% |
+| PD-L1 TPS `≥50%` (no *EGFR*/*ALK*) | **Pembrolizumab**.<br>KEYNOTE-024: pembrolizumab (programmed cell death protein 1 [PD-1] inhibitor; 53.8% `≥65` years) vs platinum chemotherapy. | ORR 45%, median PFS 10.3 vs 6.0 months (HR 0.50), median OS 30.0 vs 14.2 months (HR 0.60).<br>Severe adverse events (AEs) 27% vs 53%. |
+| Nonsquamous (any PD-L1) | **Platinum + pemetrexed + pembrolizumab**.<br>KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed ± pembrolizumab (49.4% `≥65` years). | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3–4 AEs 67.2% vs 65.8%. |
 | Nonsquamous (alternative) | **Carboplatin + paclitaxel + atezolizumab + bevacizumab**<br>IMpower150: carboplatin + paclitaxel + atezolizumab + bevacizumab | ORR 64%, median OS 19.2 vs 14.7 months (HR 0.78); bevacizumab adds hypertension, proteinuria, hemorrhage, thrombosis, impaired wound healing |
 | Squamous | **Carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab**<br>KEYNOTE-407: carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab (54.6% `≥65` years) | ORR 58%, median OS 15.9 vs 11.3 months (HR 0.64) |
 
@@ -276,7 +278,7 @@ With checkpoint inhibitors, early tumor enlargement may reflect inflammation. If
 
 Autoimmune toxicity from an **immune checkpoint inhibitor (ICI)** can affect multiple organs. Most immune-related adverse events (irAEs) respond to corticosteroids and holding the ICI. Rates of irAEs are similar in adults aged `>75` years (CheckMate 153/171). Commonly involved organs include skin, colon, thyroid, lung, pituitary, liver, kidneys (nephritis), heart (myocarditis), and muscle (myositis).
 
-**Interstitial lung disease (ILD)** and pre-existing autoimmune disease are contraindications to ICIs. Use histology-appropriate chemotherapy instead. Contraindicated autoimmune conditions include:
+Exam: **interstitial lung disease (ILD)** and pre-existing autoimmune disease are contraindications to ICIs; use histology-appropriate chemotherapy instead. Now: autoimmune disease alone does not rule them out. Selected patients get them together with the specialist of that disease, and about half have a flare<span class="study-source-link"> (Harrison 22e, p. 605; SITC, 2021)</span>. The autoimmune conditions the book names:
 - Systemic lupus erythematosus
 - Rheumatoid arthritis
 - Connective tissue disease
@@ -296,7 +298,9 @@ Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older
 
 SCLC (`<15%` of lung cancers) grows rapidly and usually presents symptomatically. **All SCLC patients need brain imaging at staging**, preferably MRI. Although highly chemo- and radiosensitive initially, SCLC relapses frequently and becomes refractory. Common presentations include chest pain, dyspnea, hemoptysis, SVC syndrome, SIADH, and brain metastases.
 
-SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC). **LS-SCLC** (35%–40% of cases) fits within one radiation port up to stage IIIB. Treated LS-SCLC achieves 12–18 months median OS and 10%–15% 5-year OS. ES-SCLC (stage IVA–B, 60%–65%) has 8–12 months treated median OS and `≤2%` 5-year OS.
+SCLC is staged clinically as limited-stage (LS-SCLC) or extensive-stage (ES-SCLC). **LS-SCLC** (35%–40% of cases) fits within one radiation port up to stage IIIB.
+
+Treated LS-SCLC achieves 12–18 months median OS and 10%–15% 5-year OS in the book. Harrison gives 12–20 months and, with chemoradiation, about 29%–34% at 5 years<span class="study-source-link"> (22e, pp. 630–631)</span>. ES-SCLC (stage IVA–B, 60%–65%) has 8–12 months treated median OS and `≤2%` 5-year OS.
 
 ### First-line treatment of small-cell lung cancer
 
@@ -308,7 +312,7 @@ In LS-SCLC that has not progressed after concurrent chemoradiation, add durvalum
 
 ### Prophylactic cranial irradiation (PCI) and relapse
 
-In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. Adults aged 70–80 may still gain survival but have more adverse events, and late neurocognitive decline is a major concern.
+In LS-SCLC responders without brain metastases, **prophylactic cranial irradiation (PCI)** adds a 5.4% 3-year survival gain. The book: adults aged 70–80 may still gain survival but have more adverse events. ASTRO: above 70 a survival gain is unlikely, so decide together with the patient<span class="study-source-link"> (2020)</span>. The risk to cognition grows with age, and late neurocognitive decline is a major concern.
 
 Risk may be higher with baseline mild cognitive impairment. In ES-SCLC followed with brain imaging, one study linked PCI to worse survival, making its role controversial.
 
@@ -362,15 +366,15 @@ Discuss chemotherapy intent explicitly because patient expectations often diverg
 
 ### Supportive care
 
-Every lung cancer patient warrants full **supportive care**. Highly emetogenic cisplatin requires triple antiemetic prophylaxis:
+Every lung cancer patient warrants full **supportive care**. Highly emetogenic cisplatin requires triple antiemetic prophylaxis (some guidelines add olanzapine as a fourth drug)<span class="study-source-link"> (Harrison 22e, p. 575)</span>:
 - Dexamethasone
 - A 5-hydroxytryptamine type 3 (5-HT3) antagonist (ondansetron or granisetron)
 - A neurokinin-1 (NK1) antagonist (oral aprepitant or IV fosaprepitant)
 
 Targeted symptom management improves treatment tolerance. Key supportive measures include:
 - Dietitian and hydration support for chemoradiation mucositis, esophagitis, anorexia, and dysgeusia
-- Corticosteroids for cancer-related fatigue (outperforming usual care and methylphenidate)
-- Opioids, nonsteroidal anti-inflammatory drugs (NSAIDs), and gabapentin (taxane neuropathy) for pain, plus bisphosphonates for bone metastases
+- Cancer-related fatigue. Exam: corticosteroids (outperforming usual care and methylphenidate). Now: exercise and cognitive behavioral therapy; corticosteroids may be offered at the end of life<span class="study-source-link"> (ASCO, 2024)</span>
+- Opioids, nonsteroidal anti-inflammatory drugs (NSAIDs), and gabapentin (taxane neuropathy; now duloxetine, the only drug with enough evidence: ASCO, 2020) for pain, plus bisphosphonates for bone metastases
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1432">Hazzard pp. 1432–1433</a></p>
 

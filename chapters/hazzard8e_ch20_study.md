@@ -80,7 +80,7 @@ Different linkage roles address distinct levels of complexity. Information-and-r
 3. **Care planning**, anchoring goals in the older adult's own perception of needs and matching resources to those goals.
 4. **Implementation** by linking the patient to arranged services.
 5. **Monitoring** delivery from the patient's perspective, catching failures such as one-way transport, language mismatches, or missed therapy visits.
-6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan. Does ongoing care reveal changing needs or service gaps [p. 279]?
+6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan.
 7. **Outcome evaluation** to confirm whether the patient's goals were actually achieved.
 
 ### Addressing refusal, mediation, and advocacy
@@ -146,11 +146,11 @@ In assisted living, social workers help residents and families plan transitions 
 
 Hospital social workers practice across every unit, from emergency departments to intensive care units. Their scope covers clinical, psychosocial, and protective domains:
 
-- Chronic illness coping, disability adjustment, and treatment adherence
-- Crisis management, end-of-life decisions, and long-term care planning
-- Mental health needs: depression, substance misuse, cognitive deficits, and suicide prevention
+- Chronic illness coping, disability adjustment, and treatment adherence.
+- Crisis management, end-of-life decisions, and long-term care planning.
+- Mental health needs: depression, substance misuse, cognitive deficits, and suicide prevention.
 - Affirming diversity of culture, language, sexuality, ethnicity, and religion.
-- Team advocacy and required abuse documentation or reporting
+- Team advocacy and required abuse documentation or reporting.
 
 Acute hospital stays are short. Priorities therefore center on **high-risk screening, brief counseling, bereavement support, discharge planning, referral, follow-up, and emergency on-call coverage**. Patients reach social work via screening, team meetings, clinician referrals, or patient and family requests. Having a social worker present when serious news is delivered can ease shock, support decision-making, and clarify options.
 

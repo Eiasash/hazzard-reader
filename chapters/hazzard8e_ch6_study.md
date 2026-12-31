@@ -29,11 +29,10 @@ Any domain can act at the individual, interpersonal, organizational, community, 
 A single fall can involve causes across the **five** nested levels of the Social Ecological Model. These levels span from personal habits to broad laws.
 
 - Individual level: fall-prevention education for a renter.
-- Interpersonal and organizational levels: lease terms and landlord rules.
+- Interpersonal level: family and friends who help with household tasks like shoveling snow, to prevent falls.
+- Interpersonal and organizational levels: the rental agreement; someone who does not own the home may not be able to change it.
 - Community level: affordable housing supply.
 - Public policy level: patterns of homeownership.
-
-A neighbor clearing snow protects mobility, whereas a landlord refusing step repairs creates risk.
 
 Population-level socioeconomic gaps show where structural barriers cluster. They never tell you what one person earns or wants. Ask about the patient's childhood neighborhood, past work, and current helpers. Clinics screening for transport or food needs must partner with community-based organizations (CBOs), document referrals, and verify whether help arrived.
 
@@ -45,14 +44,14 @@ Figure 6-2 outlines a life-course framework linking external exposures to clinic
 
 **The National Institute on Aging framework: four kinds of exposure**
 
-These are not the five domains of social determinants.
-
 | Framework domain (Figure 6-2) | Representative exposures and pathways |
 | --- | --- |
 | Environmental | Residential segregation, geographic access, toxins, income, education, health services |
 | Sociocultural | Social norms, institutional racism, workplace and family stress, bias, loneliness |
 | Behavioral | Coping, resilience, social support, discrimination, daily health practices |
 | Biological | Physiological stress responses, chronic inflammation, cellular aging processes |
+
+The rows above are not the five domains of social determinants.
 
 Race is a social construct, not a biological category. Racism operates at systemic or institutional, interpersonal, and **internalized** levels. Internalized racism occurs when people absorb biases from broader racial narratives.
 
@@ -133,7 +132,7 @@ Clinicians can immediately adapt communication, arrange interpreters, and ask pe
 - **Mental health integration**
 - Funded medical-social links
 
-Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks privately, which CBOs can realistically respond, and how referrals are documented and verified. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
+Identifying unmet social needs without a clinic workflow limits real-world impact. Before screening, decide who asks, when and where, which community-based organizations can realistically respond, and how referrals are documented and followed up. Counting unfulfilled meal or transport referrals masks bottlenecks needing collective service or policy reform.
 
 **Algorithm — clinic social determinants screening and verified referral workflow (p. 102–104)**
 

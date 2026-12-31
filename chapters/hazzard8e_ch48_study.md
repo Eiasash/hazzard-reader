@@ -202,8 +202,8 @@ A victim with capacity who stays home should hear that family violence tends to 
 ```flow
 The safety of the victim comes first
 Is there an acute threat of violence, or immediate danger?
-yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care (p. 724), and report to a social worker appointed by law or to the police (Israeli Penal Law 368D)
-no: Create safety plan, report under Israeli Penal Law 368D, and add community oversight services (meals, adult day care, financial help) (p. 724, p. 725)
+yes: Arrange urgent protection via police, shelter, ED evaluation, hospital admission, or respite care, and report to a social worker appointed by law or to the police (Israeli Penal Law 368D) when there is a reasonable ground to think that a responsible person has mistreated a helpless person. [p. 724] -> In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
+no: Create safety plan and report under Israeli Penal Law 368D when there is a reasonable ground to think that a responsible person has mistreated a helpless person. [p. 723] -> Add community oversight services (meals, adult day care, financial help) [p. 725]. In hospital, also notify the police at once of an injured or unconscious patient with a reasonable suspicion of violence (1975 Regulations)
 Does the victim have the capacity to decide?
 yes: Explain that violence in the family gets worse, go over the safety plan for before, during and after an attack, and stay available even if the patient refuses services
 no: Document the incapacity objectively for the guardianship, and help to prevent that the suspect becomes the guardian
@@ -221,7 +221,7 @@ Trauma-informed care maximizes patient control and limits re-traumatization. Emp
 
 **Suspected abuse in Israel:** if hospital care is needed because of the harm, admit for at least 24 hours. Do not discharge before a safe solution. This comes in addition to the report to the welfare officer or the police<span class="study-source-link"> (MoH circular 22/03, s. 9)</span>.
 
-**Finding a victim in the ED requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
+**Preventing mistreatment in the ED and finding a victim there requires coordinated teamwork.** Fear limits ED screening, so teams must coordinate prehospital staff, nurses, physicians, social workers, and police. Emergency department elder-abuse experts recommend photographing visible injuries, in Israel after the patient has agreed.
 
 Suppose a dehydrated patient with dementia arrives with hypernatremia, renal impairment, and hyperglycemia. Improved alertness after fluids does not resolve safety concerns. Reassess the patient directly and record who supplied each piece of history. Separate medical disposition from protection and mandatory reporting.
 
@@ -263,10 +263,10 @@ Mistreatment is associated with more ED visits, hospitalizations, dementia, depr
 | Israeli legal provision | Core definition and clinical duty |
 |---|---|
 | Helpless person (*hasar yesha*, Penal Law 368A) | Person unable to meet living, health, or safety needs due to age, illness, or physical, mental, or cognitive disability |
-| Responsible person (*achrai*, Penal Law 368A) | Legal guardian, adult family member (age 18 or older), or adult co-resident (age 18 or older) in a relationship of dependency or authority |
+| Responsible person (*achrai*) [Penal Law, section 368A] | Anyone responsible for his needs, health or safety by law, court decision or contract (legal guardian, hired caregiver, facility staff); adult family member (age 18 or older); or an adult (age 18 or older) who lives with him or is regularly with him, in a relationship of dependency or authority |
 | Mandatory report (Penal Law 368D) | Physicians, nurses, social workers, psychologists, and facility staff must report to a law-appointed social worker (*pekid sa'ad*) or police; **no victim consent is needed** (6 months' penalty; 3 months for any citizen) |
 | Hospital violence alert (1975 Regulations) | Admitting physician or nurse must immediately notify the nearest police station when an injured, unconscious, or deceased patient raises reasonable suspicion of violence |
-| Protective orders and guardianship | Courts may order care under the 1966 Protected Persons Law, issue domestic violence protection orders (up to 3 months, extendable to 6 months), or appoint a guardian (1962 Law) only when less restrictive options fail |
+| Protective orders and guardianship | Courts may order care under the 1966 Protected Persons Law.<br>They issue domestic violence protection orders: up to 3 months, extendable to 6 months; **now**, for special reasons, up to 1 year in all, and then up to 1 more year.<br>They appoint a guardian<span class="study-source-link"> (1962 Law)</span> only when less restrictive options fail. |
 
 The social worker forwards the report with a recommendation to the police. Police consult the social worker first unless immediate action is urgent. Hospitals must not discharge suspected victims until a safe plan is secured.
 
@@ -281,7 +281,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How common mistreatment is | Up to 10% of community-dwelling older adults each year.<br>Nearly 50% of people with dementia in several smaller studies.<br>As few as 1 in 24 cases are identified. | <span class="study-source-link"><a href="?chapter=48#p720">p. 720</a></span> |
+| How common mistreatment is | Up to 10% of community-dwelling older adults each year.<br>Nearly 50% of people with dementia in several smaller studies.<br>Only a small part of the cases is ever identified or reported to the authorities. | <span class="study-source-link"><a href="?chapter=48#p720">p. 720</a></span> |
 
 ### Signs
 
@@ -337,7 +337,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 | **Annual community mistreatment prevalence** | Up to **10%** yearly in community-dwelling older adults | **5%–15%** yearly in community-dwelling older adults (higher in care facilities) |
 | **Victim disability as a risk factor** | Victim functional disability relates **inconsistently** to mistreatment | **Cognitive and functional impairment** are particularly strong victim risk factors |
 
-- **Additional barriers to reporting and detection:** Beyond fear of retaliation or institutionalization, patients may withhold disclosure to avoid harming a relationship they depend on, out of self-blame for the perpetrator's actions, hopelessness, or distrust of clinicians. Clinician barriers include limited training or comfort addressing social needs, insufficient time and private space, and reluctance to involve legal systems.
+**Additional barriers to reporting and detection:** Beyond fear of retaliation or institutionalization, patients may withhold disclosure to avoid harming a relationship they depend on, out of self-blame for the perpetrator's actions, hopelessness, or distrust of clinicians. Clinician barriers include limited training or comfort addressing social needs, insufficient time and private space, and reluctance to involve legal systems.
 
 **Risk factors for elder mistreatment**
 
@@ -392,7 +392,9 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 - **Virtual visits, trauma-informed care, and caregiver interviews:** During **telemedicine visits**, verify that no one is off-camera within earshot and that the patient feels safe speaking openly. Extend trauma-informed principles (plain language, explaining sensitive exam steps beforehand, cultural sensitivity to age and gender norms) to **care partners** as well.
 - Contrary to common assumptions, caregivers interviewed privately without shame are often willing to acknowledge stressors, physical inability to turn or transfer patients, or gaps in dementia-care training; also watch for **cognitive impairment in aging spousal caregivers**.
-- **Universal education versus screening:** Asking a single question ("do you feel safe at home?") is insensitive because patients may misinterpret it or fear institutionalization, and the **U.S. Preventive Services Task Force** finds insufficient evidence to recommend universal healthcare screening.
+- **Universal education versus screening:** Asking a single question ("do you feel safe at home?") is insensitive because patients may misinterpret it or fear institutionalization.
+
+  Hazzard<span class="study-source-link"> (p. 719)</span> counts routine screening among the best tools, and Harrison<span class="study-source-link"> (22e, p. 3894)</span> advises screening older adults without the caregiver present; the **U.S. Preventive Services Task Force** finds insufficient evidence to recommend universal healthcare screening.
 - A **universal education** approach—briefly normalizing healthy relationships and explaining health risks of mistreatment for all patients (as in the "Aging with Respect" resource card)—was more effective and acceptable than traditional screening in younger populations and has been adapted for older adults.
 
 **Questions and phrases for discussing safe and healthy relationships**
@@ -432,7 +434,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 | **Neglect** | Elongated toenails |
 | **Neglect** | Poor oral hygiene |
 
-- **Home environment clues:** Home visits, reports from visiting nurses or therapists, and **video telemedicine** can reveal mistreatment or neglect; unhygienic conditions or shut-off utilities may reflect financial exploitation or caregiver neglect rather than self-neglect. Probe sensitively to avoid shaming the patient, and follow up telemedicine concerns in person when possible.
+**Home environment clues:** Home visits, reports from visiting nurses or therapists, and **video telemedicine** can reveal mistreatment or neglect; unhygienic conditions or shut-off utilities may reflect financial exploitation or caregiver neglect rather than self-neglect. Probe sensitively to avoid shaming the patient, and follow up telemedicine concerns in person when possible.
 
 **Home environment indicators raising concern for elder mistreatment**
 
@@ -491,7 +493,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 ### Mistreatment in long-term care
 
-- **Behavioral trigger in facilities:** Among older adults living in long-term care facilities, **dementia-related behavioral disturbances** increase the risk of mistreatment perpetrated by both **staff and other residents**.
+**Behavioral trigger in facilities:** Among older adults living in long-term care facilities, **dementia-related behavioral disturbances** increase the risk of mistreatment perpetrated by both **staff and other residents**.
 
 <p class="section-sources">Sources: Ham's 8e, p. 253</p>
 
@@ -511,7 +513,11 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 ### הבסיס החוקי וחובת הדיווח
 
-**חסר ישע** הוא מי שמחמת גילו, מחלתו או מוגבלותו הגופנית או הנפשית, ליקויו השכלי או מכל סיבה אחרת, אינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו. מבררים בפועל את יכולתו של האדם לדאוג לעצמו ואת אחריות המטפל. **״אחראי״** הוא:<br><br>(1) הורה או מי שעליו האחריות לצורכי מחייתו, לבריאותו, לחינוכו או לשלומו מכוח דין, החלטה שיפוטית (למשל אפוטרופוס), חוזה מפורש או מכללא, או מחמת מעשה כשר או אסור שלו;<br><br>(2) בן משפחה **שמלאו לו 18 שנים** ואיננו חסר ישע – בן זוג של הורהו, סב או סבתא, צאצא, אח או אחות, גיס או גיסה, דוד או דודה;<br><br>(3) מי שחסר הישע מתגורר עמו או נמצא עמו דרך קבע, **שמלאו לו 18 שנים**, ובלבד שיש ביניהם יחסי תלות או מרות (חוק העונשין, סעיף 368א; נוהל, סעיפים 1.2 ו־5.2).
+**חסר ישע** הוא מי שמחמת גילו, מחלתו או מוגבלותו הגופנית או הנפשית, ליקויו השכלי או מכל סיבה אחרת, אינו יכול לדאוג לצורכי מחייתו, לבריאותו או לשלומו.
+
+מבררים בפועל את יכולתו של האדם לדאוג לעצמו ואת אחריות המטפל. **במחלקה גריאטרית** רואים בכל מאושפז חסר ישע, אלא אם שקילה פרטנית העלתה שאינו כזה. החלטה שלא לדווח מתעדים ומודיעים עליה למנהל הרפואי [חוזר 20/2012, סעיף 2].
+
+**״אחראי״** הוא:<br><br>(1) הורה או מי שעליו האחריות לצורכי מחייתו, לבריאותו, לחינוכו או לשלומו מכוח דין, החלטה שיפוטית (למשל אפוטרופוס), חוזה מפורש או מכללא, או מחמת מעשה כשר או אסור שלו;<br><br>(2) בן משפחה **שמלאו לו 18 שנים** ואיננו חסר ישע – בן זוג של הורהו, סב או סבתא, צאצא, אח או אחות, גיס או גיסה, דוד או דודה;<br><br>(3) מי שחסר הישע מתגורר עמו או נמצא עמו דרך קבע, **שמלאו לו 18 שנים**, ובלבד שיש ביניהם יחסי תלות או מרות (חוק העונשין, סעיף 368א; נוהל, סעיפים 1.2 ו־5.2).
 
 על רופא, אחות, עובד חינוך, עובד סוציאלי, עובד שירותי רווחה, שוטר, פסיכולוג, קרימינולוג, עוסק במקצוע פרה־רפואי, וכן מנהל או איש צוות במעון או במוסד שבו נמצא חסר ישע, שיש להם עקב עיסוקם או תפקידם **יסוד סביר לחשוב** שנעברה עבירה בחסר ישע בידי **אחראי עליו**, מוטלת **חובה לדווח בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק (פקיד סעד) או למשטרה**; העובר על כך דינו **מאסר שישה חודשים** (סעיף 368ד(ב)).
 
@@ -521,20 +527,22 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 אחרי הדיווח העובד הסוציאלי מעביר אותו למשטרה עם המלצתו, והמשטרה אינה פועלת לפני שתיוועץ בו אלא אם נדרשת פעולה מיידית שאינה סובלת דיחוי (סעיף 368ד(ו)–(ז)).
 
-<span class="study-source-link">[חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report)</span>.
+<span class="study-source-link"> ([חוק העונשין, תשל״ז–1977, סעיפים 368א ו־368ד](?chapter=48#ch48-il-report))</span>
 
 חוקים נוספים שהנוהל מונה (סעיפים 1.1–1.5, עמ׳ 2–3):
 
 - **חוק ההגנה על חוסים, תשכ״ו–1966:** **חוסה** הוא מי שמפאת נכות, ליקוי בשכלו או זיקנה אינו מסוגל לדאוג לצורכי חייו (סעיף 5.3).
-- לפי סעיף 4 לחוק, אם פקיד סעד סבור ששלומו הגופני או הנפשי של חוסה בגיר נפגע או עלול להיפגע פגיעה חמורה מהעדר טיפול ראוי, ויש צורך בהוראת בית משפט משום שהחוסה או האחראי עליו אינם מסכימים לטיפול הדרוש, הוא רשאי לפנות לבית המשפט בבקשה להוראות; הנוהל מוסיף שהחוק מאפשר הוצאה מביתו למוסד או מתן טיפול גם בניגוד לרצונם (סעיף 1.1).
-- **חוק למניעת אלימות במשפחה, תשנ״א–1991,** כפי שהנוהל מתאר אותו: **צו הגנה** האוסר על הפוגע להיכנס לדירת הזקן, להטרידו או להימצא בקרבתו, לתקופה של עד **3 חודשים**, שבית המשפט רשאי להאריכה מפעם לפעם עד **6 חודשים** בסך הכול (סעיף 1.3; נוסח החוק העדכני לא נבדק).
+- לפי סעיף 4 לחוק, אם פקיד סעד סבור ששלומו הגופני או הנפשי של חוסה בגיר נפגע או עלול להיפגע פגיעה חמורה מהעדר טיפול ראוי, ויש צורך בהוראת בית משפט משום שהחוסה או האחראי עליו אינם מסכימים לטיפול הדרוש, הוא רשאי לפנות לבית המשפט בבקשה להוראות; הנוהל מוסיף שהחוק מאפשר הוצאה מביתו למוסד או מתן טיפול גם בניגוד לרצונם (סעיף 1.1).<br><br>**לפי החוק** בית המשפט מורה על טיפול רפואי בניגוד לרצון החוסה רק אם הוא לקוי בשכלו או מתנגד מטעמים לא סבירים, ועל העברה למעון או לבית חולים רק כשאין דרך אחרת, לתקופה של עד ששה חודשים שבית המשפט רשאי להאריך<span class="study-source-link"> (סעיפים 6 עד 8)</span>.
+- **חוק למניעת אלימות במשפחה, תשנ״א–1991:** **צו הגנה** האוסר על הפוגע להיכנס לדירת הזקן, להטרידו או להימצא בקרבת הדירה, לתקופה של עד **3 חודשים**, שבית המשפט רשאי להאריכה מפעם לפעם עד **6 חודשים** בסך הכול<span class="study-source-link"> (החוק; נוהל, סעיף 1.3)</span>.
+
+  **היום:** מנימוקים מיוחדים שבית המשפט מפרט בהחלטתו הוא רשאי להאריך את הצו עד שנה בסך הכול, ומנימוקים מיוחדים כאלה גם עד שנה אחת נוספת.
 - **תקנות בריאות העם (הודעה על חשש לאלימות), תשל״ו–1975:** אם מתעורר אצל האחראי על קבלת חולים (רופא או אחות) חשש סביר שאדם פצוע, חסר הכרה או מת שהגיע לבית החולים היה מעורב במעשה אלימות, עליו להודיע מיד לתחנת המשטרה הקרובה (סעיף 1.5).
 
 במוסדות: מנהל או איש צוות במעון או במוסד נמנים בין החייבים בדיווח (סעיף 368ד(ב)), ועבירות מין, חבלה חמורה או התעללות שנעברו בחסר ישע במוסד מחייבות דיווח של מנהל או איש צוות במקום (סעיף 368ד(ד)). [הגבלה פיזית — חוזר מינהל רפואה 15/2009](?chapter=laws&lawCard=moh-physical-restraint-15-2009#law-card-moh-physical-restraint-15-2009).
 
 **חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962:** בית המשפט ממנה אפוטרופוס לבגיר שאינו יכול, דרך קבע או דרך ארעי, לדאוג לענייניו ואין מי שמוסמך ומוכן לדאוג להם במקומו (סעיף 33(א)(4)), ורק אם אי אפשר להשיג את המטרה בדרך המגבילה פחות את זכויותיו, חירותו ועצמאותו (סעיף 33א(א)). זה הליך שיפוטי, לא צעד שמחליף את הדיווח או את ההגנה המיידית.
 
-*הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף. (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).*
+*מקורות: הנוהל (2003) מצטט את נוסח 1989 (״יסוד סביר לחשוד״, ״לפקיד הסעד״); הנוסח שלמעלה הוא הנוסח שבתוקף. (עדכון: [תיקון מס׳ 152, סעיף 9, 3.4.2025](https://fs.knesset.gov.il/25/law/25_lsr_6235343.pdf#page=3), החליף בסעיף 368ד את ההפניה לסעיפים 345 עד 347 בסעיפים 345, 346 ומחק את סעיף 347 שבוטל מסעיף 368ד(ח)(3), ללא שינוי בחובת הדיווח, בעיתוי או ביעדי הדיווח).*
 
 ### חמשת סוגי ההתעמרות והסימנים המזהים
 
@@ -554,7 +562,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 - **בדיקה רפואית והערכה סוציאלית מיידיות (סעיפים 8.1–8.4, עמ׳ 6):** בכל חשד להתעמרות מזמינים **מיד רופא** לבדיקה מיידית, יסודית, **ביחידות ללא נוכחות מלווים** (לפי שיקול דעת המטפל) **ובשפת דיבורו של הנפגע**, ומזמינים **מיד עובד סוציאלי** לשיחה מתועדת עם הנפגע והמלווים המתמקדת בהיבטים הפסיכוסוציאליים, באירועים דומים בעבר ובהערכת הסיכון להמשך התעמרות. [חוזר 22/03, סעיפים 8.1–8.4 ונספח 1ב](?chapter=48#ch48-il-interview).
 - **הודעה מיידית ותיעוד (סעיפים 8.5–8.8 ו־12, עמ׳ 6–7):** כאשר הפגיעה בחסר ישע נעשתה בידי המטפל העיקרי או אחראי אחר לפי החוק, נמסרת **הודעה מיידית לפקיד סעד ו/או למשטרה**. מומלץ **לצלם את הנפגע והפגיעות לאחר קבלת הסכמתו**, ובודקים אם היו פניות קודמות לבתי חולים באזור.
-- האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.
+- האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.<br><br>**היום:** המנהל הרפואי מודיע למשרד הבריאות גם על כל חשד בנפרד, במקביל לדיווח לפקיד סעד או למשטרה [חוזר 20/2012, סעיף 3.1]. ההודעה נמסרת לא יאוחר מ־24 שעות מהאירוע, ואם אירע ביום מנוחה או בשבתון, בתוך 48 שעות [חוזר 2/2021, סעיף 4.2.1].
 
 <span data-practice-ids="mcq-632ba530eb4611e16d60adfe" data-reader-metadata="exam"></span>
 

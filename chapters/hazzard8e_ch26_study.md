@@ -89,6 +89,8 @@ yes: Tell the patient if the agent's authority starts now, and decide as the pat
 no: First try mediation or an ethics consultation, and ask a court for a guardian only as a last resort
 ```
 
+קרבה משפחתית לבדה אינה מספיקה: להסכים בשם בגיר יכולים אפוטרופוס לגוף שמינה בית משפט, מיופה כוח, או בן משפחה שקיבל אישור בכתב כמקבל החלטות זמני.
+
 **Israeli surrogate decision-making instruments and activation rules**
 
 | Israeli instrument | Scope and signing | Activation and limits |
@@ -191,7 +193,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Capacity: what to assess | Communicating a choice, giving reasons, reasoning from true facts, appreciating consequences and understanding practical implications. | <span class="study-source-link"><a href="?chapter=26#p365">p. 365</a></span> |
+| Capacity: what to assess | Communicating a choice, giving reasons, reasoning from true facts, appreciating consequences and understanding practical implications.<br>The capacity chapter<span class="study-source-link"> (Chapter 10)</span> counts **four**: understanding, appreciation, reasoning and expressing a choice (asked in 2024). | <span class="study-source-link"><a href="?chapter=26#p365">p. 365</a></span> |
 | What a decision supporter may do | Helps the person to get and understand information.<br>Never decides or consents instead of the person. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026</span> |
 
 ### Surrogates
@@ -199,7 +201,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Medical power of attorney | Signed before a doctor, nurse, social worker, psychologist or lawyer.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law</span> · <span class="exam-chip">2026, 2025</span> |
-| Medical certificate for a guardian | A specialist in geriatrics, psychiatry, neurology, family medicine or internal medicine. | <span class="study-source-link">MoH Circular 6/2023</span> · <span class="exam-chip">2021</span> |
+| Medical certificate for a guardian | A specialist in geriatrics, psychiatry, neurology, family medicine or internal medicine. | <span class="study-source-link">MoH Circular 10/2006</span> · <span class="exam-chip">2021</span> |
 
 ### Confidentiality
 
@@ -228,7 +230,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 - Age alone is not a red flag (drivers aged **65–74** have a lower fatality rate than drivers <65), and older-driver crashes are less often linked to speeding or alcohol; instead, they more often stem from cognitive processing decline (inattention, slowed visual speed) or medical events such as **hypoglycemia, seizures, or syncope**.
 - **Vision and physical screening cut-offs:** **Visual field loss** affects **18%–30%** of adults >70 and impairs driving more than acuity alone; reduced **contrast sensitivity** also increases crash risk, and cataract removal is associated with lower crash incidence.
 - **Impaired range of motion** (especially of the neck) and inability to complete the **Rapid Pace Walk** (walk 3 m (10 feet) and back in **<9 seconds**) correlate with impaired driving skills, whereas isolated motor strength testing does not correlate with behind-the-wheel performance (likely because of power controls and adaptive equipment).
-- **Medical conditions, acute discharge counseling, and medications:** Weigh four clinical dimensions when evaluating driving fitness: condition severity, functional limitation, likelihood of progression, and risk of **sudden incapacitation**. <br><br>Routinely counsel patients about driving before **hospital or ED discharge**, especially after acute MI, stroke, traumatic brain injury, syncope, hypoglycemia, delirium, or newly prescribed sedatives or opioids. Consensus guidance recommends a **3-month driving hiatus** after a seizure or an episode of **hypoglycemia requiring outside assistance** (subject to local law). <br><br>Medication risk is cumulative: multiple medications or unsafe substances raise crash risk **1.43×**, **≥3** potentially driving-impairing medications raise risk **1.87×**, and in a trauma cohort **≥2 CNS-active medications** carried **7.99×** risk. High-risk classes to avoid or minimize include anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonians, antipsychotics, benzodiazepines/nonbenzodiazepine hypnotics, muscle relaxants, opioids, and agents causing hypotension or hypoglycemia.
+- **Medical conditions, acute discharge counseling, and medications:** Weigh four clinical dimensions when evaluating driving fitness: condition severity, functional limitation, likelihood of progression, and risk of **sudden incapacitation**.<br><br>Routinely counsel patients about driving before **hospital or ED discharge**, especially after acute MI, stroke, traumatic brain injury, syncope, hypoglycemia, delirium, or newly prescribed sedatives or opioids.<br><br>US guidance recommends a **3-month driving hiatus** after a seizure or an episode of **hypoglycemia requiring outside assistance** (Harrison: US states ask 3–18 months after a seizure).<br><br>**In Israel** the months alone do not decide: when a seizure, or hypoglycemia he does not notice, may come back, report him to the road institute (Marvad), and he stops driving until it examines him.<br><br>Medication risk is cumulative: multiple medications or unsafe substances raise crash risk **1.43×**, **≥3** potentially driving-impairing medications raise risk **1.87×**, and in a trauma cohort **≥2 CNS-active medications** carried **7.99×** risk.<br><br>High-risk classes to avoid or minimize include anticholinergics, anticonvulsants, antidepressants, antiemetics, antihistamines, antiparkinsonians, antipsychotics, benzodiazepines/nonbenzodiazepine hypnotics, muscle relaxants, opioids, and agents causing hypotension or hypoglycemia.
 
 **Driving risk assessment areas**
 
@@ -251,11 +253,11 @@ Departing from a guideline may be permissible for an individual patient if you d
 | **Slight to moderate (OR 1.2–2.0)** | Cardiovascular disease, cerebrovascular disease, traumatic brain injury, depression, diabetes mellitus, musculoskeletal disorders, vision disorders |
 | **Moderately high (OR 2–5 or higher)** | Alcohol abuse and dependence, dementia, epilepsy, schizophrenia, obstructive sleep apnea |
 
-- **Cognitive testing and dementia trajectories:** Interpret neuropsychological scores **without age adjustment**, because road hazards do not adjust for age. In Alzheimer disease, event memory declines early while procedural memory is preserved longer, so the **MMSE** alone does not consistently predict crashes. <br><br>**Clock Drawing + Trail-Making Test Part B (TMT-B)** identify **92%** of drivers who fail a behind-the-wheel test (sensitivity 92%, specificity **50%**). The **MoCA** outperforms MMSE for early impairment: each **1-point drop** increases road-test failure odds by **1.36×**, and a score **≤18** may predict impaired driving safety. <br><br>While moderately severe dementia precludes driving, pooled longitudinal data showed **88%** of drivers with very mild dementia (**CDR 0.5**; median time to cessation **2 years**) and **69%** with mild dementia (**CDR 1.0**; mean time to cessation **1 year**) still passed a formal road test; reassess mild-dementia drivers at least **every 6 months**.
+**Cognitive testing and dementia trajectories:** Interpret neuropsychological scores **without age adjustment**, because road hazards do not adjust for age. In Alzheimer disease, event memory declines early while procedural memory is preserved longer, so the **MMSE** alone does not consistently predict crashes. <br><br>**Clock Drawing + Trail-Making Test Part B (TMT-B)** identify **92%** of drivers who fail a behind-the-wheel test (sensitivity 92%, specificity **50%**). The **MoCA** outperforms MMSE for early impairment: each **1-point drop** increases road-test failure odds by **1.36×**, and a score **≤18** may predict impaired driving safety. <br><br>While moderately severe dementia precludes driving, pooled longitudinal data showed **88%** of drivers with very mild dementia (**CDR 0.5**; median time to cessation **2 years**) and **69%** with mild dementia (**CDR 1.0**; mean time to cessation **1 year**) still passed a formal road test; reassess mild-dementia drivers at least **every 6 months**.
 
 <figure><img src="hams8e_ch24_figure-24-1_c6ebfeb8.webp" alt="Figure 24.1"><figcaption>Plan for Older Driver Safety (PODS) four-step clinical assessment and management algorithm (Ham's 8e, Fig. 24.1, p. 249)</figcaption></figure>
 
-- **Driving cessation, capacity, and physician reporting conflict:** Driving cessation is associated with **cognitive decline**, **depressive symptoms**, and higher **long-term care entry**. Start discussions early, understand the patient's practical reasons for driving (e.g., transporting a dependent spouse), and connect patients with alternative transportation beforehand. <br><br>When an unsafe driver lacks decision-making capacity and refuses to stop, engage caregivers (up to removing keys or the vehicle), reserving **guardianship as a last resort** if no acceptable surrogate exists. <br><br>In a Canadian physician survey, roughly **75%** felt reporting an unsafe driver created a conflict of interest and strained the physician–patient relationship, yet **72.4%** agreed physicians should carry a legal responsibility to report unsafe drivers.
+**Driving cessation, capacity, and physician reporting conflict:** Driving cessation is associated with **cognitive decline**, **depressive symptoms**, and higher **long-term care entry**. Start discussions early, understand the patient's practical reasons for driving (e.g., transporting a dependent spouse), and connect patients with alternative transportation beforehand. <br><br>When an unsafe driver lacks decision-making capacity and refuses to stop, engage caregivers (up to removing keys or the vehicle), reserving **guardianship as a last resort** if no acceptable surrogate exists. <br><br>In a Canadian physician survey, roughly **75%** felt reporting an unsafe driver created a conflict of interest and strained the physician–patient relationship, yet **72.4%** agreed physicians should carry a legal responsibility to report unsafe drivers.
 
 **Risk reduction and counseling strategies for the older driver**
 
@@ -285,7 +287,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 טיפול ללא הסכמה (סעיף **15**): טיפול **שאינו** בתוספת הראשונה מותר כשמצב המטופל אינו מאפשר הסכמה, לא ידוע על התנגדות שלו או של אפוטרופסו, מיופה כוחו או מקבל ההחלטות הזמני, ואין אפשרות לקבל את הסכמתם (**15(1)**); כשנשקפת סכנה חמורה והמטופל מתנגד, ועדת האתיקה, לאחר ששמעה אותו, רשאית לאשר טיפול בתנאים שבחוק (**15(2)**); במצב חירום רפואי מותר טיפול דחוף בלי הסכמה, ולטיפול שבתוספת הראשונה נדרשת **הסכמת שלושה רופאים**, אלא אם נסיבות החירום אינן מאפשרות זאת (**15(3)**).
 
-מטופל רשאי למנות בא כוח שיסכים במקומו, באמצעות ייפוי כוח מתמשך הכולל ענייני בריאות או ייפוי כוח רפואי (סעיף **16(א)**). קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר.
+מטופל רשאי למנות בא כוח שיסכים במקומו, באמצעות ייפוי כוח מתמשך הכולל ענייני בריאות או ייפוי כוח רפואי (סעיף **16(א)**). קרבה משפחתית לבדה אינה מספיקה: להסכים בשם בגיר יכולים אפוטרופוס לגוף שמינה בית משפט, מיופה כוח, או בן משפחה שקיבל אישור בכתב כמקבל החלטות זמני.
 
 #### מדרג החלופות הפחות מגבילות: כשירות, תומך בקבלת החלטות ואפוטרופסות כמוצא אחרון
 
@@ -316,15 +318,15 @@ Departing from a guideline may be permissible for an individual patient if you d
 #### מקבל החלטות זמני (תיקון 16, 2024) ומינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006)
 
 - **מקבל החלטות זמני לעניינים רפואיים (חוק זכויות החולה, סעיפים 14א–14ג; חוזר חטיבת הרפואה 15.2.2024):** חלופה מהירה למינוי אפוטרופוס בבית המשפט ל**פעולה רפואית דחופה** (לא במחלקה או אשפוז פסיכיאטרי, ובנפרד ממצב חירום לפי סעיף **15(3)**) בבגיר שאינו יכול לתת הסכמה מדעת גם לאחר הנגשה, ואין לו אפוטרופוס רפואי או ייפוי כוח פעיל.
-- **רופא מומחה** במוסד קובע דחיפות וחוסר כשירות; **עו״ס המוסד** מוודא היעדר כלי פעיל, מחתים על הצהרה (נספח א׳) ומקבל אישור בכתב (נספח ב׳) מ**מנהל המוסד או מוסמך מטעמו** (ובקופת חולים — הרופא המחוזי או מוסמך). אם מתקיימים התנאים, העובד הסוציאלי במוסד מוסר למועמד אישור בכתב. <br><br>אם הופקד ייפוי כוח מתמשך שטרם אושרה הפעלתו או מסמך הנחיות מקדימות לאפוטרופוס (סעיף **35א**), האישור הזמני ניתן לאדם שצוין בהם; אחרת חל **מדרג המשפחה בחוק**:
+- **רופא מומחה** במוסד קובע דחיפות וחוסר כשירות; **עו״ס המוסד** מוודא היעדר כלי פעיל, מחתים על הצהרה (נספח א׳) ומקבל אישור בכתב (נספח ב׳) מ**מנהל המוסד או מוסמך מטעמו** (ובקופת חולים — הרופא המחוזי או מוסמך). אם מתקיימים התנאים **והמטופל לא התנגד למועמד**, העובד הסוציאלי במוסד מוסר למועמד אישור בכתב; אם התנגד, אפשר לפנות לבית המשפט לענייני משפחה.<br><br>אם הופקד ייפוי כוח מתמשך שטרם אושרה הפעלתו או מסמך הנחיות מקדימות לאפוטרופוס (סעיף **35א**), האישור הזמני ניתן לאדם שצוין בהם; אחרת חל **מדרג המשפחה בחוק**:
   1. **בן/בת זוג**
   2. אחריו **ילד בגיר**
   3. אחריו **הורה**
   4. ואחריו **אח/ות בגיר/ה**
-- בני המשפחה יכולים להסכים על שינוי המדרג או על פעולה יחד / יחד ולחוד; בהיעדר הסכמה פונים לבית המשפט.
+- **המדרג קובע גם בלי הסכמת מי שבא אחרי המועמד.** שינוי במדרג טעון הסכמה של הקודמים בו ושל בני אותה דרגה, וכשיש כמה ילדים, הורים או אחים הם מסכימים ביניהם מי ישמש, ואם כמה, יחד או לחוד. לפי מכתב משרד הבריאות<span class="study-source-link"> (15.2.2024)</span>, כשבני המשפחה חלוקים העובד הסוציאלי רשאי שלא לאשר, ובמקרים המתאימים פונים לבית המשפט.
 - האישור עומד בתוקפו **6 חודשים** מיום שניתן, באשפוז ובקהילה, בתנאי ש**בודקים מחדש כשירות לפני כל טיפול** ולפני שחרור.
 - הודעה על כוונה להגיש בקשה למינוי אפוטרופוס אחר לעניינים רפואיים משהה אותו **24 שעות**; הוא פוקע עם הגשת בקשה כזו, עם מינוי אפוטרופוס לעניינים רפואיים או עם כניסת ייפוי כוח הכולל ענייני בריאות לתוקף (סעיף **14ב(ו)**), ואינו חל על חוק החולה הנוטה למות (סעיף **57**).
-- **אפוטרופוס באשפוז ממושך (חוזר מינהל הרפואה 10/2006):** עוסק במקרים שאינם דחופים (עדיפות לקרוב משפחה מסור על פני תאגיד אפוטרופסות). **חמישה תחומי מומחיות** מוסמכים להפיק תעודת רופא מומחה (נספח 1, סעיף **9.3.1**): **גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה ורפואה פנימית** (עדיף מומחה בתחום הרלוונטי המכיר את המטופל). <br><br>התעודה (סעיף **9.3.2**) נכתבת בעברית פשוטה וברורה לכלל הקוראים וכוללת אבחנה בעברית ובאנגלית, תולדות המחלה ומהלך הבדיקה, מצב קוגניטיבי והתנהגותי (ריכוז, התמצאות בזמן ובמקום), מידת הדחיפות והסיכון בעיכוב, מידת התובנה, תקופת מינוי מומלצת וסיכום, בצירוף דו״ח סוציאלי (או תסקיר פקיד סעד לסדרי דין למינוי קבוע), הסכמות בכתב ותצהיר. <br><br>בית המשפט לא ימנה אפוטרופוס לבגיר אם הופקד ייפוי כוח מתמשך באותם עניינים או אם ניתן להשיג את המטרה בדרך מגבילה פחות, לרבות תומך בקבלת החלטות, ומצמצם את העניינים שבמינוי (סעיף **33א**).
+- **אפוטרופוס באשפוז ממושך (חוזר מינהל הרפואה 10/2006):** עוסק במקרים שאינם דחופים (עדיפות לקרוב משפחה מסור על פני תאגיד אפוטרופסות).<br><br>**חמישה תחומי מומחיות** מוסמכים להפיק תעודת רופא מומחה (נספח 1, סעיף **9.3.1**): **גריאטריה, פסיכיאטריה, נוירולוגיה, רפואת משפחה ורפואה פנימית** (עדיף מומחה בתחום הרלוונטי המכיר את המטופל).<br><br>התעודה (סעיף **9.3.2**) נכתבת בעברית פשוטה וברורה לכלל הקוראים וכוללת אבחנה בעברית ובאנגלית, תולדות המחלה ומהלך הבדיקה, מצב קוגניטיבי והתנהגותי (ריכוז, התמצאות בזמן ובמקום), מידת הדחיפות והסיכון בעיכוב, מידת התובנה, תקופת מינוי מומלצת וסיכום, בצירוף דו״ח סוציאלי (או תסקיר פקיד סעד לסדרי דין למינוי קבוע), הסכמות בכתב ותצהיר.<br><br>**היום:** לפי אתר בתי המשפט מציינים בבקשה את עמדת הקרובים מדרגה ראשונה, אם אפשר לברר אותה במאמץ סביר, וכתב הסכמה שלהם מגישים אם השופט ביקש.<br><br>בית המשפט לא ימנה אפוטרופוס לבגיר אם הופקד ייפוי כוח מתמשך באותם עניינים או אם ניתן להשיג את המטרה בדרך מגבילה פחות, לרבות תומך בקבלת החלטות, ומצמצם את העניינים שבמינוי (סעיף **33א**).
 
 שאלות בחינה מקושרות: [דצמבר 2021 שאלה 3](?chapter=bank&q=mcq-2a733ae05cc2358d92d04f65) · [יוני 2025 שאלה 91](?chapter=bank&q=mcq-7425037b62dd263eb00a7790) · [יוני 2026 שאלה 46](?chapter=bank&q=mcq-ecd64ab60c729ac9474151bc) · [יוני 2026 שאלה 89](?chapter=bank&q=mcq-9976242ecf825d241593f4bd)
 
@@ -390,7 +392,9 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 כשאי אפשר לקבוע בבירור את רצון החולה מההנחיות, או שאין מיופה כוח או עדות ברורה של אדם קרוב, מכריעה הוועדה המוסדית (סעיף **35**).
 
-זהו מסלול נפרד: מיופה כוח לפי ייפוי כוח מתמשך, אפוטרופוס ממונה ומקבל החלטות זמני אינם מוסמכים לפעול בעניינים שחוק זה חל עליהם (חוק הכשרות, סעיף **32ו(ב)(5)**; חוק החולה הנוטה למות, סעיף **57**). תומך בקבלת החלטות יכול לסייע לאדם להבין ולבטא את רצונו, אבל אינו נותן הנחיות מקדימות בשמו.
+זהו מסלול נפרד: מיופה כוח לפי ייפוי כוח מתמשך, אפוטרופוס ממונה ומקבל החלטות זמני אינם מוסמכים לפעול בעניינים שחוק זה חל עליהם (חוק הכשרות, סעיף **32ו(ב)(5)**; חוק החולה הנוטה למות, סעיף **57**).
+
+החריג: כשאין הנחיות, מיופה כוח או הצהרה של אדם קרוב, הרופא האחראי מתחשב בעמדת אפוטרופוס **שהוא אדם קרוב**, ולפיה החולה אינו רוצה שיאריכו את חייו (סעיף **5(ג)(2)**). תומך בקבלת החלטות יכול לסייע לאדם להבין ולבטא את רצונו, אבל אינו נותן הנחיות מקדימות בשמו.
 
 *מקור מחוץ להזארד (not from Hazzard) — חוק החולה הנוטה למות, התשס״ו–2005 (נוסח משולב, נבו), סעיפים 3, 8, 30–39, 57; חוק הכשרות המשפטית והאפוטרופסות, סעיף 32ו(ב)(5).*
 
@@ -398,7 +402,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 מטפל ועובד מוסד רפואי ישמרו בסוד כל מידע על המטופל שהגיע אליהם בעבודתם (סעיף **19(א)**).
 
-מותר למסור מידע רפואי לאחר כשהמטופל הסכים, כשחלה על המטפל **חובה על פי דין** למסור אותו, כשהמסירה היא למטפל אחר לצורך טיפול, או כשוועדת האתיקה קבעה שהמסירה חיונית להגנה על בריאות הזולת או הציבור (סעיף **20(א)**) — ורק **במידה הנדרשת** לעניין (סעיף **20(ב)**). אלה המקבילות הישראליות לחריגי הסודיות שבטבלה [Five legal exceptions to patient confidentiality](?chapter=26s&focus=full#ch26-confidentiality-exceptions)<span class="study-source-link"> (Table 26-5)</span>.
+מותר למסור מידע רפואי לאחר כשהמטופל הסכים, כשחלה על המטפל **חובה על פי דין** למסור אותו, כשהמסירה היא למטפל אחר לצורך טיפול, או כשוועדת האתיקה קבעה שהמסירה חיונית להגנה על בריאות הזולת או הציבור (סעיף **20(א)**) — ורק **במידה הנדרשת** לעניין (סעיף **20(ב)**). אלה המקבילות הישראליות לחריגי הסודיות שבטבלה [Five legal exceptions to patient confidentiality](?chapter=26s&focus=full#ch26-confidentiality-exceptions).
 
 **חסר ישע** הוא מי שמחמת גילו, מחלתו, מוגבלותו הגופנית או הנפשית, ליקויו השכלי או כל סיבה אחרת אינו יכול לדאוג לצרכי מחייתו, לבריאותו או לשלומו (סעיף **368א**).
 
@@ -429,7 +433,7 @@ Departing from a guideline may be permissible for an individual patient if you d
 - **עצם האבחנה בשלב התחלתי ללא הגבלה תפקודית אינה התוויה לדיווח** (למשל טרשת נפוצה או מחלת ניוון שרירים בתחילתן עם תפקוד שמור, סעיף **11**), וקביעות המצב לבדה, בלי פגיעה בנהיגה, אינה מספיקה.
 - **אין לדווח על מצבים חדים או זמניים** (סעיף **9**) — אלא להזהיר להימנע מנהיגה עד להתייצבות ולתעד במכתב הסיכום. דוגמאות שאינן מצריכות דיווח:<br><br>(**1**) תחילת נטילת תרופה עם ישנוניות חולפת עד הסתגלות (כגון תחילת טיפול בפרגבלין);<br><br>(**2**) הפרעת קצב שאינה חמורה עם השפעה קצרת־טווח עד טיפול דפיניטיבי והחלמה;<br><br>(**3**) אירוע לבבי עם פרוגנוזה טובה וחזרה מהירה לתפקוד בסיסי; ו־(**4**) **עילפון ואזו־וגאלי טיפוסי בבעלי רישיון רכב פרטי (דרגה B) בלבד**. אירוע חד שהותיר מגבלה קבועה (למשל אי־ספיקת לב **NYHA III–IV**) מצדיק לשקול דיווח.
 
-**מצבים שכיחים המחייבים דיווח (טופס הדיווח המעודכן, שהחליף את נספח א׳ המקורי ב־24.8.2023):**
+**מצבים שכיחים בטופס הדיווח המעודכן (שהחליף את נספח א׳ המקורי ב־24 באוגוסט 2023). הרשימה היא כלי עזר ואינה מחייבת לבדה: מדווחים כשיש פגיעה בפועל, ספק לגבי התפקוד לנהיגה או סיכון ממשי לאובדן שליטה פתאומי<span class="study-source-link"> (סעיפים 8, 11)</span>:**
 
 **עצבים ושריר־שלד:**
 
@@ -456,8 +460,8 @@ Departing from a guideline may be permissible for an individual patient if you d
 - **היפוגליקמיה סימפטומטית ללא מודעות לסימניה**;
 - מחלה סרטנית הפוגעת בשיפוט או בתפקוד הכללי;
 - פגיעה בחדות או בשדה הראייה שאינה ניתנת לתיקון;
-- הפרעה נפשית אקטיבית הפוגעת בשיפוט או אירוע פסיכוטי חד, דיכאון מז׳ורי או ניסיון אובדני,
-- נטילת חומרים פסיכואקטיביים ללא צורך רפואי או שימוש לרעה בתרופות,
+- הפרעה נפשית אקטיבית הפוגעת בשיפוט או אירוע פסיכוטי חד, דיכאון מז׳ורי או ניסיון אובדני
+- נטילת חומרים פסיכואקטיביים ללא צורך רפואי או שימוש לרעה בתרופות
 - שתייה מופרזת של אלכוהול המסכנת נהיגה, או שימוש לרעה בסמים (נספח א׳ המקורי החריג קנאביס רפואי בנהג פרטי; הטופס המעודכן אינו מזכיר זאת).
 
 #### אופן הגשת הדיווח וחידוש רישיון בגיל המבוגר
@@ -484,7 +488,9 @@ Departing from a guideline may be permissible for an individual patient if you d
 
 פרפור עליות שנתגלה סביב ניתוח הוא בדרך כלל מצב זמני עד טיפול והחלמה. ישנוניות בתחילת טיפול בפרגבלין מחייבת אזהרה מפני נהיגה כל עוד היא קיימת והערכה מחודשת.
 
-צניחת כף רגל קבועה אינה עילה לדיווח בשל קביעותה בלבד: בטופס המעודכן חולשה קבועה בגפה, ימנית או שמאלית, מדווחת כשהיא גורמת להפרעה תפקודית משמעותית בהפעלת הרכב או מחייבת הערכה להתאמת הרכב, וצניחת כף רגל ימין נמנתה בשמה רק בנספח א׳ המקורי שבוטל; הפעלת דוושות המאיץ והבלם מחייבת הנעה מהירה וחזקה של כף הרגל (נספח המידע לדיווח הרפואי).
+צניחת כף רגל קבועה אינה עילה לדיווח בשל קביעותה בלבד: בטופס המעודכן חולשה קבועה בגפה, ימנית או שמאלית, מדווחת כשהיא גורמת להפרעה תפקודית משמעותית בהפעלת הרכב או מחייבת הערכה להתאמת הרכב, וצניחת כף רגל ימין רשומה בשמה בנספח א׳ המקורי שבוטל ובטופס שבחומר הקריאה לבחינה, ולא בטופס שבאתר המרב״ד (דצמבר 2026);
+
+הפעלת דוושות המאיץ והבלם מחייבת הנעה מהירה וחזקה של כף הרגל (נספח המידע לדיווח הרפואי).
 
 נספח א׳ המקורי, שבוטל, מנה גם הנטינגטון, ALS, SMA, CIDP או GBS קשה, נגלקט, ליקוי בתחושה או בפרופריוצפסיה וצניחת כף רגל ימין [Rt. Foot drop].
 

@@ -12,21 +12,19 @@ When something new appears in an older patient, ask first whether a drug did it.
 
 | The step | With age, and what it means |
 |---|---|
-| **Absorption**<br>(pharmacokinetics) | **Largely unchanged:** age spares it. |
-| **Distribution**<br>(pharmacokinetics) | **More fat, less lean mass.** Highly lipid-soluble drugs (e.g. clonazepam) spread into a larger volume and act longer. |
-| **Liver**<br>(pharmacokinetics) | **Oxidation by cytochrome P450 slows.** Drugs it breaks down clear more slowly. |
-| **Kidney**<br>(pharmacokinetics) | **Kidney function declines.** Dose drugs the kidney clears by kidney function, above all with a narrow therapeutic index. |
-| **Response**<br>(pharmacodynamics) | **It may be stronger at the same drug level,** as with benzodiazepines, opioids and warfarin. Start opioids low. |
+| **Absorption** | **Largely unchanged:** age spares it. |
+| **Distribution** | **More fat, less lean mass.** Highly lipid-soluble drugs (e.g. clonazepam) spread into a larger volume and act longer. |
+| **Liver** | **Oxidation by cytochrome P450 slows.** Drugs it breaks down clear more slowly. |
+| **Kidney** | **Kidney function declines.** Dose drugs the kidney clears by kidney function, above all with a narrow therapeutic index.<br>With a narrow therapeutic index the toxic dose lies close to the dose that works. |
+| **Response** | **It may be stronger at the same drug level,** as with benzodiazepines, opioids and warfarin. Start opioids low.<br>Consider a lower starting dose of warfarin too. |
 
 The first four rows are **pharmacokinetics**, what the body does to the drug. The last is **pharmacodynamics**, what the drug does to the body.
-
-Consider a lower starting dose of warfarin too. Weight may also guide the dose of a drug. With a narrow therapeutic index the toxic dose lies close to the dose that works.
 
 The kidney does not explain the longer effect of clonazepam: less than 2% leaves unchanged in the urine. Its metabolites do leave through the kidneys, so be cautious when kidney function is impaired<span class="study-source-link"> (Klonopin label, 2025)</span>.
 
 Short-acting benzodiazepines and Z-drugs such as zolpidem may carry a similar risk of fall injuries to long-acting benzodiazepines.
 
-Illness, other drugs, supplements, diet and lifestyle may change clearance more than age or sex.
+Weight may also guide the dose of a drug. Illness, other drugs, supplements, diet and lifestyle may change clearance more than age or sex.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard pp. 302–303</a>; <a href="?chapter=68#p1060">Ch. 68 p. 1060</a>; Ham's 8e, p. 15.e5; Klonopin (clonazepam) label (FDA), 2025; Jantoven (warfarin) label (FDA), 2026; Harrison 22e, p. 483</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6dd18e86c2b0884c947a0130,mcq-89fe56c9f8817bf5df610ee7">Asked 2x · 2021, 2020</a></p>
@@ -43,9 +41,13 @@ Older people in the community are up to three times more likely than younger one
 
 Causes of prescribing errors include poor training and skipped checks: allergies, dose, adjustment for the kidneys, interactions and reconciliation.
 
+### Drug harm in the nursing home: how often, at which step, from which drugs
+
 In nursing homes there are nearly **10 events per 100 resident-months**, and over half may be preventable. The errors behind these happen mostly at **ordering and monitoring**, less at dispensing and giving.
 
 Of the preventable events, cardiovascular drugs account for 31% and anticoagulants 20%, with some overlap. Antipsychotics account for 16% of them, sedatives 14% and antidepressants 13%.
+
+### What trials leave out, and the propensity score
 
 Trials often leave out older adults, above all women, frail people and those with several illnesses, so guidelines may not fit him. Following every guideline would give a 79-year-old with five illnesses **12 drugs**, perhaps at too high doses, above all for older women.
 
@@ -74,20 +76,9 @@ In a **prescribing cascade** the side effect of a drug is mistaken for a new dis
 
 Stopping, lowering or switching the first drug is not a cascade. Neither are levodopa and furosemide together: each ends a cascade of its own, after risperidone and after amlodipine.
 
-**Exam:** an NSAID (etodolac), then gout, then allopurinol was credited too, on appeal (2022).
+**Exam:** asked for a prescribing cascade, donepezil, then urinary incontinence, then fesoterodine was the answer. An NSAID (etodolac), then gout, then allopurinol was credited too, but only on appeal (2022). In the book the drug that leads to a gout drug is hydrochlorothiazide, as in the table.
 
-**What to do instead**
-
-- **Leaking on a cholinesterase inhibitor:** first consider lowering or stopping it. It can sometimes cause urge incontinence, which is also common in dementia itself. A bladder antimuscarinic may cause retention and postural hypotension and counter the cognitive benefit.
-- **Exam:** mirabegron and urodynamic testing were wrong choices (2023).
-- **Parkinsonism:** stop the drug or lower the dose. If an antipsychotic is essential, consider one that blocks dopamine less, at the lowest possible dose. Levodopa may bring postural hypotension and delirium. After stopping metoclopramide, stiffness generally clears within 2 to 3 months.
-- **Which antipsychotic brings what:** parkinsonism is likelier with a typical one such as haloperidol. Olanzapine and quetiapine are anticholinergic at higher doses.
-- **Ankle edema:** a calcium channel blocker (CCB) may cause it, most often with long-term high doses. Adjust or switch the CCB instead of adding furosemide, which has little effect.
-- **Gout:** switch hydrochlorothiazide if feasible, preferably to losartan. A loop diuretic also raises urate.
-- **Higher pressure on an NSAID:** choose safer pain relief, such as a topical NSAID or acetaminophen.
-- **Diarrhea:** first check what was started or raised.
-
-**At the bedside**
+**At the bedside: is a drug behind the new problem?**
 
 1. Write down the new problem.
 2. Check the drug list, with over-the-counter products and herbals. Mark high-risk drugs and recent changes of dose or frequency.
@@ -95,17 +86,16 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are lev
 4. Was one of them started or raised recently?
 5. Is it still needed? Replace, lower or stop it.
 
-**What the Beers list is**
+**What to do instead of adding a drug**
 
-<span id="beers-list-what"></span>The American Geriatrics Society names in it:
-
-- drugs to avoid in most older patients
-- drugs to avoid in certain illnesses
-- drugs to use with caution
-- pairs that clash
-- doses in renal impairment
-
-**STOPP/START**, from Ireland, has two parts: STOPP finds drugs to stop, START drugs that are missing.
+- **Leaking on a cholinesterase inhibitor:** first consider lowering or stopping it. It can sometimes cause urge incontinence, which is also common in dementia itself. A bladder antimuscarinic may cause retention and postural hypotension and counter the cognitive benefit.
+  - **Exam:** mirabegron and urodynamic testing were wrong choices (2023).
+- **Parkinsonism:** stop the drug or lower the dose. If an antipsychotic is essential, consider one that blocks dopamine less, at the lowest possible dose. Levodopa may bring postural hypotension and delirium. After stopping metoclopramide, stiffness generally clears within 2 to 3 months.
+  - **Which antipsychotic brings what:** parkinsonism is likelier with a typical one such as haloperidol. Olanzapine and quetiapine are anticholinergic at higher doses.
+- **Ankle edema:** a calcium channel blocker (CCB) may cause it, most often with long-term high doses. Adjust or switch the CCB instead of adding furosemide, which has little effect.
+- **Gout:** switch hydrochlorothiazide if feasible, preferably to losartan. A loop diuretic also raises urate.
+- **Higher pressure on an NSAID:** choose safer pain relief, such as a topical NSAID or acetaminophen.
+- **Diarrhea:** first check what was started or raised.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard p. 302</a>, <a href="?chapter=22#p304">304–306</a>, <a href="?chapter=22#p313">313</a>; <a href="?chapter=47#p708">Ch. 47 p. 708</a>, <a href="?chapter=47#p711">711</a>; Harrison 22e, p. 2959; AGS Beers Criteria, 2023 (Table 2); AGS Beers Alternatives, 2025; O'Mahony et al., Eur Geriatr Med, 2023 (STOPP/START v3); ACR gout guideline, 2020; NHS Specialist Pharmacy Service, edema from calcium channel blockers, 2026; Reglan (metoclopramide) label (FDA), 2026; <a href="?chapter=60#p928">Ch. 60 p. 928</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-9ede49a4be37835024268ced,mcq-95f642a729895dc17239d748,mcq-6e143cb30a2a136307230c2d">Asked 3x · 2023, 2022</a></p>
@@ -125,11 +115,9 @@ Stopping, lowering or switching the first drug is not a cascade. Neither are lev
 
 | The patient has | Think of, and do |
 |---|---|
-| Confusion with low sodium | **SSRI, SNRI, tricyclic, mirtazapine, carbamazepine, oxcarbazepine, antipsychotic, diuretic**<br>**Tramadol**, mostly in the first week |
+| Confusion with low sodium | **SSRI, SNRI, tricyclic, mirtazapine, carbamazepine, oxcarbazepine, antipsychotic, diuretic**<br>**Tramadol**, mostly in the first week<br>Check sodium when you start one of the drugs that lower it, or change its dose. |
 | Bleeding, delirium or low glucose | Bleeding: **an anticoagulant**<br>Delirium: **an opioid**<br>Low glucose: **insulin**<br>Suspect these three highest-risk classes first. |
 | Fever or low neutrophils | **Clozapine**<br>In any fever, look for low neutrophils and for infection. |
-
-Check sodium when you start one of the drugs that lower it, or change its dose.
 
 **Clozapine:** count neutrophils weekly for the first 6 months. At 38.5 °C or more, interrupt it and check the count<span class="study-source-link"> (Clozaril label, 2025)</span>.
 
@@ -148,27 +136,60 @@ Clozapine can also cause sialorrhea, seizures, sustained tachycardia and anticho
 | Chewing and tongue movements | **Metoclopramide or an antipsychotic**: tardive dyskinesia<br>Stop metoclopramide at once. It may be permanent. |
 | Cough and breathlessness | **Nitrofurantoin** for 6 months or longer: lung fibrosis<br>Stop nitrofurantoin. |
 
+### Drug-induced lupus: antibodies, dose, other drugs
+
 **Drug-induced lupus:** antinuclear antibody is always positive. In cases from hydralazine or procainamide, more than 90% also have antihistone antibodies.
+
+The risk with hydralazine is highest above **200 mg/day**, and also after more than 100 g in all. Kidney, neuropsychiatric and skin disease are rarer than in <a href="?chapter=101s&amp;focus=full">idiopathic lupus</a>.
 
 **Other drugs with a strong link to lupus**
 
-- methyldopa and quinidine
-- carbamazepine, phenytoin and chlorpromazine
-- isoniazid and minocycline
-- sulfasalazine and penicillamine
+- Methyldopa and quinidine
+- Carbamazepine, phenytoin and chlorpromazine
+- Isoniazid and minocycline
+- Sulfasalazine and penicillamine
 
 **TNF inhibitors** often bring autoantibodies (a new antinuclear antibody in 33% on infliximab), but seldom clinical lupus. **Interferon alfa** can cause lupus too, nearly always with anti-dsDNA antibodies.
-
-The risk with hydralazine is highest above **200 mg/day**, and also after more than 100 g in all. Kidney, neuropsychiatric and skin disease are rarer than in <a href="?chapter=101s&amp;focus=full">idiopathic lupus</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard p. 302</a>, <a href="?chapter=22#p304">304</a>; <a href="?chapter=60#p928">Ch. 60 p. 928</a>; <a href="?chapter=76#p1183">Ch. 76 p. 1183</a>; <a href="?chapter=79#p1225">Ch. 79 p. 1225</a>; <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; Harrison 22e, pp. 1874, 2081, 2083, 2835; AGS Beers Criteria, 2023 (Tables 2–4); Andrews et al., digoxin toxicity consensus, 2023; Clozaril (clozapine) label (FDA), 2025; Reglan (metoclopramide) label (FDA), 2026; nitrofurantoin label (FDA), 2024; ciprofloxacin label (FDA), 2025; tramadol label (FDA), 2025; <a href="?chapter=101#p1624">Ch. 101 p. 1624</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d9dad11b70ff02c71e9f53e4,mcq-55806966640834d88ff96fbd">Asked 2x · 2022, 2021</a></p>
 
 <div hidden data-reader-metadata="part" data-part="Drugs to avoid"></div>
 
+## What the Beers list is, and STOPP/START
+
+<span id="beers-list-what"></span>The American Geriatrics Society names in the Beers list:
+
+- Drugs to avoid in most older patients
+- Drugs to avoid in certain illnesses
+- Drugs to use with caution
+- Pairs that clash
+- Doses in renal impairment
+
+**STOPP/START**, from Ireland, has two parts: STOPP finds drugs to stop, START drugs that are missing.
+
+**Beers and STOPP/START**
+
+| The point | Beers 2023, and STOPP/START version 3 |
+|---|---|
+| **What it lists** | Beers: drugs to avoid or use with caution<br>STOPP: 133 criteria for drugs to stop<br>START: 57 criteria for missing drugs<br>The book has STOPP/START version 2 (114 criteria). Of these, 80 are for stopping and 34 for starting. |
+| **For whom** | Both: age 65 or older<br>Beers: not in hospice or end-of-life care |
+| **Benzodiazepines** | Beers: avoid all<br>STOPP: not for 4 weeks or longer; for insomnia, not for 2 weeks or longer |
+| **Antipsychotics in parkinsonism** | Beers, for Parkinson disease: only clozapine, pimavanserin, quetiapine<br>STOPP, for parkinsonism and dementia with Lewy bodies: only clozapine, quetiapine |
+
+Beers also sorts by disease, other drugs and kidney function. STOPP also flags any drug without an indication, taken too long or duplicated. **STOPPFrail** is for the extremely frail near the end of life.
+
+Neither Beers nor STOPP/START is a law: weigh his preferences.
+
+<p class="section-sources">Sources: <a href="?chapter=22#p303">Hazzard pp. 303–304</a>, <a href="?chapter=22#p307">307</a>; AGS Beers Criteria, 2023 (Intent of Criteria, Tables 2, 3); O'Mahony et al., Eur Geriatr Med, 2023 (STOPP/START v3); O'Mahony et al., Age Ageing, 2015 (STOPP/START v2)</p>
+
 ## Drugs that act on the brain: which goes first
 
-**Exam:** The **benzodiazepine** goes first, even when the patient is alert (2026). The Beers list avoids all benzodiazepines: older people are more sensitive, and benzodiazepines bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
+The **benzodiazepine** goes first when you lower or stop brain-active drugs.
+
+**Exam:** asked which to lower or stop first by the Beers list, venlafaxine, mirtazapine, quetiapine or clonazepam: The **benzodiazepine** goes first, even when the patient is alert (2026).
+
+The Beers list avoids all benzodiazepines: older people are more sensitive, and benzodiazepines bring falls, fractures, delirium and cognitive decline. Long use may lead to dependence, and a sudden stop to withdrawal symptoms, so after more than 4 weeks [withdraw it gradually](?chapter=23s)<span class="study-source-link"> (STOPP, version 3, 2023)</span>.
 
 The others go first only with a reason:
 
@@ -202,11 +223,11 @@ Avoid **three or more** brain-active drugs together: falls and fractures increas
 
 The Beers list accepts an antipsychotic for approved uses such as:
 
-- schizophrenia
-- **bipolar disorder**, the answer in the exam
-- psychosis in Parkinson disease
-- major depression, as an add-on
-- vomiting, short term only
+- Schizophrenia
+- **Bipolar disorder**, the answer in the exam
+- Psychosis in Parkinson disease
+- Major depression, as an add-on
+- Vomiting, short term only
 
 **In dementia or delirium**, non-drug care comes first: in dementia, support and teach the caregiver, train problem solving, and treat the cause of the behavior. Give an antipsychotic only when this failed or is not possible **and** the patient threatens substantial harm to himself or others.
 
@@ -225,34 +246,57 @@ No sedative is the first choice for insomnia, agitation or delirium: the risk of
 
 ### Anticholinergic burden: dry mouth, constipation, confusion, retention
 
-These point to **anticholinergic burden**, which adds up even when each drug has its own reason, for example amitriptyline or nortriptyline, paroxetine, solifenacin or oxybutynin, and cyclobenzaprine. Lower the total first: it may reflect the risk more accurately than each drug alone.
+Dry mouth, constipation, confusion and retention point to **anticholinergic burden**, which adds up even when each drug has its own reason, for example amitriptyline or nortriptyline, paroxetine, solifenacin or oxybutynin, and cyclobenzaprine. Lower the total first: it may reflect the risk more accurately than each drug alone.
 
 The Drug Burden Index is most used in the community, the Anticholinergic Risk Scale in care homes and hospitals. Such a scale gives points to each anticholinergic drug by its risk, and the points add up. A higher Anticholinergic Risk Scale goes with more falls, confusion, dry mouth and constipation.
 
 ### Drugs to avoid after a fall or in delirium
 
-After a fall or fracture, avoid these unless no safer choice is available: anticholinergics, benzodiazepines, Z-drugs, antipsychotics, SSRIs, SNRIs and tricyclics. Avoid antiepileptics too, except for seizures or mood disorders, and opioids, except in severe acute pain.
+After a fall or fracture, avoid these unless no safer choice is available:
 
-In [delirium](?chapter=58s), or at high risk of it, avoid anticholinergics, benzodiazepines, Z-drugs, antipsychotics, H2 blockers and, when possible, oral or injected corticosteroids and opioids. If a corticosteroid is needed, give the lowest dose for the shortest time and watch for delirium. In dementia, also avoid anticholinergics, benzodiazepines and Z-drugs.
+- Anticholinergics
+- Benzodiazepines
+- Z-drugs
+- Antipsychotics
+- SSRIs, SNRIs and tricyclics
 
-Do not restrain him: it can injure or kill, and may worsen agitation. Treat discomfort, and stop or hide unneeded lines. Reorient once, and if this does not help, do not repeat it.
+Avoid antiepileptics too, except for seizures or mood disorders, and opioids, except in severe acute pain.
+
+In [delirium](?chapter=58s), or at high risk of it, avoid:
+
+- anticholinergics
+- benzodiazepines
+- Z-drugs
+- antipsychotics
+- H2 blockers
+- and, when possible, oral or injected corticosteroids and opioids
+
+If a corticosteroid is needed, give the lowest dose for the shortest time and watch for delirium.
+
+In dementia, also avoid anticholinergics, benzodiazepines and Z-drugs.
+
+### Delirium: what to do besides drugs
+
+Do not restrain him: it can injure or kill, and may worsen agitation. Treat discomfort, and stop or hide unneeded lines. Reorient him calmly and repeatedly. If it agitates him, leave it for now.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p304">Hazzard p. 304</a>, <a href="?chapter=22#p308">308</a>, <a href="?chapter=22#p312">312</a>; <a href="?chapter=11#p169">Ch. 11 p. 169</a>; Ham's 8e, p. 214; AGS Beers Criteria, 2023 (Tables 2–5, 7); AGS Beers Alternatives, 2025; AGS Choosing Wisely, revised 2015; O'Mahony et al., Eur Geriatr Med, 2023 (STOPP/START v3); Ratner et al., alcohol withdrawal in liver disease, 2024; <a href="?chapter=22#p303">Hazzard pp. 303</a>, <a href="?chapter=22#p307">307</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-96e73d093ad671f5ad7ae40e">Asked 2x · 2026, 2020</a></p>
 
 ## Anticoagulants, clonidine, proton pump inhibitors: the Beers list
 
-### Anticoagulants
+### Anticoagulants, aspirin and other antiplatelets
 
 Do not **start warfarin** for nonvalvular atrial fibrillation or venous thromboembolism unless direct oral anticoagulants are contraindicated or out of reach. It causes more major bleeding, above all intracranial, and works no better.
 
 Long-term warfarin may continue, above all with time in range over **70%** and no adverse effects.
 
-Consider **apixaban** (by Beers 2023 no longer limited below 25 mL/min; in Israel it is not recommended below 15 mL/min or on dialysis) or edoxaban. Dabigatran bleeds more than apixaban: give it with caution. Rivaroxaban does too: avoid it long term, unless, for example, he needs once-daily dosing.
+- Consider **apixaban** (by Beers 2023 no longer limited below 25 mL/min; in Israel it is not recommended below 15 mL/min or on dialysis) or edoxaban.
+- **Dabigatran** bleeds more than apixaban: give it with caution.
+- **Rivaroxaban** does too: avoid it long term, unless, for example, he needs once-daily dosing.
 
-**Aspirin** for primary prevention: do not start it; consider stopping. Keep it after a vascular event.
+**Aspirin** for primary prevention: do not start it; consider stopping. Keep it after a vascular event. If he takes an anticoagulant for atrial fibrillation, a year after a stent the anticoagulant alone is enough, unless a stent of his once closed with a clot<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
-Prasugrel and ticagrelor need caution, above all from age **75**; then consider prasugrel 5 mg.
+Ticagrelor needs caution, above all from age **75**. Prasugrel is generally not given from **75** (if he must have it, 5 mg), and never after a stroke or TIA.
 
 ### Blood pressure and heart
 
@@ -260,7 +304,7 @@ Prasugrel and ticagrelor need caution, above all from age **75**; then consider 
 
 For hypertension avoid other central alpha-agonists such as guanfacine, and nonselective alpha-1 blockers such as doxazosin. Avoid immediate-release nifedipine.
 
-**Amiodarone** is first-line in atrial fibrillation only with heart failure or substantial left ventricular hypertrophy.
+**Amiodarone** is first-line in atrial fibrillation only to keep the sinus rhythm, and only with heart failure or substantial left ventricular hypertrophy. To slow the rate, a beta-blocker comes first.
 
 **Digoxin** is not first-line in atrial fibrillation or heart failure, and there avoid more than **0.125 mg/day**.
 
@@ -268,29 +312,35 @@ For hypertension avoid other central alpha-agonists such as guanfacine, and nons
 
 Avoid scheduled use beyond **8 weeks**, unless he has:
 
-- chronic NSAID or oral corticosteroid
-- erosive or eosinophilic esophagitis, Barrett esophagus or hypersecretion
-- past peptic stricture, to prevent recurrence
-- idiopathic pulmonary fibrosis
-- high risk of upper gastrointestinal bleeding
-- symptoms after stopping, or despite an H2 blocker
+- Chronic NSAID or oral corticosteroid
+- Erosive or eosinophilic esophagitis, Barrett esophagus or hypersecretion
+- Past peptic stricture, to prevent recurrence
+- Idiopathic pulmonary fibrosis<span class="study-source-link"> (AGA, 2022)</span>; the lung societies<span class="study-source-link"> (ATS/ERS, 2022)</span> want it only for reflux, not for the lungs
+- High risk of upper gastrointestinal bleeding
+- Symptoms after stopping, or despite an H2 blocker
 
 Otherwise try to stop, and warn of passing rebound acid. If he stays on it, twice daily can usually become once<span class="study-source-link"> (AGA, 2022)</span>.
 
-**Linked harms**
+**Linked harms of a proton pump inhibitor**
 
 - *Clostridioides difficile*, about doubled; also *Salmonella* and *Campylobacter*
-- hip, wrist and spine fractures, more after a year or on several daily doses
-- acute interstitial nephritis, even kidney failure
-- low magnesium and vitamin B12: check B12 in long use
+- Hip, wrist and spine fractures, more after a year or on several daily doses
+- Acute interstitial nephritis, even kidney failure
+- Low magnesium and vitamin B12: check B12 in long use
 
-**Exam:** It does not worsen COPD (2022).
+**Exam:** A proton pump inhibitor does not worsen COPD (2022).
 
 Beers adds pneumonia and gastrointestinal cancer; in the book, pneumonia admissions did not rise.
 
-With clopidogrel avoid omeprazole and esomeprazole. Omeprazole weakens clopidogrel even 12 hours apart. Pantoprazole and lansoprazole weaken it less<span class="study-source-link"> (Plavix label, 2025)</span>.
+With clopidogrel avoid omeprazole and esomeprazole. Omeprazole weakens clopidogrel even 12 hours apart. Pantoprazole can be given: it has no important effect<span class="study-source-link"> (pantoprazole label, 2026)</span>. Lansoprazole weakens it less than omeprazole<span class="study-source-link"> (Plavix label, 2025)</span>.
 
-**Other classes**
+### Other drugs on the Beers list: stomach, pain, diabetes, estrogen
+
+Metoclopramide is only for gastroparesis, up to 12 weeks, rarely longer. Avoid desmopressin for nocturia: it lowers sodium.
+
+Avoid indomethacin, ketorolac, meperidine and the laxative mineral oil. Lactulose is not listed.
+
+**Other classes to avoid**
 
 | Drug | Avoid, and what instead |
 |---|---|
@@ -299,13 +349,9 @@ With clopidogrel avoid omeprazole and esomeprazole. Omeprazole weakens clopidogr
 | Systemic estrogen | **Do not start** it; consider stopping.<br>Vaginal, low-dose: first-line to prevent recurrent urinary infection. |
 | Nonselective oral NSAIDs | **Avoid** long use, or short use with a corticosteroid, anticoagulant or antiplatelet, unless nothing else works and he can take gastroprotection. |
 
-With an NSAID he cannot do without, a proton pump inhibitor or misoprostol makes bleeding less likely, not impossible. On an NSAID an ulcer, a large bleed or a perforation comes in about 1% within 3 to 6 months, and in 2% to 4% within a year.
-
 **Exam, by the 2019 list:** avoid only long-acting sulfonylureas, such as glyburide, with no clearance limit<span class="study-source-link"> (Beers, 2019)</span>. The table gives the 2023 rule.
 
-Metoclopramide is only for gastroparesis, up to 12 weeks, rarely longer. Avoid desmopressin for nocturia: it lowers sodium.
-
-Avoid indomethacin, ketorolac, meperidine and the laxative mineral oil. Lactulose is not listed.
+With an NSAID he cannot do without, a proton pump inhibitor or misoprostol makes bleeding less likely, not impossible. On an NSAID an ulcer, a large bleed or a perforation comes in about 1% within 3 to 6 months, and in 2% to 4% within a year.
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1225">Hazzard Ch. 79 p. 1225</a>; <a href="?chapter=83#p1287">Ch. 83 p. 1287</a>; <a href="?chapter=85#p1322">Ch. 85 pp. 1322–1323</a>; AGS Beers Criteria, 2023 (Tables 2, 4, 8); AGS Beers Alternatives, 2025; <a href="https://pubmed.ncbi.nlm.nih.gov/35183361/">Targownik et al., Gastroenterology, 2022</a> (stopping PPIs); Plavix (clopidogrel) label (FDA), 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d928ababba95770cc9cd5c7,mcq-1003c2e78dcf195a31c9d5a2,mcq-13327a29535d18ffb684c32a,mcq-5148c45e20a14edc6b3c205b">Asked 4x · 2026, 2025, 2022</a></p>
@@ -318,11 +364,9 @@ Avoid indomethacin, ketorolac, meperidine and the laxative mineral oil. Lactulos
 |---|---|
 | **Above 95** | Edoxaban |
 | **Below 60** | Baclofen (eGFR below 60) |
-| **Below 30** | Dabigatran, fondaparinux<br>Amiloride, triamterene, spironolactone<br>All NSAIDs, duloxetine, extended-release tramadol<br>Probenecid, nitrofurantoin |
+| **Below 30** | Dabigatran, fondaparinux.<br>Amiloride, triamterene, spironolactone.<br>All NSAIDs (STOPP: already below 50), duloxetine, extended-release tramadol.<br>Probenecid, nitrofurantoin (STOPP: already below 45).<br>Avoid nitrofurantoin for long-term suppression at any clearance. |
 | **Below 20** | Dofetilide: long QTc, torsades de pointes |
 | **Below 15** | Rivaroxaban, edoxaban<br>Apixaban, in Israel<br>Trimethoprim-sulfamethoxazole (TMP-SMX) |
-
-Avoid nitrofurantoin for long-term suppression at any clearance.
 
 **Lower the dose by creatinine clearance**
 
@@ -353,7 +397,7 @@ Avoid nitrofurantoin for long-term suppression at any clearance.
 
 | The pair | What happens, and what you do |
 |---|---|
-| **Two RAS inhibitors** | High potassium<br>In chronic kidney disease stage 3a or worse, do not routinely combine two (ACE inhibitor, ARB, ARNI, aliskiren), nor one with **amiloride or triamterene**.<br>Stage 3a is an eGFR of 45 to 59.<br>ARNI is an angiotensin receptor–neprilysin inhibitor. |
+| **Two RAS inhibitors** | High potassium<br>**Never give an ACE inhibitor with an ARB or an ARNI**, whatever the kidney function. Between an ACE inhibitor and an ARNI wait 36 hours.<br>In chronic kidney disease stage 3a or worse, combine no two of them, aliskiren included, nor one with **amiloride or triamterene**.<br>Stage 3a is an eGFR of 45 to 59.<br>ARNI is an angiotensin receptor–neprilysin inhibitor. |
 | **TMP-SMX with a RAS inhibitor** | High potassium when clearance is reduced<br>Use with caution. |
 | **NSAID, ACE inhibitor and diuretic** | Blood pressure may rise, kidney function may fall.<br>Stop the NSAID. Celecoxib does the same. |
 
@@ -363,16 +407,16 @@ Avoid nitrofurantoin for long-term suppression at any clearance.
 |---|---|
 | **Lithium with an ACE inhibitor, ARB, ARNI or loop diuretic** | Lithium toxicity<br>Avoid the pair, and monitor the lithium level. |
 | **Lithium with a thiazide** | The level rises too.<br>For hypertension without type 2 diabetes, choose a CCB such as amlodipine.<br>If lithium must continue despite much dilute urine, consider amiloride. |
-| **TMP-SMX with methotrexate** | Rarely, bone marrow suppression: neutrophils or platelets fall<br>Check the blood count. Fever with very low neutrophils: evaluate at once. |
+| **TMP-SMX with methotrexate** | Rarely, bone marrow suppression: neutrophils or platelets fall<br>Avoid the pair<span class="study-source-link"> (BSR, 2026)</span>. If he already took both, check the blood count. Fever with very low neutrophils: evaluate at once. |
 | **TMP-SMX with phenytoin** | Phenytoin toxicity<br>Avoid. |
 | **Theophylline with cimetidine or ciprofloxacin** | Theophylline toxicity<br>Avoid. |
-| **SSRI that blocks CYP2D6** | Fluoxetine with timolol eye drops: bradycardia.<br>Paroxetine with nortriptyline: nortriptyline level rises.<br>Count eye drops as drugs.<br>Monitor nortriptyline levels. |
+| **SSRI that blocks CYP2D6** | Fluoxetine with timolol eye drops: bradycardia.<br>Count eye drops as drugs.<br>Paroxetine with nortriptyline: nortriptyline level rises.<br>Monitor nortriptyline levels. |
 
 ### Drugs to avoid in heart failure
 
 - Avoid **cilostazol and dextromethorphan-quinidine** in any heart failure.
 - Avoid **diltiazem and verapamil** in heart failure with reduced ejection fraction (HFrEF).
-- Avoid **NSAIDs, COX-2 inhibitors, pioglitazone and dronedarone** in symptomatic heart failure, and use them with caution if it is asymptomatic.
+- Avoid **NSAIDs, COX-2 inhibitors, pioglitazone and dronedarone** in symptomatic heart failure. If it is asymptomatic: still no pioglitazone<span class="study-source-link"> (ESC, 2026)</span>, no dronedarone with a reduced ejection fraction<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>, and caution with the others.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p302">Hazzard p. 302</a>, <a href="?chapter=22#p312">312–313</a>; <a href="?chapter=79#p1222">Ch. 79 p. 1222</a>; <a href="?chapter=83#p1282">Ch. 83 p. 1282</a>; Harrison 22e, p. 3019; AGS Beers Criteria, 2023 (Tables 3–6); NICE guideline NG136, 2026; Halperin and Reber, antidepressants and hemostasis, 2007; Keppra (levetiracetam) label (FDA), 2026; Neurontin (gabapentin) label (FDA), 2022; OxyContin (oxycodone) label (FDA), 2026; lithium carbonate label (FDA), 2026; Jantoven (warfarin) label (FDA), 2026; Prozac (fluoxetine) label (FDA), 2026; Pamelor (nortriptyline) label (FDA), 2024; timolol eye drops label (FDA), 2024; Otrexup (methotrexate) label (FDA), 2025; lisinopril and hydrochlorothiazide label (FDA), 2026; <a href="?chapter=82#p1269">Ch. 82 p. 1269</a></p>
 
@@ -400,22 +444,11 @@ After transfer from hospital to a nursing home, **20%** of patients had an adver
 - **G**eriatric approach: match each drug to an illness and each illness to a drug.
 - **S**top by the CEASE steps (see Stopping any drug).
 
+### Missed doses, and how women and men differ
+
 Before you raise a dose, find out why doses are missed. Cost may be the reason. Time a diuretic for when a toilet is near. Prefer once-daily preparations: the more complex the regimen, the more doses are missed.
 
 Women get more psychoactive drugs, have more adverse events and discuss stopping more. Men adhere better.
-
-**Beers and STOPP/START**
-
-| The point | Beers 2023, and STOPP/START version 3 |
-|---|---|
-| **What it lists** | Beers: drugs to avoid or use with caution<br>STOPP: 133 criteria for drugs to stop<br>START: 57 criteria for missing drugs<br>The book has STOPP/START version 2 (114 criteria). Of these, 80 are for stopping and 34 for starting. |
-| **For whom** | Both: age 65 or older<br>Beers: not in hospice or end-of-life care |
-| **Benzodiazepines** | Beers: avoid all<br>STOPP: not for 4 weeks or longer; for insomnia, not for 2 weeks or longer |
-| **Antipsychotics in parkinsonism** | Beers, for Parkinson disease: only clozapine, pimavanserin, quetiapine<br>STOPP, for parkinsonism and dementia with Lewy bodies: only clozapine, quetiapine |
-
-Beers also sorts by disease, other drugs and kidney function ([What the Beers list is](#beers-list-what)). STOPP also flags any drug without an indication, taken too long or duplicated. **STOPPFrail** is for the extremely frail near the end of life.
-
-Neither Beers nor STOPP/START is a law: weigh his preferences.
 
 ### Dose and safer choices for pain, and bacteriuria not to treat
 
@@ -443,7 +476,7 @@ With normal systolic function digoxin brings risk with limited or no benefit. De
 
 In nursing-home residents with sinus rhythm, a normal ejection fraction and no heart failure, all 14 who stopped digoxin were clinically stable at 2 months. One restarted it because his ejection fraction fell from 60% to 50%, without symptoms.
 
-### Stopping any drug
+### Stopping any drug: the CEASE steps
 
 Stop a drug when its present or possible harm outweighs its benefit for his goals, function, life expectancy and preferences. The steps (CEASE)<span class="study-source-link"> (Scott, 2015)</span>:
 
@@ -453,13 +486,15 @@ Stop a drug when its present or possible harm outweighs its benefit for his goal
 4. Start with the drug of least benefit for its harm and least risk of withdrawal or rebound.
 5. Stop one drug at a time, taper if needed, and watch.
 
+**Therapeutic inertia** keeps drugs going without review. Momentum adds them for questionable reasons, such as an unrecognized side effect.
+
+### Statin, cholinesterase inhibitor, fall-risk drugs: when to stop
+
 With a life expectancy up to 1 year, stop the **statin**. This was linked to better quality of life without more cardiovascular events<span class="study-source-link"> (Harrison 22e, p. 3883)</span>. In advanced dementia, when quality of life is the main goal, consider stopping it too, to reduce tablets, interactions and side effects.
 
-Before a **cholinesterase inhibitor**, agree on the goal, which may be stable cognition. Review benefit and gastrointestinal harms regularly, and stop it if the desired effect is not seen within about **12 weeks**. No studies looked at benefit beyond a year<span class="study-source-link"> (AGS, 2015)</span>.
+Before a **cholinesterase inhibitor**, agree on the goal, which may be stable cognition. Review benefit and gastrointestinal harms regularly, and stop it if the desired effect is not seen within about **12 weeks**<span class="study-source-link"> (AGS, 2015)</span>. Now: observational studies found slower decline over 5 years and more, and stopping goes with worse outcomes in the long term<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 Stopping fall-risk drugs alone may make little or no difference to falls or injuries, though the evidence is weak<span class="study-source-link"> (Lee, 2021)</span>. Make it part of a [falls program](?chapter=43s&focus=full)<span class="study-source-link"> (World Falls Guidelines, 2022)</span>.
-
-**Therapeutic inertia** keeps drugs going without review. Momentum adds them for questionable reasons, such as an unrecognized side effect.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p307">Hazzard p. 307</a>, <a href="?chapter=22#p312">312–313</a>, <a href="?chapter=22#p315">315</a>; <a href="?chapter=77#p1201">Ch. 77 p. 1201</a>; Harrison 22e, p. 3883; Ham's 8e, p. 15.e10; AGS Beers Criteria, 2023 (Table 2); AGS Choosing Wisely, revised 2015; Scott et al., deprescribing process (CEASE), 2015; Lee et al., stopping fall-risk drugs, 2021; World Falls Guidelines, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6394b74a1a69f2de3bcda7b2">Asked 1x · 2026</a></p>
@@ -468,7 +503,9 @@ Stopping fall-risk drugs alone may make little or no difference to falls or inju
 
 ## Missing treatment, and targets for blood pressure and HbA1c
 
-Measured against guidelines, studies found treatment missing in heart failure, myocardial infarction, osteoporotic fractures, atrial fibrillation and depression. Before you start treatment, ask whether the trials fit him, and weigh these (**Holmes framework**):
+Measured against guidelines, studies found treatment missing in heart failure, myocardial infarction, osteoporotic fractures, atrial fibrillation and depression.
+
+Before you start treatment, ask whether the trials fit him, and weigh these (**Holmes framework**):
 
 - Remaining life expectancy
 - Time until treatment benefit
@@ -487,11 +524,19 @@ A systolic target below **140 mm Hg** may do more harm with:
 - A history of orthostatic hypotension or labile blood pressure
 - Syncope or falls
 
-In SPRINT, a target below 120 instead of below 140 mm Hg lowered deaths in ambulatory patients with hypertension aged 75 or older, but it left out diabetes, stroke, dementia and nursing-home residents. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>. Recent symptomatic heart failure and a standing systolic pressure below 110 mm Hg were left out too.
+In SPRINT, a target below 120 instead of below 140 mm Hg lowered deaths in ambulatory patients with hypertension aged 75 or older, but it left out diabetes, stroke, dementia and nursing-home residents. Recent symptomatic heart failure and a standing systolic pressure below 110 mm Hg were left out too. <a href="?chapter=79s&amp;focus=full#bp-comparison">BP targets by condition</a>.
 
 Intensifying treatment in hospital can lead to syncope and falls.
 
 ### HbA1c
+
+In most older adults, use no drug other than metformin to bring HbA1c below 7.5%<span class="study-source-link"> (AGS, 2015)</span>: tight control has no proven benefit and brings more hypoglycemia. Now: with cardiovascular disease, a high risk of it or chronic kidney disease, give an SGLT2 inhibitor or a GLP-1 agonist whatever the HbA1c<span class="study-source-link"> (ADA, 2027)</span>.
+
+**Who belongs where**
+
+- **Healthy:** a long life expectancy (AGS); few chronic illnesses, intact cognition and function (ADA).
+- **Moderately ill:** moderate comorbidity and a life expectancy below 10 years (AGS); at least three chronic illnesses, or mild to moderate cognitive impairment (ADA).
+- **Very ill:** multiple illnesses and a shorter life expectancy (AGS); end-stage illness, moderate to severe cognitive impairment, long-term care, or at least 2 impaired basic activities (ADA).
 
 **HbA1c goals by health**
 
@@ -501,19 +546,13 @@ Intensifying treatment in hospital can lead to syncope and falls.
 | **Moderately ill** | AGS: **7.5% to 8%**<br>Now: **below 8.0%** |
 | **Very ill** | AGS: **8% to 9%**<br>Now: **no number**. Avoid hypoglycemia and symptomatic hyperglycemia. |
 
-**Who belongs where**
-
-- **Healthy:** a long life expectancy (AGS); few chronic illnesses, intact cognition and function (ADA).
-- **Moderately ill:** moderate comorbidity and a life expectancy below 10 years (AGS); at least three chronic illnesses, or mild to moderate cognitive impairment (ADA).
-- **Very ill:** multiple illnesses and a shorter life expectancy (AGS); end-stage illness, moderate to severe cognitive impairment, long-term care, or at least 2 impaired basic activities (ADA).
-
 **Exam:** with advanced dementia and full care needs, below **8.5%** (2022, 2025). See [Diabetes](?chapter=99s&focus=full).
-
-In most older adults, use no drug other than metformin to bring HbA1c below 7.5%<span class="study-source-link"> (AGS, 2015)</span>: tight control has no proven benefit and brings more hypoglycemia.
 
 ### Cancer screening
 
-With a life expectancy under 10 years, [screening](?chapter=11s&focus=full) for breast, colorectal or prostate cancer brings immediate harm with little chance of benefit<span class="study-source-link"> (AGS, 2014)</span>. To avoid one prostate cancer death in 11 years, 1,055 men must be screened and 37 treated. For breast or colorectal cancer 1,000 must be screened to prevent one death in 10 years.
+With a life expectancy under 10 years, [screening](?chapter=11s&focus=full) for breast, colorectal or prostate cancer brings immediate harm with little chance of benefit<span class="study-source-link"> (AGS, 2014)</span>. To avoid one prostate cancer death in 11 years, 1,055 men must be screened and 37 treated.
+
+Now, for the prostate after 23 years: 456 screened and 12 treated<span class="study-source-link"> (EAU, 2026)</span>. For breast or colorectal cancer 1,000 must be screened to prevent one death in 10 years.
 
 <p class="section-sources">Sources: <a href="?chapter=22#p307">Hazzard p. 307</a>, <a href="?chapter=22#p315">315</a>; <a href="?chapter=99#p1571">Ch. 99 p. 1571</a>; ADA Standards of Care in Diabetes, 2027 (Section 13, Table 13.2); AGS Choosing Wisely, 2014 and revised 2015; Williamson et al., JAMA, 2016 (SPRINT at 75 or older)</p>
 
@@ -525,9 +564,9 @@ First **stop drugs that interfere with eating**. Then offer food he likes, help 
 
 Not for anorexia<span class="study-source-link"> (AGS, 2015)</span>:
 
-- High-calorie supplements: more weight, no proven gain in function, quality of life or survival. For hospital patients with malnutrition, or at high risk of it, they <a href="?chapter=30s&amp;focus=full">have a role</a>.
-- Megestrol: little weight, more clots, fluid retention and death.
-- Mirtazapine, unless he is depressed.
+- **High-calorie supplements:** more weight, no proven gain in function, quality of life or survival. With malnutrition, or at risk of it, they <a href="?chapter=30s&amp;focus=full">have a role</a>: in hospital, after discharge, and in chronic illness when enriched food is not enough<span class="study-source-link"> (ESPEN, 2022)</span>.
+- **Megestrol:** little weight, more clots, fluid retention and death.
+- **Mirtazapine,** unless he is depressed.
 
 ### Feeding tube in advanced dementia
 
@@ -535,12 +574,12 @@ Offer **careful hand feeding**, not a tube. It is at least as good for survival,
 
 <a href="?chapter=31s&amp;focus=full">A tube</a> does not:
 
-- improve nutrition
-- prevent aspiration
-- prevent pressure sores
-- lengthen life
+- Improve nutrition
+- Prevent aspiration
+- Prevent pressure sores
+- Lengthen life
 
-It is linked to agitation, physical and chemical restraint, and worse pressure ulcers.
+A tube is linked to agitation, physical and chemical restraint, and worse pressure ulcers.
 
 <p class="section-sources">Sources: <a href="?chapter=30#p428">Hazzard Ch. 30 p. 428</a>, <a href="?chapter=30#p435">435</a>; AGS Choosing Wisely, revised 2015</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5f5bd52885b3e44f366df72b,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2020</a></p>
@@ -576,22 +615,23 @@ It is linked to agitation, physical and chemical restraint, and worse pressure u
 | Antipsychotics: when the Beers list allows | Approved uses such as schizophrenia, bipolar disorder, Parkinson disease psychosis, or added to treat major depression.<br>Or short-term against vomiting. | <span class="study-source-link">AGS Beers 2023</span> · <span class="exam-chip">2020</span> |
 | Anticoagulants in the Beers list | Avoid starting warfarin for nonvalvular atrial fibrillation or venous thromboembolism, unless direct oral anticoagulants are contraindicated or out of reach.<br>Long-term warfarin may continue, above all with time in range over 70% and no adverse effects. | <span class="study-source-link">AGS Beers 2023</span> · <span class="exam-chip">2025</span> |
 | Clonidine | Not first-line for hypertension: it may bring sedation, bradycardia and a fall in pressure on standing. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=79#p1225">Ch. 79, p. 1225</a></span> · <span class="exam-chip">2026</span> |
-| Digoxin in old age | Avoid doses above 0.125 mg/day, and as first line in atrial fibrillation or heart failure.<br>In stable sinus rhythm with a normal ejection fraction and no heart failure, consider stopping it. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
+| Digoxin in old age | Avoid doses above 0.125 mg/day, and as first line in atrial fibrillation or heart failure. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
 | Proton pump inhibitor limits and harms | Beers: no scheduled use over 8 weeks without a high-risk indication.<br>Use for 1 year or more raises fracture risk.<br>Clostridioides difficile infection doubles. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=85#p1323">Ch. 85, p. 1323</a></span> · <span class="exam-chip">2022</span> |
-| Drugs to avoid in renal impairment | Creatinine clearance below 30: NSAIDs, nitrofurantoin, dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023</span> |
+| Drugs to avoid in renal impairment | Creatinine clearance below 30: NSAIDs (STOPP: below 50), nitrofurantoin (STOPP: below 45), dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023, STOPP version 3</span> |
 
 ### Review and stopping
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Trial of a cholinesterase inhibitor | Stop it if the desired effect is not seen within about 12 weeks. Benefit beyond a year is unproven. | <span class="study-source-link">AGS Choosing Wisely 2015</span> |
+| Stopping digoxin | In stable sinus rhythm with a normal ejection fraction and no heart failure, consider stopping it. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a></span> · <span class="exam-chip">2026</span> |
+| Trial of a cholinesterase inhibitor | Stop it if the desired effect is not seen within about 12 weeks.<br>Now: benefit beyond a year is seen, but only in observational studies. | <span class="study-source-link">AGS Choosing Wisely 2015, Lancet Commission 2024</span> |
 
 ### Treatment goals
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Blood pressure targets | In one large trial (SPRINT), below 120 mmHg lowered death at 75 or older.<br>Go cautiously below 140 over age 80, if frail or with orthostasis. | <span class="study-source-link"><a href="?chapter=22#p307">p. 307</a></span> |
-| HbA1c targets | Healthy: 7% to 7.5%.<br>Moderate comorbidity, under 10 years to live: 7.5% to 8%.<br>Many illnesses, shorter life: 8% to 9%. The Diabetes chapter and the exam: below 8.5%.<br>Now (ADA, 2027), if very ill: no number. Avoid hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=22#p315">p. 315</a>, <a href="?chapter=99#p1571">Ch. 99, p. 1571</a>, ADA 2027</span> |
+| HbA1c targets | Healthy: 7% to 7.5%.<br>Moderate comorbidity, under 10 years to live: 7.5% to 8%.<br>Many illnesses, shorter life: 8% to 9%.<br>The Diabetes chapter and the exam, with advanced dementia and full care needs: below 8.5%.<br>Now (ADA, 2027), if very ill: no number. Avoid hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=22#p315">p. 315</a>, <a href="?chapter=99#p1571">Ch. 99, p. 1571</a>, ADA 2027</span> |
 | Cancer screening cutoff | Avoid breast, colorectal and prostate screening when life expectancy is under 10 years. | <span class="study-source-link">AGS Choosing Wisely 2014</span> |
 | Weight loss and drugs | Stop drugs that suppress appetite first.<br>Avoid megestrol. | <span class="study-source-link">AGS Choosing Wisely 2015</span> · <span class="exam-chip">2020</span> |
 | Feeding tube in advanced dementia | Offer careful hand feeding instead.<br>Tubes increase agitation, restraints and pressure ulcers. | <span class="study-source-link"><a href="?chapter=30#p435">Ch. 30, p. 435</a>, <a href="?chapter=71#p1094">Ch. 71, p. 1094</a></span> · <span class="exam-chip">2020</span> |
@@ -645,7 +685,7 @@ It is linked to agitation, physical and chemical restraint, and worse pressure u
 
 ### Prescribing cascades
 
-- **Additional cascade example:** Alongside calcium channel blocker–induced edema leading to diuretic prescribing, Ham's notes **amiodarone-induced hypothyroidism** triggering thyroid replacement, and emphasizes that cascade risk increases directly with total medication count.
+**Additional cascade example:** Alongside calcium channel blocker–induced edema leading to diuretic prescribing, Ham's notes **amiodarone-induced hypothyroidism** triggering thyroid replacement, and emphasizes that cascade risk increases directly with total medication count.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 15.e7–15.e8</p>
 
@@ -667,7 +707,7 @@ It is linked to agitation, physical and chemical restraint, and worse pressure u
 
 ### Practical approach to optimizing medications: the DRUGS guide
 
-- **Age-Friendly 4Ms framework:** Complements Hazzard's 5Ms by aligning every prescribing decision with **What Matters**, **Medication**, **Mentation**, and **Mobility**—ensuring necessary medications do not impair mentation, mobility, or the older adult's core health outcome goals.
+**Age-Friendly 4Ms framework:** Complements Hazzard's 5Ms by aligning every prescribing decision with **What Matters**, **Medication**, **Mentation**, and **Mobility**—ensuring necessary medications do not impair mentation, mobility, or the older adult's core health outcome goals.
 
 <figure><img src="hams8e_ch02_figure-2-1_28c08528.webp" alt="Figure 2.1"><figcaption>The 4Ms framework of Age-Friendly Health Systems (Ham's 8e, Fig. 2.1, p. 15.e8)</figcaption></figure>
 
