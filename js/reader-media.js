@@ -366,8 +366,7 @@ function printedTitle(image,wrap){
   // by ordinary prose. Never borrow the caption of the adjoining plate.
   if(number){
     for(const side of ['nextElementSibling','previousElementSibling']){
-      const adjacent=neighbor(wrap,side);
-      const row=adjacent?.matches('.note.caption-in-image')?adjacent.querySelector(':scope>p:only-child'):adjacent;
+      const row=neighbor(wrap,side);
       if(!row?.matches('p')||row.querySelector('img,svg'))continue;
       const lead=row.querySelector(':scope > strong,:scope > em');
       if(!lead)continue;
@@ -554,8 +553,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
     raiseNoteLetter(subject,source);
   }
   if(source){
-    source.classList.remove('caption-in-image','sr-only');
-    for(const node of source.querySelectorAll('.caption-in-image'))node.classList.remove('caption-in-image');
+    source.classList.remove('sr-only');
   }
   subject.dir='auto';
   wrap.classList.add('reading-table-frame');wrap.dir=title.dir;
@@ -1747,7 +1745,6 @@ function printedNotes(table,wrap,number){
   let notes=scan?table.parentElement:null;
   function append(node){
     notes||=noteCell(table);
-    if(!scan)node.classList.remove('caption-in-image');
     notes.append(node);
   }
   if(!scan){
@@ -1784,8 +1781,6 @@ function printedNotes(table,wrap,number){
   if(!label?.matches('p,.note:has(>p:only-child)'))return;
   const text=tableText(label);
   if(!number||printedNumber(text)!==number||!/^table \d+[-–.]\d+[a-z]? footnotes?(?: \(p\. \d+\))?:/i.test(text))return;
-  label.classList.remove('caption-in-image');
-  for(const child of label.querySelectorAll('.caption-in-image'))child.classList.remove('caption-in-image');
   const list=label.nextElementSibling;
   append(label);
   if(text.endsWith(':')&&list?.matches('ul,ol'))append(list);

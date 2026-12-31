@@ -149,8 +149,6 @@ body.flashcards-open #chapterHeader .flash-header{display:block}
 
 #copy.study-page>.eyebrow:not(:has([data-marked])){display:none}
 #copy.study-page .study-flashcards{margin-block:4px 8px}
-#copy.study-page>.study-group{margin-block:0;border:0;border-block-end:1px solid var(--rule);border-radius:0}
-#copy.study-page>.study-group>summary{padding-block:6px}
 
 #panel[open][data-primary=true]{
   position:fixed;inset:0 0 calc(var(--vv-bottom-gap,0px) + var(--tabs-height));margin:0;
@@ -406,7 +404,7 @@ body #panel[open][data-primary="true"] > #highlightStorageStatus:not([hidden]) ~
 .backup-kept{margin-block:8px;padding:8px 10px;border:1px solid var(--rule);border-radius:12px}
 .backup-kept pre{white-space:pre-wrap;overflow-wrap:anywhere;font-size:var(--type-small);max-block-size:40vh;overflow:auto}
 
-:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status,#flashcardUndo){touch-action:pan-y pinch-zoom}
+:is(#markUndoToast,#savedTick,#readerNotice,#notebookLoadNotice,.mcq-revision-status){touch-action:pan-y pinch-zoom}
 /* js/reader-app.js moves the page for a finger that starts on one of these bars. */
 :is(#markBar,#numberHint,#readerActions,#bottomSlot),:is(#markBar,#numberHint,#readerActions,#bottomSlot) :is(button,a) {touch-action:none}
 

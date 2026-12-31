@@ -1170,7 +1170,6 @@ function disclosureBaseKey(d){
   if(!d||d.tagName!=='DETAILS')return null;
   if(d.dataset.longKey)return 'long:'+d.dataset.longKey;
   if(d.id)return '#'+d.id;
-  if(d.dataset.studyGroup)return 'sg:'+d.dataset.studyGroup;
   if(d.dataset.cramChapter)return 'cram:'+d.dataset.cramChapter;
   const drugRow=d.closest?.('details.drug-entry');
   if(drugRow&&drugRow!==d&&drugRow.dataset.drugId){
@@ -1217,7 +1216,7 @@ function markDefaultDisclosures(root=host.copy){
   }
 }
 const isRevisionFold=fold=>Boolean(fold.closest('[data-reading-quick-only]'));
-const isStudyCheck=fold=>Boolean(fold.closest('details:is(.study-test,[data-study-group=recall],.study-self-check)'));
+const isStudyCheck=fold=>Boolean(fold.closest('details:is(.study-test,.study-self-check)'));
 const studyCheckScreen=root=>'study-checks:'+root.dataset.chapterId;
 function restoreStudyChecks(root,keys=disclosureKeyMap(root)){
   const state=HazzardScreenResume.get(studyCheckScreen(root));
@@ -1413,9 +1412,7 @@ function openNotebookBookmark(place){
 function placePart(unit){
   const typed=unit?.parts.map(part=>window.HazzardTables?.replacementFor(part)).find(Boolean);
   if(typed)return typed;
-  const el=unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
-  // For printed plates the caption is now part of the image.
-  return el?.closest('figcaption.caption-in-image')?.closest('figure')||el;
+  return unit?.parts.find(x=>x.isConnected&&!HazzardRevisionFocus.hides(x)&&x.textContent.trim());
 }
 function placeUnit(p,bookmark=false,acrossViews=false){
   if(!p?.snippet)return null;

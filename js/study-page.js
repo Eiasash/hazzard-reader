@@ -1,48 +1,9 @@
 /* Study disclosures preserve the printed order of headings and text. */
 window.HazzardStudyPage = (() => {
   const {isProseNode,proseWalker}=HazzardChapterContent;
-  const repeats = new WeakMap();
   const normalize = text => text.replace(/\s+/g, ' ').trim();
   const generated = '[data-reader-metadata]';
   const sourceText = node => HazzardChapterContent.sourceText(node);
-
-  function family(text) {
-    if (/^(?:what (?:the )?exams? asked|(?:\d{4} )?exam questions?|past[- ](?:paper|exam) questions?)\b/i.test(text)) return 'exams';
-    if (/^exam traps?\b/i.test(text)) return 'traps';
-    if (/^(?:recall|(?:chapter |self[- ])?drill|\u05ea\u05e8\u05d2\u05d5\u05dc)(?:\s|$|[:—–-])/i.test(text)) return 'recall';
-    if (/^(?:israeli? context|in israel)\b/i.test(text)) return 'israel';
-    if (/^(?:summary|\u05e1\u05d9\u05db\u05d5\u05dd)$/i.test(text)) return 'summary';
-    return null;
-  }
-
-  function signature(node) {
-    // Never conflate similar doses, different printed pages or distinct answer
-    // keys. Source destinations and image URLs are part of the identity.
-    const links = [...node.querySelectorAll('a[href],img')].filter(n => !n.closest(generated))
-      .map(n => n.getAttribute('href') ?? n.dataset.src ?? n.getAttribute('src'));
-    return JSON.stringify([sourceText(node), links]);
-  }
-
-  function mergeRepeats(copy) {
-    const seen = new Map();
-    for (const node of copy.querySelectorAll('.study-group p, .study-group li')) {
-      if (node.hidden || !node.closest('.study-group') || node.closest(generated)) continue;
-      if (node.closest('.study-current-practice,table') || node.querySelector('p,li,details,button,input')) continue;
-      const text = sourceText(node);
-      if (text.length < 32 && !node.querySelector('a[href]')) continue;
-      const kind = node.closest('.study-group').dataset.studyGroup;
-      const key = kind + ':' + signature(node);
-      const first = seen.get(key);
-      if (!first) { seen.set(key, node); continue; }
-      const set = repeats.get(first) || {shown:first, items:[first]};
-      set.items.push(node); repeats.set(first, set); repeats.set(node, set);
-      // A preexisting saved mark takes precedence over an unmarked twin.
-      if (node.querySelector('[data-marked]') && !set.shown.querySelector('[data-marked]')) {
-        set.shown.hidden = true; set.shown = node;
-      } else node.hidden = true;
-
-    }
-  }
 
   function reveal(target) {
     const raw = target instanceof Range ? target.startContainer : target;
@@ -73,16 +34,7 @@ window.HazzardStudyPage = (() => {
     for(let n=el;n;n=n.parentElement)if(n.matches('.reading-source-former,.reading-tested-former,.reading-past-list,.study-memory')){
       n.classList.add('reading-revealed-target');n.style.removeProperty('display');
     }
-    for (let node = el; node; node = node.parentElement) {
-      const repeat = repeats.get(node);
-      if (repeat && repeat.shown !== node) {
-        for (const twin of repeat.items) {
-          twin.hidden = twin !== node;
-        }
-        repeat.shown = node;
-      }
-      if (node.tagName === 'DETAILS') node.open = true;
-    }
+    for (let node = el; node; node = node.parentElement) if (node.tagName === 'DETAILS') node.open = true;
     return target;
   }
 
@@ -149,14 +101,14 @@ window.HazzardStudyPage = (() => {
     const box=document.createElement('details'),summary=document.createElement('summary');box.className='study-numbers';box.id='study-key-numbers';
     numbers.before(box);summary.append(numbers);box.append(summary);
     let next=box.nextElementSibling;
-    while(next&&!next.matches('h2,.chapter-nav,.study-group,.study-flashcards,.law-cards,[data-study-flashcards],.memory-aids')){
+    while(next&&!next.matches('h2,.chapter-nav,.study-flashcards,.law-cards,[data-study-flashcards],.memory-aids')){
       const current=next;next=next.nextElementSibling;
       if(current.matches('.study-current-practice,.note,blockquote'))continue;
       box.append(current);
     }
     for(const cp of [...box.querySelectorAll('.study-current-practice')])box.after(cp);
     // Keep the existing highlight unit IDs while the reading layout moves the fold.
-    const first=[...copy.children].find(el=>el!==box&&el.matches('h2,details.study-group'));
+    const first=[...copy.children].find(el=>el!==box&&el.matches('h2'));
     if(first&&(box.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_PRECEDING))first.before(box);
     return box;
   }
@@ -190,22 +142,20 @@ window.HazzardStudyPage = (() => {
   // any self-test sections. Moved at display time, after highlight units were registered
   // in source order, so saved marks keep their ids and the chapter files keep their sentences.
   const TRAILING='.chapter-nav,.memory-aids,.study-cram,.endcap,script,template';
-  const SECTION_END='h2,.law-lessons,details.study-group,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
+  const SECTION_END='h2,.law-lessons,details.study-test,details.study-numbers,details.chapter-exam-membership,.study-flashcards,[data-study-flashcards],'+TRAILING;
   const EXAM_LIST_TITLES=new Set(['past exam questions','exam questions','past-paper questions on this chapter']);
   const TEST_TITLES=new Set(['test yourself','recall drill','recall']);
   function israelHeading(el){
     // Exactly this title. "Israeli legal capacity framework" is a section of its part.
-    return el.matches('details.study-group[data-study-group="israel"]')||el.matches('h2')&&/^israeli context$/i.test(sourceText(el));
+    return el.matches('h2')&&/^israeli context$/i.test(sourceText(el));
   }
   function examListHeading(el){
     if(el.matches('details.chapter-exam-membership'))return true;
-    const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
-    return !!h&&EXAM_LIST_TITLES.has(sourceText(h).toLowerCase());
+    return el.matches('h2')&&EXAM_LIST_TITLES.has(sourceText(el).toLowerCase());
   }
   function testYourselfHeading(el){
     if(el.matches('details.study-test'))return true;
-    const h=el.matches('h2')?el:el.matches('details.study-group')?el.querySelector(':scope > summary > h2'):null;
-    return !!h&&TEST_TITLES.has(sourceText(h).toLowerCase());
+    return el.matches('h2')&&TEST_TITLES.has(sourceText(el).toLowerCase());
   }
   function moveSectionsLast(copy,match){
     const kids=[...copy.children],sections=[];
@@ -238,40 +188,6 @@ window.HazzardStudyPage = (() => {
   }
   // A moved block takes the line break that follows it, so the page text keeps a space between blocks.
   function withSpace(el){const n=el.nextSibling;return n&&n.nodeType===3&&!n.data.trim()?[el,n]:[el];}
-  // Topic order: v1 Study sections shown in the book's topic order while keeping published v387 source order.
-  const TOPIC_MOVES={
-    "34s":[["b:Prevention, drugs & exam traps","#past-exam-questions","#reading-an-audiogram-alongside-the-history"],["#prevention-and-emerging-treatments","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#hearing-aids-and-referral-for-an-implant"],["#inner-ear-brain-and-cognition","#age-related-hearing-loss-lin-nejm-2024-not-from-hazzard","#recognizing-speech-in-noise"]]
-  };
-  function topicBlock(copy,key){
-    const kids=[...copy.children];
-    if(key==='END')return kids.find(el=>el.matches(TRAILING))||null;
-    if(key.startsWith('#')){
-      // A heading can already sit inside a wrapper (the folded Recall drill); the wrapper is the block.
-      let el=copy.querySelector('#'+CSS.escape(key.slice(1)));
-      while(el&&el.parentElement!==copy)el=el.parentElement;
-      return el||undefined;
-    }
-    const label=key.slice(2);
-    return kids.find(el=>el.matches('p')&&el.firstElementChild?.matches('strong')&&sourceText(el)===label)||undefined;
-  }
-  // Runs once per page: the reader calls it before the Cram, evidence and practice decorations (so they see
-  // the shown order), and mount() calls it for any other rendering of a Study page.
-  function applyTopicOrder(copy,chapter){
-    if(!copy||'topicOrdered' in copy.dataset)return;
-    copy.dataset.topicOrdered='';
-    if(structured(copy))return;
-    for(const [first,end,before] of TOPIC_MOVES[chapter]||[]){
-      const from=topicBlock(copy,first),anchor=topicBlock(copy,before);
-      let stop=topicBlock(copy,end);
-      // A folded Recall drill loses its heading: the run then ends at the next main heading.
-      if(stop===undefined&&from){stop=from.nextElementSibling;while(stop&&!stop.matches('h2,'+TRAILING)&&!stop.querySelector(':scope > summary > h2'))stop=stop.nextElementSibling;}
-      if(!from||anchor===undefined)continue;
-      const run=[];
-      for(let n=from;n&&n!==stop;n=n.nextSibling)run.push(n);
-      if(!run.length||run.includes(anchor))continue;
-      for(const el of run)anchor?anchor.before(el):copy.append(el);
-    }
-  }
   // "Tested: June 2025 Q30 · June 2025 Q54" → "Tested: June 2025: Q30, Q54". Display only,
   // after highlights were restored; every question keeps its own link and href.
   const BANK_LINK=/[?&]chapter=bank&(?:amp;)?q=/;
@@ -387,24 +303,9 @@ window.HazzardStudyPage = (() => {
 
   function mount(copy, chapter) {
     if (!copy || !/^(?:\d+s|laws|articles)$/.test(String(chapter)) || copy.dataset.notLoaded || copy.classList.contains('study-page')) return;
-    if(/^\d+s$/.test(String(chapter)))applyTopicOrder(copy,chapter);
     separateSourceLines(copy);
     copy.classList.add('study-page');
-    if(structured(copy)){mountStructured(copy);}
-    else{
-      // Native disclosures keep the visual, keyboard and quote orders identical.
-      // Clinical headings and their teaching remain at their published position.
-      for(const heading of [...copy.querySelectorAll(':scope > h2')]){
-        const group=family(sourceText(heading));
-        if(!group)continue;
-        const details=document.createElement('details'),summary=document.createElement('summary');
-        details.className='study-group';details.dataset.studyGroup=group;
-        heading.before(details);summary.append(heading);details.append(summary);
-        while(details.nextSibling&&!details.nextSibling.matches?.('h2,.chapter-nav,.study-flashcards,.law-cards,.memory-aids,.chapter-exam-membership[data-exam-list-standalone]'))details.append(details.nextSibling);
-      }
-      mountNumbers(copy);
-      mergeRepeats(copy);
-    }
+    if(structured(copy))mountStructured(copy);
     if(/^\d+s$/.test(String(chapter))){moveIsraelLast(copy);groupTested(copy);}
     else{
       if(chapter==='articles')joinArticles(copy);
@@ -1095,5 +996,5 @@ window.HazzardStudyPage = (() => {
         (el.getBoundingClientRect().height>0||el.closest('details:not([open])'));
       return found.find(el=>here(el)&&shown(el))||null;
     }
-    return {mount, applyTopicOrder, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, showReadingNote, linkifyCitations, chapterForPage, findStudyTarget};
+    return {mount, reveal, indexBookObjects, structured, israelHeading, prepareWording, needsPriorWording, decorateAbbreviations, hideAbbrTip, showReadingNote, linkifyCitations, chapterForPage, findStudyTarget};
   })();

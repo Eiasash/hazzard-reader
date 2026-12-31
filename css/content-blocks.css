@@ -65,7 +65,7 @@ body :is(#reader #copy,#panel #cramBody,#mcqViewport .mcq-explanation,#syllabusC
 
 /* Shared disclosures across reading, explanations, medicines and revision cards. */
 body :is(#reader #copy,#panel #cramBody,#dailyMemoryHook,#mcqViewport,#flashcardView,#syllabusContent)
-  details:is(.study-group,.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
+  details:is(.study-numbers,.study-test,.study-cram,.memory-aids,.memory-hook,.reading-extra,
     .study-current-practice,.reading-guide,.book-section-notes,.reading-sources,.clinical-sources,
     .read-references,.law-sources,.drug-entry,.drug-links,.cram-card):not(
       :where(.chapter-sources,.chapter-misprints,[data-reading-extra=hams])) {
@@ -357,21 +357,19 @@ body #reader #copy h1.chapter-canonical-title {
   & :is(tbody,tfoot,thead):not([hidden]) {display:block}
   & tr {display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
   &[data-columns="1"] tr {grid-template-columns:minmax(0,1fr)}
-  & tr[data-row-name]::before {grid-column:1/-1}
   & tr > :is(td,th) {border-block-end:0}
   & tr > :has(> .cell-value) {border-block-start:1px solid var(--grid-line)}
   & tr > :is(td,th) {grid-column:1/-1;border-inline-start:0}
   & [data-field-break] {padding-block-start:8px;margin-block-start:8px;border-block-start:1px solid var(--grid-line)}
   & span[data-field-break] {display:block;margin-block:8px;padding:0;block-size:0}
   & tr > [data-empty-detail] {display:none!important}
-  & :is(.row-name,.row-band),& tr[data-row-name]::before {
+  & :is(.row-name,.row-band) {
     border-inline:0;border-block-end:0;padding:7px 8px;
     background:var(--table-head);color:var(--title);font:700 var(--card-size)/1.35 var(--reading);
   }
   /* The name of a group of cards stands on the ground of a part, the name of a card on its own. */
   &:has(tbody .row-name) tr[data-group-band] > .row-band {background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink)}
   & :is(.row-name,.row-band) + :is(td,th),& .reading-row-continuation > :first-child {border-inline-start:0}
-  & tr[data-row-name]::before {content:attr(data-row-name)}
   & tr {border-block-end:1px solid var(--grid-line)}
   & :is(tbody,tfoot):last-child tr:last-child {border-block-end:0}
   & :is(colgroup,thead):not([hidden]) {display:none}
@@ -474,7 +472,6 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .key-number-source :is(a,bdi,span) {font:inherit!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .table-upper-name {display:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards .table-upper-name {display:block;background:var(--table-head);color:var(--title);font-weight:700;padding:6px 8px;margin:-8px -8px 8px}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards tr[data-row-name]::before {content:none}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .row-band {text-indent:0}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid[data-parallel-prefix]:not(.visual-cards) > thead {display:table-row-group}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards[data-parallel-prefix] > thead:not([hidden]) {display:block!important}

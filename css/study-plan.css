@@ -18,11 +18,7 @@ body #panel #examDateSave {inline-size:88px;min-block-size:44px;border-color:var
 .mcq-error-saved{margin-inline-start:6px;color:var(--muted);font-weight:400;font-size:var(--type-label,.85rem)}
 .mcq-error-saved:empty{display:none}
 
-.paper-progress .mock-clock{font-variant-numeric:tabular-nums;font-weight:600}
-.question-topline:has(.mock-clock){flex-wrap:wrap}
-.question-topline :is(.mock-clock,.question-counter){flex:none;white-space:nowrap}
-.paper-progress .mock-clock.is-low{color:#b3261e}
-:root[data-theme="dark"] .paper-progress .mock-clock.is-low{color:#ff8a80}
+.question-topline .question-counter{flex:none;white-space:nowrap}
 
 .stats-more>summary{cursor:pointer;padding:8px 0;font-family:var(--ui);font-weight:400}
 

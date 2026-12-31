@@ -108,7 +108,7 @@ html:not([data-keyboard-navigation]) :focus-visible:not(input, textarea), [tabin
 }
 
 #copy a[href]:not(.pg) { max-inline-size:100%; overflow-wrap:anywhere; }
-#copy.study-page>:is(.study-test,.study-group,.chapter-exam-membership):not(:has(~ :not([hidden],template))){border-block-end:0}
+#copy.study-page>:is(.study-test,.chapter-exam-membership):not(:has(~ :not([hidden],template))){border-block-end:0}
 #copy .study-test .study-question-row:not(:has(~ :not([hidden]))){border-block-end:0}
 #copy .practice-sentence-initial {text-transform:uppercase}
 #copy .read-editorial-notes{margin-block:4px 10px;color:var(--muted);font-family:var(--ui)}

@@ -1,12 +1,10 @@
 /* Shared editorial palette and the same proportional type scale at every size. */
 :root {
   --focus:#935713;
-  --note-bg:#fcf1db; --note-edge:#9f6922;
   --row-pad-inline:clamp(10px,.75em,15px); --row-pad-block:.4em; --row-gap:.12em;
 }
 :root[data-theme=dark] {
   --focus:#efb969;
-  --note-bg:#28231c; --note-edge:#e3b675;
 }
 body {letter-spacing:normal}
 :is(input,textarea)::placeholder {color:var(--muted);opacity:1}

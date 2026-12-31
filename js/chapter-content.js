@@ -1415,29 +1415,9 @@ function hideGenericLabel(container,text){
   const lead=blockLead(text);
   if(lead?.kind==='practice'&&genericPractice.test(lead.label))hideLeadingLabel(container);
 }
-// Some older notes place the printed rule and the labelled update in one
-// list item, occasionally split by the user's highlight markup. Keep every
-// fragment in its original mark unit, including the first piece of text.
-function foldInline(paragraph,register){
-  const walker=document.createTreeWalker(paragraph,NodeFilter.SHOW_TEXT);
-  const start=paragraph.textContent.search(practiceInline);
-  let offset=0,node;
-  while(node=walker.nextNode()){
-    if(offset+node.length<=start){offset+=node.length;continue;}
-    const range=document.createRange();
-    range.setStart(node,start-offset);range.setEnd(paragraph,paragraph.childNodes.length);
-    if(!isProseRange(range))return;
-    const suffix=range.extractContents(),details=practiceFold();
-    details.append(suffix);paragraph.append(details);
-    // extractContents clones an inline ancestor only when the cut divides it.
-    // Both halves continue to belong to the same saved sentence.
-    for(const part of details.querySelectorAll('span[data-unit]'))register(part);
-    return;
-  }
-}
 // Pages with saved-highlight units (Book, Summary, law, articles): fold each current-practice
 // note without changing its text, and set traps apart.
-function foldPractice(copy,register=()=>{}){
+function foldPractice(copy){
   const mention=/current (?:practice|guidance|clinical distinction)|נוהג עדכני|פרקטיקה עדכנית/i;
   if(copy.querySelector('[data-study-template="2"]')){
     for(const note of copy.querySelectorAll('.note')){
@@ -1461,8 +1441,7 @@ function foldPractice(copy,register=()=>{}){
     if(paragraph.closest(generatedSelector+',summary,.study-current-practice')||paragraph.querySelector('p,li'))continue;
     const text=sourceText(paragraph),parent=paragraph.parentElement,inCallout=parent.matches('.note,blockquote');
     const at=inCallout&&blockLead(text)?.kind==='practice'?0:text.search(practiceInline);
-    if(at<0)continue;
-    if(at>0){foldInline(paragraph,register);continue;}
+    if(at)continue;
     // The whole callout belongs to the update when the label opens it.
     const note=inCallout&&parent.firstElementChild===paragraph?parent:paragraph;
     const details=practiceFold();
@@ -1501,7 +1480,7 @@ function markTraps(root){
     if(blockLead(el.textContent)?.kind!=='trap')continue;
     const box=el.parentElement?.matches('blockquote,.note')&&el.parentElement.childElementCount===1?el.parentElement:el;
     // A trap inside a note box is already set apart (a How-to-read list: css/content-blocks.css).
-    if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"],[data-study-group="traps"]'))continue;
+    if(box.parentElement?.closest('.note,blockquote,.reader-guidance,.mistake-trap,[data-content-block="how-to-read"]'))continue;
     box.classList.add('mistake-trap');
     if(!box.hasAttribute('dir'))box.dir=textDir(el.textContent);
   }

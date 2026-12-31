@@ -41,7 +41,7 @@
   --reading:var(--ui);
   --ink:var(--text); --accent:var(--blue); --accent-soft:var(--pale);
   --soft:var(--stripe); --rule:var(--line); --control:var(--outline);
-  --panel-edge:var(--line); --action-fill:var(--next); --on-accent:var(--title);
+  --action-fill:var(--next); --on-accent:var(--title);
   --primary-blue:var(--next); --primary-text:var(--title);
   --mcq-right:var(--right); --mcq-right-bg:var(--right-bg);
   --mcq-wrong:var(--wrong); --mcq-wrong-bg:var(--wrong-bg);
