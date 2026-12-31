@@ -630,7 +630,7 @@ Everything else about fainting: <a href="?chapter=45s&amp;focus=full">Syncope an
 
 <details class="study-self-check" data-check-key="77s:recall-13"><summary>Which two DOACs lower major bleeding versus warfarin in adults 75 or older, which two raise GI bleeding at full dose, and what happened to Andexxa?</summary>
 
-<strong>Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding.</strong> US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). Use andexanet alfa where available or four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC. [pp. <a href="?chapter=77#p1202">1202</a>, <a href="?chapter=77#p1205">1205</a>]
+<strong>Apixaban and edoxaban lower major bleeding at age ≥75; full-dose dabigatran and rivaroxaban raise GI bleeding.</strong> US commercial sales of Andexxa ended December 22, 2025 for thromboembolic risk (Ondexxya remains EU-authorized). For a severe bleed on a factor Xa inhibitor use four-factor PCC (25–50 units/kg, Harrison [p. 954]) or aPCC, no longer the book's andexanet alfa. [pp. <a href="?chapter=77#p1202">1202</a>, <a href="?chapter=77#p1205">1205</a>]
 
 </details>
 

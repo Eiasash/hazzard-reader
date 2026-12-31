@@ -272,7 +272,7 @@ Extra oxygen keeps the pulse oximeter normal although he breathes too little. So
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a>; ACR, 2026; NICE NG226, 2022; BHOF, 2022; NOGG, 2024.</p>
 
-<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+<div hidden data-reader-metadata="part" data-part="Advanced dementia"></div>
 
 ## Advanced dementia: feeding and pneumonia
 

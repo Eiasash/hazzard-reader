@@ -263,14 +263,12 @@ Because of the risks of acute care hospitalization, the decision to transfer a r
 |---|---|---|
 | **SCREENING** | | |
 | History and physical examination | Yearly | Focused examination including rectal, breast, and, in some women, pelvic examination |
-| Weight | Monthly | Generally required |
-| | | Persistent weight loss should prompt a search for treatable medical, psychiatric, and functional conditions |
+| Weight | Monthly | Generally required<br>Persistent weight loss should prompt a search for treatable medical, psychiatric, and functional conditions |
 | Functional status assessment, including gait and mental status testing and screening for depression | Yearly | Functional status assessed periodically by nursing staff using the minimum data set (MDS)<br>Systematic global functional assessment done at least yearly using MDS to detect potentially treatable conditions (or prevent complications) such as early dementia, depression, gait disturbances, urinary incontinence |
 | Visual screening | Yearly | Assess acuity, intraocular pressure, identify correctable problems |
 | Auditory | Yearly | Identify correctable problems |
 | Dental | Yearly | Assess status of any remaining teeth, fit of dentures, and identify any pathology |
-| Podiatry | Yearly | More frequently in diabetics and residents with peripheral vascular disease |
-| | | Identify correctable problems and ensure appropriateness of shoes |
+| Podiatry | Yearly | More frequently in diabetics and residents with peripheral vascular disease<br>Identify correctable problems and ensure appropriateness of shoes |
 | Tuberculosis | On admission and yearly (may vary by state) | All residents and staff should be tested<br>Booster testing recommended for nursing home residents |
 | Laboratory tests | Yearly | Not all tests are appropriate for individual residents |
 | Stool for occult blood | | |
