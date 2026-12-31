@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1132",
+      "date": "2026-12-31",
+      "changes": [
+        "Every page goes from the basics through diagnosis and treatment to the prognosis, and the points that the papers asked about most now come first in each part.",
+        "The tables of the most-asked facts are longer.",
+        "The explanations of 335 questions are clearer. No answer key changed.",
+        "Six practice questions have a slightly changed case or choices and open again unanswered.",
+        "Testosterone: do not start it with a hematocrit above 48% to 50%. Two lines named only the 54%."
+      ]
+    },
+    {
       "version": "v1131",
       "date": "2026-12-31",
       "changes": [
