@@ -749,17 +749,41 @@ const printedHeadingCase=new Map([
   ['101|Covid-19 And Rheumatic Diseases','COVID-19 and Rheumatic Diseases'],
   ['105|Treatment Of Latent Tb','Treatment of Latent TB']
 ]);
+// Titles printed in capitals are shown in small letters. The chapter's own sentences say which words are abbreviations or
+// names (TB, SARC-F, European): written so in a sentence, and never in small letters.
+let written=new Map();
+const wordOf=/[\p{L}][\p{L}\d]*(?:-[\p{L}\d]+)*/gu;
+function learnWords(root){
+  const small=new Set(),forms=new Map();
+  for(const block of root.querySelectorAll('p,li')){
+    if(block.querySelector('p,li')||block.closest('table,figcaption,[data-reader-metadata]'))continue;
+    const text=block.textContent;if(!/\p{Ll}{3}/u.test(text))continue;
+    for(const match of text.matchAll(wordOf)){
+      const word=match[0];
+      if(word===word.toLowerCase()){small.add(word);continue;}
+      if(word.length<2)continue;
+      // One capital letter makes a name only when it stands alone among small words: "in European patients", not "Global Initiative for".
+      if(!/\p{Lu}.*\p{Lu}|\p{Ll}\p{Lu}/u.test(word)&&(/\d/.test(word)||!/(?:^|\s)(?!of |the )\p{Ll}+ $/u.test(text.slice(Math.max(0,match.index-14),match.index))||!/^ \p{Ll}/u.test(text.slice(match.index+word.length))))continue;
+      if(!forms.has(word.toUpperCase()))forms.set(word.toUpperCase(),word);
+    }
+  }
+  written=new Map([...forms].filter(([word])=>!small.has(word.toLowerCase())));
+}
+const writtenWord=word=>written.get(word.toUpperCase());
 function headingLabel(text,chapter){
   if(!/^\d+$/.test(chapter))return text;
   const printNote=text.match(/^(.*?)\s*\[sic\b/i);
   if(printNote?.[1]&&!/[a-z]/.test(printNote[1])){
     const lead=printNote[1];return headingLabel(lead,chapter)+text.slice(lead.length);
   }
+  // An abbreviation that the print or its copy wrote like a word: "Tb", "Covid-19".
+  if(/[a-z]/.test(text))text=text.replace(wordOf,word=>{const form=writtenWord(word);return form&&form!==word&&/\p{Lu}.*\p{Lu}/u.test(form)&&/^\p{Lu}[\p{Ll}\d-]*$/u.test(word)?form:word;});
   if(/[A-Z]{2}/.test(text)&&!/[a-z]/.test(text)){
     const acronyms=new Set('AD ADL ADLs AIDS AKI ALS AMD ARDS BPH CAD CAM CGA CHF CKD CNS COPD CPR CRC CT DLB DNA DSM ECG ECT ED EHR FDA GFR GI HAART HIV HPV ICU IL IMA IOM LDL LTC MCI MRI MRSA NSAID NSAIDs OSA PAD PCR PD PDD PET PHQ PTSD RA RNA SNF SSRI TIA TNF TSH US USA UTI VEGF WHO PLISSIT LUTS CHD NGS FLIPI MIPI PIT IPS NMDA'.toUpperCase().split(' '));
     return text.replace(/[A-Z]+/g,(word,offset)=>{
       if(word==='WHO'&&/\b(?:ARE|HAVE|WERE|NEED|REQUIRE)\b/.test(text.slice(offset+word.length).trimStart().split(' ').slice(0,1).join(' ')))return 'who';
       if(['ALZHEIMER','HODGKIN','BAYES'].includes(word))return word[0]+word.slice(1).toLowerCase();
+      const form=writtenWord(word);if(form&&form.length===word.length)return form;
       if(acronyms.has(word)||/^(?:I|II|III|IV|V|VI|VII|VIII|IX|X)$/.test(word))return word;
       const lower=word.toLowerCase();
       return !text.slice(0,offset).trim()||/:\s*$/.test(text.slice(0,offset))?word[0]+lower.slice(1):lower;
@@ -846,7 +870,7 @@ function presentChapter(copy,chapter,title,options={}){
     }
     sources.append(line);
   }
-  copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;presentHeadingCase(copy,chapter);
+  copy.dataset.chapterPresentation='true';copy.dataset.canonicalTitle=title;learnWords(copy);presentHeadingCase(copy,chapter);
   const base=/^(?:\d+|law)s$/.test(chapter)?chapter.slice(0,-1):chapter,nativeLaw=base==='law'||base==='articles';
   const original=h1.textContent.trim(),prefix=original.match(/^.*?\bChapter\s+\d+(?:\s+Study)?\s*[:–—-]\s*/i)?.[0]||'';
   if(prefix){
@@ -1507,6 +1531,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {nameLead,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {nameLead,learnWords,writtenWord,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

@@ -483,6 +483,8 @@ function sentenceCaseHeading(text){
   const firstAt=text.search(/\p{L}/u);
   const plain=text.replace(upperHeaderWord,(printed,offset)=>{
     const own=/[’']S$/.exec(printed)?.[0].toLowerCase()||'',word=own?printed.slice(0,-2):printed;
+    const form=HazzardChapterContent.writtenWord(word);
+    if(form&&!tableCaptionNames.has(word))return form+own;
     const longName=/^[A-Z]{8,}-\d+$/.test(word);
     const keep=tableCaptionInitials.has(word)||/\d/.test(word)&&!longName||
       word.length<=2&&!own&&!/^(?:A|OF|IN|TO|OR|BY|AS|AT|ON|IS|AN|BE|VS)$/u.test(word);
@@ -1767,17 +1769,21 @@ function attachGuidance(box,extras=[]){
   guideFor(box,extras);
 }
 
+// The cell under the rows that holds the printed notes of a table.
+function noteCell(table){
+  const cell=table.tFoot?.querySelector('.printed-notes');
+  if(cell)return cell;
+  const notes=(table.tFoot||table.createTFoot()).insertRow().insertCell();
+  notes.className='printed-notes';notes.colSpan=Number(table.dataset.columns)||table.rows[0].cells.length;
+  return notes;
+}
 // The transcription ends at the first ordinary paragraph. Keep the printed
 // notes and abbreviation key in the same table, outside the body row count.
 function printedNotes(table,wrap,number){
   const scan=table.matches('img');
   let notes=scan?table.parentElement:null;
   function append(node){
-    if(!notes){
-      notes=table.createTFoot().insertRow().insertCell();
-      notes.className='printed-notes';
-      notes.colSpan=table.rows[0].cells.length;
-    }
+    notes||=noteCell(table);
     if(!scan)node.classList.remove('caption-in-image');
     notes.append(node);
   }
@@ -2210,7 +2216,7 @@ function combineComparisons(root){
   first.querySelector('.reading-more-rows')?.remove();
   previewRows(first,table);
 }
-window.HazzardTables={footer:readingMediaFooter,placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
+window.HazzardTables={footer:readingMediaFooter,noteCell,placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
   mount:mountTables,keyNumbers:keyNumberTable,mountFigure,revealRow,
   question(root,q){
     const chapter=q.law?'law':(HazzardMCQ.studyChapter(q)||q.sourceType==='Article'&&'articles');
@@ -2447,6 +2453,7 @@ async function installTableViewer(){
     copy._readingMaterial=material;
   }
   liftPrintedTables(copy);
+  HazzardChapterContent.learnWords(copy);
   const tables=[...reader.copy.querySelectorAll('table')];
   tableOrder.set(reader.copy,tables);
   tables.forEach(table=>{

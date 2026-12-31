@@ -1703,6 +1703,44 @@ window.HazzardReading = (() => {
       }
     }
   }
+  // The notes of a printed table can stand on the next page of the print, in the middle of the text. They belong into the
+  // frame of the table whose letters and abbreviations they explain, once.
+  const noteWords=/^(?:\+\/[–-](?: denotes|,)|Level \[\d\] indicates|(?:Adapted|Reproduced|Modified) (?:with permission )?from\b|Reproduced with permission|Data from (?:[A-Z][\p{L}-]+ [A-Z]{1,3}\b|DHHS)|Note: (?:This|Printed) table)/u;
+  function noteKeys(p){
+    const text=shownText(p).replace(/\s+/g,' '),sup=p.querySelector('sup'),letter=sup&&clean(sup.textContent);
+    if(letter&&/^[a-z*†‡§]$/.test(letter)&&text.startsWith(letter))return {letters:[...p.querySelectorAll('sup')].map(s=>clean(s.textContent)).filter(s=>/^[a-z*†‡§]$/.test(s)),names:[]};
+    const names=text.split(/;\s*/).map(part=>/^([A-Z][\w/α-ω+-]*\+?|[a-z][A-Z]\w*), [a-z]/.exec(part)?.[1]).filter(Boolean);
+    if(names.length>1&&names.length>=text.split(/;\s*/).length/2)return {letters:[],names};
+    return noteWords.test(text)?{letters:[],names:[],words:/^Level \[/.test(text)?'[1]':/^\+/.test(text)?'+':''}:null;
+  }
+  function placeTableNotes(copy){
+    const tables=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-printed-object^="table"] table.visual-grid')];
+    const seen=new Map(tables.map(table=>[table,{text:' '+shownText(table).replace(/[^\w/α-ω+-]+/g,' ')+' ',raw:table.textContent,letters:new Set([...table.querySelectorAll('tbody sup,thead sup')].flatMap(s=>clean(s.textContent).split(/[\s,]+/))),title:table.closest('.reading-table-frame').querySelector('.reading-table-subject')?.textContent||''}]));
+    const paragraphs=[...copy.querySelectorAll(':scope > p:not([hidden])')];
+    for(let i=0;i<paragraphs.length;i++){
+      const group=[],keys=[];
+      while(paragraphs[i]&&(!group.length||group.at(-1).nextElementSibling===paragraphs[i])){
+        const key=noteKeys(paragraphs[i]);if(!key)break;
+        group.push(paragraphs[i]);keys.push(key);i++;
+      }
+      if(!group.length||group.some(p=>p.querySelector('img,svg,details')))continue;
+      i--;
+      const before=tables.filter(t=>t.compareDocumentPosition(group[0])&Node.DOCUMENT_POSITION_FOLLOWING).reverse(),after=tables.filter(t=>!before.includes(t));
+      const letters=[...new Set(keys.flatMap(k=>k.letters))],names=[...new Set(keys.flatMap(k=>k.names))],words=keys.map(k=>k.words).find(Boolean);
+      const near=[...before.slice(0,3).map((t,n)=>[t,n*2]),...after.slice(0,2).map((t,n)=>[t,n*2+1])].sort((a,b)=>a[1]-b[1]).map(([t])=>t);
+      const fits=table=>{const s=seen.get(table);return (!letters.length||letters.every(l=>s.letters.has(l)||s.title.endsWith(l)))&&
+        (!names.length||names.filter(n=>s.text.includes(' '+n+' ')||s.title.includes(n)).length>=names.length/2)&&(!words||s.raw.includes(words));};
+      const owner=letters.length||names.length||words?near.find(fits)||(names.length&&!letters.length?before.slice(0,1).find(t=>names.some(n=>seen.get(t).text.includes(' '+n+' '))):null):before[0];
+      if(!owner)continue;
+      const cell=HazzardTables.noteCell(owner),known=clean(cell.textContent);
+      for(const p of group){if(known.includes(clean(p.textContent))&&!p.querySelector('[data-marked]'))p.hidden=true;else cell.append(p);}
+    }
+    // Each note letter begins its line.
+    for(const sup of copy.querySelectorAll('.printed-notes sup')){
+      const before=sup.previousSibling;
+      if(/^[a-z*†‡§]$/.test(clean(sup.textContent))&&before?.nodeType===Node.TEXT_NODE&&/[.;)]\s*$/.test(before.data)&&/^\s*[A-Z<>≥≤(“]/.test(sup.nextSibling?.textContent||''))sup.before(document.createElement('br'));
+    }
+  }
   function placeOpenCorrections(copy,ch){
     const claims={
       '2':['The disability cohort reports','An IL-6 level of'],
@@ -1808,7 +1846,7 @@ window.HazzardReading = (() => {
     }
     const book=copy.hasAttribute('data-reading-book');
     const source=copy.querySelector(':scope > .chapter-sources');
-    if(book){bookNotes(copy);placeBookMedia(copy,ch);placeOpenCorrections(copy,ch);}
+    if(book){bookNotes(copy);placeBookMedia(copy,ch);placeTableNotes(copy);placeOpenCorrections(copy,ch);}
     const hams=copy.querySelector(':scope > [data-reading-extra=hams]');
     if(hams){
       labelEnd(hams,'More on this from Ham’s Geriatrics');
