@@ -12604,7 +12604,7 @@
     "id": "ch63-study-recall-14",
     "chapter": "63",
     "front": "How do acute versus chronic post-stroke seizures differ, what is epilepsy prevalence in AD, and which AEDs does the chapter favor (with what current caution)?",
-    "back": "Acute seizures are hemorrhagic (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (pp. 993–994)",
+    "back": "Acute seizures: in the book mostly hemorrhagic (lobar CAA vs deep HTN), chronic both; 10–22% AD epilepsy; use lamotrigine, levetiracetam, lacosamide, or oxcarbazepine (monitor sodium/SIADH). (pp. 993–994)",
     "questionIds": [],
     "recallKeys": [
       "63s:recall-14"
@@ -12747,7 +12747,7 @@
     "id": "ch87-study-recall-10",
     "chapter": "87",
     "front": "How is acute colonic pseudo-obstruction (Ogilvie syndrome) diagnosed and staged, and why is Mestinon a trap?",
-    "back": "Diagnose at cecal ≥10 cm [p. 1362]. Megacolon in mechanical obstruction is ≥12 cm [p. 1310]. Chronic dilatation is >6.5 cm [p. 1365]. Treat with NPO/flatus/K+/Mg2+, neostigmine 1–2 mg IV or SC [p. 1311], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with cardiovascular monitoring. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.",
+    "back": "Diagnose at cecal ≥10 cm [p. 1362]. Megacolon in mechanical obstruction is ≥12 cm [p. 1310]. Chronic dilatation is >6.5 cm [p. 1365]. Treat with NPO/flatus/K+/Mg2+, neostigmine 1–2 mg IV or SC [p. 1311], endoscopy, PEG. ASGE: neostigmine 2 mg over 3–5 min with monitoring of heart and breathing. Keep atropine immediately available for bradycardia. Mestinon is pyridostigmine.",
     "questionIds": [],
     "recallKeys": [
       "87s:recall-10"
@@ -18538,7 +18538,7 @@
     "id": "ch106-study-recall-11",
     "chapter": "106",
     "front": "Which important TMP/SMX interactions should be recognized?",
-    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [p. 1709]. Monitor INR closely and in most cases cut warfarin by at least 50% for the entire course [p. 1711]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).",
+    "back": "Warfarin, sulfonylureas, and ACEi/ARBs/ARNIs: TMP-SMX interacts with warfarin (raises INR) and sulfonylureas (hypoglycemia) [p. 1709]. Monitor INR closely and let it decide the warfarin dose. The book in most cases cuts it by at least 50% for the entire course [p. 1711]. It also increases hyperkalemia risk with ACEi/ARBs/ARNIs in reduced CrCl (AGS Beers Criteria).",
     "questionIds": [],
     "recallKeys": [
       "106s:recall-11"
@@ -23220,7 +23220,7 @@
     "id": "ch62-study-recall-7",
     "chapter": "62",
     "front": "How is symptomatic intracranial hemorrhage (sICH) after IV thrombolysis managed urgently?",
-    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (cryoprecipitate, prothrombin complex concentrate, or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970; stopping the infusion: Harrison 22e, p. 3441)",
+    "back": "Stop thrombolytic immediately, confirm on CT, give procoagulant reversal (now cryoprecipitate first; the book also lists prothrombin complex concentrate or tranexamic acid), plus neurosurgical/neurocritical-care support to halt bleeding. (pp. 966–970; stopping the infusion: Harrison 22e, p. 3441)",
     "questionIds": [],
     "recallKeys": [
       "62s:recall-7"
@@ -23897,7 +23897,7 @@
     "id": "ch72-study-recall-10",
     "chapter": "72",
     "front": "What must a clinician check before honoring a capacitated older adult's request to stop maintenance dialysis?",
-    "back": "Screen for depression and remediable burdens, confirm/document capacity, involve family and friends, and arrange multidisciplinary palliative or hospice care. (Ch. 83, pp. 1296–1297)",
+    "back": "Screen for depression and remediable burdens, confirm/document capacity, involve family and friends if he agrees, and arrange multidisciplinary palliative or hospice care. (Ch. 83, pp. 1296–1297)",
     "questionIds": [],
     "recallKeys": [
       "72s:recall-10"

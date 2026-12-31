@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1138",
+      "date": "2027-01-01",
+      "changes": [
+        "A second reading of every Summary and Revision page and of the practice answers: more than 900 places have their missing condition, dose or limit back. No answer key was changed; the cases of two practice questions are clearer.",
+        "Search finds a medicine by its second name, also the British one: pethidine, rifampicin, frusemide, DDAVP. A tap on the search sign opens the search on every screen.",
+        "Practice no longer stops after a long sitting, a list with both exams on opens every question, and the captions of the Harrison review questions name the right case.",
+        "Sentences that a footnote had cut in two are whole again in eight chapters and twelve Harrison pages. The study log records blanks, time and declined questions."
+      ]
+    },
+    {
       "version": "v1137",
       "date": "2026-12-31",
       "changes": [
