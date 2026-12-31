@@ -4,7 +4,7 @@
 
 Pain in an older patient is often missed and undertreated. Ask how strong it is and what it stops him from doing. Then find out whether it is **nociceptive or neuropathic**, because the drug depends on it.
 
-**Paracetamol comes first, at most 4,000 mg a day from all sources.** Start an opioid low, with a laxative from the first dose. Never combine it with a benzodiazepine.
+**Paracetamol comes first, at most 4,000 mg a day from all sources.** In osteoarthritis of the knee or hand diclofenac gel comes before it. Start an opioid low, with a laxative from the first dose. Never combine it with a benzodiazepine.
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
@@ -13,6 +13,8 @@ Pain in an older patient is often missed and undertreated. Ask how strong it is 
 Chronic pain affects 25% to 75% of older adults, and more in residential care. It goes with falls, disability and cognitive decline. Poor sleep, low mood, fear of moving, loneliness and poverty all make it worse.
 
 Of older patients with chronic pain, 60% to 70% have it at more than one site, and more than 60% have more than one type of pain.
+
+With age weak pain may be felt less, above all from heat, but strong pain is tolerated no better.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1057</a>; <a href="?chapter=68#book-table-68-1">Table 68-1</a>; <a href="?chapter=68#book-figure-68-1">Figure 68-1</a>.</p>
 
@@ -30,17 +32,19 @@ Of older patients with chronic pain, 60% to 70% have it at more than one site, a
 
 **Allodynia** is pain from what should not hurt, such as clothing or a cool breeze: touch nerves have been rewired to the pain pathways. **Hyperalgesia** is too much pain from a pinprick or heat, because the threshold of the pain receptors is lower. Allodynia is **central** sensitization, hyperalgesia **peripheral** sensitization.
 
-Pain that lasts or returns for **more than 3 months** is chronic. Fibromyalgia, nonspecific low back pain and complex regional pain syndrome are **primary** pain, a disease of their own.
+Pain that lasts or returns for **more than 3 months** is chronic.
 
-Other neuropathic pain, cancer pain and pain after surgery are secondary. Pain from a disease of the joints and muscles, of the head or face, or of the inner organs is secondary too.
+Fibromyalgia, nonspecific low back pain and complex regional pain syndrome are **primary** pain, a disease of their own. Other neuropathic pain (other than complex regional pain syndrome), cancer pain and pain after surgery are secondary. Pain from a disease of the joints and muscles, of the head or face, or of the inner organs is secondary too.
 
 **High-impact chronic pain** limits life or work on most days, or every day, of the past 6 months.
+
+### Pain on movement: bursa, joint or artery
 
 <span id="ch68-bursa-study" data-reader-metadata="navigation"></span>**Joint or bursa:** disease around the joint, such as bursitis, hurts on active movement, not on passive movement, and is tender in a small spot. Arthritis hurts deep and diffuse, and limits both. A hot, swollen joint with fever that hurts on passive movement may be septic arthritis.
 
 **Osteoarthritis:** in the hip, turning the leg inward hurts in the groin. In the knee, walking hurts, the joint creaks and may swell. Its fluid holds fewer than 2,000 white cells per mm³; more means inflammation or infection.
 
-With age weak pain may be felt less, above all from heat, but strong pain is tolerated no better.
+**Calf pain at a fixed walking distance** comes from the arteries: see <a href="?chapter=78s&amp;focus=full">Peripheral Vascular Disease</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1055">Hazzard pp. 1055–1057</a>, <a href="?chapter=68#p1067">p. 1067</a>; <a href="?chapter=68#book-table-68-2">Table 68-2</a>; <a href="?chapter=52#p783">Ch. 52, p. 783</a>; Harrison 22e, pp. 80, 2938.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd85189b9b4331793e4d5fdc,mcq-34619531f641d311ae985624">Asked 2x · 2026, 2024</a></p>
@@ -66,17 +70,19 @@ The five items of the PAINAD add up to 0 to 10, and a higher score means more pa
 
 **Do not use the Visual Analog Scale**, a line of 100 mm: it is hard to understand, and it often fails. The **Colored Analog Scale**, from white to deep red, is another one and can be used, also in cognitive impairment.
 
-Ask about **falls, sleep, losses and mood**. Addiction in him or in his family raises the risk with an opioid. Examine him for weakness, muscle wasting and numbness: they point to a nerve disease.
-
-**To follow treatment**
+**To follow treatment: PEG, Brief Pain Inventory, Geriatric Pain Measure**
 
 For this the PEG scale asks three things: pain, enjoyment of life and general activity. The Brief Pain Inventory, with 15 questions, also helps to judge the risk of falls.
 
 The Geriatric Pain Measure-Short Form has 12 simple questions on pain, walking, tasks, company and sleep.
 
-**Too long for him**
+**Too long for him: McGill and WOMAC**
 
 The McGill questionnaire (78 words) and the WOMAC for osteoarthritis are long and hard to score.
+
+**What else to ask, and what to examine**
+
+Ask about **falls, sleep, losses and mood**. Addiction in him or in his family raises the risk with an opioid. Examine him for weakness, muscle wasting and numbness: they point to a nerve disease.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1058">Hazzard pp. 1058–1059</a>; <a href="?chapter=68#book-table-68-3">Table 68-3</a>; <a href="?chapter=68#book-table-68-4">Table 68-4</a>; <a href="?chapter=67#p1048">Ch. 67, p. 1048</a>; Warden et al., PAINAD, 2003.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd8d86a52ab0a199b770a4f2,mcq-795f2687afa4d5918ddb65de">Asked 2x · 2026, 2023</a></p>
@@ -91,29 +97,39 @@ The McGill questionnaire (78 words) and the WOMAC for osteoarthritis are long an
 
 ## Paracetamol first, and where NSAIDs fit
 
-**Paracetamol (acetaminophen):** 500 to 1,000 mg every 6 hours, at most **4,000 mg a day** from tablets, infusions, combination tablets and over-the-counter drugs together. With liver disease or alcohol use the limit is 2,000 to 3,000 mg.
+**Paracetamol (acetaminophen):** 500 to 1,000 mg every 6 hours, at most **4,000 mg a day** from tablets, infusions, combination tablets and over-the-counter drugs together.
+
+With liver disease or alcohol use the book allows 2,000 to 3,000 mg; the Israeli pain paper cuts the dose by 50% to 75% and gives none in liver failure, chronic alcohol use or dependence<span class="study-source-link"> (IMA, 2025)</span>. In chronic alcohol use as little as 2 g can already be toxic (Harrison).
+
+Below 50 kg give less, tablets too: at most 75 mg/kg a day from all sources; the infusion is 15 mg/kg every 6 hours.
 
 **Exam:** 1 g by infusion four times a day is already the maximum, so add no more. Its main danger is liver damage from an overdose.
 
-Below 50 kg the infusion is dosed by weight, 15 mg/kg every 6 hours.
+### NSAIDs: which one, and for whom not
+
+COX-1 protects the lining of the stomach. COX-2 appears with injury and inflammation. Most NSAIDs block both.
 
 **NSAIDs in older adults**
 
 | The drug | Dose | What to know |
 |---|---|---|
-| **Diclofenac 1% gel** | 2 to 4 g, up to four times a day | The safest: hardly any reaches the body. For the knee and the hand. |
+| **Diclofenac 1% gel** | 2 to 4 g, up to four times a day | The safest: little reaches the body, but take care in severe kidney disease. For the knee and the hand. |
 | **Celecoxib** | 100 to 200 mg twice a day | It blocks only COX-2: easier on stomach and platelets. The risk for the heart stays. |
-| **Ibuprofen or naproxen** | Ibuprofen at most 2,400 mg a day, naproxen at most 1,000 mg a day | Not for long-term use |
-| **Meloxicam or diclofenac** | Meloxicam 7.5 to 15 mg a day, diclofenac at most 150 to 200 mg a day | Not for long-term use |
+| **Ibuprofen or naproxen** | Ibuprofen at most 2,400 mg a day<br>naproxen at most 1,000 mg a day | Not for long-term use |
+| **Meloxicam or diclofenac** | Meloxicam 7.5 to 15 mg a day<br>diclofenac at most 150 to 200 mg a day | Not for long-term use |
 | **Indomethacin or ketorolac** | **Avoid** | Gastrointestinal bleeding and acute kidney injury |
 
-Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion. Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min. Beside a nonselective NSAID give a proton pump inhibitor, and beside celecoxib too when he takes aspirin. Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
+Every oral NSAID can cause **bleeding**, most with aspirin or an anticoagulant, and also kidney injury, cardiovascular events and confusion.
+
+Give no NSAID by mouth with an active peptic ulcer, in symptomatic heart failure or below a creatinine clearance of 30 mL/min<span class="study-source-link"> (Beers, 2023)</span>. STOPP<span class="study-source-link"> (2023)</span> stops already below an eGFR of 50, and the Israeli pain paper gives none in chronic kidney disease<span class="study-source-link"> (IMA, 2025)</span>.
+
+Beside a nonselective NSAID give a proton pump inhibitor, and beside celecoxib too when he takes aspirin.
+
+Age alone does not forbid a short course with monitoring. If one NSAID does not help, another may.
 
 **Exam:** celecoxib is easier on the organs, except for the heart.
 
 **Now:** it is no easier on the kidney either.
-
-COX-1 protects the lining of the stomach. COX-2 appears with injury and inflammation. Most NSAIDs block both.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1062">Hazzard pp. 1062–1064</a>; <a href="?chapter=68#book-table-68-7">Table 68-7</a>; Harrison 22e, p. 97; Beers, 2023; ACR, 2026; Israeli Medical Association, 2025; acetaminophen injection label, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-372ee0c239b0866b869ae17a">Asked 1x · 2025</a></p>
@@ -124,23 +140,23 @@ COX-1 protects the lining of the stomach. COX-2 appears with injury and inflamma
 
 | The drug | When and how much | Watch for |
 |---|---|---|
-| **Duloxetine** | Neuropathic pain, and **back pain** that resists paracetamol and physiotherapy, above all with low mood. 30 mg a day for 1 week, then 60 mg. | It can **raise the blood pressure**: measure it before and during treatment. Not below a creatinine clearance of 30 mL/min. Like venlafaxine, not after falls or a fracture. |
-| **Gabapentin or pregabalin** | Diabetic and postherpetic pain. Gabapentin from 100 mg at bedtime to 900 mg three times a day. Pregabalin from 25 mg at bedtime to 75 mg three times a day. | Sleepiness, dizziness, falls, edema. Lower the dose when creatinine clearance is below 60 mL/min. After hemodialysis he needs an extra dose of gabapentin. It needs no blood levels. |
-| **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.** Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1,200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
+| **Duloxetine** | Neuropathic pain, and **back pain** that resists paracetamol and physiotherapy, above all with low mood.<br>**Now:** not routine in chronic low back pain without a cause<span class="study-source-link"> (WHO, 2023)</span>.<br>30 mg a day for 1 week, then 60 mg. | It can **raise the blood pressure**: measure it before and during treatment.<br>Not below a creatinine clearance of 30 mL/min.<br>Like venlafaxine, not after falls or a fracture. |
+| **Gabapentin or pregabalin** | Diabetic and postherpetic pain.<br>Gabapentin from 100 mg at bedtime to 900 mg three times a day.<br>Pregabalin from 25 mg at bedtime to 75 mg three times a day. | Sleepiness, dizziness, falls, edema.<br>Lower the dose when creatinine clearance is below 60 mL/min.<br>After hemodialysis he needs an extra dose of gabapentin. It needs no blood levels. |
+| **Carbamazepine or oxcarbazepine** | **Trigeminal neuralgia.**<br>Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1,200 mg a day.<br>Oxcarbazepine 150 to 300 mg twice a day, at most 2,400 mg a day. | **Low sodium.** Check sodium, drug level, blood count, liver and kidney tests. |
 | **Amitriptyline or nortriptyline** | **Avoid it**, even at 10 to 50 mg. | **Anticholinergic:** confusion, hallucinations, dry mouth, blurred vision, constipation, urinary retention, tachycardia. |
 | **Lidocaine patch or capsaicin 0.075%** | A small painful area, when he cannot take tablets | Only on intact skin. Capsaicin burns at first and needs 4 to 6 weeks to work. |
-| **Muscle relaxant** | For spasm or spasticity only: tizanidine 2 to 4 mg, an alpha-2 agonist | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen if possible, and always when the eGFR is below 60; never stop it suddenly.<br>Tizanidine up to four times a day, with caution in renal impairment. Baclofen 5 to 10 mg, at most morning, noon and evening. |
+| **Muscle relaxant** | For spasm or spasticity only: tizanidine 2 to 4 mg, an alpha-2 agonist.<br>Tizanidine up to four times a day, with caution in renal impairment. Baclofen 5 to 10 mg, at most morning, noon and evening. | Sedation. Avoid cyclobenzaprine, methocarbamol and metaxalone. Avoid baclofen if possible, and always when the eGFR is below 60; never stop it suddenly. |
 | **Clonazepam** | 0.5 mg at bedtime, for burning mouth syndrome | Falls and confusion. After 30 days of daily use he may be dependent: taper it. |
 
-**SNRIs** (duloxetine, and venlafaxine at 37.5 to 75 mg a day) sedate little and are hardly anticholinergic. An SSRI does far less for pain. Taper an SNRI over 4 weeks: shock-like sensations, irritability and insomnia after a sudden stop are withdrawal.
+**SNRIs** (duloxetine and venlafaxine) sedate little and are hardly anticholinergic. Venlafaxine: 37.5 to 75 mg a day in the book, up to 225 mg in Harrison and by the IMA<span class="study-source-link"> (IMA, 2025)</span>. An SSRI does far less for pain. Taper an SNRI over 4 weeks: shock-like sensations, irritability and insomnia after a sudden stop are withdrawal.
 
 **A gabapentinoid with an opioid** can stop his breathing, even with normal renal function. Combine them only to replace the opioid or to lower its dose.
 
 **Exam:** the book calls gabapentin and pregabalin contraindicated in renal impairment.
 
-**Now:** give them at a lower dose.
+**Now:** give them at a lower dose when creatinine clearance is below 60 mL/min.
 
-**Before carbamazepine** or oxcarbazepine consider a test for HLA-B&#42;15:02 and HLA-A&#42;31:01, which carry a risk of Stevens-Johnson syndrome. In the first days someone should watch him for sleepiness. Carbamazepine also weakens warfarin.
+**Before carbamazepine** or oxcarbazepine consider a test for HLA-B&#42;15:02 and HLA-A&#42;31:01, which carry a risk of Stevens-Johnson syndrome. In the first days someone should watch him for sleepiness. Carbamazepine also weakens warfarin, and never goes together with apixaban, rivaroxaban or dabigatran<span class="study-source-link"> (IMA, 2025)</span>.
 
 Gabapentin and pregabalin block calcium channels, carbamazepine and oxcarbazepine block sodium channels.
 
@@ -151,39 +167,43 @@ Gabapentin and pregabalin block calcium channels, carbamazepine and oxcarbazepin
 
 Consider an opioid when pain is moderate or severe and other drugs and measures have failed. Before you start, judge his risk of falls and of confusion.
 
+In Israel, opioids for noncancer pain require a monitoring program that reviews misuse and continuity between prescribers<span class="study-source-link"> (Ministry of Health circular 9/2022)</span>.
+
 **Never combine it with a benzodiazepine.** A gabapentinoid with an opioid can stop his breathing, even with normal renal function. Combine them only to replace the opioid or to lower its dose.
 
 <span id="current-opioid-dose" data-reader-metadata="navigation"></span>**Dose:** give immediate release, at about **25% to 50%** of a younger adult's dose. In an old body opioids stay longer: there is more fat and less water, and liver and kidneys clear less.
 
 <span id="frail-oxycodone"></span>**A frail patient new to opioids** starts with oxycodone **2.5 mg** by mouth, every 6 to 8 hours at first<span class="study-source-link"> (Israeli Medical Association, 2025)</span>. A solution allows small steps and suits a patient who has dysphagia.
 
+The table gives the usual adult dose. Of an immediate-release opioid an old patient starts with 25% to 50% of it.
+
 **Opioids: dose and trap**
 
-| The opioid | Usual adult dose | The trap |
+| The opioid | Usual adult dose | What to know |
 |---|---|---|
 | **Oxycodone** | 5 to 10 mg every 4 to 6 hours<br>A frail patient new to opioids: **2.5 mg** by mouth, every 6 to 8 hours at first<span class="study-source-link"> (Israeli Medical Association, 2025)</span>. | If he already takes paracetamol, give the single drug and not the combination tablet (Percocet). |
 | **Morphine** | 10 mg every 4 to 6 hours | Avoid it in poor kidney function: its metabolites build up. |
 | **Hydromorphone** | 1 to 2 mg every 3 to 4 hours | It suits poor kidney function better (Ham's). |
-| **Tramadol** | 25 to 50 mg every 4 to 6 hours, at most 300 mg a day | **Seizures**, serotonin syndrome, low sodium. Avoid it with another serotonergic drug or after a seizure. Check the sodium when you start or change the dose. When creatinine clearance is below 30 mL/min: every 12 hours, at most 200 mg a day. |
-| **Codeine** | 15 to 60 mg every 4 hours, at most 360 mg a day | It works only after the liver turns it into morphine, and **fluoxetine** blocks that. |
-| **Fentanyl patch** | 25 mcg an hour, changed every 72 hours | **Never in a patient new to opioids**: only after a week or more on at least 60 mg of oral morphine, 30 mg of oxycodone or 8 mg of oral hydromorphone a day, and only for stable pain. Heat on the patch can cause an overdose. |
+| **Tramadol** | 25 to 50 mg every 4 to 6 hours, at most 300 mg a day | **Seizures**, serotonin syndrome, low sodium. Avoid it with another serotonergic drug or after a seizure. Check the sodium when you start or change the dose. When creatinine clearance is below 30 mL/min: every 12 hours, at most 200 mg a day. Extended-release tramadol is not for a creatinine clearance below 30 mL/min. |
+| **Codeine** | 15 to 60 mg every 4 hours, at most 360 mg a day. In old age 15 to 30 mg, at most 180 mg a day<span class="study-source-link"> (IMA, 2025)</span>. | Better avoid it<span class="study-source-link"> (IMA, 2025; Ham's)</span>. It works only after the liver turns it into morphine, and **fluoxetine** blocks that. |
+| **Fentanyl patch** | 25 mcg an hour, changed every 72 hours. An old patient starts with 12.5 mcg an hour<span class="study-source-link"> (IMA, 2025)</span>. | **Never in a patient new to opioids**: only after a week or more on at least 60 mg of oral morphine, 30 mg of oxycodone or 8 mg of oral hydromorphone a day, and only for stable pain. Heat on the patch can cause an overdose. |
 | **Buprenorphine patch** | 5 mcg/h, changed every 7 days, at most 20 mcg/h | A partial agonist: it slows the breathing less than the others (Ham's). |
-| **Methadone** | 2.5 to 10 mg once a day | It builds up, because its half-life is long. |
+| **Methadone** | The book: 2.5 to 10 mg once a day. Ham's: 2.5 mg every 6 to 12 hours. | Only a pain specialist starts it, after an ECG, and never in a patient new to opioids<span class="study-source-link"> (IMA, 2025)</span>. It builds up, because its half-life is long. |
+| **Tapentadol** | 50 mg every 4 to 6 hours | It also works on norepinephrine, so it may help neuropathic pain. |
+| **Extended-release tablets** | Morphine: 15 mg two or three times a day.<br>Oxycodone: 10 mg twice a day. | Give them only for a patient already used to opioids. |
 
-- **Tapentadol**, 50 mg every 4 to 6 hours. It also works on norepinephrine, so it may help neuropathic pain.
-- **Extended-release tablets**, only for a patient already used to opioids. Morphine: 15 mg two or three times a day. Oxycodone: 10 mg twice a day.
-
-**Used to opioids** means a week or more on at least 60 mg of oral morphine or 30 mg of oxycodone a day. For oral hydromorphone it is 8 mg. Until then give no fentanyl patch and no extended-release tablet. Extended-release tramadol is not for a creatinine clearance below 30 mL/min.
+**Used to opioids** means a week or more on at least 60 mg of oral morphine or 30 mg of oxycodone a day. For oral hydromorphone it is 8 mg. Until then give no fentanyl patch and no extended-release tablet.
 
 ### What to tell the patient about opioids
 
-- **Nausea and drowsiness** usually pass within days. He must not drive until the dose is stable and he is awake.
+- **Nausea and drowsiness** usually pass within days.
+- He must not drive until the dose is stable and he is awake.
 - **Constipation** does not pass, so he takes a laxative from the first dose.
 - He must not stop suddenly. Anxiety, sleeplessness and abdominal pain then are **withdrawal** from physical dependence, not addiction.
 
 ### When the opioid does not go well
 
-**When the opioid does not go well**
+**What you see, and what to do**
 
 | What you see | What to do |
 |---|---|
@@ -200,7 +220,9 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 
 ### Follow-up and morphine equivalents
 
-**Follow-up:** see him 1 to 4 weeks after the start, then at least every 3 months. Before each increase check pain relief, sleepiness, delirium, constipation, falls and breathing. A pure opioid has no highest dose (a combination tablet has one, because of its paracetamol), but think again above 50 morphine milligram equivalents a day, and avoid more than 90.
+**Follow-up:** see him 1 to 4 weeks after the start, then at least every 3 months. Before each increase check pain relief, sleepiness, delirium, constipation, falls and breathing.
+
+A pure opioid has no highest dose (a combination tablet has one, because of its paracetamol), but think again above 50 morphine milligram equivalents a day; the book says to avoid more than 90. **Now:** 50 is a guidepost, not a hard limit, but beyond it the gain shrinks and the risk grows<span class="study-source-link"> (CDC, 2022)</span>.
 
 **Morphine milligram equivalents:** multiply the daily dose of each opioid by its factor, and add them up.
 
@@ -215,8 +237,6 @@ Consider an opioid when pain is moderate or severe and other drugs and measures 
 | Tramadol | 0.2 |
 | Fentanyl patch, in mcg/h | 2.4 |
 | Methadone | 4.7 |
-
-In Israel, opioids for noncancer pain require a monitoring program that reviews misuse and continuity between prescribers<span class="study-source-link"> (Ministry of Health circular 9/2022)</span>.
 
 ### Opioids and breathing
 
@@ -233,24 +253,22 @@ Extra oxygen keeps the pulse oximeter normal although he breathes too little. So
 
 ## Procedures for pain: injections and nerve blocks
 
-**Procedures for pain**
+**Which pain, which procedure**
 
 | The pain | What to do | What to know |
 |---|---|---|
-| **Pain down the leg, or spinal stenosis** | Epidural steroid | It helps for weeks to months. Not with an anticoagulant, an infection or uncontrolled diabetes.<br>Nor with a bleeding disorder, immunosuppression, an allergy to what is injected, or a spine changed by surgery or from birth that makes it unsafe. |
+| **Pain down the leg, or spinal stenosis** | Epidural steroid | Down the leg it helps for weeks to months. In stenosis of the central canal the book offers it, NICE says not to use it.<br>Not with an anticoagulant, an infection or uncontrolled diabetes. Nor with a bleeding disorder, immunosuppression, an allergy to what is injected, or a spine changed by surgery or from birth that makes it unsafe. |
 | **Pain in the back, worse on bending back and turning** | Block of the facet nerves | **80% relief** allows radiofrequency denervation. |
 | **Pain in the buttock, with positive sacroiliac tests** | Sacroiliac block | Here too 80% relief allows denervation.<br>The tests: FABER, distraction, compression, Gaenslen and thigh thrust. |
-| **Pain from a fresh vertebral fracture** | Pain drugs, a brace and physiotherapy. In hospital, injected calcitonin for up to 4 weeks. No vertebroplasty now. | Vertebroplasty is not advised now, and never with a bleeding tendency, a burst fracture or over 66% loss of height. |
+| **Pain from a fresh vertebral fracture** | Pain drugs and physiotherapy; a brace is not routine<span class="study-source-link"> (NOGG, 2024)</span>. In hospital, injected calcitonin for up to 4 weeks. | Vertebroplasty is not routine now: Harrison and NICE leave it for severe pain that drugs do not hold. Never with a bleeding tendency, a burst fracture or over 66% loss of height. |
 | **Pain from knee or hip osteoarthritis** | Steroid into the joint. Imaging helps in the knee, and the hip needs it. | It helps for 2 to 10 weeks, long enough to start exercise.<br>Usually 40 to 80 mg of a depot steroid with a local anesthetic. |
 | **Pain in the face, trigeminal or postherpetic** | Nerve block when he cannot tolerate the drugs | MRI of the brain first. If blocks fail too, neurosurgery. |
 
-**Exam:** vertebroplasty or kyphoplasty for a painful fracture, and hyaluronic acid or platelet-rich plasma for the knee.
+**Exam:** the book offers vertebroplasty or kyphoplasty for a painful fracture, and hyaluronic acid or platelet-rich plasma for the knee.
 
 **Now:** none of these is generally advised, and no stem cells either.
 
-**A vertebral fracture** mostly comes from bending or lifting, not from a fall. About 40% to 50% of people over 80 have had one, mostly between T12 and L3. One raises the risk of the next fivefold, so treat the osteoporosis.
-
-**Calf pain at a fixed walking distance** comes from the arteries: see <a href="?chapter=78s&amp;focus=full">Peripheral Vascular Disease</a>.
+**A vertebral fracture** mostly comes from bending or lifting, not from a fall. About 40% to 50% of people over 80 have had one. Most lie between T12 and L3 (Harrison: T11 to L2; the back pain chapter: the lower thoracic and lumbar spine). One raises the risk of the next fivefold, so treat the osteoporosis.
 
 <p class="section-sources">Sources: <a href="?chapter=68#p1065">Hazzard pp. 1065–1068</a>; ACR, 2026; NICE NG226, 2022; BHOF, 2022; NOGG, 2024.</p>
 
@@ -260,7 +278,9 @@ Extra oxygen keeps the pulse oximeter normal although he breathes too little. So
 
 **Feed him by hand.** A feeding tube does not prolong life, improve its quality or prevent aspiration, and it goes with pressure ulcers and restraints. When he loses weight, look for mouth ulcers, ill-fitting dentures, depression and drug side effects.
 
-**Antibiotics for aspiration pneumonia** go with longer survival, not with more comfort, so his goals of care decide. Treat pain, breathlessness and fever in any case. Palliative sedation is a last resort for severe distress that nothing else relieves.
+**Antibiotics for aspiration pneumonia** go with longer survival, not with more comfort, so his goals of care decide. In Israel, when he is dying and can no longer decide, antibiotics are left out only in the final stage (at most 2 weeks to live), if he suffers significantly and did not want his life prolonged.
+
+Then the law orders it (Dying Patient Act, 2005). Treat pain, breathlessness and fever in any case. Palliative sedation is a last resort for severe distress that nothing else relieves.
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1048">Ch. 67, p. 1048</a>; <a href="?chapter=72#p1105">Ch. 72, p. 1105</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-8b2cfa55422f88f802142d29">Asked 2x · 2025</a></p>
@@ -298,17 +318,18 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acetaminophen | 500 to 1,000 mg every 6 hours. At most 4,000 mg a day from all sources.<br>With liver disease or alcohol use, 2,000 to 3,000 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
-| Nonsteroidal anti-inflammatory drugs | At most a day: ibuprofen 2400 mg, naproxen 1000 mg, diclofenac 150 to 200 mg.<br>Avoid indomethacin and ketorolac. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
-| Duloxetine | 30 mg daily for 1 week, then 60 mg. It raises blood pressure.<br>Not under a creatinine clearance of 30 mL/min or after falls.<br>Stop it by a taper over 4 weeks. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, FDA label, 2023</span> · <span class="exam-chip">2026, 2024</span> |
-| Gabapentin and pregabalin | Gabapentin: from 100 mg at bedtime to 900 mg three times a day.<br>Pregabalin: from 25 mg at bedtime to 75 mg three times a day.<br>Reduce below creatinine clearance 60 mL/min. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
-| Carbamazepine and oxcarbazepine | Both can lower the sodium.<br>Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1200 mg a day. Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, Harrison 22e, p. 3553</span> · <span class="exam-chip">2024</span> |
+| Acetaminophen (paracetamol) | 500 to 1,000 mg every 6 hours. At most 4,000 mg a day from all sources.<br>With liver disease or alcohol use, 2,000 to 3,000 mg a day; the Israeli pain paper<span class="study-source-link"> (IMA, 2025)</span> cuts by 50% to 75%, and gives none in liver failure, chronic alcohol use or dependence.<br>Below 50 kg at most 75 mg/kg a day. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
+| Nonsteroidal anti-inflammatory drugs (NSAIDs) | At most a day:<br>ibuprofen 2400 mg<br>naproxen 1000 mg<br>diclofenac 150 to 200 mg.<br>Avoid indomethacin and ketorolac. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
+| Duloxetine | For neuropathic pain, and back pain that resists paracetamol and physiotherapy, above all with low mood.<br>30 mg daily for 1 week, then 60 mg.<br>It raises blood pressure.<br>Not under a creatinine clearance of 30 mL/min or after falls.<br>Stop it by a taper over 4 weeks. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, FDA label, 2023</span> · <span class="exam-chip">2026, 2024</span> |
+| Gabapentin and pregabalin | Gabapentin: from 100 mg at bedtime to 900 mg three times a day.<br>Pregabalin: from 25 mg at bedtime to 75 mg three times a day.<br>Reduce below creatinine clearance 60 mL/min.<br>**Exam:** the book calls them contraindicated in renal impairment. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
+| Carbamazepine and oxcarbazepine | Both can lower the sodium.<br>Carbamazepine 100 mg a day at first, then 200 to 400 mg twice a day, at most 1200 mg a day.<br>Oxcarbazepine 150 to 300 mg twice a day, at most 2400 mg a day. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, Harrison 22e, p. 3553</span> · <span class="exam-chip">2024</span> |
 | Amitriptyline and nortriptyline | Avoid them: high anticholinergic activity. The book lists 10 to 50 mg at bedtime.<br>Confusion, dry mouth, blurred vision, constipation and urinary retention follow. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> · <span class="exam-chip">2025</span> |
 | Capsaicin 0.075% cream | A thin film on intact skin, up to 4 times a day.<br>It takes 4 to 6 weeks of regular use to work. | <span class="study-source-link"><a href="?chapter=68#p1064">p. 1064</a>, Ham's 8e, Table 32.3</span> · <span class="exam-chip">2020</span> |
-| Benzodiazepines and muscle relaxants | No benzodiazepine with an opioid. Daily use for more than 30 days may cause dependence.<br>No baclofen if the estimated glomerular filtration rate is below 60. | <span class="study-source-link"><a href="?chapter=68#p1065">p. 1065</a>, AGS Beers 2023, Table 6</span> |
-| Starting an opioid | Use immediate release, about 25% to 50% of the younger adult dose.<br>**Frail patient new to opioids:** oral oxycodone 2.5 mg initially.<br>For constant pain: by the clock, every 6 to 8 hours at first.<br>**General adult range:** 5 to 10 mg every 4 to 6 hours. Choose the single agent if the patient already takes paracetamol. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a>, <a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2023</span> |
-| Transdermal fentanyl | 25 mcg/h patch every 72 hours. Avoid if the patient is opioid-naive.<br>Tolerance means at least 60 mg of oral morphine a day, for one week or longer. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a>, FDA label, 2025</span> · <span class="exam-chip">2024, 2023</span> |
-| Follow-up on an opioid | See the patient 1 to 4 weeks after starting, and then at least every 3 months.<br>Think twice above 50 morphine mg equivalents (MME) a day, and avoid more than 90. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
+| Benzodiazepines | No benzodiazepine with an opioid.<br>Daily use for more than 30 days may cause dependence. | <span class="study-source-link"><a href="?chapter=68#p1065">p. 1065</a></span> |
+| Baclofen and other muscle relaxants | Avoid baclofen if possible, and never stop it suddenly.<br>No baclofen if the estimated glomerular filtration rate is below 60. | <span class="study-source-link"><a href="?chapter=68#p1065">p. 1065</a>, AGS Beers 2023, Table 6</span> |
+| Starting an opioid | Use immediate release, about 25% to 50% of the younger adult dose.<br>**Frail patient new to opioids:** oral oxycodone 2.5 mg initially.<br>For constant pain: by the clock, every 6 to 8 hours at first.<br>**General adult range of oxycodone:** 5 to 10 mg every 4 to 6 hours.<br>Choose the single agent if the patient already takes paracetamol. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a>, <a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2023</span> |
+| Transdermal fentanyl | 25 mcg/h patch every 72 hours; an old patient starts with 12.5 mcg/h<span class="study-source-link"> (IMA, 2025)</span>. Avoid if the patient is opioid-naive.<br>Tolerance means at least 60 mg of oral morphine, 30 mg of oxycodone or 8 mg of oral hydromorphone a day, for one week or longer. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a>, FDA label, 2025</span> · <span class="exam-chip">2024, 2023</span> |
+| Follow-up on an opioid | See the patient 1 to 4 weeks after starting, and then at least every 3 months.<br>Think twice above 50 morphine mg equivalents (MME) a day, and avoid more than 90. **Now:** 50 is a guidepost, not a hard limit<span class="study-source-link"> (CDC, 2022)</span>. | <span class="study-source-link"><a href="?chapter=68#p1060">p. 1060</a></span> |
 | Opioid-induced hyperalgesia | A higher dose often brings more pain. Taper or stop the opioid.<br>Higher risk: chronic pain treated with opioids, high doses of potent opioids, a history of opioid use disorder. | <span class="study-source-link"><a href="?chapter=68#p1061">p. 1061</a></span> · <span class="exam-chip">2025</span> |
 | Opioids in obstructive lung disease | Give them with caution, and watch the breathing.<br>After surgery, oxygen can hide hypoventilation. If the risk is high, monitor end-tidal carbon dioxide, especially for 24 hours. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
 
@@ -336,10 +357,10 @@ Table 68-3 (p. 1059): format, strengths and limits of each pain intensity scale,
 
 | Classification | Common examples | Clinical descriptors and findings | Treatment options |
 | --- | --- | --- | --- |
-| **Nociceptive: musculoskeletal** | Low back pain, degenerative joint disease, fibromyalgia | Descriptors: soreness, stiffness, aching, dull pain, worse with movement. Findings: tenderness, pain to palpation, occasional joint deformity or weakness | Acetaminophen, NSAIDs, SNRIs, topical agents; muscle relaxants or opioids if unresponsive and benefits outweigh risks |
+| **Nociceptive: musculoskeletal** | Low back pain, degenerative joint disease (Ham's table adds fibromyalgia; its text and the IMA call that nociplastic)<span class="study-source-link"> (IMA, 2025)</span> | Descriptors: soreness, stiffness, aching, dull pain, worse with movement. Findings: tenderness, pain to palpation, occasional joint deformity or weakness | Acetaminophen, NSAIDs, SNRIs, topical agents; muscle relaxants or opioids if unresponsive and benefits outweigh risks |
 | **Nociceptive: inflammatory** | Infection, tendinitis, temporomandibular joint disorder, rheumatoid arthritis | Descriptors: sharp, progressive pain. Findings: erythema, edema, localized pain | Treat underlying disease; acetaminophen, NSAIDs, corticosteroids, topical agents |
-| **Nociceptive: visceral** | Irritable bowel syndrome, endometriosis, chronic pancreatitis, chronic angina | Descriptors: often difficult to localize. Findings: depend on site and underlying pathology | Treat underlying pathology; etiology-directed analgesics; may need combined nociceptive and neuropathic agents |
-| **Neuropathic** | Diabetic neuropathy, sciatica, postherpetic neuralgia, phantom limb pain, spinal cord injury, multiple sclerosis, post-stroke pain | Descriptors: burning, stinging, pins and needles, numbness. Findings: allodynia, hyperalgesia, nerve-root distribution pain or weakness | Anticonvulsants (pregabalin, gabapentin), antidepressants (SNRIs, TCAs), topical anesthetics, methadone (if an opioid is necessary) |
+| **Nociceptive: visceral** | Endometriosis, chronic pancreatitis, chronic angina (Ham's table adds irritable bowel syndrome; its text calls that nociplastic) | Descriptors: often difficult to localize. Findings: depend on site and underlying pathology | Treat underlying pathology; etiology-directed analgesics; may need combined nociceptive and neuropathic agents |
+| **Neuropathic** | Diabetic neuropathy, sciatica, postherpetic neuralgia, phantom limb pain, spinal cord injury, multiple sclerosis, post-stroke pain | Descriptors: burning, stinging, pins and needles, numbness. Findings: allodynia, hyperalgesia, nerve-root distribution pain or weakness | Anticonvulsants (pregabalin, gabapentin), antidepressants (SNRIs; Ham's adds TCAs, but avoid them in old age)<span class="study-source-link"> (Beers, 2023)</span>, topical anesthetics, methadone (if an opioid is necessary) |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 318–319</p>
 
@@ -391,7 +412,7 @@ With all opioids: no meperidine and no codeine; start a daily stimulant or osmot
 
 - **Opioid selection nuances:**
   - **Morphine:** Active renally cleared metabolites (**morphine-3-glucuronide** and **morphine-6-glucuronide**) accumulate rapidly in renal impairment; avoid or use caution below **GFR <50 mL/min** (lowest pill is 15 mg, often split to 7.5 mg in opioid-naive adults).
-  - **Hydromorphone:** Roughly **4×** more potent than morphine, more lipophilic, and a preferred option in **renal or hepatic impairment**.
+  - **Hydromorphone:** Roughly **4×** more potent than morphine (the CDC counts 5×)<span class="study-source-link"> (CDC, 2022)</span>, more lipophilic, and a preferred option in **renal or hepatic impairment**.
   - **Oxycodone and tramadol:** Oxycodone may be poorly tolerated in renal impairment and warrants caution when misuse risk is high. **Tramadol** is a **CYP2D6** prodrug with substantial drug interactions and serotonin/norepinephrine reuptake inhibition (serotonin syndrome risk). **Avoid meperidine** outright because of neuroexcitatory delirium and seizures.
   - **Methadone:** Acts as an **NMDA antagonist** and serotonin-norepinephrine reuptake inhibitor (useful in neuropathic pain) and is usable in renal impairment, but its variable half-life (**12–190 hours**) requires titrating no faster than every **5 days**, dosing **q6–12h** for analgesia (vs 24 h for craving), obtaining a baseline **ECG** (QT prolongation / torsades de pointes), adjusting in severe hepatic impairment, and collaborating with a pain or palliative specialist.
   - **Buprenorphine:** High-affinity partial μ-agonist with a **ceiling effect on respiratory depression** (without an analgesic ceiling), less constipation, fatigue, and tolerance, κ-receptor inverse agonism (may help depression without serotonin syndrome), safety in renal failure and mild-to-moderate hepatic impairment, and age-independent pharmacokinetics requiring no routine age adjustment. Transdermal, buccal, and off-label sublingual options (for opioid-tolerant adults) help patients with dysphagia; patches may occasionally need changing **q5d** for end-of-dose failure.
@@ -403,7 +424,7 @@ With all opioids: no meperidine and no codeine; start a daily stimulant or osmot
 | Opioid side effect | Typical duration | Management |
 | --- | --- | --- |
 | **Nausea** | 3–7 days | Adequate fluids, physical activity, D2 antagonists (haloperidol, prochlorperazine, chlorpromazine) or 5-HT3 antagonists (ondansetron) |
-| **Constipation** | Indefinite | Daily stimulant laxatives (senna, bisacodyl) and/or osmotic laxatives (PEG, lactulose, milk of magnesia, magnesium citrate) |
+| **Constipation** | Indefinite | Daily stimulant laxatives (senna, bisacodyl) and/or osmotic laxatives (PEG, lactulose, milk of magnesia; Ham's also lists magnesium citrate, which Hazzard does not recommend in older people) |
 | **Pruritus** | 7–10 days | Opioid rotation if persistent |
 | **Confusion / delirium** | Metabolic changes | Evaluate for underlying pathology |
 | **Drowsiness / sedation** | 2–3 days | Opioid rotation and/or dose reduction |

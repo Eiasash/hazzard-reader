@@ -11,36 +11,38 @@ In older adults, bacteria in the urine usually mean colonization, not infection.
 These numbers show the family why a positive culture means little. Bacteria without symptoms are found in:
 
 - 5% to 20% of women at home aged 65 to 90, nearly 45% above 90
-- about 5% of men at home, 20% above 80
+- About 5% of men at home, 20% above 80
 - 15% to 50% of nursing-home residents
-- practically everybody after 1 month with a catheter
+- Practically everybody after 1 month with a catheter
+
+At home almost 30% of those without symptoms clear by themselves within 6 months.
 
 Symptomatic infections are much rarer. After menopause there are 0.07 per woman in a year. In nursing homes there are 0.15 per woman and 0.11 per man in a year.
 
-At home almost 30% clear by themselves within 6 months.
+### Risk factors for urinary infection
 
 **An earlier infection** is the most common risk factor for a new one, and a catheter is a strong one. Among diseases diabetes is the strongest, at every age, with more pyelonephritis and with uncommon organisms such as *Pseudomonas* and *Proteus*.
 
 An enlarged prostate or a cystocele keeps urine in the bladder. Stroke, Alzheimer disease and Parkinson disease go with more infections too.
 
-Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia it is 14% to 33%, but bacteremia from another source is usually worse.
+### Outcome of urinary infection
 
-In a study of 25 nursing homes, a program against needless antibiotics for cystitis lowered all antibiotic use and *Clostridioides difficile*, without more admissions or deaths.
+Most healthy older people do well with antibiotics. In hospital, from age 65, a catheter infection carries 19% mortality, against 11% without a catheter. With bacteremia the mortality is 14% to 33%, but bacteremia from another source is usually worse.
 
 ## Organisms that cause urinary infection
 
 ***E. coli* causes 75% to 95%** of infections in women at home, with or without symptoms. In the nursing home it still leads, before *Proteus*, *Klebsiella* and *Enterococcus*.
 
-***Staphylococcus aureus*, also MRSA, may come from the blood**, the route in less than 2% of infections. Look for bacteremia and its source, above all without a catheter. *Salmonella* calls for the same.
+***Staphylococcus aureus*, also MRSA (methicillin-resistant), may come from the blood**, the route in less than 2% of infections. Look for bacteremia and its source, above all without a catheter. *Salmonella* calls for the same.
 
 **Mixed skin flora** at home usually means contamination. In the nursing home mixed growth is a minority, 10% to 25% of residents with bacteriuria, more with a long-term catheter.
 
-At home, think of another organism with:
+At home, think of another organism than *E. coli* with:
 
-- male sex or abnormal urinary tract
-- diabetes, or infection in the past 12 months
-- trimethoprim-sulfamethoxazole (TMP-SMX) failure
-- symptoms for over 7 days, or fever, vomiting or flank pain
+- Male sex or abnormal urinary tract
+- Diabetes, or infection in the past 12 months
+- Trimethoprim-sulfamethoxazole (TMP-SMX) failure
+- Symptoms for over 7 days, or fever, vomiting or flank pain
 
 About half of nursing-home *E. coli* resist fluoroquinolones, but in one study 93% were susceptible to nitrofurantoin. In another count 20% resisted extended-spectrum cephalosporins.
 
@@ -52,10 +54,10 @@ Without fever, rigors, clear delirium or unstable vital signs, and without a new
 
 None of these changes the decision:
 
-- an organism sensitive to the drug
-- a second positive culture, which in a woman only defines colonization
-- many pus cells
-- bacteria growing again after treatment
+- An organism sensitive to the drug
+- A second positive culture, which in a woman only defines colonization
+- Many pus cells
+- Bacteria growing again after treatment
 
 **Asymptomatic bacteriuria (ASB) or infection**
 
@@ -63,7 +65,7 @@ None of these changes the decision:
 |---|---|
 | **Her symptoms** | **ASB:** nothing new in the urinary tract.<br>**Infection:** a new or worse urinary symptom, or signs from beyond the bladder, such as flank pain. |
 | **Pus cells** | **ASB:** 10 or more per high-power field may be there. In older women this limit proves little.<br>**Infection:** they are nearly always there. |
-| **Voided urine** | **ASB:** in a woman 2 samples in a row, in a man 1. Each has at least 10⁵ colony-forming units (cfu)/mL and at most 2 species.<br>**Infection:** 1 sample with the same growth. |
+| **Voided urine** | **ASB:** in a woman 2 samples in a row, in a man 1. Each has at least 10⁵ colony-forming units (cfu)/mL and at most 2 species.<br>**Infection:** 1 sample with the same growth. In a woman with new burning and pus cells 10² of one organism already makes it probable<span class="study-source-link"> (Harrison 22e, pp. 1092, 1100)</span>. |
 | **Urine taken by catheter** | **ASB:** 1 sample with at least 10² cfu/mL of one organism.<br>**Infection:** from an in-and-out catheter, at least 10² cfu/mL is enough. |
 | **Antibiotic** | **ASB:** no, except before some urologic procedures.<br>**Infection:** yes, once the samples are taken. |
 
@@ -75,23 +77,27 @@ In cognitively intact older adults, as a rule, symptomatic urinary tract infecti
 
 New dysuria is **enough alone**. Without it and without fever, she needs **at least two** of these, new or worse:
 
-- urgency
-- frequency
-- suprapubic pain
-- visible blood
-- incontinence
+- Urgency
+- Frequency
+- Suprapubic pain
+- Visible blood
+- Incontinence
+
+### The symptoms fit: what to do
 
 Send urinalysis and culture, and start the antibiotic at once. Do the same when fever, vomiting or flank pain join these symptoms.
 
-If the culture taken before the first dose grows nothing, **stop the antibiotic**, even if she feels better and has pus cells.
+If the culture taken before the first dose grows nothing and there are no pus cells, **stop the antibiotic**, even if she feels better. Pus cells without growth: look for chlamydia, gonorrhea or tuberculosis, and with fever for an abscess in or around the kidney<span class="study-source-link"> (Harrison 22e, pp. 343, 1075, 1100)</span>.
 
-Dysuria without pyuria or bacteriuria in a sexually active woman: think of a sexually transmitted infection. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
+Dysuria without bacteriuria in a sexually active woman: think of a sexually transmitted infection, without pus cells (Hazzard) and above all with them<span class="study-source-link"> (Harrison 22e, p. 1100)</span>. If the history fits, test for chlamydia, gonorrhea, trichomonas, herpes and HIV.
 
 After treatment, send no urinalysis or culture: her symptoms show whether it worked.
 
 ## No symptoms: who still gets a urine culture
 
 Screen and treat ASB only before an **endoscopic urologic procedure with mucosal trauma**. If the culture grows bacteria, give one or two antibiotic doses chosen by it, not a week of treatment. Start 30 to 60 minutes before the procedure.
+
+Outside older adults, pregnancy is the other screening indication.
 
 **Which procedure needs a urine culture first**
 
@@ -100,7 +106,7 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 | **Resection, biopsy or stone surgery** | **Yes**: resection of the prostate (TURP) or a bladder tumor, cystoscopy with biopsy, stone surgery through the scope or the skin<span class="study-source-link"> (IDSA, 2019)</span> | 1 or 2 doses, chosen by the culture |
 | **Cystoscopy only to look** | No<span class="study-source-link"> (IDSA, 2019)</span> | None |
 | **Removal of a ureteric stent** | No<span class="study-source-link"> (IDSA, 2019)</span> | None |
-| **Bladder catheter** | No, not when it is put in, changed or taken out<span class="study-source-link"> (IDSA, 2019; Harrison 22e, p. 1092)</span> | None |
+| **Bladder catheter** | No, not when it is put in or taken out<span class="study-source-link"> (Harrison 22e, p. 1092)</span> or simply changed<span class="study-source-link"> (IDSA, 2019)</span>. For taking it out IDSA gives no rule, and after urologic surgery CDC leaves room for treatment | None |
 | **Implanting a sphincter or penile prosthesis** | No | Only the usual surgical prophylaxis |
 | **Elective surgery outside the urinary tract** | No | Only what the operation needs |
 
@@ -110,15 +116,15 @@ Screen and treat ASB only before an **endoscopic urologic procedure with mucosal
 
 **Without symptoms, no culture and no antibiotic for:**
 
-- a patient with diabetes
-- a nursing-home resident
-- a functionally impaired older adult at home
-- a healthy woman after menopause
-- a patient with a spinal cord injury or a catheter in place
-- a patient living with an implanted urologic device
-- a kidney transplant recipient **more than a month** after surgery (exam and IDSA). Within the first month the evidence is insufficient<span class="study-source-link"> (IDSA, 2019)</span>
-- a recipient of another transplanted organ
-- a patient who has finished treatment
+- A patient with diabetes
+- A nursing-home resident
+- A functionally impaired older adult at home
+- A healthy woman after menopause
+- A patient with a spinal cord injury or a catheter in place
+- A patient living with an implanted urologic device
+- A kidney transplant recipient **more than a month** after surgery (exam and IDSA, the Infectious Diseases Society of America). Within the first month the evidence is insufficient<span class="study-source-link"> (IDSA, 2019)</span>
+- A recipient of another transplanted organ
+- A patient who has finished treatment
 
 **In Israel**, the hospital circular lists kidney transplant recipients as an exception to the advice against screening and treatment, with no time limit. It does not require routine cultures<span class="study-source-link"> (Ministry of Health circular 39/2014, sections 2.7.2–3)</span>.
 
@@ -126,13 +132,21 @@ In four randomized trials in older adults, treating ASB made no difference to il
 
 In hospital patients with delirium, those treated for asymptomatic bacteriuria had 1.3 times the risk of a poor recovery. That means death, permanent institutional care, or less independence.
 
-Outside older adults, pregnancy is the other screening indication.
-
 ## Fever or a vague change: is it urinary infection
 
 <a id="p1705"></a>
 
 In the nursing home, chronic urinary complaints and advanced dementia hide the usual signs of urinary tract infection (UTI): ask what is **new**.
+
+### Warning signs of serious infection
+
+With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or hyperglycemia, look for **any** infection and other causes. The <a href="?chapter=58s&amp;focus=full">Confusion Assessment Method (CAM)</a> shows whether it is delirium.
+
+If it looks like a UTI, send urinalysis and culture, then start a broad-spectrum antibiotic. In suspected sepsis with fever, bacteriuria and no clear source, cover other sources too<span class="study-source-link"> (IDSA, 2019)</span>.
+
+**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021).
+
+With dysuria or flank pain beside the fever, suspect infection beyond the bladder.
 
 **Which sign allows an antibiotic (Loeb)**
 
@@ -140,12 +154,19 @@ Loeb was made for the decision on an antibiotic (see Catheter in place). The thr
 
 **Without a catheter**, one of these, new or worse:
 
-- dysuria, which is enough alone
-- fever (37.8 °C, or 1.3 °C above baseline) with at least one of: urgency, frequency, visible blood, suprapubic or flank tenderness, incontinence
+- Dysuria, which is enough alone
+- Fever (37.8 °C, or 1.3 °C above baseline) with at least one of: urgency, frequency, visible blood, suprapubic or flank tenderness, incontinence
 
 Rigors and new delirium are only warning signs.
 
-**With a catheter**, one of these is enough alone: fever, flank tenderness, rigors or new delirium. Burning and the other urinary signs are not listed.
+**With a catheter**, one (or more) of these is enough alone:
+
+- Fever
+- Flank tenderness
+- Rigors
+- New delirium
+
+Burning and the other urinary signs are not listed.
 
 **Three other tools: when they allow an antibiotic**
 
@@ -155,21 +176,13 @@ Rigors and new delirium are only warning signs.
 | **IOU, for cystitis**<br>Improving Outcomes of UTI | Dysuria with gross hematuria, suprapubic pain, frequency or urgency.<br>Gross hematuria with suprapubic pain. | The catheter itself is a warning sign of complicated infection. |
 | **Delphi, for the frail**<br>International Delphi Consensus | One local sign with fever, rigors or clear delirium.<br>Two local signs, or one very troublesome one.<br>One local sign with flank or suprapubic pain.<br>Flank pain with fever, rigors or clear delirium, and no other focus.<br>Not if nitrite and leukocyte esterase are both negative. | Fever for 24 hours or more, rigors or clear delirium.<br>Exclude retention first. |
 
-What does not make fever urinary:
+### What does not make fever urinary
 
 - **Earlier urosepsis** raises the risk, but does not explain today's fever.
 - **A high residual volume** does not reliably predict infection. <a href="?chapter=47s&amp;focus=full#pvr-purpose">Retention</a> is still treated.
 - **Cloudy or smelly urine** is not enough, and may come from mild dehydration, diet or medicines.
 
-**Exam:** the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
-
-### Warning signs of serious infection
-
-With fever, rigors, new clear-cut delirium, unstable vital signs, hypothermia or hyperglycemia, look for **any** infection and other causes. The <a href="?chapter=58s&amp;focus=full">Confusion Assessment Method (CAM)</a> shows whether it is delirium.
-
-If it looks like a UTI, send urinalysis and culture, then start a broad-spectrum antibiotic. In suspected sepsis with fever, bacteriuria and no clear source, cover other sources too<span class="study-source-link"> (IDSA, 2019)</span>.
-
-**Exam:** fever, nausea and vomiting with no urinary sign and a negative dipstick need no culture: look elsewhere (2021). With dysuria or flank pain, suspect infection beyond the bladder.
+Asked: which sign besides fever makes a urinary infection likely in a nursing-home resident?<br>**Exam:** the answer was visible blood. The key also took retention and cloudy urine, against the book (2020).
 
 ### A vague change without urinary signs
 
@@ -185,17 +198,26 @@ A positive dipstick proves nothing: nitrite can be positive in harmless coloniza
 
 Collect a clean-catch midstream sample. In severe dementia or incontinence with high UTI probability, use brief in-and-out catheterization if voiding fails.
 
-**Near the end of life**, hospice alone is no reason to withhold work-up or treatment. If she can report symptoms and should live long enough to benefit, consider usual care. If not, first check her advance wishes or ask her surrogate: if the goal is comfort, treating only the symptoms may be best.
+### Suspected urinary infection near the end of life
+
+Near the end of life, hospice alone is no reason to withhold work-up or treatment. If she can report symptoms and should live long enough to benefit, consider usual care. If not, first check her advance wishes or ask her surrogate: if the goal is comfort, treating only the symptoms may be best.
 
 ### McGeer criteria: only for counting infections
 
-Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a> one oral reading above 37.8 °C, repeated oral ones above 37.2 °C, rectal ones above 37.5 °C, or more than 1.1 °C above baseline. Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
+Original and revised McGeer criteria track facility surveillance, not treatment. They count as <a href="?chapter=104s&amp;focus=full#care-home-fever">fever</a>:
+
+- one oral reading above 37.8 °C
+- repeated oral ones above 37.2 °C
+- rectal ones above 37.5 °C
+- or more than 1.1 °C above baseline
+
+Leukocytes above 14,000/mm³, or bands above 6% or at least 1,500/mm³, count like fever beside a urinary sign.
 
 Without a catheter, revised McGeer counts an infection when the culture is positive and there is one of these:
 
-- dysuria, or pain or swelling of the testes, the epididymis or the prostate
-- fever or leukocytosis, with one urinary sign
-- two urinary signs without fever
+- Dysuria, or pain or swelling of the testes, the epididymis or the prostate
+- Fever or leukocytosis, with one urinary sign
+- Two urinary signs without fever
 
 The culture needs 10⁵ cfu/mL with at most 2 species, or 10² cfu/mL when the sample was taken with an in-and-out catheter.
 
@@ -205,15 +227,15 @@ With a long-term catheter, nearly everyone has bacteria and pus cells in the uri
 
 Catheter-associated UTI (CAUTI) needs a catheter, compatible symptoms without another cause, and a qualifying culture.
 
-In older adults it often shows itself vaguely: fever in 33%, a change of the mental state in 13%.
-
 1. **The catheter:** urethral, suprapubic or intermittent, now or within the last 48 hours.
 2. **The new sign:** fever, rigors, clear-cut delirium, visible blood, or flank or suprapubic pain or tenderness. In a man also a painful or swollen prostate, testis or epididymis. After removal only urinary signs count, including burning, urgency and frequency.
 3. **The culture:** at least 10³ cfu/mL (IDSA), from the catheter or, once it is out, from a midstream sample. AMDA (long-term care) asks for at least 10⁵, but warns that some have only 10² or more.
 
-**Exam:** the right patient had a catheter, delirium and suprapubic tenderness (2024). Wrong choices:
+In older adults CAUTI often shows itself vaguely: fever in 33%, a change of the mental state in 13%.
 
-- A Penrose drain is a surgical drain, not a urinary catheter.
+**Exam:** asked which case is a CAUTI, the right patient had a catheter, delirium and suprapubic tenderness (2024). Wrong choices:
+
+- A "Penrose" is here the condom catheter, worn outside. It is not a catheter in the bladder<span class="study-source-link"> (circular 39/2014)</span>.
 - A catheter removed a week ago is outside the 48 hours.
 - Growth of 10⁵ cfu/mL *E. coli* without a symptom is colonization.
 
@@ -221,9 +243,9 @@ Fever with a new cough and crackles points to the lung, whatever the urine grows
 
 Little urine in the bag and a full bladder on ultrasound mean a **blocked catheter**. Relieve it first: retention can cause delirium.
 
-**Exam:** New delirium alone allows an antibiotic (Loeb).
+**Exam:** New delirium alone allows an antibiotic with a catheter in place (Loeb).
 
-**Now:** In an older patient with functional or cognitive impairment, bacteriuria and delirium without local urinary signs, fever or unstable circulation need observation and a search for other causes, not an antibiotic<span class="study-source-link"> (IDSA, 2019)</span>.
+**Now:** In an older patient with functional or cognitive impairment, bacteriuria and delirium without local urinary signs, fever or unstable circulation need observation and a search for other causes, not an antibiotic<span class="study-source-link"> (IDSA, 2019)</span>. IDSA does not say whether this holds with a catheter; there Loeb still allows one.
 
 <div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
@@ -237,10 +259,10 @@ In proven cystitis an antibiotic relieves the symptoms better than placebo or an
 
 | The drug | Only the bladder, or beyond it |
 |---|---|
-| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>A good option from a creatinine clearance of **30 mL/min**<span class="study-source-link"> (p. 1709)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
+| **Nitrofurantoin** monohydrate/macrocrystals | **Bladder, first-line:** 100 mg twice a day for **5 days**. Macrocrystals alone (Macrodantin): 50 mg four times a day<span class="study-source-link"> (nitrofurantoin label, 2024)</span>.<br>A good option from a creatinine clearance of **30 mL/min**<span class="study-source-link"> (p. 1709)</span>. Harrison agrees<span class="study-source-link"> (22e, p. 1093)</span>, but elsewhere advises against it in the elderly<span class="study-source-link"> (p. 1178)</span>.<br>**Beyond it:** never, too little reaches the kidney. |
 | **Trimethoprim-sulfamethoxazole (TMP-SMX)** | **Bladder, first-line:** 160/800 mg twice a day for **3 days**.<br>**Beyond it:** 160/800 mg twice a day for 7 to 14 days. Without a culture, one injected dose first. |
-| **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>If he needs more than 3 days: another dose every 2 to 3 days.<br>**Beyond it:** never, too little reaches the kidney. |
-| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug. |
+| **Fosfomycin** | **Bladder:** **3 g once**, when the first-line drugs cannot be used. Weaker in a few studies.<br>If he needs more than 3 days: another dose every 2 to 3 days.<br>**Beyond it:** never as the first drug, too little reaches the kidney. Now: after an injected drug it may be considered for ESBL *E. coli* when no other tablet is possible<span class="study-source-link"> (IDSA, 2026)</span>. |
+| **Amoxicillin-clavulanate** | **Bladder, second-line:** 500/125 mg twice a day for 5 to 7 days.<br>**Beyond it:** avoid it. If you must: 875 mg twice a day for 10 to 14 days, after an injected drug.<br>**In an ESBL (extended-spectrum beta-lactamase) infection** avoid it, even if it tests susceptible<span class="study-source-link"> (IDSA, 2026)</span>. |
 | **Cefpodoxime or cefixime** | **Bladder, second-line**, for 5 to 7 days: cefpodoxime 100 mg twice a day, or cefixime 400 mg a day.<br>**Beyond it:** the book gives no dose. |
 | **Ciprofloxacin** | **Bladder, second-line** for resistance and side effects: 250 mg twice a day for **3 days**.<br>**Beyond it:** the only tablet to start alone before the culture, 500 mg twice a day for **5 to 7 days**. |
 
@@ -254,25 +276,29 @@ Pivmecillinam is another option, for the bladder only<span class="study-source-l
 
 - **Creatinine clearance below 30 mL/min:** no nitrofurantoin, and usually less ciprofloxacin. TMP-SMX: a lower dose at 15 to 29, none below 15<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 - **Local resistance to TMP-SMX above 20%:** no TMP-SMX without a culture.
-- **Warfarin or phenytoin:** avoid TMP-SMX. If clearance is also below 30, give fosfomycin.
+- **Warfarin:** avoid TMP-SMX and ciprofloxacin when possible, otherwise monitor INR closely<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. **Phenytoin:** avoid TMP-SMX. If clearance is also below 30, give fosfomycin.
 - ***Proteus*:** most resist nitrofurantoin, like most *Pseudomonas* and some *Klebsiella*. Without TMP-SMX, give amoxicillin-clavulanate if susceptible and not ESBL.
 
 ### How many days to treat cystitis
 
-Fewer than 7 days work as well as a longer course, which may bring more side effects. The exam pairs right drugs with wrong days. Well-controlled diabetes without complications does not lengthen the course.
+Fewer than 7 days work as well as a longer course, which may bring more side effects. The exam pairs right drugs with wrong days (2020). Nitrofurantoin for 5 days was right, ciprofloxacin for 7 days was wrong. TMP-SMX for 7 days and fosfomycin for 3 days were wrong too. Well-controlled diabetes without complications does not lengthen the course.
 
 With one of these risk factors for complications, **7 days** are enough for most who improve within 72 hours:
 
-- ongoing obstruction
-- catheter or stent
-- impaired emptying (neurogenic bladder, cystocele)
-- creatinine clearance below 30 mL/min
-- diabetes, poorly controlled or with complications
-- transplanted kidney
+- Ongoing obstruction
+- Catheter or stent
+- Impaired emptying (neurogenic bladder, cystocele)
+- Creatinine clearance below 30 mL/min
+- Diabetes, poorly controlled or with complications
+- Transplanted kidney
 
-Give 10 to 14 days for a slow response or bacteremia (today's rule: next section).
+Give 10 to 14 days for a slow response or bacteremia (today's rule: next section, under Change to tablets).
 
-**First exclude prostatitis in an older man.** Its signs: cystitis that keeps coming back, fever, or pain in the pelvis or perineum. The acute form needs at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX, the chronic form usually 4 to 6 weeks<span class="study-source-link"> (Harrison 22e, 2025)</span>. IDSA says only that 10 to 14 days may help the acute form; evidence is lacking<span class="study-source-link"> (IDSA, 2025)</span>.
+### Cystitis in an older man
+
+**First exclude prostatitis in an older man.** Its signs: cystitis that keeps coming back, fever, or pain in the pelvis or perineum.
+
+The acute form of prostatitis needs at least 2 and up to 4 weeks of a fluoroquinolone or TMP-SMX, the chronic form usually 4 to 6 weeks<span class="study-source-link"> (Harrison 22e, 2025)</span>. IDSA says only that 10 to 14 days may help the acute form; evidence is lacking<span class="study-source-link"> (IDSA, 2025)</span>.
 
 **An older man** with signs only from the bladder and no fever gets the same first-line drugs: being a man no longer makes every infection complicated. **7 days** usually suffice if he improves within 72 hours, also with an enlarged prostate.
 
@@ -280,21 +306,17 @@ Give 10 to 14 days for a slow response or bacteremia (today's rule: next section
 
 The book calls this **complicated UTI**. Acute pyelonephritis, the infection of the kidney itself, belongs to it.
 
-Suspect it with fever, chills, marked weakness, nausea, vomiting, flank pain or tenderness, and in a man with pelvic or perineal pain. Bladder complaints may be missing.
+Suspect it with fever, chills, marked weakness, nausea, vomiting, flank pain or tenderness, and in a man with pelvic or perineal pain. Bladder complaints may be missing. **Look for an obstruction** and relieve it.
 
 **Admit her for any one of these**
 
-- persistent vomiting
-- suspected sepsis
-- an uncertain diagnosis
-- urinary obstruction
-- significant frailty
+- Persistent vomiting
+- Suspected sepsis
+- An uncertain diagnosis
+- Urinary obstruction
+- Significant frailty
 
 A stable patient with mild to moderate illness and enough support can be treated at home, also above age 60.
-
-**Still febrile after 4 or 5 days of treatment?** Think of an abscess in or around the kidney<span class="study-source-link"> (Harrison p. 1075)</span>.
-
-**Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison pp. 1075, 2453)</span>.
 
 ### First drug for infection beyond the bladder
 
@@ -304,11 +326,11 @@ At home you may start with a fluoroquinolone tablet alone. Before any other empi
 
 **No fluoroquinolone** if she took one in the past 12 months<span class="study-source-link"> (IDSA, 2025)</span>, if resistant bacteria or side effects are likely, or after a tendon disorder, tendinitis or tendon rupture<span class="study-source-link"> (ciprofloxacin label, 2025)</span>.
 
-**After an earlier resistant culture**, avoid the drug that the organism resisted. Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices.
+**After an earlier resistant culture**, avoid the drug that the organism resisted.
+
+Without sepsis, a late-generation cephalosporin, piperacillin-tazobactam or a fluoroquinolone suits most patients; keep carbapenems for sepsis or an earlier culture that resisted these drugs<span class="study-source-link"> (IDSA, 2025; Hazzard, p. 1672)</span>. In sepsis a carbapenem is one of four equal choices, beside these three.
 
 **Aminoglycosides** are usually avoided, above all in kidney disease or hearing loss, because they can harm both. The risk is very low when they are given for only 48 to 72 hours.
-
-**Look for an obstruction** and relieve it.
 
 ### Change to tablets, and how many days
 
@@ -319,6 +341,12 @@ When she is better and the culture is back, change to a fluoroquinolone or TMP-S
 **Now:** in a patient who improves, 5 to 7 days of a fluoroquinolone or 7 days of another drug. With gram-negative bacteremia, 7 days whatever the drug. Count the days from the first day of an effective drug<span class="study-source-link"> (IDSA, 2025)</span>.
 
 Most of these studies left out catheters, severe sepsis, immunosuppression, abscess, chronic kidney disease, complete obstruction, bacterial prostatitis and urologic surgery.
+
+### An abscess or a stone behind the infection
+
+**No better after 72 hours of treatment?** Look for a source that is not controlled, such as an obstruction or an abscess in or around the kidney<span class="study-source-link"> (Harrison 22e, p. 1094)</span>. Still febrile after 4 or 5 days: think of the abscess above all<span class="study-source-link"> (Harrison 22e, p. 1075)</span>.
+
+**Proteus with an alkaline urine:** look for a struvite stone. It shelters the bacteria and has to be removed<span class="study-source-link"> (Harrison pp. 1075, 2453)</span>.
 
 ## Treatment of a catheter infection
 
@@ -332,9 +360,13 @@ Most of these studies left out catheters, severe sepsis, immunosuppression, absc
 **Harm from nitrofurantoin and fluoroquinolones**
 
 - **Nitrofurantoin for months:** breathlessness grows slowly, with a cough. **Exam:** low saturation, fine crackles on both sides (2021). It can also harm liver and nerves. Think of the drug and stop it. Prolonged use risks pulmonary fibrosis, so avoid it as long-term prevention.
+- **Brown urine** from nitrofurantoin itself is harmless. Continue if she improves and has no bloody urine, no signs of liver disease and no hemolysis. With G6PD deficiency the drug can cause hemolysis, which also darkens the urine: then stop it at once<span class="study-source-link"> (nitrofurantoin label, 2024; Harrison 22e, pp. 801, 1178)</span>.
 - **Fluoroquinolone and the QT interval:** she faints, and the ECG shows a long QT. Do not add it to amiodarone, an antipsychotic or another QT-prolonging drug.
 - **Fluoroquinolone, other harms:** tendon pain or a ruptured tendon; rupture or dissection of the aorta; low or high glucose; confusion, hallucinations or anxiety; peripheral neuropathy; colitis from *Clostridioides difficile*. In simple cystitis, use it only when nothing else fits.
 - **Ciprofloxacin with tizanidine:** her blood pressure falls and she is drowsy. The two are contraindicated together.
+- **Antacids and vitamins** may reduce ciprofloxacin absorption.
+
+**Exam:** ciprofloxacin explained why a woman on amiodarone and risperidone fainted (Basic exam, 2024). Harrison lists TMP-SMX as QT-prolonging too, but no beta-lactam.
 
 **Trimethoprim-sulfamethoxazole (TMP-SMX) beside another drug**
 
@@ -345,13 +377,13 @@ Most of these studies left out catheters, severe sepsis, immunosuppression, absc
 | **An ACE inhibitor or ARB** | Potassium rises when creatinine clearance is low, also with sacubitril-valsartan.<br>Use with caution and check potassium<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 | **Phenytoin** | Phenytoin toxicity becomes more likely. Avoid TMP-SMX with phenytoin<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
 
-**Exam:** ciprofloxacin explained why a woman on amiodarone and risperidone fainted (Basic exam, 2024). Harrison lists TMP-SMX as QT-prolonging too, but no beta-lactam.
+TMP-SMX raises serum creatinine by roughly 20%.
 
-**Brown urine** from nitrofurantoin is harmless. Continue if she improves and has neither bloody urine nor signs of liver disease.
-
-TMP-SMX raises serum creatinine by roughly 20%. Antacids and vitamins may reduce ciprofloxacin absorption.
+### Resistance, and using fewer antibiotics
 
 Her own recent antibiotic is the main risk for resistance. After treatment of a urinary infection it is **over four times more likely** within 1 month, and in many patients it lasts up to 12 months.
+
+In a study of 25 nursing homes, a program against needless antibiotics for cystitis lowered all antibiotic use and *Clostridioides difficile*, without more admissions or deaths.
 
 <div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
@@ -359,7 +391,11 @@ Her own recent antibiotic is the main risk for resistance. After treatment of a 
 
 Recurrent means at least **3 infections in 12 months or 2 in 6 months**, with symptoms, each cleared by treatment before the next.
 
-**After menopause, consider vaginal estrogen:** a cream with 0.5 mg estriol or a ring with 2 mg estradiol. In one trial estriol cut the infections from 5.9 to 0.5 a year. It can irritate the vagina, or burn or itch. With a history or high risk of estrogen-dependent cancer, ask her oncologist first.
+**After menopause, consider vaginal estrogen:** a cream with 0.5 mg estriol or a ring with 2 mg estradiol. In one trial estriol cut the infections from 5.9 to 0.5 a year. It can irritate the vagina, or burn or itch.
+
+After a gynecologic cancer vaginal estrogen is contraindicated<span class="study-source-link"> (p. 712)</span>. After breast cancer, or with a high risk of estrogen-dependent cancer, ask her oncologist first.
+
+### Methenamine, cranberry and D-mannose
 
 **Exam:** There is too little evidence for or against methenamine, cranberry or D-mannose.
 
@@ -369,13 +405,15 @@ Recurrent means at least **3 infections in 12 months or 2 in 6 months**, with sy
 - **Cranberry** probably helps women with recurrent infection. The evidence does not support it in the elderly, and in institutions it may do little or nothing<span class="study-source-link"> (Cochrane, 2023)</span>.
 - **D-mannose** did not help women in primary care in one trial<span class="study-source-link"> (JAMA Intern Med, 2024)</span>. Harrison calls the studies mixed.
 
+### Long-term antibiotics against recurrence
+
 **Avoid long-term antibiotics.** In a matched cohort, courses of 30 days or more were followed by more emergency visits and admissions for UTI or sepsis, more resistance and more *C. difficile*. Long-term nitrofurantoin can damage the lungs.
 
 Consider them only rarely, for:
 
-- invasive infection that keeps coming back with a structural fault that cannot be corrected
-- infected stones that stay
-- frequent recurrences from the prostate, or with chronic renal failure
+- Invasive infection that keeps coming back with a structural fault that cannot be corrected
+- Infected stones that stay
+- Frequent recurrences from the prostate, or with chronic renal failure
 
 ## Urinary catheter: who needs one, and its care
 
@@ -383,12 +421,12 @@ The best prevention is **no catheter**. If she needs one, take it out as soon as
 
 **Reasons to have one**<span class="study-source-link"> (CDC)</span>:
 
-- acute retention or bladder outlet obstruction
-- the need for exact urine output in a critically ill patient
-- an open sacral or perineal wound in an incontinent patient, only while the wound needs it
-- long immobilization, as with an unstable spine or pelvic fracture
-- comfort at the end of life
-- some operations; take it out preferably within 24 hours, unless another reason remains
+- Acute retention or bladder outlet obstruction
+- The need for exact urine output in a critically ill patient
+- An open sacral or perineal wound in an incontinent patient, only while the wound needs it
+- Long immobilization, as with an unstable spine or pelvic fracture
+- Comfort at the end of life
+- Some operations; take it out preferably within 24 hours, unless another reason remains
 
 **Not reasons:** incontinence alone, hard transfers or routine charting of urine. A catheter does not replace nursing care.
 
@@ -400,7 +438,7 @@ The best prevention is **no catheter**. If she needs one, take it out as soon as
 - Wash hands before and after touching the catheter.
 - Keep the system closed, the bag below the bladder and the patient well hydrated.
 - **Irrigate only when you expect obstruction**, for example after prostate or bladder surgery.
-- **Change the catheter or bag only** for infection, obstruction or a broken closed system, never by the calendar.
+- **Change the catheter or bag only** for infection, obstruction or a broken closed system, not by the calendar. In Israel also when the manufacturer's instructions ask for it<span class="study-source-link"> (circular 39/2014, section 2.5.2)</span>.
 
 Antimicrobial-coated catheters delay colonization, but in a trial two types did not prevent symptomatic infection.
 
@@ -429,7 +467,7 @@ Antimicrobial-coated catheters delay colonization, but in a trial two types did 
 | Pyuria | It means 10 or more white blood cells per high-power field. It may come with colonization as well as with infection. | <span class="study-source-link"><a href="?chapter=106#p1699">p. 1699</a></span> |
 | Culture cutoffs without symptoms | Women: two voided samples in a row with 10⁵ colony-forming units (cfu)/mL or more. Men: one sample.<br>From a catheter, 10² cfu/mL or more of one uropathogen. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a>, <a href="?chapter=106#p1701">p. 1701</a></span> |
 | Bacteria in urine without symptoms | Do not screen and do not treat, even in diabetes, in long-term care (LTC) or with a catheter.<br>The exception is a urologic procedure that injures the mucosa. | <span class="study-source-link"><a href="?chapter=106#p1702">p. 1702</a>, <a href="?chapter=106#p1707">p. 1707</a></span> · <span class="exam-chip">2026</span> |
-| Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: nephrostomy change too. Now: before a nephrostomy is placed, only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
+| Before urologic procedures | Screen if endoscopy will injure the mucosa. Give 1 or 2 doses. Start 30 to 60 minutes before.<br>Exam: elective nephrostomy change too, even without symptoms. Now: before a nephrostomy is placed, only if infection is suspected. | <span class="study-source-link"><a href="?chapter=106#p1707">p. 1707</a>, <a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2023, 2022, 2021</span> |
 | Bacteriuria without symptoms after a kidney transplant | **Exam and IDSA:** more than 1 month after transplant, do not screen or treat.<br>**Israeli hospital circular:** kidney recipients are an exception, with no time limit. | <span class="study-source-link"><a href="?chapter=106#p1703">p. 1703</a></span> · <span class="exam-chip">2023</span> |
 | Vague decline or a fall | No urine test for a change in behavior (except delirium), a fall, functional decline or poor appetite.<br>If the patient is stable, antibiotics can wait for up to 1 week. | <span class="study-source-link"><a href="?chapter=106#p1704">p. 1704</a>, <a href="?chapter=106#p1705">p. 1705</a></span> |
 | Catheter infection (CAUTI): when | The catheter is still in place, or it was removed within the last 48 hours. | <span class="study-source-link"><a href="?chapter=106#p1700">p. 1700</a></span> · <span class="exam-chip">2024</span> |
@@ -438,6 +476,8 @@ Antimicrobial-coated catheters delay colonization, but in a trial two types did 
 
 Table 106-3 (p. 1705): surveillance definition of urinary tract infection in long-term care residents without a catheter: symptoms needed plus culture counts.
 
+For counting infections, not for deciding on an antibiotic: this table is the revised McGeer set<span class="study-source-link"> (Table 106-3, p. 1705)</span>.
+
 ![Table 106-3: 2012 SHEA surveillance definitions for UTI in long-term care residents without an indwelling catheter (p. 1705)](hazzard8e_ch106_table-106-3_p1705.webp)
 
 ### Treatment
@@ -445,13 +485,13 @@ Table 106-3 (p. 1705): surveillance definition of urinary tract infection in lon
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Nitrofurantoin for simple cystitis | A first-line choice: 100 mg twice a day for 5 days. Resistance of *E. coli* to it remains below 10%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
+| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
 | Trimethoprim-sulfamethoxazole for cystitis | First-line: 160/800 mg twice a day for 3 days. Avoid it as a first guess where resistance is above 20%. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a></span> · <span class="exam-chip">2020</span> |
 | Reserve drugs for cystitis | Fosfomycin 3 g as a single dose, not for complicated infection.<br>Ciprofloxacin is second-line: 250 mg twice daily for 3 days. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2020</span> |
-| Nitrofurantoin: avoid | Creatinine clearance below 30 mL/min, long-term suppression, complicated infection.<br>Long use can damage the lungs: creeping dyspnea and basal crackles. | <span class="study-source-link"><a href="?chapter=106#p1708">p. 1708</a>, <a href="?chapter=106#p1709">p. 1709</a></span> · <span class="exam-chip">2025, 2021, 2020</span> |
 | Pyelonephritis with vomiting | Start IV ceftriaxone, and admit. If an earlier culture resisted ceftriaxone or grew multidrug-resistant bacteria, consider a carbapenem such as ertapenem.<br>No nitrofurantoin and no oral fosfomycin. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a>, <a href="?chapter=104#p1672">Ch. 104, p. 1672</a></span> · <span class="exam-chip">2025</span> |
 | Ciprofloxacin for complicated infection | 500 mg twice a day for 5 to 7 days. Where resistance is above 10%, give a long-acting parenteral dose first. | <span class="study-source-link"><a href="?chapter=106#p1709">p. 1709</a>, <a href="?chapter=106#p1711">p. 1711</a></span> |
 
-In Table 106-6 read trimethoprim-sulfamethoxazole as 160/800 mg.
+In the table below<span class="study-source-link"> (Table 106-6)</span> read trimethoprim-sulfamethoxazole as 160/800 mg, and 'long-standing' parenteral agent as 'long-acting'.
 
 ![Table 106-6: Commonly used oral antibiotics for treatment of urinary tract infection (p. 1709)](hazzard8e_ch106_table-106-6_p1709.webp)
 
@@ -477,13 +517,13 @@ In Table 106-6 read trimethoprim-sulfamethoxazole as 160/800 mg.
 | --- | --- | --- |
 | **Pyuria cutoff and predictive value** | Defines pyuria as **≥10 WBCs per high-power field (hpf)**. Harrison notes its poor specificity | Sets pyuria at **≥10 WBCs per low-power field (lpf)**; **30%** of asymptomatic older adults have persistent pyuria, while a **negative urinalysis for pyuria is 99% predictive** that bacteriuria and UTI are absent |
 
-- **Non-UTI causes of pyuria:** Pyuria can also result from **nephrolithiasis** or adjacent bowel inflammation (**diverticulitis**, **inflammatory bowel disease**, or **intraabdominal abscess**).
+**Non-UTI causes of pyuria:** Pyuria can also result from **nephrolithiasis** or adjacent bowel inflammation (**diverticulitis**, **inflammatory bowel disease**, or **intraabdominal abscess**).
 
 <p class="section-sources">Sources: Ham's 8e, p. 539</p>
 
 ### Asymptomatic bacteriuria: whom to screen and treat
 
-- **Very low bacteremia risk in isolated mental-status change:** In a large multicenter cohort of nearly **12,000** hospitalized patients with bacteriuria, bacteremia occurred in only **0.7%** of those with altered mental status and no physical signs of infection. Even with the strongest urinary bacteremia predictors (hemodynamic instability or leukocytosis), bacteremia rates did **not exceed 2%**, supporting withholding antibiotics when systemic and localizing signs are absent.
+**Very low bacteremia risk in isolated mental-status change:** In a large multicenter cohort of nearly **12,000** hospitalized patients with bacteriuria, bacteremia occurred in only **0.7%** of those with altered mental status and no physical signs of infection. Even with the strongest urinary bacteremia predictors (hemodynamic instability or leukocytosis), bacteremia rates did **not exceed 2%**, supporting withholding antibiotics when systemic and localizing signs are absent.
 
 <p class="section-sources">Sources: Ham's 8e, p. 540</p>
 
@@ -504,14 +544,14 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 
 ### Indwelling urinary catheters
 
-- **Diagnosis of exclusion and treatment duration:** In a patient with a chronic indwelling catheter, UTI is a **diagnosis of exclusion**—start empiric therapy for fever or hemodynamic instability without another focus, whereas stable patients should await culture results once CAUTI criteria are met. When a **short-term catheter** is removed and no upper-tract symptoms are present, **3 days** of antibiotics may suffice; some clinicians use **5–7 days** for non-severe illness with prompt response (**7 days** in Box 49.1), and **10–14 days** for delayed response.
+- **Diagnosis of exclusion and treatment duration:** In a patient with a chronic indwelling catheter, UTI is a **diagnosis of exclusion**—start empiric therapy for fever or hemodynamic instability without another focus, whereas stable patients should await culture results once CAUTI criteria are met.<br><br>When a **short-term catheter** is removed and no upper-tract symptoms are present, **3 days** of antibiotics may suffice (Harrison is against it: more relapses after 3 days than after 14)<span class="study-source-link"> (Harrison 22e, p. 1094)</span>. Some clinicians use **5–7 days** for non-severe illness with prompt response (**7 days** in Box 49.1), and **10–14 days** for delayed response.
 - **Additional catheter care points (Box 49.1):** **Enhanced meatal care** is explicitly **not recommended** (alongside routine catheter changes, routine irrigation, and routine antimicrobial prophylaxis). **Intermittent urethral catheterization** may cause fewer infections. Although suppressive antibiotics can reduce recurrent UTIs in spinal-cord-injury patients with chronic catheters, resistance emerges rapidly.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 540–542</p>
 
 ### Microbiology
 
-- **Sex- and setting-specific pathogens:** In healthy older **men** with symptomatic bacteriuria, *Proteus mirabilis* and enterococci commonly accompany *E. coli*. In healthcare-associated complicated UTI, *Pseudomonas aeruginosa* and *Candida albicans* occur more frequently; **chronic indwelling catheters** specifically associate with ***Providencia stuartii*** and **coagulase-negative staphylococci**. True polymicrobial UTI can occur in institutionalized older adults even **without** an indwelling catheter.
+**Sex- and setting-specific pathogens:** In healthy older **men** with symptomatic bacteriuria, *Proteus mirabilis* and enterococci commonly accompany *E. coli*. In healthcare-associated complicated UTI, *Pseudomonas aeruginosa* and *Candida albicans* occur more frequently; **chronic indwelling catheters** specifically associate with ***Providencia stuartii*** and **coagulase-negative staphylococci**. True polymicrobial UTI can occur in institutionalized older adults even **without** an indwelling catheter.
 
 <p class="section-sources">Sources: Ham's 8e, p. 540</p>
 
@@ -524,7 +564,7 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 | **Nitrofurantoin renal cutoff** | Avoids nitrofurantoin below **CrCl 30 mL/min** | Avoids nitrofurantoin below **CrCl 40 mL/min** and bases all UTI table regimens on **CrCl ≥40 mL/min** |
 | **Culture before uncomplicated female cystitis** | Advises urine culture before treating older adults for acute simple cystitis | Healthy older women with uncomplicated cystitis (no diabetes, immunosuppression, tract abnormality, catheter, or nosocomial acquisition) do **not necessarily require pre-treatment culture** unless pyelonephritis, recurrence, or local resistance is a concern |
 
-- **Bacterial prostatitis duration:** Following initial IV therapy for acute bacterial prostatitis, give **2–4 weeks** of oral therapy; relapsing symptomatic bacteriuria may require **~4 weeks** to eradicate a chronic prostatic focus.
+**Bacterial prostatitis duration:** Following initial IV therapy for acute bacterial prostatitis, give **2–4 weeks** of oral therapy; relapsing symptomatic bacteriuria may require **~4 weeks** to eradicate a chronic prostatic focus.
 
 **Oral antibiotic regimens for urinary tract infection (CrCl ≥40 mL/min, Table 49.2)**
 
@@ -541,8 +581,8 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 | **Simple cystitis — men (first-line)** | β-lactams (amoxicillin-clavulanate, cefaclor, or cefpodoxime) | 7 days | Listed among first-line male cystitis options |
 | **Pyelonephritis / febrile male cystitis / complicated UTI** | Ciprofloxacin 500 mg BID | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
 | **Pyelonephritis / febrile male cystitis / complicated UTI** | Levofloxacin 750 mg daily | 7 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
-| **Pyelonephritis / febrile male cystitis / complicated UTI** | TMP-SMX DS BID | 14 days | Obtain urine culture and check renal function; hospitalize if unable to take oral drugs |
-| **Pyelonephritis / febrile male cystitis / complicated UTI** | β-lactam + initial IV or IM ceftriaxone dose | 10–14 days | Less efficacious than fluoroquinolones or TMP-SMX |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | TMP-SMX DS BID | 14 days; now 7 if she improves<span class="study-source-link"> (IDSA, 2025)</span> | Obtain urine culture and check renal function.<br>Hospitalize if unable to take oral drugs. |
+| **Pyelonephritis / febrile male cystitis / complicated UTI** | β-lactam + initial IV or IM ceftriaxone dose | 10–14 days; now 7 if she improves, with less evidence for oral β-lactams<span class="study-source-link"> (IDSA, 2025)</span> | Less efficacious than fluoroquinolones or TMP-SMX |
 
 *Simple cystitis prerequisites: able to tolerate oral medication and absence of pyelonephritis symptoms, fever, flank pain, or drug allergy.
 
@@ -557,7 +597,7 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 
 ### Postacute and long-term care residents: treatment
 
-- **Transient non-delirium mental changes and 72-hour antibiotic stop rule:** For frequent, transient mental-status changes not meeting delirium criteria, Ham's notes considering a trial of **IV fluids** (to correct dehydration and promote urinary flushing). If an empiric antibiotic trial is started instead, **stop at 72 hours** if the urine culture is negative, the resident does not improve, or another diagnosis emerges (UTI can also be excluded if the resident improves despite isolating an organism resistant to the empiric drug). In a randomized trial, nursing homes using this structured algorithm lowered antibiotic use with similar clinical outcomes compared with usual care.
+**Transient non-delirium mental changes and 72-hour antibiotic stop rule:** For frequent, transient mental-status changes not meeting delirium criteria, Ham's notes considering a trial of **IV fluids** (to correct dehydration and promote urinary flushing). Hazzard<span class="study-source-link"> (p. 1712)</span> and IDSA<span class="study-source-link"> (2019)</span> advise against an antibiotic trial without urinary or warning signs.<br><br>If one is started all the same, **stop at 72 hours** if the urine culture is negative, the resident does not improve, or another diagnosis emerges (UTI can also be excluded if the resident improves despite isolating an organism resistant to the empiric drug).<br><br>In a randomized trial, nursing homes using this structured algorithm lowered antibiotic use with similar clinical outcomes compared with usual care.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 541–542</p>
 
@@ -582,7 +622,7 @@ Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></
 
 Community systemic antibiotic use in Israel remains high at **781** dispensations per 1,000 adults/year in 2025 across three health funds (HMOs) ([QICH 2025, slide 106](https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf)), driving substantial local resistance relevant to empiric UTI therapy in older Israelis:
 
-**Antimicrobial resistance in Israeli uropathogens and *E. coli* bacteremia.**
+**Antimicrobial resistance in Israeli uropathogens and *E. coli* bacteremia**
 
 | Israeli surveillance / cohort | Sample & setting | Key resistance & clinical findings |
 |---|---|---|

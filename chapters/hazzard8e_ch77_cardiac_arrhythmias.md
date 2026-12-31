@@ -210,25 +210,6 @@ Other physiologic pacing methodology is evolving such as HIS bundle pacing (HBP)
 | Patients with moderate likelihood to respond to CRT are those with:<br>• LVEF ≤ 35%, sinus rhythm, LBBB, QRS 120–149 msec, NYHA II-ambulatory IV<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA III-ambulatory IV<br>• LVEF ≤ 35%, AF with indications for CRT or requirement for ventricular pacing<br>• LVEF ≤ 35%, AF after AV nodal ablation with required 100% ventricular pacing<br>• LVEF ≤ 35% on PPM at the time of device change if RV pacing rate > 40%<br>• LVEF < 30%, ischemic, sinus rhythm, LBBB, QRS ≥ 150 msec, NYHA I<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS 120–149 msec, NYHA III-ambulatory IV<br>• LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA II |
 | Patients who would not derive benefit from CRT are those with:<br>• NYHA I-II, non-LBBB, QRS < 150 msec<br>• Comorbidities and frailty that limit survival with good functional capacity to < 1 y |
 
-Patients with highest likelihood to respond to CRT are those with:
-
-- LVEF ≤ 35%, sinus rhythm, LBBB, QRS ≥ 150 msec, NYHA II, III, and ambulatory IV
-
-Patients with moderate likelihood to respond to CRT are those with:
-
-- LVEF ≤ 35%, sinus rhythm, LBBB, QRS 120–149 msec, NYHA II-ambulatory IV
-- LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA III-ambulatory IV
-- LVEF ≤ 35%, AF with indications for CRT or requirement for ventricular pacing
-- LVEF ≤ 35%, AF after AV nodal ablation with required 100% ventricular pacing
-- LVEF ≤ 35% on PPM at the time of device change if RV pacing rate > 40%
-- LVEF < 30%, ischemic, sinus rhythm, LBBB, QRS ≥ 150 msec, NYHA I
-- LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS 120–149 msec, NYHA III-ambulatory IV
-- LVEF ≤ 35%, sinus rhythm, non-LBBB, QRS ≥ 150 msec, NYHA II
-
-Patients who would not derive benefit from CRT are those with:
-
-- NYHA I-II, non-LBBB, QRS < 150 msec
-- Comorbidities and frailty that limit survival with good functional capacity to < 1 y
 
 <a id="p1200"></a>**[p. 1200]**
 

@@ -4,6 +4,8 @@
 
 Frailty is a **loss of reserve in many body systems**, so the patient copes badly with stress. It is **related to disease but evolves independently of it**. It is most often measured with the **Fried phenotype**, one of several tools.
 
+Frailty is not disability: he may still be independent. Sarcopenia or multimorbidity alone does not define it.
+
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## How common frailty is, and does it reverse
@@ -16,9 +18,7 @@ After age 70, **nearly 60%** change frailty state within 4.5 years. Moves for th
 
 ## What happens in the body in frailty
 
-**Primary** frailty comes with aging itself. **Secondary** frailty comes with a chronic disease, such as cardiovascular, kidney or rheumatologic disease.
-
-**Three ways to picture frailty**
+Three ways to picture frailty:
 
 - **Deficits add up:** each disease, symptom or lost function takes away reserve. The Frailty Index counts them.
 - **A vicious cycle (Fried):** poor intake and disease waste muscle, so strength, walking speed and resting metabolic rate fall. He moves and eats less, and it starts again.
@@ -34,6 +34,8 @@ After age 70, **nearly 60%** change frailty state within 4.5 years. Moves for th
 | **Hormones** | **Anabolic hormones fall**: DHEAS, testosterone, estrogen, growth hormone, IGF-1, vitamin D. **Cortisol and thyroid hormones are relatively preserved**. |
 | **Inflammation** | Mild and chronic. **IL-6 and TNF-α** rise. |
 
+**Muscle, fat and weight**
+
 - Strength falls faster than muscle mass, so measure it even when imaging shows normal mass.
 - After age 70, fat-free mass, fat mass and weight tend to fall together.
 - Motor units become fewer and larger.
@@ -42,6 +44,12 @@ After age 70, **nearly 60%** change frailty state within 4.5 years. Moves for th
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c248e85aeb9a0ac89190125f">Asked 1x · 2025</a></p>
 
 <div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Primary and secondary frailty
+
+**Primary** frailty comes with aging itself. **Secondary** frailty comes with a chronic disease, such as cardiovascular, kidney or rheumatologic disease.
+
+<p class="section-sources">Sources: <a href="?chapter=42#p620">Hazzard p. 620</a></p>
 
 ## Cognitive frailty
 
@@ -62,7 +70,9 @@ Frailty raises the risk of cognitive decline and dementia, even for the same bra
 
 The **Fried physical phenotype** scores **5 criteria**: **3 or more is frail**, **1 or 2 is prefrail**, and **0 is robust**. There is **no "very frail" tier**, and **weight loss is not required**.
 
-**The five Fried criteria**
+Complaints are only clues: the score needs a **grip meter and a timed walk**.
+
+**The five Fried criteria: when each one counts**
 
 | He tells or shows you | Criterion | It counts when |
 |---|---|---|
@@ -72,18 +82,18 @@ The **Fried physical phenotype** scores **5 criteria**: **3 or more is frail**, 
 | Walks slowly | Slowness | A timed **4.6-m walk** in the slowest 20% for sex and height |
 | Cannot lift a shopping basket | Weakness | **Grip** in the lowest 20% for sex and body mass index (BMI). The cutoff rises with BMI: 17 to 21 kg in women, 29 to 32 in men (<a href="?chapter=8#book-table-8-5">Table 8-5</a>) |
 
-Complaints are only clues: the score needs a **grip meter and a timed walk**.
-
 **What Fried does not count**
 
-- age, falls, fear of falling, unsteady gait
-- dementia, cognitive test scores, depression
-- hospital admissions, ejection fraction, help with daily activities
-- a **low BMI** alone: BMI only sets the grip cutoff
+- Age, falls, fear of falling, unsteady gait
+- Dementia, cognitive test scores, depression
+- Hospital admissions, ejection fraction, help with daily activities
+- A **low BMI** alone: BMI only sets the grip cutoff
 
-One table of the book (Table 8-5) also counts a BMI below 19 kg/m² as shrinking, the criterion of weight loss.
+One table of the book, Table 8-5, also counts a BMI below 19 kg/m² as shrinking, the criterion of weight loss.
 
-Fried **misses cognition**, often impaired in frailty. Its weight-loss criterion can miss **sarcopenic obesity**.
+**Limits of the Fried criteria**
+
+Fried **misses cognition**, often impaired in frailty. Its weight-loss criterion can miss **sarcopenic obesity**. Some of its cutoffs come from the people of one study, the Cardiovascular Health Study, who may not represent all patients.
 
 <p class="section-sources">Sources: <a href="?chapter=42#p619">Hazzard pp. 619–621</a>, <a href="?chapter=42#p626">626</a>; <a href="?chapter=8#p125">Ch. 8 p. 125</a>; de Moraes et al., Fried phenotype measurements, 2013</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-29b5d2cb0031081c25ada235,mcq-6df632c6cbeac8fa6876ac5f,mcq-04ea2ac93db30b1025979f93,mcq-7269ecbc837c5195db734120,mcq-441ff6c6aea9f3c3b5d0348a,mcq-7444d692ff82667f2d542ca2,mcq-5243aa556e0d2320e60b280e,mcq-0e6d84b15f6cc59dec2289b4,mcq-e1593b4c91f0875d66348128">Asked 9x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -92,26 +102,19 @@ Fried **misses cognition**, often impaired in frailty. Its weight-loss criterion
 
 **Clinical Frailty Scale (CFS):** the clinician judges how the patient moved, functioned, thought and felt about his health **at baseline** (in acute illness, **2 weeks before it**), not today. If he cannot say, ask someone who knows him<span class="study-source-link"> (Dalhousie University, 2020)</span>.
 
+For levels 5 to 7, the help he needs decides.
+
 **The nine levels (version 2.0)**
 
 | He needs help with | Level |
 |---|---|
-| Nothing | **1 to 3**, fit or managing well |
-| Nothing, but symptoms slow him | **4**, vulnerable (now very mild frailty) |
+| Nothing | **1, very fit:** robust, active, energetic and among the fittest of his age.<br>**2, fit:** no symptoms of active disease, but less fit than level 1.<br>**3, managing well:** his illnesses are well controlled, but he does no regular activity beyond routine walking. |
+| Nothing, but symptoms slow him | **4, vulnerable** (now very mild frailty): he does not depend on others for daily help, but symptoms often limit him. |
 | Money, transport, heavy housework | **5**, mild |
 | All outside activities, housework and bathing | **6**, moderate, perhaps a little help to dress |
 | All personal care, but stable | **7**, severe (**physical or cognitive** cause) |
 | All personal care, near life's end | **8**, very severe |
-| Perhaps nothing, but terminally ill | **9**, under 6 months to live, not otherwise severely frail<br>For level 9 only, today's state counts.<br>7 in the book's old Table 42-3. |
-
-**The first four levels, before he needs daily help**
-
-- **1, very fit:** robust, active, energetic and among the fittest of his age.
-- **2, fit:** no symptoms of active disease, but less fit than level 1.
-- **3, managing well:** his illnesses are well controlled, but he does no regular activity beyond routine walking.
-- **4, vulnerable:** he does not depend on others for daily help, but symptoms often limit him.
-
-For levels 5 to 7, the help he needs decides.
+| Perhaps nothing, but terminally ill | **9**, under 6 months to live, not otherwise severely frail<br>For level 9 only, today's state counts.<br>Terminally ill is 7 in the book's old Table 42-3. |
 
 **Exam:** A patient confined to a wheelchair and dependent on others for his personal care is level 7.
 
@@ -128,22 +131,22 @@ In dementia, mild is generally 5, moderate 6 (personal care with prompting) and 
 
 **Fried phenotype or Frailty Index**
 
-| Ask | Fried phenotype | Frailty Index |
+| Ask of each tool | Fried phenotype | Frailty Index |
 |---|---|---|
 | **What it is** | Five physical criteria. | The proportion of accumulated deficits: **deficits present divided by deficits considered**, at least 30 to 40<span class="study-source-link"> (Searle, 2008)</span>. |
 | **What counts** | Not disease, disability or cognition. | Diseases, symptoms, signs, laboratory abnormalities, daily activities and cognition, with **equal weight**: how many, not which. |
 | **What you need** | A grip meter and timed walk, not by telephone. | Many variables, unwieldy in the clinic. Shorter versions can come from the record. |
 
-<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>**Exam:** the right statement before a transcatheter aortic valve (TAVI): The **Frailty Index** can be scored after a comprehensive geriatric assessment.
-
 The Frailty Index is higher in women and predicts dementia and death. It has a **universal ceiling** of about **0.7**.
 
-**Choosing a tool**
+<span data-exam-ids="mcq-427dd5d1617e80e5e1500067" data-reader-metadata="exam"></span>**Exam:** the right statement before a transcatheter aortic valve (TAVI): The **Frailty Index** can be scored after a comprehensive geriatric assessment. Wrong were: Fried by telephone and the Clinical Frailty Scale from the medical record. Also wrong: FRAIL only with a physical examination.
+
+**Choosing a tool by what you have: five more tools**
 
 | You have | Use | How it is scored |
 |---|---|---|
-| Only a telephone | **FRAIL**<span class="study-source-link"> (Morley, 2012)</span> | One point each, no grip test:<br>F: fatigue<br>R, resistance: cannot climb one flight of stairs<br>A, ambulation: cannot walk one block<br>I, illnesses: more than 5 illnesses<br>L, loss of weight: weight loss over 5%<br>**3 or more** is frail, 1 or 2 intermediate. |
-| Little time, no geriatric training | **Edmonton Frail Scale** | 0 to 17, higher is more frail. Nine domains include cognition (clock drawing), mobility (Timed Up and Go) and mood<span class="study-source-link"> (Rolfson, 2006)</span>. |
+| Only a telephone | **FRAIL**<span class="study-source-link"> (Morley, 2012)</span> | One point each, no grip test:<br>F: fatigue<br>R, resistance: cannot climb one flight of stairs<br>A, ambulation: cannot walk one block<br>I, illnesses: more than 5 illnesses in the book, 5 or more in Morley<br>L, loss of weight: weight loss over 5%<br>**3 or more** is frail, 1 or 2 intermediate. |
+| Little time, no geriatric training | **Edmonton Frail Scale** | 0 to 17, higher is more frail. Nine domains include cognition (clock drawing), mobility (Timed Up and Go) and mood<span class="study-source-link"> (Rolfson, 2006)</span>.<br>The others: general health status, functional independence, social support, medication use, nutrition and continence. |
 | Only a questionnaire about age, health and function | **VES-13** (Vulnerable Elders Survey) | 0 to 10: age, self-rated health, physical function and daily activities.<br>**3 or more** is frail. |
 | A chair and a corridor | **Gill measure** | He walks 3 m and back quickly, and stands up from a chair.<br>Over 10 seconds, or he cannot stand up: moderately frail.<br>Both: severely frail. |
 | Only his daily function | **Brief Frailty Instrument** | Four levels, 0 to 3, by help with walking and daily activities, continence and cognition.<br>Level 0: walks and does his daily activities without help, continent, no cognitive impairment.<br>Level 1: bladder incontinence only.<br>Level 2: one or more of these (two if incontinent): needs help with walking or daily activities, cognitive impairment without dementia, bowel or bladder incontinence.<br>Level 3 is the frailest: two or more of these (three if incontinent): total dependence, incontinence of bowel and bladder, and dementia. |
@@ -165,9 +168,11 @@ Then offer multicomponent exercise with **progressive resistance training**, als
 
 Consider protein or calories for weight loss or undernutrition, or with exercise. Give no drug or hormone for frailty, and vitamin D only if deficient.
 
-Prevention lacks strong evidence. Observational studies link physical activity and a Mediterranean-style diet to lower risk.
-
 Review advance care planning when frailty is found. Severe frailty threatens independence even without acute illness, so arrange home support for unmet needs now.
+
+**Can frailty be prevented**
+
+Prevention lacks strong evidence. Observational studies link physical activity and a Mediterranean-style diet to lower risk.
 
 <p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p619">619</a>; ICFSR frailty guideline (Dent et al.), 2019; ICFSR consensus (Izquierdo et al.), 2025</p>
 
@@ -175,30 +180,28 @@ Review advance care planning when frailty is found. Severe frailty threatens ind
 
 ## What frailty changes: surgery, dialysis, heart, diabetes
 
-Frailty predicts falls, disability, hospital admission and death **independently of the patient's diseases**<span class="study-source-link"> (Fried et al., 2001)</span>.
-
-Frailty is not disability: he may still be independent. Sarcopenia or multimorbidity alone does not define it. Frailty should change how his other diseases are treated.
+Frailty predicts falls, disability, hospital admission and death **independently of the patient's diseases**<span class="study-source-link"> (Fried et al., 2001)</span>. Frailty should change how his other diseases are treated.
 
 **Frailty beside another problem**
 
 | He has | Expect | What you do |
 |---|---|---|
-| **Surgery ahead** | **Pneumonia, delirium, urinary tract infection**, a long stay, discharge to a nursing home and death are far more likely. | <a href="?chapter=27s&amp;focus=full">Measure frailty</a>, even when his diseases are stable. |
+| **Surgery ahead** | **Pneumonia, delirium, urinary tract infection**, a long stay, discharge to a nursing home and death are far more likely. | Measure frailty, even when his diseases are stable.<br><a href="?chapter=27s&amp;focus=full">More: perioperative care</a> |
 | **TAVI ahead** | Higher mortality, more institutional care. | Measure frailty before discussing prognosis. |
-| **Chronic kidney disease** | About **twice** the risk of being frail and disabled. Signs appear already at earlier stages. | Look for anemia and acidosis, which contribute. |
-| **Cirrhosis** | — | In cirrhosis he needs at least 35 kcal/kg a day, less in obesity. If food without salt keeps him from it, consider relaxing the salt restriction (AASLD, 2021). |
-| **Dialysis ahead** | More admissions and deaths in the frail. Frailty may or may not come from uremia. The frail start earlier on average, at a **higher** eGFR, without proven benefit. | — |
 | **Cardiovascular disease** | Frailty is about **three times** more common. The frail more often have **subclinical** disease. | Assess frailty before a procedure. |
-| **Diabetes** | More common in the frail and prefrail, but which causes which is unknown. Insulin resistance predicts later frailty. The frail have **higher** glucose and insulin on a tolerance test. Expect faster loss of strength. | — |
+| **Chronic kidney disease** | About **twice** the risk of being frail and disabled. Signs appear already at earlier stages. | Look for anemia and acidosis, which contribute. |
+| **Dialysis ahead** | More admissions and deaths in the frail.<br>Frailty may or may not come from uremia.<br>The frail start earlier on average, at a **higher** eGFR, without proven benefit. | — |
+| **Cirrhosis** | — | In cirrhosis he needs at least 35 kcal/kg a day, less in obesity. If food without salt keeps him from it, consider relaxing the salt restriction (AASLD, 2021). |
+| **Diabetes** | More common in the frail and prefrail, but which causes which is unknown.<br>Insulin resistance predicts later frailty.<br>The frail have **higher** glucose and insulin on a tolerance test.<br>Expect faster loss of strength. | — |
 | **Cancer** | Tolerance of aggressive treatment is hard to predict. | Do a comprehensive geriatric assessment. In a very old patient who looks fit, the Fried phenotype helps to estimate the risk of side effects. |
-| **HIV** | 5% to 20% are frail even at a younger age. Expect it with a CD4 count below 350/mm³, a low albumin or AIDS. The risk is higher still below 100. | — |
+| **HIV** | 5% to 20% are frail even at a younger age. Expect it with a CD4 count below 350/mm³, a low albumin or AIDS. The risk is higher still with a CD4 count below 100. | — |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p617">Hazzard p. 617</a>, <a href="?chapter=42#p627">627–628</a>; Fried et al., frailty phenotype, 2001</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-672a2233d40478f8ffec6636,mcq-709d9ab5d0c401eb1452d6ac,mcq-bbf366bf4045abbb79de704d">Asked 3x · 2026, 2022, 2020</a></p>
 
 ## Book quirks
 
-- The tools table (Table 42-3) classifies 1–2 Fried criteria as prefrail, whereas the narrative calls 2 prefrail and 1 alone a risk factor.
+The tools table (Table 42-3) classifies 1–2 Fried criteria as prefrail, whereas the narrative calls 2 prefrail and 1 alone a risk factor.
 
 ## Key numbers
 
@@ -206,7 +209,7 @@ Frailty is not disability: he may still be independent. Sarcopenia or multimorbi
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How common frailty is | In the community about 11% from age 65. It reaches 16% at age 80 to 84, and 26% from age 85. More in women.<br>Older hospital patients: 27% to 80%. Institutions: 30% to 70%. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a></span> |
+| How common frailty is | In the community about 11% from age 65; the palliative care chapter says about 15%, and 45% prefrail<span class="study-source-link"> (p. 1078)</span>. It reaches 16% at age 80 to 84, and 26% from age 85. More in women.<br>Older hospital patients: 27% to 80%. Institutions: 30% to 70%. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a></span> |
 | Resting metabolic rate | It makes up 60% to 70% of the energy used in a day. It may rise at first, but falls as frailty develops. | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a>, <a href="?chapter=42#p626">p. 626</a></span> · <span class="exam-chip">2025</span> |
 
 ### Types
@@ -219,25 +222,31 @@ Frailty is not disability: he may still be independent. Sarcopenia or multimorbi
 
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Who to screen | A consensus conference advised screening everyone aged 70 or older. Now: offer screening to everyone from 65 with a validated tool (2019 guideline). | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
 | Fried phenotype | Frail means at least 3 of the 5 criteria, prefrail 1 or 2, and robust none.<br>There is no "very frail" group, and weight loss is not required. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a></span> · <span class="exam-chip">2026, 2025, 2024, 2023, 2022, 2021, 2020</span> |
 | Weight loss that counts | An unintentional loss of more than 4.5 kg, or of 5% of body weight or more, in the last 12 months. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a>, Ch. 8 p. 125</span> · <span class="exam-chip">2021</span> |
-| Exhaustion | Felt 3 to 4 days a week, or most of the time, on either of the questions asked.<br>It is the criterion most likely to appear first. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a>, Ch. 8 p. 125</span> |
+| Exhaustion | Felt 3 to 4 days a week, or most of the time, on either of the questions asked: everything was an effort, or he could not get going.<br>It is the criterion most likely to appear first. | <span class="study-source-link"><a href="?chapter=42#p626">p. 626</a>, Ch. 8 p. 125</span> |
 | Low physical activity | Less than 383 kcal a week in men, or 270 kcal in women. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> · <span class="exam-chip">2022</span> |
 | Slow walk and weak grip | Slow walk: the slowest 20% for sex and height, over 4.6 m.<br>Weak grip: the lowest 20% for sex and body mass index (BMI), on a hand dynamometer. | <span class="study-source-link"><a href="?chapter=42#p620">p. 620</a></span> · <span class="exam-chip">2025</span> |
-| What Fried does not count | Age, a low BMI alone (Table 8-5 accepts one below 19 kg/m²), falls, a cane, memory scores, depression and disability in daily activities score nothing. | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Clinical Frailty Scale 1 to 5 | 1 to 3 are fit or doing well, and 4 is vulnerable (now very mild frailty).<br>5 is mild: the patient needs help with instrumental activities of daily living.<br>Level 1 is very fit, 2 is well without active disease, 3 has his illnesses well controlled. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
+| What Fried does not count | Age, a low BMI alone, falls, a cane, memory scores, depression and disability in daily activities score nothing.<br>Table 8-5 accepts one, a BMI below 19 kg/m². | <span class="study-source-link"><a href="?chapter=42#p619">p. 619</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Clinical Frailty Scale 1 to 5 | Level 1 is very fit, 2 is well without active disease, 3 has his illnesses well controlled.<br>1 to 3 are fit or doing well, and 4 is vulnerable (now very mild frailty).<br>5 is mild: the patient needs help with instrumental activities of daily living. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
 | Clinical Frailty Scale 6 and 7 | 6 is moderate: help outside, with housework and with bathing, and perhaps a little with dressing.<br>7 is severe: others do all the personal care, but the patient is stable. | <span class="study-source-link"><a href="?chapter=42#p621">p. 621</a>, <a href="?chapter=8#p124">Ch. 8, p. 124</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Clinical Frailty Scale, top levels | Level 8 is very severe frailty: fully dependent and near the end of life.<br>Level 9 is terminal illness. It means less than 6 months to live in someone not otherwise severely frail. | <span class="study-source-link"><a href="?chapter=8#p124">Ch. 8, p. 124</a></span> |
 | FRAIL scale | At least 3 of 5: fatigue, trouble with one flight of stairs, trouble walking one block, more than 5 illnesses, and weight loss over 5%. | <span class="study-source-link"><a href="?chapter=42#p622">p. 622</a></span> · <span class="exam-chip">2025</span> |
 | Frailty Index | The deficits present divided by the deficits considered. It never goes much above 0.7.<br>It is a simple unweighted count. Shorter versions can come from the medical record. | <span class="study-source-link"><a href="?chapter=42#p623">p. 623</a></span> · <span class="exam-chip">2025</span> |
-| Who to screen | A consensus conference advised screening everyone aged 70 or older. Now: offer screening to everyone from 65 with a validated tool (2019 guideline).<br>Exercise improves frailty, but in Hazzard no randomized trial has yet shown reversal. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Exercise | Exercise improves frailty, but in Hazzard no randomized trial has yet shown reversal.<br>Now: several intervention studies show that exercise can prevent or reverse it<span class="study-source-link"> (ICFSR consensus, 2025)</span>. | <span class="study-source-link"><a href="?chapter=42#p617">p. 617</a></span> |
 
 ### Follow-up
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Frailty before surgery | More pneumonia, delirium and urinary tract infections after the operation.<br>Longer stays, more discharges to nursing homes and higher mortality. | <span class="study-source-link"><a href="?chapter=42#p627">p. 627</a></span> · <span class="exam-chip">2020</span> |
-| Frailty on dialysis | Higher risk of hospital admission and death in patients who are starting it.<br>Frail patients start it earlier, with no data that this helps them. | <span class="study-source-link"><a href="?chapter=42#p628">p. 628</a></span> · <span class="exam-chip">2022</span> |
+| Frailty on dialysis | Higher risk of hospital admission and death in patients who are starting it.<br>Frail patients start it earlier, at a higher eGFR, with no data that this helps them. | <span class="study-source-link"><a href="?chapter=42#p628">p. 628</a></span> · <span class="exam-chip">2022</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=42#p616">Hazzard pp. 616–630</a>, <a href="?chapter=42#book-table-42-2">Table 42-2</a>, <a href="?chapter=42#book-table-42-3">Table 42-3</a>, <a href="?chapter=42#book-table-42-4">Table 42-4</a>; <a href="?chapter=8#p124">Ch. 8, p. 124</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-bbf366bf4045abbb79de704d,mcq-e1593b4c91f0875d66348128,mcq-9f480bcc831187d54db7aa64,mcq-0e6d84b15f6cc59dec2289b4,mcq-c248e85aeb9a0ac89190125f,mcq-5243aa556e0d2320e60b280e,mcq-427dd5d1617e80e5e1500067,mcq-2f9b0a4a271f750ea9bfb769,mcq-7444d692ff82667f2d542ca2,mcq-441ff6c6aea9f3c3b5d0348a,mcq-d50163430af0b0650aca37fe,mcq-7269ecbc837c5195db734120,mcq-04ea2ac93db30b1025979f93,mcq-709d9ab5d0c401eb1452d6ac,mcq-6df632c6cbeac8fa6876ac5f,mcq-29b5d2cb0031081c25ada235,mcq-672a2233d40478f8ffec6636">Asked 17x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -307,7 +316,7 @@ Disability risk (13x) | 13 | Ham's 8e (p. 263)
 Poor quality of life (27x) | 27 | Ham's 8e (p. 263)
 Mortality risk (5x) | 5 | Ham's 8e (p. 263)</code></pre>
 
-- **Preoperative surgical risk beyond ASA:** Unlike the ASA Physical Status score, the **Surgical Stress Score** demonstrates that frail and severely frail older adults face higher mortality even after **low- or moderate-stress** operations. In a systematic review of **TAVI**, frailty assessment identified patients at highest risk for poor outcomes beyond standard surgical risk tools.
+**Preoperative surgical risk beyond ASA:** Unlike the ASA Physical Status score, the **Surgical Stress Score** demonstrates that frail and severely frail older adults face higher mortality even after **low- or moderate-stress** operations. In a systematic review of **TAVI**, frailty assessment identified patients at highest risk for poor outcomes beyond standard surgical risk tools.
 
 **Known associations of organ-system disease states with frailty (Table 26.1)**
 

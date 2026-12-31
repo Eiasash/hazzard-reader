@@ -12,21 +12,31 @@ Per 100,000 people older than 50, polymyalgia has 50 new cases a year and a prev
 
 Polymyalgia is especially common in people of northern European descent, arteritis in those of northern Scandinavian descent. They are probably the two ends of one spectrum.
 
+Giant cell arteritis inflames the whole wall of medium and large arteries, with granulomas. It does so in segments, with healthy pieces between them.
+
 In arteritis the interleukin-17 pathway is associated with the general symptoms and answers to steroids. The interferon-gamma pathway is associated with blocked vessels and resists steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1600">Hazzard p. 1600</a>, <a href="?chapter=100#p1603">1603</a></p>
 
 ## First sorting: pain, weakness or a new headache
 
-**The first sorting**
+**What the patient has, and what to think of**
 
 | The patient has | What goes with it | Think of |
 |---|---|---|
-| Stiff, painful shoulders and hips | Full strength on testing<br>ESR or CRP raised<br>CK normal | **Polymyalgia rheumatica** |
-| Symmetric proximal weakness | Usually little pain<br>CK often raised<br>Short motor units on EMG | **Muscle disease** |
+| Stiff, painful shoulders and hips | Full strength on testing<br>ESR or CRP raised<br>Creatine kinase (CK) normal | **Polymyalgia rheumatica** |
+| Symmetric proximal weakness | Usually little pain<br>CK often raised<br>Short motor units on electromyography (EMG) | **Muscle disease** |
 | New headache from age 50 | Jaw claudication or a visual complaint | **Giant cell arteritis (GCA)**: treat today |
 
-Grade strength on the MRC scale from 0 to 5, also at follow-up. Healthy older adults sustain contraction against full resistance for 2 to 4 seconds, but may find timed chair rises or a squat difficult. Symmetric proximal weakness with a normal neurologic examination points to myopathy.
+Symmetric proximal weakness with a normal neurologic examination points to myopathy. Weakness that is distal, distal plus proximal, or asymmetric suggests a neuropathic disorder or inclusion body myositis. In focal weakness, exclude a stroke first.
+
+Pain without weakness may also be fibromyalgia, rotator cuff tendinopathy, or bursitis.
+
+**A normal CK does not exclude muscle disease.** It is normal in myopathy from steroids or chronic alcohol. In osteomalacia it is usually normal, in hyperthyroidism normal or minimally raised.
+
+### Grading muscle strength
+
+Grade strength on the MRC scale from 0 to 5, also at follow-up. Healthy older adults sustain contraction against full resistance for 2 to 4 seconds, but may find timed chair rises or a squat difficult.
 
 **The grades of muscle strength**
 
@@ -39,13 +49,7 @@ Grade strength on the MRC scale from 0 to 5, also at follow-up. Healthy older ad
 | **4** | It moves the limb against some resistance. |
 | **5** | Normal strength |
 
-Weakness that is distal, distal plus proximal, or asymmetric suggests a neuropathic disorder or inclusion body myositis. In focal weakness, exclude a stroke first.
-
-Pain without weakness may also be fibromyalgia, rotator cuff tendinopathy, or bursitis.
-
-**A normal CK does not exclude muscle disease.** It is normal in myopathy from steroids or chronic alcohol. In osteomalacia it is usually normal, in hyperthyroidism normal or minimally raised.
-
-**Muscle disease is acquired or inherited:**
+### Muscle disease is acquired or inherited
 
 - **Acquired:** autoimmune, endocrine, from a drug or toxin, amyloid, infection, cancer
 - **Inherited:** muscular dystrophy, metabolic myopathy, channelopathy
@@ -54,48 +58,28 @@ Pain without weakness may also be fibromyalgia, rotator cuff tendinopathy, or bu
 
 <div hidden data-reader-metadata="part" data-part="Giant cell arteritis"></div>
 
-## Suspected giant cell arteritis: treat today
+## Giant cell arteritis: the signs
 
-**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Refer him to a specialist within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. A raised ESR or CRP alone is no reason to start.
+### How often each clue is there in giant cell arteritis
 
-**Giant cell arteritis: the first dose**
-
-| The patient | The dose |
-|---|---|
-| No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
-| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
-
-Prednisone 12.5 to 25 mg a day is a dose for polymyalgia, in Harrison 10 to 20 mg<span class="study-source-link"> (Harrison 22e, p. 2903)</span>, and too little here. **Exam:** 10 to 20 mg a day was a wrong choice when arteritis is suspected.
-
-Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophylaxis from prednisone 20 mg a day.
-
-Giant cell arteritis inflames the whole wall of medium and large arteries, with granulomas. It does so in segments, with healthy pieces between them.
-
-**How often each clue is there**
-
-- **Headache:** 65%, temporal or occipital
-- **Weight loss or anorexia:** 50%
-- **Jaw claudication:** 45%
+- **Headache:** 65%, temporal or occipital.
+- **Weight loss or anorexia:** 50%.
+- **Jaw claudication:** 45%.
 - **Fever:** 45%. It may be prolonged or the only sign: [fever that nobody explains](?chapter=104s&focus=full).
-- **Visual disturbance:** 30%, with loss of sight in 10% to 15%
-- **Fatigue:** 40%
-- **Arthritis without erosions:** about 25%, in the metacarpophalangeal joints, wrists and knees
-- **Rare:** dysphagia (8%), claudication of the tongue (6%) or of an arm (4%), a stubborn cough or sore throat (4%)
+- **Fatigue:** 40%.
+- **Visual disturbance:** 30%, with loss of sight in 10% to 15%.
+- **Arthritis without erosions:** about 25%, in the metacarpophalangeal joints, wrists and knees.
+- **Rare:** dysphagia (8%), claudication of the tongue (6%) or of an arm (4%), a stubborn cough or sore throat (4%).
 
 **At the bedside:** up to two-thirds have a sign at the arteries. In one study the temporal pulse was weak in 46% and the scalp artery tender in 27%. A swollen or nodular artery and a bruit over a large artery were found in 20% each.
+
+### Giant cell arteritis: the eyes and the warning signs
 
 The commonest ocular lesion is anterior ischemic optic neuropathy, with a chalky white, edematous disc.
 
 Warning signs are amaurosis fugax, postural visual changes, and diplopia. Sight may also go without warning. An earlier transient loss raises the risk of permanent loss, and vision lost for more than a few hours only very rarely returns.
 
-### Tocilizumab and aspirin
-
-**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high. The dose is 162 mg subcutaneously every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>. After diverticulitis be careful with it, because the bowel may perforate<span class="study-source-link"> (EULAR, 2025)</span>.
-
-> Current practice (not the book): Exam: low-dose aspirin lowers cranial ischemic events. Now: no routine aspirin. The ACR conditionally adds it for critical or flow-limiting narrowing of a vertebral or carotid artery. Harrison still considers 81 mg a day if nothing forbids it. <span class="study-source-link">— EULAR, 2025; ACR, 2021; Harrison 22e, p. 2903</span>
-
-<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard pp. 1603–1606</a>; Harrison 22e, p. 2903; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0aa5f686e3b59340f14db1f7">Asked 1x · 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard pp. 1603–1604</a></p>
 
 ## Giant cell arteritis: ultrasound, biopsy and criteria
 
@@ -112,23 +96,15 @@ A positive likelihood ratio tells how much more often a sign is found with the d
 | Diplopia alone | 3.7 |
 | Scalp tenderness alone | 3.1 |
 
+### Giant cell arteritis: the blood tests
+
 The ESR is usually markedly elevated, often to 80 to 100 mm/h or higher. Anemia may be seen. The platelets may be high, and the alkaline phosphatase or the transaminases a little raised.
 
 ### Ultrasound and biopsy
 
-Of the temporal artery obtain at least a 1 cm specimen, preferably more than 2 cm, cut every 3 to 5 mm because of patchy inflammation (skip lesions). The biopsy stays sensitive after steroids are started. Take it preferably in the first few days, ideally within 1 week.
+Of the temporal artery obtain at least a 1 cm specimen, preferably more than 2 cm (Harrison: 3 to 5 cm)<span class="study-source-link"> (Harrison 22e, p. 2902)</span>, cut every 3 to 5 mm because of patchy inflammation (skip lesions). The biopsy stays sensitive after steroids are started. Take it preferably in the first few days, ideally within 1 week.
 
 > Current practice (not the book): Exam: temporal artery biopsy is the gold standard; ultrasound cannot routinely replace it. Now: ultrasound of the temporal and axillary arteries (halo sign) is the first test; PET or MRI is the alternative. The ACR conditionally prefers biopsy, though ultrasound may help where expertise exists. <span class="study-source-link">— EULAR, 2023; ACR, 2021</span>
-
-### When the temporal artery biopsy is negative
-
-**A negative biopsy does not exclude the disease** when the other findings fit. Up to one-third of first biopsies are negative, more often with mainly subclavian disease.
-
-1. Keep the first steroid dose if the other findings fit.
-2. Have the first specimen examined again, cut every 3 to 5 mm.
-3. If doubt remains, the other side may be biopsied, especially with mainly systemic symptoms and very high suspicion. It infrequently confirms the diagnosis.
-
-**Exam:** Repeating a negative biopsy is advised. On the ward, do it only when doubt remains.
 
 **Which scan answers which question**
 
@@ -139,17 +115,29 @@ Of the temporal artery obtain at least a 1 cm specimen, preferably more than 2 c
 | An inflamed large artery or an imitating illness | PET-CT, for example for unexplained fever.<br>It cannot reliably tell vasculitis from atherosclerosis. |
 | A widened aorta | Chest CT, when the chest radiograph is equivocal. |
 
+### When the temporal artery biopsy is negative
+
+**A negative biopsy does not exclude the disease** when the other findings fit. Up to one-third of first biopsies are negative, more often with mainly subclavian disease.
+
+1. Keep the first steroid dose if the other findings fit.
+2. Have the first specimen examined again, cut every 3 to 5 mm.
+3. If doubt remains, the other side may be biopsied, especially with mainly systemic symptoms and very high suspicion. It infrequently confirms the diagnosis.
+
+**Exam:** headache, jaw claudication and a sudden loss of vision. Repeating a negative biopsy is advised. On the ward, do it only when doubt remains.
+
 ### Classification criteria for giant cell arteritis
 
 Classification criteria should not be used for diagnosis<span class="study-source-link"> (EULAR, 2025)</span>.
 
-The **1990 ACR criteria** (94% sensitivity, 91% specificity) require at least 3 of 5 features. CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
+The **1990 ACR criteria** (94% sensitivity, 91% specificity) require at least 3 of 5 features.
 
-- Age 50 years or older at onset
-- New localized headache
-- Temporal artery tenderness or decreased pulsation unrelated to cervical arteriosclerosis
-- Westergren ESR 50 mm/h or higher
+- Age 50 years or older at onset.
+- New localized headache.
+- Temporal artery tenderness or decreased pulsation unrelated to cervical arteriosclerosis.
+- Westergren ESR 50 mm/h or higher.
 - Abnormal artery biopsy: mononuclear cells or granulomas. Only 50% show giant cells.
+
+CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
 
 > Current practice (not the book): Exam: at least 3 of the 5 criteria. Now: a score of 6 points or more. <span class="study-source-link">— ACR/EULAR, 2022</span>
 
@@ -158,10 +146,43 @@ The 2022 ACR/EULAR criteria, points from age 50:
 - **5 points:** a positive biopsy or an ultrasound halo
 - **3 points:** ESR of 50 mm/h or more, or CRP of 10 mg/L or more
 - **3 points:** sudden visual loss
-- **2 points each:** morning stiffness of the shoulders or neck, jaw or tongue claudication, new temporal headache, tender scalp, an abnormal temporal artery, both axillary arteries affected on imaging, PET uptake along the whole aorta
+- **2 points each:**
+    - Morning stiffness of the shoulders or neck
+    - Jaw or tongue claudication
+    - New temporal headache
+    - Tender scalp
+    - An abnormal temporal artery
+    - Both axillary arteries affected on imaging
+    - PET uptake along the whole aorta
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1604">Hazzard pp. 1604–1606</a>; Harrison 22e, pp. 25, 153, 2093, 2902; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021; Ponte et al., <em>Ann Rheum Dis</em> 2022 (2022 ACR/EULAR GCA criteria)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a914458cacf7c8f2fe7390b,mcq-186034b9ada01a15d0310a5d">Asked 2x · 2026, 2022</a></p>
+
+## Suspected giant cell arteritis: treat today
+
+**Start glucocorticoids immediately** upon suspicion without waiting for biopsy. Refer him to a specialist within 24 hours<span class="study-source-link"> (EULAR, 2025)</span>. A raised ESR or CRP alone is no reason to start.
+
+**Giant cell arteritis: the first dose**
+
+| The patient | The dose |
+|---|---|
+| No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
+| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
+
+Prednisone 12.5 to 25 mg a day is a dose for polymyalgia, in Harrison 10 to 20 mg<span class="study-source-link"> (Harrison 22e, p. 2903)</span>, and too little here. **Exam:** 10 to 20 mg a day was a wrong choice when arteritis is suspected.
+
+Provide osteoporosis prophylaxis to all patients. Consider *Pneumocystis* prophylaxis from prednisone 20 mg a day.
+
+### Tocilizumab and aspirin in giant cell arteritis
+
+**Begin with the glucocorticoid. Tocilizumab may be added.** In new disease, add it early when the risk of steroid harm (such as osteoporosis or glucose intolerance), of relapse or of long treatment is high.
+
+The dose of tocilizumab is 162 mg subcutaneously every week or every other week<span class="study-source-link"> (Harrison 22e, p. 2903)</span>. After diverticulitis be careful with it, because the bowel may perforate<span class="study-source-link"> (EULAR, 2025)</span>.
+
+> Current practice (not the book): Exam: low-dose aspirin lowers cranial ischemic events. Now: no routine aspirin. The ACR conditionally adds it for critical or flow-limiting narrowing of a vertebral or carotid artery. Harrison still considers 81 mg a day if nothing forbids it. <span class="study-source-link">— EULAR, 2025; ACR, 2021; Harrison 22e, p. 2903</span>
+
+<p class="section-sources">Sources: <a href="?chapter=100#p1603">Hazzard pp. 1603–1606</a>; Harrison 22e, p. 2903; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ACR/Vasculitis Foundation giant cell arteritis guideline, 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-0aa5f686e3b59340f14db1f7">Asked 1x · 2025</a></p>
 
 ## Giant cell arteritis later: taper, relapse, aorta
 
@@ -169,23 +190,26 @@ Keep prednisone 40 to 60 mg a day for **4 to 8 weeks**, until the symptoms are g
 
 - **Above 40 mg/day:** reduce by 10 mg every 2 to 4 weeks to 40 mg.
 - **40 to 20 mg/day:** reduce by 5 mg every 2 to 4 weeks to 20 mg.
-- **20 to 10 mg/day:** reduce by 2.5 mg every 2 to 4 weeks to 10 mg. Below 10 mg, reduce by 1 mg every 2 to 4 weeks.
+- **20 to 10 mg/day:** reduce by 2.5 mg every 2 to 4 weeks to 10 mg.
+- **Below 10 mg,** reduce by 1 mg every 2 to 4 weeks.
 
 > Current practice (not the book): Exam: taper slowly over months; therapy averages 2 years. Now: 15 to 20 mg/day within 2 to 3 months, aiming to stop within 12 to 18 months. <span class="study-source-link">— EULAR, 2025</span>
 
+Ill on prednisone, with fever, vomiting or low blood pressure: <a href="#ill-on-prednisone">the adrenals</a>.
+
 ### Relapse of giant cell arteritis
 
-Up to two-thirds relapse, more often with polymyalgia than with ischemia. **Raise the dose**, then try to wean again.
+Up to two-thirds relapse, more often with polymyalgia than with ischemia.
 
-With ischemia or new large-vessel damage, treat as new disease: with jaw claudication 40 to 60 mg a day, with a visual symptom the intravenous pulses. Otherwise go up to at least the last dose that worked<span class="study-source-link"> (EULAR, 2025)</span>.
+Read the ESR together with the symptoms. Returning jaw claudication suggests relapse despite a normal ESR. A persistent rise without symptoms can reflect silent aortitis or occult infection.
 
-Returning jaw claudication suggests relapse despite a normal ESR.
+Under tocilizumab, ESR and CRP turn normal and no longer show a flare or infection<span class="study-source-link"> (Harrison 22e, p. 2902)</span>.
+
+**Raise the dose**, then try to wean again. With ischemia or new large-vessel damage, treat as new disease: with jaw claudication 40 to 60 mg a day, with a visual symptom the intravenous pulses. Otherwise go up to at least the last dose that worked<span class="study-source-link"> (EULAR, 2025)</span>.
 
 Add tocilizumab. Upadacitinib 15 mg once daily is another option, also in new disease. Prefer tocilizumab after a cardiovascular disease or a cancer, or when a clot is likely<span class="study-source-link"> (EULAR, 2025)</span>.
 
 Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced. Infliximab is not steroid-sparing.
-
-Read the ESR together with the symptoms. A persistent rise without symptoms can reflect silent aortitis or occult infection. Under tocilizumab, ESR and CRP turn normal and no longer show a flare or infection<span class="study-source-link"> (Harrison 22e, p. 2902)</span>.
 
 ### Aortic aneurysm after giant cell arteritis
 
@@ -203,24 +227,28 @@ Aortic aneurysm is more frequent within 10 years of the diagnosis. In the chest 
 
 Patients develop abrupt or slowly progressive, symmetric neck and proximal limb girdle pain and stiffness lasting at least 1 month. Prolonged morning stiffness and daytime gelling are typical. Shoulder pain (75%–90%) is more common than hip pain (50%–70%). True strength is usually preserved, although pain can limit motion.
 
-Constitutional symptoms occur in a third of patients, including fever, malaise, night sweats, and weight loss. High fever is uncommon. Mild symmetric nonerosive polyarthritis of the hands, wrists, and knees may be seen in a third. Up to 8% have pitting edema on the backs of the hands, and steroids clear it.
+Constitutional symptoms occur in a third of patients, including fever, malaise, night sweats, and weight loss. High fever is uncommon.
+
+Mild symmetric nonerosive polyarthritis of the hands, wrists, and knees may be seen in a third. Up to 8% have pitting edema on the backs of the hands, and steroids clear it.
 
 **Which test results fit polymyalgia**
 
 | The test | Fits polymyalgia | If it does not fit |
 |---|---|---|
-| ESR or CRP | Raised at presentation in at least 80% to 90%.<br>The ESR is above 40 mm/h. | A normal value does not exclude polymyalgia. |
+| ESR or CRP | Raised at presentation in at least 80% to 90%.<br>The ESR is above 40 mm/h. The ESR can reach 100 mm/h. | A normal value does not exclude polymyalgia. |
 | ANA | Negative | Look for another connective tissue disease. |
 | Rheumatoid factor (RF) | Negative | A positive result points to late-onset rheumatoid arthritis. Send anti-CCP too. |
 | Anemia | Normochromic and normocytic, in two-thirds | A low MCV needs another cause, such as chronic blood loss. |
 | CK | Normal | A raised CK or true weakness points to muscle disease. |
 | EMG | Shows inflammatory myopathy only rarely | Look for muscle disease. |
 
-The ESR can reach 100 mm/h. In up to a third the liver tests are abnormal too.
+In up to a third the liver tests are abnormal too.
 
 Musculoskeletal ultrasound shows subdeltoid bursitis, biceps tenosynovitis, and glenohumeral or hip synovitis.
 
 PMR is not associated with cancer, but cancer and chronic infection can imitate it.
+
+### Polymyalgia and giant cell arteritis together
 
 **Giant cell arteritis (GCA)** develops in 15% to 20% of patients with PMR. Conversely, PMR occurs in 40% to 60% of patients with GCA and is the presenting symptom in 25%.
 
@@ -250,9 +278,9 @@ Without ultrasound, classification requires at least 4 of 6 points (68% sensitiv
 
 ### Polymyalgia: the first dose
 
-> Current practice (not the book): Exam: the lowest dose that works between 12.5 and 25 mg of prednisone a day, the higher one when relapse or long treatment is likely. Now: 15 to 25 mg a day. <span class="study-source-link">— EULAR, 2025</span>
-
 With suspected polymyalgia, treatment can usually wait until a specialist has confirmed the diagnosis<span class="study-source-link"> (EULAR, 2025)</span>. Suspected arteritis cannot wait: <a href="#suspected-giant-cell-arteritis-treat-today">treat today</a>.
+
+> Current practice (not the book): Exam: the lowest dose that works between 12.5 and 25 mg of prednisone a day, the higher one when relapse or long treatment is likely. Now: 15 to 25 mg a day. <span class="study-source-link">— EULAR, 2025</span>
 
 ### Polymyalgia: the response to prednisone
 
@@ -273,11 +301,13 @@ Three-quarters stop glucocorticoids by 2 years. Between 10% and 30% need longer 
 
 Follow clinical symptoms rather than ESR alone, and prescribe daily rather than alternate-day dosing. Initiate osteoporosis prevention in all patients.
 
+Look for signs of GCA at every visit. If present, give the arteritis dose the same day and refer for temporal artery biopsy, even on steroids.
+
 ### Ill on prednisone: the adrenals
 
 <span id="ill-on-prednisone"></span>**After months of prednisone the adrenals may be asleep,** in polymyalgia and in arteritis. In a fever or an infection he needs a stress dose. With vomiting, diarrhea or low blood pressure suspect an **adrenal crisis**: hydrocortisone 100 mg intravenously or intramuscularly at once, and fluids<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
 
-**Aching or fatigue late in the taper** can come from the adrenals and not from a flare<span class="study-source-link"> (EULAR, 2025)</span>. Check a morning cortisol.
+**Aching or fatigue late in the taper** can come from the adrenals and not from a flare<span class="study-source-link"> (EULAR, 2025)</span>. Near prednisone 4 to 6 mg a day check a morning cortisol, at least 24 hours after the last dose<span class="study-source-link"> (ESE and Endocrine Society, 2024)</span>.
 
 ### Polymyalgia: the flare
 
@@ -285,30 +315,28 @@ About 25% flare during the taper. Raise the prednisone, not necessarily to the f
 
 > Current practice (not the book): Exam: consider methotrexate early when the risk of relapse or of steroid side effects is high, if kidneys, liver and lungs allow it; tocilizumab only case by case, as second line. Now: in selected patients with relapsing or refractory disease, consider an interleukin-6 receptor inhibitor, preferably sarilumab, otherwise tocilizumab; methotrexate may be used instead. <span class="study-source-link">— EULAR, 2025</span>
 
-Look for signs of GCA at every visit. If present, give the arteritis dose the same day and refer for temporal artery biopsy, even on steroids.
-
 <p class="section-sources">Sources: <a href="?chapter=100#p1601">Hazzard pp. 1601–1602</a>, <a href="?chapter=100#p1605">1605</a>, <a href="?chapter=101#p1625">Ch. 101 p. 1625</a>; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025; ESE and Endocrine Society guideline on glucocorticoid-induced adrenal insufficiency, 2024</p>
 
 <div hidden data-reader-metadata="part" data-part="Muscle tests"></div>
 
 ## Electromyography (EMG), imaging and biopsy of the muscle
 
-Before these tests, check sodium, potassium, calcium, magnesium and phosphorus. AST, ALT and LDH can come from muscle too. Aldolase is the second muscle enzyme, beside CK. In two studies of biopsy-proven myopathy, raised CK was as accurate after 65 as before.
+Before these tests, check sodium, potassium, calcium, magnesium and phosphorus.
+
+AST, ALT and LDH can come from muscle too. Aldolase is the second muscle enzyme, beside CK. In two studies of biopsy-proven myopathy, raised CK was as accurate after 65 as before.
 
 ### What the EMG says
 
-**Motor unit action potential (MUAP) duration** best separates myopathy (decreased) from neuropathy (increased). Myopathic MUAPs are short-duration, small-amplitude, and polyphasic. Active muscle inflammation adds increased insertional activity, fibrillations, and positive sharp waves.
+**Motor unit action potential (MUAP) duration** best separates myopathy (decreased) from neuropathy (increased). Myopathic MUAPs are short-duration, small-amplitude, and polyphasic. Active muscle inflammation adds increased insertional activity, fibrillations, and positive sharp waves. Fibrillations and positive sharp waves mean that **muscle fibers are degenerating**.
 
-Fibrillations and positive sharp waves mean that **muscle fibers are degenerating**. Aging alone never causes fibrillations or positive sharp waves, and a cool limb reduces spontaneous activity.
-
-Age and a cool limb both make MUAPs longer and more often polyphasic, age only slightly.
+Aging alone never causes fibrillations or positive sharp waves, and a cool limb reduces spontaneous activity. Age and a cool limb both make MUAPs longer and more often polyphasic, age only slightly.
 
 ### Which muscle to biopsy
 
 - Biopsy should target a mildly to moderately weak muscle. A very weak one may show only the end stage<span class="study-source-link"> (Harrison 22e, p. 2910)</span>, and in long-standing muscle disease the yield is low.
 - EMG guides biopsy site selection, yet never biopsy a muscle recently tested by EMG. Choose another muscle with mild to moderate weakness instead.
 - MRI shows inflammation and edema over large areas and so helps to choose the site. It may not distinguish myositis from rhabdomyolysis, dystrophy or metabolic myopathy.
-- Skeletal muscle ultrasound is faster and less costly, though it is operator-dependent.
+- Skeletal muscle ultrasound is faster and less costly than MRI, though it is operator-dependent.
 
 ### The biopsy of an old muscle
 
@@ -324,6 +352,8 @@ Biopsy diagnostic accuracy for inflammatory myopathy at age 65 years and older a
 
 ### Statins
 
+All lipid-lowering agents except bile acid sequestrants (resins) and plant sterols can cause myalgia or myopathy. Fibrates carry higher risk in renal impairment or with statins.
+
 **Statin muscle syndromes by CK level and frequency**
 
 | Statin muscle syndrome | CK finding | Reported frequency |
@@ -332,28 +362,26 @@ Biopsy diagnostic accuracy for inflammatory myopathy at age 65 years and older a
 | Statin myositis | Elevated CK | About 1% |
 | Rhabdomyolysis | More than 10 times the upper limit of normal, with kidney injury<span class="study-source-link"> (ACC/AHA, 2026)</span> | About 0.1% |
 
-Another count, with exercise: up to 25% of statin users may get muscle pain, cramps or fatigue.
+Another count, with exercise: up to 25% of statin users may get muscle pain, cramps or fatigue. Mostly it is not the statin: in one trial 90% of the complaints came with the dummy tablet too<span class="study-source-link"> (p. 1142)</span>.
 
 Symptoms start after a median of 6 months, but can start as late as 4 years. Once the statin is stopped, the pain and the raised CK clear after a median of 2 to 3 months.
 
-**Discontinue the statin** if CK exceeds 10 times the upper limit of normal.
+### What raises the risk of statin myopathy
+
+- **Drugs that share the CYP3A4 pathway**, such as **amiodarone**, cyclosporine, HIV protease inhibitors, erythromycin and clarithromycin. With amiodarone, give at most 20 mg of simvastatin a day<span class="study-source-link"> (ACC/AHA, 2026)</span>.
+- **The statin and what goes with it:** a higher dose, a lipophilic statin, fibrates and grapefruit juice.
+- **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
+- **Genetic risk:** carriers of the *SLCO1B1* c.521T>C variant keep more statin in the blood<span class="study-source-link"> (CPIC, 2022)</span>.
+
+### Muscle pain or a raised CK on a statin: what to do
+
+**Discontinue the statin** if CK exceeds 10 times the upper limit of normal. Harrison names as reasons to stop: severe pain, weakness, dark urine and a CK above 3 to 5 times his baseline<span class="study-source-link"> (Harrison 22e, p. 3648)</span>.
 
 **With dark urine, severe weakness or a rising creatinine** treat it as rhabdomyolysis: early intravenous fluids<span class="study-source-link"> (Harrison 22e, p. 2384)</span>. Check potassium and creatinine at once.
 
 **With pain and a normal CK, or a CK below 10 times normal,** there is no agreed rule. First look for another cause, such as hypothyroidism or an interacting drug.
 
 > Current practice (not the book): Exam: lower the dose, give the statin on fewer days, change to a statin outside the CYP3A4 pathway or to a drug that is not a statin, or add coenzyme Q10. Now: in known cardiovascular disease keep the statin dose he can tolerate and add ezetimibe, bempedoic acid or a PCSK9 antibody; coenzyme Q10 is not recommended for routine use, because the weight of evidence shows no benefit. <span class="study-source-link">— ACC/AHA, 2026</span>
-
-What raises the risk of statin myopathy:
-
-- **Drugs that share the CYP3A4 pathway**, such as **amiodarone**, cyclosporine, HIV protease inhibitors, erythromycin and clarithromycin.
-- **The statin and what goes with it:** a higher dose, a lipophilic statin, fibrates and grapefruit juice.
-- **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
-- **Genetic risk:** carriers of the *SLCO1B1* c.521T>C variant keep more statin in the blood<span class="study-source-link"> (CPIC, 2022)</span>.
-
-With amiodarone, give at most 20 mg of simvastatin a day<span class="study-source-link"> (ACC/AHA, 2026)</span>.
-
-All lipid-lowering agents except bile acid sequestrants (resins) and plant sterols can cause myalgia or myopathy. Fibrates carry higher risk in renal impairment or with statins.
 
 ### Weakness that lasts after stopping a statin
 
@@ -367,10 +395,10 @@ Test for antibodies against HMG-CoA reductase (**anti-HMGCR**), the enzyme that 
 
 | The drug | What gives it away | What to do |
 | :--- | :--- | :--- |
-| **Steroids** | Weak hips, sometimes shoulders too, with a **normal CK**.<br>EMG is myopathic, without inflammatory changes.<br>The breathing muscles can be weak even when the limbs stay strong. | Treat with steroid tapering and reconditioning exercises. |
+| **Steroids** | Weak hips, sometimes shoulders too, with a **normal CK**.<br>EMG is myopathic, without inflammatory changes. Harrison: usually normal<span class="study-source-link"> (Harrison 22e, p. 3648)</span>.<br>The breathing muscles can be weak even when the limbs stay strong. | Treat with steroid tapering and reconditioning exercises. |
 | **Alcohol, acute** | Muscle pain, profound weakness and rhabdomyolysis during a binge, with a **very high CK**.<br>EMG looks inflammatory and the biopsy shows necrosis with inflammation.<br>At the onset it may mimic severe polymyositis. | **Early intravenous fluids,** to protect the kidneys<span class="study-source-link"> (Harrison 22e, p. 2384)</span>.<br>No early corticosteroids.<br>CK may fall rapidly over days to a week with conservative care. |
 | **Alcohol, chronic** | Muscle wasting, more in the legs than the arms, with a **normal CK**.<br>It is more common than the acute form. | — |
-| **Colchicine** | Proximal weakness with a **raised CK**.<br>Tingling feet, because colchicine harms the nerves too<span class="study-source-link"> (Harrison 22e, p. 3609)</span>.<br>The biopsy shows vacuoles.<br>Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. | **Stop colchicine** when this happens<span class="study-source-link"> (label)</span>.<br>Always adjust the colchicine dose for renal function. |
+| **Colchicine** | Proximal weakness with a **raised CK**.<br>Tingling feet, because colchicine harms the nerves too<span class="study-source-link"> (Harrison 22e, p. 3609)</span>.<br>The biopsy shows vacuoles.<br>Renal insufficiency is a major risk factor even at low daily prophylactic gout doses. | **Stop colchicine** when this happens<span class="study-source-link"> (label)</span>.<br>Always adjust the colchicine dose for renal function.<br>**Colchicine can kill:** in renal or hepatic impairment never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>. |
 | **Hydroxychloroquine** | Proximal and axial weakness, dysphagia, **heart failure and a long QT**.<br>It starts after 6 months to 21 years of use, is rare, and is often found late.<br>Biopsy shows rimmed vacuoles, marked acid phosphatase reactivity and curvilinear bodies. | Stop it.<br>The strength may return only in part. |
 
 A CK raised by alcohol without symptoms returns to normal when he stops drinking.
@@ -379,11 +407,13 @@ Steroid myopathy is more likely with larger doses, longer use, more frequent dos
 
 Two tests speak for steroid myopathy. Creatinuria in a 24-hour urine is 6% or more. The biopsy shows atrophy of type II fibers.
 
-**Colchicine can kill:** in renal or hepatic impairment never give it together with clarithromycin or cyclosporine. With a statin, ask about muscle pain and weakness<span class="study-source-link"> (label)</span>.
-
 ### Immune checkpoint inhibitors
 
-**The names to know:** against PD-1 nivolumab, pembrolizumab, cemiplimab and dostarlimab. Against PD-L1 atezolizumab, avelumab and durvalumab. Against CTLA-4 ipilimumab.
+**The names to know:**
+
+- **Against PD-1** (programmed cell death receptor 1): nivolumab, pembrolizumab, cemiplimab and dostarlimab
+- **Against PD-L1** (programmed cell death ligand 1): atezolizumab, avelumab and durvalumab
+- **Against CTLA-4:** ipilimumab
 
 In a multicenter cancer registry, myositis was the most common neuromuscular side effect of drugs such as pembrolizumab. In **32%** of the myositis cases there was myocarditis.
 
@@ -430,9 +460,9 @@ The **combination** of Gottron papules, a heliotrope rash and dilated nailfold c
 | **Antisynthetase, such as anti-Jo-1** | Myositis, fever, arthritis, Raynaud phenomenon and mechanic's hands (rough, cracked fingertips), in varying mixture | **The lungs** |
 | **Anti-SRP** | Necrotizing myopathy: acute, severe weakness with high CK, which may resist treatment<br>Swallowing and the lungs often suffer too | **The heart**: myocarditis, in every patient |
 | **Anti-HMGCR** | Necrotizing myopathy, often [after a statin](#which-drug-hurts-the-muscle)<br>The legs often weaken before the arms | **Cancer** |
-| **Anti-Mi-2** | Classical DM, often sudden, with milder muscle disease and a good response to treatment | Nothing special: generally no interstitial lung disease or cancer |
-| **Anti-NXP-2** (anti-MJ) | Mostly children with DM | Calcium in the skin (calcinosis) |
-| **Anti-SAE** | Adult DM, sometimes with skin disease first | Weakness that comes later |
+| **Anti-Mi-2** | Classical DM, often sudden, with milder muscle disease (Harrison: a florid rash and prominent weakness)<span class="study-source-link"> (Harrison 22e, p. 2911)</span> and a good response to treatment | Nothing special: generally no interstitial lung disease or cancer |
+| **Anti-NXP-2** (anti-MJ) | Mostly children with DM, but also up to 17% of all patients with DM<span class="study-source-link"> (Harrison 22e, p. 2911)</span> | Calcium in the skin (calcinosis).<br>In an adult also **cancer** (Harrison) |
+| **Anti-SAE** | Adult DM, sometimes with skin disease first | **Cancer**, found in 14% to 57%<span class="study-source-link"> (Harrison 22e, p. 2911)</span>.<br>Weakness that comes later |
 
 Among the antisynthetase antibodies, anti-Jo-1 goes with more intense muscle disease, anti-PL-7 and anti-PL-12 with more frequent and severe lung disease, which raises mortality.
 
@@ -452,9 +482,11 @@ Any inflammatory myopathy can involve the heart, with arrhythmia, heart failure,
 
 ### Cancer with dermatomyositis
 
-About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal; complete sex-specific routine screening and investigate any abnormal sign or symptom.
+About 15% of adult DM patients, especially past age 40, have or later develop a cancer, notably ovarian, lung, pancreatic, stomach, or colorectal.
 
-**Search harder at high risk:** anti-TIF1-gamma antibodies, or necrotizing myopathy with anti-HMGCR or without an antibody. For the others an intensive search for a hidden cancer is not cost-effective and carries its own risks.
+Complete sex-specific routine screening and investigate any abnormal sign or symptom.
+
+**Search harder at high risk:** anti-TIF1-gamma antibodies, or necrotizing myopathy with anti-HMGCR or without an antibody. Harrison links anti-NXP-2 and anti-SAE with cancer too<span class="study-source-link"> (Harrison 22e, p. 2911)</span>. For the others an intensive search for a hidden cancer is not cost-effective and carries its own risks.
 
 ### Treatment of inflammatory myopathy
 
@@ -467,6 +499,8 @@ Start **high-dose systemic glucocorticoids** (oral or intravenous based on acuit
 In refractory disease rituximab is preferred over cyclophosphamide, because it is less toxic.
 
 Supervised physical therapy is safe and recommended in all inflammatory myopathies. Steroids and immunosuppressive drugs do not stop [inclusion body myositis](#inclusion-body-myositis-weak-grip-and-weak-thighs-after-50).
+
+### Myositis in older patients: the outlook
 
 Older patients with DM or polymyositis do worse. In one series of 79 patients, 48% of those aged 65 and older died, against 7% of the younger. Cancer and bacterial pneumonia caused most of the deaths in the older patients, so examine swallowing and the lungs early.
 
@@ -486,6 +520,8 @@ Weakness progresses insidiously over years in a characteristic, often asymmetric
 - **Tibialis anterior:** a subtle foot drop adds to the falls.
 - **Cricopharyngeal dysphagia:** rarely precedes limb weakness by years and carries high aspiration risk.
 
+### Inclusion body myositis: the tests
+
 Serum CK is normal in about 20% and at or below 12 times the upper limit of normal in most.
 
 **The biopsy** shows inflammation between the muscle fibers, and either rimmed vacuoles or inflammatory cells that invade living fibers. With weak finger flexors or a weak quadriceps, that makes the diagnosis. This rule has a sensitivity of 90% and a specificity of 96%.
@@ -493,6 +529,8 @@ Serum CK is normal in about 20% and at or below 12 times the upper limit of norm
 No vacuoles does not exclude it: they are missing in up to 20% to 30%<span class="study-source-link"> (Harrison 22e, p. 2914)</span>. Hydroxychloroquine can cause them too.
 
 A blood test for the antibody **anti-cN1A** supports the diagnosis: sensitivity 72%, specificity 92%.
+
+### Inclusion body myositis: the treatment
 
 **Rehabilitation is the mainstay**, using prescribed strength training (which does not raise CK) and knee or foot-drop bracing.
 
@@ -510,16 +548,14 @@ When he has dysphagia, evaluate it first, to see whether he needs IVIG, esophage
 
 ### Thyroid, osteomalacia and amyloid
 
-**Endocrine and metabolic myopathy profiles and treatments**
+**Muscle disease from the thyroid, osteomalacia or amyloid: signs, course, treatment**
 
 | Condition | The patient has | Course and treatment |
 | :--- | :--- | :--- |
-| **Hypothyroidism** | Weakness, muscle pain, stiffness or cramps.<br>CK is **usually raised**, but can be normal.<br>Pseudomyotonia may be seen: the hand opens slowly after a grip.<br>The biopsy may show mild inflammation. | Thyroid replacement improves it rapidly.<br>Most recover by 6 months, but up to 10% are still weak at 1 year. |
+| **Hypothyroidism** | Weakness, muscle pain, stiffness or cramps.<br>Up to 80% of patients with hypothyroidism have weakness, tired muscles or cramps.<br>CK is **usually raised**, but can be normal.<br>Pseudomyotonia may be seen: the hand opens slowly after a grip.<br>The biopsy may show mild inflammation. | Thyroid replacement improves it rapidly.<br>Most recover by 6 months, but up to 10% are still weak at 1 year. |
 | **Hyperthyroidism** | Insidious proximal weakness, which can be greater than the muscle wasting.<br>CK is usually normal or minimally raised. | Treat the thyroid disease. |
 | **Osteomalacia** | **Bone pain and tenderness**, with or without fractures.<br>Proximal weakness, sometimes a waddling gait.<br>CK is typically normal, and the EMG may be myopathic.<br>The usual cause is vitamin D deficiency. | Usually responds to vitamin D replacement, with calcium or phosphate as the cause requires. |
 | **Amyloid myopathy** | Muscles that look large and feel like wood, with palpable nodules.<br>Or only progressive proximal weakness and dysphagia, with a raised CK and an inflammatory EMG.<br>It is rare.<br>The biopsy may show amyloid around muscle fibers and small vessels. | — |
-
-Up to 80% of patients with hypothyroidism have weakness, tired muscles or cramps.
 
 ### Inherited muscle diseases that start late
 
@@ -529,13 +565,11 @@ Some muscular dystrophies appear late, with a normal or mildly raised CK and a n
 
 | Dystrophy | The patient has | How it is proved |
 | :--- | :--- | :--- |
-| **Facioscapulohumeral** | A **weak face**: he cannot close the eyes tightly or whistle.<br>Eye movements and swallowing are spared.<br>Then winged scapulae and weak hips, with the tibialis anterior weak early. | A genetic blood test. |
+| **Facioscapulohumeral** | A **weak face**: he cannot close the eyes tightly or whistle.<br>Eye movements and swallowing are spared.<br>Then winged scapulae and weak hips, with the tibialis anterior weak early.<br>In the facioscapulohumeral form hearing loss and disease of the retinal vessels can join. | A genetic blood test. |
 | **Oculopharyngeal** | **Bilateral ptosis and dysphagia** from the fifth or sixth decade, and only later proximal weakness.<br>Relatives may have the same, because the inheritance is dominant. | A genetic test. |
 | **Limb-girdle** | Weak hips and shoulders, the legs earlier and worse than the arms.<br>Arrhythmia or contractures suggest laminopathy. | A DNA test together with muscle protein analysis. |
 
 Oculopharyngeal: Surgery can correct the ptosis, and cricopharyngeal myotomy helps severe dysphagia.
-
-In the facioscapulohumeral form hearing loss and disease of the retinal vessels can join.
 
 **Late-onset mitochondrial myopathy** causes insidious proximal weakness and fatigability, mainly of the legs, with a mildly raised CK and excessive ragged red fibers on biopsy.
 
@@ -567,11 +601,12 @@ Exclude secondary neurologic, myasthenic, or myopathic disorders first. Manage p
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Vision loss in giant cell arteritis | 10% to 15%.<br>Sight lost for more than a few hours very rarely returns. | <span class="study-source-link"><a href="?chapter=100#p1604">p. 1604</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Steroid dose in giant cell arteritis | Without visual symptoms: prednisone 1 mg/kg (40 to 60 mg) a day. Start at once, before the biopsy.<br>Active visual symptoms: methylprednisolone 15 mg/kg (1000 mg) a day, intravenously. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2026, 2025</span> |
 | Jaw claudication and giant cell arteritis | Likelihood ratio 6.9 alone, and 44 with decreased vision. | <span class="study-source-link"><a href="?chapter=100#p1604">p. 1604</a></span> · <span class="exam-chip">2026</span> |
 | Temporal artery biopsy | At least 1 cm, better over 2 cm, ideally within 1 week of starting steroids.<br>Up to one-third of first biopsies are negative.<br>Now ultrasound comes first. | <span class="study-source-link">p. 1604, p. 1605</span> · <span class="exam-chip">2026, 2025</span> |
-| Older criteria for giant cell arteritis | 3 of 5: age 50 or older, new headache, tender or weak temporal artery, ESR 50 mm/h or more, biopsy. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2022</span> |
-| Tocilizumab and length of treatment | Add it early after a relapse, or when the risk of steroid harm, relapse or long treatment is high.<br>Exam: steroids last 2 years on average. Now: off within 12 to 18 months. Steroids harm 20% to 50% of the patients. | <span class="study-source-link">p. 1605, p. 1606</span> · <span class="exam-chip">2025</span> |
+| Older criteria for giant cell arteritis | 3 of 5:<br>age 50 or older<br>new headache<br>tender or weak temporal artery<br>ESR 50 mm/h or more<br>biopsy: mononuclear cells or granulomas | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2022</span> |
+| Steroid dose in giant cell arteritis | Without visual symptoms: prednisone 1 mg/kg (40 to 60 mg) a day. Start at once, before the biopsy.<br>Active visual symptoms: methylprednisolone 15 mg/kg (1000 mg) a day, intravenously. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Tocilizumab in giant cell arteritis | Add it early after a relapse, or when the risk of steroid harm, relapse or long treatment is high. | <span class="study-source-link"><a href="?chapter=100#p1605">p. 1605</a></span> · <span class="exam-chip">2025</span> |
+| Steroids in giant cell arteritis: length of treatment and harm | Exam: steroids last 2 years on average. Now: off within 12 to 18 months.<br>Steroids harm 20% to 50% of the patients. | <span class="study-source-link">p. 1605, p. 1606</span> |
 | Aspirin in giant cell arteritis | Exam: low-dose aspirin lowers cranial ischemic events.<br>Now: not routine. Give it for another reason, such as coronary or vertebral artery disease. | <span class="study-source-link"><a href="?chapter=100#p1606">p. 1606</a>, EULAR, 2025</span> |
 
 ### Polymyalgia
@@ -582,7 +617,8 @@ Exclude secondary neurologic, myasthenic, or myopathic disorders first. Manage p
 | Shoulders or hips in polymyalgia | Shoulder pain (75% to 90%) is more common than hip pain (50% to 70%). | <span class="study-source-link"><a href="?chapter=100#p1601">p. 1601</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Blood tests in polymyalgia | ESR or CRP raised in at least 80% to 90%.<br>The ESR is above 40 mm/h. | <span class="study-source-link"><a href="?chapter=100#p1601">p. 1601</a></span> · <span class="exam-chip">2021</span> |
 | Polymyalgia classification score | 4 of 6, or 5 of 8 with ultrasound.<br>Morning stiffness over 45 minutes gives 2 points. So does the absence of RF or anti-CCP. | <span class="study-source-link"><a href="?chapter=100#p1602">p. 1602</a></span> · <span class="exam-chip">2023, 2021</span> |
-| First prednisone dose in polymyalgia | Exam: 12.5 to 25 mg a day. Now: 15 to 25 mg. Harrison gives 10 to 20 mg for isolated disease.<br>Nearly complete response at 4 weeks.<br>Exam: a course may take at least 12 to 18 months. Now: aim to stop within 1 year. | <span class="study-source-link">p. 1601, p. 1602, Harrison 22e, p. 2903</span> |
+| First prednisone dose in polymyalgia | Exam: 12.5 to 25 mg a day. Now: 15 to 25 mg. Harrison gives 10 to 20 mg for isolated disease. | <span class="study-source-link">p. 1601, Harrison 22e, p. 2903</span> |
+| Response and length of treatment in polymyalgia | Nearly complete response at 4 weeks.<br>Exam: a course may take at least 12 to 18 months. Now: aim to stop within 1 year. | <span class="study-source-link">p. 1601, p. 1602</span> |
 
 ### Muscle tests
 
@@ -624,7 +660,9 @@ Exclude secondary neurologic, myasthenic, or myopathic disorders first. Manage p
 
 - **Imaging confirmation and prognosis:** Plain radiographs are normal in PMR, but **ultrasound and/or MRI** are increasingly used to support the diagnosis, most characteristically demonstrating **bilateral subacromial-subdeltoid bursitis** and **bilateral biceps tenosynovitis**. Overall life expectancy in PMR is essentially identical to the general population.
 - **Relapse predictors:** Higher relapse risk is associated with **female sex**, **elevated ESR (>40 mm/h)**, and **peripheral inflammatory arthritis**.
-- **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
+- **Bone protection and steroid-sparing options:** Consider osteoporosis prophylaxis whenever prednisone is expected to be **≥7.5 mg/day for ≥3 months**. Hazzard protects every patient on steroids; the ACR<span class="study-source-link"> (2022)</span> judges the fracture risk from **2.5 mg** a day for more than 3 months.
+
+  Before **sarilumab** was approved for refractory or relapsing PMR, **methotrexate** was the main steroid-sparing option, though efficacy data are heterogeneous.
 
 <p class="section-sources">Sources: <a href="?chapter=100#p1602">Hazzard p. 1602</a>; Ham's 8e, pp. 422–425, 427</p>
 
@@ -640,7 +678,7 @@ Exclude secondary neurologic, myasthenic, or myopathic disorders first. Manage p
 | **Glucocorticoid duration** | Averages **~2 years** | Typically **1–3 years** (initial 1 mg/kg PO maintained for 4–8 weeks or until symptom relief and ESR/CRP normalization) |
 
 - **Phenotypic subtypes:** Ham's distinguishes **cranial GCA (c-GCA)** (involving cranial arteries, where ophthalmic artery ischemia causes sudden painless vision loss) from **large-vessel GCA (LV-GCA)** (involving the aorta and its major branches).
-- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure (holding it for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial). <br><br>Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week; Ham's rheumatoid arthritis table also lists 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and varicella** vaccinations. <br><br>Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
+- **Biologic therapy cautions and preventive care:** The **optimal duration of tocilizumab** remains unknown, especially given the long-term risk of **aortic aneurysm formation, rupture, or dissection**; **methotrexate** is also used to reduce cumulative steroid exposure (holding it for **2 weeks** after seasonal influenza vaccination improved immunogenicity in a randomized trial).<br><br>Before initiating any biologic (such as tocilizumab: 162 mg SC weekly or every other week; Ham's rheumatoid arthritis table also lists 4–8 mg/kg IV every 4 weeks; adverse effects include infection, myelosuppression, hepatotoxicity, and hyperlipidemia), screen for **tuberculosis, hepatitis B, and hepatitis C**, and update **pneumococcal, influenza, and recombinant zoster** vaccinations.<br><br>Ham's writes varicella, but that vaccine is live: not on immunosuppressive drugs<span class="study-source-link"> (ACR, 2022)</span>.<br><br>Pair glucocorticoid therapy with osteoporosis prophylaxis, *Pneumocystis* pneumonia prophylaxis consideration, and active **cardiovascular risk management**, as older adults with inflammatory rheumatic diseases more often die from cardiovascular events than from their rheumatic condition.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 420, 422–424, 426–427</p>
 

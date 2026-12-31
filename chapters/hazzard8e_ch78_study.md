@@ -4,13 +4,15 @@
 
 **A leg that hurts on walking rarely ends in amputation. The danger is the heart and the brain.** So stop the smoking, give a statin and an antiplatelet drug, and let him walk into the pain.
 
-**The papers ask three decisions:** walking or a stent in the leg, drugs or an operation on the carotid, and when an aneurysm is repaired.
+**The papers ask two decisions:** walking or a stent in the leg, and drugs or an operation on the carotid. In 2026 they also asked the test for brown stains on the lower legs.
 
 <div hidden data-reader-metadata="part" data-part="Leg arteries"></div>
 
 ## Leg pain on walking: artery, spine or joint
 
-**Artery, spine or joint**
+**How often:** 15% to 20% of people above 70 have peripheral arterial disease. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
+
+**Artery, spine or joint: how he tells it, and what eases it**
 
 | | What he tells you | What eases it |
 | --- | --- | --- |
@@ -21,8 +23,6 @@
 **The strongest sign of the artery** is pain in the calf that goes away while he stands (likelihood ratio 20, Nadeau 2013).
 
 Fewer than half of the patients with peripheral arterial disease tell this classic story, and often the three come together. So measure.
-
-**How often:** 15% to 20% of people above 70 have peripheral arterial disease. Half of the patients feel nothing, 40% have claudication, and in 10% the leg is in danger.
 
 **The ankle-brachial index (ABI):** the higher pressure at the ankle divided by the higher pressure of the two arms.
 
@@ -52,7 +52,6 @@ An angiography comes only when somebody plans to open the artery.
 - A strong statin
 - One antiplatelet drug
 - With symptoms and a low risk of bleeding: rivaroxaban 2.5 mg twice a day beside low-dose aspirin protects heart and leg<span class="study-source-link"> (ACC/AHA, 2024)</span>
-
 - With type 2 diabetes also an SGLT2 inhibitor or a GLP-1 drug (liraglutide, semaglutide): fewer infarctions and strokes
 - To stop smoking: counseling **with** varenicline, bupropion or nicotine
 
@@ -60,13 +59,13 @@ An angiography comes only when somebody plans to open the artery.
 
 **Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.**
 
-In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs one (a statin) at any age, and so does diabetes up to 75.
+In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs a statin at any age, and so does diabetes up to 75.
 
 **Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
 
 > Current practice (not the book): Exam: use cilostazol with caution in heart failure. Now: do not give it in heart failure of any severity. <span class="study-source-link">— EMA, 2013; ACC/AHA, 2024</span>
 
-**When is the artery opened?** When he walked for months and still cannot do what he needs, such as his shopping. A short narrowing does well. A long closed piece is open in only about half of the patients after 6 months.
+**When is the artery opened?** When he walked for months and still cannot do what he needs, such as his shopping. A short narrowing does well with angioplasty and a stent. A long closed piece is open in only about half of the patients after 6 months.
 
 **What to tell him: he will almost certainly keep the leg.** At 5 years, **73%** of claudication limbs stay stable, 16% worsen, 7% need bypass, and 4% require amputation. Over that period, 20% suffer nonfatal myocardial infarction (MI) or stroke, and 20% to 30% die.
 
@@ -75,17 +74,19 @@ In your clinic you decide this together with him, because past 75 the benefit wi
 
 ## The leg in danger: sudden pallor, rest pain, gangrene
 
-**What you find, and what you do**
-
 | What you find | What to do |
 | --- | --- |
-| **The leg is suddenly painful, cold and pale** | **An emergency: call the vascular surgeon now** and give heparin, unless he bleeds. When feeling or movement begins to go, it can be saved only at once. The pulse does not tell you this. |
-| **Pain in the foot at rest, a wound that does not heal, or gangrene** | Walking is no longer enough. **Open the artery,** first with a catheter. |
+| **The leg is suddenly painful, cold and pale** | **An emergency: call the vascular surgeon now** and give heparin, unless he bleeds.<br>When feeling or movement begins to go, it can be saved only at once. The pulse does not tell you this. |
+| **Pain in the foot at rest, a wound that does not heal, or gangrene** | Walking is no longer enough. **Open the artery,** by the book first with a catheter. **Now:** a good vein and a low surgical risk speak for a bypass<span class="study-source-link"> (ACC/AHA, 2024)</span>. |
 | **The same, but at high risk:** over 80, kidney failure, oxygen at home, heart failure. Each adds to it. | A bypass is dangerous for him. **Ask first about a catheter.** If that fails him, an amputation may be the better way to end pain and infection. |
 
 An arterial wound sits on the toes or the front of the foot and hurts. A venous wound sits above the ankle.
 
-**A bypass lasts longer than a stent.** It is still open after 5 years in 90% from the aorta to the groins, in 70% to 80% from the groin to the knee and in 60% to 70% to the lower leg.
+**A bypass lasts longer than a stent.** It is still open after 5 years
+
+- In 90% from the aorta to the groins,.
+- In 70% to 80% from the groin to the knee and.
+- In 60% to 70% to the lower leg.
 
 A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3 times.
 
@@ -95,7 +96,7 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 <div hidden data-reader-metadata="part" data-part="Carotid stenosis"></div>
 
-## Carotid stenosis
+## Carotid stenosis: symptoms, test, treatment
 
 **First ask: did it make symptoms?** Symptoms are a weak or numb arm or leg on the other side, trouble with speech, or a short blindness of the eye on the same side, in the last 6 months, with a narrowing of at least 50%.
 
@@ -103,11 +104,15 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 **Vertigo, double vision, unsteadiness, nausea and general weakness usually do not come from the carotid.**
 
+### Whom to image, and with which test
+
 **After a focal attack, image the carotids.** Hazzard advises against screening an asymptomatic person solely for a bruit, aneurysm or previous neck radiation.
 
 **Before coronary bypass:** consider carotid duplex if he is over 70, had a TIA or stroke, has a carotid bruit or has left main coronary disease<span class="study-source-link"> (ESVS, 2023)</span>.
 
 **Which test:** ultrasound first, then CT or MR angiography. A catheter angiography itself can cause a stroke. It is only for results that contradict each other.
+
+### Drugs, operation or stent
 
 **Exam:** a frail woman of 78 after a transient ischemic attack has a stenosis of 50%. **Drugs for sure.** An operation is possible, and **how long she is likely to live** decides about it. A stent was the only wrong answer.
 
@@ -115,9 +120,18 @@ A stent is still open after 2 years in 70% to 80%, and it can be repeated 2 or 3
 
 > Current practice (not the book): Exam: endarterectomy for asymptomatic stenosis above 70% to 80% when life expectancy exceeds 5 years. Now: stenting added to intensive medical treatment lowers stroke risk; added endarterectomy showed no clear benefit. <span class="study-source-link">— CREST-2, N Engl J Med, 2026</span>
 
-**That trial (CREST-2) counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years. With a stent it was 2.8% instead of 6.0% with drugs alone.
+**That trial (CREST-2) counted** every stroke or death in the first 44 days, and then the strokes of that side up to 4 years.
 
-With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone (1245 patients in these two groups together).
+- With a stent it was 2.8% instead of 6.0% with drugs alone. The stent has its price early: 7 strokes and 1 death in the first 44 days, and none with drugs alone (1245 patients in these two groups together).
+- With endarterectomy it was 3.7% instead of 5.3%, and this can be chance.
+
+**The drugs, for every patient:** an antiplatelet drug and a statin also with a normal cholesterol, a systolic pressure below 120 by the book, a good glucose, and no smoking.
+
+The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg (blood pressure) for non-diabetic patients aged ≥65.
+
+**In the first days after an attack, while he waits for the carotid operation or stent,** do not press the blood pressure down fast, but treat it above 180/90<span class="study-source-link"> (ESVS, 2023)</span>.
+
+With no such plan, after an ischemic stroke without thrombolysis or thrombectomy, allow up to 220/120 for the first 48 to 72 hours, unless another illness needs the pressure lowered at once<span class="study-source-link"> (AHA/ASA, 2026)</span>.
 
 **Which stenosis gets a procedure**
 
@@ -125,7 +139,7 @@ With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The ste
 | --- | --- | --- |
 | **Below 50%** | Drugs | Drugs |
 | **50% to 69%** | Weigh it, and only in a very good center | Drugs |
-| **70% or more** | After a TIA or a nondisabling stroke, aim for endarterectomy within 14 days.<br>Defer it after a disabling stroke or a large infarct. | **Exam:** operate above 70% to 80%. **Now:** strong drugs, perhaps with a stent |
+| **70% or more** | After a TIA or a nondisabling stroke, aim for endarterectomy within 14 days.<br>Defer it after a disabling stroke or a large infarct.<br>Closed: drugs. Nearly closed with the artery beyond it collapsed: drugs, and an operation or stent only if attacks come back despite them and a team of several specialties agrees<span class="study-source-link"> (ESVS, 2023)</span>. | **Exam:** operate above 70% to 80%. **Now:** strong drugs, perhaps with a stent |
 
 **A procedure? Only if this center's own risk of stroke or death in 30 days is below 6% with symptoms and below 3% without symptoms.**
 
@@ -133,39 +147,41 @@ With endarterectomy it was 3.7% instead of 5.3%, and this can be chance. The ste
 
 **Life expectancy:** Hazzard looks for about 5 years of expected survival when weighing a carotid procedure, because the benefit takes time. Of old Americans who got a stent 27.9% were dead after 4 years when they had no symptoms, and 36.3% when they had.
 
-**The drugs, for every patient:** an antiplatelet drug and a statin also with a normal cholesterol, a systolic pressure below 120 by the book, a good glucose, and no smoking. The European Society for Vascular Surgery (ESVS) 2023 guideline sets <140/<80 mm Hg for non-diabetic patients aged ≥65.
-
-**In the first days after an attack** do not press the blood pressure down fast, but treat it above 180/90.
-
 **Operation or stent**
 
 | The way in | For whom, and its price |
 | --- | --- |
-| **Endarterectomy** | **The first choice, above all over 80.** More infarctions, and a nerve of the face or throat that mostly recovers. |
-| **Stent through the groin** | Irradiated or operated neck, paralyzed vocal cord on the other side, bad coronary disease or heart failure. **More strokes,** most of all in old age. |
+| **Endarterectomy** | **The first choice, above all over 80.**<br>More infarctions, and a nerve of the face or throat that mostly recovers. |
+| **Stent through the groin** | Irradiated or operated neck, paralyzed vocal cord on the other side, bad coronary disease or heart failure.<br>**More strokes,** most of all in old age. |
 
 **After symptoms, at 80 or more,** 12.4% had a stroke or died within 30 days of a stent, and 5.5% of the operation.
 
 **Transcarotid artery revascularization (TCAR)** uses a small neck incision and dynamic flow reversal to bypass the aortic arch. Hazzard credits it with the lowest perioperative stroke risk of any procedure, but no randomized controlled trials (RCTs) have evaluated TCAR (ESVS 2023).
 
-> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now, after symptoms: already from age 70, and within 14 days of them at any age. After neck radiation (by the book a stent) each patient is decided alone: operation or stent is weighed for each one separately. <span class="study-source-link">— ESVS, 2023</span>
+> Current practice (not the book): Exam: endarterectomy rather than transfemoral stenting above age 80. Now: after symptoms, already from age 70, and within 14 days of them at any age. After neck radiation (by the book a stent) operation or stent is weighed for each patient separately. <span class="study-source-link">— ESVS, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1212">Hazzard pp. 1212–1214</a>; ESVS 2023; CREST-2 (N Engl J Med 2026).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0248cf414c0e282383f0c986,mcq-8c2e249d7c54762ff2a08ac6">Asked 2x · 2023, 2021</a></p>
 
 <div hidden data-reader-metadata="part" data-part="Aortic aneurysm"></div>
 
-## An aneurysm of the abdominal aorta
+## An aneurysm of the abdominal aorta: find it, watch it, repair it
 
 **New pain in the abdomen or back with a known aneurysm is an emergency: call the vascular surgeon and image it now,** whatever the last scan said. When the pain comes from the aneurysm, it is repaired at any size.
 
-**It is an aneurysm from about 3 cm.** The hand feels most of the large ones and misses most of the small ones, so ultrasound decides.
+**It is an aneurysm from about 3 cm.** The hand feels most of the large ones and misses most of the small ones, so ultrasound decides. The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm.
 
 **Ultrasound cannot show it** through the abdomen? A CT without contrast is enough to measure, also when his kidneys fail.
 
-The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. An aneurysm grows by 0.1 to 0.4 cm a year on average.
-
 **Who gets it:** 1% to 3% of people, depending on whom you screen. Over 95% of the patients have smoked. Below age 80 it is twice as common in men, above 80 equally common.
+
+**What makes an aneurysm form, grow and rupture**
+
+| The aneurysm | More likely with |
+| --- | --- |
+| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, atherosclerosis, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
+| Grows | High age, severe heart disease, an earlier stroke, smoking |
+| Ruptures | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
 
 **Whom to screen, once, with ultrasound**
 
@@ -174,9 +190,9 @@ The hand finds 76% of those above 5 cm, but only 29% of those from 3 to 3.9 cm. 
 | **Men** | Over 65 who ever smoked, over 55 with a relative who had one | 65 to 74 who smoke or ever smoked: in the basic basket.<br>Man or woman with a parent, sibling or child who had one: ask for a referral |
 | **Women** | At 65 who ever smoked or have such a relative | Man or woman with a parent, sibling or child who had one: ask for a referral |
 
-ESC 2024 recommends screening first-degree relatives of AAA patients (especially siblings) from 50, and screening may be considered in men from 75 and in women from 75 who smoke or have hypertension.
-
 In the exam answer by the book. In your clinic order by the Israeli column.
+
+ESC 2024 recommends screening first-degree relatives of AAA (abdominal aortic aneurysm) patients (especially siblings) from 50, and screening may be considered in men from 75 and in women from 75 who smoke or have hypertension.
 
 **How often an ultrasound, and when to repair**
 
@@ -190,6 +206,8 @@ In the exam answer by the book. In your clinic order by the Israeli column.
 
 The book says **above** 5.5 cm and above 5 cm, the newer American guideline **from** 5.5 cm and from 5.0 cm.
 
+An aneurysm grows by 0.1 to 0.4 cm a year on average.
+
 **Why these limits:** 1% to 2% of the patients die from a planned repair, and 45% to 50% from an operation after it ruptured<span class="study-source-link"> (Harrison p. 2169)</span>.
 
 **How many rupture in a year**
@@ -202,19 +220,13 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | 6.0 to 6.9 cm | 11% to 22% |
 | Above 7 cm | 30% |
 
-**What makes an aneurysm form, grow and rupture**
+**With a small aneurysm he goes on** walking, swimming and cycling: effort does not rupture it. He stops smoking, and his blood pressure goes below 130/80.
 
-| It | More likely with |
-| --- | --- |
-| Forms | Smoking, high age, male sex, a parent, sibling or child who had one, coronary disease, atherosclerosis, high cholesterol, hypertension, Marfan or Ehlers-Danlos syndrome |
-| Grows | High age, severe heart disease, an earlier stroke, smoking |
-| Ruptures | Female sex, a large size at the start, a low FEV1, smoking now, hypertension |
+A beta-blocker or doxycycline does not slow the aneurysm down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
 
-**With a small aneurysm he goes on** walking, swimming and cycling: effort does not rupture it. He stops smoking, and his blood pressure goes below 130/80. A beta-blocker or doxycycline does not slow it down. A statin and an antiplatelet drug he gets for his arteries, not for the aneurysm.
+**The graft through the groin (EVAR, endovascular aneurysm repair) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit, renal arteries that are involved or a complex pelvic anatomy.
 
-**The graft through the groin (EVAR) comes first in old age:** less pain, home earlier, fewer deaths in the first month. Later the results are equal. Open surgery is for a neck that does not fit, renal arteries that are involved or a complex pelvic anatomy.
-
-**After it:** CT after 1 month, then ultrasound once a year if nothing leaks and it does not grow<span class="study-source-link"> (ACC/AHA, 2022)</span>.
+**After the graft through the groin:** CT after 1 month, then ultrasound once a year if nothing leaks and it does not grow, with a CT or MRI every 5 years<span class="study-source-link"> (ACC/AHA, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1214">Hazzard pp. 1214–1216</a>; American aortic guideline, 2022; ESC 2024; Harrison 22e, p. 2169; Maccabi, 2026; Israeli Society for Vascular Surgery.</p>
 
@@ -226,17 +238,19 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 **How often:** 21.2% of men and 12.0% of women above 50 have weak leg veins (chronic venous insufficiency).
 
+**It is the veins** when the legs are heavy and swollen in the evening and thin in the morning, the skin above the ankle is brown and hard, and the foot itself is not swollen. Ask about an old clot in the leg. Think of heart failure and of a chair in which he also sleeps.
+
 **The letters on the report (CEAP)**
 
 - **C0:** nothing to see or feel
-- **C1:** spider veins. **C2:** varicose veins
+- **C1:** spider veins
+- **C2:** varicose veins
 - **C3:** edema
 - **C4:** the skin has changed: brown, eczema, or hard and white
-- **C5:** an ulcer that healed. **C6:** an open ulcer
+- **C5:** an ulcer that healed
+- **C6:** an open ulcer
 
-**It is the veins** when the legs are heavy and swollen in the evening and thin in the morning, the skin above the ankle is brown and hard, and the foot itself is not swollen. Ask about an old clot in the leg. Think of heart failure and of a chair in which he also sleeps.
-
-**First the arteries: feel the pulses, and measure the ABI when they are weak.** Below 0.8 is usually taken as the limit: no strong compression.
+**Before compression. First the arteries: feel the pulses, and measure the ABI when they are weak.** Below 0.8 is usually taken as the limit: no strong compression.
 
 **Then legs up, and a stocking or a bandage:** 20 to 30 mm Hg for varicose veins, 30 to 40 mm Hg for an ulcer. With good arteries 90% of the ulcers heal, if he really wears it.
 
@@ -263,7 +277,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Claudication: artery or spine | Arteries: it eases within 10 minutes of standing still.<br>Spine: it takes 15 minutes to hours to ease, and leaning forward relieves it. | <span class="study-source-link"><a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2024, 2021</span> |
-| Ankle-brachial index (ABI) | 0.90 or less is abnormal. 1.00 to 1.40 is normal.<br>Over 1.40 the arteries do not compress: use the toe-brachial index, abnormal at 0.70 or less. | <span class="study-source-link"><a href="?chapter=78#p1210">p. 1210</a>, 2024 American PAD guideline</span> |
+| Ankle-brachial index (ABI) | 0.90 or less is abnormal. 0.91 to 0.99 is borderline. 1.00 to 1.40 is normal.<br>Over 1.40 the arteries do not compress: use the toe-brachial index, abnormal at 0.70 or less. | <span class="study-source-link"><a href="?chapter=78#p1210">p. 1210</a>, 2024 American PAD guideline</span> |
 | First treatment of claudication | Stop smoking.<br>Walk past the pain for as long as is safe: supervised, 30 minutes, three times a week.<br>Angioplasty of a short lesion only if conservative care fails. | <span class="study-source-link"><a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1211">p. 1211</a>, <a href="?chapter=78#p1212">p. 1212</a></span> · <span class="exam-chip">2024, 2021</span> |
 | Statin after 75 | With established peripheral arterial disease (PAD), treat at any age.<br>For primary prevention it is uncertain. | <span class="study-source-link"><a href="?chapter=74#p1141">Ch. 74, p. 1141</a></span> · <span class="exam-chip">2022</span> |
 | Statin in diabetes, age 40 to 75 | No cardiovascular disease: at least a moderate-intensity statin, LDL below 100 mg/dL.<br>With another risk factor or 10-year risk of 10% or more: high intensity, below 70. | <span class="study-source-link">ADA Standards of Care, Section 10, 2027</span> · <span class="exam-chip">2022</span> |
@@ -281,15 +295,17 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Abdominal aortic aneurysm: repair | Over 3 cm in men is an aneurysm (AAA).<br>Repair over 5.5 cm, or 5 cm in women. Repair too if it grows over 0.5 cm in 6 months.<br>New symptoms call for a new scan.<br>The usual growth is 0.1 to 0.4 cm a year. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
+| Abdominal aortic aneurysm: size and growth | Over 3 cm in men is an aneurysm (AAA).<br>The usual growth is 0.1 to 0.4 cm a year. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
+| Abdominal aortic aneurysm: repair | Repair over 5.5 cm, or 5 cm in women. Repair too if it grows over 0.5 cm in 6 months.<br>New symptoms call for a new scan. | <span class="study-source-link"><a href="?chapter=78#p1214">p. 1214</a>, <a href="?chapter=78#p1215">p. 1215</a></span> |
 | Aneurysm imaging intervals | 3.0 to 3.9 cm: every 3 years. 4.0 to 4.9 cm: every 12 months. 5.0 to 5.4 cm: every 6 months.<br>In women, every 6 months from 4.5 cm. | <span class="study-source-link"><a href="?chapter=78#p1215">p. 1215</a>, American aortic guideline, 2022</span> |
-| Follow-up after endovascular repair | CT at 1 month, then duplex every year if there is no endoleak and the sac has not grown. | <span class="study-source-link">American aortic guideline, 2022</span> |
+| Follow-up after endovascular repair | CT at 1 month, then duplex every year if there is no endoleak and the sac has not grown.<br>CT or MRI again every 5 years. | <span class="study-source-link">American aortic guideline, 2022</span> |
 
 ### Leg veins
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Chronic venous disease | Hemosiderin staining of the lower legs: order venous duplex. Superficial reflux counts from 0.5 seconds.<br>Stockings: 20 to 30 mmHg for varicose veins, 30 to 40 for ulcers. Check the arteries first. | <span class="study-source-link"><a href="?chapter=78#p1216">p. 1216</a>, <a href="?chapter=78#p1217">p. 1217</a>, Harrison 22e, p. 2181</span> · <span class="exam-chip">2026</span> |
+| Chronic venous disease: the test | Hemosiderin staining of the lower legs: order venous duplex.<br>Superficial reflux counts from 0.5 seconds. | <span class="study-source-link"><a href="?chapter=78#p1216">p. 1216</a>, <a href="?chapter=78#p1217">p. 1217</a></span> · <span class="exam-chip">2026</span> |
+| Chronic venous disease: compression | Check the arteries first.<br>Stockings: 20 to 30 mmHg for varicose veins, 30 to 40 for ulcers. | <span class="study-source-link"><a href="?chapter=78#p1217">p. 1217</a>, Harrison 22e, p. 2181</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=78#p1209">Hazzard pp. 1209–1217</a>; <a href="?chapter=74#p1141">Hazzard ch. 74, p. 1141</a> (statins &gt;75 yr); ADA Standards of Care Section 10, 2027 (diabetes statin age 40–75 yr); 2024 American PAD guideline (ABI/TBI); Harrison 22e, p. 2181 (venous compression)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ee6477061bffbce186548a21,mcq-2cae81434ec4479d828221ef,mcq-0248cf414c0e282383f0c986,mcq-8c6249eede6e862a64792745,mcq-8c2e249d7c54762ff2a08ac6,mcq-f2e44734c8fb8cb63c290f7f">Asked 6x · 2026, 2024, 2023, 2022, 2021</a></p>
@@ -304,7 +320,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 - **Bedside pulse localization:** Pulse palpation localizes the level of arterial disease—absent femoral pulses indicate **aortoiliac** disease, preserved femoral with absent popliteal pulses indicate **superficial femoral artery** disease, and preserved popliteal with absent tibial pulses indicate **tibial** arterial disease.
 - **Occult CAD and targeted screening:** Angiographic studies find **CAD in up to 90%** of patients with PAD—often asymptomatic because claudication limits exertion—making thorough cardiac assessment essential at diagnosis. Although population screening is not cost-effective, targeted ABI screening may benefit selected groups: age **>70 years**, current or former smokers, diabetes, abnormal pulse exam, or other established cardiovascular disease.
 - **ABI technique, diabetic caveat, and imaging limits:** Measure resting ABI using a **10–12 cm cuff** just above the ankle over the posterior tibial and dorsalis pedis arteries (Fig. 33.7). Nonvascular exertional leg pain shows normal ankle pressures at rest and after exercise; in asymptomatic or atypical PAD, a reduced ABI predicts shorter 6-minute walk distance, slower gait speed, and future cardiovascular events. <br><br>In diabetes, stiff vessels can yield a falsely normal ABI (**≥0.90 and <1.3**), so assess great-toe **TBI** (threshold **<0.70**, limited evidence). <br><br>Duplex ultrasound evaluates only femoral and distal vessels (not the iliac system), heavy plaque calcium in diabetic tibial vessels can obscure CTA contrast, and **CO₂ angiography** can reduce or eliminate iodinated contrast in CKD or contrast allergy.
-- **Arterial ulcers and strict contraindication to debridement:** Arterial ulcers typically form on the toes and anterior, dorsal, or lateral foot as "punched-out," well-demarcated lesions with a pale necrotic base, cool hairless shiny skin, and thickened opaque toenails (Fig. 33.6). **5-year mortality** after an arterial ulcer diagnosis reaches **up to 55%**, and in octogenarians CLTI frequently represents a terminal event regardless of intervention. <br><br>Avoid **all nicotine products** (potent vasoconstrictors). **Any debridement of an arterial ulcer is contraindicated** because ischemic tissue cannot heal and debridement worsens ischemia and enlarges the ulcer; prompt revascularization is the only effective path to healing, while evidence for topical dressings, pentoxifylline, cilostazol, or prostaglandins for arterial ulcer healing is limited or insufficient.
+- **Arterial ulcers: open the artery first, debride first only an infected foot.** They typically form on the toes and the front, top or sides of the foot. They are "punched-out," well-demarcated lesions with a pale necrotic base, on cool hairless shiny skin, and the toenails are thickened and opaque<span class="study-source-link"> (Ham's, Fig. 33.6)</span>.<br><br>**5-year mortality** after an arterial ulcer diagnosis reaches **up to 55%**, and in octogenarians CLTI frequently represents a terminal event regardless of intervention.<br><br>Avoid tobacco and nicotine (potent vasoconstrictors), except nicotine replacement to stop smoking<span class="study-source-link"> (ACC/AHA, 2024)</span>.<br><br>**Do not debride an arterial ulcer without infection before the artery is opened,** because ischemic tissue cannot heal and debridement worsens ischemia and enlarges the ulcer.<br><br>**An infected foot is the exception:** antibiotics and debridement without delay<span class="study-source-link"> (ACC/AHA, 2024)</span>. Prompt revascularization is the only effective path to healing, while evidence for topical dressings, pentoxifylline, cilostazol, or prostaglandins for arterial ulcer healing is limited or insufficient.
 - **Exercise benchmark and BEST-CLI trial:** Never revascularize claudication solely to prevent limb loss, as procedural complications can precipitate amputation. Consistent walking (**30 min 3×/week**) can double or triple maximal walking distance with outcomes comparable to iliac angioplasty and stenting. <br><br>In the **BEST-CLI trial** of critical limb ischemia with wounds, **surgical bypass** reduced major adverse limb events or death compared with an endovascular-first strategy when an **adequate single-segment great saphenous vein** was available; outcomes were similar when adequate vein conduit was lacking. Complex disease may also be treated with **hybrid** open-plus-endovascular procedures to reduce physiologic stress.
 
 <figure><img src="hams8e_ch33_figure-33-6_1baafe03.webp" alt="Figure 33.6"><figcaption>Arterial toenails with ischemic changes (Ham's 8e, Fig. 33.6, p. 346)</figcaption></figure>
@@ -324,7 +340,7 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 | **Asymptomatic repair threshold** | Considers asymptomatic CEA above **70%–80%** stenosis if 30-day risk **<3%** and life expectancy **>5 years** | States surgical correction for **70%–99%** asymptomatic stenosis and accepts 30-day stroke/death risk **≤3%** for **>60%** stenosis with life expectancy **>5 years** |
 
 - **Exam, imaging caveats, and surveillance:** Up to **90%** of patients with cerebrovascular disease have concurrent cardiovascular disease, and absence of a carotid bruit does **not** exclude significant stenosis. **MRA** tends to **overestimate** stenosis severity and is limited by cost, availability, and ferrous implants (though many centers now use MRI protocols for pacemakers and ICDs), so reserve it for suspected stroke with intracranial imaging or severe iodinated contrast allergy. Before a carotid intervention, most patients need both duplex and CT angiography. When CT angiography is not possible, two duplex scans are done by different examiners (Israeli Society for Vascular Surgery). <br><br>While the **USPSTF** advises against population screening, Ham's notes selected adults **>60 years** with risk factors (hypertension and CAD, current smoking, first-degree relative with stroke, or planned CABG) may be considered. After revascularization, obtain **postoperative duplex ultrasound within 30 days** (plus contralateral monitoring if >50% stenosis), followed typically by yearly duplex surveillance.
-- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone. <br><br>**TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons. <br><br>Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**; use **dual antiplatelet therapy** (aspirin plus clopidogrel) for symptomatic noncardioembolic carotid stroke/TIA, whereas combination therapy showed **no benefit** in asymptomatic carotid stenosis.
+- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone.<br><br>**TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons.<br><br>Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**. Use **dual antiplatelet therapy** (aspirin plus clopidogrel) after a noncardioembolic carotid TIA or minor stroke for only **21 days**, then one drug alone, when no operation or stent is planned<span class="study-source-link"> (ESVS, 2023)</span>. Combination therapy showed **no benefit** in asymptomatic carotid stenosis.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 592–595</p>
 
@@ -354,9 +370,9 @@ The book says **above** 5.5 cm and above 5 cm, the newer American guideline **fr
 
 **היצרות בעורק התרדמה.** דופלקס מאפשר להעריך את דרגת ההיצרות ולעקוב אחריה. לקראת התערבות, בדיקת CTA מסייעת לאמת את ההיצרות ולהגדיר את האנטומיה. כאשר CTA אינה אפשרית, האיגוד מתאר שימוש בשתי בדיקות דופלקס בידי בודקים שונים. [הר״י, היצרות בעורקי התרדמה, סעיף ״איך מאבחנים היצרות בעורקי התרדמה?״](https://israelivascular.ima.org.il/ViewContent.aspx?CategoryId=11874).
 
-**אי־ספיקה ורידית.** בדף ההדרכה לדליות מוצעים הגבהת הרגליים בזמן מנוחה והתאמת אורך גרב הלחץ למיקום המחלה. כאב או נפיחות הפוגעים באיכות החיים וכיב ורידי שמתקשה להחלים הם סיבות להערכת התאמה להתערבות. [הר״י, דליות, סעיפי הטיפול השמרני וההתוויות לטיפול](https://israelivascular.ima.org.il/ViewContent.aspx?CategoryId=11873).
-
 **סקר למפרצת אבי העורקים בבטן.** מפרצת עלולה להתגלות במקרה לפני הופעת כאב. הר״י מציעה לפנות לרופא המשפחה לצורך הערכת הסיכון והפניה לאולטרסאונד, לרבות כשיש קרוב משפחה מדרגה ראשונה עם מפרצת. במכבי מופיעה בסל הבסיסי בדיקת אולטרסאונד אחת לגברים בני 65–74 שמעשנים או עישנו בעבר. זו זכאות לבדיקת סקר. תדירות המעקב אחרי מפרצת שכבר אובחנה נקבעת לפי הממצאים. [הר״י, מפרצת תוך־בטנית, ״כיצד מאבחנים?״ ושאלות נפוצות](https://israelivascular.ima.org.il/ViewContent.aspx?CategoryId=9068) · [מכבי, תנאי הזכאות, 29.07.2026](https://www.maccabi4u.co.il/eligibilites/2132/).
+
+**אי־ספיקה ורידית.** בדף ההדרכה לדליות מוצעים הגבהת הרגליים בזמן מנוחה והתאמת אורך גרב הלחץ למיקום המחלה. כאב או נפיחות הפוגעים באיכות החיים וכיב ורידי שמתקשה להחלים הם סיבות להערכת התאמה להתערבות. [הר״י, דליות, סעיפי הטיפול השמרני וההתוויות לטיפול](https://israelivascular.ima.org.il/ViewContent.aspx?CategoryId=11873).
 
 ## Test yourself
 

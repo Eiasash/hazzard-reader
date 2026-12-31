@@ -12422,7 +12422,7 @@
     "id": "ch61-study-recall-14",
     "chapter": "61",
     "front": "How are rapid eye movement (REM) sleep behavior disorder and depression managed differently in Parkinson disease?",
-    "back": "RBD uses bedroom safety, antidepressant withdrawal, and clonazepam (0.5–2 mg) or melatonin (loss of REM atonia); depression uses SSRIs/SNRIs, bupropion, nortriptyline, mirtazapine, or ECT/CBT. (p. 947)",
+    "back": "RBD (loss of REM atonia): make the bedroom safe and withdraw an antidepressant that brings it on. Drugs for RBD: melatonin first, as in Sleep Disorders; clonazepam (0.5–2 mg at bedtime) is the other. The exam credited melatonin for it too. Depression: SSRIs or SNRIs, bupropion, nortriptyline or mirtazapine. CBT and ECT also treat it. With RBD choose with care: SSRIs, venlafaxine and mirtazapine can bring it on, bupropion does not. (p. 947)",
     "questionIds": [],
     "recallKeys": [
       "61s:recall-14"
@@ -12835,43 +12835,17 @@
     "page": 1560
   },
   {
-    "id": "ch99-study-recall-2",
+    "id": "ch99-study-recall-6",
     "chapter": "99",
-    "front": "What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?",
-    "back": "eGFR <60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. [pp. 1562, 1567]",
+    "front": "How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?",
+    "back": "Fasting glucose rises slightly while postchallenge clearance slows dramatically, driven mainly by increased central adiposity and reduced physical activity impairing peripheral insulin sensitivity. (p. 1563)",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-2"
+      "99s:recall-6"
     ],
     "fromRecall": true,
-    "anchor": "p1562",
-    "page": 1562
-  },
-  {
-    "id": "ch99-study-recall-3",
-    "chapter": "99",
-    "front": "Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?",
-    "back": "2019 Endocrine Society: A1C <7.5% (Good), <8.0% (Intermediate), <8.5% (Poor); on insulin, sulfonylureas, or glinides use paired ranges 7.0%–<7.5% (Good), 7.5%–<8.0% (Intermediate), and 8.0%–<8.5% (Poor) to prevent hypoglycemia. (p. 1571)",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-3"
-    ],
-    "fromRecall": true,
-    "anchor": "p1571",
-    "page": 1571
-  },
-  {
-    "id": "ch99-study-recall-4",
-    "chapter": "99",
-    "front": "Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?",
-    "back": "Avoid glyburide; 2023 AGS Beers avoids first/second-line sulfonylureas unless safer agents are precluded, preferring short-acting glipizide over glyburide/glimepiride to prevent prolonged hypoglycemia. (p. 1579)",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-4"
-    ],
-    "fromRecall": true,
-    "anchor": "p1579",
-    "page": 1579
+    "anchor": "p1563",
+    "page": 1563
   },
   {
     "id": "ch99-study-recall-5",
@@ -12887,69 +12861,17 @@
     "page": 1561
   },
   {
-    "id": "ch99-study-recall-6",
+    "id": "ch99-study-recall-3",
     "chapter": "99",
-    "front": "How does normal aging alter fasting versus postchallenge plasma glucose, and what primarily drives age-related insulin resistance?",
-    "back": "Fasting glucose rises slightly while postchallenge clearance slows dramatically, driven mainly by increased central adiposity and reduced physical activity impairing peripheral insulin sensitivity. (p. 1563)",
+    "front": "Which guideline provides Hazzard's Good, Intermediate, and Poor health glycemic framework, and what are the A1C ceilings and floors?",
+    "back": "2019 Endocrine Society: A1C <7.5% (Good), <8.0% (Intermediate), <8.5% (Poor); on insulin, sulfonylureas, or glinides use paired ranges 7.0%–<7.5% (Good), 7.5%–<8.0% (Intermediate), and 8.0%–<8.5% (Poor) to prevent hypoglycemia. (p. 1571)",
     "questionIds": [],
     "recallKeys": [
-      "99s:recall-6"
-    ],
-    "fromRecall": true,
-    "anchor": "p1563",
-    "page": 1563
-  },
-  {
-    "id": "ch99-study-recall-7",
-    "chapter": "99",
-    "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
-    "back": "Lifestyle outperformed metformin in older adults, with reduced progression to diabetes despite only 5%–7% weight loss [pp. 1565–1566]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo [p. 1566].",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-7"
-    ],
-    "fromRecall": true,
-    "anchor": "p1565",
-    "page": 1565
-  },
-  {
-    "id": "ch99-study-recall-8",
-    "chapter": "99",
-    "front": "Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?",
-    "back": "Frontal-lobe executive function; the Endocrine Society screens at diagnosis, then every 2–3 years if normal and after 1 year if borderline, whereas ADA screens at the first visit and yearly, safeguarding self-management. (p. 1568)",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-8"
-    ],
-    "fromRecall": true,
-    "anchor": "p1568",
-    "page": 1568
-  },
-  {
-    "id": "ch99-study-recall-9",
-    "chapter": "99",
-    "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in current ADA guidance?",
-    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Now: primary-prevention statin time to benefit is estimated at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-9"
+      "99s:recall-3"
     ],
     "fromRecall": true,
     "anchor": "p1571",
     "page": 1571
-  },
-  {
-    "id": "ch99-study-recall-10",
-    "chapter": "99",
-    "front": "Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus current ADA guidance?",
-    "back": "Hazzard: pregabalin, gabapentin, duloxetine; ADA puts gabapentinoids, duloxetine and TCAs first and combinations second, with sodium channel blockers in reserve, avoiding opioids/tramadol because toxicity and dependence outweigh benefit. (p. 1573)",
-    "questionIds": [],
-    "recallKeys": [
-      "99s:recall-10"
-    ],
-    "fromRecall": true,
-    "anchor": "p1573",
-    "page": 1573
   },
   {
     "id": "ch99-study-recall-11",
@@ -12978,6 +12900,19 @@
     "page": 1576
   },
   {
+    "id": "ch99-study-recall-4",
+    "chapter": "99",
+    "front": "Which sulfonylurea does Hazzard single out as not recommended in older adults, and what do the 2023 AGS Beers Criteria advise?",
+    "back": "Avoid glyburide; 2023 AGS Beers avoids first/second-line sulfonylureas unless safer agents are precluded, preferring short-acting glipizide over glyburide/glimepiride to prevent prolonged hypoglycemia. (p. 1579)",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-4"
+    ],
+    "fromRecall": true,
+    "anchor": "p1579",
+    "page": 1579
+  },
+  {
     "id": "ch99-study-recall-13",
     "chapter": "99",
     "front": "How does the ADA insulin simplification algorithm handle morning basal insulin, premixed insulin, and small versus large prandial doses?",
@@ -12989,6 +12924,32 @@
     "fromRecall": true,
     "anchor": "p1581",
     "page": 1581
+  },
+  {
+    "id": "ch99-study-recall-9",
+    "chapter": "99",
+    "front": "Why are statins recommended for most older adults with diabetes, and how has the blood pressure target shifted in current ADA guidance?",
+    "back": "Statins benefit within 1–2 years unless end-stage [p. 1571]. Now: primary-prevention statin time to benefit is estimated at 2.5 years. The earlier blood pressure target was <140/90 mm Hg for most older adults with diabetes [p. 1572]. High-risk patients may consider a 130/80 mm Hg target [p. 1572]. Current practice targets BP <130/80 mm Hg for healthy and complex/intermediate groups when safe, reducing vascular events.",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-9"
+    ],
+    "fromRecall": true,
+    "anchor": "p1571",
+    "page": 1571
+  },
+  {
+    "id": "ch99-study-recall-7",
+    "chapter": "99",
+    "front": "In the Diabetes Prevention Program, how did intensive lifestyle intervention compare with metformin in participants older than 60 years?",
+    "back": "Lifestyle outperformed metformin in older adults, with reduced progression to diabetes despite only 5%–7% weight loss [pp. 1565–1566]. Over 3 years, lifestyle cut progression over 70% after age 60 [p. 1566]. Protection persisted during 15 years of follow-up [p. 1566]. Onset was delayed ~4 years compared with placebo [p. 1566].",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-7"
+    ],
+    "fromRecall": true,
+    "anchor": "p1565",
+    "page": 1565
   },
   {
     "id": "ch99-study-recall-14",
@@ -13015,6 +12976,45 @@
     "fromRecall": true,
     "anchor": "p1585",
     "page": 1585
+  },
+  {
+    "id": "ch99-study-recall-2",
+    "chapter": "99",
+    "front": "What eGFR and albuminuria values usually define diabetic kidney disease, and how is persistent albuminuria confirmed?",
+    "back": "eGFR <60 mL/min/1.73 m² or albuminuria ≥30 mg/g creatinine, confirmed on 2 of 3 samples over 3–6 months to exclude transient elevation. [pp. 1562, 1567]",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-2"
+    ],
+    "fromRecall": true,
+    "anchor": "p1562",
+    "page": 1562
+  },
+  {
+    "id": "ch99-study-recall-10",
+    "chapter": "99",
+    "front": "Which diabetic neuropathic pain drug classes are recommended as initial therapy in Hazzard versus current ADA guidance?",
+    "back": "Hazzard: pregabalin, gabapentin, duloxetine; ADA puts gabapentinoids, duloxetine and TCAs first and combinations second, with sodium channel blockers in reserve, avoiding opioids/tramadol because toxicity and dependence outweigh benefit. (p. 1573)",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-10"
+    ],
+    "fromRecall": true,
+    "anchor": "p1573",
+    "page": 1573
+  },
+  {
+    "id": "ch99-study-recall-8",
+    "chapter": "99",
+    "front": "Which cognitive domain is prominently impaired in diabetes, and how do the Endocrine Society and ADA cognitive screening schedules differ?",
+    "back": "Frontal-lobe executive function; the Endocrine Society screens at diagnosis, then every 2–3 years if normal and after 1 year if borderline, whereas ADA screens at the first visit and yearly, safeguarding self-management. (p. 1568)",
+    "questionIds": [],
+    "recallKeys": [
+      "99s:recall-8"
+    ],
+    "fromRecall": true,
+    "anchor": "p1568",
+    "page": 1568
   },
   {
     "id": "ch45-study-recall-1",
@@ -14645,7 +14645,7 @@
     "id": "ch101-study-recall-8",
     "chapter": "101",
     "front": "At what glucocorticoid doses, and with what reported infection risks, did older adults (>75 years) with RA show increased serious-infection rates?",
-    "back": "≤5 mg, >5–10 mg, and >10 mg daily were reported by Hazzard as 20%, 32%, and 47% risk of serious infection vs 13% in nonusers via dose-dependent immunosuppression (see Book quirks regarding crude rates). [p. 1618]",
+    "back": "The higher the daily dose, the more serious infections: 20% at 5 mg or less, 32% at more than 5 to 10 mg, 47% above 10 mg, against 13% without glucocorticoids [p. 1618]. Read these as rates (see Misprints in this chapter).",
     "questionIds": [],
     "recallKeys": [
       "101s:recall-8"
@@ -24977,7 +24977,7 @@
     "id": "ch66-study-3",
     "chapter": "66",
     "front": "Why is an antipsychotic decision particularly consequential in dementia?",
-    "back": "Antipsychotics carry boxed warnings for mortality and cerebrovascular events plus severe Lewy body sensitivity; prioritize nonpharmacologic care, start at 25%–50% dose, and taper. (p. 1028)",
+    "back": "In dementia, antipsychotics carry a boxed warning for mortality and a separate warning for cerebrovascular events. Patients with Lewy body disease are especially at risk of severe reactions to them. Prioritize nonpharmacologic care, start at 25%–50% of the younger adult's dose, and taper. (p. 1028)",
     "questionIds": [],
     "recallKeys": [
       "66s:3"
@@ -27647,7 +27647,7 @@
     "id": "ch37-study-15",
     "chapter": "37",
     "front": "What diagnostic confirmation and baseline contraindication screening are needed before starting testosterone therapy in older men?",
-    "back": "Symptoms plus low morning testosterone on at least two occasions (p. 552). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. A baseline hematocrit of 48–50% needs assessment. Do not start at 54% or higher (Maccabi and EAU, 2026).",
+    "back": "Symptoms plus low morning testosterone on at least two occasions (p. 552). Check cancer history, prostate findings, hematocrit, severe untreated sleep apnea, heart failure, recent vascular events, thrombophilia and fertility plans. Do not start at a baseline hematocrit of 50% or more (Harrison). The EAU (2026) calls 48–50% a relative and 54% or more an absolute contraindication.",
     "questionIds": [],
     "recallKeys": [
       "37s:15"
@@ -28362,7 +28362,7 @@
     "id": "ch56-study-10",
     "chapter": "56",
     "front": "Which neurotransmitter changes explain cholinergic deficits in Alzheimer disease and susceptibility to extrapyramidal drug effects in older adults?",
-    "back": "Basal forebrain cholinergic loss and striatal dopaminergic decline; impaired muscarinic coupling marks Alzheimer disease, whereas D2/dopamine loss heightens antagonist extrapyramidal risk. (p. 842)",
+    "back": "Basal forebrain cholinergic loss and striatal dopaminergic decline. Impaired muscarinic coupling marks Alzheimer disease, whereas D2/dopamine loss may heighten antagonist extrapyramidal risk. (p. 842)",
     "questionIds": [],
     "recallKeys": [
       "56s:10"

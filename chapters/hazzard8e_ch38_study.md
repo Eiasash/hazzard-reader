@@ -87,7 +87,7 @@ Routine evaluation requires only urinalysis, mainly to detect microscopic hematu
 
 | Diagnostic test | Role and key thresholds |
 | :--- | :--- |
-| Postvoiding residual (PVR) | **Not required initially** in mild–moderate LUTS (75th percentile 35 mL; larger in morning).<br>**Check with** complex neurologic disease, unexplained renal impairment,<br>detrusor-impairing drugs (anticholinergics, opioids, calcium channel blockers),<br>or failed empiric therapy<br>If external-sphincter spasm blocks catheterization, instill **intraurethral lidocaine jelly** and wait for relaxation before retrying. |
+| Postvoiding residual (PVR) | **Not required initially** in mild–moderate LUTS (75th percentile 35 mL; larger in morning; NICE agrees). European urologists measure it in every man with LUTS<span class="study-source-link"> (EAU, 2026)</span>.<br>**Check with** complex neurologic disease, unexplained renal impairment,<br>detrusor-impairing drugs (anticholinergics, opioids, calcium channel blockers),<br>or failed empiric therapy<br>If external-sphincter spasm blocks catheterization, instill **intraurethral lidocaine jelly** and wait for relaxation before retrying. |
 | Peak urinary flow rate | Normal flow (> 12 mL/s with voided volume ≥ 150 mL) excludes BOO; low flow does not distinguish obstruction from a weak detrusor |
 | Cystoscopy | Indicated for failed medical therapy, hematuria (especially in smokers), positive cytology, or pelvic pain; do not use to diagnose BOO |
 | Pressure-flow & renal ultrasound | Pressure-flow assesses outlet function during voiding; consider renal ultrasound for new renal impairment (hydronephrosis usually occurs only when PVR > 150 mL) |
@@ -144,7 +144,7 @@ Prostate surgery relieves outlet resistance, so patients with pure obstruction b
 
 Consider urodynamics before prostate surgery in frail older men when excluding DHIC matters. This applies especially to men with **Parkinson disease or spinal cord injury**. Filling cystometry detects involuntary contractions and assesses compliance and contractility.
 
-Pressure-flow voiding studies separate high-pressure, low-flow obstruction from weak-contraction emptying. Postvoiding residual alone cannot identify the cause. Urodynamics is unnecessary initially for mild-to-moderate LUTS, but is recommended if medical therapy fails.
+Pressure-flow voiding studies separate high-pressure, low-flow obstruction from weak-contraction emptying. Postvoiding residual alone cannot identify the cause. Urodynamics is unnecessary initially for mild-to-moderate LUTS, but the book recommends it if medical therapy fails. European urologists do it only in selected men, before surgery or when the cause stays unclear<span class="study-source-link"> (EAU, 2026)</span>.
 
 **Algorithm — preoperative urodynamics in frail men or neurologic disease (p. 562)**
 
@@ -212,21 +212,23 @@ All α-blockers can cause significant hypotension, several interact via cytochro
 
 > Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
+STOPP is stricter: with recurrent falls, symptomatic orthostatic hypotension or an earlier syncope, no α-blocker for the prostate except silodosin<span class="study-source-link"> (STOPP version 3, 2023)</span>.
+
 ### α1-Blockers for rapid relief
 
 Around 70% of prostatic α1 receptors are the α1A subtype. Tamsulosin and silodosin are α1A-selective, whereas alfuzosin is uroselective without subtype selectivity. Terazosin and doxazosin are nonselective. All agents share similar symptom efficacy, though selective agents cause less hypotension.
 
 Start at minimal doses at bedtime, and avoid using them as first-line antihypertensives. Expect 10%–15% trial withdrawal, and even higher rates in routine practice. Silodosin (34-hour half-life) and tamsulosin (15-hour half-life) may permit off-label less-than-daily dosing in frail men.
 
-**סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם.
-
-לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
-
 Acute urinary retention needs urgent catheterization. Starting alfuzosin, tamsulosin, or silodosin before the catheter comes out makes a **trial without catheter** more likely to succeed. In randomized trials, 60% of men on an α1-blocker voided after catheter removal, versus 38% on placebo.
 
 All α1-blockers, especially tamsulosin, can cause **intraoperative floppy iris syndrome (IFIS)**. Stopping the drug does not reliably remove this risk. Alert the cataract surgeon to any current or prior exposure.
 
 > Current practice (not the book): Exam: before planned cataract surgery, warn a man starting an α-blocker about floppy iris and send him to discuss it with the ophthalmologist; now: do not start the α-blocker before the surgery. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
+
+**סחרחורת בתחילת טיפול בטרזוסין.** בעלון טרזוסין אריסטו מצוין שהסיכון לירידת לחץ דם עולה אחרי המנה הראשונה, אחרי העלאת מינון ובחידוש טיפול לאחר הפסקה של יותר מיומיים. העלון מנחה לקום בהדרגה ולבצע מעקב לחץ דם.
+
+לאחר הפסקה כזו מתחילים מחדש במינון של 1 מ״ג בערב ומעלים בהדרגה לפי הנחיית הרופא. לקראת ניתוח קטרקט יש לדווח לרופא העיניים גם על טיפול בטרזוסין בעבר. [עלון טרזוסין אריסטו 2 מ״ג באתר כללית, סעיף 2 ״אמצעי זהירות ואזהרות״, עמ׳ 1–2, וסעיף 3 ״משך הטיפול״, עמ׳ 3–4](https://www.clalit.co.il/he/medical/pharmacy/Documents/terazosin_aristo_heb_novolog.PDF).
 
 ### 5α-Reductase inhibitors for enlarged prostates
 
@@ -252,7 +254,7 @@ Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1
 
 Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
 
-> Current practice (not the book): Exam: for storage symptoms give mirabegron or vibegron only together with an α-blocker; alone they are not effective. Now: either one alone is recommended for moderate-to-severe storage symptoms. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
+> Current practice (not the book): Exam: for storage symptoms give mirabegron or vibegron only together with an α-blocker; alone they are not effective. Now: mirabegron alone is recommended too for moderate-to-severe storage symptoms; for vibegron in men more evidence is awaited. <span class="study-source-link">— EAU male LUTS guideline, 2026</span>
 
 Trials of saw palmetto show no consistent advantage over placebo for moderate-to-severe LUTS; only a hexane extract, with modest benefit at most, is an option for men who want to avoid sexual side effects<span class="study-source-link"> (EAU, 2026)</span>. Several investigational approaches also remain unproven, and injections into the prostate should not be offered<span class="study-source-link"> (EAU, 2026)</span>. Unproven approaches:
 
@@ -319,7 +321,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Prostate symptom score (IPSS) | 0 to 7 is mild, 8 to 19 moderate, 20 to 35 severe.<br>From 8, consider surgery if drugs fail. | <span class="study-source-link"><a href="?chapter=38#p559">p. 559</a>, <a href="?chapter=38#p568">p. 568</a></span> |
-| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
+| Residual volume and flow rate | Residual above 250 to 300 mL means retention: refer promptly.<br>Exam: peak flow above 12 mL/s, with at least 150 mL voided, excludes obstruction. Now: even above 15 mL/s does not<span class="study-source-link"> (EAU, 2026)</span>. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 | Nocturia and nocturnal polyuria | Almost 80% of older men have nocturia.<br>Polyuria means that a third or more of the 24-hour urine is passed during sleeping hours. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 | Overactive but weak bladder | Detrusor hyperactivity with impaired contractility (DHIC): involuntary contractions empty less than a third of the bladder. | <span class="study-source-link"><a href="?chapter=38#p561">p. 561</a></span> |
 | Always wet, hard to start | Overflow from a high residual: hesitancy and dribbling.<br>Anticholinergics can cause it. | <span class="study-source-link"><a href="?chapter=38#p560">p. 560</a></span> · <span class="exam-chip">2024, 2023, 2020</span> |
@@ -331,8 +333,8 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | Drugs that tip into retention | An opioid or an antihistamine such as loratadine: stop it first.<br>Cold tablets with alpha-agonists too. | <span class="study-source-link"><a href="?chapter=38#p564">p. 564</a>, December 2021 exam</span> · <span class="exam-chip">2021</span> |
 | Selective alpha-blockers | Tamsulosin 0.4 to 0.8 mg, silodosin 8 mg, alfuzosin 10 mg a day. They work within 2 to 4 weeks.<br>Watch for orthostatic hypotension. Do not start one before planned cataract surgery: floppy iris. | <span class="study-source-link"><a href="?chapter=38#p565">p. 565</a>, <a href="?chapter=38#p566">p. 566</a></span> |
 | Finasteride and dutasteride | Finasteride 5 mg, dutasteride 0.5 mg a day.<br>The prostate shrinks by up to 30% in 6 months. Symptoms may need 6 to 10.<br>Sexual dysfunction: 8% above placebo. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, biopsy, where screening makes sense. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
-| Tadalafil for urinary symptoms | 5 mg a day. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, and screening makes sense: Exam: biopsy. Now: MRI first<span class="study-source-link"> (EAU, 2026; Harrison 22e, p. 697)</span>. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
+| Tadalafil for urinary symptoms | 5 mg a day. Creatinine clearance 30 to 50: start with 2.5 mg; below 30: not daily<span class="study-source-link"> (label, 2026)</span>. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
 | Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=38#p555">Hazzard pp. 555–570</a>; <a href="?chapter=47#p703">Hazzard Ch. 47, p. 703</a>; Proscar label, 2026; EAU male LUTS guideline, 2026</p>
@@ -353,7 +355,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ### Symptoms, bother and the initial workup
 
-- **Bother-weighted questionnaires and PVR:** In addition to the IPSS, the **ICIQ-MLUTS** (International Consultation on Incontinence Questionnaire for Male LUTS) weights each symptom against its degree of bother to focus therapy on the most troubling complaints. Portable **bladder-scanner PVR** measurement is comparable in accuracy to catheterization.
+**Bother-weighted questionnaires and PVR:** In addition to the IPSS, the **ICIQ-MLUTS** (International Consultation on Incontinence Questionnaire for Male LUTS) weights each symptom against its degree of bother to focus therapy on the most troubling complaints. Portable **bladder-scanner PVR** measurement is comparable in accuracy to catheterization.
 
 <figure><img src="hams8e_ch28_figure-28-1_57cf6537.webp" alt="Figure 28.1"><figcaption>International Prostate Symptom Score (IPSS) questionnaire (Ham's 8e, Fig. 28.1, p. 280)</figcaption></figure>
 
@@ -361,7 +363,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 ### Watchful waiting and indications for referral
 
-- **Structured self-management (LOE A):** Self-management interventions—combining education and reassurance (including reassurance that LUTS usually occur without cancer), lifestyle modification (limiting fluids **2 hours before bedtime**, eliminating caffeine and alcohol, timing diuretics, and planning medication timing during travel), and **bladder retraining** to reverse prematurely short voiding intervals—are often sufficient alone for mild symptoms and complement medication in moderate-to-severe LUTS.
+**Structured self-management (LOE A):** Self-management interventions—combining education and reassurance (including reassurance that LUTS usually occur without cancer), lifestyle modification (limiting fluids **2 hours before bedtime**, eliminating caffeine and alcohol, timing diuretics, and planning medication timing during travel), and **bladder retraining** to reverse prematurely short voiding intervals—are often sufficient alone for mild symptoms and complement medication in moderate-to-severe LUTS.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 281, 283</p>
 
@@ -371,7 +373,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Antimuscarinics with α-blockers** | Combination trials mostly enrolled men with PVR **<200 mL**; antimuscarinics carry retention and cognitive risks | Combined with α-blockers, urinary retention risk is low (**~3%**) when PVR is **<250 mL** (LOE A); antimuscarinic monotherapy has not shown clinical benefit for BPH-LUTS |
+| **Antimuscarinics with α-blockers** | Combination trials mostly enrolled men with PVR **<200 mL**. Antimuscarinics carry retention and cognitive risks. | Combined with α-blockers, urinary retention risk is low (**~3%**) when PVR is **<250 mL** (LOE A). European urologists do not give it above 150 mL<span class="study-source-link"> (EAU, 2026)</span>. Antimuscarinic monotherapy has not shown clinical benefit for BPH-LUTS. |
 | **PDE5 inhibitor + α-blocker on peak flow** | Adding a PDE5 inhibitor adds ~1.7 IPSS points (below clinical threshold) and increases hypotension | Daily tadalafil alone does not improve peak urinary flow, but combining a PDE5 inhibitor with an α-blocker **increased peak flow rate** beyond α-blockers alone |
 
 **Management options for benign prostatic hyperplasia**
@@ -382,10 +384,10 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | **Pharmacologic** | **α1-Blockers:** terazosin, doxazosin, tamsulosin, silodosin, alfuzosin | Dynamic component: relaxes prostate and bladder-neck smooth muscle to lower outlet resistance | All five once-daily agents have equal clinical effectiveness | A |
 | **Pharmacologic** | **5α-Reductase inhibitors:** finasteride, dutasteride | Static component: lowers tissue dihydrotestosterone to shrink prostate volume | Most effective in large prostates (**>40 g** in table; **>30 g** in text); benefits may take up to 6 months | A |
 | **Pharmacologic** | **Combination:** α-blocker + 5-ARI | Slows clinical BPH progression over several years more than monotherapy | Most effective for large prostates (>40 g); higher adverse-effect rate than monotherapy | A |
-| **Pharmacologic** | **Combination:** α-blocker + antimuscarinic | Inhibits bladder muscarinic receptors to relieve frequency, urgency, and nocturia | Low (~3%) urinary retention risk when PVR **<250 mL** | A |
-| **Pharmacologic** | **PDE5 inhibitors** (tadalafil) | Treats LUTS in men with or without erectile dysfunction | Only approved PDE5i for BPH-LUTS; can be combined with α-blockers | A |
+| **Pharmacologic** | **Combination:** α-blocker + antimuscarinic | Inhibits bladder muscarinic receptors to relieve frequency, urgency, and nocturia | Low (~3%) urinary retention risk when PVR **<250 mL**; European urologists do not give it above 150 mL<span class="study-source-link"> (EAU, 2026)</span> | A |
+| **Pharmacologic** | **PDE5 inhibitors** (tadalafil) | Treats LUTS in men with or without erectile dysfunction. | Only approved PDE5i for BPH-LUTS. With α-blockers the blood pressure may fall: the FDA label<span class="study-source-link"> (2026)</span> advises against the pair, European urologists allow it<span class="study-source-link"> (EAU, 2026)</span> | A |
 | **Phytotherapy** | *Serenoa repens*, *Urticae radix*, *Secale cereale*, *Pygeum africanum* | Widely used complementary/alternative preparations | Well tolerated but comparable to placebo | *S. repens*: X; others: C |
-| **Surgery** | TURP, TUIP, open/simple prostatectomy, microwave thermotherapy, or laser | Removes or expands periurethral prostate tissue to relieve obstruction | Broadly equivalent clinical efficacy; indicated for obstruction complications (recurrent UTIs, hematuria, bladder stones, renal insufficiency) | A |
+| **Surgery** | TURP, TUIP, open/simple prostatectomy, microwave thermotherapy (abandoned now: AUA, 2023; NICE CG97), or laser | Removes or expands periurethral prostate tissue to relieve obstruction. | Broadly equivalent clinical efficacy, but complication rates differ. Microwave thermotherapy is inferior to TURP. Indicated for obstruction complications (recurrent UTIs, hematuria, bladder stones, renal insufficiency). | A |
 
 - *LOE grades:* **A** = supported by ≥1 high-quality RCT; **C** = case series or lower-quality cohort/case-control studies; **X** = evidence supports treatment being ineffective or harmful.
 - **OAB therapy in men:** **Beta-3 agonists** (e.g., mirabegron) as monotherapy show similar efficacy to antimuscarinics with lower rates of dry mouth, constipation, and urinary retention. For inadequate monotherapy response, **solifenacin 5 mg + mirabegron 25 or 50 mg** improves efficacy (with expected antimuscarinic side effects). Patients refractory to both classes can be referred for **intradetrusor onabotulinumtoxin A**.
@@ -403,7 +405,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | --- | --- | --- |
 | **Simple prostatectomy gland size** | Cited for glands **>60 mL** (current guidelines >80 mL) | Reserved for large (**>80–150 g**) to very large (**>150 g**) prostates; robot-assisted techniques reduce incisional morbidity, stay, and ED risk |
 
-- **Procedure nuances:** Surgeons prefer **bipolar TURP** for larger glands because isotonic irrigation eliminates dilutional hyponatremia (TUR syndrome). **TUIP** (glands ~30 g) lowers retrograde ejaculation risk but has higher secondary-procedure rates. <br><br>**Prostatic urethral lift (PUL)** retracts the lateral lobes—a **protruding medial lobe is a contraindication**—preserves erectile and ejaculatory function, and does **not** preclude future surgery such as TURP. <br><br>Ham's, citing the AUA guideline<span class="study-source-link"> of 2021</span>, keeps **prostatic artery embolization** to clinical trials; European guidance now offers it, as a weak recommendation, to men with moderate to severe symptoms who want a minimally invasive option and accept a less good result than transurethral resection<span class="study-source-link"> (EAU male LUTS guideline, 2026)</span>.
+**Procedure nuances:** Surgeons prefer **bipolar TURP** for larger glands because isotonic irrigation eliminates dilutional hyponatremia (TUR syndrome). **TUIP** (glands ~30 g) lowers retrograde ejaculation risk but has higher secondary-procedure rates. <br><br>**Prostatic urethral lift (PUL)** retracts the lateral lobes—a **protruding medial lobe is a contraindication**—preserves erectile and ejaculatory function, and does **not** preclude future surgery such as TURP. <br><br>Ham's, citing the AUA guideline<span class="study-source-link"> of 2021</span>, keeps **prostatic artery embolization** to clinical trials; European guidance now offers it, as a weak recommendation, to men with moderate to severe symptoms who want a minimally invasive option and accept a less good result than transurethral resection<span class="study-source-link"> (EAU male LUTS guideline, 2026)</span>.
 
 <p class="section-sources">Sources: Ham's 8e, p. 284</p>
 

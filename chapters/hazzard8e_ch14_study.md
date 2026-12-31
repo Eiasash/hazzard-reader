@@ -148,7 +148,7 @@ Three perioperative models target surgical older adults at complementary clinica
 
 ### Selecting a hospital-based geriatric care model
 
-Find hospitalized older adults at risk of functional decline, delirium or surgical complications<span class="study-source-link"> (p. 194, 197–200)</span>. Does the patient need an urgent hip fracture operation or a high-risk planned operation?
+Find hospitalized older adults at risk of functional decline, delirium or surgical complications [p. 194, 197–200]. Does the patient need an urgent hip fracture operation or a high-risk planned operation?
 
 **Yes:**
 
@@ -297,7 +297,7 @@ Community and home care models all target high-risk older adults. Separate them 
 
 By contrast, Guided Care embeds one specialized nurse inside primary care practices. The nurse delivers eight chronic care services.
 
-**Matching a community or home-based geriatric model<span class="study-source-link"> (p. 200–203)</span>**
+**Matching a community or home-based geriatric model**<span class="study-source-link"> (p. 200–203)</span>
 
 In an older adult in the community, look at mobility, at who gives primary care, and at the support needed at home. Does the patient keep a primary care physician in an office?
 
@@ -305,8 +305,8 @@ In an older adult in the community, look at mobility, at who gives primary care,
 
 - GRACE (a nurse practitioner and a social worker assess at home, with 12 protocols)
 - CAPABLE (occupational therapist, nurse and handyman, for daily goals)
-- or UCLA ADC (shared care in dementia)
-- For preventing falls, choose STEADI
+- UCLA ADC (shared care in dementia)
+- STEADI (for preventing falls)
 
 **No:**
 
@@ -474,7 +474,9 @@ Successful dissemination aligns spread with organizational mission. It engages e
 | **Analgesic, neurologic & antineoplastic** | NSAIDs, opiates, levodopa, chemotherapeutic drugs |
 | **Other & substances** | Allopurinol, alcohol, nicotine skin patches |
 
-- **Inpatient glycemic control:** Hyperglycemia affects **>70%** of critically ill or cardiac-surgery inpatients aged >65 and roughly **one-third** of general medical-surgical older inpatients. Tight inpatient control yields minimal benefit and high **hypoglycemia** risk (age >65 is high risk), increasing falls, delirium, cognitive decline, length of stay, and hospital mortality. <br><br>Target **140–180 mg/dL** (ADA; Endocrine Society allows **100–180 mg/dL**) for noncritical illness with scheduled **basal-bolus** plus correctional insulin; for new hyperglycemia or non-insulin-treated diabetes, start correctional insulin alone and add scheduled insulin if glucose remains **>180 mg/dL**. Real-time **CGM** is recommended when available for high-hypoglycemia-risk insulin-treated inpatients. <br><br>Generally hold **metformin, secretagogues, and thiazolidinediones** in hospital; **SGLT2 inhibitors** are used for heart failure but not solely for inpatient diabetes, while **DPP-4 inhibitors** may suit selected patients.
+- **Inpatient glycemic control:** Hyperglycemia affects **>70%** of critically ill or cardiac-surgery inpatients aged >65 and roughly **one-third** of general medical-surgical older inpatients. Tight inpatient control yields minimal benefit and high **hypoglycemia** risk (age >65 is high risk), increasing falls, delirium, cognitive decline, length of stay, and hospital mortality. <br><br>In noncritical illness the target is **100–180 mg/dL**, if it can be reached without significant hypoglycemia (ADA, 2027, and the Endocrine Society; earlier ADA and Harrison: **140–180 mg/dL**). Give scheduled **basal-bolus** plus correctional insulin.
+
+For new hyperglycemia or non-insulin-treated diabetes, start correctional insulin alone and add scheduled insulin if glucose remains **>180 mg/dL**. Real-time **CGM** is recommended when available for high-hypoglycemia-risk insulin-treated inpatients. <br><br>Generally hold **metformin, secretagogues, and thiazolidinediones** in hospital; **SGLT2 inhibitors** are used for heart failure but not solely for inpatient diabetes, while **DPP-4 inhibitors** may suit selected patients.
 - **Care transition programs and ideal geriatric discharge:** Age **>80**, depression, multimorbidity, longer initial stay, and poor discharge education predict unplanned 30-day readmission (linked in one cohort to **39% vs. 12%** 1-year mortality).
   - **Project BOOST:** Mentorship program using the **8P Screening Tool** to flag post-discharge risk and improve hospitalist–PCP information flow.
   - **Naylor Transitional Care Model:** Master's-prepared advanced practice nurses (APNs) initiate discharge planning in hospital and deliver weekly home visits plus phone support for up to **12 weeks**, improving physical function and QOL while reducing rehospitalizations.

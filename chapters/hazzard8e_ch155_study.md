@@ -14,12 +14,12 @@ This page goes action by action, then through the scales, then the recovery time
 
 **Of the basic actions, bathing goes early and eating goes last.** In a nursing home the order was:
 
-1. bathing
-2. dressing
-3. grooming
-4. toilet
-5. walking
-6. eating
+1. Bathing
+2. Dressing
+3. Grooming
+4. Toilet
+5. Walking
+6. Eating
 
 Among people living at home the order changes with age. Before 75, trouble with dressing is the most common to appear, then transfers. From 75 to 84 it is dressing, then bathing and walking. From 85, bathing and dressing lead. Eating is the least common at every age.
 
@@ -91,6 +91,8 @@ So a patient who fails the five rises may still get up alone from his own chair.
 
 Speeds, the Timed Up and Go and the choice of a cane or walker are in [Mobility Assessment](?chapter=50s&focus=full) and [Rehabilitation](?chapter=55s&focus=full). Here is what the knee needs:
 
+**How far the knee must bend**
+
 | Action | Knee bend |
 |---|---|
 | Walking, also on a slope | less than 90° |
@@ -136,10 +138,10 @@ After a posterior approach some surgeons still set a limit of 90°. Until the li
 
 **What replaces it,** from less to more:
 
-- grab bars by the toilet and the shower: consider them for **every** older adult
-- a tub bench, if he has trouble getting out of the tub
-- a shower chair, if he cannot stand through a shower
-- a level shower instead of the tub
+- Grab bars by the toilet and the shower: consider them for **every** older adult
+- A tub bench, if he has trouble getting out of the tub
+- A shower chair, if he cannot stand through a shower
+- A level shower instead of the tub
 
 **Breathless when he washes or grooms?** Work with raised arms brings on dyspnea in COPD. Exercise that strengthens the arms makes these tasks easier.
 
@@ -215,7 +217,7 @@ Studies differ on the time. In another study 75% of residents gained at least on
 |---|---|---|
 | **Katz** | 6 basic actions, yes or no | **6** is independent, 0 fully dependent |
 | **Barthel** | 10 basic actions and mobility | **100** is independent |
-| **FIM** | 18 items, 5 of them cognitive | **126** is best, 18 is worst |
+| **FIM** | 18 items, 5 of them cognitive.<br>Each item: **7** complete independence · **6** modified independence (an aid, more time or a safety risk) · **5** supervision or setup.<br>**4** does 75% or more himself · **3** does 50 to 74% · **2** does 25 to 49%.<br>**1** does less than 25%. | **126** is best, 18 is worst |
 | **Lawton** | 8 household tasks: telephone, shopping, food, housekeeping, laundry, transport, medicines, money | **8** is independent |
 | **FAST** | Alzheimer disease by lost actions | stage **1** is normal, 7 is worst |
 | **CDR** | 6 areas of dementia, one of them personal care | **0** is normal, 3 is severe |
@@ -280,8 +282,8 @@ Studies differ on the time. In another study 75% of residents gained at least on
 
 Item by item, in another study:
 
-- **mainly in the first 6 months:** eating, grooming, bladder, toilet, transfers, walking
-- **up to 12 months:** bathing, dressing, stairs
+- **Mainly in the first 6 months:** eating, grooming, bladder, toilet, transfers, walking
+- **Up to 12 months:** bathing, dressing, stairs
 
 After two years 86% to 95% were back to their earlier level in eating, grooming and continence. Only **68% to 76%** were back to it in stairs, transfers, walking, dressing, bathing and the toilet.
 

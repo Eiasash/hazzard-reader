@@ -84,7 +84,7 @@ IVIg and plasma exchange (PLEX) work in GBS, CIDP and myasthenia gravis. **Stero
 
 <p data-content-block="how-to-read"><strong>How to read refractory CIDP</strong></p>
 
-- **When CIDP does not respond:** Always evaluate for an **IgG4 nodopathy/paranodopathy** (CNTN1/NF155), **IgM anti-MAG neuropathy**, or **POEMS syndrome** (osteosclerotic myeloma), and exclude vasculitis, SLE, hepatitis, HIV, amyloidosis, diabetes, and lymphoma (pp. 3622–3623).
+**When CIDP does not respond:** Always evaluate for an **IgG4 nodopathy/paranodopathy** (CNTN1/NF155), **IgM anti-MAG neuropathy**, or **POEMS syndrome** (osteosclerotic myeloma), and exclude vasculitis, SLE, hepatitis, HIV, amyloidosis, diabetes, and lymphoma (pp. 3622–3623).
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 458, pp. 3619, 3622–3623; Table 458-2.</p>
 

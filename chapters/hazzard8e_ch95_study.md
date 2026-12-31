@@ -23,8 +23,8 @@ Multiple myeloma is the second most common hematologic malignancy. Of the lympho
 
 Lymphoma is associated with:
 
-- immunosuppression and organ transplantation
-- autoimmune diseases, such as rheumatoid arthritis, lupus, Sjögren syndrome and celiac disease
+- Immunosuppression and organ transplantation
+- Autoimmune diseases, such as rheumatoid arthritis, lupus, Sjögren syndrome and celiac disease
 - HIV, human T-lymphotropic virus type 1, Epstein-Barr virus, hepatitis B and C, *Helicobacter pylori* and human herpesvirus 8
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1492">Hazzard p. 1492</a>, <a href="?chapter=95#p1497">1497</a>, <a href="?chapter=95#p1499">1499</a>; <a href="?chapter=95#p1483">Hazzard p. 1483</a>, <a href="?chapter=95#p1486">1486</a>, <a href="?chapter=95#p1489">1489–1490</a>, <a href="?chapter=95#p1493">1493–1494</a>, <a href="?chapter=95#p1500">1500</a>, <a href="?chapter=95#p1503">1503</a></p>
@@ -39,7 +39,7 @@ Lymphoma is associated with:
 |---|---|---|
 | Infection and low iron | **Anemia of inflammation** | Transferrin saturation is low and ferritin is normal or high: the iron is held in the stores.<br>Treating the underlying disease controls it. |
 | A recent hip operation | **Blood loss** | Red cell size, iron, vitamins, white cells and platelets are normal. |
-| Ferritin below 30 ng/mL | **Iron deficiency** | In inflammation or chronic disease the limits are ferritin below 100 ng/mL (200 on dialysis) and transferrin saturation below 20%. |
+| Ferritin below 30 ng/mL | **Iron deficiency** | In inflammation or chronic disease the limits are ferritin below 100 ng/mL (200 on dialysis) and transferrin saturation below 20%.<br>On hemodialysis iron is given earlier: ferritin 500 or less with saturation 30% or less<span class="study-source-link"> (KDIGO, 2026)</span>. |
 | Large red cells, numb feet | **Vitamin B12 deficiency** | The level is below 200 pg/mL. Metformin is one cause.<br>Folate alone may correct the anemia while the nerve damage goes on. |
 | Large red cells, other counts low | **Myelodysplastic syndrome (MDS)** | Exclude the other causes, then confirm it in the marrow. |
 
@@ -48,6 +48,8 @@ Lymphoma is associated with:
 The full workup of anemia has its own page, [Aging of the Hematopoietic System and Anemia](?chapter=94).
 
 ### Suspected myelodysplastic syndrome
+
+Myelodysplastic syndromes (MDS) are clonal hematopoietic stem-cell disorders marked by **ineffective hematopoiesis**, where blood precursors fail to mature. Peripheral cytopenias occur despite a typically hypercellular bone marrow, although roughly 20% of marrows are hypocellular.
 
 Suspect MDS in older adults with persistent cytopenias, especially **progressive macrocytic anemia** followed by pancytopenia. The smear classically shows hypogranular, hypolobated neutrophils.
 
@@ -59,16 +61,16 @@ First order a complete blood count with differential, reticulocytes, red cell fo
 - Drug reactions, which disturb the marrow for a time, or alcohol toxicity
 - VEXAS syndrome (vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic), when he also has an inflammatory disease
 
-**Bone marrow biopsy with cytogenetic analysis** is required to confirm MDS. About half of patients have abnormal chromosomes, most often 5, 7, 8, 17, or 20.
+**Bone marrow biopsy with cytogenetic analysis** is required to confirm MDS. About half of patients have abnormal chromosomes, most often 5, 7, 8, 17, or 20. For MDS, dysplasia counts from **10%** of the cells of a lineage<span class="study-source-link"> (WHO, 2022)</span>.
 
-For MDS, dysplasia counts from **10%** of the cells of a lineage. A myeloid clone without low counts or a known blood disease is clonal hematopoiesis (CHIP). With lasting, unexplained low counts that meet no defined disease, it is clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
+A myeloid clone without low counts or a known blood disease is clonal hematopoiesis (CHIP). With lasting, unexplained low counts that meet no defined disease, it is clonal cytopenia of undetermined significance (CCUS)<span class="study-source-link"> (WHO, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1484">Hazzard p. 1484</a>, <a href="?chapter=30#p419">Ch. 30 pp. 419–420</a>, <a href="?chapter=94#p1480">Ch. 94 p. 1480</a>; Harrison 22e, pp. 764–765, 767, 769, 807, 816–817; WHO classification of myeloid neoplasms, 2022; Israeli Medical Association iron deficiency guideline, 2025; Halm et al., anemia after hip fracture, 2004</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8b485ecde3675dc9786a734,mcq-e3641c7ad953ca3a3d403746">Asked 2x · 2022, 2020</a></p>
 
 ## Myelodysplastic syndrome: how bad is it, and which drug?
 
-Myelodysplastic syndromes (MDS) are clonal hematopoietic stem-cell disorders marked by **ineffective hematopoiesis**, where blood precursors fail to mature. Peripheral cytopenias occur despite a typically hypercellular bone marrow, although roughly 20% of marrows are hypocellular. It may progress to acute myeloid leukemia (AML).
+Myelodysplastic syndrome may progress to acute myeloid leukemia (AML).
 
 ### Risk score in myelodysplastic syndrome
 
@@ -104,11 +106,15 @@ Up to **3 points** is lower risk, above 3 to **4.5** is intermediate, and above 
 
 **Memory hook:** score bands step by **1.5** (1.5, 3, 4.5, 6), and median survival falls from about **9** years to under **1**: "one and a half points, one step down".
 
-In one prospective study of older adults treated nonintensively, most of them with AML, needing help with activities of daily living (ADLs) and high fatigue independently predicted shorter survival. In another, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation.
+A molecular score (IPSS-M), which adds gene mutations to the revised score, is becoming the standard<span class="study-source-link"> (Harrison 22e, p. 817, 2025)</span>.
+
+### Function and frailty in myelodysplastic syndrome
+
+In one prospective study of older adults treated nonintensively, most of them with AML, needing help with activities of daily living (ADLs) and high fatigue independently predicted shorter survival.
+
+In another study, instrumental ADL (IADL) dependence, cognitive impairment, or mobility limitation predicted early treatment discontinuation.
 
 The **Clinical Frailty Scale** ([Figure 8-2, p124](?chapter=8#book-figure-8-2)) and 42-item or 15-item deficit accumulation frailty indices (DAFI) predict survival. More comorbidity goes with shorter survival, whatever the age or disease risk.
-
-A molecular score (IPSS-M), which adds gene mutations to the revised score, is becoming the standard<span class="study-source-link"> (Harrison 22e, p. 817, 2025)</span>.
 
 ### Treatment of myelodysplastic syndrome
 
@@ -123,13 +129,15 @@ A molecular score (IPSS-M), which adds gene mutations to the revised score, is b
 | Lower-risk anemia | Erythropoiesis-stimulating agents (ESAs) | Best response if serum erythropoietin <500 mU/mL, low transfusion burden, and early start |
 | Ringed sideroblasts failing ESAs | Luspatercept | Reduces transfusion needs at low or intermediate risk.<br>Given subcutaneously. |
 | Transfusion-dependent lower-risk | Iron chelation | Start if expected survival >1 year to prevent secondary hemochromatosis |
-| Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Isolated means alone, or with one other change that is not monosomy 7 or a 7q deletion<span class="study-source-link"> (Harrison 22e, p. 815, 2025)</span>.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Adjust even for mild renal impairment. |
+| Isolated `del(5q)` (transfusion-dependent) | Oral lenalidomide | Standard of care.<br>Isolated means alone, or with one other change that is not monosomy 7 or a 7q deletion<span class="study-source-link"> (Harrison 22e, p. 815, 2025)</span>.<br>Suppresses the marrow and raises the risk of thrombosis.<br>Kidneys: the book adjusts it even for mild impairment. The label starts at 60 mL/min: 5 mg a day at 30 to 60, 2.5 mg below 30 without dialysis. |
 | Higher-risk MDS | Hypomethylating agents (HMAs) | Azacitidine improves overall survival, even over age 75.<br>Myelosuppression often worsens for several months before a response shows.<br>Assess azacitidine after at least 4 cycles. |
-| Selected fit older adults | Allogeneic hematopoietic stem cell transplantation (HSCT) | The only cure, for intermediate or higher risk without major comorbidity.<br>Reduced-intensity conditioning is used.<br>The book's table gives 60 to 75 years, its text 60 to 80.<br>Minimal data above age 75. |
-
-Azacitidine also improves quality of life and delays AML. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. It improves blood counts in 30% to 50% of patients. Alemtuzumab, an anti-CD52 antibody, works mainly under age 60 with a favorable score. Transplantation carries high morbidity and mortality.
+| Selected fit older adults | Allogeneic hematopoietic stem cell transplantation (HSCT) | The only cure, for intermediate or higher risk without major comorbidity.<br>Transplantation carries high morbidity and mortality.<br>Reduced-intensity conditioning is used.<br>Age: The book's table gives 60 to 75 years, its text 60 to 80.<br>Minimal data above age 75. |
 
 > Current practice (not the book): Exam: luspatercept only after erythropoietin drugs have failed, in MDS with ringed sideroblasts. Now: also as the first drug in MDS of very low to intermediate risk that needs transfusions. <span class="study-source-link">— Lancet Haematology, 2024; EMA, 2026</span>
+
+Azacitidine also improves quality of life and delays AML. Decitabine reduces transfusions and symptoms without definitive randomized survival benefit. It improves blood counts in 30% to 50% of patients.
+
+Alemtuzumab, an anti-CD52 antibody, works mainly under age 60 with a favorable score.
 
 ### Low counts during treatment
 
@@ -148,21 +156,23 @@ On lenalidomide 10 mg, with at least 100,000 platelets/µL at the start, stop it
 
 Acute myeloid leukemia (AML) presents as marrow failure, with fatigue, dyspnea, bleeding, fever or infection. The blood may show no blasts.
 
+Ask about what can cause AML:
+
+- MDS before it, or Down syndrome
+- Chemotherapy: alkylating agents, topoisomerase inhibitors, nitrosoureas
+- Radiation or benzene
+
 Traditional diagnosis requires **20% or more myeloid blasts** in bone marrow. With 10% to 19% it is still MDS with increased blasts.
 
 > Current practice (not the book): Exam: AML needs 20% or more myeloid blasts in the marrow. Now: some genetic forms are diagnosed at any blast count, for example acute promyelocytic leukemia and *NPM1*-mutated AML. <span class="study-source-link">— WHO, 2022; Harrison 22e, p. 826, 2025</span>
 
+### Outlook in acute myeloid leukemia
+
 Cytogenetic abnormalities are the single strongest prognostic factor in AML. Older adults more often have unfavorable cytogenetics, such as 5q- and 7q- (in MDS a 5q deletion is a good group). Multidrug resistance 1 (MDR1) expression and secondary AML after MDS are also more common.
 
-**Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`.
+**Two groups carry a favorable prognosis:** the core-binding factor leukemias, `inv(16)`, `t(8;21)` and `t(16;16)`, and acute promyelocytic leukemia, `t(15;17)`. **Now** two mutations count too: *NPM1* without *FLT3*-ITD, and in-frame *CEBPA*<span class="study-source-link"> (ELN 2022; Harrison 22e, p. 827)</span>.
 
 The blasts of older adults are less prone to apoptosis after standard induction, and the RAS and TNF pathways are more active (see [cancer and aging](?chapter=88)).
-
-Ask about what can cause AML:
-
-- MDS before it, or Down syndrome
-- chemotherapy: alkylating agents, topoisomerase inhibitors, nitrosoureas
-- radiation or benzene
 
 ### Treatment of acute myeloid leukemia
 
@@ -172,21 +182,21 @@ Age above 75 predicts worse outcomes, but age alone predicts the harm and benefi
 
 Consider supportive care alone for the minority who were already frail, have limited life expectancy apart from the leukemia, or prefer hospice after an informed discussion.
 
+On **geriatric assessment before treatment**, poor cognition or physical performance predicts shorter survival with intensive therapy. With less intensive therapy, dependence in daily activities or more comorbidity does.
+
+The limits were a modified Mini-Mental score (3MS, a scale of 0 to 100) below 77 and a Short Physical Performance Battery (SPPB) below 9. The SPPB tests balance, walking and getting up from a chair: [Physical function](?chapter=50s&focus=full).
+
 **AML induction regimens and maintenance by patient fitness**
 
 | Patient group | Recommended regimen | Key evidence and maintenance |
 |---|---|---|
-| Fit, minimal comorbidity | With favorable or intermediate risk: anthracycline plus cytarabine.<br>Add midostaurin if *FLT3* is mutated. | In remission: reduced-intensity allogeneic stem cell transplantation, or oral azacitidine if he is not a candidate. |
+| Fit, minimal comorbidity | With favorable or intermediate risk: anthracycline plus cytarabine.<br>Add midostaurin if *FLT3* is mutated. | In remission, if the risk is **not favorable**: reduced-intensity allogeneic stem cell transplantation, or oral azacitidine if he is not a candidate.<br>Favorable risk: more cytarabine instead<span class="study-source-link"> (Harrison 22e, p. 831)</span>. |
 | Secondary AML (aged 60–75 years) | Liposomal cytarabine–daunorubicin (CPX-351) | It improved survival in AML after MDS or cancer treatment. |
 | Unfit for strong treatment | Azacitidine, decitabine, or low-dose cytarabine plus venetoclax. | Adding venetoclax gives more remissions and longer survival, but also more low counts and infections. |
 
 The trial of venetoclax counted as unfit everybody from age 75. At 60 to 74 it took patients with heart failure, a creatinine clearance of 30 to 45 mL/min, lung disease or another limiting illness.
 
-Half were alive after 14.7 months with it, and after 9.6 months on azacitidine alone.
-
-On **geriatric assessment before treatment**, poor cognition or physical performance predicts shorter survival with intensive therapy. With less intensive therapy, dependence in daily activities or more comorbidity does.
-
-The limits were a modified Mini-Mental score (3MS, a scale of 0 to 100) below 77 and a Short Physical Performance Battery (SPPB) below 9. The SPPB tests balance, walking and getting up from a chair: [Physical function](?chapter=50s&focus=full).
+Half were alive after 14.7 months with it (venetoclax plus azacitidine), and after 9.6 months on azacitidine alone.
 
 Test for mutations: with an *IDH1* R132 mutation, patients with newly diagnosed AML who are unfit for standard induction can start ivosidenib plus azacitidine<span class="study-source-link"> (EMA, 2026)</span>. Relapsed or refractory AML with an *FLT3* mutation can be treated with oral gilteritinib<span class="study-source-link"> (EMA, 2026)</span>.
 
@@ -215,9 +225,13 @@ Suspect chronic lymphocytic leukemia (CLL) in a well patient with many mature ly
 
 Because marked lymphocytosis lowers the neutrophil percentage, always calculate the absolute neutrophil count (ANC). For example, 11% neutrophils at a WBC of 31.2 × 10³/µL equals 3,432/µL, not neutropenia.
 
-**B-cell CLL accounts for over 95% of cases.** Diagnosis requires 5 × 10⁹/L or more monoclonal B lymphocytes on peripheral-blood flow cytometry.
+### How chronic lymphocytic leukemia is confirmed
 
-CLL cells coexpress CD5, CD20, CD23 and CD43 with weak surface immunoglobulin. The smear shows small mature-appearing lymphocytes and smudge cells. Take a **bone marrow biopsy** only for unexplained cytopenias or before therapy.
+B-cell CLL accounts for over 95% of cases. Diagnosis requires **5 × 10⁹/L or more monoclonal B lymphocytes** on peripheral-blood flow cytometry.
+
+CLL cells coexpress CD5, CD20, CD23 and CD43 with weak surface immunoglobulin. The smear shows small mature-appearing lymphocytes and smudge cells.
+
+Take a **bone marrow biopsy** only for unexplained cytopenias or before therapy.
 
 Exclude mantle cell lymphoma (CD5+, CD23−) using cyclin D1 or FISH for `t(11;14)`; hairy-cell leukemia is CD103++, and CD5 and CD23 are negative.
 
@@ -259,13 +273,15 @@ Therapy for B-cell CLL is generally noncurative and reserved for symptomatic dis
 
 First-line options include oral **Bruton tyrosine kinase (BTK) inhibitors** (ibrutinib or acalabrutinib) or fixed-duration 1-year venetoclax plus obinutuzumab. The BTK inhibitor is continued until the disease progresses.
 
-Chemotherapy with an antibody may be considered in some fit older adults with standard-risk disease who accept more intensive treatment. In patients who are frail or have several chronic diseases, antibody treatment is a reasonable choice. In a trial of patients with other illnesses, **obinutuzumab with chlorambucil** lengthened life compared with chlorambucil alone, and held the disease longer than rituximab with chlorambucil.
+Chemotherapy with an antibody may be considered in some fit older adults with standard-risk disease who accept more intensive treatment. In patients who are frail or have several chronic diseases, antibody treatment is a reasonable choice.
+
+In a trial of patients with other illnesses, **obinutuzumab with chlorambucil** lengthened life compared with chlorambucil alone, and held the disease longer than rituximab with chlorambucil. **Now:** venetoclax with obinutuzumab held it longer still in such patients, 76.2 months against 36.4, and targeted drugs have mostly replaced chemotherapy<span class="study-source-link"> (Harrison 22e, p. 855)</span>.
 
 Ibrutinib increases **bleeding risk**. An anticoagulant or antiplatelet drug raises it further, so weigh its benefits and risks. Concurrent warfarin is generally contraindicated. BTK inhibitors also cause atrial fibrillation, heart failure, and hypertension. With atrial fibrillation and an anticoagulant, consider venetoclax plus obinutuzumab.
 
 > Current practice (not the book): Exam: ibrutinib or acalabrutinib as the first BTK inhibitor. Now: acalabrutinib or zanubrutinib before ibrutinib, because they cause less atrial fibrillation. The trials were in relapsed disease. As first treatment all three seem equally active. <span class="study-source-link">— Harrison 22e, p. 855, 2025</span>
 
-When one of these three fails, **pirtobrutinib** may still work, because it binds BTK at another site<span class="study-source-link"> (Harrison 22e, p. 856)</span>.
+When one of these three (ibrutinib, acalabrutinib, zanubrutinib) fails, **pirtobrutinib** may still work, because it binds BTK at another site<span class="study-source-link"> (Harrison 22e, p. 856)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1490">Hazzard pp. 1490–1492</a>; Harrison 22e, pp. 591, 814–815, 853–856; Imbruvica (ibrutinib) label (FDA), 2025; Jaypirca (pirtobrutinib) label (EMA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d7ef5d7a467c8ade6436f4f5,mcq-bdd5fcf0889facd18a58bee9">Asked 2x · 2024, 2020</a></p>
@@ -320,11 +336,11 @@ Do a **comprehensive geriatric assessment**, because performance status alone ma
 
 The **International Prognostic Index (IPI)** of large B-cell lymphoma gives 1 point for each of five signs:
 
-- age above 60
-- high LDH
-- performance status 2 or more
-- stage III or IV
-- more than 1 place outside the lymph nodes
+- Age above 60
+- High LDH
+- Performance status 2 or more
+- Stage III or IV
+- More than 1 place outside the lymph nodes
 
 With R-CHOP (rituximab, cyclophosphamide, doxorubicin, vincristine and prednisone), 94% are alive after 4 years at 0 points, 80% at 1 or 2, and 53% at 3 to 5.
 
@@ -332,8 +348,7 @@ Other lymphomas have their own score:
 
 - **Follicular (FLIPI):** age above 60, stage III or IV, high LDH, hemoglobin below 12, more than 4 nodal sites
 - **Advanced Hodgkin (IPS):** age above 45, stage IV, male sex, anemia, low albumin, leukocytosis, lymphopenia
-
-  Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
+  - Cut-offs: hemoglobin below 10.5, albumin below 4 g/dL, white cells above 15 thousand, lymphocytes below 600 or below 8% of the white cells.
 
 ## Treatment of lymphoma
 
@@ -350,9 +365,11 @@ Other lymphomas have their own score:
 | Follicular lymphoma, proven transformation | Generally treat as large B-cell lymphoma | Median survival is then under 2 years. |
 | Hodgkin lymphoma, stage I to IIA, in an older patient | ABVD (doxorubicin, bleomycin, vinblastine, dacarbazine) for 2 cycles, then AVD without bleomycin, with or without radiation by place and response | Protects older patients' lungs. |
 
-With R-CHOP 60% to 70% survive. In an old or frail patient a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
+With R-CHOP 60% to 70% survive in diffuse large B-cell lymphoma.
 
-## Newer treatment of large B-cell lymphoma
+In an old or frail patient with large B-cell lymphoma a week of a steroid and one dose of vincristine can come first. In one study this halved the deaths in the first two cycles.
+
+### Newer treatment of large B-cell lymphoma
 
 With an International Prognostic Index of 2 or higher, polatuzumab vedotin may replace the vincristine of R-CHOP<span class="study-source-link"> (Harrison 22e, p. 863, 2025)</span>.
 
@@ -360,21 +377,26 @@ In the book, chimeric antigen receptor (CAR) T cells come after two or more line
 
 Their two dangers are cytokine release syndrome, which can mimic sepsis, and neurotoxicity.
 
-## Follicular lymphoma: when watching ends
+### Follicular lymphoma: when watching ends
 
 **Three threes or one seven:** 3 node sites of at least 3 cm each, or one of at least 7 cm, call for treatment. So does any one of these:
 
-- symptomatic splenomegaly
-- pleural effusion or ascites
-- B symptoms, or neutrophils below 1.0 × 10⁹/L or platelets below 100 × 10⁹/L
-- high LDH or a performance status of at least 1
-- β2-microglobulin of 3 mg/L or more, or more than 5 × 10⁹/L lymphoma cells in the blood
+- Symptomatic splenomegaly
+- Pleural effusion or ascites
+- B symptoms
+- Neutrophils below 1.0 × 10⁹/L or platelets below 100 × 10⁹/L
+- High LDH
+- A performance status of at least 1
+- β2-microglobulin of 3 mg/L or more
+- More than 5 × 10⁹/L lymphoma cells in the blood
 
-Average survival can be longer than 15 years.
+Average survival in follicular lymphoma can be longer than 15 years.
+
+### Follicular lymphoma: transformation
 
 Up to half of patients may transform to aggressive disease, about 3% a year<span class="study-source-link"> (Harrison 22e, p. 865)</span>. Suspect it with rapid nodal growth, new B symptoms, hypercalcemia, high LDH or Ki-67, or higher uptake on PET.
 
-## Advanced Hodgkin lymphoma
+### Advanced Hodgkin lymphoma
 
 Even advanced Hodgkin lymphoma can be cured with chemotherapy. When cure is possible, poor function caused by the lymphoma need not exclude treatment, although the prognosis is usually worse<span class="study-source-link"> (Harrison 22e, p. 558)</span>.
 
@@ -402,7 +424,9 @@ In kidney failure both chains may rise, but their ratio stays close to normal (0
 
 ### MGUS, smoldering or active
 
-**Limits of CRAB and SLiM**
+MGUS (monoclonal gammopathy of undetermined significance) is found in about 3% in the book, and by Harrison in 1% of people above age 50 and up to 10% above age 75.
+
+Limits of **CRAB** (organ damage) and **SLiM** (biomarkers):
 
 - Hypercalcemia: serum calcium >11 mg/dL or >1 mg/dL above the upper limit of normal
 - Renal insufficiency: serum creatinine >2 mg/dL or creatinine clearance <40 mL/min
@@ -417,21 +441,17 @@ Anemia or renal disease explained by iron deficiency or stable diabetic nephropa
 
 | Disorder | Protein and marrow | Organ damage and course |
 |---|---|---|
-| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells. | No CRAB damage and no amyloidosis.<br>About 1% a year progress.<br>Monitor every 6 to 12 months. |
+| Non-IgM monoclonal gammopathy of undetermined significance (MGUS) | Serum M-protein under 30 g/L and under 10% clonal marrow plasma cells.<br>MGUS may show monoclonal protein in the urine. | No CRAB damage and no amyloidosis.<br>About 1% a year progress.<br>Monitor every 6 to 12 months. |
 | Smoldering myeloma | IgG or IgA of at least 30 g/L, or urine M-protein of at least 500 mg in 24 hours, and/or 10% to under 60% marrow cells. | No CRAB damage, SLiM biomarker or amyloidosis.<br>About 50% progress within 5 years.<br>Monitor every 3 to 6 months. |
 | Multiple myeloma (MM) | ≥10% clonal marrow plasma cells (or biopsy-proven plasmacytoma) | Attributable CRAB damage OR ≥1 SLiM biomarker |
 
 **Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions. Cut-offs: protein **30** g/L, marrow **10**%.
 
-MGUS may show monoclonal protein in the urine.
-
 IgM MGUS progresses in 1.5% a year, to Waldenström macroglobulinemia or amyloidosis. Light-chain MGUS progresses in 0.3% a year, to light-chain myeloma or amyloidosis.
 
 ### Follow-up of MGUS and smoldering myeloma
 
-MGUS is found in about 3% in the book, and by Harrison in 1% of people above age 50 and up to 10% above age 75.
-
-The risk of myeloma rises with three findings: a protein other than IgG, an abnormal FLC ratio, and an M-protein above 15 g/L. With all three, 60% progress over 20 years, with none 5%. At higher risk, repeat the electrophoresis, blood count, creatinine and calcium **every 6 months**.
+The risk of myeloma in MGUS rises with three findings: a protein other than IgG, an abnormal FLC ratio, and an M-protein above 15 g/L. With all three, 60% progress over 20 years, with none 5%. At higher risk, repeat the electrophoresis, blood count, creatinine and calcium **every 6 months**.
 
 In MGUS, consider treatment for severe polyneuropathy when the clone is the likely cause, especially if no other cause is found.
 
@@ -446,30 +466,11 @@ In **Waldenström macroglobulinemia**, urgent plasma exchange for symptomatic **
 
 ## Myeloma: protect the bones, then treat
 
-**Bone drug for every patient with lytic lesions at diagnosis**
-
-| The patient has | Give | Watch |
-|---|---|---|
-| No severe kidney impairment | Intravenous pamidronate 90 mg or zoledronic acid 4 mg, once a month for 12 to 24 months, then every 2 to 3 months. | Creatinine<br>Osteonecrosis of the jaw |
-| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg subcutaneously every 4 weeks** | Low calcium |
-
-**Exam:** for a vertebral fracture with lytic lesions, Aredia (pamidronate) was credited. Prolia is denosumab 60 mg every 6 months, the osteoporosis dose.
-
-Give calcium and vitamin D beside these drugs, never instead, and not when calcium is high. Calcitonin works for only 24 to 48 hours, in life-threatening hypercalcemia.
-
-Denosumab can cause severe hypocalcemia, above all with a creatinine clearance below 30 mL/min or dialysis<span class="study-source-link"> (EMA, 2026)</span>. Correct a low calcium first, and check it before the first dose and within two weeks after<span class="study-source-link"> (EMA, 2026)</span>.
-
-A long bone at risk of breaking may be fixed by surgery first, generally with radiation after.
-
-New leg weakness, severe back pain or loss of bladder or bowel control may mean **spinal cord compression**. It needs an emergency MRI, glucocorticoids and local radiation, sometimes after surgical decompression.
-
 ### Symptoms and imaging of myeloma
 
+Bone pain brings three of five patients. Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease.
+
 Excess filtered light chains can injure the proximal tubules and cause Fanconi syndrome, with urinary loss of glucose and amino acids despite normal blood glucose.
-
-Bone pain brings three of five patients.
-
-Multiple punched-out bone lesions suggest myeloma and warrant serum protein studies and bone marrow examination. Low-dose whole-body CT, `¹⁸F-FDG PET-CT`, or whole-body MRI replace skeletal surveys alone. Nuclear bone scans are typically negative in purely lytic bone disease.
 
 ### Stage and outlook of myeloma
 
@@ -477,9 +478,32 @@ The **Revised** International Staging System, now in use, adds LDH and the high-
 
 - **Stage I:** β2-microglobulin below 3.5 mg/L, and albumin 3.5 g/dL or more. Half are alive after 62 months.
 - **Stage II:** neither I nor III. Half are alive after 44 months.
-- **Stage III:** β2-microglobulin above 5.5 mg/L. Half are alive after 29 months.
+- **Stage III:** β2-microglobulin above 5.5 mg/L. Half are alive after 29 months.<br>These three survival figures belong to the older system. Harrison now gives over 8 years for all patients, and 3 to 4 years at high risk<span class="study-source-link"> (22e, pp. 889, 892)</span>.
 
 A frailty score from age above 80, dependence in daily activities and other diseases predicts harm from the treatment, and survival.
+
+### Bone disease in myeloma
+
+**Bone drug for every patient with lytic lesions at diagnosis**
+
+| The patient has | Give | Watch |
+|---|---|---|
+| No severe kidney impairment | Intravenous pamidronate 90 mg or zoledronic acid 4 mg, once a month for 12 to 24 months, then every 2 to 3 months.<br>**Zoledronic acid 4 mg only above 60 mL/min:** 3.5 mg at 50 to 60, 3.3 mg at 40 to 49, 3 mg at 30 to 39<span class="study-source-link"> (label)</span>. | Creatinine<br>Osteonecrosis of the jaw |
+| Severe kidney impairment, below 30 mL/min | No bisphosphonate, but denosumab **120 mg subcutaneously every 4 weeks** | Low calcium |
+
+**Exam:** for a vertebral fracture with lytic lesions, Aredia (pamidronate) was credited. Prolia is denosumab 60 mg every 6 months, the osteoporosis dose.
+
+Give calcium and vitamin D beside these drugs, never instead, and not when calcium is high.
+
+Calcitonin works for only 24 to 48 hours, in life-threatening hypercalcemia.
+
+Denosumab can cause severe hypocalcemia, above all with a creatinine clearance below 30 mL/min or dialysis<span class="study-source-link"> (EMA, 2026)</span>. Correct a low calcium first, and check it before the first dose and within two weeks after<span class="study-source-link"> (EMA, 2026)</span>.
+
+A long bone at risk of breaking may be fixed by surgery first, generally with radiation after.
+
+### Spinal cord compression in myeloma
+
+New leg weakness, severe back pain or loss of bladder or bowel control may mean **spinal cord compression**. It needs an emergency MRI, glucocorticoids and local radiation, sometimes after surgical decompression.
 
 ### Myeloma drugs
 
@@ -489,10 +513,10 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 
 | Drug | Use and kidneys | Harm and prevention |
 |---|---|---|
-| Lenalidomide | Given continuously with dexamethasone, a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
+| Lenalidomide | Given continuously with dexamethasone, a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | Venous thromboembolism, VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
 | Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis: acyclovir/valacyclovir) |
-| Dexamethasone | Low dose: 40 mg once a week | High doses shortened life, by more clots and infections. |
+| Dexamethasone | Low dose: 40 mg once a week, **20 mg above age 75**<span class="study-source-link"> (EMA, 2026)</span> | High doses shortened life, by more clots and infections. |
 | Carfilzomib | For relapsed or refractory disease, as is pomalidomide | Cardiotoxicity, dyspnea and cytopenias |
 
 Existing neuropathy may limit bortezomib. **Lower the dose** when the tingling hurts, or when numb hands stop him cooking or telephoning. **Stop it** when he has both, or can no longer feed or dress himself. When this settles, restart lower, once a week<span class="study-source-link"> (Velcade label)</span>.
@@ -508,18 +532,22 @@ Recommended vaccines: pneumococcal, preferably conjugate, annual influenza, COVI
 
 Think of light-chain (**AL**) amyloidosis with unexplained:
 
-- heart failure
-- nephrotic syndrome, with mostly albumin in the urine
-- peripheral neuropathy
-- a large tongue, or purpura around the eyes
+- Heart failure
+- Nephrotic syndrome, with mostly albumin in the urine
+- Peripheral neuropathy
+- A large tongue, or purpura around the eyes
 
 Congo red staining of a fat-pad aspirate may prove it. If it is negative and the suspicion stands, consider biopsy of the affected organ.
 
-Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma. NT-proBNP, troponin T and FLCs give the stage. With cardiac involvement and raised biomarkers half die within 6 months. With no high-risk sign half live nearly 8 years.
+Mass spectrometry types the deposit, for example as light-chain or transthyretin (ATTR). Only 10% of patients also have myeloma.
+
+NT-proBNP, troponin T and FLCs give the stage. With cardiac involvement and raised biomarkers half die within 6 months. With no high-risk sign half live nearly 8 years.
 
 Treatment aims at the plasma cell clone. Newly diagnosed patients who cannot have a stem cell transplant generally receive daratumumab with cyclophosphamide, bortezomib, and dexamethasone<span class="study-source-link"> (Harrison 22e, p. 898, 2025; EMA, 2026)</span>.
 
 When nerve damage rules out bortezomib, melphalan with dexamethasone or a drug like lenalidomide can take its place. Patients with severe heart failure were left out of most trials<span class="study-source-link"> (Harrison 22e, p. 898)</span>.
+
+### Solitary plasmacytoma
 
 A **solitary plasmacytoma**, most often in the axial skeleton or upper aerodigestive tract, has no CRAB damage. Radiation of about 40 Gy aims at cure.
 
@@ -550,13 +578,13 @@ Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and de
 | Dasatinib | Harm: pleural effusion and pulmonary hypertension |
 | Bosutinib | Harm: gastrointestinal (GI), hepatic, and renal toxicity |
 
-Taking the drug **every day** is critical, with PCR monitoring. When the *BCR::ABL1* level rises, first ask about missed tablets, and repeat the test before you change the drug. Allogeneic transplantation has a minimal role in older chronic-phase patients.
+Taking the drug **every day** is critical, with PCR monitoring. When the *BCR::ABL1* level rises, first ask about missed tablets, and repeat the test before you change the drug.
 
-Asciminib is a further first-line choice where available<span class="study-source-link"> (ELN, 2025)</span>. With a T315I mutation the options are ponatinib or asciminib, and transplantation is seriously considered.
-
-The drug may be stopped in first chronic phase without high Sokal risk, after at least 5 years of treatment and more than 2 to 5 years of deep molecular response, under close PCR monitoring. About half then stay in remission, and at least 80% when the deep response lasted 5 years or more<span class="study-source-link"> (Harrison 22e, p. 841)</span>.
+Asciminib is a further first-line choice where available<span class="study-source-link"> (ELN, 2025)</span>. With a T315I mutation the options are ponatinib or asciminib, and transplantation is seriously considered. Allogeneic transplantation has a minimal role in older chronic-phase patients.
 
 The Sokal score rates the risk at the diagnosis: 60% to 65% of patients are at low risk, 25% to 30% at intermediate and 10% at high risk.
+
+The drug may be stopped in first chronic phase without high Sokal risk, after at least 5 years of treatment and more than 2 to 5 years of deep molecular response, under close PCR monitoring. About half then stay in remission, and at least 80% when the deep response lasted 5 years or more<span class="study-source-link"> (Harrison 22e, p. 841)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1489">Hazzard pp. 1489–1490</a>, <a href="?chapter=95#p1494">1494–1495</a>, <a href="?chapter=96#p1516">Ch. 96 p. 1516</a>; Harrison 22e, pp. 558–559, 561, 565, 567–568, 804, 820–821, 823, 826, 836, 837, 838–839, 841, 844, 852, 860, 862, 893; ELN chronic myeloid leukemia recommendations, 2025; Thiele et al., classification of myeloproliferative neoplasms, 2025; BSH polycythemia vera and secondary erythrocytosis guideline, 2019</p>
 
@@ -599,9 +627,9 @@ Pairs the papers mix up:
 - p53 changes come late in chronic myelogenous leukemia.
 - *BCR::ABL1* is also found in about half of older adults with B-lineage acute lymphoblastic leukemia.
 
-**Exam:** even so, only Burkitt lymphoma with t(8;14) was credited.
+**Exam:** even so, only Burkitt lymphoma with t(8;14) was credited as the right pair of mutation and blood cancer.
 
-Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid leukemia<span class="study-source-link"> (Harrison 22e, p. 567)</span>.
+Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid (myelogenous) leukemia<span class="study-source-link"> (Harrison 22e, p. 567)</span>.
 
 **Other drugs and their targets**
 
@@ -632,7 +660,9 @@ Imatinib blocks the BCR–ABL tyrosine kinase of chronic myeloid leukemia<span c
 
 On bleomycin, a dry cough or breathlessness can be the first sign. Measure lung diffusing capacity before the first dose. Repeated monthly during treatment, it may show damage before symptoms. Harrison advises stopping bleomycin if it falls by at least 25% from baseline<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
 
-Lasting brain damage appears **9 months to 10 years** after radiation, not within days, and it progresses. **Solid tumors** are common second cancers after radiation, often in the treated field. Acute leukemia and MDS follow chemotherapy<span class="study-source-link"> (Harrison 22e, pp. 755–756)</span>.
+Lasting brain damage appears **9 months to 10 years** after radiation, not within days, and it progresses.
+
+**Solid tumors** are common second cancers after radiation, often in the treated field. Acute leukemia and MDS follow chemotherapy<span class="study-source-link"> (Harrison 22e, pp. 755–756)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=95#p1497">Hazzard p. 1497</a>; Harrison 22e, pp. 562–563, 565, 579, 754–756; bleomycin label (FDA), 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-54855672e06bbe4e0da24eee,mcq-07260844643f477f7ea9f8b6">Asked 2x · 2024</a></p>
@@ -660,7 +690,9 @@ Lasting brain damage appears **9 months to 10 years** after radiation, not withi
 | What scores risk in MDS | The revised score (IPSS-R) for myelodysplastic syndromes (MDS) uses cytogenetics, marrow blasts and blood counts.<br>A neutrophil count below 800/µL counts. Splenomegaly does not. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> · <span class="exam-chip">2026, 2024</span> |
 | Red cell support in MDS | An erythropoiesis drug helps most with serum erythropoietin below 500 mU/mL.<br>Transfusion-dependent, lower risk, expected survival over 1 year: start iron chelation. | <span class="study-source-link"><a href="?chapter=95#p1485">p. 1485</a></span> |
 
-Table 95-1 (p. 1485): points for each IPSS-R variable in myelodysplastic syndromes; read platelets and neutrophils in thousands per microliter.
+Points for each IPSS-R variable in myelodysplastic syndromes<span class="study-source-link"> (Table 95-1, p. 1485)</span>.
+
+In Table 95-1 below, read platelets and neutrophils in thousands per microliter.
 
 ![Table 95-1: Revised International Prognostic Scoring System (IPSS) for myelodysplastic syndromes (p. 1485)](hazzard8e_ch95_table95-1_p1485.webp)
 
@@ -697,12 +729,12 @@ Table 95-7 (p. 1491): Rai stages 0 to 4 of chronic lymphocytic leukemia with the
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
 | MGUS, not yet myeloma | Monoclonal gammopathy of undetermined significance: serum M-protein below 30 g/L and clonal plasma cells below 10%.<br>No CRAB damage: calcium, renal, anemia, bone. | <span class="study-source-link">p. 1502, p. 1503</span> · <span class="exam-chip">2023</span> |
-| MGUS follow-up | Every 6 to 12 months. About 1% a year progress. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
+| MGUS follow-up | Book: every 6 to 12 months.<br>Harrison: once a year or less, but every 6 months at higher risk.<br>About 1% a year progress. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503; Harrison 22e, p. 889</a></span> |
 | Smoldering myeloma | M-protein ≥30 g/L, urine ≥500 mg a day, or 10% to under 60% plasma cells, without CRAB damage.<br>Monitor every 3 to 6 months. About 50% progress within 5 years. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a></span> |
 | Active multiple myeloma | Clonal cells 10% or more, plus CRAB damage or a defining biomarker.<br>Biomarkers: cells ≥60%, light-chain ratio ≥100.<br>Or over 1 MRI lesion ≥5 mm. | <span class="study-source-link"><a href="?chapter=95#p1503">p. 1503</a>, IMWG 2014</span> |
-| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1505">p. 1505</a>; Harrison 22e, p. 892</span> · <span class="exam-chip">2021</span> |
+| Myeloma with light chains only | About 20% of cases. Serum protein electrophoresis may miss them.<br>Add serum free light chains and urine immunofixation. | <span class="study-source-link"><a href="?chapter=95#p1501">p. 1501</a></span> · <span class="exam-chip">2025</span> |
+| Bone drugs in myeloma | Pamidronate 90 mg or zoledronic acid 4 mg, intravenously.<br>Zoledronic acid 4 mg only above 60 mL/min, less below, down to 3 mg at 30 to 39<span class="study-source-link"> (label)</span>.<br>Severe renal impairment: denosumab 120 mg subcutaneously. | <span class="study-source-link"><a href="?chapter=95#p1505">p. 1505</a>; Harrison 22e, p. 892</span> · <span class="exam-chip">2021</span> |
 
 ### Myeloproliferative diseases
 

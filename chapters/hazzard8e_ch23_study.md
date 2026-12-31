@@ -121,7 +121,8 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 
 | Screening tool | Older-adult threshold | Key performance and caveats |
 |---|---|---|
-| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40) | ≥5 unhealthy drinking (≥8 adult AUD) | Past-year screen; 3-item AUDIT-Consumption (AUDIT-C, 0–12) uses ≥3 |
+| Alcohol Use Disorders Identification Test (AUDIT; World Health Organization [WHO], 10 items, 0–40). | ≥5 unhealthy drinking in older adults (≥8 in other adults, AUD) | Past-year screen |
+| AUDIT-Consumption (AUDIT-C, 3-item, 0–12) | ≥3 | The short form of the AUDIT |
 | Michigan Alcohol Screening Test–Geriatric Version (MAST-G; 24 yes/no items) | ≥5 (Short MAST-G [SMAST-G] ≥2) | Tailored to late-life stressors; 95% sensitivity, 78% specificity |
 | Comorbidity Alcohol Risk Evaluation Tool (CARET) | Algorithm-based risk | Integrates quantity, alcohol-worsened conditions, interacting drugs, and driving risk; 91% sensitivity, 68% specificity |
 | CAGE (4 items, 0–4) and CAGE Adapted to Include Drugs (CAGE-AID) | ≥1 in older adults and women | 86% sensitivity, 78% specificity for lifetime AUD;<br>misses binge use and cannot distinguish current from past use;<br>CAGE-AID unvalidated in older adults |
@@ -194,7 +195,9 @@ Stay in touch over time. If the patient returns to use, adjust the care and brin
 ### Acute withdrawal care
 Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
-Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
+Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays.
+
+Give thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100). Suspected Wernicke: 500 mg IV at once<span class="study-source-link"> (Harrison 22e, p. 2349)</span>. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
 
 ### Medications for alcohol and opioid use disorders
 Evidence-based medications are severely underutilized in older adults. Approved drugs exist for AUD, opioid use disorder (OUD), and tobacco. However, none have long-term randomized controlled trials (RCTs) exclusively in older adults.
@@ -227,7 +230,7 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
 | Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse. |
-| Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
+| Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days; after methadone or buprenorphine up to 2 weeks<span class="study-source-link"> (label)</span>.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
@@ -256,7 +259,9 @@ Offer all smokers without contraindications behavioral counseling plus at least 
 
 In adult studies (none tested explicitly in older adults), varenicline is the most effective single cessation agent. Varenicline plus NRT is the most effective regimen overall. Dual NRT (patch plus gum or lozenge) beats single NRT.
 
-Starting varenicline before the quit date may increase quit rates. Start it 1 week before: 0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7. Continue with 1 mg twice daily to complete 12 weeks.
+Starting varenicline before the quit date may increase quit rates. Start it 1 week before: 0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7.
+
+Continue with 1 mg twice daily to complete 12 weeks. With a creatinine clearance below 30 mL/min, start with 0.5 mg once daily and do not exceed 0.5 mg twice daily; on hemodialysis, once daily<span class="study-source-link"> (label)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a>; Harrison 22e, pp. 3679–3680 (alcohol withdrawal); US product labels (naltrexone, disulfiram, buprenorphine–naloxone); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_1_1314596121.pdf">Suboxone, 2021</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105624.pdf">Nyxoid, 2024</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline), 2024</a>; <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes">World Health Organization, e-cigarettes, 2024</a></p>
 
@@ -311,13 +316,13 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 3679–3680 (drugs)</span> |
+| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics.<br>Thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100). Suspected Wernicke: 500 mg IV at once. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 2349, 3679–3680 (drugs); NICE CG100</span> |
 | Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Acamprosate | 666 mg three times daily. With creatinine clearance 30 to 50 mL/min, give 333 mg. Avoid below 30. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Disulfiram | Generally avoid in older adults, and avoid with liver or heart disease. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
-| Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all. | <span class="study-source-link">FDA label</span> |
+| Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all.<br>Creatinine clearance below 30 mL/min: 0.5 mg once daily, at most twice daily. On hemodialysis at most once daily. | <span class="study-source-link">FDA label</span> |
 | Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
 
 ### Follow-up
@@ -390,11 +395,11 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **Q3** | Weekly | 3 |
 | **Q3** | Daily or almost daily | 4 |
 
-- *Note on Table 35.2:* Scored **0–12** (positive **≥4** men, **≥3** women); Ham's Q1 omits the 3-point "2–3 times a week" option as printed.
+*Note on Table 35.2:* Scored **0–12** (positive **≥4** men, **≥3** women); Ham's Q1 omits the 3-point "2–3 times a week" option as printed.
 
 **Single Alcohol Screening Question (SASQ) and Alcohol Symptom Checklist**
 
-- *SASQ prompt:* "How many times in the past year have you had (4 for women, or 5 for men) or more drinks in a day?" A response of **≥1** warrants the checklist below (each answered **Yes** or **No**).
+*SASQ prompt:* "How many times in the past year have you had (4 for women, or 5 for men) or more drinks in a day?" A response of **≥1** warrants the checklist below (each answered **Yes** or **No**).
 
 **Alcohol Symptom Checklist**
 
@@ -414,7 +419,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 **NIDA Quick Screen V1.0**
 
-- *Past-year frequency scale:* **Never**, **Once or Twice**, **Monthly**, **Weekly**, or **Daily or Almost Daily**. If "No" to all four categories, reinforce abstinence and complete screening.
+*Past-year frequency scale:* **Never**, **Once or Twice**, **Monthly**, **Weekly**, or **Daily or Almost Daily**. If "No" to all four categories, reinforce abstinence and complete screening.
 
 **NIDA Quick Screen: what to do**
 
@@ -427,7 +432,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 **DSM-5-TR diagnostic criteria for substance use disorder**
 
-- *Threshold:* **≥2** of 11 criteria within **12 months** causing clinically significant impairment or distress (**Mild:** 2–3; **Moderate:** 4–5; **Severe:** ≥6).
+*Threshold:* **≥2** of 11 criteria within **12 months** causing clinically significant impairment or distress (**Mild:** 2–3; **Moderate:** 4–5; **Severe:** ≥6).
 
 **The criteria**
 
@@ -453,7 +458,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Benzodiazepine taper schedule** | Regular use can cause physical dependence (p. 318). This chapter gives no fixed taper schedule. | Reduce by **25%–30%** initially if dose is supratherapeutic, then by **5%–10%** daily, weekly, or monthly guided by withdrawal symptoms (while substituting options such as an SSRI and psychotherapy) |
+| **Benzodiazepine taper schedule** | Regular use without misuse can cause physical dependence<span class="study-source-link"> (p. 318)</span>. This chapter gives no fixed taper schedule. | Reduce by **25%–30%** initially if dose is supratherapeutic, then by **5%–10%** daily, weekly, or monthly guided by withdrawal symptoms (while substituting options such as an SSRI and psychotherapy).<br>**Now:** not daily: 5% to 10% every 2 to 4 weeks, at most 25% every 2 weeks<span class="study-source-link"> (ASAM, 2025)</span> |
 
 - **Treatment goals and severity-matched AUD care:** Although abstinence is associated with better outcomes in AUD, reducing drink quantity or problematic drinking episodes is a reasonable goal for patients unwilling to stop completely. For **mild AUD**, brief motivational counseling plus a mutual help group can be effective; for **moderate-to-severe AUD**, initiate pharmacotherapy alongside CBT or mutual help.
 - **AUD pharmacotherapy nuances:** **Naltrexone** suits patients aiming either for complete abstinence or for reducing heavy drinking. **Acamprosate** modulates GABA and glutamate signaling to ease post-cessation insomnia, restlessness, and anxiety.
@@ -466,7 +471,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **Acamprosate** | Exact mechanism unknown; impacts GABA and glutamate signaling | Reduces insomnia, restlessness, and anxiety associated with alcohol cessation |
 | **Disulfiram** | Inhibits aldehyde dehydrogenase (increases acetaldehyde) | Produces palpitations, stomach pains, and headaches when alcohol is consumed |
 
-- **OUD pharmacotherapy and precipitated withdrawal:** Because **buprenorphine** has high μ-opioid receptor affinity as a partial agonist, starting it while full agonists occupy receptors precipitates uncomfortable withdrawal and lowers adherence; taper the prior opioid and wait for withdrawal symptoms before induction.
+**OUD pharmacotherapy and precipitated withdrawal:** Because **buprenorphine** has high μ-opioid receptor affinity as a partial agonist, starting it while full agonists occupy receptors precipitates uncomfortable withdrawal and lowers adherence; taper the prior opioid and wait for withdrawal symptoms before induction.
 
 **Medications for opioid use disorder**
 
@@ -474,7 +479,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | --- | --- | --- |
 | **Methadone** | Full opioid agonist | Must be prescribed through an opioid treatment program (OTP) or methadone clinic; higher drug–drug interaction and adverse-effect risks in multimorbid older adults |
 | **Buprenorphine** | Partial opioid agonist | Historically limited by specialized training and licensing requirements (barriers removed since 2023); available in primary care |
-| **Naltrexone** | Opioid antagonist | Requires abstinence from all opioids for **≥7 days** before initiation |
+| **Naltrexone** | Opioid antagonist | Requires abstinence from all opioids for **≥7 days** before initiation; after methadone or buprenorphine wait up to 2 weeks<span class="study-source-link"> (naltrexone label)</span> |
 
 - **Smoking cessation dosing and quit schedules:** Reported NRT failure often reflects inadequate dosing—patients smoking **>10 cigarettes/day** may start at a **21 mg/day** transdermal patch and, if still smoking, escalate to **35 mg/day** (21 + 14 mg patches) or **42 mg/day** (two 21 mg patches).
 - Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12).
@@ -484,7 +489,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ### Follow-up and long-term outcomes
 
-- **Long-term mutual recovery support:** Offering secular, skills-based, or gender-specific mutual support groups alongside 12-step programs helps match long-term recovery support to older adults' preferences.
+**Long-term mutual recovery support:** Offering secular, skills-based, or gender-specific mutual support groups alongside 12-step programs helps match long-term recovery support to older adults' preferences.
 
 **Mutual support groups for alcohol use disorder**
 

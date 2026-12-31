@@ -252,7 +252,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 ## Book quirks
 
-- Hazzard p. 258 misprints Care Transitions Intervention (CTI) as "Transitions of Care Intervention" and states both CTI and the Transitional Care Model (TCM) use nurse practitioner home visits, whereas CTI uses a transition coach.
+Hazzard p. 258 misprints Care Transitions Intervention (CTI) as "Transitions of Care Intervention" and states both CTI and the Transitional Care Model (TCM) use nurse practitioner home visits, whereas CTI uses a transition coach.
 
 ## Key numbers
 
@@ -326,7 +326,7 @@ Burdensome transfers correlate with feeding tubes, ICU stays, and stage IV press
 
 ### High-quality transitional care and discharge communication
 
-- **Operational discharge thresholds (SHM ideal discharge):** Beyond general handoff domains, Ham's adds specific discharge targets: write patient instructions at a **6th-grade reading level**, include a **24/7 call-back number**, obtain a **clinical pharmacist consultation** when cognitive impairment or **>3 medication changes** are present, and arrange follow-up within **≤2 weeks** (or sooner) for fragile patients or **hazardous medications** (warfarin, diuretics, corticosteroids, hypoglycemics, narcotics, and cardiovascular medications).
+**Operational discharge thresholds (SHM ideal discharge):** Beyond general handoff domains, Ham's adds specific discharge targets: write patient instructions at a **6th-grade reading level**, include a **24/7 call-back number**, obtain a **clinical pharmacist consultation** when cognitive impairment or **>3 medication changes** are present, and arrange follow-up within **≤2 weeks** (or sooner) for fragile patients or **hazardous medications** (warfarin, diuretics, corticosteroids, hypoglycemics, narcotics, and cardiovascular medications).
 
 **Ideal discharge checklist for the hospitalized older adult**
 

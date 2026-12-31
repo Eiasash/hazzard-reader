@@ -2,27 +2,25 @@
 
 # Skin Cancer
 
-Skin cancer is the most common malignancy in older adults, driven primarily by cumulative ultraviolet exposure across decades of life. While basal cell and squamous cell carcinomas predominate and cause mainly local morbidity, melanoma and Merkel cell carcinoma carry substantial nodal and distant metastatic risk—making timely biopsy, anatomic risk stratification, and shared decision-making grounded in life expectancy, functional status, and patient goals essential.
+The book ranks skin cancer as the most common malignancy, driven primarily by cumulative ultraviolet exposure. It is more common in older adults, whose exposure adds up over life, and the risk is greatest in light-skinned people.
+
+While basal cell and squamous cell carcinomas predominate and cause mainly local morbidity, melanoma and Merkel cell carcinoma carry substantial nodal and distant metastatic risk—making timely biopsy, anatomic risk stratification, and shared decision-making grounded in life expectancy, functional status, and patient goals essential.
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## Skin cancer: how common, sun damage, risk factors
 
-Skin cancer is the most common malignancy in fair-skinned older adults. Main types are **basal cell carcinoma (BCC)** (79%), squamous cell carcinoma (SCC) (14%), and melanoma (5%). Rarer tumors include Merkel cell carcinoma (MCC).
+Main types of skin cancer are **basal cell carcinoma (BCC)** (79%), squamous cell carcinoma (SCC) (14%), and melanoma (5%). Rarer tumors include Merkel cell carcinoma (MCC).
 
 BCC and SCC are called nonmelanoma skin cancer (NMSC) or keratinocyte carcinomas. Melanoma represents only 5% of diagnoses, yet causes nearly half of global skin cancer deaths. World Health Organization (WHO) 2018 estimates show 60,172 melanoma deaths versus 65,155 keratinocyte carcinoma deaths.
 
-```chart
-type: bar
-title: Share of skin cancer diagnoses by main type (%)
-Basal cell carcinoma (BCC) | 79% | p. 1455
-Squamous cell carcinoma (SCC) | 14% | p. 1455
-Melanoma (nearly half of global skin cancer deaths) | 5% | p. 1455
-```
+Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunburns drives all skin cancers. Five or more blistering sunburns at ages 15–20 raised keratinocyte carcinoma risk by 68% in fair-skinned women. That exposure also raised melanoma risk by 80%, and adult or lifetime sunburns elevate risk.
 
-Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunburns drives all skin cancers. Five or more blistering sunburns at ages 15–20 raised keratinocyte carcinoma risk by 68% in fair-skinned women. That exposure also raised melanoma risk by 80%, and adult or lifetime sunburns elevate risk. UV light directly damages deoxyribonucleic acid (DNA), impairs DNA repair, and alters local cutaneous immunity.
+UV light directly damages deoxyribonucleic acid (DNA), impairs DNA repair, and alters local cutaneous immunity.
 
-Exposure rises near the equator, at higher altitudes, and during outdoor work like farming or sailing. Indoor tanning beds deliver up to 10 times solar UV output. UV wavelengths differ in skin penetration and biologic injury:
+Exposure rises near the equator, at higher altitudes, and during outdoor work like farming or sailing. Indoor tanning beds deliver up to 10 times solar UV output.
+
+UV wavelengths differ in skin penetration and biologic injury:
 
 **Ultraviolet radiation spectra and skin effects**
 
@@ -32,13 +30,13 @@ Exposure rises near the equator, at higher altitudes, and during outdoor work li
 | Ultraviolet B (UVB) | 290 to 320 nm | Drives actinic damage, erythema, and sunburns |
 | Ultraviolet A (UVA) | 320 to 400 nm | Penetrates deeper dermis; promotes photoaging and carcinogenesis |
 
-UV sensitivity peaks in light-skinned people with blue or green eyes. Red, blonde, or light brown hair adds risk. The **Fitzpatrick Phototyping Scale** spans six phototypes with rising epidermal melanin and UV resistance.
+UV sensitivity peaks in light-skinned people with blue or green eyes. Red, blonde, or light brown hair adds risk. The **Fitzpatrick Phototyping Scale** spans six phototypes with rising epidermal melanin and UV resistance. Darker skin therefore carries a lower skin cancer risk, including for melanoma.
 
-Darker skin therefore carries a lower skin cancer risk, including for melanoma.
-
-### Photoaging and clinical risk screening
+### Photoaging
 
 **Photoaging** occurs when UV-triggered inflammatory cytokines degrade collagen. Chronologic aging causes mainly fine lines and laxity. Photoaging causes atrophy, mottled pigmentation, wrinkling, dryness, telangiectasias, and reduced elasticity.
+
+### What to ask in clinical risk screening: sun exposure and patient factors
 
 Clinical risk screening targets modifiable UV exposure and host susceptibility. Always ask older patients about these risk factors:
 - Personal skin cancer history
@@ -53,13 +51,13 @@ Clinical risk screening targets modifiable UV exposure and host susceptibility. 
 
 ## Actinic keratoses, the precancer of squamous cell carcinoma
 
-### Actinic keratoses
-
 **Actinic keratoses (AKs)** are precancerous epidermal keratinocyte dysplasias on chronically sun-exposed skin. Common sites include the bald scalp, face, upper chest, dorsal hands, and forearms. Lesions are ill-defined rough papules or plaques that appear pink, skin-colored, erythematous, or brown. Adherent white or yellow scale gives a gritty texture easier to feel than see.
 
 AKs are diagnosed clinically and rarely need biopsy. However, **biopsy is required** for thick, indurated, hypertrophic, or treatment-resistant lesions. Biopsy excludes invasive SCC or superficial BCC.
 
-Most AKs stay stable or remit over time. Only a small fraction progress to cutaneous SCC over several years in immunocompetent hosts. Key benign mimics include:
+Most AKs stay stable or remit over time. Only a small fraction progress to cutaneous SCC over several years in immunocompetent hosts.
+
+Key benign mimics of AKs include:
 - Seborrheic keratoses (well-defined, stuck-on plaques)
 - Solar lentigines (dark brown macules)
 - Eczema, xerosis, and guttate psoriasis
@@ -70,17 +68,21 @@ Most AKs stay stable or remit over time. Only a small fraction progress to cutan
 
 **Basal cell carcinoma (BCC)** is the most common skin cancer. It arises from progenitor cells in the epidermal basal layer or hair follicle.
 
-Over 90% of sporadic and hereditary BCCs harbor uncontrolled Hedgehog (Hh) pathway signaling. This stems from inactivating patched (*PTCH*) or activating smoothened (*SMO*) mutations. Three major clinical subtypes occur:
+Over 90% of sporadic and hereditary BCCs harbor uncontrolled Hedgehog (Hh) pathway signaling. This stems from inactivating patched (*PTCH*) or activating smoothened (*SMO*) mutations.
+
+Three major clinical subtypes of BCC occur:
 
 **Basal cell carcinoma subtypes and clinical features**
 
 | Subtype | Typical appearance and site | Key clinical behavior |
 | --- | --- | --- |
-| Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck | Can ulcerate centrally; most commonly shows pigment |
+| Nodular (most common) | Translucent, waxy flesh-colored or pink pearly papule with arborizing telangiectatic vessels and rolled border, often on head and neck. | Can ulcerate centrally; pigment can be seen in all subtypes, and of them this one most commonly shows pigment |
 | Superficial (second most common) | Ill-defined pink-to-red scaly plaque, sometimes with thread-like translucent border and central clearing, mainly on trunk | Wide subclinical spread; mimics eczema or psoriasis (biopsy persistent rashes) |
 | Morpheaform (infiltrating, sclerosing) | Flat, firm pale white-to-yellow "scar-like" plaque with indistinct borders and ulceration | Its projections may reach more than 1 cm beyond the visible borders. It recurs more often. |
 
-Other mimics include sebaceous hyperplasia (yellow papule with central pore and telangiectasias), skin-colored nevi, and benign follicular tumors. **Any lesion suspicious for cutaneous carcinoma must be biopsied** to distinguish BCC, SCC, and melanoma.
+Other mimics of BCC include sebaceous hyperplasia (yellow papule with central pore and telangiectasias), skin-colored nevi, and benign follicular tumors.
+
+**Any lesion suspicious for cutaneous carcinoma must be biopsied** to distinguish BCC, SCC, and melanoma.
 
 BCC usually grows indolently for years. Left untreated, it causes local destruction, bleeding, infection, or functional damage to the eye, nose, or ear. Older adults face higher risk when functional, cognitive, or social barriers delay care.
 
@@ -88,17 +90,23 @@ Metastasis is rare (0.0028% to 0.55%), occurring mainly in head or neck lesions 
 
 ## Squamous cell carcinoma
 
-**Cutaneous squamous cell carcinoma (cSCC)** is the second most common skin cancer. Most arise from AKs. Low-risk tumors have high cure rates, while high-risk tumors carry substantial metastatic potential. Beyond UV light, key risk factors include:
+**Cutaneous squamous cell carcinoma (cSCC)** is the second most common skin cancer. Most arise from AKs. Low-risk tumors have high cure rates, while high-risk tumors carry substantial metastatic potential.
+
+**Immunosuppression is the single greatest risk factor.** In solid-organ transplant recipients, SCC occurs 65 to 250 times more often than in the general population. Risk scales with regimen intensity, and multiple AKs transform aggressively.
+
+Beyond UV light and immunosuppression, key risk factors include:
 - Ionizing radiation and arsenic exposure
 - Burn scars, chronic wounds, and osteomyelitis sinuses
 - Discoid lupus
 - Human papillomavirus (HPV), classically HPV-5 in epidermodysplasia verruciformis
 
-**Immunosuppression is the single greatest risk factor.** In solid-organ transplant recipients, SCC occurs 65 to 250 times more often than in the general population. Risk scales with regimen intensity, and multiple AKs transform aggressively. In darker-skinned patients, including transplant recipients with skin of color, SCC is more likely to arise in non-sun-exposed sites or chronic scars.
+About 80% of cSCCs arise on sun-exposed head and neck skin. In darker-skinned patients, including transplant recipients with skin of color, SCC is more likely to arise in non-sun-exposed sites or chronic scars.
 
-About 80% of cSCCs arise on sun-exposed head and neck skin. Lesions form firm, sometimes tender 0.5- to 1.5-cm pink-to-red hyperkeratotic papules or plaques. They may bleed, crust, or ulcerate.
+Lesions of cSCC form firm, sometimes tender 0.5- to 1.5-cm pink-to-red hyperkeratotic papules or plaques. They may bleed, crust, or ulcerate.
 
-**Keratoacanthoma** grows rapidly over 4 to 6 weeks as a dome nodule with a central hyperkeratotic crater. Excision is advised because its behavior is unpredictable. Biopsy any persistent nonhealing ulcer, since mimics include hypertrophic AK, wart, seborrheic keratosis, and BCC.
+**Keratoacanthoma** grows rapidly over 4 to 6 weeks as a dome nodule with a central hyperkeratotic crater. Excision is advised because its behavior is unpredictable.
+
+Biopsy any persistent nonhealing ulcer, since mimics of SCC include hypertrophic AK, wart, seborrheic keratosis, and BCC.
 
 ## Squamous cell carcinoma: risk of spread and prognosis
 
@@ -117,18 +125,13 @@ Biopsy is mandatory before treating suspected keratinocyte carcinoma. Low-risk B
 
 | Risk zone of the place | Anatomic sites | High-risk size |
 | --- | --- | --- |
-| High risk ("mask areas" & special sites) | Eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular, genitalia, hands, feet | Over 5 mm is high risk |
+| High risk ("mask areas" & special sites) | Eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular, genitalia, hands, feet | The book's size limit: over 5 mm. But the place alone is already a high-risk factor, whatever the size |
 | Medium risk | Cheeks, forehead, scalp, neck | Over 9 mm is high risk |
 | Low risk | Trunk and extremities (excluding pretibial, hands, feet, ankles) | Over 19 mm is high risk |
 
-**How to read skin cancer anatomic risk zones**
-
-- **High-risk size cutoffs by zone:** **>5 mm** on mask areas/special sites (eyelid, nose, lip, ear, temple, chin/mandible, genitalia, hands, feet); **>9 mm** on cheeks, forehead, scalp, or neck; **>19 mm** on trunk/extremities (excluding pretibial/hands/feet/ankles).
-- **Non-size high-risk overrides:** recurrent lesions, ill-defined borders, perineural/vascular invasion, immunosuppression, aggressive histology, a site of earlier radiation, scar or chronic inflammation, or in SCC rapid growth, neurologic symptoms or a depth **≥2 mm** (Clark IV–V) make any lesion high risk regardless of size.
-
-Several features signal high risk for recurrence or invasion in both BCC and SCC. Aggressive histology also differs by tumor type:
-- Shared BCC and SCC risks: a high-risk location (mask area of the face, genitalia, hands, feet) whatever the size, recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
-- Aggressive BCC histology: morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
+Several features signal high risk for recurrence or invasion in both BCC and SCC, regardless of size. Aggressive histology also differs by tumor type:
+- **Shared BCC and SCC risks:** a high-risk location (mask area of the face, genitalia, hands, feet) whatever the size, recurrent tumors, ill-defined borders, perineural or vascular invasion, immunosuppression, scars, radiation, or chronic inflammation.
+- **Aggressive BCC histology:** morpheaform, fibrosing, sclerosing, infiltrating, and micronodular patterns.
 - **SCC-specific high-risk features:** poor differentiation, depth at least 2 mm or Clark level IV–V, rapid growth, and neurologic symptoms. Aggressive SCC subtypes include adenoid, adenosquamous, and desmoplastic.
 
 **Algorithm — keratinocyte carcinoma biopsy and local management (p. 1460)**
@@ -137,7 +140,7 @@ Several features signal high risk for recurrence or invasion in both BCC and SCC
 Suspicious skin lesion: obtain mandatory biopsy to confirm BCC or SCC (p. 1460)
 High-risk clinical or histologic features (p. 1460)?
 yes: Mohs micrographic surgery or surgical excision with comprehensive margin control (p. 1460)
-no: Low-risk therapy, standard excision, electrodesiccation and curettage (ED&C), cryosurgery, topical 5-fluorouracil (5-FU) or imiquimod, photodynamic therapy (PDT), or radiation therapy (RT) (p. 1460)
+no: Low-risk therapy: standard excision, electrodesiccation and curettage (ED&C), cryosurgery, photodynamic therapy (PDT), or radiation therapy (RT). [p. 1460] Topical 5-fluorouracil (5-FU) or imiquimod only for superficial BCC, or off-label for SCC in situ, not for invasive SCC [p. 1461]
 Regular skin exams, sun protection, and monthly self-checks; close checks of the scar and the nodes in the first 2 years for SCC [p. 1463]
 ```
 
@@ -146,41 +149,60 @@ Regular skin exams, sun protection, and monthly self-checks; close checks of the
 | Modality | Regimen or technique | Cure rate and geriatric notes |
 | --- | --- | --- |
 | Cryotherapy | At –196°C, liquid nitrogen is sprayed straight onto the lesion.<br>Spray for about 10 seconds.<br>Let it thaw, and repeat the freeze. | The gold standard for isolated AKs. For selected BCC or SCC, time it under local anesthesia or use thermocouples. |
-| Topical 5-fluorouracil (5-FU) 5% | Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>].<br>FDA label for AK: apply twice daily.<br>Usual AK duration is 2–4 weeks.<br>Superficial BCC (FDA label): twice daily for at least 3–6 weeks, when surgery is impractical.<br>Up to 10–12 weeks may be required. | It inhibits thymidylate synthetase.<br>It is thought to work better than imiquimod for AKs.<br>Efficacy and safety are similar in older adults. |
-| Topical imiquimod 5% | Besides AKs, it can treat select low-risk superficial BCCs.<br>For AKs of the face or scalp, use it twice a week for 16 weeks.<br>For a superficial BCC of 2.0 cm or less on the trunk, neck or limbs (not hands, feet or genital skin), when surgery is less suitable and he is not immunosuppressed, use it 5 times a week for 6 weeks. | A toll-like receptor-7 (TLR-7) agonist. It can cause significant local irritation. Safety is similar in older adults. |
+| Topical 5-fluorouracil (5-FU) 5% | It inhibits thymidylate synthetase.<br>Hazzard gives once daily up to 4 weeks for AK [<a href="?chapter=93#p1461">p. 1461</a>].<br>FDA label for AK: apply twice daily. Usual AK duration is 2–4 weeks.<br>Superficial BCC (FDA label): twice daily for at least 3–6 weeks, when surgery is impractical. Up to 10–12 weeks may be required. | It is thought to work better than imiquimod for AKs.<br>Efficacy and safety are similar in older adults. |
+| Topical imiquimod 5% | A toll-like receptor-7 (TLR-7) agonist.<br>Besides AKs, it can treat select low-risk superficial BCCs.<br>For AKs of the face or scalp, use it twice a week for 16 weeks.<br>For a superficial BCC of 2.0 cm or less on the trunk, neck or limbs (not hands, feet or genital skin), when surgery is less suitable and he is not immunosuppressed, use it 5 times a week for 6 weeks. | It can cause significant local irritation. Safety is similar in older adults. |
 | Photodynamic therapy (PDT) | 5-aminolevulinic acid (ALA) is a traditional photosensitizer.<br>It is converted into porphyrins.<br>Visible light then activates them in the presence of oxygen. | It can give a better cosmetic result than surgery.<br>It suits older adults who are not surgical candidates.<br>Pain often makes older patients stop, so offer analgesia or cold air, especially on the head. |
 | Electrodesiccation & curettage (ED&C) | Curettage plus electrodesiccation, for two to four cycles. | It suits thick AKs and low-risk tumors in low-risk areas.<br>For low-risk BCC and SCC the 5-year cure rate is 91% to 97%.<br>It can also treat SCC in situ. |
 | Fractionated radiation therapy (RT) | A typical schedule for older adults is 3 to 4 Gy in each session, given again and again over 2 to 3 weeks. With fewer visits (hypofractionated), each session gives 5 to 7 Gy, for 5 to 6 sessions in all. | The 5-year cure rate is 90% to 96%. It is not ideal if life expectancy is over 15 years, because of secondary skin cancers. |
 | Standard surgical excision | Lateral margins of 4 to 10 mm, with the deep margin in mid fat. | Five-year disease-free rates are 98% for low-risk BCC and over 91% for low-risk SCC. The histology shows whether the excision was complete. |
 | Mohs micrographic surgery (MMS) | Each stage takes a 1 to 3 mm margin, and the whole true margin is examined on en face horizontal sections. Nearly 100% of the margin is seen. | It cures up to 96% of high-risk primary SCC.<br>Primary BCC recurs in only 1%.<br>Adjuvant RT is rarely needed, for example for extensive perineural spread. |
 
+### Many actinic keratoses: treat the whole area
+
 When many AKs cover a large area and freezing is impractical, treat the whole area with topical fluorouracil or imiquimod. Nicotinamide 500 mg twice daily may be added in patients with large numbers of AKs and SCCs<span class="study-source-link"> (Harrison 22e, p. 609, 2025)</span>.
+
+### Mohs surgery in older adults
 
 MMS is safe in older adults, with identical 7% complication rates at age 80 or older and under 80. In one study, adults under 66 reported higher postoperative pain. **Extensive reconstruction**, rather than the staged excisions, often drives morbidity. Physical or cognitive limits can hinder long awake procedures and wound care.
 
-Incomplete standard excision requires further treatment or MMS re-excision. Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension; in cSCC at high risk of recurrence, cemiplimab after surgery and RT lowers recurrence<span class="study-source-link"> (NEJM, 2025)</span>.
+### Incomplete excision, and spread to the lymph nodes
+
+Incomplete standard excision requires further treatment or MMS re-excision.
+
+Regional nodal metastasis, mainly from cSCC, requires complete lymph node dissection. Add adjuvant local RT when dictated by node count or extranodal extension; in cSCC at high risk of recurrence, cemiplimab after surgery and RT lowers recurrence<span class="study-source-link"> (NEJM, 2025)</span>.
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-03212a29c6c5136df49162da">Asked 1x · 2024</a></p>
 
 ## Advanced BCC and SCC: drugs, and follow-up
 
-For advanced BCC, **vismodegib** and **sonidegib** (dosed daily: vismodegib 150 mg, sonidegib 200 mg, with sonidegib taken on an empty stomach) are both indicated for metastatic or locally advanced inoperable disease when radiotherapy is unsuitable. Vismodegib's reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib yielded 15% metastatic and 43% locally advanced trial responses.
+### Advanced BCC: Hedgehog inhibitors
+
+For advanced BCC, **vismodegib** and **sonidegib** are both indicated for metastatic or locally advanced inoperable disease when radiotherapy is unsuitable (dosed daily: vismodegib 150 mg, sonidegib 200 mg, with sonidegib taken on an empty stomach). Vismodegib's reported objective response rates approach 33% for metastatic and 48% for locally advanced disease. Sonidegib yielded 15% metastatic and 43% locally advanced trial responses.
 
 > Current practice (not the book): Exam: vismodegib or sonidegib, for metastatic or locally advanced basal cell carcinoma. Now: sonidegib only for locally advanced disease; with metastases, vismodegib. <span class="study-source-link">— Odomzo and Erivedge labels</span>
 
-In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults showed similar efficacy but more serious adverse events. Common Hedgehog inhibitor toxicities include:
-- Muscle spasms, alopecia, and weight loss
-- Fatigue, dysgeusia, and gastrointestinal upset
+In sonidegib's BOLT trial, 54% of patients were ≥65 years old. Older adults showed similar efficacy but more serious adverse events.
 
-Check baseline and periodic **creatine kinase (CK)** and creatinine on sonidegib because of severe musculoskeletal adverse events. Macrolides (clarithromycin, erythromycin, azithromycin) raise vismodegib exposure. Conversely, proton pump inhibitors, histamine-2 (H2) blockers, and antacids may lower vismodegib absorption. Avoid moderate or strong cytochrome P450 3A (CYP3A) inhibitors (ketoconazole, diltiazem) and inducers with sonidegib.
+Common Hedgehog inhibitor toxicities include muscle spasms, alopecia, weight loss, fatigue, dysgeusia, and gastrointestinal upset.
+
+What to check and what to avoid, drug by drug:
+
+- **Sonidegib:** Check **creatine kinase (CK)** and renal function (creatinine) before starting sonidegib and monitor CK throughout treatment, because of severe musculoskeletal adverse events. Stop it for good if CK rises above 2.5 times the upper limit of normal with worsening renal function. Avoid moderate or strong cytochrome P450 3A (CYP3A) inhibitors (ketoconazole, diltiazem) and inducers with sonidegib.
+- **Vismodegib:** Macrolides (clarithromycin, erythromycin, azithromycin) raise vismodegib exposure. Conversely, proton pump inhibitors, histamine-2 (H2) blockers, and antacids may lower vismodegib absorption.
+
+### Advanced SCC, and checkpoint inhibitors
 
 > Current practice (not the book): Exam: advanced SCC has no standard systemic treatment, though programmed death-1 (PD-1) inhibitors are gaining popularity. Now: the PD-1 inhibitor cemiplimab is the systemic treatment of choice. <span class="study-source-link">— Harrison 22e, p. 608, 2025</span>
 
 Before any checkpoint inhibitor, including cemiplimab for BCC that progresses on a Hedgehog inhibitor<span class="study-source-link"> (Harrison 22e, p. 608, 2025)</span>, screen carefully for autoimmune disease and solid-organ transplant rejection risk.
 
+### Follow-up after BCC or SCC
+
 Within 5 years of a keratinocyte carcinoma, 30% to 50% of patients develop another keratinocyte carcinoma. They also face higher melanoma risk. Regular clinician skin exams, sun protection, and monthly self-checks are essential.
 
-For SCC, check the scar for recurrence and the regional lymph nodes, closely in the first 2 years. For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
+For SCC, check the scar for recurrence and the regional lymph nodes, closely in the first 2 years.
+
+For **low-risk BCC in low-risk sites** with limited life expectancy, some providers offer active surveillance; it is not the standard of care but can avoid unnecessary treatment.
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-18c32735090147ca21409515">Asked 1x · 2023</a></p>
 
@@ -188,29 +210,29 @@ For SCC, check the scar for recurrence and the regional lymph nodes, closely in 
 
 ## Melanoma: how common, risk factors, genes
 
-### Epidemiology, risk factors, and clinical subtypes
-
-Melanoma arises from malignant melanocytes, usually at the dermal-epidermal junction. Confined to the epidermis, it is **melanoma in situ (MIS)**. Vertical dermal invasion confers lymphatic and hematogenous metastatic potential proportional to Breslow depth.
+Melanoma arises from malignant melanocytes, usually at the dermal-epidermal junction. Confined to the epidermis, it is **melanoma in situ (MIS)**. Vertical dermal invasion confers lymphatic and hematogenous metastatic potential proportional to Breslow depth (the depth of invasion into the dermis).
 
 Incidence has been rising in adults over 50 while falling in younger adults, and mortality has fallen less in older adults. Older patients present with thicker tumors and higher mitotic rates.
 
 Major melanoma risk factors span UV exposure and hereditary susceptibility. Key risk factors include:
 - UV exposure, blistering sunburns, and fair skin
-- **Large congenital nevi (20 cm or more)**
+- Large congenital nevi (20 cm or more)
 - Family history (5%–15% of cases)
 - Personal melanoma history (5%–10% develop a second primary)
 
-Predisposition genes include *CDKN2A*, *CDK4*, *BAP1*, and *TERT*. Together, *CDKN2A* and *CDK4* drive 45% of familial cases. Germline *CDKN2A* mutations cause familial atypical multiple mole-melanoma (FAMMM) syndrome. Its criteria are melanoma in at least one first- or second-degree relative and more than 50 total nevi, with multiple atypical nevi. Dysplastic nevi are risk markers rather than obligate precursors.
+Predisposition genes include *CDKN2A*, *CDK4*, *BAP1*, and *TERT*. Together, *CDKN2A* and *CDK4* drive 45% of familial cases.
 
-In the **mitogen-activated protein kinase (MAPK)** pathway, somatic *BRAF* mutations occur in 50% to 70% of melanomas, 90% of them V600E. They are less common in melanomas from chronically sun-damaged skin, that is, in older patients (Harrison 22e, p. 601).
+Germline *CDKN2A* mutations cause familial atypical multiple mole-melanoma (FAMMM) syndrome. Its criteria are melanoma in at least one first- or second-degree relative and more than 50 total nevi, with multiple atypical nevi.
 
-One-third of melanomas arise in a preexisting nevus and two-thirds de novo, so prophylactic nevus removal is unnecessary.
+In the **mitogen-activated protein kinase (MAPK)** pathway, somatic *BRAF* mutations occur in 50% to 70% of melanomas (Harrison: 40% to 50%), 90% of them V600E. They are less common in melanomas from chronically sun-damaged skin, that is, in older patients<span class="study-source-link"> (Harrison 22e, p. 601)</span>.
+
+Dysplastic nevi are risk markers rather than obligate precursors. One-third of melanomas arise in a preexisting nevus and two-thirds de novo, so prophylactic nevus removal is unnecessary.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1463">Hazzard p. 1463–1469</a>; Harrison 22e, pp. 601, 603; Abbasi et al., <em>Arch Dermatol</em> 2008; ESMO cutaneous melanoma guideline, 2025.</p>
 
 ## Melanoma: warning signs and four subtypes
 
-Commonest sites are the upper back in men, legs in women, and palms or soles in darker-skinned patients. Early clues include changes in size, shape, or color, or persistent itching. About 3% to 4% are amelanotic (pink or red nodules) and detected late.
+Commonest sites are the upper back in men, legs in women, and palms or soles in darker-skinned patients. Early clues include changes in size, shape, or color, or persistent itching. About 3% to 4% of melanomas lack pigment completely (amelanotic, for example a pink nodule) and are often detected later than pigmented ones.
 
 Warning signs follow the **ABCDE rule**. Expanded criteria improve detection sensitivity:
 - Asymmetry: non-mirror lesion halves
@@ -238,9 +260,7 @@ The **American Joint Committee on Cancer (AJCC)** tumor-node-metastasis (TNM) sy
 
 Biopsy suspicious lesions via full-thickness excision of the whole lesion with margins of 2 mm, parallel to lymphatics (or deep saucerization) for permanent Breslow depth. Never perform a superficial shave biopsy, which destroys depth staging. For very large lesions, perform a deep full-thickness incisional biopsy.
 
-Definitive wide excision reaches deep fat or fascia using depth-based radial margins. Because **lentigo maligna** spreads subclinically, 5-mm margins often leave residual tumor. Margin-controlled (modified Mohs) excision has under 2% recurrence in many studies. One comparison found 1.9% versus 5.9% after wide local excision.
-
-Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. Options include imiquimod 5 times a week for 12 or more weeks to the point of inflammation, or RT. With limited life expectancy, the lesion can instead be observed and documented.
+Definitive wide excision reaches deep fat or fascia using depth-based radial margins (NCCN)<span class="study-source-link"> (Harrison 22e, p. 603)</span>.
 
 **Recommended melanoma excision margins by tumor thickness**
 
@@ -251,16 +271,17 @@ Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. 
 | Invasive, over 1.0 and up to 2.0 mm | 1 to 2 cm |
 | Invasive, over 2.0 mm | 2 cm |
 
-**How to read melanoma Breslow excision margins and SLNB cutoffs**
+### Lentigo maligna: margins, and options without surgery
 
-- **Margin ladder (NCCN; Harrison 22e, p. 603):** **in situ** = 0.5–1.0 cm; **≤1.0 mm** = 1 cm; **>1.0–2.0 mm** = 1–2 cm; **>2.0 mm** = 2 cm (never do a superficial shave biopsy, which destroys Breslow staging).
-- **Sentinel lymph node biopsy (SLNB) thresholds:** Hazzard: consider it for stage IB with depth **>1 mm** or **0.76–1.0 mm** plus a high-risk feature, and for stage II; not for stage 0 or very thin stage IA–IB [<a href="?chapter=93#p1468">p. 1468</a>]. Today: **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it below that without high-risk features (NCCN; Harrison [p. 603]).
+Because **lentigo maligna** spreads subclinically, 5-mm margins often leave residual tumor. Margin-controlled (modified Mohs) excision has under 2% recurrence in many studies. One comparison found 1.9% versus 5.9% after wide local excision.
 
-Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5% to 10% complications (infection, seroma, lymphedema). It is still appropriate in fit adults aged 75 or older. Hazzard cites older AJCC 7th-edition criteria (>1 mm, or 0.76–1.0 mm with high-risk features). Today, also discuss SLNB for every tumor of 0.8 to 1.0 mm, and for a thinner one (under 0.8 mm) if it is ulcerated<span class="study-source-link"> (ESMO, 2025)</span>.
+Noninvasive lentigo maligna has nonsurgical options when surgery is unsuitable. Options include imiquimod 5 times a week for 12 or more weeks to the point of inflammation, or RT. With limited life expectancy, the lesion can instead be observed and documented.
 
-> Current practice (not the book): Exam: after a positive sentinel node, completion lymph node dissection (CLND). Now: no routine dissection, but node checks by examination and ultrasound or CT every 4–6 months for about 3 years. <span class="study-source-link">— ESMO, 2025; Harrison 22e, p. 603, 2025</span>
+### Sentinel lymph node biopsy: who needs it
 
-**Algorithm — melanoma biopsy and sentinel lymph node staging (p. 1467)**
+Radiolabeled colloid and blue dye locate the **sentinel lymph node (SLN)** during wide excision. Sentinel lymph node biopsy (SLNB) carries 5% to 10% complications (infection, seroma, lymphedema). It is still appropriate in fit adults aged 75 or older.
+
+**Algorithm — melanoma biopsy and sentinel lymph node staging, by the book**<span class="study-source-link"> (AJCC 7th edition, p. 1467)</span>
 
 ```flow
 Changing or atypical pigmented lesion: perform full-thickness excisional biopsy of the whole lesion with margins of 2 mm, or deep saucerization, never superficial shave [pp. 1464, 1467]
@@ -270,35 +291,58 @@ yes: Perform concurrent sentinel lymph node biopsy with wide excision; recommend
 no: Omit sentinel node biopsy for stage 0 or very thin (≤0.75 mm) stage IA to IB lesions (p. 1468)
 ```
 
+**How to read the SLNB cutoffs**
+
+**Sentinel lymph node biopsy (SLNB) thresholds:** Hazzard: consider it for stage IB with depth **>1 mm** or **0.76–1.0 mm** plus a high-risk feature, and for stage II; not for stage 0 or very thin stage IA–IB [<a href="?chapter=93#p1468">p. 1468</a>]. Today: **recommend** it for melanoma **>1.0 mm** (T2) or an ulcerated T1 tumor (T1b); consider it at 5%–10% nodal risk, such as **0.75–1.0 mm**; omit it below that without high-risk features (NCCN; Harrison [p. 603]).
+
 > Current practice (not the book): Exam: SLNB for a depth >1 mm, or 0.76–1.0 mm with high-risk features, and for stage II. Now: also discuss SLNB for every tumor of 0.8 to 1.0 mm, and for a thinner one (under 0.8 mm) if it is ulcerated. <span class="study-source-link">— ESMO, 2025</span>
+
+### After a positive sentinel node
+
+> Current practice (not the book): Exam: after a positive sentinel node, completion lymph node dissection (CLND). Now: no routine dissection, but node checks by examination and ultrasound or CT every 4–6 months for about 3 years. <span class="study-source-link">— ESMO, 2025; Harrison 22e, p. 603, 2025</span>
 
 ## Melanoma: drugs, and which scans by stage
 
-Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-risk nodal cases; interferon-α is obsolete. Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
+Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-risk nodal cases; interferon-α is obsolete.
+
+### BRAF and MEK inhibitors
+
+Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
 
 Dabrafenib plus trametinib preserves efficacy in older adults. However, older patients have more peripheral edema (26% versus 12%) and anorexia (21% versus 9%). Because dabrafenib lowers warfarin exposure, monitor the international normalized ratio (INR) closely at start and stop.
 
+### Checkpoint inhibitors
+
 Checkpoint inhibitors maintain efficacy and safety in older trial enrollees. **Ipilimumab** blocks cytotoxic T-lymphocyte-associated protein 4 (CTLA-4). Nivolumab and pembrolizumab block programmed cell death receptor 1 (PD-1). Monitor closely for severe or fatal immune-mediated hepatitis, pneumonitis, colitis, endocrinopathies, and nephritis.
 
-Adjuvant use is often considered in stage II; after surgery for stage IIB or IIC, pembrolizumab or nivolumab for 1 year is standard<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>. After surgery for stage III it is an option too, but not standard in stage IIIA with less than 1 mm of tumor in the sentinel node<span class="study-source-link"> (ESMO, 2025)</span>.
+### Drugs before or after surgery
+
+The book: adjuvant targeted therapy and checkpoint inhibitors are often considered in stage II. Now: targeted therapy after surgery is dabrafenib plus trametinib, for stage III with BRAF V600E<span class="study-source-link"> (ESMO, 2025)</span>.
+
+After surgery for stage IIB or IIC, pembrolizumab or nivolumab for 1 year is standard<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>. After surgery for stage III it is an option too, but not standard in stage IIIA with less than 1 mm of tumor in the sentinel node<span class="study-source-link"> (ESMO, 2025)</span>.
 
 In resectable stage III disease with clinically evident nodes, immunotherapy before surgery works better than surgery first<span class="study-source-link"> (NEJM, 2024)</span>.
 
-Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI). In stage II, use symptom-directed imaging.
+### Blood tests and scans by stage
 
-Imaging in asymptomatic stage III is discretionary. Stage IV requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
+- Asymptomatic **stage I melanoma** requires no routine lab screening. Also skip routine computed tomography (CT), positron emission tomography (PET), or magnetic resonance imaging (MRI).
+- In **stage II**, use symptom-directed imaging by the book. Now: from stage IIB up, ultrasound, CT or PET, and brain MRI<span class="study-source-link"> (ESMO, 2025)</span>.
+- Imaging in asymptomatic **stage III** is discretionary by the book. Now: after a positive sentinel node, CT or PET-CT to rule out distant spread<span class="study-source-link"> (Harrison 22e, p. 603, 2025)</span>; ESMO<span class="study-source-link"> (2025)</span> adds brain MRI.
+- **Stage IV** requires tissue confirmation when feasible, full staging imaging, and serum lactate dehydrogenase (LDH).
 
 <div hidden data-reader-metadata="part" data-part="Merkel cell carcinoma"></div>
 
-## Merkel cell carcinoma
+## Merkel cell carcinoma: signs, stages, treatment, survival
 
-**Merkel cell carcinoma (MCC)** is a rare, aggressive neuroendocrine skin cancer with a predilection for older adults. Five-year overall survival is 51% in localized disease and falls to 14% with distant metastases. Major risks are UV exposure, chronic immunosuppression, and Merkel cell polyomavirus (MCPyV) in 8 of 10 tumors.
+**Merkel cell carcinoma (MCC)** is a rare, aggressive neuroendocrine skin cancer with a predilection for older adults. Major risks are UV exposure, chronic immunosuppression, and Merkel cell polyomavirus (MCPyV) in 8 of 10 tumors.
 
 In older adults, MCC typically arises on sun-exposed head and neck skin (versus the trunk in younger adults). It forms a painless, rapidly growing red-to-purple nodule over about 3 months. The **AEIOU mnemonic** summarizes features: Asymptomatic, Expanding rapidly, Immune suppression, Older age (>50), and UV-exposed site (Harrison [p. 607]). Lesions are often mistaken initially for cysts, boils, or inflamed follicles.
 
 Under AJCC 8th edition, **stage I** is local disease with a primary ≤2 cm. Stage II is local disease with a larger tumor. Stage III is regional nodal disease, and stage IV is distant spread.
 
 Even small primaries have at least a 15% to 20% risk of occult nodal spread. Localized care combines wide excision with RT to the tumor bed and involved nodes, and a sentinel node biopsy at excision if the nodes are clinically negative<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>. Nonsurgical patients receive RT alone. Distant metastases can be treated with chemotherapy or a checkpoint inhibitor; start with the checkpoint inhibitor, such as avelumab or pembrolizumab<span class="study-source-link"> (ESMO-EURACAN, 2024)</span>.
+
+Five-year overall survival of MCC is 51% in localized disease and falls to 14% with distant metastases.
 
 <p class="section-sources">Sources: <a href="?chapter=93#p1469">Hazzard p. 1469–1470</a>; Harrison 22e, pp. 607, 609.</p>
 
@@ -315,7 +359,7 @@ Site selection strongly dictates cure. A 5-mm well-demarcated nodular BCC on the
 
 Always biopsy lesions concerning for high-risk SCC, melanoma, or MCC. Counsel patients and families explicitly about surgery, reconstruction, and wound recovery.
 
-Definitive skin cancer treatments are generally well tolerated in older adults. Triage every lesion by **mortality risk** (melanoma or MCC versus superficial BCC) and morbidity risk. Compare a bleeding 2-cm BCC with an asymptomatic 5-mm lesion. Weigh life expectancy, functional status, and lag time to benefit.
+Definitive skin cancer treatments are generally well tolerated in older adults. Triage every lesion by **mortality risk** (melanoma or MCC versus superficial BCC) and morbidity risk: compare a long-standing 2-cm BCC that constantly bleeds with a new 5-mm lesion suspected to be an early BCC. Weigh life expectancy, functional status, and lag time to benefit.
 
 Near the end of life, **active nonintervention** can reasonably be considered for asymptomatic low-risk lesions. However, palliative surgery remains valuable for painful, bleeding, or malodorous tumors in low-functioning patients. Collaborate across dermatology and geriatrics to weigh overall status and patient preferences over chronological age.
 
@@ -338,11 +382,11 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Suspicious skin lesion | Any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment. | <span class="study-source-link"><a href="?chapter=93#p1457">p. 1457</a></span> · <span class="exam-chip">2024</span> |
-| High-risk size of keratinocyte cancer | Over 5 mm: mask areas, genitals, hands and feet.<br>Over 9 mm: cheek, forehead, neck and scalp. Over 19 mm: trunk and limbs, not shin or ankle. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
-| Actinic keratosis treatment | Isolated lesions: liquid nitrogen. Large areas: imiquimod twice a week for 16 weeks.<br>Or 5-fluorouracil once a day for up to 4 weeks. Its label says twice a day for 2 to 4 weeks. | <span class="study-source-link">p. 1460, p. 1461</span> |
+| High-risk size of keratinocyte cancer (basal or squamous cell) | Over 5 mm: mask areas (eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular), genitals, hands and feet.<br>Over 9 mm: cheek, forehead, neck and scalp.<br>Over 19 mm: trunk and limbs, not shin or ankle. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
+| Actinic keratosis treatment | Isolated lesions: liquid nitrogen.<br>Large areas: imiquimod twice a week for 16 weeks. Or 5-fluorouracil once a day for up to 4 weeks. Its label says twice a day for 2 to 4 weeks. | <span class="study-source-link">p. 1460, p. 1461</span> |
 | Excision margin of keratinocyte cancer | Standard excision: 4 to 10 mm. A Mohs stage takes a 1 to 3 mm margin. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> |
 | Radiation and life expectancy | Not ideal for keratinocyte cancer if life expectancy is over 15 years, because of second skin cancers. | <span class="study-source-link"><a href="?chapter=93#p1461">p. 1461</a></span> |
-| Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks.<br>Now sonidegib only without metastases. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
+| Hedgehog pills for basal cell cancer | For metastatic or inoperable locally advanced basal cell carcinoma only.<br>Vismodegib 150 mg daily. Sonidegib 200 mg daily, fasting, with creatine kinase checks.<br>Now: sonidegib only for locally advanced disease; with metastases, vismodegib. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> · <span class="exam-chip">2023</span> |
 | Follow-up after keratinocyte cancer | Squamous cell carcinoma recurs most often in the first 2 years.<br>Within 5 years, 30% to 50% develop another keratinocyte carcinoma. | <span class="study-source-link"><a href="?chapter=93#p1463">p. 1463</a></span> |
 
 ### Melanoma
@@ -350,8 +394,9 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Melanoma warning signs | Asymmetry, border, color, diameter over 6 mm, evolution (ABCDE).<br>Size alone is insensitive. The ugly duckling mole and any change matter more. | <span class="study-source-link"><a href="?chapter=93#p1464">p. 1464</a></span> · <span class="exam-chip">2025</span> |
-| Melanoma: biopsy and excision | Biopsy: full thickness, 2 mm margin, no superficial shave.<br>Excision margin in situ: 0.5 to 1.0 cm. Up to 1 mm thick: 1 cm.<br>Over 1.0 to 2.0 mm: 1 to 2 cm. Over 2.0 mm: 2 cm. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, Harrison 22e, p. 603</span> |
-| Sentinel node biopsy in melanoma | Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature.<br>Today it is recommended above 1 mm. Discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
+| Melanoma: biopsy | Biopsy: full thickness of the whole lesion, 2 mm margin, no superficial shave. | <span class="study-source-link"><a href="?chapter=93#p1467">p. 1467</a></span> |
+| Melanoma: excision and its margin | Excision margin in situ: 0.5 to 1.0 cm.<br>Up to 1 mm thick: 1 cm.<br>Over 1.0 to 2.0 mm: 1 to 2 cm.<br>Over 2.0 mm: 2 cm. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, Harrison 22e, p. 603</span> |
+| Sentinel node biopsy in melanoma | Exam: Consider over 1 mm, or 0.76 to 1.0 mm with a high-risk feature, and for stage II.<br>Today it is recommended above 1 mm. Discuss it also at 0.8 to 1.0 mm, and thinner if ulcerated. | <span class="study-source-link"><a href="?chapter=93#p1468">p. 1468</a>, ESMO 2025</span> |
 | Adjuvant immunotherapy for melanoma | After surgery for stage IIB or IIC: pembrolizumab or nivolumab for 1 year.<br>After surgery for stage III: an option too, except in IIIA with under 1 mm in the sentinel node. | <span class="study-source-link">Harrison 22e, p. 603; ESMO 2025</span> |
 
 ### Merkel cell carcinoma
@@ -414,11 +459,11 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <figure><img src="hams8e_ch46_figure-46-17_7e5137e0.webp" alt="Figure 46.17"><figcaption>Actinic keratoses presenting as pink, gritty, scaly papules on sun-exposed skin (Ham's 8e, Fig. 46.17, p. 497)</figcaption></figure>
 
-- **cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). <br><br>Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. <br><br>Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
+**cSCC drug triggers, mimics, and staging:** Beyond UV and immunosuppression, Ham's notes cSCC associations with long-term **voriconazole** in transplant recipients, **vemurafenib**, **TNF antagonists**, **hydrochlorothiazide**, and chronic inflammatory dermatoses (**lichen planus, lichen sclerosus**). <br><br>Key mimics include **chondrodermatitis nodularis helicis** (tender pressure-related nodule/ulcer on sun-damaged helical/antihelical ear rim), pyoderma gangrenosum, nummular eczema, lichen planus, and benign lichenoid keratosis. <br><br>Among cSCC staging systems, the **Brigham and Women's Hospital (BWH)** system outperformed AJCC (whose 2018 update applies only to head and neck cSCC) in predicting nodal metastasis and disease-specific death while limiting overstaging of low-risk tumors.
 
 <figure><img src="hams8e_ch46_figure-46-20_88422662.webp" alt="Figure 46.20"><figcaption>Chondrodermatitis nodularis helicis: tender nodule/ulcer on the helical rim of the ear mimicking squamous cell carcinoma (Ham's 8e, Fig. 46.20, p. 500)</figcaption></figure>
 
-**Cutaneous squamous cell carcinoma tumor (T) staging systems (AJCC, UICC, and BWH)**
+**Cutaneous squamous cell carcinoma tumor (T) staging systems (AJCC, UICC, and BWH)**; the AJCC and UICC rows are from a 2014 paper, before the 2018 AJCC version
 
 | Staging system | Stage | Definition |
 | --- | --- | --- |
@@ -455,7 +500,8 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 | Domain | Recommendation and evidence |
 | --- | --- |
-| **Sun protection** | Primary and secondary prevention with protective clothing, hats, or broad-spectrum (UVA + UVB) sunscreen **SPF ≥30** (LOE D) |
+| **Sun protection** | Primary and secondary prevention with protective clothing, hats, or broad-spectrum (UVA + UVB) sunscreen **SPF ≥30** (LOE D; Harrison and the Israel Cancer Association say the same) |
+| **Sun protection, older adults in Israel** | The Israeli Ministry of Health tells older adults to use sunscreen of at least SPF 50 |
 | **Sunscreen reapplication & SPF** | Reapply every **2 hours** (especially after swimming or sweating; LOE D); split-face beach and high-altitude skiing studies showed **SPF 100** outperformed **SPF 50** against real-world sunburn |
 | **General NMSC surveillance** | NCCN guidelines recommend skin exams at least every **6–12 months** after treated NMSC to detect recurrences and new primaries |
 | **Localized cSCC surveillance** | Every **3–12 months** for the first **2 years** (**3–6 months** if high risk), then every **6–12 months** for **3 years**, then **annually for life** |
@@ -477,7 +523,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 ### Four-point dermatologic description
 
-- **Structured skin exam framework:** Describe every rash or lesion across four equally weighted points to build a differential diagnosis, triage urgency, and communicate with dermatology: **(1) anatomic location(s)** (including spared zones—e.g., photosensitizing drug eruptions sparing palms and soles), **(2) configuration**, **(3) primary lesion and color**, and **(4) secondary change** (when present). Always search for an **intact, unmanipulated primary lesion**; biopsying excoriated, self-medicated, friable, or fleeting lesions has low diagnostic yield.
+**Structured skin exam framework:** Describe every rash or lesion across four equally weighted points to build a differential diagnosis, triage urgency, and communicate with dermatology: **(1) anatomic location(s)** (including spared zones—e.g., photosensitizing drug eruptions sparing palms and soles), **(2) configuration**, **(3) primary lesion and color**, and **(4) secondary change** (when present). Always search for an **intact, unmanipulated primary lesion**; biopsying excoriated, self-medicated, friable, or fleeting lesions has low diagnostic yield.
 
 **Examples of lesion configurations**
 
@@ -539,11 +585,11 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <figure><img src="hams8e_ch46_figure-46-15_a8c41f9d.webp" alt="Figure 46.15"><figcaption>Seborrheic keratosis: uniform, hyperkeratotic pigmented plaque with a clear border and classic stuck-on appearance (Ham's 8e, Fig. 46.15, p. 497)</figcaption></figure>
 
-- **Sebaceous hyperplasia:** Idiopathic benign sebaceous gland overgrowth presenting as yellow-to-flesh-colored facial papules with central umbilication (**cyclosporine** can induce diffuse lesions). Normal anatomic counterparts include **Fordyce spots** (vermilion lips/buccal mucosa), **meibomian glands** (eyelids), **Montgomery tubercles** (areola), and **Tyson glands** (glans penis/clitoris). Differentiate from nodular BCC (pearlier/pink with arborizing vessels), fibrous papule/angiofibroma, sebaceous adenoma/carcinoma (much larger), and milium (whiter, dome-shaped). Usually no treatment is needed; options include electrodesiccation, serial liquid nitrogen, or topical retinoids (LOE C).
+**Sebaceous hyperplasia:** Idiopathic benign sebaceous gland overgrowth presenting as yellow-to-flesh-colored facial papules with central umbilication (**cyclosporine** can induce diffuse lesions). Normal anatomic counterparts include **Fordyce spots** (vermilion lips/buccal mucosa), **meibomian glands** (eyelids), **Montgomery tubercles** (areola), and **Tyson glands** (glans penis/clitoris). Differentiate from nodular BCC (pearlier/pink with arborizing vessels), fibrous papule/angiofibroma, sebaceous adenoma/carcinoma (much larger), and milium (whiter, dome-shaped). Usually no treatment is needed; options include electrodesiccation, serial liquid nitrogen, or topical retinoids (LOE C).
 
 <figure><img src="hams8e_ch46_figure-46-9_3c0f9e07.webp" alt="Figure 46.9"><figcaption>Sebaceous hyperplasia: small yellow-to-flesh-colored papules with central dells on the forehead that can mimic basal cell carcinoma when pink (Ham's 8e, Fig. 46.9, p. 492)</figcaption></figure>
 
-- **Dermatofibroma (benign fibrohistiocytoma):** Firm, pink-brown dome papules—most often on the lower extremities—showing a characteristic **"dimple sign"** on lateral squeezing; histology resembles scar, suggesting prior minor trauma. Differentiate from irritated nevus, melanoma, and **dermatofibrosarcoma protuberans** (uncommon dermal neoplasm with high local recurrence but low metastatic risk). <br><br>Symptomatic lesions can be excised, injected with intralesional triamcinolone acetonide, treated with ultrapotent topical steroids (LOE D), or frozen with liquid nitrogen (LOE C), though deep dermal spread allows recurrence. <br><br>**Multiple eruptive dermatofibromas (MEDF)** are associated with immune dysfunction (**SLE, HIV**, other autoimmune disorders) and can precede their diagnosis.
+**Dermatofibroma (benign fibrohistiocytoma):** Firm, pink-brown dome papules—most often on the lower extremities—showing a characteristic **"dimple sign"** on lateral squeezing; histology resembles scar, suggesting prior minor trauma. Differentiate from irritated nevus, melanoma, and **dermatofibrosarcoma protuberans** (uncommon dermal neoplasm with high local recurrence but low metastatic risk). <br><br>Symptomatic lesions can be excised, injected with intralesional triamcinolone acetonide, treated with ultrapotent topical steroids (LOE D), or frozen with liquid nitrogen (LOE C), though deep dermal spread allows recurrence. <br><br>**Multiple eruptive dermatofibromas (MEDF)** are associated with immune dysfunction (**SLE, HIV**, other autoimmune disorders) and can precede their diagnosis.
 
 <figure><img src="hams8e_ch46_figure-46-16_a3a91b75.webp" alt="Figure 46.16"><figcaption>Dermatofibroma: brown papule showing a classic dimple sign upon lateral squeezing (Ham's 8e, Fig. 46.16, p. 497)</figcaption></figure>
 
@@ -563,7 +609,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 ### Pruritus in older adults
 
 - **Bedside framework:** Divide chronic pruritus into **itch with rash** (intact primary lesions—urticaria, dermatitis, folliculitis, bullous pemphigoid, scabies) versus **itch without rash** (most commonly **xerosis**, or systemic, neuropathic, drug-induced, or psychiatric causes). **Subacute-to-chronic generalized severe pruritus without rash that awakens the patient** warrants evaluation for occult **lymphoma or hematologic malignancy**.
-- **Antihistamines and Beers Criteria:** Oral H1 antihistamines are widely tried first-line for safety and cost, but RCTs have **not** proven efficacy outside **urticaria**; they rarely help **uremic, cholestatic, or paraneoplastic itch**. Avoid first-generation sedating antihistamines (chlorpheniramine, dimenhydrinate, doxylamine, hydroxyzine) and **doxepin** in older adults (Beers Criteria: cognitive impairment, delirium, falls); among listed antihistamines, **loratadine** is the least sedating.
+- **Antihistamines and Beers Criteria:** Oral H1 antihistamines are widely tried first-line for safety and cost, but RCTs have **not** proven efficacy outside **urticaria**; they rarely help **uremic, cholestatic, or paraneoplastic itch**.<br><br>Avoid first-generation sedating antihistamines (chlorpheniramine, dimenhydrinate, doxylamine, hydroxyzine) in older adults (Beers Criteria: cognitive impairment, delirium, falls). Avoid **doxepin** above 6 mg/day too (Beers Criteria: highly anticholinergic, sedating, orthostatic hypotension). Among Ham's listed antihistamines, **loratadine** is the least sedating.
 - **Targeted systemic, topical, and light therapies:**
   - **Gabapentin and pregabalin:** Effective for severe chronic **uremic** and **neuropathic** itch refractory to conservative care (monitor for drowsiness, weight gain, ataxia, peripheral edema, blurred vision, and constipation).
   - **SSRIs (LOE A for paraneoplastic itch):** In one RCT, **paroxetine 20 mg daily for 7 days** reduced paraneoplastic itch severity by **50%**.
@@ -591,7 +637,8 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | **Iron-deficiency anemia** | No | Alters skin barrier/biophysics, nerve irritation, and itch mediators (serotonin, opioids, neurotrophins); check **CBC and iron studies** in chronic generalized pruritus without primary lesions |
 | **Paraneoplastic itch** (e.g., Hodgkin lymphoma, solid tumors) | No or Yes (e.g., erythroderma, acanthosis nigricans, dermatomyositis) | Lymphoma itch can precede other symptoms by weeks to months;<br>differentiate from cancer-drug pruritus;<br>options include **SSRIs, mirtazapine, gabapentin, thalidomide, aprepitant**, intranasal **butorphanol** (off-label in non-Hodgkin lymphoma; LOE C), and **dupilumab** (safe/effective in selected malignancy-associated intractable itch) |
 | **Drug-induced pruritus** (statins, CCBs, HCTZ, ACEIs, opioids, macrolides, penicillins, chemotherapy) | No | Review medication history and stop culprit if possible;<br>localized or generalized, acute (<6 weeks) or chronic (>6 weeks);<br>may resolve quickly or persist months to years after withdrawal |
-| **Postherpetic neuralgia** | Yes (prior rash) | Burning neuropathic pain with possible itch, anesthesia, hyperesthesia, or allodynia;<br>**first-line therapies** include **TCAs** (amitriptyline, nortriptyline, desipramine; LOE A—caution for anticholinergic, cardiac, cognitive AEs),<br>**gabapentin/pregabalin** (LOE A),<br>**lidocaine 5% patch** (LOE D),<br>or **capsaicin cream** (LOE A) |
+| **Postherpetic neuralgia** | Yes (prior rash) | Burning neuropathic pain with possible itch, anesthesia, hyperesthesia, or allodynia;<br>**first-line therapies** include **gabapentin/pregabalin** (LOE A),<br>**lidocaine 5% patch** (LOE D),<br>or **capsaicin cream** (LOE A) |
+| **Postherpetic neuralgia: tricyclics** | Yes (prior rash) | Ham's also lists **TCAs** (amitriptyline, nortriptyline, desipramine; LOE A) as first-line, but avoid them in old age<span class="study-source-link"> (AGS Beers, 2023)</span>: anticholinergic, cardiac, cognitive AEs |
 | **Brachioradial pruritus** | No | Proximal forearm in **C5–C6** distribution over brachioradialis (unilateral, bilateral, or spreading to shoulders/back/chest), often **UV-triggered**; treat with **gabapentin or pregabalin** (topical steroids and antihistamines usually fail) |
 | **Notalgia paresthetica** | No | Interscapular/back **T2–T6** dermatomal itch with postinflammatory hyperpigmentation or lichenification from chronic rubbing, ± pain/paresthesia/numbness; **topical capsaicin** (LOE C) is the most effective option |
 | **Psychiatric disorders** (somatoform, dissociative, schizophrenia, adjustment disorder, delusional parasitosis, dermatitis artefacta) | No (secondary self-inflicted lesions only) | Diagnosis of exclusion; delusional parasitosis presents with crawling sensations and collected "evidence" particles;<br>distinguish somatized depression from chronic itch causing depression;<br>arrange psychiatric or combined care |
@@ -601,7 +648,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 ### Eczematous dermatoses and topical steroids
 
 - **Morphology and pathophysiology:** Eczema reflects epidermal spongiosis (edema) rather than dermal inflammation. Acute flares produce oozing seropapules or lateral-finger vesicles often misdiagnosed as infection or warts; chronic disease presents as dry scaly patches, **lichenification**, and painful **fissures**.
-- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**). Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization. <br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation with acute-phase options such as NSAIDs, anabolic steroid derivatives (**danazol, oxandrolone**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy).
+- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**).<br><br>Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization.<br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation. Before the stockings feel the pulses, and measure the ankle-brachial index when they are weak: below 0.8 no strong compression.<br><br>Acute-phase options are NSAIDs, anabolic steroid derivatives (**danazol**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy). Ham's also names oxandrolone, but its US approval was withdrawn in 2023.
 - **An ulcer in stasis dermatitis:** a semipermeable dressing and compression when the pulses are good. The topical steroid goes on the skin around it, never on the ulcer<span class="study-source-link"> (Harrison p. 385)</span>.
 - **Nummular, contact, and autosensitization dermatitis:**
   - **Nummular (discoid) eczema:** Coin-shaped red scaly plaques on extremities lacking psoriasis's silvery scale and extensor bias; distinguish from "refractory" tinea corporis with a **KOH scraping**. Ask about metal contact (**nickel, cobalt, chromates**—belt buckles, jean studs).
@@ -669,11 +716,11 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 ### Grover disease, seborrheic dermatitis, and rosacea
 
-- **Grover disease (transient acantholytic dermatosis):** Recrudescent, pruritic, pink-to-brown papulovesicular torso eruption classically affecting middle-aged or older men and worsening with warmth (though it also occurs in women and cool settings). Predispositions include malignancy, chemotherapy (**docetaxel**), febrile illness, prolonged bed rest, **BRAF inhibitors** (vemurafenib, dabrafenib), and **immune checkpoint inhibitors** (ipilimumab, nivolumab). Differentiate from folliculitis and truncal seborrheic dermatitis. <br><br>Advise avoiding excess heat and sweating (LOE D); OTC **menthol-containing lotions** are the safest first-line option (author opinion), escalating to **medium-potency topical steroids**, or **low-dose oral isotretinoin** for recalcitrant cases (LOE C).
+**Grover disease (transient acantholytic dermatosis):** Recrudescent, pruritic, pink-to-brown papulovesicular torso eruption classically affecting middle-aged or older men and worsening with warmth (though it also occurs in women and cool settings). Predispositions include malignancy, chemotherapy (**docetaxel**), febrile illness, prolonged bed rest, **BRAF inhibitors** (vemurafenib, dabrafenib), and **immune checkpoint inhibitors** (ipilimumab, nivolumab). Differentiate from folliculitis and truncal seborrheic dermatitis. <br><br>Advise avoiding excess heat and sweating (LOE D); OTC **menthol-containing lotions** are the safest first-line option (author opinion), escalating to **medium-potency topical steroids**, or **low-dose oral isotretinoin** for recalcitrant cases (LOE C).
 
 <figure><img src="hams8e_ch46_figure-46-29_fa859daa.webp" alt="Figure 46.29"><figcaption>Grover disease presenting as pruritic red papules on the back that worsen with heat (Ham's 8e, Fig. 46.29, p. 507)</figcaption></figure>
 
-- **Seborrheic dermatitis:** Relapsing, pruritic, greasy, scaly, poorly demarcated patches on scalp, eyebrows, glabella, nasolabial folds, external auditory canal, retroauricular neck, central chest, and axilla (~**10%** general prevalence; elevated in **neurologic disorders** and present in **85%–95%** of advanced **HIV**, often emerging when **CD4 <450–550 cells/μL**). Linked to an exuberant inflammatory response to *Malassezia* and altered surface lipids. <br><br>Differentiate from psoriasis (sharper borders, family history, nail pits/oil spots, extensor/umbilical/gluteal plaques), eczema (drier scale, spares central face/chest), dermatophytosis (KOH/culture), and SLE malar rash. <br><br>**Topical antifungals** are first-line, followed by **calcineurin inhibitors** or short low-potency topical steroids; daily **topical roflumilast foam** (nonsteroidal PDE-4 inhibitor for face, scalp, and trunk) reduces redness, inflammation, and scaling while preserving the skin barrier (LOE A).
+**Seborrheic dermatitis:** Relapsing, pruritic, greasy, scaly, poorly demarcated patches on scalp, eyebrows, glabella, nasolabial folds, external auditory canal, retroauricular neck, central chest, and axilla (~**10%** general prevalence; elevated in **neurologic disorders** and present in **85%–95%** of advanced **HIV**, often emerging when **CD4 <450–550 cells/μL**). Linked to an exuberant inflammatory response to *Malassezia* and altered surface lipids. <br><br>Differentiate from psoriasis (sharper borders, family history, nail pits/oil spots, extensor/umbilical/gluteal plaques), eczema (drier scale, spares central face/chest), dermatophytosis (KOH/culture), and SLE malar rash. <br><br>**Topical antifungals** are first-line, followed by **calcineurin inhibitors** or short low-potency topical steroids; daily **topical roflumilast foam** (nonsteroidal PDE-4 inhibitor for face, scalp, and trunk) reduces redness, inflammation, and scaling while preserving the skin barrier (LOE A).
 
 <figure><img src="hams8e_ch46_figure-46-30_4857c3e0.webp" alt="Figure 46.30"><figcaption>Seborrheic dermatitis involving the glabella, eyebrows, and nasolabial folds (Ham's 8e, Fig. 46.30, p. 507)</figcaption></figure>
 

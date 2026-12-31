@@ -12,6 +12,8 @@ Treat in this order: **exercise and less weight, then a gel** on the knee or the
 
 Osteoarthritis is a failed repair of the whole joint, not simple wear. **First the surface of the cartilage frays** (fibrillation). Then the cracks go down to the bone, pieces break off, and in the end the bone lies bare. The bone below gets thicker and forms cysts, spurs (osteophytes) grow at the edges, and the lining is inflamed.
 
+### Prevention of osteoarthritis
+
 No drug stops this. A normal weight, no overload of the joint and regular walking are the best that is known.
 
 <p class="section-sources">Sources: <a href="?chapter=52#p781">Hazzard pp. 781</a>, <a href="?chapter=52#p790">790</a>.</p>
@@ -20,11 +22,11 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 
 **Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. Hypertension, hyperthyroidism and smoking do not cause it.
 
-**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
+**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain.
 
 If obese people came down to a normal weight, there would be 21% less osteoarthritis of the knee in men and 33% less in women.
 
-**It also comes from**
+**Osteoarthritis also comes from**
 
 - An old injury of the joint, a meniscus that was taken out, or a hip that was once dislocated
 - Bow legs and a weak thigh muscle
@@ -32,17 +34,29 @@ If obese people came down to a normal weight, there would be 21% less osteoarthr
 - The family, most of all for the hand and the hip
 - Being a woman after menopause
 
-**Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
-
 **Congenital hip dysplasia or a cam deformity** raises the risk of hip osteoarthritis, above all in middle age (55 to 65) and in the young (below 50).
 
-**A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth (the congenital hip dysplasia above).
+**Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
+
+**A disease behind it** (secondary osteoarthritis), for example:
+
+- rheumatoid arthritis, lupus, gout and pseudogout
+- a fracture or infection of the joint
+- diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**
+- dead bone (avascular necrosis), a joint without feeling (Charcot)
+- or a hip that was badly formed from birth (the congenital hip dysplasia above)
 
 Rarer causes are bone dysplasia, a seronegative spondyloarthropathy, juvenile arthritis and ochronosis.
 
 **The nodal form** usually comes in middle-aged women with a family history: the fingers and the thumb base first, and a tendency to knee, hip and spine.
 
-About 240 million people in the world suffer from it. How many adults have pain from it: 13% to 26% in the hand and 10% to 14% in the knee. In the hip it is about 10% from the age of 45. In the foot it was 17% above the age of 50.
+### How common osteoarthritis is, and what comes with it
+
+About 240 million people in the world suffer from it. Over a lifetime one person in two gets a painful knee from osteoarthritis. How many adults have pain from it:
+
+- 13% to 26% in the hand and 10% to 14% in the knee.
+- In the hip it is about 10% from the age of 45.
+- In the foot it was 17% above the age of 50.
 
 Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less. It often comes together with heart disease, diabetes and depression.
 
@@ -51,22 +65,13 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 <div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
-## Is it osteoarthritis
+## Is it osteoarthritis? Symptoms and examination
 
 **The pain** comes with use and eases with rest. At first it is sharp and comes and goes. Later it is a constant ache, in the end also at rest and at night.
 
-**The stiffness** in the morning is gone within 30 minutes. It comes back for a short time after long sitting. The joint may lock or give way. The examination can be completely normal.
+**The stiffness** in the morning is gone within 30 minutes. It comes back for a short time after long sitting.
 
-**When it is something else**
-
-| What you find | Think of |
-|---|---|
-| **Stiff for more than an hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
-| **More than 2 metacarpophalangeal joints (MCP)** | Another arthritis. In the second and third MCP joint of both hands test ferritin and iron saturation for **hemochromatosis**. |
-| **A hot joint that swelled suddenly** | Infection, gout or pseudogout. Take fluid now: cell count, Gram stain, culture and crystals. |
-| **Sudden calf pain after a fullness behind the knee** | A ruptured Baker cyst. A clot looks the same, so look at the veins with ultrasound. |
-| **Pain at the wrist on the thumb side** | De Quervain tendon disease, when it hurts to close the fist over the thumb and bend it to the little finger |
-| **Pain just below the knee on the inner side, or at the side of the hip** | Bursitis: pes anserine or trochanteric |
+The joint may lock or give way. The examination can be completely normal.
 
 **Joint by joint**
 
@@ -79,20 +84,29 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 **Which joint hurts?** Move each one. When the knee moves without pain and turning the hip inward brings the pain, the hip is ill, even if he points to the knee. The X-ray cannot tell you: many old people have the changes and no pain.
 
-**The neck and the back:** in the neck it gives pain, clumsy hands and pain down the arm. Large bony spurs there may press on the cord, rarely: stiff legs and a bad gait. In the low back it narrows the canal: his legs hurt in walking and feel better when he bends forward. More: [Back Pain and Spinal Stenosis](?chapter=102s).
+**The neck and the back:**
+
+- In the neck it gives pain, clumsy hands and pain down the arm. Large bony spurs there may press on the cord, rarely: stiff legs and a bad gait.
+- In the low back it narrows the canal: his legs hurt in walking and feel better when he bends forward. More: [Back Pain and Spinal Stenosis](?chapter=102s).
+
+**When it is something else than osteoarthritis**
+
+| What you find | Think of |
+|---|---|
+| **Stiff for more than an hour, better with use, a joint that stays swollen** | **Rheumatoid arthritis**, also when the fingers have hard nodes as well. Order its blood tests. |
+| **More than 2 metacarpophalangeal joints (MCP)** | Another arthritis. In the second and third MCP joint of both hands test ferritin and iron saturation for **hemochromatosis**. |
+| **A hot joint that swelled suddenly** | Infection, gout or pseudogout. Take fluid now: cell count, Gram stain, culture and crystals. |
+| **Sudden calf pain after a fullness behind the knee** | A ruptured Baker cyst. A clot looks the same, so look at the veins with ultrasound. |
+| **Pain at the wrist on the thumb side** | De Quervain tendon disease, when it hurts to close the fist over the thumb and bend it to the little finger |
+| **Pain just below the knee on the inner side, or at the side of the hip** | Bursitis: pes anserine or trochanteric |
+
+### X-ray: when you need it, and what it shows
+
+You need the X-ray only when the picture is unclear or to see how bad it is. It misses early disease. MRI is not needed.
 
 **Exam:** knee pain with activity, stiffness for half an hour and a crackling knee. The X-ray that confirms it shows a **narrow space between femur and tibia, and osteophytes**. Hard bone under the cartilage (sclerosis) and cysts belong to it too. Thick cortex with coarse trabeculae is Paget disease.
 
-You need the X-ray only when the picture is unclear or to see how bad it is. In the knee mostly the inner side is narrow. It misses early disease. MRI is not needed.
-
-**The criteria of the American College of Rheumatology** put these together:
-
-- age above 50, pain, and less than 30 minutes of stiffness in the morning
-- crepitus, and bony enlargement or tenderness
-- normal inflammatory markers, a negative rheumatoid factor and synovial fluid that fits osteoarthritis
-- osteophytes on the X-ray
-
-These criteria serve studies: they classify, they do not make the diagnosis. They are only for patients with symptoms, and not for secondary osteoarthritis.
+In the knee mostly the inner side is narrow.
 
 ![Figure 52-1: Knee X-ray with a very narrow outer (lateral) side, above the fibula, a knock knee (genu valgus) and a joint effusion](hazzard8e_ch52_figure52-1.webp)
 
@@ -100,9 +114,22 @@ These criteria serve studies: they classify, they do not make the diagnosis. The
 
 ![Figure 52-2: Hand X-ray with narrow DIP joints and possible central erosions](hazzard8e_ch52_figure52-2.webp)
 
-**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to 15% of old people, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
+### Blood tests and fluid from the joint
+
+**Blood tests** only when you think of another disease. The ESR rises with age. A positive ANA is found in up to a third of old people at a low titer<span class="study-source-link"> (Hazzard p. 1620)</span>, and some healthy people have a rheumatoid factor. Measure uric acid only when you think of gout.
 
 **Fluid from the joint:** fewer than 2,000 white cells per mm³ and no crystals fit osteoarthritis. More cells mean inflammation or infection. **Crystals do not exclude an infection:** gout with chills and a very high count needs a culture, drainage and IV antibiotics at once.
+
+### Criteria for studies, not for the diagnosis
+
+**The criteria of the American College of Rheumatology** put these together:
+
+- Age above 50, pain, and less than 30 minutes of stiffness in the morning
+- Crepitus, and bony enlargement or tenderness
+- Normal inflammatory markers, a negative rheumatoid factor and synovial fluid that fits osteoarthritis
+- Osteophytes on the X-ray
+
+These criteria serve studies: they classify, they do not make the diagnosis. They are only for patients with symptoms, and not for secondary osteoarthritis.
 
 <p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard pp. 780–783</a>, <a href="?chapter=101#p1611">1611</a>; NICE NG226, 2022; Harrison 22e, pp. 1055, 1057, 2159, 2161, 2945–2946, 2953, 2966, 2973, 2974, 3313.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
@@ -111,7 +138,7 @@ These criteria serve studies: they classify, they do not make the diagnosis. The
 
 ## Treatment without drugs: exercise, weight loss, cane, brace
 
-**Exam, on treatment without drugs:** a **knee brace** steadies the knee and prevents falls. The **cane goes in the hand opposite** the bad leg. Ice is for 20 minutes at most. Any loss of weight helps, not only more than 10%.
+**Exam:** on treatment without drugs, a **knee brace** steadies the knee and prevents falls. The **cane goes in the hand opposite** the bad leg. Ice is for 20 minutes at most. Any loss of weight helps, not only more than 10%.
 
 **What helps which joint**
 
@@ -119,36 +146,36 @@ These criteria serve studies: they classify, they do not make the diagnosis. The
 |---|---|---|
 | **Exercise** | Knee, hip, hand | Aim for 150 minutes of moderate exercise a week, or 75 minutes of hard exercise. Walking, cycling or strength help knee and hip equally. For the knee train the thigh. The hand has its own exercises. |
 | **Less weight** | Knee and hip, when he is too heavy. **Not the hand.** | More than 5% within 20 weeks. 10% is better. |
-| **Cane** | Knee and hip | The handle stands at the wrist of the hanging arm, the height of the greater trochanter. |
+| **Cane** | Knee and hip | It goes in the hand opposite the bad leg. The handle stands at the wrist of the hanging arm, the height of the greater trochanter. |
 | **Knee brace** | A knee that gives way to the side | Better than an elastic sleeve. A stable knee needs none. |
 | **Thumb splint** | Pain at the thumb base | Stiff or neoprene |
 | **Heat or cold** | Knee, hip and **hand** | At most 20 minutes each time. No cold with arterial disease, loss of sensation or Raynaud. Paraffin bath for the hand. |
 | **Tai chi** | Knee and hip | It may improve balance and prevent falls. |
 | **Rocker sole** | Base of the big toe | It takes the pressure off. |
 
-**Exam:** which of these helps the **hand**: heat or cold does. Weight loss, tai chi and electrical stimulation of the nerves (TENS) are not treatments for the hand.
+Brace, thumb splint and tai chi stay on the list today, but as weaker advice<span class="study-source-link"> (ACR, 2026)</span>.
 
-**The cane:** his elbow bends 15 to 20 degrees when he walks with it, and 20 to 30 degrees when he stands. When it bends more, the cane is too long. When both legs are bad or he needs more support, take a walker.
+**Exam:** which of these helps the **hand**: heat or cold does. Weight loss, tai chi and electrical stimulation of the nerves (TENS) are not treatments for the hand.
 
 **A bad joint and a weak patient:** start with stretching and with strength work in which the joint does not move, such as wall sits. Then come squats and the leg press, then walking or cycling. **In water** he trains best when he is very weak.
 
-**It is worth it:** with strength and balance training two of three patients with a far advanced knee get better.
+**Exercise is worth it:** with strength and balance training two of three patients with a far advanced knee get better.
 
 **Once he has it in the knee or hip,** he is careful with stairs, heavy weights and running.
+
+**Obesity and a bad knee:** a GLP-1 drug can be added to diet and exercise<span class="study-source-link"> (ACR, 2026)</span>.
+
+**The cane:** his elbow bends 15 to 20 degrees when he walks with it, and 20 to 30 degrees when he stands. When it bends more, the cane is too long. When both legs are bad or he needs more support, take a walker.
 
 **Teach him** to pace himself and to spare the joint. Groups and regular phone calls ease the pain and save visits to the doctor.
 
 **He cannot close buttons or cook?** The occupational therapist finds zipper pulls, thick handles and kitchen tools for him.
 
-**Obesity and a bad knee:** a GLP-1 drug can be added to diet and exercise<span class="study-source-link"> (ACR, 2026)</span>.
+**Also possible:** yoga or radiofrequency ablation for the knee, and cognitive behavioral therapy when the pain rules his life. The book also gives a weaker yes to balance training, to kinesiotape, and to a brace for the patella.
 
-**Also possible:** yoga or radiofrequency ablation for the knee, and cognitive behavioral therapy when the pain rules his life. Brace, thumb splint and tai chi stay on the list today, but as weaker advice<span class="study-source-link"> (ACR, 2026)</span>.
+**Acupuncture** gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
 
-The book also gives a weaker yes to balance training, to kinesiotape, and to a brace for the patella.
-
-**It does not help:** TENS and wedged insoles. Acupuncture gives short relief at best, mostly in the knee. Today the British guideline (NICE, 2022) is against it, and the American one (ACR, 2026) gives a weak yes.
-
-The book is also against modified shoes and manual therapy (knee and hip), iontophoresis (hand) and pulsed vibration (knee).
+**Without drugs, these do not help:** TENS and wedged insoles. The book is also against modified shoes and manual therapy (knee and hip), iontophoresis (hand) and pulsed vibration (knee). **Now:** manual therapy can be tried for knee and hip, only beside exercise<span class="study-source-link"> (NICE, 2022)</span>.
 
 **Exam:** the guideline is against massage for the knee and the hip.
 
@@ -161,56 +188,68 @@ The book is also against modified shoes and manual therapy (knee and hip), ionto
 
 **Choose by the patient**
 
-| The patient | What to give |
+| The patient | What to give or avoid |
 |---|---|
 | **Knee, hand or foot** | **Diclofenac gel first.** 4 times a day, every day. It needs up to 7 days. The hip lies too deep for it.<br>Each time 4 g for a knee or foot and 2 g for a hand. |
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
-| **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
-| **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
-| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
+| **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**.<br>After a bleed, or with several of these risks, but without cardiovascular risk: **both together: celecoxib, with caution, and a high-dose proton pump inhibitor**<span class="study-source-link"> (Harrison 22e, p. 2531)</span>. |
+| **Chronic kidney disease (eGFR below 60), or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The book forbids it below an eGFR of 30, Beers below a creatinine clearance of 30, STOPP below an eGFR of 50. Harrison forbids it by mouth in stage 3 to 5 (below 60)<span class="study-source-link"> (22e, p. 2955)</span>, the Israeli pain paper<span class="study-source-link"> (2025)</span> in every chronic kidney disease.<br>The gel can stay, with care. For one bad knee or hip a steroid injection. |
+| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **for the heart** naproxen, or celecoxib up to 200 mg a day<span class="study-source-link"> (Harrison 22e, p. 2955)</span>, is the safer choice, but not in heart failure.<br>Naproxen harms the stomach. **Beside aspirin give a proton pump inhibitor, with celecoxib too**<span class="study-source-link"> (Harrison 22e, p. 2531)</span>. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
 | **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |
 
-**Exam:** a **proton pump inhibitor** helps to protect from gastrointestinal bleeding. It does not protect the kidneys or the heart. NSAIDs hold back salt and water, so the blood pressure may rise and heart failure gets worse.
-
-**After you start a tablet,** look at the creatinine, the blood pressure and the ankles. Creatinine that rises within days means less blood into the kidney, most of all beside an ACE inhibitor. Stop the NSAID.
-
-**No NSAID works better than another.** Start with the lowest dose. After a few weeks raise it, or change the drug.
-
-Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
-
-**Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
+### Gel and creams on the joint
 
 **The gel is safer, not free of risk.** Only about a tenth reaches the blood, so it suits a patient with a weak heart, kidney or stomach. Put it on at most 2 areas of the body at once. Its label still warns of gastrointestinal bleeding, myocardial infarction and stroke.
 
 **Other creams for the skin over the joint:** Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes. Creams with salicylate may be added, but hardly any studies support them.
 
+### NSAID tablets: how to give them, and what they harm
+
+**Exam:** on the side effects of NSAIDs, a **proton pump inhibitor** helps to protect from gastrointestinal bleeding. It does not protect the kidneys or the heart. NSAIDs hold back salt and water, so the blood pressure may rise and heart failure gets worse.
+
+**No NSAID works better than another.** Start with the lowest dose. After a few weeks raise it, or change the drug.
+
+**After you start a tablet,** look at the creatinine, the blood pressure and the ankles. Creatinine that rises within days means less blood into the kidney, most of all beside an ACE inhibitor. Stop the NSAID.
+
+**Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
+
+### Paracetamol: dose and overdose
+
 **Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
-**For osteoarthritis, use at most 3 g/day of paracetamol.** The general adult limit is 4 g/day. Chapter 68 lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
+**For osteoarthritis, use at most 3 g/day of paracetamol.** The general adult limit is 4 g/day. [Chapter 68](?chapter=68s) lowers this to 2–3 g/day for hepatic impairment or alcohol use, and the Israeli leaflet to 2 g/day in chronic alcoholism.
+
+**Harrison: at most 2 g a day with liver disease,** and in chronic alcoholism even 2 g can be toxic<span class="study-source-link"> (Harrison 22e, pp. 2670, 2710)</span>.
 
 **Count every product:** cold remedies and combination tablets hold it too. Nausea and very high liver enzymes then mean an overdose. Stop all of it and call the poison center at once.
+
+### Duloxetine: dose, and who must not get it
 
 **Duloxetine comes before tramadol:** 30 mg a day for 1 week, then 60 mg. Not below an eGFR of 30, not in chronic liver disease or with heavy drinking, and not together with tramadol.
 
 **Avoid duloxetine after falls or a fracture,** unless nothing safer is left. Take care with epilepsy and beside an SSRI. Measure the blood pressure.
 
-**Exam:** the harm of tramadol to know is a **higher risk of death**. It also lowers the threshold for seizures, even at the usual dose. It constipates and slows the breath less than other opioids.
+### Tramadol and other opioids
 
-It is a weak opioid that also blocks the reuptake of serotonin and norepinephrine. The usual complaints are nausea, vomiting, dizziness and sleepiness, and long use can make him dependent.
-
-**Tramadol can lower the sodium,** mostly in the first week. Doses in renal impairment: [Pain](?chapter=68s).
-
-**Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol and the other drug at once.
+Tramadol is a weak opioid that also blocks the reuptake of serotonin and norepinephrine. The usual complaints are nausea, vomiting, dizziness and sleepiness, and long use can make him dependent.
 
 **Exam:** tramadol when NSAIDs are forbidden or the rest failed. A stronger opioid such as oxycodone only when everything else failed, for example when he cannot or will not have the operation: the lowest dose for the shortest time.
 
 **Now:** the guidelines are against opioids in osteoarthritis<span class="study-source-link"> (ACR, 2026; NICE, 2022)</span>. A weak one only now and then, for a short time, when every other drug is forbidden or failed.
 
+**Exam:** the harm of tramadol to know is a **higher risk of death**. It also lowers the threshold for seizures, even at the usual dose. It constipates and slows the breath less than other opioids.
+
+**Tramadol can lower the sodium,** mostly in the first week. Doses in renal impairment: [Pain](?chapter=68s).
+
+**Confusion, tremor, diarrhea and brisk reflexes** days after tramadol was added to an SSRI or duloxetine: serotonin syndrome. Stop tramadol and the other drug at once.
+
 **Opioids in old people** bring confusion, falls, constipation and a bladder that does not empty.
 
-**These do not help:** glucosamine and chondroitin (in the book chondroitin has a weak yes for the hand; now no, ACR 2026), tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers, IL-1 blockers, hydroxychloroquine, colchicine, vitamin D and fish oil.
+### Drugs that do not help in osteoarthritis
+
+**No help in osteoarthritis:** glucosamine and chondroitin (in the book chondroitin has a weak yes for the hand; now no, ACR 2026), tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers, IL-1 blockers, hydroxychloroquine, colchicine, vitamin D and fish oil.
 
 **Exam:** no methotrexate for osteoarthritis.
 
@@ -223,15 +262,17 @@ It is a weak opioid that also blocks the reuptake of serotonin and norepinephrin
 
 **Exam:** an old woman with an eGFR of 28 hardly leaves the house, mostly because of one knee. Physiotherapy hardly helped. **A steroid injection into the knee eases the pain for up to 2 months.** An NSAID is forbidden at this eGFR, also as an injection into the muscle. Washing out the joint does not help.
 
-**It suits** one or a few joints that still hurt although he takes tablets, best the knee and the hip. The hip is injected under ultrasound.
-
-The usual drugs are methylprednisolone and triamcinolone.
+**A steroid injection suits** one or a few joints that still hurt although he takes tablets, best the knee and the hip. The hip is injected under ultrasound. The usual drugs are methylprednisolone and triamcinolone.
 
 **Exam:** at most 3 injections within 6 months.
 
 **Now:** at most 3 to 4 a year in one joint<span class="study-source-link"> (EULAR, 2021)</span>.
 
-**Before a new joint** leave 3 months between the last injection and the operation, because of infection. An anticoagulant does not forbid the injection, unless he bleeds very easily.
+**Before a new joint** leave 3 months between the last injection and the operation, because of infection.
+
+**An anticoagulant** does not forbid the injection, unless he bleeds very easily.
+
+### Other injections into the joint
 
 **Do not inject** hyaluronic acid, platelet-rich plasma or stem cells. Botulinum toxin and sugar (prolotherapy) are not advised for the knee and the hip either. The book leaves hyaluronic acid as a last try when all else failed.
 
@@ -250,16 +291,14 @@ The usual drugs are methylprednisolone and triamcinolone.
 | **Half a knee** | Only the inner side is worn. | Faster recovery, fewer clots and infections, but **more second operations**, and harder ones |
 | **Cutting the tibia (osteotomy)** | One bow-legged knee | It delays the new joint. 25% fail within 10 years. |
 | **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but free of pain. |
-| **Thumb base** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
-| **Finger joints** | Splint and drugs failed. | PIP joints: silicone, but fuse the index finger. DIP joints: fuse. |
+| **Thumb base: trapeziectomy** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
+| **Finger joints: silicone or fuse** | Splint and drugs failed. | PIP joints: silicone, but fuse the index finger. DIP joints: fuse. |
 
-About 1% of the joints fail each year, loose or infected.
+About 1% of the joints fail each year, loose or infected. A second operation is more common after a new joint with diabetes, with obesity and in younger patients.
 
 **A new knee that does not straighten,** even when you help: long and gentle stretching. More: [Rehabilitation](?chapter=55s).
 
 **No arthroscopy for the pain:** cleaning and washing the knee works no better than a sham operation.
-
-A second operation is more common after a new joint with diabetes, with obesity and in younger patients.
 
 <p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard pp. 789–790</a>, <a href="?chapter=55#p825">825</a>; Harrison 22e, p. 2956; NICE NG226, 2022.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
@@ -276,6 +315,11 @@ A second operation is more common after a new joint with diabetes, with obesity 
 
 ### Basics
 
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common osteoarthritis is | About 240 million people in the world suffer from it.<br>Over a lifetime one person in two gets a painful knee from it. | <span class="study-source-link"><a href="?chapter=52#p779">p. 779</a></span> |
+| Deaths with osteoarthritis of the hip or knee | 20% more, partly because he moves less. | <span class="study-source-link"><a href="?chapter=52#p779">p. 779</a></span> |
+| Weight and osteoarthritis of the knee | If obese people came down to a normal weight, there would be 21% less in men and 33% less in women. | <span class="study-source-link"><a href="?chapter=52#p780">p. 780</a></span> |
 
 ### Diagnosis
 
@@ -295,9 +339,9 @@ A second operation is more common after a new joint with diabetes, with obesity 
 | Cane height and hand | In the hand opposite the painful limb.<br>At greater trochanter height, the elbow bends 15 to 20 degrees. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
 | Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |
 | Topical drugs | Gel with a nonsteroidal anti-inflammatory drug (NSAID) comes first for hand, knee and foot, not the hip.<br>Capsaicin 0.03% is better tolerated than 0.08%. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
-| Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
-| Oral NSAID against acetaminophen | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
-| Acetaminophen daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062</a></span> |
+| Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>**Now:** already below 50<span class="study-source-link"> (STOPP, 2023)</span> or below 60 (Harrison).<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788, Harrison 22e, p. 2955</a></span> · <span class="exam-chip">2024</span> |
+| Oral NSAID against acetaminophen (paracetamol) | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
+| Acetaminophen (paracetamol) daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. Harrison: at most 2 g with liver disease, and in chronic alcoholism even 2 g can be toxic. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062, Harrison 22e, pp. 2670, 2710</a></span> |
 | Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
 | Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. Now usually at most 3 to 4 a year in one joint. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
 | After a joint replacement | Most of the gain comes in 3 to 6 months. It levels off after 9 to 12.<br>The implant typically lasts 15 years or more. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> |
@@ -320,7 +364,7 @@ A second operation is more common after a new joint with diabetes, with obesity 
 
 ### Clinical presentation
 
-- **Node evolution:** Heberden (DIP) and Bouchard (PIP) nodes develop over several years; they may be painful and **soft initially**, then later **harden and calcify** as pain subsides.
+**Node evolution:** Heberden (DIP) and Bouchard (PIP) nodes develop over several years; they may be painful and **soft initially**, then later **harden and calcify** as pain subsides.
 
 **Musculoskeletal manifestations of typical non-arthritic diseases**
 
@@ -389,7 +433,7 @@ A second operation is more common after a new joint with diabetes, with obesity 
 - **Additional pharmacologic nuances:** Non-NSAID topicals including **menthol** and **lidocaine** creams/gels (alongside capsaicin) have few adverse events due to limited systemic absorption, though efficacy is questionable.
 - Evidence is also insufficient for **fish oil / omega-3 fatty acids**.
 - Intra-articular **viscosupplementation** offers small, clinically non-meaningful benefit and carries a risk of **post-injection reactions (usually effusion)** leading to ED visits.
-- In anticoagulated patients (e.g., on warfarin), oral NSAIDs are contraindicated while topical NSAIDs remain a safe, moderately effective alternative.
+- In anticoagulated patients (e.g., on warfarin), oral NSAIDs are contraindicated while topical NSAIDs remain a safer, moderately effective alternative. A small risk of stomach bleeding stays<span class="study-source-link"> (gel label, 2025)</span>.
 
 **Treatment of osteoarthritis (based on 2019 OARSI non-surgical guideline)**
 
@@ -412,7 +456,7 @@ A second operation is more common after a new joint with diabetes, with obesity 
 
 ### Surgical interventions and prevention
 
-- **Timing of joint replacement:** Total knee arthroplasty and total hip replacement are effective in appropriately selected candidates based on comorbidities and functional status, and are **best performed before severe functional impairment** develops.
+**Timing of joint replacement:** Total knee arthroplasty and total hip replacement are effective in appropriately selected candidates based on comorbidities and functional status, and are **best performed before severe functional impairment** develops.
 
 <p class="section-sources">Sources: Ham's 8e, p. 425</p>
 

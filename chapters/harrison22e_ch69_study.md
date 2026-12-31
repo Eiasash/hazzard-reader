@@ -79,7 +79,7 @@ No single test globally evaluates hemostasis, and laboratory assays complement�
 | **Normal PT/aPTT; abnormal clot solubility** | **Factor XIII deficiency** or cross-linking inhibitors | Factor XIII acts *after* fibrin polymerization (p. 471) |
 | **Rapid clot lysis** | **α2-antiplasmin** or **PAI-1** deficiency; fibrinolytic therapy | Unchecked plasmin-mediated fibrinolysis (p. 472) |
 
-- **Specific factor and anti-Xa assays (p. 475):** Specific factor assays mix patient plasma with factor-deficient plasma (correcting all other factors to >50%). Chromogenic **anti–factor Xa** assays quantify **LMWH**, direct **UFH** activity, or **direct Xa inhibitors** (rivaroxaban, apixaban, edoxaban) using drug-specific standard curves.
+**Specific factor and anti-Xa assays (p. 475):** Specific factor assays mix patient plasma with factor-deficient plasma (correcting all other factors to >50%). Chromogenic **anti–factor Xa** assays quantify **LMWH**, direct **UFH** activity, or **direct Xa inhibitors** (rivaroxaban, apixaban, edoxaban) using drug-specific standard curves.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Isolated prolonged <strong>PT</strong> with normal aPTT localizes exclusively to <strong>factor VII</strong> (extrinsic pathway), whereas isolated prolonged <strong>aPTT</strong> in an older patient with uneventful prior surgeries/tonsillectomy/deliveries points to <strong>factor XII deficiency</strong>—not hemophilia A (pp. 474–475; Table 69-3).</p></div>
 

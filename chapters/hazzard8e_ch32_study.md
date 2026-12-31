@@ -4,15 +4,21 @@
 
 The oral cavity coordinates eating, speech, sensation, host defense, and social interaction, so oral disease directly threatens nutrition, airway safety, and quality of life in older adults.
 
-Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are not inevitable results of healthy aging; they reflect dental disease, systemic illness, medications, and barriers to daily hygiene and care. Routine oral screening—always removing dentures first—prompt biopsy of nonhealing lesions, adaptive daily hygiene, and evidence-based coordination with dental teams prevent pain, aspiration, and late-stage oral cancer.
+Tooth loss, severe salivary hypofunction, and temporomandibular dysfunction are not inevitable results of healthy aging; they reflect dental disease, systemic illness, medications, and barriers to daily hygiene and care.
+
+Routine oral screening—always removing dentures first—prompt biopsy of nonhealing lesions, adaptive daily hygiene, and evidence-based coordination with dental teams prevent pain and late-stage oral cancer. Mouth care may also reduce aspiration pneumonia, but a good trial in nursing homes did not show this.
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## Essential functions of the oral cavity
 
-**Six specialized tissue groups** coordinate eating, speech, social interaction, and host defense. Teeth and the periodontium handle chewing and bone regeneration. Taste buds mediate taste and defense, while oral mucosa supports swallowing and speech. Facial and masticatory muscles control jaw posture and chewing.
+**Six specialized tissue groups** coordinate eating, speech, social interaction, and host defense.
 
-Salivary glands support seven oral functions. They protect teeth and soft tissues through continuous secretion:
+- Teeth and the periodontium handle chewing and bone regeneration.
+- Taste buds mediate taste and defense, while oral mucosa supports swallowing and speech.
+- Facial and masticatory muscles control jaw posture and chewing.
+
+Salivary glands, the sixth group, support seven oral functions. They protect teeth and soft tissues through continuous secretion:
 - Lubricating tissues
 - Cleansing tissues
 - Buffering acid
@@ -21,9 +27,15 @@ Salivary glands support seven oral functions. They protect teeth and soft tissue
 - Mediating taste
 - Repairing mucosa
 
-Saliva carries antiviral, antibacterial, and antifungal proteins; it also contains biomarkers of systemic inflammation such as C-reactive protein and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries. Healthy older adults retain intact salivary output and food enjoyment. Chewing and swallowing slow only slightly, smell declines, and taste changes are modest and limited to some qualities.
+Saliva carries antiviral, antibacterial, and antifungal proteins; it also contains biomarkers of systemic inflammation such as C-reactive protein and interleukin-6. Supersaturated calcium and phosphate salts in saliva remineralize early dental caries.
 
-By contrast, medically complex older adults decline across all six oral-pharyngeal processes: taste, smell, food enjoyment, salivary output, chewing efficiency, and swallowing. When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
+### Healthy aging or illness: what changes in the mouth
+
+Healthy older adults retain intact salivary output and food enjoyment. Two other chapters of the book say that saliva falls with age<span class="study-source-link"> (pp. 444, 1387)</span>. Chewing and swallowing slow only slightly, smell declines, and taste changes are modest and limited to some qualities.
+
+By contrast, medically complex older adults decline across all six oral-pharyngeal processes: taste, smell, food enjoyment, salivary output, chewing efficiency, and swallowing.
+
+When an older adult reports eating problems, link the symptom to the specific failed task. Ask about these specific issues:
 - Holding food in the mouth or pain on biting
 - Dry mucosa, slipping dentures, or pharyngeal transfer
 - Avoided foods, prolonged meals, frequent liquid sips, or denture discomfort
@@ -32,7 +44,9 @@ By contrast, medically complex older adults decline across all six oral-pharynge
 
 ## Oral health, quality of life, and disparities
 
-**Twenty teeth** represent the minimum threshold for a functional dentition. Poor general health and poor oral health reinforce each other. Together they drive tooth loss, oral pain, embarrassment, and food avoidance. Oral pain occurs more often with arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and low or no vision.
+**Twenty teeth** represent the minimum threshold for a functional dentition.
+
+Poor general health and poor oral health reinforce each other. Together they drive tooth loss, oral pain, embarrassment, and food avoidance. Oral pain occurs more often with arthritis, chronic obstructive pulmonary disease, cardiovascular disease, diabetes, and low or no vision.
 
 Four main barriers block professional dental care: finances, perceived need, physical access, and clinician discomfort with geriatric complexity. **Low-income, homebound, cognitively impaired, and institutionalized elders** carry a disproportionately heavy burden of untreated caries and tooth loss. Connect patients early with financial entitlements, transport, caregiver help, and mobile dental care.
 
@@ -58,14 +72,25 @@ The periodontal ligament and alveolar bone anchor each tooth around central nonm
 
 ### Caries types, risk factors, and prevention
 
-**Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings. Root caries develop when gum recession exposes vulnerable cementum. Mainly *Streptococcus mutans*, but also other oral streptococci, *Actinomyces*, and lactobacilli, form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
+**Coronal caries** affect crown enamel and dentin, including recurrent decay around existing fillings.
 
-Untreated lesions appear orange to dark brown. They cause pain, chewing difficulty, poor nutrition, head-and-neck space infections, and septicemia. Root caries risk rises with these factors:
-- Advancing age and low fluoride exposure
-- Coronal decay and periodontal attachment loss
-- Impaired hygiene skills and medical or social vulnerability
+**Root caries** develop when gum recession exposes vulnerable cementum.
+
+Mainly *Streptococcus mutans*, but also other oral streptococci, *Actinomyces*, and lactobacilli, form plaque acid that demineralizes hard tissue. Hydrolytic enzymes then degrade the exposed root proteins.
+
+Untreated lesions appear orange to dark brown. They cause pain, chewing difficulty, poor nutrition, head-and-neck space infections, and septicemia.
+
+Root caries risk rises with these factors:
+- Advancing age
+- Low fluoride exposure
+- Coronal decay
+- Periodontal attachment loss
+- Impaired hygiene skills
+- Medical or social vulnerability
 
 **Repeated fluoride exposure** helps teeth resist acid demineralization. Sources include fluoridated water, toothpaste, rinses, prescription gels, and professional varnishes. Pair fluoride with daily plaque removal and regular dental visits. Even treated teeth decay when hygiene fails, saliva drops, or sugary lozenges and liquid medicines are used repeatedly.
+
+### Caries: treatment and tooth replacement
 
 Clinicians debride and restore early lesions using amalgam, composite resin, or fluoride-releasing glass ionomers. Missing teeth are replaced with dentures, crowns, bridges, or implants. Match every prosthesis to what the patient can reliably wear and clean.
 
@@ -73,11 +98,11 @@ Clinicians debride and restore early lesions using amalgam, composite resin, or 
 
 ## Periodontium and periodontal diseases
 
-The periodontium includes the gingival unit (gums) and the attachment apparatus. This apparatus comprises cementum, the periodontal ligament, and alveolar bone. **Gingivitis** inflames only the gums. Periodontitis destroys the attachment apparatus, causing bone loss, loose teeth, chewing pain, and tooth loss.
+The periodontium includes the gingival unit (gums) and the attachment apparatus. This apparatus comprises cementum, the periodontal ligament, and alveolar bone. **Gingivitis** inflames only the gums.
 
-Periodontal disease is more common in older adults and destroys tissue in episodic bursts. An overly aggressive host immune response drives this tissue loss. Healthy elders lose no more attachment than healthy younger adults, unlike smokers and medically compromised patients. Key periodontal pathogens include:
-- *Porphyromonas gingivalis*, *Bacteroides*, and *Fusobacterium*
-- *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*
+**Periodontitis** destroys the attachment apparatus, causing bone loss, loose teeth, chewing pain, and tooth loss.
+
+Periodontal disease is more common in older adults and destroys tissue in episodic bursts. An overly aggressive host immune response drives this tissue loss. Healthy elders lose no more attachment than healthy younger adults, unlike smokers and medically compromised patients. Key periodontal pathogens include *Porphyromonas gingivalis*, *Bacteroides*, and *Fusobacterium*, *Prevotella*, *Actinobacillus*, *Actinomyces*, and *Capnocytophaga*.
 
 Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can cause gingival hyperplasia. Overgrown gums trap plaque and may require surgical removal.
 
@@ -86,9 +111,14 @@ Nifedipine, other calcium channel blockers, phenytoin, and cyclosporine can caus
 Untreated periodontitis has been reported to interfere with glycemic control in diabetes. It is also associated with cardiovascular disease, though causality remains unproven. This link persists after adjusting for body mass index, sex, tobacco, age, and lipids.
 
 Oropharyngeal colonization from periodontitis raises **aspiration pneumonia** risk. Risk rises sharply in vulnerable patients with these factors:
-- Older age, immunocompromise, or deteriorating health
-- Mechanical ventilation, feeding problems or feeding tubes
-- Poor oral hygiene or wearing dentures during sleep
+- Older age
+- Immunocompromise
+- Deteriorating health
+- Mechanical ventilation
+- Feeding problems
+- Feeding tubes
+- Poor oral hygiene
+- Wearing dentures during sleep
 
 Debilitated older patients without adequate oral hygiene care are highly susceptible to aspiration pneumonia (<a href="?chapter=32#p456">p. 456</a>), so daily oral hygiene remains essential.
 
@@ -109,6 +139,8 @@ Hazzard groups five antimicrobial or anticollagenase drugs as periodontal treatm
 | Subantimicrobial doxycycline | 20 mg (anticollagenase) |
 
 > Current practice (not the book): Exam: drug options include short courses of clindamycin or metronidazole, and doxycycline 20 mg. Now: no routine systemic antibiotics or low-dose doxycycline with subgingival instrumentation (scaling and root planing); clindamycin carries a high *Clostridioides difficile* risk. <span class="study-source-link">— European Federation of Periodontology, 2020; ESC, 2023</span>
+
+### Periodontal surgery and extraction: age is not the reason
 
 Postsurgical healing tends to be slower even in healthy older adults, but long-term outcomes match younger adults. Health and functional status, rather than age itself, guide whether to save or extract teeth.
 
@@ -131,9 +163,7 @@ Major causes fall into four categories: medications, head-and-neck oncology ther
 | Xerogenic medications | Anticholinergics, antidepressants, antihistamines, antihypertensives, anti-Parkinson agents, anxiolytics, diuretics |
 | Oncology | Head-and-neck radiation, chemotherapy |
 | Local causes | Sialoliths, infections, trauma, neoplasms |
-| Systemic diseases | Sjögren disease, Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
-
-At the bedside, palpate all major glands. Watch the duct openings while you milk the glands, to check that they are open. Apply mild citric acid or lemon juice to test gustatory output.
+| Systemic diseases | Sjögren disease (Sjögren syndrome), Alzheimer disease, stroke, dehydration, diabetes, end-stage liver disease, lupus, thyroid disease, rheumatoid arthritis |
 
 Sjögren syndrome, an autoimmune exocrinopathy mainly of postmenopausal women, is the most common disease of the salivary glands (<a href="?chapter=32#p457">p. 457</a>).
 
@@ -142,27 +172,34 @@ Unmanaged salivary hypofunction causes severe oral complications:
 - Mucosal cracking, dysphagia, and speaking fatigue
 - Altered taste and denture instability
 
+### Examining the salivary glands
+
+At the bedside, palpate all major glands. Watch the duct openings while you milk the glands, to check that they are open. Apply mild citric acid or lemon juice to test gustatory output.
+
 ### Management of salivary hypofunction
 
-First **eliminate reversible medication burdens** whenever possible. Stop unnecessary xerogenic drugs, lower doses, switch to less anticholinergic agents, or split daily doses. When residual gland tissue remains, suggest sugar-free gum or mints. You may also prescribe cholinergic secretagogues.
+First **eliminate reversible medication burdens** whenever possible. Stop unnecessary xerogenic drugs, lower doses, switch to less anticholinergic agents, or split daily doses.
 
-Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily.
+When residual gland tissue remains, suggest sugar-free gum or mints, but not in dementia or dysphagia (Ham's 8e). You may also prescribe cholinergic secretagogues. Hazzard lists pilocarpine 5 mg three times daily and at bedtime, or cevimeline 30 mg three times daily.
 
-Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones, and start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment, and do not give it in severe impairment<span class="study-source-link"> (US label, 2024)</span>.
+Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Do not give pilocarpine in severe hepatic impairment<span class="study-source-link"> (US label, 2024)</span>.
+
+Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. Start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment<span class="study-source-link"> (US label, 2024)</span>.
 
 In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
 
 When little or no gland function remains, support comfort and protect teeth:
 - Use saliva substitutes, rinses, and moisturizing gels
 - Take frequent water sips and apply lip lubrication
-- Use topical fluoride, clean teeth at least twice daily, and remove dentures during sleep
+
+For every patient with a dry mouth: Use topical fluoride, clean teeth at least twice daily, and remove dentures during sleep.
 
 **Algorithm — evaluation and management of salivary hypofunction (p. 457–458)**
 
 ```flow
 Feel the major salivary glands, press them to see whether saliva comes out of the ducts, and test with mild citric acid or lemon juice -> Stop or switch the drugs that dry the mouth, or lower or split their doses
 Does the salivary gland still work?
-yes: First try sugar-free mints or candies, or sugar-free gum. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID, but do not give either in uncontrolled asthma, narrow-angle glaucoma, or acute iritis
+yes: First try sugar-free mints or candies, or sugar-free gum, but not in dementia or dysphagia. Or prescribe pilocarpine 5 mg TID and at bedtime, or cevimeline 30 mg TID, but do not give either in uncontrolled asthma, narrow-angle glaucoma, or acute iritis
 no: Give saliva substitutes, rinses and moisturizing gels, and frequent drinks without sugar, caffeine and gas
 Protect the teeth and the mucosa: topical fluoride, brushing at least twice daily, a balm for the lips, and dentures out overnight
 ```
@@ -175,7 +212,9 @@ Cranial nerves VII, IX, and X innervate oropharyngeal taste receptors. Lingual t
 
 In healthy community-dwelling elders, salt detection declines slightly while sweet detection stays unchanged. Institutionalized elders show elevated taste thresholds. Subjective taste complaints are three times as frequent in older people taking **prescription medications**. However, most age-related flavor loss probably reflects declining olfaction.
 
-Clinicians must distinguish acute neurologic or infectious red flags from gradual sensory loss. **Sudden loss of smell or taste** may signal a brain tumor or coronavirus disease 2019 (COVID-19). Gradual loss of food enjoyment more commonly reflects these factors:
+Clinicians must distinguish acute neurologic or infectious red flags from gradual sensory loss. **Sudden loss of smell or taste** may signal a brain tumor or coronavirus disease 2019 (COVID-19).
+
+Gradual loss of food enjoyment more commonly reflects these factors:
 - Ill-fitting dentures, oral candidiasis, or dry mouth
 - Draining dental fistulas, new medications, or declining olfaction
 
@@ -187,7 +226,7 @@ Olfaction can be measured with the University of Pennsylvania Smell Identificati
 
 ## Local oral infections
 
-**Local infections of the mouth**
+**Local infections of the mouth, teeth, gums and salivary glands: how they look and what to do**
 
 | Infection type | Classic presentation | Management notes |
 | :--- | :--- | :--- |
@@ -197,18 +236,20 @@ Olfaction can be measured with the University of Pennsylvania Smell Identificati
 | Angular cheilitis | Red, cracked, or fissured lip corners | Topical antifungal therapy |
 | Dental caries | Soft-to-hard discolored tooth surface defects | Preventive fluoride and dental restoration |
 | Gingivitis and periodontitis | Red, swollen, bleeding gums; recession or loose teeth | Mechanical plaque control and scaling |
-| Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Supportive care and antiviral therapy if severe |
+| Primary herpes simplex virus | Clear-to-yellow vesicles forming shallow painful ulcers; swollen gums | Heals by itself in 10 to 14 days; an oral antiviral, such as acyclovir 400 mg three times a day for 7 to 10 days, shortens the fever and the lesions<span class="study-source-link"> (Harrison 22e, pp. 262, 1486)</span> |
 | Recurrent herpes simplex virus | Lip, hard palate, or attached gingiva burning prodrome, then crusting ulcers | Topical or systemic antiviral therapy |
 | Herpes zoster | Unilateral vesicles along ophthalmic, maxillary, or mandibular trigeminal branches | Early systemic antiviral therapy |
 | Cytomegalovirus | Mononucleosis-like illness, petechial hemorrhages, enlarged salivary glands, pharyngotonsillitis | Evaluate immune status |
 | Acute sialoadenitis | Tender gland swelling with pus expressed from duct | Hydration, warm compresses, antibiotics |
 | Chronic sialoadenitis | Recurrent tender swellings progressing to a firm, atrophic gland | Evaluate for obstruction or autoimmune disease |
 
+### Oral candidiasis: drugs and doses
+
 Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. The alternative is nystatin suspension (100&nbsp;000 units/mL), 4 to 6 mL 4 times daily<span class="study-source-link"> (IDSA, 2016)</span>.
 
 For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
 
-**Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>.
+**Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>. Harrison gives 400 mg on the first day, then 200 mg daily, for 7 to 14 days<span class="study-source-link"> (Harrison 22e, p. 2513)</span>.
 
 ## Oral mucosa, vesiculobullous diseases, and oral cancer
 
@@ -217,17 +258,25 @@ Three distinct soft-tissue types line the oral cavity. Clinicians should recogni
 - Freely movable mucosa on the cheeks, lips, and floor of mouth
 - Specialized mucosa covering the tongue dorsum
 
-Aging epithelium thins and renews more slowly, sometimes forming lingual varicosities, yet normal clinical appearance stays unchanged. **Always remove all removable dentures** before examining the mouth. Hidden beneath them are pressure ulcers, hyperplasia, or denture-related candidiasis with angular cheilitis. Relieve or discontinue offending dentures so irritated tissue can heal.
+Aging epithelium thins and renews more slowly, sometimes forming lingual varicosities, yet normal clinical appearance stays unchanged.
 
-### Lichenoid reactions and jaw osteonecrosis
+### Under the denture: ulcers, hyperplasia, and candidiasis
+
+**Always remove all removable dentures** before examining the mouth. Hidden beneath them are pressure ulcers, hyperplasia, or denture-related candidiasis with angular cheilitis. Relieve or discontinue offending dentures so irritated tissue can heal.
+
+### Lichenoid reactions
 
 Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers are drugs for arthritis, hypertension, arrhythmias, seizures, and dementia.
+
+### Drug-related jaw osteonecrosis: risk and prevention
 
 Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous ones, are associated with a higher risk of jaw osteonecrosis, a severe destruction of oral mucosa and bone. Weigh this rare event against preventing common osteoporotic fractures. The risk is very low with osteoporosis doses and highest with high cancer doses, especially after a tooth extraction<span class="study-source-link"> (European Calcified Tissue Society, 2022; Harrison 22e, p. 3304, 2025)</span>.
 
 Denosumab and angiogenesis inhibitors can cause it too, so it is now called medication-related osteonecrosis of the jaw (MRONJ): exposed or probeable jawbone for more than 8 weeks, without jaw radiation or metastasis<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>.
 
-Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. In osteoporosis, examine the teeth before starting antiresorptive therapy or soon afterward; routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>.
+Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>.
+
+In osteoporosis, examine the teeth before starting antiresorptive therapy or soon afterward; routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>. With risk factors, such as corticosteroids, cancer or diseased teeth, the dentist comes before denosumab<span class="study-source-link"> (US label)</span>.
 
 ### Vesiculobullous and erosive oral disorders
 
@@ -253,15 +302,17 @@ no: Take a biopsy to rule out squamous cell carcinoma of the mouth. If you suspe
 
 <span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. The eyes are rarely involved, with dry eyes or fine scars under the lids<span class="study-source-link"> (Kate et al., 2021)</span>. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
 
+### Treating erosive oral lesions
+
 Reserve immunomodulators for confirmed immunologic disease rather than unexplained solitary ulcers or denture trauma. Always monitor treated patients for secondary oral candidiasis.
 
 **Topical, rinse, and systemic therapies for oral mucosal lesions**
 
 | Formulation | Agents and dosing | Administration notes |
 | :--- | :--- | :--- |
-| Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime; custom tray for gingiva; can mix 1:1 with orabase; taper by clinical response |
-| Oral rinses | Dexamethasone elixir 0.5 mg/5 mL or diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL 4 times daily for 5 minutes; can mix 1:1 with sucralfate, Kaopectate, or Maalox; taper by clinical response |
-| Systemic therapy | Prednisone 5-mg tablets: 12 every other day, reduced by 2 tablets every other day. Azathioprine 50 mg twice daily | Individualize taper and steroid-sparing dose to severity and comorbidities |
+| Topical corticosteroid gels | Fluocinonide 0.05%, triamcinolone acetonide 0.1%, or clobetasol propionate 0.05% | Apply 3 times daily and at bedtime;<br>custom tray for gingiva;<br>can mix 1:1 with orabase;<br>taper by clinical response |
+| Oral rinses | Dexamethasone elixir 0.5 mg/5 mL or diphenhydramine elixir 12.5 mg/5 mL | Rinse and spit 10 mL 4 times daily for 5 minutes;<br>can mix 1:1 with sucralfate, Kaopectate, or Maalox;<br>taper by clinical response |
+| Systemic therapy | Prednisone 5-mg tablets: 12 every other day, reduced by 2 tablets every other day.<br>Azathioprine 50 mg twice daily | Individualize taper and steroid-sparing dose to severity and comorbidities |
 
 ### Oral and pharyngeal cancer
 
@@ -275,7 +326,7 @@ Oral squamous cell carcinoma carries the highest morbidity and mortality among m
 
 ## Oral motor function and temporomandibular disorders
 
-Animal studies suggest age-related oral motor shifts involve neuromuscular transmission rather than muscle contractility. **Dentition status, not chronological age**, drives chewing efficiency. Older adults with intact natural teeth chew only slightly slower. By contrast, edentulism, missing teeth, and removable dentures reduce chewing performance.
+**Dentition status, not chronological age**, drives chewing efficiency. Older adults with intact natural teeth chew only slightly slower. By contrast, edentulism, missing teeth, and removable dentures reduce chewing performance. Animal studies suggest age-related oral motor shifts involve neuromuscular transmission rather than muscle contractility.
 
 Healthy aging preserves speech and tongue endurance despite slight declines in tongue strength.
 
@@ -293,21 +344,28 @@ Evaluate painful jaw movement systematically before starting treatment. Distingu
 - Mimics: trigeminal neuralgia, migraine, otitis, dental infection, and masticatory myalgia
 - Triggers: clenching, grinding, poor posture, stress, and depression
 
-Start with reversible conservative measures. Options include analgesics, anti-inflammatories, muscle relaxants, physical therapy, and oral bite splints. Reserve surgery only for refractory painful joints.
+Start with reversible conservative measures. Options include analgesics, anti-inflammatories, physical therapy, and oral bite splints. The book also lists muscle relaxants: avoid them in older adults<span class="study-source-link"> (AGS Beers, 2023)</span>. Reserve surgery only for refractory painful joints.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p461">pp. 461–462</a></p>
 
 <div hidden data-reader-metadata="part" data-part="Dental care"></div>
 
-## Nondental oral screening, referral, and dental premedication
+## Nondental oral screening (by the physician), referral, and dental premedication
 
-Include an intraoral screen and **two screening questions** in every initial geriatric assessment. Ask: "Do you have any pain or discomfort in your mouth?" Also ask: "Do you have any trouble biting or chewing your food?" Either positive answer predicts treatment need and warrants dental referral.
+Include an intraoral screen and **two screening questions** in every initial geriatric assessment.
+
+- Ask: "Do you have any pain or discomfort in your mouth?"
+- Also ask: "Do you have any trouble biting or chewing your food?"
+
+Either positive answer predicts treatment need and warrants dental referral.
 
 Remove all dentures before examining the mouth. Use a strong light, mirror or tongue blade, and dry gauze to retract the tongue. Visualize the floor of the mouth and inspect at minimum these structures:
 - Hard and soft palates, uvula, and tongue
 - Cheeks, lips, floor of mouth, gingiva, and teeth
 
-Document any mobile, decayed, missing, or fractured teeth. Record any structure showing abnormal looseness, size, color, or texture. Report signs of abscess or infection **immediately**. Document any physician-started antibiotic to prevent duplication, and coordinate antianxiety premedication when needed.
+Document any mobile, decayed, missing, or fractured teeth. Record any structure showing abnormal looseness, size, color, or texture.
+
+Report signs of abscess or infection **immediately**. Document any physician-started antibiotic to prevent duplication, and coordinate antianxiety premedication when needed.
 
 ### Anticoagulants and aspirin before dental procedures
 
@@ -329,22 +387,31 @@ After complications of a joint replacement antibiotics may be considered before 
 | Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies;<br>scaling and root canal treatment.<br>Other situations do not need it |
 | Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
 | Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
-| Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria), azithromycin or clarithromycin 500 mg, or doxycycline 100 mg (clindamycin not recommended) |
+| Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria),<br>azithromycin or clarithromycin 500 mg,<br>or doxycycline 100 mg<br>(clindamycin not recommended) |
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a>; Harrison 22e, p. 266 (anticoagulants and dental procedures); ESC endocarditis guideline, 2023</p>
 
 ## Oral health in long-term care
 
-Many frail older adults already need dental care upon nursing-home entry. Community prevention before institutionalization is therefore essential. Near the end of life, dental goals shift toward **comfort, safety, dignity, and preserved function**. Clinicians still treat painful fractured teeth, hazardous loose appliances, and active infection.
+Many frail older adults already need dental care upon nursing-home entry. Community prevention before institutionalization is therefore essential.
 
 A Delphi consensus defines the top oral-health priorities in long-term care. Staff and clinicians should focus on these core goals:
-- Freedom from oral pain, preventing mouth infections, and emergency dental access
-- Preventing aspiration of teeth or appliances, eating problems, and discomfort from loose teeth or sore gums
-- Daily mouth care, thorough daily brushing, staff capability, and early recognition
+- Freedom from oral pain
+- Preventing mouth infections
+- Emergency dental access
+- Preventing aspiration of teeth or appliances
+- Preventing eating problems
+- Preventing discomfort from loose teeth or sore gums
+- Daily mouth care
+- Thorough daily brushing
+- Staff capability
+- Early recognition
 
 Ideal oral hygiene occurs on waking, after meals, and at bedtime. When assistance is available, perform mouth care **at least twice daily**. For arthritis or weak grip, offer an electric toothbrush. You can also enlarge handles with taped sponge, a slit tennis or racquet ball, or a bicycle grip.
 
 Schedule routine dental follow-up every 3 to 6 months, or annually for edentulous patients. Physicians should alert dental teams whenever major health changes occur. Facilities must provide dedicated space, time, and staff in-service training.
+
+Near the end of life, dental goals shift toward **comfort, safety, dignity, and preserved function**. Clinicians still treat painful fractured teeth, hazardous loose appliances, and active infection.
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p465">pp. 465–466</a></p>
 
@@ -366,23 +433,23 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Mouth care every day | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p458">p. 458</a>, <a href="?chapter=32#p466">p. 466</a></span> |
+| Mouth care every day, and visits to the dentist | Brush twice a day for 2 minutes, and floss.<br>Dentures stay out of the mouth overnight.<br>Dentist every quarter to half year, yearly without teeth. | <span class="study-source-link"><a href="?chapter=32#p457">p. 457</a>, <a href="?chapter=32#p458">p. 458</a>, <a href="?chapter=32#p466">p. 466</a></span> |
 
 ### Saliva and taste
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Salivary flow in Sjögren criteria | Unstimulated flow of 0.1 mL/min or less scores 1 point. | <span class="study-source-link">ACR/EULAR criteria, 2016</span> |
-| Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a></span> |
+| Drug treatment of a dry mouth | If gland function remains: pilocarpine 5 mg thrice daily and at bedtime.<br>Or cevimeline 30 mg thrice daily.<br>Do not give either in uncontrolled asthma, narrow-angle glaucoma, or acute iritis. Do not give pilocarpine in severe hepatic impairment. | <span class="study-source-link"><a href="?chapter=32#p458">p. 458</a>, US labels, 2024 and 2026</span> |
 
 ### Mouth lesions
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or miconazole 50 mg once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days. | <span class="study-source-link">IDSA 2016</span> |
-| Jaw osteonecrosis | From drugs: jawbone that stays exposed for more than 8 weeks. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
-| Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
 | Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
+| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or miconazole 50 mg once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days.<br>Harrison lists fluconazole first for thrush. | <span class="study-source-link">IDSA 2016, Harrison 22e, p. 1710</span> |
+| Jaw osteonecrosis | From drugs: jawbone that stays exposed or probeable for more than 8 weeks, without jaw radiation or metastasis. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
+| Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
 
 ### Jaw and chewing
 
@@ -394,7 +461,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Clindamycin is no longer recommended. | <span class="study-source-link">ESC 2023, AHA 2026</span> |
+| Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Exam, penicillin allergy: clindamycin 600 mg.<br>Exam, penicillin allergy: azithromycin 500 mg was accepted too. Now: no clindamycin. | <span class="study-source-link">ESC 2023, AHA 2026</span> |
 | Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
@@ -405,8 +472,7 @@ Schedule routine dental follow-up every 3 to 6 months, or annually for edentulou
 <span id="ch32s-israeli-dental"></span>**זכאות לטיפולי שיניים בסל הבריאות למבוטחים שמלאו להם 72 שנים.** מבוטחים שמלאו להם **72 שנים** זכאים דרך קופות החולים למערך רחב של טיפולי שיניים מונעים, משמרים ומשקמים (פרותטיקה):
 - **בלא השתתפות עצמית (פטור מלא):** בדיקה תקופתית שנתית בידי רופא (כולל ייעוץ והכנת תוכנית טיפול), זוג צילומי נשך במסגרת בדיקה, הסרת אבנית (**פעם בחצי שנה**), ו**ארבעה מפגשים ראשונים** להתאמת תותבות והסרת נקודות לחץ.
 - **טיפולים משמרים ומונעים בהשתתפות עצמית מופחתת:** עזרה ראשונה דחופה, צילומי סטטוס או צילום פנורמי (פעם בשנתיים), הקצעת שורשים (רבע פה, עד ארבעה טיפולים בשנתיים), אפליקציה מקומית של פלואוריד או לקה פלואוריד (פעם בשנה), שחזורים (שרף מורכב ואמלגם), עקירות (לרבות כירורגיות) וטיפולי שורש.
-- **שיקום פרותטי ומרפאות ניידות:** תותבות מיידיות, התייעצות מומחים, **תותבות שלמות** (פעם ב-7 שנים לכל לסת, כולל עד 9 מפגשי התאמה והתקנת **עד ארבעה שתלים** לתמיכה בתותבת תחתונה), ו**תותבות חלקיות** (פעם ב-4 שנים לכל לסת, כולל עד 3 כתרים לאחיזה ו-9 מפגשי התאמה).
-- סעיף 31(ג) מקנה שירותי **מרפאות שיניים ניידות** לכלל טיפולי הסל למבוטחים השוהים במרכזים שבהם **150 קשישים או יותר**.
+- **שיקום פרותטי ומרפאות ניידות:** תותבות מיידיות, התייעצות מומחים, **תותבות שלמות** (פעם ב-7 שנים לכל לסת, כולל עד 9 מפגשי התאמה והתקנת **עד ארבעה שתלים** לתמיכה בתותבת תחתונה), ו**תותבות חלקיות** (פעם ב-4 שנים לכל לסת, כולל עד 3 כתרים לאחיזה ו-9 מפגשי התאמה).<br>סעיף 31(ג) מקנה שירותי **מרפאות שיניים ניידות** לכלל טיפולי הסל למבוטחים השוהים במרכזים שבהם **150 קשישים או יותר**.
 
 **טיפולי שיניים לחולים אונקולוגיים ולמקבלי ביספוספונטים או Denosumab.** חולים אונקולוגיים זכאים להשתתפות קופה ב-**50%** בטיפול משמר ומשקם לפני כימותרפיה או הקרנה, ול**כיסוי מלא** לאחר כימותרפיה/הקרנה (ובטיפול לראש-צוואר — כיסוי מלא בלא הגבלת זמן לטיפול תומך, משמר ומשקם) וכן לפני ואחרי כריתת גידול בלסתות.
 

@@ -24,23 +24,27 @@ Nutrition alone has not been shown to restore muscle, strength or endurance in f
 
 Maintenance takes **25 to 30 kcal/kg a day**. The book estimates 30 to 40 kcal/kg under stress and 40 to 50 kcal/kg in sepsis. All three tend to overestimate in older and obese patients.
 
-Another way starts from the resting need, by the Harris-Benedict or the Schofield formula. Multiply it by 1.3 in mild illness, 1.5 in moderate and 1.7 to 1.8 in severe illness.
+**Now:** while severe inflammation lasts, as in sepsis, do not try to cover all the energy he burns. More than 70% of it saves no more protein and can harm<span class="study-source-link"> (Harrison 22e, pp. 2620, 2625, 2025)</span>.
 
-**Check the energy as well as the protein.** Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance.
+Another way starts from the resting need, by the Harris-Benedict or the Schofield formula. Multiply it by 1.3 in mild illness, 1.5 in moderate and 1.7 to 1.8 in severe illness. **Now:** do not feed up to this number while severe inflammation lasts<span class="study-source-link"> (Harrison 22e, p. 2625, 2025)</span>.
 
-This risk is particularly high in bed-bound patients with injury, infection or acute inflammation. High-dose corticosteroids can have a similar effect.
+The energy needed per kilogram falls by up to 33% between the third and the ninth decade. Because micronutrient needs drop less than energy needs, meals must be nutrient dense.
 
-Because micronutrient needs drop less than energy needs, meals must be nutrient dense. The energy needed per kilogram falls by up to 33% between the third and the ninth decade.
+<span id="protein-purpose"></span>
 
-### Protein
-
-<span id="protein-purpose"></span>**Which protein target applies?**
+### Which protein target applies?
 
 - **Adult allowance:** 0.8 g/kg/day. For older adults, some experts want 1.0 to 1.25 g/kg/day. ESPEN advises at least 1.0 g/kg/day<span class="study-source-link"> (2022)</span>.
 - **Muscle health:** the sarcopenia chapter gives 1.0 to 1.2 g/kg/day for healthy older adults and up to 1.5 g/kg/day in disease.
-- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg. The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis.<br><br>For the acutely ill inpatient, **at least 1.5 g/kg stands**. The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>.
+- **In hospital: acute illness, major surgery or trauma:** at least 1.5 g/kg.
+  - The book’s table gives estimates: 1.0 g/kg for minimal stress, 1.2 to 1.4 for injury or illness, 1.4 to 1.8 for severe stress or sepsis. For the acutely ill inpatient, **at least 1.5 g/kg stands**.
+  - The book gives less when the kidney or liver is failing. **Now:** in cirrhosis 1.2 to 1.5 g/kg, not less<span class="study-source-link"> (Harrison 22e, p. 2717, 2025)</span>. On dialysis do not cut it either: 1.0 to 1.2 g/kg<span class="study-source-link"> (ADA, 2027)</span>, with acute kidney injury on dialysis 1.0 to 1.5 g/kg<span class="study-source-link"> (Harrison 22e, pp. 2384, 2626)</span>.
 - **Pressure injury healing:** the exam chapter gives 1.3 to 1.5 g/kg/day. <a href="?chapter=46s&amp;focus=full">The energy that goes with it</a>.
 - **Chronic kidney disease:** KDIGO suggests 0.8 g/kg/day in stages G3 to G5. In older adults who are frail or sarcopenic, consider more. <a href="?chapter=83s&amp;focus=full#renal-protein">When to individualize protein intake in CKD</a>.
+
+**Check the energy as well as the protein.** Below 30 kcal/kg (126 kJ/kg) of energy, more protein is needed to hold nitrogen balance, and a negative energy balance usually precipitates negative nitrogen balance.
+
+This risk of a negative nitrogen balance is particularly high in bed-bound patients with injury, infection or acute inflammation. High-dose corticosteroids can have a similar effect.
 
 ### Water
 
@@ -52,13 +56,15 @@ Impaired thirst and reduced urinary water conservation heighten dehydration risk
 - Fever, diarrhea or poorly controlled diabetes
 - Tube feeding, diuretics or laxatives
 
+**Drinks too little: how to find it, what to do**
+
 A measured serum osmolality **above 300 mOsm/kg** with normal glucose and urea means that he drinks too little<span class="study-source-link"> (ESPEN, 2022)</span>:
 
 - **He looks well:** encourage him to drink more of the drinks he likes. Oral rehydration solution is not indicated.
 - **He looks unwell:** offer subcutaneous or intravenous fluid as well.
 - **He cannot drink:** consider IV fluid.
 
-### Fiber and diet
+### Fiber
 
 The goal is **20 to 35 g a day**. Raise fiber slowly, over several weeks, because a fast rise may cause bloating, gas and diarrhea.
 
@@ -70,6 +76,8 @@ The goal is **20 to 35 g a day**. Raise fiber slowly, over several weeks, becaus
 | Soluble | It thickens the content, and slows transit and the absorption of carbohydrate. | It can lower LDL cholesterol by 3% to 10%. |
 
 Psyllium, although soluble, relieves constipation<span class="study-source-link"> (AGA/ACG, 2023)</span>. Give a fiber supplement only with **enough fluid**, otherwise constipation may get worse. If he is bed-bound or drinks little, start with another laxative. <a href="?chapter=87s&amp;focus=full">Which laxative for which patient</a>.
+
+### Carbohydrate, fat and the Mediterranean diet
 
 Carbohydrate usually gives 55% to 70% of the energy, fat less than 30% and protein about 15%. At least 50 to 100 g of carbohydrate a day prevents ketosis. Ketosis takes away the appetite, and may bring lethargy and depression.
 
@@ -87,15 +95,13 @@ Some experts support a Mediterranean-style diet: olive oil, nuts, fish and white
 
 - Loss of **5% or more over 6 to 12 months** warrants outpatient investigation.
 - On screening, loss of **5% or more within 3 months** signals a potentially serious problem.
-- Loss of **10% or more over 6 months to 3 years** signals one too.
+- Loss of **10% or more over 6 months to 3 years** signals one too: a potentially serious problem.
 
-The last two count unless a change in fluid certainly explains them, as in heart failure or hemodialysis.
+The last two, within 3 months and over 6 months to 3 years, count unless a change in fluid certainly explains them, as in heart failure or hemodialysis.
 
 In a frail patient, a loss she calls **intentional** carries the same risk, and disease is often behind it.
 
-**Exam:** for a woman with a BMI of 19.2, the credited next step was to ask about recent weight loss. Serum albumin was credited too. Prealbumin and arm circumference were wrong choices.
-
-Arm circumference assesses muscle mass.
+**Exam:** for a woman with a BMI of 19.2, the credited next step was to ask about recent weight loss. Serum albumin was credited too. Prealbumin and arm circumference were wrong choices. Arm circumference assesses muscle mass.
 
 **From age 70, go by GLIM** (Global Leadership Initiative on Malnutrition): a BMI below 22 is low, even inside Hazzard's normal range. GLIM does not diagnose on a low BMI alone.
 
@@ -115,11 +121,11 @@ Serum albumin (half-life ~20 days) often **stays normal early** in deprivation.
 
 In sepsis or major surgery, cytokines raise vascular permeability, suppress synthesis, and accelerate breakdown. Low albumin therefore **reflects illness severity** rather than feeding adequacy. It signals only a risk of undernutrition.
 
-**Now:** neither albumin nor prealbumin is recommended to diagnose malnutrition<span class="study-source-link"> (Harrison 22e, p. 2618, 2025)</span>.
-
 Prealbumin (transthyretin, half-life 2–3 days) starts to fall after 3 to 5 days of very low intake in an otherwise healthy person. In inflammation it falls fast, and after a major insult it is usually lowest within 3 to 5 days.
 
-It rises falsely in renal failure or high-dose corticosteroid therapy. In a patient already being fed, failure to rise at least **20 mg/L (2 mg/dL) over 1 week** signals inadequate intake or ongoing inflammation.
+Prealbumin rises falsely in renal failure or high-dose corticosteroid therapy. In a patient already being fed, failure to rise at least **20 mg/L (2 mg/dL) over 1 week** signals inadequate intake or ongoing inflammation.
+
+**Now:** neither albumin nor prealbumin is recommended to diagnose malnutrition<span class="study-source-link"> (Harrison 22e, p. 2618, 2025)</span>.
 
 ### Measuring food intake
 
@@ -133,9 +139,12 @@ In hospital, measure intake daily, until she eats enough again, when she is:
 
 ### Malnutrition: screening, criteria and severity
 
+After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of patients in hospital and 25% to 60% in institutions. In chronic obstructive pulmonary disease (COPD) 20% to 70% are malnourished. Dyspnea, inflammation and early satiety are among the causes.
+
 Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA).
 
-The **short MNA** (Mini-Nutrition Assessment) has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index. The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days.
+- The **short MNA** has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index.
+- The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days.
 
 Proposed adult malnutrition criteria require at least 2 of these 6 features:
 
@@ -154,19 +163,19 @@ No severity criteria are definitive, so read each column as one pattern.
 
 | Marker | Mild-to-moderate PEM | Severe PEM |
 | --- | --- | --- |
-| Body weight | 10% to 15% is lost (85% to 90% of premorbid weight remains) | More than 20% is lost |
+| Body weight | 10% to 15% is lost (85% to 90% of premorbid weight remains) | More than 20% is lost<br>**Now:** severe already above 10% within 6 months<span class="study-source-link"> (GLIM, 2025)</span> |
 | Serum albumin | 25–30 g/L (2.5–3.0 g/dL) | < 21 g/L (2.1 g/dL) |
 | Serum transferrin | 1.5–2.0 g/L (150–200 mg/dL) | < 1 g/L (100 mg/dL) |
 | Total lymphocytes | 800–1200/µL | < 800/µL |
+
+### Causes of weight loss and malnutrition
 
 Two roads lead to malnutrition, alone or together:
 
 - **Starvation:** he only eats too little. The body burns its fat and spares the muscle. Eating again usually repairs it.
 - **Cachexia:** inflammation breaks down protein and muscle, and feeding may not stop it. It goes with cancer, kidney failure and chronic obstructive pulmonary disease (COPD).
 
-### Causes of weight loss
-
-Once the loss is **confirmed**, ask **whether she eats enough**. If not, see Poor appetite.
+Once the loss is **confirmed**, ask **whether she eats enough**. If not, see <a href="#poor-appetite-causes-first-steps-supplements-and-drugs">Poor appetite</a>.
 
 If she does, think of malabsorption first, then of catabolic disease:
 
@@ -177,8 +186,6 @@ If she does, think of malabsorption first, then of catabolic disease:
 A watery stool can make **fecal elastase** falsely low. Consider a repeat test to be sure of the diagnosis<span class="study-source-link"> (UK guideline, 2021)</span>.
 
 The most common single causes of involuntary loss are depression, gastrointestinal disease and cancer.
-
-After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of patients in hospital and 25% to 60% in institutions. In COPD 20% to 70% are malnourished. Dyspnea, inflammation and early satiety are among the causes.
 
 Cancer that causes weight loss is rarely occult, as careful history, physical examination, and basic tests find most cases. Active surveillance is preferred over extensive undirected testing for the ~25% left unexplained.
 
@@ -204,7 +211,7 @@ Olanzapine has a high risk of weight gain. Empagliflozin may lower weight a litt
 
 ### Other causes of poor eating
 
-**Socioeconomic, physiologic, and psychological contributors to poor nutritional intake**
+**Contributors to poor nutritional intake**
 
 | Category | Key contributors to poor intake |
 | --- | --- |
@@ -213,35 +220,41 @@ Olanzapine has a high risk of weight gain. Empagliflozin may lower weight a litt
 | Psychological | Depression, bereavement, anxiety, fear, paranoia, dementia |
 | Acute illness or hospital | Unrecorded intake or weight, unrecognized higher needs, nothing-by-mouth orders for tests, delayed feeding |
 
+**What to do about these causes**
+
 - Dropping **restrictive diets**, such as low-salt or low-cholesterol plans, may help, since they often make meals less appetizing and may add little benefit.
 - **Depression** is common and can be treated.
 - Treat **dental and denture problems**. If taste is altered, look for poor oral health, drugs and zinc deficiency.
 - Repeated swallows and avoiding certain textures are warning signs of **dysphagia**, even with little coughing. Arrange a [swallowing assessment](?chapter=31s).
-- In dementia, a **colored plate** that contrasts with the food may help her eat more, probably most if she sees poorly<span class="study-source-link"> (ESPEN, 2024)</span>.
 
 ### First steps for poor appetite
 
 **Exam:** for a woman of 94 with poor appetite and weight loss, the credited Choosing Wisely advice was to **stop the drugs that harm appetite**. High-calorie supplements, megestrol and mirtazapine were wrong choices. She scored 3 of 15 on the Geriatric Depression Scale (GDS), and mild depression starts at 5.
 
-Then:
+Then, after the drugs that harm appetite are stopped:
 
 - Offer favorite, fortified foods in small frequent meals.
 - Give help with eating. Eating with family or friends boosts intake.
+- In dementia, a **colored plate** that contrasts with the food may help her eat more, probably most if she sees poorly<span class="study-source-link"> (ESPEN, 2024)</span>.
 - Clarify her goals and expectations.
 
 ### Oral supplements: who gets them
 
-**For poor appetite or cachexia: no.** The American Geriatrics Society (AGS) advises against high-calorie supplements and prescription appetite stimulants<span class="study-source-link"> (Choosing Wisely, 2015)</span>. High-calorie supplements add weight without proven gains in quality of life, mood, function, or survival.
+**For poor appetite or cachexia: no.** The American Geriatrics Society (AGS) advises against high-calorie supplements and prescription appetite stimulants<span class="study-source-link"> (Choosing Wisely, 2015)</span>. High-calorie supplements add weight without proven gains in quality of life, mood, function, or survival. **Exception, cancer:** if a drug is needed, olanzapine first<span class="study-source-link"> (Harrison 22e, p. 509, 2025)</span>.
 
-**For the inpatient with malnutrition, or at high risk of it: yes.** Supplements may lower hospital complications. In the malnourished they may also lower mortality, most of all from age 75. Use them when food and help are not enough.
+**For the inpatient with malnutrition, or at high risk of it: yes.** Supplements may lower hospital complications. In the malnourished they may also lower mortality, most of all from age 75. Use them when food and help are not enough. Go on after discharge, for at least one month in all<span class="study-source-link"> (ESPEN, 2022)</span>.
 
 Give concentrated supplements (1.5–2.0 kcal/mL) between meals so they do not displace mealtime food. Consider a standard daily multivitamin for all older adults with PEM.
 
-After a hip fracture, oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped.
+**After a hip fracture,** oral supplements reduce complications and shorten the stay. A nasal feeding tube is poorly tolerated then. Keep it for severe malnutrition with poor intake when supplements have not helped.
 
-In undernourished patients tube feeding can improve nutrition and shorten the stay. On mortality the book contradicts itself: one page finds it lower with tube feeding, another finds no improvement<span class="study-source-link"> (pp. 429, 435)</span>.
+In undernourished patients with a hip fracture, tube feeding can improve nutrition and shorten the stay. On mortality the book contradicts itself: lower in the text on tube feeding, not better in the text on hip fracture<span class="study-source-link"> (pp. 429, 435)</span>.
+
+**ESPEN<span class="study-source-link"> (2022)</span>:** no overnight tube feeding on top of food after a hip fracture, unless he needs a tube for another reason. The effects on nutrition and stay were inconsistent.
 
 ### Appetite drugs: what not to give
+
+**Physical activity** improves both appetite and function. In a catabolic patient, weight gained from stimulants or nutrition alone may be largely fat and water.
 
 **Drugs offered for appetite or weight**
 
@@ -251,15 +264,13 @@ In undernourished patients tube feeding can improve nutrition and shorten the st
 | Cyproheptadine | Not shown to work in older adults. | Beers Criteria: avoid. |
 | Mirtazapine | Likely weight gain or more appetite when it treats depression. | No high-quality evidence without depression. |
 | Growth hormone | Generally no gain in muscle mass or strength. | Mortality rose in intensive care and heart failure. |
-| Testosterone | More muscle mass and strength. | Unclear role in malnutrition, and cardiovascular safety concerns. |
-| Oxandrolone | Some benefit in weight loss with burns or AIDS. | It can cause hepatitis, hirsutism and fluid retention. It is contraindicated in breast or prostate cancer. |
+| Testosterone | More muscle mass and strength. | Unclear role in malnutrition, and cardiovascular safety concerns.<br>**Now:** no more infarctions or strokes in men with low testosterone, but more atrial fibrillation, pulmonary embolism, acute kidney injury and fractures. |
+| Oxandrolone | Some benefit in weight loss with burns or AIDS. | It can cause hepatitis, hirsutism and fluid retention. It is contraindicated in breast or prostate cancer.<br>**Now:** its US approval was withdrawn in 2023. |
 | Cannabinoids, fish oil (DHA, EPA), thalidomide, anabolic steroids | No adequate evidence that they add weight. | No adequate evidence that they are safe. |
 
 Stop megestrol if it has no effect by week 8, and by week 12 even when it works.
 
-Beyond 8 to 12 weeks it can suppress the adrenals. With weakness, nausea or low blood pressure on the drug or after stopping it, consider **adrenal insufficiency**, even without acute illness<span class="study-source-link"> (prescribing information)</span>.
-
-**Physical activity** improves both appetite and function. In a catabolic patient, weight gained from stimulants or nutrition alone may be largely fat and water.
+Beyond 8 to 12 weeks megestrol can suppress the adrenals. With weakness, nausea or low blood pressure on the drug or after stopping it, consider **adrenal insufficiency**, even without acute illness<span class="study-source-link"> (prescribing information)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=30#p409">Hazzard pp. 409–410</a>, <a href="?chapter=30#p422">422</a>, <a href="?chapter=30#p427">427–429</a>, <a href="?chapter=30#p435">435</a>, <a href="?chapter=31#p445">Ch. 31 p. 445</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>, <a href="?chapter=68#p1065">Ch. 68 p. 1065</a>; Harrison 22e, p. 3213; AGS Choosing Wisely, 2015; ESPEN geriatric nutrition guideline, 2022; ESPEN dementia nutrition guideline, 2024; Stroke Rehabilitation Clinician Handbook, 2020; Keppra (levetiracetam) label (FDA), 2026; megestrol acetate label (FDA), 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5f5bd52885b3e44f366df72b,mcq-5e8b2616064c7017b1a9e357">Asked 2x · 2022, 2020</a></p>
@@ -272,9 +283,11 @@ First ask about her prognosis and wishes.
 
 **In advanced dementia, no feeding tube.** Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort. Tube feeding goes with agitation, restraints and worsening pressure ulcers<span class="study-source-link"> (AGS Choosing Wisely)</span>. <a href="?chapter=71#p1094">Feeding decisions in dementia</a>.
 
-**In Israel the law asks more** when the patient is defined as dying (חולה הנוטה למות): see <a href="#israeli-context">Israeli context</a>.
+**In Israel the law asks more** when the patient is defined as dying (חולה הנוטה למות): see <a href="#israeli-feeding-law">Israeli context</a>.
 
-In hospital, **start support early**: do not wait for her intake to improve. One approach acts after 5 to 7 days of severely limited intake, or a loss of over 10% of the weight before the illness. Take that as the latest point, because lost muscle is hard to regain.
+In hospital, **start support early**: do not wait for her intake to improve. One approach acts after 5 to 7 days of severely limited intake, or a loss of over 10% of the weight before the illness.
+
+Take that as the latest point, because lost muscle is hard to regain. ESPEN<span class="study-source-link"> (2022)</span>, when the prognosis is reasonable: tube feeding if he is expected not to eat at all for more than 3 days, or to eat under half of his needs for more than a week, despite all the help with eating.
 
 In sepsis or a major injury she can lose almost 0.6 kg of lean body mass a day. A loss of more than 40% of the lean mass is probably fatal. After a major injury, tube feeding within 24 hours did better than later feeding.
 
@@ -289,7 +302,7 @@ When food and supplements fail, a functioning gut favors tube feeding. Avoid it 
 | The patient | The route | Because |
 |---|---|---|
 | **Tube for under 30 days** | A thin, soft nasogastric or nasointestinal tube. | The simplest way. **Avoid it beyond 4 to 6 weeks:** it can harm nose and sinuses. |
-| **Tube for longer** | Percutaneous gastrostomy, gastrojejunostomy or jejunostomy. | When more than 4 weeks are expected. |
+| **Tube for longer** | **When more than 4 weeks are expected:** percutaneous gastrostomy, gastrojejunostomy or jejunostomy.<br>After a stroke: when more than 2 to 3 weeks are expected<span class="study-source-link"> (AHA/ASA, 2026)</span>. | Beyond 4 to 6 weeks a tube through the nose can harm nose and sinuses. |
 | **Slow stomach or high aspiration risk** | A tube beyond the ligament of Treitz. | The preferred site for either one. |
 | **Delirious, pulls the tube out** | **1 to 2 weeks:** some advise early parenteral nutrition (PN).<br>**Longer:** consider a gastrostomy, after reviewing the goals. | Confused patients tolerate a gastrostomy better.<br>Restraints are not justified only to keep a tube in. |
 | **Gut cannot be used** | PN. In intensive care:<br>**Well nourished:** not in the first week.<br>**Severely malnourished or at high risk:** consider it as soon as possible. | In the well nourished, early PN likely raises the risk of infection and other complications, without benefit. |
@@ -316,7 +329,10 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 | **Calcium** | Can fall. | Vitamin D deficiency lowers it only when long-standing. |
 | **Sodium** | Is retained with water. | High sodium means too little water.<br>Excess antidiuretic hormone lowers sodium. |
 
-**At risk of refeeding, thiamine comes before the first feed:** 200 to 300 mg a day, starting at least 30 minutes before it and for the first 10 days<span class="study-source-link"> (NICE; Reber et al., 2019)</span>. Without it, feeding or even a glucose infusion can cause thiamine deficiency encephalopathy<span class="study-source-link"> (Harrison 22e, p. 2626)</span>.
+**Two definitions of the syndrome are in use**
+
+- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories. A fall of 10% to 20% is mild, and of 20% to 30% moderate. More than 30%, or an organ that fails from it, is severe.
+- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs, without another cause and with symptoms.
 
 **Who is at high risk of refeeding syndrome (NICE)**
 
@@ -327,16 +343,13 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 | **Almost no food** | More than 10 days | More than 5 days |
 | **Other** | Low potassium, phosphate or magnesium before feeding | Alcohol abuse, or a drug: insulin, chemotherapy, antacids, diuretics |
 
-High risk is, for example, almost no food for more than 10 days<span class="study-source-link"> (NICE)</span>. **How fast to feed then, the guidelines differ:**
+**At risk of refeeding, thiamine comes before the first feed:** 200 to 300 mg a day, starting at least 30 minutes before it and for the first 10 days<span class="study-source-link"> (NICE; Reber et al., 2019)</span>. Without it, feeding or even a glucose infusion can cause thiamine deficiency encephalopathy<span class="study-source-link"> (Harrison 22e, p. 2626)</span>.
+
+**How fast to feed at high risk: the guidelines differ**
 
 - **NICE, cautious:** at most 10 kcal/kg a day at first, full needs in 4 to 7 days. After more than 15 days of almost no food, or with a BMI below 14, only 5 kcal/kg a day with the heart rhythm monitored all the time.
 - **AuSPEN (Australasian society), 2025, faster:** at least half of the energy needs from the start and the goal in 24 to 72 hours, only with close monitoring and replacement.
 - **ESPEN (2022):** in a malnourished patient, start feeding early and increase it gradually over the first 3 days. Check phosphate, magnesium, potassium and thiamine, and replace even a mild deficiency.
-
-**Two definitions of the syndrome are in use**
-
-- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories. A fall of 10% to 20% is mild, and of 20% to 30% moderate. More than 30%, or an organ that fails from it, is severe.
-- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs, without another cause and with symptoms.
 
 <span data-exam-ids="mcq-9133456e88257f8d41edd4d4" data-exam-read-page="431" data-reader-metadata="exam"></span>
 
@@ -349,15 +362,19 @@ When heart failure appears soon after feeding resumes following prolonged starva
 
 ## Tube feeding: rate, formula and problems
 
+**How fast to run the feed**
+
 Start at 10 to 30 mL/h. Outside intensive care, advance by 25 mL/h every 6 to 12 hours as tolerated. At risk of refeeding syndrome, the calories allowed for the day set the pace, not this rate.
 
 In intensive care there are two ways. One is a small ("trophic") feed, 25% to 30% of the needs for 6 days. The other goes up to the full rate within 24 to 48 hours, and ASPEN prefers it for the severely malnourished and for those at high nutritional risk.
 
+Once her daily needs are met, feeding mainly at night can free her to move by day. With a slow stomach or high aspiration risk, generally avoid a bolus without a pump.
+
+**Extra water and flushing**
+
 No formula covers the basal water need (about 30 mL/kg a day), so most patients need extra. A formula is at most 70% to 80% water. Fever adds 300 to 400 mL per degree Celsius.
 
 **Flush the tube with water** every 4 to 8 hours on a continuous feed. Before and after each separate feed or drug, flush with 30 mL of warm water. This helps to keep it from plugging.
-
-Once her daily needs are met, feeding mainly at night can free her to move by day. With a slow stomach or high aspiration risk, generally avoid a bolus without a pump.
 
 **Which formula**
 
@@ -372,12 +389,12 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 | What you see | What to do | Also know |
 |---|---|---|
-| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid, or a formula high in fat. Metoclopramide is an option, but not the first in old age: it can cause tardive dyskinesia. |
+| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL.<br>First look for a drug that slows the stomach, such as an opioid, or a formula high in fat. | Metoclopramide can cause tardive dyskinesia: in old age only for gastroparesis, at most 12 weeks except in rare cases<span class="study-source-link"> (Beers, 2023)</span>. |
 | **Diarrhea** | First exclude infection, above all *Clostridioides difficile*. Then slow the rate. | Fiber or an antidiarrheal comes later. |
 | **Aspiration** | Raise the head of the bed at least 30°, ideally 45°. Keep the mouth clean. | Even postpyloric feeding cannot prevent secretion aspiration, the usual cause of aspiration pneumonia. |
 | **High glucose during an overnight feed** | Consider isophane (NPH) insulin when the feed starts. | Usually keep the basal dose. |
 | **Tube plugged** | Flush with 30 to 60 mL of warm water, or pancreatic enzymes. | Cola works no better, and its residue can narrow the tube. |
-| **Gastrostomy or jejunostomy tube out** | First 2–3 weeks after placement: replacement by the original specialist.<br>Well-established tract: patient or caregiver gently replaces the tube. After more than 6–12 hours the tract may close. | No feeding until x-ray confirms the position. |
+| **Gastrostomy or jejunostomy tube out** | First 2–3 weeks after placement: replacement by the original specialist.<br>**Under 4 weeks:** an emergency, straight to hospital<span class="study-source-link"> (ESPEN, 2020)</span>.<br>Well-established tract, later: patient or caregiver gently replaces the tube. After more than 6–12 hours the tract may close. | No feeding until x-ray confirms the position. |
 | **Drugs such as ciprofloxacin or azithromycin** | Hold the feed 15 minutes before and after the dose. | The feed lowers their bioavailability. |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p430">Hazzard pp. 430–432</a>; ADA Standards of Care, hospital care, 2027; OxyContin (oxycodone) label (FDA), 2026; Ham's 8e, p. 474</p>
@@ -392,7 +409,11 @@ Use a peripherally inserted central catheter (PICC) in the superior vena cava fo
 
 Peripheral veins tolerate only less than 10% dextrose, so peripheral PN alone usually cannot meet full needs.
 
+**To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
+
 ### Parenteral nutrition: limits, monitoring and complications
+
+Refeeding syndrome can follow PN too: start it slowly and do not overfeed. <a href="#the-first-days-of-feeding-refeeding-syndrome">The first days of feeding</a>.
 
 **Limits of parenteral nutrition**
 
@@ -400,19 +421,17 @@ Peripheral veins tolerate only less than 10% dextrose, so peripheral PN alone us
 | --- | --- | --- |
 | Dextrose infusion rate | ≤ 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
 | Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Fat overload can disturb organ function and raises the risk of sepsis |
-| Blood glucose | Avoid values above 200 mg/dL | This may lower infection risk |
+| Blood glucose | Avoid values above 200 mg/dL<br>**Now:** 100 to 180 mg/dL, in intensive care 140 to 180<span class="study-source-link"> (ADA, 2027)</span> | This may lower infection risk |
 
 Adjust the electrolytes for heart failure, renal dysfunction and renal or gut fluid losses.
 
 **What to check, and how often**
 
+- **QID until stable:** bedside glucose
 - **Three times a day until stable:** vital signs
 - **Every day:** weight, fluid input and output, and the line site
-- **QID until stable:** bedside glucose
 - **Every day until stable, then twice a week:** electrolytes, urea nitrogen, creatinine, glucose, calcium, phosphorus and magnesium
-- **Every week:** liver tests, albumin, blood count, PT and triglycerides
-
-Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
+- **Every week:** liver tests, albumin, blood count, prothrombin time (PT) and triglycerides
 
 **Complications of parenteral nutrition**
 
@@ -427,9 +446,7 @@ Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 | Fluid overload | Give less volume with more concentrated nutrients. |
 | Acidosis or alkalosis | Look for a cause in the kidney or the gut.<br>Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
 
-**To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
-
-Refeeding syndrome can follow PN too: start it slowly and do not overfeed (<a href="#the-first-days-of-feeding-refeeding-syndrome">The first days of feeding</a>).
+Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 
 <p class="section-sources">Sources: <a href="?chapter=30#p432">Hazzard pp. 432–434</a></p>
 
@@ -461,19 +478,16 @@ A waist-to-hip ratio above 1.0 in men and 0.8 in women also marks central fat.
 
 - **Bone:** overweight or obesity after age 65 may protect against fractures. Bone density is higher, partly because the extra weight loads the bone. Fat tissue also turns androstenedione into estrone, an estrogen.
 - **Muscle:** obesity in general goes with **more** lean mass. The special case is sarcopenic obesity: heavy with relatively little muscle, and an especially high risk of disability. The BMI does not show it.
-- **Survival:** it is unclear at which BMI mortality begins to rise. Some analyses see it rise from 25. Others suggest a possible survival advantage in selected older adults.
+- **Survival:** it is unclear at which BMI mortality begins to rise. Some analyses see it rise from 25. After 70 even a BMI above 35 did not clearly raise it<span class="study-source-link"> (p. 169)</span>. Others suggest a possible survival advantage in selected older adults.
+  - In the community, mortality is also higher **below a BMI of 19** (a J-shaped curve), probably because of recent weight loss from disease. This does not necessarily apply to people slender all their lives.
 
-In the community, mortality is also higher **below a BMI of 19** (a J-shaped curve), probably because of recent weight loss from disease. This does not necessarily apply to people slender all their lives.
+### Who should lose weight, and how
 
-### Who should lose weight
-
-**Prescribe weight loss selectively.** The patient needs a weight-related problem likely to improve with weight loss, and the motivation to change diet and activity.
+**Prescribe weight loss selectively.** The patient needs a weight-related problem likely to improve with weight loss, and the motivation to change diet and activity. The hypertension chapter is stricter: only in excellent condition or with morbid obesity.
 
 Before he starts, do a careful **medical evaluation**: history, examination, and the risks and benefits of both exercise and diet.
 
-Diet-only weight loss depletes muscle and bone.
-
-Use moderate energy restriction (e.g., 1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein, to lose 0.45 to 0.9 kg a week or less. Add tailored endurance and resistance exercise.
+Diet-only weight loss depletes muscle and bone. Use moderate energy restriction (e.g., 1100–1300 kcal/day) with at least 1.0 g/kg/day of high-quality protein, to lose 0.45 to 0.9 kg a week or less. Add tailored endurance and resistance exercise.
 
 A loss of about **10%** is enough for the gains in metabolism and function. The target is improvement in the weight-related problem. Lasting benefit needs the new diet and activity long-term.
 
@@ -481,9 +495,11 @@ A loss of about **10%** is enough for the gains in metabolism and function. The 
 
 In older adults, drugs and surgery for obesity are usually untested and generally much riskier than activity and diet.
 
-Semaglutide and a dual GLP-1 and GIP agonist promote weight loss. Their safety and their effect on muscle, bone and function are not yet known in specific groups of older adults.
+Semaglutide and a dual glucagon-like peptide-1 (GLP-1) and glucose-dependent insulinotropic peptide (GIP) agonist promote weight loss. Their safety and their effect on muscle, bone and function are not yet known in specific groups of older adults.
 
-In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers the combined rate of cardiovascular death, nonfatal infarction and nonfatal stroke<span class="study-source-link"> (SELECT, 2023)</span>. In the trial (SELECT) 6.5% had such an event with the drug and 8.0% without it. In obesity with heart failure with preserved ejection fraction (HFpEF), it eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
+In overweight or obesity with cardiovascular disease and no diabetes, semaglutide lowers the combined rate of cardiovascular death, nonfatal infarction and nonfatal stroke<span class="study-source-link"> (SELECT, 2023)</span>. In the trial (SELECT) 6.5% had such an event with the drug and 8.0% without it.
+
+In obesity with heart failure with preserved ejection fraction (HFpEF), semaglutide eases symptoms and improves exercise capacity<span class="study-source-link"> (STEP-HFpEF, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=30#p411">Hazzard pp. 411–414</a>; Harrison 22e, p. 3188; SELECT, 2023; STEP-HFpEF, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-5a499e769081989f66f37ce2">Asked 1x · 2021</a></p>
@@ -491,6 +507,16 @@ In overweight or obesity with cardiovascular disease and no diabetes, semaglutid
 <div hidden data-reader-metadata="part" data-part="Vitamins and minerals"></div>
 
 ## Vitamin B12 and folate
+
+### Why B12 or folate is low
+
+**Food-cobalamin malabsorption is the usual cause of B12 deficiency.** In atrophic gastritis B12 is poorly absorbed from food, but the crystalline B12 of supplements is absorbed well. Pernicious anemia is a rare cause. Other causes include:
+
+- Acid-suppressing drugs (proton pump inhibitors [PPIs] and histamine-2 [H2] blockers) and metformin
+- Gastric or ileal surgery, *Helicobacter pylori*, pancreatic insufficiency, bacterial overgrowth, *Diphyllobothrium latum*, or disease of the small intestine and terminal ileum (Crohn disease, sprue)
+- Strict vegetarianism, AIDS, or AIDS treatment such as zidovudine
+
+Folate deficiency goes with general malnutrition, above all with alcohol abuse, or with folate antagonists: methotrexate, sulfasalazine, and triamterene; phenytoin, primidone, and phenobarbital.
 
 ### Vitamin B12: when to test, what it means
 
@@ -512,33 +538,22 @@ MMA may also be high in renal failure, and homocysteine depends on folate too.
 
 **Always exclude B12 deficiency before giving folate alone.** In B12 deficiency, folate alone may improve the anemia and macrocytosis while the nerve damage goes on, and may even speed it up.
 
-### Why B12 or folate is low
-
-**Food-cobalamin malabsorption is the usual cause of B12 deficiency.** In atrophic gastritis B12 is poorly absorbed from food, but the crystalline B12 of supplements is absorbed well. Pernicious anemia is a rare cause. Other causes include:
-
-- Acid-suppressing drugs (proton pump inhibitors [PPIs] and histamine-2 [H2] blockers) and metformin
-- Gastric or ileal surgery, *Helicobacter pylori*, pancreatic insufficiency, bacterial overgrowth, *Diphyllobothrium latum*, or disease of the small intestine and terminal ileum (Crohn disease, sprue)
-- Strict vegetarianism, AIDS, or AIDS treatment such as zidovudine
-
-Folate deficiency goes with general malnutrition, above all with alcohol abuse, or with folate antagonists:
-
-- Methotrexate, sulfasalazine, and triamterene
-- Phenytoin, primidone, and phenobarbital
-
 <p class="section-sources">Sources: <a href="?chapter=30#p419">Hazzard pp. 419–420</a></p>
 
 ## Vitamin D, calcium and other supplements
 
-<span id="bone-intake"></span>**Which dose is being asked for?**
+<span id="bone-intake"></span>
+
+### Which dose of vitamin D or calcium is being asked for?
 
 - **Daily intake:** vitamin D 600 international units (IU) through age 70 and 800 IU after 70. For most adults, count 1,000 to 1,200 mg of elemental calcium a day from food and supplements together.
 - **Osteoporosis chapter:** 1,200 to 1,500 mg/day of elemental calcium for postmenopausal women and men over 65, with or without osteoporosis. That chapter advises at least 800 IU/day of vitamin D.
-- **Androgen deprivation:** the prostate cancer chapter gives 500 mg of calcium and 400 IU of vitamin D a day as supplements, not as total intake.
+- **Androgen deprivation:** the prostate cancer chapter gives 500 mg of calcium and 400 IU of vitamin D a day as supplements, not as total intake. **Now:** 1,000 mg of calcium in total (1,200 mg from age 71) and 800 to 1,000 IU of vitamin D<span class="study-source-link"> (BHOF, 2022)</span>.
 - **Treating deficiency:** the endocrine chapter gives 800 to 1,000 IU/day of vitamin D for mild to moderate deficiency. Severe deficiency can require 2,000 IU/day of vitamin D3 for 6 to 12 months. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Replacement regimens and thresholds</a>.
 
 The upper limit of vitamin D is 4,000 IU/day. Choosing Wisely advises against routine vitamin D screening, and high-dose vitamin D may raise falls, hospitalization, and death.
 
-**The other vitamins: what he needs a day, and the upper limit**
+**The other vitamins and selenium: what he needs a day, and the upper limit**
 
 | Vitamin | Needed a day | Upper limit |
 |---|---|---|
@@ -576,7 +591,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 ## Book quirks
 
-- Table 30-5 prints the calcium tolerable upper limit as 2500 mg/day (the general adult value), whereas the text specifies 2000 mg/day for adults over age 50 (pp. 418, 420).
+Table 30-5 prints the calcium tolerable upper limit as 2500 mg/day (the general adult value), whereas the text specifies 2000 mg/day for adults over age 50 (pp. 418, 420).
 
 ## Key numbers
 
@@ -584,16 +599,16 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Energy and protein per day | **Maintenance:** 25 to 30 kcal/kg.<br>**Adult protein allowance:** 0.8 g/kg.<br>**Older adults:** at least 1.0 g/kg.<br>**Acute illness or major surgery:** 1.5 g/kg or more. The book gives less when the kidney or liver is failing.<br>**Now:** in cirrhosis 1.2 to 1.5 g/kg. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
+| Energy and protein per day | **Maintenance:** 25 to 30 kcal/kg.<br>**Adult protein allowance:** 0.8 g/kg.<br>**Older adults:** at least 1.0 g/kg.<br>**Acute illness or major surgery:** 1.5 g/kg or more. The book gives less when the kidney or liver is failing.<br>**Now:** in cirrhosis 1.2 to 1.5 g/kg, on dialysis at least 1.0 g/kg. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 
 ### Malnutrition
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Weight loss that needs a workup | 5% or more over 6 to 12 months: investigate.<br>5% or more within 3 months, or 10% or more over 6 months to 3 years, is potentially serious, unless fluid certainly explains it. | <span class="study-source-link"><a href="?chapter=30#p406">p. 406</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2024</span> |
-| Low body mass index in old age | Below 19: higher mortality.<br>Now, from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
-| Albumin and prealbumin | Albumin: a half-life of about 20 days.<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone.<br>**Now:** neither is recommended to diagnose malnutrition. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
-| Severe protein-energy malnutrition | Read together: more than 20% weight loss, albumin below 21 g/L, transferrin below 1 g/L and lymphocytes below 800/µL. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
+| Low body mass index in old age | Below 19: higher mortality.<br>**Now,** from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
+| Albumin and prealbumin | Albumin: a half-life of about 20 days (Chapter 8: about 18).<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone.<br>**Now:** neither is recommended to diagnose malnutrition. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
+| Severe protein-energy malnutrition | Read together: more than 20% weight loss, albumin below 21 g/L, transferrin below 1 g/L and lymphocytes below 800/µL.<br>**Now (GLIM):** more than 10% within 6 months is severe. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
 | Drugs that cut appetite | Suspect any drug being taken. Levetiracetam can cause anorexia.<br>Also antidepressants, cardiac drugs, antimicrobials and antiparkinsonian drugs. | <span class="study-source-link"><a href="?chapter=30#p410">p. 410</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2022</span> |
 | Anorexia or cachexia: first steps | Stop drugs that interfere with eating, help with feeding and clarify the goals.<br>Avoid prescription appetite stimulants and high-calorie supplements. | <span class="study-source-link"><a href="?chapter=30#p422">p. 422</a>, AGS Choosing Wisely</span> · <span class="exam-chip">2020</span> |
 | Oral nutritional supplements | 1.5 to 2.0 kcal/mL, between meals.<br>They may reduce complications and deaths in malnourished inpatients aged 75 or older. | <span class="study-source-link"><a href="?chapter=30#p428">p. 428</a></span> |
@@ -602,11 +617,11 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| When to start hospital feeding | Early. At the latest after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a></span> |
+| When to start hospital feeding | Early. At the latest after 5 to 7 days of severely limited intake, or over 10% weight loss.<br>ESPEN: when he is expected not to eat at all for more than 3 days. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a></span> |
 | Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>More than 4 weeks expected: gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
-| Refeeding in the first days | Glucose rises. Phosphate, potassium and magnesium fall, because they move into the cells.<br>At risk: thiamine before the first feed.<br>First three days: check them and thiamine, and replace even mild deficiency. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022, NICE</span> · <span class="exam-chip">2023, 2020</span> |
+| Refeeding in the first days | Glucose rises. Phosphate, potassium and magnesium fall, because they move into the cells.<br>At risk: thiamine before the first feed.<br>First three days: check phosphate, potassium, magnesium and thiamine, and replace even mild deficiency. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022, NICE</span> · <span class="exam-chip">2023, 2020</span> |
 | Tube feeding and aspiration | Raise the head of the bed at least 30°, ideally 45°.<br>Gastric residual, only with symptoms: investigate above 250 mL, hold above 500 mL. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
-| Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Lipid at most 2.5 g/kg a day. Blood glucose: avoid above 200 mg/dL.<br>Stop once oral or enteral intake passes 60% of energy needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
+| Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Dextrose at most 5 mg/kg/min.<br>Lipid at most 2.5 g/kg a day.<br>Blood glucose: avoid above 200 mg/dL. **Now:** at most 180.<br>Stop once oral or enteral intake passes 60% of energy needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
 
 ### Obesity
 
@@ -618,7 +633,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a>, <a href="?chapter=30#p420">p. 420</a></span> |
+| Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude B12 deficiency before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a>, <a href="?chapter=30#p420">p. 420</a></span> |
 | Vitamin D and calcium per day | **Vitamin D intake:** 600 IU through age 70, then 800 IU.<br>**Calcium intake:** 1,000 to 1,200 mg.<br>**Osteoporosis chapter:** 1,200 to 1,500 mg/day of calcium for postmenopausal women and men over 65.<br>**Calcium upper limit over age 50:** 2,000 mg/day. | <span class="study-source-link"><a href="?chapter=30#p418">p. 418</a>, <a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=51#p772">Ch. 51, p. 772</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p405">Hazzard pp. 405–435</a> (<a href="?chapter=30#p410">Table 30-2, p. 410</a>; <a href="?chapter=30#p422">p. 422</a>); AGS Choosing Wisely (revised 2015, items 8–9); FDA Keppra (levetiracetam) label (2026)</p>
@@ -649,7 +664,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 | --- | --- | --- |
 | **Daily energy and protein** | Cites **0.8 g/kg/day** protein RDA (noting 1.0–1.25 g/kg/day is advised by some experts) and 25–30 kcal/kg/day maintenance | Sets healthy older-adult targets at **30 kcal/kg** energy and **1.0 g/kg** protein daily (LOE C), adjusted for malnutrition and physiologic stress |
 
-- **Micronutrient monitoring:** Alongside macronutrient repletion, Ham's notes monitoring for absorption-related deficiencies and supplementing **vitamin B12, calcium, and iron** when indicated.
+**Micronutrient monitoring:** Alongside macronutrient repletion, Ham's notes monitoring for absorption-related deficiencies and supplementing **vitamin B12, calcium, and iron** when indicated.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 314–315</p>
 
@@ -692,7 +707,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 | **Clinical evaluation** | Physical examination, chronic conditions, current health status, oral health and dentition, medication use and polypharmacy |
 | **Dietary history and current intake** | **Food preferences/habits**, cultural or religious habits,<br>**meal frequency**, control over food choices,<br>**fluid and alcohol intake**, special diets, vitamin/mineral/botanical supplements,<br>intake vs. needs,<br>**chewing/swallowing problems**, functional/cognitive/physiologic barriers to eating |
 
-- **Workup, endoscopy triggers, and watchful waiting:** Characterize weight loss by **degree, assessment method, and timeframe**, plus oral examination and depression/cognition screening. Initial lab evaluation includes CBC, CMP (electrolytes and LFTs), CRP/ESR, ferritin/iron panel, vitamin D, vitamin B12, folate, TSH, HbA1c, HIV screen, lipid panel, and urinalysis. Perform **endoscopy** when unintentional weight loss accompanies **dyspepsia, dysphagia, melena, hematemesis, or rectal bleeding**. If baseline evaluation is completely normal, major organic disease including malignancy is unlikely—follow with **regular watchful waiting** rather than extensive undirected testing.
+**Workup, endoscopy triggers, and watchful waiting:** Characterize weight loss by **degree, assessment method, and timeframe**, plus oral examination and depression/cognition screening. Initial lab evaluation includes CBC, CMP (electrolytes and LFTs), CRP/ESR, ferritin/iron panel, vitamin D, vitamin B12, folate, TSH, HbA1c, HIV screen, lipid panel, and urinalysis. Perform **endoscopy** when unintentional weight loss accompanies **dyspepsia, dysphagia, melena, hematemesis, or rectal bleeding**. If baseline evaluation is completely normal, major organic disease including malignancy is unlikely—follow with **regular watchful waiting** rather than extensive undirected testing.
 
 <figure><img src="hams8e_ch31_figure-31-2_99e7e7bc.webp" alt="Figure 31.2"><figcaption>Weight loss evaluation algorithm (Ham's 8e, Fig. 31.2, p. 315)</figcaption></figure>
 
@@ -708,7 +723,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 | --- | --- | --- |
 | **Mirtazapine for appetite** | Notes mirtazapine lacks strong evidence for weight gain outside depression | Ch. 31 states appetite stimulants lack adequate evidence for routine use, whereas Ch. 45 notes **mirtazapine** (antidepressant with antiemetic effects) may be used as an appetite stimulant if no treatable cause is found |
 
-- **Practical nutrition strategies:** Ham's Table 31.2 integrates interdisciplinary interventions across oral care, fortification, dysphagia diets, supplement timing (between meals, **not within 1 hour before a meal**, and at bedtime), minimizing NPO fasting (early-day scheduling or early breakfast, citing the 2017 ASA fasting guideline), and dementia mealtime adaptations.
+**Practical nutrition strategies:** Ham's Table 31.2 integrates interdisciplinary interventions across oral care, fortification, dysphagia diets, supplement timing (between meals, **not within 1 hour before a meal**, and at bedtime), minimizing NPO fasting (early-day scheduling or early breakfast, citing the 2017 ASA fasting guideline), and dementia mealtime adaptations.
 
 **Multidisciplinary nutrition interventions (Ham's 8e, Table 31.2)**
 
@@ -775,7 +790,7 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 ### Refeeding after prolonged poor intake
 
-- **Extended monitoring targets:** Ham's advises close monitoring across the **first week** of aggressive repletion, explicitly watching for **hypoglycemia** in addition to hyperglycemia, hypophosphatemia, hypokalemia, and hypomagnesemia, alongside strict intake/output and screening for **congestive heart failure** in patients with cardiopulmonary disease.
+**Extended monitoring targets:** Ham's advises close monitoring across the **first week** of aggressive repletion, explicitly watching for **hypoglycemia** in addition to hyperglycemia, hypophosphatemia, hypokalemia, and hypomagnesemia, alongside strict intake/output and screening for **congestive heart failure** in patients with cardiopulmonary disease.
 
 <p class="section-sources">Sources: Ham's 8e, p. 316</p>
 
@@ -789,9 +804,9 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 **הנחיות האיגודים בישראל.** ההנחיה הקלינית הישראלית ממליצה על אכילה דרך הפה בכל שלבי הדמנציה ועל דיון מוקדם עם המטופל כשהוא כשיר. בקשיי בליעה מתקדמים דנים עם המשפחה וצוות רב־מקצועי בתועלת, בסבל הכרוך בכל דרך וברצון המטופל ובערכיו. [טיפול בדמנציה ומניעתה, הר״י, פברואר 2023, עמ׳ 20](https://www.gov.il/BlobFolder/generalpage/dementia-registry/he/units_malbam_clinical_117_DementiaTreatment_israel2023.pdf).
 
-**ההקשר המשפטי בישראל.** המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן.
+**ההקשר המשפטי בישראל.**<span id="israeli-feeding-law"></span> המלצות מותב הוועדה הארצית מ־11.08.2016 עוסקות במטופל עם דמנציה שהוגדר כחולה הנוטה למות לפי החוק. דמנציה כשלעצמה אינה קובעת את השלב. המותב מעדיף האכלה פומית מותאמת ומבחין בין חובת אספקת מזון ונוזלים לבין בחירת דרך המתן.
 
-לפי החלטות המותב, לחולה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי.
+לפי החלטות המותב, לחולה עם דמנציה הנוטה למות יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם קיימת הוריית נגד רפואית ברורה וספציפית. בשלב הסופי ההוראה המקבילה נוגעת לנוזלים. הרופא האחראי מתעד את החלטתו ואת נימוקיה. ההחלטה פרטנית, בשיתוף צוות רב־מקצועי. חולה הנוטה למות שהוא כשיר ומסרב: מכבדים את רצונו ולא כופים, אבל עושים מאמץ סביר לשכנעו (סעיף 15 לחוק).
 
 כשהזנה פומית אינה מספקת בחולה הנוטה למות, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG. עדיף PEG כשהוא אפשרי רפואית, וזונדה אינה תחליף קבוע. אין להתקין PEG בחולה עם דמנציה הנוטה למות בעת מחלה חריפה. בחולה עם דמנציה בשלב סופי כהגדרתו בחוק, ההנחיה להימנע מהתקנת PEG חלה גם בהיעדר מחלה חריפה. [המלצות המותב, עמ׳ 1–2 ו־5–6, החלטות א–י](https://www.gov.il/BlobFolder/reports/peg-dementia/he/files_publications_MISC_PEG_Dementia.pdf).
 

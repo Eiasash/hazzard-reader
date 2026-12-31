@@ -6,7 +6,7 @@
 
 Study summary of Chapter 2; the book and the full chapter are the reference.
 
-The past papers asked about the Israeli figures on this page (Israeli context, at its end).
+The past papers asked about the Israeli figures on this page ([Israeli context](#israeli-context), at its end).
 
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-180704b480f1812b1672abc2,mcq-c67df43fb4f95364375f911d,mcq-d2ff40cf73dadddd2214f235,mcq-e5e171a0f9f64094a50ab544,mcq-53129c84f608ac807da5bc14,mcq-6e0a38035542e644273558de,mcq-6bdf0a9ecbc4429ad722fe0c,mcq-6f21fad051c4bdf45e220b18,mcq-dc794bb08255721e56f05ae8,mcq-b43997ccbaf4ab24fb543218,mcq-265a3f4cda33cedc748cb1e7,mcq-c94fa29e4b2ba5f1c341cbc1,mcq-ba59a9ce44a01ad7c2566471">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
 
@@ -102,7 +102,7 @@ Figures 2-10 and 2-11 contrast cardiovascular prevalence with cancer incidence. 
 - Uterine cancer
 - Lung cancer
 
-Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. Sensory loss impairs function and independence. It restricts participation even though glasses or hearing aids could help many older adults.
+Mortality and hospital admissions omit major non-fatal conditions. Vision and hearing loss keep rising with age and are far more common after 80 than in the 70s. Untreated sensory loss impairs communication and mobility without becoming a primary hospital diagnosis. It restricts participation even though glasses or hearing aids could help many older adults.
 
 <div hidden data-reader-metadata="part" data-part="Function and cognition"></div>
 
@@ -163,6 +163,8 @@ Figures 2-15 and 2-16 link chronic disease burden and dementia to service demand
 Cognitive screening tools differ by domain and sensitivity. Brief cognitive screening tools sample selected domains. Scores depend on education, language, sensory status, and ceiling effects. Clinical dementia requires more than a low screen score. Claims data reflect coding and recognition alongside disease, so direct exams give different prevalence.
 
 Figure 2-17 pools European dementia prevalence by age and sex. Older sample age structures raise overall prevalence even when age-specific rates match. Cross-sectional sex differences also reflect survival after diagnosis. Population prevalence therefore never replaces direct clinical assessment of an individual patient.
+
+New cases, not how many have it.
 
 ```chart
 type: bar
@@ -263,7 +265,7 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 ## Book quirks
 
-- Figure 2-7 plots cancer mortality per 100,000, whereas the chapter text misprints the unit for the same peak in men aged 75 and older as per million (p. 29–30).
+Figure 2-7 plots cancer mortality per 100,000, whereas the chapter text misprints the unit for the same peak in men aged 75 and older as per million (p. 29–30).
 
 ## Key numbers
 

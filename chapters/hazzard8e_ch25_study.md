@@ -54,6 +54,8 @@ Chronic disease self-management fits within a three-tier prevention spectrum. Ea
 | **Secondary prevention** | Targets chronic disease risk factors, such as smoking cessation, weight loss to prevent diabetes, or treating hypertension |
 | **Tertiary prevention** | Relieves symptoms and prevents complications of established chronic disease; the main domain of chronic disease self-management |
 
+Hazzard calls this "a common interpretation", and says that the link of the framework to chronic conditions "can sometimes be interpreted in different ways". Treatment after stents or bypass, called secondary cardiac prevention in the Israeli table of this page, falls here under tertiary prevention.
+
 Self-management support for substance use in older adults is taught separately in Chapter 23.
 
 <p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard p. 345–347</a></p>
@@ -125,7 +127,7 @@ In cardiovascular guidelines, fewer than **15%** of recommendations rest on the 
 
 Single-disease guidelines favor clinician-oriented process measures, such as lipid screening and high-density lipoprotein (HDL) control. They often miss the outcomes older adults prioritize. In contrast, emerging evidence links care centered on what matters to **decreased care burden and improved satisfaction**.
 
-**Algorithm — matching chronic disease management to health trajectory (p. 349)**
+**Algorithm — matching chronic disease management to health trajectory, in two questions**<span class="study-source-link"> (p. 349)</span>
 
 ```flow
 Look at the number of diseases, function, the burden of treatment and the prognosis
@@ -240,8 +242,8 @@ Apps become self-management support when linked to a clinical program that gives
 
 Multimorbidity interventions have most commonly enrolled adults with combinations of diabetes, hypertension, depression, CVD, and COPD. A Cochrane review (EPOC framework) evaluated primary care and community trials from **1996 to 2015**, updated 2021. It assessed nurse or team case management and educational programs and found:
 
-1. **No effect** on clinical outcomes or health care utilization
-2. **Mixed effects** on medication use, some patient-reported outcomes (such as quality of life), and health behaviors
+1. **No effect** on clinical outcomes or health care utilization.
+2. **Mixed effects** on medication use, some patient-reported outcomes (such as quality of life), and health behaviors.
 3. **Improved mental health** when depression was one of the included diseases, and better clinician behaviors. Confidence in the depression effect was high. It was generally low or moderate for the other outcomes.
 
 Qualitative, consensus, and disease-specific multimorbidity syntheses explain why standard templates disappoint and how to redesign support.
@@ -354,7 +356,7 @@ Team-based primary care or geriatrics (with a nurse, social worker, or care mana
 
 1. Identify specific outcome goals and what Mr. T is willing and able to do with his wife.
 2. Link him to community resources supporting those goals, such as physical therapy, fall prevention, and faith-based activities.
-3. Apply age- and health-status-appropriate targets for HbA1c, blood pressure, and diabetes care.
+3. Apply age- and health-status-appropriate targets for HbA1c, blood pressure, and diabetes care. The HbA1c goals by health status stand in the chapter <a href="?chapter=99s&amp;focus=full">Diabetes Mellitus</a>, the Israeli ones in the chapter <a href="?chapter=19s&amp;focus=full">Value-Based Care</a>.
 4. Coordinate, simplify, and de-intensify medications and self-management tasks across clinicians. At his age avoid sulfonylureas, above all long-acting ones such as glyburide, because of hypoglycemia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Cut back insulin too where possible, and simplify a complex regimen<span class="study-source-link"> (ADA, 2027)</span>.
 5. Shift eligible visits to telehealth, keeping in-person ophthalmology while running joint telehealth visits with two or three specialists.
 6. Use mobile or tablet apps, the EHR patient portal, or physiological monitoring for between-visit communication.
@@ -389,10 +391,10 @@ A geriatrics clinic pilot found similar results. It also increased use of **home
 
 The **Whole Health approach** is a generalizable whole-person clinical model for patients seeking goal-directed care. It reframes encounters around "what matters to you, not what is the matter with you". <a href="?chapter=25#book-figure-25-2">Figure 25-2</a> maps its four circles (the Circle of Health):
 
-- **Me**: identifying mission, aspirations, purpose, and shared goals toward a personalized health plan
-- **Self-care**: everyday circumstances and choices
+- **Me**: identifying mission, aspirations, purpose, and shared goals toward a personalized health plan.
+- **Self-care**: everyday circumstances and choices.
 - **Professional care**: conventional tests, drugs, supplements, surgeries, examinations, and counseling. It also includes complementary therapies like acupuncture and mind-body approaches.
-- **Community**: connected people and groups
+- **Community**: connected people and groups.
 
 Guided by a **whole health coach**, patients build a personalized plan beyond conventional clinic care. Options include yoga, acupuncture, multimodal pain management, exercise, nutrition, and community-based long-term services and supports.
 

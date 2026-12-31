@@ -46,11 +46,11 @@ Perform diagnostic thoracentesis first to separate a **transudate** (altered sys
 - **Hepatic hydrothorax:** Occurs in **~5%** of patients with cirrhosis and ascites via direct movement of ascitic fluid through small diaphragmatic openings; typically **right-sided**, often large, transudative, and prone to **spontaneous bacterial empyema** (p. 2270). Treat the ascites; persistent/recurrent effusions may require pleurodesis, TIPS, or liver transplant (p. 2270).
 - **Parapneumonic effusion (PPE) and empyema:** Occurs in **up to 50%** of community-acquired pneumonia cases and is the **leading cause of exudative effusion** (p. 2268). Most are reactive (culture-negative), but **10%** progress to pleural infection—**complicated PPE** (fibrinopurulent) or **empyema** (gross pus) (p. 2268). Aerobic pneumonia presents acutely (fever, pleuritic pain, sputum, leukocytosis), whereas anaerobic infection presents subacutely (weight loss, mild anemia, aspiration risk, large effusion with minimal parenchymal infiltrate) (p. 2268).
 - **Five factors indicating likely need for pleural evacuation (in increasing order of importance) (p. 2268):**
-  1. **Loculated pleural fluid**
-  2. **Pleural fluid pH <7.20**
-  3. **Pleural fluid glucose <3.3 mmol/L (<60 mg/dL)**
-  4. **Positive Gram's stain or culture**
-  5. **Gross pus** in the pleural space
+  1. **Loculated pleural fluid**.
+  2. **Pleural fluid pH <7.20**.
+  3. **Pleural fluid glucose <3.3 mmol/L (<60 mg/dL)**.
+  4. **Positive Gram's stain or culture**.
+  5. **Gross pus** in the pleural space.
   - An elevated pleural fluid **LDH >900 IU/L** also suggests the need for evacuation (p. 2269).
 - **Escalating drainage and trapped lung:** Effusions progress from exudative to fibrinopurulent to an organizing fibrous **pleural peel** (Fig. 305-3, p. 2269). If thoracentesis cannot completely evacuate fibrinopurulent fluid, place a **chest tube** and consider intrapleural **fibrinolytic (tissue plasminogen activator, 10 mg) plus deoxyribonuclease (5 mg)**, or **thoracoscopy** to lyse adhesions; proceed to **surgical decortication** if these fail (p. 2269). <br><br>**Trapped lung** (non-re-expanding lung due to a visceral pleural peel) is confirmed by pleural manometry and suggested by a thick pleural rind, post-thoracentesis air (**pneumothorax ex vacuo**), and rapid fluid recurrence—requiring decortication for re-expansion (p. 2269).
 

@@ -14,7 +14,7 @@
 
 **How often:** 8.7% to 33% of people in the Middle East have reflux disease, and 23% of nursing home residents above 65.
 
-**840 patients, all with esophagitis**
+**Symptoms of reflux, young and old: 840 patients, all with esophagitis**
 
 | The symptom | Mean age 37 | Mean age 88 |
 |---|---|---|
@@ -30,7 +30,17 @@
 
 **Few symptoms do not mean mild disease.** He feels acid and pain less, while the damage tends to be worse.
 
-**Why the damage is worse:** his esophagus moves less, its lower sphincter is weak and short, he has less saliva, his stomach empties slowly, a hernia or a bent back lets the acid up, bile comes up as well, and the lining renews itself poorly. The acid itself is not raised. These changes of the aging esophagus are called **presbyesophagus**.
+**Why the damage is worse:**
+
+- His esophagus moves less
+- Its lower sphincter is weak and short
+- He has less saliva
+- His stomach empties slowly
+- A hernia or a bent back lets the acid up
+- Bile comes up as well
+- The lining renews itself poorly
+
+The acid itself is not raised. These changes of the aging esophagus are called **presbyesophagus**.
 
 ### Endoscopy: for whom, and what it shows
 
@@ -38,9 +48,9 @@
 
 > Current practice (not the book): Exam: endoscopy first, rarely a PPI trial without it; now: with classic heartburn and no alarm feature, 8 weeks of a once-daily PPI first; endoscopy first for dysphagia, weight loss or bleeding. <span class="study-source-link">— ACG, 2022</span>
 
-**Dysphagia:** endoscopy and a barium swallow together. With video it shows a Zenker pouch or a tight upper sphincter muscle, which no PPI can treat. Biopsies can show eosinophilic esophagitis, at least 15 eosinophils in one field. Its first treatment is a PPI, a diet or a steroid that he swallows<span class="study-source-link"> (Harrison 22e, p. 2512)</span>.
+**Dysphagia:** endoscopy and a barium swallow together. With video the barium swallow shows a Zenker pouch or a tight upper sphincter muscle, which no PPI can treat.
 
-In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed steroid 50% to 80%. There is also dupilumab, injected subcutaneously once a week.
+**Eosinophilic esophagitis:** Biopsies can show eosinophilic esophagitis, at least 15 eosinophils in one field. Its first treatment is a PPI, a diet or a steroid that he swallows<span class="study-source-link"> (Harrison 22e, p. 2512)</span>. In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed steroid 50% to 80%. There is also dupilumab, injected subcutaneously once a week.
 
 **Barrett esophagus** is a change after reflux: the lower esophagus gets a lining like that of the bowel. It turns into cancer in 0.1% to 0.5% of patients a year.
 
@@ -83,7 +93,7 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 | **C:** breaks that join folds, less than 75% of the circle | **Double dose,** 8 to 12 weeks, then the lowest dose that holds him, **for good**<span class="study-source-link"> (ACG, 2022)</span> |
 | **D:** 75% of the circle or more | **Double dose,** 8 to 12 weeks, then the lowest dose that holds him, **for good**<span class="study-source-link"> (ACG, 2022)</span> |
 | **Barrett esophagus** | Standard or half dose, **for good** |
-| **Cough, hoarseness or asthma from reflux** | Standard or double dose, at least 12 weeks |
+| **Cough, hoarseness or asthma from reflux** | Standard or double dose, at least 12 weeks.<br>Without heartburn or acid reflux: measure the reflux first, then the PPI<span class="study-source-link"> (ACG, 2022)</span> |
 
 **PPI doses in a day**
 
@@ -97,25 +107,45 @@ In eosinophilic esophagitis a PPI helps 30% to 50% of patients and the swallowed
 
 The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 4 weeks, and at 8 weeks more than all but pantoprazole. Newer acid blockers such as vonoprazan heal better still<span class="study-source-link"> (Harrison 22e, p. 2511)</span>.
 
-**After esophagitis go down, do not stop.** Without the drug it comes back within a year in 70% to 90%. Above age 65 stopping after 6 months left 33% well at one year, against 95% who went on. Grade C or D needs a PPI for good<span class="study-source-link"> (ACG, 2022)</span>. So look for the lowest dose that holds him, and step him down from twice a day to once<span class="study-source-link"> (AGA, 2022)</span>.
+### After healing: go down, stop, or go on for good
+
+**After esophagitis go down, do not stop.** Without the drug it comes back within a year in 70% to 90%. Above age 65 stopping after 6 months left 33% well at one year, against 95% who went on.
+
+Grade C or D needs a PPI for good<span class="study-source-link"> (ACG, 2022)</span>. So look for the lowest dose that holds him, and step him down from twice a day to once<span class="study-source-link"> (AGA, 2022)</span>.
 
 **No esophagitis, no Barrett esophagus, and the symptoms are gone:** try to stop it, or let him take it only when symptoms come<span class="study-source-link"> (ACG, 2022)</span>.
 
-**It comes back more often** in old age, with overweight, a long history, a long delay before treatment, symptoms that persist after healing, a weak lower sphincter, a changed 24-hour pH curve, severe esophagitis at the start or a large hernia. A hernia above 3 cm speaks for long treatment.
+**It comes back more often** in old age, with
+
+- Overweight
+- A long history
+- A long delay before treatment
+- Symptoms that persist after healing
+- A weak lower sphincter
+- A changed 24-hour pH curve
+- Severe esophagitis at the start
+- A large hernia
+
+A hernia above 3 cm speaks for long treatment.
 
 **He still has symptoms on a PPI**
 
 - **First** ask when he takes the tablets.
 - **Reflux was never proven** (normal endoscopy): measure the acid after 7 days without a PPI.
 - **Reflux was proven** (grade C or D, Barrett): measure acid and impedance while he takes it. It shows reflux that is not acid.
-- **Before surgery:** manometry, to see whether the esophagus still moves<span class="study-source-link"> (ACG, 2022)</span>.
 
-**Two old helpers that can harm**
+**Two old helpers that can harm: metoclopramide and antacids**
 
-- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with gastrointestinal bleeding.<br>**Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day.<br><br>Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
+- **Metoclopramide:** tardive dyskinesia, confusion and drowsiness, more in old age. **Not** in Parkinson disease, beside levodopa, in epilepsy or with gastrointestinal bleeding.<br>**Its dose:** at most 10 mg three times a day, and never above 0.5 mg/kg in a day.
+
+  Half of it when the creatinine clearance is 15 to 60 mL/min, a quarter at 15 or below. Usually for no longer than 5 days, longer only in diabetic gastroparesis<span class="study-source-link"> (Ministry of Health, Pramin label, 2024)</span>.
 - **Antacids:** salt, constipation, high calcium. They block the uptake of quinolones, tetracycline and azithromycin. Careful in kidney or liver disease.
 
+### Surgery for reflux: for whom
+
 **Surgery** is for reflux that drugs do not control, a stricture that cannot be opened by endoscopy, or a large hernia with aspiration, severe dysphagia or atypical symptoms. It belongs in a center that does it often.
+
+**Before surgery:** manometry, to see whether the esophagus still moves<span class="study-source-link"> (ACG, 2022)</span>.
 
 > Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
 
@@ -140,32 +170,44 @@ The standard doses do about the same. Esomeprazole 40 mg heals somewhat more at 
 | **Low vitamin B12** | Measure it, above all when he eats badly or needs the PPI for life. |
 | **Kidney failure** by interstitial nephritis | The creatinine rises without another reason: think of the PPI. |
 
-**Not shown:** more admissions for pneumonia, or cancer in a Barrett esophagus. There it was even rarer. Whether he loses iron by it is uncertain. Polyps of the gastric fundus are common and harmless. About cancer of the stomach the data conflict.
+**Disputed: pneumonia.** In the book admissions for it did not rise. Harrison<span class="study-source-link"> (22e, p. 2525)</span> and Beers<span class="study-source-link"> (2023)</span> link it to long use: take care in an old patient prone to pneumonia.
+
+**Not shown:** cancer in a Barrett esophagus. There the cancer was even rarer.
+
+**Uncertain or harmless:**
+
+- Whether he loses iron by it is uncertain.
+- Polyps of the gastric fundus are common and harmless.
+- About cancer of the stomach the data conflict.
+
+![Figure 85-10: Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (p. 1323)](hazzard8e_ch85_figure-85-10_p1323.webp)
+
+The figure shows possible mechanisms. Pneumonia is disputed, and whether he loses iron by it is uncertain: see “Disputed” above.
 
 **In frail old people** long use went with loss of function, and a high dose after discharge with more deaths within a year. This is a link and no proof of a cause.
+
+### Who can stop the PPI, and who keeps it
 
 **Does he still need it?** In one study up to 36% had no good reason. Of the PPIs begun in hospital up to half go on at home without one. Ask at every review, and stop it because the reason is missing, not for fear of harm<span class="study-source-link"> (AGA, 2022)</span>.
 
 **Who keeps it**<span class="study-source-link"> (AGA, 2022)</span>
 
 - After severe esophagitis, an ulcer or a stricture of the esophagus.
-- With Barrett esophagus, eosinophilic esophagitis, a gastrinoma or idiopathic pulmonary fibrosis.
+- With Barrett esophagus, eosinophilic esophagitis or a gastrinoma.<br>Idiopathic pulmonary fibrosis: the AGA keeps the PPI, the lung guideline gives it only for reflux, not for the lungs<span class="study-source-link"> (ATS/ERS, 2022)</span>.
 - At high risk of gastrointestinal bleeding: he bled before, takes two drugs against clots, or takes aspirin or an NSAID above age 60.
 
 **After stopping** heartburn can come back for a while, because the stomach makes more acid for a time. This does not prove that he needs the drug.
 
-**Drugs that do not go well with it**
+**Drugs that do not go well with a PPI**
 
 - **Clopidogrel:** no omeprazole and no esomeprazole, they block its activation. Taking omeprazole 12 hours apart does not help<span class="study-source-link"> (clopidogrel label)</span>. Pantoprazole can be given: it has no important effect on clopidogrel<span class="study-source-link"> (pantoprazole label, 2026)</span>. Hazzard is more careful: not forbidden, but its safety is not proven<span class="study-source-link"> (Hazzard p. 1324)</span>.
 - **High-dose methotrexate:** its level can stay high. Think of a short pause of the PPI, but ask first why he takes it<span class="study-source-link"> (pantoprazole label)</span>.
 - **Diazepam and phenytoin:** the body clears them more slowly beside omeprazole. Warfarin and digoxin interact too.
 - **Ketoconazole and atazanavir:** half of the uptake or more is lost. Other drugs for HIV and hepatitis C interact too.
 
+### Before a test for gastrinoma
+
 **To test for gastrinoma** the PPI must be off, because it raises gastrin by itself. To repeat fasting gastrin stop it for at least 7 days under supervision. Famotidine can bridge the days until 24 hours before the test<span class="study-source-link"> (Harrison 22e, p. 2535)</span>.
-
-![Figure 85-10: Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (p. 1323)](hazzard8e_ch85_figure-85-10_p1323.webp)
-
-The figure shows possible mechanisms. More admissions for pneumonia are not shown, and whether he loses iron by it is uncertain: see “Not shown” above.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1322">Hazzard pp. 1322–1324</a>; kidney: <a href="?chapter=83#p1287">p. 1287</a>; AGA, 2022; clopidogrel and pantoprazole labels.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5148c45e20a14edc6b3c205b,mcq-df7467a91c55e65d07e6d730,mcq-0cd4f4f46a752c02ded1a842">Asked 3x · 2022, 2021</a></p>
@@ -182,7 +224,7 @@ The figure shows possible mechanisms. More admissions for pneumonia are not show
 
 **Suspected perforation, bleeding or heavy vomiting:** no barium. Air under the diaphragm on the X-ray means perforation.
 
-**What causes it in old age**
+**What causes a peptic ulcer in old age**
 
 - **H. pylori:** about 70%.
 - **NSAIDs or aspirin:** about 25% of duodenal and 40% of gastric ulcers.
@@ -194,7 +236,7 @@ The first two often meet in one patient. So an ulcer from an NSAID needs the H. 
 
 | The ulcer | Standard dose for |
 |---|---|
-| **From H. pylori** | As long as the antibiotics, 7 to 14 days |
+| **From H. pylori** | Book: as long as the antibiotics, 7 to 14 days.<br>Harrison: go on after them, 4 to 6 weeks in all<span class="study-source-link"> (Harrison 22e, p. 2531)</span> |
 | **From an NSAID or aspirin** | 4 to 8 weeks. It heals better when he stops the drug. |
 | **From neither, in the duodenum** | At least 4 weeks |
 | **From neither, in the stomach** | At least **8 weeks** |
@@ -203,16 +245,16 @@ The first two often meet in one patient. So an ulcer from an NSAID needs the H. 
 
 Without a PPI 42% of these patients bleed again within 7 years.
 
-**It does not heal:** does he take the tablets? Does he take an NSAID that he did not mention? Was the H. pylori test false? Does he make too much acid? Then a gastroenterologist.
+**The ulcer does not heal:** does he take the tablets? Does he take an NSAID that he did not mention? Was the H. pylori test false? Does he make too much acid? Then a gastroenterologist.
 
-**Years after a part of the stomach was removed**<span class="study-source-link"> (Harrison 22e, p. 2533)</span>
+### Years after a part of the stomach was removed
 
-- An ulcer forms most often where the stomach joins the intestine.
-- Bloating and diarrhea after meals with fat in the stool: bacteria grow in the blind loop. They also use up vitamin B12<span class="study-source-link"> (Hazzard p. 419)</span>.
-- Pain and bloating 20 to 60 minutes after a meal, better after he vomits bile: the loop is partly blocked.
+- **An ulcer** forms most often where the stomach joins the intestine.
+- **Bloating and diarrhea** after meals with fat in the stool: bacteria grow in the blind loop. They also use up vitamin B12<span class="study-source-link"> (Hazzard p. 419)</span>.
+- **Pain and bloating** 20 to 60 minutes after a meal, better after he vomits bile: the loop is partly blocked.
 - **Dumping:** cramps, diarrhea and tachycardia 15 to 30 minutes after a meal. The late form comes after 90 minutes to 3 hours, with sweating and light-headedness from hypoglycemia.
 - **Deficiency** of iron, vitamin B12 and folate. Vitamin D and calcium are absorbed poorly too, so he gets both for good.
-- **Cancer** of the gastric stump is more common from 15 years after the operation.
+- **Cancer** of the gastric stump is more common from 15 years after the operation<span class="study-source-link"> (Harrison 22e, p. 2533)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1324">Hazzard pp. 1324–1327</a>, <a href="?chapter=85#p1330">p. 1330</a>; Harrison 22e, pp. 317, 2533, 2534</p>
 
@@ -245,14 +287,19 @@ Without a PPI 42% of these patients bleed again within 7 years.
 
 In old patients the book's triple treatment cured 80% to 88%. The four drugs with bismuth cured 91%, but 28% had side effects.
 
-**It failed:** send him to a specialist. After a full course with bismuth the next choice is rifabutin with amoxicillin and a PPI. Clarithromycin or levofloxacin only if the strain is known to be sensitive<span class="study-source-link"> (ACG, 2024)</span>.
+**It failed, H. pylori is still there:** send him to a specialist. After a full course with bismuth the next choice is rifabutin with amoxicillin and a PPI. Clarithromycin or levofloxacin only if the strain is known to be sensitive<span class="study-source-link"> (ACG, 2024)</span>.
+
+### Prove that H. pylori is gone
 
 **Always prove the cure. Two clocks must have run:**
 
-- **at least 4 weeks** since the last antibiotic or bismuth
+- **At least 4 weeks** since the last antibiotic or bismuth.
 - **2 weeks** without a PPI. Famotidine or an antacid may go on<span class="study-source-link"> (ACG, 2024)</span>.
 
-In frail hospital patients the breath test is better than the stool test. After a gastric ulcer, a gastric lymphoma or severe gastritis repeat the endoscopy with biopsies.
+**Which test for whom:**
+
+- In frail hospital patients the breath test is better than the stool test.
+- After a gastric ulcer, a gastric lymphoma or severe gastritis repeat the endoscopy with biopsies.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1325">Hazzard p. 1325</a>, <a href="?chapter=85#p1327">pp. 1327–1329</a>; ACG, 2024.</p>
 
@@ -266,18 +313,22 @@ In frail hospital patients the breath test is better than the stool test. After 
 |---|---|
 | **An NSAID** | **Yes, from the first dose** |
 | **Low-dose aspirin or another antiplatelet drug** | **Yes,** as long as he takes it |
-| **An anticoagulant alone** | No, unless he has bled before |
+| **An anticoagulant alone** | Book: no, unless he has bled before.<br>Now: consider it when his own risk of bleeding is high, as in old age<span class="study-source-link"> (ESC, 2024)</span> |
 | **An anticoagulant and an antiplatelet drug** | **Yes** |
-| **A steroid alone** | No, unless he has bled before |
+| **A steroid alone** | Book: no, unless he has bled before.<br>Beers<span class="study-source-link"> (2023)</span> counts an oral steroid as a reason for a PPI beyond 8 weeks |
 | **A steroid and an NSAID** | **Yes** |
 
 The dose: standard or half, as long as he takes the other drug.
 
 **He had a bleeding ulcer and must have an NSAID:** celecoxib in the lowest dose **and** a PPI every day. **With heart or vessel disease, aspirin or an anticoagulant** look for a drug that is no NSAID<span class="study-source-link"> (Harrison 22e, pp. 2530–2531)</span>.
 
-**The risk is highest** after an ulcer or a bleed, with a steroid, an antiplatelet drug or an anticoagulant, with many diseases, and in the frail. It is higher in short use than in long use. Most harm comes without warning: more than 80% of serious complications had no pain before<span class="study-source-link"> (Harrison 22e, p. 2521)</span>. A coated tablet does not protect him.
+### Harm from NSAIDs: the risk, and how to lower it
 
-**How often:** NSAIDs or aspirin stand behind about 25% of the ulcers in the duodenum and 40% of those in the stomach. The risk rises with age, disability and the number of drugs.
+NSAIDs and aspirin block COX-1, the enzyme that protects the lining, and thromboxane A2, which makes the platelets stick. So they make the ulcer and then let it bleed.
+
+**The risk is highest** after an ulcer or a bleed, with a steroid, an antiplatelet drug or an anticoagulant, with many diseases, and in the frail. It is higher in short use than in long use. The risk rises with age, disability and the number of drugs.
+
+Most harm comes without warning: more than 80% of serious complications had no pain before<span class="study-source-link"> (Harrison 22e, p. 2521)</span>. A coated tablet does not protect him.
 
 **It works:** a PPI beside the NSAID saves one of 3 old patients from an ulcer. Misoprostol 200 µg four times a day protects too, but brings diarrhea. H2-blockers are weaker.
 
@@ -285,21 +336,21 @@ The dose: standard or half, as long as he takes the other drug.
 
 **If it must be an NSAID,** a low dose of a short-acting one, and no slow-release tablet.
 
-NSAIDs and aspirin block COX-1, the enzyme that protects the lining, and thromboxane A2, which makes the platelets stick. So they make the ulcer and then let it bleed.
+### Stress ulcers in intensive care
 
-**Stress ulcers in intensive care:** a PPI prevents stress ulcers in patients at high risk. One of these is enough:
+A PPI prevents stress ulcers in patients at high risk. One of these is enough:
 
-- on a ventilator without tube feeding
-- with cirrhosis or portal hypertension
-- platelets below 50 thousand
-- an INR above 1.5
+- On a ventilator without tube feeding
+- With cirrhosis or portal hypertension
+- Platelets below 50 thousand
+- An INR above 1.5
 
 Two of these together count as well:
 
-- a ventilator with tube feeding
-- acute kidney injury
-- sepsis
-- shock<span class="study-source-link"> (Harrison 22e, p. 318)</span>
+- A ventilator with tube feeding
+- Acute kidney injury
+- Sepsis
+- Shock<span class="study-source-link"> (Harrison 22e, p. 318)</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1329">Hazzard pp. 1329–1331</a>, <a href="?chapter=85#p1334">p. 1334</a>; Harrison 22e, pp. 318, 2521.; <a href="?chapter=85#p1325">Hazzard p. 1325</a></p>
 
@@ -307,11 +358,15 @@ Two of these together count as well:
 
 ## Upper gastrointestinal bleeding: first steps, endoscopy and scores
 
-**Or he only faints.** In old age the first sign may be a faint, a fall in pressure when he stands, chest pain, a stroke or TIA, or delirium.
+Hematemesis or melena usually indicates bleeding from the upper gut. **Or he only faints.** In old age the first sign may be a faint, a fall in pressure when he stands, chest pain, a stroke or TIA, or delirium.
 
 **How often:** admissions for acute upper gastrointestinal bleeding rise 30-fold from the third to the ninth decade of life, and 70% of the episodes come after age 60.
 
-**In this order**
+**Where it comes from:** a peptic ulcer in 31% to 67%, erosions in 7% to 31%, varices in 4% to 20%.
+
+**Rarer:** esophagitis in 3% to 12%, a Mallory-Weiss tear in 4% to 8%, a tumor in 2% to 8%. A tear after heavy vomiting (Mallory-Weiss) mostly stops by itself. In 3% to 19% endoscopy finds nothing.
+
+**In this order: the first steps when he bleeds**
 
 1. **Fluids and blood first.** Hold the anticoagulant. No endoscopy until his circulation is stable.
 2. **He has cirrhosis, or you suspect it:** octreotide or terlipressin and an antibiotic at once. They do not wait for the endoscopy<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Endoscopy within 12 hours; when his circulation stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
@@ -319,27 +374,22 @@ Two of these together count as well:
 4. **Endoscopy.** Intravenous erythromycin 250 mg 30 to 90 minutes before gives a better view<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Look at the ECG first: not with a long QT<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 5. **After endoscopic treatment, or when a clot was left,** go on with the intravenous PPI for **72 hours.** Then by mouth twice a day until two weeks after the endoscopy<span class="study-source-link"> (ACG, 2021)</span>.
 
-**After the endoscopy**
-
-- **By mouth the PPI does as well, in a high dose:** first 80 mg intravenously, then 40 mg by mouth two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
-- **Endoscopic treatment and a PPI together** mean fewer new bleeds and operations, but not fewer deaths.
-- **He bleeds again:** a second endoscopy. Only when this fails, the radiologist or the surgeon. No routine second look.
-- **Treat the cause,** or he bleeds again: stop the NSAID, and test every ulcer for H. pylori. A negative test during the bleed does not count. Repeat it later.
-
 > Current practice (not the book): Exam: transfuse at hemoglobin 8 g/dL or less. Now: in stable patients without cardiovascular disease, usually transfuse below 7 g/dL. A threshold of 8 g/dL is reasonable with established cardiovascular disease. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 318, 2025</span>
 
 The book gives blood above 8 g/dL too, when he is short of volume or has severe heart, lung or kidney disease.
 
 > Current practice (not the book): Exam: endoscopy within 24 to 48 hours of the bleed. Now: within 24 hours in most patients; going faster adds no benefit. <span class="study-source-link">— ACG, 2021; Harrison 22e, p. 319, 2025</span>
 
+### Before the endoscopy: the Glasgow-Blatchford score
+
 **Can he go home?** The **Glasgow-Blatchford** score needs no endoscopy: urea, hemoglobin, pressure, pulse, melena, a faint, liver disease and heart failure. It runs from 0 to 23.
 
 **He has 0 points when all of this is true**
 
-- blood urea nitrogen (BUN) below 18.2 mg/dL. BUN is not urea: a BUN of 20 is a urea of 44.
-- hemoglobin of 13 or more in a man, of 12 or more in a woman
-- systolic pressure above 109 mm Hg and pulse below 100
-- no melena, no faint, no liver disease, no heart failure
+- Blood urea nitrogen (BUN) below 18.2 mg/dL. BUN is not urea: a BUN of 20 is a urea of 44.
+- Hemoglobin of 13 or more in a man, of 12 or more in a woman.
+- Systolic pressure above 109 mm Hg and pulse below 100.
+- No melena, no faint, no liver disease, no heart failure.
 
 The most points, 6 each, come from a BUN of 70 or more and from a hemoglobin below 10.
 
@@ -357,21 +407,30 @@ The most points, 6 each, come from a BUN of 70 or more and from a hemoglobin bel
 
 **The most severe bleeding** can come from a large posterior duodenal ulcer, which erodes the gastroduodenal artery, or from an ulcer on the lesser curve of the stomach, over branches of the left gastric artery.
 
-**Will he bleed again or die?** The **Rockall** score takes age, shock, other diseases and what the endoscopy found: 0 to 2 low, 3 to 7 intermediate, 8 to 11 high. In old age function, cognition, nutrition and the number of drugs count as much. The **Multidimensional Prognostic Index (MPI)** measures these: below 0.33 low risk, above 0.66 high.
+**After the endoscopy**
 
-**The MPI** has eight parts of the geriatric assessment: basic and complex daily tasks, memory, other diseases, nutrition, pressure sores, the number of drugs, and with whom he lives.
+- **By mouth the PPI does as well, in a high dose:** first 80 mg intravenously, then 40 mg by mouth two to four times a day for 3 days. After a flat spot or a clean base the standard dose is enough<span class="study-source-link"> (Harrison 22e, p. 317)</span>.
+- **Endoscopic treatment and a PPI together** mean fewer new bleeds and operations, but not fewer deaths.
+- **He bleeds again:** a second endoscopy. Only when this fails, the radiologist or the surgeon. No routine second look.
+- **Treat the cause,** or he bleeds again: stop the NSAID, and test every ulcer for H. pylori. A negative test during the bleed does not count. Repeat it later.
 
-**Where it comes from:** a peptic ulcer in 31% to 67%, erosions in 7% to 31%, varices in 4% to 20%. A tear after heavy vomiting (Mallory-Weiss) mostly stops by itself.
+### Scores after the endoscopy: Rockall and MPI
 
-**Rarer:** esophagitis in 3% to 12%, a Mallory-Weiss tear in 4% to 8%, a tumor in 2% to 8%. In 3% to 19% endoscopy finds nothing.
+**Will he bleed again or die?** The **Rockall** score takes age, shock, other diseases and what the endoscopy found: 0 to 2 low, 3 to 7 intermediate, 8 to 11 high.
+
+In old age function, cognition, nutrition and the number of drugs count as much. The **Multidimensional Prognostic Index (MPI)** measures these: below 0.33 low risk, above 0.66 high. **The MPI** has eight parts of the geriatric assessment: basic and complex daily tasks, memory, other diseases, nutrition, pressure sores, the number of drugs, and with whom he lives.
 
 **He takes an anticoagulant**
 
-Hold it. The book then delays the endoscopy. In a severe bleed it reverses the drug, and the endoscopy is urgent. Dabigatran 150 mg twice a day, rivaroxaban and edoxaban 60 mg bleed from the upper gut more than warfarin.
+Hold it. The book then delays the endoscopy. In a severe bleed it reverses the drug, and the endoscopy is urgent.
+
+Dabigatran 150 mg twice a day, rivaroxaban and edoxaban 60 mg bleed from the upper gut more than warfarin.
 
 > Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose. <span class="study-source-link">— ACG–CAG, 2022</span>
 
-**Only in a life-threatening bleed** and without andexanet alfa: prothrombin complex 25 to 50 units/kg<span class="study-source-link"> (Harrison 22e, p. 954)</span>. On warfarin no plasma and no vitamin K as a routine<span class="study-source-link"> (ACG–CAG, 2022)</span>.
+**Only in a life-threatening bleed:** on apixaban, rivaroxaban or edoxaban four-factor prothrombin complex 25 to 50 units/kg<span class="study-source-link"> (Harrison 22e, p. 954)</span>, no longer andexanet alfa<span class="study-source-link"> (FDA, 2025)</span>. On warfarin the same concentrate and vitamin K 5 to 10 mg by slow IV infusion<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
+
+In a lesser bleed on warfarin no plasma and no vitamin K as a routine<span class="study-source-link"> (ACG–CAG, 2022)</span>.
 
 **Give the anticoagulant back?** When the bleeding has stopped and its cause is treated, decide it with the cardiologist. In atrial fibrillation patients who took it again had fewer clots and fewer deaths, but more new bleeds<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
@@ -390,7 +449,11 @@ In a trial 1% died within 8 weeks when aspirin was given back at once, and 13% w
 
 **More than half of the bleeds in cirrhosis do not come from varices.** Only endoscopy tells.
 
-**Every patient with cirrhosis who bleeds from the upper gut** gets at once, before endoscopy, an antibiotic such as ceftriaxone and octreotide or terlipressin<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Fluids and blood come first here too, but give blood only up to a hemoglobin of 7 to 8 g/dL, more with heart disease or while he still bleeds<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones with red marks.
+
+**Every patient with cirrhosis who bleeds from the upper gut** gets at once, before endoscopy, an antibiotic such as ceftriaxone and octreotide or terlipressin<span class="study-source-link"> (Harrison 22e, p. 319)</span>.
+
+Fluids and blood come first here too, but give blood only up to a hemoglobin of 7 to 8 g/dL, more with heart disease or while he still bleeds<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 **Endoscopy within 12 hours.** Here it does not wait for a stable circulation: when it stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
@@ -398,8 +461,10 @@ In a trial 1% died within 8 weeks when aspirin was given back at once, and 13% w
 
 | The source | Go on with | Stop |
 |---|---|---|
-| **A varix** | Band ligation, octreotide for 2 to 5 days, the antibiotic | The PPI, if he has no other reason for it |
+| **A varix** | In the esophagus band ligation, in the stomach a glue injection or a shunt<span class="study-source-link"> (Harrison 22e, p. 318)</span>; octreotide for 2 to 5 days, the antibiotic | The PPI, if he has no other reason for it |
 | **An ulcer** | The PPI for 72 hours after treatment, the antibiotic | Octreotide |
+
+**A shunt (TIPS) within 72 hours** for selected patients who will probably bleed again: Child-Pugh B above 7 points with a varix that bleeds at endoscopy, or Child-Pugh C with 10 to 13 points<span class="study-source-link"> (Baveno VIII, 2026)</span>. The guideline means patients below 75, with a creatinine below 3 mg/dL and without heart failure. Older patients die and return to hospital more often after it, so decide with the gastroenterologist.
 
 **Child-Pugh: the points for each line**
 
@@ -413,13 +478,13 @@ In a trial 1% died within 8 weeks when aspirin was given back at once, and 13% w
 
 A is 5 or 6 points, B 7 to 9, C 10 to 15.
 
-**A shunt (TIPS) within 72 hours** for selected patients who will probably bleed again: Child-Pugh B above 7 points with a varix that bleeds at endoscopy, or Child-Pugh C with 10 to 13 points<span class="study-source-link"> (Baveno VIII, 2026)</span>. The guideline means patients below 75, with a creatinine below 3 mg/dL and without heart failure. Older patients die and return to hospital more often after it, so decide with the gastroenterologist.
-
 > Current practice (not the book): Exam: after a variceal bleed, repeated band ligation alone, beta-blockers not established; now: ligation plus a nonselective beta-blocker, preferably carvedilol, and TIPS if bleeding recurs. <span class="study-source-link">— Baveno VIII, 2026; Harrison 22e, p. 2714, 2025</span>
 
-**He has varices and has not bled yet:** a nonselective beta-blocker, best carvedilol. If he cannot take it, band ligation. Watch his pressure when he stands, his strength and his mood. Lower or stop it when the systolic pressure stays below 90 or the mean below 65 mm Hg, or when the liver disease harms the kidneys (hepatorenal)<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+A slow hidden loss can come from the swollen lining of the stomach (portal hypertensive gastropathy). There too a beta-blocker may help.
 
-Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones with red marks. A slow hidden loss can come from the swollen lining of the stomach (portal hypertensive gastropathy). There too a beta-blocker may help.
+### Varices: preventing the first bleed
+
+**He has varices and has not bled yet:** a nonselective beta-blocker, best carvedilol. If he cannot take it, band ligation. Watch his pressure when he stands, his strength and his mood. Lower or stop it when the systolic pressure stays below 90 or the mean below 65 mm Hg, or when the liver disease harms the kidneys (hepatorenal)<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1332">Hazzard pp. 1332–1334</a>; Baveno VIII, 2026; Harrison 22e, pp. 319, 2633, 2714</p>
 
@@ -427,15 +492,15 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 ## Atrophic gastritis: iron fails, or vitamin B12 is low
 
-**Think of it** when iron tablets do not help, or when vitamin B12 is low: it is found in about 20% to 30% of these patients. Nearly half of the patients feel nothing. The others are full early or have reflux without acid, and then often get a PPI that they do not need.
-
 **What it is:** antibodies destroy the glands in the body of the stomach, so acid and intrinsic factor are missing. Women have it three times as often. In the seventies it is found in about 12%.
 
-**What to do**
+**Think of it** when iron tablets do not help, or when vitamin B12 is low: it is found in about 20% to 30% of these patients. Nearly half of the patients feel nothing. The others are full early or have reflux without acid, and then often get a PPI that they do not need.
+
+**What to do in atrophic gastritis**
 
 - **Prove it** by biopsies from the body and fundus. Blood tests can point to it: gastrin, pepsinogens and antibodies against H. pylori.
 - **Endoscopy every 3 years,** because gastric cancer is more common.
-- **Vitamin B12 by injection.**
+- **Vitamin B12 by injection.** 1000 to 2000 µg a day by mouth is an alternative, but not to begin with in severe anemia or nerve damage<span class="study-source-link"> (Harrison 22e, p. 789)</span>.
 - **Look for** thyroid disease and diabetes.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1335">Hazzard p. 1335</a>.</p>
@@ -457,7 +522,7 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 | Drugs that weaken the sphincter | Calcium channel blockers (amlodipine), nitrates, theophylline, benzodiazepines and tricyclics. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> · <span class="exam-chip">2024</span> |
 | Drugs that injure the esophagus | Aspirin, NSAIDs, potassium, iron, steroids and alendronate. | <span class="study-source-link"><a href="?chapter=85#p1316">p. 1316</a></span> |
 | Los Angeles grades of esophagitis | Within one fold: A breaks up to 5 mm, B longer.<br>C: breaks that join folds, less than 75% of the circumference. D: at least 75%. | <span class="study-source-link"><a href="?chapter=85#p1318">p. 1318</a></span> |
-| Length of the acid-suppression course | Nonerosive reflux disease: 4 to 8 weeks.<br>Esophagitis: 8 to 12 weeks, in Los Angeles C and D with a double dose.<br>Duodenal ulcer: at least 4 weeks. Gastric ulcer: at least 8.<br>Now indefinitely after a bleeding ulcer without H. pylori or NSAIDs. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a>, <a href="?chapter=85#p1330">p. 1330</a></span> |
+| Length of the acid-suppression course | Nonerosive reflux disease: 4 to 8 weeks.<br>Esophagitis: 8 to 12 weeks, in Los Angeles C and D with a double dose. | <span class="study-source-link"><a href="?chapter=85#p1322">p. 1322</a></span> |
 | Stopping maintenance treatment | In older patients with esophagitis, stopping at 6 months cuts remission at 1 year from 95% to 33%.<br>A hiatus hernia over 3 cm predicts a need for long-term treatment. | <span class="study-source-link"><a href="?chapter=85#p1317">p. 1317</a>, <a href="?chapter=85#p1321">p. 1321</a></span> |
 
 ### Long PPI use
@@ -470,18 +535,20 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| H. pylori and ulcer signs after 60 | The rapid urease test loses sensitivity.<br>Only a third have typical ulcer pain. | <span class="study-source-link"><a href="?chapter=85#p1326">p. 1326</a>, <a href="?chapter=85#p1327">p. 1327</a></span> |
+| Pain and other ulcer signs after 60 | Only a third have typical ulcer pain. | <span class="study-source-link"><a href="?chapter=85#p1326">p. 1326</a></span> |
+| H. pylori test and age: after 60 | The rapid urease test loses sensitivity. | <span class="study-source-link"><a href="?chapter=85#p1327">p. 1327</a></span> |
 | Book triple therapy for H. pylori | A proton pump inhibitor, clarithromycin 500 mg and amoxicillin 1 g, each twice daily, for at least 7 days.<br>Clarithromycin only if local resistance is below 15%. | <span class="study-source-link"><a href="?chapter=85#p1328">p. 1328</a>, <a href="?chapter=85#p1329">p. 1329</a></span> |
 | Test for H. pylori cure | At least 1 month after treatment ends.<br>And after 2 weeks without a proton pump inhibitor. | <span class="study-source-link"><a href="?chapter=85#p1327">p. 1327</a>, ACG 2024</span> |
+| Length of the acid-suppression course for an ulcer | Duodenal ulcer: at least 4 weeks. Gastric ulcer: at least 8.<br>Now indefinitely after a bleeding ulcer without H. pylori or NSAIDs. | <span class="study-source-link"><a href="?chapter=85#p1330">p. 1330</a></span> |
 | Preventing an NSAID ulcer | A proton pump inhibitor has a number needed to treat of 3.<br>Ulcers fell from 51% to 14% with acute use and from 37% to 2.3% with chronic use. | <span class="study-source-link"><a href="?chapter=85#p1330">p. 1330</a></span> |
 
 ### Bleeding
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours. Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
+| Upper GI bleeding: blood and endoscopy | Exam: transfuse at hemoglobin 8 g/dL or less.<br>Now: below 7, or below 8 with cardiovascular disease.<br>Endoscopy within 24 to 48 hours (exam). Now within 24 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
 | High-risk bleeding ulcer | Forrest rebleeding risk: 55% if active, 43% with a visible vessel, 5% with a clean base.<br>After hemostasis: 80 mg bolus, then 8 mg/h IV for 72 hours. | <span class="study-source-link"><a href="?chapter=85#p1333">p. 1333</a></span> |
-| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Complete Rockall of 2 or less, on a scale of 0 to 11.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, <a href="?chapter=85#p1335">p. 1335</a>; Harrison 22e, p. 319; ACG 2021</span> |
+| Low-risk bleed scores | Glasgow-Blatchford 0, on a scale of 0 to 23. Now a score of 0 or 1 can go home.<br>Glasgow-Blatchford 0 means: blood urea nitrogen below 18.2 mg/dL, hemoglobin 13 or more in men and 12 or more in women, systolic above 109, pulse below 100, and none of the other signs (no melena, no faint, no liver disease, no heart failure).<br>Complete Rockall of 2 or less, on a scale of 0 to 11. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a>, <a href="?chapter=85#p1335">p. 1335</a>; Harrison 22e, p. 319; ACG 2021</span> |
 | Aspirin after an ulcer bleed | Secondary prevention: restart within 1 to 3 days, at most 7.<br>Now do not stop it, or restart once hemostasis is confirmed. | <span class="study-source-link"><a href="?chapter=85#p1334">p. 1334</a></span> |
 | Bleeding in cirrhosis | Over 50% of upper gastrointestinal bleeding in cirrhosis is nonvariceal.<br>Varices can bleed when the hepatic venous pressure gradient exceeds 12 mmHg. | <span class="study-source-link"><a href="?chapter=85#p1332">p. 1332</a></span> |
 
@@ -504,7 +571,7 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 ### Long-term PPI safety
 
-- **Microscopic colitis and chronic diarrhea:** New-onset, urgent watery diarrhea in an older adult taking NSAIDs and a PPI should raise suspicion for **microscopic colitis**, which requires gastroenterology referral and endoscopic biopsy for histologic diagnosis. Do not reflexively discontinue a PPI prescribed for gastroprotection before excluding other etiologies; once confirmed, treat with an enteral corticosteroid and deprescribe implicated NSAIDs and PPIs if feasible.
+**Microscopic colitis and chronic diarrhea:** New-onset, urgent watery diarrhea in an older adult taking NSAIDs and a PPI should raise suspicion for **microscopic colitis**, which requires gastroenterology referral and endoscopic biopsy for histologic diagnosis. Do not reflexively discontinue a PPI prescribed for gastroprotection before excluding other etiologies; once confirmed, treat with an enteral corticosteroid and deprescribe implicated NSAIDs and PPIs if feasible.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 477–478</p>
 
@@ -516,7 +583,7 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 - **Contributors and workup:** Review medications that slow gastric emptying—especially **calcium channel blockers**, **anticholinergics**, and **opioids**—and assess for diabetes, Parkinson disease, hypothyroidism, connective tissue disease, prior abdominal surgery, alcohol, and tobacco. Initial testing includes a comprehensive metabolic panel with calcium and electrolytes, **TSH**, and **HbA1c**; perform **upper endoscopy** to rule out mechanical obstruction and a **gastric emptying study** to confirm the diagnosis.
 - **Stepwise management:**
   - **Diet (first-line):** Small, frequent, low-fat, low-fiber meals (ideally with dietitian guidance); reserve a **liquid diet** as a last resort for refractory symptoms.
-  - **Prokinetic therapy:** **Prucalopride** (a third-generation 5-HT4 agonist) improved symptoms, quality of life, and gastric emptying in prospective studies. Short courses of **erythromycin** may be considered. **Metoclopramide** (taken between meals) should **not** be first-line in older adults because of heightened tardive dyskinesia risk.
+  - **Prokinetic therapy:** **Prucalopride** (a third-generation 5-HT4 agonist) improved symptoms, quality of life, and gastric emptying in prospective studies. Short courses of **erythromycin** may be considered. **Metoclopramide** (half an hour before each meal by the label; Ham's says between meals)<span class="study-source-link"> (Pramin label, 2024)</span> should **not** be first-line in older adults because of heightened tardive dyskinesia risk.
   - **Refractory disease:** A percutaneous gastrostomy (PEG) tube does **not** bypass the stomach; severe refractory gastroparesis requiring enteral nutrition needs **jejunostomy** feeding (direct or via gastrostomy). Selected centers may offer **gastric peroral endoscopic myotomy (G-POEM)** of the pyloric sphincter.
 
 <p class="section-sources">Sources: Ham's 8e, p. 474</p>

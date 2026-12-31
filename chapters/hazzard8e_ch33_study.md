@@ -18,13 +18,13 @@ Visual impairment rises steeply after **75 years** of age, and its prevalence is
 
 Vision loss ranks **third** among chronic causes of needing help with activities of daily living (ADLs). Only arthritis and heart disease rank higher. Roughly 60% of visually impaired community-dwelling older adults have at least one other impairment:
 - Hearing loss
-- Falls
+- Falls (impaired mobility and greater falls risk)
 - Reduced cardiopulmonary stamina
 - Cognitive decline from stroke or dementia
 
 **Functional difficulty in vision impairment versus sighted peers**
 
-| Activity compared with sighted peers | Relative difficulty |
+| Activity compared with sighted peers | Relative difficulty (how likely to have difficulty) |
 |---|---|
 | Walking | 2× as likely |
 | Transferring in or out of a bed or chair | >2× as likely |
@@ -37,7 +37,9 @@ Visually impaired older adults face communication barriers and complete fewer pr
 - Higher post-discharge costs
 - Lower satisfaction with care
 
-Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression. Correct vision loss where possible, with new spectacles or cataract surgery: uncorrected vision loss is also a modifiable risk factor for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
+Most visually impaired older adults still retain **useful vision**. Early detection and timely low-vision rehabilitation reduce disability and depression.
+
+Correct vision loss where possible, with new spectacles or cataract surgery: uncorrected vision loss is also a modifiable risk factor for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard p. 469–470</a>; Livingston et al. 2024 (Lancet Commission)</p>
 
@@ -52,7 +54,9 @@ Every older adult experiences visual changes even without ocular disease. Most o
 
 Standard high-contrast visual acuity declines only modestly with healthy aging. A clear drop in corrected high-contrast acuity is **pathologic**. That finding always requires evaluation for ocular disease.
 
-In a sample of 900 older observers, those at age 82 had a median acuity that fell sharply under low contrast or glare. Young observers lost only about one line under the same conditions. Older adults need higher contrast and **2 to 3 times more light** than younger adults.
+In a sample of 900 older observers, those at age 82 had a median acuity that fell sharply under low contrast or glare. Young observers lost only about one line under the same conditions.
+
+Older adults need higher contrast and **2 to 3 times more light** than younger adults.
 
 **Visual acuity at age 82 across lighting and contrast**
 
@@ -74,7 +78,7 @@ Healthy aging alters focus, contrast sensitivity, glare recovery, adaptation, co
 | Presbyopia (from ~age 45) | Lens loses flexibility and ciliary muscles lose tone, impairing near focus | Plus (converging/convex) optical additions in reading glasses, bifocals, or contacts |
 | Low-contrast acuity loss | Steep acuity drop in dim light despite preserved high-contrast acuity | Increase task lighting 2–3× and boost target contrast |
 | Glare sensitivity | Scatter inside the eye causes discomfort and slow recovery from headlights and flashes, and is linked to crashes | Outdoors: sun lenses, hats, visors, umbrellas; indoors: tinted lenses may help |
-| Slowed light and dark adaptation | Going from bright to dim light briefly blinds her, with a risk of shuffling and falls | Wear sunglasses outdoors, remove indoors, and **wait before walking** |
+| Slowed light and dark adaptation | Going from bright to dim light, or from dim to bright, briefly blinds the patient, with a risk of shuffling and falls | Wear sunglasses outdoors and remove them on coming indoors. On going out into strong light, **wait before walking** |
 | Color discrimination loss | The yellow lens and small pupil make dark colors (navy, black, brown), pill pastels, and blue, green and violet hard to tell apart | Use directional daylight lamps or match colors near a sunny window |
 | Narrowed attentional field | Slower selective and divided attention, linked to driving crashes and mobility problems | Specialized visual attention training (not widely available) |
 | Slower visual reading rate | Speed drops up to one-third even at `6/9` (`20/30`), though accuracy can stay intact | Optimize lighting, contrast, and typography (font, size, spacing, line length) |
@@ -93,15 +97,13 @@ Evaluate fall-prone older adults for separate near and distance glasses. Single-
 
 ## Prevalent age-related causes of visual impairment
 
-### Four leading ocular causes
-
 Ocular disease accounts for most chronic vision loss in older adults. Four primary eye conditions dominate clinical practice, alongside stroke and traumatic brain injury (TBI):
 - Age-related macular degeneration (AMD)
 - Diabetic retinopathy
-- Glaucoma
 - Cataract
+- Glaucoma
 
-### Age-related macular degeneration and diabetic retinopathy
+### Age-related macular degeneration: vision loss and treatment
 
 AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas, and dense central scotomas. Patients lose acuity, contrast sensitivity, and color vision. Print reading, depth perception, and facial recognition become difficult, often causing social withdrawal.
 
@@ -113,11 +115,13 @@ With bilateral central scotomas, patients typically adopt an eccentric **preferr
 
 **Dry AMD with geographic atrophy:** intravitreal pegcetacoplan slows the growth of the lesion, but does not improve visual function.
 
+### Signs of diabetic retinopathy
+
 In diabetic retinopathy, macular edema blurs foveal vision. Retinal hemorrhages and laser photocoagulation create scattered central, midperipheral, and peripheral scotomas. Retinal detachment can cause larger areas of field loss if not reattached, and diabetic retinopathy can progress to total blindness.
 
-Clinical hallmarks include **fluctuating vision** and sudden hemorrhage. Patients describe sudden bleeding as smoky vision, a dropped veil, or black and red strings.
+Clinical hallmarks of diabetic retinopathy include **fluctuating vision** and sudden hemorrhage. Patients describe sudden bleeding as smoky vision, a dropped veil, or black and red strings.
 
-### Cataract and glaucoma
+### Cataract: symptoms and surgery
 
 Cataract is a gradual opacity of the crystalline lens. It reduces acuity and contrast while causing six optical symptoms:
 - Light scatter
@@ -129,13 +133,15 @@ Cataract is a gradual opacity of the crystalline lens. It reduces acuity and con
 
 Consider surgery when vision loss interferes with lifestyle rather than at a fixed acuity cutoff. Replacing the cloudy lens with an **intraocular lens (IOL)** implant restores normal acuity in most cases. Rarely, clinicians use glasses or contact lenses instead of an implant.
 
+### Field loss in glaucoma
+
 Glaucoma causes optic disc degeneration and progressive peripheral visual field loss. If it is not treated, or treatment fails, it can lead to blindness. Restricted peripheral vision impairs reading, writing, and safe ambulation. Patients risk collisions and a **"jack-in-the-box" startle** when passersby appear suddenly.
 
 ### Stroke and traumatic brain injury
 
 Between **20% and 40%** of strokes cause visual disorders that hinder cognitive testing and rehabilitation. Prechiasmatic injury affects one ipsilesional visual field. Postchiasmatic injury causes homonymous defects in both hemifields (hemianopsia, quadranopsia, or paracentral scotoma).
 
-Perimetry is essential because patients often remain unaware of missing fields. Systematic oculomotor gaze-shifting and visual-perceptual training improve functional scanning after brain injury.
+Perimetry is essential because patients often remain unaware of missing fields.
 
 Brain injury also causes higher-order cortical deficits beyond field cuts. These deficits take three main forms:
 - **Visual neglect:** incomplete shaving or dressing on one side
@@ -144,13 +150,17 @@ Brain injury also causes higher-order cortical deficits beyond field cuts. These
 
 Undetected visual deficits often make patients fail visual cognitive or motor tests. Those failures can mask their true rehabilitation potential.
 
+Systematic oculomotor gaze-shifting and visual-perceptual training improve functional scanning after brain injury.
+
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA and LUCERNE, 2022; PULSAR, 2024; OAKS and DERBY, 2023</p>
 
 <div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Geriatrician's role, referral criteria, and assessments
 
-### Geriatrician role and referral criteria
+### Who to screen and when to refer
+
+In Israel, send every older adult for an eye examination every other year, to detect glaucoma, cataract and tumors<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 Once medical or surgical eye care begins, the geriatrician coordinates timely low-vision referral. Ongoing follow-through keeps functional goals on track.
 
@@ -160,7 +170,7 @@ Once medical or surgical eye care begins, the geriatrician coordinates timely lo
 |---|---|
 | Office screening | Logarithmic visual acuity chart and **Pelli-Robson chart** (contrast sensitivity) |
 | Dual referral | Refer to a low-vision ophthalmologist or optometrist AND certified vision rehabilitation specialists |
-| Goal setting | **Low-Vision Visual Functioning Questionnaire-20 (VFQ-20)**: 20 tasks rated 1 (no difficulty) to 4 (impossible), 5 = nonvisual nonperformance; scored using usual devices |
+| Goal setting | **Low-Vision Visual Functioning Questionnaire-20 (VFQ-20)**: 20 tasks.<br>1 is no difficulty.<br>4 is impossible.<br>5 is not scored: not done because of nonvisual reasons.<br>Scored using usual devices. |
 | Psychosocial support | Screen for adjustment disorder and depression, reinforce contrast and lighting tips, explain lighting-related variability, and refer to support groups |
 
 Patients are likely to benefit from rehabilitation when better-eye acuity is **`<6/15` (`<20/50`)**. Refer even with intact acuity if field loss, low contrast, glare, delayed dark adaptation, or TBI impairs function. Cataract candidates with macular disease may also benefit from preoperative low-vision training. Preoperative rehabilitation improves postoperative performance and satisfaction.
@@ -169,16 +179,16 @@ Patients are likely to benefit from rehabilitation when better-eye acuity is **`
 
 ```flow
 Screen the older adult with a logarithmic acuity chart and the Pelli-Robson contrast chart
-Is the better eye worse than 20/50, is part of the field lost, or do contrast, glare, adaptation or a TBI disable the patient?
+Is the better eye worse than 20/50 (6/15), is part of the field lost, or do contrast, glare, adaptation or a TBI disable the patient?
 yes: First arrange medical or surgical eye care. Then refer to both a low-vision eye specialist and a certified vision rehabilitation professional
-no: Explain what is normal aging. Advise light that is 2 to 3 times brighter, more contrast and sunglasses, and separate single-vision glasses for a patient who tends to fall
+no: Explain what is normal aging. Advise light that is 2 to 3 times brighter, more contrast and sunglasses, and separate single-vision glasses for a patient who tends to fall and is regularly active outdoors
 ```
-
-In Israel, send every older adult for an eye examination every other year, to detect glaucoma, cataract and tumors<span class="study-source-link"> (Ministry of Health, 2026)</span>.
 
 ### Pre-exam history and clinic accommodations
 
-A pre-visit telephone interview clarifies task-specific goals before the appointment. Ask about medical self-care, such as loading an insulin syringe, checking blood glucose, or changing an ostomy bag. During clinic visits, apply five core accommodations:
+A pre-visit telephone interview clarifies task-specific goals before the appointment. Ask about medical self-care, such as loading an insulin syringe, checking blood glucose, or changing an ostomy bag.
+
+During clinic visits, apply five core accommodations:
 - Always face, make eye contact, and speak directly to the older adult.
 - Offer your arm for sighted guide (<a href="?chapter=33s&amp;focus=full#ch33s-human-guide">Human Guide</a>).
 - State your name upon entering and announce when leaving the room.
@@ -187,11 +197,13 @@ A pre-visit telephone interview clarifies task-specific goals before the appoint
 
 ### Clinical low-vision exam and long-term care gaps
 
-The specialist exam assesses refraction, eye health, acuities, visual fields, color, contrast, glare, and optical devices. Eye health checks use retinoscopy, tonometry, slit-lamp biomicroscopy, ophthalmoscopy, and ophthalmometry. Careful refraction and updated spectacles alone often yield major functional gains.
+The specialist exam assesses refraction, eye health, acuities, visual fields, color, contrast, glare, and optical devices. Eye health checks use retinoscopy, tonometry, slit-lamp biomicroscopy, ophthalmoscopy, and ophthalmometry. Careful refraction and updated spectacles alone may improve vision significantly, above all in long-term care.
 
 Visual impairment affects up to **50%** of nursing home residents, yet referrals lag sharply. One study found only 25% of eligible residents referred, and another found referral unrelated to vision complaints.
 
-Across 19 facilities, only 11% had an eye exam in the prior 2 years. In Israel, 95% of care-dependent older adults are cared for at home, so family caregivers also need education.
+Across 19 facilities, only 11% had an eye exam in the prior 2 years.
+
+In Israel, 95% of care-dependent older adults are cared for at home, so family caregivers also need education.
 
 ### Functional visual assessment
 
@@ -221,14 +233,16 @@ Rehabilitation applies **andragogy** (adult learning principles), and successful
 
 Magnification can provoke nausea, dizziness, and motion sickness, raising fall risk if unaddressed. Patients must never walk while viewing through monoculars or binoculars. Spectacle-mounted binoculars for television are strictly for seated use.
 
-For severe hand tremor, prefer spectacle-mounted devices over handheld aids. Optimize reading ergonomics with five supportive items:
-- Armed high-back chair
+For severe hand tremor, prefer spectacle-mounted devices over handheld aids.
+
+Optimize reading ergonomics with five supportive items:
+- Armed high-back chair (chair with arms and high back)
 - Lumbar and cervical support
 - Footstool
 - Reading stand
 - Task lamp
 
-In cognitive decline, include **reducing caregiver burden** as a rehabilitation goal. Use bright lighting, bold contrast cues, large-print books, larger televisions, and bright snacks.
+**In cognitive decline**, include **reducing caregiver burden** as a rehabilitation goal. Use bright lighting, bold contrast cues, large-print books, larger televisions, and bright snacks.
 
 ### Low-vision device categories
 
@@ -243,22 +257,25 @@ The six main categories of low-vision aids match optical properties to daily tas
 | Angular magnification (telescopes) | Galilean or Keplerian handheld, spectacle-mounted, and short-focus telescopes | Handheld for distant spotting;<br>spectacle-mounted for television or permitted bioptic driving;<br>short-focus for cards or sheet music |
 | Electronic magnification | Closed-circuit television (CCTV) monitors and split-screen workstations | Provides the **highest magnification**, widest field, and color/contrast enhancement |
 | Field-expansion devices | Reverse telescopes, horizontal minifiers, base-out prisms, hemianopic mirrors | Used for restricted peripheral fields with preserved acuity (glaucoma, hemianopsia) |
-| Nonoptical and universal aids | Task lamps, filters, pinhole glasses, felt-tip pens, stencils, voice-over, spoken global positioning system (GPS) | Optimize refractive correction for smartphone/tablet viewing distance; older cognitively intact adults can master built-in accessibility tools |
+| Nonoptical and universal aids | Task lamps, filters, pinhole glasses, felt-tip pens, stencils. Voice-over, spoken global positioning system (GPS). | Lamps: brighter illumination, primarily as task lighting;<br>filters: control glare, may increase contrast;<br>felt-tip pens and stencils: stay on line and write legibly.<br>Optimize refractive correction for smartphone/tablet viewing distance.<br>Older cognitively intact adults can master built-in accessibility tools with good rehabilitation techniques. |
 
-### Three-step training sequence and reading outcomes
+### Three-step training sequence
 
-Rehabilitation training follows a clear progression from basic control to daily function. Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals. Instruction advances through three sequential stages:
-- **Unaided visual skills:** fixation, scanning, tracking, and PRL development in maculopathy
-- **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing. Lend a device for a trial at home
-- **Daily task integration:** applying skills to individualized daily activities: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
+Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals.
+
+Rehabilitation training follows a clear progression from basic control to daily function. Instruction advances through three sequential stages:
+
+1. **Unaided visual skills:** fixation, scanning, tracking, and PRL development in maculopathy
+2. **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing. Lend a device for a trial at home
+3. **Daily task integration:** applying skills to individualized daily activities: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
+
+### Rehabilitation and reading outcomes
 
 Reading is the primary goal of older-adult vision rehabilitation. In a Swedish cohort, **71%** of older adults could read the newspaper after rehabilitation. At 3 years, 48% still read the newspaper. Meanwhile, fluent readers (≥70 words/minute) rose from 41% to 48%.
 
 In another study of macular loss, a PRL below the scotoma went with faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension can remain near normal.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p478">Hazzard p. 478–482</a></p>
-
-<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
 ## Accessible environments and room orientation
 
@@ -268,7 +285,9 @@ Environmental adjustments should match the underlying visual deficit. For **cent
 
 Most older adults need 2 to 3 times more light for daily tasks. However, cloudy media (cataract, keratoconus, floaters) worsen glare from glossy floors, tables, and sunny windows.
 
-Manage shadows deliberately around stairs and walkways. A triangular shadow at a step edge cues depth, whereas a wall shadow crossing a curb creates a trip hazard. By the inverse-square law, light intensity follows `1 / distance²`, so ceiling fixtures poorly light near tasks. Controllable flex-arm task lamps provide ideal illumination.
+Manage shadows deliberately around stairs and walkways. A triangular shadow at a step edge cues depth, whereas a wall shadow crossing a curb creates a trip hazard.
+
+By the inverse-square law, light intensity follows `1 / distance²`, so ceiling fixtures poorly light near tasks. Controllable flex-arm task lamps provide ideal illumination.
 
 **Light bulb types, optical traits, and low-vision adjustments**
 
@@ -276,10 +295,12 @@ Manage shadows deliberately around stairs and walkways. A triangular shadow at a
 |---|---|---|
 | Fluorescent | Even and energy efficient with little contrast or shadow, but harsh and flickering | Shade the bulb or bounce light off the ceiling |
 | Incandescent | Can be aimed and gives more contrast and shadow, but a single ceiling bulb glares | Use multiple fixtures or close task lamps |
-| Halogen | Brighter, bluer spectrum | It may need filtering, and blue light is a greater risk with fair skin or light irises |
+| Halogen | Brighter, bluer spectrum | It may need filtering. Blue light has been suggested as a risk for cataract and macular degeneration, greater with fair skin or light irises, but later studies did not show it |
 | Neodymium oxide (full-spectrum) | Less ultraviolet and infrared light, and much less yellow | Gives vivid true colors and higher contrast |
 
-In one study, objective reading performance did not differ across bulb types. Let **informed reader preference** guide bulb selection. Avoid abrupt bright-to-dim transitions between rooms. For severe field loss, lightweight long-battery portable lamps ("night-hunter" lights) prevent functional blindness in dim light.
+In one study, objective reading performance did not differ across bulb types. Let **informed reader preference** guide bulb selection.
+
+Avoid abrupt bright-to-dim transitions between rooms. For severe field loss, lightweight long-battery portable lamps ("night-hunter" lights) prevent functional blindness in dim light.
 
 ### Contrast, organization, and nonvisual cues
 
@@ -308,6 +329,8 @@ Never rush orientation in an unfamiliar room, and repeat instructions as needed.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p482">Hazzard p. 482–484</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
 ## Psychosocial adaptation and palliative care
 
 ### Adaptation theories and family support
@@ -320,14 +343,16 @@ Educating relatives explains confusing behaviors, such as spotting a coin on the
 
 ### Palliative care and bedside stability
 
-Palliative rehabilitation preserves valued activities, pain-distracting diversions, and devotional reading or audio while easing caregiver strain. Keep five essential items in a fixed, reachable spot:
+Palliative rehabilitation preserves valued activities, pain-distracting diversions, and devotional reading or audio while easing caregiver strain. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
+
+Keep five essential items in a fixed, reachable spot:
 - Updated spectacles
 - Magnifiers
 - Telephone
 - Call bell
 - Bedside table
 
-Never relocate bedside items without notifying the patient first. Always guide the patient's hand to the new position.
+Do not move the phone, call bell and bedside table. Before you move anything else, tell the patient, and guide the patient's hand to the new position if needed.
 
 ### Respectful communication and human guide
 
@@ -337,7 +362,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 - Explain procedures before touching the patient, and announce when leaving the room.
 - Describe room layouts using compass directions from the bed, and orient meals using clock coordinates.
 
-<span id="ch33s-human-guide"></span>For the **Human Guide** (sighted guide) technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. In narrow spaces, ask the patient to step behind you while holding your arm. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
+<span id="ch33s-human-guide"></span>For the **Human Guide** (sighted guide) technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. In narrow spaces, ask the patient to step behind you while holding your arm.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p479">Hazzard p. 479</a>, <a href="?chapter=33#p484">484–487</a></p>
 
@@ -353,7 +378,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. In one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
+| How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
 | Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
 | Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
 | Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
@@ -368,7 +393,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
+| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function.<br>In nursing homes, in one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a>, <a href="?chapter=33#p476">p. 476</a></span> |
 | Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
 
 ### Treatment
@@ -405,7 +430,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 | **20/50** | Newspaper print |
 | **20/70** | Large-print magazines |
 | **20/100** | Check writing |
-| **20/200** | Legal blindness |
+| **20/200** | Legal blindness in other countries. Israel's blind certificate needs 3/60 (20/400) or worse, or a field of 20° or less |
 | **20/400** | Paper currency |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 405–406, 408, 411</p>
@@ -440,7 +465,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 | **Glaucoma definition** | Prints glaucoma as "an increase in intraocular pressure" | Defines glaucoma as an **optic neuropathy**; IOP is relative—low-pressure glaucoma damages the optic nerve at **<21 mm Hg**, whereas ocular hypertension may spare the nerve at **>21 mm Hg** |
 
 - **Age-related macular degeneration (AMD):** **Dry (non-neovascular) AMD** accounts for **80%** of cases, whereas **wet (neovascular) AMD** causes nearly **90%** of severe AMD vision loss.
-- **Smoking** is the primary modifiable risk factor for late progression, and **drusen** (yellow macular deposits) are pathognomonic. Progression from early/intermediate to late AMD can happen **within days**, and visual prognosis tracks baseline acuity—encourage home **Amsler grid** monitoring with immediate reporting of sudden distortion. <br><br>Per the 2024 AAO guideline, **AREDS2** supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) are recommended for **intermediate or advanced AMD** only (no evidence in early AMD or unaffected relatives; LOE A). First-line wet AMD therapy is intravitreal **anti-VEGF** (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib; LOE A), with **aflibercept** and **brolucizumab** effective every **1–2 months**.
+- **Smoking** is the primary modifiable risk factor for late progression, and **drusen** (yellow macular deposits) are pathognomonic.<br><br>Progression from early/intermediate to late AMD can happen **within days**, and visual prognosis tracks baseline acuity—encourage home **Amsler grid** monitoring with immediate reporting of sudden distortion.<br><br>Per the 2024 AAO guideline, **AREDS2** supplements (vitamins C and E, lutein, zeaxanthin, zinc oxide, cupric oxide) are recommended for **intermediate or advanced AMD** only (no evidence in early AMD or unaffected relatives; LOE A).<br><br>First-line wet AMD therapy is intravitreal **anti-VEGF** (aflibercept, bevacizumab, ranibizumab, brolucizumab, pegaptanib; LOE A), with **aflibercept** 2 mg and **brolucizumab** effective every **1–2 months**, and aflibercept 8 mg every 12 or 16 weeks.
 - **Cataracts:** Risk factors include age, trauma, inflammation, metabolic/nutritional defects, smoking, alcohol, UV radiation, and **steroid use**. Nuclear sclerosis can temporarily produce **"second sight"** (patients no longer need reading glasses), starbursts around lights, impaired night driving, and yellow-brown hue shifts. <br><br>**Second-eye cataract surgery** improves visual function and quality of life well beyond first-eye surgery alone. First-eye surgery appears to reduce falls, but **new eyeglass prescriptions after surgery alter depth perception and may temporarily increase falls** during adaptation. Cataract surgery is associated with improved **cognition and mood**, though reduction in visual hallucinations is unlikely.
 - **Glaucoma (POAG):** Roughly **50%** of glaucoma cases are undiagnosed. POAG affects ~**3%** of adults aged 40–80 worldwide; risk factors include older age, Black race or Latino/Hispanic ethnicity, elevated IOP, lower ocular perfusion pressure, type 2 diabetes, family history, high myopia, and male sex.
 - Because IOP measurement has low sensitivity, **direct visualization of the optic nerve head and retinal nerve fiber layer** is the most reliable detection method (visual fields are most sensitive later).
@@ -468,12 +493,12 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 | --- | --- | --- |
 | **Blepharitis** | Red eye, no red flags, flaky lash deposits, worse on waking | Warm compresses (clean washcloth, tap water) 3–5 minutes twice daily.<br>For oily lids, scrub twice daily with 2 drops of baby shampoo in about 60 mL of water.<br>Use preservative-free lubricating drops BID–TID. |
 | **Subconjunctival hemorrhage** | Very localized redness, completely asymptomatic | No treatment necessary; monitor for change or worsening |
-| **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses or oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
+| **Stye (hordeolum)** | Painful, red, indurated eyelid lump | Warm compresses; a topical antibiotic ointment, such as bacitracin/polymyxin B<span class="study-source-link"> (Harrison 22e, p. 224)</span>, where Ham's gives oral antibiotics; emergency referral for preseptal/orbital cellulitis signs (severe pain, worsening swelling, conjunctival congestion, vision/pupil change, pain on eye movements) |
 | **Chalazion** | Painless, freely mobile, solid eyelid lump | Warm compresses BID–QID; refer to ophthalmology if no improvement after **4–8 weeks** |
-| **Viral or bacterial conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags | Swab discharge; viral = profuse tearing, minimal exudate (highly contagious: hand hygiene, no shared towels or communal activities while discharge persists);<br>bacterial = moderate tearing, profuse exudate (topical antibiotics);<br>cool compresses and artificial tears |
+| **Viral or bacterial conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags. | Swab only a severe, resistant or recurrent case<span class="study-source-link"> (Harrison 22e, p. 224)</span>; Ham's swabs every one.<br>Viral = profuse tearing, minimal exudate (highly contagious: hand hygiene, no shared towels or communal activities while discharge persists).<br>Bacterial = moderate tearing, profuse exudate (topical antibiotics).<br>Cool compresses and artificial tears as needed. |
 | **Allergic conjunctivitis** | Conjunctival congestion, discharge, foreign-body sensation, no red flags (>1 week) | Cool compresses, artificial tears, topical antihistamines (ketotifen), NSAIDs (ketorolac), mast-cell stabilizers (nedocromil, cromolyn); eye care provider referral |
 
-- **Acute vision loss:** **Sudden painless unilateral or bilateral vision loss** requires **immediate neuroimaging** to evaluate for stroke within the thrombolytic window, plus urgent ophthalmology evaluation (central retinal vein occlusion, retinal detachment). Painful vision loss requires urgent referral to exclude infectious or inflammatory causes.
+**Acute vision loss:** **Sudden painless unilateral or bilateral vision loss** requires **immediate neuroimaging** to evaluate for stroke within the thrombolytic window, plus urgent ophthalmology evaluation (central retinal vein occlusion, retinal detachment). Painful vision loss requires urgent referral to exclude infectious or inflammatory causes.
 
 **Eye conditions requiring immediate referral to an ophthalmologist**
 
@@ -482,7 +507,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 | **Retinal detachment** | Flashes, floaters, decreased vision, "curtain over vision" |
 | **Acute angle-closure glaucoma** | Eye pain or headache, ocular hyperemia, dilated pupil, decreased vision, nausea, vomiting |
 | **Ischemic optic neuropathy** | Sudden painless complete or partial vision loss in one eye |
-| **Central or branch retinal artery occlusion; giant cell arteritis** | Sudden painless monocular or hemifield vision loss;<br>probe for jaw claudication, headache, transient diplopia;<br>artery occlusion requires **stroke protocol evaluation within 2 weeks** |
+| **Central or branch retinal artery occlusion; giant cell arteritis** | Sudden painless monocular or hemifield vision loss;<br>probe for jaw claudication, headache, transient diplopia.<br>Artery occlusion is an **emergency: stroke evaluation at once**, not "within 2 weeks" as Ham's table prints.<br>In a central occlusion without arteritis that takes disabling sight, thrombolysis within 4.5 hours is of uncertain use<span class="study-source-link"> (AHA/ASA, 2026)</span>. |
 | **Central or branch retinal vein occlusion** | Sudden painless blurring or vision loss (diffuse in central; superior or inferior in branch) |
 | **Scleritis** | Eye redness, severe pain and/or tenderness, decreased vision |
 | **Anterior uveitis** | Photophobia, eye redness, decreased vision |
@@ -494,7 +519,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 ### Geriatrician's role, referral criteria, and assessments
 
-- **Exam cadence and bedside screening:** Adults aged **≥65** (and those at glaucoma risk) need a comprehensive eye exam every **1–2 years**, and most patients with diabetes need **annual** exams. Use the **pinhole test** as a rapid bedside screen to detect uncorrected refractive error.
+**Exam cadence and bedside screening:** Adults aged **≥65** (and those at glaucoma risk) need a comprehensive eye exam every **1–2 years**, and most patients with diabetes need **annual** exams. Use the **pinhole test** as a rapid bedside screen to detect uncorrected refractive error.
 
 **Common ophthalmologic abbreviations**
 
@@ -517,7 +542,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 ### Psychosocial adaptation and palliative care
 
-- **Advanced dementia and end-of-life care:** Reassess the burden versus benefit of **glaucoma eye drops** or **intravitreal injections** in advanced dementia or near the end of life, because instilling drops can provoke distress and agitation. Consider discussing **corneal donation** at end of life.
+**Advanced dementia and end-of-life care:** Reassess the burden versus benefit of **glaucoma eye drops** or **intravitreal injections** in advanced dementia or near the end of life, because instilling drops can provoke distress and agitation. Consider discussing **corneal donation** at end of life.
 
 <p class="section-sources">Sources: Ham's 8e, p. 411</p>
 
@@ -527,7 +552,9 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 
 **תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**.<br><br>התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
 
-במסגרת נוהל עבודה משותף בין שירות קש"ת (לשעבר השירות לעיוור) למוסד לביטוח לאומי (חוזר פברואר 2015), קיימת **הכרה הדדית בבדיקות הראייה** (לרבות הכרה אוטומטית במי שנקבעו לו 90% נכות ומעלה בראייה בביטוח לאומי, או העברת חוות דעת רופא האמון לביטוח הלאומי), ולקשישים מרותקי בית ניתן במקרים חריגים לקבוע זכאות על סמך מסמכים רפואיים בלבד [כל-זכות — תעודת עיוור / לקוי ראייה](https://www.kolzchut.org.il/he/%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%A2%D7%99%D7%95%D7%95%D7%A8_/_%D7%9C%D7%A7%D7%95%D7%99_%D7%A8%D7%90%D7%99%D7%99%D7%94).
+במסגרת נוהל עבודה משותף בין שירות קש"ת (לשעבר השירות לעיוור) למוסד לביטוח לאומי (חוזר פברואר 2015), קיימת **הכרה הדדית בבדיקות הראייה** (לרבות העברת חוות דעת רופא האמון לביטוח הלאומי). די בבדיקה אחת: מי שנקבעו לו בביטוח הלאומי 90% ומעלה בגין ליקוי ראייה, אפשר להעביר את הבדיקה לשירות קש"ת, והנבדק חותם שהוא מסכים להעברה.
+
+ולקשישים מרותקי בית ניתן במקרים חריגים לקבוע זכאות על סמך מסמכים רפואיים בלבד [כל-זכות — תעודת עיוור / לקוי ראייה](https://www.kolzchut.org.il/he/%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%A2%D7%99%D7%95%D7%95%D7%A8_/_%D7%9C%D7%A7%D7%95%D7%99_%D7%A8%D7%90%D7%99%D7%99%D7%94).
 
 ## Test yourself
 

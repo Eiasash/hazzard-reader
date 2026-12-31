@@ -61,7 +61,7 @@ Initial evaluation prioritizes airway/breathing/circulation, halting active seiz
 
 Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** for structural/cortical lesions and hippocampal sclerosis, though emergent **CT** is used when CNS infection or a mass lesion is suspected and MRI is not immediately available (p. 3418).
 
-- **EEG interpretation:** Normal awake adults show posterior **8–13 Hz alpha** activity (attenuating with eye opening) and >13 Hz beta; drowsiness/sleep brings theta (4–7 Hz) and delta (<4 Hz) (p. 3417). The EEG is **always abnormal during generalized tonic-clonic seizures**, yet the **initial routine interictal EEG is normal in 50–80%** of patients with established epilepsy—so a normal interictal EEG never excludes epilepsy (p. 3417). Activating procedures (hyperventilation, photic stimulation, sleep deprivation) and video-EEG telemetry increase yield (p. 3417).
+**EEG interpretation:** Normal awake adults show posterior **8–13 Hz alpha** activity (attenuating with eye opening) and >13 Hz beta; drowsiness/sleep brings theta (4–7 Hz) and delta (<4 Hz) (p. 3417). The EEG is **always abnormal during generalized tonic-clonic seizures**, yet the **initial routine interictal EEG is normal in 50–80%** of patients with established epilepsy—so a normal interictal EEG never excludes epilepsy (p. 3417). Activating procedures (hyperventilation, photic stimulation, sleep deprivation) and video-EEG telemetry increase yield (p. 3417).
 
 **Seizure or syncope**
 
@@ -91,7 +91,7 @@ Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** f
 
 Seizures provoked solely by a reversible metabolic derangement or drug/toxin are treated by correcting or removing the precipitant without chronic antiseizure drugs (p. 3419). After resection of an epileptogenic structural lesion (tumor, abscess, vascular malformation), patients are typically kept on antiseizure medication for **6–12 months** before attempting withdrawal if seizure-free (p. 3419).
 
-- **When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Most patients with **≥1 recurrence risk factor** should be treated: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** [p. 3420].
+**When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Most patients with **≥1 recurrence risk factor** should be treated: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** [p. 3420].
 
 **First-line drug by seizure type**
 
@@ -121,7 +121,7 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 
 **Status epilepticus (SE)** is continuous seizure activity or repetitive discrete seizures with impaired interictal consciousness. Although historically defined as 15–30 min, the practical threshold for **generalized convulsive status epilepticus (GCSE)** is **>5 min** (p. 3425). Common causes include antiseizure drug withdrawal/nonadherence, metabolic derangements, drug toxicity, CNS infection, tumors, trauma, and refractory epilepsy (p. 3426).
 
-- **Hidden danger of "subtle" SE and paralysis:** Prolonged GCSE causes cardiorespiratory collapse, hyperthermia, metabolic derangements, and **irreversible neuronal injury—even when motor convulsions are masked by neuromuscular blockade** (pp. 3425–3426). After **30–45 min**, overt convulsions fade into subtle finger jerks, rapid eye movements, or autonomic surges; an **EEG is mandatory** whenever overt movements stop but coma persists or paralytics were used (p. 3426). Nonconvulsive SE (NCSE) also injures focal cortex and warrants prompt treatment (p. 3426).
+**Hidden danger of "subtle" SE and paralysis:** Prolonged GCSE causes cardiorespiratory collapse, hyperthermia, metabolic derangements, and **irreversible neuronal injury—even when motor convulsions are masked by neuromuscular blockade** (pp. 3425–3426). After **30–45 min**, overt convulsions fade into subtle finger jerks, rapid eye movements, or autonomic surges; an **EEG is mandatory** whenever overt movements stop but coma persists or paralytics were used (p. 3426). Nonconvulsive SE (NCSE) also injures focal cortex and warrants prompt treatment (p. 3426).
 
 **Status epilepticus by stage**
 

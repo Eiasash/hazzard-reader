@@ -172,26 +172,33 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 
 | Screening or monitoring area | Recommended schedule | Clinical action or threshold |
 |---|---|---|
-| **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | A persistent weight loss prompts a workup.<br>Residents with diabetes or peripheral vascular disease (`PVD`) need podiatry more often.<br>Labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid |
-| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally); booster testing recommended for residents | Exclude active TB first; selected high-risk skin-test converters then receive isoniazid prophylaxis (below) |
+| **Routine long-stay screening** | Monthly weight and vital signs; yearly focused exam (rectal, breast, selected pelvic), functional/gait/mental/depression screen, vision (acuity, intraocular pressure [`IOP`]), hearing, dental, podiatry, and selected labs | A persistent weight loss prompts a workup.<br>Residents with diabetes or peripheral vascular disease (`PVD`) need podiatry more often.<br>Labs include fecal occult blood, complete blood count (`CBC`), glucose, electrolytes, renal panel, albumin, calcium, phosphorus, thyroid.<br>Now: fecal occult blood only by individual decision at 76 to 85, and not after 85<span class="study-source-link"> (USPSTF, 2021)</span>; no routine pelvic examination without symptoms<span class="study-source-link"> (Harrison 22e, p. 3132)</span> |
+| **Tuberculosis (`TB`) testing** | On admission and yearly for residents and staff (frequency may vary locally) | Booster testing recommended for residents |
+| **`TB` skin-test conversion** | In selected high-risk residents | Exclude active TB first, then give preventive treatment: isoniazid by Hazzard, now a rifamycin regimen first (below) |
 | **Diabetes mellitus** | Fasting/postprandial glucose every 1–2 months when stable; glycosylated hemoglobin (`HbA1c`) every 4–6 months | **Avoid sliding-scale insulin** and excessive glucometer checks in stable residents |
 | **Diuretics or renal insufficiency** | Electrolytes, blood urea nitrogen (`BUN`), and creatinine every 2–3 months | High risk for dehydration, azotemia, hyponatremia, and hypokalemia |
-| **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | **Stop iron and erythropoietin** once hemoglobin stabilizes |
+| **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | Hazzard: **stop iron and erythropoietin** once hemoglobin stabilizes.<br>Now: in renal anemia go on with erythropoietin, hemoglobin below 11.5 g/dL, checked at least every 3 months<span class="study-source-link"> (KDIGO, 2026)</span>.<br>Iron by mouth usually takes at least 3 months, to refill the stores too<span class="study-source-link"> (Harrison 22e, p. 766)</span> |
 | **Narrow-index medications** | Anticonvulsant, digoxin, or lithium blood levels every 3–6 months (more often at initiation) | Prevent toxicity when clearance or nutrition changes |
 
 ## Vaccination and tuberculosis prophylaxis
 
-Give **influenza vaccine yearly** to all residents and close-contact staff. Start oseltamivir or zanamivir within 24 to 48 hours of a suspected outbreak. Continue antiviral prophylaxis throughout the outbreak duration.
+Give **influenza vaccine yearly** to all residents and close-contact staff. Hazzard: start oseltamivir or zanamivir within 24 to 48 hours of a suspected outbreak and continue antiviral prophylaxis throughout the outbreak.
+
+Now: the ill get the treatment dose at once, the well the preventive dose for at least 2 weeks and until 1 week after the last case<span class="study-source-link"> (CDC, 2026)</span>.
+
+In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
 Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. For an unvaccinated patient, start tetanus vaccination for any wound. For a dirty or major wound, also give tetanus immune globulin. A clean minor wound never needs immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
 
 > Current practice (not the book): Exam: Hazzard lists 250 to 500 units of tetanus immune globulin. Now: when wound prophylaxis calls for it, the CDC recommends 250 international units intramuscularly. <span class="study-source-link">— CDC, 2025</span>
 
-<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents.
+<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents. Now: the recombinant zoster vaccine takes 2 doses, 2 to 6 months apart<span class="study-source-link"> (Ministry of Health, April 2026)</span>.
 
 > Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
 
-High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
+High-risk residents with **latent TB skin-test conversion** receive, by Hazzard, isoniazid 300 mg/day for 9 to 12 months.
+
+Now first: rifampin for 4 months, or isoniazid for 3 months with rifapentine weekly or with rifampin daily; check his other drugs, such as warfarin. Isoniazid alone, for 6 or 9 months, is only an alternative, because it harms the liver more<span class="study-source-link"> (CDC, 2020)</span>. High-risk criteria include:
 
 - Abnormal chest radiograph beyond a granuloma
 - Diabetes mellitus or end-stage renal disease
@@ -206,16 +213,20 @@ When neurogenic bladder after paraplegia prevents emptying, **intermittent strai
 
 Reserve chronic indwelling catheters for retention that cannot be corrected or managed with intermittent catheterization, wounds or pressure sores kept moist by urine, terminal or severe impairment where bed and clothing changes are disruptive, or patient preference.
 
-Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. An external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care.
+Anatomic barriers, resistant flora, and tray costs can limit intermittent catheterization in frail older men. By Hazzard an external (condom) catheter suits only a man with intractable incontinence and no retention who is very dependent or in palliative care. In Israel it may be used in any man without obstruction or retention<span class="study-source-link"> (circular 39/2014)</span>.
 
-Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage.
+Routine monthly urine cultures mainly detect the expected bacteriuria, and the limited evidence does not support changing catheters at arbitrary fixed intervals to prevent catheter-associated urinary tract infection (`CAUTI`). Replace catheters only for clinical indications such as obstruction or breach of closed drainage; in Israel also when the maker's instructions call for it<span class="study-source-link"> (circular 39/2014)</span>.
 
-Remove a catheter placed for retention or acute illness as soon as possible [<a href="?chapter=47#p710">p. 710</a>]. In suspected catheter infection, take it out or, if it is still needed, replace it and take the urine culture from the new catheter [<a href="?chapter=106#p1706">p. 1706</a>], before antibiotics but without delaying them<span class="study-source-link"> (NICE, 2018; European Association of Urology, 2026)</span>.
+Remove a catheter placed for retention or acute illness as soon as possible [<a href="?chapter=47#p710">p. 710</a>].
+
+In suspected catheter infection, take it out or, if it is still needed, replace it and take the urine culture from the new catheter [<a href="?chapter=106#p1706">p. 1706</a>], before antibiotics but without delaying them<span class="study-source-link"> (NICE, 2018; European Association of Urology, 2026)</span>.
+
+In Israel, when infection is suspected and the catheter is still needed, replace it if it has been in place for more than 14 days<span class="study-source-link"> (circular 39/2014)</span>.
 
 Ongoing physical and environmental safety measures complete daily prevention. Staff integrate these steps into routine care plans:
 
 - Turn immobile residents frequently to prevent pressure sores.
-- Maintain a **semi-upright position** during feeding for dysphagia or enteral nutrition.
+- Hazzard: maintain a **semi-upright position** during feeding for dysphagia or enteral nutrition. With dysphagia, eating by mouth is done sitting as upright as possible (Ministry of Health). In tube feeding raise the head of the bed at least 30°, ideally 45° [p. 431].
 - Perform **range-of-motion exercises** to prevent joint contractures.
 - Enforce infection-control surveillance and maintain safe lighting, color contrast, and hazard monitoring.
 
@@ -266,7 +277,7 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 
 **How to read nursing home immediate notification triggers**
 
-- **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
+**Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
 
 **Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
 
@@ -347,6 +358,8 @@ Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at th
 
 ## Hospital to facility in Israel: who decides the status
 
+MoH "Code": nursing or cognitively frail care paid by the Ministry of Health (Third Schedule), requested from the District Health Bureau. It needs the Health Bureau's approval, a free place within the budget quota, and a means-tested copayment.
+
 Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
 
 **Who may decide the patient's status**
@@ -360,7 +373,7 @@ Circular 26/2010 governs functional status determination for adult general-hospi
 | **Subacute<br>(תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
 | **Chronic Ventilated<br>(מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
 
-**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
+**How to read Israeli inpatient long-term care (LTC) status tiers**<span class="study-source-link"> (Circular 26/2010)</span>
 
 - **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
 - **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.
@@ -392,7 +405,7 @@ A 36-bed Complex Nursing ward must meet strict licensing and staffing standards.
 
 **Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
 
-Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
+Binding criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
 
 - Home or social barriers, such as living alone
 - Prolonged medical-nursing supervision
@@ -429,7 +442,7 @@ Circular 20/2009 defines urgent admission (הכרח אשפוז) and strict admin
 - District Geriatrician approves immediate urgent admission for self or other danger, abuse or neglect, or unlicensed facilities.
 - Living-alone referrals are reported the same working day, and files transfer within **2 working days**.
 - Nurse and social-worker meetings occur within 14 working days; medical and nursing updates are required if at 3 months or more the Code has not yet been given.
-- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14 working days, and working out the copay 10 working days from receipt of all the documents.
+- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14 working days, and working out the copay 10 working days from receipt of all the documents (the Ministry of Health brochure, 2024: up to 13).
 - Admissions report within 24 hours, dormant files close after 60 days, and private-to-Code transitions bar extra fees.
 
 ## HMO responsibilities under Procedure 0.4.4
@@ -471,7 +484,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Vital signs that need a clinician now | Oxygen saturation below 90%.<br>Pulse above 100 or below 50.<br>Breathing above 28 or below 10.<br>Systolic below 90 or above 200 mmHg. |  |
-| Blood results that need a clinician now | Glucose below 70 or above 300 mg/dL.<br>White cells above 14,000 per microliter, or neutrophils above 90%. |  |
+| Blood results that need a clinician now | With a possible lung infection: glucose below 70 or above 300 mg/dL.<br>Otherwise at once only below 70<span class="study-source-link"> (ADA, 2027)</span>; when to call soon: the <a href="?chapter=99">diabetes chapter</a>.<br>White cells above 14,000 per microliter, or neutrophils above 90%.   |
 
 ### Ethics and outbreaks
 
@@ -503,7 +516,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 ### Goals of nursing home care and resident subgroups
 
 - **Dementia and institutionalization:** By age 80, **75%** of people with Alzheimer disease live in a nursing home compared with **4%** of the general older population, and **two-thirds** of older adults dying of dementia do so in a nursing home—far higher than for other chronic diseases. Behavioral symptoms and poor caregiver health are leading triggers for placement.
-- **Resident profile and overlap across settings:** Nursing home residence rises sharply with age (**1%** at ages 65–74, **3%** at 75–84, **8%** at ≥85). Common comorbidities include hypertension (**74%**), depression (**50%**), dementia (**46%**), heart disease (**46%**), and diabetes (**35%**), and **88%–97%** need assistance with bathing, dressing, walking, toileting, or transferring.
+- **Resident profile and overlap across settings:** Nursing home residence rises sharply with age (**1%** at ages 65–74, **3%** at 75–84, **8%** at ≥85). Common comorbidities include hypertension (**74%**), depression (**50%**), dementia (**46%**), heart disease (**46%**), and diabetes (**35%**; Hazzard: 26% of men, 22% of women [p. 1585]), and **88%–97%** need assistance with bathing, dressing, walking, toileting, or transferring.
 - Assisted living (RC/AL) populations overlap heavily (**62%** require help with ≥3 ADLs; **44%** have dementia). A growing share of residents are **under age 65**, driven largely by **serious mental illness** alongside chronic neurologic or developmental disabilities.
 
 **Spectrum of long-term care settings and typical physician involvement**
@@ -532,14 +545,14 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 - **Pain in dementia:** Residents with dementia do **not** feel less pain despite reporting it less; assess verbal cues, signs of inflammation (erythema, tenderness, swelling), and nonverbal cues (grimacing). Empirically treating pain in moderate-to-severe dementia reduces neuropsychiatric symptoms.
 - **Urinary tract infection criteria vs. asymptomatic bacteriuria:** **Pyuria** is not diagnostically useful (present in **90%** of asymptomatic bacteriuria and **34%** of residents without bacteriuria), and treating asymptomatic bacteriuria increases resistance, adverse drug effects, and cost without improving morbidity or mortality. Minimum criteria for initiating antibiotics require a positive (>10⁵ CFU/mL) or pending urine culture plus:
   - *Without an indwelling catheter:* **dysuria alone**, OR **≥2** of fever (IDSA LTC criteria), new/worsening urgency, frequency, suprapubic pain, gross hematuria, costovertebral angle tenderness, urinary incontinence, or shaking chills.
-  - *With an indwelling or suprapubic catheter:* **≥1** of fever, new costovertebral tenderness, rigors, or **new-onset delirium**.
+  - *With an indwelling or suprapubic catheter:* **≥1** of fever, new costovertebral tenderness, rigors, or **new-onset delirium**. Now: for bacteriuria with delirium alone, without fever, unstable circulation or local urinary signs, look for other causes and observe, no antibiotic<span class="study-source-link"> (IDSA, 2019)</span>.
 - **Gastrointestinal infections in LTC:**
   - **Norovirus:** Most common cause of acute LTC gastroenteritis outbreaks (peaking December–February; incubation **24–48 hours**, symptoms **24–72 hours** or longer in frail residents, often causing dehydration). Control requires isolation, gowns/masks/gloves, **soap-and-water** hand hygiene, limiting multi-facility staffing, keeping ill staff off work for **≥48 hours** after symptom resolution, and fomite disinfection.
   - ***Clostridioides difficile*:** Asymptomatic colonization reaches **up to 51%** of LTC residents, up to **50%** of cases occur without recent hospitalization, and recurrence after treatment is **≥25%**.
   - Test **only** when diarrhea (**≥3 unformed stools in <24 hours**) lacks another obvious cause (laxatives, norovirus) to avoid false positives from carriage; isolate immediately with gloves/gowns and clean rooms with **bleach or another spore-killing disinfectant**.
 - **Pneumonia and subcutaneous hydration:** Pneumonia is the leading infectious cause of hospitalization and death in LTC; poor oral care contributes to **up to half** of cases, and controlling gingivitis and plaque reduces incidence.
 - Use the **Pneumonia Severity Index** alongside goals of care to guide hospital transfer, and run a rapid influenza molecular assay during community influenza activity. For mild-to-moderate dehydration, **hypodermoclysis** (subcutaneous fluid into leg, abdomen, or chest) carries no more complications than IV therapy while being cheaper, more comfortable, practical with poor venous access, and less nursing-intensive.
-- **Falls and 72-hour post-fall monitoring:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D**. After any fall, check vital signs including **orthostatic blood pressure**, examine for musculoskeletal and neurologic injury, notify the medical clinician, and **observe for at least 72 hours** for delayed injury or subdural hematoma.
+- **Falls and monitoring after a fall:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D** (Ham's; NICE, 2025, finds the evidence insufficient).<br><br>After any fall, check vital signs including **orthostatic blood pressure**, examine for musculoskeletal and neurologic injury, notify the medical clinician, and **observe for at least 72 hours** for delayed injury or subdural hematoma.
 - **Opioid use disorder in LTC:** Increasingly seen in residents maintained on buprenorphine, methadone, or naltrexone; key facility barriers include staff training deficits, regulatory oversight, cost, and stigma.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 115–118</p>
@@ -581,7 +594,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 | **Long-stay** | Function, nutrition & mood | Increased need for ADL help, worsened independent mobility, weight loss ≥5% in 1 month or ≥10% over two quarters, and depressive symptoms |
 | **Long-stay** | Prevention, drugs & utilization | Influenza and pneumococcal vaccination,<br>**new antipsychotic use** without a psychotic or related diagnosis (schizophrenia, bipolar disorder, Tourette or Huntington disease, hallucinations, or delusions),<br>**antianxiety/hypnotic use**,<br>and hospitalizations or outpatient ED visits per 1,000 resident days |
 
-- **Antibiotic stewardship and quality of life:** Dedicated infection prevention and antibiotic stewardship programs curb MRSA, VRE, and *C. difficile*. Quality-of-life evaluation should capture choice and control over ADLs, outdoor access, interpersonal relationships, privacy, physical activity, and participation in care planning.
+**Antibiotic stewardship and quality of life:** Dedicated infection prevention and antibiotic stewardship programs curb MRSA, VRE, and *C. difficile*. Quality-of-life evaluation should capture choice and control over ADLs, outdoor access, interpersonal relationships, privacy, physical activity, and participation in care planning.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 112–113, 116, 119–120</p>
 
@@ -610,11 +623,11 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 
 ### היקף האשפוז המוסדי והטיפול הממושך בישראל — נתונים עדכניים
 
-- בשנת 2025 חיו במוסדות כ־**54,000** בני 65 ומעלה, כ־**4%** מאוכלוסיית גיל זו. כשני שלישים מדיירי המוסדות התגוררו בבתי אבות ובדיור מוגן. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1)
+- בשנת 2025 חיו במוסדות כ־**54,000** בני 65 ומעלה, כ־**4%** מאוכלוסיית גיל זו. כשני שלישים מדיירי המוסדות התגוררו בבתי אבות ובדיור מוגן. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1).
 - **טיפול בקהילה לעומת מוסד וביטוח סיעודי (דוח מיוחד של מבקר המדינה על הזדקנות האוכלוסייה, יוני 2026).** **95%** מהזקנים תלויי הטיפול בישראל מטופלים בביתם (לעומת ממוצע של כ־**70%** במדינות הארגון לשיתוף פעולה ולפיתוח כלכלי [OECD]).
 - מספר מקבלי גמלת הסיעוד מהמוסד לביטוח לאומי עלה מכ־**180,000** (דצמבר 2018) לכ־**392,000** בסוף **2025** (כ־**30%** מבני גיל הפרישה לעומת כ־**12%** בממוצע ה־OECD, בשש רמות זכאות, בהוצאה של **21.1 מיליארד ש״ח** בשנת 2025).
 - בביטוח הסיעודי הקבוצתי של קופות החולים מבוטחים כ־**5 מיליון** איש (תגמול חודשי של **5,000 ש״ח** בבית או **10,000 ש״ח** באשפוז מוסדי למשך **60 חודשים**).
-- בסוף 2022 היו במוסדות לטיפול ממושך בפיקוח משרד הבריאות **21,492 מיטות**. מהן **78.5%** נועדו למטופלים סיעודיים ו־**21.5%** לתשושי נפש. [ברוקדייל, 2025, לוחות 4.18–4.24](https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/)
+- בסוף 2022 היו במוסדות לטיפול ממושך בפיקוח משרד הבריאות **21,492 מיטות**. מהן **78.5%** נועדו למטופלים סיעודיים ו־**21.5%** לתשושי נפש<span class="study-source-link"> ([ברוקדייל, 2025, לוחות 4.18–4.24](https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/))</span>.
 
 *מקורות: [למ״ס 344/2026 (נתוני סוף 2025)](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf); [מבקר המדינה — הזדקנות האוכלוסייה, יוני 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf); מאיירס־ג׳וינט־ברוקדייל, שנתון 2025, לוחות 4.18–4.24 ו־4.26 (נתוני 2022–2023).*
 
@@ -715,7 +728,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 
 - **הכרח אשפוז (סעיפים 3.5, 8.5.4).** אשפוז מיידי באישור הגריאטר המחוזי **אף לפני השלמת תהליך ה״ממתין המוכן״** כאשר המועמד מסכן את עצמו או את סביבתו, קיים חשד להתעללות, לפגיעה או להזנחה, או כאשר הוא שוהה במוסד ללא רישיון (המסמכים מושלמים לאחר הפינוי המיידי למוסד מורשה).
 - **לוחות זמנים מחייבים בלשכת הבריאות (טבלת סעיף 5, עמ׳ 4).**
-- מועמד המתגורר לבד או שפנה עבורו אדם שאינו בן משפחה מדווח לאחות ולעו״ס **מיד באותו יום עבודה** (סעיף 8.5.1); פנייה שהמסמכים בה הושלמו מועברת לאחות ולעו״ס **תוך 2 ימי עבודה** (סעיף 8.6); מפגש אחות ועו״ס עם המשפחה מתקיים **עד 14 ימי עבודה** מפתיחת התיק (סעיף 9.1.1); **ועדת הסיווג** (בראשות הגריאטר המחוזי, עם אחות ועו״ס) מתכנסת **לפחות אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמת בדיקת האחות והעו״ס (סעיפים 6.3, 9.3.3); דיון מחדש או ערעור מתקיים **תוך 14 ימי עבודה** כולל ביקורי בית (וערעור נוסף מוגש בכתב לראש האגף לגריאטריה — סעיפים 11.2.2–11.3); חישוב ההשתתפות העצמית מסתיים **תוך 10 ימי עבודה** מקבלת כל המסמכים (סעיף 12.2.2); אם עברו **3 חודשים ויותר** לפני מתן הקוד נדרש **עדכון מצב רפואי־סיעודי** (סעיף 14.2.2); קליטת המטופל במוסד מדווחת **תוך 24 שעות** (סעיף 15.2.4); ותיק "רדום" ללא תגובה נסגר לאחר **60 יום** (תזכורת לאחר 30 יום ודיון צוות לאחר 30 יום נוספים — סעיף 16). <br><br>חל איסור על המוסד לגבות כספים נוספים או תשלום הפרש מהמאושפז במעבר מאשפוז פרטי ל״קוד״ (סעיף 7.2.3).
+- מועמד המתגורר לבד או שפנה עבורו אדם שאינו בן משפחה מדווח לאחות ולעו״ס **מיד באותו יום עבודה** (סעיף 8.5.1); פנייה שהמסמכים בה הושלמו מועברת לאחות ולעו״ס **תוך 2 ימי עבודה** (סעיף 8.6); מפגש אחות ועו״ס עם המשפחה מתקיים **עד 14 ימי עבודה** מפתיחת התיק (סעיף 9.1.1).<br>**ועדת הסיווג** (בראשות הגריאטר המחוזי, עם אחות ועו״ס) מתכנסת **לפחות אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמת בדיקת האחות והעו״ס (סעיפים 6.3, 9.3.3).<br>דיון מחדש או ערעור מתקיים **תוך 14 ימי עבודה** כולל ביקורי בית; ערעור נוסף מוגש בכתב לראש האגף לגריאטריה (סעיפים 11.2.2–11.3).<br>חישוב ההשתתפות העצמית מסתיים **תוך 10 ימי עבודה** מקבלת כל המסמכים (סעיף 12.2.2; בחוברת משרד הבריאות: עד 13 ימי עבודה).<br>אם עברו **3 חודשים ויותר** לפני מתן הקוד נדרש **עדכון מצב רפואי־סיעודי** (סעיף 14.2.2); קליטת המטופל במוסד מדווחת **תוך 24 שעות** (סעיף 15.2.4).<br>תיק "רדום" ללא תגובה נסגר לאחר **60 יום** (תזכורת לאחר 30 יום ודיון צוות לאחר 30 יום נוספים — סעיף 16).<br><br>חל איסור על המוסד לגבות כספים נוספים או תשלום הפרש מהמאושפז במעבר מאשפוז פרטי ל״קוד״ (סעיף 7.2.3).
 
 #### קשרי בית חולים גריאטרי סיעודי עם קופות החולים (נוהל 0.4.4, מהדורה 3, אוגוסט 2019)
 

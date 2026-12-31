@@ -8,15 +8,7 @@
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-## When palliative care begins
-
-**Exam:** a man with lung cancer and a metastasis in the spine will get chemotherapy and radiation. **Palliative care now can improve his life and lengthen it.** It does not wait for the PET-CT or for pain, and it goes with less depression, not more.
-
-**In numbers:** with metastatic non-small-cell lung cancer half of the patients lived 11.6 months with early palliative care and 8.9 months without it. Depression came in 16% instead of 38%. The better quality of life often shows only after 4 months, so do not send him late.
-
-**Exam:** in idiopathic pulmonary fibrosis too it begins **early in the disease**. Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. In idiopathic pulmonary fibrosis prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7).
-
-**Not only in cancer:** in heart failure, COPD and with several diseases at once it goes with fewer visits to the emergency department, fewer admissions and fewer symptoms. In dementia the trials showed the least so far.
+## When palliative care begins, and what hospice is
 
 **Palliative care or hospice**
 
@@ -28,7 +20,17 @@
 
 **Do not wait for the last week:** the best results tend to come when he has hospice for more than 30 days. It also helps him to die at home, if he wants to.
 
-In Israel, the statutory health basket funds palliative and hospice care through health maintenance organizations (HMOs). Coverage includes 24-hour home hospice alongside hospital and nursing-home services. In Israel, **95%** of care-dependent older adults receive care at home (State Comptroller, June 2026).
+**Exam:** a man with lung cancer and a metastasis in the spine will get chemotherapy and radiation. **Palliative care now can improve his life and lengthen it.** It does not wait for the PET-CT or for pain, and it goes with less depression, not more.
+
+**In numbers:** with metastatic non-small-cell lung cancer half of the patients lived 11.6 months with early palliative care and 8.9 months without it. Depression came in 16% instead of 38%. The better quality of life showed there at 12 weeks, but in a trial of many cancers mostly only after 4 months, so do not send him late.
+
+**Exam:** in idiopathic pulmonary fibrosis too it begins **early in the disease**.
+
+**The drugs in idiopathic pulmonary fibrosis:** Antifibrotics (nintedanib and pirfenidone) slow lung-function decline without reversing scarring and may not promptly ease dyspnea. In idiopathic pulmonary fibrosis prednisone plus azathioprine plus N-acetylcysteine (NAC) increased mortality (8 versus 1 deaths) and hospitalizations (23 versus 7).
+
+**Not only in cancer:** in heart failure, COPD and with several diseases at once it goes with fewer visits to the emergency department, fewer admissions and fewer symptoms. In dementia the trials showed the least so far.
+
+In Israel, the statutory health basket funds palliative and hospice care through health maintenance organizations (HMOs). Coverage includes 24-hour home hospice alongside hospital and nursing-home services.
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1047</a>; <a href="?chapter=80#p1231">Ch. 80, p. 1231</a>; Temel 2010; PANTHER-IPF 2012; <a href="?chapter=67#ch67-ipf">NICE QS79, Statement 5</a>; Ministry of Health Circular 30/2009; State Comptroller, population-aging report (June 2026).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4ec2512c26a7775166980a4b,mcq-541d754d4b0be259fbc19247">Asked 2x · 2026, 2022</a></p>
@@ -74,10 +76,10 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 **The Israeli laws behind these papers:**
 
-- [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)
-- [Patient's Rights Act §§13–14](?chapter=law#law-informed-consent)
-- [Urgent surrogate decision-maker (§§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09)
-- [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)
+- [Dying Patient Act (2005)](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04): what a dying patient may refuse, and what he gets when he can no longer decide
+- [Patient's Rights Act](?chapter=law#law-informed-consent)<span class="study-source-link"> (§§13–14)</span>: informed consent
+- [Urgent surrogate decision-maker (Patient's Rights Act §§14א–14ב)](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09): who decides when care is urgent and he has no guardian and no proxy. This person may not decide under the Dying Patient Act<span class="study-source-link"> (§57)</span>
+- [Enduring Power of Attorney](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07): he names in advance who will decide for him. It does not count for decisions under the Dying Patient Act: for these he signs a separate power of attorney
 
 ### Resuscitation: should he have it
 
@@ -101,7 +103,7 @@ The truth, told well, does not take away his hope and does not make him more anx
 
 <div hidden data-reader-metadata="part" data-part="Advanced dementia"></div>
 
-## Advanced dementia
+## Advanced dementia: how heavy it is, food, pneumonia, restlessness
 
 **Exam:** how does palliative care in dementia differ from that in cancer? **Not in the burden: the physical symptoms are as heavy.** In their last year 64% of these patients had pain, 59% constipation and 57% no appetite. Confusion came in 83%, urinary incontinence in 72% and low mood in 61%.
 
@@ -117,13 +119,13 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 
 **A tube can be right in another patient:** after a stroke swallowing often comes back, and the tube is taken out after some months.
 
-**First look for what you can mend:** a sore mouth, a bad denture, depression, constant walking, or a new drug. Donepezil brings nausea and diarrhea. Supplements and appetite drugs did not help these patients.
+**First look for what you can mend:** a sore mouth, a bad denture, depression, constant walking, or a new drug. Donepezil brings nausea and diarrhea. Appetite drugs did not help these patients. Supplements add weight, but not function or longer life: offer them when he is malnourished or at risk of it<span class="study-source-link"> (ESPEN, 2024)</span>.
 
 **What Israeli law says**
 
 **Israeli law asks for more than the studies.** The studies say that a tube does not help him. The law says that a dying patient who cannot eat enough by mouth still gets food and fluids. It orders no tube for everybody: the doctor weighs whether it harms him.
 
-**Exam, Israeli law:** he is a dying patient because of dementia and eats little. He is still **fed by mouth**, slowly and in small amounts, and gets IV fluids when they are needed.
+**Exam:** Israeli law: he is a dying patient because of dementia and eats little. He is still **fed by mouth**, slowly and in small amounts, and gets IV fluids when they are needed.
 
 **Food and fluids in the law, when he can no longer decide**
 
@@ -134,26 +136,35 @@ A tube also goes with more restraints. Most tubes are put in during an acute adm
 
 **Dementia alone does not make him a dying patient.** The responsible doctor writes the decision about food and fluids and its medical reasons in the record<span class="study-source-link"> (National Committee, 11.8.2016, pp. 1–2, 5)</span>.
 
-A dying patient **who can decide** may refuse food and fluids. First try to persuade him. Pain and suffering are always treated, as he wishes, also when the drug carries a reasonable risk to his life (section 23).
+A dying patient **who can decide** may refuse food and fluids. First try to persuade him.
 
-**What the Ministry of Health says about the dying patient with dementia**
+**Pain and suffering are always treated,** as he wishes, also when the drug carries a reasonable risk to his life (section 23).
 
-Alternative hydration or nutrition is indicated when oral feeding cannot meet needs, as in the situations below. Options include intravenous (IV) fluids, a temporary nasogastric (NG) tube, or percutaneous endoscopic gastrostomy (PEG):
+**What the Ministry of Health says**
+
+Alternative hydration or nutrition for the dying patient with dementia is indicated when oral feeding cannot meet needs, as in the situations below:
 
 - Negligible oral intake, or no caregiver able to feed patiently
 - Recurrent aspiration despite careful feeding
 - Recurrent infections that prevent feeding by mouth
 - Essential regular drugs that cannot be given by mouth
 
+Options include intravenous (IV) fluids, a temporary nasogastric (NG) tube, or percutaneous endoscopic gastrostomy (PEG).
+
 The doctor does not decide this alone, but with the nurse, the speech therapist, the dietitian and the rest of the team.
 
-**For long, a PEG is better for him than a nasogastric tube.** The nasogastric tube is only for a short time, until you decide. Brief PEG deferral is permitted if dehydration is prevented. Earlier elective PEG while stable need not end oral feeding.
+**For long, a PEG is better for him than a nasogastric tube.** The nasogastric tube is only for a short time, until you decide.
+
+- Brief PEG deferral is permitted if dehydration is prevented.
+- Earlier elective PEG while stable need not end oral feeding.
 
 **No PEG while he is acutely ill, and none in dementia in the final stage:** it endangers his life.
 
-### Pneumonia in advanced dementia
+### Pneumonia in advanced dementia, and bacteria in the urine
 
 **Exam:** a dying man with advanced dementia and deep pressure injuries gets aspiration pneumonia. **Antibiotics can prolong his life but do not make him more comfortable.** Being a dying patient does not forbid them.
+
+**Enough to treat it as pneumonia:** a new cough with sputum and more than 25 breaths a minute, even without a high fever.
 
 **Pneumonia in advanced dementia: ask first what the treatment is for**
 
@@ -164,11 +175,9 @@ The doctor does not decide this alone, but with the nurse, the speech therapist,
 
 Hospital and a drip gave no longer life than tablets, and the most discomfort.
 
-**In Israel the law narrows the choice of comfort.** A dying patient who can no longer decide still gets routine treatment of a new illness, also against his earlier wish. The law does not name pneumonia, but an Israeli study counts it in (Harpaz, 2024).
+**In Israel the law narrows the choice of comfort.** A dying patient who can no longer decide still gets routine treatment of a new illness, also against his earlier wish.
 
-Only in the final stage is it left out, when he suffers much and had not wanted his life prolonged.
-
-**Enough to treat it as pneumonia:** a new cough with sputum and more than 25 breaths a minute, even without a high fever.
+Only in the final stage is it left out, when he suffers much and had not wanted his life prolonged. The law does not name pneumonia, but an Israeli study counts it in (Harpaz, 2024).
 
 **His urine smells or shows bacteria?** That alone is no reason for an antibiotic. Look for a sign of infection, such as fever. In one study treating a suspected urinary infection did not prolong life.
 
@@ -178,7 +187,7 @@ Only in the final stage is it left out, when he suffers much and had not wanted 
 
 The five parts of PAINAD together give 0 to 10 points. The more points, the more pain. It takes less than 5 minutes.
 
-**Treat in steps:** paracetamol first, then a small dose of an opioid. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
+**Treat the pain in steps:** paracetamol (acetaminophen) first, then a small dose of an opioid. In nursing-home dementia, an empiric stepwise protocol (acetaminophen first, then opioids) reduced agitation by 17%.
 
 **The five steps when he is restless**
 
@@ -195,29 +204,33 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 
 <div hidden data-reader-metadata="part" data-part="Frailty"></div>
 
-## Frailty: the stages, and what still helps
+## Frailty: the stages, and what still helps; many diseases at once
 
 **Count five signs:** weight loss, exhaustion, a weak grip, slow walking, little activity.
 
-**How frail, and what still helps**
+**The three stages, by the number of signs**
 
 | The stage, by its criteria | What it looks like | What helps |
 | --- | --- | --- |
-| **Pre-frail: 1 to 2 signs** | It shows only under stress. | Treating what sets it off, moving, strength, enough food, no vitamin D deficiency, fewer drugs, treating depression |
-| **Frail: 3 signs** | Weak, slow, less active | All that helps the pre-frail, and **strength training.** Stretching, Tai chi and aerobic exercise help too. Supplements only together with it. Training before an operation. |
+| **Pre-frail: 1 to 2 signs** | It shows only under stress. | Treating what sets it off<br>moving, strength<br>enough food, no vitamin D deficiency<br>fewer drugs<br>treating depression |
+| **Frail: 3 signs** | Weak, slow, less active | All that helps the pre-frail, and **strength training.** Supplements work only together with it (the book), but he gets them also without it when he loses weight or is malnourished<span class="study-source-link"> (ICFSR, 2019; ESPEN, 2022)</span>. Stretching, Tai chi and aerobic exercise help too. Training before an operation. |
 | **End stage: 4 to 5 signs, with low albumin and low cholesterol** | Many die within 6 to 12 months. | **Change the home and add help.** Hard rehabilitation may harm. |
 
 **Not sure whether he can still get better?** Try to improve his function for a set time. If it fails, talk again about goals and prognosis.
 
-**Many diseases at once:** ask what he prefers, whether the evidence is about people like him, how long he will live, whether the plan can be carried out, and what can be left out.
+**Many diseases at once:** ask
+
+- what he prefers
+- whether the evidence is about people like him
+- how long he will live
+- whether the plan can be carried out
+- and what can be left out
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1048">Hazzard pp. 1048–1049</a>; <a href="?chapter=67#book-table-67-2">Table 67-2</a>.</p>
 
 <div hidden data-reader-metadata="part" data-part="Symptoms"></div>
 
 ## Breathlessness, opioids and constipation
-
-**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
 
 ### Breathlessness: what helps
 
@@ -238,13 +251,19 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 | **Breathless with normal oxygen** | A fan, or air through the nose |
 | **Advanced cancer and failing lungs** | Try noninvasive ventilation. It saves morphine, but some cannot tolerate the mask. |
 
-For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo. No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “Opioids: laxative, kidneys, infusion” below.
+For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo.
+
+No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “Opioids: laxative, kidneys, infusion” below.
 
 ### Opioids: laxative, kidneys, infusion
 
+**Exam:** a woman with end-stage heart failure refuses dialysis and wants only palliative care. **Ask her every day about constipation.** An intravenous diuretic can be palliative too, because it eases her breath. Morphine is not her first choice: her kidneys fail, so ask a specialist before you give a strong opioid. Daily blood tests do not help her.
+
 **Start a laxative on the same day.** Constipation comes in 41% to 94% of these patients.
 
-**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus). Hydromorphone suits him better. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
+**Renal impairment?** Avoid morphine: its metabolites accumulate and are toxic. Hydromorphone suits him better (Ham's), but its metabolites leave by the kidney too: give it with caution<span class="study-source-link"> (end-of-life guideline, 2026)</span>. In moderate or severe kidney failure ask a specialist before any strong opioid, also before an infusion.
+
+Beware that **morphine-3-glucuronide** accumulates in renal insufficiency and causes neurotoxicity (hyperalgesia, allodynia, and myoclonus).
 
 **He can no longer swallow and needed the extra dose more than 2 or 3 times in 24 hours:** change to a continuous subcutaneous infusion.
 
@@ -255,7 +274,7 @@ For refractory dyspnea, systemic opioids may help despite mixed trial data, wher
 
 ## Rattling breath near death
 
-He is not choking, and it probably does not trouble him. Tell this to the family, and turn him on his side. **Do not suction:** it seldom helps and it is unpleasant.
+He is not choking, and the rattling breath probably does not trouble him. Tell this to the family, and turn him on his side. **No deep suction:** it seldom helps and it is unpleasant. Gentle suction of the mouth alone is possible.
 
 **A drug only when it troubles him:** scopolamine, hyoscine butylbromide, glycopyrronium or atropine. Look again preferably every 4 hours, at the latest within 12 hours. If he gets too sleepy, confused or cannot pass urine, change the drug earlier.
 
@@ -263,13 +282,15 @@ He is not choking, and it probably does not trouble him. Tell this to the family
 
 **Palliative sedation is the last resort:** a symptom that he cannot bear, after every other treatment failed. That he is dying is no reason by itself.
 
-**Suffering is more than pain.** It has a body, a mind, a family and a faith. Ask what gives him strength, and call the person he trusts. FICA helps you to ask: about his **F**aith, its **I**mportance for him, his **C**ommunity, and how to **A**ddress it in his care.
+### Total pain: ask with FICA
 
-Cicely Saunders, the founder of modern palliative care, called this **total pain**: physical, psychological, social and spiritual.
+**Suffering is more than pain.** It has a body, a mind, a family and a faith. Cicely Saunders, the founder of modern palliative care, called this **total pain**: physical, psychological, social and spiritual.
+
+Ask what gives him strength, and call the person he trusts. FICA helps you to ask: about his **F**aith, its **I**mportance for him, his **C**ommunity, and how to **A**ddress it in his care.
 
 ## Book quirks
 
-- On p1047, Hazzard prints "metastatic lung cell cancer" for metastatic non-small-cell lung cancer and rounds the Temel trial early-care median survival from 11.6 to 12 months.
+On p1047, Hazzard prints "metastatic lung cell cancer" for metastatic non-small-cell lung cancer and rounds the Temel trial early-care median survival from 11.6 to 12 months.
 
 ## Key numbers
 
@@ -293,20 +314,22 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Feeding a dying patient in Israel | A capable patient may refuse food and fluids.<br>**Not capable, dying** (at most 6 months to live): food and fluids are given unless medically contraindicated.<br>**Not capable, final stage** (at most 2 weeks): if the patient suffers significantly and did not want life prolonged, food is withheld. Fluids go on unless they cause suffering or harm. | <span class="study-source-link">Israeli Dying Patient Act</span> · <span class="exam-chip">2020</span> |
-| Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
+| Pain when self-report fails | Pain Assessment in Advanced Dementia (PAINAD): 5 observed items, scored 0 to 10.<br>Breathing, sounds, face, body, and whether he can be comforted. | <span class="study-source-link">Warden 2003</span> · <span class="exam-chip">2023</span> |
 | Pain treatment for agitation | In one nursing-home dementia trial, stepwise analgesia cut agitation by 17% on average. | <span class="study-source-link">Husebo, BMJ, 2011</span> |
 
 ### Frailty
 
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Pre-frail, and frail | Pre-frail: 1 to 2 criteria.<br>Frail: 3 or more of the 5 (Fried). The book's table<span class="study-source-link"> (p. 1049)</span> splits them: 3 is frail, and 4 or 5 with low albumin and low cholesterol is end-stage. | <span class="study-source-link"><a href="?chapter=67#p1049">p. 1049</a></span> |
 | End-stage frailty | With 4 or 5 criteria and low albumin and low cholesterol, mortality is high over 6 to 12 months. | <span class="study-source-link"><a href="?chapter=67#p1049">p. 1049</a></span> |
 
 ### Symptoms
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%): 89% or 59 mmHg. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| Long-term oxygen in COPD | Resting saturation at most 88% or oxygen pressure at most 55 mmHg.<br>With heart failure, cor pulmonale, pulmonary hypertension or erythrocytosis (hematocrit above 55%): 89% or 59 mmHg.<br>At least 16 hours a day. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> · <span class="exam-chip">2022</span> |
+| COPD and lung cancer, short of breath, and the saturation is not low | Noninvasive ventilation can ease him. | <span class="study-source-link">Nava 2013</span> |
 | Constipation with opioids | It occurs in 41% to 94% of users.<br>Start a laxative with every opioid, and ask about constipation routinely. | <span class="study-source-link"><a href="?chapter=87#p1377">Ch. 87, p. 1377</a>, <a href="?chapter=69#p1075">Ch. 69, p. 1075</a>, <a href="?chapter=87#p1355">Ch. 87, p. 1355</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=67#p1045">Hazzard pp. 1045–1053</a>; <a href="?chapter=69#p1071">Ch. 69, pp. 1071, 1075</a>; <a href="?chapter=81#p1256">Ch. 81, p. 1256</a>; <a href="?chapter=87#p1377">Ch. 87, pp. 1355, 1377</a>; Temel 2010; Husebo 2011 (BMJ); Warden 2003 (PAINAD)</p>
@@ -370,7 +393,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 | --- | --- | --- |
 | **Surprise question timeframe** | Uses **within 1 year** to trigger goals-of-care discussions | Uses **within 2 years** to identify patients who most benefit from portable life-sustaining treatment orders |
 
-- **Revisit cadence and team workflow:** Explore goals at **diagnosis**, after **major hospitalizations or complications**, at **long-term care entry**, and every **4–5 years**, because views on acceptable independence evolve (adults in their 60s who deem losing driving or solo living intolerable may feel differently in their 80s). Interprofessional teammates (e.g., nurse or social worker) can elicit illness understanding and information preferences before teaming with a clinician to share prognosis. Begin recommendations by summarizing the patient's priorities and explicitly aligning the proposed plan with them.
+**Revisit cadence and team workflow:** Explore goals at **diagnosis**, after **major hospitalizations or complications**, at **long-term care entry**, and every **4–5 years**, because views on acceptable independence evolve (adults in their 60s who deem losing driving or solo living intolerable may feel differently in their 80s). Interprofessional teammates (e.g., nurse or social worker) can elicit illness understanding and information preferences before teaming with a clinician to share prognosis. Begin recommendations by summarizing the patient's priorities and explicitly aligning the proposed plan with them.
 
 **Serious Illness Conversation Guide—patient-tested language (Ham's 8e, Fig. 14.2)**
 
@@ -395,7 +418,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 
 - **Choosing and activating a healthcare proxy (Ham's 8e, Box 14.1):** A strong proxy has intimate day-to-day awareness of the patient, knows what gives life meaning and what states feel **worse than death**, can separate their own preferences from the patient's, and is easily reached and able to attend visits. While the patient retains capacity, the proxy holds no extra access or authority. Naming a **primary and alternate** agent avoids impasse—if **two or more co-agents** are named without other instructions, both must agree before acting. <br><br>Activation is reversible: a clinician activates the proxy when capacity is lost (e.g., delirium) and **deactivates** it if capacity returns. Other family may join discussions, but the proxy holds final decision authority when consensus fails.
 - **Portable treatment order scope:** Portable clinician-signed order forms categorize overall goals as **aggressive, limited, or comfort-focused** and direct specific actions on CPR, hospitalization, antibiotics, hydration, and nutrition.
-- **Capacity vs. competency and guardianship:** **Competency** is a formal **legal determination** adjudicated by a judge (requiring a petition and hearing, typically via guardianship when needs are complex or family disagrees) covering finances, residency, property, and healthcare. <br><br>**Capacity** is a **clinical determination** made by healthcare providers for a **specific decision at a specific time** (refer to psychiatry if unclear): a patient with early dementia may have capacity to consent to an x-ray but not major surgery or CPR, and delirium may temporarily remove capacity. <br><br>Capacity requires all **four elements**: accurately explaining (1) the condition and its risks, (2) risks and benefits of accepting the intervention, (3) risks and benefits of declining it, and (4) expressing the **same choice consistently over time**.
+- **Capacity vs. competency and guardianship:** **Competency** is a formal **legal determination** adjudicated by a judge (requiring a petition and hearing, typically via guardianship when needs are complex or family disagrees) covering finances, residency, property, and healthcare.<br><br>**Capacity** is a **clinical determination** made by healthcare providers for a **specific decision at a specific time** (refer to psychiatry if unclear): a patient with early dementia may have capacity to consent to an x-ray but not major surgery or CPR, and delirium may temporarily remove capacity.<br><br>The **four elements** of the book, asked in 2024, are understanding, appreciation, reasoning and expressing a choice<span class="study-source-link"> (Ch. 10, p. 151)</span>. Ham's words them as accurately explaining the condition and its risks, risks and benefits of accepting the intervention, and risks and benefits of declining it. Ham's adds making the **same choice consistently over time**.
 - **Responding to requests for hastened death:**
   - **Initial response:** **Empathize** (acknowledge deep loss and suffering), **Explore** (ask what drives the request, how long they have felt this way, whom they have told, whether there is a specific plan, and how to help), and **Align** (commit to supporting the patient and relieving suffering regardless of outcome). Often empathic exploration reveals fear and a need for reassurance rather than a concrete plan.
   - **Structured safeguards:** (1) Screen for **psychiatric suicidality** (red flags: active psychiatric illness, inconsistency with prior values, impulsive/violent plan, disregard for family impact, lack of support, cognitive impairment, or reasonable chance of improvement—requiring urgent psychiatric safety care); (2) treat **reversible physical symptoms** and clarify **misconceptions** (patients often feel like a burden when family feels privileged to care for them, or misunderstand prognosis or costs); (3) **slow down** with follow-up (often including family) to confirm persistence over time; (4) **support family** early with social work or chaplaincy (a patient-recorded statement of reasoning can help loved ones distinguish rational reflection from depressive suicide); (5) engage **palliative care/hospice**; and (6) repeatedly affirm the patient can **change plans at any time**.
@@ -410,13 +433,13 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 | **Voluntary stopping of eating and drinking (VSED)** | Voluntary, deliberate refusal of food and fluids by a competent, capacitated person with the primary intention of hastening death |
 | **Palliative sedation** | Lowering a terminally ill patient's consciousness with sedatives, if needed until death, intending not to hasten death but to relieve otherwise intractable, intolerable suffering |
 
-- **Jurisdictional note:** Legal permissibility of these practices varies widely by jurisdiction; Israeli statutory rules on withdrawing treatment, nutrition/hydration, and symptom relief are detailed in the Israeli context section.
+**Jurisdictional note:** Legal permissibility of these practices varies widely by jurisdiction. In Israel the law forbids euthanasia, assisted suicide and stopping continuous treatment, such as a ventilator, even when he asks for it.<br><br>Cyclic treatment, such as dialysis, need not be renewed when he does not want his life prolonged<span class="study-source-link"> (Dying Patient Act, 2005, §§19–21)</span>. The rules on food, fluids and symptom relief are in the Israeli context section.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 126–129, 132–134</p>
 
 ### Breathlessness, constipation and noisy breathing near death
 
-- **Oral morphine starting dose and supportive measures for dyspnea:** In an opioid-naive patient with distressing dyspnea, Ham's notes small oral doses of **morphine (2–4 mg PO)** can provide effective relief, and adds **lowering room temperature** and **introducing humidity** alongside a bedside fan and repositioning as low-risk comfort measures. Use opioids and benzodiazepines cautiously to avoid oversedation and apnea.
+**Oral morphine starting dose and supportive measures for dyspnea:** In an opioid-naive patient with distressing dyspnea, Ham's notes small oral doses of **morphine (2–4 mg PO)** can provide effective relief, and adds **lowering room temperature** and **introducing humidity** alongside a bedside fan and repositioning as low-risk comfort measures. Use opioids and benzodiazepines cautiously to avoid oversedation and apnea.
 
 <p class="section-sources">Sources: Ham's 8e, p. 131</p>
 
@@ -426,9 +449,12 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 
 ### Key Israeli benchmarks and statutory cutoffs
 
-- In Israel in 2025, people aged 65 or older accounted for **83.3%** of deaths. At age 65, mean remaining life expectancy was **20.2 years for men** and **23.0 years for women**. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=10)
-- **Israeli law & Ministry of Health (MoH) policy:** Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)); MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service; National Committee (11.8.2016) — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage; age **80** noted as literature confounder.
-- The PEG rule is for a dying patient with dementia.
+- In Israel in 2025, people aged 65 or older accounted for **83.3%** of deaths. At age 65, mean remaining life expectancy was **20.2 years for men** and **23.0 years for women**. [CBS, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=10).
+- In Israel, **95%** of care-dependent older adults receive care at home (State Comptroller, June 2026).
+- **Israeli law & Ministry of Health (MoH) policy:**
+  - Dying Patient Act (2005) — dying patient **≤6 months** (§8(a)), final stage **≤2 weeks** with multi-organ failure (§8(b)).
+  - MoH Circular 30/2009 — **24-hour** HMO home palliative/hospice service.
+  - National Committee<span class="study-source-link"> (11.8.2016)</span> — percutaneous endoscopic gastrostomy (PEG) never placed in acute illness or final stage. The PEG rule is for a dying patient with dementia.
 
 ### הפעלת שירות פליאטיבי והוספיס בישראל
 
@@ -440,7 +466,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 
 ### מסגרת חוק החולה הנוטה למות ומזון ונוזלים כצורך חיוני
 
-אותם כללים כמו למעלה, תחת Eating less in advanced dementia: hand, tube, law, וכאן עם מספרי הסעיפים וההחלטות.
+אותם כללים כמו למעלה, תחת <span dir="ltr">Eating less in advanced dementia: hand, tube, law</span>, וכאן עם מספרי הסעיפים וההחלטות.
 
 קביעה של **חולה הנוטה למות** (סעיף **8(א)**) דורשת בעיה רפואית חשוכת מרפא ותוחלת חיים של עד **6 חודשים** אף אם יינתן טיפול רפואי. קביעה של **חולה בשלב סופי** (סעיף **8(ב)**) דורשת כשל של כמה מערכות חיוניות ותוחלת חיים של עד **שבועיים** אף אם יינתן טיפול רפואי. דמנציה כשלעצמה אינה מספיקה לקביעה; המנדט של מותב הוועדה הארצית ([המלצות מ־11.8.2016, ז׳ אב תשע״ו](https://www.gov.il/he/pages/peg-dementia)) חל על חולה עם קיהיון (דמנציה) שהוגדר כך לפי [חוק החולה הנוטה למות, התשס״ו-2005](https://main.knesset.gov.il/apps/legislation/main/laws/2000296) (עמ׳ 1–2). העיקרון המנחה בחוק הוא ש**מזון ונוזלים אינם טיפול במחלה חשוכת המרפא אלא צורך חיוני לקיום החיים**, והחוק מקנה זכות שווה לחיים לחולה כשיר ולחולה דמנטי כאחד (סעיף **2** — מצבו הרפואי, רצונו ומידת סבלו הם השיקולים הבלעדיים; עמ׳ 2–3).
 
@@ -468,7 +494,7 @@ Cicely Saunders, the founder of modern palliative care, called this **total pain
 - **חולה עם קיהיון בשלב הסופי (סעיף 17, החלטה ב׳):** בחולה בשלב הסופי שאינו בעל כשרות, הסובל סבל משמעותי ושנקבע לגביו לפי החוק שאינו רוצה בהארכת חייו, נמנעים בהתאם לרצונו גם מטיפול נלווה לרבות מזון, אך **חובה להמשיך במתן נוזלים (אף באמצעים מלאכותיים)** אלא אם הרופא האחראי קבע שמתן הנוזלים גורם סבל או נזק לחולה (עמ׳ 2, 5).
 - **חובת הקלה על כאב וסבל (סעיף 23):** החוק מחייב לעשות ככל האפשר להקל על כאב וסבל לפי רצון החולה, **גם אם כרוך בכך סיכון סביר לחייו**.
 
-*חוזר מנכ״ל משרד הבריאות 30/2009 (12.7.2009); חוק החולה הנוטה למות, התשס״ו-2005 (סעיפים 2, 8, 16(ב), 17, 23); המלצות מותב הוועדה הארצית (11.8.2016, עמ׳ 1–6) · Tested: <a href="?chapter=bank&amp;q=mcq-e30d5b23a9f65b0c495739e2">2020 Q70</a>.*
+<p class="section-sources">Sources: חוזר מנכ״ל משרד הבריאות 30/2009 (12.7.2009); חוק החולה הנוטה למות, התשס״ו-2005 (סעיפים 2, 8, 16(ב), 17, 23); המלצות מותב הוועדה הארצית (11.8.2016, עמ׳ 1–6) · Tested: <a href="?chapter=bank&amp;q=mcq-e30d5b23a9f65b0c495739e2">2020 Q70</a>.</p>
 
 ## Test yourself
 

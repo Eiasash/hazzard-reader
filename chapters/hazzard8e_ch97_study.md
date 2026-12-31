@@ -10,25 +10,19 @@ Some endocrine diseases come almost only in old age, such as the **hyperosmolar 
 
 ## Hormones in old age: repeat a mildly abnormal test
 
-Mild abnormalities are common with age and of unclear meaning. Illness and drugs can shift hormones for a time: TSH rises slightly in recovery; opioids lower LH, FSH and testosterone. Repeat the test when he is well again.
+Mild abnormalities are common with age and of unclear meaning. Illness and drugs can shift hormones for a time: TSH rises slightly in recovery; opioids lower LH, FSH and testosterone.
 
 From age 80 the upper TSH limit is about **7.5 mIU/L** (<a href="?chapter=98s&amp;focus=full">Thyroid Diseases</a>).
 
-Thyroid hormone, hydrocortisone and testosterone are cleared more slowly: start slightly below full replacement. Too much steroid or thyroid hormone worsens osteoporosis. Full-dose testosterone more often causes erythrocytosis.
+Thyroid hormone, hydrocortisone and testosterone are cleared more slowly: start slightly below full replacement. Start levothyroxine at only 25 to 50 μg, and with coronary disease at 12.5 to 25 μg<span class="study-source-link"> (Harrison 22e, p. 3032)</span>. Too much steroid or thyroid hormone worsens osteoporosis. Full-dose testosterone more often causes erythrocytosis.
 
 <div hidden data-reader-metadata="part" data-part="Adrenal and steroids"></div>
 
 ## Adrenal insufficiency and adrenal crisis
 
-### Adrenal crisis
-
-Suspect adrenal crisis in unexplained hypotension, collapse or acute abdominal symptoms in anyone who takes steroids or stopped them recently, for example after a fracture or operation.
-
-Before any test, give **hydrocortisone 100 mg IV or IM** at once with rapid isotonic saline, then 200 mg over 24 hours<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>. Look for bleeding too, without delaying hydrocortisone.
-
-Levothyroxine without hydrocortisone can set off the crisis.
-
 ### Signs and types of adrenal insufficiency
+
+**How often:** from age 65 about 100 new cases in 100,000 people, perhaps more from age 85.
 
 He may have fatigue, poor appetite, nausea, weight loss, diffuse abdominal pain, back pain, weakness, dizziness or postural hypotension. Any one may be the only sign of adrenal insufficiency. When you suspect it, ask:
 
@@ -40,25 +34,31 @@ He may have fatigue, poor appetite, nausea, weight loss, diffuse abdominal pain,
 | Compare | Primary: the adrenal fails | Secondary: pituitary or steroid drug |
 |---|---|---|
 | **Lost** | Cortisol, aldosterone | Cortisol only |
-| **Potassium** | **High** | Normal |
+| **Potassium** | **High**, but at first only in 40% (Harrison) | Normal |
 | **Sodium** | Low | May be low too |
 | **Skin** | May darken | Pale |
 | **ACTH** | High | Low or inappropriately normal |
 | **Cause in old age** | Bleeding into both adrenals | Long steroid treatment |
 
-Secondary disease removes cortisol but spares aldosterone. Long-standing primary disease can also darken palmar creases, buccal mucosa, gums and nipples.
+Long-standing primary disease can also darken palmar creases, buccal mucosa, gums and nipples.
 
 Bleeding into both adrenals comes perhaps more often on an anticoagulant. Autoimmune disease and tuberculosis are rare. The secondary form also comes from a pituitary mass, radiation or head injury.
-
-**How often:** from age 65 about 100 new cases in 100,000 people, perhaps more from age 85.
 
 ### Tests for adrenal insufficiency
 
 Definitive testing uses intramuscular (IM) or intravenous (IV) corticotropin (ACTH). Peak serum cortisol at 30 to 60 minutes should exceed **18 µg/dL** (about 500 nmol/L), depending on the assay. Urinary cortisol and dexamethasone tests look for excess.
 
-After steroid treatment, morning cortisol comes first (see Stopping).
+After steroid treatment, morning cortisol comes first (see Stopping long-term steroids, below).
 
 Once insufficiency is proved, measure ACTH. If it is high, test adrenal autoantibodies before a CT.
+
+### Adrenal crisis
+
+Suspect adrenal crisis in unexplained hypotension, collapse or acute abdominal symptoms in anyone who takes steroids or stopped them recently, for example after a fracture or operation.
+
+Give **hydrocortisone 100 mg IV or IM** at once with rapid isotonic saline, then 200 mg over 24 hours<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>. If a vein is open, draw cortisol and ACTH just before it, but wait for no test. Look for bleeding too, without delaying hydrocortisone.
+
+Levothyroxine without hydrocortisone can set off the crisis.
 
 ## Long-term steroids: dose, sick days, bones, stopping
 
@@ -66,14 +66,14 @@ Once insufficiency is proved, measure ACTH. If it is high, test adrenal autoanti
 
 Even prednisone 5 mg or dexamethasone 0.75 mg a day is more than many older patients need. Such a dose can do harm within weeks and suppress his adrenal, so in illness he needs more.
 
-A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortisone, most of it early in the morning and least at midnight.
+A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortisone, most of it early in the morning and least at midnight. Prednisone 10 mg equals about 40 mg of hydrocortisone.
 
 **He takes hydrocortisone because his own is missing**
 
 | Situation | Dose |
 |---|---|
-| **Every day** | 15 to 20 mg in all: 20 mg once, or 15 mg on waking and 5 mg at lunch.<br>A later dose may keep him awake. A higher dose may bring signs of Cushing syndrome, such as weak thighs. |
-| **Fever, or another minor illness in a stable patient** | **Exam:** from 38.6 °C, triple it (60 mg a day) for 3 days, then see a doctor if not better (2023).<br>**Now:** double (40 mg a day) is usually enough. |
+| **Every day** | 15 to 20 mg in all: 15 mg on waking and 5 mg at lunch. The book also allows 20 mg once; Harrison and the Endocrine Society<span class="study-source-link"> (2016)</span> divide it into 2 or 3 doses.<br>A later dose may keep him awake. A higher dose may bring signs of Cushing syndrome, such as weak thighs. |
+| **Fever, or another minor illness in a stable patient** | **Exam:** from 38.6 °C, triple it (60 mg a day) for 3 days, then see a doctor if not better<span class="study-source-link"> (2023)</span>.<br>**Now:** double (40 mg a day) is usually enough. Above 39 °C the Endocrine Society<span class="study-source-link"> (2016)</span> still triples it. |
 | **Local anesthesia** | 40 mg in all. |
 | **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once. |
 | **Operation, or admission with infection** | Under general or regional anesthesia, surgery needs stress-dose hydrocortisone: 100 mg IV at induction, then 200 mg over 24 hours.<br>On admission, the same at once. |
@@ -86,9 +86,7 @@ A healthy adrenal makes as much cortisol a day as **15 to 20 mg** of hydrocortis
 
 | Situation | Dose |
 |---|---|
-| **To compare** | Prednisone 10 mg equals about 40 mg of hydrocortisone. |
-| **Fever, or another minor illness: exam** | More than usual (2026). In the book by the same rule as hydrocortisone, triple it for 3 days, unless he exceeds 10 mg a day, or dexamethasone 1 mg. |
-| **The same, fever or another minor illness: now** | Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
+| **Fever, or another minor illness** | **Exam:** More than usual (2026). In the book by the same rule as hydrocortisone, triple it for 3 days, unless he exceeds 10 mg a day, or dexamethasone 1 mg.<br>**Now:** Below 10 mg: 10 mg a day in all for 2 to 5 days, until he is well, or for the antibiotic course.<br>From 10 mg (dexamethasone 1 mg): usually no increase. |
 | **Local anesthesia** | Below 10 mg: 10 mg in all, one hour before. |
 | **Cannot take or keep tablets** | Hydrocortisone 100 mg IM at once, whatever his dose. |
 | **Operation, or admission with infection** | The same hydrocortisone as above, 100 mg IV at induction, then 200 mg over 24 hours, and on admission the same at once, also when he stopped within the past year without proven recovery.<br>On prednisone 50 mg (hydrocortisone 200 mg) or more: usually no increase, if absorbed. |
@@ -101,11 +99,16 @@ He wears, in both cases, an alert bracelet that names the injection, and keeps h
 
 At **age 70 or over**, oral steroids for 3 months or more call for osteoporosis treatment, even at a low dose<span class="study-source-link"> (ECTS, 2024)</span>. Consider it when the steroid starts, not at the taper ([Osteoporosis](?chapter=51s&focus=full)). Give enough calcium and vitamin D, dairy included.
 
+### Stopping long-term steroids
+
+- A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
+- After more than 1 month, taper over days to months to avoid adrenal crisis. Replace a hidden steroid with daily hydrocortisone and taper it.
+- Disabling aches, fatigue and poor sleep during a taper, without a flare, are withdrawal. Return to the last tolerated dose, then go slower.
+- Near prednisone 4 to 6 mg a day, measure morning cortisol at least 24 hours after the last dose.<br>Above 10 µg/dL, stop.<br>Up to 10 (from 5), keep the dose and repeat in weeks to months.<br>If below 5, keep the dose and repeat after a few months.
+
 ### Cushing syndrome
 
 Steroid treatment, not a pituitary or adrenal tumor, is the commonest cause of Cushing syndrome.
-
-**Pustules on the trunk, all at the same stage, after a high steroid dose:** think of folliculitis from the steroid<span class="study-source-link"> (Harrison p. 395)</span>.
 
 **Cushing syndrome or only age**
 
@@ -118,20 +121,21 @@ Steroid treatment, not a pituitary or adrenal tumor, is the commonest cause of C
 
 The **Z-score** compares his bone density with people of his own age, the **T-score** with young adults.
 
-When you suspect it, ask about:
+When you suspect Cushing syndrome, ask about:
 
 - Oral, injected, high-dose inhaled, and topical steroids.
 - Natural remedies, which may contain adrenal extracts.
 - Ritonavir and other strong CYP3A4 inhibitors, which raise inhaled steroid levels.
 
-With a steroid drug, ACTH and his own cortisol are low. An adrenal tumor lowers ACTH and raises cortisol. In pituitary or ectopic disease ACTH is not low. Without a drug cause, which is rare, refer him to an endocrinologist.
+**What ACTH and cortisol tell about the cause:**
 
-### Stopping long-term steroids
+- With a steroid drug, ACTH and his own cortisol are low.
+- An adrenal tumor lowers ACTH and raises cortisol.
+- In pituitary or ectopic disease ACTH is not low.
 
-- A course shorter than 3 to 4 weeks can stop without a taper<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>.
-- After more than 1 month, taper over days to months to avoid adrenal crisis. Replace a hidden steroid with daily hydrocortisone and taper it.
-- Disabling aches, fatigue and poor sleep during a taper, without a flare, are withdrawal. Return to the last tolerated dose, then go slower.
-- Near prednisone 4 to 6 mg a day, measure morning cortisol at least 24 hours after the last dose.<br>Above 10 µg/dL, stop.<br>Up to 10 (from 5), keep the dose and repeat in weeks to months.<br>If below 5, keep the dose and repeat after a few months.
+Without a drug cause, which is rare, refer him to an endocrinologist.
+
+**Pustules on the trunk, all at the same stage, after a high steroid dose:** think of folliculitis from the steroid<span class="study-source-link"> (Harrison p. 395)</span>.
 
 ## Adrenal mass, primary aldosteronism, pheochromocytoma
 
@@ -141,13 +145,18 @@ Most adrenal masses found by chance are benign and make no hormone. Those that m
 
 **Adrenal mass found by chance on a CT**
 
-- **Hounsfield units** measure how dense a tissue is on the CT. Water is 0 and air is minus 1000.
-- **10 Hounsfield units (HU) or less:** if homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma. **Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely. **Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
-- **Above 10 HU:** it may be a pheochromocytoma. Test for it once he is well (below). Repeat imaging by the same exam rule: until growth is under 5 mm in 12 months.
+**Hounsfield units** measure how dense a tissue is on the CT. Water is 0 and air is minus 1000.
+
+- **10 Hounsfield units (HU) or less:** if homogeneous on CT without contrast, it is fat: neither cancer nor pheochromocytoma.
+  - **Exam:** most experts repeat imaging until growth is under 5 mm in 12 months. Cancer is then very unlikely.
+  - **Now:** no further imaging, whatever its size<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
+- **Above 10 HU:** it may be a pheochromocytoma. Test for it once he is well (below, under Pheochromocytoma). Repeat imaging by the same exam rule: until growth is under 5 mm in 12 months.<br><br>**Now,** homogeneous, under 4 cm and 11 to 20 HU: one more imaging test at once, and none after it if benign<span class="study-source-link"> (ESE/ENSAT, 2023)</span>; Harrison needs no further imaging.
 - **Over 4 cm:** cancer is more likely. If it is also inhomogeneous or above 20 HU, it usually needs surgery<span class="study-source-link"> (ESE/ENSAT, 2023)</span>.
 - **It grows:** above 10 HU, growth of at least 5 mm and over 20% within 12 months suggests cancer. Discuss surgery, even if it makes no hormone.
 - **Hypertension or low potassium:** it may be primary aldosteronism, even with normal pressure if the low potassium is unexplained. Measure aldosterone and renin.
-- **Any mass** may make slightly too much cortisol. **Exam:** testing is controversial. **Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** after 1 mg dexamethasone overnight is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis.
+- **Any mass** may make slightly too much cortisol.
+  - **Exam:** testing is controversial.
+  - **Now:** 1 mg dexamethasone overnight, except in frail patients with a short life expectancy. Cortisol above **1.8 µg/dL** after 1 mg dexamethasone overnight is abnormal<span class="study-source-link"> (ESE/ENSAT, 2023)</span>: look for hypertension, diabetes, high lipids and osteoporosis.
 
 **A woman whose hair thins and whose voice becomes deep:** these are androgens. Look for a tumor of the ovary or the adrenal gland<span class="study-source-link"> (Harrison p. 394)</span>.
 
@@ -159,7 +168,12 @@ In primary aldosteronism the adrenal makes aldosterone by itself. He keeps salt 
 
 **Now:** testing is suggested for everyone with hypertension<span class="study-source-link"> (Endocrine Society, 2025)</span>.
 
-Correct the potassium first. **Spironolactone is the only drug that must be stopped**, for 4 weeks. Amlodipine, bisoprolol and losartan may continue. He eats salt freely for a few days before. Ideally, draw blood in the morning, at least 2 hours after he got up.
+**To prepare the blood test for aldosterone and renin:**
+
+- Correct the potassium first.
+- **Spironolactone is the only drug that must be stopped**, for 4 weeks (book). Harrison stops eplerenone too, both for at least 4 to 6 weeks. Amlodipine, bisoprolol and losartan may continue, but bisoprolol can make the test falsely positive and losartan falsely negative.
+- He eats salt freely for a few days before.
+- Ideally, draw blood in the morning, at least 2 hours after he got up.
 
 Typical is aldosterone above **10 ng/dL** with renin activity below **1 ng/mL per hour**. Renin falls with age, so a high ratio of aldosterone to renin (ARR) is less specific.
 
@@ -181,28 +195,28 @@ Refer a positive test to the endocrinologist before any imaging.
 
 ## High calcium: causes by the parathyroid hormone (PTH)
 
-First repeat the calcium. Ionized calcium reads falsely high when the sample waits over 1 hour, or after a long tourniquet or strong muscle contraction. **Corrected total calcium is therefore preferred**: `total calcium (mg/dL) + 0.8 × (4.0 − albumin in g/dL)`.
+**PTH** raises calcium in three ways: it takes calcium out of bone, keeps it in the kidney, and turns on vitamin D, which draws it from the gut.
+
+First repeat the calcium. Ionized calcium reads falsely high when the sample waits over 1 hour, or after a long tourniquet or strong muscle contraction. **Corrected total calcium is therefore preferred**: `total calcium (mg/dL) + 0.8 × (4.0 − albumin in g/dL)`. In acute illness the correction can mislead: there measure ionized calcium, sent at once<span class="study-source-link"> (Harrison 22e, p. 3262)</span>.
 
 About 40% of the calcium in blood is bound to protein, mainly albumin. When albumin is low, the total is low although the free calcium is normal.
 
 If still high, measure **intact PTH** first, then 25-hydroxyvitamin D for accompanying deficiency.
 
-**PTH** raises calcium in three ways: it takes calcium out of bone, keeps it in the kidney, and turns on vitamin D, which draws it from the gut.
-
-**The PTH is high or high-normal**
+**The PTH is high or high-normal: causes of the high calcium**
 
 - Usually **primary hyperparathyroidism**.
 - Also tertiary hyperparathyroidism, lithium and, rarely, ectopic PTH.
 - Familial hypocalciuric hypercalcemia: 24-hour urine calcium and creatinine rule it out. In this inherited condition the kidney loses very little calcium, and surgery does not help. A calcium-to-creatinine clearance ratio below 0.01 points to it.
 
-**The PTH is low**
+**The PTH is low: causes of the high calcium**
 
 - **Malignancy** leads, via multiple myeloma osteolysis or bone metastases.
-- PTH-related peptide: squamous lung, kidney, breast, bladder, ovary.
-- 1,25-dihydroxyvitamin D: lymphoma.
+  - PTH-related peptide: squamous lung, kidney, breast, bladder, ovary.
+  - 1,25-dihydroxyvitamin D: lymphoma.
 - Also a thiazide, milk-alkali syndrome, too much vitamin D or A, granulomatous disease, acute kidney injury, immobility with cancer or Paget disease, hyperthyroidism, adrenal insufficiency.
 
-**Clues**
+**Clues to the cause of the high calcium**
 
 - **Exam:** acute confusion, creatinine 3, calcium 11.5 and a low PTH: look for **multiple myeloma**, not tertiary hyperparathyroidism (2024).
 - A low PTH makes cancer the first thing to look for, also in known primary hyperparathyroidism.
@@ -226,16 +240,20 @@ About 80% have no symptoms. An older patient may have fatigue, **proximal weakne
 
 **Any one of these is enough to consider surgery (exam)**
 
-- calcium >1 mg/dL above upper limit, or symptoms
-- the patient's wish, knowing risks and benefits
-- T-score below −2.5 at any site, the radius too, or a vertebral fracture
-- creatinine clearance <60 mL/min, urine calcium >400 mg in 24 hours, or a stone or nephrocalcinosis on imaging, even silent
+- Calcium >1 mg/dL above upper limit
+- Symptoms
+- The patient's wish, knowing risks and benefits
+- T-score below −2.5 at any site, the radius too
+- A vertebral fracture
+- Creatinine clearance <60 mL/min
+- Urine calcium >400 mg in 24 hours
+- A stone or nephrocalcinosis on imaging, even silent
 
 **Now also:**
 
-- age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span>
-- a T-score of exactly −2.5
-- urine calcium >300 mg in men, >250 mg in women; Harrison also asks for raised stone risk
+- Age under 50 alone<span class="study-source-link"> (Fifth International Workshop, 2022)</span>
+- A T-score of exactly −2.5
+- Urine calcium >300 mg in men, >250 mg in women; Harrison also asks for raised stone risk
 
 **Not a reason:** a T-score of −2.1 (osteopenia), a high coronary calcium score, or Chvostek and Trousseau signs, which mean low calcium.
 
@@ -259,7 +277,9 @@ Measure 25-hydroxyvitamin D. The active 1,25 form is often normal even in severe
 
 **Now:** No cut-off is agreed. Healthy people need no routine test, and from age 75 daily vitamin D is suggested without one<span class="study-source-link"> (Endocrine Society, 2024)</span>. Test when there is a reason, such as low calcium.
 
-**At risk**
+When severe deficiency is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls. Of older people at home 40% to 50% have a deficiency.
+
+**At risk of vitamin D deficiency**
 
 - **Age:** the skin makes less, the kidney activates less, the gut responds less.
 - **Little sun:** home-bound and nursing-home patients. Also dark skin, a sunscreen above SPF 8, and life north of 40 degrees.
@@ -269,11 +289,13 @@ Measure 25-hydroxyvitamin D. The active 1,25 form is often normal even in severe
 
 Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 
-- calcium, phosphate, PTH, alkaline phosphatase
+- Calcium, phosphate, PTH, alkaline phosphatase
 - DXA, if not done
-- tissue transglutaminase antibodies (celiac)
+- Tissue transglutaminase antibodies (celiac)
 
-<span id="vitamin-d-treatment"></span>**Vitamin D dose**
+<span id="vitamin-d-treatment"></span>
+
+### Vitamin D dose
 
 - **Mild to moderate deficiency**, below 30 ng/mL, down to 15 to 20, usually without symptoms: D2 or D3 **800 to 1,000 IU daily**.
 - **Severe deficiency**, below 15, or below 20 at high risk of fractures or falls: D3 2,000 IU daily for 6 to 12 months. Or D2 50,000 IU **weekly** for 8 to 12 weeks, then D3 800 to 1,000 IU daily.
@@ -281,13 +303,11 @@ Below 20 ng/mL, with or at risk of osteoporosis or falls, check:
 - **Kidney disease stage 5:** the kidney activates too little. May need calcitriol: refer.
 - **Too much:** high calcium in the urine first, later in blood. Early toxicity above 90 ng/mL, severe above 150. Safe limit: D3 4,000 IU daily.
 
-When severe deficiency is chronic, with secondary hyperparathyroidism, it may bring cramps from low calcium, bone pain, fractures from osteomalacia, weak muscles and falls. Of older people at home 40% to 50% have a deficiency.
+Calcium should total **1,000 to 1,200 mg daily** with food (about 250 per dairy serving). <a href="?chapter=51s&amp;focus=full">Osteoporosis</a> has its own targets and warns against high single doses.
 
 ### Bone after menopause
 
 **After menopause** bone is lost fastest in the first 3 to 5 years. Ask a woman of 65 or older about a low-trauma fracture, her own or in the family, and about a height loss of 10 cm or more (exam). Now: image the spine from 4 cm (BHOF, 2022).
-
-Calcium should total **1,000 to 1,200 mg daily** with food (about 250 per dairy serving). <a href="?chapter=51s&amp;focus=full">Osteoporosis</a> has its own targets and warns against high single doses.
 
 <div hidden data-reader-metadata="part" data-part="Paget disease"></div>
 
@@ -297,7 +317,7 @@ In Paget disease bone is broken down too fast and then rebuilt without order, in
 
 Most patients have no symptoms: an X-ray taken for another reason, or a high alkaline phosphatase (ALP) alone, reveals it. About 40% have a **constant ache** in bone or joint, **worse at night** and with weight bearing. The bone is thick but weak: it breaks with minimal trauma, and weight-bearing long bones bow.
 
-It affects the pelvis (about 70%), lumbar spine and proximal femur (50%), skull (40%), and proximal tibia and humerus (30%), not typically the forearm. Skull disease can cause hearing loss or cranial-nerve compression, spinal disease stenosis.
+Paget disease affects the pelvis (about 70%), lumbar spine and proximal femur (50%), skull (40%), and proximal tibia and humerus (30%), not typically the forearm. Skull disease can cause hearing loss or cranial-nerve compression, spinal disease stenosis.
 
 With many affected bones, immobility can raise **calcium**. Low calcium is mainly a treatment risk.
 
@@ -314,10 +334,10 @@ New pain with new cortical destruction: think of **osteosarcoma** (rare) and ord
 ### Whom to treat for Paget disease
 
 - Bone or joint pain, headache, neurologic complications or heart failure.
-- Preoperative preparation before orthopedic surgery near affected bone.
+- Preoperative preparation before orthopedic surgery near affected bone (book and Harrison, against bleeding). The Paget guideline does not recommend it for that<span class="study-source-link"> (Ralston, 2019)</span>.
 - High calcium from immobility.
 
-**Exam:** Also active disease of skull, spine or weight-bearing bone even without symptoms.
+**Exam:** Also treat active disease of skull, spine or weight-bearing bone even without symptoms.
 
 **Now:** Harrison treats them too; the Paget guideline calls the benefit uncertain<span class="study-source-link"> (Ralston, 2019)</span>.
 
@@ -327,7 +347,8 @@ Mild, low-risk disease without symptoms needs no treatment.
 
 **Zoledronic acid 5 mg IV** infused over 15 to 20 minutes is the treatment of choice. In most patients, a single dose sustains remission for 5 to 6 years, sometimes longer.
 
-- **Before:** correct a low vitamin D or calcium. **Contraindicated:** low calcium, acute kidney injury, or creatinine clearance below 35 mL/min<span class="study-source-link"> (US Reclast label, 2026)</span>. Below 35, refer to a metabolic bone specialist.
+- **Before:** correct a low vitamin D or calcium.
+- **Contraindicated:** low calcium, acute kidney injury, or creatinine clearance below 35 mL/min<span class="study-source-link"> (US Reclast label, 2026)</span>. Below 35, refer to a metabolic bone specialist.
 - **After:** at least 500 mg elemental calcium twice a day for at least 10 days<span class="study-source-link"> (European Aclasta label, 2026)</span>. Acetaminophen before and a few days after may reduce flu-like symptoms. Osteonecrosis of the jaw is rare.
 - **Relapse:** pain returns and ALP rises: treat again. If only ALP rises, check vitamin D first: deficiency can raise it.
 - **Teriparatide** is contraindicated in Paget disease ([Osteoporosis](?chapter=51s&focus=full)).
@@ -335,19 +356,6 @@ Mild, low-risk disease without symptoms needs no treatment.
 <div hidden data-reader-metadata="part" data-part="Low testosterone"></div>
 
 ## Low testosterone: who gets treatment and who must not
-
-From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
-
-**Active prostate cancer**, metastatic included, and **active breast cancer** are contraindications: testosterone may stimulate the tumor. Anemia, depression and osteoporosis are not: they may improve.
-
-**Caution with:**
-
-- PSA above 4 ng/mL, or 3 if his father or brother had prostate cancer: urologist first<span class="study-source-link"> (Endocrine Society, 2018)</span>. Measure the PSA, and examine the prostate, only if he chose screening, under 70, with at least 10 years to live
-- abnormal rectal examination
-- hematocrit above 50%, thrombophilia, untreated sleep apnea
-- International Prostate Symptom Score (IPSS) above 19 (0 to 35 points; 20 or more is severe)
-- uncontrolled heart failure
-- myocardial infarction or stroke within 6 months
 
 ### Work-up of low testosterone
 
@@ -363,20 +371,41 @@ Diagnosis needs a symptom or sign (low libido, fatigue, low mood, muscle loss, l
 
 None of these is specific.
 
-Measure free testosterone by calculation or equilibrium dialysis. In older men it decides, because age, obesity and anticonvulsants change the binding protein. A normal total can hide a low free level. If only the total is low, do not treat or scan; in obesity advise exercise and weight loss.
+Measure free testosterone by calculation or equilibrium dialysis. In older men it decides, because age, obesity and anticonvulsants change the binding protein. A normal total can hide a low free level.
+
+If only the total is low, do not treat or scan; in obesity advise exercise and weight loss.
 
 Measure LH and FSH together with testosterone. Primary failure shows high gonadotropins. Low or inappropriately normal levels mean a central cause, sometimes reversible:
 
-- opioids, glucocorticoids, megestrol
-- obesity, malnutrition
-- high prolactin
-- chronic illness, organ failure
+- Opioids, glucocorticoids, megestrol
+- Obesity, malnutrition
+- High prolactin
+- Chronic illness, organ failure
 
 Consider treating these before or with testosterone. Stop a drug he no longer needs; an opioid for chronic pain often must stay.
 
+### Testosterone: who gets it, who must not
+
+From age 65, do not treat a low level routinely. Offer it for symptoms with clearly low mornings, after discussing risks<span class="study-source-link"> (Endocrine Society, 2018)</span>.
+
+**Active prostate cancer**, metastatic included, and **active breast cancer** are contraindications: testosterone may stimulate the tumor. Anemia, depression and osteoporosis are not: they may improve.
+
+**Caution with:**
+
+- PSA above 4 ng/mL, or 3 if his father or brother had prostate cancer: urologist first<span class="study-source-link"> (Endocrine Society, 2018)</span>. Measure the PSA, and examine the prostate, only if he chose screening, under 70, with at least 10 years to live
+- Abnormal rectal examination
+- Hematocrit above 50% (do not start above 48%)<span class="study-source-link"> (Endocrine Society, 2018)</span>, thrombophilia or an earlier venous clot<span class="study-source-link"> (STOPP, 2023)</span>, untreated sleep apnea
+- International Prostate Symptom Score (IPSS) above 19 (0 to 35 points; 20 or more is severe)
+- Uncontrolled heart failure
+- Myocardial infarction or stroke within 6 months: now do not start<span class="study-source-link"> (Endocrine Society, 2018)</span> (Harrison: 4 months)
+
 ### Benefit and harm of testosterone
 
-Sexual function and anemia improve moderately. Walking, mood and bone density improve slightly; **cognition does not**. Coronary plaque grew slightly, of unclear meaning, and the PSA rose. Testosterone, growth hormone and DHEA do not reverse aging. Sexual function, mood and hemoglobin improve within 3 months. Muscle strength and bone density take up to 12 months.
+Sexual function and anemia improve moderately. Walking, mood and bone density improve slightly; **cognition does not**. Sexual function, mood and hemoglobin improve within 3 months. Muscle strength and bone density take up to 12 months.
+
+Coronary plaque grew slightly, of unclear meaning, and the PSA rose. Any testosterone can enlarge the breasts (uncommon) or bring sleep apnea (rare).
+
+Testosterone, growth hormone and DHEA do not reverse aging.
 
 **Exam:** the long-term effect on myocardial infarction, stroke and fractures is unknown.
 
@@ -385,23 +414,23 @@ Sexual function and anemia improve moderately. Walking, mood and bone density im
 ### Testosterone preparations and follow-up
 
 - **Short-acting IM injection:** 150 to 200 mg every 2 weeks, or 75 to 100 mg every week. It causes more swings and erythrocytosis than gel or patch.
-- **Gel** can pass to women and children by contact. Any testosterone can enlarge the breasts (uncommon) or bring sleep apnea (rare).
+- **Gel** can pass to women and children by contact.
 - **Patches** often irritate the skin; then choose gel.
 - **Avoid** long-acting undecanoate and pellets: they cannot be withdrawn quickly.
 
-**Follow-up**
+**Follow-up on testosterone**
 
 | What | When, and then |
 |---|---|
 | **Symptoms** | At 3 to 12 months, then yearly.<br>Stop by 6 months if no benefit despite proper use and a normal level. Look for another cause. |
-| **Hematocrit** | Before, at 3 to 6 months, yearly.<br>Above 54%, reduce the dose, or stop until normal and restart lower. Look for sleep apnea and lung disease. |
-| **PSA** | Only if he chose screening, under 70, with at least 10 years to live: before, at 3 to 12 months, then as usual.<br>Otherwise neither PSA nor a rectal examination to look for cancer. |
+| **Hematocrit** | Before, at 3 to 6 months, yearly.<br>Above 54%, the book reduces the dose or stops. Now stop until it is below 50%, then restart lower<span class="study-source-link"> (Harrison; Endocrine Society, 2018)</span>. Look for sleep apnea and lung disease. |
+| **PSA** | Only if he chose screening, under 70, with at least 10 years to live: before, at 3 to 12 months, then as usual.<br>Otherwise neither PSA nor a rectal examination to look for cancer (book).<br>Harrison does both from age 55, before treatment and at 3 to 6 months. |
 
 **Stop and refer to the urologist** with any of these:
 
-- confirmed PSA above 4 ng/mL
-- rise over 1.4 ng/mL within 12 months of treatment
-- nodule or induration
+- Confirmed PSA above 4 ng/mL
+- Rise over 1.4 ng/mL within 12 months of treatment
+- Nodule or induration
 - IPSS above 19
 
 <div hidden data-reader-metadata="part" data-part="Pituitary"></div>
@@ -418,12 +447,12 @@ Moderate to severe primary hypothyroidism or kidney impairment may raise it too.
 
 After menopause a high prolactin does no known harm by itself. Prolactin suppresses LH and FSH, so in a man testosterone falls. Milk from the breast is very rare in men and after menopause.
 
-**What each level means**
+**What each prolactin level means**
 
 | Prolactin (ng/mL) | Think of, and do |
 |---|---|
 | **Mild: 20 to 50** | A drug, hypothyroidism or sampling stress.<br>Repeat after 15 min sitting, check TSH and drugs.<br>The drug may go on: lowering prolactin rarely helps. |
-| **Modest: 50 to 250** | A prolactinoma or several causes.<br>Endocrinologist: other pituitary hormones and imaging, before testosterone or cabergoline. |
+| **Modest: 50 to 250** | A prolactinoma or several causes (book); more often a drug, and risperidone alone can pass 200 (Harrison).<br>Endocrinologist: other pituitary hormones and imaging, before testosterone or cabergoline. |
 | **Severe: above 250** | Nearly always a large prolactinoma.<br>Endocrinologist: imaging and other pituitary hormones. |
 
 After a mild rise, refer a man with low testosterone whose LH and FSH are not high: look for another cause.
@@ -436,9 +465,11 @@ From age 65, testosterone may be given when high prolactin lowers it. It does no
 
 ### Pituitary incidentaloma
 
-Generally refer every one, even a cyst. If solid, at least look for Cushing syndrome and acromegaly and measure prolactin. Imaging finds one in 10% to 20% of people. Most solid ones are harmless adenomas that make no hormone, most cysts are remnants (Rathke cleft cysts).
+Imaging finds one in 10% to 20% of people. Most solid ones are harmless adenomas that make no hormone, most cysts are remnants (Rathke cleft cysts).
 
-Any **macroincidentaloma 1 cm or larger**, solid or cystic, also needs testosterone, LH, FSH, free T4, TSH, morning cortisol, and MRI every 1 to 2 years.
+Generally refer every one, even a cyst. If solid, at least look for Cushing syndrome and acromegaly and measure prolactin.
+
+Any **macroincidentaloma 1 cm or larger**, solid or cystic, also needs testosterone, LH, FSH, free T4, TSH, morning cortisol, and MRI every 1 to 2 years. The Endocrine Society<span class="study-source-link"> (2011)</span> repeats the MRI at 6 months, then yearly for 3 years, and tests the visual fields if the mass touches the optic nerves or chiasm.
 
 ### Hypopituitarism
 
@@ -449,7 +480,7 @@ Suspect it with an adenoma over 1 cm, head radiation or severe head injury. A no
 - Low free T4 with normal TSH is central hypothyroidism.
 - After menopause LH and FSH should be high. Premenopausal values mean failure.
 
-Check cortisol above all: low cortisol can kill. It needs hydrocortisone, an alert bracelet and the sick-day rules above. Growth hormone generally does not help.
+Check cortisol above all: low cortisol can kill. It needs hydrocortisone, an alert bracelet and the sick-day rules above (Daily dose, and sick days). Growth hormone generally does not help.
 
 <div hidden data-reader-metadata="part" data-part="Water and salt"></div>
 
@@ -457,7 +488,9 @@ Check cortisol above all: low cortisol can kill. It needs hydrocortisone, an ale
 
 ### Water balance in old age
 
-**Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly** (2020). ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
+**Exam:** with age **aldosterone is low and the kidney answers antidiuretic hormone (ADH) poorly** (2020).
+
+ADH itself rises. Thirst is weaker, so he dries out and his sodium may rise. Immobile or demented patients are at extra risk: they cannot reach water or drink less.
 
 ### Low sodium
 
@@ -469,9 +502,11 @@ A sodium as low as 130 mmol/L usually gives no complaint, yet goes with falls, f
 
 ### Much urine
 
-**More urine at night than by day** is nocturnal polyuria: although ADH as a whole rises with age, at night it falls short, above all in dementia. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
+**More urine at night than by day** is nocturnal polyuria: although ADH as a whole rises with age, at night it falls short, above all in dementia. The Beers list<span class="study-source-link"> (2023)</span> avoids desmopressin for it. On desmopressin, follow the sodium ([who may get it](?chapter=38s&focus=full)).
 
-**Large volumes by day as well** suggest diabetes insipidus. Its central form is now called arginine vasopressin deficiency. Refer every such patient to the endocrinologist. Do not restrict fluid before the cause is known. In the other form, arginine vasopressin resistance (nephrogenic), the kidney does not answer the hormone.
+**Large volumes by day as well** suggest diabetes insipidus. Its central form is now called arginine vasopressin deficiency. In the other form, arginine vasopressin resistance (nephrogenic), the kidney does not answer the hormone.
+
+Refer every such patient to the endocrinologist. Do not restrict fluid before the cause is known.
 
 ### High potassium, or low
 
@@ -502,20 +537,20 @@ Primary aldosteronism and low magnesium **lower** potassium. Low magnesium must 
 |---|---|---|
 | Adrenal crisis in a steroid user | Unexplained shock: hydrocortisone 100 mg IV or IM at once, then 200 mg over 24 hours. | <span class="study-source-link"><a href="?chapter=97#p1532">Ch. 97, p. 1532</a>, Harrison 22e, p. 3069</span> · <span class="exam-chip">2022</span> |
 | Corticotropin (ACTH) stimulation test | A peak below 500 nmol/L (18.1 µg/dL) at 30 or 60 minutes indicates adrenal insufficiency. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Daily hydrocortisone replacement | 15 to 20 mg a day: 20 mg once, or 15 mg in the morning and 5 mg at lunch.<br>Avoid late afternoon and evening. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023</span> |
-| Fever on hydrocortisone replacement | **Exam:** triple the daily dose (60 mg) for 3 days.<br>**Now:** double (40 mg a day) is usually enough.<br>Vomiting or no oral intake: 100 mg intramuscularly. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a>, <a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2023</span> |
+| Daily hydrocortisone replacement | 15 to 20 mg a day: 20 mg once, or 15 mg in the morning and 5 mg at lunch.<br>Harrison and the Endocrine Society<span class="study-source-link"> (2016)</span>: always 2 or 3 doses.<br>Avoid late afternoon and evening. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a></span> · <span class="exam-chip">2023</span> |
+| Fever on hydrocortisone replacement | **Exam:** triple the daily dose (60 mg) for 3 days.<br>**Now:** double (40 mg a day) is usually enough. Above 39 °C the Endocrine Society<span class="study-source-link"> (2016)</span> still triples it.<br>Vomiting or no oral intake: 100 mg intramuscularly. | <span class="study-source-link"><a href="?chapter=97#p1531">p. 1531</a>, <a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2023</span> |
 | Sick days on long-term steroids | **Exam:** more during a fever, but no routine increase above prednisone 10 mg daily or dexamethasone 1 mg daily.<br>**Now, minor illness:** if the patient takes less than 10 mg of prednisone daily, raise the daily total to 10 mg.<br>**Major stress:** admission for infection or surgery under general or regional anesthesia calls for parenteral cover. At prednisone 50 mg daily or hydrocortisone 200 mg daily or more, a further increase is usually unnecessary. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a>, ESE/Endocrine Society, 2024</span> · <span class="exam-chip">2026</span> |
-| Steroid dose above the normal | Prednisone of only 5 mg a day is already too much for many older patients.<br>After more than 1 month, taper over days to months. | <span class="study-source-link">p. 1530, p. 1532</span> · <span class="exam-chip">2026, 2025</span> |
+| Steroid dose above the normal, and how to stop it | Prednisone of only 5 mg a day is already too much for many older patients.<br>After more than 1 month, taper over days to months. | <span class="study-source-link">p. 1530, p. 1532</span> · <span class="exam-chip">2026, 2025</span> |
 | Adrenal incidentaloma on CT | Below 10 Hounsfield units excludes malignancy and pheochromocytoma.<br>Above 4 cm, malignancy is more likely.<br>**Now:** a homogeneous mass of 10 units or less on CT without contrast needs no further imaging, whatever its size. | <span class="study-source-link"><a href="?chapter=97#p1532">p. 1532</a>, ESE/ENSAT, 2023</span> |
-| Primary aldosteronism: when to test | Three or more drugs, or spontaneous hypokalemia.<br>Stop spironolactone 4 weeks before.<br>Now: screen every adult with hypertension. | <span class="study-source-link"><a href="?chapter=97#p1532">pp. 1532</a>, <a href="?chapter=97#p1533">1533</a>, Endocrine Society, 2025</span> |
+| Primary aldosteronism: when to test | Three or more drugs, or spontaneous hypokalemia.<br>Stop spironolactone 4 weeks before; Harrison: eplerenone too, both at least 4 to 6 weeks.<br>Now: screen every adult with hypertension. | <span class="study-source-link"><a href="?chapter=97#p1532">pp. 1532</a>, <a href="?chapter=97#p1533">1533</a>, Endocrine Society, 2025</span> |
 
 ### High calcium
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | High calcium: read the PTH | Low parathyroid hormone (PTH): look for malignancy, such as multiple myeloma.<br>High PTH with renal failure: tertiary hyperparathyroidism. | <span class="study-source-link"><a href="?chapter=97#p1538">p. 1538</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Parathyroid surgery: urine and stones | Urine calcium above 400 mg in 24 hours, or kidney stones.<br>Now: above 300 mg in men or 250 mg in women. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2025, 2024</span> |
-| Parathyroid surgery: bone and blood | T-score below −2.5 or a vertebral fracture. Osteopenia does not count.<br>Calcium over 1 mg/dL above normal, or creatinine clearance below 60 mL/min. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2024</span> |
+| Parathyroid surgery: kidney, urine and stones | A creatinine clearance below 60 mL/min.<br>Any kidney stones.<br>Urine calcium above 400 mg in 24 hours. Now: above 300 mg in men or 250 mg in women. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2025, 2024</span> |
+| Parathyroid surgery: bone and blood | T-score below −2.5 or a vertebral fracture. Osteopenia does not count.<br>Calcium over 1 mg/dL above normal. | <span class="study-source-link"><a href="?chapter=97#p1539">p. 1539</a></span> · <span class="exam-chip">2024</span> |
 
 Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormone (PTH) is high or low.
 
@@ -523,6 +558,11 @@ Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormo
 
 ### Vitamin D
 
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Vitamin D deficiency | **Exam:** below 30 ng/mL (75 nmol/L) in an older patient.<br>**Now:** no cut-off is agreed. | <span class="study-source-link"><a href="?chapter=97#p1526">p. 1526</a></span> |
+| Vitamin D dose | Mild to moderate deficiency: D2 or D3 800 to 1,000 IU daily.<br>Severe, below 15 ng/mL, or below 20 at high risk of fractures or falls: D3 2,000 IU daily for 6 to 12 months. Or D2 50,000 IU weekly for 8 to 12 weeks, then D3 800 to 1,000 IU daily.<br>The osteoporosis chapter<span class="study-source-link"> (Chapter 51)</span> loads with 50,000 IU only from 12 ng/mL (30 nmol/L) down. | <span class="study-source-link"><a href="?chapter=97#p1540">p. 1540</a></span> |
+| Too much vitamin D | Safe limit: D3 4,000 IU daily.<br>Early toxicity above 90 ng/mL, severe above 150. | <span class="study-source-link"><a href="?chapter=97#p1540">p. 1540</a></span> |
 
 ### Paget disease
 
@@ -535,8 +575,8 @@ Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormo
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Diagnosing male hypogonadism | Symptoms plus a low morning testosterone on at least two occasions. | <span class="study-source-link"><a href="?chapter=97#p1533">p. 1533</a></span> |
-| When testosterone is forbidden | Active prostate or breast cancer.<br>Caution: PSA above 4.0 ng/mL, hematocrit above 50, myocardial infarction or stroke within 6 months. | <span class="study-source-link"><a href="?chapter=97#p1534">p. 1534</a></span> · <span class="exam-chip">2025</span> |
-| Follow-up on testosterone | Check the hematocrit after 3 to 6 months. Above 54%, reduce the dose or stop.<br>Stop after 6 months without benefit.<br>From age 70, no PSA monitoring. | <span class="study-source-link"><a href="?chapter=97#p1535">p. 1535</a>, <a href="?chapter=97#p1536">p. 1536</a></span> |
+| When testosterone is forbidden, and when only caution | Active prostate or breast cancer.<br>Caution: PSA above 4.0 ng/mL, hematocrit above 50, myocardial infarction or stroke within 6 months.<br>**Now:** do not start in any of these; with a high PSA, the urologist first<span class="study-source-link"> (Endocrine Society, 2018; Harrison)</span>. | <span class="study-source-link"><a href="?chapter=97#p1534">p. 1534</a></span> · <span class="exam-chip">2025</span> |
+| Follow-up on testosterone | Check the hematocrit after 3 to 6 months. Above 54%, reduce the dose or stop. Now: stop until below 50%, then restart lower (Harrison).<br>Stop after 6 months without benefit.<br>From age 70, no PSA monitoring. Harrison checks it from age 55. | <span class="study-source-link"><a href="?chapter=97#p1535">p. 1535</a>, <a href="?chapter=97#p1536">p. 1536</a></span> |
 
 ### Pituitary
 
@@ -548,7 +588,7 @@ Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormo
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Water balance in old age | Antidiuretic hormone (ADH) rises with age.<br>The kidney's response to it may be impaired.<br>Thirst is weaker. | <span class="study-source-link">p. 1529, p. 1530</span> · <span class="exam-chip">2020</span> |
+| Water balance in old age | Aldosterone is low with age.<br>Antidiuretic hormone (ADH) rises with age.<br>The kidney's response to it may be impaired.<br>Thirst is weaker. | <span class="study-source-link">p. 1529, p. 1530</span> · <span class="exam-chip">2020</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=97#p1525">Hazzard pp. 1525–1542</a>; <a href="?chapter=97#book-table-97-3">Table 97-3</a>; <a href="?chapter=97#book-table-97-7">Table 97-7</a>; <a href="?chapter=97#book-table-97-9">Table 97-9</a>; <a href="?chapter=97#book-table-97-10">Table 97-10</a>; <a href="?chapter=82#p1271">Ch. 82, p. 1271</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0dd3353be9d7e981544cb1cf,mcq-474c586de9e8dcfbda4ad496,mcq-f4c9254576a742f22bfe7d34,mcq-755606bb446afd8eb85ee844,mcq-22e94436a9815853eed097a3,mcq-f37f1403dad31e7fe082843a,mcq-f7f1da57f641c281b8dd1d40,mcq-d0fbd7b7469793665d39657d,mcq-dda6ac411f9ab187b0ed6d34,mcq-cbefe6f6ea86d7a584e4cf49,mcq-d12eab8258f56c4efbb24244,mcq-76624b03e2c62f9093ab0142,mcq-d7379922f12176eafcb6759f,mcq-bbadbe9e5282d5e1d70af0eb,mcq-0f379d4cc1e8545a79a292fb">Asked 15x · 2026, 2025, 2024, 2023, 2022, 2020</a></p>
@@ -556,7 +596,9 @@ Table 97-9 (p. 1538): causes of high calcium, split by whether parathyroid hormo
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>אי־ספיקה אדרנלית בבית ובחדר המיון.</strong> המכון האנדוקריני באיכילוב מדגיש שצריך לתרגל עם המטופל העלאה זמנית של מינון הסטרואיד במחלה חריפה. בדרך כלל מדובר בהכפלה או בשילוש של המנה הקבועה לפי התוכנית האישית. בהקאות חוזרות, באובדן הכרה או בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה.</p>
+<p><strong>אי־ספיקה אדרנלית בבית ובחדר המיון.</strong> המכון האנדוקריני באיכילוב מדגיש שצריך לתרגל עם המטופל העלאה זמנית של מינון הסטרואיד במחלה חריפה. בדרך כלל מדובר בהכפלה או בשילוש של המנה הקבועה לפי התוכנית האישית.
+
+בהקאות חוזרות או באובדן הכרה מזריקים מיד 100 מ"ג הידרוקורטיזון, לשריר או לווריד<span class="study-source-link"> (ESE/Endocrine Society, 2024)</span>. בניתוח נדרש כיסוי דרך הווריד. כרטיס סטרואידים או צמיד זיהוי מאפשרים לצוות המטפל לזהות את הצורך גם כשהמטופל מתקשה למסור את ההיסטוריה.</p>
 <p><strong>לאחר כריתת יותרת התריס.</strong> בדף ההדרכה של מחלקת אף־אוזן־גרון בוולפסון מוסבר שנימול עלול להצביע על ירידת סידן לאחר הניתוח. הצוות עשוי להורות על טיפול בסידן. בבית מבצעים בדיקת דם למעקב אחר רמת הסידן בקופת החולים ומביאים את התוצאה לביקורת. נפיחות בצוואר או דימום לאחר הניתוח מצריכים פנייה לחדר מיון.</p>
 <p class="section-sources">מקורות: <a href="https://www.tasmc.org.il/health/endocrinology/adrenal-insufficiency/">איכילוב, אי ספיקה אדרנלית, 1.1.2025</a> · <a href="https://www.gov.il/BlobFolder/generalpage/explanatory-pages/he/%D7%9C%D7%A7%D7%A8%D7%90%D7%AA%20%D7%95%D7%90%D7%97%D7%A8%D7%99%20%D7%A0%D7%99%D7%AA%D7%95%D7%97%20%D7%A9%D7%9C%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1%20%D7%90%D7%95%20%D7%91%D7%9C%D7%95%D7%98%D7%AA%20%D7%99%D7%95%D7%AA%D7%A8%D7%AA%20%D7%94%D7%AA%D7%A8%D7%99%D7%A1.pdf">המרכז הרפואי וולפסון, לקראת ואחרי ניתוח של בלוטת התריס או בלוטת יותרת התריס</a>.</p>
 </div>

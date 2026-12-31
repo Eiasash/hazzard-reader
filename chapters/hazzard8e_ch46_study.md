@@ -6,15 +6,25 @@ Identify pressure damage early and **relieve mechanical load first**. Stage, art
 
 <div hidden data-reader-metadata="part" data-part="Basics"></div>
 
+## What a pressure injury is
+
+A pressure injury is localized damage to the skin and soft tissue, usually over a bony prominence or under a medical device. It is caused by intense or prolonged pressure, alone or with shear. A heavy abdominal fold resting on the thigh can cause one too.
+
+**Shear** is the pull of the surface when the patient slides: it stretches the tissue and displaces the vessels.
+
+<p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard p. 679</a>, <a href="?chapter=46#p681">681</a></p>
+
 ## Where pressure injuries arise, how often, and why
 
-The commonest sites are the **sacrum and heels**, then the ischial tuberosities, trochanters and lateral malleoli. Pressure injuries are seen in 9% to 22% of nursing-home residents and 5% to 32% of hospital patients. About 70% occur after age 65.
+The commonest sites are the **sacrum and heels**, then the ischial tuberosities, trochanters and lateral malleoli.
+
+Pressure injuries are seen in 9% to 22% of nursing-home residents and 5% to 32% of hospital patients. About 70% occur after age 65.
 
 **Septicemia** from the injury is the most severe complication, with **48%** mortality. In nursing homes, mortality is **64%** when the injury does not heal within 6 months, against **11%** when it does.
 
-Ischemic muscle is more sensitive to deformation than skin, so irreversible damage can lie under intact skin. When blood returns, oxygen free radicals injure the endothelium.
+Ischemic muscle is more sensitive to deformation than skin, so irreversible damage can lie under intact skin. In whole muscle, **2 hours** of strong deformation (strain above 50%) did irreversible damage. The swelling of the injured tissue can come 2 to 7 days before the skin breaks down.
 
-In whole muscle, **2 hours** of strong deformation (strain above 50%) did irreversible damage. The swelling can come 2 to 7 days before the skin breaks down.
+When blood returns, oxygen free radicals injure the endothelium.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–681</a></p>
 
@@ -22,22 +32,22 @@ In whole muscle, **2 hours** of strong deformation (strain above 50%) did irreve
 
 **Severely restricted mobility** is the most important risk factor, and a necessary condition.
 
-**A lower score means more risk**
+**What adds risk**
+
+- Age over 75
+- In intensive care: sepsis, surgery of 8 hours or more, or long vasopressor treatment
+- Lost sensation: diabetic neuropathy, spinal cord injury or sedation
+- Diabetes or vascular disease
+- Malnutrition or severe obesity (malnutrition or weight loss: a fourfold risk)
+- Anemia, although the data are inconclusive
+- Any previous pressure injury: a deep scar has only **40%** of normal strength
+
+**A lower score means more risk: the Braden and Norton scales**
 
 | Scale | What it rates | Range |
 |---|---|---|
 | **Braden** | Sensory perception, moisture, activity, mobility, nutrition, and friction with shear | 6 to 23.<br>At risk: **18 or less**. |
 | **Norton** | Physical condition, mental condition, activity, mobility and incontinence, with no laboratory value | 5 to 20.<br>At risk: **14 or less**. |
-
-**What adds risk**
-
-- age over 75
-- in intensive care: sepsis, surgery of 8 hours or more, or long vasopressor treatment
-- lost sensation: diabetic neuropathy, spinal cord injury or sedation
-- diabetes or vascular disease
-- malnutrition or severe obesity (malnutrition or weight loss: a fourfold risk)
-- anemia, although the data are inconclusive
-- any previous pressure injury: a deep scar has only **40%** of normal strength
 
 **Repeat the scale**
 
@@ -52,10 +62,6 @@ In whole muscle, **2 hours** of strong deformation (strain above 50%) did irreve
 <div hidden data-reader-metadata="part" data-part="Types"></div>
 
 ## Stages of pressure injury, and what looks similar
-
-A pressure injury is localized damage to the skin and soft tissue, usually over a bony prominence or under a medical device. It is caused by intense or prolonged pressure, alone or with shear. A heavy abdominal fold resting on the thigh can cause one too.
-
-**Shear** is the pull of the surface when the patient slides: it stretches the tissue and displaces the vessels.
 
 **Pressure injury stages (NPIAP 2016)**
 
@@ -77,18 +83,18 @@ In dark skin, compare temperature, firmness and sensation with the skin beside i
 **Not a pressure injury, so it gets no stage**
 
 - **Moisture damage:** many small open wounds on skin wet with urine. In a damp skin fold it is called intertriginous dermatitis.
-- **Adhesive injury (MARSI):** skin torn when tape or a dressing is removed.
+- **Adhesive injury (medical adhesive–related skin injury, MARSI):** skin torn when tape or a dressing is removed.
 - **Trauma:** skin tears, abrasions and burns.
 - **Chronic friction:** thick, often dark skin in patients who slide out of chairs.
 - **A hematoma or embolic disease:** it can imitate a deep tissue injury.
 
 **Mucous membrane pressure injuries** (from endotracheal tubes, nasogastric tubes or catheters) cannot be staged.
 
-**In Israel**, a stage 3 or 4 injury is one of the medical states that qualify a permanently dependent or mentally frail patient for [complex nursing](?chapter=laws#law-card-placement)<span class="study-source-link"> (circular 4/2010)</span>. The exam accepted an unstageable injury too.
-
 ![Figure 46-1: Stages of pressure injury (p. 687)](hazzard8e_ch46_figure46-1a.webp)
 
 ![Figure 46-1 (continued): Stages of pressure injury (p. 688)](hazzard8e_ch46_figure46-1b.webp)
+
+**In Israel**, a stage 3 or 4 injury is one of the medical states that qualify a permanently dependent or mentally frail patient for [complex nursing](?chapter=laws#law-card-placement)<span class="study-source-link"> (circular 4/2010)</span>. The exam accepted an unstageable injury too.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679</a>, <a href="?chapter=46#p681">681–682</a>, <a href="?chapter=46#p685">685–688</a>; Ham's 8e, pp. 348–349; NPIAP position statement on reverse staging, 2000; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-fb612354b8ab97a21a687655,mcq-fd5c824187f1c0a2dd0dfcf3">Asked 2x · 2022, 2020</a></p>
@@ -114,32 +120,34 @@ If he will not stay off his wound, consider a better mattress or an overlay, and
 
 ### Turning
 
-Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress. In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference. New pressure injuries occurred in 2.5%, 0.6% and 3.1%.
+Turn dependent patients every **2 to 3 hours**, depending on the patient and the mattress.
+
+In a trial in nursing home residents on high-density foam, turning every 2, 3 or 4 hours made no significant difference. New pressure injuries occurred in 2.5%, 0.6% and 3.1%.
 
 Tilt them **30°** to the side, with the upper leg in front of the lower one and a pillow between the legs. In obesity 40° may be needed<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 
 The 30° is for the **body, not the bed**: keep the head of the bed as low as is safe, and raise it only briefly. Lift with a draw sheet, never drag. A patient with strong arms can use a trapeze bar.
 
-**With a wound**
+**With a wound: how to position him, by site**
 
 - **Any site:** in general, keep him off the wound.
 - **Sacrum:** turn the patient from side to side.
-- **Ischium:** use a high-immersion cushion, and seat him only a few hours at a time.
+- **Ischium:** keep him off it, on his sides; he should not sit on the wound<span class="study-source-link"> (Wound Healing Society, 2023)</span>. Hazzard's compromise if he will not stay in bed: a high-immersion cushion, a few hours at a time.
 - **Trochanter, with contractures:** lay him on the side, below 90°, with wedges, and protect knees and ankles.
 
 ### Heels
 
-**No wound:** float the heels completely off the bed with a pillow under the calves or a heel device, always in arterial disease. If he kicks the pillow away, use a heel boot.
+**No wound:** float the heels completely off the bed, always in arterial disease. **Now:** first with a heel device, and with a pillow under the whole calf if there is none or it does not suit him<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>. If he kicks the pillow away, use a heel boot. Heel protectors reduce friction only, not pressure.
 
-**A heel wound:** use a **heel off-loading device**, not pillows, because they collapse. If none fits, put a foam dressing on the heel.
-
-Heel protectors reduce friction only, not pressure.
+**A heel wound:** the heel must be free of the bed. Use a **heel off-loading device**. Hazzard says not pillows, because they collapse, and a foam dressing on the heel if no device fits. The dressing alone does not take the weight off: then lift the heel clear with pillows under the whole calf<span class="study-source-link"> (International Pressure Injury Guideline, 2026; Ham's)</span>.
 
 ### Chair
 
 Sitting is allowed, but reposition him every hour. Teach those who can to shift their weight every **15 minutes**.
 
-Prevent sliding with a footrest and the hips at **90°**. **Exam:** physical restraint was a wrong choice. If he slides and can stand, stand him up and seat him again.
+Prevent sliding with a footrest and the hips at **90°**. **Exam:** physical restraint was a wrong choice.
+
+If he slides and can stand, stand him up and seat him again.
 
 A patient who cannot shift his weight should at first sit out of bed for **at most 2 hours at a time**, on a pressure-redistributing cushion. The same holds after surgery, on arrival in rehabilitation and after a long illness. Never use a ring cushion<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>.
 
@@ -148,9 +156,11 @@ A patient who cannot shift his weight should at first sit out of bed for **at mo
 
 ## Nutrition for healing
 
-**Healing nutrition:** Give **30 to 35 kcal/kg** and **1.3 to 1.5 g/kg of protein** a day, by mouth if possible. This significantly improves healing. **Exam:** 90 g of protein a day for 60 kg was credited.
+**Healing nutrition:** Give **30 to 35 kcal/kg** and **1.3 to 1.5 g/kg of protein** a day, by mouth if possible. This significantly improves healing. Check the kidneys first: in chronic kidney disease that may progress, not above 1.3 g/kg<span class="study-source-link"> (KDIGO, 2024)</span>. **Exam:** 90 g of protein a day for 60 kg was credited.
 
 > Current practice (not the book): Exam: give 30 to 35 kcal/kg daily to heal a pressure injury. Now: 25 to 30 kcal/kg daily is only a rough estimate, for when calorimetry is not available. <span class="study-source-link">— International Pressure Injury Guideline, 4th ed., 2026</span>
+
+**Never diagnose malnutrition from albumin or prealbumin alone**, because they reflect inflammation.
 
 First ask why he eats little: bad dentures, drugs, depression or eating alone. Relax a restricted diet if it lowers his intake.
 
@@ -162,16 +172,14 @@ Extra vitamins (A, C, E) or minerals (iron) are not proven to help without a def
 
 He may need extra fluid if he has fever, prolonged vomiting, heavy sweating or diarrhea, or if the wound drains heavily.
 
-**Never diagnose malnutrition from albumin or prealbumin alone**, because they reflect inflammation.
-
 **Tube feeding has not consistently improved healing.** It often brings more major complications than eating by mouth:
 
-- aspiration pneumonia
-- weight loss
-- tube displacement
-- death
+- Aspiration pneumonia
+- Weight loss
+- Tube displacement
+- Death
 
-It can also cause constipation, or [diarrhea](?chapter=47) that soils the wound. **Exam:** asked what is not a complication, every answer was accepted.
+Tube feeding can also cause constipation, or [diarrhea](?chapter=47) that soils the wound. **Exam:** asked what is not a complication of tube feeding, every answer was accepted.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p692">Hazzard p. 692</a>, <a href="?chapter=87#p1359">Ch. 87 p. 1359</a>; International Pressure Injury Guideline, 4th ed., 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-06bc1c4a093014e7bcb4f943,mcq-45749d681803996f9d8c2392,mcq-4b4070c930367032e194dba4">Asked 5x · 2025, 2024, 2022, 2020</a></p>
@@ -186,19 +194,19 @@ The ABI (ankle-brachial index) is the highest systolic pressure at the ankle div
 
 **Wet, boggy eschar** needs surgical debridement, even on a heel.
 
+When healing is not possible, as in multiorgan failure or at the end of life, do not debride repeatedly. You may still debride for odor or trapped pus.
+
 **Methods of debridement**
 
 | Method | How, and for which wound | Why, or the trap |
 |---|---|---|
-| **Surgical** | Extensive necrosis, sepsis, spreading cellulitis<br>Active infection with pus<br>Infected bone<br>Undermining or tunnels of unknown extent | It is the fastest.<br>Relative contraindications: anticoagulants and bleeding disorders. |
+| **Surgical** | With a scalpel, scissors or other sharp instruments, for:<br>Extensive necrosis, sepsis, spreading cellulitis<br>Active infection with pus<br>Infected bone<br>Undermining or tunnels of unknown extent | It is the fastest.<br>Relative contraindications: anticoagulants and bleeding disorders. |
 | **Autolytic** | A moist occlusive dressing, for limited necrosis. | The patient's own macrophages and enzymes do the work. It is the slowest.<br>**Contraindicated in untreated infection**, extensive necrosis, large wounds with undermining or sinus tracts, compromised immunity and severe malnutrition. |
-| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection. Iodine and silver inhibit it<span class="study-source-link"> (collagenase label)</span>. Hazzard prints the silver sentence the other way round: nanocrystalline silver can be inhibited when used in combination with collagenase, whereas iodine inhibits the activity of collagenase. |
+| **Enzymatic** | Collagenase, for slough. | It is too slow in acute infection.<br>Iodine and silver inhibit it<span class="study-source-link"> (collagenase label)</span>.<br>Hazzard prints the silver sentence the other way round: nanocrystalline silver can be inhibited when used in combination with collagenase, whereas iodine inhibits the activity of collagenase. |
 | **Mechanical** | A monofilament pad, for slough. | **Avoid wet-to-dry gauze**, which hurts and strips viable tissue. |
 | **Maggot therapy** | Disinfected larvae. | They completely debride more wounds than standard debridement.<br>In controlled studies 80% against 48%. |
 
-<div hidden data-study-aid="Five debridement methods" data-reader-metadata="study-aid"></div>
-
-When healing is not possible, as in multiorgan failure or at the end of life, do not debride repeatedly. You may still debride for odor or trapped pus.
+<div hidden data-study-aid="Debridement: when to cut, when to leave the eschar" data-reader-metadata="study-aid"></div>
 
 Figure 46-2: photographs of epithelium, granulation, slough and eschar. Granulation is red and grainy, slough is yellow.
 
@@ -209,19 +217,21 @@ Figure 46-2: photographs of epithelium, granulation, slough and eschar. Granulat
 
 ## Cleaning the wound and choosing the dressing
 
-**Exam:** To clean a red, granulating wound, **normal saline** was credited, not 10% Polydin. Povidone-iodine was toxic to fibroblasts in the laboratory, and hydrogen peroxide is not for open wounds. A wound with much debris may get dilute povidone-iodine for **10 to 15 minutes**.
+**Exam:** To clean a red, granulating wound, **normal saline** was credited, not 10% Polydin.
 
-For a dirty or colonized wound Hazzard also lists, for the same 10 to 15 minutes:
-
-- hypochlorous acid
-- 0.25% Dakin's solution (sodium hypochlorite)
-- polyhexamethylene biguanide (PHMB) or octenidine
+Povidone-iodine was toxic to fibroblasts in the laboratory, and hydrogen peroxide is not for open wounds.
 
 On a clean, healing wound do not use povidone-iodine, hypochlorite, hydrogen peroxide or acetic acid.
 
+A wound with much debris may get dilute povidone-iodine for **10 to 15 minutes**. For a dirty or colonized wound Hazzard also lists, for the same 10 to 15 minutes:
+
+- Hypochlorous acid
+- 0.25% Dakin's solution (sodium hypochlorite)
+- Polyhexamethylene biguanide (PHMB) or octenidine
+
 Rinsing at low pressure (4 to 15 psi), for example with a needle and syringe, lifts slough and fibrin.
 
-**Now:** Avoid antiseptics, because they destroy granulation tissue. Tap water will do. No cleanser is proven better<span class="study-source-link"> (Wound Healing Society, 2023)</span>.
+**Now:** For routine cleaning avoid antiseptics, because they destroy granulation tissue. Tap water will do. No cleanser is proven better. Against biofilm an antiseptic does have a place<span class="study-source-link"> (Wound Healing Society, 2023)</span>.
 
 **Dressings by exudate**
 
@@ -230,7 +240,7 @@ Rinsing at low pressure (4 to 15 psi), for example with a needle and syringe, li
 | Dry, or little fluid | **Hydrogel** | Harrison: it moistens and absorbs nothing.<br>Hazzard: for low to moderate fluid.<br>It needs a second dressing or tape on top. |
 | Minimal fluid, shallow | Transparent film | The wound stays visible.<br>It absorbs nothing, so the edge can macerate. |
 | Little fluid, yellow slough | Enzymatic alginogel (Flaminal Hydro)<br>Polymeric membrane foam (PolyMem) | Hydro is for slight to moderate fluid, Forte for heavier (maker's page). |
-| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>Take care in diabetes, infection and immunosuppression. |
+| Low to moderate fluid | **Hydrocolloid** | It sticks by itself and suits stage 2.<br>**Not on a wound that may be infected** (Ham's); Hazzard: only under close watch.<br>Take care in diabetes and immunosuppression. |
 | Moderate to heavy fluid | **Foam** | It absorbs without sticking to the wound. |
 | Moderate to heavy, with cavity | **Alginate** | It fills pockets and stops bleeding.<br>**Not on a wound with little fluid.**<br>It needs a second dressing on top. |
 | Moderate to heavy, flat | **Hydrofiber** pad | It absorbs and stops bleeding too.<br>It needs a second dressing on top. |
@@ -257,7 +267,7 @@ Diagnose wound infection by **tissue biopsy**, the gold standard. If not feasibl
 
 Give **systemic antibiotics** only for sepsis, **spreading cellulitis** or osteomyelitis. **Do not wait for fever**: older patients may have none<span class="study-source-link"> (IDSA, 2009)</span>.
 
-If you suspect bacteremia, **start broad** while cultures are pending, against gram-negative rods, gram-positive cocci and anaerobes. **Exam:** cellulitis without fever also got broad cover. Cefazolin alone (too narrow) and drugs matched to the swab were wrong.
+If you suspect bacteremia, **start broad** while cultures are pending, against gram-negative rods, gram-positive cocci and anaerobes. **Exam:** cellulitis without fever also got broad cover, and drugs matched to the swab were wrong.
 
 **Which antibiotic, by the organism you suspect**
 
@@ -266,7 +276,7 @@ If you suspect bacteremia, **start broad** while cultures are pending, against g
 | **Streptococci, or staphylococci sensitive to methicillin** | By mouth: cephalexin, cefadroxil, dicloxacillin or clindamycin |
 | **MRSA** | By mouth: clindamycin, trimethoprim-sulfamethoxazole, or amoxicillin together with doxycycline.<br>Vancomycin may be needed. |
 | **Anaerobes** | Metronidazole, a carbapenem or a β-lactamase inhibitor |
-| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above. |
+| **Organism not known, intravenous** | Cefazolin, ceftriaxone or clindamycin.<br>If you suspect bacteremia, broader, as above.<br>**Exam:** for fever, redness and more drainage from a stage 4 injury, cefazolin alone was wrong (too narrow). Broad cover was right, and also for cellulitis without fever. |
 
 **Necrotizing infection** needs urgent surgical debridement plus broad intravenous cover.
 
@@ -276,9 +286,11 @@ Debridement brings bacteria into the blood for a short time in as many as **50%*
 
 ### Osteomyelitis under the wound
 
-**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is palpable or visible bone. **Exam:** pain, warmth, 6 weeks without healing and bone destroyed on CT called for a bone culture. There was no fever or leukocytosis.
+**Osteomyelitis** is found in **32%** of stage 4 wounds. The strongest clue is palpable or visible bone.
 
-An X-ray can suggest it. MRI and **bone biopsy** confirm it. Most infections have several organisms: *S. aureus*, Enterobacteriaceae and anaerobes.
+An X-ray can suggest it (Hazzard); Ham's says that it does not help under a pressure injury, because new bone made by the pressure looks the same. MRI and **bone biopsy** confirm it. Most infections have several organisms: *S. aureus*, Enterobacteriaceae and anaerobes.
+
+**Exam:** pain, warmth, 6 weeks without healing and bone destroyed on CT called for a bone culture. There was no fever or leukocytosis.
 
 1. Take bone for culture.
 2. Start broad intravenous antibiotics, then narrow them by the culture.
@@ -286,14 +298,12 @@ An X-ray can suggest it. MRI and **bone biopsy** confirm it. Most infections hav
 
 ### Biofilm
 
-**Biofilm** cannot be seen, and it resists antibiotics. Suspect it in every chronic wound.
-
-It re-forms, so repeat the debridement and slow it with cadexomer iodine, honey, silver or polyhexamethylene biguanide (PHMB) dressings. Topical mupirocin works against MRSA.
+**Biofilm** cannot be seen, and it resists antibiotics. Suspect it in every chronic wound. It re-forms, so repeat the debridement and slow it with cadexomer iodine, honey, silver or polyhexamethylene biguanide (PHMB) dressings. Topical mupirocin works against MRSA.
 
 <p class="section-sources">Sources: <a href="?chapter=46#p680">Hazzard p. 680</a>; <a href="?chapter=46#p689">Hazzard pp. 689–690</a>, <a href="?chapter=46#p694">694–695</a>, <a href="?chapter=46#p697">697</a>; Harrison 22e, p. 1175; Ham's 8e, p. 338; IDSA guideline on fever and infection in long-term care, 2009; Wound Healing Society pressure ulcer guidelines, 2023; ESC endocarditis guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3e85381471c86c4427c12e34,mcq-eb47440c5f32121d9311f418,mcq-f43f24aa5483c1c8750901a0">Asked 3x · 2024, 2021, 2020</a></p>
 
-## Added treatments for a wound that heals poorly
+## Added treatments and flap surgery for a wound that heals poorly
 
 In general, add these only when the wound is clean and not infected, and the patient is well fed with his other illnesses under control.
 
@@ -301,7 +311,7 @@ In general, add these only when the wound is clean and not infected, and the pat
 
 | Treatment | For which wound | The limit |
 |---|---|---|
-| Negative pressure | A debrided wound that failed standard moist care, with poor granulation or much fluid. | It works best at reducing wound volume.<br>**Exam:** wrong for an infected wound and for pain. |
+| Negative pressure | A debrided wound that failed standard moist care, with poor granulation or much fluid. | It works best at reducing wound volume.<br>**Exam:** wrong for an infected wound and for pain.<br>The exception: suction that also rinses with an antiseptic, after debridement<span class="study-source-link"> (Hazzard p. 696; Ham's 8e)</span>. |
 | Electrical stimulation | Stages 2 to 4. | The newer guideline only suggests it<span class="study-source-link"> (International Pressure Injury Guideline, 2026)</span>. |
 | Low-frequency ultrasound | A deep tissue injury that is still evolving. | Evidence is modest. |
 | Hyperbaric oxygen | Chronic refractory osteomyelitis, or a failing surgical flap. | Only an adjunct. |
@@ -316,15 +326,21 @@ Consider a flap when a full-thickness wound does not heal despite good nutrition
 
 ## Pain, odor and the end of life
 
-Keep the wound moist and covered to reduce pain. **Hydrogel** also cools it and does not stick. Charcoal is for odor. **Exam:** wrong for pain.
+### Pain
 
 **Ask about pain.** Of patients who can report it, 87% have pain at dressing changes and 84% at rest. Yet only 6% of those with pain receive any medicine for it.
 
-For severe pain, give opioids or NSAIDs **30 minutes before** a procedure and again after it. EMLA cream, tested in venous ulcers, goes on before debridement. Topical morphine (diamorphine) in a hydrogel is another option.
+Keep the wound moist and covered to reduce pain. **Hydrogel** also cools it and does not stick. Charcoal is for odor. **Exam:** charcoal was wrong for pain.
+
+For severe pain, give opioids or NSAIDs **30 minutes before** a procedure and again after it (Hazzard). Ham's counts NSAIDs among the drugs that delay wound healing. EMLA cream, tested in venous ulcers, goes on before debridement. Topical morphine (diamorphine) in a hydrogel is another option.
+
+### Odor
+
+Treat odor with **topical metronidazole** placed into the wound. **Exam:** at the end of life topical metronidazole was credited, and surgical debridement was wrong.
+
+### At the end of life
 
 In **palliative care** the goal is comfort, not healing. Choose highly absorptive dressings, which need changing less often.
-
-Treat odor with **topical metronidazole** placed into the wound. **Exam:** at the end of life this was credited, and surgical debridement was wrong.
 
 Keep the good mattress, but turn him less often if turning is a burden. If turning hurts, analgesia **30 to 40 minutes before** it may help. If the prognosis is poor, stop supplements that add discomfort.
 
@@ -335,6 +351,7 @@ Keep the good mattress, but turn him less often if turning is a burden. If turni
 
 ## Preventing a pressure injury: skin, incontinence, devices, surgery
 
+- Mattress, turning, heels and chair come first: see **Take the pressure off**, under Treatment.
 - Inspect the skin daily. **Never massage reddened skin**: it can impair perfusion.
 - In incontinence, use prompted voiding, or check and change if he does not respond. Cleanse gently and use barrier ointments.
 - Dry skin: wash it with warm water and a gentle cleanser, then moisturize.
@@ -349,7 +366,7 @@ Track wounds weekly. A healing wound gets smaller and drier, with less necrotic 
 
 **Reconsider the plan if no healing signs appear within 2 weeks** (revise immediately if worsening). Within 60 days, **75%** of stage 2 injuries heal, but only **17%** of stage 3 or 4.
 
-The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, exudate and tissue type. The Bates-Jensen tool rates 13 features from 1 to 5. The Bates-Jensen total runs from **13 to 65**, and higher is worse.
+The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, exudate and tissue type.
 
 **The PUSH score, 0 to 17 points: a falling score means healing**
 
@@ -359,11 +376,15 @@ The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, ex
 | Exudate | None 0, light 1, moderate 2, heavy 3 |
 | Tissue | Closed 0, epithelium 1, granulation 2, slough 3, necrosis 4 |
 
+The Bates-Jensen tool rates 13 features from 1 to 5. The Bates-Jensen total runs from **13 to 65**, and higher is worse.
+
 <p class="section-sources">Sources: <a href="?chapter=46#p689">Hazzard pp. 689–690</a>, <a href="?chapter=46#p695">695–697</a>; International Pressure Injury Guideline, 4th ed., 2026</p>
 
 ## Book quirks
 
-- Oral supplements are cited as lowering incidence 25% yet the same page says no studies show lower rates. Hydrogels are listed as absorbent, but Harrison calls them nonabsorbent. Nanocrystalline silver "can be inhibited" with collagenase<span class="study-source-link"> (p. 696)</span>, whereas Ham's says silver can inactivate enzymatic debriding agents.
+- Oral supplements are cited as lowering incidence 25% yet the same page says no studies show lower rates.
+- Hydrogels are listed as absorbent, but Harrison calls them nonabsorbent.
+- Nanocrystalline silver "can be inhibited" with collagenase<span class="study-source-link"> (p. 696)</span>, whereas Ham's says silver can inactivate enzymatic debriding agents.
 
 ## Key numbers
 
@@ -371,14 +392,15 @@ The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, ex
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Mortality with a pressure injury | Bacteremia from the injury: 48%.<br>In nursing homes, 64% when it does not heal within 6 months, against 11% when it does. | <span class="study-source-link"><a href="?chapter=46#p680">p. 680</a></span> |
+| Mortality with a pressure injury | Bacteremia (septicemia) from the injury: 48%.<br>In nursing homes, 64% when it does not heal within 6 months, against 11% when it does. | <span class="study-source-link"><a href="?chapter=46#p680">p. 680</a></span> |
+| Risk scales: a lower score means more risk | Braden: 6 to 23. At risk: 18 or less.<br>Norton: 5 to 20. At risk: 14 or less. | <span class="study-source-link">AHRQ toolkit, 2014</span> · <span class="exam-chip">2020</span> |
 | Strength of the scar | 40% of the tensile strength of native tissue. | <span class="study-source-link"><a href="?chapter=46#p682">p. 682</a>, <a href="?chapter=46#p685">p. 685</a>, <a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p695">p. 695</a></span> |
 
 ### Types
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Deep tissue injury | It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> |
+| Deep tissue injury | Deep red, maroon or purple skin, intact or not, or a blood-filled blister.<br>It shows 48 to 72 hours after the pressure. | <span class="study-source-link"><a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2020</span> |
 
 ### Treatment
 
@@ -386,8 +408,8 @@ The Pressure Ulcer Scale for Healing (PUSH) scores the wound by surface area, ex
 |---|---|---|
 | Turning in bed | Every 2 to 3 hours. Tilt 30° to the side.<br>Keep the head of the bed as low as is safe. | <span class="study-source-link"><a href="?chapter=46#p683">p. 683</a>, <a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Sitting in a chair | Reposition every hour. Shift weight every 15 minutes.<br>Keep the hips at 90°. | <span class="study-source-link"><a href="?chapter=46#p684">p. 684</a>, <a href="?chapter=46#p685">p. 685</a></span> |
-| Protein and energy for pressure injury healing | 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein a day. Now 25 to 30 kcal/kg, only as a rough estimate when calorimetry is not available.<br>A formula with arginine, zinc and antioxidants helps when given for more than 4 weeks. | <span class="study-source-link"><a href="?chapter=46#p692">p. 692</a></span> · <span class="exam-chip">2025, 2024, 2022, 2020</span> |
-| Dressing by the fluid of the wound | Dry or little: hydrogel. It eases the pain.<br>Low to moderate: hydrocolloid (Hazzard: also hydrogel).<br>Moderate to heavy: foam, hydrofiber; alginate for a cavity. In the exam foam also for little. | <span class="study-source-link"><a href="?chapter=46#p693">p. 693</a>, <a href="?chapter=46#p694">p. 694</a></span> · <span class="exam-chip">2026, 2025, 2024, 2022</span> |
+| Protein and energy for pressure injury healing | 30 to 35 kcal/kg and 1.3 to 1.5 g/kg of protein a day.<br>Now 25 to 30 kcal/kg, only as a rough estimate when calorimetry is not available.<br>A formula with arginine, zinc and antioxidants helps when given for more than 4 weeks. | <span class="study-source-link"><a href="?chapter=46#p692">p. 692</a></span> · <span class="exam-chip">2025, 2024, 2022, 2020</span> |
+| Dressing by the fluid of the wound | Dry or little: hydrogel. It eases the pain.<br>Low to moderate: hydrocolloid (Hazzard: also hydrogel).<br>Moderate to heavy: foam, hydrofiber; alginate for a cavity.<br>In the exam foam also for little. | <span class="study-source-link"><a href="?chapter=46#p693">p. 693</a>, <a href="?chapter=46#p694">p. 694</a></span> · <span class="exam-chip">2026, 2025, 2024, 2022</span> |
 | Moist dressings | Moist wounds re-epithelialize up to 40% faster than wounds left open to air.<br>Change hydrocolloids and foams every 3 to 5 days. | <span class="study-source-link"><a href="?chapter=46#p693">p. 693</a></span> |
 | Osteomyelitis under the wound | It is found in 32% of stage 4 injuries.<br>Bone that can be felt points to it. Confirm with magnetic resonance imaging (MRI) and a bone biopsy. | <span class="study-source-link"><a href="?chapter=46#p695">p. 695</a></span> · <span class="exam-chip">2024</span> |
 | Analgesia before a painful procedure | 30 minutes before it.<br>In palliative care, 30 to 40 minutes before turning. | <span class="study-source-link"><a href="?chapter=46#p697">p. 697</a></span> |
@@ -408,7 +430,8 @@ Table 46-2: which dressing for which wound<span class="study-source-link"> (pp. 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Healing | No sign of it within 2 weeks: reconsider the treatment.<br>Within 60 days 75% of stage 2 injuries heal, but only 17% of stage 3 or 4.<br>PUSH 0 to 17, Bates-Jensen 13 to 65: lower is better. | <span class="study-source-link"><a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p680">p. 680</a></span> |
+| Healing | No sign of it within 2 weeks: reconsider the treatment.<br>Within 60 days 75% of stage 2 injuries heal, but only 17% of stage 3 or 4. | <span class="study-source-link"><a href="?chapter=46#p689">p. 689</a>, <a href="?chapter=46#p680">p. 680</a></span> |
+| Scores of healing | PUSH (surface, exudate, tissue) 0 to 17, Bates-Jensen (13 features) 13 to 65: lower is better. | <span class="study-source-link"><a href="?chapter=46#p689">p. 689</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=46#p679">Hazzard pp. 679–698</a>; <a href="?chapter=laws#law-card-placement">Israel MoH Circular 4/2010 &amp; Procedure 0.2.1</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f2767b550997768d287f7738,mcq-4bd44c1b63181235607f0841,mcq-57e9758f76f4b86d937420c0,mcq-62e56f371adcced9c24300a2,mcq-c42934955cd7ee9c0f7b5a69,mcq-bda874582d05d3ff86418724,mcq-ea02383bbc4243f1efda6af0,mcq-90d840a5077cb2840fbdba04,mcq-38a0f8377b35636e2cfe5319,mcq-dc7ff82449b55e43a32f82c6,mcq-92095288eae48f2eb7420b46,mcq-5e44f7b9b75a76f17420c999,mcq-06bc1c4a093014e7bcb4f943,mcq-beb6eeb9a6b97998b481179e,mcq-86d32add6a699a7f5fa6ff43,mcq-3e85381471c86c4427c12e34,mcq-db33e5272b5446975d8f55e1,mcq-d62027de720f4bc81315d771,mcq-fb612354b8ab97a21a687655,mcq-fd9d0f637d71d1ae1ad4cae6,mcq-45749d681803996f9d8c2392,mcq-c2f3239eca775e444df39c25,mcq-eb47440c5f32121d9311f418,mcq-f0cf190da9e686f97d19c9b9,mcq-985fc997b31032490b29395b,mcq-4b4070c930367032e194dba4,mcq-fd5c824187f1c0a2dd0dfcf3,mcq-f43f24aa5483c1c8750901a0">Asked 28x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -496,7 +519,7 @@ Drawing B of this figure shows a patient lying flat, not sitting as its printed 
 | --- | --- | --- |
 | **Venous leg ulcer (VLU)** | Distal third of the lower leg (mid-calf to just below ankle); irregular shape with well-defined borders, blistering edema, venous dermatitis, corona phlebectatica, atrophie blanche, lipodermatosclerosis, or inverted champagne-bottle leg | Evaluate with **distal pulses**, **ABI**, and color-flow **duplex ultrasound**;<br>treat with lifelong **compression** at the highest tolerated pressure<br>(light 14–17, moderate 18–24, high 23–35, extra-high up to 60 mm Hg; commonly contraindicated at **ABI <0.8**, or **<0.9** in many RCTs)<br>plus **hypochlorous acid** cleansing and dressings<br>(a Cochrane review found **sucralfate** and **silver dressings** improved healing probability) |
 | **Arterial ulcer** | Toes, dorsum, and anterior/lateral sides of the foot; "punched-out" circular, well-demarcated borders with pale, non-granulating or necrotic base, dry gangrene, cool hairless shiny skin, and thickened/lost toenails | **ABI 1.0–1.4** normal, **<0.9** suggests PAD, **>1.4** indicates stiff arteries (in diabetes, use **toe-brachial index <0.70**);<br>5-year mortality reaches **55%**;<br>**prompt revascularization** is the only curative therapy, and **any debridement is contraindicated** without arterial inflow |
-| **Diabetic foot ulcer (DFU)** | Plantar weight-bearing surfaces starting as thick calluses (rarely posterior heel, which favors pressure); circular ulcer on deformed or **Charcot foot** (especially **medial navicular** and **inferior cuboid**) | Affects **~15%** of people with diabetes (**14%–24%** require amputation);<br>strongest predictor is a **prior DFU** (recurrence up to **44%**);<br>prevent with daily mirror foot checks (or family inspection if retinopathy limits vision), podiatric nail care, and tracing the standing foot under the shoe outline (shoes are often ≥1 size too small) |
+| **Diabetic foot ulcer (DFU)** | Plantar weight-bearing surfaces starting as thick calluses (rarely posterior heel, which favors pressure).<br>Circular ulcer on deformed or **Charcot foot** (especially **medial navicular** and **inferior cuboid**). | Occurs in **about 34%** of people with diabetes in their lifetime<span class="study-source-link"> (Harrison; 19% to 34%, ACC/AHA 2024)</span>. Ham's says **~15%**, without a time span. **14%–24%** of patients with an ulcer lose the foot to amputation.<br>Strongest predictor is a **prior DFU** (recurrence up to **44%**).<br>Prevent with daily mirror foot checks (or daily inspection by family or staff if retinopathy limits vision).<br>Podiatrists trim the nails.<br>Trace the standing foot on paper, then the shoe over it: shoes are often at least one size too small. |
 
 **Wagner classification of diabetic foot ulcers**
 
@@ -632,7 +655,7 @@ Drawing B of this figure shows a patient lying flat, not sitting as its printed 
 
 </div>
 
-## Israeli context
+## Israeli context: reporting a wound, and complex nursing
 
 **אומדן ודיווח (חוזר 153/2019, נוהל 2.3.13):** אומדן סיכון באשפוז תוך **12 שעות** (Braden/Waterlow/Norton), בדיקת עור יומית בסיכון, תיעוד שבועי ו**דיווח ללשכת הבריאות על כל פצע מעל דרגה 2**. הדיווח חל על בית חולים גריאטרי (נוהל 2.3.13).
 

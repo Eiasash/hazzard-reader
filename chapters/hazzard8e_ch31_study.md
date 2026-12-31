@@ -10,20 +10,22 @@ Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared
 
 **Dysphagia** is difficulty swallowing from impaired oral preparation or bolus transit to the esophagus and stomach. Presbyphagia describes normal age-related swallowing changes in healthy older adults without inherent impairment. Acute illness or certain medications can push a vulnerable adult from presbyphagia to overt dysphagia. Distinguishing dysphagia, presbyphagia, and globus prevents misdiagnosis and overtreatment.
 
-Prevalence reaches **near 15%** in independent community-dwelling older adults. Rates exceed 40% in assisted living and nursing homes. Giving up oral eating often causes shame, anxiety, and depression. Dysphagia-specific quality of life (QOL) scales help monitor these burdens.
+Prevalence reaches **near 15%** in independent community-dwelling older adults. Rates exceed 40% in assisted living and nursing homes.
 
-Complications range from throat discomfort and choking-related social isolation to dehydration and malnutrition. Overt or silent aspiration can cause:
+Giving up oral eating often causes shame, anxiety, and depression. Dysphagia-specific quality of life (QOL) scales help monitor these burdens.
+
+Complications range from throat discomfort and choking-related social isolation to dehydration and malnutrition.
+
+### Aspiration, silent aspiration and pneumonia
+
+**Aspiration** means material enters the airway below the true vocal folds. Silent aspiration occurs when saliva, food, liquid, or medication crosses the folds without coughing or throat clearing. After stroke, silent aspiration occurs in up to one-third of patients with dysphagia.
+
+Overt or silent aspiration can cause:
 - Pneumonitis and pneumonia
 - Chronic lung disease exacerbations
 - Asphyxiation and death
 
-### Aspiration and clinical assessment
-
-**Aspiration** means material enters the airway below the true vocal folds. Silent aspiration occurs when saliva, food, liquid, or medication crosses the folds without coughing or throat clearing. After stroke, silent aspiration occurs in up to one-third of patients with dysphagia.
-
 Dysphagia affects 55% to 86% of older adults hospitalized for pneumonia. It independently predicts malnutrition, and pneumonia readmission in patients aged 70 or older discharged from an acute geriatric unit.
-
-Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluation of swallowing (FEES). It characterizes bolus flow, structural movement timing, and pressure generation. Clinicians monitor pulmonary injury alongside eating outcomes, though primary comorbidities often drive mortality. An interdisciplinary team enables early detection and combines compensatory with rehabilitative care.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
@@ -31,6 +33,14 @@ Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluatio
 ## How a normal swallow works
 
 Swallowing coordinates ingestion, speaking, and breathing across four regions: the oral cavity, pharynx, larynx, and esophagus. The first three form the **upper aerodigestive tract**, where precise timing alternates breathing and swallowing safely. Roughly 30 oral and pharyngeal muscle pairs and multiple nerves transform this tract. It converts from an airway (<a href="?chapter=31#book-figure-31-1">Figure 31-1</a>) into a food-propelling conduit (<a href="?chapter=31#book-figure-31-2">Figure 31-2</a>).
+
+**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
+
+```flow
+In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
+The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
+The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
+```
 
 **Normal swallowing phases across oral and pharyngeal subsystems**
 
@@ -47,14 +57,6 @@ The **upper esophageal sphincter (UES)** acts as a mechanical valve. In normal s
 - Hyolaryngeal traction force
 - Bolus pulsion force
 
-**Timeline — normal oropharyngeal swallowing phases (pp. 438, 440–441)**
-
-```flow
-In the mouth the lips and cheeks hold the food, saliva wets it, and a bolus forms -> The tongue pushes the bolus back to the pharynx
-The soft palate closes the nose, the constrictors push down, and the hyoid and larynx rise -> The airway closes at three levels: the aryepiglottic folds, the false vocal folds and the true vocal folds
-The upper esophageal sphincter relaxes and opens before the bolus arrives. The bolus reaches the esophagus within 2 seconds
-```
-
 ### Neural and muscular coordination
 
 Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-31-2">Table 31-2</a>). The cerebrum, midbrain, paired brainstem centers, and cranial nerve (CN) pathways coordinate it. A normal swallow takes 2 seconds or less. It engages chewing muscles and 26 pairs of striated pharyngeal and laryngeal muscles (<a href="?chapter=31#book-figure-31-5">Figure 31-5</a>).
@@ -63,7 +65,7 @@ Normal swallowing is a **patterned response** (<a href="?chapter=31#book-table-3
 
 <p class="section-sources">Sources: <a href="?chapter=31#p438">Hazzard pp. 438, 440–442</a></p>
 
-## Senescent swallowing and functional reserve
+## Presbyphagia: senescent swallowing and functional reserve
 
 Healthy aging narrows oropharyngeal functional reserve without causing overt dysphagia by itself. Stressors such as central nervous system (CNS)-altering medications, nasogastric (NG) tubes, tracheostomy, or frailty overwhelm this reserve. <a href="?chapter=31#book-figure-31-6">Figure 31-6</a> shows how **sarcopenia** and aging lead to presbyphagia. Presbyphagia combined with stroke or dementia raises the risk of dysphagia, with dehydration, malnutrition, pneumonia, and readmission.
 
@@ -73,21 +75,15 @@ Oral events may uncouple from the pharyngeal response (<a href="?chapter=31#book
 
 ### Functional reserve and central changes
 
-Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**. Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
+Maximal isometric tongue pressure declines with age. Submaximal peak swallowing pressure stays "young" in magnitude but takes longer to reach. The margin between these pressures represents **functional swallowing reserve**.
+
+Low-viscosity thin liquids like water and tea move too fast for slowed older physiology, raising aspiration risk.
 
 Centrally, slower swallowing correlates with **periventricular white-matter hyperintensities (PVHs)** along corticobulbar tracts, and cerebral atrophy may also contribute. Peripherally, facial, masticatory, and lingual muscles undergo age-related losses in strength and contraction speed. A slower yet coordinated swallow in healthy older adults may represent compensatory motor-unit recruitment rather than neurologic deterioration.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
 
 ## Causes of dysphagia and risk factors for aspiration
-
-### Age-related cofactors and aspiration risk factors
-
-Sarcopenia weakens swallowing muscles, and anterior and posterior isometric tongue pressures correlate with **handgrip strength** and jump power. Altered breathing-swallowing coupling increases swallowing during inspiration, raising airway entry when inhalation resumes. Both sarcopenia and worsening frailty predict dysphagia prevalence.
-
-Poor dentition, ill-fitting dentures, periodontal disease, and **xerostomia** impair bolus preparation. Salivary flow falls with age and xerostomia-inducing drugs, alongside lower secretory immunoglobulin A (IgA) and mucoglycoproteins. Dry mouth becomes noticeable once salivary flow drops by about 50%. Weak masticatory muscles, temporomandibular joint (TMJ) or laryngeal arthritis, jaw osteoporosis, and blunted oral sensation disrupt bolus formation.
-
-Major **aspiration risk factors** include delirium during feeding, impaired oropharyngeal sensation, feeding problems, mechanical ventilation, and feeding-tube placement. Even asymptomatic aging subtly alters lower esophageal sphincter (LES) function. Both gastroesophageal reflux across an incompetent LES and intraesophageal proximal reflux predispose older adults to micro- or macroaspiration.
 
 ### Neurologic, structural, and iatrogenic causes
 
@@ -105,9 +101,25 @@ Neurologic and neuromuscular conditions are the leading causes of dysphagia (<a 
 
 Between **50% and 75%** of patients with recent acute stroke develop eating and swallowing problems, driving malnutrition and pneumonia. Brainstem and bilateral hemispheric strokes predictably cause dysphagia. Unilateral hemispheric lesions can also contribute. In dementia, impaired self-feeding from table to mouth compounds pharyngeal dysfunction and precipitates pneumonia.
 
-**Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, renal failure, an immunocompromised status, and cachexia. Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
+**Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, renal failure, an immunocompromised status, and cachexia.
 
-Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling NG tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
+Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
+
+Iatrogenic triggers include drug-induced delirium, prolonged intubation, and indwelling nasogastric (NG) tubes. Surgery that can injure the recurrent laryngeal nerve, chemotherapy and radiotherapy are triggers too.
+
+### Age-related cofactors and aspiration risk factors
+
+Sarcopenia weakens swallowing muscles, and anterior and posterior isometric tongue pressures correlate with **handgrip strength** and jump power. Altered breathing-swallowing coupling increases swallowing during inspiration, raising airway entry when inhalation resumes. Both sarcopenia and worsening frailty predict dysphagia prevalence.
+
+Poor dentition, ill-fitting dentures, periodontal disease, and **xerostomia** impair bolus preparation. Salivary flow falls with xerostomia-inducing drugs. This chapter says it also falls with age, alongside lower secretory immunoglobulin A (IgA) and mucoglycoproteins. The chapter on the mouth<span class="study-source-link"> (p. 457)</span> says that in healthy old age amount and composition stay the same.
+
+Dry mouth becomes noticeable once salivary flow drops by about 50%. Weak masticatory muscles, temporomandibular joint (TMJ) or laryngeal arthritis, jaw osteoporosis, and blunted oral sensation disrupt bolus formation.
+
+Major **aspiration risk factors** include delirium during feeding, impaired oropharyngeal sensation, feeding problems, mechanical ventilation, and feeding-tube placement. Feeding a delirious patient "may be disastrous."
+
+Even asymptomatic aging subtly alters lower esophageal sphincter (LES) function. Both gastroesophageal reflux across an incompetent LES and intraesophageal proximal reflux predispose older adults to micro- or macroaspiration.
+
+Hiatal hernias are more frequent with age. **A hiatal hernia raises the risk of aspiration after surgery**, and a weaker LES adds to it<span class="study-source-link"> (<a href="?chapter=27#p376">Ch. 27, p. 376</a>)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-5ca3f594502cdce2347b4070">Asked 3x · 2026, 2025, 2023</a></p>
@@ -134,7 +146,7 @@ Taking pills lying down or with too little water can cause pill esophagitis. Com
 
 <div hidden data-reader-metadata="part" data-part="Types"></div>
 
-## Myasthenia gravis: fatigable chewing and diplopia
+## Myasthenia gravis: fatigable chewing and diplopia, which antibody first
 
 <a href="?chapter=31#book-table-31-3">Table 31-3</a> lists **myasthenia gravis (MG)** among neurologic causes of dysphagia. Fatigable jaw weakness while chewing tough foods such as meat suggests a neuromuscular junction (NMJ) disorder. Accompanying signs include ptosis, diplopia, nasal dysarthria, dysphagia, and proximal limb weakness.
 
@@ -148,7 +160,7 @@ Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassa
 | :--- | :--- | :--- |
 | **Anti-AChR** | ~85% generalized; 50% ocular | First-line radioimmunoassay |
 | **Anti-MuSK** | ~40% of AChR-negative generalized (10% overall) | Check if AChR-negative |
-| **Anti-LRP4** | 1%–3% overall (~2% of AChR-negative generalized) | Check if AChR-negative |
+| **Anti-LRP4** | 1%–3% overall (~2% of AChR-negative generalized) | Only when AChR and MuSK are negative and the picture and the nerve tests are clear for myasthenia |
 
 ## Myasthenia gravis: nerve tests, imaging and mimics
 
@@ -158,14 +170,18 @@ An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid
 
 Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
 
-Several autoimmune disorders mimic MG bulbar or ocular weakness. So do Lambert-Eaton syndrome, hyperthyroidism, botulism, an intracranial mass, oculopharyngeal dystrophy, mitochondrial myopathy, and drug-induced or congenital myasthenia<span class="study-source-link"> (Harrison 22e, p. 3627)</span>. Targeted serology and cerebrospinal fluid testing help exclude them:
+Several autoimmune disorders mimic MG bulbar or ocular weakness. Targeted serology and cerebrospinal fluid testing help exclude them:
 - Miller Fisher syndrome (anti-GQ1b immunoglobulin G [IgG] in >90%)
 - Multiple sclerosis (oligoclonal bands in >90%)
 - Anti-N-methyl-D-aspartate (NMDA) receptor encephalitis
 
+So do (mimic MG) Lambert-Eaton syndrome, hyperthyroidism, botulism, an intracranial mass, oculopharyngeal dystrophy, mitochondrial myopathy, and drug-induced or congenital myasthenia<span class="study-source-link"> (Harrison 22e, p. 3627)</span>.
+
 ## Zenker diverticulum and achalasia
 
 Two esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration.
+
+### Achalasia: botulinum toxin, dilation or nitrates
 
 Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
 
@@ -188,9 +204,9 @@ Cognitive or communication deficits often mask dysphagia. Clinicians must screen
 | Warning domain | Key clinical signs |
 | :--- | :--- |
 | **Alertness & cognition** | Stupor, sedation, delirium, sundowning, dementia, agitation, playing with food, inappropriate bite size, talking while swallowing |
-| **Approach to food** | Avoiding social meals or foods of a certain consistency, special preparation of food, leaving food, prolonged meals with pauses or frequent wash downs, compensatory head movements, laborious chewing, repetitive swallowing, choking, coughing or throat clearing |
+| **Approach to food** | Avoiding social meals or foods of a certain consistency, special preparation of food, leaving food<br>prolonged meals with pauses or frequent wash downs, compensatory head movements, laborious chewing<br>repetitive swallowing, choking, coughing or throat clearing |
 | **Oropharyngeal function** | Dysarthria, wet or hoarse voice, facial asymmetry, abnormal reflexes, dystonia, dyskinesias, fasciculations, drooling, food pocketing |
-| **Patient complaints** | Trouble initiating swallows, throat or chest sticking, food or acid regurgitation, secretion intolerance, unexplained weight loss, postmeal dyspnea, odynophagia, tracheostomy leakage |
+| **Patient complaints** | Trouble initiating swallows, throat or chest sticking, odynophagia<br>food or acid regurgitation, secretion intolerance, tracheostomy leakage<br>unexplained weight loss, postmeal dyspnea |
 
 Symptom timing, location, and bolus consistency localize the **swallowing failure** (<a href="?chapter=31#book-table-31-6">Table 31-6</a>). Patterns distinguish oral, pharyngeal, and esophageal causes.
 
@@ -209,15 +225,21 @@ Symptom timing, location, and bolus consistency localize the **swallowing failur
 
 ## Swallow screening, the team, and assessment scales
 
-Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**.
+In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>.
 
-In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
+In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
 
 In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
 
 **Test him when he is awake and attentive.** An inattentive patient gives the poorest result, and he may aspirate during the test.
 
-Bedside screening risks false negatives and cannot define swallowing pathophysiology or optimal therapy. Because patients rarely volunteer symptoms, ask targeted questions using trigger words: **swallowing**, chewing, moving food, coughing, and choking. Core interdisciplinary teams pair an SLP with a dietitian, social worker, and physician or nurse practitioner. Together they perform examination, education, and advance-directive review.
+Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**.
+
+Bedside screening risks false negatives and cannot define swallowing pathophysiology or optimal therapy.
+
+Because patients rarely volunteer symptoms, ask targeted questions using trigger words: **swallowing, chewing, moving food, coughing, and choking**.
+
+Core interdisciplinary teams pair an SLP with a dietitian, social worker, and physician or nurse practitioner. Together they perform examination, education, and advance-directive review. Clinicians monitor pulmonary injury alongside eating outcomes, though primary comorbidities often drive mortality. An interdisciplinary team enables early detection and combines compensatory with rehabilitative care.
 
 Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) assess five clinical domains. They span dietary intake, patient-reported symptoms, screening, instrumental scoring, and global severity.
 
@@ -233,8 +255,6 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 
 **How to read swallowing assessment scales (Table 31-1)**
 
-- **Intake & global severity (1–7 scales):** **FOIS** scores oral diet from **1** (tube-dependent) to **7** (unrestricted oral); **ASHA NOMS FCM** and **DOSS** also use 7-point global severity scales.
-- **Screening vs symptoms:** **EAT-10** (10 items) captures patient-reported symptoms, while **90 mL WST** and **Yale Swallow Protocol** screen at bedside (TOR-BSST for stroke).
 - **Instrumental grading & caveat:** **PAS**, **MBSImP** (17 components), **DIGEST**, and **Yale Residue** (FEES) define pathophysiology; bedside screening alone risks false negatives and cannot replace instrumental studies.
 - **Memory hook:** **FOIS** climbs from **F**eeding tube (1) to **F**ull oral diet (7); **PAS** = how far the bolus **Passes** into the airway; **EAT-10** = **10** things he tells you.
 
@@ -242,7 +262,9 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 
 ## Bedside and instrumental swallowing assessment
 
-The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-table-31-7">Table 31-7</a>). A clinical bedside examination comes first, followed by an instrumental study when needed. Bedside findings such as increased secretions or a wet voice only raise suspicion of aspiration. Absence of cough does not exclude silent aspiration, so instrumental assessment is often necessary to rule out aspiration and define biomechanics.
+The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-table-31-7">Table 31-7</a>). A clinical bedside examination comes first, followed by an instrumental study when needed. Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluation of swallowing (FEES). It characterizes bolus flow, structural movement timing, and pressure generation.
+
+Bedside findings such as increased secretions or a wet voice only raise suspicion of aspiration. Absence of cough does not exclude silent aspiration, so instrumental assessment is often necessary to rule out aspiration and define biomechanics.
 
 **Components of the bedside clinical swallowing evaluation**
 
@@ -257,8 +279,8 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 
 | Instrumental study | Strengths & clinical utility | Limitations & risks |
 | :--- | :--- | :--- |
-| **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia; records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose);<br>radiology setting can distract confused patients;<br>barium lacks real-food taste and smell |
-| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients;<br>repeatable; uses real food and liquid;<br>supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction; uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
+| **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia;<br>records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose);<br>radiology setting can distract confused patients;<br>barium lacks real-food taste and smell |
+| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients;<br>repeatable; uses real food and liquid;<br>supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction;<br>uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
 
 **Algorithm — bedside and instrumental dysphagia evaluation (pp. 448–449)**
 
@@ -276,7 +298,9 @@ Treat the mechanism that you found, with postures, a changed diet and exercises
 
 ## Treatment: compensation, diet modification, and rehabilitation
 
-Adherence to thickened liquids and swallowing exercises is often poor due to limited insight, misaligned goals, or inadequate education. Patient-reported scales (SWAL-QOL, EAT-10, SSQ, MDADI) help tailor care to patient priorities. **Compensatory** management modifies bolus flow, diet, posture, or equipment without altering biology. Rehabilitative therapy improves muscle or neural function, and both approaches may be combined.
+**Compensatory** management modifies bolus flow, diet, posture, or equipment without altering biology. Rehabilitative therapy improves muscle or neural function, and both approaches may be combined.
+
+Adherence to thickened liquids and swallowing exercises is often poor due to limited insight, misaligned goals, or inadequate education. Patient-reported scales (SWAL-QOL, EAT-10, SSQ, MDADI) help tailor care to patient priorities.
 
 ### Compensatory postures, pacing, and adaptive equipment
 
@@ -286,7 +310,8 @@ Adherence to thickened liquids and swallowing exercises is often poor due to lim
 | **Hemiparesis** | Turn the head toward the weaker (hemiparetic) side to close it off and route food down the stronger channel; place food on the stronger side |
 | **Oral-pharyngeal uncoupling** | Use a **45-degree chin tuck** to slow bolus transit until pharyngeal airway protection initiates |
 | **Fatigue & pacing** | Eat slowly when rested; use small teaspoon-sized bites (unless diminished sensation requires a larger bolus to trigger swallowing); do not mix solids and liquids in one mouthful, but alternate them |
-| **Dry particles & head tilt** | Use sauces or gravies for bolus cohesion; use cut-out cups or straws to prevent backward neck extension |
+| **Dry particles** | Use sauces or gravies for bolus cohesion |
+| **Backward head tilt** | use cut-out cups or straws to prevent backward neck extension |
 
 Speech-language pathologists recommend adaptive equipment, while occupational therapists assist with procurement. Every compensatory posture should be verified individually.
 
@@ -294,14 +319,16 @@ Speech-language pathologists recommend adaptive equipment, while occupational th
 
 **Diet modification** is the most common compensatory intervention. Older adults aspirate thin liquids (water, tea, coffee) most easily. Routine liquid thickening is widespread in nursing homes despite a possibly large impact on quality of life and an absence of efficacy data. Pureed or cohesive soft diets and added sauces reduce dry particles while the dietitian protects nutrition and hydration.
 
-The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommends texture-modified, enriched foods for dysphagic older adults at malnutrition risk. Clinicians should monitor intake and hydration closely whenever thickened liquids are prescribed. Two landmark randomized trials enrolled patients aged 50 or older with Parkinson disease or dementia. These trials distinguish immediate imaging results from 3-month clinical outcomes.
+The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommends texture-modified, enriched foods for dysphagic older adults at malnutrition risk. Clinicians should monitor intake and hydration closely whenever thickened liquids are prescribed.
+
+Two landmark randomized trials enrolled patients aged 50 or older with Parkinson disease or dementia. These trials distinguish immediate imaging results from 3-month clinical outcomes.
 
 **Chin-down posture versus thickened liquids trial outcomes**
 
 | Trial (population) | Key comparison & results | Clinical takeaway |
 | :--- | :--- | :--- |
 | **Immediate videofluoroscopy** (n = 711, aged 50–95) | Aspiration eliminated most often by honey-thick liquids, then nectar-thick, then chin-down posture; severe dementia responded least | Patients preferred chin-down posture, closely followed by nectar-thick liquids |
-| **3-month pneumonia outcomes** (n = 515, aged ≥50) | Pneumonia **9.8%** chin-down vs **11.6%** thickened liquids (hazard ratio [HR] 0.84, 95% confidence interval [CI] 0.49–1.45, P = 0.53); honey-thick **15.0%** vs nectar-thick **8.4%** (P = 0.083) | No untreated control; neither proved pneumonia prevention; thickened liquids increased dehydration (**6% vs 2%**), urinary tract infection (**6% vs 3%**), and fever (**4% vs 2%**) |
+| **3-month pneumonia outcomes** (n = 515, aged ≥50) | Pneumonia **9.8%** chin-down vs **11.6%** thickened liquids (hazard ratio [HR] 0.84, 95% confidence interval [CI] 0.49–1.45, P = 0.53);<br>honey-thick **15.0%** vs nectar-thick **8.4%** (P = 0.083) | No untreated control; neither proved pneumonia prevention;<br>thickened liquids increased dehydration (**6% vs 2%**), urinary tract infection (**6% vs 3%**), and fever (**4% vs 2%**) |
 
 In Israel, write the texture as a level (0–7) of the International Dysphagia Diet Standardisation Initiative (**IDDSI**), not as "nectar-thick" or "honey-thick"<span class="study-source-link"> (Ministry of Health, 2021; Cichero et al., 2017)</span>.
 
@@ -328,19 +355,25 @@ Deciding between oral feeding and enteral nutrition cannot rely solely on swallo
 | **Gastrostomy tube** | Cellulitis, fasciitis, bacteremia |
 | **Both routes** | Diarrhea, new or poorly healing pressure ulcers, and persistent aspiration risk (tube feeding is associated with more aspiration, mostly of oropharyngeal or gastric secretions rather than the feed) |
 
-There is **no evidence** that feeding tubes prolong survival in dementia with dysphagia, or that they improve nutrition, pain or quality of life in severe dementia<span class="study-source-link"> (Cochrane, 2021)</span>. Nor is there evidence that early placement improves functional recovery or length of stay in poststroke dysphagia. Careful hand feeding is the preferred alternative.
+There is **no evidence** that feeding tubes prolong survival in dementia with dysphagia, or that they improve nutrition, pain or quality of life in severe dementia<span class="study-source-link"> (Cochrane, 2021)</span>. There, careful hand feeding is the preferred alternative.
 
-### AGS Choosing Wisely and feeding tubes in advanced dementia: not from Hazzard
+**After a stroke it is different:** the book finds no evidence that early placement improves functional recovery or length of stay. But a patient who cannot swallow safely is fed by nasogastric tube, started within 7 days<span class="study-source-link"> (AHA/ASA, 2026)</span>, or within 24 hours of admission unless he had thrombolysis<span class="study-source-link"> (NICE, 2022)</span>.
+
+### Advanced dementia: hand feeding instead of feeding tubes (AGS Choosing Wisely, not from Hazzard)
 
 The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https://doi.org/10.1111/jgs.12226) advises oral assisted feeding over tubes in advanced dementia<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Its guidance states: "Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding." Food remains the preferred nutrient.
 
 Observational studies show **careful hand feeding** matches tube feeding for survival, aspiration pneumonia, functional status, and comfort. Conversely, percutaneous tubes are associated with agitation, more physical and chemical restraints, and worsening pressure ulcers.
 
-Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+**Exam:** in advanced dementia, tube feeding compared with feeding by mouth: it sometimes needs **chemical or physical restraint** of the patient.
+
+Surrogates may accept or decline tube feeding according to advance directives without institutional pressure (AGS). **In Israel** a dying patient without capacity gets food and fluids, in the final stage fluids, even against his earlier wish, unless medically contraindicated (Dying Patient Law, sections 16 and 17). Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
 
 ### Appetite stimulants and supplements
 
-AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
+AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival.
+
+Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals. An inpatient with malnutrition, or at risk of it, does get oral supplements: fewer complications and readmissions<span class="study-source-link"> (ESPEN, 2022)</span>.
 
 **Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); the Beers Criteria say to avoid both megestrol and cyproheptadine.
 
@@ -351,21 +384,29 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 
 <div hidden data-reader-metadata="part" data-part="Prevention"></div>
 
-## Prevention, oral hygiene, and aspiration pneumonia
+## Aspiration pneumonia: medications and oral hygiene that prevent it
 
 Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
 
 **Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
 
-### Oral care trials and medication-associated microaspiration
+**Exam:** after strokes, with dementia, poor mouth hygiene and suspected aspiration pneumonia, **careful mouth hygiene** may lower the risk. An antipsychotic before the meal and a PEG were wrong choices. So was preventive amoxicillin.
 
-Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia. Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
+### Oral care: the daily routine and the trials
+
+Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia.
+
+Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
 
 A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
 
+### Medication and microaspiration: what raises the risk, what lowers it
+
 Medication choice alters microaspiration risk, which rises with male sex, dementia, COPD, **antipsychotics**, and proton pump inhibitors (PPIs). Avoid sedatives and antipsychotics, and restrict PPIs to clear indications because gastric achlorhydria promotes bacterial overgrowth.
 
-An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
+An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates the cough reflex, probably because bradykinin and substance P are no longer broken down.
+
+Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients. **Now:** not routinely after cardiac arrest<span class="study-source-link"> (ERC/ESICM, 2025)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
@@ -383,11 +424,11 @@ An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
+| How common dysphagia is | In the community, rates are near 15%.<br>In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%.<br>Acute stroke: 50% to 75% with eating or swallowing problems (Stroke Rehabilitation Handbook: dysphagia in 19% to 65%).<br>Advanced dementia: about a third<span class="study-source-link"> (2020 exam)</span>; eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
 | Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
-| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
+| Silent aspiration after stroke | Up to a third (about 30%) of patients with dysphagia after a stroke. There is no cough. | <span class="exam-chip">2020</span> |
 | Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
-| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+| Aspiration risk after surgery | A hiatal hernia raises the risk of aspiration after surgery.<br>Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> · <span class="exam-chip">2026</span> |
 
 ### Types
 
@@ -408,7 +449,10 @@ An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
+| Chin tuck | 45 degrees, when the mouth and the throat are uncoupled. | <span class="study-source-link"><a href="?chapter=31#p449">p. 449</a></span> |
+| Chin-down posture or thickened liquids, 3 months | Pneumonia about as often with both: incidence 0.098 chin-down vs 0.116 thickened liquids (P = 0.53).<br>Dehydration 2% vs 6%: more with thickened liquids. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a>, Robbins 2008</span> |
+| Exercises with efficacy data | 8 weeks of tongue strengthening.<br>5 weeks of expiratory muscle strength training.<br>6 weeks of supine head-lift exercises. | <span class="study-source-link"><a href="?chapter=31#p450">p. 450</a></span> |
+| Texture levels in Israel | Write the texture as an International Dysphagia Diet Standardisation Initiative (IDDSI) level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
 | Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
 
 ### Prevention
@@ -463,7 +507,7 @@ An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension
 
 <div lang="he" dir="rtl">
 <p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור.<br><br>המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
-<p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה.<br><br>בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה. רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
+<p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה.<br><br>בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה (לפי Hazzard<span class="study-source-link"> (עמ׳ 1690)</span>: שעתיים). רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
 <p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). בשלב הסופי חובה לספק נוזלים בלבד, ולא מזון (החלטה ב).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, כגון סיכונים או סיבוכים רפואיים או סבל משמעותי, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
 
 <p>הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח).</p>

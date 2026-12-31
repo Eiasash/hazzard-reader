@@ -95,7 +95,7 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 
 ## Cirrhosis prognosis (Child-Pugh, MELD) and general liver management
 
-- **Child-Pugh classification (Ch. 347, p. 2633; Table 347-6):** Totals 5 variables (**5–15 points**): **Class A = 5–6** ("compensated cirrhosis"), **Class B = 7–9** (**≥7 = decompensated cirrhosis**, historically the transplant-listing threshold), and **Class C = 10–15**. Predicts survival and major complications (variceal bleeding, spontaneous bacterial peritonitis).
+**Child-Pugh classification (Ch. 347, p. 2633; Table 347-6):** Totals 5 variables (**5–15 points**): **Class A = 5–6** ("compensated cirrhosis"), **Class B = 7–9** (**≥7 = decompensated cirrhosis**, historically the transplant-listing threshold), and **Class C = 10–15**. Predicts survival and major complications (variceal bleeding, spontaneous bacterial peritonitis).
 
 **Child-Pugh score**
 

@@ -56,7 +56,7 @@ In younger adults, care typically targets a discrete disease to achieve survival
 
 ### Patient priorities, capacity, and family roles
 
-Older adults show **variable patient priorities** across competing outcome domains. In certain instances, some may opt for comfort or function over survival. Optimal decision making integrates three core clinical steps:
+**4.** Older adults show **variable patient priorities** across competing outcome domains. In certain instances, some may opt for comfort or function over survival. Optimal decision making integrates three core clinical steps:
 
 - Articulate the patient's specific goals.
 - Estimate prognosis using both disease and non-disease factors.
@@ -116,13 +116,15 @@ Before ordering any test, apply the pre-test checklist (Table 7-1). Confirm both
 
 ### Carotid imaging decision example
 
-Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsilateral carotid stenosis on Doppler ultrasonography (DUS). Suppose magnetic resonance angiography (MRA) is proposed next. Confirm first whether the patient would consider carotid endarterectomy, because declining surgery makes further imaging unwarranted. Also weigh comorbidities and reserve, since advanced dementia or poor function limits benefit and impairs rehabilitation.
+Consider an 80-year-old with a **transient ischemic attack (TIA)** and >70% ipsilateral carotid stenosis on Doppler ultrasonography (DUS). Suppose magnetic resonance angiography (MRA) is proposed next.
+
+Confirm first whether the patient would consider carotid endarterectomy, or a stent when surgery is too risky<span class="study-source-link"> (ESVS, 2023)</span>, because declining both makes further imaging unwarranted. Also weigh comorbidities and reserve, since advanced dementia or poor function limits benefit and impairs rehabilitation.
 
 **Algorithm — pre-test decision before ordering carotid imaging (p. 112)**
 
 ```flow
 An older adult had a TIA, and Doppler shows a carotid stenosis above 70%. Look at the other diseases, function, and whether surgery is available
-Would the patient consider an endarterectomy, and would it help in spite of the other diseases?
+Would the patient consider an endarterectomy, or a stent when surgery is too risky, and would it help in spite of the other diseases?
 yes: Check how accurate the local imaging is. Confirm the stenosis (see the box below)
 no: Do no more imaging of the carotid. Treat without surgery, by the goals of the patient
 ```
@@ -226,7 +228,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 ## Israeli context
 
-*כל 17 שאלות הבחינה בפרק זה בוחנות את הדין הישראלי להסכמה מדעת ולסוף החיים (שאינו מופיע בהזארד): [חוק החולה הנוטה למות, התשס״ו–2005](https://fs.knesset.gov.il/16/law/16_lsr_299909.pdf) ([כרטיס קריאה נדרשת](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)), חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962 והנחיית משרד הבריאות והאפוטרופוס הכללי מיום 07.08.2023 ([כרטיס קריאה נדרשת](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)), וחוק זכויות החולה, התשנ״ו–1996 (סעיפים 14א–14ג, תיקון 16 מ־2024).*
+*שאלות הבחינה בפרק זה בוחנות את הדין הישראלי להסכמה מדעת ולסוף החיים (שאינו מופיע בהזארד): חוק החולה הנוטה למות, התשס״ו–2005 [(נוסח החוק)](https://fs.knesset.gov.il/16/law/16_lsr_299909.pdf) ([כרטיס קריאה נדרשת](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)), חוק הכשרות המשפטית והאפוטרופסות, התשכ״ב–1962 והנחיית משרד הבריאות והאפוטרופוס הכללי<span class="study-source-link"> (07.08.2023)</span> ([כרטיס קריאה נדרשת](?chapter=laws&lawCard=ima-2026-07#law-card-ima-2026-07)), וחוק זכויות החולה, התשנ״ו–1996<span class="study-source-link"> (סעיפים 14א–14ג, תיקון 16 מ־2024)</span>.*
 
 **הפרדה מוחלטת מחוק החולה הנוטה למות (סעיפים 32ו(ב)(5), 32לג).**
 
@@ -254,7 +256,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 דוגמה: בדליריום ודיספגיה בזונדה לאחר ניקוז **דימום תת־דוראלי (subdural hematoma [SDH])** חריף.
 
-<span class="study-source-link"> (בחלק זה: סעיפים 2–3, 8)</span>
+(בחלק זה: סעיפים 2–3, 8)
 
 <span data-practice-ids="mcq-9356163afe4cd0cf36ad01a6 mcq-4f69e7c2f0d4c3517a8f1e6b" data-reader-metadata="exam"></span>**מי כשיר, ומי מוציא מחזקת הכשרות? חזקת הרצון לחיות, חזקת הכשרות והוצאה מהן**
 
@@ -278,26 +280,34 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20) **והפסקת טיפול רפואי רציף** העלולה להביא למות החולה, גם לבקשת חולה כשיר (סעיף 21); מנגד, **מותר להימנע מחידוש טיפול רציף** שנפסק שלא במכוון או כדין, **ומותר להימנע מחידוש טיפול מחזורי** — בין שהוא מחזורי מטבעו (כגון **דיאליזה לסירוגין**, שבה נמנעים משיבוץ למפגש הבא ומתכננים טיפול מקל בתסמינים) ובין שתוכנן מראש באמצעים טכנולוגיים לפעול מחזורית (סעיפים 3, 21).
 
-בכל מצב, על הרופא האחראי להבטיח כל **טיפול מקל (פליאטיבי)** להקלת כאב וסבל, **אף אם הדבר כרוך בסיכון סביר לחיי החולה** (סעיף 23(א)).
+בכל מצב, על הרופא האחראי להבטיח כל **טיפול מקל (פליאטיבי)** להקלת כאב וסבל, **בכפוף לרצון החולה ולחוק**, **אף אם הדבר כרוך בסיכון סביר לחיי החולה** (סעיף 23(א)).
 
 <span class="study-source-link"> (בחלק זה: סעיפים 3, 5(א), 15, 19–21, 23)</span>
 
-<span data-exam-ids="mcq-7fbd59a824fc038d8fdb2a37" data-reader-metadata="exam"></span>**חולה שאינו בעל כשרות וסובל סבל משמעותי: ההבדל בין סעיף 16 לסעיף 17 ומצבי חירום (סעיפים 5, 16–18).** כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
+<span data-exam-ids="mcq-7fbd59a824fc038d8fdb2a37" data-reader-metadata="exam"></span>**הוא אינו כשיר: חולה שאינו בעל כשרות וסובל סבל משמעותי, ההבדל בין חולה נוטה למות לחולה בשלב סופי, ומצבי חירום**<span class="study-source-link"> (סעיפים 16–18)</span>
+
+כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
+
+**ממה נמנעים: חולה נוטה למות לעומת חולה בשלב סופי**
 
 | סוג הטיפול | חולה נוטה למות, עד 6 חודשים (סעיף 16) | חולה בשלב סופי: כשל מערכות, עד שבועיים (סעיף 17) |
 | :--- | :--- | :--- |
 | **טיפולים הקשורים לבעיה חשוכת המרפא** (בדיקות, ניתוחים, החייאה, הנשמה, כימותרפיה, הקרנות, דיאליזה) | נמנעים | נמנעים מכל טיפול רפואי בהתאם לרצונו |
 | **״טיפול נלווה״** — טיפולים שגרתיים במחלות רקע או במחלות בו־זמניות | **אסור להימנע**, גם אם החולה ביקש מראש להימנע מהם (סעיף 16(ב)) | נמנעים בהתאם לרצונו, **לרבות טיפול נלווה** |
-| **טיפול מקל** | **אסור להימנע**, גם אם החולה ביקש מראש | בכל מצב, על הרופא האחראי להבטיח כל טיפול מקל (סעיף 23(א)) |
+| **טיפול מקל** | **אסור להימנע**, גם אם החולה ביקש מראש | על הרופא האחראי להבטיח כל טיפול מקל, **בכפוף לרצון החולה** (סעיף 23(א)). בשלב הסופי נמנעים גם ממנו, אם כך רצה (סעיף 17) |
 | **מזון, הזנה מלאכותית** | **אסור להימנע** ממזון, אף באמצעים מלאכותיים, גם אם החולה ביקש מראש | נמנעים בהתאם לרצונו גם מ**הזנה מלאכותית** |
 | **נוזלים, אף באמצעים מלאכותיים** | **אסור להימנע**, גם אם החולה ביקש מראש | **עם זאת, אין להימנע ממתן נוזלים**, **אלא אם כן קבע הרופא האחראי שמתן הנוזלים גורם לחולה סבל או נזק** |
 | **מצבי חירום (סעיף 18)** | פועלים לפי סעיף 15(3) לחוק זכויות החולה אלא אם נודע שסירב (סעיף 18(א)) | **מותר להימנע** מטיפול מציל חיים אלא אם נודע שהוא רוצה בו (סעיף 18(ב)) |
 
 דוגמה לנוזלים: במטופל מעורפל הכרה עם דמנציה מתקדמת, דלקת ריאות עמידה ואי־ספיקת כליות בשלב סופי אין להימנע ממתן נוזלים, אלא אם כן הם גורמים לו סבל או נזק.
 
+(בחלק זה: סעיפים 5, 16–18)
+
 <span data-practice-ids="mcq-a5af01dd00d786e51c85ce5b mcq-09467962fb342d44fd6b55fc" data-reader-metadata="exam"></span>**מי הוא ״אדם קרוב״? החרגת אפוטרופוס ומסמך שפג תוקפו**
 
-**״אדם קרוב״** הוא מי שלדעת הרופא האחראי מתקיימים בו **שני תנאים מצטברים**: (**1**) קרבה משפחתית או רגשית ומסירות לחולה, ו־(**2**) היכרות טובה עמו על יסוד קשר רצוף ומתמשך לפני הטיפול או במהלכו (סעיף 3) — כך שגם שכנה או חבר עשויים לעמוד בהגדרה, בעוד קרוב משפחה רחוק או מבקר אקראי לא.
+**״אדם קרוב״** הוא מי שלדעת הרופא האחראי מתקיימים בו **שני תנאים מצטברים**: (**1**) קרבה משפחתית או רגשית ומסירות לחולה, ו־(**2**) היכרות טובה עמו על יסוד קשר רצוף ומתמשך לפני הטיפול או במהלכו (סעיף 3).
+
+לפי התקנות (12–13) הקשר הקרוב נמשך **לפחות שנתיים רצופות** לפני קביעת הרופא, ו**מי שמטפל בחולה בשכר אינו אדם קרוב**. גם שכנה או חבר עשויים לעמוד בהגדרה, בעוד קרוב משפחה רחוק או מבקר אקראי לא.
 
 לפי סעיף 57, **אפוטרופוס ממונה (כולל מטעם המדינה) או מקבל החלטות זמני לפי חוק זכויות החולה אינם מוסמכים לייצג את החולה** בענייני חוק החולה הנוטה למות (למעט שמיעת עמדת אפוטרופוס שהוא גם אדם קרוב לפי סעיפים 5(ג)(2) ו־14(ג)(2), או הוראות קטין וחסוי בסעיפים 24 ו־29).
 
@@ -311,7 +321,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 לפני חתימה על הנחיות — או על ייפוי כוח המתייחס למצבים או טיפולים מסוימים — מי **שאינו** חולה נוטה למות מקבל הסבר רפואי **מרופא או מאחות מוסמכת (registered nurse [RN])**, ואילו מי שכבר הוגדר **חולה נוטה למות** חייב לקבל הסבר **מרופא מומחה** (סעיפים 32(א)–(ב), 37(ד)).
 
-חותמים בפני **2 עדים** נטולי אינטרס כלכלי או אחר שאינם מיופי הכוח (אחד העדים יכול להיות מוסר המידע; סעיפים 33(א), 38(א)).
+חותמים בפני **2 עדים** נטולי אינטרס כלכלי או אחר שאינם מיופי הכוח (אחד העדים יכול להיות מוסר המידע; סעיפים 33(א), 38(א)). **היום:** לפי טופסי משרד הבריאות<span class="study-source-link"> (2026)</span> העדים גם אינם קרובי משפחה מדרגה ראשונה.
 
 התוקף הוא **5 שנים** (או פחות אם נקבע) וניתן להארכה עד **5 שנים** בכל פעם (תוספת שלישית), עם תזכורת ממאגר משרד הבריאות (Ministry of Health [MoH]) לפחות אחת ל־**5 שנים** (סעיפים 34(א), 39(א), 44(ג)).
 
@@ -321,7 +331,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 **הוועדה הארצית** (**24** חברים — 4 מכל אחד מ־6 תחומים; מותב של **6**, נציג מכל תחום) דנה בחילוקי דעות בוועדה מוסדית, במקרים עקרוניים ובעררים (סעיפים 50–52).
 
-<span class="study-source-link"> (בחלק זה: סעיפים 22, 30–52)</span>
+(בחלק זה: סעיפים 22, 30–52)
 
 ### חוק הכשרות המשפטית והאפוטרופסות (1962), הפעלה דחופה ומקבל החלטות זמני
 
@@ -349,7 +359,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 מיופה הכוח **מציג את המסמך ומתחייב לפעול בהקדם** מול האפוטרופוס הכללי (במינוי משותף נדרשת הסכמה והתחייבות **מכולם**); מתעדים ברשומה העתק והתחייבות, מסייעים באישורים רפואיים, **ולאחר 5 ימים** מצרפים את אישור הכניסה לתוקף או תיעוד הסבר לעיכוב.
 
-**מקבל החלטות זמני <span class="study-source-link"> (חוק זכויות החולה סעיפים 14א–14ג)</span>**
+**מקבל החלטות זמני**<span class="study-source-link"> (חוק זכויות החולה סעיפים 14א–14ג)</span>
 
 כאשר נדרש טיפול דחוף ואין מיופה כוח פעיל או אפוטרופוס רפואי, רופא מומחה קובע דחיפות ואי־מסוגלות לאחר הנגשה, ועובד סוציאלי (לאחר בדיקת מסמכים ועמדות המשפחה ובאישור מנהל המוסד) נותן לבן משפחה (בן זוג, ילד, הורה, אח, או מוסכם; ואם הופקד ייפוי כוח מתמשך שטרם הופעל — למי שנקוב בו) אישור כתוב לשמש **מקבל החלטות זמני** למשך **6 חודשים**, תוך בדיקה חוזרת של יכולת המטופל לפני כל טיפול ([חוק זכויות החולה, סעיפים 14א–14ג](https://fs.knesset.gov.il/25/law/25_ls2_3949949.pdf), תיקון 16 מ־15.01.2024; [משרד הבריאות, 15.02.2024](https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf)).
 
@@ -372,7 +382,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Carotid stenosis imaging, 70% to 99% | Contrast MR angiography: sensitivity 95%, specificity 93%. CT angiography: 77% and 95%. Doppler: 89% and 84%.<br>Confirm only if surgery would be considered. | <span class="study-source-link"><a href="?chapter=7#p112">p. 112</a>, <a href="?chapter=7#p113">p. 113</a></span> |
+| Carotid stenosis imaging, 70% to 99% | Contrast MR angiography: sensitivity 95%, specificity 93%. CT angiography: 77% and 95%. Doppler: 89% and 84%.<br>Confirm only if surgery, or a stent when surgery is too risky, would be considered. | <span class="study-source-link"><a href="?chapter=7#p112">p. 112</a>, <a href="?chapter=7#p113">p. 113</a></span> |
 
 ### Shared decisions
 
@@ -383,10 +393,10 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 |---|---|---|
 | Dying patient and final stage | Dying: incurable, with at most 6 months to live despite treatment.<br>Final stage: several vital systems have failed, with at most 2 weeks to live. | <span class="exam-chip">2026, 2024, 2022</span> |
 | Who explains advance directives | A physician or a registered nurse. If the patient is already dying, a specialist physician. | <span class="exam-chip">2025, 2021</span> |
-| Signing the forms | From age 17, before 2 witnesses without any interest, who are not the proxy.<br>Valid for at most 5 years, and renewable. | <span class="exam-chip">2025, 2023, 2021</span> |
+| Signing the forms | From age 17, before 2 witnesses without any interest, who are not the proxy.<br>Now, by the Ministry of Health forms<span class="study-source-link"> (2026)</span>, also not a child, spouse, parent or sibling.<br>Valid for at most 5 years, and renewable. | <span class="exam-chip">2025, 2023, 2021</span> |
 | Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist. | <span class="exam-chip">2020</span> |
 | When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent hospital care: the attorney consents before the formal approval. | <span class="exam-chip">2024, 2022, 2021, 2020</span> |
-| Who is a close person | Two conditions together: a family or emotional tie with devotion, and continuous contact that gave good knowledge of the patient. | <span class="exam-chip">2025</span> |
+| Who is a close person | Two conditions together: a family or emotional tie with devotion, and continuous contact that gave good knowledge of the patient.<br>By the regulations, close contact for at least 2 years in a row. A paid caregiver does not count. | <span class="exam-chip">2025</span> |
 | Declaring a dying patient incompetent | Only the responsible physician does it, by a reasoned and documented decision. | <span class="exam-chip">2021, 2020</span> |
 | Wish of a capable dying patient | It overrides earlier directives. Honor a refusal, and gently encourage food and fluids.<br>An expired proxy still guides: consult the close person named in it. | <span class="exam-chip">2026, 2023, 2021</span> |
 | Stopping or not renewing treatment | The next cyclic session, such as dialysis, may be withheld.<br>Continuous care is not stopped if stopping could cause death. | <span class="exam-chip">2020</span> |

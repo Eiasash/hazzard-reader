@@ -53,7 +53,7 @@ Late-onset AD is the most common form of the disorder, accounting for greater th
 <a id="p895"></a>**[p. 895]**
 ![Table 59-1: NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to alzheimer disease (p. 895)](hazzard8e_ch59_table59-1_p895.webp)
 
-**Table 59-1 — NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to Alzheimer disease**
+<span data-practice-ids="mcq-6d95836c1f971f2123c4f768" data-reader-metadata="exam"></span>**Table 59-1 — NIA-AA core clinical diagnostic criteria for all-cause dementia and dementia due to Alzheimer disease**
 
 | |
 |---|
@@ -70,64 +70,6 @@ Late-onset AD is the most common form of the disorder, accounting for greater th
 
 *Data from McKhann GM, Knopman DS, Chertkow H, et al. The diagnosis of dementia due to Alzheimer’s disease: recommendations from the National Institute on Aging-Alzheimer’s Association workgroups on diagnostic guidelines for Alzheimer’s disease, Alzheimers Dement. 2011;7(3):263–269.*
 
-**DEMENTIA**
-
-The patient has cognitive or behavioral symptoms that:
-
-- Interfere with the ability to function at work or at usual activities
-- Represent a decline from previous levels of functioning and performing
-- Are not explained by delirium or major psychiatric disorder
-
-Cognitive impairment is detected and diagnosed through a combination of:
-
-- History-taking from the patient and a knowledgeable informant
-- An objective cognitive assessment, either a “bedside” mental status examination or neuropsychological testing
-
-The cognitive or behavioral impairment involves a minimum of two of the following domains<sup>a</sup>:
-
-- Impaired ability to acquire and remember new information
-- Impaired reasoning, judgment, and handling of complex tasks
-- Impaired visuospatial abilities
-- Impaired language functions
-- Changes in personality, behavior, or comportment
-
-**PROBABLE DEMENTIA DUE TO ALZHEIMER DISEASE<sup>b</sup>**
-
-The patient meets criteria for dementia _and_ has the following characteristics:
-
-- Insidious onset over months to years, not sudden over hours or days
-
-- Clear-cut history of worsening cognition by report or observation<span data-practice-ids="mcq-6d95836c1f971f2123c4f768" data-reader-metadata="exam"></span>
-
-- Initial and most prominent cognitive deficits are evident on history and examination in one of the following categories:
-
-    - _Amnestic presentation_ (most common presentation)—Deficits should include impairment in learning and recall of recently learned information, plus cognitive dysfunction in at least one other cognitive domain.
-
-    - _Nonamnestic presentations_<sup>c</sup>:
-
-        - _Language presentation_—The most prominent deficits are in word finding, but deficits in other cognitive domains should be present.
-
-        - _Visuospatial presentation_—The most prominent deficits are in spatial cognition, but deficits in other cognitive domains should be present.
-
-        - _Executive dysfunction_—The most prominent deficits are impaired reasoning, judgment, and problem solving, but deficits in other cognitive domains should be present.
-
-The diagnosis of probable AD dementia _should not_ be applied when there is evidence of:
-
-- Substantial concomitant cerebrovascular disease (defined by a history of a stroke temporally related to onset or worsening of cognitive impairment or presence of multiple or extensive infarcts or severe white matter hyperintensity burden)
-
-- Core features of dementia with Lewy bodies
-
-- Prominent features of behavioral variant frontotemporal dementia
-
-- Prominent features of primary progressive aphasia
-
-- Active neurologic disease or a medical comorbidity or use of medication that could have a substantial effect on cognition
-
-<sup>a</sup>Diagnostic criteria for DSM-5 “major neurocognitive disorder” require a significant cognitive decline in one or more cognitive domains (complex attention, executive function, learning and memory, language, perceptual-motor, or social cognition).
-
-<sup>b</sup>The diagnosis of “probable AD dementia with increased level of certainty” is made when there is a documented cognitive decline and/or evidence of a causative genetic mutation (APP, PSEN1, or PSEN2, not APOE4) in addition to the above diagnostic criteria.
-
-<sup>c</sup>Diagnostic criteria for DSM-5 “major neurocognitive disorder due to Alzheimer disease” require that one of the affected cognitive domains be memory and learning.
 
 <p data-content-block="how-to-read"><strong>How to read the NIA-AA criteria for dementia and Alzheimer disease dementia</strong></p>
 
@@ -278,68 +220,11 @@ Identification of a cognitive concern is the first step in the evaluation. While
 <a id="p902"></a>**[p. 902]**
 ![Table 59-3: Evaluation of the patient with cognitive concerns (p. 902)](hazzard8e_ch59_table59-3_p902.webp)
 
-**Table 59-3 — Evaluation of the patient with cognitive concerns**
-
-**History of cognitive changes**
-
-- Primary symptom(s) at onset (memory loss, language/spelling errors, impaired reasoning, difficulties in multitasking, personality changes, etc)
-- Date of onset and time course of cognitive decline (gradually progressive, stepwise, fluctuating, abrupt, rapidly progressive, etc) and whether or not it was associated with delirium
-- Past and present function at higher level tasks (including tasks at work, hobbies, daily household chores including instrumental activities of daily living [IADLs])
-- Safety concerns (medication management, driving, kitchen safety, use of firearms or heavy equipment, wandering, financial scams, etc)
-- Other associated symptoms (depression, tremor, frequent falls, visual hallucinations, stroke and/or transient ischemic attack symptoms, ataxia, urinary incontinence, agitation, personality changes, etc)
-
-**Past medical and psychiatric history**
-
-- Vascular risk factors (including how well they have been controlled over time)
-- Strokes and/or transient ischemic attacks (assess whether cerebrovascular event was associated with onset of cognitive symptoms)
-- Atrial fibrillation, carotid artery disease, patent foramen ovale, and/or other risk factors for stroke
-- Coronary artery bypass surgery (assess whether surgery was associated with onset of cognitive symptoms)
-- Other major central nervous system (CNS) event (traumatic brain injury with loss of consciousness, anoxic brain injury, postoperative cognitive dysfunction, etc)
-- Hearing and/or vision loss
-- Obstructive sleep apnea (including how well it is treated with continuous positive airway pressure [CPAP] or other modalities)
-- Alcohol or other substance abuse
-- Depression, anxiety, posttraumatic stress disorder, or other psychiatric illness
-- Parkinson disease, parkinsonism, amyotrophic lateral sclerosis, or multiple sclerosis
-- Seizure disorder
-- History of malignancy with or without prior treatment with chemotherapy
-
-**Medication review**
-
-- Prescription and nonprescription medications and supplements (especially those with anticholinergic or sedating side effects)
-- Timing of onset of cognitive symptoms with medication/supplement initiation or dose change
-
-**Social history**
-
-- Family, friends, and other social support
-- Use of community resources (including home aides, senior centers, meal services, etc)
-- Educational history (including formal years of education and/or technical training, any interruption in schooling or repeated grades, any suspected or diagnosed learning disabilities or attention deficit disorder, etc)
-- Work history (including types of responsibilities associated with occupation)
-- Military history (including exposure to combat or blast injuries)
-- Hobbies and other daily activities
-- Substance use history (including any prior history of heavy alcohol use)
-
-**Family history**
-
-- History of AD or other dementias (including age of onset of symptoms in affected family members)
-- History of other neurodegenerative disorders, strokes, psychiatric illnesses, etc
-
-**Physical examination**
-
-- General appearance (attention, comprehension, cooperation, personal hygiene and grooming, social appropriateness, psychomotor slowing, word-finding difficulties)
-- Mental status (behavior, attitude, mood, affect, insight, judgment, thought content, thought process, speech, language)
-- Cranial nerves (facial symmetry, visual acuity, pupillary responses, eye movements, visual fields, hearing impairment)
-- Motor function and integration (strength, tone, cogwheeling, simulation of motor actions to test for apraxia)
-- Sensory function and integration (sensation to light touch, identification by touch of an object placed in the hand or a number written on the hand, ability to perceive simultaneous bilateral tactile stimuli)
-- Coordination (rapid alternating movements, finger-to-nose testing, heel-shin testing)
-- Deep tendon reflexes
-- Gait
-
-_(Continued)_
 
 <a id="p903"></a>**[p. 903]**
 ![Table 59-3 (continued): Evaluation of the patient with cognitive concerns (p. 903)](hazzard8e_ch59_table59-3-continued_p903.webp)
 
-**Table 59-3 — Evaluation of the patient with cognitive concerns (continued)**
+**Table 59-3 — Evaluation of the patient with cognitive concerns**
 
 | |
 |---|
@@ -355,33 +240,6 @@ _(Continued)_
 | **Laboratory evaluation**<br>Vitamin B<sub>12</sub>, thyroid-stimulating hormone (TSH), 25-OH vitamin D, complete blood count, glucose, blood urea nitrogen and creatinine, basic metabolic profile, liver enzymes |
 | **Neuroimaging**<br>Noncontrast head CT<br>MRI |
 
-**Screening cognitive tests (time to administer)**
-
-- Mini Mental State Examination (MMSE) (5–10 min)
-- Montreal Cognitive Assessment (MoCA) (10 min)
-- Saint Louis University Mental Status (SLUMS) Examination (5–10 min)
-- Mini-Cog (3 min)
-- Memory Impairment Screen (MIS) (3–4 min)
-- General Practitioner Assessment of Cognition (GPCOG) (4 min)
-
-**Depression screen**
-
-- Geriatric Depression Scale—Short Form (GDS-SF) (5–7 min—may be self-administered)
-
-**Informant assessment**
-
-- Eight-Item Interview to Differentiate Aging and Dementia (AD8) (3 min)
-- GPCOG Informant Questionnaire (2 min)
-- Informant Questionnaire on Cognitive Decline in the Elderly (IQCODE) (10–15 min)
-
-**Laboratory evaluation**
-
-- Vitamin B12, thyroid-stimulating hormone (TSH), 25-OH vitamin D, complete blood count, glucose, blood urea nitrogen and creatinine, basic metabolic profile, liver enzymes
-
-**Neuroimaging**
-
-- Noncontrast head CT
-- MRI
 
 ![Table 59-4](hazzard8e_ch59_table59-4_p903.webp)
 

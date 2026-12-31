@@ -304,40 +304,6 @@ Abbreviations: AAA, abdominal aortic aneurysm; ADL, activity of daily living; BM
 
 Reproduced with permission from LeRoith D, Biessels GJ, Braithwaite SS, et al. Treatment of diabetes in older adults: an Endocrine Society* clinical practice guideline. J Clin Endocrinol Metab. 2019;104(5):1520–1574.
 
-**General health assessmentᵃ**
-
-- Functional status (ADLs/IADLsᵈ)
-- Depression
-- Cognition
-- Fall risk
-- Weight (kg)/height (m)² = BMI
-- Blood pressure
-- Tobacco use
-- Alcohol use
-- Medication review
-- Cancer screening
-- Hearing
-- Comorbid conditions
-- Visual acuity
-- Frailty/physical performance
-
-**General health testsᵇ**
-
-- ECG
-- Lipid panel
-- Bone mineral density
-- AAA ultrasound
-
-**Diabetes-specific healthᶜ**
-
-- Retinopathy (dilated retinal examination)
-- Nephropathy (urine albumin, eGFR)
-- Neuropathy (micro-filament test and tuning fork)
-- Medical nutrition therapy
-- Diabetes management
-- Diabetes self-management training
-
-<sub>Abbreviations: AAA, abdominal aortic aneurysm; ADL, activity of daily living; BMI, body mass index; IADL, instrumental activity of daily living. ᵃAll items are required services to qualify for Medicare coverage of annual wellness examinations for people in the United States > 65 y, except for frailty/physical performance. These are generally conducted by primary care providers. ᵇAll items are services covered by Medicare for people in the United States > 65 y as part of annual wellness examinations at intervals varying from annually to once per lifetime. ᶜAll items are services covered by Medicare for people in the United States > 65 y as part of standard diabetes care. These are covered annually except for diabetes management visits, which are covered as recommended by the diabetes care team. ᵈFunctional status is based on assessment of independence or dependency (having difficulty and receiving assistance) of five ADLs (bathing, dressing, eating, toileting, and transferring) and five IADLs (preparing meals, shopping, managing money, using the telephone, and managing medications). Reproduced with permission from LeRoith D, Biessels GJ, Braithwaite SS, et al. Treatment of diabetes in older adults: an Endocrine Society<sup>*</sup> clinical practice guideline. J Clin Endocrinol Metab. 2019;104(5):1520–1574.</sub>
 
 <span id="diabetes-urine-albumin" data-reader-metadata="exam"></span>
 

@@ -10,7 +10,13 @@
 
 ## Age or disease: what the examination shows
 
-**What the examination shows**
+**Examine every old patient,** whatever he came for: up to 60% have a neurologic symptom or sign.
+
+**Before you score him,** give him his glasses and hearing aid and enough time. Otherwise you measure his eyes, his ears and his speed.
+
+**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
+
+**Test by test: age alone, or disease**
 
 | What you test | Age alone | Look for disease |
 | --- | --- | --- |
@@ -22,14 +28,12 @@
 | **Gait** | Slower and a little bent. Walking on heels, on toes or on a line is hard. | He falls without a reason: first look at his drugs. |
 | **Thinking** | Slower, and what he knows comes later. He still learns new things. | He cannot recall a list after a delay, or daily life suffers. |
 | **Eyes** | Small pupils, weak to light. He looks up less well. | One pupil is larger by more than 1 mm. Double vision, nystagmus |
-
-**Ears and nose:** with age he loses the high tones, speech in a noisy room, and some of the smell. Look further when the tuning fork goes to one side, or when lost smell comes with headaches or a changed character.
+| **Ears** | He loses the high tones, and speech in a noisy room. | The tuning fork goes to one side. |
+| **Nose** | He loses some of the smell. | The lost smell comes with headaches or a changed character. |
 
 **The leg was amputated?** Flick the nail of the middle finger down. If the thumb or index finger bends (Hoffmann sign), it means the same as a Babinski sign.
 
-**Before you score him,** give him his glasses and hearing aid and enough time. Otherwise you measure his eyes, his ears and his speed.
-
-**Examine every old patient,** whatever he came for: up to 60% have a neurologic symptom or sign.
+### Headache: dangerous or benign
 
 **A sudden, worst headache with a stiff neck** may be a subarachnoid hemorrhage or a reversible cerebral vasoconstriction. A long-standing headache with no red flag is probably benign.
 
@@ -39,7 +43,7 @@
 
 ## Alertness: from lethargy to coma, and delirium
 
-Write this down first. A drowsy patient cannot be tested, and drowsiness is never age.
+Write this down first, his level of arousal. Drowsiness makes every test result worse, and it is never age.
 
 **Levels of arousal and their defining clinical features**
 
@@ -50,19 +54,30 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 | **Stupor** | Requires vigorous stimulation; responds with yes/no answers, groans, or grimaces |
 | **Coma** | Unresponsive to external stimuli; reflects bilateral hemispheric or brainstem dysfunction |
 
-**He is too sleepy:** measure his glucose and his oxygen at once. Then look at the drugs on his list, and for infection, sodium, calcium, kidney or liver failure, a failing heart or lungs, meningitis, pressure in the skull, a head injury, a seizure and a stroke.
+**He is too sleepy:** measure his glucose and his oxygen at once. Then look at the drugs on his list, and for:
+
+- Infection
+- Sodium, calcium
+- Kidney or liver failure
+- A failing heart or lungs
+- Meningitis, pressure in the skull, a head injury
+- A seizure and a stroke
 
 **He is too awake,** shaking, sweating, with tachycardia: measure his oxygen and glucose first. The most frequent cause is toxic or metabolic, such as withdrawal from alcohol, opioids or sedatives. Then think of encephalitis, a tumor or a stroke.
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
-Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82% for new cases during hospitalization. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
+Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82% for new cases during hospitalization.
+
+**Look at his drugs,** for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
 ## Memory and thinking: what each bedside test tells
 
-**Exam:** the MoCA item that tests **abstract thinking** asks what two things share, such as an apple and an orange.
+**Exam:** the MoCA (Montreal Cognitive Assessment) item that tests **abstract thinking** asks what two things share, such as an apple and an orange.
+
+**Bedside tests: what is normal, and what a failed one means**
 
 | The test | Normal | When it fails, think of |
 | --- | --- | --- |
@@ -80,10 +95,6 @@ Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;
 
 **He forgot his wedding but knows this week's appointments:** that is a psychogenic memory loss. In a brain disease the new goes first and the old stays longest.
 
-**Ask the family.** On the AD8 they answer 8 questions about change. **Two changes are enough** for formal testing, even if he names enough animals. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia.
-
-The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
-
 **Cognitive screening tools, administration times, and key biases**
 
 | Screening tool | Time | Key features and biases |
@@ -92,11 +103,15 @@ The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
 | **Montreal Cognitive Assessment (MoCA)** | 10–15 min | Detects mild cognitive impairment; education bias at ≤12 school years |
 | **Mini-Mental State Examination (MMSE)** | 7–10 min | Subject to age, education, language, and ceiling biases |
 
-A MoCA score of 26 or more is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>. In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
+A MoCA score of 26 or more of 30 is normal, and 18–25 is mild impairment<span class="study-source-link"> (MoCA Cognition FAQ, 2026)</span>.
 
 The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairment. Highly educated patients may pass it although they are ill.
 
 **Two more short tests.** The Memory Impairment Screen takes 4 minutes and tests only memory. The GPCOG takes 2 to 5 minutes with the patient and 1 to 3 with the family. How well each one finds dementia: [cognitive tests side by side](?chapter=8s&focus=full).
+
+**Ask the family.** On the AD8 they answer 8 questions about change. **Two changes are enough** for formal testing, even if he names enough animals. That cutoff gives 74% sensitivity and 86% specificity for very mild dementia. The Quick Dementia Rating System (QDRS) and the IQCODE also ask the family.
+
+In Israel, a person who notices cognitive decline should start with the family physician<span class="study-source-link"> (<a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/dementia-and-alzheimer/cognitive-decline-vs-dementia/">Ministry of Health, 2025</a>)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).; Stroke Rehabilitation Clinician Handbook, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-969d468917902ea022b54f50">Asked 1x · 2026</a></p>
@@ -110,15 +125,17 @@ The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairm
 - **It flows (fluent):** normal or much speech that says little. He puts wrong sounds or wrong words (paraphasias) and is hardly aware of it.
 - **It does not flow (nonfluent):** few words, with effort, and without grammar. He knows it and is frustrated. He may still swear fluently and sing songs he knows well.
 
+**To test his understanding,** go from one simple command to a hard question: "If a lion is killed by a tiger, which animal is dead?"
+
+**Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
+
+**Exam:** halting words, good understanding, and he cannot repeat: **Broca aphasia**, the nonfluent one. Invented words do not make it Wernicke aphasia when he understands you.
+
 What differs from Broca aphasia:
 
 - **Transcortical motor:** he can repeat.
 - **Conduction:** his speech flows.
 - **Global:** he does not understand.
-
-**Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
-
-**Exam:** halting words, good understanding, and he cannot repeat: **Broca aphasia**, the nonfluent one. Invented words do not make it Wernicke aphasia when he understands you.
 
 **He cannot repeat**
 
@@ -136,7 +153,7 @@ What differs from Broca aphasia:
 | **Transcortical motor** | Few words. **He understands.** | Supplementary motor area, or the front watershed zone |
 | **Transcortical sensory** | It flows. He does not understand. | Lower parietal lobe, or the rear watershed zone |
 | **Mixed transcortical** | Few words. He does not understand. | Watershed zones |
-| **Pure anomia** | It flows, he understands, only the names are lost. | Angular or supramarginal gyrus |
+| **Pure anomia** | It flows, he understands speech, the names are lost, and he may read and write badly. | Angular or supramarginal gyrus |
 | **Thalamic** | Few words. He does not understand. | Thalamus |
 
 **Mute, and the eyes are open**
@@ -147,17 +164,22 @@ What differs from Broca aphasia:
 | He looks awake, hardly moves and says nothing. | **Akinetic mutism** | Large frontal lesions, both cingulate gyri, midbrain |
 | He sleeps and wakes, but gives no sign that he understands. | Vegetative state | After a severe brain injury |
 
-**Exam:** the artery that locks a patient in when it closes is the **basilar artery**. **Exam:** akinetic mutism can be mistaken for coma. So before you write "coma", ask him to look up and to blink.
+**Exam:** the artery that locks a patient in when it closes is the **basilar artery**.
 
-**Speech without melody** points to the right half of the brain or the basal ganglia. **Slurred speech** alone is no aphasia: ask him to write.
+**Exam:** akinetic mutism can be mistaken for coma. So before you write "coma", ask him to look up and to blink.
+
+**Speech without melody** points to the right half of the brain or the basal ganglia.
+
+**Slurred speech** alone is no aphasia: ask him to write.
 
 **He cannot write, calculate, name his fingers or tell right from left,** and has no aphasia: Gerstmann syndrome, from the left angular gyrus.
 
-**To test his understanding,** go from one simple command to a hard question: "If a lion is killed by a tiger, which animal is dead?"
+**Language is lost slowly over years, without a stroke:** primary progressive aphasia.
 
-**Visual agnosia:** he cannot name or recognize what he sees.
+- In the nonfluent kind grammar and names go, from the left frontal lobe.
+- In semantic dementia he loses what words, objects and people mean, from the left temporal lobe. **Visual agnosia** often comes with it: he cannot name or recognize what he sees.
 
-**Language is lost slowly over years, without a stroke:** primary progressive aphasia. In the nonfluent kind grammar and names go, from the left frontal lobe. In semantic dementia he loses what words, objects and people mean, from the left temporal lobe. More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
+More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137–140</a>; <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 187, 202.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6885558109e8e77f5cee7a87,mcq-2784f21c9ce37ffb19273f5d,mcq-f8e2b002ef51e8ed9620074a,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9">Asked 5x · 2026, 2024, 2023, 2022</a></p>
@@ -181,11 +203,11 @@ What differs from Broca aphasia:
 
 Epilepsy, narcolepsy and migraine can cause visual hallucinations too.
 
-Before reassuring a patient with suspected Charles Bonnet syndrome, consider delirium, neurodegenerative disease, drug effects and focal brain lesions<span class="study-source-link"> (Dinarvand et al., 2026)</span>. Then explain the condition, treat reversible visual impairment and offer vision rehabilitation; drugs are only for exceptional, severe distress after specialist assessment<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
+ Charles Bonnet syndrome was found in about 0.5% of patients in two general eye clinics and in 24.6% in vision rehabilitation; 10.2% is the pooled figure of 49 mixed studies. Before reassuring a patient with suspected Charles Bonnet syndrome, consider delirium, neurodegenerative disease, drug effects and focal brain lesions<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
 
-Of all eye patients 10.2% have a Charles Bonnet syndrome.
+Then explain the condition, treat reversible visual impairment and offer vision rehabilitation; drugs are only for exceptional, severe distress after specialist assessment<span class="study-source-link"> (Dinarvand et al., 2026)</span>.
 
-**Common delusions:** somebody follows him or steals from him, the spouse is unfaithful, strangers live in the house. In the Capgras syndrome he believes that a double has taken the place of somebody he knows. They are common in Alzheimer disease and in dementia with Lewy bodies.
+**Common delusions:** somebody follows him or steals from him, the spouse is unfaithful, strangers live in the house. They are common in Alzheimer disease and in dementia with Lewy bodies. In the Capgras syndrome he believes that a double has taken the place of somebody he knows.
 
 **A first psychosis in old age is a disease of the brain until proven otherwise.**
 
@@ -208,9 +230,11 @@ Of all eye patients 10.2% have a Charles Bonnet syndrome.
 
 **One side is not washed, not shaved or not dressed:** neglect. Show him a finger on both sides at once. He sees only one, although each side alone was seen.
 
-**Depression** is the most frequent mood disorder in old age. Look for a cause: a stroke, Parkinson disease, hypothyroidism, and drugs such as beta-blockers, reserpine and clonidine. Euphoria is rarer and points to the frontal lobe or to mania.
+**Depression** is the most frequent mood disorder in old age. Look for a cause: a stroke, Parkinson disease, hypothyroidism, and drugs such as beta-blockers, reserpine and clonidine.
 
 Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives and their withdrawal, epilepsy, multiple sclerosis, Alzheimer disease, frontotemporal dementia and dementia with Lewy bodies.
+
+Euphoria is rarer than depression and points to the frontal lobe or to mania.
 
 **His mood swings within minutes between anger, tears and joy:** pseudobulbar palsy, frontotemporal dementia or bipolar disorder.
 
@@ -220,15 +244,13 @@ Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives
 
 <div hidden data-reader-metadata="part" data-part="Face, eyes, ears"></div>
 
-## The face, the eyes and the ears
+## The cranial nerves: what you find, and which nerve
 
-### The crooked face, and the corneal reflex
+### The crooked face
 
 **Exam:** he wakes up with a crooked face, and the forehead is smooth on the same side. He will **not be able to close that eye**: the facial nerve itself is ill. The arm is strong.
 
-**Exam:** damage to the **trigeminal nerve** takes away the **corneal reflex**. The tongue belongs to the hypoglossal nerve, the shoulder and turning the head to the accessory nerve.
-
-**The crooked face**
+**The crooked face: the nerve itself or the brain**
 
 | What you test | The nerve itself | The brain |
 | --- | --- | --- |
@@ -238,11 +260,17 @@ Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives
 
 **Bell palsy** is the one without a known cause. First exclude zoster (look into the ear), Lyme disease (it can take both sides), Guillain-Barré syndrome, sarcoidosis, a tumor and a head injury.
 
-Pregnancy, acute intermittent porphyria and lead poisoning are on the book's list too. Bell palsy is worst within 48 hours.
+Pregnancy, acute intermittent porphyria and lead poisoning are on the book's list too.
 
-Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Use artificial tears and night eyelid taping to protect the cornea. Trials show no added benefit from antivirals, but give one if vesicles appear in the ear canal or palate.
+Bell palsy is worst within 48 hours. Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Use artificial tears and night eyelid taping to protect the cornea.
+
+Large trials show no added benefit from antivirals<span class="study-source-link"> (Harrison 22e, p. 3555)</span>, but its herpes chapter sees advantages in adding one to the prednisone in moderate to severe palsy<span class="study-source-link"> (p. 1498)</span>. Give one in any case if vesicles appear in the ear canal or palate.
 
 **A smooth forehead does not clear the brain when anything else is wrong.** If that eye does not turn out, or an arm or leg is weak or numb, think of a stroke in the pons.
+
+### The corneal reflex, and the tumor that weakens it
+
+**Exam:** damage to the **trigeminal nerve** takes away the **corneal reflex**. The tongue belongs to the hypoglossal nerve, the shoulder and turning the head to the accessory nerve.
 
 **The corneal reflex tests two nerves.** Touch the ill side: if neither eye blinks, he does not feel it (trigeminal nerve). If only one eye never closes, whichever side you touch, that facial nerve is weak.
 
@@ -254,6 +282,8 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 
 **Then the fields:** test each eye alone, with your fingers from the side. After that move your fingers on both sides at once: who neglects one side misses it only then.
 
+**The same half is gone in both eyes,** for example the left half in each (homonymous): the lesion is behind the optic chiasm. If the outer half is gone in each eye, something presses on the chiasm itself.
+
 **The pupils**
 
 | What you see | Think of |
@@ -262,24 +292,24 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **One is large, does not react,** and the lid hangs | **Pressure on the third nerve,** for example from an aneurysm. Image him now. |
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
-| **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia (below 28 °C they are large and fixed), barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
+| **Both small** | Opioids (not meperidine, which makes them large), a lesion of the pons, organophosphates, cholinergic drugs.<br>Also hypothermia, barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine.<br>In hypothermia below 28 °C they are large and fixed.<br>An overdose of MAO inhibitors stimulates, and stimulation can make the pupils large<span class="study-source-link"> (Harrison 22e, pp. 3704–3705)</span>. |
 | **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (the book lists them in both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
-**Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.
-
-**One eye does not turn out:** a sixth nerve palsy alone can mean pressure in the skull. **The same half is gone in both eyes,** for example the left half in each (homonymous): the lesion is behind the optic chiasm. If the outer half is gone in each eye, something presses on the chiasm itself.
+> Current practice (not the book): Exam: the book lists meperidine (pethidine) with the drugs that make the pupils large. Now: its label says small. Large pupils in an overdose may mean that he lacks oxygen. <span class="study-source-link">— Demerol label</span>
 
 **Three nerves move the eye:**
 
-- the sixth (abducens) turns it out: the lateral rectus
-- the fourth (trochlear) moves the superior oblique
-- the third (oculomotor) moves all the others
+- The sixth (abducens) turns it out: the lateral rectus
+- The fourth (trochlear) moves the superior oblique
+- The third (oculomotor) moves all the others
+
+**One eye does not turn out:** a sixth nerve palsy alone can mean pressure in the skull.
 
 **Ptosis** can be there from birth. It can also come from a muscle disease: myasthenia gravis, oculopharyngeal or myotonic dystrophy, polymyositis, hypothyroidism. Diabetes and vasculitis can cause it too.
 
 **Nystagmus types and their typical localization or causes**
 
-| Oscillation / Nystagmus | Typical localization or cause |
+| Nystagmus | Typical localization or cause |
 | --- | --- |
 | **Jerk, horizontal** | Vestibular disorder |
 | **Vertical** | Posterior fossa disease, sedatives, or anticonvulsants |
@@ -293,7 +323,7 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Other abnormal eye movements and their typical localization or causes**
 
-| Oscillation / Nystagmus | Typical localization or cause |
+| Eye movement | Typical localization or cause |
 | --- | --- |
 | **Ocular bobbing** | Pontine lesion |
 | **Palatal-ocular myoclonus** | Brainstem lesion |
@@ -311,11 +341,15 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 | --- | --- | --- |
 | **On the middle of the head** (Weber) | Louder in the **bad** ear | Louder in the **good** ear |
 | **Behind the ear, then beside it** (Rinne) | Better through the bone | Better through the air, but both are weak |
-| **What is lost** | Low tones | High tones |
+| **What is lost** | Low tones | High tones. In Ménière disease: low tones |
 
 **A noise in the ear that you hear too** with the stethoscope comes from a vessel or a muscle: a carotid bruit, a vascular malformation, a glomus tumor. If only he hears it, the ear or its nerve is ill.
 
-**Vertigo, ear or brain?** In an ear disease the nystagmus is horizontal, or horizontal and turning, and beats to one side only. In benign positional vertigo it is briefly vertical and turning at the same time. If it is purely vertical, or changes its direction when he looks to the other side, the brain is ill.
+**Vertigo, ear or brain?** Look at the nystagmus:
+
+- In an ear disease the nystagmus is horizontal, or horizontal and turning, and beats to one side only.
+- In benign positional vertigo it is briefly vertical and turning at the same time.
+- If it is purely vertical, or changes its direction when he looks to the other side, the brain is ill.
 
 **Nausea does not clear the brain.** An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
 
@@ -327,8 +361,8 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Short stabs of pain:**
 
-- in the face, set off by a touch: trigeminal neuralgia
-- in the throat or tonsils, set off by hot or cold food: glossopharyngeal neuralgia
+- In the face, set off by a touch: trigeminal neuralgia
+- In the throat or tonsils, set off by swallowing or coughing<span class="study-source-link"> (Harrison 22e, p. 3556)</span>, or by hot or cold food (the book): glossopharyngeal neuralgia
 
 <p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 163, 222, 234, 3380, 3554–3555; Demerol prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2424f3d42a504ae0a13087cd,mcq-ff32d387904a513e1d0cd5a1">Asked 2x · 2024</a></p>
@@ -366,7 +400,9 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Two kinds of stiffness.** Spastic muscles resist more when you move them fast: a lesion of the pyramidal tract. Rigid ones resist the same at every angle, like a cogwheel: Parkinson disease.
 
-**Hidden stiffness:** turn his wrist while he "washes a window" with the other hand. Resistance that appears now is the rigidity of Parkinson disease. **He fights every movement** (gegenhalten): advanced brain disease.
+**Hidden stiffness:** turn his wrist while he "washes a window" with the other hand. Resistance that appears now is the rigidity of Parkinson disease.
+
+**He fights every movement** (gegenhalten): advanced brain disease.
 
 **Weak only when you look** (Hoover test): he cannot press the weak heel down when asked. When he lifts the other leg against your hand, it presses down by itself. That is a functional weakness.
 
@@ -398,19 +434,15 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
 
-**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
+**Thumb, index and middle finger numb:** the median nerve.
 
-Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
+**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
 
 ## Tremor and other abnormal movements
 
 **Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
 
-With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
-
-About half of the patients have relatives with it.
-
-**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
+With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug. About half of the patients have relatives with it.
 
 **When does it shake**
 
@@ -421,6 +453,8 @@ About half of the patients have relatives with it.
 | **Worst just before the target,** coarse | **Cerebellum** |
 
 > Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
+
+**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
 
 **Abnormal movement signs, key features, and common causes**
 
@@ -443,9 +477,9 @@ About half of the patients have relatives with it.
 
 **Exam:** she falls again and again, walks with her feet wide apart, looks at them, and loses her balance when she looks away: **diabetic neuropathy**. Her eyes replace the feeling that she lost.
 
-**The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord. If he falls with open eyes too, think of the cerebellum.
+**The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord, or the balance organ of the ear is ill. If he falls with open eyes too, think of the cerebellum.
 
-**What you see, and what it is**
+**Eight gaits and their causes**
 
 | His gait | Think of |
 | --- | --- |
@@ -460,16 +494,14 @@ About half of the patients have relatives with it.
 
 **He lurches wildly but does not fall:** psychosis or malingering (astasia-abasia).
 
-**Pull him backwards by the shoulders,** and stand ready to catch him. It tests his postural stability and the righting response. One or two steps back are normal. Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
+**Pull him backwards by the shoulders,** and stand ready to catch him. It tests his postural stability and the righting response. One or two steps back are normal.
+
+**His posture:** Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
 
 **The cerebellum** misses the target (**dysmetria**), and quick turns of the hand become irregular (**dysdiadochokinesia**). The muscles are soft and the speech is slurred.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>; <a href="?chapter=9#p146">Hazzard pp. 146–148</a>; <a href="?chapter=9#book-table-9-12">Table 9-12</a>; Harrison 22e, p. 3613.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
-
-## The vessels: what to check at the end
-
-**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
 
 ## Book quirks
 
@@ -477,7 +509,7 @@ About half of the patients have relatives with it.
 - Table 9-3 prints rest tremor as 3–5 Hz and both action/postural and intention tremor as 10–15 Hz, whereas the chapter text calls cerebellar tremor coarse (pp. 137, 147).
 - Table 9-3 describes athetosis as predominantly proximal, whereas standard neurology references describe slow, predominantly distal writhing of the arms and hands (p. 137).
 - Chapter text states that nonfluent aphasias have few paraphasias, whereas Table 9-4 lists paraphasias as common in Broca and global aphasia and variable in transcortical motor and mixed transcortical aphasia (pp. 138–139).
-- Table 9-4 prints naming as good in transcortical sensory aphasia<span class="study-source-link"> (p. 138)</span>, whereas Harrison has it impaired, as in the other aphasias, Table 32-1<span class="study-source-link"> (p. 201)</span>.
+- Table 9-4 prints naming as good in transcortical sensory aphasia [p. 138], whereas Harrison has it impaired, as in the other aphasias, Table 32-1 [p. 201].
 - The chapter text refers to conduction aphasia as "conductive" aphasia (p. 140).
 - Hazzard prints "Rosenberg card" for the Rosenbaum near-vision card (p. 142).
 - Hazzard places trigeminal neuralgia trigger zones mainly in the mandibular division, whereas standard neurology references include both maxillary and mandibular divisions (p. 143).
@@ -496,7 +528,7 @@ About half of the patients have relatives with it.
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
+| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal. Under 5 forward or under 3 backward is abnormal.<br>Recall of fewer than 5 of 10 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
 | Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
 | Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
 | Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
@@ -507,6 +539,7 @@ About half of the patients have relatives with it.
 |---|---|---|
 | Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Locked in | The lesion is in the pons, by basilar occlusion. | <span class="study-source-link"><a href="?chapter=9#p137">p. 137</a></span> · <span class="exam-chip">2022</span> |
 
 ### Behavior
 
@@ -516,13 +549,15 @@ About half of the patients have relatives with it.
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
-| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
+| Sign and where the lesion is | No corneal reflex: trigeminal nerve. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
 
 ### Limbs and gait
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Muscle strength grades | 0: no contraction. 1: flicker. 2: moves only without gravity.<br>3: against gravity, not against resistance.<br>4: against resistance. 5: normal. | <span class="study-source-link"><a href="?chapter=9#p146">p. 146</a></span> · <span class="exam-chip">2025</span> |
+| Muscle strength grades | 0: no contraction.<br>1: flicker.<br>2: moves only without gravity.<br>3: against gravity, not against resistance.<br>4: against partial resistance.<br>5: normal. | <span class="study-source-link"><a href="?chapter=9#p146">p. 146</a></span> · <span class="exam-chip">2025</span> |
+| Grasp reflex | The lesion is in the frontal lobe. | <span class="study-source-link"><a href="?chapter=9#p147">p. 147</a></span> · <span class="exam-chip">2025</span> |
+| Slapping, high-stepping gait | The cause is neuropathy. | <span class="study-source-link"><a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a>; Harrison 22e pp. 3380, 3555</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

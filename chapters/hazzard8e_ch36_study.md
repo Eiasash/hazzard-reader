@@ -71,6 +71,8 @@ Hazzard considers initiating systemic HT after age **65** contraindicated. Conti
 
 > Current practice (not the book): Exam: starting systemic hormone therapy after 65 is contraindicated. Now: from 60, or over 10 years after menopause, decide individually and with caution; avoid it when breast cancer or cardiovascular risk is moderate or high. <span class="study-source-link">— Harrison 22e, p. 3148, 2025; NAMS, 2022</span>
 
+Beers is stricter: do not start it in older women, tablets or patches, and consider stopping it<span class="study-source-link"> (Beers, 2023)</span>.
+
 Decisions about systemic HT and low-dose local vaginal estrogen are separate. Risks from one route should not be extrapolated to the other.
 
 ### Stopping hormone therapy and nonhormonal options
@@ -87,7 +89,7 @@ Nonhormonal options in Hazzard include **paroxetine**, clonidine, and gabapentin
 
 New vasomotor symptoms years after menopause warrant a detailed history of timing, flushing, sweating, medications, and supplements. Exclude systemic causes like thyroid dysfunction. Hormonal hot flushes do not abruptly begin years after estrogen loss.
 
-When a hormonal cause remains uncertain, a trial of **transdermal** estrogen for 1 to 3 months can be informative. Bypassing hepatic first-pass metabolism minimizes vascular risk.
+When a hormonal cause remains uncertain, Hazzard allows a trial of **transdermal** estrogen for 1 to 3 months. Bypassing hepatic first-pass metabolism minimizes vascular risk. Beers<span class="study-source-link"> (2023)</span> says not to start systemic estrogen in older women, patches included.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p540">Hazzard p. 540</a></p>
 
@@ -226,7 +228,7 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 | Low (<20 pg/mL [73 pmol/L]) | Estradiol 7.5-mcg/day ring | Replace every 90 days |
 | Moderate (>20 pg/mL intermittently) | Conjugated equine estrogen (CEE) cream 0.625 mg/g | 0.5–1 g (0.3–0.625 mg) 1–3 times weekly |
 | Higher (can reach premenopausal levels) | CEE cream 1 g or more, or estradiol cream (100 μg/g) 0.5 g or more | CEE cream 1–3 times weekly. Estradiol cream daily for 2 weeks, then twice weekly |
-| Non-estrogen local steroid | Vaginal dehydroepiandrosterone (DHEA, prasterone) 6.5 mg (0.5%) | 1 insert daily |
+| Local steroid, which the body turns into estrogen<span class="study-source-link"> (FDA label, 2026)</span> | Vaginal dehydroepiandrosterone (DHEA, prasterone) 6.5 mg (0.5%) | 1 insert daily |
 
 **How to read the vaginal estrogen tiers**
 
@@ -242,11 +244,11 @@ A cytologic maturation index shows **60% to 100%** parabasal cells, though it is
 
 Women on aromatase inhibitors who are given estrogen may reach undesirably high, premenopausal estrogen levels, so take extra care and consult oncology before and during any estrogen treatment. For severe atrophy after breast cancer, consult an oncologist and choose the lowest-absorption preparation if estrogen is used.
 
-Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>.
+Ospemifene is an oral selective estrogen receptor modulator (SERM) effective for dyspareunia due to atrophy, an option when a woman cannot manage local treatment<span class="study-source-link"> (NICE, 2024)</span>. Ospemifene is contraindicated in known, suspected, or past breast cancer. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism.
 
-Ospemifene is contraindicated in known, suspected, or past breast cancer. It causes bothersome vasomotor symptoms in **10%** of users. Its risks and contraindications resemble estrogen's, including venous thromboembolism, though the book reports neutral effects on the endometrium and cardiovascular system.
+The book calls its effects on the endometrium and cardiovascular system neutral, but the FDA label<span class="study-source-link"> (2026)</span> has a boxed warning for endometrial cancer, stroke and deep vein thrombosis.
 
-> Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated. <span class="study-source-link">— NICE, 2024; Harrison 22e, p. 3145, 2025</span>
+> Current practice (not the book): Exam: vaginal DHEA (prasterone) is promising but not yet sufficiently studied; now: it is the second choice when vaginal estrogen, moisturizers or lubricants fail or are not tolerated.<br><br>Not after breast cancer: the body turns it into estrogen, and it was not studied there<span class="study-source-link"> (FDA label, 2026)</span>. <span class="study-source-link">— NICE, 2024; Harrison 22e, pp. 3145, 3149, 2025</span>
 
 Symptoms persisting despite local therapy warrant prompt re-evaluation. Especially when focal, bleeding, or paired with architectural loss, assess for an underlying vulvar dermatosis or neoplasia.
 
@@ -271,7 +273,7 @@ Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, 
 
 In older women, the squamocolumnar junction usually recedes into the endocervical canal and is not visible. Nabothian cysts represent trapped mucus and require no biopsy. **Cytology is only a screening tool and cannot evaluate a visible cervical lesion.** Any visible lesion requires biopsy or specialist referral.
 
-In Hazzard, cervical cancer is the fourth most common cancer in women worldwide. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
+In Hazzard, cervical cancer is the fourth most common cancer in women worldwide; now the fifth<span class="study-source-link"> (WHO, 2026)</span>. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
 
 Three-fourths of cervical cancers are SCC, whereas adenocarcinoma, adenosquamous, and clear cell carcinomas carry higher mortality. Only half to two-thirds of cervical cancers in older women are HPV-associated. Postcoital bleeding may occur early without pain.
 
@@ -301,7 +303,7 @@ Age alone never defines low risk. Low-risk status excludes women with any of the
 - Human immunodeficiency virus (HIV) or other immunosuppression
 - Prior genital tract cancer or in utero DES exposure
 
-Continue screening at least **25 years** after treating or documenting regression of CIN 2 or worse. Screen women with HIV annually indefinitely. A new sexual partner after age 65 does not require resuming screening.
+Continue screening at least **25 years** after treating or documenting regression of CIN 2 or worse. Women with HIV: Hazzard screens every year, indefinitely. Now: after 3 normal yearly tests, every 3 years<span class="study-source-link"> (CDC, 2021; Harrison 22e, p. 1530)</span>. A new sexual partner after age 65 does not require resuming screening.
 
 Do not screen after a total hysterectomy for benign disease. Vaginal cuff cytology has virtually zero positive predictive value.
 
@@ -313,7 +315,7 @@ Many women do not know whether their cervix remains, so inspect directly and obt
 Check by examination or in the pathology report whether there is a cervix. After a total hysterectomy for benign disease, no screening is needed
 Does the woman have a cervix, is she 65 or older, at low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer or DES), and was her earlier screening negative often enough?
 yes: Stop routine cervical screening, if 3 cytology tests, or 2 with an HPV test, were negative in the past 10 years and the last was within 5 years. A new sexual partner after 65 does not start it again
-no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, screen every year without end
+no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, Hazzard screens every year without end; now every 3 years after 3 normal yearly tests (CDC, 2021)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
@@ -605,7 +607,7 @@ Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usua
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Signs of menopause | 12 months without periods. FSH is then most often above 70 mU/mL.<br>Vaginal pH above 4.5 in the genitourinary syndrome of menopause. | <span class="study-source-link"><a href="?chapter=36#p527">p. 527</a>, <a href="?chapter=36#p534">p. 534</a></span> |
-| Systemic hormone therapy after 65 | Starting it is contraindicated. Now it is an individual decision, with caution. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a>, NICE NG23</span> |
+| Systemic hormone therapy after 65 | Starting it is contraindicated. Beers, 2023: do not start it, consider stopping it.<br>Harrison and NAMS: now an individual decision, with caution. | <span class="study-source-link"><a href="?chapter=36#p540">p. 540</a>, Beers, 2023, Harrison 22e, p. 3148</span> |
 
 ### Vulva and vagina
 
@@ -637,7 +639,7 @@ Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usua
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Pessary follow-up | Less mobile or cognitively impaired patients may need close review every 1 to 3 months.<br>Now remove the pessary at least every 6 months. | <span class="study-source-link"><a href="?chapter=36#p545">p. 545</a>, NICE NG123, 2019</span> |
+| Pessary follow-up | Less mobile or cognitively impaired patients may need close review within 1 to 3 months.<br>Now remove the pessary at least every 6 months. | <span class="study-source-link"><a href="?chapter=36#p545">p. 545</a>, NICE NG123, 2019</span> |
 
 ### Breast
 
@@ -650,7 +652,7 @@ Smoking, diabetes, and rheumatoid arthritis predispose to breast abscesses, usua
 ## Israeli context
 
 <div lang="he" dir="rtl">
-<p><strong>מה כולל דף משרד הבריאות על סרטן בגיל המבוגר?</strong> בין הבדיקות התקופתיות המומלצות באוכלוסייה הכללית מונה הדף ממוגרפיה אחת לשנתיים מגיל 50 עד 75, בדיקת דם סמוי בצואה אחת לשנה מגיל 50, ו״בדיקה שגרתית אצל רופא נשים, כולל אולטרסאונד רחם ושחלות, לאיתור גידולים״.<br><br>הדף אינו מזכיר משטח מצוואר הרחם או בדיקת HPV לנשים מבוגרות. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/">משרד הבריאות, הגיל השלישי: ״סרטן בגיל המבוגר״, 9 באוקטובר 2024, בפסקת הבדיקות התקופתיות</a>.</p>
+<p><strong>מה כולל דף משרד הבריאות על סרטן בגיל המבוגר?</strong> בין הבדיקות התקופתיות המומלצות באוכלוסייה הכללית מונה הדף ממוגרפיה אחת לשנתיים מגיל 50 עד 75 (סל הבריאות: 50 עד 74), בדיקת דם סמוי בצואה אחת לשנה מגיל 50, ו״בדיקה שגרתית אצל רופא נשים, כולל אולטרסאונד רחם ושחלות, לאיתור גידולים״.<br><br>הדף אינו מזכיר משטח מצוואר הרחם או בדיקת HPV לנשים מבוגרות. <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/">משרד הבריאות, הגיל השלישי: ״סרטן בגיל המבוגר״, 9 באוקטובר 2024, בפסקת הבדיקות התקופתיות</a>.</p>
 <p dir="ltr" lang="en">The Israeli health basket covers cervical screening at ages 25 to 65, and one test from 65 on if none was done in the past 10 years<span class="study-source-link"> (National Health Insurance Law, 2026; <a href="https://www.gov.il/BlobFolder/policy/mk01-2023/he/files_circulars_mk_mk01_2023.pdf#page=16">MoH 1/2023</a>)</span>.</p>
 <p><strong>דימום נרתיקי ונפיחות חדשה של הבטן.</strong> לפי אותו דף, ״בכל מקרה של הופעת דימום נרתיקי אצל אישה בגיל המעבר, או במקרה של נפיחות חדשה של הבטן, יש לפנות לבדיקה רפואית באופן מיידי״.</p>
 <p><strong>סיפור משפחתי של סרטן.</strong> הדף ממליץ שאנשים עם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה יקבלו ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב.</p>

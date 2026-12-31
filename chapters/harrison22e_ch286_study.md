@@ -44,7 +44,8 @@ Within **48 hours** of a procedure, if baseline troponin was normal, the thresho
 **Suspect an early reinfarction?** Troponin I and T usually stay elevated for at least 7 to 10 days. CK-MB declines faster, so a fresh rise can help identify early reinfarction. A CK-MB mass to CK activity ratio of at least 2.5 suggests a myocardial source but does not prove it.
 
 Cytoplasmic markers enter the blood first. Proteins bound to myofilaments continue to be released later. Early reperfusion washes markers out faster and produces an earlier peak.
-- **Echocardiography:** Wall motion abnormalities are almost universal in STEMI (though acute MI cannot be distinguished from old scar); urgent echo helps when ECG is nondiagnostic and detects LVEF, RV infarction, ventricular aneurysm, pericardial effusion, LV thrombus, VSD, and mitral regurgitation (pp. 2116–2117).
+
+**Echocardiography:** Wall motion abnormalities are almost universal in STEMI (though acute MI cannot be distinguished from old scar); urgent echo helps when ECG is nondiagnostic and detects LVEF, RV infarction, ventricular aneurysm, pericardial effusion, LV thrombus, VSD, and mitral regurgitation (pp. 2116–2117).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not wait for troponin before sending a STEMI patient for reperfusion, and do not assume persistent troponin elevation on day 5–9 means reinfarction—troponin normally stays elevated for <strong>7–10 days</strong> (use rapidly clearing CK-MB to assess early reinfarction).</p></div>
 
