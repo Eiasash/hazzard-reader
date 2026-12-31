@@ -6,9 +6,11 @@ A remote head injury and a new dementia invite one label, but this chapter keeps
 
 Traumatic brain injury (TBI) of every severity is a risk factor for dementia and parkinsonism, while chronic traumatic encephalopathy (CTE), the tauopathy of repetitive head impacts, is diagnosed only by neuropathological examination after death.
 
-## Traumatic brain injury and dementia
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-### Describe the injury before asking what it predicts
+## Traumatic brain injury: types, severity, what to ask
+
+### Type and severity of the injury, and the history
 
 Traumatic brain injury (TBI) varies in frequency (single or multiple) and type (focal or diffuse). Mechanisms include penetrating trauma, blunt impact, or blast injury. Severity is graded by the **Glasgow Coma Scale (GCS)**, loss of consciousness (LOC) duration, and posttraumatic amnesia.
 
@@ -20,7 +22,58 @@ Next, ask an informant what changed and when. Persistent deficits from severe tr
 
 Outcome may be substantially influenced by injury severity and frequency alongside age, sex, genetics, cardiovascular health, and cognitive reserve. Harrison's textbook adds that meaningful improvement or decline can still appear **2 to 7 years** after injury, whatever the initial severity.
 
-### All-cause dementia versus Alzheimer disease
+<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e, pp. 3571, 3576; Livingston et al., Lancet Commission on dementia prevention, 2024</p>
+
+<div hidden data-reader-metadata="part" data-part="Acute head injury"></div>
+
+## Head injury: scan, anticoagulants, subdural hematoma, seizures (not Hazzard)
+
+Hazzard focuses on late TBI consequences rather than acute management. These rules from the National Institute for Health and Care Excellence (NICE) and recent trials complement the chapter.
+
+### Grading severity and deciding on a CT head scan
+
+The GCS scores eye opening (1–4), verbal response (1–5), and best motor response (1–6) for a 3–15 total. Since 2014, recording individual components (such as **E3V4M6**) is preferred over the sum alone.
+
+**NICE head CT timing criteria in head injury**
+
+| NICE head CT timing | Clinical indications |
+| --- | --- |
+| Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
+| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
+| Consider within 8 hours (or 1 hour if delayed) | **Any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs |
+
+**How to read NICE head CT timing criteria (NG232)**
+
+- **Scan within 1 hour:** GCS ≤12 on arrival, GCS <15 at 2 hours, suspected skull fracture, seizure, focal deficit, or >1 vomiting episode.
+- **Scan within 8 hours (or 1 hour if delayed >8 h):** any loss of consciousness or amnesia plus **age ≥65**, coagulopathy, dangerous mechanism (fall >1 m or 5 stairs), or >30 min retrograde amnesia — and consider CT within 8 hours (or 1 hour if delayed) for **any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs.
+
+After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
+
+### Anticoagulants and their reversal
+
+Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
+
+> Current practice (not the book): Exam: in life-threatening bleeding on apixaban or rivaroxaban, andexanet alfa, PCC if it is unavailable. Now: four-factor PCC; the risks of andexanet are judged to outweigh its benefits, and it has left the American market. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 954, 2025</span>
+
+### Chronic subdural hematoma
+
+Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
+
+Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially.
+
+Symptomatic hematomas are usually evacuated via burr holes, with a drain left after the operation. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>.
+
+Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
+
+### Seizures after head injury
+
+Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
+
+<p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
+
+<div hidden data-reader-metadata="part" data-part="Dementia and Parkinson"></div>
+
+## Dementia after brain injury: all-cause versus Alzheimer
 
 Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison's textbook puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
 
@@ -32,13 +85,13 @@ Always distinguish three separate endpoints: clinical dementia diagnosis, AD neu
 
 TBI is a modifiable risk factor for dementia: advise head protection in contact sports and on bikes, and no return to play straight after an injury<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
-### Neuropathology after remote moderate or severe injury
+## Neuropathology after remote moderate or severe injury
 
 Small studies after single moderate-to-severe TBI show distinct regional pathology. In **39** brains examined 1 to 47 years after injury, amyloid-beta plaques were denser than in controls. In deaths at age 60 or younger, neurofibrillary tangles (NFTs) clustered in superficial cortical layers and sulcal depths. This distribution resembles CTE rather than AD.
 
-Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison 22e notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
+Similarly, 11C-Pittsburgh compound B positron emission tomography (PET) showed increased non-AD amyloid-beta in nine dementia-free survivors. However, Harrison's textbook notes that PET studies overall have not consistently linked remote TBI to amyloid or tau deposition.
 
-### Mixed pathology and chronic axonal injury
+## Mixed pathology and chronic axonal injury
 
 Long-term survivors often display mixed pathologies that resist one diagnostic label. Two patients with early-onset dementia after single moderate-to-severe TBI had severe atrophy (**brain weight below 930 g**). One of them also had repeated head impacts in combat.
 
@@ -48,15 +101,13 @@ Axonal injury is among the most common neuropathologies after TBI of any severit
 
 These selected tissue findings do not predict clinical probability after concussion. However, animal models confirm chronic axonal, myelin, and neuronal loss.
 
-<p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–1000, 1005</a>; Harrison 22e, pp. 3571, 3576; Livingston et al., Lancet Commission on dementia prevention, 2024</p>
-
 ## Traumatic brain injury and Parkinson disease
 
 Any lifetime TBI is implicated as a risk factor for Parkinson disease (PD). In older adults, recall bias or reverse causation from early movement impairment can obscure short-term risk.
 
 Middle-aged and older TBI patients had a **44%** higher relative risk of PD than nonbrain traumatic injury controls. This risk rose with greater injury severity and frequency. Keep that comparator in mind: 44% is a relative group difference, not an absolute chance of PD.
 
-### Cohort definitions and contact-sport exposure
+### Loss of consciousness, contact sport and Lewy bodies
 
 Cohort definitions also shape neuropathological findings. In a study of three cohorts, TBI with LOC of 1 hour or less was associated with cortical Lewy bodies and with faster parkinsonism progression. LOC exceeding 1 hour was associated with cerebral microinfarcts, Lewy bodies, faster parkinsonism progression, and clinical PD.
 
@@ -68,9 +119,11 @@ Analyses adjusted for age, sex, and apolipoprotein E (*APOE*) ε4 status. Playin
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 999</a>; Crane et al. (2016).</p>
 
+<div hidden data-reader-metadata="part" data-part="Chronic traumatic encephalopathy"></div>
+
 ## Chronic traumatic encephalopathy: exposure and clinical picture
 
-### Who is exposed
+### Who gets CTE
 
 CTE is a hyperphosphorylated tau (p-tau) neurodegeneration linked to repetitive mild TBI, including asymptomatic **subconcussive** impacts. In football players, pathology worsens with exposure duration. CTE has been found in these groups:
 
@@ -84,7 +137,7 @@ Older series are hard to compare because diagnosis requires p-tau immunohistoche
 
 Because brain-bank specimens are selected, they provide no population denominator. Harrison's textbook notes that CTE prevalence was low in a large autopsy study of military service members.
 
-### Symptoms and the age pattern
+### Symptoms of CTE by age
 
 Clinical presentations of CTE are nonspecific across behavioral, cognitive, dementia, and motor domains. Early features may include **headache, poor concentration, mood swings, short-term memory loss, and depression**. Later progression spans several domains:
 
@@ -93,7 +146,7 @@ Clinical presentations of CTE are nonspecific across behavioral, cognitive, deme
 
 Behavioral and mood symptoms are more common in younger patients. Motor and cognitive decline predominate in older adults. Neither clinical pattern can identify CTE during life.
 
-### Evaluating a living patient
+### Work-up of suspected CTE during life
 
 **No neuroimaging, laboratory, or cognitive test can definitively diagnose CTE during life**. Diagnosis always requires postmortem neuropathology. Evaluation documents head-impact exposure from contact sports, concussions, or military blasts. History records behavioral, mood, cognitive, or motor symptoms, relying on informants for planning or impulse changes.
 
@@ -116,7 +169,7 @@ no: Treat the symptoms and any other disorder, and explain to the family that CT
 
 Traumatic encephalopathy syndrome (TES) is the research name for the clinical picture: substantial repetitive head impacts, progressive cognitive or behavioral decline, and no other disorder that fully explains it<span class="study-source-link"> (NINDS, 2021)</span>. A single moderate or severe TBI does not qualify, and a diagnosis of TES is not a diagnosis of CTE<span class="study-source-link"> (NINDS, 2021)</span>.
 
-### Explaining the result to a family
+### Explaining CTE to the family
 
 Families often ask whether remote head trauma explains dementia and whether a scan can quantify CTE. Explain separately that prior TBI informs risk and functional trajectory. By contrast, CTE diagnosis and staging remain strictly postmortem.
 
@@ -126,7 +179,7 @@ No CTE-specific drug or biomarker exists today. Clinical care targets observable
 
 ## CTE neuropathology: the diagnostic lesion
 
-### Read the histology in order: cell, vessel and cortical location
+### The CTE lesion: cell, vessel and cortical location
 
 The pathognomonic CTE lesion is **neuronal** (<a href="?chapter=64#book-table-64-1">Table 64-1</a>). P-tau forms neuronal NFTs and disordered dot-like and thread-like neurites, with or without thorny astrocytes. Aggregates center around a small vessel at a cortical sulcal depth and in deeper cortical layers.
 
@@ -154,7 +207,7 @@ Astrocytic tau requires careful distinction in older brains, where age-related t
 
 Misclassifying ARTAG as mild CTE causes false claims that CTE is common in normal aging. In 310 older Europeans, ARTAG appeared in **38%** while CTE appeared in none.
 
-### What selected samples can establish
+### What the CTE autopsy studies show
 
 Expert neuropathologist consensus exercises show strong reliability for identifying the CTE lesion across tauopathies. Brain-bank series also show marked enrichment in contact-sport athletes over unexposed controls.
 
@@ -166,20 +219,11 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 | 2016 validation panel | 27 cases (17 CTE) | Rater–CTE odds ratio 72.11 (95% confidence interval 19.5 to 267.0) blinded; 256.91 (95% confidence interval 63.6 to 1558.6) unblinded |
 | Mayo Clinic Brain Bank | 66 athletes vs 198 controls | CTE in 21/66 (32%) contact-sport athletes; 0/198 non-trauma controls |
 
-```chart
-type: bar
-title: CTE vs ARTAG frequency in autopsy validation cohorts (%)
-Older Europeans with ARTAG (n = 310) | 38% | p. 1004
-Contact-sport athletes with CTE, Mayo Bank (21/66) | 32% | p. 1004
-Older Europeans with CTE (0/310) | 0% | p. 1004
-Non-trauma controls with CTE, Mayo Bank (0/198) | 0% | p. 1004
-```
-
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997–999, 1001, 1003–1004</a>.</p>
 
 ## Staging CTE
 
-### Stage and severity answer different questions
+### CTE stages I to IV, low and high
 
 Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.5) and 18 controls. Modeled on Braak staging, McKee and colleagues defined four pathological stages (I to IV). They based staging mainly on large hemispheric p-tau sections (<a href="?chapter=64#book-table-64-1">Table 64-1</a>; <a href="?chapter=64#book-figure-64-3">Figure 64-3</a>).
 
@@ -208,18 +252,9 @@ Restricted grading defines **low CTE** as fewer than 5 of 10 features (stages I�
 - Entorhinal cortex and amygdala
 - Thalamus, mammillary body, and cerebellar dentate nucleus
 
-**Algorithm — CTE neuropathological diagnosis and McKee staging (p. 1000–1004)**
-
-```flow
-Look for the lesion that proves CTE, with a stain for p-tau: tangles in neurons and disordered neurites around a vessel, at the depth of a sulcus. Tau in astrocytes alone is ARTAG, not CTE -> Stage I (mild): 1-2 isolated lesions at sulcal depths. Amyloid-beta is not required -> Stage II (mild): 3 or more larger lesions in several regions, with superficial tangles on the sulcal walls and gyral crests. The medial temporal lobe is spared
-Has it spread to the medial temporal lobe, or are 5 or more of the 10 consensus features present?
-yes: High CTE (stages III-IV). Stage III has confluent patches with the hippocampus (CA4, CA2, CA1), entorhinal cortex and amygdala. Stage IV also fills the diencephalon, brainstem, cerebellar dentate and spinal cord
-no: Low CTE (stages I-II), with fewer than 5 of the 10 consensus features and only local lesions in the cortex
-```
-
 <p class="section-sources">Sources: <a href="?chapter=64#p1000">Hazzard p. 1000–1005</a></p>
 
-## Progression and what predicts stage
+## Progression of CTE, and what predicts its stage
 
 P-tau pathology worsens with age in most people with CTE, forming the basis of McKee staging. However, some older individuals retain low-stage pathology, supporting an **indolent** course. Greater burden spreads lesions across multiple sulcal depths, superficial cortex, hippocampus, entorhinal cortex, amygdala, brainstem, and cerebellum. Staging maps anatomical distribution at death rather than symptom onset or rate of decline.
 
@@ -229,50 +264,6 @@ Neuroinflammation, p-tau staining density, and white-matter rarefaction increase
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard p. 997, 1000–1005</a></p>
 
-## Head injury in older adults: current practice beside the chapter — not from Hazzard
-
-Hazzard focuses on late TBI consequences rather than acute management. These rules from the National Institute for Health and Care Excellence (NICE) and recent trials complement the chapter.
-
-### Grading severity and deciding on a CT head scan
-
-The GCS scores eye opening (1–4), verbal response (1–5), and best motor response (1–6) for a 3–15 total. Since 2014, recording individual components (such as **E3V4M6**) is preferred over the sum alone.
-
-After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
-
-**NICE head CT timing criteria in head injury**
-
-| NICE head CT timing | Clinical indications |
-| --- | --- |
-| Within 1 hour | GCS ≤ 12 on arrival, GCS < 15 at 2 hours, suspected open/depressed/basal skull fracture, post-traumatic seizure, focal neurological deficit, or > 1 vomiting episode |
-| Within 8 hours (or 1 hour if presenting > 8 hours late) | Any LOC or amnesia plus age ≥ 65 years, bleeding/clotting disorder, dangerous mechanism (e.g. fall > 1 m or 5 stairs), or > 30 minutes retrograde amnesia |
-
-**How to read NICE head CT timing criteria (NG232)**
-
-- **Scan within 1 hour:** GCS ≤12 on arrival, GCS <15 at 2 hours, suspected skull fracture, seizure, focal deficit, or >1 vomiting episode.
-- **Scan within 8 hours (or 1 hour if delayed >8 h):** any loss of consciousness or amnesia plus **age ≥65**, coagulopathy, dangerous mechanism (fall >1 m or 5 stairs), or >30 min retrograde amnesia — and consider CT within 8 hours (or 1 hour if delayed) for **any** injured patient on anticoagulants or non-aspirin antiplatelets even without other signs.
-
-### Anticoagulants and their reversal
-
-Acute subdural hemorrhage can follow minor trauma or acceleration without direct impact, especially in older or anticoagulated patients. Dabigatran is reversed with an **intravenous (IV) 5-g bolus of idarucizumab**. For life-threatening bleeding on factor Xa inhibitors (rivaroxaban and apixaban), Harrison lists andexanet alfa, or four-factor prothrombin complex concentrate (PCC) at 25–50 units/kg when andexanet alfa is unavailable.
-
-> Current practice (not the book): Exam: in life-threatening bleeding on apixaban or rivaroxaban, andexanet alfa, PCC if it is unavailable. Now: four-factor PCC; the risks of andexanet are judged to outweigh its benefits, and it has left the American market. <span class="study-source-link">— FDA, 2025; Harrison 22e, p. 954, 2025</span>
-
-### Chronic subdural hematoma
-
-Chronic subdural hematoma presents days to weeks after minor or unnoticed trauma. Symptoms include drowsiness, headache, confusion, or mild hemiparesis. Risk is highest in older patients with cerebral atrophy or clotting disorders.
-
-Between **2 and 6 weeks** after bleeding, the clot turns isodense on CT and can be missed. Small collections without mass effect or major symptoms can be monitored serially.
-
-Symptomatic hematomas are usually evacuated via burr holes, with a drain left after the operation. Do not give dexamethasone: at 6 months it leaves fewer patients with a good outcome and causes more adverse events, despite fewer repeat operations<span class="study-source-link"> (Hutchinson et al., 2020)</span>.
-
-Middle meningeal artery embolization added to surgery lowers the need for reoperation, but its safety needs more study<span class="study-source-link"> (Davies et al., 2024)</span>.
-
-### Seizures after head injury
-
-Post-traumatic seizure disorder develops in about **17%** of patients with brain contusion, subdural hematoma, or prolonged LOC. By contrast, risk is 2% or less after mild head injury. After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop prophylaxis after 7 days unless multiple post-injury seizures occur.
-
-<p class="section-sources">Sources: Harrison 22e, pp. 953–954, 3571–3576; NICE NG232 Head injury, 2023 (recommendations 1.5.8, 1.5.9, 1.5.13); FDA safety communication on Andexxa (22.12.2025); Hutchinson et al., Dex-CSDH, N Engl J Med 2020;383:2616–2627; Davies et al., EMBOLISE, N Engl J Med 2024;391:1890–1900; Liu et al., MAGIC-MT, N Engl J Med 2024;391:1901–1912; Fiorella et al., STEM, N Engl J Med 2025;392:855–864</p>
-
 ## Book quirks
 
 - Hazzard prints the shorter loss-of-consciousness category in Crane et al. as '< 1 hour' rather than '≤ 1 hour' as defined in the original study (p. 999).
@@ -281,15 +272,32 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
+
+### Acute head injury
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE). | <span class="study-source-link">NICE, 2023</span> |
+| Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet, or prothrombin concentrate if it is unavailable.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
+| Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
+
+### Dementia and Parkinson
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Dementia after traumatic brain injury (TBI) | All-cause dementia risk rises by 63% to 96%, most after severe injury.<br>It is listed as a risk factor for Alzheimer disease, but large autopsy cohorts find no link. | <span class="study-source-link">Harrison 22e, p. 3576, <a href="?chapter=64#p997">p. 997</a></span> · <span class="exam-chip">2024</span> |
-| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE). | <span class="study-source-link">NICE, 2023</span> |
-| Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet, or prothrombin concentrate if it is unavailable.<br>Now andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
-| Glasgow Coma Scale severity | 13 to 15 mild, 9 to 12 moderate, under 9 severe. | <span class="study-source-link"><a href="?chapter=63#p994">Ch. 63, p. 994</a></span> |
-| Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
-| Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
 | Loss of consciousness and pathology | 1 hour or less went with cortical Lewy bodies.<br>Over 1 hour went with microinfarcts, Lewy bodies and Parkinson disease. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
+| Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
+
+### Chronic traumatic encephalopathy
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | CTE low or high on tissue blocks | Low: fewer than 5 of 10 features, stages I and II.<br>High: 5 or more features, stages III and IV. | <span class="study-source-link"><a href="?chapter=64#p1001">p. 1001</a>, <a href="?chapter=64#p1004">p. 1004</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=64#p997">Hazzard pp. 997–1005</a>, <a href="?chapter=60#p924">p. 924</a> (DICE); Harrison 22e, pp. 3571, 3576</p>
@@ -300,12 +308,6 @@ Post-traumatic seizure disorder develops in about **17%** of patients with brain
 **סקר הנפילות הלאומי לבני 65+ בקהילה (מלב״ם ומשרד הבריאות, 2018–2019).** בסקר הארצי (3,181 מרואיינים בני 65+ החיים בקהילה) דיווחו **23.8%** על נפילה אחת לפחות בשנה האחרונה — **29.4%** מהנשים לעומת **16.4%** מהגברים (הבדל מובהק), ובעלייה מ־**17.8%** בגילי 65–69 ל־**29.8%** בגילי 80 ומעלה.
 
 כ־**44.5%** מהנופלים נפלו פעמיים או יותר (21.7% פעמיים, 22.8% שלוש פעמים ומעלה); כמחצית הנפילות אירעו בבית (**45.5%**) וכמחצית בחוץ (**45.3%**). פחד מנפילות דווח ב־**48.2%** מכלל המשתתפים (**69.8%** בקרב נופלים). **49.9%** מהנופלים נבדקו רפואית, **14.2%** אושפזו, **19.7%** סבלו משבר (**26.6%** בערבים לעומת **16.3%** ביהודים, הבדל מובהק) ו־**0.6%** סבלו מ**דימום תוך־גולגולתי**.
-
-| מדד נפילות וחבלות ראש בישראל (65+) | ממצא עיקרי | מקור |
-|---|---|---|
-| שיעור נפילות שנתי בקהילה | **23.8%** (נשים **29.4%**, גברים **16.4%**; גיל 80+: **29.8%**) | מלב״ם (2019), עמ׳ 60–61 |
-| אשפוז, שבר ודימום תוך־גולגולתי | אשפוז **14.2%**, שבר **19.7%**, דימום תוך־גולגולתי **0.6%** | מלב״ם (2019), עמ׳ 6, 61 |
-| הטיית GCS בפגיעת ראש מבודדת | ציון GCS עולה עם הגיל בכל רמת חומרה אנטומית (AIS), בזינוק מעל גיל **64** בנפילות מגובה העמידה | רשם הטראומה (n = 18,534; PMID:32050793) |
 
 **נתוני רשם הטראומה הלאומי (INTR) על חבלות ראש (TBI) בזקנים בישראל.**
 - **היארעות ותמותה מ־TBI לפי גיל:** המחקר סקר נפגעים מאושפזים ב־19 מרכזי טראומה בישראל (2002–2011). שיעור ההיארעות השנתי של TBI אשפוזי בישראל בשנת 2011 היה **31.8 ל־100,000**. ההיארעות הסגולית לגיל הייתה **הגבוהה ביותר בקשישים**. למבוגרים צעירים יותר היו שיעורים גבוהים יותר של אשפוז ב־ICU, ניתוחים ושיקום מאשר לקשישים.

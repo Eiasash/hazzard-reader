@@ -6,6 +6,51 @@
 
 Treat in this order: **exercise and less weight, then a gel** on the knee or the hand, then a tablet that his stomach, kidneys and heart allow, then an **injection** into the joint. If he still cannot live with it, he gets a new joint. No drug stops the disease.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## What happens in the joint in osteoarthritis
+
+Osteoarthritis is a failed repair of the whole joint, not simple wear. **First the surface of the cartilage frays** (fibrillation). Then the cracks go down to the bone, pieces break off, and in the end the bone lies bare. The bone below gets thicker and forms cysts, spurs (osteophytes) grow at the edges, and the lining is inflamed.
+
+No drug stops this. A normal weight, no overload of the joint and regular walking are the best that is known.
+
+<p class="section-sources">Sources: <a href="?chapter=52#p781">Hazzard pp. 781</a>, <a href="?chapter=52#p790">790</a>.</p>
+
+## Who gets osteoarthritis, and how common it is
+
+**Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. Hypertension, hyperthyroidism and smoking do not cause it.
+
+**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
+
+If obese people came down to a normal weight, there would be 21% less osteoarthritis of the knee in men and 33% less in women.
+
+**It also comes from**
+
+- An old injury of the joint, a meniscus that was taken out, or a hip that was once dislocated
+- Bow legs and a weak thigh muscle
+- Kneeling or squatting for more than 30 minutes a day, or more than 10 flights of stairs
+- The family, most of all for the hand and the hip
+- Being a woman after menopause
+
+**Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
+
+**Congenital hip dysplasia or a cam deformity** raises the risk of hip osteoarthritis, above all in middle age (55 to 65) and in the young (below 50).
+
+**A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth (the congenital hip dysplasia above).
+
+Rarer causes are bone dysplasia, a seronegative spondyloarthropathy, juvenile arthritis and ochronosis.
+
+**The nodal form** usually comes in middle-aged women with a family history: the fingers and the thumb base first, and a tendency to knee, hip and spine.
+
+About 240 million people in the world suffer from it. How many adults have pain from it: 13% to 26% in the hand and 10% to 14% in the knee. In the hip it is about 10% from the age of 45. In the foot it was 17% above the age of 50.
+
+Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less. It often comes together with heart disease, diabetes and depression.
+
+<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–780</a>; <a href="?chapter=52#book-table-52-1">Table 52-1</a>; Harrison 22e, pp. 2951–2952.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Is it osteoarthritis
 
 **The pain** comes with use and eases with rest. At first it is sharp and comes and goes. Later it is a constant ache, in the end also at rest and at night.
@@ -62,40 +107,9 @@ These criteria serve studies: they classify, they do not make the diagnosis. The
 <p class="section-sources">Sources: <a href="?chapter=52#p780">Hazzard pp. 780–783</a>, <a href="?chapter=101#p1611">1611</a>; NICE NG226, 2022; Harrison 22e, pp. 1055, 1057, 2159, 2161, 2945–2946, 2953, 2966, 2973, 2974, 3313.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-21da5c61dfcebe5d355fab8f">Asked 1x · 2024</a></p>
 
-## Who gets it
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
-**Exam:** an old woman has deformed finger joints. The risk factor is her **excess weight**, although the fingers do not carry it. Hypertension, hyperthyroidism and smoking do not cause it.
-
-**Age** is the strongest risk factor. **Weight** is the strongest one that he can change: on one leg the knee carries 3 to 6 times his weight, and heavy people have more pain. Over a lifetime one person in two gets a painful knee from osteoarthritis.
-
-If obese people came down to a normal weight, there would be 21% less osteoarthritis of the knee in men and 33% less in women.
-
-**It also comes from**
-
-- An old injury of the joint, a meniscus that was taken out, or a hip that was once dislocated
-- Bow legs and a weak thigh muscle
-- Kneeling or squatting for more than 30 minutes a day, or more than 10 flights of stairs
-- The family, most of all for the hand and the hip
-- Being a woman after menopause
-
-**Walking and jogging for pleasure do not seem to raise the risk of getting it in the knee.**
-
-**Congenital hip dysplasia or a cam deformity** raises the risk of hip osteoarthritis, above all at 55 to 65 and before 50.
-
-**A disease behind it** (secondary osteoarthritis), for example rheumatoid arthritis, lupus, gout and pseudogout, a fracture or infection of the joint, diabetes, hemochromatosis, acromegaly, **hyperparathyroidism**, dead bone (avascular necrosis), a joint without feeling (Charcot), or a hip that was badly formed from birth.
-
-Rarer causes are bone dysplasia, a seronegative spondyloarthropathy, juvenile arthritis and ochronosis.
-
-**The nodal form** usually comes in middle-aged women with a family history: the fingers and the thumb base first, and a tendency to knee, hip and spine.
-
-About 240 million people in the world suffer from it. How many adults have pain from it: 13% to 26% in the hand and 10% to 14% in the knee. In the hip it is about 10% from the age of 45. In the foot it was 17% above the age of 50.
-
-Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he moves less. It often comes together with heart disease, diabetes and depression.
-
-<p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–780</a>; <a href="?chapter=52#book-table-52-1">Table 52-1</a>; Harrison 22e, pp. 2951–2952.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7de65b6035bfccb52beb4ddb">Asked 1x · 2020</a></p>
-
-## First without drugs
+## Treatment without drugs: exercise, weight loss, cane, brace
 
 **Exam, on treatment without drugs:** a **knee brace** steadies the knee and prevents falls. The **cane goes in the hand opposite** the bad leg. Ice is for 20 minutes at most. Any loss of weight helps, not only more than 10%.
 
@@ -103,7 +117,7 @@ Osteoarthritis of the hip or knee goes with 20% more deaths, partly because he m
 
 | What | For whom | How |
 |---|---|---|
-| **Exercise** | Knee, hip, hand | Walking, cycling or strength help knee and hip equally. For the knee train the thigh. The hand has its own exercises. |
+| **Exercise** | Knee, hip, hand | Aim for 150 minutes of moderate exercise a week, or 75 minutes of hard exercise. Walking, cycling or strength help knee and hip equally. For the knee train the thigh. The hand has its own exercises. |
 | **Less weight** | Knee and hip, when he is too heavy. **Not the hand.** | More than 5% within 20 weeks. 10% is better. |
 | **Cane** | Knee and hip | The handle stands at the wrist of the hanging arm, the height of the greater trochanter. |
 | **Knee brace** | A knee that gives way to the side | Better than an elastic sleeve. A stable knee needs none. |
@@ -143,7 +157,7 @@ The book is also against modified shoes and manual therapy (knee and hip), ionto
 <p class="section-sources">Sources: <a href="?chapter=52#p784">Hazzard pp. 784–787</a> with <a href="?chapter=52#p785">Figure 52-4</a> and <a href="?chapter=52#p786">Figure 52-5</a>; NICE NG226, 2022; ACR, 2026; Mobility Assistive Device Use in Older Adults, 2021, p. 739.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be42dc9ffed6104e5fdedf88,mcq-06ed2999f88c1ab0c78b66e4">Asked 2x · 2025, 2022</a></p>
 
-## Which drug
+## Drugs for osteoarthritis pain: which for whom
 
 **Choose by the patient**
 
@@ -153,7 +167,7 @@ The book is also against modified shoes and manual therapy (knee and hip), ionto
 | **The hip, many joints, or the gel is not enough** | An NSAID by mouth, the lowest dose for the shortest time. **In old age with a proton pump inhibitor**, or celecoxib. |
 | **An old ulcer, steroids or an anticoagulant** | The gel, or a steroid injection. An NSAID is the last choice, most of all beside an anticoagulant: **celecoxib, or one with a proton pump inhibitor**. |
 | **eGFR below 30, or symptomatic heart failure** | **No NSAID by mouth or injection, not even celecoxib** or a lower dose. The gel can stay, with care. For one bad knee or hip a steroid injection. |
-| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction). |
+| **An infarction or a stroke** | NSAID tablets raise the risk, the COX-2 selective ones too, diclofenac most of all. The gel first, then duloxetine (not studied soon after an infarction).<br>If a tablet cannot be avoided: **For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day. |
 | **Allergic to aspirin or an NSAID** | Also no diclofenac gel. For the knee capsaicin 0.03%. |
 | **Epilepsy, or a drug that raises serotonin** (an SSRI, duloxetine, mirtazapine, trazodone) | No tramadol |
 | **Diabetes that burns in the feet as well** | Duloxetine treats both. |
@@ -164,11 +178,13 @@ The book is also against modified shoes and manual therapy (knee and hip), ionto
 
 **No NSAID works better than another.** Start with the lowest dose. After a few weeks raise it, or change the drug.
 
-**For the heart** naproxen, or celecoxib below 200 mg a day, is the safer choice, but not in heart failure. Naproxen harms the stomach. Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
+Ibuprofen and naproxen can both take away the effect of low-dose aspirin: give them at another time of the day.
 
 **Names that mislead:** meloxicam is selective for the book and an ordinary NSAID for Beers, so give a proton pump inhibitor with it. The book calls sulindac and nabumetone milder for the kidney; below an eGFR of 30 they are forbidden as well<span class="study-source-link"> (Beers, 2023)</span>.
 
 **The gel is safer, not free of risk.** Only about a tenth reaches the blood, so it suits a patient with a weak heart, kidney or stomach. Put it on at most 2 areas of the body at once. Its label still warns of gastrointestinal bleeding, myocardial infarction and stroke.
+
+**Other creams for the skin over the joint:** Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes. Creams with salicylate may be added, but hardly any studies support them.
 
 **Paracetamol** helps little. Use it for a short time, or when he may take neither gel nor tablet. When he takes it for long, check the liver.
 
@@ -194,9 +210,7 @@ It is a weak opioid that also blocks the reuptake of serotonin and norepinephrin
 
 **Opioids in old people** bring confusion, falls, constipation and a bladder that does not empty.
 
-**These do not help:** glucosamine and chondroitin (in the book chondroitin has a weak yes for the hand; now no, ACR 2026), tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers, IL-1 blockers, hydroxychloroquine, colchicine, vitamin D and fish oil. Capsaicin is for the knee and the foot, not for the hand, because it gets into the eyes.
-
-Creams with salicylate may be added, but hardly any studies support them.
+**These do not help:** glucosamine and chondroitin (in the book chondroitin has a weak yes for the hand; now no, ACR 2026), tricyclics, gabapentin and pregabalin, bisphosphonates, TNF blockers, IL-1 blockers, hydroxychloroquine, colchicine, vitamin D and fish oil.
 
 **Exam:** no methotrexate for osteoarthritis.
 
@@ -205,7 +219,7 @@ Creams with salicylate may be added, but hardly any studies support them.
 <p class="section-sources">Sources: <a href="?chapter=52#p787">Hazzard pp. 787–788</a>, <a href="?chapter=68#p1061">1061–1062</a>, <a href="?chapter=76#p1173">1173</a>; Harrison 22e, p. 2955; Beers, 2023; ACR, 2026; NICE NG226, 2022; labels of diclofenac gel, duloxetine and tramadol.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-08422871dc127dcc0309a5da,mcq-38f357fdf35289d175b07a3e">Asked 2x · 2024</a></p>
 
-## The injection into the joint
+## Steroid injection into the joint
 
 **Exam:** an old woman with an eGFR of 28 hardly leaves the house, mostly because of one knee. Physiotherapy hardly helped. **A steroid injection into the knee eases the pain for up to 2 months.** An NSAID is forbidden at this eGFR, also as an injection into the muscle. Washing out the joint does not help.
 
@@ -224,7 +238,7 @@ The usual drugs are methylprednisolone and triamcinolone.
 <p class="section-sources">Sources: <a href="?chapter=52#p788">Hazzard pp. 788–789</a>; ACR, 2026; EULAR on joint injections, 2021; Beers, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
 
-## When to operate
+## Surgery for osteoarthritis: when, and which operation
 
 **Send him to the surgeon** when pain and disability stay although everything was tried. Age, weight, smoking and other diseases are no reason not to send him<span class="study-source-link"> (NICE, 2022)</span>. He must be fit for the operation and want it.
 
@@ -232,14 +246,14 @@ The usual drugs are methylprednisolone and triamcinolone.
 
 | The operation | For whom | What to know |
 |---|---|---|
-| **New knee or hip** | The whole joint is worn. | Best after 3 to 6 months. Lasts 15 years or more. 20% to 30% are not satisfied. |
+| **New knee or hip** | The whole joint is worn. | Best after 3 to 6 months. Lasts 15 years or more.<br>**Satisfied with the result, knee or hip:** 20% to 30% are not satisfied.<br>**Will the pain go?** In almost all patients with a new hip, but only in about 80% with a new knee. |
 | **Half a knee** | Only the inner side is worn. | Faster recovery, fewer clots and infections, but **more second operations**, and harder ones |
 | **Cutting the tibia (osteotomy)** | One bow-legged knee | It delays the new joint. 25% fail within 10 years. |
 | **Fusion** | Wrist, ankle, big toe, or a new knee that failed | It is stiff, but free of pain. |
 | **Thumb base** | Splint and drugs failed. | Take out the trapezium bone (trapeziectomy). Bigger operations are no better and do more harm. |
 | **Finger joints** | Splint and drugs failed. | PIP joints: silicone, but fuse the index finger. DIP joints: fuse. |
 
-**Will the pain go?** In almost all patients with a new hip, but only in about 80% with a new knee. About 1% of the joints fail each year, loose or infected.
+About 1% of the joints fail each year, loose or infected.
 
 **A new knee that does not straighten,** even when you help: long and gentle stretching. More: [Rehabilitation](?chapter=55s).
 
@@ -249,14 +263,6 @@ A second operation is more common after a new joint with diabetes, with obesity 
 
 <p class="section-sources">Sources: <a href="?chapter=52#p789">Hazzard pp. 789–790</a>, <a href="?chapter=55#p825">825</a>; Harrison 22e, p. 2956; NICE NG226, 2022.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df7cdf261f46a089b090d1a5">Asked 1x · 2024</a></p>
-
-## Why the joint fails
-
-It is a failed repair of the whole joint, not simple wear. **First the surface of the cartilage frays** (fibrillation). Then the cracks go down to the bone, pieces break off, and in the end the bone lies bare. The bone below gets thicker and forms cysts, spurs (osteophytes) grow at the edges, and the lining is inflamed.
-
-No drug stops this. A normal weight, no overload of the joint and regular walking are the best that is known. Aim for 150 minutes of moderate exercise a week, or 75 minutes of hard exercise.
-
-<p class="section-sources">Sources: <a href="?chapter=52#p781">Hazzard pp. 781</a>, <a href="?chapter=52#p790">790</a>.</p>
 
 ## Book quirks
 
@@ -268,22 +274,32 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Morning stiffness | Osteoarthritis: it typically clears within 30 minutes.<br>More than an hour suggests inflammatory arthritis. | <span class="study-source-link"><a href="?chapter=52#p781">p. 781</a></span> · <span class="exam-chip">2024</span> |
-| Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. Now usually at most 3 to 4 a year in one joint. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
-| Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
-| Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
-| Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |
 | X-ray signs of osteoarthritis | Joint space narrowing, osteophytes, subchondral sclerosis and cysts.<br>The X-ray is not needed for the diagnosis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> · <span class="exam-chip">2024</span> |
-| Topical drugs | NSAID gel comes first for hand, knee and foot, not the hip.<br>Capsaicin 0.03% is better tolerated than 0.08%. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
-| Cane height and hand | In the hand opposite the painful limb.<br>At greater trochanter height, the elbow bends 15 to 20 degrees. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
-| Weight loss goal | More than 5% of body weight within 20 weeks, for knee or hip. | <span class="study-source-link"><a href="?chapter=52#p786">p. 786</a></span> |
-| Weekly exercise | At least 150 minutes of moderate activity, or 75 of vigorous. | <span class="study-source-link"><a href="?chapter=52#p790">p. 790</a></span> |
-| Acetaminophen daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062</a></span> |
-| Oral NSAID against acetaminophen | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
 | Joint fluid in osteoarthritis | Under 2000 white cells/mm3, without crystals.<br>More suggests inflammation or infection. | <span class="study-source-link"><a href="?chapter=52#p783">p. 783</a></span> |
 | MCP joints involved | More than two metacarpophalangeal joints points to another arthritis. | <span class="study-source-link"><a href="?chapter=52#p782">p. 782</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Weekly exercise | At least 150 minutes of moderate activity, or 75 of vigorous. | <span class="study-source-link"><a href="?chapter=52#p790">p. 790</a></span> |
+| Weight loss goal | More than 5% of body weight within 20 weeks, for knee or hip. | <span class="study-source-link"><a href="?chapter=52#p786">p. 786</a></span> |
+| Cane height and hand | In the hand opposite the painful limb.<br>At greater trochanter height, the elbow bends 15 to 20 degrees. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
+| Heat, ice or cold packs | They ease hand, knee and hip pain for a while.<br>Limit each use to 20 minutes. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> · <span class="exam-chip">2025</span> |
+| Topical drugs | Gel with a nonsteroidal anti-inflammatory drug (NSAID) comes first for hand, knee and foot, not the hip.<br>Capsaicin 0.03% is better tolerated than 0.08%. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a></span> |
+| Oral NSAIDs and the kidneys | Avoid systemic nonsteroidal anti-inflammatory drugs (NSAIDs) when eGFR is below 30.<br>A proton pump inhibitor protects only the stomach. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a></span> · <span class="exam-chip">2024</span> |
+| Oral NSAID against acetaminophen | About 30% more pain relief than high-dose acetaminophen. | <span class="study-source-link">Harrison 22e, p. 2955</span> |
+| Acetaminophen daily ceiling | 3 g a day for osteoarthritis (OA). The general adult limit is 4 g.<br>2000 to 3000 mg with liver disease or alcohol use. | <span class="study-source-link"><a href="?chapter=52#p787">p. 787</a>, <a href="?chapter=68#p1062">Ch. 68, p. 1062</a></span> |
+| Harm from tramadol | It is linked with higher mortality.<br>Avoid it with other serotonergic drugs or a history of seizures. | <span class="study-source-link"><a href="?chapter=52#p788">p. 788</a>, <a href="?chapter=68#p1061">Ch. 68, p. 1061</a></span> · <span class="exam-chip">2024</span> |
+| Glucocorticoid injection into a joint | Relief typically lasts up to 2 months.<br>No more than 3 injections in 6 months. Now usually at most 3 to 4 a year in one joint. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> · <span class="exam-chip">2024</span> |
 | After a joint replacement | Most of the gain comes in 3 to 6 months. It levels off after 9 to 12.<br>The implant typically lasts 15 years or more. | <span class="study-source-link"><a href="?chapter=52#p789">p. 789</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=52#p779">Hazzard pp. 779–790</a>; Harrison 22e p. 2955</p>
@@ -404,7 +420,7 @@ No drug stops this. A normal weight, no overload of the joint and regular walkin
 
 ## Israeli context
 
-**הסבר למטופלים.** משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר. פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה. השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק. ראו בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״. [משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
+**הסבר למטופלים.** משרד הבריאות מתאר אוסטאוארתריטיס כמחלת מפרקים שכיחה בגיל המבוגר. פגיעה בסחוס ושינוי הדרגתי במבנה המפרק עשויים להתבטא בכאב ובהגבלת תנועה. השינוי יכול להתקדם לאורך שנים, ולעיתים להתפתח לאחר פגיעה במפרק. ראו באתר משרד הבריאות, [בפרק ״סוגי דלקת מפרקים״ את הסעיף ״אוסטאו - ארתריטיס (דלקת מפרקים ניוונית)״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/). [משרד הבריאות, תסמינים וגורמים לדלקת מפרקים, 9.10.2024](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
 
 **מה אפשר להציע בשיחה במרפאה.** בסעיף ״פיזיותרפיה״ מוסבר שאפשר לעבוד על שימור טווח התנועה ועל חיזוק השרירים שסביב המפרק. בסעיף ״ניתוחים״ מתוארת האפשרות לשקול החלפת מפרק כאשר הטיפול השמרני אינו מספיק. זהו דף מידע לציבור העוסק בכמה סוגי דלקת מפרקים. את בחירת התרופה והמינון יש להתאים למפרק הכואב ולמחלות הרקע. [משרד הבריאות, ״הטיפול בדלקת מפרקים״, תתי־הסעיפים ״פיזיותרפיה״ ו״ניתוחים״](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/arthritis/).
 

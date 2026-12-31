@@ -6,7 +6,9 @@ Integrative geriatrics brings conventional medical care and complementary health
 
 Moving from the integrative geriatric assessment through dietary supplements, mind-body practices, manual therapies, and traditional medical systems, one practical rule governs every decision: match the exact preparation, dose, population, and functional goal to what matters most to the patient, recognizing that deprescribing a low-value supplement can be just as integrative as starting a movement program (p331–332, p342–343).
 
-## Whole-person framework and patterns of use
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Integrative medicine: categories, use and what to ask
 
 ### Integrative geriatrics and four modality categories
 
@@ -64,29 +66,9 @@ Adding an integrative health history to the CGA (<a href="?chapter=24#book-table
 | Complementary therapy use | Current and past modalities (using I-CAM-Q) |
 | Natural products | Explicit herbal and dietary supplement medication review |
 
-### Clinical case: baseline comprehensive geriatric assessment
-
-Ms. S is an 81-year-old woman living alone. Her primary goal is maintaining independence. One year after a cerebrovascular accident (CVA), she has residual left-sided weakness. She uses a rolling walker, fears falling, and had **1 fall** in the past 6 months.
-
-She is independent in activities of daily living (ADLs). She needs help with instrumental activities of daily living (IADLs) such as shopping, heavy housework, and driving. A hired homemaker, her daughter, and limited church-group support assist her. Her comorbidities include:
-
-- Atrial fibrillation (AF) and heart failure with preserved ejection fraction (HFpEF)
-- Gout and lumbar spinal stenosis
-- Mild cognitive impairment (MCI), falls, and depression
-
-### Baseline medications and assessment findings
-
-She drinks wine only on holidays. Her eight daily medications are:
-
-- Allopurinol, apixaban, and atorvastatin
-- Fluoxetine, furosemide, and gabapentin
-- Senna and vitamin E
-
-On CGA, her **Timed Up and Go (TUG) is 15 seconds**. This exceeds the 12-second threshold for increased fall risk. Gait exam shows slowed speed with uneven stride length and step height. Base is normal without bradykinesia.
-
-Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan follows under Integrating care around what matters.
-
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329–331, 342–343</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Supplements"></div>
 
 ## Dietary supplements: oversight, polypharmacy, and safety
 
@@ -112,6 +94,13 @@ Botanicals can also trigger major herb-drug interactions, classically **St. John
 - Anticoagulants and antiseizure medications
 - Antibiotics
 - Immunosuppressants and cancer chemotherapy
+
+Other products on this page to use with caution:
+
+- [Ginkgo](#ginkgo-biloba): in bleeding disorders or with aspirin, nonsteroidal anti-inflammatory drugs (NSAIDs), warfarin, anticoagulants, or bleeding-risk botanicals
+- [Melatonin](#melatonin-dosing-and-safety): avoid with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment
+- [SAM-e](#s-adenosylmethionine-sam-e): may precipitate mania; screen for bipolar disorder before recommending it for depression
+- [Fish oil](#fish-oil-omega-3-fatty-acids): high doses may raise the risk of atrial fibrillation
 
 ### Evidence resources and evaluating a supplement claim
 
@@ -142,26 +131,32 @@ no: Stop supplements of low value, and do not add new ones
 
 ### Vitamin D and magnesium
 
+**Vitamin D.** Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in <a href="?chapter=43s&amp;focus=full#what-prevents-the-next-fall-at-home">Chapter 43</a>: in the community vitamin D does not improve function or prevent falls, even in a patient who is deficient. It may reduce falls in residential care residents, who commonly have deficiency.
+
+Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
+
+> Current practice (not the book): Israeli Ministry of Health: Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient. Endocrine Society: From age 75, daily vitamin D may lower mortality and needs no blood test first. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Daily doses of vitamin D</a>. <span class="study-source-link">— Israeli Ministry of Health, 2023; Endocrine Society, 2024</span>
+
 Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and phosphate balance, and inflammation modulation. Older adults face deficiency from indoor living, lower skin synthesis, and reduced intake.
 
-Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in Chapter 43. Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
-
-Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient<span class="study-source-link"> (Israeli Ministry of Health, 2023)</span>. From age 75, daily vitamin D may lower mortality and needs no blood test first<span class="study-source-link"> (Endocrine Society, 2024)</span>. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Daily doses of vitamin D</a>.
+**Magnesium.** Supplementation appears beneficial for migraine prevention. Some evidence also supports use for insomnia, stress, and constipation (Chapter 87). Low intake correlates with hypertension, and deficiency may contribute to osteoporosis. However, trials show inconsistent blood-pressure or osteoporosis benefit.
 
 Magnesium is an enzymatic cofactor sold as citrate, oxide, or chloride. Older adults face deficiency from poor intake and reduced intestinal absorption. **Serum magnesium poorly reflects intracellular or bone stores**, where most body magnesium resides. Status is therefore hard to assess.
 
-Low intake correlates with hypertension, and deficiency may contribute to osteoporosis. However, trials show inconsistent blood-pressure or osteoporosis benefit. Supplementation appears beneficial for migraine prevention. Some evidence also supports use for insomnia, stress, and constipation (Chapter 87).
-
 ### Fish oil (omega-3 fatty acids)
 
-Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fatty acids from salmon, anchovies, and sardines. Cardiovascular trial results conflict because studies differ in:
+Eicosapentaenoic acid (EPA) and docosahexaenoic acid (DHA) are marine omega-3 fatty acids from salmon, anchovies, and sardines. Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit.
+
+Fish oil is inexpensive with few interactions, but high doses may raise the risk of atrial fibrillation<span class="study-source-link"> (MHRA, 2024)</span>. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
+
+> Current practice (not the book): Exam: consider fish oil, 1000 to 2000 mg/day of EPA plus DHA, to prevent cardiovascular disease. Now: do not; only icosapent ethyl, added to a statin when triglycerides stay raised, lowers the risk. <span class="study-source-link">— NICE, 2023; Harrison 22e, p. 2100, 2025</span>
+
+Cardiovascular trial results conflict because studies differ in:
 
 - Patient population and statin use
 - Formulation (**EPA plus DHA versus EPA alone**)
 - Dose, duration, and endpoints
 - Placebo type (olive versus mineral oil)
-
-Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular events, and triglycerides. Higher doses may offer greater benefit. Fish oil is inexpensive with few interactions, but high doses may raise the risk of atrial fibrillation<span class="study-source-link"> (MHRA, 2024)</span>. Doses to consider are 1,000 to 2,000 mg/day of active EPA plus DHA, not total capsule weight.
 
 **Omega-3 trials, regimens, and key clinical findings**
 
@@ -174,11 +169,7 @@ Meta-analyses show slight reductions in cardiovascular mortality, cardiovascular
 
 For depression, formulations with at least 60% EPA relative to DHA appear most effective. However, debate continues, and monotherapy trials remain inconclusive against antidepressants. In rheumatoid arthritis, fish oil eases tender joints and morning stiffness. It also reduces **nonsteroidal anti-inflammatory drug (NSAID)** use.
 
-> Current practice (not the book): Exam: consider fish oil, 1000 to 2000 mg/day of EPA plus DHA, to prevent cardiovascular disease. Now: do not; only icosapent ethyl, added to a statin when triglycerides stay raised, lowers the risk. <span class="study-source-link">— NICE, 2023; Harrison 22e, p. 2100, 2025</span>
-
 ### Coenzyme Q10
-
-**Coenzyme Q10 (CoQ10)** (ubiquinone, or reduced ubiquinol) is a mitochondrial electron-transport cofactor essential for adenosine triphosphate (ATP) production. Dietary sources include oily fish, organ meats, and whole grains. Statins inhibit CoQ10 biosynthesis alongside cholesterol. CoQ10 depletion may therefore contribute to statin-associated muscle symptoms.
 
 A 2018 meta-analysis of 12 randomized controlled trials (RCTs) found CoQ10 reduced statin-associated muscle symptoms. Benefit was independent of dose (100 to 600 mg/day) or duration (30 days to 3 months). Optimal dosing remains unestablished. Furthermore, in one blinded within-patient statin trial, symptoms did not differ from placebo and half of patients restarted statins.
 
@@ -188,43 +179,53 @@ The 2014 Q-SYMBIO RCT studied moderate-to-severe **heart failure with reduced ej
 
 CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkinson disease, and kidney disease. Available data across these conditions remain limited and heterogeneous.
 
+**Coenzyme Q10 (CoQ10)** (ubiquinone, or reduced ubiquinol) is a mitochondrial electron-transport cofactor essential for adenosine triphosphate (ATP) production. Dietary sources include oily fish, organ meats, and whole grains. Statins inhibit CoQ10 biosynthesis alongside cholesterol. CoQ10 depletion may therefore contribute to statin-associated muscle symptoms.
+
 <p class="section-sources">Sources: <a href="?chapter=24#p332">Hazzard p. 332, 334</a>; Harrison 22e, pp. 3926, 3934; vitamin D from age 75: Demay et al. 2024</p>
 
 ## Memory, joint, and mood supplements
 
 ### Ginkgo biloba
 
-Dried *Ginkgo biloba* leaves contain flavonoids and terpene lactones that increase nitric oxide and activate central neurotransmitters. The best-studied preparation is **standardized extract EGb761** (24% flavonoid glycosides and 6% terpene lactones). The German Commission E approves it for cognitive impairment and intermittent claudication.
-
-In a 2018 dementia meta-analysis, EGb761 (240 mg daily for 22 to 24 weeks) may improve behavioral and psychological symptoms. It may also decrease caregiver distress. Another 2018 review noted possible relief of concomitant tinnitus and dizziness.
-
 Distinguish behavioral relief in established dementia from dementia prevention. **Overall cognitive evidence conflicts**, and ginkgo did not prevent dementia in a trial of over 3,000 people aged 75 or older.
-
-In a 2020 review, 240 mg/day for over 24 weeks may improve cognition in mild dementia or cognitive decline. Long-term data remain sparse, though ginkgo may be considered given scarce options.
 
 Ginkgo inhibits platelet-activating factor in vitro, and bleeding case reports exist (often confounded by age or antithrombotics). Clinical trials show no bleeding complications. Still, **use caution in bleeding disorders or with aspirin, NSAIDs, warfarin, anticoagulants, or bleeding-risk botanicals**. Skin reactions, gastrointestinal upset, and headaches occur in under 2% of patients.
 
+The best-studied preparation is **standardized extract EGb761** (24% flavonoid glycosides and 6% terpene lactones). The German Commission E approves it for cognitive impairment and intermittent claudication.
+
+In a 2018 dementia meta-analysis, EGb761 (240 mg daily for 22 to 24 weeks) may improve behavioral and psychological symptoms. It may also decrease caregiver distress. Another 2018 review noted possible relief of concomitant tinnitus and dizziness.
+
+In a 2020 review, 240 mg/day for over 24 weeks may improve cognition in mild dementia or cognitive decline. Long-term data remain sparse, though ginkgo may be considered given scarce options.
+
+Dried *Ginkgo biloba* leaves contain flavonoids and terpene lactones that increase nitric oxide and activate central neurotransmitters.
+
 ### Vitamin E
 
-Vitamin E comprises eight lipid-soluble antioxidants: α-, β-, γ-, and δ-tocopherols and -tocotrienols. α-Tocopherol is the main human form. However, γ-tocopherol may have stronger anti-inflammatory and cardioprotective actions.
+**α-Tocopherol (vitamin E) does not prevent progression from mild cognitive impairment (MCI) to dementia**. It also does not improve cognition in MCI or Alzheimer disease. A 2017 Cochrane review noted possible slowing of functional decline in Alzheimer disease, requiring more study.
 
-**α-Tocopherol does not prevent progression from MCI to dementia**. It also does not improve cognition in MCI or Alzheimer disease. A 2017 Cochrane review noted possible slowing of functional decline in Alzheimer disease, requiring more study. The 800 IU/day nonalcoholic steatohepatitis (NASH) dose is a liver treatment, not a memory supplement.
+The guideline-supported use is **biopsy-proven, nondiabetic nonalcoholic steatohepatitis (NASH)**. Here, 2018 hepatology guidelines recommend 800 IU/day. This dose improves hepatic steatosis and inflammation, though fibrosis effects remain inconsistent. The 800 IU/day nonalcoholic steatohepatitis (NASH) dose is a liver treatment, not a memory supplement.
 
 Cardiovascular and cancer meta-analyses generally show no benefit. Some suggest increased all-cause mortality at high doses. The Women's Genome Health Study (WGHS; N = 23,294, 10 years) examined catechol-O-methyltransferase (COMT) rs4680 genotypes. α-Tocopherol was beneficial for cancer prevention among met-allele (28%) but not val-allele (23%) homozygotes.
 
-The guideline-supported use is **biopsy-proven, nondiabetic NASH**. Here, 2018 hepatology guidelines recommend 800 IU/day. This dose improves hepatic steatosis and inflammation, though fibrosis effects remain inconsistent.
+Vitamin E comprises eight lipid-soluble antioxidants: α-, β-, γ-, and δ-tocopherols and -tocotrienols. α-Tocopherol is the main human form. However, γ-tocopherol may have stronger anti-inflammatory and cardioprotective actions.
 
 ### Glucosamine and chondroitin
 
-Glucosamine and chondroitin are naturally occurring proteoglycan substrates with low toxicity. However, OA trials conflict due to study design, bias, and sulfate versus hydrochloride forms. The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against both for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
+The 2019 American College of Rheumatology (ACR)/Arthritis Foundation guideline recommended against both (glucosamine and chondroitin) for hand, hip, and knee OA. It made **one conditional exception for chondroitin sulfate in hand OA** (800 mg/day trial).
 
 > Current practice (not the book): Exam: no glucosamine or chondroitin for osteoarthritis, except chondroitin for the hand, a conditional recommendation. Now: strongly against both, for the hand as well as the knee and hip. <span class="study-source-link">— ACR, 2026</span>
 
-### S-adenosylmethionine
+Glucosamine and chondroitin are naturally occurring proteoglycan substrates with low toxicity. However, OA trials conflict due to study design, bias, and sulfate versus hydrochloride forms.
 
-**S-adenosyl-L-methionine (SAM-e)** is an endogenous methyl donor. It supports cartilage proteoglycan synthesis, myelination, neurotrophic and antioxidant pathways, and DNA repair. Large RCTs are limited, yet clinical consensus holds it may be useful in treatment-resistant depression, especially as an adjunct. Data for OA, fibromyalgia, liver disease, and migraine remain sparse or preliminary.
+### S-adenosylmethionine (SAM-e)
 
-Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic. Because SAM-e may **precipitate mania** in some cases (uncommon; some such patients may have unrecognized bipolar disorder), screen for bipolar disorder before recommending it for depression.
+Large RCTs of SAM-e are limited, yet clinical consensus holds it may be useful in treatment-resistant depression, especially as an adjunct. Data for OA, fibromyalgia, liver disease, and migraine remain sparse or preliminary.
+
+Because SAM-e may **precipitate mania** in some cases (uncommon; some such patients may have unrecognized bipolar disorder), screen for bipolar disorder before recommending it for depression.
+
+Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 60 minutes pre-meal or 2 hours post-meal) for best absorption. Oral 1,600 mg/day is bioavailable and nontoxic.
+
+**S-adenosyl-L-methionine (SAM-e)** is an endogenous methyl donor. It supports cartilage proteoglycan synthesis, myelination, neurotrophic and antioxidant pathways, and DNA repair.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p334">Hazzard p. 334–336</a>; DeKosky et al. 2008; hand-osteoarthritis reversal: ACR guideline update, 2026</p>
 
@@ -232,31 +233,33 @@ Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 
 
 ### Melatonin
 
-**Melatonin** is a lipophilic pineal hormone regulated by light cues via the suprachiasmatic nucleus. Levels peak around 2 to 4 am. Exogenous melatonin induces circadian phase shifts and acutely lowers core body temperature and alertness.
-
-Endogenous levels fall with age and chronic comorbidities. Medications such as benzodiazepines, NSAIDs, and calcium channel blockers also lower levels. Older adults with chronic comorbidities may be especially vulnerable to low melatonin and poor sleep, and altered circadian rhythm is linked to cognitive disorders and delirium.
-
 Much of the melatonin literature includes adults aged 55 to 80. In a 12-RCT meta-analysis, the strongest evidence supported shorter sleep-onset latency in primary insomnia and delayed sleep-phase syndrome. It also supported sleep-wake rhythm stabilization in blind patients. Ramelteon is a selective melatonin receptor agonist improving sleep latency, efficiency, and total sleep time.
 
 Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours pre-bed for 13 to 24 weeks) was well tolerated. However, efficacy in Alzheimer disease remains mixed.
 
 ### Melatonin dosing and safety
 
-<span id="sleep-melatonin"></span>**Sleep onset:** Hazzard starts immediate-release melatonin at 0.3 to 2 mg an hour before bed. Ham’s lists 0.5 to 2 mg for sleep onset. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
-
 Long-term safety data are limited; uncommon effects include headache, dizziness, nausea, and vomiting. Avoid melatonin with fluvoxamine, which raises melatonin exposure 17-fold, and in hepatic impairment<span class="study-source-link"> (Circadin label, European Medicines Agency)</span>.
+
+<span id="sleep-melatonin"></span>**Sleep onset:** Hazzard starts immediate-release melatonin at 0.3 to 2 mg an hour before bed. Ham’s lists 0.5 to 2 mg for sleep onset. This mimics normal physiology. The maximum dose is 9 to 10 mg, which is not a routine target.
 
 > Current practice (not the book): Exam: immediate-release melatonin, 0.3 to 2 mg, 1 hour before bedtime. Now: cognitive behavioral therapy for insomnia first; then prolonged-release melatonin from age 55, for up to 3 months, not the immediate-release form. <span class="study-source-link">— European Insomnia Guideline, 2023</span>
 
-### Valerian
+**Melatonin** is a lipophilic pineal hormone regulated by light cues via the suprachiasmatic nucleus. Levels peak around 2 to 4 am. Exogenous melatonin induces circadian phase shifts and acutely lowers core body temperature and alertness.
 
-*Valeriana officinalis* modulates **gamma-aminobutyric acid (GABA) receptors**, increasing synaptic GABA. It also acts on adenosine A1 receptors and serotonin 5-HT5a signaling. Extracts are standardized to volatile oils such as valerenic acid. Some products combine valerian with hops, lemon balm, or passion flower.
+Endogenous levels fall with age and chronic comorbidities. Medications such as benzodiazepines, NSAIDs, and calcium channel blockers also lower levels. Older adults with chronic comorbidities may be especially vulnerable to low melatonin and poor sleep, and altered circadian rhythm is linked to cognitive disorders and delirium.
+
+### Valerian
 
 A 2020 systematic review analyzed 60 studies, with a 10-RCT subgroup meta-analysis. It concluded valerian could be a safe and effective sleep aid. Whole root or rhizome may provide more consistent effects than variable extracts.
 
-Typical dosing is 300 to 900 mg extract (0.8% valerenic acid) or 2 to 3 g dried root tea. Take it 30 minutes to 2 hours before bed. **Valerian requires several weeks for full effect** and is non-habit forming without withdrawal or psychomotor impairment. Use caution in severe liver disease.
-
 > Current practice (not the book): Exam: valerian could be a safe and effective herb for sleep; now: herbal remedies, valerian included, are not recommended for insomnia. <span class="study-source-link">— European Insomnia Guideline, 2023</span>
+
+**Valerian requires several weeks for full effect** and is non-habit forming without withdrawal or psychomotor impairment. Use caution in severe liver disease.
+
+Typical dosing is 300 to 900 mg extract (0.8% valerenic acid) or 2 to 3 g dried root tea. Take it 30 minutes to 2 hours before bed.
+
+*Valeriana officinalis* modulates **gamma-aminobutyric acid (GABA) receptors**, increasing synaptic GABA. It also acts on adenosine A1 receptors and serotonin 5-HT5a signaling. Extracts are standardized to volatile oils such as valerenic acid. Some products combine valerian with hops, lemon balm, or passion flower.
 
 ### Black cohosh
 
@@ -270,24 +273,19 @@ Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known
 
 ### Saw palmetto
 
-**Saw palmetto** (*Serenoa repens*) is used for symptomatic benign prostatic hyperplasia (BPH). Proposed mechanisms include weak 5-α-reductase inhibition, dihydrotestosterone (DHT) blockade, and anti-inflammatory actions. It likely has no effect on prostate size or serum prostate-specific antigen (PSA).
+**Saw palmetto** (*Serenoa repens*) is used for symptomatic benign prostatic hyperplasia (BPH). It likely has no effect on prostate size or serum prostate-specific antigen (PSA).
 
 A 2011 trial (320 to 960 mg/day) and a 2012 Cochrane review (32 RCTs) showed no benefit over placebo. By contrast, a 2018 meta-analysis examined the hexanic extract Permixon (320 mg/day). It reported urinary gains comparable to tamsulosin and short-term 5-α-reductase inhibitors.
 
-Usual dosing is 160 mg twice daily, allowing **8 weeks to evaluate response**. Some studies note safe adjunctive use with conventional drugs, selenium, or lycopene. Mild dizziness, headache, and gastrointestinal upset are uncommon. Rare case reports describe viral-hepatitis-like liver enzyme elevations that resolve in 1 to 3 months.
+Some studies note safe adjunctive use with conventional drugs, selenium, or lycopene. Mild dizziness, headache, and gastrointestinal upset are uncommon. Rare case reports describe viral-hepatitis-like liver enzyme elevations that resolve in 1 to 3 months.
 
-```chart
-type: bar
-title: Studied daily doses of selected dietary supplements in clinical trials (mg/day)
-Omega-3 fatty acids (VITAL primary prevention trial) | 840 | p. 334
-Chondroitin sulfate (hand osteoarthritis trial) | 800 | p. 335
-Saw palmetto Permixon (160 mg twice daily) | 320 | p. 337
-Coenzyme Q10 in HFrEF (Q-SYMBIO, 100 mg three times daily) | 300 | p. 334
-Ginkgo biloba EGb761 (dementia trials) | 240 | p. 334
-Black cohosh (Cochrane review median dose) | 40 | p. 337
-```
+Usual dosing is 160 mg twice daily, allowing **8 weeks to evaluate response**.
+
+Proposed mechanisms of saw palmetto include weak 5-α-reductase inhibition, dihydrotestosterone (DHT) blockade, and anti-inflammatory actions.
 
 <p class="section-sources">Sources: <a href="?chapter=24#p336">Hazzard p. 336–337</a>; Harrison 22e, p. 3926</p>
+
+<div hidden data-reader-metadata="part" data-part="Practices and therapies"></div>
 
 ## Mind-body practices
 
@@ -340,11 +338,11 @@ Meta-analyses in hypertension show blood-pressure reductions of 7 mm Hg systolic
 **Algorithm — selecting a safe mind-body modality for an older adult (p. 338)**
 
 ```flow
-What is the main goal: preventing falls, chronic back pain, mood, or an illness of stress?
+The main goal and its practice: preventing falls, tai chi; chronic low back pain, yoga; mood, or an illness of stress, meditation
 Is the patient frail, deconditioned or at high risk of falls?
 yes: Prefer tai chi, twice weekly for 3-6 months, with an instructor who has clinical experience. It reduces falls by 20% to 45%
-no: Think of slower yoga (Iyengar, chair or restorative). Avoid positions with the head down in hypertension or glaucoma, and bending forward with a risk of fracture
-Send medically complex patients to yoga therapy with a therapist of their own. The 8-week MBSR meditation is a safe addition
+no: Think of slower yoga (Iyengar, chair or restorative)
+In any yoga: Avoid positions with the head down in hypertension or glaucoma, and bending forward with a risk of fracture. Send medically complex patients to yoga therapy with a therapist of their own. The 8-week MBSR meditation is a safe addition
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=24#p329">Hazzard p. 329, 337–340</a>; Harrison 22e, p. 3927 (mindfulness meditation pain mechanisms)</p>
@@ -393,14 +391,44 @@ Safety vigilance is critical because TCM products can be adulterated or mislabel
 
 <p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342</a>; Harrison 22e, p. 3926; European Union Regulation 2015/403 (ephedra)</p>
 
-## Integrating care around what matters
+<div hidden data-reader-metadata="part" data-part="Care plan"></div>
+
+## Integrative care plan: a clinical case
+
+### Clinical case: baseline comprehensive geriatric assessment
+
+Ms. S is an 81-year-old woman living alone. Her primary goal is maintaining independence. One year after a cerebrovascular accident (CVA), she has residual left-sided weakness. She uses a rolling walker, fears falling, and had **1 fall** in the past 6 months.
+
+She is independent in activities of daily living (ADLs). She needs help with instrumental activities of daily living (IADLs) such as shopping, heavy housework, and driving. A hired homemaker, her daughter, and limited church-group support assist her. Her comorbidities include:
+
+- Atrial fibrillation (AF) and heart failure with preserved ejection fraction (HFpEF)
+- Gout and lumbar spinal stenosis
+- Mild cognitive impairment (MCI), falls, and depression
+
+### Clinical case: medications and assessment findings
+
+She drinks wine only on holidays. Her eight daily medications are:
+
+- Allopurinol, apixaban, and atorvastatin
+- Fluoxetine, furosemide, and gabapentin
+- Senna and vitamin E
+
+On CGA, her **Timed Up and Go (TUG) is 15 seconds**. This exceeds the 12-second threshold for increased fall risk. Gait exam shows slowed speed with uneven stride length and step height. Base is normal without bradykinesia.
+
+Her Montreal Cognitive Assessment (MoCA) is 24/30. Her Patient Health Questionnaire-9 (PHQ-9) score is 7, indicating mild depression. Overall, she has mild frailty. Her interdisciplinary care plan follows.
+
+### Clinical case: integrative care plan
 
 Returning to Ms. S (<a href="?chapter=24#book-figure-24-3">Figure 24-3</a>), her team maps **8 CGA-identified geriatric syndromes** onto her central goal. Her priority is living independently as long as possible. Tai chi serves as the anchor modality because it targets 6 of her 8 syndromes:
 
 - Gait disorder and falls
-- IADL dependence and frailty
+- IADL dependence
+- Frailty
 - MCI
-- Depression and limited social support
+- Depression
+- Limited social support
+
+Not targeted by tai chi: polypharmacy and multicomplexity.
 
 **Integrative interventions matched to geriatric syndromes**
 
@@ -413,7 +441,7 @@ Returning to Ms. S (<a href="?chapter=24#book-figure-24-3">Figure 24-3</a>), her
 
 Equally important, integrative care meant **restraint and deprescribing** rather than adding pills. After reviewing the evidence, Ms. S stopped nonessential vitamin E. She planned to taper the sedating gabapentin. She declined omega-3 supplements to avoid worsening polypharmacy. Serial reassessment, goal alignment, and resilience building sustain healthy aging over time.
 
-<p class="section-sources">Sources: <a href="?chapter=24#p342">Hazzard p. 342–343</a>.</p>
+<p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard p. 331</a>, <a href="?chapter=24#p342">p. 342–343</a>.</p>
 
 ## Book quirks
 
@@ -424,23 +452,37 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Asking about supplements | Patients often do not tell. Ask directly about herbs and supplements.<br>The total number of drugs is the most important predictor of harm. | <span class="study-source-link"><a href="?chapter=24#p331">p. 331</a></span> |
-| Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
-| Melatonin and valerian before bed | **Exam:** immediate-release melatonin 0.3 to 2 mg, 1 hour before. Valerian 300 to 900 mg, 30 minutes to 2 hours before.<br>**Now:** prolonged-release melatonin from age 55, for up to 3 months. Valerian is not recommended. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
+
+### Supplements
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Fish oil | Trials found no fewer heart events. Now: do not use it for prevention.<br>In depression the evidence is mixed. | <span class="study-source-link">p. 333, p. 334, NICE, 2023</span> |
-| Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
 | Coenzyme Q10 | Statin muscle symptoms: now not recommended routinely.<br>Heart failure with a low ejection fraction: 100 mg thrice daily cut deaths. | <span class="study-source-link"><a href="?chapter=24#p334">p. 334</a>, ACC/AHA 2026</span> |
 | Ginkgo in dementia | EGb761, 240 mg a day, may improve behavioral symptoms.<br>Use caution with bleeding disorders or antithrombotics. |  |
 | Vitamin E dose | 800 IU a day is for biopsy-proven fatty liver hepatitis without diabetes.<br>It does not stop mild cognitive impairment from becoming dementia. | <span class="study-source-link">p. 334, p. 335</span> |
-| S-adenosylmethionine (SAM-e) | 200 to 1,600 mg a day, on an empty stomach.<br>Screen for bipolar disorder: it may bring on mania. |  |
 | Chondroitin for the hand | The hand had a conditional exception, from a trial of 800 mg a day.<br>Now: strongly against, for hand, knee and hip. | <span class="study-source-link"><a href="?chapter=24#p335">p. 335</a>, ACR 2026</span> |
-| Meditation and blood pressure | It falls by 7 mmHg systolic and 4 mmHg diastolic.<br>This is particularly striking over age 70. |  |
-| Saw palmetto | 160 mg twice a day, with 8 weeks to judge the response.<br>It likely has no effect on prostate-specific antigen. |  |
+| S-adenosylmethionine (SAM-e) | 200 to 1,600 mg a day, on an empty stomach.<br>Screen for bipolar disorder: it may bring on mania. |  |
+| Melatonin and valerian before bed | **Exam:** immediate-release melatonin 0.3 to 2 mg, 1 hour before. Valerian 300 to 900 mg, 30 minutes to 2 hours before.<br>**Now:** prolonged-release melatonin from age 55, for up to 3 months. Valerian is not recommended. | <span class="study-source-link"><a href="?chapter=24#p336">p. 336</a>, European Insomnia Guideline, 2023</span> |
 | Black cohosh | Safety beyond 6 months is not known.<br>Be careful when estrogen is contraindicated. | <span class="study-source-link"><a href="?chapter=24#p337">p. 337</a></span> |
+| Saw palmetto | 160 mg twice a day, with 8 weeks to judge the response.<br>It likely has no effect on prostate-specific antigen. |  |
+
+### Practices and therapies
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Yoga safety | Hypertension or glaucoma: no head-down poses.<br>Fracture risk: no deep forward bends.<br>Adverse events: 27% of attendees in one study. | <span class="study-source-link">p. 338, p. 339</span> |
+| Tai chi against falls | It cuts falls by 20% to 45% in meta-analyses.<br>Most classes: 2 times a week for 3 to 6 months. |  |
+| Meditation and blood pressure | It falls by 7 mmHg systolic and 4 mmHg diastolic.<br>This is particularly striking over age 70. |  |
 | Acupuncture course | A typical course is 12 to 15 sessions over 6 to 8 weeks, for chronic pain. |  |
 | Metals in Ayurvedic products | About one in four tested had high levels of lead.<br>Almost half had high levels of mercury. | <span class="study-source-link"><a href="?chapter=24#p342">p. 342</a></span> |
+
+### Care plan
 
 <p class="section-sources">Sources: <a href="?chapter=24#p331">Hazzard pp. 331–342</a>; ACR 2026 Osteoarthritis Guideline Summary (p. 3); European Alliance of Associations for Rheumatology (EULAR, 2018, hand osteoarthritis)</p>
 
@@ -450,11 +492,11 @@ Equally important, integrative care meant **restraint and deprescribing** rather
 
 בנוסף נדרשת הדרכת מטופלים כרוניים על חשיבות יידוע הרופא והרוקח לפני התחלת כל תוסף או תכשיר ללא מרשם (סעיף ו׳2).
 
-**שימוש בתוספי תזונה וצמחי מרפא (DHS), אינטראקציות ותת־תיעוד במאושפזים בישראל.** שלושה מחקרי שאלונים במרכז רפואי אקדמי ציבורי בחיפה מדגימים עד כמה שכיח — ונדיר בתיעוד — השימוש ב־DHS בקרב מאושפזים בישראל:
-- **שימוש יומיומי גבוה ופער בתיעוד<span class="study-source-link"> (2020)</span>:** במחקר פרוספקטיבי נבדקו 267 מאושפזים ב־3 מחלקות פנימיות בחיפה. מביניהם, **50.6%** נטלו DHS מדי יום. רובם (**53.7%**) נטלו יותר מתכשיר אחד. השימוש היה שכיח יותר במטופלים מבוגרים (`OR 1.02`, `p = 0.034`).
+**שימוש בתוספי תזונה וצמחי מרפא (DHS), אינטראקציות ותת־תיעוד במאושפזים בישראל.** שלושה מחקרי שאלונים במרכז רפואי אקדמי ציבורי בחיפה מדגימים עד כמה שכיח — ונדיר בתיעוד — השימוש ב־HDS בקרב מאושפזים בישראל:
+- **שימוש יומיומי גבוה ופער בתיעוד<span class="study-source-link"> (2020)</span>:** במחקר פרוספקטיבי נבדקו 267 מאושפזים ב־3 מחלקות פנימיות בחיפה. מביניהם, **50.6%** נטלו HDS מדי יום. רובם (**53.7%**) נטלו יותר מתכשיר אחד. השימוש היה שכיח יותר במטופלים מבוגרים (`OR 1.02`, `p = 0.034`).
 - דיווח לרופאים נעשה ב־**42%** מהמטופלים, לרוב ביוזמת המטופל (**82.1%**). אף שדווח לרופאים על **41.8%** מהתכשירים, רק **11.9%** תועדו ברשומה הרפואית. תיעוד ויטמינים ומינרלים (**17.7%**) היה גבוה משמעותית מתיעוד צמחי מרפא (**2.9%**)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med, 2020</a>)</span>.
-- **אינטראקציות פוטנציאליות בין תרופות לתוספים<span class="study-source-link"> (2017)</span>:** מבין 927 מאושפזים שענו לשאלון, 458 (**49%**) דיווחו על שימוש ב־DHS. ל־**47%** מהמשתמשים (215) הייתה לפחות אינטראקציה פוטנציאלית אחת במהלך האשפוז. מבין האינטראקציות, **15%** היו בעלות משמעות קלינית פוטנציאלית. גיל מבוגר (`p = 0.002`) ומספר גבוה יותר של תרופות או תוספים נקשרו לאינטראקציות פוטנציאליות. הרופאים תיעדו רק **16.5%** מהתוספים שהיו מעורבים באינטראקציות<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med, 2017</a>)</span>.
-- **אירועי לוואי קליניים<span class="study-source-link"> (2017)</span>:** מחקר חתך כלל 947 מאושפזים ב־12 מחלקות באותו מרכז בחיפה. בקרב **3.7%** ממשתמשי ה־DHS (17 מ־458) אירע אירוע לוואי שעשוי להיגרם מאינטראקציית DHS–תרופה או DHS–DHS. שיעור זה שקול לכ־**1 מכל 55 אשפוזים**. האינטראקציות אירעו בשכיחות גבוהה יותר במטופלים מבוגרים (`p = 0.025`)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27759172/">Br J Clin Pharmacol, 2017</a>)</span>.
+- **אינטראקציות פוטנציאליות בין תרופות לתוספים<span class="study-source-link"> (2017)</span>:** מבין 927 מאושפזים שענו לשאלון, 458 (**49%**) דיווחו על שימוש ב־HDS. ל־**47%** מהמשתמשים (215) הייתה לפחות אינטראקציה פוטנציאלית אחת במהלך האשפוז. מבין האינטראקציות, **15%** היו בעלות משמעות קלינית פוטנציאלית. גיל מבוגר (`p = 0.002`) ומספר גבוה יותר של תרופות או תוספים נקשרו לאינטראקציות פוטנציאליות. הרופאים תיעדו רק **16.5%** מהתוספים שהיו מעורבים באינטראקציות<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med, 2017</a>)</span>.
+- **אירועי לוואי קליניים<span class="study-source-link"> (2017)</span>:** מחקר חתך כלל 947 מאושפזים ב־12 מחלקות באותו מרכז בחיפה. בקרב **3.7%** ממשתמשי ה־HDS (17 מ־458) אירע אירוע לוואי שעשוי להיגרם מאינטראקציית HDS–תרופה או HDS–HDS. שיעור זה שקול לכ־**1 מכל 55 אשפוזים**. האינטראקציות אירעו בשכיחות גבוהה יותר במטופלים מבוגרים (`p = 0.025`)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/27759172/">Br J Clin Pharmacol, 2017</a>)</span>.
 
 <p class="section-sources">מקורות: חוזר מינהל רפואה 3/2013 (״ניהול הטיפול התרופתי במטופל עם מחלות כרוניות״), סעיפים ה׳2.2, 4.1, 4.3, ו׳2 · <a href="https://pubmed.ncbi.nlm.nih.gov/32444039/">Complement Ther Med 2020 (PMID:32444039)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27709322/">Intern Emerg Med 2017 (PMID:27709322)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/27759172/">Br J Clin Pharmacol 2017 (PMID:27759172)</a></p>
 

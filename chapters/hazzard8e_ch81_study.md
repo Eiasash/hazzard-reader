@@ -4,7 +4,25 @@
 
 Chronic obstructive pulmonary disease (COPD) in older adults compounds normal lung aging with lifelong exposures and multimorbidity. A low FEV₁/FVC **can be age alone**, so read it together with the symptoms and the exposure. Good care matches the inhaler to cognition and inspiratory flow, and aims at fewer symptoms, flares and hospital admissions.
 
-## Is it COPD, or only an old lung
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common COPD is, and what happens in the lung
+
+COPD affects an estimated **10% to 12%** of people worldwide. It is already the third leading cause of death in the world<span class="study-source-link"> (GOLD, 2027)</span>. From the diagnosis patients live 14 years on average, against 21 years in heart disease.
+
+An estimated **20% to 40%** of the patients never smoked. Ask them about dust and fumes at work, smoke from cooking or heating with biomass, premature birth and childhood asthma. Passive smoke in childhood, HIV infection and heroin also raise the risk.
+
+The main site of obstruction is the **small airways**, less than 2 mm wide. Inflammation, mucus and fibrosis narrow them.
+
+Chronic bronchitis is cough and sputum for at least 3 months a year in 2 consecutive years. Up to 30% of patients with COPD also have bronchiectasis, another cause of cough and sputum.
+
+Emphysema destroys alveoli. The small airways lose the tissue that holds them open, and the lung loses its elastic recoil.
+
+It is **centrilobular** (typical of smoking), **panacinar** (typical of alpha-1 antitrypsin deficiency) or **paraseptal**. Air sacs larger than 1 to 2 cm are bullae.
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235</a>, <a href="?chapter=81#p1237">1237</a>, <a href="?chapter=81#p1239">1239–1240</a>; GOLD, 2027; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
+
+## Normal aging of the lung, and COPD
 
 COPD needs **persistent symptoms and exposure, plus an obstruction** on spirometry that does not fully reverse. Symptoms alone do not prove it: half of the people whom a doctor diagnosed with emphysema or COPD have normal spirometry. They may still be at risk of a poor outcome.
 
@@ -29,9 +47,36 @@ The **air left after a quiet breath** (functional residual capacity) also rises 
 
 **Maximum breathing capacity** falls with age. In COPD it falls further and limits his effort.
 
-### Overdiagnosis and missed disease
+<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1238</a>, <a href="?chapter=81#p1240">1240–1245</a>, <a href="?chapter=80#p1231">Ch. 80 p. 1231</a>; Harrison 22e, p. 2255; GOLD, 2027; ESC heart failure guideline, 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-5687d58f50abb0a5affaee3d,mcq-ad9a121e09ed2474df94ccb9">Asked 3x · 2026, 2023, 2021</a></p>
 
-The ratio falls with age, so the **fixed limit of 0.70** can label healthy old people as ill. A ratio below it is frequent in healthy people of 65 or older who never smoked and have no symptoms.
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
+
+## Breathlessness in COPD: causes beside the lung
+
+Measured SpO₂ often correlates poorly with breathlessness. Look for another cause:
+
+- **Trapped air (dynamic hyperinflation).** When effort, pain or anxiety makes him breathe fast, he has no time to empty the lungs. Pacing and pursed-lips breathing help.
+- **The heart.** About 40% of patients ventilated for a COPD flare with high CO₂ have left ventricular dysfunction, systolic or diastolic. A normal ejection fraction does not clear the heart: look for a raised natriuretic peptide and a large left atrium.
+- **The muscles.** They lose type I endurance fibers and oxidative enzyme capacity, so mass, strength and endurance all fall. Sarcopenia is found in about 22%, and in nursing homes in up to 63%.
+- **A statin.** It may damage the muscles of walking and of breathing.
+- **An opioid or a benzodiazepine.** Both may weaken the control of breathing. If the opioid is to blame, he breathes slowly, is sleepy and may retain CO₂. Pain and anxiety make breathing fast.
+
+Look also for sleep apnea, anemia and lung cancer.
+
+Keep the BMI at 21 to 30 kg/m²: mild overweight needs no weight loss. Below or above this range the prognosis is worse.
+
+A positive depression screen calls for assessment and treatment, and does not forbid an antidepressant.
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1241">Hazzard pp. 1241</a>, <a href="?chapter=81#p1247">1247</a>, <a href="?chapter=81#p1258">1258</a>, <a href="?chapter=81#p1262">1262–1264</a>; Harrison 22e, p. 98; GOLD, 2027; ESC heart failure guideline, 2021</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Spirometry: limits, severity grades, overdiagnosis
+
+The FEV₁/FVC ratio falls with age, so the **fixed limit of 0.70** can label healthy old people as ill. A ratio below it is frequent in healthy people of 65 or older who never smoked and have no symptoms.
+
+A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
 
 GOLD finds obstruction in **37.7%** of older adults, the age-adjusted Z-score of the Global Lung Initiative (GLI) in only **15.4%**. This overdiagnosis is not linked to symptoms, COPD admissions or death. Measuring before a bronchodilator is not the cause: GOLD uses the value after it. The lower limit of normal finds it in 19.2%.
 
@@ -45,15 +90,13 @@ The opposite mistake is a missed COPD. Kyphosis, scoliosis, obesity or weak brea
 | GLI, in Hazzard | Z-score of FEV₁/FVC below **–1.64**<br>Covers ages up to 95 | Z-score of FEV₁<br>Mild: –1.64 or higher<br>Moderate: below –1.64, down to –2.55<br>Severe: below –2.55 |
 | ERS and ATS | FEV₁/FVC below the lower limit of normal, the fifth percentile | Z-score of FEV₁<br>Mild: –1.65 to –2.5<br>Moderate: –2.51 to –4<br>Severe: below –4.1<br>In Hazzard, by percent of predicted: 70% or more mild, 50% to 69% moderate, below 50% severe |
 
-A **Z-score** says how far his result lies from the normal for his age. A Z-score of –1.64 is the lower limit of normal: only 5% of healthy people lie below it.
-
 The exam book, Hazzard, prints the GLI grades. A Z-score that is severe there may be only moderate for the European and American societies (ERS and ATS)<span class="study-source-link"> (GOLD, 2027)</span>.
 
 **Exam:** The fixed GOLD ratio overdiagnoses COPD in old age, so the limit must be adjusted for age. That GOLD leaves out DLCO, or does not correct for BMI, was a wrong answer.
 
 **Now:** GOLD and GLI together advise the fixed ratio of 0.7 in a patient with symptoms and exposure. Repeat the spirometry on another day when the ratio is between 0.6 and 0.8<span class="study-source-link"> (GOLD, 2027)</span>.
 
-### When to measure, and what else to check
+## When to do spirometry, and what else to check
 
 Do spirometry when the patient is **stable and not congested**. Congestion from heart failure can itself give an obstructive pattern<span class="study-source-link"> (ESC, 2021)</span>.
 
@@ -76,10 +119,18 @@ Some people without obstruction also need follow-up with spirometry, among them<
 - people with chronic cough and sputum after smoking or biomass exposure
 - people with a normal ratio (0.70 or more) but an FEV₁ below 80% of predicted, both after a bronchodilator (PRISm, preserved ratio, impaired spirometry)
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1238</a>, <a href="?chapter=81#p1240">1240–1245</a>, <a href="?chapter=80#p1231">Ch. 80 p. 1231</a>; Harrison 22e, p. 2255; GOLD, 2027; ESC heart failure guideline, 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-5687d58f50abb0a5affaee3d,mcq-ad9a121e09ed2474df94ccb9">Asked 3x · 2026, 2023, 2021</a></p>
+## Alpha-1-antitrypsin deficiency
 
-## A flare: what to check, and can he go home
+Think of it in emphysema with one of these:
+
+- age 45 or younger, or little or no smoking
+- emphysema mainly at the lung bases
+- panniculitis or unexplained liver disease
+- a family history of emphysema or liver disease
+
+Intravenous replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. It may slow the emphysema, but its clinical benefit is disputed<span class="study-source-link"> (Harrison 22e, p. 2257, 2025)</span>.
+
+## A flare: imitators, tests, home or hospital
 
 A flare (acute exacerbation) is a worsening of dyspnea, sputum volume or purulence beyond the usual daily variation that calls for a change in therapy. It builds up over a few days, at most 14<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -99,7 +150,7 @@ The diagnosis is clinical, so first rule out what imitates it:
 
 In an autopsy study of 43 older patients hospitalized for a flare, the causes of death included heart failure in 37%, pneumonia in 28% and pulmonary embolism in 21%.
 
-### Which tests
+### Tests in a flare
 
 **What each test decides in a flare**
 
@@ -107,7 +158,7 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 |---|---|---|
 | Arterial blood gas | At once for new drowsiness or confusion. Also in advanced COPD, past CO₂ retention or marked distress<span class="study-source-link"> (Harrison 22e, p. 2258, 2025)</span>. | It shows whether he retains CO₂. |
 | Influenza test (antigen or PCR) | Yes, in influenza season. | A positive result starts antiviral treatment. |
-| PCR for other viruses | It does not prove the cause. | Stable patients can be positive too. Only influenza and SARS-CoV-2 always count as the cause and are treated. |
+| PCR for other viruses | It must not decide about the antibiotic. **Exam:** Withholding antibiotics because of a positive rhinovirus PCR was wrong. | It does not prove the cause. Stable patients can be positive too. Only influenza and SARS-CoV-2 always count as the cause and are treated. |
 | Sputum culture | Not routinely. It may help after failed outpatient treatment or with *Pseudomonas* risk. | It often cannot tell colonizing bacteria from the true cause. |
 | C-reactive protein (CRP) | It may help. | It may show who benefits from an antibiotic. |
 | Procalcitonin | Not recommended. | It may stay low in bronchitis, and its use in intensive care worsened outcomes. |
@@ -117,7 +168,7 @@ In an autopsy study of 43 older patients hospitalized for a flare, the causes of
 
 **Exam:** for a winter admission, the influenza test, sputum culture and procalcitonin were all accepted. Withholding antibiotics because of a positive rhinovirus PCR was wrong. Of the accepted tests, Hazzard supports only the influenza test in a routine flare.
 
-### Which organisms
+### Organisms in a flare
 
 Respiratory infections cause about 70% of flares. Viruses are found in up to two-thirds, rhinovirus most often.
 
@@ -147,183 +198,96 @@ Impending respiratory failure goes to intensive care.
 <p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard pp. 1236</a>, <a href="?chapter=81#p1247">1247</a>, <a href="?chapter=81#p1259">1259–1261</a>; Harrison 22e, p. 2258; GOLD, 2027; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1f85de60d97070cafa120390">Asked 1x · 2025</a></p>
 
-## A flare: what to give, and when the mask
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
-**Exam:** a patient with dyspnea, more purulent sputum, a saturation of 91% and no CO₂ retention gets short-acting bronchodilators, prednisone 40 mg and an oral antibiotic at home, without a mask.
+## Inhaled and added drugs: steps and harms
 
-### Bronchodilators
+### The steps of inhaled treatment
 
-In every flare, step up a short-acting β₂-agonist, with or without ipratropium. In a mild flare this may be enough, and he continues his usual inhalers.
+1. **Rescue.** A short-acting β₂-agonist (SABA) for every patient, at every step.
+2. **One long-acting drug.** Prefer a LAMA first (long-acting muscarinic antagonist, such as tiotropium), because it prevents more flares than a long-acting β₂-agonist (LABA). Stop ipratropium.
+3. **Both, LABA+LAMA.** Add the other class if symptoms or flares go on and it is safe for him. The two together prevent more flares than either alone.
+4. **An inhaled corticosteroid (ICS).** Add it for flares despite both, or after an admission for a flare. It helps most at blood eosinophils of 300 cells/µL or more, and does not help below 100<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>. The three together may also lower deaths in patients with frequent flares.
 
-A nebulizer may work better in marked dyspnea, cognitive impairment or severe obstruction. If he retains CO₂, drive it with compressed air and give the oxygen separately by nasal cannula<span class="study-source-link"> (NICE NG115)</span>.
+**Which drug is which**
 
-**Exam:** in a severe flare with frequent scheduled nebulizers, it may be advisable to stop the long-acting bronchodilators for a time, to prevent arrhythmia and tremor.
+- **SABA:** albuterol (salbutamol).
+- **LAMA:** tiotropium, umeclidinium, aclidinium, glycopyrrolate, revefenacin.
+- **LABA:** salmeterol, formoterol, arformoterol, indacaterol, olodaterol, vilanterol.
 
-**Now:** continue them during the flare, or start them before discharge<span class="study-source-link"> (GOLD, 2027)</span>.
+Watch the heart in the first 30 days after starting a LABA or LAMA.
 
-### Oxygen
+Never give ICS alone in COPD. A patient who also has asthma always needs an ICS<span class="study-source-link"> (GOLD, 2027)</span>. Oral steroids have no role in stable COPD. Devices and doses: <a href="?chapter=81#book-table-81-10">Table 81-10</a>.
 
-Aim for a saturation of **88% to 92%**<span class="study-source-link"> (Harrison 22e, p. 2259, 2025)</span>; the book says above 88%. A modest rise in CO₂ is no reason to withhold the oxygen he needs.
+**Exam:** follow these steps, starting with one long-acting drug.
 
-Repeat the blood gas 30 to 60 minutes after starting oxygen, because the oximeter tells nothing about CO₂<span class="study-source-link"> (British Thoracic Society, 2017; NICE NG115)</span>.
+**Now:** symptoms and flares choose the first inhaler<span class="study-source-link"> (GOLD, 2027)</span>:
 
-### Prednisone
+- **Group A** (fewer symptoms, no flares): LAMA.
+- **Group B** (higher symptoms, no flares): LABA+LAMA. Higher symptoms: he walks slower than his peers or stops for breath, or scores 10 or more on the COPD Assessment Test (CAT, now called CAAT).
+- **Group E** (moderate or severe flare in the prior year): LABA+LAMA. Consider LABA+LAMA+ICS at once if blood eosinophils are 300 cells/µL or more.
 
-For every moderate or severe flare, give **oral prednisone 40 mg a day for 5 days**. In one study of hospitalized patients this worked as well as a 7- to 14-day taper.
+**The scores behind the groups: mMRC and CAT**
 
-**Exam:** “no CO₂ retention, so no steroid” was a wrong choice.
+| mMRC grade | When he is breathless |
+|---|---|
+| **0** | Only with strenuous exercise |
+| **1** | Hurrying on level ground, or walking up a slight hill |
+| **2** | Walks slower than his peers, or stops to rest at his own pace |
+| **3** | Stops after 100 m or a few minutes on level ground |
+| **4** | Too breathless to leave the house, or breathless when dressing |
 
-Delirium is more likely with more than 60 mg of prednisone a day, so lower such a dose.
+The **CAT** has 8 questions on how COPD affects him, 0 to 40 points in all, and more is worse. Group B starts at mMRC 2 or CAT 10.
 
-### Who gets an antibiotic
+### When to stop the inhaled steroid
 
-**Exam approach to antibiotics in a flare**
+> Current practice (not the book): Exam: consider withdrawing ICS at eosinophils below 300/µL (especially below 100), after more than 1 year without flares, or after pneumonia. Now: keep ICS in triple therapy unless wrongly started, ineffective, or harmful (such as severe or recurrent pneumonia). <span class="study-source-link">— GOLD, 2027</span>
 
-| Severity | How you know | What to give |
+### Added drugs when flares go on
+
+**What to add to the inhalers**
+
+| Add | For whom | Beware |
 |---|---|---|
-| Mild | Below the moderate criteria | No antibiotic. |
-| Moderate | At least 2 cardinal symptoms (dyspnea, sputum volume, purulence), no respiratory failure | One of these:<br>macrolide<br>doxycycline<br>amoxicillin–clavulanate<br>cephalosporin<br>trimethoprim–sulfamethoxazole<br>fluoroquinolone<br>With *Pseudomonas* risk: ciprofloxacin, and a sputum culture. |
-| Severe | At least 2 cardinal symptoms with respiratory failure | One of these:<br>fluoroquinolone<br>antipseudomonal penicillin<br>third-generation cephalosporin<br>With *Pseudomonas* risk: piperacillin–tazobactam or ceftazidime, and a sputum culture.<br>Only if MRSA is a concern: vancomycin. |
+| Roflumilast 500 micrograms daily | FEV₁ below 50% with chronic bronchitis and flares.<br>Not when emphysema dominates | Nausea, diarrhea and weight loss, more from age 65<br>Insomnia, headache, suicidal thoughts |
+| Azithromycin 250 mg | Former smokers with flares on triple therapy<br>Daily or three times a week | Not with hearing loss, long QTc, fast resting pulse, arrhythmia or nontuberculous mycobacteria<br>Resistant bacteria<br>Not together with calcium |
+| Biologics | Eosinophils of 300/µL or more and flares despite triple therapy<br>Consider dupilumab (if chronic bronchitis) or mepolizumab<span class="study-source-link"> (GOLD, 2027)</span> | Flares fall only modestly |
+| Theophylline | Usually avoided, because the safe dose range is narrow<br>Target level 8 to 12 mcg/mL | Tachyarrhythmias and **seizures**<br>Ciprofloxacin linked to twofold hospitalization risk |
+| Mucolytics | Not routine, only for tenacious sputum that stays despite standard treatment | May reduce flares in patients not taking ICS<br>High-dose N-acetylcysteine did not, in mild to moderate COPD<span class="study-source-link"> (GOLD, 2027)</span> |
+| Vibrating airway-clearance device | Bronchiectasis, or severe obstruction with chronic mucus | Nebulize albuterol or hypertonic saline first |
 
-If MRSA is a concern, also send a nasal swab and a sputum culture.
+When flares go on despite LABA+LAMA and eosinophils are below 100, a steroid would not help. Consider daily azithromycin if he does not smoke now. It worked best in older patients, in former smokers and in milder COPD<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>.
 
-**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest X-ray do not rule it out. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
+**The theophylline level**
 
-**Now:** give it for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
+- **Rises** with ciprofloxacin, cimetidine, heart failure, cirrhosis and hypothyroidism.
+- **Falls** with smoking, cabbage and broccoli, charbroiled meat, carbamazepine, phenytoin, phenobarbital and hyperthyroidism.
 
-**Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
+### Harms of the inhaled steroid
 
-- breathlessness of 5 or more on a scale of 0 to 10 (VAS)
-- 24 or more breaths a minute
-- a pulse of 95 or more
-- a saturation below 92% on room air, or a fall of more than 3%
-- a CRP of 10 mg/L or more
+**The harms to look for**
 
-With fewer it is mild. In a severe flare the PaO₂ is 60 mm Hg or less, or CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
-
-Without pneumonia or bronchiectasis the course is typically 3 to 7 days. Bronchiectasis may need 10 to 14. At home, 5 days or less are advised now<span class="study-source-link"> (GOLD, 2027)</span>.
-
-Living in a nursing home, a stay in hospital or rehabilitation within 90 days, or FEV₁ below 30% makes resistant bacteria more likely. These risks and the local resistance pattern guide the choice.
-
-### When the mask
-
-In an acute hypercapnic flare, start bilevel ventilation (BPAP) by mask when PaCO₂ is above 45 to 50 mm Hg with acidosis (arterial pH 7.35 or less), unless the list below forbids it<span class="study-source-link"> (Harrison 22e, p. 2259, 2025)</span>.
-
-The mask lowers intubation, length of stay and death. It works less well with pneumonia.
-
-**No mask when he has:**
-
-- cardiorespiratory arrest or unstable vital signs
-- an airway he cannot protect, or a high risk of aspiration
-- purulent secretions he cannot clear
-- severely impaired consciousness or combative behavior
-- facial trauma, or a mask he cannot tolerate
-- recent gastric or esophageal surgery
-
-Intubation is for severe respiratory failure when the mask is not possible or has failed, if this fits his wishes. Following commands is not enough for the mask: he must also clear his secretions.
-
-Be careful with giant bullae or very severe bullous emphysema, because the mask can cause a pneumothorax.
-
-### Before he goes home
-
-A pharmacist reviews his drugs and inhalers, the need for oxygen or ventilation at home is checked, and his care wishes are updated.
-
-<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard pp. 1236</a>, <a href="?chapter=81#p1257">1257</a>, <a href="?chapter=81#p1260">1260–1261</a>; Harrison 22e, p. 2259; GOLD, 2027; NICE COPD guideline NG115, 2019; British Thoracic Society oxygen guideline, 2017</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5db8763148c6144657ed06fc,mcq-072729c764414d1d0f52d12b">Asked 2x · 2024, 2022</a></p>
-
-## How do I prevent the next admission
-
-### Pulmonary rehabilitation
-
-**Pulmonary rehabilitation** lowers the risk of hospitalization. It also eases breathlessness, leg fatigue, anxiety and depression, improves exercise capacity and quality of life, and can reduce falls.
-
-Refer **everyone who still has symptoms on the best drug treatment**, with or without a recent flare, even with severely impaired lung function. People over 70 benefit as much as younger ones.
-
-Slow walking is no reason to withhold rehabilitation, which can also improve balance. Taking part within 90 days of a hospitalization for a flare is associated with better survival.
-
-The program is supervised endurance and strength training, with education, pacing and pursed-lips breathing.
-
-*Exam trap:* when asked what prevents admissions, the papers offered all of these as wrong choices.
-
-- **Mucolytics** are not routine, only for tenacious sputum that stays despite standard treatment.
-- **Theophylline** has little efficacy, and side effects are likely.
-- **Oxygen without severe hypoxemia** (a saturation of 89% to 93% at rest, or a moderate fall on exertion alone) did not delay death or the first hospitalization.
-- **Benzodiazepines** do not reliably relieve breathlessness, and they can cause dependence.
-- **Alpha-1 antitrypsin replacement** may slow emphysema in severe deficiency, but its clinical benefit is disputed.
-
-### Vaccines
-
-Annual influenza vaccination cuts exacerbations, and Israel accepts any available vaccine that suits the patient's age and medical history<span class="study-source-link"> (Ministry of Health, August 2026)</span>. For older adults the book favors the high-dose vaccine.
-
-The older pneumococcal vaccines are the 13-valent conjugate (PCV13) and the 23-valent polysaccharide (PPSV23, Pneumovax). The book gives both after age 65, and PPSV23 to every adult with COPD. The exam does not repeat them every 5 years.
-
-> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
-
-**In Israel**, PCV20 is for everyone from age 65, and from age 18 with COPD. After PCV13 or PPSV23 he still gets it, at least 1 year after the last dose.
-
-*Haemophilus influenzae* type b vaccine is not for COPD: the strains that cause flares are nontypeable and have no vaccine of their own.
-
-Discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or from age 18 with COPD; in adults it is outside the Israeli health basket<span class="study-source-link"> (Ministry of Health, August 2026; circular 9/2026; <a href="?chapter=11#p165">chapter 11</a>)</span>.
-
-### Stopping smoking
-
-Stopping smoking matters at **any age**. It slows the decline of lung function and lowers the risk of flares and death. Treatments to quit work as well in older as in younger adults. Counseling with a drug works best.
-
-At each visit use the **5 A's**: ask, advise, assess, assist, arrange.
-
-**Which drug to stop smoking**
-
-| The drug | Best for | Beware |
+| The harm | What to know | What you do |
 |---|---|---|
-| Nicotine replacement | May be preferable in bipolar disorder, because antidepressants such as bupropion can trigger mania<br>Smokers in hospital, to prevent withdrawal | Avoid after a recent myocardial infarction or stroke.<br>Generally safe in other heart disease. |
-| Varenicline | Alone, or with nicotine replacement when one drug class has failed<br>The two together: the highest short-term success | Neuropsychiatric symptoms, including suicidal thoughts |
-| Bupropion | May be the best first choice in depression or schizophrenia | The same neuropsychiatric symptoms |
+| Hoarseness (dysphonia) and thrush | The drug settles in the throat | Rinse, gargle and spit after each dose |
+| Pneumonia | 1.2 to 1.6 times the risk, highest with old age, frailty, low BMI, high dose or eosinophils below 100 | Consider stopping ICS |
+| Bone loss and fractures | Appear to speed up above 1000 micrograms a day of fluticasone or equivalent (studies are mixed) | In long-term use consider osteoporosis prevention<br>A pelvic fracture with a T-score between −1.0 and −2.5 is already a reason to consider <a href="?chapter=51s&amp;focus=full">drug treatment for osteoporosis</a><span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>. |
+| Nontuberculous mycobacterial (NTM) infection | More cough and sputum, new bronchiectasis or infiltrates | Sputum for acid-fast stain and culture |
+| Tracheobronchomalacia | The central airways collapse<br>Looks like COPD on spirometry, but bronchodilators do not help | Consider ventilation by mask |
 
-<p class="section-sources">Sources: <a href="?chapter=81#p1254">Hazzard pp. 1254–1258</a>, <a href="?chapter=81#p1264">1264</a>, <a href="?chapter=11#p165">Ch. 11 p. 165</a>; Harrison 22e, pp. 1263, 2257; Long-Term Oxygen Treatment Trial, N Engl J Med, 2016; Ministry of Health pneumococcal vaccine guide, May 2025; Ministry of Health influenza vaccine guide, August 2026; Ministry of Health RSV vaccine guide, August 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c2b13ae10a2de825c6655c6f,mcq-6a3a4989b7a53b19593f44a7,mcq-1d7675d40164e88332093c6a">Asked 3x · 2023, 2020</a></p>
+The inhaled steroid is also linked to cataracts, skin bruising, and contact dermatitis of the mouth, nostrils and eyes.
 
-## Who needs oxygen or a ventilator at home
+*Exam trap:* Stomach ulcer and upper gastrointestinal bleeding are not listed harms. Contact dermatitis of the hands was a wrong choice. Falls with injury can follow indirectly, through cataracts and bone loss. Eosinophilia shows who benefits and is not a side effect.
 
-### Long-term oxygen (LTOT)
+### Harms of the bronchodilators
 
-**Daily LTOT improves survival only in severe resting hypoxemia.**
+- **SABA and LABA:** tremor, tachycardia, arrhythmia, low potassium and high glucose. Beware most in heart disease, asthma and excessive dosing.
+- **Ipratropium, and more mildly tiotropium and the other LAMAs:** dry mouth, constipation, urinary retention, narrow-angle glaucoma and arrhythmia.
 
-<span id="home-oxygen"></span>**Who gets oxygen at home**
+<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 268, 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2">Asked 3x · 2024, 2023</a></p>
 
-| When he is low | The limit | What to know |
-|---|---|---|
-| At rest | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | At least **16 hours a day** |
-| At rest, with a complication | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
-| On exertion | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | Not for 16 hours a day, only for the effort<br>Only if oxygen improves his saturation and his breathlessness or exercise capacity |
-| Asleep | PaO₂ at most 55 mm Hg or SpO₂ at most 88% for more than 5 minutes<br>Or a fall of more than 10 mm Hg or 5% with symptoms | Only for the night<br>Symptoms: disrupted sleep, morning headache, impaired cognition |
-
-*Exam trap:* Without a complication a PaO₂ of 59 mm Hg is not enough, and a hematocrit counts only above 55%. FEV₁ grades the obstruction, not the need for oxygen.
-
-**Before and after you prescribe it**
-
-- Measure arterial blood gases twice, at least 3 weeks apart, when he is stable on full treatment<span class="study-source-link"> (NICE NG115)</span>.
-- For exertion, test him walking on oxygen, also when he already has it at rest, to see whether he walks better and which flow he needs<span class="study-source-link"> (NICE NG115)</span>.
-- After 60 to 90 days measure again, on room air and on the prescribed flow, to see whether he still needs oxygen and whether the flow is enough<span class="study-source-link"> (GOLD, 2027)</span>.
-- Wearing it 24 hours a day gave no fewer deaths or admissions within a year than 15 hours<span class="study-source-link"> (GOLD, 2027)</span>.
-- Long tubing can cause falls. Smoking, cooking flames and heaters can cause fire or explosion.
-
-### Ventilation at night
-
-**Who gets a mask at home**
-
-| The patient has | When | What you do |
-|---|---|---|
-| A recent flare with hypercapnic respiratory failure | PaCO₂ still above 53 mm Hg 2 to 4 weeks after discharge | Consider adding noninvasive ventilation (NIV) to his oxygen. It can delay readmission and lower the risk of death over 12 months (the book). In the trial this held for readmission or death together. |
-| Stable COPD | PaCO₂ at least 50 mm Hg by day<br>Or hypoventilation for more than 5 minutes in sleep, despite oxygen at 2 L/min or more<br>Or earlier hypercapnic failure that needed ventilation | Consider NIV at night. It can ease breathlessness. Any gain in survival is very slight. |
-| COPD with sleep apnea | PaCO₂ at most 52.5 mm Hg (7.0 kPa) | Continuous positive airway pressure (CPAP) first<span class="study-source-link"> (NICE NG202)</span> |
-| COPD with sleep apnea and night hypoventilation | PaCO₂ above 52.5 mm Hg (7.0 kPa) | Consider NIV, usually bilevel (BPAP), instead of CPAP<span class="study-source-link"> (NICE NG202)</span> |
-
-Before starting long-term nocturnal NIV for stable COPD with persistent hypercapnia, arrange a sleep study to exclude obstructive sleep apnea<span class="study-source-link"> (Harrison 22e, p. 2256, 2025)</span>. Adjust ventilator settings to lower PaCO₂.
-
-<p class="section-sources">Sources: <a href="?chapter=81#p1243">Hazzard pp. 1243</a>, <a href="?chapter=81#p1256">1256–1257</a>; Harrison 22e, p. 2256; GOLD, 2027; NICE COPD guideline NG115, 2019; NICE sleep apnea guideline NG202, 2021; Dave et al., hypercapnia in COPD, 2021</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-26e8f15baa3a145e21c8d533">Asked 2x · 2024, 2023</a></p>
-
-## Which inhaler can this patient use
+## Choosing the inhaler device
 
 Watch him prepare and use the inhaler, then ask him to show it back to you (teach-back). Check this before you change the drug<span class="study-source-link"> (GOLD, 2027)</span>.
 
@@ -366,125 +330,148 @@ If he sees poorly, mark the rescue inhaler.
 <p class="section-sources">Sources: <a href="?chapter=81#p1247">Hazzard pp. 1247–1248</a>, <a href="?chapter=81#p1255">1255</a>; GOLD, 2027</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-18741c7ea62219890efeda8a,mcq-9e6331f91eab9337062372ca">Asked 2x · 2023, 2020</a></p>
 
-## Which drug next, and what harm to expect
+## Treating a flare: drugs, oxygen, ventilation by mask
 
-### The steps
+**Exam:** a patient with dyspnea, more purulent sputum, a saturation of 91% and no CO₂ retention gets short-acting bronchodilators, prednisone 40 mg and an oral antibiotic at home, without a mask.
 
-1. **Rescue.** A short-acting β₂-agonist (SABA) for every patient, at every step.
-2. **One long-acting drug.** Prefer a LAMA first (long-acting muscarinic antagonist, such as tiotropium), because it prevents more flares than a long-acting β₂-agonist (LABA). Stop ipratropium.
-3. **Both, LABA+LAMA.** Add the other class if symptoms or flares go on and it is safe for him. The two together prevent more flares than either alone.
-4. **An inhaled corticosteroid (ICS).** Add it for flares despite both, or after an admission for a flare. It helps most at blood eosinophils of 300 cells/µL or more, and does not help below 100<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>. The three together may also lower deaths in patients with frequent flares.
+### How severe is the flare
 
-**Which drug is which**
+**For the exam**
 
-- **SABA:** albuterol (salbutamol).
-- **LAMA:** tiotropium, umeclidinium, aclidinium, glycopyrrolate, revefenacin.
-- **LABA:** salmeterol, formoterol, arformoterol, indacaterol, olodaterol, vilanterol.
-
-Watch the heart in the first 30 days after starting a LABA or LAMA.
-
-Never give ICS alone in COPD. A patient who also has asthma always needs an ICS<span class="study-source-link"> (GOLD, 2027)</span>. Oral steroids have no role in stable COPD. Devices and doses: <a href="?chapter=81#book-table-81-10">Table 81-10</a>.
-
-**Exam:** follow these steps, starting with one long-acting drug.
-
-**Now:** symptoms and flares choose the first inhaler<span class="study-source-link"> (GOLD, 2027)</span>:
-
-- **Group A** (fewer symptoms, no flares): LAMA.
-- **Group B** (higher symptoms, no flares): LABA+LAMA. Higher symptoms: he walks slower than his peers or stops for breath, or scores 10 or more on the COPD Assessment Test (CAT, now called CAAT).
-- **Group E** (moderate or severe flare in the prior year): LABA+LAMA. Consider LABA+LAMA+ICS at once if blood eosinophils are 300 cells/µL or more.
-
-**The scores behind the groups: mMRC and CAT**
-
-| mMRC grade | When he is breathless |
+| Severity | How you know |
 |---|---|
-| **0** | Only with strenuous exercise |
-| **1** | Hurrying on level ground, or walking up a slight hill |
-| **2** | Walks slower than his peers, or stops to rest at his own pace |
-| **3** | Stops after 100 m or a few minutes on level ground |
-| **4** | Too breathless to leave the house, or breathless when dressing |
+| Mild | Below the moderate criteria |
+| Moderate | At least 2 cardinal symptoms (dyspnea, sputum volume, purulence), no respiratory failure |
+| Severe | At least 2 cardinal symptoms with respiratory failure |
 
-The **CAT** has 8 questions on how COPD affects him, 0 to 40 points in all, and more is worse. Group B starts at mMRC 2 or CAT 10.
+**Severity now (GOLD, 2027).** A moderate flare meets at least three of these five:
 
-### When to stop the inhaled steroid
+- breathlessness of 5 or more on a scale of 0 to 10 (VAS)
+- 24 or more breaths a minute
+- a pulse of 95 or more
+- a saturation below 92% on room air, or a fall of more than 3%
+- a CRP of 10 mg/L or more
 
-> Current practice (not the book): Exam: consider withdrawing ICS at eosinophils below 300/µL (especially below 100), after more than 1 year without flares, or after pneumonia. Now: keep ICS in triple therapy unless wrongly started, ineffective, or harmful (such as severe or recurrent pneumonia). <span class="study-source-link">— GOLD, 2027</span>
+With fewer it is mild. In a severe flare the PaO₂ is 60 mm Hg or less, or CO₂ is high with acidosis too: PaCO₂ above 45 mm Hg and pH below 7.35.
 
-### When flares go on
+### Bronchodilators
 
-**What to add to the inhalers**
+In every flare, step up a short-acting β₂-agonist, with or without ipratropium. In a mild flare this may be enough, and he continues his usual inhalers.
 
-| Add | For whom | Beware |
+A nebulizer may work better in marked dyspnea, cognitive impairment or severe obstruction. If he retains CO₂, drive it with compressed air and give the oxygen separately by nasal cannula<span class="study-source-link"> (NICE NG115)</span>.
+
+**Exam:** in a severe flare with frequent scheduled nebulizers, it may be advisable to stop the long-acting bronchodilators for a time, to prevent arrhythmia and tremor.
+
+**Now:** continue them during the flare, or start them before discharge<span class="study-source-link"> (GOLD, 2027)</span>.
+
+### Oxygen
+
+Aim for a saturation of **88% to 92%**<span class="study-source-link"> (Harrison 22e, p. 2259, 2025)</span>; the book says above 88%. A modest rise in CO₂ is no reason to withhold the oxygen he needs.
+
+Repeat the blood gas 30 to 60 minutes after starting oxygen, because the oximeter tells nothing about CO₂<span class="study-source-link"> (British Thoracic Society, 2017; NICE NG115)</span>.
+
+### Prednisone
+
+For every moderate or severe flare, give **oral prednisone 40 mg a day for 5 days**. In one study of hospitalized patients this worked as well as a 7- to 14-day taper.
+
+**Exam:** “no CO₂ retention, so no steroid” was a wrong choice.
+
+Delirium is more likely with more than 60 mg of prednisone a day, so lower such a dose.
+
+### Who gets an antibiotic
+
+**Exam approach to antibiotics in a flare**
+
+| Severity | How you know | What to give |
 |---|---|---|
-| Roflumilast 500 micrograms daily | FEV₁ below 50% with chronic bronchitis and flares.<br>Not when emphysema dominates | Nausea, diarrhea and weight loss, more from age 65<br>Insomnia, headache, suicidal thoughts |
-| Azithromycin 250 mg | Former smokers with flares on triple therapy<br>Daily or three times a week | Not with hearing loss, long QTc, fast resting pulse, arrhythmia or nontuberculous mycobacteria<br>Resistant bacteria<br>Not together with calcium |
-| Biologics | Eosinophils of 300/µL or more and flares despite triple therapy<br>Consider dupilumab (if chronic bronchitis) or mepolizumab<span class="study-source-link"> (GOLD, 2027)</span> | Flares fall only modestly |
-| Theophylline | Usually avoided, because the safe dose range is narrow<br>Target level 8 to 12 mcg/mL | Tachyarrhythmias and **seizures**<br>Ciprofloxacin linked to twofold hospitalization risk |
-| Mucolytics | Not routine, only for tenacious sputum that stays despite standard treatment | May reduce flares in patients not taking ICS<br>High-dose N-acetylcysteine did not, in mild to moderate COPD<span class="study-source-link"> (GOLD, 2027)</span> |
-| Vibrating airway-clearance device | Bronchiectasis, or severe obstruction with chronic mucus | Nebulize albuterol or hypertonic saline first |
+| Mild | Below the moderate criteria | No antibiotic. |
+| Moderate | At least 2 cardinal symptoms (dyspnea, sputum volume, purulence), no respiratory failure | One of these:<br>macrolide<br>doxycycline<br>amoxicillin–clavulanate<br>cephalosporin<br>trimethoprim–sulfamethoxazole<br>fluoroquinolone<br>With *Pseudomonas* risk: ciprofloxacin, and a sputum culture. |
+| Severe | At least 2 cardinal symptoms with respiratory failure | One of these:<br>fluoroquinolone<br>antipseudomonal penicillin<br>third-generation cephalosporin<br>With *Pseudomonas* risk: piperacillin–tazobactam or ceftazidime, and a sputum culture.<br>Only if MRSA is a concern: vancomycin. |
 
-When flares go on despite LABA+LAMA and eosinophils are below 100, a steroid would not help. Consider daily azithromycin if he does not smoke now. It worked best in older patients, in former smokers and in milder COPD<span class="study-source-link"> (Harrison 22e, p. 2256, 2025; GOLD, 2027)</span>.
+*Pseudomonas* risk in a flare means any of these:
 
-**The theophylline level**
+- admission in the past 3 months
+- at least 4 antibiotic courses in the past year
+- severe obstruction
 
-- **Rises** with ciprofloxacin, cimetidine, heart failure, cirrhosis and hypothyroidism.
-- **Falls** with smoking, cabbage and broccoli, charbroiled meat, carbamazepine, phenytoin, phenobarbital and hyperthyroidism.
+If MRSA is a concern, also send a nasal swab and a sputum culture.
 
-### Harms of the inhaled steroid
+**Exam:** starting an antibiotic was right for dyspnea and cough with a saturation of 88% on room air. No fever and a clear chest X-ray do not rule out an antibiotic. A patient who needs oxygen does not have a mild flare. Inhalations alone, because 88% is enough in COPD, were a wrong choice.
 
-**The harms to look for**
+**Now:** give an antibiotic for more purulent sputum with more dyspnea, more sputum or fever. A positive sputum culture in an earlier flare, or mechanical ventilation (also by mask), is a reason too<span class="study-source-link"> (GOLD, 2027)</span>.
 
-| The harm | What to know | What you do |
+Without pneumonia or bronchiectasis the course is typically 3 to 7 days. Bronchiectasis may need 10 to 14. At home, 5 days or less are advised now<span class="study-source-link"> (GOLD, 2027)</span>.
+
+Living in a nursing home, a stay in hospital or rehabilitation within 90 days, or FEV₁ below 30% makes resistant bacteria more likely. These risks and the local resistance pattern guide the choice.
+
+### Ventilation by mask in a flare
+
+In an acute hypercapnic flare, start bilevel ventilation (BPAP) by mask when PaCO₂ is above 45 to 50 mm Hg with acidosis (arterial pH 7.35 or less), unless the list below forbids it<span class="study-source-link"> (Harrison 22e, p. 2259, 2025)</span>.
+
+The mask lowers intubation, length of stay and death. It works less well with pneumonia.
+
+**No mask when he has:**
+
+- cardiorespiratory arrest or unstable vital signs
+- an airway he cannot protect, or a high risk of aspiration
+- purulent secretions he cannot clear
+- severely impaired consciousness or combative behavior
+- facial trauma, or a mask he cannot tolerate
+- recent gastric or esophageal surgery
+
+Intubation is for severe respiratory failure when the mask is not possible or has failed, if this fits his wishes. Following commands is not enough for the mask: he must also clear his secretions.
+
+Be careful with giant bullae or very severe bullous emphysema, because the mask can cause a pneumothorax.
+
+### Before discharge after a flare
+
+A pharmacist reviews his drugs and inhalers, the need for oxygen or ventilation at home is checked, and his care wishes are updated.
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1236">Hazzard pp. 1236</a>, <a href="?chapter=81#p1257">1257</a>, <a href="?chapter=81#p1260">1260–1261</a>; Harrison 22e, p. 2259; GOLD, 2027; NICE COPD guideline NG115, 2019; British Thoracic Society oxygen guideline, 2017</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5db8763148c6144657ed06fc,mcq-072729c764414d1d0f52d12b">Asked 2x · 2024, 2022</a></p>
+
+## Home oxygen and home ventilation
+
+### Long-term oxygen (LTOT)
+
+**Daily LTOT improves survival only in severe resting hypoxemia.**
+
+<span id="home-oxygen"></span>**Who gets oxygen at home**
+
+| When he is low | The limit | What to know |
 |---|---|---|
-| Hoarseness (dysphonia) and thrush | The drug settles in the throat | Rinse, gargle and spit after each dose |
-| Pneumonia | 1.2 to 1.6 times the risk, highest with old age, frailty, low BMI, high dose or eosinophils below 100 | Consider stopping ICS |
-| Bone loss and fractures | Appear to speed up above 1000 micrograms a day of fluticasone or equivalent (studies are mixed) | In long-term use consider osteoporosis prevention |
-| Nontuberculous mycobacterial (NTM) infection | More cough and sputum, new bronchiectasis or infiltrates | Sputum for acid-fast stain and culture |
-| Tracheobronchomalacia | The central airways collapse<br>Looks like COPD on spirometry, but bronchodilators do not help | Consider ventilation by mask |
+| At rest | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | At least **16 hours a day** |
+| At rest, with a complication | PaO₂ at most 59 mm Hg or SpO₂ at most 89% with heart failure, pulmonary hypertension or hematocrit above 55% | At least **16 hours a day**<br>Cor pulmonale counts too. |
+| On exertion | PaO₂ at most 55 mm Hg or SpO₂ at most 88% | Not for 16 hours a day, only for the effort<br>Only if oxygen improves his saturation and his breathlessness or exercise capacity |
+| Asleep | PaO₂ at most 55 mm Hg or SpO₂ at most 88% for more than 5 minutes<br>Or a fall of more than 10 mm Hg or 5% with symptoms | Only for the night<br>Symptoms: disrupted sleep, morning headache, impaired cognition |
 
-It is also linked to cataracts, skin bruising, and contact dermatitis of the mouth, nostrils and eyes.
+*Exam trap:* Without a complication a PaO₂ of 59 mm Hg is not enough, and a hematocrit counts only above 55%. FEV₁ grades the obstruction, not the need for oxygen.
 
-*Exam trap:* Stomach ulcer and upper gastrointestinal bleeding are not listed harms. Contact dermatitis of the hands was a wrong choice. Falls with injury can follow indirectly, through cataracts and bone loss. Eosinophilia shows who benefits and is not a side effect.
+**Before and after you prescribe it**
 
-A pelvic fracture with a T-score between −1.0 and −2.5 is already a reason to consider <a href="?chapter=51s&amp;focus=full">drug treatment for osteoporosis</a><span class="study-source-link"> (Osteoporosis Clinician's Guide, 2022)</span>.
+- Measure arterial blood gases twice, at least 3 weeks apart, when he is stable on full treatment<span class="study-source-link"> (NICE NG115)</span>.
+- For exertion, test him walking on oxygen, also when he already has it at rest, to see whether he walks better and which flow he needs<span class="study-source-link"> (NICE NG115)</span>.
+- After 60 to 90 days measure again, on room air and on the prescribed flow, to see whether he still needs oxygen and whether the flow is enough<span class="study-source-link"> (GOLD, 2027)</span>.
+- Wearing it 24 hours a day gave no fewer deaths or admissions within a year than 15 hours<span class="study-source-link"> (GOLD, 2027)</span>.
+- Long tubing can cause falls. Smoking, cooking flames and heaters can cause fire or explosion.
 
-### Harms of the bronchodilators
+### Ventilation at night
 
-- **SABA and LABA:** tremor, tachycardia, arrhythmia, low potassium and high glucose. Beware most in heart disease, asthma and excessive dosing.
-- **Ipratropium, and more mildly tiotropium and the other LAMAs:** dry mouth, constipation, urinary retention, narrow-angle glaucoma and arrhythmia.
+**Who gets a mask at home**
 
-### Alpha-1-antitrypsin deficiency
+| The patient has | When | What you do |
+|---|---|---|
+| A recent flare with hypercapnic respiratory failure | PaCO₂ still above 53 mm Hg 2 to 4 weeks after discharge | Consider adding noninvasive ventilation (NIV) to his oxygen. It can delay readmission and lower the risk of death over 12 months (the book). In the trial this held for readmission or death together. |
+| Stable COPD | PaCO₂ at least 50 mm Hg by day<br>Or hypoventilation for more than 5 minutes in sleep, despite oxygen at 2 L/min or more<br>Or earlier hypercapnic failure that needed ventilation | Consider NIV at night. It can ease breathlessness. Any gain in survival is very slight. |
+| COPD with sleep apnea | PaCO₂ at most 52.5 mm Hg (7.0 kPa) | Continuous positive airway pressure (CPAP) first<span class="study-source-link"> (NICE NG202)</span> |
+| COPD with sleep apnea and night hypoventilation | PaCO₂ above 52.5 mm Hg (7.0 kPa) | Consider NIV, usually bilevel (BPAP), instead of CPAP<span class="study-source-link"> (NICE NG202)</span> |
 
-Think of it in emphysema with one of these:
+Before starting long-term nocturnal NIV for stable COPD with persistent hypercapnia, arrange a sleep study to exclude obstructive sleep apnea<span class="study-source-link"> (Harrison 22e, p. 2256, 2025)</span>. Adjust ventilator settings to lower PaCO₂.
 
-- age 45 or younger, or little or no smoking
-- emphysema mainly at the lung bases
-- panniculitis or unexplained liver disease
-- a family history of emphysema or liver disease
+<p class="section-sources">Sources: <a href="?chapter=81#p1243">Hazzard pp. 1243</a>, <a href="?chapter=81#p1256">1256–1257</a>; Harrison 22e, p. 2256; GOLD, 2027; NICE COPD guideline NG115, 2019; NICE sleep apnea guideline NG202, 2021; Dave et al., hypercapnia in COPD, 2021</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f94957c688e051f74a5dd7d3,mcq-26e8f15baa3a145e21c8d533">Asked 2x · 2024, 2023</a></p>
 
-Intravenous replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. It may slow the emphysema, but its clinical benefit is disputed<span class="study-source-link"> (Harrison 22e, p. 2257, 2025)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=81#p1246">Hazzard pp. 1246–1255</a>; Harrison 22e, pp. 268, 2256–2257; GOLD, 2027; Osteoporosis Clinician's Guide, 2022</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d70f2a703a025f91d3f9a0c2,mcq-8a61d27740b818d564cb66db,mcq-0a8fce186272773039f15df2">Asked 3x · 2024, 2023</a></p>
-
-## More breathless, but the lung is not worse
-
-Measured SpO₂ often correlates poorly with breathlessness. Look for another cause:
-
-- **Trapped air (dynamic hyperinflation).** When effort, pain or anxiety makes him breathe fast, he has no time to empty the lungs. Pacing and pursed-lips breathing help.
-- **The heart.** About 40% of patients ventilated for a COPD flare with high CO₂ have left ventricular dysfunction, systolic or diastolic. A normal ejection fraction does not clear the heart: look for a raised natriuretic peptide and a large left atrium.
-- **The muscles.** They lose type I endurance fibers and oxidative enzyme capacity, so mass, strength and endurance all fall. Sarcopenia is found in about 22%, and in nursing homes in up to 63%.
-- **A statin.** It may damage the muscles of walking and of breathing.
-- **An opioid or a benzodiazepine.** Both may weaken the control of breathing. If the opioid is to blame, he breathes slowly, is sleepy and may retain CO₂. Pain and anxiety make breathing fast.
-
-Look also for sleep apnea, anemia and lung cancer.
-
-Keep the BMI at 21 to 30 kg/m²: mild overweight needs no weight loss. Below or above this range the prognosis is worse.
-
-A positive depression screen calls for assessment and treatment, and does not forbid an antidepressant.
-
-<p class="section-sources">Sources: <a href="?chapter=81#p1241">Hazzard pp. 1241</a>, <a href="?chapter=81#p1247">1247</a>, <a href="?chapter=81#p1258">1258</a>, <a href="?chapter=81#p1262">1262–1264</a>; Harrison 22e, p. 98; GOLD, 2027; ESC heart failure guideline, 2021</p>
-
-## A bulla, valves, surgery or a transplant
+## Bulla, valves, lung surgery or transplant
 
 When a chest radiograph shows a very dark area with few lung markings, use chest CT to confirm emphysema. A giant bulla can look like a pneumothorax, and a drain that enters the lung can tear it<span class="study-source-link"> (Insights into Imaging, 2016)</span>. If you cannot tell them apart in a stable patient, CT first is highly desirable<span class="study-source-link"> (British Thoracic Society, 2010)</span>.
 
@@ -501,7 +488,64 @@ BODE scores body mass index (BMI), obstruction, dyspnea, and exercise. Obstructi
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1258">Hazzard pp. 1258–1259</a>; Harrison 22e, pp. 2255, 2258, 2271; GOLD, 2027; NICE COPD guideline NG115, 2019; British Thoracic Society pleural disease guideline, 2010; Chaturvedi et al., imaging of persistent pneumothorax, Insights into Imaging, 2016; <a href="?chapter=81#p1245">Hazzard pp. 1245</a>, <a href="?chapter=81#p1247">1247</a></p>
 
-## Advanced COPD: relief and what he wants
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Preventing admissions: rehabilitation, vaccines, stopping smoking
+
+### Pulmonary rehabilitation
+
+**Pulmonary rehabilitation** lowers the risk of hospitalization. It also eases breathlessness, leg fatigue, anxiety and depression, improves exercise capacity and quality of life, and can reduce falls.
+
+Refer **everyone who still has symptoms on the best drug treatment**, with or without a recent flare, even with severely impaired lung function. People over 70 benefit as much as younger ones.
+
+Slow walking is no reason to withhold rehabilitation, which can also improve balance. Taking part within 90 days of a hospitalization for a flare is associated with better survival.
+
+The program is supervised endurance and strength training, with education, pacing and pursed-lips breathing.
+
+### What does not prevent admissions
+
+*Exam trap:* when asked what prevents admissions, the papers offered all of these as wrong choices:
+
+- **Mucolytics** are not routine, only for tenacious sputum that stays despite standard treatment.
+- **Theophylline** has little efficacy, and side effects are likely.
+- **Oxygen without severe hypoxemia** (a saturation of 89% to 93% at rest, or a moderate fall on exertion alone) did not delay death or the first hospitalization.
+- **Benzodiazepines** do not reliably relieve breathlessness, and they can cause dependence.
+- **Alpha-1 antitrypsin replacement** may slow emphysema in severe deficiency, but its clinical benefit is disputed.
+
+### Vaccines
+
+Annual influenza vaccination cuts exacerbations, and Israel accepts any available vaccine that suits the patient's age and medical history<span class="study-source-link"> (Ministry of Health, August 2026)</span>. For older adults the book favors the high-dose vaccine.
+
+The older pneumococcal vaccines are the 13-valent conjugate (PCV13) and the 23-valent polysaccharide (PPSV23, Pneumovax). The book gives both after age 65, and PPSV23 to every adult with COPD. The exam does not repeat them every 5 years.
+
+> Current practice (not the book): Exam: PCV13 once, then PPSV23 once, 6 to 12 months later. Now: in Israel, one dose of the 20-valent vaccine (PCV20) instead of both. <span class="study-source-link">— Ministry of Health, May 2025</span>
+
+**In Israel**, PCV20 is for everyone from age 65, and from age 18 with COPD. After PCV13 or PPSV23 he still gets it, at least 1 year after the last dose.
+
+*Haemophilus influenzae* type b vaccine is not for COPD: the strains that cause flares are nontypeable and have no vaccine of their own.
+
+Discuss one dose of respiratory syncytial virus (RSV) vaccine from age 60, or from age 18 with COPD; in adults it is outside the Israeli health basket<span class="study-source-link"> (Ministry of Health, August 2026; circular 9/2026; <a href="?chapter=11#p165">chapter 11</a>)</span>.
+
+### Stopping smoking
+
+Stopping smoking matters at **any age**. It slows the decline of lung function and lowers the risk of flares and death. Treatments to quit work as well in older as in younger adults. Counseling with a drug works best.
+
+At each visit use the **5 A's**: ask, advise, assess, assist, arrange.
+
+**Which drug to stop smoking**
+
+| The drug | Best for | Beware |
+|---|---|---|
+| Nicotine replacement | May be preferable in bipolar disorder, because antidepressants such as bupropion can trigger mania<br>Smokers in hospital, to prevent withdrawal | Avoid after a recent myocardial infarction or stroke.<br>Generally safe in other heart disease. |
+| Varenicline | Alone, or with nicotine replacement when one drug class has failed<br>The two together: the highest short-term success | Neuropsychiatric symptoms, including suicidal thoughts |
+| Bupropion | May be the best first choice in depression or schizophrenia | The same neuropsychiatric symptoms |
+
+<p class="section-sources">Sources: <a href="?chapter=81#p1254">Hazzard pp. 1254–1258</a>, <a href="?chapter=81#p1264">1264</a>, <a href="?chapter=11#p165">Ch. 11 p. 165</a>; Harrison 22e, pp. 1263, 2257; Long-Term Oxygen Treatment Trial, N Engl J Med, 2016; Ministry of Health pneumococcal vaccine guide, May 2025; Ministry of Health influenza vaccine guide, August 2026; Ministry of Health RSV vaccine guide, August 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c2b13ae10a2de825c6655c6f,mcq-6a3a4989b7a53b19593f44a7,mcq-1d7675d40164e88332093c6a">Asked 3x · 2023, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Advanced COPD: palliative care and his wishes
 
 ### When to call palliative care
 
@@ -550,28 +594,12 @@ Early studies of sustained-release morphine by mouth suggest relief in patients 
 
 *Exam trap:* **Benzodiazepines do not reliably relieve dyspnea** and raise respiratory-failure risk alongside opioids. They can also cause dependence.
 
-### What matters to him
+### Advance directive and his wishes
 
 Ask what matters most to him in an unhurried visit with a doctor he trusts, not in a crisis. Complete an advance directive and name a healthcare proxy. For bad news use [SPIKES](?chapter=72s&focus=full). It stands for setting, perception, invitation, knowledge, empathy, and strategy with a summary.
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1262">Hazzard pp. 1262–1264</a>; Harrison 22e, p. 82; GOLD, 2027; Ekström, JAMA, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-765f7737231c2578f2a85a38">Asked 1x · 2024</a></p>
-
-## How common it is, and what happens in the lung
-
-COPD affects an estimated **10% to 12%** of people worldwide. It is already the third leading cause of death in the world<span class="study-source-link"> (GOLD, 2027)</span>. From the diagnosis patients live 14 years on average, against 21 years in heart disease.
-
-An estimated **20% to 40%** of the patients never smoked. Ask them about dust and fumes at work, smoke from cooking or heating with biomass, premature birth and childhood asthma. Passive smoke in childhood, HIV infection and heroin also raise the risk.
-
-The main site of obstruction is the **small airways**, less than 2 mm wide. Inflammation, mucus and fibrosis narrow them.
-
-Chronic bronchitis is cough and sputum for at least 3 months a year in 2 consecutive years. Up to 30% of patients with COPD also have bronchiectasis, another cause of cough and sputum.
-
-Emphysema destroys alveoli. The small airways lose the tissue that holds them open, and the lung loses its elastic recoil.
-
-It is **centrilobular** (typical of smoking), **panacinar** (typical of alpha-1 antitrypsin deficiency) or **paraseptal**. Air sacs larger than 1 to 2 cm are bullae.
-
-<p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235</a>, <a href="?chapter=81#p1237">1237</a>, <a href="?chapter=81#p1239">1239–1240</a>; GOLD, 2027; <a href="?chapter=81#p1262">Hazzard p. 1262</a></p>
 
 ## Book quirks
 
@@ -587,32 +615,54 @@ It is **centrilobular** (typical of smoking), **panacinar** (typical of alpha-1 
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
+| Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
+
+### Signs
+
+
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Spirometry cutoff for obstruction | GOLD: FEV1/FVC below 0.70. It mislabels normal aging.<br>Global Lung Initiative (GLI): Z-score below –1.64, up to age 95.<br>GOLD labels 37.7% of older adults, GLI 15.4%.<br>Now both advise 0.70 for a patient with symptoms and exposure. | <span class="study-source-link"><a href="?chapter=81#p1236">p. 1236</a>, <a href="?chapter=81#p1244">p. 1244</a></span> · <span class="exam-chip">2026</span> |
-| Long-term oxygen: usual limits | Resting PaO2 55 mmHg or less, or SpO2 88% or less.<br>Use it at least 16 hours a day. It gives a survival benefit. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> · <span class="exam-chip">2024</span> |
-| Long-term oxygen with heart strain | PaO2 59 mmHg or less, or SpO2 89% or less.<br>With heart failure, cor pulmonale, pulmonary hypertension or hematocrit above 55%. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> · <span class="exam-chip">2023</span> |
-| Antibiotics in a moderate flare | Exam: at least two of increased dyspnea, sputum volume and purulence. With respiratory failure too, the flare is severe.<br>Now: more purulent sputum with more dyspnea, more sputum or fever. Also after a positive sputum culture in an earlier flare, or with mechanical ventilation. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2024</span> |
-| Prednisone in a flare | 40 mg/day for 5 days is not inferior to a 7 to 14 day taper.<br>Above 60 mg a day, delirium is more likely. | <span class="study-source-link"><a href="?chapter=81#p1261">p. 1261</a></span> · <span class="exam-chip">2024</span> |
-| Inhaler use with cognitive impairment | Warning signs: Mini-Mental State Examination (MMSE) below 24 or failed pentagons.<br>Cannot follow commands but has a caregiver: use a nebulizer. | <span class="study-source-link"><a href="?chapter=81#p1248">p. 1248</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Pseudomonas: when to culture | Hospitalization in the past 3 months, 4 or more antibiotic courses in the past year, or severe obstruction. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2025</span> |
-| Pulmonary rehabilitation after a flare | Within 90 days of hospitalization it is linked to better survival.<br>People over 70 benefit as much as younger ones. | <span class="study-source-link"><a href="?chapter=81#p1258">p. 1258</a></span> · <span class="exam-chip">2020</span> |
-| Theophylline | Target 8 to 12 mcg/mL.<br>It can cause tachyarrhythmias and seizures.<br>Ciprofloxacin is linked to a twofold risk of hospitalization. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2024</span> |
-| Harms of inhaled corticosteroids | Pneumonia: 1.2 to 1.6 times the risk.<br>It is highest with frailty, thinness and a high dose.<br>Above 1000 mcg/day of fluticasone, bone loss and fractures appear to speed up. | <span class="study-source-link"><a href="?chapter=81#p1254">p. 1254</a>, <a href="?chapter=81#p1253">p. 1253</a></span> · <span class="exam-chip">2024, 2023</span> |
-| Inhaler flow and lung delivery | Dry powder needs a peak inspiratory flow above 45 L/min. A soft mist needs a gentle breath.<br>Soft mist: 40% to 60% reaches the lung.<br>Dry powder: 10% to 40% reaches the lung.<br>Metered-dose inhaler: 10% to 20% reaches the lung. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2023</span> |
-| Pneumococcal vaccine in COPD | Book, over age 65: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>All adults with COPD or who smoke need the 23-valent.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a>, <a href="?chapter=11#p165">Ch. 11, p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a>, MoH, May 2025</span> · <span class="exam-chip">2023</span> |
-| What aging does to the lung | FEV1 falls about 30 mL a year, and FEV1/FVC falls.<br>Carbon dioxide stays normal, even during exercise. | <span class="study-source-link">p. 1237, p. 1238</span> · <span class="exam-chip">2023</span> |
-| Oxygen pressure in normal aging | Resting PaO2 falls from 100 mmHg in young adults to 89 mmHg at 65 and older. | <span class="study-source-link"><a href="?chapter=81#p1238">p. 1238</a></span> |
 | Severity grades by FEV1 | GOLD: 80% or more mild, 50% to 79% moderate, below 50% severe.<br>Full GOLD: below 30% is very severe.<br>GLI: a Z-score below –2.55 is severe.<br>Only 5% of healthy people have a Z-score below –1.64. | <span class="study-source-link">[<a href="?chapter=81#p1244">p. 1244</a>]</span> |
+| α1-Antitrypsin deficiency | Think of it in emphysema at age 45 or younger.<br>Replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. | <span class="study-source-link"><a href="?chapter=81#p1246">p. 1246</a></span> |
+| Pseudomonas: when to culture | Hospitalization in the past 3 months, 4 or more antibiotic courses in the past year, or severe obstruction. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2025</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | First inhalers by GOLD group | A (few symptoms): a long-acting muscarinic antagonist (LAMA).<br>B (slower than his peers, or a CAT score of 10 or more) and E: add a long-acting β2-agonist (LABA).<br>E had a moderate or severe flare in the last year. At eosinophils of 300 cells/µL or more, consider an inhaled steroid too. | <span class="study-source-link">GOLD 2027</span> |
 | New LAMA or LABA | Watch the heart closely for the first 30 days. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a></span> |
 | Adding and stopping inhaled steroids | Add for flares despite a LABA and a LAMA, above all at blood eosinophils of 300 cells/µL or more.<br>Book: consider stopping below 300, especially below 100, or after more than 1 year without flares.<br>Now, in triple therapy, only if wrongly started, useless or harmful. | <span class="study-source-link"><a href="?chapter=81#p1253">p. 1253</a>, <a href="?chapter=81#p1254">p. 1254</a></span> |
+| Theophylline | Target 8 to 12 mcg/mL.<br>It can cause tachyarrhythmias and seizures.<br>Ciprofloxacin is linked to a twofold risk of hospitalization. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2024</span> |
+| Harms of inhaled corticosteroids | Pneumonia: 1.2 to 1.6 times the risk.<br>It is highest with frailty, thinness and a high dose.<br>Above 1000 mcg/day of fluticasone, bone loss and fractures appear to speed up. | <span class="study-source-link"><a href="?chapter=81#p1254">p. 1254</a>, <a href="?chapter=81#p1253">p. 1253</a></span> · <span class="exam-chip">2024, 2023</span> |
+| Inhaler use with cognitive impairment | Warning signs: Mini-Mental State Examination (MMSE) below 24 or failed pentagons.<br>Cannot follow commands but has a caregiver: use a nebulizer. | <span class="study-source-link"><a href="?chapter=81#p1248">p. 1248</a></span> · <span class="exam-chip">2023, 2020</span> |
+| Inhaler flow and lung delivery | Dry powder needs a peak inspiratory flow above 45 L/min. A soft mist needs a gentle breath.<br>Soft mist: 40% to 60% reaches the lung.<br>Dry powder: 10% to 40% reaches the lung.<br>Metered-dose inhaler: 10% to 20% reaches the lung. | <span class="study-source-link"><a href="?chapter=81#p1255">p. 1255</a></span> · <span class="exam-chip">2023</span> |
+| Antibiotics in a moderate flare | Exam: at least two of increased dyspnea, sputum volume and purulence. With respiratory failure too, the flare is severe.<br>Now: more purulent sputum with more dyspnea, more sputum or fever. Also after a positive sputum culture in an earlier flare, or with mechanical ventilation. | <span class="study-source-link"><a href="?chapter=81#p1260">p. 1260</a></span> · <span class="exam-chip">2024</span> |
+| Prednisone in a flare | 40 mg/day for 5 days is not inferior to a 7 to 14 day taper.<br>Above 60 mg a day, delirium is more likely. | <span class="study-source-link"><a href="?chapter=81#p1261">p. 1261</a></span> · <span class="exam-chip">2024</span> |
+| Long-term oxygen: usual limits | Resting PaO2 55 mmHg or less, or SpO2 88% or less.<br>Use it at least 16 hours a day. It gives a survival benefit. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> · <span class="exam-chip">2024</span> |
+| Long-term oxygen with heart strain | PaO2 59 mmHg or less, or SpO2 89% or less.<br>With heart failure, cor pulmonale, pulmonary hypertension or hematocrit above 55%. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> · <span class="exam-chip">2023</span> |
 | Oxygen for sleep or exertion | Asleep: PaO2 55 mmHg or less, or SpO2 88% or less, for more than 5 minutes.<br>On exertion: the same values, if oxygen improves them and also breathlessness or exercise capacity. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a></span> |
-| α1-Antitrypsin deficiency | Think of it in emphysema at age 45 or younger.<br>Replacement is for adults with the PI*ZZ type, a level below 11 micromol/L and persistent obstruction. | <span class="study-source-link"><a href="?chapter=81#p1246">p. 1246</a></span> |
 
 Figure 81-2 (p. 1248): choosing an inhaler by cognition, teach-back, help at home and inspiratory flow.
 
 ![Figure 81-2: Algorithm for inhaler selection by cognition, teach-back, caregiver support, and PIF (p. 1248)](hazzard8e_ch81_figure81-2.webp)
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pulmonary rehabilitation after a flare | Within 90 days of hospitalization it is linked to better survival.<br>People over 70 benefit as much as younger ones. | <span class="study-source-link"><a href="?chapter=81#p1258">p. 1258</a></span> · <span class="exam-chip">2020</span> |
+| Pneumococcal vaccine in COPD | Book, over age 65: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>All adults with COPD or who smoke need the 23-valent.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=81#p1256">p. 1256</a>, <a href="?chapter=11#p165">Ch. 11, p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a>, MoH, May 2025</span> · <span class="exam-chip">2023</span> |
+
+### Prognosis
 
 <p class="section-sources">Sources: <a href="?chapter=81#p1235">Hazzard pp. 1235–1264</a>, <a href="?chapter=81#book-table-81-5">Tables 81-5</a>, <a href="?chapter=81#book-table-81-7">81-7</a>, <a href="?chapter=81#book-table-81-10">81-10</a>, <a href="?chapter=81#book-table-81-11">81-11</a>, <a href="?chapter=81#book-table-81-13">81-13</a>, <a href="?chapter=81#book-table-81-14">81-14</a>, <a href="?chapter=81#book-figure-81-2">Figure 81-2</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e53fe32921107e7f9d4490f5,mcq-1f85de60d97070cafa120390,mcq-5db8763148c6144657ed06fc,mcq-d70f2a703a025f91d3f9a0c2,mcq-f94957c688e051f74a5dd7d3,mcq-765f7737231c2578f2a85a38,mcq-8a61d27740b818d564cb66db,mcq-6a3a4989b7a53b19593f44a7,mcq-0a8fce186272773039f15df2,mcq-18741c7ea62219890efeda8a,mcq-26e8f15baa3a145e21c8d533,mcq-ad9a121e09ed2474df94ccb9,mcq-9e6331f91eab9337062372ca,mcq-1d7675d40164e88332093c6a">Asked 14x · 2026, 2025, 2024, 2023, 2021, 2020</a></p>

@@ -4,6 +4,8 @@
 
 Most of the everyday work of chronic illness happens at home, carried out by patients and their care partners between clinic visits. This chapter moves from the definitions, behavioral theories, and care-delivery models behind disease-specific self-management support, through the reasons single-disease guidelines fall short and generate treatment burden in multimorbidity, to goal-directed models—Patient Priorities Care and the Whole Health approach—that organize care around what matters most to the older person.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Self-management at home and core concepts
 
 ### Core concepts and daily management
@@ -14,7 +16,7 @@ Chronic disease care aims to prevent progression, limit related conditions, miti
 
 Making **self-management support** part of routine clinical care is therefore essential rather than optional. Self-management is what the patient does day to day across an illness. It means maintaining health and well-being while revising an individualized plan as symptoms or routines shift.
 
-### Tasks and competencies
+### Self-management: three tasks and six skills
 
 Self-management support is what clinicians, care partners, community programs, and health systems provide. These tools and skills go well beyond education alone.
 
@@ -81,7 +83,7 @@ Individual behavioral coaching works best inside an organized ambulatory practic
 
 | Framework | Core components | Practice focus |
 | :--- | :--- | :--- |
-| **Chronic Care Model (CCM)** | Connects community, health system, practice, and patients via **6 delivery components** (including delivery system design, self-management support, decision support, clinical information systems) | Produces a proactive practice team and informed, engaged patients |
+| **Chronic Care Model (CCM)** | Connects community, health system, practice, and patients via **6 delivery components** (Hazzard says six and names these four: delivery system design, self-management support, decision support, clinical information systems) | Produces a proactive practice team and informed, engaged patients |
 | **Patient-Centered Medical Home (PCMH)** | Developed over 15 years ago around continuity, accessibility, team care, prepared staff, operations, whole-patient engagement, coordination, information systems, and quality improvement | Integrates whole-patient primary care across settings |
 | **Ten Principles of Effective Primary Care** (**2014**) | **4 foundational elements** (engaged leadership, data-driven improvement, empanelment, team-based care) and **6 building blocks** (partnership, population management, continuity, prompt access, comprehensiveness, "template of the future") | Organizes daily panel responsibility and care coordination |
 
@@ -91,7 +93,9 @@ Over the past 15 years, most programs have blended behavioral theory with system
 
 <p class="section-sources">Sources: <a href="?chapter=25#p347">Hazzard p. 347–349</a>; Bodenheimer, 2014</p>
 
-## Heterogeneity of older adults and the limits of single-disease guidelines
+<div hidden data-reader-metadata="part" data-part="Which patient"></div>
+
+## Three health trajectories, and limits of single-disease guidelines
 
 ### Three clinical trajectories
 
@@ -101,8 +105,11 @@ Older adults vary widely in health and function. <a href="?chapter=25#book-figur
 
 1. **Younger or fit, functional older adults with few chronic conditions**: these patients closely resemble single-disease randomized controlled trial (RCT) participants. Disease-based guidelines apply as consistent with care preferences, aiming to prolong life with few trade-offs.
 2. **Older adults with rising conditions, impaired function, and high treatment burden**: this middle group has no imminent life-limiting illness. Neither single-disease nor palliative guidelines fit well. Diverse short- and intermediate-term goals require Patient Priorities Care (PPC) and Current Care Planning to weigh trade-offs.
+
+   PPC aligns clinical decisions with what an older adult desires and is willing and able to do (see <a href="#patient-priorities-care">Patient Priorities Care</a> below). "Current Care Planning" is only a label in the book's Figure 25-1.
 3. **Advanced disease (may be in the last 1 to 2 years of life)**: includes dementia, cancer, heart failure, or other serious illness. Care shifts from life quantity to short-term quality of life and urgent symptom relief.
-- Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
+
+   Evidence supports treatment de-escalation, advance care planning, and palliative care or hospice. Advanced cancer or heart failure can create tension between disease-specific care and a palliative approach.
 
 ### Why single-disease trials do not generalize to multimorbidity
 
@@ -124,14 +131,19 @@ Single-disease guidelines favor clinician-oriented process measures, such as lip
 Look at the number of diseases, function, the burden of treatment and the prognosis
 Is the patient in the last 1 to 2 years of life, with a serious advanced illness?
 yes: Put the quality of life now first, with control of urgent symptoms, advance care planning and palliative care
-no: With several diseases, impaired function or a high burden of treatment, turn to Patient Priorities Care, which weighs the trade-offs by the patient's goals. Otherwise follow the guideline of the disease, with structured self-management support
+no: Go on to the next question
+If not, are there several diseases, impaired function or a high burden of treatment?
+yes: Turn to Patient Priorities Care, which weighs the trade-offs by the patient's goals
+no: Follow the guideline of the disease, with structured self-management support
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=25#p349">Hazzard p. 349–350</a>; Harrison 22e, p. 29 (cardiovascular guideline evidence); Ham's 8e, ch. 7, p. 55 (5Ms)</p>
 
+<div hidden data-reader-metadata="part" data-part="Programs by disease"></div>
+
 ## Disease-specific self-management support
 
-### Targets, formats and delivery strategies
+### Diseases with self-management programs
 
 For middle-aged and healthy, functional older adults with few chronic conditions, disease-specific self-management support is well established. Research has tested whether it reduces symptoms, complications, disability, and health care utilization and improves health-related quality of life; many programs improve selected patient outcomes.
 
@@ -141,7 +153,7 @@ As <a href="?chapter=25#book-table-25-3">Table 25-3</a> shows, programs target m
 - Heart failure (HF), asthma, and arthritis
 - Also studied: stroke, bipolar disorder, depression, rheumatoid arthritis, chronic low back pain, cancer-related fatigue, and oral anticoagulant use
 
-### Delivery formats and home fit
+### Program formats, and fit to the home
 
 Interventions use patient education, community behavioral programs, formal delivery-system disease management, or mixed formats. Delivery strategies include:
 
@@ -152,7 +164,7 @@ Interventions use patient education, community behavioral programs, formal deliv
 
 Financial incentives, such as gift cards or cash for hypertension control, have been studied less frequently. A program's disease label does not show whether it fits an older patient at home. Vision, dexterity, language, cognition, comorbidities, and caregiver workload all determine fit.
 
-### Specific chronic conditions and geriatric nuances
+### Programs for diabetes, arthritis, hypertension and COPD
 
 | Condition or program | Format and delivery | Key clinical nuances and outcomes |
 | :--- | :--- | :--- |
@@ -162,17 +174,17 @@ Financial incentives, such as gift cards or cash for hypertension control, have 
 | **Hypertension and CVD** | Nurse telephone support, group visits, CDSMP, mobile apps | Major drivers of death and morbidity with substantial benefit from hypertension treatment |
 | **COPD** | CDSMP, patient education, telephone support, written **patient action plans**, digital tools | Combines written escalation guidance with ongoing coaching |
 
-### Heart failure and obesity nuances
+### Heart failure
 
 **Heart failure** mainly affects older adults, with either reduced or preserved ejection fraction. Daily care requires tracking symptoms, diet, activity, medications, weight, and edema. Multifaceted programs link clinical care, remote monitoring, telehealth, and sometimes home visits; a 2017 Cochrane review catalogued many of them. Overall, reviews show only small to moderate effects on some HF outcomes.
 
 Crucially, **fewer than 5%** of patients with HF have HF alone. Most carry 5 to 6 comorbidities, often alongside cognitive impairment and limited life expectancy. These realities push HF care toward a multimorbidity, goal-directed paradigm.
 
+### Obesity, sarcopenia and weight loss
+
 Obesity self-management in older adults requires careful geriatric judgment. Body mass index (BMI) likely follows a **U-shaped relationship** with risk, and the overweight range may be protective. Both very low and very high BMIs are associated with poor outcomes.
 
 Aging brings muscle loss (sarcopenia, Chapter 30) and fat redistribution, so weight loss can remove muscle as well as fat and worsen sarcopenia.
-
-### Sarcopenic obesity and weight-loss decisions
 
 **Sarcopenic obesity** (low muscle mass despite obesity) and "fat frailty" (obese adults meeting frailty criteria) predict poor outcomes. Unintentional weight loss from chronic illness or unmet personal care needs also confounds assessment.
 
@@ -182,7 +194,9 @@ Combining weight loss with exercise improves mobility and metabolic parameters. 
 
 ## Evidence for disease-specific programs and technology
 
-### Measuring outcomes and taxonomies
+Single-disease self-management support yields modest gains, and multimorbidity gains are smaller.
+
+### How the programs are measured
 
 Disease management evaluations measure system, provider (such as clinician behavior), and **patient-level outcomes**. Patient-level outcomes are the direct target of support and include:
 
@@ -218,6 +232,8 @@ Apps become self-management support when linked to a clinical program that gives
 
 <p class="section-sources">Sources: <a href="?chapter=25#p351">Hazzard p. 351–353</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Multimorbidity"></div>
+
 ## Self-management support in multimorbidity and underserved populations
 
 ### Evidence and frameworks for multimorbidity
@@ -241,7 +257,7 @@ Qualitative, consensus, and disease-specific multimorbidity syntheses explain wh
 
 ### Disparities and culturally tailored support
 
-Single-disease support yields modest gains, and multimorbidity gains are smaller. Effectiveness is **further diminished among racial and ethnic minorities, lower-income groups, and rural populations**. Across minority, Indigenous, and immigrant patients, key barriers impede self-management regardless of disease count:
+Effectiveness of self-management support is **further diminished among racial and ethnic minorities, lower-income groups, and rural populations**. Across minority, Indigenous, and immigrant patients, key barriers impede self-management regardless of disease count:
 
 - Inadequate housing, food insecurity, and financial strain
 - Limited access and health-system mistrust
@@ -292,6 +308,8 @@ no: Go on with self-management support, linked to the clinic team
 
 <p class="section-sources">Sources: <a href="?chapter=25#p355">Hazzard p. 355</a></p>
 
+<div hidden data-reader-metadata="part" data-part="What matters most"></div>
+
 ## Goal-directed care around what matters most
 
 ### What older adults prioritize
@@ -305,7 +323,7 @@ Delivering the right amount of care requires shifting from guideline adherence t
 
 Patients want clinicians to know these priorities and often assume they do. Yet few have discussed them explicitly. **Patient Priorities Care (PPC)** and the Whole Health approach align with behavioral theory. They center on goal setting, clinician engagement, self-efficacy, and barrier removal.
 
-### Reconstructing care in multimorbidity: the case of Mr. T
+### Case: simplifying care in multimorbidity (Mr. T)
 
 The chapter's case shows how guideline-driven care can leave a multimorbid older adult worse off. Mr. T is an **80-year-old man** with 7 chronic diagnoses:
 
@@ -318,6 +336,8 @@ He is independent in basic activities of daily living (ADLs), uses a cane, and s
 
 His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal target). He saw podiatry within 6 months but missed 2 ophthalmology visits over the past year.
 
+After acute illness was ruled out, Mr. T's chief complaint is **weakness and fatigue** keeping him off church steps.
+
 **Sample complex multimorbidity regimen and care schedule**
 
 | Regimen component | Baseline schedule and details |
@@ -326,9 +346,7 @@ His HbA1c has ranged from **7.5% to 7.8%** (a case baseline, not a universal tar
 | **6 scheduled clinicians** | Primary care and podiatry every 3 months; cardiology, endocrinology, and ophthalmology every 6 months; urology yearly |
 | **Monitoring, diet, and tests** | Twice-daily glucose checks;<br>daily foot checks and weights;<br>Dietary Approaches to Stop Hypertension (DASH) diet;<br>quarterly HbA1c and metabolic panels;<br>annual prostate-specific antigen (PSA), lipid panel, echocardiogram, and electrocardiogram |
 
-At his age avoid sulfonylureas, above all long-acting ones such as glyburide, because of hypoglycemia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Cut back insulin too where possible, and simplify a complex regimen<span class="study-source-link"> (ADA, 2027)</span>.
-
-After acute illness was ruled out, Mr. T's chief complaint is **weakness and fatigue** keeping him off church steps. Drug changes by a single clinician did not last.
+Drug changes by a single clinician did not last.
 
 His primary clinician lowered his beta-blocker and insulin, only for cardiology and endocrinology to raise them back. The patient and his wife feel frightened by the mixed advice. He wants more energy, church attendance, and less "work of being a patient".
 
@@ -337,7 +355,7 @@ Team-based primary care or geriatrics (with a nurse, social worker, or care mana
 1. Identify specific outcome goals and what Mr. T is willing and able to do with his wife.
 2. Link him to community resources supporting those goals, such as physical therapy, fall prevention, and faith-based activities.
 3. Apply age- and health-status-appropriate targets for HbA1c, blood pressure, and diabetes care.
-4. Coordinate, simplify, and de-intensify medications and self-management tasks across clinicians.
+4. Coordinate, simplify, and de-intensify medications and self-management tasks across clinicians. At his age avoid sulfonylureas, above all long-acting ones such as glyburide, because of hypoglycemia<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Cut back insulin too where possible, and simplify a complex regimen<span class="study-source-link"> (ADA, 2027)</span>.
 5. Shift eligible visits to telehealth, keeping in-person ophthalmology while running joint telehealth visits with two or three specialists.
 6. Use mobile or tablet apps, the EHR patient portal, or physiological monitoring for between-visit communication.
 7. Document and share his goals and preferences via the EHR and health information exchange (HIE). Sharing aligns Mr. T, his wife, specialists, and physical therapy.
@@ -354,21 +372,10 @@ Team-based primary care or geriatrics (with a nurse, social worker, or care mana
 PPC runs in **three structured clinical steps**:
 
 1. **Identify** priorities via `myhealthpriorities.org` or a trained professional, document them in the EHR, and transmit them to the clinician.
-2. **Align** care by judging whether interventions fit priorities and health trajectory. Clinicians run serial trials to start, stop, or continue treatments and reconcile differing views.
+2. **Align** care by judging whether interventions fit priorities and health trajectory. Clinicians run serial trials to start, stop, or continue treatments and reconcile differing views. When nothing conflicts with the priorities, go on with the treatment, and add self-management support or services at home and in the community as needed.
 3. **Monitor** progress and communicate priorities and the aligned plan to all clinicians, the patient, and care partners.
 
-**Workflow — Patient Priorities Care three-step clinical process (p. 356)**
-
-```flow
-Find out the values, specific and realistic health goals, and wishes for care -> Write them in the health record
-Fit the care: do the present or planned drugs, tests and visits match the priorities and the course of the illness?
-Does a treatment, or the view of a clinician, conflict with the patient's priorities?
-yes: Start, stop or adjust care by the priorities, step by step, and settle the different views
-no: Go on with the treatment, and add self-management support or services at home and in the community as needed
-Follow the progress toward the goals, and share the priorities and the plan with all clinicians and care partners
-```
-
-### Clinical trial and pilot evidence
+### Evidence for Patient Priorities Care
 
 In a **nonrandomized clinical trial** across primary care and cardiology, PPC was compared with usual care (UC). PPC achieved a greater reduction in treatment burden (β = −5.0; p = .01). It also increased deprescribing (odds ratio 2.05; 95% confidence interval [CI] 1.43–2.95).
 
@@ -401,21 +408,45 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Aim of care by health trajectory | Fit, with few diseases: follow the disease guidelines.<br>Several diseases and a high burden: Patient Priorities Care.<br>Last 1 to 2 years: control urgent symptoms. | <span class="study-source-link"><a href="?chapter=25#p349">p. 349</a>, <a href="?chapter=25#p350">p. 350</a></span> |
-| Patient Priorities Care | 3 steps: identify priorities, align care to them, and monitor. | <span class="study-source-link"><a href="?chapter=25#p356">p. 356</a></span> |
-| Heart failure rarely comes alone | Fewer than 5% of patients have heart failure alone.<br>Most carry 5 to 6 comorbidities. | <span class="study-source-link"><a href="?chapter=25#p352">p. 352</a></span> |
-| Parts of treatment burden | 4 parts: daily tasks, drugs, appointments and procedures. | <span class="study-source-link"><a href="?chapter=25#p355">p. 355</a></span> |
 | Self-management tasks | 3 tasks: medical, emotional and role management.<br>6 competencies support them. | <span class="study-source-link"><a href="?chapter=25#p346">p. 346</a></span> |
 | Stages of behavior change | 5 stages: precontemplation, contemplation, preparation, action and maintenance. | <span class="study-source-link"><a href="?chapter=25#p347">p. 347</a></span> |
 | Models of chronic care | Chronic Care Model: 6 components link community, health system, practice and patients.<br>Whole Health: 4 circles, from the patient out to the community. | <span class="study-source-link"><a href="?chapter=25#p348">p. 348</a>, <a href="?chapter=25#p356">p. 356</a></span> |
+
+### Which patient
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aim of care by health trajectory | Fit, with few diseases: follow the disease guidelines.<br>Several diseases and a high burden: Patient Priorities Care.<br>Last 1 to 2 years: control urgent symptoms. | <span class="study-source-link"><a href="?chapter=25#p349">p. 349</a>, <a href="?chapter=25#p350">p. 350</a></span> |
+
+### Programs by disease
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Heart failure rarely comes alone | Fewer than 5% of patients have heart failure alone.<br>Most carry 5 to 6 comorbidities. | <span class="study-source-link"><a href="?chapter=25#p352">p. 352</a></span> |
+
+### Multimorbidity
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Parts of treatment burden | 4 parts: daily tasks, drugs, appointments and procedures. | <span class="study-source-link"><a href="?chapter=25#p355">p. 355</a></span> |
+
+### What matters most
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Patient Priorities Care | 3 steps: identify priorities, align care to them, and monitor. | <span class="study-source-link"><a href="?chapter=25#p356">p. 356</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard pp. 345–359</a></p>
 
 ## Israeli context
 
 **מעקב מחלות כרוניות בקופות החולים (דוח QICH, נתוני 2025).** ארבע קופות החולים בישראל מנהלות רישומים ממוחשבים של חולים כרוניים ונמדדות מדי שנה בתוכנית הלאומית למדדי איכות בקהילה. שיעור הימצאות הסוכרת במבוגרים (18+) הגיע ב־2025 ל־**11.0%** מתוקנן לגיל (**10.6%** בהגדרה המדויקת, כ־**648,786** חולים).
+
+**מדדי איכות לאומיים במחלות כרוניות: היעד והביצוע (2025)**
 
 | תחום כרוני (2025) | מדד איכות לאומי (QICH) | ביצוע ארצי (דוח 2026) |
 |---|---|---|

@@ -4,7 +4,23 @@
 
 Poor sleep in old age goes with illness more than with age. Before any hypnotic, look for the illness or the drug that disturbs his sleep.
 
-## "I sleep badly": what is normal, and what is not
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common sleep disorders are, and why they matter
+
+Insomnia affects about **30% to 48%** of people over 65, REM sleep behavior disorder about 2% of those over 60, and restless legs, in this chapter, up to 8% of older adults. Insomnia often lasts: in one study a third still had it in a severe form after 4 years.
+
+In most studies the risk of obstructive sleep apnea rises until **age 70**, then levels off. Central apnea keeps getting more common. Obstructive apnea is often missed, particularly in women.
+
+Central apnea is two to three times as common at 65 to 90 as at 39 to 64. In middle age, moderate to severe apnea was found in 6% of women and 13% of men.
+
+Broken sleep and falling oxygen in sleep apnea are linked with hypertension, diabetes and disease of the coronary and brain arteries.
+
+Poor sleep is linked with cognitive decline, nursing home placement and death. In dementia, frequent wandering and confusion at night are a leading cause of placement. Both short and long sleep go with a higher risk of death, and the cause is unknown.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>, <a href="?chapter=44#p646">646</a>, <a href="?chapter=44#p651">651</a>, <a href="?chapter=44#p654">654</a>, <a href="?chapter=44#p658">658</a>, <a href="?chapter=44#p662">662–663</a></p>
+
+## Normal sleep in old age, and what complaints suggest
 
 Sleep runs in cycles of about **90 minutes**. Each goes from light non-REM sleep (N1, N2) to deep sleep (N3) and then to REM sleep, with vivid dreams and the skeletal muscles without tone.
 
@@ -35,6 +51,8 @@ Healthy older adults are actually less likely to fall asleep when offered naps. 
 <p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>, <a href="?chapter=44#p646">646–647</a>, <a href="?chapter=44#p651">651–653</a>, <a href="?chapter=44#p655">655</a>, <a href="?chapter=44#p657">657–658</a>, <a href="?chapter=66#p1034">Ch. 66 p. 1034</a>; Harrison 22e, p. 210</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c6818d990da1a7ac4b1db4da,mcq-722507b469ee330def4732a6">Asked 2x · 2026, 2023</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Insomnia"></div>
+
 ## Insomnia: look for the drug, then treat without one
 
 **Insomnia** means difficulty falling asleep, staying asleep, or waking early despite adequate time and place, with harm by day. Treating a comorbid illness alone often leaves insomnia unresolved.
@@ -55,7 +73,7 @@ Count insomnia under 3 months as short term, from the first bad night and not fr
 
 In one model, three Ps feed insomnia. They are predisposing (anxiety), precipitating (bereavement) and perpetuating (long hours in bed, naps).
 
-### Behavioral treatment
+### Behavioral treatment of insomnia
 
 **Cognitive behavioral therapy for insomnia (CBT-I)** is the safest and perhaps the most effective therapy, recommended first-line for all adults. Its gains last longer than a pill's. Sleep hygiene alone rarely resolves chronic insomnia. The American guideline suggests CBT-I alone first, and no drug without it<span class="study-source-link"> (AASM, 2026)</span>.
 
@@ -86,7 +104,7 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 <p class="section-sources">Sources: <a href="?chapter=44#p657">Hazzard pp. 657–658</a>, <a href="?chapter=44#p661">661–662</a>; Harrison 22e, p. 215; Ham's 8e, p. 356; AASM insomnia drug guideline (Sateia et al.), 2017; AASM chronic insomnia combination treatment guideline (Buysse et al.), 2026; Brazilian Sleep Association insomnia guideline, 2023</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bec9f7bc700b6732cb9a08cd">Asked 1x · 2022</a></p>
 
-## Hypnotics: what they give, how to stop one, which one if he must
+## Hypnotics: benefit, harm, how to stop, which one
 
 **Benzodiazepines** shorten sleep onset by about 10 minutes and add 30 to 60 minutes of sleep. They bring confusion, falls, fractures and tolerance, and rebound insomnia and withdrawal when stopped. They calm anxiety; Z-drugs generally do not. In Alzheimer disease they are linked with more pneumonia.
 
@@ -94,13 +112,18 @@ Sleep restriction can make him sleepier at first, so warn about driving and fall
 
 **After even one complex sleep behavior, stop the drug at once.** He cooks, drives or phones while not fully awake, and usually forgets it. Never give zolpidem, zaleplon or eszopiclone again<span class="study-source-link"> (FDA, 2019)</span>. Stop suvorexant too<span class="study-source-link"> (Belsomra label, 2025)</span>. Lemborexant can also cause it.
 
-### How to stop one
+### How to stop a hypnotic
 
 A long-term brotizolam (Bondormin) user who is falling needs a <a href="?chapter=23s">gradual taper</a> plus CBT-I, never abrupt cessation. Cut by 5% to 10% every 2 to 4 weeks, at most 25% every 2 weeks<span class="study-source-link"> (ASAM, 2025)</span>.
 
-**Why not trazodone?** Reserve sedating antidepressants (trazodone, mirtazapine) for comorbid depression. Without depression, trazodone's gain is gone after 2 weeks, and standing pressure may fall.
+**If he stays on one of these, a Z-drug or temazepam, which are better avoided, the doses for him:**
 
-### Which one if he must
+- **Zolpidem:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>
+- **Eszopiclone:** 1 mg, up to 2
+- **Zaleplon:** 5 mg, up to 10
+- **Temazepam:** 7.5 mg, up to 30
+
+### Which hypnotic, if he must have one
 
 Consider a pill after an acute event, or when CBT-I fails. Decide together: lowest dose, shortest time. The first three below may be safer, but not completely safe<span class="study-source-link"> (AGS, 2025)</span>.
 
@@ -110,15 +133,17 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 |---|---|
 | Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal. |
 | Wakes and lies awake | **Low-dose doxepin 3 mg, at most 6 mg**<br>Not within 3 hours of a meal.<br>Above 6 mg/day, strongly anticholinergic. |
-| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions. |
+| Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>.<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions. |
 | Depression | **Trazodone from 25 mg after food**<br>Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |
 | Depression, weight gain welcome | **Mirtazapine from 7.5 mg**<br>More appetite and weight.<br>Half-life 31 to 39 hours: drowsy by day. |
+
+**Why not trazodone?** Reserve sedating antidepressants (trazodone, mirtazapine) for comorbid depression. Without depression, trazodone's gain is gone after 2 weeks, and standing pressure may fall.
 
 **No doxepin** with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks.
 
 In mild-to-moderate Alzheimer dementia, suvorexant added about half an hour of sleep and shortened the time awake, but patients woke just as often<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
-Suvorexant is contraindicated in narcolepsy and can impair driving. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
+Suvorexant is contraindicated in narcolepsy and can impair driving<span class="study-source-link"> (Belsomra label, 2025)</span>. Ask about sudden weakness, sleep paralysis and hallucinations. In narcolepsy the cells that make orexin are damaged, and the drug works by blocking orexin.
 
 > Current practice (not the book): Exam: suvorexant is the only drug specifically approved for insomnia in Alzheimer dementia. Now: it is approved for insomnia in general, not for dementia specifically. <span class="study-source-link">— Belsomra label, 2025</span>
 
@@ -134,14 +159,7 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 - Lemborexant 17 to 19 hours
 - Mirtazapine 31 to 39 hours in older adults
 
-**If he stays on one of these, the doses for him:**
-
-- **Zolpidem:** 5 mg, or 6.25 mg extended-release<span class="study-source-link"> (Ambien CR label, 2025)</span>
-- **Eszopiclone:** 1 mg, up to 2
-- **Zaleplon:** 5 mg, up to 10
-- **Temazepam:** 7.5 mg, up to 30
-
-### Not for sleep
+### Drugs not to use for sleep
 
 - **Over-the-counter antihistamines** such as diphenhydramine: delirium, urinary retention, drowsiness next day. The effect fades fast.
 - **All benzodiazepines**, above all long-acting flurazepam and quazepam (next-day effects). Beers accepts them for seizures, withdrawal, severe generalized anxiety, anesthesia, and REM sleep behavior disorder, but there melatonin comes first.
@@ -155,7 +173,7 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 <p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard p. 655</a>, <a href="?chapter=44#p659">659–661</a>, <a href="?chapter=68#p1065">Ch. 68 p. 1065</a>; Ham's 8e, p. 357; AGS Beers Criteria, 2023; AGS alternatives to Beers Criteria medications, 2025; ASAM benzodiazepine tapering guideline, 2025; FDA warning on complex sleep behaviors, 2019; Brazilian Sleep Association insomnia guideline, 2023; Lancet Commission on dementia (Livingston et al.), 2024; Belsomra (suvorexant) label (FDA), 2025; Ambien CR (zolpidem) label (FDA), 2025; Silenor (doxepin) label (FDA), 2026; trazodone label (FDA), 2026; Seroquel (quetiapine) label (FDA), 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-940e1a2218bb564522f838ea,mcq-b7bab775e701c6dacdbdbbcc">Asked 2x · 2020</a></p>
 
-## In a nursing home, with dementia, and awake at night
+## Poor sleep in dementia and in the nursing home
 
 **Exam:** the first treatment is **more light by day** (2026). Too little light and activity by day add to poor sleep at night.
 
@@ -183,139 +201,9 @@ Suvorexant is contraindicated in narcolepsy and can impair driving. Its label st
 <p class="section-sources">Sources: <a href="?chapter=44#p659">Hazzard p. 659</a>, <a href="?chapter=44#p662">662–663</a>; Lancet Commission on dementia (Livingston et al.), 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7049069651d5b4f5ebce9c85">Asked 1x · 2026</a></p>
 
-## Kicking, hitting, walking at night: which is it
+<div hidden data-reader-metadata="part" data-part="Sleep apnea"></div>
 
-**He is awake, or just falling asleep**
-
-| What he tells you | Think of |
-|---|---|
-| He must move his legs in the evening, and walking helps. | **Restless legs syndrome**<br>The history alone settles it. Leg movements on a sleep study neither prove nor exclude it. |
-| One jolt of the whole body as he falls asleep, often with a feeling of falling. | **Hypnic jerk**<br>It is very common and generally harmless. |
-
-**He is asleep**
-
-| What was seen | Think of |
-|---|---|
-| He shouts, hits or falls out of bed, more often late in the night. Easy to wake, he can often tell a matching dream. | **REM sleep behavior disorder**<br>A sleep study shows REM sleep without the normal paralysis. |
-| He snores or stops breathing, and lashes out as breathing starts again. | **Sleep apnea that mimics dreams**<br>A sleep study shows that REM sleep keeps its normal paralysis. Treating the apnea usually stops the movements. |
-| Early in the night he walks about, is hard to wake and remembers neither event nor dream. | **Sleepwalking, confusional arousal, sleep terror**<br>These NREM parasomnias mainly affect the young and rarely begin in old age. |
-| After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
-| He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
-
-**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024). It is not normal aging or dementia behavior, so an antipsychotic is wrong.
-
-**Kicks on a sleep study are not yet a disease.** Periodic limb movement disorder (PLMD) needs at least 15 an hour, and disturbed sleep or sleepiness by day that nothing else explains better. Restless legs, REM sleep behavior disorder, narcolepsy and untreated sleep apnea must be excluded first<span class="study-source-link"> (AASM, 2025)</span>, so treat the apnea before counting kicks again.
-
-Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely. So do 70% of patients with REM sleep behavior disorder and 45% to 65% of those with narcolepsy.
-
-<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–652</a>, <a href="?chapter=44#p654">654–655</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM 2025 RLS/PLMD guideline; FDA warning on complex sleep behaviors, 2019</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eebcff8ec2efad1443c4bb06">Asked 1x · 2024</a></p>
-
-## He acts out his dreams: make it safe, then melatonin
-
-### Recognize it
-
-**REM sleep behavior disorder (RBD)** usually begins after age 50 and is more common in men. The normal paralysis of REM sleep is lost, so he acts out dreams that are often violent. He often presents with an injury, his own or his partner's. It usually starts **at least 90 minutes** after he falls asleep. He rarely walks calmly or leaves the room.
-
-The papers also describe it as “nightmares” at least 90 minutes into the night, in a man with **Parkinson disease** and two other early signs, loss of smell and constipation.
-
-### What it foretells
-
-RBD is often the first sign of Parkinson disease, dementia with Lewy bodies or multiple system atrophy (the synucleinopathies). It can come years before the other signs, or after them. Of patients with isolated RBD (no known cause), up to 90% develop one of these diseases over 10 to 15 years in Hazzard, half within 12 years in Harrison.
-
-So do a neurologic examination, and before you explain the risk, find out how much he wants to know. RBD also occurs in narcolepsy, where an SSRI can make it worse. It is also linked with stroke, multiple sclerosis and normal pressure hydrocephalus, and with Guillain-Barré syndrome, Tourette syndrome and autism.
-
-### How it is proven
-
-The gold standard is a sleep study in the laboratory, with video. A night without an episode does not exclude RBD: raised muscle tone in REM sleep supports it when the history fits.
-
-Nocturnal seizures and trauma nightmares can look the same.
-
-### First the bedroom, then the drugs that provoke it
-
-**Make the bedroom safe first:**
-
-- Consider separate beds, to protect the partner.
-- No weapons or sharp objects in the room, and padded furniture corners<span class="study-source-link"> (AASM, 2023)</span>.
-- To reduce injury if he falls out of bed, the mattress on the floor or a soft mat beside the bed<span class="study-source-link"> (AASM, 2023)</span>. An alarm is made to wake him as he leaves the bed.
-
-SSRIs, venlafaxine and mirtazapine can provoke RBD, so consider tapering them off. **Bupropion is the exception**: it is not one of the known triggers. If he still needs an antidepressant, consider switching to it. Treat sleep apnea too, which may help.
-
-### Then melatonin
-
-**Melatonin is the first drug** for most older patients, not clonazepam. In a single-center retrospective study both drugs helped, but only melatonin was associated with fewer injuries and falls. Clonazepam can bring sedation, confusion and falls<span class="study-source-link"> (AASM, 2023)</span>.
-
-**Exam:** stopping bupropion is a wrong choice (2025). So are the benzodiazepines oxazepam (Vaben) and brotizolam. So are the Z-drugs zolpidem (Stilnox) and zopiclone (Nocturno) (2024). All these pills can bring confusion and falls.
-
-> Current practice (not the book): Exam: melatonin first; the official keys name Circadin (2024, 2025). Now: immediate-release melatonin, 3 mg at bedtime, raised in steps of 3 mg up to 15 mg. For the prolonged-release form (Circadin) the evidence is insufficient, and in a small Parkinson disease trial it did not work. <span class="study-source-link">— AASM, 2023; Gilat, 2020</span>
-
-The guideline suggests clonazepam too<span class="study-source-link"> (AASM, 2023)</span>. Melatonin products may be less tightly regulated for quality and strength.
-
-<p class="section-sources">Sources: <a href="?chapter=44#p654">Hazzard pp. 654–655</a>, <a href="?chapter=44#p659">659</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM RBD guideline (Howell et al.), 2023; Gilat et al., <em>Mov Disord</em> 2020; Brazilian Sleep Association insomnia guideline, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92bbd3cca86626e195a256,mcq-0e047bf953f0e6f426a35fb0">Asked 2x · 2025, 2024</a></p>
-
-## The legs must move in the evening: restless legs
-
-### Recognize it
-
-**Restless legs syndrome (RLS)** is an urge to move the legs, sometimes also the arms. It comes at rest and in the evening, and moving relieves it. Patients often describe a creepy-crawly calf sensation.
-
-Patients may report only insomnia. Those with dementia or aphasia may pace, massage their legs, or tap their feet at night.
-
-RLS is more common in women, in chronic kidney failure, in iron deficiency and with a family history. The evening onset and the relief on moving help to tell it from neuropathy, but the two often stand together. Parkinson disease is another frequent companion.
-
-Women have it 1.5 to 2 times as often as men, and patients with chronic kidney failure two to five times as often as others.
-
-### First what makes it worse
-
-In every patient, start by removing what makes it worse<span class="study-source-link"> (AASM, 2025)</span>:
-
-- Antihistamines, and drugs that block dopamine, such as metoclopramide.
-- Most antidepressants. Bupropion is less often to blame, so consider switching an SSRI or SNRI to it.
-- Caffeine, alcohol and lack of sleep.
-- Untreated sleep apnea.
-
-Moderate exercise, yoga, massage and pneumatic compression can be added.
-
-### Then iron
-
-Check **serum ferritin** in every patient with RLS or PLMD, even when the hemoglobin is normal.
-
-> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption, though newer evidence suggests it in moderate to severe disease with a ferritin below 300. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. With ferritin above 75 and up to 100 µg/L, offer IV iron only. <span class="study-source-link">— AASM, 2025</span>
-
-In end-stage kidney disease, the guideline suggests IV iron sucrose when ferritin is below 200 ng/mL and transferrin saturation is below 20%<span class="study-source-link"> (AASM, 2025)</span>.
-
-### Then a drug, if he still needs one
-
-**Which drug for restless legs**
-
-| Drug group | Dose, and when |
-|---|---|
-| **Alpha-2-delta (α2δ) ligands: first** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin 300 mg<br>Lower the dose in kidney disease. |
-| **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
-| **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms |
-| **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg; start with 2.5–5 mg in the evening<span class="study-source-link"> (Ham's 8e, p. 364)</span> |
-| **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
-
-**Exam:** magnesium is the drug that does not fit (2024). It is often suggested, as for leg cramps, but it is **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>.
-
-**What to watch**
-
-- **Gabapentin and pregabalin:** particularly useful with neuropathy. Watch for dizziness, sleepiness and suicidal thoughts.
-- **Opioids:** only when the first drugs failed or brought augmentation. Not with other drugs that sedate. They may cloud thinking.
-- **Dopamine agonists:** nausea and sleepiness. They can take away restraint, so ask about gambling and spending<span class="study-source-link"> (pramipexole label, §5.3)</span>.
-
-> Current practice (not the book): Exam: dopamine agonists and α2δ ligands are both accepted first-line. Now: gabapentin, gabapentin enacarbil or pregabalin first; avoid routine pramipexole, ropinirole, rotigotine and levodopa because of augmentation. <span class="study-source-link">— AASM, 2025</span>
-
-**Augmentation** means that the symptoms come earlier in the day, grow stronger, or spread to the arms and trunk. It comes in 2% to 15% a year on dopamine agonists, more with higher doses and longer use, and much more often on levodopa.
-
-Preferably add a drug of another class and take the dopamine drug away slowly. Stopping it at once can bring the symptoms back badly<span class="study-source-link"> (AASM, 2025)</span>. In one trial, pregabalin matched pramipexole with less augmentation.
-
-
-<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; Harrison 22e, p. 217; Ham's 8e, p. 365; AASM 2025 RLS/PLMD guideline; DGN restless legs guideline (Germany), 2024; pramipexole label (FDA), 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
-
-## Could it be sleep apnea, even if he does not snore
+## Sleep apnea: signs, sleep study, severity
 
 His blood pressure is hard to control, he wakes to urinate, has a morning headache and is tired by day. **Refer him for a sleep study**, snoring or not.
 
@@ -325,12 +213,15 @@ Other clues:
 
 - Witnessed gasping during sleep and daytime fatigue despite adequate sleep suggest obstructive apnea even at normal weight.
 - Insomnia, confusion at night, or poor mood or thinking by day.
+- A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
+- Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
+
+**When he has another disease**
+
 - In **stable heart failure**, waking breathless can be hard to tell from sleep apnea, so order a sleep study.
 - In **COPD**, think of sleep apnea too (**overlap syndrome**): when he has its features, or signs of nocturnal hypoventilation, such as morning headache, peripheral edema, a saturation below 94% on room air or unexplained polycythemia.
 - With the overlap syndrome, severe hypercapnia, a saturation below 94% or acute ventilatory failure are among the reasons for a rapid assessment. Treatment of both: [COPD](?chapter=81s&focus=full).
 - With **an opioid** and any sleep complaint, think of central apnea and look at the dose.
-- A crowded throat, or a neck above 43 cm in men or 41 cm in women. Neck and BMI predict less reliably with age.
-- Sleepiness by day. The **Epworth Sleepiness Scale** measures it: he rates from 0 to 3 how easily he would doze when he reads, watches TV or sits in a car. **Above 10** is too sleepy. It does not show whether the cause is apnea.
 
 **Obstructive or central**
 
@@ -366,7 +257,7 @@ Home sleep apnea testing (HSAT) is only for patients with a high pretest probabi
 <p class="section-sources">Sources: <a href="?chapter=44#p644">Hazzard pp. 644–649</a>, <a href="?chapter=47#p704">Ch. 47 p. 704</a>; Harrison 22e, pp. 2278–2282; Ham's 8e, p. 360</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-9263ca029323c02206b33370">Asked 1x · 2021</a></p>
 
-## Keep him on CPAP, and what to do if he cannot
+## Treatment of sleep apnea: the mask and its alternatives
 
 CPAP is the first treatment. It improves sleepiness, quality of life and mood, and is well tolerated past age 80. Mild-to-moderate dementia is no contraindication.
 
@@ -389,7 +280,7 @@ A patient with minimal symptoms may decline. A **sleepy driver** must be urged t
 | Events go on, mask seals | A titration study can find the right pressure. |
 | No events, still sleepy | Look for poor CPAP use, short sleep, sedating drugs and other sleep disorders. Then modafinil and armodafinil treat residual sleepiness on CPAP. |
 
-### He cannot tolerate it
+### When he cannot tolerate the mask
 
 **Exam:** a specialist to adjust CPAP and an ENT opinion on surgery were **both credited**, not zopiclone or clonazepam, in severe apnea with CPAP stopped after a week (Basic, 2024).
 
@@ -423,7 +314,147 @@ Start with CPAP. If central events go on, oxygen at night may be added. Many pat
 <p class="section-sources">Sources: <a href="?chapter=44#p649">Hazzard pp. 649–650</a>; Harrison 22e, pp. 2281–2282; Israel Ministry of Health driving risk report (form 12B), 2026; Gan et al., sleep in Alzheimer disease, 2026; FDA PMA P130008/S090 (2023); Malhotra et al., <em>N Engl J Med</em> 2024; AASM central sleep apnea guideline (Badr et al.), 2025; ESC HF guideline, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-7efe9820383252fed75a57f3,mcq-fd62ae6e9175c023e5245b39">Asked 2x · 2024</a></p>
 
-## He sleeps well, but at the wrong hours: the body clock
+<div hidden data-reader-metadata="part" data-part="REM behavior disorder"></div>
+
+## Movements at night: telling the causes apart
+
+**He is awake, or just falling asleep**
+
+| What he tells you | Think of |
+|---|---|
+| He must move his legs in the evening, and walking helps. | **Restless legs syndrome**<br>The history alone settles it. Leg movements on a sleep study neither prove nor exclude it. |
+| One jolt of the whole body as he falls asleep, often with a feeling of falling. | **Hypnic jerk**<br>It is very common and generally harmless. |
+
+**He is asleep**
+
+| What was seen | Think of |
+|---|---|
+| He shouts, hits or falls out of bed, more often late in the night. Easy to wake, he can often tell a matching dream. | **REM sleep behavior disorder**<br>A sleep study shows REM sleep without the normal paralysis. |
+| He snores or stops breathing, and lashes out as breathing starts again. | **Sleep apnea that mimics dreams**<br>A sleep study shows that REM sleep keeps its normal paralysis. Treating the apnea usually stops the movements. |
+| Early in the night he walks about, is hard to wake and remembers neither event nor dream. | **Sleepwalking, confusional arousal, sleep terror**<br>These NREM parasomnias mainly affect the young and rarely begin in old age. |
+| After a Z-drug such as zolpidem he cooks, eats or drives in his sleep. | **Drug-induced complex sleep behaviors**<br>This is rare but can be dangerous: stop the drug. |
+| He bends the toes, ankles and knees for 0.5 to 10 seconds, at least four times in a row, 5 to 90 seconds apart. | **Periodic leg movements**<br>A sleep study shows them. Up to 45% of older people have them, often without harm. |
+
+**Exam:** the answer is REM sleep behavior disorder, which can precede Parkinson disease, when a woman of 65 shouts and hits her partner in sleep and **remembers nothing in the morning** (2024).
+
+It is not normal aging or dementia behavior, so an antipsychotic is wrong. Forgetting did not exclude REM sleep behavior disorder: sleepwalking and sleep terror rarely begin in old age.
+
+**Kicks on a sleep study are not yet a disease.** Periodic limb movement disorder (PLMD) needs at least 15 an hour, and disturbed sleep or sleepiness by day that nothing else explains better. Restless legs, REM sleep behavior disorder, narcolepsy and untreated sleep apnea must be excluded first<span class="study-source-link"> (AASM, 2025)</span>, so treat the apnea before counting kicks again.
+
+Of patients with restless legs, 80% to 90% have periodic leg movements, so kicking in sleep makes restless legs more likely. Periodic leg movements are also found in 70% of patients with REM sleep behavior disorder and 45% to 65% of those with narcolepsy.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–652</a>, <a href="?chapter=44#p654">654–655</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM 2025 RLS/PLMD guideline; FDA warning on complex sleep behaviors, 2019</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-eebcff8ec2efad1443c4bb06">Asked 1x · 2024</a></p>
+
+## REM sleep behavior disorder: signs, safety, melatonin
+
+### Signs of REM sleep behavior disorder
+
+**REM sleep behavior disorder (RBD)** usually begins after age 50 and is more common in men. The normal paralysis of REM sleep is lost, so he acts out dreams that are often violent. He often presents with an injury, his own or his partner's. It usually starts **at least 90 minutes** after he falls asleep. He rarely walks calmly or leaves the room.
+
+The papers also describe it as “nightmares” at least 90 minutes into the night, in a man with **Parkinson disease** and two other early signs, loss of smell and constipation.
+
+### What REM sleep behavior disorder foretells
+
+RBD is often the first sign of Parkinson disease, dementia with Lewy bodies or multiple system atrophy (the synucleinopathies). It can come years before the other signs, or after them. Of patients with isolated RBD (no known cause), up to 90% develop one of these diseases over 10 to 15 years in Hazzard, half within 12 years in Harrison.
+
+So do a neurologic examination, and before you explain the risk, find out how much he wants to know. RBD also occurs in narcolepsy, where an SSRI can make it worse. It is also linked with stroke, multiple sclerosis and normal pressure hydrocephalus, and with Guillain-Barré syndrome, Tourette syndrome and autism.
+
+### Proving REM sleep behavior disorder
+
+The gold standard is a sleep study in the laboratory, with video. A night without an episode does not exclude RBD: raised muscle tone in REM sleep supports it when the history fits.
+
+Nocturnal seizures and trauma nightmares can look the same.
+
+### Safe bedroom, and drugs that provoke the disorder
+
+**Make the bedroom safe first:**
+
+- Consider separate beds, to protect the partner.
+- No weapons or sharp objects in the room, and padded furniture corners<span class="study-source-link"> (AASM, 2023)</span>.
+- To reduce injury if he falls out of bed, the mattress on the floor or a soft mat beside the bed<span class="study-source-link"> (AASM, 2023)</span>. An alarm is made to wake him as he leaves the bed.
+
+SSRIs, venlafaxine and mirtazapine can provoke RBD, so consider tapering them off. **Bupropion is the exception**: it is not one of the known triggers. If he still needs an antidepressant, consider switching to it. Treat sleep apnea too, which may help.
+
+### Melatonin for REM sleep behavior disorder
+
+**Melatonin is the first drug** for most older patients, not clonazepam. In a single-center retrospective study both drugs helped, but only melatonin was associated with fewer injuries and falls. Clonazepam can bring sedation, confusion and falls<span class="study-source-link"> (AASM, 2023)</span>.
+
+**Exam:** stopping bupropion is a wrong choice (2025). So are the benzodiazepines oxazepam (Vaben) and brotizolam. So are the Z-drugs zolpidem (Stilnox) and zopiclone (Nocturno) (2024). All these pills can bring confusion and falls.
+
+> Current practice (not the book): Exam: melatonin first; the official keys name Circadin (2024, 2025). Now: immediate-release melatonin, 3 mg at bedtime, raised in steps of 3 mg up to 15 mg. For the prolonged-release form (Circadin) the evidence is insufficient, and in a small Parkinson disease trial it did not work. <span class="study-source-link">— AASM, 2023; Gilat, 2020</span>
+
+The guideline suggests clonazepam too<span class="study-source-link"> (AASM, 2023)</span>. Melatonin products may be less tightly regulated for quality and strength.
+
+<p class="section-sources">Sources: <a href="?chapter=44#p654">Hazzard pp. 654–655</a>, <a href="?chapter=44#p659">659</a>; Harrison 22e, p. 218; Ham's 8e, p. 367; AASM RBD guideline (Howell et al.), 2023; Gilat et al., <em>Mov Disord</em> 2020; Brazilian Sleep Association insomnia guideline, 2023</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92bbd3cca86626e195a256,mcq-0e047bf953f0e6f426a35fb0">Asked 2x · 2025, 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Restless legs syndrome"></div>
+
+## Restless legs syndrome: signs, iron, drugs
+
+### Signs of restless legs syndrome
+
+**Restless legs syndrome (RLS)** is an urge to move the legs, sometimes also the arms. It comes at rest and in the evening, and moving relieves it. Patients often describe a creepy-crawly calf sensation.
+
+Patients may report only insomnia. Those with dementia or aphasia may pace, massage their legs, or tap their feet at night.
+
+RLS is more common in women, in chronic kidney failure, in iron deficiency and with a family history. The evening onset and the relief on moving help to tell it from neuropathy, but the two often stand together. Parkinson disease is another frequent companion.
+
+Women have it 1.5 to 2 times as often as men, and patients with chronic kidney failure two to five times as often as others.
+
+### What makes restless legs worse
+
+In every patient, start by removing what makes it worse<span class="study-source-link"> (AASM, 2025)</span>:
+
+- Antihistamines, and drugs that block dopamine, such as metoclopramide.
+- Most antidepressants. Bupropion is less often to blame, so consider switching an SSRI or SNRI to it.
+- Caffeine, alcohol and lack of sleep.
+- Untreated sleep apnea.
+
+Moderate exercise, yoga, massage and pneumatic compression can be added.
+
+### Iron in restless legs syndrome
+
+Check **serum ferritin** in every patient with RLS or PLMD, even when the hemoglobin is normal.
+
+> Current practice (not the book): Exam: replace iron when ferritin is below 75 µg/L. Hazzard usually reserves IV iron for malabsorption, though newer evidence suggests it in moderate to severe disease with a ferritin below 300. Now: check transferrin saturation too. Offer oral or IV iron if ferritin is ≤75 µg/L or saturation is <20%. With ferritin above 75 and up to 100 µg/L, offer IV iron only. <span class="study-source-link">— AASM, 2025</span>
+
+In end-stage kidney disease, the guideline suggests IV iron sucrose when ferritin is below 200 ng/mL and transferrin saturation is below 20%<span class="study-source-link"> (AASM, 2025)</span>.
+
+### Drugs for restless legs syndrome
+
+**Which drug for restless legs**
+
+| Drug group | Dose, and when |
+|---|---|
+| **Alpha-2-delta (α2δ) ligands: first** | Gabapentin enacarbil 600–1,200 mg<br>Gabapentin 100–1,800 mg<br>Pregabalin 300 mg<br>Lower the dose in kidney disease. |
+| **Dopamine agonists: the older first choice** | Ropinirole 0.25–4 mg<br>Rotigotine patch<br>Pramipexole from 0.125 mg once daily, 2–3 hours before bed, up to 0.5 mg<span class="study-source-link"> (pramipexole label, §2.3)</span> |
+| **Levodopa: only as needed** | Carbidopa/levodopa 25/100 to 25/200 mg, for infrequent symptoms |
+| **Low-dose opioids: refractory, moderate to severe disease** | Tramadol 50–100 mg<br>Codeine 30–60 mg<br>Oxycodone or hydrocodone 5–15 mg<br>Methadone 5–10 mg; start with 2.5–5 mg in the evening<span class="study-source-link"> (Ham's 8e, p. 364)</span> |
+| **Benzodiazepines: little evidence** | Clonazepam, temazepam<br>The guideline now suggests against clonazepam<span class="study-source-link"> (AASM, 2025)</span>.<br>Doses: clonazepam 0.25–2 mg, temazepam 15–30 mg. |
+
+**Augmentation** means that the symptoms come earlier in the day, grow stronger, or spread to the arms and trunk. It comes in 2% to 15% a year on dopamine agonists, more with higher doses and longer use, and much more often on levodopa.
+
+Preferably add a drug of another class and take the dopamine drug away slowly. Stopping it at once can bring the symptoms back badly<span class="study-source-link"> (AASM, 2025)</span>. In one trial, pregabalin matched pramipexole with less augmentation.
+
+**Exam:** magnesium is the drug that does not fit (2024). It is often suggested, as for leg cramps, but it is **not a treatment for restless legs**<span class="study-source-link"> (DGN, 2024)</span>.
+
+**What to watch**
+
+- **Gabapentin and pregabalin:** particularly useful with neuropathy. Watch for dizziness, sleepiness and suicidal thoughts.
+- **Opioids:** only when the first drugs failed or brought augmentation. Not with other drugs that sedate. They may cloud thinking.
+- **Dopamine agonists:** nausea and sleepiness. They can take away restraint, so ask about gambling and spending<span class="study-source-link"> (pramipexole label, §5.3)</span>.
+
+> Current practice (not the book): Exam: dopamine agonists and α2δ ligands are both accepted first-line. Now: gabapentin, gabapentin enacarbil or pregabalin first; avoid routine pramipexole, ropinirole, rotigotine and levodopa because of augmentation. <span class="study-source-link">— AASM, 2025</span>
+
+
+<p class="section-sources">Sources: <a href="?chapter=44#p651">Hazzard pp. 651–653</a>; Harrison 22e, p. 217; Ham's 8e, p. 365; AASM 2025 RLS/PLMD guideline; DGN restless legs guideline (Germany), 2024; pramipexole label (FDA), 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b279e83e228404a30ed965fe">Asked 1x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Body clock"></div>
+
+## Body clock disorders: sleep at the wrong hours
 
 When he follows his own hours he sleeps soundly, and this separates a shifted clock from insomnia. It is a disorder only when it causes insomnia or sleepiness that bothers him. A retired adult sleeping comfortably from 8 PM to 4 AM needs no diagnosis.
 
@@ -448,20 +479,6 @@ Sundowning may also be a clock disturbance.
 
 <p class="section-sources">Sources: <a href="?chapter=44#p655">Hazzard pp. 655–657</a>, <a href="?chapter=44#p662">662</a></p>
 
-## How common it is, and why it matters
-
-Insomnia affects about **30% to 48%** of people over 65, REM sleep behavior disorder about 2% of those over 60, and restless legs, in this chapter, up to 8% of older adults. Insomnia often lasts: in one study a third still had it in a severe form after 4 years.
-
-In most studies the risk of obstructive sleep apnea rises until **age 70**, then levels off. Central apnea keeps getting more common. Obstructive apnea is often missed, particularly in women.
-
-Central apnea is two to three times as common at 65 to 90 as at 39 to 64. In middle age, moderate to severe apnea was found in 6% of women and 13% of men.
-
-Broken sleep and falling oxygen in sleep apnea are linked with hypertension, diabetes and disease of the coronary and brain arteries.
-
-Poor sleep is linked with cognitive decline, nursing home placement and death. In dementia, frequent wandering and confusion at night are a leading cause of placement. Both short and long sleep go with a higher risk of death, and the cause is unknown.
-
-<p class="section-sources">Sources: <a href="?chapter=44#p643">Hazzard pp. 643–644</a>, <a href="?chapter=44#p646">646</a>, <a href="?chapter=44#p651">651</a>, <a href="?chapter=44#p654">654</a>, <a href="?chapter=44#p658">658</a>, <a href="?chapter=44#p662">662–663</a></p>
-
 ## Book quirks
 
 - Hazzard describes rapid eye movement (REM) sleep as having a complete loss of skeletal muscle tone, whereas eye and respiratory muscles are spared (pp. 643, 654).
@@ -475,23 +492,45 @@ Poor sleep is linked with cognitive decline, nursing home placement and death. I
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Normal sleep in old age | It takes longer to fall asleep.<br>Time awake after sleep onset increases.<br>Deep (N3) sleep declines, especially in men. The need for sleep is thought to stay the same. | <span class="study-source-link"><a href="?chapter=44#p643">p. 643</a></span> · <span class="exam-chip">2026, 2023</span> |
-| Dream enactment: first drug | Rapid eye movement (REM) sleep behavior disorder (RBD): melatonin over clonazepam.<br>Now: immediate-release melatonin, 3 to 15 mg. Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=44#p655">p. 655</a>; AASM, 2023</span> · <span class="exam-chip">2025, 2024</span> |
-| Timing and risk of RBD | At least 90 minutes after sleep onset. It usually starts after age 50.<br>Up to 90% with isolated RBD develop Parkinson disease or a related disorder over 10 to 15 years. | <span class="study-source-link"><a href="?chapter=44#p654">p. 654</a></span> · <span class="exam-chip">2024</span> |
-| Poor sleep with dementia in a home | First: more bright light by day.<br>Nighttime melatonin and acupressure also look promising.<br>Now: no evidence was found that melatonin works for sleep in dementia. | <span class="study-source-link"><a href="?chapter=44#p663">p. 663</a>; Lancet Commission, 2024</span> · <span class="exam-chip">2026</span> |
-| First drugs for restless legs | Alpha-2-delta ligands such as gabapentin are favored.<br>Magnesium is not a treatment for restless legs. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a>; DGN, 2024</span> · <span class="exam-chip">2024</span> |
-| Long-term hypnotic with falls | Taper gradually and add cognitive behavioral therapy for insomnia (CBT-I). Never stop at once. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>, <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; ASAM, 2025</span> · <span class="exam-chip">2020</span> |
-| Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: IV only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
-| What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>; Beers, 2023</span> · <span class="exam-chip">2020</span> |
-| Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
+
+### Insomnia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Antihypertensive drug that disturbs sleep | Exam: with insomnia on enalapril, bisoprolol, valsartan and doxazosin, review bisoprolol, the beta-blocker, first. | <span class="study-source-link"><a href="?chapter=44#p658">p. 658</a></span> · <span class="exam-chip">2022</span> |
-| Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds.<br>By grade: 5 to 14 is mild, 15 to 29 moderate. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
+| What hypnotics gain | Z-drugs only slightly shorten the time to fall asleep.<br>Benzodiazepines: about 10 minutes sooner, and 30 to 60 minutes more sleep. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>; Beers, 2023</span> · <span class="exam-chip">2020</span> |
+| Long-term hypnotic with falls | Taper gradually and add cognitive behavioral therapy for insomnia (CBT-I). Never stop at once. | <span class="study-source-link"><a href="?chapter=44#p659">p. 659</a>, <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; ASAM, 2025</span> · <span class="exam-chip">2020</span> |
 | Insomnia drugs if CBT-I fails | For a short trial, these may be safer: doxepin 3 or 6 mg, ramelteon 8 mg, or an orexin antagonist. | <span class="study-source-link"><a href="?chapter=44#p660">p. 660</a>, <a href="?chapter=44#p661">p. 661</a></span> |
+| Poor sleep with dementia in a home | First: more bright light by day.<br>Nighttime melatonin and acupressure also look promising.<br>Now: no evidence was found that melatonin works for sleep in dementia. | <span class="study-source-link"><a href="?chapter=44#p663">p. 663</a>; Lancet Commission, 2024</span> · <span class="exam-chip">2026</span> |
+
+### Sleep apnea
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Sleep apnea without snoring | Night urination with morning headache calls for a sleep study. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a></span> · <span class="exam-chip">2021</span> |
+| Apnea-hypopnea index | Sleep-disordered breathing (SDB): above 15, or above 5 with significant symptoms or comorbidity.<br>Above 30 is severe. Each event lasts at least 10 seconds.<br>By grade: 5 to 14 is mild, 15 to 29 moderate. | <span class="study-source-link"><a href="?chapter=44#p644">p. 644</a>, <a href="?chapter=44#p645">p. 645</a></span> |
 | Continuous positive airway pressure (CPAP) | Well tolerated over 80 and in mild to moderate dementia. Cost effective over 65.<br>5 to 20 cm H2O. Only 50% to 70% still adhere at 1 year. | <span class="study-source-link"><a href="?chapter=44#p649">p. 649</a></span> |
-| Central sleep apnea in heart failure | An estimated 50% or more of stable heart failure patients have some form of SDB.<br>Exam: no adaptive servo-ventilation (ASV) if the ejection fraction is below 45%.<br>Now: the American guideline allows it there only in experienced centers with close follow-up; the European one advises against it. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a>, <a href="?chapter=44#p649">p. 649</a></span> |
 | Hypoglossal nerve stimulation | For patients who cannot tolerate CPAP, with a body mass index (BMI) under 32 kg/m².<br>Now: BMI up to 40, if the airway anatomy is suitable. | <span class="study-source-link"><a href="?chapter=44#p650">p. 650</a></span> |
+| Central sleep apnea in heart failure | An estimated 50% or more of stable heart failure patients have some form of SDB.<br>Exam: no adaptive servo-ventilation (ASV) if the ejection fraction is below 45%.<br>Now: the American guideline allows it there only in experienced centers with close follow-up; the European one advises against it. | <span class="study-source-link"><a href="?chapter=44#p646">p. 646</a>, <a href="?chapter=44#p649">p. 649</a></span> |
+
+### REM behavior disorder
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Timing and risk of REM sleep behavior disorder (RBD) | At least 90 minutes after sleep onset. It usually starts after age 50.<br>Up to 90% with isolated RBD develop Parkinson disease or a related disorder over 10 to 15 years. | <span class="study-source-link"><a href="?chapter=44#p654">p. 654</a></span> · <span class="exam-chip">2024</span> |
+| Dream enactment: first drug | Rapid eye movement (REM) sleep behavior disorder (RBD): melatonin over clonazepam.<br>Now: immediate-release melatonin, 3 to 15 mg. Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=44#p655">p. 655</a>; AASM, 2023</span> · <span class="exam-chip">2025, 2024</span> |
+
+### Restless legs syndrome
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Iron in restless legs syndrome (RLS) | Exam: a ferritin below 75 mcg/L, usually by mouth.<br>Now: also a transferrin saturation below 20%. Ferritin 75 to 100: IV only. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a></span> |
+| First drugs for restless legs | Alpha-2-delta ligands such as gabapentin are favored.<br>Magnesium is not a treatment for restless legs. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a>; DGN, 2024</span> · <span class="exam-chip">2024</span> |
 | Gabapentinoids for restless legs | Gabapentin enacarbil 600 to 1,200 mg a day.<br>Gabapentin 100 to 1,800 mg a day.<br>Pregabalin 300 mg a day. | <span class="study-source-link"><a href="?chapter=44#p653">p. 653</a></span> |
 | Dopamine agonists in restless legs | Ropinirole 0.25 to 4 mg, 2 hours before bed.<br>Pramipexole 0.125 to 0.5 mg.<br>Augmentation: 2% to 15% a year on long-acting agents. | <span class="study-source-link"><a href="?chapter=44#p652">p. 652</a>, <a href="?chapter=44#p653">p. 653</a></span> |
 | Periodic limb movement disorder (PLMD) | At least 15 movements an hour on polysomnography, with disturbed sleep or daytime sleepiness. Exclude RLS, RBD, narcolepsy and untreated sleep apnea.<br>Up to 45% of older adults have the movements, often without symptoms. | <span class="study-source-link"><a href="?chapter=44#p651">p. 651</a>, <a href="?chapter=44#p652">p. 652</a></span> |

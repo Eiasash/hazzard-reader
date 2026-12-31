@@ -176,7 +176,7 @@ window.HazzardSections = (() => {
 
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
-    return [...copy.querySelectorAll(headings + ',' + cardTitles + ',section.study-numbers:has(> h2.sr-only)')].filter(node => {
+    return [...copy.querySelectorAll(headings + ',' + cardTitles + ',section.study-numbers:has(> h2.sr-only):not(:has(> h3[data-part]))')].filter(node => {
        if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       const owner=node.parentElement.closest('summary');
       if(owner?.matches(cardTitles))return false;
@@ -479,7 +479,7 @@ window.HazzardSections = (() => {
       const numbers = heading.matches('section.study-numbers');
       const name = (numbers ? heading.querySelector('h2') : heading).cloneNode(true);
       name.querySelectorAll('[data-reader-metadata]').forEach(node => node.remove());
-      const level = numbers ? 2 : heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
+      const level = numbers || heading.matches('.study-numbers > h3[data-part]') ? 2 : heading.tagName === 'SUMMARY' ? (heading.parentElement.classList.contains('law-card') ? 3 : 2) : Number(heading.tagName.slice(1));
       let title = numbers ? 'Key numbers' : heading.id==='hams-8e'?"Ham's":HazzardChapterContent.headingLabel(name.textContent.trim(),chapter);
       for(const correction of heading.querySelectorAll('.sic-replacement')){
         const printed=correction.dataset.printed||'',at=title.toLowerCase().indexOf(printed.toLowerCase());
@@ -487,7 +487,7 @@ window.HazzardSections = (() => {
       }
       title=title.replace(/\s*\[sic\b[^\]]*\]/gi,'').trim();
       const part=level===2&&heading.closest('.law-lesson')?.previousElementSibling;
-      return {heading,level,title,scope:heading.closest('details,section'),part:part?.matches?.('.law-lessons-part')?part.textContent:''};
+      return {heading,level,title,scope:heading.closest('details,section'),part:heading.matches('h2')&&heading.dataset.part||(part?.matches?.('.law-lessons-part')?part.textContent:'')};
     });
     const list = pane.querySelector('.rows');
     // Count each linked paper question once per heading. A collapsed

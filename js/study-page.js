@@ -194,10 +194,8 @@ window.HazzardStudyPage = (() => {
   const EXAM_LIST_TITLES=new Set(['past exam questions','exam questions','past-paper questions on this chapter']);
   const TEST_TITLES=new Set(['test yourself','recall drill','recall']);
   function israelHeading(el){
-    if(el.matches('details.study-group[data-study-group="israel"]'))return true;
-    if(!el.matches('h2'))return false;
-    const text=sourceText(el),he=(text.match(/[א-ת]/g)||[]).length,en=(text.match(/[A-Za-z]/g)||[]).length;
-    return family(text)==='israel'||/^israel/i.test(text)||he>en;
+    // Exactly this title. "Israeli legal capacity framework" is a section of its part.
+    return el.matches('details.study-group[data-study-group="israel"]')||el.matches('h2')&&/^israeli context$/i.test(sourceText(el));
   }
   function examListHeading(el){
     if(el.matches('details.chapter-exam-membership'))return true;

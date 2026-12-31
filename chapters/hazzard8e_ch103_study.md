@@ -4,6 +4,46 @@
 
 Fibromyalgia is pain all over the body with poor sleep, fatigue and distress. Myofascial pain syndrome is pain in one region, with trigger points in taut muscle bands. Both are common in older adults, are often confused with each other, and often come together.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Who gets fibromyalgia, and what comes with it
+
+About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% of men<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. By the 1990 criteria it is most frequent at ages 60 to 79. The ratio of women to men is about 3 to 1 in the population and about 8 to 1 in the clinic<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
+
+The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
+
+**What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
+
+**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, systemic lupus erythematosus (SLE) and rheumatoid arthritis (RA).
+
+**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
+
+Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
+
+## Why the pain arises, and the criteria since 1990
+
+- **1990:** widespread pain for at least 3 months, with tenderness at 11 or more of 18 tender points on examination.
+- **2010 and 2011:** no tender points. Painful areas and other symptoms are scored. With a symptom score of 9 or more, a widespread pain index (WPI) of 3 to 6 was enough. The pain could not be explained by another disorder.
+- **2016:** adds generalized pain in at least 4 of 5 regions and drops the exclusion of other disorders. The authors suggest that this reduces misdiagnosis of regional pain syndromes.
+- **2019 (AAPT):** pain in at least 6 of 9 regions, with moderate to severe sleep problems or fatigue. Both the pain and the fatigue or sleep problem must last at least 3 months.
+
+The 9 regions are the head, each arm, each leg, the chest, the abdomen, the upper back, and the lower back with the buttocks.
+
+**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Painful stimuli that repeat hurt more and more (windup), and the body's own inhibition of pain is weaker.
+
+**What may set it off:** an injury or acute pain, an infection (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis) or stress. **Who is prone to it:** women, people with a trauma early in life, and those with pain or mood disorders in the family. Brothers and sisters of a patient get it 14 times as often.
+
+**Myofascial pain has four explanations:**
+
+- **Integrated:** an injury or overuse leaves the muscle without energy, so it stays contracted.
+- **Neurogenic:** no injury. Another disease, such as irritable bowel or osteoarthritis, irritates the nerves.
+- **Cinderella:** in light work that goes on and on, the small fibers start first and rest last.
+- **Shift:** the fibers of the posture muscles take turns, and their time to rest gets too short.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1654">Hazzard p. 1654</a>, <a href="?chapter=103#p1656">1656</a>, <a href="?chapter=103#p1657">1657</a>; <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Fibromyalgia"></div>
+
 ## Pain all over: is it fibromyalgia
 
 **Patients report pain "all over," usually moderate to severe, alongside fatigue, unrefreshing sleep, and cognitive complaints.** Pain fluctuates over time, rarely resolves completely, and is often worst in the morning and evening. Stress, cold weather, illness, and unaccustomed exertion worsen symptoms.
@@ -18,12 +58,14 @@ Up to 80% report debilitating fatigue, with poor concentration ("fibro fog"). Te
 
 Take a full history, examine the patient and review the medications. If no cause of the widespread pain is found, screen for fibromyalgia. Screen routinely also when an older adult has neck, upper back or low back pain.
 
+Fibromyalgia is **not a diagnosis of exclusion**. It rests on a careful history, and since 2016 it is valid beside any other diagnosis.
+
 **The 2016 criteria: all of these must be met**
 
 | What you ask | How you count | What is needed |
 |---|---|---|
 | Where was there pain or tenderness in the past week? | One point for each of 19 body areas.<br>This is the widespread pain index (WPI). | WPI of **7 or more** with a symptom score of **5 or more**<br>or WPI of **4 to 6** with a symptom score of **9 or more** |
-| How bad were fatigue, trouble thinking and waking unrefreshed in the past week? | 0 to 3 points each.<br>Add 1 point each for pain or cramps in the lower abdomen, depression and headache in the past 6 months. | This is the symptom score, from 0 to 12. It is read together with the WPI. |
+| How bad were fatigue, trouble thinking and waking unrefreshed in the past week? | 0 to 3 points each.<br>Add 1 point each for pain or cramps in the lower abdomen, depression and headache in the past 6 months.<br>This is the symptom score, from 0 to 12. | **5 or more** with a WPI of 7 or more<br>or **9 or more** with a WPI of 4 to 6.<br>It is read together with the WPI. |
 | In which regions is the pain? | Left upper, right upper, left lower, right lower and axial.<br>Jaws, chest and abdomen do not count. | At least **4 of 5** regions |
 | For how long? | Pain and symptoms at a similar level | At least **3 months** |
 
@@ -34,23 +76,11 @@ To remember: **seven and five, or four and nine**. Many painful places need fewe
 - once each: neck, upper back, lower back, chest, abdomen
 - right and left: jaw, shoulder, upper arm, lower arm, hip or buttock, upper leg, lower leg
 
-Fibromyalgia is **not a diagnosis of exclusion**. It rests on a careful history, and since 2016 it is valid beside any other diagnosis.
-
 The gold standard is clinical evaluation by a specialist, and Hazzard's authors advise against making the diagnosis with a screening tool. The self-report form of the criteria is valid for research, not for the diagnosis of an individual patient<span class="study-source-link"> (Wolfe, 2016)</span>.
-
-### Who gets it
-
-About 2% of people worldwide have fibromyalgia, about 4% of women and under 1% of men<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. By the 1990 criteria it is most frequent at ages 60 to 79. The ratio of women to men is about 3 to 1 in the population and about 8 to 1 in the clinic<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
-
-The number depends on the criteria: 1.7% by those of 1990 and 5.4% by the form of 2011. That form also finds more men: from age 60 there are 3.4 women to 1 man.
-
-**What else these patients have:** stiffness in 75%, and low back pain or chronic whiplash in 20% to 30%.
-
-Ask about depressed mood and loss of pleasure<span class="study-source-link"> (Harrison 22e, p. 2963)</span>. Of these patients 30% report current depression, and over 50% have had it in the past.
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1650">1650</a>, <a href="?chapter=103#p1656">1656</a>; Harrison 22e, pp. 2963–2964; Wolfe et al., revised fibromyalgia criteria, 2016</p>
 
-## How the patient sleeps
+## Sleep in fibromyalgia
 
 <a id="p1649"></a>
 
@@ -74,17 +104,13 @@ In one large epidemiologic study, better restorative sleep correlated with resol
 <p class="section-sources">Sources: <a href="?chapter=103#p1646">Hazzard pp. 1646</a>, <a href="?chapter=103#p1649">1649</a>; Harrison 22e, p. 2963</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-70ad7b8acd5368cde6d6a062">Asked 1x · 2025</a></p>
 
-## What else it can be: feel the joints
+## Other diseases and drugs that cause widespread pain
 
 <span data-practice-ids="mcq-43d3ae241be228fcb29b8779" data-reader-metadata="exam"></span>In fibromyalgia the worst symptoms are often axial, and **the joints themselves are not involved**. The patient feels pain in the joints and soft tissues, and over half report a sensation of swelling, but you find no synovitis. Morning stiffness is short, generally under 30 minutes.
 
 **So swollen joints on examination point to another disease**, even in a patient with known fibromyalgia. When you suspect rheumatoid arthritis (RA) or systemic lupus erythematosus (SLE), refer promptly to a rheumatologist. A negative rheumatoid factor does not exclude RA, because patients may be seronegative.
 
 Fibromyalgia can also come on top of a joint disease: it may coexist in 17% of patients with osteoarthritis, 21% with RA and 37% with SLE. Suspect it there when the pain goes beyond what the arthritis can explain, or when fatigue, unrefreshing sleep or tenderness on examination develops<span class="study-source-link"> (Harrison 22e, p. 2963)</span>.
-
-**Much more frequent, two- to sevenfold:** depression, anxiety, headache, irritable bowel, chronic fatigue syndrome, SLE and RA.
-
-**Other pain that often overlaps:** temporomandibular disorder, painful bladder (interstitial cystitis), vulvodynia, endometriosis, tension headache, migraine and chronic low back pain.
 
 **Which other disease causes the pain**
 
@@ -115,96 +141,7 @@ Symptoms typically begin within weeks to months of exposure and resolve when the
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1644">Hazzard pp. 1644</a>, <a href="?chapter=103#p1646">1646–1647</a>, <a href="?chapter=103#p1650">1650–1651</a>; Harrison 22e, pp. 2963, 2965</p>
 
-## Which drug first
-
-<span data-exam-ids="mcq-a84c59a354c18de39d822ccd" data-reader-metadata="exam"></span>
-
-Every patient starts with **education and exercise**; of all the treatments, exercise has the strongest support. A drug may be added when these do not help enough, for severe pain or sleep disturbance<span class="study-source-link"> (European League Against Rheumatism, EULAR, 2017)</span>.
-
-**Exam:** for severe pain all over at age 75, the first drug was a serotonin-norepinephrine reuptake inhibitor (SNRI) such as **duloxetine**. It improves pain, depression and quality of life, and SNRIs have fewer adverse effects than tricyclics.
-
-Harrison calls duloxetine or milnacipran perhaps the best first choice when fatigue, anxiety or depression comes with the pain. Guidelines vary, and Hazzard names no first-line treatment. It says only that practitioners may favor an SNRI over a tricyclic. With any treatment the response is likely to be modest.
-
-**Why not another drug first**
-
-| The other choice | Why it does not come first in an older patient |
-| :--- | :--- |
-| A tricyclic, such as amitriptyline | In one review it eased pain and fatigue about as much as the approved drugs.<br>Even low doses can cause sedation, confusion, constipation and palpitations.<br>It may also impair mobility, cause falls and prolong the QT interval, with a risk of torsade de pointes and death. |
-| A strong opioid, such as oxycodone | Strong opioids have no proven benefit in fibromyalgia and are to be avoided. Their adverse effects can worsen both symptoms and function<span class="study-source-link"> (Harrison 22e, p. 2965)</span>. |
-| A benzodiazepine, such as clonazepam | **Exam:** it was a wrong choice for the first drug.<br>In older adults it can cause confusion and oversedation, and it raises the risk of falls, fractures and delirium<span class="study-source-link"> (clonazepam label, 2025; AGS Beers Criteria, 2023)</span>. |
-| A selective serotonin reuptake inhibitor (SSRI) | It may work less well than an SNRI for chronic pain.<br>It is better tolerated than a tricyclic, and some practitioners find it more effective for depression. |
-
-> Current practice (not the book): Exam: guidelines also recommend a low-dose tricyclic at night, and cyclobenzaprine helped in short-term trials, but the first drug was an SNRI. Now: avoid tricyclics and cyclobenzaprine in older adults. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
-
-Experts advise fitting the treatment to the patient's most bothersome symptoms. The three drugs approved for fibromyalgia differ in what they help most (<a href="?chapter=103#book-table-103-7">Table 103-7</a>):
-
-- **Duloxetine** helps pain, sleep and mood more than fatigue.
-- **Pregabalin** helps pain, sleep and fatigue more than mood.
-- **Milnacipran** helps fatigue more than pain, sleep and mood.
-
-<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653</a>; Harrison 22e, p. 2965; <a href="https://pubmed.ncbi.nlm.nih.gov/27377815/">EULAR, Macfarlane 2017</a>; AGS Beers Criteria, 2023; clonazepam label (FDA), 2025</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a84c59a354c18de39d822ccd">Asked 1x · 2026</a></p>
-
-## Which drug when something stands in the way
-
-<span data-practice-ids="mcq-7e5d1b21c5417d83da1eb47e" data-reader-metadata="exam"></span>
-
-In narrow-angle glaucoma avoid the SNRIs and the tricyclics. Below a creatinine clearance (CrCl) of 30 mL/min avoid duloxetine. **Pregabalin** can still be given in both, at a dose reduced for the kidney.
-
-**Drugs for fibromyalgia: dose, kidney and cautions**
-
-| The drug and its dose | CrCl in mL/min | When to avoid it, what to watch |
-| :--- | :--- | :--- |
-| **Duloxetine**<br>60 mg a day, reached slowly. The book's table gives 30 to 60 mg. | Below 30: avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma.<br>It can cause headache, nausea, diarrhea and liver toxicity. |
-| **Milnacipran**<br>12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day. | 5 to 29: halve the maintenance dose to 25 mg twice a day. It may go up to 50 mg twice a day if needed.<br>End-stage kidney disease: not recommended<span class="study-source-link"> (Savella label, 2025)</span>. | Avoid it in the same three conditions as duloxetine.<br>It can cause headache and nausea.<br>The authors do not give it to older adults, for lack of data. |
-| **Venlafaxine**<br>75 to 100 mg a day. It is not one of the three approved drugs. | 30 to 89: cut the daily dose by 25% to 50%.<br>Below 30 or on hemodialysis: cut it by at least half<span class="study-source-link"> (Effexor XR label, 2023)</span>. | Avoid it in the same three conditions as duloxetine. |
-| **Pregabalin**<br>150 to 300 mg a day, at most 450 mg. | 30 to 60: halve the dose.<br>**15 to 30: start with 25 to 50 mg a day.**<br>Below 15: start with 25 mg a day<span class="study-source-link"> (Lyrica label, 2025)</span>. | It can cause sedation, dizziness and weight gain, and may contribute to falls.<br>Start with a low dose at bedtime and raise it slowly. |
-| **Gabapentin**<br>100 to 600 mg a day. The table's maximum is 1,800 mg. | Below 60: reduce the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>UK label: 300 to 900 mg a day at 30 to 49, and 150 to 600 mg at 15 to 29<span class="study-source-link"> (Neurontin, 2026)</span>.<br>US label: 400 to 1,400 mg a day above 30 and up to 59<span class="study-source-link"> (Neurontin, 2022)</span>. | Like pregabalin, it can cause sedation and dizziness and may contribute to falls. Start low at bedtime and raise it slowly.<br>No conclusive trial supports it. In the authors' experience low doses may help pain and sleep. |
-| **Tricyclic**, such as nortriptyline<br>10 to 50 mg at night. | — | Avoid it in narrow-angle glaucoma.<br>Take an ECG before starting and periodically after that. If it shows a prolonged QT interval, avoid the drug.<br>Do not start or continue it with a corrected QT interval (QTc) **above 500 ms** or a rise of 60 ms or more over the baseline. |
-| **Cyclobenzaprine**<br>5 to 10 mg at night. | — | It is likely to sedate, and its side effects are similar to those of a tricyclic.<br>If an older patient clearly needs it, start with 5 mg.<br>Use beyond 2 or 3 weeks is not recommended<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. |
-| **Tramadol**<br>50 to 100 mg every 6 hours as needed.<br>Over age 75, at most 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. | Below 30: the immediate-release form every 12 hours, at most 200 mg a day. The extended-release form is avoided<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in a patient with seizures.<br>It may cause sedation and confusion. |
-
-The gabapentin doses on the labels are for epilepsy and neuropathic pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.
-
-### Duloxetine and the other SNRIs
-
-<span data-practice-ids="mcq-32daa20d2b8170e6c34a875f" data-reader-metadata="exam"></span>
-
-> Current practice (not the book): Exam: start duloxetine at 20 mg daily and reach 60 mg slowly over at least several weeks. Now: 30 mg daily for 1 week, then 60 mg. <span class="study-source-link">— Cymbalta label, 2023</span>
-
-**Stop at 60 mg/day**, even if some pain remains: a higher dose causes more adverse reactions, with no evidence of more benefit<span class="study-source-link"> (Cymbalta label, 2023)</span>.
-
-SNRIs may raise blood pressure, so measure it routinely. Nausea and orthostatic hypotension may be less if the drug is taken with food and raised slowly. To stop an SNRI, lower the dose by no more than 50% every 1 to 2 weeks, to avoid withdrawal.
-
-SNRIs, SSRIs, tricyclics and tramadol can cause hyponatremia: check sodium when starting the drug or changing its dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
-### Citalopram
-
-The book's table gives fluoxetine 20 to 80 mg and citalopram 20 to 40 mg a day. In older adults citalopram stops at **20 mg a day**, because it prolongs the QT interval. That limit starts above age 60 in the book<span class="study-source-link"> [Ch. 60, p. 929]</span> and above age 65 in the Israeli label<span class="study-source-link"> (2021)</span>.
-
-### Tramadol and serotonin syndrome
-
-<span data-practice-ids="mcq-9473f585c05227b480d76ac8" data-reader-metadata="exam"></span>
-
-Tramadol is the only analgesic with trial evidence in fibromyalgia, but Harrison generally discourages it because of its opioid adverse effects.
-
-It also blocks the reuptake of serotonin. Together with an SSRI or another antidepressant it can cause **serotonin syndrome**: agitation, nausea and, most telling, **clonus**. Stop tramadol at once if you suspect it<span class="study-source-link"> (FDA tramadol label, 2025; Chiew and Isbister, 2025)</span>.
-
-### Combinations and supplements
-
-Do not combine pregabalin or gabapentin with an opioid: severe sedation, respiratory depression and death can follow. The exception is while replacing or reducing the opioid, and then with caution<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
-A patient may need several drugs together, but this raises the risk of severe side effects. In older adults avoid three or more drugs that act on the brain, because of falls and fractures<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
-
-**The QTc on a tricyclic:** a rise of more than 10 ms is of growing concern, and of more than 20 ms of definite concern. Desipramine and nortriptyline have fewer side effects than the others, but fewer studies.
-
-Rigorous data do not support supplements, herbal medicines or vitamins, and medical cannabis rests on clinical experience and uncontrolled studies.
-
-Hormones have no routine place: growth hormone, thyroid hormone, dehydroepiandrosterone (DHEA) or calcitonin. Low-dose naltrexone helped only in small uncontrolled studies.
-
-<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653–1654</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, p. 2965; AGS Beers Criteria, 2023; Cymbalta label (FDA), 2023; Savella label (FDA), 2025; Effexor XR label (FDA), 2023; Lyrica label (FDA), 2025; Neurontin label (FDA), 2022; Neurontin label (UK), 2026; cyclobenzaprine label (FDA), 2026; tramadol label (FDA), 2025; citalopram label (Israel), 2021; MHRA, 2011; Chiew and Isbister, serotonin toxicity, 2025</p>
-
-## Exercise, talking therapy and follow-up
+## Fibromyalgia without drugs: exercise, talking therapy, treatment steps
 
 **What to offer besides drugs**
 
@@ -237,11 +174,98 @@ The book's algorithm (<a href="?chapter=103#book-figure-103-2">Figure 103-2</a>)
 
 Measure pain and function with the Fibromyalgia Impact Questionnaire (FIQ, <a href="?chapter=103#book-figure-103-3">Figure 103-3</a>). Its 20 questions take a few minutes and cover daily tasks, pain, fatigue and mood over the past week.
 
-### When treatment fails
+<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard pp. 1649</a>, <a href="?chapter=103#p1652">1652–1655</a>; Harrison 22e, p. 2965</p>
+
+## First drug for fibromyalgia
+
+<span data-exam-ids="mcq-a84c59a354c18de39d822ccd" data-reader-metadata="exam"></span>
+
+Every patient starts with **education and exercise**; of all the treatments, exercise has the strongest support. A drug may be added when these do not help enough, for severe pain or sleep disturbance<span class="study-source-link"> (European League Against Rheumatism, EULAR, 2017)</span>.
+
+**Exam:** for severe pain all over at age 75, the first drug was a serotonin-norepinephrine reuptake inhibitor (SNRI) such as **duloxetine**. It improves pain, depression and quality of life, and SNRIs have fewer adverse effects than tricyclics.
+
+Harrison calls duloxetine or milnacipran perhaps the best first choice when fatigue, anxiety or depression comes with the pain. Guidelines vary, and Hazzard names no first-line treatment. It says only that practitioners may favor an SNRI over a tricyclic. With any treatment the response is likely to be modest.
+
+**Why not another drug first**
+
+| The other choice | Why it does not come first in an older patient |
+| :--- | :--- |
+| A tricyclic, such as amitriptyline | In one review it eased pain and fatigue about as much as the approved drugs.<br>Even low doses can cause sedation, confusion, constipation and palpitations.<br>It may also impair mobility, cause falls and prolong the QT interval, with a risk of torsade de pointes and death. |
+| A strong opioid, such as oxycodone | Strong opioids have no proven benefit in fibromyalgia and are to be avoided. Their adverse effects can worsen both symptoms and function<span class="study-source-link"> (Harrison 22e, p. 2965)</span>. |
+| A benzodiazepine, such as clonazepam | **Exam:** it was a wrong choice for the first drug.<br>In older adults it can cause confusion and oversedation, and it raises the risk of falls, fractures and delirium<span class="study-source-link"> (clonazepam label, 2025; AGS Beers Criteria, 2023)</span>. |
+| A selective serotonin reuptake inhibitor (SSRI) | It may work less well than an SNRI for chronic pain.<br>It is better tolerated than a tricyclic, and some practitioners find it more effective for depression. |
+
+> Current practice (not the book): Exam: guidelines also recommend a low-dose tricyclic at night, and cyclobenzaprine helped in short-term trials, but the first drug was an SNRI. Now: avoid tricyclics and cyclobenzaprine in older adults. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
+
+Experts advise fitting the treatment to the patient's most bothersome symptoms. The three drugs approved for fibromyalgia differ in what they help most (<a href="?chapter=103#book-table-103-7">Table 103-7</a>):
+
+- **Duloxetine** helps pain, sleep and mood more than fatigue.
+- **Pregabalin** helps pain, sleep and fatigue more than mood.
+- **Milnacipran** helps fatigue more than pain, sleep and mood.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653</a>; Harrison 22e, p. 2965; <a href="https://pubmed.ncbi.nlm.nih.gov/27377815/">EULAR, Macfarlane 2017</a>; AGS Beers Criteria, 2023; clonazepam label (FDA), 2025</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a84c59a354c18de39d822ccd">Asked 1x · 2026</a></p>
+
+## Fibromyalgia drugs: doses, kidney limits, cautions
+
+<span data-practice-ids="mcq-7e5d1b21c5417d83da1eb47e" data-reader-metadata="exam"></span>
+
+In narrow-angle glaucoma avoid the SNRIs and the tricyclics. Below a creatinine clearance (CrCl) of 30 mL/min avoid duloxetine. **Pregabalin** can still be given in both, at a dose reduced for the kidney.
+
+**Drugs for fibromyalgia: dose, kidney and cautions**
+
+| The drug and its dose | CrCl in mL/min | When to avoid it, what to watch |
+| :--- | :--- | :--- |
+| **Duloxetine**<br>60 mg a day, reached slowly. The book's table gives 30 to 60 mg. | Below 30: avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma.<br>It can cause headache, nausea, diarrhea and liver toxicity. |
+| **Milnacipran**<br>12.5 mg a day, raised slowly to 50 mg twice a day. The approved dose is 100 to 200 mg a day. | 5 to 29: halve the maintenance dose to 25 mg twice a day. It may go up to 50 mg twice a day if needed.<br>End-stage kidney disease: not recommended<span class="study-source-link"> (Savella label, 2025)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma.<br>It can cause headache and nausea.<br>The authors do not give it to older adults, for lack of data. |
+| **Venlafaxine**<br>75 to 100 mg a day. It is not one of the three approved drugs. | 30 to 89: cut the daily dose by 25% to 50%.<br>Below 30 or on hemodialysis: cut it by at least half<span class="study-source-link"> (Effexor XR label, 2023)</span>. | Avoid it in uncontrolled hypertension, liver disease and narrow-angle glaucoma. |
+| **Pregabalin**<br>150 to 300 mg a day, at most 450 mg. | 30 to 60: halve the dose.<br>**15 to 30: start with 25 to 50 mg a day.**<br>Below 15: start with 25 mg a day<span class="study-source-link"> (Lyrica label, 2025)</span>. | It can cause sedation, dizziness and weight gain, and may contribute to falls.<br>Start with a low dose at bedtime and raise it slowly. |
+| **Gabapentin**<br>100 to 600 mg a day. The table's maximum is 1,800 mg. | The gabapentin doses on the labels are for epilepsy and neuropathic pain. For fibromyalgia the authors suggest low doses, such as 100 to 600 mg a day.<br>Below 60: reduce the dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.<br>UK label: 300 to 900 mg a day at 30 to 49, and 150 to 600 mg at 15 to 29<span class="study-source-link"> (Neurontin, 2026)</span>.<br>US label: 400 to 1,400 mg a day above 30 and up to 59<span class="study-source-link"> (Neurontin, 2022)</span>. | Like pregabalin, it can cause sedation and dizziness and may contribute to falls. Start low at bedtime and raise it slowly.<br>No conclusive trial supports it. In the authors' experience low doses may help pain and sleep. |
+| **Tricyclic**, such as nortriptyline<br>10 to 50 mg at night. | — | Avoid it in narrow-angle glaucoma.<br>Take an ECG before starting and periodically after that. If it shows a prolonged QT interval, avoid the drug.<br>**The corrected QT interval (QTc) on a tricyclic:** a rise of more than 10 ms is of growing concern, and of more than 20 ms of definite concern.<br>Do not start or continue it with a corrected QT interval (QTc) **above 500 ms** or a rise of 60 ms or more over the baseline.<br>Desipramine and nortriptyline have fewer side effects than the others, but fewer studies. |
+| **Cyclobenzaprine**<br>5 to 10 mg at night. | — | It is likely to sedate, and its side effects are similar to those of a tricyclic.<br>If an older patient clearly needs it, start with 5 mg.<br>Use beyond 2 or 3 weeks is not recommended<span class="study-source-link"> (FDA cyclobenzaprine label, 2026)</span>. |
+| **Tramadol**<br>50 to 100 mg every 6 hours as needed.<br>Over age 75, at most 300 mg/day<span class="study-source-link"> (FDA tramadol label, 2025)</span>. | Below 30: the immediate-release form every 12 hours, at most 200 mg a day. The extended-release form is avoided<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. | Avoid it in a patient with seizures.<br>It may cause sedation and confusion. |
+
+### Duloxetine and the other SNRIs
+
+<span data-practice-ids="mcq-32daa20d2b8170e6c34a875f" data-reader-metadata="exam"></span>
+
+> Current practice (not the book): Exam: start duloxetine at 20 mg daily and reach 60 mg slowly over at least several weeks. Now: 30 mg daily for 1 week, then 60 mg. <span class="study-source-link">— Cymbalta label, 2023</span>
+
+**Stop at 60 mg/day**, even if some pain remains: a higher dose causes more adverse reactions, with no evidence of more benefit<span class="study-source-link"> (Cymbalta label, 2023)</span>.
+
+SNRIs may raise blood pressure, so measure it routinely. Nausea and orthostatic hypotension may be less if the drug is taken with food and raised slowly. To stop an SNRI, lower the dose by no more than 50% every 1 to 2 weeks, to avoid withdrawal.
+
+SNRIs, SSRIs, tricyclics and tramadol can cause hyponatremia: check sodium when starting the drug or changing its dose<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+
+### Citalopram
+
+The book's table gives fluoxetine 20 to 80 mg and citalopram 20 to 40 mg a day. In older adults citalopram stops at **20 mg a day**, because it prolongs the QT interval. That limit starts above age 60 in the book<span class="study-source-link"> [Ch. 60, p. 929]</span> and above age 65 in the Israeli label<span class="study-source-link"> (2021)</span>.
+
+### Tramadol and serotonin syndrome
+
+<span data-practice-ids="mcq-9473f585c05227b480d76ac8" data-reader-metadata="exam"></span>
+
+Tramadol is the only analgesic with trial evidence in fibromyalgia, but Harrison generally discourages it because of its opioid adverse effects.
+
+It also blocks the reuptake of serotonin. Together with an SSRI or another antidepressant it can cause **serotonin syndrome**: agitation, nausea and, most telling, **clonus**. Stop tramadol at once if you suspect it<span class="study-source-link"> (FDA tramadol label, 2025; Chiew and Isbister, 2025)</span>.
+
+### Combinations and supplements
+
+Do not combine pregabalin or gabapentin with an opioid: severe sedation, respiratory depression and death can follow. The exception is while replacing or reducing the opioid, and then with caution<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+
+A patient may need several drugs together, but this raises the risk of severe side effects. In older adults avoid three or more drugs that act on the brain, because of falls and fractures<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
+
+Rigorous data do not support supplements, herbal medicines or vitamins, and medical cannabis rests on clinical experience and uncontrolled studies.
+
+Hormones have no routine place: growth hormone, thyroid hormone, dehydroepiandrosterone (DHEA) or calcitonin. Low-dose naltrexone helped only in small uncontrolled studies.
+
+<p class="section-sources">Sources: <a href="?chapter=103#p1647">Hazzard pp. 1647</a>, <a href="?chapter=103#p1649">1649</a>, <a href="?chapter=103#p1653">1653–1654</a>, <a href="?chapter=60#p929">Ch. 60 p. 929</a>; Harrison 22e, p. 2965; AGS Beers Criteria, 2023; Cymbalta label (FDA), 2023; Savella label (FDA), 2025; Effexor XR label (FDA), 2023; Lyrica label (FDA), 2025; Neurontin label (FDA), 2022; Neurontin label (UK), 2026; cyclobenzaprine label (FDA), 2026; tramadol label (FDA), 2025; citalopram label (Israel), 2021; MHRA, 2011; Chiew and Isbister, serotonin toxicity, 2025</p>
+
+## When fibromyalgia treatment fails
 
 First check that the drug was prescribed, that the dose is enough and that he takes it. If the pain persists, a specialist may help by adjusting the drugs, or with a procedure for another painful condition. A patient with a severe mood disorder often fails the usual treatment and may benefit from psychiatric care alongside.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1649">Hazzard pp. 1649</a>, <a href="?chapter=103#p1652">1652–1655</a>; Harrison 22e, p. 2965</p>
+<div hidden data-reader-metadata="part" data-part="Myofascial pain"></div>
 
 ## Pain in one region: myofascial pain
 
@@ -253,7 +277,9 @@ In one study 95.5% of people over 60 with chronic low back pain had it.
 
 MPS can occur alone or alongside temporomandibular joint dysfunction, visceral pain syndromes, radiculopathy, and fibromyalgia. When a patient with fibromyalgia also has trigger points, treat them too.
 
-### History and palpation
+<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643</a>, <a href="?chapter=103#p1654">1654</a>, <a href="?chapter=103#p1656">1656–1664</a>; <a href="?chapter=46#p697">Ch. 46 p. 697</a>; Harrison 22e, p. 121</p>
+
+## Myofascial pain: history and palpation
 
 **What the patient tells you**
 
@@ -275,6 +301,12 @@ MPS can occur alone or alongside temporomandibular joint dysfunction, visceral p
 
 Under sustained pressure the pain may also spread beyond the trigger point.
 
+An **active** trigger point hurts by itself. A **latent** one hurts only when it is pressed, and may lie on the side opposite the pain, where the muscles compensate.
+
+Pressure may make the patient cry out, grimace or pull away (the jump sign). A needle or snapping palpation may make the taut band contract briefly (the local twitch response).
+
+Needling, surface EMG, thermography and ultrasound all have drawbacks, and none is used routinely for the diagnosis.
+
 **How to examine**
 
 1. Start with the muscles and joints, the nerves and the gait. Look for scoliosis, kyphosis and a difference in leg length.
@@ -295,15 +327,9 @@ Under sustained pressure the pain may also spread beyond the trigger point.
 - Internal rotation is less than 15 degrees and flexion less than 115 degrees.
 - Internal rotation is more than 15 degrees but painful, and morning stiffness of the hip lasts under 60 minutes.
 
-The original criteria also count his age and the ESR: see “Book quirks”.
+The original criteria also count age over 50 and ESR ≤ 45 mm/h.
 
-An **active** trigger point hurts by itself. A **latent** one hurts only when it is pressed, and may lie on the side opposite the pain, where the muscles compensate.
-
-Pressure may make the patient cry out, grimace or pull away (the jump sign). A needle or snapping palpation may make the taut band contract briefly (the local twitch response).
-
-Needling, surface EMG, thermography and ultrasound all have drawbacks, and none is used routinely for the diagnosis.
-
-### Common places and what they imitate
+## Myofascial pain: common places and what they imitate
 
 **Where the pain is, and which muscle to press**
 
@@ -322,7 +348,7 @@ Needling, surface EMG, thermography and ultrasound all have drawbacks, and none 
 
 In cervicogenic headache there are no signs of cervical radiculopathy. A block of the facet joint, cervical nerve or medial branch confirms the diagnosis.
 
-### Treatment: three prongs
+## Treatment of myofascial pain
 
 **Treat what keeps the pain going, treat the trigger point, and build a home exercise program.** The first phase controls the pain by deactivating the trigger points. The second, deep conditioning, may include stretching, strengthening, orthotics and mobilization of joints and nerves.
 
@@ -371,30 +397,6 @@ For acupuncture, laser, ultrasound and transcutaneous electrical nerve stimulati
 - Core strengthening treats paraspinal pain and also lowers the risk of future vertebral compression fractures.
 - Stretching and rolling self-massage are first learned under a therapist experienced in MPS.
 
-<p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643</a>, <a href="?chapter=103#p1654">1654</a>, <a href="?chapter=103#p1656">1656–1664</a>; <a href="?chapter=46#p697">Ch. 46 p. 697</a>; Harrison 22e, p. 121</p>
-
-## Background: the criteria over the years, and the mechanism
-
-- **1990:** widespread pain for at least 3 months, with tenderness at 11 or more of 18 tender points on examination.
-- **2010 and 2011:** no tender points. Painful areas and other symptoms are scored. With a symptom score of 9 or more, a WPI of 3 to 6 was enough. The pain could not be explained by another disorder.
-- **2016:** adds generalized pain in at least 4 of 5 regions and drops the exclusion of other disorders. The authors suggest that this reduces misdiagnosis of regional pain syndromes.
-- **2019 (AAPT):** pain in at least 6 of 9 regions, with moderate to severe sleep problems or fatigue. Both the pain and the fatigue or sleep problem must last at least 3 months.
-
-The 9 regions are the head, each arm, each leg, the chest, the abdomen, the upper back, and the lower back with the buttocks.
-
-**The cause is unknown and multifactorial; abnormal central pain regulation (central sensitization) is thought to play the central role.** Painful stimuli that repeat hurt more and more (windup), and the body's own inhibition of pain is weaker.
-
-**What may set it off:** an injury or acute pain, an infection (Epstein-Barr virus, Lyme disease, Q fever, viral hepatitis) or stress. **Who is prone to it:** women, people with a trauma early in life, and those with pain or mood disorders in the family. Brothers and sisters of a patient get it 14 times as often.
-
-**Myofascial pain has four explanations:**
-
-- **Integrated:** an injury or overuse leaves the muscle without energy, so it stays contracted.
-- **Neurogenic:** no injury. Another disease, such as irritable bowel or osteoarthritis, irritates the nerves.
-- **Cinderella:** in light work that goes on and on, the small fibers start first and rest last.
-- **Shift:** the fibers of the posture muscles take turns, and their time to rest gets too short.
-
-<p class="section-sources">Sources: <a href="?chapter=103#p1654">Hazzard p. 1654</a>, <a href="?chapter=103#p1656">1656</a>, <a href="?chapter=103#p1657">1657</a>; <a href="?chapter=103#p1643">Hazzard pp. 1643–1646</a>, <a href="?chapter=103#p1648">1648</a></p>
-
 ## Book quirks
 
 - Hazzard p. 1644 prints the 1990 ACR criteria sensitivity and specificity reversed (81% sensitive and 88% specific instead of 88.4% and 81.1%).
@@ -404,20 +406,27 @@ The 9 regions are the head, each arm, each leg, the chest, the abdomen, the uppe
 
 ## Key numbers
 
+### Basics
+
+
+### Fibromyalgia
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Now 30 mg for 1 week, then 60 mg.<br>Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
-| Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
 | Fibromyalgia criteria | Widespread pain in at least 4 of 5 regions, for at least 3 months.<br>Widespread pain index 7 or more with symptom severity 5 or more, or index 4 to 6 with severity 9 or more.<br>In 2010 and 2011 the lower range was 3 to 6. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a>, <a href="?chapter=103#p1646">p. 1646</a></span> |
-| Gabapentinoids for fibromyalgia | Pregabalin: 150 to 300 mg a day, at most 450.<br>Gabapentin: 100 to 600 mg/day. The maximum is 1800 mg a day.<br>Reduce both below a CrCl of 60. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Tramadol | 50 to 100 mg every 6 hours as needed. Over 75, at most 300 mg a day.<br>Below a CrCl of 30: only immediate-release, every 12 hours, at most 200 mg a day. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, FDA tramadol label, 2025</span> |
-| Venlafaxine dose | 75 to 100 mg a day.<br>Reduce the daily dose by 25% to 50% at a CrCl of 30 to 89. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
-| Citalopram maximum | At most 20 mg a day above age 60, because of QT prolongation.<br>In the Israeli label this limit starts above age 65. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> |
-| QT limit for a tricyclic | Do not start or continue it above a QTc of 500 ms, or after a rise of 60 ms or more. | <span class="study-source-link"><a href="?chapter=103#p1647">p. 1647</a></span> |
 | Older and newer criteria | Oldest: at least 11 of 18 tender points on examination.<br>Newest: pain in at least 6 of 9 regions, with moderate to severe fatigue or sleep disturbance, both for at least 3 months. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a>, <a href="?chapter=103#p1646">p. 1646</a></span> |
 | Self-report survey score | A total of 13 or more: sensitivity 96.6% and specificity 91.8%.<br>The scale runs from 0 to 31. | <span class="study-source-link"><a href="?chapter=103#p1643">p. 1643</a>, <a href="?chapter=103#p1645">p. 1645</a></span> |
 | Steroid myopathy to exclude | Linked to high doses, at the equivalent of 30 mg of prednisone a day. | <span class="study-source-link"><a href="?chapter=103#p1646">p. 1646</a></span> |
+| Treatment target | At least 30% less pain, with significantly improved function. | <span class="study-source-link"><a href="?chapter=103#p1652">p. 1652</a>, <a href="?chapter=103#p1655">p. 1655</a></span> |
+| Exercise that helps | Aerobic exercise for 20 minutes, 2 to 3 times a week.<br>It is the only therapy that the European guideline strongly recommends. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| First drug for severe pain | Duloxetine, rather than a tricyclic.<br>Start 20 mg a day and reach 60 mg over weeks. Now 30 mg for 1 week, then 60 mg.<br>Avoid it below a creatinine clearance (CrCl) of 30. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> · <span class="exam-chip">2026</span> |
+| Venlafaxine dose | 75 to 100 mg a day.<br>Reduce the daily dose by 25% to 50% at a CrCl of 30 to 89. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| Gabapentinoids for fibromyalgia | Pregabalin: 150 to 300 mg a day, at most 450.<br>Gabapentin: 100 to 600 mg/day. The maximum is 1800 mg a day.<br>Reduce both below a CrCl of 60. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, <a href="?chapter=103#p1653">p. 1653</a></span> |
+| QT limit for a tricyclic | Do not start or continue it above a QTc of 500 ms, or after a rise of 60 ms or more. | <span class="study-source-link"><a href="?chapter=103#p1647">p. 1647</a></span> |
+| Citalopram maximum | At most 20 mg a day above age 60, because of QT prolongation.<br>In the Israeli label this limit starts above age 65. | <span class="study-source-link"><a href="?chapter=60#p929">Ch. 60, p. 929</a></span> |
+| Tramadol | 50 to 100 mg every 6 hours as needed. Over 75, at most 300 mg a day.<br>Below a CrCl of 30: only immediate-release, every 12 hours, at most 200 mg a day. | <span class="study-source-link"><a href="?chapter=103#p1649">p. 1649</a>, FDA tramadol label, 2025</span> |
+
+### Myofascial pain
 
 <p class="section-sources">Sources: <a href="?chapter=103#p1643">Hazzard pp. 1643–1664</a> · Wolfe et al., J Rheumatol 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a84c59a354c18de39d822ccd,mcq-70ad7b8acd5368cde6d6a062">Asked 2x · 2026, 2025</a></p>

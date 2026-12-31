@@ -406,7 +406,10 @@ window.HazzardLawCards = (() => {
         appendLesson(card,false);
       }
     }else{
-      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c)).sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
+      // The file holds them by topic name; inside a topic the required list stands first. The search index, built
+      // without the study page, keeps the order of the required list.
+      const orderedArticles=data.articles.cards.filter(c=>!isHarrisonCard(c));
+      if(!window.HazzardStudyPage)orderedArticles.sort((a,b)=>(a.articleItem??999)-(b.articleItem??999));
       const harrison=[...byId.values()].filter(c=>teaches(c)&&isHarrisonCard(c));
       const focus=requested&&teaches(requested)&&isHarrisonCard(requested)?requested:null;
       for(const card of [...orderedArticles,...harrison]){
@@ -414,7 +417,7 @@ window.HazzardLawCards = (() => {
         const isH=isHarrisonCard(card);
         const show=focus?card.id===focus.id:!isH;
         if(!show&&!quotes.some(q=>containsQuote(card,q)))continue;
-        const part=isH||focus?'':card.articleItem?'On the required list (IMA 2026)':'Behind past exam questions';
+        const part=isH||focus?'':card.topic||'';
         if(part&&wrap.dataset.part!==part){
           const label=document.createElement('p');label.className='law-lessons-part';label.dataset.readerMetadata='part';label.textContent=wrap.dataset.part=part;
           wrap.append(label);

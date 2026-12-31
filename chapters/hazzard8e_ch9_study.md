@@ -6,7 +6,9 @@
 
 **The exam gives a finding and asks for the place:** the kind of aphasia after a stroke, the reflex that belongs to the frontal lobe, the nerve that belongs to the face, the grade of a weak arm.
 
-## Is it age or disease
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Age or disease: what the examination shows
 
 **What the examination shows**
 
@@ -33,7 +35,9 @@
 
 <p class="section-sources">Sources: <a href="?chapter=9#p135">Hazzard p. 135</a>; <a href="?chapter=9#p133">Hazzard pp. 133–134</a>, <a href="?chapter=9#p140">140</a>, <a href="?chapter=9#p142">142–148</a>; <a href="?chapter=9#book-table-9-1">Table 9-1</a>.</p>
 
-## Is he awake
+<div hidden data-reader-metadata="part" data-part="Alertness and thinking"></div>
+
+## Alertness: from lethargy to coma, and delirium
 
 Write this down first. A drowsy patient cannot be tested, and drowsiness is never age.
 
@@ -52,64 +56,11 @@ Write this down first. A drowsy patient cannot be tested, and drowsiness is neve
 
 **Delirium or dementia? Ask when it began.** Delirium starts suddenly and goes up and down. He cannot pay attention, and it is often worse at night. In dementia he is clear and still cannot remember. More: <a href="?chapter=58s&amp;focus=full">Delirium</a>.
 
-Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82%. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
+Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;focus=full">delirium chapter</a> gives 8% to 82% for new cases during hospitalization. Look at his drugs, for example sedatives, opioids, anticholinergics, digoxin, levodopa and steroids.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p149">Hazzard p. 149</a>; <a href="?chapter=9#p135">Hazzard pp. 135–136</a>, <a href="?chapter=9#p148">148</a>.</p>
 
-## He does not speak, or speaks wrongly
-
-**Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three. Beside Broca aphasia, repetition tells you the transcortical motor one, flow tells you conduction aphasia, and understanding tells you global aphasia.
-
-- **It flows (fluent):** normal or much speech that says little. He puts wrong sounds or wrong words (paraphasias) and is hardly aware of it.
-- **It does not flow (nonfluent):** few words, with effort, and without grammar. He knows it and is frustrated. He may still swear fluently and sing songs he knows well.
-
-**Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
-
-**Exam:** halting words, good understanding, and he cannot repeat: **Broca aphasia**, the nonfluent one. Invented words do not make it Wernicke aphasia when he understands you.
-
-**He cannot repeat**
-
-| Aphasia | His speech, his understanding | Where |
-| --- | --- | --- |
-| **Broca** | Few words, with effort. He understands. | Lower frontal lobe |
-| **Wernicke** | It flows, without sense. **He does not understand.** | Upper temporal lobe |
-| **Conduction** | It flows, and mostly he understands. | Arcuate fasciculus, the bundle between the two |
-| **Global** | Few words. He does not understand. | The whole area of the middle cerebral artery |
-
-**He repeats well**
-
-| Aphasia | What you hear, and where the lesion is |
-| --- | --- |
-| **Transcortical motor** | Few words. **He understands.** Supplementary motor area, or the front watershed zone |
-| **Transcortical sensory** | It flows. He does not understand. Lower parietal lobe, or the rear watershed zone |
-| **Mixed transcortical** | Few words. He does not understand. Watershed zones |
-| **Pure anomia** | It flows, he understands, only the names are lost. Angular or supramarginal gyrus |
-| **Thalamic** | Few words. He does not understand. Thalamus |
-
-**Mute, and the eyes are open**
-
-| What you find | What it is | Where |
-| --- | --- | --- |
-| Paralyzed, but he answers with his eyes or by blinking. His mind is intact. | **Locked-in syndrome** | Both sides of the pons |
-| He looks awake, hardly moves and says nothing. | **Akinetic mutism** | Large frontal lesions, both cingulate gyri, midbrain |
-| He sleeps and wakes, but gives no sign that he understands. | Vegetative state | After a severe brain injury |
-
-**Exam:** the artery that locks a patient in when it closes is the **basilar artery**. **Exam:** akinetic mutism can be mistaken for coma. So before you write "coma", ask him to look up and to blink.
-
-**Speech without melody** points to the right half of the brain or the basal ganglia. **Slurred speech** alone is no aphasia: ask him to write.
-
-**He cannot write, calculate, name his fingers or tell right from left,** and has no aphasia: Gerstmann syndrome, from the left angular gyrus.
-
-**To test his understanding,** go from one simple command to a hard question: "If a lion is killed by a tiger, which animal is dead?"
-
-**Visual agnosia:** he cannot name or recognize what he sees.
-
-**Language is lost slowly over years, without a stroke:** primary progressive aphasia. In the nonfluent kind grammar and names go, from the left frontal lobe. In semantic dementia he loses what words, objects and people mean, from the left temporal lobe. More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
-
-<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137–140</a>; <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 187, 202.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6885558109e8e77f5cee7a87,mcq-2784f21c9ce37ffb19273f5d,mcq-f8e2b002ef51e8ed9620074a,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9">Asked 5x · 2026, 2024, 2023, 2022</a></p>
-
-## What each bedside test tells you
+## Memory and thinking: what each bedside test tells
 
 **Exam:** the MoCA item that tests **abstract thinking** asks what two things share, such as an apple and an orange.
 
@@ -150,7 +101,70 @@ The **MMSE** also has 30 points, and 23 or less is the usual cut-off for impairm
 <p class="section-sources">Sources: <a href="?chapter=9#p139">Hazzard pp. 139–141</a>; <a href="?chapter=8#p122">Ch. 8 p. 122</a>; Harrison 22e, p. 3380; Galvin et al. Neurology, 2005; MoCA official site FAQ (mocacognition.com, 2026).; Stroke Rehabilitation Clinician Handbook, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-969d468917902ea022b54f50">Asked 1x · 2026</a></p>
 
-## He sees things that are not there
+<div hidden data-reader-metadata="part" data-part="Speech"></div>
+
+## Aphasia and mutism: which kind, and where
+
+**Ask three things: does his speech flow, does he understand, can he repeat a sentence?** You need all three.
+
+- **It flows (fluent):** normal or much speech that says little. He puts wrong sounds or wrong words (paraphasias) and is hardly aware of it.
+- **It does not flow (nonfluent):** few words, with effort, and without grammar. He knows it and is frustrated. He may still swear fluently and sing songs he knows well.
+
+What differs from Broca aphasia:
+
+- **Transcortical motor:** he can repeat.
+- **Conduction:** his speech flows.
+- **Global:** he does not understand.
+
+**Exam:** after a stroke in the left watershed zone she understands and repeats long sentences exactly, but hardly starts to speak herself. That is **transcortical motor aphasia**. In Broca aphasia she could not repeat.
+
+**Exam:** halting words, good understanding, and he cannot repeat: **Broca aphasia**, the nonfluent one. Invented words do not make it Wernicke aphasia when he understands you.
+
+**He cannot repeat**
+
+| Aphasia | His speech, his understanding | Where |
+| --- | --- | --- |
+| **Broca** | Few words, with effort. He understands. | Lower frontal lobe |
+| **Wernicke** | It flows, without sense. **He does not understand.** | Upper temporal lobe |
+| **Conduction** | It flows, and mostly he understands. | Arcuate fasciculus, the bundle between the two |
+| **Global** | Few words. He does not understand. | The whole area of the middle cerebral artery |
+
+**He repeats well**
+
+| Aphasia | His speech, his understanding | Where |
+| --- | --- | --- |
+| **Transcortical motor** | Few words. **He understands.** | Supplementary motor area, or the front watershed zone |
+| **Transcortical sensory** | It flows. He does not understand. | Lower parietal lobe, or the rear watershed zone |
+| **Mixed transcortical** | Few words. He does not understand. | Watershed zones |
+| **Pure anomia** | It flows, he understands, only the names are lost. | Angular or supramarginal gyrus |
+| **Thalamic** | Few words. He does not understand. | Thalamus |
+
+**Mute, and the eyes are open**
+
+| What you find | What it is | Where |
+| --- | --- | --- |
+| Paralyzed, but he answers with his eyes or by blinking. His mind is intact. | **Locked-in syndrome** | Both sides of the pons |
+| He looks awake, hardly moves and says nothing. | **Akinetic mutism** | Large frontal lesions, both cingulate gyri, midbrain |
+| He sleeps and wakes, but gives no sign that he understands. | Vegetative state | After a severe brain injury |
+
+**Exam:** the artery that locks a patient in when it closes is the **basilar artery**. **Exam:** akinetic mutism can be mistaken for coma. So before you write "coma", ask him to look up and to blink.
+
+**Speech without melody** points to the right half of the brain or the basal ganglia. **Slurred speech** alone is no aphasia: ask him to write.
+
+**He cannot write, calculate, name his fingers or tell right from left,** and has no aphasia: Gerstmann syndrome, from the left angular gyrus.
+
+**To test his understanding,** go from one simple command to a hard question: "If a lion is killed by a tiger, which animal is dead?"
+
+**Visual agnosia:** he cannot name or recognize what he sees.
+
+**Language is lost slowly over years, without a stroke:** primary progressive aphasia. In the nonfluent kind grammar and names go, from the left frontal lobe. In semantic dementia he loses what words, objects and people mean, from the left temporal lobe. More: <a href="?chapter=57s&amp;focus=full">Cognitive Changes</a>.
+
+<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard pp. 137–140</a>; <a href="?chapter=9#book-table-9-4">Table 9-4</a>; Harrison 22e, pp. 187, 202.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6885558109e8e77f5cee7a87,mcq-2784f21c9ce37ffb19273f5d,mcq-f8e2b002ef51e8ed9620074a,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9">Asked 5x · 2026, 2024, 2023, 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Behavior"></div>
+
+## Hallucinations and delusions: which disease
 
 **Exam:** an old man with macular degeneration and a cataract sees people and animals in his flat. **He knows that they are not real,** he is clear, and the examination is normal: **Charles Bonnet syndrome**, not dementia.
 
@@ -180,7 +194,7 @@ Of all eye patients 10.2% have a Charles Bonnet syndrome.
 <p class="section-sources">Sources: <a href="?chapter=9#p141">Hazzard pp. 141–142</a>, <a href="?chapter=9#p148">148</a>; Dinarvand et al., Diseases 2026. More: <a href="?chapter=61s&amp;focus=full">Parkinson Disease</a> on the criteria of dementia with Lewy bodies.; Christoph et al., Charles Bonnet meta-analysis, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b636980ea067e5dc8b2d57c5">Asked 1x · 2025</a></p>
 
-## His character has changed
+## Changed character and mood: where, and which disease
 
 **Three places in the frontal lobe**
 
@@ -204,7 +218,11 @@ Other causes of depression: grief, insomnia, a head injury, alcohol or sedatives
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>, <a href="?chapter=9#p142">142</a>; <a href="?chapter=9#book-table-9-2">Table 9-2</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Face, eyes, ears"></div>
+
 ## The face, the eyes and the ears
+
+### The crooked face, and the corneal reflex
 
 **Exam:** he wakes up with a crooked face, and the forehead is smooth on the same side. He will **not be able to close that eye**: the facial nerve itself is ill. The arm is strong.
 
@@ -230,6 +248,8 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 
 **Deaf in one ear, unsteady, and a weak corneal reflex on the same side:** a tumor in the cerebellopontine angle.
 
+### Sight, pupils and eye movements
+
 **How well does he see?** Let him read a Snellen chart, or a near card at reading distance (14 inches), with his glasses on. Without them, a pinhole partly corrects the error.
 
 **Then the fields:** test each eye alone, with your fingers from the side. After that move your fingers on both sides at once: who neglects one side misses it only then.
@@ -243,7 +263,7 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 | **Light in one eye moves no pupil, light in the other moves both** | The optic nerve of the first eye |
 | **Small, they answer to near but not to light** | Syphilis (Argyll Robertson) |
 | **Both small** | Opioids, a lesion of the pons, organophosphates, cholinergic drugs<br>Also hypothermia (below 28 °C they are large and fixed), barbiturates, phenothiazines, MAO inhibitors, phencyclidine, pilocarpine |
-| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (they can do both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
+| **Both large** | Anticholinergics, cocaine, amphetamines, after a seizure<br>Also phenothiazines (the book lists them in both), antihistamines, LSD, thyrotoxicosis, a high magnesium, and Parinaud syndrome (a lesion of the dorsal midbrain) |
 
 **Exam:** the book lists meperidine (pethidine) with the drugs that make the pupils large. **Now:** its label says small. Large pupils in an overdose may mean that he lacks oxygen<span class="study-source-link"> (Demerol label)</span>.
 
@@ -261,16 +281,29 @@ Treat with prednisone 60–80 mg daily for 5 days, followed by a 5-day taper. Us
 
 | Oscillation / Nystagmus | Typical localization or cause |
 | --- | --- |
-| **Jerk / Horizontal** | Vestibular disorder |
+| **Jerk, horizontal** | Vestibular disorder |
 | **Vertical** | Posterior fossa disease, sedatives, or anticonvulsants |
-| **Downbeating / Upbeating** | Cervicomedullary junction (down); pons, vermis, or medulla (up) |
-| **Ocular bobbing / Palatal-ocular myoclonus** | Pontine or brainstem lesion |
-| **Seesaw / Convergence-retraction** | Parasellar/chiasmal region (seesaw); periaqueductal gray (convergence-retraction) |
-| **Periodic alternating / Rebound / Dysmetria** | Lower brainstem (periodic); cerebellar pathways (rebound, dysmetria) |
-| **Hypometric saccades / Square-wave jerks** | Parkinson disease (saccades); progressive supranuclear palsy (square-wave jerks) |
-| **Opsoclonus** | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
+| **Downbeating** | Cervicomedullary junction |
+| **Upbeating** | Pons, vermis, or medulla |
+| **Seesaw** | Parasellar/chiasmal region |
+| **Periodic alternating** | Lower brainstem |
+| **Rebound** | Cerebellar pathways |
 
 A few fine jerks at the far end of a look to the side are normal. **Periodic alternating** nystagmus changes its direction again and again. **Rebound** nystagmus jerks for a moment when the eyes come back from a long look to the side.
+
+**Other abnormal eye movements and their typical localization or causes**
+
+| Oscillation / Nystagmus | Typical localization or cause |
+| --- | --- |
+| **Ocular bobbing** | Pontine lesion |
+| **Palatal-ocular myoclonus** | Brainstem lesion |
+| **Convergence-retraction** | Periaqueductal gray |
+| **Dysmetria** | Cerebellar pathways |
+| **Hypometric saccades** | Parkinson disease |
+| **Square-wave jerks** | Progressive supranuclear palsy |
+| **Opsoclonus** | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
+
+### Hearing and vertigo
 
 **The tuning fork (512 Hz)**
 
@@ -284,7 +317,11 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 
 **Vertigo, ear or brain?** In an ear disease the nystagmus is horizontal, or horizontal and turning, and beats to one side only. In benign positional vertigo it is briefly vertical and turning at the same time. If it is purely vertical, or changes its direction when he looks to the other side, the brain is ill.
 
-**Nausea does not clear the brain:** a stroke of the brain stem or cerebellum makes him vomit too (the book: a central lesion usually comes without vertigo or nausea). An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+**Nausea does not clear the brain.** An old patient with vascular risk factors and vertigo that does not stop is examined for a stroke, even without other signs. More: <a href="?chapter=45s&amp;focus=full">Syncope and Dizziness</a>.
+
+> Current practice (not the book): Exam: a central lesion usually comes without vertigo or nausea. Now: a stroke of the brain stem or cerebellum makes him vomit too. <span class="study-source-link">— Harrison 22e, pp. 3433, 3435</span>
+
+### Tongue, throat and pain in the face
 
 **The tongue points to its weak side.** If it is also thin and twitches, the nerve on that side is ill. **Hoarse and choking:** the vagus nerve. A weaker gag reflex alone is age.
 
@@ -296,44 +333,9 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 <p class="section-sources">Sources: <a href="?chapter=9#p142">Hazzard pp. 142–146</a>; <a href="?chapter=9#book-table-9-5">Table 9-5</a>, <a href="?chapter=9#book-table-9-6">Table 9-6</a>, <a href="?chapter=9#book-table-9-10">Table 9-10</a>; Harrison 22e, pp. 163, 222, 234, 3380, 3554–3555; Demerol prescribing information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2424f3d42a504ae0a13087cd,mcq-ff32d387904a513e1d0cd5a1">Asked 2x · 2024</a></p>
 
-## He shakes or cannot keep still
+<div hidden data-reader-metadata="part" data-part="Limbs and gait"></div>
 
-**Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
-
-With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
-
-About half of the patients have relatives with it.
-
-**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
-
-**When does it shake**
-
-| When | What |
-| --- | --- |
-| **At rest,** like rolling a pill. It stops when the hand moves. | **Parkinson disease**, or a drug |
-| **When he holds something or moves.** A little alcohol helps. | **Essential tremor**, or a drug |
-| **Worst just before the target,** coarse | **Cerebellum** |
-
-> Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
-
-**Abnormal movement signs, key features, and common causes**
-
-| Movement sign | Key feature | Common causes |
-| --- | --- | --- |
-| **Myoclonus** | Lightning-fast brief muscle jerks | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob disease |
-| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, encephalopathy, bacterial infection |
-| **Chorea** | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drugs |
-| **Ballismus** | Large-amplitude flinging movements | Subthalamic nucleus lesions |
-| **Dystonia** | Sustained twisting contractions, may be painful | Primary, infarcts or drug-induced |
-| **Dyskinesia** | Abnormal movements against his will, slow or fast | Drugs, Huntington disease, Parkinson disease, or no known cause |
-| **Athetosis** | Slow writhing movements | Huntington disease, infarcts |
-| **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
-| **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
-
-<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard p. 137</a>, <a href="?chapter=9#p146">146–147</a>; <a href="?chapter=9#book-table-9-3">Table 9-3</a>; Bhatia et al., Mov Disord 2018; Harrison 22e, p. 3509.</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c1a3dda929d99ddfdddc6b5c">Asked 1x · 2021</a></p>
-
-## An arm or a leg is weak
+## Weakness: the strength grades, and where the lesion is
 
 **Exam:** after a stroke the arm lifts against gravity but not against your hand, and in the leg there is no movement at all: **arm 3/5, leg 0/5**. Put your hand on the muscle first: a flicker without movement is 1/5.
 
@@ -392,13 +394,56 @@ About half of the patients have relatives with it.
 <p class="section-sources">Sources: <a href="?chapter=9#p147">Hazzard pp. 147–148</a>; Harrison 22e, p. 208.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c9d51b9f2f9b51f0a157938b">Asked 1x · 2025</a></p>
 
-## He walks badly
+## Feeling, and the parietal lobe
+
+Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
+
+**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
+
+Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
+
+## Tremor and other abnormal movements
+
+**Exam:** for years both hands and the head shake, the same on both sides. Alcohol eases it, stress makes it worse, and everything else is normal: **essential tremor**. If it disturbs her daily life, give a **beta-blocker**.
+
+With asthma or bradycardia she gets **primidone** instead. A mild tremor needs no drug.
+
+About half of the patients have relatives with it.
+
+**Bradykinesia** means that movements start late and stay slow: Parkinson disease or a drug, and a little with age.
+
+**When does it shake**
+
+| When | What |
+| --- | --- |
+| **At rest,** like rolling a pill. It stops when the hand moves. | **Parkinson disease**, or a drug |
+| **When he holds something or moves.** A little alcohol helps. | **Essential tremor**, or a drug |
+| **Worst just before the target,** coarse | **Cerebellum** |
+
+> Current practice (not the book): Exam: action or postural tremor and intention tremor are both fast, 10–15 Hz. Now: intention tremor is slow, below 5 Hz. Essential tremor is 6–10 Hz. <span class="study-source-link">— International Parkinson and Movement Disorder Society, 2018; Harrison 22e, p. 3509, 2025</span>
+
+**Abnormal movement signs, key features, and common causes**
+
+| Movement sign | Key feature | Common causes |
+| --- | --- | --- |
+| **Myoclonus** | Lightning-fast brief muscle jerks | Stroke, sleep, Huntington disease, epilepsy, Creutzfeldt-Jakob disease |
+| **Asterixis** | Sudden tone loss during posture ("negative" myoclonus) | Hepatic, renal, or pulmonary failure, drugs, encephalopathy, bacterial infection |
+| **Chorea** | Brief, rapid, irregular contractions | Huntington disease, Sydenham chorea, drugs |
+| **Ballismus** | Large-amplitude flinging movements | Subthalamic nucleus lesions |
+| **Dystonia** | Sustained twisting contractions, may be painful | Primary, infarcts or drug-induced |
+| **Dyskinesia** | Abnormal movements against his will, slow or fast | Drugs, Huntington disease, Parkinson disease, or no known cause |
+| **Athetosis** | Slow writhing movements | Huntington disease, infarcts |
+| **Tics** | Sudden coordinated movements or vocalizations | Tourette syndrome, drugs |
+| **Akathisia** | Inner restlessness with an urge to move | Drugs, encephalopathy, Parkinson disease, restless legs syndrome |
+
+<p class="section-sources">Sources: <a href="?chapter=9#p137">Hazzard p. 137</a>, <a href="?chapter=9#p146">146–147</a>; <a href="?chapter=9#book-table-9-3">Table 9-3</a>; Bhatia et al., Mov Disord 2018; Harrison 22e, p. 3509.</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c1a3dda929d99ddfdddc6b5c">Asked 1x · 2021</a></p>
+
+## Gait: what you see, and what it is
 
 **Exam:** she falls again and again, walks with her feet wide apart, looks at them, and loses her balance when she looks away: **diabetic neuropathy**. Her eyes replace the feeling that she lost.
 
 **The Romberg test asks the same:** he stands with open eyes and falls when he closes them. The feeling of position is lost, from the nerves or from the back of the spinal cord. If he falls with open eyes too, think of the cerebellum.
-
-Test vibration with the 128 Hz fork. Vibration and position sense run in large fibers and the posterior columns, pain and temperature in small fibers.
 
 **What you see, and what it is**
 
@@ -415,22 +460,16 @@ Test vibration with the 128 Hz fork. Vibration and position sense run in large f
 
 **He lurches wildly but does not fall:** psychosis or malingering (astasia-abasia).
 
-**Pull him backwards by the shoulders,** and stand ready to catch him. One or two steps back are normal.
+**Pull him backwards by the shoulders,** and stand ready to catch him. It tests his postural stability and the righting response. One or two steps back are normal. Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
 
-Parkinson disease bends him forward. Progressive supranuclear palsy holds him straight and stiff.
-
-**The cerebellum** misses the target, and quick turns of the hand become irregular. The muscles are soft and the speech is slurred.
-
-The words for it are **dysmetria** (he misses the target) and **dysdiadochokinesia** (irregular quick turns).
-
-**He cannot name a key in his closed hand,** although he feels touch: the parietal lobe of the other side. If touch itself is lost, this test says nothing. Thumb, index and middle finger numb: the median nerve.
-
-Two more tests of the parietal lobe: read a number that you write in his palm (graphesthesia), and tell two points from one.
-
-**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
+**The cerebellum** misses the target (**dysmetria**), and quick turns of the hand become irregular (**dysdiadochokinesia**). The muscles are soft and the speech is slurred.
 
 <p class="section-sources">Sources: <a href="?chapter=9#p136">Hazzard p. 136</a>; <a href="?chapter=9#p146">Hazzard pp. 146–148</a>; <a href="?chapter=9#book-table-9-12">Table 9-12</a>; Harrison 22e, p. 3613.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-7a1406b4b7eebfa0139f33f4">Asked 1x · 2021</a></p>
+
+## The vessels: what to check at the end
+
+**Finish with the vessels:** listen over the carotid arteries, and measure the blood pressure lying, sitting and standing.
 
 ## Book quirks
 
@@ -438,6 +477,7 @@ Two more tests of the parietal lobe: read a number that you write in his palm (g
 - Table 9-3 prints rest tremor as 3–5 Hz and both action/postural and intention tremor as 10–15 Hz, whereas the chapter text calls cerebellar tremor coarse (pp. 137, 147).
 - Table 9-3 describes athetosis as predominantly proximal, whereas standard neurology references describe slow, predominantly distal writhing of the arms and hands (p. 137).
 - Chapter text states that nonfluent aphasias have few paraphasias, whereas Table 9-4 lists paraphasias as common in Broca and global aphasia and variable in transcortical motor and mixed transcortical aphasia (pp. 138–139).
+- Table 9-4 prints naming as good in transcortical sensory aphasia<span class="study-source-link"> (p. 138)</span>, whereas Harrison has it impaired, as in the other aphasias, Table 32-1<span class="study-source-link"> (p. 201)</span>.
 - The chapter text refers to conduction aphasia as "conductive" aphasia (p. 140).
 - Hazzard prints "Rosenberg card" for the Rosenbaum near-vision card (p. 142).
 - Hazzard places trigeminal neuralgia trigger zones mainly in the mandibular division, whereas standard neurology references include both maxillary and mandibular divisions (p. 143).
@@ -449,17 +489,40 @@ Two more tests of the parietal lobe: read a number that you write in his palm (g
 
 ## Key numbers
 
+### Basics
+
+
+### Alertness and thinking
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
+| Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
+| Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
+| Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
+
+### Speech
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
+| Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
+
+### Behavior
+
+
+### Face, eyes, ears
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
+| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
+
+### Limbs and gait
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Muscle strength grades | 0: no contraction. 1: flicker. 2: moves only without gravity.<br>3: against gravity, not against resistance.<br>4: against resistance. 5: normal. | <span class="study-source-link"><a href="?chapter=9#p146">p. 146</a></span> · <span class="exam-chip">2025</span> |
-| Aphasia: what repetition tells | Repetition stays normal in transcortical, pure anomic and thalamic aphasias.<br>It fails in Broca, Wernicke, conduction and global aphasia. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
-| Nonfluent speech with good comprehension | Broca aphasia if repetition fails.<br>Transcortical motor aphasia if the patient repeats accurately. | <span class="study-source-link"><a href="?chapter=9#p138">p. 138</a>, <a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Peripheral or central facial palsy | Peripheral: forehead and eye closure are paralyzed.<br>Central: the forehead is spared. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a></span> · <span class="exam-chip">2024</span> |
-| Sign and where the lesion is | No corneal reflex: trigeminal nerve.<br>Grasp reflex: frontal lobe.<br>Locked in: pons, by basilar occlusion.<br>Slapping, high-stepping gait: neuropathy. | <span class="study-source-link"><a href="?chapter=9#p143">p. 143</a>, <a href="?chapter=9#p147">p. 147</a>, <a href="?chapter=9#p137">p. 137</a>, <a href="?chapter=9#p148">p. 148</a></span> · <span class="exam-chip">2025, 2024, 2022, 2021</span> |
-| Abstraction item on the MoCA | Similarities test abstraction: the patient names what the items share. | <span class="study-source-link"><a href="?chapter=9#p140">p. 140</a></span> · <span class="exam-chip">2026</span> |
-| Bedside attention, memory and orientation | Digit span: 7 forward and 5 backward is normal.<br>Recall of fewer than 5 words after a delay is abnormal.<br>Time: within 1 hour is normal. | <span class="study-source-link"><a href="?chapter=9#p139">p. 139</a>, <a href="?chapter=9#p140">p. 140</a>, <a href="?chapter=9#p141">p. 141</a></span> |
-| Animal fluency | Under 14 animals in 1 minute is abnormal. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a></span> |
-| Informant screen for dementia | The AD8 asks about change in memory, judgment and interest.<br>A cut-off of 2 of its 8 items calls for formal cognitive evaluation. | <span class="study-source-link"><a href="?chapter=9#p141">p. 141</a>, Galvin, Neurology, 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=9#p133">Hazzard pp. 133–150</a>; Harrison 22e pp. 3380, 3555</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2784f21c9ce37ffb19273f5d,mcq-969d468917902ea022b54f50,mcq-6885558109e8e77f5cee7a87,mcq-57c893ac288cd17663b1e3c3,mcq-b636980ea067e5dc8b2d57c5,mcq-c9d51b9f2f9b51f0a157938b,mcq-f8e2b002ef51e8ed9620074a,mcq-ff32d387904a513e1d0cd5a1,mcq-2424f3d42a504ae0a13087cd,mcq-1c216c76c7ca78a420618afe,mcq-798fb694dcfce37c2510c4c9,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4">Asked 13x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

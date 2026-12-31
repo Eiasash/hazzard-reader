@@ -6,9 +6,13 @@
 
 **The papers ask three things:** how many years a screen needs, with which test you begin, and which vaccine is for whom.
 
-## Will he live long enough
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.** The others help in time: an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
+## Time to benefit: will he live long enough
+
+**Exam:** who has too short a life ahead for which treatment? **Screening for bowel cancer brings nothing to a person with less than 10 years to live.**
+
+The others help in time (the times here are how long he has left to live): an antidepressant within half a year, a statin after an infarction or an antihypertensive drug within 5 years.
 
 **How long it takes until it helps**
 
@@ -18,7 +22,7 @@
 | **Antidepressant** | 6 to 8 weeks | |
 | **Antihypertensives** | First seen after 1 year, full after 5. Strict control: 1 to 3 years | Hip fracture in the first 45 days, falls |
 | **Statin without a disease of the arteries** | 2.5 years | Muscle pain |
-| **CT of the lungs in a heavy smoker** | 6 years | False alarms |
+| **CT of the lungs in a heavy smoker** | 6 years. Do not screen with less than 10 years to live | False alarms |
 | **Stool test, mammography** | **10 to 11 years** | False alarms, needless treatment |
 | **PSA** | More than 10 years | Biopsy, incontinence |
 | **Strict control of the glucose** | **8 to 15 years** | Low glucose |
@@ -31,9 +35,7 @@
 
 In Israel, average life expectancy at 65 is 23.0 years for women and 20.2 for men (Central Bureau of Statistics, 2025 data).
 
-**Strict blood pressure:** with more than 3 years to live it probably helps him. With less than 1 year it may harm more.
-
-Of 100 people aged 60 or older on strict control, 1 is spared a major event of the heart or vessels in 34.4 months.
+**Strict blood pressure:** with more than 3 years to live it probably helps him. With less than 1 year it may harm more. Of 100 people aged 60 or older on strict control, 1 is spared a major event of the heart or vessels in 34.4 months.
 
 **A statin above 75 without a disease of the arteries:** the benefit is not proven, so weigh his risk with him. When he becomes frail or has little time left, you may stop it. For primary prevention after age 75, Israel also accepts a low-intensity statin when cardiovascular risk is high and function is good<span class="study-source-link"> (Israeli dyslipidemia guideline, 2021)</span>.
 
@@ -43,6 +45,8 @@ Of 100 people aged 60 or older on strict control, 1 is spared a major event of t
 
 <p class="section-sources">Sources: <a href="?chapter=11#p159">Hazzard p. 159</a>; <a href="?chapter=11#p158">Hazzard pp. 157–161, 163–165</a>; <a href="?chapter=65#p1014">Ch. 65, p. 1014</a>; Chen 2022; Central Bureau of Statistics, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-96c14291d2e808ba8a7b3d45">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Screening"></div>
 
 ## Which screen, and until when
 
@@ -74,7 +78,7 @@ Between 50 and 69 mammography lowers deaths from breast cancer by 27%.
 
 **A complaint is no screening.** A lump in the breast, blood in the stool or a new iron deficiency anemia needs an answer, also when he stopped all screening. In a frail or very ill person weigh how far you go. CT colonography is gentler than colonoscopy.
 
-**The whisper test:** whisper 3 to 6 words at a set distance from his ear, up to 24 inches (an arm's length). He fails when he cannot repeat half of them. The HHIE-S is a questionnaire on hearing loss.
+**Breast:** above 75, 14 to 27 of 100 women get a false alarm within 10 years when they are screened every 2 years, and nearly twice as many when every year.
 
 **Bowel, which test:** a stool test every year, a sigmoidoscopy every 5 years or a colonoscopy every 10 years. No study shows that one is better.
 
@@ -84,7 +88,9 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **What it costs him:** one in 10 stool tests with guaiac gives a false alarm, and then comes a colonoscopy. Of 1,000 colonoscopies 1 perforates, 3 bleed badly, 12 harm heart or lungs and 1 kills. Who was never screened gains most.
 
-**Breast:** above 75, 14 to 27 of 100 women get a false alarm within 10 years when they are screened every 2 years, and nearly twice as many when every year.
+**Lung:** in one trial 96 of 100 positive scans were false alarms. Do not screen with less than 10 years to live, although deaths fall after 6 years already. Do not screen a person who could not be operated on or treated.
+
+Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At least one positive scan came in 39%.
 
 **Cervix, when you may stop:** 3 clean smears in a row, or 2 clean smears with a virus test, within 10 years, **the last one within 5 years**. A healthy woman who never had this is still screened after 65.
 
@@ -92,12 +98,12 @@ In healthy people of 50 to 69 the stool test (FIT) every 2 years was no worse th
 
 **When her earlier smear was normal,** nearly every new abnormal one is a false alarm: of 110 only 1 was true.
 
-**Lung:** in one trial 96 of 100 positive scans were false alarms. Do not screen with less than 10 years to live, although deaths fall after 6 years already. Do not screen a person who could not be operated on or treated.
-
-Of 1,000 people screened, 4 fewer die of lung cancer in 6 years: 20% less. At least one positive scan came in 39%.
+**The whisper test:** whisper 3 to 6 words at a set distance from his ear, up to 24 inches (an arm's length). He fails when he cannot repeat half of them. The HHIE-S is a questionnaire on hearing loss.
 
 <p class="section-sources">Sources: <a href="?chapter=11#p160">Hazzard pp. 160–164</a>; <a href="?chapter=8#p119">Ch. 8, p. 119</a>; <a href="?chapter=99#p1561">Ch. 99, p. 1561</a>; Ministry of Health, 2024 and 2026; COLONPREV (Lancet 2025); British Society of Gastroenterology, 2021. More on PSA: <a href="?chapter=90s">Summary of Prostate Cancer</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e8ffe5e4732e7d63293662ad,mcq-754300e4e14e133ec8506c3d">Asked 2x · 2024, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Vaccines"></div>
 
 ## Which vaccine for whom
 
@@ -111,7 +117,7 @@ Before 65 the pneumococcal vaccine is for those who smoke or have diabetes or a 
 
 **Exam:** her husband has shingles, she is healthy and in her sixties. Give her the zoster vaccine: **it also prevents the neuropathic pain that stays after it.** Chickenpox in childhood is no reason against it, and she does not wait until she is older. Immunosuppression is a reason for it in Israel today, but she is healthy.
 
-> Current practice (not the book): Exam: in immunocompromised adults, decide on RZV case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
+> Current practice (not the book): Exam: in immunocompromised adults, decide on the recombinant zoster vaccine (RZV) case by case; now: Israel recommends it for them, from age 18. <span class="study-source-link">— Ministry of Health, April 2026</span>
 
 **The vaccines: exam and Israel**
 
@@ -151,13 +157,13 @@ The vaccine adds 1 to 2 cases of Guillain-Barré syndrome per 1 million people.
 <p class="section-sources">Sources: <a href="?chapter=11#p165">Hazzard p. 165</a>; <a href="?chapter=3#p61">p. 61</a>; Ministry of Health immunization guides, 2025 and 2026; CDC adult schedule, 2025; MMWR 2018 (zoster), 2020 (meningococcus); DiazGranados 2014.; Dooling et al., MMWR 2018</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-4022e7f03af5b3eaeb7ba769,mcq-d99b606239fb4820b0b484db">Asked 4x · 2023, 2022, 2020</a></p>
 
-## His drug list and his habits
+<div hidden data-reader-metadata="part" data-part="Drugs and habits"></div>
+
+## Drug list and habits: what to ask and do
 
 **Exam:** a very old woman with a clear head takes venlafaxine, mirtazapine, quetiapine and clonazepam every day. The exam puts **clonazepam first** to reduce or stop. That she is alert today does not protect her: it brings falls, fractures and delirium. After weeks of use take it down slowly.
 
 The Beers criteria say avoid for clonazepam and for quetiapine, without an order between them. Both have exceptions: for quetiapine schizophrenia, bipolar disorder, Parkinson psychosis and add-on in major depression, for clonazepam seizures and REM sleep disorder. So ask also why she gets quetiapine.
-
-If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
 
 **His habits: what to ask and what to do**
 
@@ -165,9 +171,13 @@ If a scheduled opioid such as tramadol is stopped perioperatively, watch for anx
 | --- | --- | --- |
 | **Food** | Did he lose 5% of his weight or more in 6 to 12 months? | Look for the cause: drugs, teeth, low mood, eating alone, a strict diet. Albumin shows inflammation, not hunger. |
 | **Moving** | How often does he walk? | 30 minutes on 5 days a week. Not used to it: 5 to 10 light minutes. |
-| **Smoking** | At every visit | After advice alone up to 25% stop or smoke less. Add nicotine, varenicline or bupropion. |
+| **Smoking** | Does he smoke? At every visit | After advice alone up to 25% stop or smoke less. Add nicotine, varenicline or bupropion. |
 | **Alcohol** | More than 7 drinks a week, or many at once? | A short talk. If he depends on it: a treatment program, perhaps naltrexone. **Never beside an opioid such as tramadol.** |
 | **Mood and people** | PHQ-2. Does he feel lonely? | Treat the depression. Mend what keeps him at home, such as his hearing. |
+
+**Bupropion and varenicline, to stop smoking:** watch for agitation, low mood and thoughts of suicide.
+
+If a scheduled opioid such as tramadol is stopped perioperatively, watch for anxiety, tremor, and agitation. Recognize these as **opioid withdrawal** rather than attributing them solely to alcohol or benzodiazepines.
 
 **He cannot rise or stand alone: strength first, then balance, then distance.**
 
@@ -189,12 +199,12 @@ Losing weight and gaining it back again and again raises the mortality.
 
 Social ties act on health through habits, through the mind, and through stress hormones and the immune system.
 
-**Bupropion and varenicline:** watch for agitation, low mood and thoughts of suicide.
-
 <p class="section-sources">Sources: <a href="?chapter=8#p123">Ch. 8 p. 123</a>; <a href="?chapter=11#p165">Hazzard pp. 165–169</a>; <a href="?chapter=68#p1065">Ch. 68, p. 1065</a>; <a href="?chapter=30#p406">Ch. 30, p. 406</a>; AGS Beers Criteria, 2023; Izquierdo 2025.; PHQ and GAD-7 instruction manual</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
 
-## He lives in a nursing home or is very ill
+<div hidden data-reader-metadata="part" data-part="Nursing home"></div>
+
+## Prevention in the nursing home and severe illness
 
 **No mammography and no tighter glucose. Yes to the influenza vaccine.** The screen helps too late, the vaccine helps this winter.
 
@@ -214,25 +224,44 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Life expectancy and cancer screening | Consider screening mainly when life expectancy exceeds 10 years.<br>Below 10 years, colorectal screening brings no benefit. | <span class="study-source-link"><a href="?chapter=11#p157">p. 157</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Benzodiazepine on a long drug list | The exam put clonazepam first to reduce or stop. The Beers Criteria say avoid, without an order.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=68#p1065">Ch. 68, p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
-| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2020</span> |
-| Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=8#p119">Ch. 8, p. 119</a></span> · <span class="exam-chip">2024</span> |
-| Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1729">Ch. 107, p. 1729</a></span> · <span class="exam-chip">2020</span> |
-| Diabetes screening after 65 | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=99#p1561">Ch. 99, p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
-| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a>, <a href="?chapter=11#p163">p. 163</a></span> |
-| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a></span> |
-| Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: pressure and statins | Antihypertensives: 1 to 5 years (strict control 1 to 3).<br>Statin in primary prevention: 2.5 years. After a recent myocardial infarction: within 3 months. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a></span> |
 | Time to benefit: glucose and depression | Tight glucose control: 8 to 15 years.<br>Antidepressant: 6 to 8 weeks. | <span class="study-source-link"><a href="?chapter=11#p164">p. 164</a>, <a href="?chapter=65#p1014">Ch. 65, p. 1014</a></span> |
+
+### Screening
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mammography in old age | Biennial screening is cost-effective when life expectancy reaches 9.5 years.<br>No trial included women over 75. It takes about 11 years to prevent a death. | <span class="study-source-link"><a href="?chapter=11#p160">p. 160</a>, <a href="?chapter=11#p161">p. 161</a></span> · <span class="exam-chip">2024, 2020</span> |
+| Colorectal screening intervals | Stool blood test every year, sigmoidoscopy every 5 years, or colonoscopy every 10 years. | <span class="study-source-link"><a href="?chapter=11#p162">p. 162</a>, <a href="?chapter=11#p163">p. 163</a></span> |
+| Lung cancer screening | Low-dose CT at 55 to 74 (up to 80) with 30 pack-years, smoking now or within 15 years.<br>Now in Israel: 60 to 74 with 20 pack-years, smoking now or within 15 years, every two years. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a>, <a href="?chapter=11#p164">p. 164</a></span> |
+| Stopping Pap smears | After 65, if screening was adequate: 3 negative smears or 2 negative co-tests within 10 years, the last within 5. | <span class="study-source-link"><a href="?chapter=11#p163">p. 163</a></span> |
+| Diabetes screening after 65 | Fasting glucose or hemoglobin A1c, every 2 to 3 years after a normal test. | <span class="study-source-link"><a href="?chapter=99#p1561">Ch. 99, p. 1561</a>, Endocrine Society, 2019</span> · <span class="exam-chip">2024</span> |
+| Hearing screen in the office | Handheld audioscope set at 40 decibels (dB).<br>A positive screen is referred to an audiologist. | <span class="study-source-link"><a href="?chapter=8#p119">Ch. 8, p. 119</a></span> · <span class="exam-chip">2024</span> |
+
+### Vaccines
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Pneumococcal vaccine at 65 and over | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose instead. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=105#p1690">Ch. 105, p. 1690</a></span> · <span class="exam-chip">2023, 2020</span> |
 | High-dose influenza vaccine | In a trial of people aged 65 or older it was 24.2% more effective than the standard dose. | <span class="study-source-link"><a href="?chapter=81#p1256">Ch. 81, p. 1256</a></span> |
+| Zoster vaccine | Two doses, 2 to 6 months apart.<br>From age 70 it prevents 91% of zoster and cuts postherpetic neuralgia by 89%. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a>, <a href="?chapter=3#p61">p. 61</a>, <a href="?chapter=107#p1729">Ch. 107, p. 1729</a></span> · <span class="exam-chip">2020</span> |
 | Tetanus boosters | One dose with pertussis (Tdap) if none since age 19.<br>Then a booster every 10 years. | <span class="study-source-link"><a href="?chapter=11#p165">p. 165</a></span> |
+
+### Drugs and habits
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Benzodiazepine on a long drug list | The exam put clonazepam first to reduce or stop. The Beers Criteria say avoid, without an order.<br>Taper it slowly after more than 30 days of daily use. | <span class="study-source-link"><a href="?chapter=68#p1065">Ch. 68, p. 1065</a>, AGS Beers Criteria, 2023</span> · <span class="exam-chip">2026</span> |
 | Weight loss to work up | Unintended loss of 5% or more in 6 to 12 months needs evaluation. | <span class="study-source-link"><a href="?chapter=30#p406">Ch. 30, p. 406</a></span> |
 | Underweight after 70 | A body mass index (BMI) below 19 goes with higher mortality than one above 35. | <span class="study-source-link"><a href="?chapter=11#p169">p. 169</a></span> |
 | Drinking above moderate | More than 7 drinks a week, or binge drinking. | <span class="study-source-link"><a href="?chapter=11#p168">p. 168</a></span> |
+
+### Nursing home
 
 <p class="section-sources">Sources: <a href="?chapter=11#p157">Hazzard pp. 157–170</a>; <a href="?chapter=3#p61">pp. 61</a>, <a href="?chapter=8#p119">119</a>, <a href="?chapter=30#p406">406</a>, <a href="?chapter=65#p1014">1014</a>, <a href="?chapter=81#p1256">1256</a>, <a href="?chapter=99#p1561">1561</a>, <a href="?chapter=105#p1690">1690</a>, <a href="?chapter=107#p1729">1729</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-e8ffe5e4732e7d63293662ad,mcq-6a3a4989b7a53b19593f44a7,mcq-b12477251a8488577c30c601,mcq-96c14291d2e808ba8a7b3d45">Asked 5x · 2026, 2024, 2023, 2022</a></p>

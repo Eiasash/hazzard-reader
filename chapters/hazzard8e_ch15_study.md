@@ -4,7 +4,75 @@
 
 The emergency department (ED) often misses two things in an older patient: **hypoactive delirium** and **abuse**. First ask someone who knows him how he thought and functioned before.
 
-## Quiet or confused: is it delirium
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## What a geriatric emergency department offers
+
+A geriatric-friendly room alone is inadequate. **Geriatric training, the right staff and protocols that fit local resources matter more than physical space.**
+
+An **observation unit** is another option to hospital admission. It gives time to see the response to treatment, to test and consult, and to plan the way home.
+
+**Transitional care nurses** were associated with fewer admissions but, at two sites, more 72-hour return visits<span class="study-source-link"> (Hwang et al., 2018)</span>.
+
+The geriatric model of emergency care looks at seven domains: function, cognition, comorbid disease, polypharmacy, social isolation, emotional status and bioethical considerations.
+
+<p class="section-sources">Sources: <a href="?chapter=15#p208">Hazzard pp. 208–209</a>, <a href="?chapter=15#p218">218</a>, <a href="?chapter=15#p219">219</a>; Hwang et al. 2018 (transitional care nurses, 72-hour returns)</p>
+
+## In Israel: who comes, who is admitted, and how long he stays
+
+**People 65 and older in Israel, 2022 and 2023**
+
+| The question | 2022 | 2023 |
+| --- | --- | --- |
+| Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** | The newer yearbook gives the same figures of 2022 |
+| Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older | 283 at 65 to 74, 588 at 85 and older |
+| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 20.4% of the admissions, 5.3% of the population | 38.8%, and 12.7% of the population |
+| Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% | **Internal medicine**, 44.0%<br>Acute geriatrics 3.5% |
+| Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) | Bone marrow transplantation (18.1 days) and acute geriatrics (9.8 days)<br>General surgery 3.6 days |
+
+In acute geriatrics nearly all patients are old, but few of the old are admitted there<span class="study-source-link"> (Brookdale, 2024; <a href="?chapter=15#ch15-il-yearbook">2023 and more: Israeli yearbook</a>)</span>.
+
+<p class="section-sources">Sources: Brookdale yearbook 2024, pp. 135–136, 167–169; Brookdale yearbook 2025, pp. 133–134, 162–167</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c67df43fb4f95364375f911d">Asked 1x · 2026</a></p>
+
+## Who will do badly after the visit
+
+**Ask about these markers of vulnerability**
+
+- help he needed before this illness, or more help than usual since it began
+- living alone with nobody available to help
+- five or more prescription drugs
+- depression
+- poor memory or poor vision
+- recent falls
+- a hospital stay in the past 6 months
+
+**Exam:** Which is not linked to loss of function after the visit: living alone, depression, more than 5 drugs or a foreign caregiver? All four answers were accepted, so none is a safe exception.
+
+### The Clinical Frailty Scale
+
+The **Clinical Frailty Scale (CFS)** appears to predict **death within 30 days**. Whether it can also sort patients by their risk of return visits or loss of function is not known. The present scale has nine points, and 5 or more is frailty. [Frailty](?chapter=42s&focus=full) tells what each of the nine points means.
+
+In acute illness, score how he was **two weeks ago**, not how he is today. A man who then drove, shopped and gardened alone is fit or managing well, even if pneumonia keeps him in bed today<span class="study-source-link"> (<a href="?chapter=42#p620">chapter 42</a>)</span>.
+
+### Risk checklists that barely help
+
+Two checklists are positive at **2 or more**: the Identification of Seniors at Risk (ISAR), with 6 questions, one on more than 3 drugs, and the Triage Risk Screening Tool (TRST), also positive with cognitive impairment alone.
+
+**ISAR asks:** Did he need help before this illness? Does he need more since? Was he in hospital in the last 6 months? Does he see badly? Is his memory bad? Does he take more than 3 drugs?
+
+**TRST looks for** poor memory, trouble walking or a fall, 5 or more drugs, an ED visit in the last 30 days or a hospital stay in the last 90, living alone without help, and the worry of the nurse.
+
+Neither accurately separates high from low risk of return visits, decline, institutionalization or death. Pooled with a third tool, their positive likelihood ratio is **0.98 to 1.40**, so a positive screen barely moves the risk.
+
+Give every older patient simple, harmless measures against delirium and falls.
+
+<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard pp. 214</a>, <a href="?chapter=15#p217">217–218</a>; Goldstein et al. 2012 (frailty in the emergency department, review with the TRST and ISAR items); McCusker et al. 1999 (ISAR); ISAR manual, version 2, 2022; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Dalhousie University, Clinical Frailty Scale guidance and top tips, 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; Goldstein et al., frailty in the emergency department, 2012</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-65c8bffe42c22e000a778db8">Asked 1x · 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Delirium"></div>
+
+## Recognizing delirium, and the tests for it
 
 A previously independent patient who becomes quiet, distractible, and slow to respond may have **hypoactive delirium**. Ask someone who knows the patient about symptom onset and daily fluctuations.
 
@@ -26,7 +94,7 @@ Clinician judgment alone misses delirium. The chapter favors the **brief Confusi
 ### 4AT: the points
 
 1. **Alertness:** clearly abnormal (markedly drowsy or agitated) scores **4**. Mild sleepiness for less than 10 seconds after waking, then normal, scores 0.
-2. **Abbreviated Mental Test-4 (AMT4):** 1 mistake scores 1. Two or more, or untestable, scores 2.
+2. **Abbreviated Mental Test-4 (AMT4):** age, date of birth, place, current year. 1 mistake scores 1. Two or more, or untestable, scores 2.
 3. **Attention, the months backward from December:** fewer than 7, or refusing to start, scores 1. Untestable (too unwell, drowsy or inattentive) scores 2.
 4. **Acute change or fluctuation** in the past 2 weeks, still evident in the past 24 hours, scores **4**<span class="study-source-link"> (<a href="?chapter=58s&amp;focus=full">full table: Delirium</a>)</span>.
 
@@ -36,7 +104,7 @@ An acute change alone reaches 4, even when he is alert and answers everything ri
 
 **A score of 1 to 3 is unfinished** while nobody has told you whether the change is acute, because that item alone adds 4.
 
-### No history, no diagnosis
+### 4AT without a history: an example
 
 A nursing home resident with a hip fracture is slightly drowsy but can be woken. He does not know his age, the place or the date. Asked for the months backward, he says December, January, February.
 
@@ -44,9 +112,11 @@ He has 2 points for the AMT4 and 1 for the months. A total of 3 is unfinished: a
 
 **Until you know, manage him as delirious** and look for the cause<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023)</span>.
 
+### CAM: the features
+
 The **Confusion Assessment Method (CAM)** needs an **acute onset and a fluctuating course**, and **inattention**, plus disorganized thinking or altered consciousness. Without baseline history, CAM is incomplete.
 
-**Exam:** CAM could not be completed for this patient, so delirium could not be diagnosed. The answers “CAM positive with 3 points” and “4AT negative with 3 points” were wrong. CAM is a set of features, not a sum of points.
+**Exam:** CAM could not be completed for this patient, the nursing home resident with a hip fracture, so delirium could not be diagnosed. The answers “CAM positive with 3 points” and “4AT negative with 3 points” were wrong. CAM is a set of features, not a sum of points.
 
 The Ultra-Brief CAM starts with two questions, the day of the week and the months backward. A mistake in one or both only leads to the 3-Minute Diagnostic CAM (3D-CAM).
 
@@ -55,7 +125,7 @@ The Ultra-Brief CAM starts with two questions, the day of the week and the month
 The 10-level **RASS** takes 30 to 60 seconds. Scores span from +4 (combative) through 0 (alert and calm) to −5 (unarousable).
 
 - **–1, drowsy:** to your voice he keeps eye contact for **more than 10 seconds**.
-- **–2, light sedation:** less than 10 seconds.
+- **–2, light sedation:** he keeps eye contact for less than 10 seconds.
 - **–3, moderate sedation:** he moves or opens his eyes to your voice, but without eye contact.
 - **–4, deep sedation:** no answer to your voice, only to touch.
 - **+1** is restless, **+2** agitated, **+3** very agitated: he pulls out tubes or is aggressive.
@@ -95,7 +165,7 @@ A negative bCAM does not exclude delirium: its sensitivity was 78% to 84%<span c
 <p class="section-sources">Sources: <a href="?chapter=15#p211">Hazzard pp. 211–212</a>, <a href="?chapter=15#p214">214</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b345342fb42d42167d25ca2b,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-be0342d1614ce894a9a67d87">Asked 3x · 2026, 2024, 2023</a></p>
 
-## It is delirium: the cause, and his care while he waits
+## Delirium: finding the cause, and care while he waits
 
 New psychiatric symptoms with attention and alertness that come and go are managed as delirium until you know more. The medical assessment comes first. A psychiatrist may help after it.
 
@@ -135,7 +205,9 @@ Evidence does not settle whether an older ED patient with delirium needs a **rou
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard pp. 209–212</a>, <a href="?chapter=58#p885">Ch. 58 pp. 885–886</a>, <a href="?chapter=58#p889">Ch. 58 p. 889</a>, <a href="?chapter=66#p1026">Ch. 66 pp. 1026–1027</a>; NICE Delirium Guideline CG103, 2023; Geriatric ED Guidelines (delirium), 2026</p>
 
-## No delirium, but poor memory: screen, then a safe discharge
+<div hidden data-reader-metadata="part" data-part="Dementia"></div>
+
+## Dementia: brief screens, then a safe discharge
 
 He asks the same question again and forgets why he came. If delirium is excluded, do a brief dementia screen now<span class="study-source-link"> (<a href="?chapter=15#book-figure-15-3">Figure 15-3</a>)</span>. Whether every older patient should be screened is still open.
 
@@ -162,7 +234,7 @@ After excluding delirium, about **31%** of ED patients older than 65 years still
 
 Each yes is 1 point.
 
-### Before he goes home
+### Safe discharge with poor memory
 
 A positive screen is not a diagnosis of dementia, but he may not understand or remember the plan at home. Reflexive hospital admission is probably inappropriate for medically stable patients. Instead, verify discharge comprehension, adjust care transitions, and arrange outpatient evaluation.
 
@@ -172,7 +244,9 @@ A positive screen is not a diagnosis of dementia, but he may not understand or r
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard pp. 209</a>, <a href="?chapter=15#p212">212–213</a>, <a href="?chapter=10#p152">Ch. 10 p. 152</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a></p>
 
-## Bruises or neglect: protect and report
+<div hidden data-reader-metadata="part" data-part="Abuse"></div>
+
+## Elder abuse and neglect: find, protect and report
 
 Elder abuse includes physical or psychological harm, financial exploitation, and neglect. It remains severely underreported because of fear or caregiver dependence. Interview privately and check dehydration or poor disease control for neglect<span class="study-source-link"> (<a href="?chapter=48">chapter 48</a>)</span>. As few as 1 in 14 cases is reported.
 
@@ -190,7 +264,7 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 | **May suggest** | Dehydration, poor medical control, malnutrition, swollen or tender areas |
 | **Specific circumstances** | Genital trauma or infection (sexual abuse), concerning fractures, unusual delay in seeking care |
 
-### In Israel: examine, report, protect
+### Elder abuse in Israel: examine, report, protect
 
 - Examine privately in the patient's language, call social work immediately, document, and photograph injuries with consent.
 - **Report as soon as possible to a welfare officer or the police** when you have reasonable grounds to suspect that the person responsible for a helpless patient (חסר ישע) harmed or neglected him<span class="study-source-link"> (<a href="?chapter=law#law-abuse-22-2003">Israeli law</a>)</span>.
@@ -205,49 +279,24 @@ If the patient reports reliably, integrate answers, complaint, and observations,
 <p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard pp. 213–214</a>, <a href="?chapter=48#p724">Ch. 48 p. 724</a>; Platts-Mills et al. 2018 (Senior Aid development); Platts-Mills et al. <em>Ann Emerg Med</em> 2020 (Senior Aid validation); Israeli Penal Law s. 368ד(ב); <a href="?chapter=law#law-abuse-22-2003">Ministry of Health circular 22/03</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-632ba530eb4611e16d60adfe">Asked 1x · 2026</a></p>
 
-## Who will do badly after the visit
-
-**Ask about these markers of vulnerability**
-
-- help he needed before this illness, or more help than usual since it began
-- living alone with nobody available to help
-- five or more prescription drugs
-- depression
-- poor memory or poor vision
-- recent falls
-- a hospital stay in the past 6 months
-
-**Exam:** Which is not linked to loss of function after the visit: living alone, depression, more than 5 drugs or a foreign caregiver? All four answers were accepted, so none is a safe exception.
-
-### The Clinical Frailty Scale
-
-The **Clinical Frailty Scale (CFS)** appears to predict **death within 30 days**. Whether it can also sort patients by their risk of return visits or loss of function is not known. The present scale has nine points, and 5 or more is frailty. [Frailty](?chapter=42s&focus=full) tells what each of the nine points means.
-
-In acute illness, score how he was **two weeks ago**, not how he is today. A man who then drove, shopped and gardened alone is fit or managing well, even if pneumonia keeps him in bed today<span class="study-source-link"> (<a href="?chapter=42#p620">chapter 42</a>)</span>.
-
-### Checklists that barely help
-
-Two checklists are positive at **2 or more**: the Identification of Seniors at Risk (ISAR), with 6 questions, one on more than 3 drugs, and the Triage Risk Screening Tool (TRST), also positive with cognitive impairment alone.
-
-**ISAR asks:** Did he need help before this illness? Does he need more since? Was he in hospital in the last 6 months? Does he see badly? Is his memory bad? Does he take more than 3 drugs?
-
-**TRST looks for** poor memory, trouble walking or a fall, 5 or more drugs, an ED visit in the last 30 days or a hospital stay in the last 90, living alone without help, and the worry of the nurse.
-
-Neither accurately separates high from low risk of return visits, decline, institutionalization or death. Pooled with a third tool, their positive likelihood ratio is **0.98 to 1.40**, so a positive screen barely moves the risk.
-
-Give every older patient simple, harmless measures against delirium and falls.
-
-<p class="section-sources">Sources: <a href="?chapter=15#p214">Hazzard pp. 214</a>, <a href="?chapter=15#p217">217–218</a>; Goldstein et al. 2012 (frailty in the emergency department, review with the TRST and ISAR items); McCusker et al. 1999 (ISAR); ISAR manual, version 2, 2022; Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Dalhousie University, Clinical Frailty Scale guidance and top tips, 2020; <a href="https://pubmed.ncbi.nlm.nih.gov/32336486/">Kaeppeli et al. 2020 (CFS)</a>; <a href="?chapter=42#p621">Ch. 42 p. 621</a>; Goldstein et al., frailty in the emergency department, 2012</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-65c8bffe42c22e000a778db8">Asked 1x · 2020</a></p>
+<div hidden data-reader-metadata="part" data-part="Falls"></div>
 
 ## After a fall: why, what is hidden, what prevents the next
 
 **First, what cannot wait:**
 
-- **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
+**CT within 1 hour**
+
 - A head injury and more than one vomit, a seizure, a focal sign, or a GCS below 15 after 2 hours: head CT within 1 hour.
 - **Also within 1 hour:** a GCS of 12 or less on arrival, a suspected open or depressed skull fracture, or any sign of a basal skull fracture: hemotympanum, bruising around both eyes, CSF from the ear or nose, or bruising behind the ear (Battle sign).
+
+**CT within 8 hours**
+
+- **A head injury on an anticoagulant,** or on an antiplatelet drug other than aspirin alone: consider a head CT even when he looks well. Do it within 8 hours of the injury, or within the hour if he comes later<span class="study-source-link"> (NICE NG232, 2023; <a href="?chapter=43s&amp;focus=full">more: Falls</a>)</span>.
 - A head injury from age 65 with any loss of consciousness or memory: head CT within 8 hours, or within the hour if he comes later.
+
+**MRI of the neck**
+
 - **Numb or weak hands** can mean cord injury, even when the CT is normal: add an **MRI of the neck** now<span class="study-source-link"> (NICE NG232, 2023; WSES trauma guideline, 2023)</span>.
 
 **Which bedside test fits his story**
@@ -274,17 +323,19 @@ Falls are often **multifactorial**<span class="study-source-link"> (<a href="?ch
 Hyperextension of a degenerative neck with a narrow canal sometimes causes a **central cord syndrome**, with the arms weaker than the legs<span class="study-source-link"> (Harrison 22e, p. 3564)</span>.
 
 
-### What prevents the next fall
+### Preventing the next fall: what was tried
 
 Yearly falls affect one-third of community-dwelling adults over 65 and 50% of those over 80. Within 1 year of an ED fall visit, 36% to 50% suffer another fall, revisit, or death.
 
-- In older people at increased risk, a multifactorial plan in primary care did **not** significantly reduce first serious fall injuries, compared with enhanced usual care<span class="study-source-link"> (STRIDE, 2020)</span>.
-- After an ED fall visit, stopping fall-risk drugs alone did **not** significantly reduce falls at 12 months<span class="study-source-link"> (IMPROveFALL, 2017)</span>. Of these attempts, 35% failed.
 - A brief ED physical therapy plus pharmacy consult after a fall **reduced return visits**, overall and fall-related, at 6 months<span class="study-source-link"> (GAPcare, 2020)</span>. This small trial of 110 patients counted visits, not falls. Hospital admissions did not fall significantly.
+- In older people at increased risk, a multifactorial plan in primary care did **not** significantly reduce first serious fall injuries, compared with enhanced usual care<span class="study-source-link"> (STRIDE, 2020)</span>.
+- After an ED fall visit, stopping fall-risk drugs alone did **not** significantly reduce falls at 12 months<span class="study-source-link"> (IMPROveFALL, 2017)</span>. Of the attempts to stop a drug, 35% failed.
 
 <p class="section-sources">Sources: <a href="?chapter=15#p213">Hazzard pp. 213–215</a>, <a href="?chapter=45#p673">Ch. 45 p. 673</a>; Harrison 22e, p. 3564; NICE guideline NG249 (falls), 2025; NICE guideline NG136 (hypertension in adults), recommendation 1.1.5, amended 2023; NICE guideline NG232 (head injury), 2023; WSES guideline (trauma in elderly and frail patients), 2023; CDC STEADI Timed Up and Go, 30-Second Chair Stand and 4-Stage Balance tests, 2017; Bhasin et al. 2020 (STRIDE); Boyé et al. 2017 (IMPROveFALL); Goldberg et al. 2020 (GAPcare)</p>
 
-## His drugs: what to stop, and how
+<div hidden data-reader-metadata="part" data-part="Drugs"></div>
+
+## Drugs: what to stop, and how
 
 A drug may be the reason he came. Look for interactions with his other drugs and with his diseases. Glucose and blood pressure are often overtreated, and that too can bring him to the ED.
 
@@ -302,35 +353,6 @@ The Beers list generally applies to longer prescriptions in clinics and long-ter
 
 <p class="section-sources">Sources: <a href="?chapter=15#p217">Hazzard pp. 217–218</a>; ASAM benzodiazepine tapering guideline, 2025; ADA Standards of Care 2027, section 6</p>
 
-## In Israel: who comes, who is admitted, and how long he stays
-
-**People 65 and older in Israel, 2022**
-
-| The question | The figure |
-| --- | --- |
-| Who comes to the ED | At 85 and older 1,046.8 visits per thousand people, against 419 at 65 to 74: about **2.5 times the rate** |
-| Who is admitted | Admissions **rise with age**: 282 per thousand people at 65 to 74, 660 at 85 and older |
-| Their share of all admissions | 38.2%, although they are only 12.4% of the population. From age 75: 20.4% of the admissions, 5.3% of the population |
-| Which ward is most common | **Internal medicine**, with 41.2% of their admissions<br>Acute geriatrics has only 3.4% |
-| Where they stay longest | Bone marrow transplantation (18.0 days) and acute geriatrics (10.0 days)<br>General surgery is short (3.4 days) |
-
-In acute geriatrics nearly all patients are old, but few of the old are admitted there<span class="study-source-link"> (Brookdale, 2024; <a href="?chapter=15#ch15-il-yearbook">2023 and more: Israeli yearbook</a>)</span>.
-
-<p class="section-sources">Sources: Brookdale yearbook 2024, pp. 135–136, 167–169</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-c67df43fb4f95364375f911d">Asked 1x · 2026</a></p>
-
-## What else an emergency department can offer
-
-A geriatric-friendly room alone is inadequate. **Geriatric training, the right staff and protocols that fit local resources matter more than physical space.**
-
-An **observation unit** is another option to hospital admission. It gives time to see the response to treatment, to test and consult, and to plan the way home.
-
-**Transitional care nurses** were associated with fewer admissions but, at two sites, more 72-hour return visits<span class="study-source-link"> (Hwang et al., 2018)</span>.
-
-The geriatric model of emergency care looks at seven domains: function, cognition, comorbid disease, polypharmacy, social isolation, emotional status and bioethical considerations.
-
-<p class="section-sources">Sources: <a href="?chapter=15#p208">Hazzard pp. 208–209</a>, <a href="?chapter=15#p218">218</a>, <a href="?chapter=15#p219">219</a>; Hwang et al. 2018 (transitional care nurses, 72-hour returns)</p>
-
 ## Book quirks
 
 - Hazzard omits the Emergency Nurses Association (ENA) from the list of Geriatric Emergency Department Guidelines endorsing societies (p. 207).
@@ -346,28 +368,50 @@ The geriatric model of emergency care looks at seven domains: function, cognitio
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Older people's share of visits | In Israel, 23.3% of emergency visits are by people 65 and older.<br>22.2% of their visits are returns within 1 month. | <span class="study-source-link">Brookdale 2024</span> · <span class="exam-chip">2026</span> |
+| Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
+| Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a>; Kaeppeli, 2020</span> |
+| General risk screens | Identification of Seniors at Risk (ISAR): 6 questions, one asks about more than 3 drugs a day.<br>ISAR and triage screens do not separate high-risk from low-risk patients well. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> · <span class="exam-chip">2020</span> |
+
+### Delirium
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
 | Score on the 4AT | The 4 'A's Test (4AT): 4 or more, out of 12, is possible delirium.<br>1 to 3: possible cognitive impairment. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
 | How the 4AT scores | Clearly abnormal alertness: 4 points. Acute change in the last 2 weeks, still there in the last 24 hours: 4 points.<br>It takes 1 to 2 minutes. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2024, 2023</span> |
 | Confusion Assessment Method (CAM) | Acute, fluctuating course and inattention, plus disorganized thinking or altered consciousness.<br>Disorientation is not enough. | <span class="study-source-link"><a href="?chapter=58#p880">Ch. 58, p. 880</a>, <a href="?chapter=58#p883">883</a></span> · <span class="exam-chip">2024</span> |
-| AMT4 questions | The Abbreviated Mental Test-4 asks age, date of birth, place and current year, never the name.<br>Any error: high dementia risk. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
-| Suspected abuse or neglect | If he needs admission because of the harm: at least 24 hours, or other immediate protection.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
-| Emergency visits after 85 in Israel | The visit rate at 85 and older is about 2.5 times the rate at 65 to 74. | <span class="study-source-link">Brookdale 2024, p. 164</span> · <span class="exam-chip">2026</span> |
-| Delirium in the emergency department | 6% to 38% of patients over 65 have it or develop it.<br>The hypoactive form is more common, and more often missed. | <span class="study-source-link"><a href="?chapter=15#p209">p. 209</a></span> · <span class="exam-chip">2023</span> |
 | Richmond Agitation-Sedation Scale (RASS) | Drowsy (–1): eye contact over 10 seconds. Light sedation (–2): under 10 seconds.<br>Above +1 or below −1 is about 99% specific for delirium.<br>Above 0: +1 restless, +2 agitated, +3 very agitated.<br>Below –2: –3 moderate sedation, –4 deep sedation, –5 unarousable. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a>; Han, 2015</span> |
 | Delirium Triage Screen | Positive: an abnormal RASS level, or more than 1 error spelling "LUNCH" backward. Go on to bCAM.<br>A negative screen makes delirium unlikely, with 98% sensitivity. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>; Han, 2013</span> |
 | Brief Confusion Assessment Method (bCAM) | Attention step: more than 1 error on months backward, December to July.<br>A positive full bCAM makes delirium much more likely: 95.8% to 96.9% of patients without delirium test negative.<br>A negative one does not exclude it: the sensitivity is only 78% to 84%. | <span class="study-source-link"><a href="?chapter=15#p210">p. 210</a>, <a href="?chapter=15#p211">p. 211</a>; Han, 2013</span> |
-| Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |
-| Senior Aid elder-abuse screen | It starts with the AMT4. Then 6 questions ask about the last 6 months.<br>Sensitivity 94.1%. | <span class="study-source-link">Platts-Mills et al., 2020</span> |
-| Frailty in the emergency department | A Clinical Frailty Scale score of 5 or more is frailty. The scale appears to predict death within 30 days. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a>; Kaeppeli, 2020</span> |
-| Falls after age 65 | A third fall each year, and half of those over 80.<br>Within 1 year of an emergency visit for a fall, 36% to 50% fall again, return or die. | <span class="study-source-link"><a href="?chapter=15#p213">p. 213</a></span> |
-| General risk screens | Identification of Seniors at Risk (ISAR): 6 questions, one asks about more than 3 drugs a day.<br>ISAR and triage screens do not separate high-risk from low-risk patients well. | <span class="study-source-link"><a href="?chapter=15#p217">p. 217</a></span> · <span class="exam-chip">2020</span> |
-| Older people's share of visits | In Israel, 23.3% of emergency visits are by people 65 and older.<br>22.2% of their visits are returns within 1 month. | <span class="study-source-link">Brookdale 2024</span> · <span class="exam-chip">2026</span> |
+| AMT4 questions | The Abbreviated Mental Test-4 asks age, date of birth, place and current year, never the name.<br>Any error: high dementia risk. | <span class="study-source-link"><a href="?chapter=15#p211">p. 211</a></span> · <span class="exam-chip">2026, 2024, 2023</span> |
 
 Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the Richmond Agitation-Sedation Scale levels, where a score other than 0 only raises suspicion of delirium.
 
 ![Figure 15-2 (continued): 4AT and Richmond Agitation-Sedation Scale panels of the emergency department delirium screening instruments (p. 211)](hazzard8e_ch15_figure-15-2-continued_p211.webp)
+
+### Dementia
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Informant screen for dementia | A caregiver answers 8 questions (cAD8). A score of 2 or more means high risk of dementia. | <span class="study-source-link"><a href="?chapter=15#p212">p. 212</a></span> |
+
+### Abuse
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Senior Aid elder-abuse screen | It starts with the AMT4. Then 6 questions ask about the last 6 months.<br>Sensitivity 94.1%. | <span class="study-source-link">Platts-Mills et al., 2020</span> |
+| Suspected abuse or neglect | If he needs admission because of the harm: at least 24 hours, or other immediate protection.<br>A dependent patient (חסר ישע), harmed by the person responsible: report to the police or a welfare officer. | <span class="study-source-link">Israeli Ministry of Health circular 22/03</span> · <span class="exam-chip">2026</span> |
+
+### Falls
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Falls after age 65 | A third fall each year, and half of those over 80.<br>Within 1 year of an emergency visit for a fall, 36% to 50% fall again, return or die. | <span class="study-source-link"><a href="?chapter=15#p213">p. 213</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=15#p207">Hazzard pp. 207–219</a>; <a href="?chapter=58#p884">Hazzard Ch 58 p. 884</a> (CAM); Brookdale 2024 (p. 135; Table 2.21, p. 164); Ministry of Health Director-General circular 22/03; Han et al. 2013 (DTS, bCAM); Han et al. 2015 (RASS); Platts-Mills et al. 2020 (Senior Aid); McCusker et al. 1999 (ISAR); Meldon et al. 2003 (TRST); Carpenter et al. 2015 (ISAR/TRST/VIP meta-analysis); Kaeppeli et al. 2020 (CFS).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-be0342d1614ce894a9a67d87,mcq-632ba530eb4611e16d60adfe,mcq-c67df43fb4f95364375f911d,mcq-e3a98b6ee3b58c73a12e6ed4,mcq-8c8695c6e0e9292f086c2501,mcq-b345342fb42d42167d25ca2b,mcq-c040b7a76725684cad927088,mcq-65c8bffe42c22e000a778db8">Asked 8x · 2026, 2024, 2023, 2020</a></p>
@@ -469,7 +513,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 אם נדרש אשפוז עקב הפגיעה, החוזר קובע אשפוז של 24 שעות לפחות או אמצעים מיידיים אחרים להגנה, בנוסף לדיווח. שחרור מתואם עם פקיד הסעד והצוות המטפל. [חוזר מנכ״ל 22/03, עמ׳ 2, 6–7](?chapter=15#ch15-il-protection).
 
-### שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי — not from Hazzard
+### שנתון ברוקדייל (בני 65+ בישראל): שימוש במלר״ד ובאשפוז הכללי
 
 *מקור מחוץ להזארד (not from Hazzard) — מכון מאיירס־ג׳וינט־ברוקדייל, בני 65+ בישראל: שנתון סטטיסטי 2025 (עמ׳ 133–134, לוחות 2.21–2.26 בעמ׳ 162–167) ושנתון סטטיסטי 2024 (עמ׳ 135–136, לוחות 2.21–2.26), על בסיס נתוני אגף המידע במשרד הבריאות.*
 

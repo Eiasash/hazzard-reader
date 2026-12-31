@@ -6,7 +6,9 @@ Rising global life expectancy has made cognitive decline and dementia an urgent 
 
 Brain aging shares core cellular processes with other organs—defective autophagy, declining protein homeostasis (proteostasis), intracellular and extracellular protein aggregation, oxidative damage to proteins, nucleic acids, and membrane lipids, and impaired energy metabolism—yet neural cells express approximately **50 to 100 times** more genes than cells in other tissues, creating nervous-system-specific vulnerabilities in synaptic plasticity, excitability, and network connectivity (p835).
 
-This chapter moves from normal cognitive aging and resilience through structural, cellular, metabolic, ionic, neurotransmitter, endocrine, immune, neurotrophic, proteostatic, genetic, and emerging clearance mechanisms, concluding with modifiable preventive measures and biomarkers of aging and Alzheimer disease.
+This chapter moves from normal cognitive aging and resilience through structural, cellular, metabolic, ionic, neurotransmitter, endocrine, immune, neurotrophic, proteostatic, genetic, and emerging clearance mechanisms, concluding with biomarkers of aging and Alzheimer disease and modifiable preventive measures.
+
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## Aging and cognition
 
@@ -32,11 +34,13 @@ Aging shifts this balance against memory consolidation. Aged rodents show impair
 
 ### Cognitive resistance and resilience
 
-Not every older brain with neuropathology fails clinically. At autopsy, cognitively intact and impaired older adults can harbor equal burdens of **neuropathologic lesions**. Clinically, a scan abnormality or tissue lesion is distinct from functional disability.
+Not every older brain with neuropathology fails clinically. At autopsy, cognitively intact and impaired older adults can harbor equal burdens of **neuropathologic lesions**:
 
 - Amyloid plaques and neurofibrillary tangles (NFTs)
 - Lewy bodies and vascular lesions
 - Cortical atrophy and hippocampal sclerosis
+
+Clinically, a scan abnormality or tissue lesion is distinct from functional disability.
 
 **Algorithm — separating normal cognitive aging, MCI, and dementia (p. 836)**
 
@@ -49,6 +53,8 @@ no: This is normal cognitive aging, so reassure. Physical exercise, cognitive st
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard p. 835–837</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Brain structure"></div>
+
 ## Structural changes in the aging brain
 
 ### Volumetric and global changes
@@ -57,13 +63,13 @@ Structural brain aging is diffuse and involves both the cerebellum and cerebral 
 
 Total gray-matter volume declines linearly from roughly 0.85 L toward 0.5 L. White-matter volume, which is largely myelin, declines nonlinearly. Because individual scatter is wide, magnetic resonance imaging (MRI) atrophy cannot diagnose dementia or estimate neuron counts.
 
-Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling may drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>).
+Microscopically, all major brain cell populations remodel with age (<a href="?chapter=56#book-figure-56-3">Figure 56-3</a>). Cytoskeletal shifts, intracellular tau or α-synuclein, extracellular amyloid, and altered signaling may drive **ten structural hallmarks** (<a href="?chapter=56#book-table-56-1">Table 56-1</a>), joined below in four rows.
 
 **Structural hallmarks of the aging brain**
 
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
-| Neurons and synapses | Neuronal loss.<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
+| Neurons and synapses | Neuronal loss (no substantial loss of total neurons in memory-forming regions, see Synaptic remodeling and excitotoxicity).<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
 | Glia and organelles | There are more activated astrocytes and microglia, and mitochondria change shape. |
 | Protein deposits | Parenchymal amyloid plaques (β-amyloid); intraneuronal NFTs (phosphorylated tau) |
 | Macroscopic & vascular | Reduced gray-matter volumes; increased atherosclerosis and arteriosclerosis |
@@ -133,6 +139,8 @@ Several microglial gene variants associate with neurodegenerative disease. Each 
 Senescent-like microglia also appear to react to protein aggregates such as Aβ, NFTs, and α-synuclein. Even so, do not give aspirin or another nonsteroidal anti-inflammatory drug to prevent dementia: in trials they did not lower the risk and increased adverse events<span class="study-source-link"> (Lancet Commission, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=56#p837">Hazzard p. 837–840</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Cells and signals"></div>
 
 ## Energy metabolism and mitochondrial function
 
@@ -228,11 +236,19 @@ Ligand competition worsens this receptor shift. BDNF competes with NGF at TrkA h
 
 **Autophagy** clears toxic intracellular protein aggregates and damaged organelles. Double-membrane autophagosomes enclose cargo and fuse with lysosomes for digestion. More than 40 machinery proteins and compartment-specific receptors regulate this pathway, including reticulophagy (ER-phagy), mitophagy, and nucleophagy. Disabled macroautophagy is a hallmark of aging contributing to neurodegeneration, cancer, and inflammation.
 
-Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis. This intervention **extends lifespan by 20% to 80%**, whereas blocking autophagy accelerates aging. In ER proteostasis, the transporter AT-1 imports cytosolic acetyl coenzyme A (acetyl-CoA). Acetyltransferases ATase1 and ATase2 then use acetyl-CoA to acetylate glycoproteins.
+Stimulating autophagy genetically or pharmacologically in *Caenorhabditis elegans*, *Drosophila melanogaster*, and mammals improves proteostasis. This intervention (stimulating autophagy in these animals) **extends lifespan by 20% to 80%**, whereas blocking autophagy accelerates aging. In ER proteostasis, the transporter AT-1 imports cytosolic acetyl coenzyme A (acetyl-CoA). Acetyltransferases ATase1 and ATase2 then use acetyl-CoA to acetylate glycoproteins.
 
 Overexpressing AT-1 (`AT-1 sTg` mice, paralleling human `AT-1` duplication) causes segmental progeria with multiorgan degeneration and cognitive impairment. Biochemical ATase inhibition rescues this phenotype and delays AD in mice. Autophagy operates selectively by organelle and compartment. Consequently, no single "one-approach" autophagy drug fits all neurodegenerative diseases.
 
 <p class="section-sources">Sources: <a href="?chapter=56#p844">Hazzard p. 844–845</a></p>
+
+## The glymphatic system: waste clearance from the brain
+
+The **glymphatic system** drains brain waste by linking perivascular CSF flow to meningeal, cranial-nerve, and skull-exiting lymphatics. Convective CSF flux across astrocyte end-processes into perivenous spaces depends on aquaporin 4 (AQP4) water channels. Both Aβ and tau oligomers appear to leave, at least in part, by this route. Clearance falls with age and in rodent models of AD, stroke, and traumatic brain injury (TBI).
+
+Deleting `AQP4` appears to impair Aβ clearance in mice, supporting this pathway experimentally. However, the glymphatic system has been characterized almost entirely in rodents. **Whether an identical, functionally critical system exists in humans remains unknown**.
+
+<div hidden data-reader-metadata="part" data-part="Genes and lifespan"></div>
 
 ## Genetic factors and longevity pathways
 
@@ -256,7 +272,11 @@ Across rodents, nonhuman primates, and humans, normal brain aging alters **only 
 - **Cholesterol-related genes (`APOE` and `CETP`):** `APOE2` links to longevity and lower AD incidence, whereas `APOE4` increases AD risk. Cholesteryl ester transfer protein (`CETP`) variants raising high-density lipoprotein (HDL) slow atherosclerosis. These variants link to longevity, likely via reduced vascular disease.
 - **Other candidates:** An angiotensin-converting enzyme isoform associates with longevity through unclear mechanisms. The multigene major histocompatibility system also links to longevity, possibly by sustaining immune function.
 
-### Segmental progeroid syndromes and Alzheimer genetics
+### Genetics of Alzheimer disease
+
+In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk (`APOE`: see Longevity genes above).
+
+### Segmental progeroid syndromes
 
 Progeroid syndromes are classified as unimodal (single organ) or segmental (multiorgan), with clinical focus on segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>). **Progeroid syndromes are specific diseases rather than true replicas of normal aging**. They arise from defects in DNA transcription, repair, recombination, or nuclear lamin structure. Patients develop shortened lifespans alongside characteristic multiorgan findings:
 
@@ -279,19 +299,6 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
 | Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years (see Book quirks) |
 
-```chart
-type: bar
-title: Mean lifespan in segmental progeroid syndromes (Hazzard Table 56-3, years)
-Down syndrome (trisomy 21, approximately) | 60 | p. 846
-Werner syndrome (WRN, approximately 45-50, up to) | 50 | p. 846
-Berardinelli-Seip syndrome (approximately) | 40 | p. 846
-Cockayne syndrome (ERCC8 or ERCC6, approximately) | 20 | p. 846
-Hutchinson-Gilford progeria (LMNA, approximately 10-15, up to) | 15 | p. 846
-Trichothiodystrophy (approximately) | 10 | p. 846
-```
-
-In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk.
-
 ### The brain as a regulator of lifespan
 
 Animal models show that the nervous system actively regulates organismal lifespan. Pituitary-deficient Ames and Snell dwarf mice lack growth hormone (GH), prolactin, and thyroid-stimulating hormone (TSH). They gain **40% to 60% lifespan extension** via the GH and insulin-like growth factor 1 (IGF-1) axis.
@@ -300,9 +307,9 @@ Isolated GH deficiency (Little mice) or growth hormone receptor knockout (GHR-KO
 
 <p class="section-sources">Sources: <a href="?chapter=56#p845">Hazzard p. 845–847</a>; <a href="?chapter=59#p897">Ch. 59 p. 897</a> (familial AD share), <a href="?chapter=59#p900">p. 900</a> (Down syndrome and APP); Harrison 22e, p. 3479 (Down syndrome after age 40); <a href="https://pubmed.ncbi.nlm.nih.gov/16790721/">Crawford et al. 2006</a> (ataxia-telangiectasia survival)</p>
 
-## Emerging areas: epigenetics and the glymphatic system
+## Epigenetics of the aging brain
 
-### Epigenetics
+### DNA methylation, histone changes, and microRNAs
 
 Epigenetic mechanisms alter gene expression without changing DNA sequence. They likely contribute to age-related shifts in brain transcription.
 
@@ -310,54 +317,9 @@ Epigenetic mechanisms alter gene expression without changing DNA sequence. They 
 - **Histone PTMs:** Acetylation, methylation, phosphorylation, ubiquitination, and sumoylation have effects that may depend on the type of tag and its site. No general brain-aging rules exist. Histone profiles do not separate normal from impaired older humans.
 - **MicroRNAs (miRNAs):** These 18- to 25-nucleotide noncoding RNAs inhibit messenger RNA (mRNA) translation and travel in circulating exosomes. No study has shown consistent miRNA changes with brain aging. It is also unclear whether exosomes can enter the brain.
 
-### The glymphatic system
-
-The **glymphatic system** drains brain waste by linking perivascular CSF flow to meningeal, cranial-nerve, and skull-exiting lymphatics. Convective CSF flux across astrocyte end-processes into perivenous spaces depends on aquaporin 4 (AQP4) water channels. Both Aβ and tau oligomers appear to leave, at least in part, by this route. Clearance falls with age and in rodent models of AD, stroke, and traumatic brain injury (TBI).
-
-Deleting `AQP4` appears to impair Aβ clearance in mice, supporting this pathway experimentally. However, the glymphatic system has been characterized almost entirely in rodents. **Whether an identical, functionally critical system exists in humans remains unknown**.
-
 <p class="section-sources">Sources: <a href="?chapter=56#p847">Hazzard p. 847–848</a></p>
 
-## Preventive lifestyle and dietary factors
-
-### Core preventive measures
-
-Risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risks for AD, Parkinson disease, and stroke. <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
-
-- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
-- **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity.
-- **Diet:** Modest calorie reduction and high fruit and vegetable intake are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
-- **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
-- **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
-
-Correct vision loss too: uncorrected vision loss and high low-density lipoprotein (LDL) cholesterol were added to the modifiable risk factors for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>. The list now holds 14 factors, which account for nearly half of the risk of dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
-
-### Calorie intake
-
-Outside genetics, calorie restriction uniquely extends mean and maximum lifespan in rodents and nonhuman primates by **up to 40%**. Overeating shortens average human lifespan, though whether restriction extends human maximum lifespan remains unknown. Epidemiologic studies link lower calorie intake to lower AD and Parkinson disease risk. Caloric restriction also protects rodents in models of AD, Parkinson disease, Huntington disease, and stroke.
-
-In a **20-year Rhesus macaque study**, a 30% daily calorie reduction lowered mortality, diabetes, cancer, and cardiovascular disease. It also reduced gray-matter atrophy and astrogliosis. Treated macaques preserved memory-area volumes and insulin sensitivity; the mechanism likely involves broad metabolic reprogramming. In nonobese adults aged 21–51, 2 years of moderate restriction improved cardiometabolic risk factors without harming quality of life; older adults were not studied<span class="study-source-link"> (J Gerontol A, 2015)</span>.
-
-### Folic acid and homocysteine
-
-Folic acid clears homocysteine, produced during methionine metabolism, via remethylation. Low folate elevates homocysteine and links epidemiologically to cardiovascular disease, stroke, AD, and Parkinson disease. Folate-deficient diets worsen neurodegeneration in `APP`-mutant and MPTP-treated mice possibly by impairing DNA repair and promoting apoptosis. **Nevertheless, clinical studies show no convincing evidence that folic acid supplementation reduces dementia or vascular disease risk**.
-
-### Stimulatory phytochemicals and antioxidants
-
-Regular fruit and vegetable consumption correlates with lower neurodegenerative disease risk. **Stimulatory phytochemicals** include sulforaphane, curcumin, allicin, resveratrol, and grape polyphenols. In animals, these compounds enhance plasticity, possibly via mild adaptive stress responses. This stress induces antioxidant enzymes and neurotrophic factors.
-
-Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
-
-<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (hippocampal volume trial); Livingston et al., <em>Lancet</em>, 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
-
-## Physical versus cognitive training
-
-Both physical and cognitive training reshape brain connectivity and improve executive functions plus working, short-term, and long-term memory. Physical training likely acts through angiogenesis, improved vascular function, synaptogenesis, and neurotrophin signaling. Overall gains are similar, yet **physical training appears to induce stronger hippocampal and frontal effects**.
-
-Physical training appears more effective for spatial and speed memory, whereas cognitive training appears more effective for problem solving and multitasking. Whether combining both yields additive benefit remains unclear, though some studies note complementary structural and functional connectivity gains. Recommend sustainable activities tailored to the patient's health without promising guaranteed dementia prevention.
-
-<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849</a></p>
+<div hidden data-reader-metadata="part" data-part="Biomarkers"></div>
 
 ## Biomarkers of aging and Alzheimer disease
 
@@ -394,7 +356,7 @@ Each CSF analyte answers a distinct question, and no mechanism explains why CSF 
 
 > Current practice (not the book): Exam and now: raised plasma p-tau217 can establish Alzheimer disease in a cognitively impaired patient in specialized care, but it is not a screening test. The book's low rating of blood tests is out of date. <span class="study-source-link">— Alzheimer's Association, 2024 and 2025</span>
 
-What the result can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
+What the result of a plasma test, such as p-tau217, can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
 
 - **Sensitivity and specificity of at least 90%:** it can replace amyloid PET or cerebrospinal fluid.
 - **Sensitivity of at least 90%, but specificity of only 75%:** it can only triage. A negative result makes Alzheimer disease very unlikely. Confirm a positive one by cerebrospinal fluid or amyloid PET.
@@ -414,6 +376,49 @@ Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total 
 
 <p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837)</p>
 
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Preventive lifestyle and dietary factors
+
+### Core measures to protect the aging brain
+
+Risk factors for cardiovascular disease, cancer, and diabetes overlap closely with risks for AD, Parkinson disease, and stroke. <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
+
+- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
+- **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity.
+- **Diet:** Modest calorie reduction and high fruit and vegetable intake are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants.
+- **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension protects cerebrovascular and cognitive health alongside cardiovascular survival.
+- **Minimize environmental stressors:** Proneness to chronic stress associates with poor brain health.
+
+Correct vision loss too: uncorrected vision loss and high low-density lipoprotein (LDL) cholesterol were added to the modifiable risk factors for dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>. The Lancet Commission list now holds 14 factors, which account for nearly half of the risk of dementia<span class="study-source-link"> (Lancet Commission, 2024)</span>.
+
+### Calorie intake
+
+Outside genetics, calorie restriction uniquely extends mean and maximum lifespan in rodents and nonhuman primates by **up to 40%**. Overeating shortens average human lifespan, though whether restriction extends human maximum lifespan remains unknown. Epidemiologic studies link lower calorie intake to lower AD and Parkinson disease risk. Caloric restriction also protects rodents in models of AD, Parkinson disease, Huntington disease, and stroke.
+
+In a **20-year Rhesus macaque study**, a 30% daily calorie reduction lowered mortality, diabetes, cancer, and cardiovascular disease. It also reduced gray-matter atrophy and astrogliosis. Treated macaques preserved memory-area volumes and insulin sensitivity; the mechanism likely involves broad metabolic reprogramming. In nonobese adults aged 21–51, 2 years of moderate restriction improved cardiometabolic risk factors without harming quality of life; older adults were not studied<span class="study-source-link"> (J Gerontol A, 2015)</span>.
+
+### Folic acid and homocysteine
+
+Folic acid clears homocysteine, produced during methionine metabolism, via remethylation. Low folate elevates homocysteine and links epidemiologically to cardiovascular disease, stroke, AD, and Parkinson disease. Folate-deficient diets worsen neurodegeneration in `APP`-mutant and MPTP-treated mice possibly by impairing DNA repair and promoting apoptosis. **Nevertheless, clinical studies show no convincing evidence that folic acid supplementation reduces dementia or vascular disease risk**.
+
+### Stimulatory phytochemicals and antioxidants
+
+Regular fruit and vegetable consumption correlates with lower neurodegenerative disease risk. **Stimulatory phytochemicals** include sulforaphane, curcumin, allicin, resveratrol, and grape polyphenols. In animals, these compounds enhance plasticity, possibly via mild adaptive stress responses. This stress induces antioxidant enzymes and neurotrophic factors.
+
+Dietary antioxidants link to lower stroke and possibly AD risk. In contrast, vitamin E, creatine, and ginkgo biloba yield only subtle benefits in animals compared with dietary restriction.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p848">Hazzard p. 848–849</a> (also p. 836); <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (hippocampal volume trial); Livingston et al., <em>Lancet</em>, 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>
+
+## Physical versus cognitive training
+
+Both physical and cognitive training reshape brain connectivity and improve executive functions plus working, short-term, and long-term memory. Physical training likely acts through angiogenesis, improved vascular function, synaptogenesis, and neurotrophin signaling. Overall gains are similar, yet **physical training appears to induce stronger hippocampal and frontal effects**.
+
+Physical training appears more effective for spatial and speed memory, whereas cognitive training appears more effective for problem solving and multitasking. Whether combining both yields additive benefit remains unclear, though some studies note complementary structural and functional connectivity gains. Recommend sustainable activities tailored to the patient's health without promising guaranteed dementia prevention.
+
+<p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849</a></p>
+
 ## Book quirks
 
 - Hazzard Table 56-3 misspells Cockayne syndrome as "Cokayne" (p. 846).
@@ -421,16 +426,41 @@ Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total 
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| When normal decline appears | Mostly after age 60. From 20 to 60 it is minimal or nonexistent. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
+| Conversion to dementia | With mild cognitive impairment, 10% to 15% a year convert to dementia. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
+
+### Brain structure
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Normal test despite atrophy | A healthy 80-year-old can score 30 on the Mini-Mental State Examination despite cortical atrophy on MRI. | <span class="study-source-link"><a href="?chapter=56#p837">p. 837</a></span> |
+
+### Cells and signals
+
+
+### Genes and lifespan
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Down syndrome and Alzheimer disease | People with Down syndrome have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
+| Lifespan in progeroid syndromes | Werner 45 to 50 years, Berardinelli–Seip 40, Cockayne 20.<br>Hutchinson–Gilford progeria 10 to 15 years, trichothiodystrophy 10. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
+
+### Biomarkers
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| CSF amyloid-β 42/40 ratio | Mean sensitivity and specificity of 85% to 90% for Alzheimer disease.<br>It resolves the nonspecific features of Aβ42 alone. | <span class="study-source-link"><a href="?chapter=56#p850">p. 850</a></span> |
+| Blood test for Alzheimer disease | A plasma test stands alone only with at least 90% accuracy.<br>Some p-tau217 assays reach that of approved CSF tests.<br>It is not a screening test. | <span class="study-source-link">NIA-AA 2024</span> |
+
+### Prevention
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Aerobic training and the brain | In one trial it grew the anterior hippocampus by 2%, reversing 1 to 2 years of loss.<br>Exercise reduces brain volume loss. | <span class="exam-chip">2020</span> |
-| Conversion to dementia | With mild cognitive impairment, 10% to 15% a year convert to dementia. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
-| When normal decline appears | Mostly after age 60. From 20 to 60 it is minimal or nonexistent. | <span class="study-source-link"><a href="?chapter=56#p836">p. 836</a></span> |
-| CSF amyloid-β 42/40 ratio | Mean sensitivity and specificity of 85% to 90% for Alzheimer disease.<br>It resolves the nonspecific features of Aβ42 alone. | <span class="study-source-link"><a href="?chapter=56#p850">p. 850</a></span> |
-| Blood test for Alzheimer disease | A plasma test stands alone only with at least 90% accuracy.<br>Some p-tau217 assays reach that of approved CSF tests.<br>It is not a screening test. | <span class="study-source-link">NIA-AA 2024</span> |
-| Normal test despite atrophy | A healthy 80-year-old can score 30 on the Mini-Mental State Examination despite cortical atrophy on MRI. | <span class="study-source-link"><a href="?chapter=56#p837">p. 837</a></span> |
-| Down syndrome and Alzheimer disease | People with Down syndrome have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
-| Lifespan in progeroid syndromes | Werner 45 to 50 years, Berardinelli–Seip 40, Cockayne 20.<br>Hutchinson–Gilford progeria 10 to 15 years, trichothiodystrophy 10. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=56#p835">Hazzard pp. 835–850</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21282661/">Erickson et al., <em>PNAS</em>, 2011</a> (+2%); Harrison 22e, p. 3479 (&gt;40 yr)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ba2c6c8f21675ae60319c03f">Asked 1x · 2020</a></p>

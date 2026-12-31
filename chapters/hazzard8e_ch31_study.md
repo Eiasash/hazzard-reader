@@ -4,7 +4,7 @@
 
 Swallowing coordinates about 30 oral and pharyngeal muscle pairs across a shared airway and foodway, so normal aging narrows functional reserve without making an older adult's swallow inherently impaired; dysphagia emerges when acute illness, neurologic disease, or medications exhaust that reserve (p437, p442).
 
-The chapter moves from normal swallowing mechanics and presbyphagia through causes, medications, warning signs, and instrumental assessment to compensatory and rehabilitative interventions, oral hygiene, and the ethical trade-offs of feeding tubes in advanced dementia.
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
 ## Dysphagia, presbyphagia, and aspiration
 
@@ -24,15 +24,6 @@ Complications range from throat discomfort and choking-related social isolation 
 Dysphagia affects 55% to 86% of older adults hospitalized for pneumonia. It independently predicts malnutrition, and pneumonia readmission in patients aged 70 or older discharged from an acute geriatric unit.
 
 Instrumental assessment uses videofluoroscopy or fiberoptic endoscopic evaluation of swallowing (FEES). It characterizes bolus flow, structural movement timing, and pressure generation. Clinicians monitor pulmonary injury alongside eating outcomes, though primary comorbidities often drive mortality. An interdisciplinary team enables early detection and combines compensatory with rehabilitative care.
-
-```chart
-type: bar
-title: Reported dysphagia prevalence across older adult populations (%)
-Community-dwelling older adults (near) | 15% | p. 437
-Assisted living and nursing homes (upward of) | 40% | p. 437
-Recent acute stroke (up to, range 50% to 75%) | 75% | p. 445
-Older adults hospitalized for pneumonia (up to, range 55% to 86%) | 86% | p. 438
-```
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–438</a>; Ch. 55 (p. 831).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-bcae0dab35a2e9279066d221">Asked 1x · 2020</a></p>
@@ -88,7 +79,7 @@ Centrally, slower swallowing correlates with **periventricular white-matter hype
 
 <p class="section-sources">Sources: <a href="?chapter=31#p442">Hazzard pp. 442–444</a>.</p>
 
-## Etiologies, neuromuscular mimics, and dysphagia-inducing medications
+## Causes of dysphagia and risk factors for aspiration
 
 ### Age-related cofactors and aspiration risk factors
 
@@ -118,7 +109,32 @@ Between **50% and 75%** of patients with recent acute stroke develop eating and 
 
 Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling NG tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
 
-### Myasthenia gravis: fatigable chewing and diplopia
+<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis), and p. 2513 (pill esophagitis).</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-5ca3f594502cdce2347b4070">Asked 3x · 2026, 2025, 2023</a></p>
+
+## Medications that impair swallowing
+
+More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href="?chapter=31#book-table-31-5">Table 31-5</a>). Amitriptyline causes anticholinergic xerostomia that impairs bolus formation. Antipsychotics can also delay bulbar neuromuscular responses through extrapyramidal effects.
+
+**Drug classes causing dysphagia by mechanism**
+
+| Mechanism | Implicated medication classes |
+| :--- | :--- |
+| **Xerostomia (anticholinergic)** | Tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs, antiemetics |
+| **Xerostomia (other mechanisms)** | Antihypertensives (diuretics, calcium channel blockers) |
+| **Reduced peristalsis** | Dihydropyridine calcium channel blockers, antianginal nitrates |
+| **Delayed neuromuscular responses** | Delirium-promoting agents (anticholinergics, opiates, benzodiazepines) and extrapyramidal agents (antipsychotics) |
+| **Esophageal injury / inflammation** | LES-relaxing agents (calcium channel blockers, nitrates) and large poorly transiting pills |
+
+Taking pills lying down or with too little water can cause pill esophagitis. Common culprits include:
+- Doxycycline and tetracycline
+- Quinidine and phenytoin
+- Potassium chloride and ferrous sulfate
+- Nonsteroidal anti-inflammatory drugs (NSAIDs) and bisphosphonates
+
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Myasthenia gravis: fatigable chewing and diplopia
 
 <a href="?chapter=31#book-table-31-3">Table 31-3</a> lists **myasthenia gravis (MG)** among neurologic causes of dysphagia. Fatigable jaw weakness while chewing tough foods such as meat suggests a neuromuscular junction (NMJ) disorder. Accompanying signs include ptosis, diplopia, nasal dysarthria, dysphagia, and proximal limb weakness.
 
@@ -134,7 +150,7 @@ Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassa
 | **Anti-MuSK** | ~40% of AChR-negative generalized (10% overall) | Check if AChR-negative |
 | **Anti-LRP4** | 1%–3% overall (~2% of AChR-negative generalized) | Check if AChR-negative |
 
-### Electrophysiologic testing, imaging, and MG mimics
+## Myasthenia gravis: nerve tests, imaging and mimics
 
 Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
 
@@ -147,22 +163,19 @@ Several autoimmune disorders mimic MG bulbar or ocular weakness. So do Lambert-E
 - Multiple sclerosis (oligoclonal bands in >90%)
 - Anti-N-methyl-D-aspartate (NMDA) receptor encephalitis
 
-### Medications that impair swallowing
+## Zenker diverticulum and achalasia
 
-More than **2000 drugs** can reduce salivary flow and worsen swallowing (<a href="?chapter=31#book-table-31-5">Table 31-5</a>). Amitriptyline causes anticholinergic xerostomia that impairs bolus formation. Antipsychotics can also delay bulbar neuromuscular responses through extrapyramidal effects.
+Two esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration.
 
-**Drug classes causing dysphagia by mechanism**
+Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
 
-| Mechanism | Implicated medication classes |
-| :--- | :--- |
-| **Xerostomia (anticholinergic)** | Tricyclic antidepressants, antipsychotics, antihistamines, antispasmodics, antiparkinsonian drugs, antiemetics |
-| **Xerostomia (other mechanisms)** | Antihypertensives (diuretics, calcium channel blockers) |
-| **Reduced peristalsis** | Dihydropyridine calcium channel blockers, antianginal nitrates |
-| **Delayed neuromuscular responses** | Delirium-promoting agents (anticholinergics, opiates, benzodiazepines) and extrapyramidal agents (antipsychotics) |
-| **Esophageal injury / inflammation** | LES-relaxing agents (calcium channel blockers, nitrates) and large poorly transiting pills |
+In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
 
-<p class="section-sources">Sources: <a href="?chapter=31#p444">Hazzard pp. 444–446</a>; Harrison 22e, p. 266 (salivary flow), pp. 3626–3627 (myasthenia gravis), p. 3618 (Miller Fisher syndrome), and p. 3583 (multiple sclerosis).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-5ca3f594502cdce2347b4070">Asked 4x · 2026, 2025, 2023</a></p>
+**Pneumatic dilation is only for a patient fit for surgery:** it perforates the esophagus in 1.9%, and a perforation may need surgical repair.
+
+Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
 
 ## Warning signs, history, and localizing the swallow failure
 
@@ -190,19 +203,17 @@ Symptom timing, location, and bolus consistency localize the **swallowing failur
 | **Esophageal (solids only)** | Substernal sticking seconds after swallowing; neck or chest pain, heartburn | Intermittent: lower esophageal (Schatzki) ring or eosinophilic esophagitis; progressive: peptic stricture or carcinoma |
 | **Esophageal (solids + liquids)** | Substernal sticking with both consistencies | Neuromuscular or motility disorder |
 
-Two additional esophageal disorders warrant attention in older adults. **Zenker diverticulum** is a pulsion diverticulum above a stenotic cricopharyngeus at Killian dehiscence. It causes particulate food regurgitation, halitosis, and aspiration. Achalasia combines impaired LES relaxation with absent peristalsis, causing dysphagia to both solids and liquids.
-
-In achalasia, pneumatic dilation, Heller myotomy, or peroral endoscopic myotomy (POEM) may not be feasible. In those patients, **endoscopic botulinum toxin injection** into the LES is first-line therapy. It improves dysphagia in about two-thirds of patients for at least 6 months, though repeat injections are often required.
-
-**Pneumatic dilation is only for a patient fit for surgery:** it perforates the esophagus in 1.9%, and a perforation may need surgical repair.
-
-Sublingual nifedipine or isosorbide dinitrate before meals is least effective and causes headache, hypotension, and edema.
-
 <p class="section-sources">Sources: <a href="?chapter=31#p445">Hazzard pp. 445–447</a>; Harrison 22e, p. 294 (Zenker diverticulum) and p. 2508 (achalasia); American College of Gastroenterology achalasia guideline (Vaezi et al., 2020).; ACG achalasia guideline, 2020</p>
 
-## Screening, the team, and assessment tools
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
-Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**. In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
+## Swallow screening, the team, and assessment scales
+
+Evaluation strategies depend on care setting, as hospital-level studies may be impractical for bedbound nursing-home residents. Where interdisciplinary teams are unavailable, clinicians perform primary and secondary screening before referring to a **speech-language pathologist (SLP)**.
+
+In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
+
+In hospitalized adults aged 65 or older without stroke or Parkinson disease, evidence is insufficient to recommend routine bedside screening.
 
 **Test him when he is awake and attentive.** An inattentive patient gives the poorest result, and he may aspirate during the test.
 
@@ -259,9 +270,9 @@ no: Do a portable FEES with real food. It suits long-term care, severe obesity a
 Treat the mechanism that you found, with postures, a changed diet and exercises
 ```
 
-In acute stroke, screen swallowing on admission, before any food, drink or oral medicine; if the screen is abnormal, arrange a specialist swallowing assessment, preferably within 24 hours of admission and no later than 72 hours<span class="study-source-link"> (NICE, 2022)</span>. In Israel, nurses assess aspiration risk on admission, and a suspected swallowing disorder needs a full work-up by a speech-language pathologist, dietitian and physician<span class="study-source-link"> (Ministry of Health patient-safety letter)</span>.
-
 <p class="section-sources">Sources: <a href="?chapter=31#p448">Hazzard pp. 448–449</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Treatment: compensation, diet modification, and rehabilitation
 
@@ -305,31 +316,6 @@ In Israel, write the texture as a level (0–7) of the International Dysphagia D
 
 <p class="section-sources">Sources: <a href="?chapter=31#p449">Hazzard pp. 449–450</a>; Logemann et al. (<em>J Speech Lang Hear Res</em> 2008); Robbins et al. (<em>Ann Intern Med</em> 2008); Gillman et al. (<em>Dysphagia</em> 2017); ESPEN geriatric nutrition guideline (2022).</p>
 
-## Prevention, oral hygiene, and aspiration pneumonia
-
-Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
-
-Taking pills lying down or with too little water can cause pill esophagitis. Common culprits include:
-- Doxycycline and tetracycline
-- Quinidine and phenytoin
-- Potassium chloride and ferrous sulfate
-- Nonsteroidal anti-inflammatory drugs (NSAIDs) and bisphosphonates
-
-**Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
-
-### Oral care trials and medication-associated microaspiration
-
-Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia. Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
-
-A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
-
-Medication choice alters microaspiration risk, which rises with male sex, dementia, COPD, **antipsychotics**, and proton pump inhibitors (PPIs). Avoid sedatives and antipsychotics, and restrict PPIs to clear indications because gastric achlorhydria promotes bacterial overgrowth.
-
-An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
-
-<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 2513 (pill esophagitis) and p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
-
 ## Oral versus nonoral intake and feeding tubes in advanced dementia
 
 Deciding between oral feeding and enteral nutrition cannot rely solely on swallowing mechanics or instrumental findings. Clinicians must weigh **autonomy**, dignity, self-respect, and QOL, placing the competent patient's wishes before the family's. Because nonoral feeding carries major harms in frail older adults, behavioral, dietary, and environmental strategies are often preferred.
@@ -346,11 +332,13 @@ There is **no evidence** that feeding tubes prolong survival in dementia with dy
 
 ### AGS Choosing Wisely and feeding tubes in advanced dementia: not from Hazzard
 
-The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https://doi.org/10.1111/jgs.12226) advises oral assisted feeding over tubes in advanced dementia. Its guidance states: "Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding." Food remains the preferred nutrient.
+The [American Geriatrics Society (AGS) Choosing Wisely Recommendation 1](https://doi.org/10.1111/jgs.12226) advises oral assisted feeding over tubes in advanced dementia<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Its guidance states: "Don't recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding." Food remains the preferred nutrient.
 
 Observational studies show **careful hand feeding** matches tube feeding for survival, aspiration pneumonia, functional status, and comfort. Conversely, percutaneous tubes are associated with agitation, more physical and chemical restraints, and worsening pressure ulcers.
 
-The American Geriatrics Society advises against feeding tubes in advanced dementia and offers feeding by hand instead<span class="study-source-link"> ([position statement, 2014](https://pubmed.ncbi.nlm.nih.gov/25039796/))</span>. Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+Surrogates may accept or decline tube feeding according to advance directives without institutional pressure. Hand feeding prioritizes **patient comfort** rather than a strict caloric target.
+
+### Appetite stimulants and supplements
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 
@@ -361,6 +349,27 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 <p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; p. 444; Ch. 30 (pp. 430–431); <a href="https://pubmed.ncbi.nlm.nih.gov/25039796/">AGS Position Statement</a> (2014).</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-caa086c8705cdeb3606c5536,mcq-0763892c4fe5cc16609cece1">Asked 2x · 2025, 2020</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Prevention, oral hygiene, and aspiration pneumonia
+
+Minimizing dysphagia-provoking medications is central to prevention. Review every drug to identify which tablets can be crushed, mixed with food, or given as liquids. Never crush or split **modified-release tablets** such as 23 mg donepezil.
+
+**Poor oral hygiene** is an established risk factor for pneumonia. Colonized saliva can be aspirated even with a pureed diet or feeding tube. Thus, aspiration pneumonia risk persists without oral intake. Encourage multi-daily oral care, periodic dental exams, saliva substitutes for xerostomia, and alcohol-free rinses.
+
+### Oral care trials and medication-associated microaspiration
+
+Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia. Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
+
+A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
+
+Medication choice alters microaspiration risk, which rises with male sex, dementia, COPD, **antipsychotics**, and proton pump inhibitors (PPIs). Avoid sedatives and antipsychotics, and restrict PPIs to clear indications because gastric achlorhydria promotes bacterial overgrowth.
+
+An angiotensin-converting enzyme (ACE) inhibitor may reduce risk in hypertension or heart failure. It stimulates cough through bradykinin and substance P. Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed resistance. Short-course prophylaxis helps only comatose intubated patients.
+
+<p class="section-sources">Sources: <a href="?chapter=31#p451">Hazzard p. 451</a>; Ch. 59 (p. 912); Ch. 105 (pp. 1680, 1690–1691); Harrison 22e, p. 1030 (prophylaxis in comatose patients); Juthani-Mehta et al. (2015); Cao et al., Cochrane (2022).</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-1fc7887b9f88109afaaaf18b">Asked 2x · 2025, 2020</a></p>
+
 ## Book quirks
 
 - On p. 442, the text prints "upper UES opening" as a redundant typo for upper esophageal sphincter (UES) opening.
@@ -370,17 +379,39 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
+| Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
+| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
+| Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
+| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+
+### Types
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, pp. 3627–3628</span> · <span class="exam-chip">2025, 2023</span> |
-| Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
-| Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
+
+### Signs
+
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
 | Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
-| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
-| Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
-| Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
+
+### Prevention
 
 <p class="section-sources">Sources: <a href="?chapter=31#p437">Hazzard pp. 437–451</a>; <a href="?chapter=27#p376">Ch. 27 p. 376</a>; <a href="?chapter=55#p831">Ch. 55 p. 831</a>; NICE NG128 2022 (stroke swallowing assessment); 2020 subspecialty exam, question 42, and Israel Ministry of Health aspiration-prevention letter (advanced dementia); Harrison 22e, pp. 2508, 3626–3628 (achalasia, myasthenia gravis)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f065ded45c3214b7bc02b061,mcq-f2448541fe026f7c28b9ebe5,mcq-4c3fda6b97055d09bfccf60c,mcq-caa086c8705cdeb3606c5536,mcq-5ca3f594502cdce2347b4070,mcq-1fc7887b9f88109afaaaf18b,mcq-0763892c4fe5cc16609cece1,mcq-bcae0dab35a2e9279066d221">Asked 8x · 2026, 2025, 2023, 2020</a></p>

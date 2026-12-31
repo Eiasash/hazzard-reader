@@ -6,13 +6,15 @@ Age-related vision loss climbs sharply after age 75 and compromises reading, mob
 
 Distinguishing expected optical and neural aging from treatable eye disease, evaluating real-world task performance alongside acuity and contrast, and pairing task-specific aids with guided rehabilitation and environmental adaptations preserve independence from community living through palliative care.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Epidemiology and functional impact
 
-### Prevalence with aging
+### Prevalence of visual impairment with aging
 
 Visual impairment rises steeply after **75 years** of age, and its prevalence is projected to keep rising. After age 85, **1 in 4** older adults are visually impaired. Without assistive devices and rehabilitation, they cannot read, drive, recognize faces, or manage daily tasks.
 
-### Functional burden and hospital outcomes
+### Vision loss: functional burden and hospital outcomes
 
 Vision loss ranks **third** among chronic causes of needing help with activities of daily living (ADLs). Only arthritis and heart disease rank higher. Roughly 60% of visually impaired community-dwelling older adults have at least one other impairment:
 - Hearing loss
@@ -87,6 +89,8 @@ Evaluate fall-prone older adults for separate near and distance glasses. Single-
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470–472</a>; Lord et al. 2002 (odds ratio); Haran et al. 2010 (VISIBLE)</p>
 
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
 ## Prevalent age-related causes of visual impairment
 
 ### Four leading ocular causes
@@ -101,9 +105,11 @@ Ocular disease accounts for most chronic vision loss in older adults. Four prima
 
 AMD causes metamorphopsia (wavy distortion of straight lines), relative scotomas, and dense central scotomas. Patients lose acuity, contrast sensitivity, and color vision. Print reading, depth perception, and facial recognition become difficult, often causing social withdrawal.
 
-With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present. In intermediate AMD, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
+With bilateral central scotomas, patients typically adopt an eccentric **preferred retinal locus (PRL)** for fixation, and they may not be aware that a scotoma is present.
 
-**Wet AMD** is treated with intravitreal anti-VEGF injections. The first injections are monthly, three of them with aflibercept. Then aflibercept 2 mg is given every 8 weeks, aflibercept 8 mg every 12 or 16 weeks, and faricimab up to every 16 weeks.
+**In intermediate AMD**, the antioxidant supplement should contain lutein and zeaxanthin instead of beta-carotene, which nearly doubled the risk of lung cancer<span class="study-source-link"> (AREDS2 report 28, 2022)</span>.
+
+**Wet AMD** is treated with intravitreal anti-VEGF injections. The first injections are monthly; with aflibercept, three of them. Then aflibercept 2 mg is given every 8 weeks, aflibercept 8 mg every 12 or 16 weeks, and faricimab up to every 16 weeks.
 
 **Dry AMD with geographic atrophy:** intravitreal pegcetacoplan slows the growth of the lesion, but does not improve visual function.
 
@@ -140,6 +146,8 @@ Undetected visual deficits often make patients fail visual cognitive or motor te
 
 <p class="section-sources">Sources: <a href="?chapter=33#p470">Hazzard p. 470</a>, <a href="?chapter=33#p473">473–474</a>; AREDS2 report 28 (2022); TENAYA and LUCERNE, 2022; PULSAR, 2024; OAKS and DERBY, 2023</p>
 
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Geriatrician's role, referral criteria, and assessments
 
 ### Geriatrician role and referral criteria
@@ -172,7 +180,7 @@ In Israel, send every older adult for an eye examination every other year, to de
 
 A pre-visit telephone interview clarifies task-specific goals before the appointment. Ask about medical self-care, such as loading an insulin syringe, checking blood glucose, or changing an ostomy bag. During clinic visits, apply five core accommodations:
 - Always face, make eye contact, and speak directly to the older adult.
-- Offer your arm for sighted guide. In narrow spaces, ask the patient to step behind you while holding your arm.
+- Offer your arm for sighted guide (<a href="?chapter=33s&amp;focus=full#ch33s-human-guide">Human Guide</a>).
 - State your name upon entering and announce when leaving the room.
 - Never leave the person standing alone without a wall or furniture nearby for tactile balance.
 - Replace pointing with concrete spatial cues ("the red chair against the white wall to your right").
@@ -203,9 +211,11 @@ Specialists also teach nonvisual strategies whenever vision becomes unsafe or in
 
 <p class="section-sources">Sources: <a href="?chapter=33#p474">Hazzard p. 474–478</a>; Israel State Comptroller 2026 (care at home)</p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Vision rehabilitation, low-vision devices, and reading training
 
-### Learning principles, safety, and ergonomics
+### Low-vision training: learning principles, safety, and ergonomics
 
 Rehabilitation applies **andragogy** (adult learning principles), and successful device use depends on instructional intensity. Specialized therapy achieves better functional gains than optical prescription alone. Clinicians should loan devices for a home trial before finalizing prescriptions.
 
@@ -237,36 +247,22 @@ The six main categories of low-vision aids match optical properties to daily tas
 
 ### Three-step training sequence and reading outcomes
 
-Rehabilitation training follows a clear progression from basic control to daily function. Instruction advances through three sequential stages:
+Rehabilitation training follows a clear progression from basic control to daily function. Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals. Instruction advances through three sequential stages:
 - **Unaided visual skills:** fixation, scanning, tracking, and PRL development in maculopathy
-- **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing
-- **Daily task integration:** applying skills to individualized daily activities
-
-**Timeline — three-step low-vision rehabilitation sequence (p. 481)**
-
-```flow
-Do a low-vision examination, watch how the patient manages in daily life, and ask for the patient's goals -> Stage 1: train the vision without aids: fixing, scanning, tracking and using the PRL
-Lend a device for a trial at home. This is stage 2: train the focal distance, eye-head coordination and eccentric viewing -> Stage 3: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
-```
+- **Device-assisted skills:** maintaining focal distance, coordinating eye-head movements, and eccentric viewing. Lend a device for a trial at home
+- **Daily task integration:** applying skills to individualized daily activities: use vision, devices, light and other senses together in daily tasks, with the help of the caregiver
 
 Reading is the primary goal of older-adult vision rehabilitation. In a Swedish cohort, **71%** of older adults could read the newspaper after rehabilitation. At 3 years, 48% still read the newspaper. Meanwhile, fluent readers (≥70 words/minute) rose from 41% to 48%.
-
-```chart
-type: bar
-title: Reading outcomes after low-vision rehabilitation in Swedish older adults (%)
-Able to read newspaper right after rehabilitation | 71% | p. 482
-Able to read newspaper at 3-year follow-up | 48% | p. 482
-Fluent readers (≥70 words/min) after rehabilitation | 41% | p. 482
-Fluent readers (≥70 words/min) at 3-year follow-up | 48% | p. 482
-```
 
 In another study of macular loss, a PRL below the scotoma went with faster reading. Macular atrophy size is the main limiting factor. Reading speed also depends on visual span and acuity or contrast reserves. Word accuracy and comprehension can remain near normal.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p478">Hazzard p. 478–482</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
 ## Accessible environments and room orientation
 
-### Matching adjustments, lighting, and shadows
+### Home adjustments, lighting, and shadows for low vision
 
 Environmental adjustments should match the underlying visual deficit. For **central vision loss**, enlarge targets, move closer, or magnify. For peripheral field loss with intact acuity, minify (reverse telescope), step back, or use field-enhancement mirrors.
 
@@ -341,7 +337,7 @@ Consistent communication builds trust and prevents startle at the bedside. Use f
 - Explain procedures before touching the patient, and announce when leaving the room.
 - Describe room layouts using compass directions from the bed, and orient meals using clock coordinates.
 
-For the **Human Guide** technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
+<span id="ch33s-human-guide"></span>For the **Human Guide** (sighted guide) technique, ask the patient's preferred side first. Touch their arm so they grasp your elbow, and walk one step ahead at their pace. In narrow spaces, ask the patient to step behind you while holding your arm. Encourage talking clocks, audiobooks, and enlarged high-contrast crafts or games.
 
 <p class="section-sources">Sources: <a href="?chapter=33#p479">Hazzard p. 479</a>, <a href="?chapter=33#p484">484–487</a></p>
 
@@ -353,15 +349,32 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
-| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
-| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
-| Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
-| Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
-| Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
 | How common visual loss is | After age 85, about 1 in 4 older people are visually impaired.<br>In nursing homes, as many as half of residents. In one study only 25% of eligible residents were referred. | <span class="study-source-link"><a href="?chapter=33#p476">p. 476</a>, <a href="?chapter=33#p477">p. 477</a>, <a href="?chapter=33#p469">p. 469</a></span> |
+| Normal aging or eye disease | A clear drop in corrected high-contrast visual acuity is disease.<br>Slow focusing, confusing dark colors and slow dark adaptation are normal. | <span class="study-source-link"><a href="?chapter=33#p470">p. 470</a>, <a href="?chapter=33#p471">p. 471</a></span> · <span class="exam-chip">2020</span> |
+| Light an older adult needs | 2 to 3 times more than a younger adult. | <span class="study-source-link"><a href="?chapter=33#p471">p. 471</a></span> |
+| Glasses and falls | Multifocal wearers are twice as likely to fall.<br>Separate distance glasses cut falls by 40% in outdoor walkers. Those who seldom go out fell more outdoors. | <span class="study-source-link"><a href="?chapter=33#p472">p. 472</a>, <a href="?chapter=43#p639">Ch. 43, p. 639</a></span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Visual disorders after stroke | Found in 20% to 40%. Test the visual fields by perimetry. | <span class="study-source-link"><a href="?chapter=33#p474">p. 474</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Who to refer for rehabilitation | Acuity below 6/15 (20/50) in the better eye: the patient is likely to benefit from rehabilitation.<br>Refer also for field loss, low contrast or glare that limits function. | <span class="study-source-link"><a href="?chapter=33#p475">p. 475</a></span> |
+| Acuity for newspaper print | About 6/12 (20/40) or better, with spectacles and magnification. | <span class="study-source-link"><a href="?chapter=33#p477">p. 477</a></span> |
+
+### Treatment
+
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=33#p469">Hazzard pp. 469–485</a>; Lord et al. 2002; Haran et al. 2010</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1d465c64af524a488a79aac">Asked 1x · 2020</a></p>
@@ -512,7 +525,7 @@ For the **Human Guide** technique, ask the patient's preferred side first. Touch
 
 ## Israeli context
 
-**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**. התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
+**תעודת עיוור / לקוי ראייה בישראל (משרד הרווחה והביטחון החברתי, הוראה 6.3 בתע"ס).** זכאות לתעודה בישראל מבוססת על **העין הבריאה יותר לאחר תיקון אופטי מיטבי (משקפיים או עדשות)** ומתקיימת בהתקיים **לפחות אחד** משלושה תנאים:<br><br>(1) **היעדר ראייה מוחלט**;<br><br>(2) **חדות ראייה מירבית של `3/60` מטר** (`20/400`) או גרוע מכך; או<br><br>(3) **צמצום שדה הראייה כך שזווית הראייה המירבית אינה עולה על `20°`**.<br><br>התעודה מקנה גישה לשירותי שיקום ראייה (מורי שיקום, הדרכת ניידות ואביזרים), דמי ליווי והטבות סוציאליות.
 
 במסגרת נוהל עבודה משותף בין שירות קש"ת (לשעבר השירות לעיוור) למוסד לביטוח לאומי (חוזר פברואר 2015), קיימת **הכרה הדדית בבדיקות הראייה** (לרבות הכרה אוטומטית במי שנקבעו לו 90% נכות ומעלה בראייה בביטוח לאומי, או העברת חוות דעת רופא האמון לביטוח הלאומי), ולקשישים מרותקי בית ניתן במקרים חריגים לקבוע זכאות על סמך מסמכים רפואיים בלבד [כל-זכות — תעודת עיוור / לקוי ראייה](https://www.kolzchut.org.il/he/%D7%AA%D7%A2%D7%95%D7%93%D7%AA_%D7%A2%D7%99%D7%95%D7%95%D7%A8_/_%D7%9C%D7%A7%D7%95%D7%99_%D7%A8%D7%90%D7%99%D7%99%D7%94).
 

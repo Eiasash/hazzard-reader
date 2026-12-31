@@ -4,6 +4,8 @@
 
 Mobility—moving one's own body through space—is a cornerstone of independence in older adults and an integrative vital sign of physiologic reserve, future disability, hospitalization, and survival. Effective care combines standardized functional testing, biomechanical gait observation, organ-system differential diagnosis, and tailored rehabilitation with environmental and caregiver interventions while avoiding unnecessary bed rest.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Definitions, disablement framework, and mobility levels
 
 Mobility relies on force production and feedback control across a biomechanical hierarchy. Tasks advance sequentially from basic bed skills to demanding community activities:
@@ -38,7 +40,115 @@ In nonambulatory patients, bed mobility, self-transfer skills, and wheelchair us
 
 <p class="section-sources">Sources: <a href="?chapter=50#p741">Hazzard p. 741–742</a>.</p>
 
-## Classification tools, performance cutoffs, and psychological scales
+## How common impaired mobility is
+
+### Prevalence and trends
+
+Dependence in indoor mobility rises sharply with age, from 5% at ages 65–74 to 30% at age ≥85. Overall mobility disability at age ≥65 is higher in women (30%) than in men (23%) and increases with depression.
+
+Among community adults aged ≥65, roughly 5% need transfer help and 7.5% need indoor mobility help. In contrast, about 80% of institutionalized adults aged >65 have indoor mobility dependence. Higher-level limits, like walking 400–800 m or climbing stairs, also rise with age and affect women more often.
+
+```chart
+type: bar
+title: Indoor mobility dependence by age and care setting (%)
+Adults aged 65-74 | 5% | p. 745
+Community-dwelling adults aged ≥65 (approximately) | 7.5% | p. 745
+Adults aged ≥85 | 30% | p. 745
+Institutionalized adults aged >65 (approximately) | 80% | p. 746
+```
+
+Over the past decade, basic mobility disability declined in adults aged >85. Arthritis and heart disease becoming less disabling may explain this drop. Rates stayed stable at ages 65–84, possibly because rising obesity and sedentary living offset the gains.
+
+<p class="section-sources">Sources: <a href="?chapter=50#p745">Hazzard p. 745–746</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21205966/">Studenski et al. <em>JAMA</em> 2011</a>.</p>
+
+## Normal walking, what age changes, why mobility fails
+
+### Biomechanical gait cycle
+
+Normal walking alternates between **stance** (heel strike, mid-stance, toe off) and swing phases. Double support occurs when one leg hits heel strike as the other reaches toe off. Single support occurs in between. Normal gait initiates at the ankle through forefoot plantar-flexion push-off, not at the hip.
+
+### Spatial gait metrics and aging shifts
+
+Footprint geometry defines three spatial gait metrics. Step length is the forward distance between consecutive opposite-foot contacts, roughly 0.5 m or two shoe-lengths. This spacing leaves about 1 foot length between footprints.
+
+Stride length spans successive contacts of the same foot, equaling twice step length when symmetric. Step width is the lateral distance between the innermost footprint borders, roughly 1 foot width.
+
+Older adults walk slower with shorter steps and **longer double-support time** than young adults. This pattern trades energy efficiency for stability. Characteristic postural and joint shifts include:
+
+- Greater thoracic kyphosis and posterior pelvic tilt
+- Decreased hip extension and greater external foot rotation (not internal)
+- Reduced ankle push-off power, compensated by greater hip flexion (not knee motion)
+
+Gait regularity also carries diagnostic weight. A regularly irregular pattern reflects an asymmetric limp. An **irregularly irregular pattern** (gait variability) lacks consistent rhythm and predicts falls and mobility disability.
+
+### Biomedical subsystems and mobility reserve
+
+Physiologic mobility requires neurologic balance control, cardiopulmonary and muscular force production, and skeletal support. Ferrucci's model divides these into six subsystems:
+
+- Central nervous system
+- Perceptual system
+- Peripheral nervous system
+- Muscles
+- Bones and joints
+- Energy production
+
+Clinically, these subsystems map onto a sequence of **sensory input, central processing and effector** action. Impairment at any stage can disrupt safe walking.
+
+1. **Sensory inputs:** vision, vestibular function, and peripheral sensation.
+2. **Central processing:** attention, rapid sensorimotor integration, coordinated segmental timing, and postural reflexes.
+3. **Effector factors:** muscle strength and power, endurance, pain, reaction speed, and flexibility.
+
+An emerging contributor is **small-vessel cerebrovascular disease** without overt stroke. Magnetic resonance imaging (MRI) shows white matter hyperintensities and gray matter atrophy. These lesions affect perfusion-vulnerable frontal lobes and basal ganglia. Other possible contributors include subclinical dopaminergic loss (presenting differently from Parkinson disease), anemia, and poorly controlled diabetes.
+
+Mobility can be affected when one system is severely impaired, several moderately, or many mildly. During flat corridor walking, **physiologic reserve** hides subclinical deficits. Stressors like walking on ice at night unmask this stress-induced disability. Clinicians can challenge reserve directly with dual-task testing, obstacle navigation, and gait-variability testing.
+
+### Biopsychosocial fit and gait speed as an integrator
+
+Mobility disability reflects a mismatch between personal capacities and social or environmental demands. Key clinical and sociodemographic risk factors include:
+
+- Advancing age, lower income or education, smoking, alcohol abstention, and inactivity
+- High body mass index (BMI) and high waist circumference
+- Cardiovascular disease, stroke, hypertension, diabetes, and cancer
+- Dyspnea, exertional leg pain, and hip fracture
+
+Personal and environmental obstacles also limit daily walking. Common activity barriers include:
+
+- Arthritis, past injury, fear of falling, and fatigue
+- Lack of an exercise companion, weather, and safety concerns
+
+**Person–environment fit** cuts both ways. Overly challenging environments, such as stairs without a ramp, restrict access. Conversely, unnecessary simplification or excessive social support can cause disuse and muscle loss. For example, an unneeded power lift chair can start muscle loss in a person with intact leg strength.
+
+Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk of more than 360 m. The normal cadence is a little more than two steps a second, over 120 a minute. A step is about 0.5 m long. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
+
+**Gait speed, 6-minute walk distance, and functional METs**
+
+| Gait speed | 6-minute distance | Energy cost and functional level |
+| --- | --- | --- |
+| `0.67 m/s` | 240 m | `<2 METs`: self-care |
+| `0.89 m/s` | 320 m | `2.5 METs`: household activities |
+| `1.0 m/s` | 360 m | `2.7 METs`: usual normal threshold |
+| `1.1 m/s` | 400 m | `3.0 METs`: carrying groceries and light yard work |
+| `1.3 m/s` | 480 m | `3.5 METs`: climbing several flights of stairs |
+
+**How to read gait speed and functional MET tiers**
+
+- **Self-care to household:** **0.67 m/s** (240 m in 6 min, <2 METs) covers self-care; **0.89 m/s** (320 m, 2.5 METs) covers household chores.
+- **Normal & community threshold:** **1.0 m/s** (360 m, 2.7 METs) is the normal benchmark; **1.1 m/s** (400 m, 3.0 METs) supports groceries/light yard work; **1.3 m/s** (480 m, 3.5 METs) supports multiple flights of stairs.
+
+An energy-based seven-level scale spans from vigorous function to total transfer dependence.
+
+- **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs).
+- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1 or more miles (`3.5–4 METs`).
+- **Level 3:** physical activity at a usual pace for at least 15 min like walking 1/2 mile (`2.5–3.5 METs`, limited duration of activity).
+- **Level 4** covers walking 1 block, often with a cane (`2.0–2.5 METs`).
+- **Level 5:** physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker (`< 2 METs`).
+- Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
+
+<p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Mobility tests and scales, with their cutoffs
 
 Mobility can be assessed by self-report, professional observation or performance tests. Self-report is the easiest in large groups. Performance tests give finer, continuous scores. Performance-based tests measure **clinic capability** rather than actual daily home mobility.
 
@@ -113,13 +223,15 @@ The Timed Up and Go measures mobility. To assess basic activities of daily livin
 
 ### Bedside focused mobility assessment
 
-A rapid bedside screen uses three validated tests, each taking under 2 minutes. Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
+Equipment includes a stopwatch, a wheelless chair, and an 8-m corridor. Patients wear regular footwear, glasses, and their usual assistive devices.
 
 Use caution in orthostatic hypotension, and avoid testing in three situations:
 
 - Walking is unsafe
 - A prescribed assistive device is absent
 - Acute coronary syndrome is suspected
+
+A rapid bedside screen uses three validated tests, each taking under 2 minutes.
 
 1. **30-second Chair Stand Test:** Cross arms over the chest without armrests and count full stands in 30 s.
    - A low count means a risk of falls: fewer than 12 stands in men and 11 in women at 65–69, 11 and 10 at 75–79, and 8 in both at 85–89.
@@ -149,7 +261,7 @@ Fear of falling, poor attention, low confidence, and activity avoidance independ
 
 To score concern about falling, use the Falls Efficacy Scale–International (FES-I), or its 7-item short form, preferably in hospital and long-term care<span class="study-source-link"> (World Falls Guidelines, 2022)</span>. 
 
-**What the points mean**<span class="study-source-link"> (Delbaere et al., 2010)</span>
+**Falls Efficacy Scale–International (FES-I): What the points mean**<span class="study-source-link"> (Delbaere et al., 2010)</span>
 
 | Concern | Short form (7 to 28) | Long form (16 to 64) |
 |---|---|---|
@@ -160,147 +272,7 @@ To score concern about falling, use the Falls Efficacy Scale–International (FE
 <p class="section-sources">Sources: <a href="?chapter=50#p742">Hazzard p. 742–745</a>, <a href="?chapter=50#p750">750</a>; <a href="?chapter=49#p735">Ch 49 p. 735–736</a>; Perera et al. <em>JAGS</em> 2006; bedside screen: James, Schwartz and Orkaby, <em>N Engl J Med</em> 2021 (mobility-assessment video); mGES: Newell et al. <em>Phys Ther</em> 2012; FIM scoring: IRF-PAI training manual, 2012.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-04264ad2870fe33fb2ff62e0">Asked 1x · 2023</a></p>
 
-## Epidemiology, prognosis, and consequences of immobility
-
-### Prevalence and trends
-
-Dependence in indoor mobility rises sharply with age, from 5% at ages 65–74 to 30% at age ≥85. Overall mobility disability at age ≥65 is higher in women (30%) than in men (23%) and increases with depression.
-
-Among community adults aged ≥65, roughly 5% need transfer help and 7.5% need indoor mobility help. In contrast, about 80% of institutionalized adults aged >65 have indoor mobility dependence. Higher-level limits, like walking 400–800 m or climbing stairs, also rise with age and affect women more often.
-
-```chart
-type: bar
-title: Indoor mobility dependence by age and care setting (%)
-Adults aged 65-74 | 5% | p. 745
-Community-dwelling adults aged ≥65 (approximately) | 7.5% | p. 745
-Adults aged ≥85 | 30% | p. 745
-Institutionalized adults aged >65 (approximately) | 80% | p. 746
-```
-
-Over the past decade, basic mobility disability declined in adults aged >85. Arthritis and heart disease becoming less disabling may explain this drop. Rates stayed stable at ages 65–84, possibly because rising obesity and sedentary living offset the gains.
-
-### Prognosis and gait speed
-
-Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed under 1.0 m/s increases mortality risk.
-
-A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
-
-Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="?chapter=50#p746">p. 746</a>]
-
-**Studenski and colleagues (JAMA, external).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
-
-Poor performance in nondisabled adults older than 70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
-
-- Dementia
-- Pressure ulcer
-- Fracture
-- Pneumonia
-- Dehydration
-
-Slow or abnormal gait has been found to precede cognitive decline and dementia, especially **vascular dementia**. Mobility, cognitive, and mood impairments co-occur more often than by chance.
-
-### Consequences of severe immobility
-
-Enforced bed rest accelerates multisystem decline, and **muscle strength can drop 1% to 5% per day**. Major sequelae include:
-
-- Lower plasma volume and orthostatic hypotension
-- Accelerated bone loss and weakness
-- Reduced pulmonary ventilation
-- Constipation or fecal impaction
-
-Pressure ulcers begin within hours of unrelieved pressure. Combined with acute illness, even brief bed rest markedly raises death, disability, and institutionalization.
-
-<p class="section-sources">Sources: <a href="?chapter=50#p745">Hazzard p. 745–746</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/21205966/">Studenski et al. <em>JAMA</em> 2011</a>.</p>
-
-## Pathophysiology: biomechanical, biomedical, and biopsychosocial perspectives
-
-### Biomechanical gait cycle
-
-Normal walking alternates between **stance** (heel strike, mid-stance, toe off) and swing phases. Double support occurs when one leg hits heel strike as the other reaches toe off. Single support occurs in between. Normal gait initiates at the ankle through forefoot plantar-flexion push-off, not at the hip.
-
-### Spatial gait metrics and aging shifts
-
-Footprint geometry defines three spatial gait metrics. Step length is the forward distance between consecutive opposite-foot contacts, roughly 0.5 m or two shoe-lengths. This spacing leaves about 1 foot length between footprints.
-
-Stride length spans successive contacts of the same foot, equaling twice step length when symmetric. Step width is the lateral distance between the innermost footprint borders, roughly 1 foot width.
-
-Older adults walk slower with shorter steps and **longer double-support time** than young adults. This pattern trades energy efficiency for stability. Characteristic postural and joint shifts include:
-
-- Greater thoracic kyphosis and posterior pelvic tilt
-- Decreased hip extension and greater external foot rotation (not internal)
-- Reduced ankle push-off power, compensated by greater hip flexion (not knee motion)
-
-Gait regularity also carries diagnostic weight. A regularly irregular pattern reflects an asymmetric limp. An **irregularly irregular pattern** (gait variability) lacks consistent rhythm and predicts falls and mobility disability.
-
-### Biomedical subsystems and mobility reserve
-
-Physiologic mobility requires neurologic balance control, cardiopulmonary and muscular force production, and skeletal support. Ferrucci's model divides these into six subsystems:
-
-- Central nervous system
-- Perceptual system
-- Peripheral nervous system
-- Muscles
-- Bones and joints
-- Energy production
-
-Clinically, these subsystems map onto a sequence of **sensory input, central processing and effector** action. Impairment at any stage can disrupt safe walking.
-
-1. **Sensory inputs:** vision, vestibular function, and peripheral sensation.
-2. **Central processing:** attention, rapid sensorimotor integration, coordinated segmental timing, and postural reflexes.
-3. **Effector factors:** muscle strength and power, endurance, pain, reaction speed, and flexibility.
-
-An emerging contributor is **small-vessel cerebrovascular disease** without overt stroke. Magnetic resonance imaging (MRI) shows white matter hyperintensities and gray matter atrophy. These lesions affect perfusion-vulnerable frontal lobes and basal ganglia. Other possible contributors include subclinical dopaminergic loss (presenting differently from Parkinson disease), anemia, and poorly controlled diabetes.
-
-Mobility can be affected when one system is severely impaired, several moderately, or many mildly. During flat corridor walking, **physiologic reserve** hides subclinical deficits. Stressors like walking on ice at night unmask this stress-induced disability. Clinicians can challenge reserve directly with dual-task testing, obstacle navigation, and gait-variability testing.
-
-### Biopsychosocial fit and gait speed as an integrator
-
-Mobility disability reflects a mismatch between personal capacities and social or environmental demands. Key clinical and sociodemographic risk factors include:
-
-- Advancing age, lower income or education, smoking, alcohol abstention, and inactivity
-- High body mass index (BMI) and high waist circumference
-- Cardiovascular disease, stroke, hypertension, diabetes, and cancer
-- Dyspnea, exertional leg pain, and hip fracture
-
-Personal and environmental obstacles also limit daily walking. Common activity barriers include:
-
-- Arthritis, past injury, fear of falling, and fatigue
-- Lack of an exercise companion, weather, and safety concerns
-
-**Person–environment fit** cuts both ways. Overly challenging environments, such as stairs without a ramp, restrict access. Conversely, unnecessary simplification or excessive social support can cause disuse and muscle loss. For example, an unneeded power lift chair can start muscle loss in a person with intact leg strength.
-
-Normal usual gait speed is **`≥1.0 m/s`**, matching a 4-m walk under 4 s. This equals a 6-min walk of more than 360 m. The normal cadence is a little more than two steps a second, over 120 a minute. A step is about 0.5 m long. One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self-care.
-
-**Gait speed, 6-minute walk distance, and functional METs**
-
-| Gait speed | 6-minute distance | Energy cost and functional level |
-| --- | --- | --- |
-| `0.67 m/s` | 240 m | `<2 METs`: self-care |
-| `0.89 m/s` | 320 m | `2.5 METs`: household activities |
-| `1.0 m/s` | 360 m | `2.7 METs`: usual normal threshold |
-| `1.1 m/s` | 400 m | `3.0 METs`: carrying groceries and light yard work |
-| `1.3 m/s` | 480 m | `3.5 METs`: climbing several flights of stairs |
-
-**How to read gait speed and functional MET tiers**
-
-- **Self-care to household:** **0.67 m/s** (240 m in 6 min, <2 METs) covers self-care; **0.89 m/s** (320 m, 2.5 METs) covers household chores.
-- **Normal & community threshold:** **1.0 m/s** (360 m, 2.7 METs) is the normal benchmark; **1.1 m/s** (400 m, 3.0 METs) supports groceries/light yard work; **1.3 m/s** (480 m, 3.5 METs) supports multiple flights of stairs.
-
-```chart
-type: bar
-title: Usual gait speed across functional activity levels (m/s)
-Self-care (<2 METs) | 0.67 | p. 750
-Household (2.5 METs) | 0.89 | p. 750
-Normal cutoff (2.7 METs) | 1.0 | p. 750
-Groceries/yard (3.0 METs) | 1.1 | p. 750
-Stairs (3.5 METs) | 1.3 | p. 750
-```
-
-An energy-based seven-level scale spans from vigorous function to total transfer dependence. **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs). Level 4 covers walking 1 block, often with a cane (`2.0–2.5 METs`). Level 6 is indoor wheelchair use with independent transfers (`1.5 METs`), while Level 7 needs transfer help (`1 MET`).
-
-<p class="section-sources">Sources: <a href="?chapter=50#p747">Hazzard p. 747–750</a>.</p>
-
-## Clinical evaluation and differential diagnosis
+## Examination of gait, and causes of impaired mobility
 
 ### Triage strategy and level-matched clinical scales
 
@@ -316,7 +288,7 @@ Start every encounter by sorting the patient into **nonambulatory, ambulatory, o
 ```flow
 Sort the patient: nonambulatory, ambulatory or vigorous -> If nonambulatory, screen standing and assisted walking. If ambulatory, look for a walking aid, a speed below 1.0 m/s, a step shorter than 2 foot lengths, or asymmetry
 Is the gait normal?
-yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then offer exercise for well elders, or look for the cause of a recent decline
+yes: Challenge the reserve with a 30-second one-leg stand, a tandem walk, or more than 450 to 500 m in 6 minutes. Then, if unable, offer exercise for well elders, or look for the cause of a recent decline
 no: Look for barriers to improvement: severe dementia, an irreversible loss, a long course, or other goals. With severe barriers, compensate with caregiver training, equipment and home adaptation. Without severe barriers, screen the organ systems and start rehabilitation
 ```
 
@@ -368,7 +340,7 @@ Match specific gait abnormalities to plausible causes before prescribing an orth
 
 Sensory evaluation covers vision, vestibular organs, and peripheral nerves. Check Snellen acuity for presbyopia or cataracts, and use confrontation for glaucoma or stroke field loss. Improve lighting and contrast, switch miotic drops, use prisms for field loss, and **avoid multifocal lenses while walking**.
 
-Treat benign paroxysmal positional vertigo (BPPV) with **Epley** canalith repositioning plus vestibular rehabilitation. Treat semicircular canal disease, such as Ménière disease, with medications and vestibular rehabilitation. Test peripheral neuropathy with monofilament and vibration in diabetes or peripheral vascular disease (PVD). Manage neuropathic sensory loss with haptic enhancement and proper footwear.
+Test peripheral neuropathy with monofilament and vibration in diabetes or peripheral vascular disease (PVD). Manage neuropathic sensory loss with haptic enhancement and proper footwear.
 
 ### Central, effector, and psychosocial evaluation
 
@@ -379,6 +351,8 @@ Effector evaluation tests muscle strength via manual testing, chair rise, and sq
 Screen for depression, fear, low self-efficacy, apathy, and social or financial barriers. Assess home hazards directly through a **home visit**. The Life-Space Mobility Questionnaire quantifies movement frequency from the bedroom to the neighborhood and beyond. Wearables and smartphones also track real-world activity and gait metrics.
 
 <p class="section-sources">Sources: <a href="?chapter=50#p751">Hazzard p. 751–755</a>.</p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Management and care of the immobile patient
 
@@ -392,17 +366,13 @@ In sedentary adults with physical limitations, a structured moderate-intensity a
 
 Minimal, non-weight-bearing light touch (**haptic feedback**) on a cane, wall, or table markedly reduces sway with eyes closed. This helps patients with sensory or vestibular loss. Split-belt treadmill training may improve post-stroke step symmetry. Body-weight-supported treadmill training offers benefits comparable to robust conventional physical therapy.
 
-Most drug treatments for mobility work best together with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone.
+Most drug treatments for mobility work best together with rehabilitation. In Parkinson disease, dopaminergic drugs speed slow gait while **balance stays impaired**. Fall-injury risk can rise unless balance rehabilitation accompanies medication.
 
-### Psychosocial, environmental, and Israeli health-system care
+Treat benign paroxysmal positional vertigo (BPPV) with **Epley** canalith repositioning plus vestibular rehabilitation. In BPPV, canalith repositioning plus balance rehabilitation outperforms repositioning alone. Treat semicircular canal disease, such as Ménière disease, with medications and vestibular rehabilitation.
+
+### Psychosocial and environmental care
 
 Treat depression and foster group support to reduce avoidance. Balance, strength, Tai chi, or dance exercise may lower fear of falling without raising fall risk. Adapt homes with ramps, railings, bathroom modifications, proper lighting, and stable furniture.
-
-Under **Israeli National Health Insurance** (MoH Circular 4/2009), geriatric rehabilitation covers post-hospital deconditioning (section 5.1.4). Inpatient rehabilitation is mandated for post-stroke or neurologic FIM `<75` or Barthel `<16` on a 0–20 scale (section 7.6).
-
-Minimum inpatient stays are `≥14` days for orthopedic and `≥25` days for neurologic rehabilitation (section 9.2). A shorter stay needs a written reason in the record and in the discharge letter.
-
-A patient referred to rehabilitation in the community needs an assessment there within 2 business days of discharge and a tailored rehabilitation plan and setting within 5 business days of the referral.
 
 ### Care for the immobile person
 
@@ -410,7 +380,40 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 **Absolute bed rest is almost never indicated.** Scooting, sitting, and standing preserve physiology when walking is impossible. Early mobilization is feasible even in the intensive care unit (ICU) and is associated with less ICU delirium. A possible humanitarian exception is the actively dying patient, when mobilization would cause suffering without benefit.
 
-<p class="section-sources">Sources: <a href="?chapter=50#p755">Hazzard p. 755–756</a>; Israeli MoH Circular 4/2009 (sections 5.1.4, 7.6, 9.2, 10.3)</p>
+<p class="section-sources">Sources: <a href="?chapter=50#p754">Hazzard p. 754</a>, <a href="?chapter=50#p755">755–756</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Gait speed and survival
+
+Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortality. Mortality risk rises even further with physical inactivity. Even without self-reported limits, gait speed under 1.0 m/s increases mortality risk.
+
+A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
+
+Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="?chapter=50#p746">p. 746</a>]
+
+**Studenski and colleagues (JAMA, external).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
+
+Poor performance in nondisabled adults older than 70 predicts incident activities of daily living (ADLs) and mobility disability. It also predicts nursing home placement and doubles 4-year hospitalization risk, mainly for:
+
+- Dementia
+- Pressure ulcer
+- Fracture
+- Pneumonia
+- Dehydration
+
+Slow or abnormal gait has been found to precede cognitive decline and dementia, especially **vascular dementia**. Mobility, cognitive, and mood impairments co-occur more often than by chance.
+
+## What bed rest does to the body
+
+Enforced bed rest accelerates multisystem decline, and **muscle strength can drop 1% to 5% per day**. Major sequelae include:
+
+- Lower plasma volume and orthostatic hypotension
+- Accelerated bone loss and weakness
+- Reduced pulmonary ventilation
+- Constipation or fecal impaction
+
+Pressure ulcers begin within hours of unrelieved pressure. Combined with acute illness, even brief bed rest markedly raises death, disability, and institutionalization.
 
 ## Book quirks
 
@@ -424,22 +427,37 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Usual gait speed | Under 1.0 m/s predicts disability and death. Over 1.2 is desired.<br>Under 0.6 m/s is slow, under 0.4 very slow.<br>Now under 0.8 m/s marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> |
 | Timed Up and Go (TUG) | **Mobility:** under 10 seconds is normal, under 20 suggests community mobility.<br>At 20 to 30 seconds, assess further. Over 30 seconds suggests a need for help.<br>**Fall risk:** over 15 seconds by the World Falls Guidelines. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> · <span class="exam-chip">2025</span> |
 | Short Physical Performance Battery (SPPB) | A 4-m walk, 5 chair rises and 3 stances, scored 0 to 12.<br>Under 10 means a risk of disability.<br>8 or less is low performance, a mark of severe sarcopenia. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a>, EWGSOP2</span> · <span class="exam-chip">2024</span> |
-| Usual gait speed | Under 1.0 m/s predicts disability and death. Over 1.2 is desired.<br>Under 0.6 m/s is slow, under 0.4 very slow.<br>Now under 0.8 m/s marks a raised fall risk. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a>, World Falls Guidelines, 2022</span> |
-| Three quick bedside tests | A 30-second chair stand, a 4-stage balance test and gait speed over 4 m.<br>Each takes under 2 minutes. | <span class="study-source-link">NEJM mobility assessment, 2021</span> · <span class="exam-chip">2023</span> |
-| Enforced bed rest | Muscle strength can drop 1% to 5% a day. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
-| What a change in gait speed means | A decline of 0.1 m/s in 1 year doubles 5-year mortality.<br>A gain of the same size cuts 8-year mortality by 40%. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
 | Six-minute walk | 300 m or more means walking in the community.<br>A change of 20 m is small, 50 m is substantial. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
 | Time to walk 400 m | Each extra minute goes with a 52% higher rate of mobility disability. | <span class="study-source-link"><a href="?chapter=50#p744">p. 744</a></span> |
+| Three quick bedside tests | A 30-second chair stand, a 4-stage balance test and gait speed over 4 m.<br>Each takes under 2 minutes. | <span class="study-source-link">NEJM mobility assessment, 2021</span> · <span class="exam-chip">2023</span> |
 | Falls Efficacy Scale | Above 80 signals a fall risk. Higher means more fear.<br>On the International version, 28 to 64 is high concern. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
 | Balance confidence and gait efficacy scales | Balance confidence runs from 0 to 100, gait efficacy from 10 to 100.<br>Higher is better on both. | <span class="study-source-link"><a href="?chapter=50#p745">p. 745</a></span> |
 | Barthel Index | It runs from 0 to 100.<br>It covers basic daily activities, not instrumental ones.<br>The smallest change that matters is 9.8 points. | <span class="study-source-link"><a href="?chapter=50#p743">p. 743</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Inpatient rehabilitation in Israel | After a neurological injury: a Functional Independence Measure below 75, or a Barthel below 16.<br>That Barthel is the version scored 0 to 20. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
-| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+| Length of inpatient rehabilitation in Israel | At least 14 days in orthopedic rehabilitation.<br>At least 25 days in neurologic rehabilitation.<br>A shorter stay needs a written reason in the record and in the discharge letter. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
 | Rehabilitation in the community: deadlines | Assessment within 2 working days of discharge.<br>Plan and setting within 5 working days of the referral. | <span class="study-source-link">Ministry of Health Circular 4/2009</span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What a change in gait speed means | A decline of 0.1 m/s in 1 year doubles 5-year mortality.<br>A gain of the same size cuts 8-year mortality by 40%. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
+| Enforced bed rest | Muscle strength can drop 1% to 5% a day. | <span class="study-source-link"><a href="?chapter=50#p746">p. 746</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=50#p743">Hazzard pp. 743–756</a>; Israeli MoH Circular 4/2009</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-0e7c860e8f2e9076d408c9f1,mcq-e04066f84a3a95a8b9aab699,mcq-7025f4162f1dd6a89f317d36,mcq-04264ad2870fe33fb2ff62e0">Asked 4x · 2025, 2024, 2023</a></p>
@@ -450,7 +468,7 @@ Determine care level and setting, and implement a mobilization plan. Train famil
 
 החוזר כולל התוויה מפורשת ל**שיקום עקב ירידה תפקודית (Deconditioning)** בכושר ההליכה ובעצמאות במעברים ובקימה לאחר ריתוק ממושך למיטה, מחלה חריפה או אשפוז (סעיף 5.1.4), לצד שיקום אורתופדי ונוירולוגי.
 
-**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
+**ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה.** במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
 
 נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2). הכלי האחיד עצמו מומלץ, לא חובה.
 

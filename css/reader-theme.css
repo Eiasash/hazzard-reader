@@ -7,7 +7,7 @@
   --wrong-bg: #fbe9e8; --wrong: #992f2d; --on-status: #fff;
   --page-size: 15px; --page-line: 23px; --table-size: 13.5px; --table-line: 19px;
   --column-size: 15px; --column-line: 19px; --chapter-size: 22px; --chapter-line: 28px;
-  --section-size: 21px; --section-line: 28px; --small-size: 19px; --small-line: 25px;
+  --part-size: 24px; --part-line: 30px; --section-size: 21px; --section-line: 28px; --small-size: 19px; --small-line: 25px;
   --heading-gap: 16px; --row-title-size: 17px; --row-title-line: 23px;
   --name-size: 26px; --name-line: 32px; --sub-size: 17px; --sub-line: 23px;
   --field-size: 13px; --field-line: 19px; --table-name: Georgia,"Noto Serif","Noto Serif Hebrew",serif;
@@ -23,14 +23,14 @@
 }
 :root[data-text-size=medium] {  --page-size: 17px; --page-line: 26px; --table-size: 14.5px; --table-line: 20px;
   --column-size: 15.5px; --column-line: 20px; --chapter-size: 23px; --chapter-line: 29px;
-  --section-size: 22.5px; --section-line: 30px; --small-size: 20.5px; --small-line: 27px;
+  --part-size: 25.5px; --part-line: 32px; --section-size: 22.5px; --section-line: 30px; --small-size: 20.5px; --small-line: 27px;
   --row-title-size: 18px; --row-title-line: 24px;
   --name-size: 28px; --name-line: 34px; --sub-size: 18.5px; --sub-line: 25px;
   --field-size: 13.5px; --field-line: 20px;
 }
 :root[data-text-size=large] {  --page-size: 19.5px; --page-line: 29.5px; --table-size: 16px; --table-line: 22px;
   --column-size: 17px; --column-line: 22px; --chapter-size: 24px; --chapter-line: 30px;
-  --section-size: 24.5px; --section-line: 32px; --small-size: 22.5px; --small-line: 29px;
+  --part-size: 27.5px; --part-line: 34px; --section-size: 24.5px; --section-line: 32px; --small-size: 22.5px; --small-line: 29px;
   --row-title-size: 19px; --row-title-line: 25px;
   --name-size: 30px; --name-line: 37px; --sub-size: 20.5px; --sub-line: 27px;
   --field-size: 14.5px; --field-line: 22px;

@@ -149,6 +149,13 @@ body #readerScroll > #reader.page:has(> #copy.reading-copy:not(.drug-index)) {
 #copy.reading-copy:not(.drug-index) :is(h2,h3[data-section-heading]):not(summary *, .sr-only) {
   font-size:var(--section-size);line-height:var(--section-line);margin-block:32px 10px;
 }
+/* One order: the name of a part stands on a full-width ground over its first section, and the same parts divide the Key numbers. */
+#copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before,
+#copy.reading-copy:not(.drug-index) .study-numbers > h3[data-part]:not(summary *, .sr-only) {
+  display:block;margin:32px calc(var(--app-gutter) * -1) 14px;padding:10px var(--app-gutter);
+  background:color-mix(in srgb,var(--blue) 20%,transparent);color:var(--ink);font:700 var(--part-size)/var(--part-line) var(--reading);
+}
+#copy.reading-copy:not(.drug-index) h2[data-part]:not(.sr-only)::before {content:attr(data-part);margin-block:0 18px}
 /* A subtitle that stands right under its section title. */
 #copy.reading-copy:not(.drug-index) > :is(h2,h3[data-section-heading]) + :is(h3:not([data-section-heading]),h4,p.reading-subtitle:not(.reading-table-subject)):not(summary *, .sr-only) {margin-block-start:0}
 #copy.reading-copy:not(.drug-index) p.reading-subtitle:not([hidden],.reading-table-subject) {margin-block:22px 6px;color:var(--title);font:700 var(--sub-size)/var(--sub-line) var(--reading)}

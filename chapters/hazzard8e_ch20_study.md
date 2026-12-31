@@ -6,6 +6,8 @@ Clinical plans for older adults often fail not because the medical regimen is wr
 
 Geriatric social work spans the continuum from community living to end-of-life care: core roles, practice settings, vulnerable populations, and the evaluation of elder mistreatment, cognitive impairment, mental illness, and substance misuse.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Key roles for geriatric social workers
 
 ### Terminology, core skills, and framing the referral
@@ -28,6 +30,8 @@ Social workers serve older adults across medical, residential, and community set
 
 Working frequently with older adults differs from holding specialized gerontological training. Specialized training integrates how disability, cognition, family roles, benefits, and care transitions interact. State the specific clinical question on referral so the team matches the right expertise. Examples include bereavement adjustment, suspected financial exploitation, or home support coordination.
 
+### Missed appointments and informal helpers
+
 Curiosity about social context also replaces unhelpful chart labels. Repeatedly missing post-discharge appointments often reflects concrete barriers:
 
 - Lack of transport
@@ -35,7 +39,7 @@ Curiosity about social context also replaces unhelpful chart labels. Repeatedly 
 - Misunderstanding the visit's purpose
 - Fear of institutional placement
 
-Assess informal helpers such as relatives, neighbors, and friends. Clarify whom the patient trusts, what tasks they perform, and whether help is sustainable. A named next of kin may live far away. Meanwhile, a helpful neighbor cannot provide personal care.
+Assess informal helpers such as relatives, neighbors, and friends. Clarify whom the patient trusts, what tasks they perform, and whether help is sustainable. A named next of kin may live far away.
 
 ### Direct service provision: counseling, therapy, groups, and education
 
@@ -76,18 +80,8 @@ Different linkage roles address distinct levels of complexity. Information-and-r
 3. **Care planning**, anchoring goals in the older adult's own perception of needs and matching resources to those goals.
 4. **Implementation** by linking the patient to arranged services.
 5. **Monitoring** delivery from the patient's perspective, catching failures such as one-way transport, language mismatches, or missed therapy visits.
-6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change.
+6. **Reassessment** (reevaluation) over time as health, functional, or caregiver circumstances change: reevaluate needs, interventions, and community resources, then update the care plan. Does ongoing care reveal changing needs or service gaps [p. 279]?
 7. **Outcome evaluation** to confirm whether the patient's goals were actually achieved.
-
-**Workflow — geriatric social work case management process (p. 279)**
-
-```flow
-Screening (identify need for coordinated services) -> Assessment (problems, eligibility, finances, collateral input) (p. 279)
-Care planning (anchored in the older adult's perceived needs) -> Implementation (link to services) -> Monitoring delivery (p. 279)
-Does ongoing care reveal changing needs or service gaps (p. 279)?
-yes: Reevaluate needs, interventions, and community resources, then update the care plan (p. 279)
-no: Conduct outcome evaluation to confirm whether patient goals were achieved (p. 279)
-```
 
 ### Addressing refusal, mediation, and advocacy
 
@@ -96,6 +90,8 @@ Before treating service refusal as poor insight, explore stigma, prior instituti
 As **mediators**, arbitrators, and advocates, social workers uncover core issues behind family or team disagreements. They turn abstract debates over "independence" into concrete discussions of meals or transport. They facilitate guardianship mediation or advocate at hearings to preserve autonomy. They challenge premature nursing home placement before feasible home care is explored, without promising unsafe outcomes.
 
 <p class="section-sources">Sources: <a href="?chapter=20#p277">Hazzard p. 277–279</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Where they work"></div>
 
 ## Where social workers practice
 
@@ -175,7 +171,7 @@ Hospice and palliative social workers practice across hospitals, nursing homes, 
 | **Home** | Relies on independent function or caregiver support; assess fears like overnight symptom control | Preferred by most patients (**80%** endorse wishing to die at home) |
 | **Assisted living and nursing homes** | **24-hour** nursing access in skilled nursing facilities and some assisted living facilities, without continuous **1:1** bedside support | Residents needing ongoing nursing-home-level support |
 | **General inpatient care** | Inpatient intensive symptom control | Aggressive pain control, uncontrolled nausea or vomiting, or severe dyspnea unsafe outside inpatient care |
-| **Hospice home (residence)** | Similar entry criteria to general inpatient care | Patients very near the end of life |
+| **Hospice home (residence)** | — | Similar entry criteria to general inpatient care. Patients very near the end of life |
 
 Hospice social workers act as liaisons, educators, mediators, advocates, brokers, and counselors. They assess readiness for palliative care. They address psychological, spiritual, financial, and cultural needs. They also help complete advance directives, last wishes, and funeral plans. Care continues after death through **bereavement support**, including individual counseling, support groups, children's grief camps, and memorial ceremonies.
 
@@ -184,6 +180,14 @@ Early involvement matters because family caregivers often face major financial a
 Both current and bereaved caregivers have higher mortality than people who are not caregivers. Relatives who had no chance to say goodbye often have a more difficult grief process, so help families settle relationships in time.
 
 <p class="section-sources">Sources: <a href="?chapter=20#p279">Hazzard p. 279–281</a>; Harrison 22e, pp. 86–87</p>
+
+## Social workers in team-based care models
+
+Gerontologically trained social workers are integral to interprofessional geriatric care. They identify, evaluate, prioritize, and arrange support services. Integrated, value-based models include patient-centered medical homes and population health management. In these models, social workers address the **social determinants of health** that drive clinical needs and costs.
+
+<p class="section-sources">Sources: <a href="?chapter=20#p285">Hazzard p. 285</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Whom they help"></div>
 
 ## Vulnerable populations and barriers to care
 
@@ -224,7 +228,9 @@ LGBT older adults often form an invisible population shaped by lifetime discrimi
 
 Discrimination and delayed care drive **higher rates of disability, mental distress, excessive drinking, and poorer physical health**. Intersecting marginalized identities further compound lifetime discrimination. In one study, African-American LGBT older adults had more lifetime LGBT-related discrimination than White ones. It was linked to worse health-related quality of life, including vitality, mobility, pain, sleep satisfaction, daily activities, and work capacity.
 
-**Transgender older adults** carry higher risks of poor physical health, disability, depression, and stress than cisgender peers. They also report particularly high rates of discrimination in health care. Many meet insurance barriers to gender-affirming care. For LGBT older adults generally, unclear laws often limit access. Some providers have refused them care.
+**Transgender older adults** carry higher risks of poor physical health, disability, depression, and stress than cisgender peers. They also report particularly high rates of discrimination in health care. Many meet insurance barriers to gender-affirming care.
+
+For LGBT older adults generally, unclear laws often limit access. Some providers have refused them care.
 
 Many LGBT older adults sustain resilient informal caregiving networks of partners and similar-age friends, called chosen family. Narrow family histories often miss these supports. Ask privately which relationships matter and whom the patient wants involved. Protect confidentiality rigorously, and connect clients to inclusive clinicians, welcoming facilities, and legal professionals.
 
@@ -236,11 +242,11 @@ Although older adults visit physicians frequently, they are **less likely to dis
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard p. 281–283</a></p>
 
-## Abuse, neglect, cognitive impairment, mental health, and substance misuse
+<div hidden data-reader-metadata="part" data-part="Problems they handle"></div>
 
-### Elder abuse and neglect (Hazzard and the Yon meta-analysis, 2017)
+## Elder abuse and neglect (Hazzard and the Yon meta-analysis, 2017)
 
-Elder mistreatment frequently comes to light in healthcare settings. Hazzard reports mistreatment in up to **10%** of community-dwelling older adults each year. [<a href="?chapter=48#p720">p. 720</a>] A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in <a href="?chapter=20#book-table-20-4">Table 20-4</a>.
+Elder mistreatment frequently comes to light in healthcare settings. Hazzard reports mistreatment in up to **10%** of community-dwelling older adults each year. [<a href="?chapter=48#p720">p. 720</a>] A worldwide meta-analysis of 52 community studies found 15.7%, about 1 in 6. The red flags for each type are in the table below.
 
 **Elder abuse and neglect categories with warning signs**
 
@@ -254,18 +260,23 @@ Elder mistreatment frequently comes to light in healthcare settings. Hazzard rep
 
 A single red flag prompts structured evaluation without prematurely assigning intent. Disability, poverty, caregiver overload, self-neglect, and deliberate harm produce overlapping signs. Document objective findings, clarify needed help, and **interview the older adult alone** free of intimidation. Detection may take several contacts, and complaints from cognitively impaired adults require serious attention.
 
-Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
+Reporting laws vary by jurisdiction, yet adults with **decision-making capacity** accept or decline help voluntarily. In Israel: דיווח חובה לפקיד סעד או למשטרה ([נוהל 22/03](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)), when there is reason to believe that a person who cannot care for their own needs, health or safety (חסר ישע) was harmed by whoever is responsible for them (Penal Law, section 368ד).
+
+Victims often fail to recognize mistreatment or fear losing a sole caregiver. Social workers address power imbalances, coordinate protective safety planning, and follow up rather than assuming reports guarantee safety. All forms of elder abuse can also occur in institutional settings (see Chapter 48).
 
 **Algorithm — evaluating suspected elder abuse or neglect (p. 283)**
 
 ```flow
 Recognize red flags (injuries, pressure wounds, withdrawal, sudden asset transfers) in community or institutional settings (p. 283)
-Interview the older adult across multiple contacts if needed and take complaints from cognitively impaired adults seriously (p. 283)
+Interview the older adult alone, across multiple contacts if needed, and take complaints from cognitively impaired adults seriously [p. 283]
 Report according to local reporting laws and evaluate risk of mistreatment (p. 284)
 Does the older adult have decision-making capacity (p. 284)?
 yes: Respect voluntary acceptance or refusal of help while addressing power imbalances and protection strategies (p. 284)
 no: Engage local authorities and protective personnel in safety planning for an adult lacking capacity (p. 284)
 ```
+
+## Cognitive impairment, mental illness, and substance misuse
+
 
 ### Cognitive impairment and dementia
 
@@ -283,7 +294,9 @@ A screening score alone is insufficient. Social work evaluation places cognition
 - Social service needs, family dynamics, and available community resources.
 - Legal and future planning: power of attorney, health care proxy, advance care planning, and end-of-life planning.
 
-Support adapts to disease stage. In **early-stage dementia**, social workers support the patient directly and offer cognitively stimulating programs. They also guide physical and financial future planning while priorities can still be expressed. As dementia progresses, they serve as case managers while supporting caregivers with therapy, resources, and support groups.
+Support adapts to disease stage. In **early-stage dementia**, social workers support the patient directly and offer cognitively stimulating programs. They also guide physical and financial future planning while priorities can still be expressed.
+
+As dementia progresses, they serve as case managers while supporting caregivers with therapy, resources, and support groups.
 
 ### Mental illness and developmental disabilities
 
@@ -298,16 +311,6 @@ Anxiety and depression are the most common mental health conditions in older adu
 | **Bipolar disorder (I and II)** | Under **1%**. Risks: family history, high stress, and substance misuse. | Untreated illness tends to worsen with age.<br>Anxiety and substance use disorders very often occur with it.<br>**Older men, especially if untreated, are at especially high risk for suicide.** |
 | **Schizophrenia** | About **1%**. Risks: family history, complications at birth, and early substance misuse. It is usually first diagnosed in the 20s and 30s. A first diagnosis after age **40** is rare. | Late-onset disease is believed to be more common in women, with milder positive symptoms.<br>Late-onset patients generally have less impairment.<br>Depression and substance misuse are common. |
 | **Intellectual disabilities and autism spectrum disorder** | Starts in childhood.<br>Risks: family history, birth complications, and parents' health and behavior.<br>For autism, also an older mother.<br>Prevalence is hard to estimate. | Independent adults may be undiagnosed, especially with autism. Link to community services, involve family and advocates, and monitor health closely. |
-
-```chart
-type: bar
-title: General prevalence of cognitive and mental health conditions in older adults (%)
-Dementia (age > 65, approximately) | 7% | p. 284
-Depression (general, up to 44% if homebound or isolated) | 5% | p. 284
-Anxiety (approximately) | 5% | p. 284
-Substance use disorders (approximately) | 4% | p. 284
-Schizophrenia (approximately) | 1% | p. 284
-```
 
 Stigma keeps many older adults suffering in silence, compounded by language barriers and limited culturally appropriate services. Ask about onset, distress, and functional change rather than attributing symptoms to normal aging or dementia. Social workers collaborate with prescribers and deliver structured **cognitive-behavioral therapy (CBT)**, interpersonal therapy, and problem-solving treatments. Both pharmacologic and psychosocial therapies are effective in older adults.
 
@@ -330,32 +333,50 @@ Medication interactions pose major risks in older adults. Three pharmacologic ha
 
 Social workers identify concrete exposures and harms. They explore the pain, isolation, or grief driving use so the underlying symptom is not dismissed. They also coordinate treatment with the medical team. For older adults unaware that drinking or medication use is hazardous, they deliver **educational interventions**.
 
-<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a>; <a href="?chapter=48#p720">Chapter 48, p. 720</a>, <a href="?chapter=48#p722">p. 722</a>; Yon et al., <em>Lancet Glob Health</em> 2017</p>
-
-## Evolving team-based care models
-
-Gerontologically trained social workers are integral to interprofessional geriatric care. They identify, evaluate, prioritize, and arrange support services. Integrated, value-based models include patient-centered medical homes and population health management. In these models, social workers address the **social determinants of health** that drive clinical needs and costs.
-
-<p class="section-sources">Sources: <a href="?chapter=20#p285">Hazzard p. 285</a></p>
+<p class="section-sources">Sources: <a href="?chapter=20#p283">Hazzard p. 283–285</a> · <a href="?chapter=20#book-table-20-4">Table 20-4</a>; <a href="?chapter=48#p720">Chapter 48, p. 720</a>, <a href="?chapter=48#p722">p. 722</a>; Yon et al., <em>Lancet Glob Health</em> 2017</p>
 
 ## Key numbers
+
+### Basics
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Temporary decision maker in Israel | For urgent treatment, when the patient cannot consent and has no proxy or guardian.<br>The hospital social worker may certify one, with the director's approval.<br>Valid for 6 months. | <span class="study-source-link">Patient's Rights Act</span> |
+
+### Where they work
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Nursing in long-term settings | Skilled nursing facilities and some assisted-living facilities have nurses round the clock, but no 1:1 care. | <span class="study-source-link"><a href="?chapter=20#p280">p. 280</a></span> |
+| Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |
+
+### Whom they help
+
+
+### Problems they handle
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | How common mental illness is | Dementia: about 7%. Depression: 5%, but up to 44% in the homebound and isolated.<br>Anxiety: about 5%, very often with depression.<br>Substance use disorders: about 4%. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
 | Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
-| Preferred place to die | 80% of patients say they wish to die at home. | <span class="study-source-link"><a href="?chapter=20#p281">p. 281</a></span> |
-| Nursing in long-term settings | Skilled nursing facilities and some assisted-living facilities have nurses round the clock, but no 1:1 care. | <span class="study-source-link"><a href="?chapter=20#p280">p. 280</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 
 ## Israeli context
 
-**מקבל החלטות זמני לטיפול רפואי דחוף (תיקון 16 לחוק זכויות החולה, סעיפים 14א–14ג).** לעובד הסוציאלי במוסד הרפואי תפקיד סטטוטורי מרכזי במתן הסכמה מדעת זמנית לבגיר שאינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות, כשאין לו מיופה כוח פעיל או אפוטרופוס לעניינים רפואיים ורופא מומחה קבע צורך בטיפול רפואי דחוף (שאינו אשפוז פסיכיאטרי):
+**מקבל החלטות זמני לטיפול רפואי דחוף (תיקון 16 לחוק זכויות החולה, סעיפים 14א–14ג).** לעובד הסוציאלי במוסד הרפואי תפקיד סטטוטורי מרכזי באישור מקבל החלטות זמני, שנותן הסכמה מדעת בשם מטופל בגיר, כשמתקיימים כל אלה:
+
+- המטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות.
+- אין לו מיופה כוח פעיל או אפוטרופוס לעניינים רפואיים.
+- רופא מומחה קבע צורך בטיפול רפואי דחוף (שאינו אשפוז פסיכיאטרי).
+
+הליך האישור ותוקפו:
+
 - העובד הסוציאלי בודק אם קיים ייפוי כוח מתמשך שטרם הופעל או מסמך הנחיות מקדימות לאפוטרופוס (אזי האישור ניתן למועמד המפורט בהם, סעיף 14ב(ה)); בהיעדרם, סדר הקדימויות הוא **בן/בת זוג, ילד, הורה ואח** (לפי סדר זה) (ובני המשפחה רשאים להסכים על בחירה אחרת, סעיף 14ב(ד)).
 - העובד הסוציאלי מוודא שהמועמד פועל לטובת המטופל ושהמטופל אינו מתנגד, מחתים על הסכמה והצהרה בכתב, ומקבל אישור **מנהל המוסד הרפואי** (או **הרופא המחוזי** בקופת חולים) (סעיף 14א(ב)).
 - תוקף האישור הוא **6 חודשים** מיום נתינתו (סעיף 14א(ג)), כולל לפעולות בקהילה, בכפוף לבדיקה חוזרת של כשירות המטופל לפני כל טיפול. הודעה על כוונה לבקש מינוי אפוטרופוס מעכבת או משהה את האישור ל־**24 שעות**, והגשת בקשה לבית משפט או הפעלת ייפוי כוח מתמשך מפקיעה אותו (סעיף 14ב(ו)). העובד הסוציאלי מתעד את האישור והמסמכים ברשומה (סעיף 14ג). ראו גם [מקבל החלטות זמני](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09).
+
+**תפקיד העובד הסוציאלי בישראל, לפי מסגרת**
 
 | מסגרת בישראל | תפקיד העובד הסוציאלי (עו״ס) | תקן / מספר מפתח |
 |---|---|---|

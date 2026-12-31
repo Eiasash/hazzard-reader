@@ -4,7 +4,44 @@
 
 Before you call back pain “nonspecific”, exclude tumor, infection, fracture of a vertebra or the sacrum, and spinal stenosis. The history and the examination help more than the MRI, because old spines often look bad even without pain.
 
-## Is it something dangerous: the red flags
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common back pain is, and stiff spines (DISH)
+
+An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds. It often comes and goes. Acute pain lasts under 4 weeks, subacute 4 to 12 weeks, chronic over 3 months.
+
+Back pain returns more often in women and with depressive symptoms, arthritis, or two or more chronic conditions. It also disables them more, and people with a weak grip or weak hips.
+
+In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains relatively preserved, without apophyseal ankylosis. The spine may be stiff, but most studies find no link with back pain. It needs no treatment.
+
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Four kinds of back pain, and how each starts
+
+- **Sudden:** disc herniation, muscle strain, acute vertebral fracture or mechanical pain. A disc infection can start this way too.
+- **Slow:** pain that starts insidiously, worsens steadily and does not depend on position: osteoarthritis of the spine, disc degeneration, tumor, infection or an organ.
+
+**Exam:** Slow, gradual, poorly localized pain is osteoarthritis. A compression fracture was accepted too, because a vertebra can collapse slowly, often without pain (2024).
+
+**Four kinds of back pain**
+
+| Type | How you know it |
+|---|---|
+| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back.<br>The X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis). |
+| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle.<br>Half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55. |
+| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks.<br>The leg pain may be only in the calf, and may last longer than disc sciatica. |
+| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45.<br>Examples are ankylosing spondylitis and psoriatic arthritis. Reactive arthritis and inflammatory bowel disease can cause it too. |
+
+Brief pain on sitting up, with comfortable walking, is **mechanical**, even when the MRI shows stenosis.
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Red flags in back pain
+
+**What cannot wait**
+
+- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain X-ray. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
+- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
 
 Nine flags suggest a systemic disease and justify imaging.
 
@@ -28,12 +65,7 @@ Nine flags suggest a systemic disease and justify imaging.
 
 If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
-**What cannot wait**
-
-- **Sudden back pain with new dermatomal numbness, weakness or clonus:** a piece of bone may be pressing on the nerves. Get MRI or CT and the spine surgeon urgently, not a plain X-ray. Such signs are rare in an osteoporotic fracture, so a new one is an alarm.
-- **Numb perineum, new urinary retention or incontinence, or a weak anal sphincter:** suspect cauda equina syndrome. Get MRI and the surgeon urgently, and do not wait for leg weakness<span class="study-source-link"> (Harrison 22e, p. 126; NICE NG127)</span>.
-
-## Fracture, tumor, infection or an aneurysm
+## Signs of a fracture, tumor, infection or aneurysm
 
 **Fracture of a vertebra**
 
@@ -49,11 +81,17 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 - Think of a metastasis, multiple myeloma or lymphoma, more rarely a tumor of the spinal cord or behind the peritoneum.
 - **Blood tests and imaging**, even with a normal examination.
 
+Early tumor pain comes from stretched periosteum. After a fracture, it comes mainly from nerve compression and instability. Sudden pain without injury may be a pathological fracture.
+
 **Infection**
 
 - Rest does not relieve it. It can begin suddenly, change with position and weaken L4 to S1, like a herniated disc.
 - Fever may be absent, so check for prosthetic valves, venous catheters, injection drug use or recent *Staphylococcus aureus* bacteremia. In endocarditis back pain is the most common complaint of the muscles and bones.
 - **On suspicion, before any antibiotic:** two sets of blood cultures, ESR and CRP.
+
+Discitis or vertebral osteomyelitis needs MRI of the whole spine, with and without contrast, for a second focus.
+
+Give no antibiotic until the organism is known, except in sepsis, unstable circulation or a neurologic deficit. A deficit also needs immediate surgery. If *Staphylococcus aureus* grew in the blood within the past 3 months and the MRI fits, treat it: most patients need no biopsy<span class="study-source-link"> (IDSA, 2015)</span>. Drugs: <a href="?chapter=H136s">Osteomyelitis</a>.
 
 **Aneurysm or another organ**
 
@@ -63,45 +101,16 @@ If you suspect tumor or infection, take a blood count, ESR and CRP, then image.
 
 Tumor and infection are rare causes, but commoner with age. Look for them thoroughly when severe pain persists and the back, sacrum, hips and strength are normal.
 
-Early tumor pain comes from stretched periosteum. After a fracture, it comes mainly from nerve compression and instability. Sudden pain without injury may be a pathological fracture.
-
-Discitis or vertebral osteomyelitis needs MRI of the whole spine, with and without contrast, for a second focus.
-
-Give no antibiotic until the organism is known, except in sepsis, unstable circulation or a neurologic deficit. A deficit also needs immediate surgery. If *Staphylococcus aureus* grew in the blood within the past 3 months and the MRI fits, treat it: most patients need no biopsy<span class="study-source-link"> (IDSA, 2015)</span>. Drugs: <a href="?chapter=H136s">Osteomyelitis</a>.
-
-## How it started and what brings it on
-
-- **Sudden:** disc herniation, muscle strain, acute vertebral fracture or mechanical pain. A disc infection can start this way too.
-- **Slow:** pain that starts insidiously, worsens steadily and does not depend on position: osteoarthritis of the spine, disc degeneration, tumor, infection or an organ.
-
-**Exam:** Slow, gradual, poorly localized pain is osteoarthritis. A compression fracture was accepted too, because a vertebra can collapse slowly, often without pain (2024).
-
-**Four kinds of back pain**
-
-| Type | How you know it |
-|---|---|
-| **Mechanical** | Sitting up from lying, or bending, brings it on. Rest eases it.<br>The pain is sharp, passes quickly and often comes back. |
-| **Herniated disc with sciatica** | It starts suddenly and hurts in every position.<br>It runs down one leg below the buttock fold, often to the ankle. |
-| **Spinal stenosis** | Prolonged standing and walking bring it on. Sitting and bending forward ease it.<br>It comes on slowly, after shorter and shorter walks. |
-| **Inflammatory** | Rest and the second half of the night make it worse. Exercise eases it.<br>Morning stiffness over 30 minutes, onset before 45. |
-
-- **Mechanical:** the X-ray often shows one narrow disc and a slipped vertebra (spondylolisthesis).
-- **Herniated disc:** half of younger patients are free of it within 6 weeks, and older ones do similarly. Herniation is less common after 55.
-- **Stenosis:** the leg pain may be only in the calf, and may last longer than disc sciatica.
-- **Inflammatory:** examples are ankylosing spondylitis and psoriatic arthritis. Reactive arthritis and inflammatory bowel disease can cause it too.
-
-Brief pain on sitting up, with comfortable walking, is **mechanical**, even when the MRI shows stenosis.
-
-## Is it spinal stenosis, or the arteries
+## Spinal stenosis, or claudication from the arteries
 
 Lumbar stenosis is felt mainly **in the legs**, not in the neck or upper back. The legs are heavy, numb, cramping or burning on prolonged standing and walking: this is **neurogenic claudication**. Usually both legs are involved, though one may be worse. Weakness is infrequent.
-
-The other form is pain along one root, mostly **L5**, from a narrow lateral recess or foramen.
 
 - **Flexion relieves:** Sitting, bending forward, squatting, and leaning on a walker or cart (shopping cart sign). Walking uphill or upstairs is easier, because he bends forward.
 - **Extension worsens:** Prolonged standing, walking, going downhill or downstairs, and lying prone.
 
 The reason: extension bulges discs, infolds yellow ligaments (ligamentum flavum), and thickens relaxed roots. Flexion does the opposite and makes the canal larger.
+
+The other form, beside neurogenic claudication, is pain along one root, mostly **L5**, from a narrow lateral recess or foramen.
 
 Stenosis should not hurt on sitting up from lying, nor cause severe pain on bending or lifting. That suggests a mechanical cause.
 
@@ -113,7 +122,7 @@ Stenosis should not hurt on sitting up from lying, nor cause severe pain on bend
 
 Calf and buttock pain occurs in both, so the place alone does not decide.
 
-**What tells the two apart**
+**What tells the two apart: neurogenic or vascular claudication**
 
 | Feature | From the spine | From the arteries |
 | --- | --- | --- |
@@ -127,7 +136,7 @@ An ankle-brachial index (ABI) of **0.90 or lower** proves arterial disease, not 
 
 An ABI above 0.90 does not exclude arterial disease: repeat it after treadmill exercise. **Above 1.40** the arteries cannot be compressed: measure the toe-brachial index (<a href="?chapter=78s&amp;focus=full">Peripheral Vascular Disease</a>)<span class="study-source-link"> (ACC/AHA, 2024)</span>.
 
-### Cause and size of the canal
+### Cause, level and width of lumbar stenosis
 
 Lumbar spinal stenosis (LSS) narrows the central canal, the lateral recesses or the foramina and presses on the thecal sac and the roots, most often from **osteoarthritis of the spine** (spondylosis). This acquired form typically appears from 50. The congenital form, with short pedicles, is less common and appears in the 30s to 50s.
 
@@ -139,94 +148,11 @@ On the picture, stenosis is a central canal **under 10 mm** from front to back, 
 
 Marked leg weakness and bladder or bowel trouble are uncommon: first exclude cauda equina syndrome, then a cause outside the spine.
 
-## What the X-ray and the MRI prove
-
-**Disc changes prove little.** In one MRI study of people over 60 without back pain, **93%** had degenerative disc disease, 36% a herniated disc and 21% stenosis. They may cause the pain or not: the history and examination decide.
-
-In another study of people over 65 without back pain, all had disc degeneration, 83% a bulging disc and 38% facet joint degeneration.
-
-**A clean MRI speaks against a fresh fracture**, which would show marrow edema<span class="study-source-link"> (Miao et al., 2024)</span>.
-
-**Exam:** When MRI and bone scan are both clean, a tiny hidden fracture is the least likely cause. Disc changes and muscle strain stay possible (2021).
-
-In older patients a plain X-ray may be reasonable. Red flags, or a serious or progressive deficit, call for imaging<span class="study-source-link"> (Harrison 22e, p. 122)</span>.
-
-**Choosing the test**
-
-| Test | When, and what to know |
-|---|---|
-| **X-ray** | Fracture, slipped vertebra, DISH, spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
-| **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
-| **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
-| **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
-| **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change.<br>They tell old from active damage. |
-
-On a T2 MRI, a disc that blots out the bright CSF is severe stenosis.
-
-## Fracture of a vertebra or the sacrum: what to do
-
-### Silent fractures
-
-Only **30% to 40%** of vertebral fractures are symptomatic, mostly lower thoracic and lumbar. Slow mid and upper thoracic fractures are often silent and show later as lost height and a rounded back. A vertebra is the most common place of an osteoporotic fracture.
-
-Consider a spine X-ray after menopause, and in men from 50, when height is at least 4 cm below its peak or 2 cm is lost between measurements<span class="study-source-link"> (Harrison 22e, p. 3298)</span>.
-
-### Pain and movement
-
-The pain typically resolves in **4 to 6 weeks**, but tell him it can take several months. Over 20% may have another fracture within 5 years.
-
-- Improving, no new deficit: continue, without new imaging.
-- Still severe after that: image again, for another fracture or diagnosis.
-
-For acute pain, choose by severity and comorbidities:
-
-- acetaminophen
-- an NSAID
-- a weak opioid with acetaminophen, or tramadol
-- a drug that blocks serotonin or norepinephrine reuptake; after a fall or fracture only if nothing safer exists<span class="study-source-link"> (Beers, 2023)</span>
-
-If he needs opioids, use them cautiously: they can cause confusion, sedation, constipation and nausea. Use muscle relaxants cautiously, if at all. Severe pain may need admission.
-
-**Calcitonin** for 2 to 4 weeks adds some relief, in the acute stage only. In hospital it is injected, within 10 days of the fracture<span class="study-source-link"> (NOGG, 2024)</span>: an option when opioids caused delirium.
-
-**Avoid complete bed rest.** He resumes activity as soon as pain permits, with gait, core and water exercise. A brace is not usually needed; worn long, it may weaken muscle and bone. It can help early after a traumatic fracture.
-
-### Cement
-
-Vertebroplasty injects cement. Kyphoplasty first raises the vertebra with a balloon.
-
-**Exam:** Only for severe pain that persists despite conservative care and seems to come from the fracture.
-
-**Now:** Not routine. Vertebroplasty is no better than placebo, and evidence for kyphoplasty is insufficient<span class="study-source-link"> (ASBMR, 2019)</span>.
-
-Nonrandomized vertebroplasty data showed brief relief, in the first days, with no gain at 6 weeks or later. Kyphoplasty did better at 1 year in one small nonrandomized study.
-
-Do not use cement with:
-
-- an anticoagulant or a coagulation disorder
-- a burst fracture with bone pushed back
-- vertebral height loss over 66%
-- a fracture after stopping denosumab: cement may bring on others nearby<span class="study-source-link"> (Harrison 22e, p. 3310)</span>
-
-### Sacrum
-
-Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall. Most have an older fracture of the pelvis or a vertebra on the X-ray.
-
-First X-ray the pelvis, for a hip, pelvic or lumbosacral spine fracture. If it is clean but suspicion stays high, MRI or CT may show a small one. Some only treat and follow up, once other diagnoses are excluded.
-
-A short leg, abnormal leg position, hip tenderness or limited leg motion suggests a pelvic injury.
-
-Analgesics should suffice: the pain usually resolves in 4 to 6 weeks.
-
-### Prevention
-
-After either fracture, start an <a href="?chapter=51s&amp;focus=full">antiresorptive drug</a>, prevent falls, stop smoking and reduce alcohol. Look for a cause that needs its own treatment: hyperthyroidism, granulomatous disease or infection.
-
 ## Hip, back or nerve root: the examination
 
 Older people often have several causes at once. Find the one that hurts most.
 
-**Finding the source**
+**Finding the source: hip, back or nerve root**
 
 | Think of | What you find |
 |---|---|
@@ -243,7 +169,64 @@ Older people often have several causes at once. Find the one that hurts most.
 
 The book finds weakness in almost every sciatica, Harrison<span class="study-source-link"> (22e, p. 120)</span> in 25% to 30%, so normal strength does not exclude it.
 
-## Stenosis, disc or mechanical pain: who needs what
+## What the X-ray and the MRI prove
+
+**Disc changes prove little.** In one MRI study of people over 60 without back pain, **93%** had degenerative disc disease, 36% a herniated disc and 21% stenosis. They may cause the pain or not: the history and examination decide.
+
+In another study of people over 65 without back pain, all had disc degeneration, 83% a bulging disc and 38% facet joint degeneration.
+
+**A clean MRI speaks against a fresh fracture**, which would show marrow edema<span class="study-source-link"> (Miao et al., 2024)</span>.
+
+**Exam:** When MRI and bone scan are both clean, a tiny hidden fracture is the least likely cause. Disc changes and muscle strain stay possible (2021).
+
+In older patients a plain X-ray may be reasonable. Red flags, or a serious or progressive deficit, call for imaging<span class="study-source-link"> (Harrison 22e, p. 122)</span>.
+
+**Choosing the test in back pain**
+
+| Test | When, and what to know |
+|---|---|
+| **X-ray** | Fracture, slipped vertebra, diffuse idiopathic skeletal hyperostosis (DISH), spondylosis. Views: front, side, flexion, extension.<br>The first X-ray can be normal: collapse may show days to weeks later. |
+| **MRI** | Stenosis (standard test), disc, infection, new deficit. The best test for soft tissue.<br>Marrow edema tells a fresh fracture from an old one. |
+| **CT** | Bone detail: pars defects, spondylosis, facet hypertrophy. Poor for soft tissue.<br>A pars defect is a gap in the arch of a vertebra, which lets it slip forward. |
+| **CT myelography** | Alternative in scoliosis or MRI intolerance, such as claustrophobia.<br>Invasive, with radiation; not routine. |
+| **Nerve tests (EMG, NCV)** | Atypical story, such as numbness or weakness that posture does not change.<br>They tell old from active damage. |
+
+On a T2 MRI, a disc that blots out the bright CSF is severe stenosis.
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Chronic back pain: exercise, mood and drugs
+
+**Chronic** back pain is meant here, not a fresh fracture (see Fracture of a vertebra or the sacrum).
+
+Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
+
+Manipulation is best supported in acute pain without radiculopathy, which does well anyway. Most studies left out patients with stenosis, a marked slip, scoliosis of more than 20°, osteoporosis or an earlier vertebral fracture, a systemic cause of the pain, or psychiatric or cognitive illness, so there its safety is not known.
+
+### Fear, mood, family
+
+- **Fear:** he can walk but fears damaging his back. Use CBT: correct the belief and raise activity in small, agreed steps.
+- **Low mood:** treat depression and anxiety together with the back, because they may worsen disability.
+- **Family:** therapists train the caregiver in body mechanics, pacing and fall safety, above all when cognitive impairment makes him forget the exercises.
+
+### Which drug in chronic back pain
+
+> Current practice (not the book): Exam: opioids may help severe pain, but watch closely for confusion and constipation. Nortriptyline, desipramine, gabapentin or pregabalin may be added with caution. Now: none routinely in chronic primary low back pain (over 3 months, without underlying disease, fracture or deformity). <span class="study-source-link">— World Health Organization, 2023</span>
+
+**Drugs in chronic pain**
+
+- **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain (WHO speaks of back pain without a fracture or another known cause). It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
+- **NSAIDs:** short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out. Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min. Watch for ulcers and bleeding.
+- **Tramadol, other opioids:** not routine. Check sodium when starting or changing tramadol (SIADH). Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose.
+- **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic. After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists.
+
+The cautions on all but acetaminophen are from Beers<span class="study-source-link"> (2023)</span>.
+
+Traction, ultrasound, TENS and braces are not routine. If he needs a walking aid, trained staff fit and teach it<span class="study-source-link"> (WHO, 2023)</span>.
+
+Help him find and change the painful movements. Agree on realistic goals and be available in flares. Ask about pain elsewhere: knees, hips, hands, neuropathy.
+
+## Treatment of spinal stenosis, disc or mechanical pain
 
 **Spinal stenosis**
 
@@ -281,44 +264,64 @@ Before surgery, X-rays in flexion and extension show an unstable spine, which de
 - In the Maine study the difference was no longer significant after 10 years.
 - Complications occur in 1.8% to 18%, and older adults have more. They include infection, a torn dura, nerve or vessel injury and epidural hematoma, and later implant failure, nonunion or degeneration of the next level.
 
-## Pills, exercise and low mood
+## Fracture of a vertebra or the sacrum: what to do
 
-This is about **chronic** back pain, not a fresh fracture (see above).
+### Silent fractures of the vertebrae
 
-Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
+Only **30% to 40%** of vertebral fractures are symptomatic, mostly lower thoracic and lumbar. Slow mid and upper thoracic fractures are often silent and show later as lost height and a rounded back. A vertebra is the most common place of an osteoporotic fracture.
 
-Manipulation is best supported in acute pain without radiculopathy, which does well anyway. Most studies left out patients with stenosis, a marked slip, scoliosis of more than 20°, osteoporosis or an earlier vertebral fracture, a systemic cause of the pain, or psychiatric or cognitive illness, so there its safety is not known.
+Consider a spine X-ray after menopause, and in men from 50, when height is at least 4 cm below its peak or 2 cm is lost between measurements<span class="study-source-link"> (Harrison 22e, p. 3298)</span>.
 
-### Fear, mood, family
+### Pain relief and movement after a vertebral fracture
 
-- **Fear:** he can walk but fears damaging his back. Use CBT: correct the belief and raise activity in small, agreed steps.
-- **Low mood:** treat depression and anxiety together with the back, because they may worsen disability.
-- **Family:** therapists train the caregiver in body mechanics, pacing and fall safety, above all when cognitive impairment makes him forget the exercises.
+The pain typically resolves in **4 to 6 weeks**, but tell him it can take several months. Over 20% may have another fracture within 5 years.
 
-### Which drug
+- Improving, no new deficit: continue, without new imaging.
+- Still severe after that: image again, for another fracture or diagnosis.
 
-> Current practice (not the book): Exam: opioids may help severe pain, but watch closely for confusion and constipation. Nortriptyline, desipramine, gabapentin or pregabalin may be added with caution. Now: none routinely in chronic primary low back pain (over 3 months, without underlying disease, fracture or deformity). <span class="study-source-link">— World Health Organization, 2023</span>
+For acute pain, choose by severity and comorbidities:
 
-**Drugs in chronic pain**
+- acetaminophen
+- an NSAID, not in symptomatic heart failure or with a creatinine clearance below 30 mL/min<span class="study-source-link"> (Beers, 2023)</span>
+- a weak opioid with acetaminophen, or tramadol
+- a drug that blocks serotonin or norepinephrine reuptake; after a fall or fracture only if nothing safer exists<span class="study-source-link"> (Beers, 2023)</span>
 
-- **Acetaminophen:** WHO makes no recommendation, for lack of trials. No better than placebo in acute back pain. It may harm heart, kidney and gut and raise mortality, above all with liver or kidney disease.
-- **NSAIDs:** short or intermittent use. Little evidence that they beat simple analgesics, and complications are frequent in older people. WHO's recommendation leaves older people out. Avoid in symptomatic heart failure or creatinine clearance below 30 mL/min. Watch for ulcers and bleeding.
-- **Tramadol, other opioids:** not routine. Check sodium when starting or changing tramadol (SIADH). Avoid with a benzodiazepine. Avoid with a gabapentinoid, except to switch to it or lower the opioid dose.
-- **Adjuvant drugs** (tricyclics, SNRIs, anticonvulsants, muscle relaxants): not routine. Avoid tricyclics, including nortriptyline and desipramine, and muscle relaxants: they are anticholinergic. After a fall or fracture, avoid SNRIs and anticonvulsants, unless nothing safer exists.
+If he needs opioids, use them cautiously: they can cause confusion, sedation, constipation and nausea. Use muscle relaxants cautiously, if at all. Severe pain may need admission.
 
-The cautions on all but acetaminophen are from Beers<span class="study-source-link"> (2023)</span>.
+**Calcitonin** for 2 to 4 weeks adds some relief, in the acute stage only. In hospital it is injected, within 10 days of the fracture<span class="study-source-link"> (NOGG, 2024)</span>: an option when opioids caused delirium.
 
-Traction, ultrasound, TENS and braces are not routine. If he needs a walking aid, trained staff fit and teach it<span class="study-source-link"> (WHO, 2023)</span>.
+**Avoid complete bed rest.** He resumes activity as soon as pain permits, with gait, core and water exercise. A brace is not usually needed; worn long, it may weaken muscle and bone. It can help early after a traumatic fracture.
 
-Help him find and change the painful movements. Agree on realistic goals and be available in flares. Ask about pain elsewhere: knees, hips, hands, neuropathy.
+### Cement for a vertebral fracture
 
-## How common it is, and stiff spines (DISH)
+Vertebroplasty injects cement. Kyphoplasty first raises the vertebra with a balloon.
 
-An Israeli study found back pain in 44% of 70-year-olds and 58% of 77-year-olds. It often comes and goes. Acute pain lasts under 4 weeks, subacute 4 to 12 weeks, chronic over 3 months.
+**Exam:** Only for severe pain that persists despite conservative care and seems to come from the fracture.
 
-Back pain returns more often in women and with depressive symptoms, arthritis, or two or more chronic conditions. It also disables them more, and people with a weak grip or weak hips.
+**Now:** Not routine. Vertebroplasty is no better than placebo, and evidence for kyphoplasty is insufficient<span class="study-source-link"> (ASBMR, 2019)</span>.
 
-In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in a band that flows along the front and side of at least 4 adjacent vertebrae. Disc height remains relatively preserved, without apophyseal ankylosis. The spine may be stiff, but most studies find no link with back pain. It needs no treatment.
+Nonrandomized vertebroplasty data showed brief relief, in the first days, with no gain at 6 weeks or later. Kyphoplasty did better at 1 year in one small nonrandomized study.
+
+Do not use cement with:
+
+- an anticoagulant or a coagulation disorder
+- a burst fracture with bone pushed back
+- vertebral height loss over 66%
+- a fracture after stopping denosumab: cement may bring on others nearby<span class="study-source-link"> (Harrison 22e, p. 3310)</span>
+
+### Fracture of the sacrum
+
+Suspect a fracture in an older woman with osteoporosis, low weight or glucocorticoids, and sudden or persistent pain in the low back, buttock or groin. **Pressing on the sacrum is very painful**; leg strength is normal. About half had a fall. Most have an older fracture of the pelvis or a vertebra on the X-ray.
+
+First X-ray the pelvis, for a hip, pelvic or lumbosacral spine fracture. If it is clean but suspicion stays high, MRI or CT may show a small one. Some only treat and follow up, once other diagnoses are excluded.
+
+A short leg, abnormal leg position, hip tenderness or limited leg motion suggests a pelvic injury.
+
+Analgesics should suffice: the pain usually resolves in 4 to 6 weeks.
+
+### Preventing the next fracture
+
+After either fracture, start an <a href="?chapter=51s&amp;focus=full">antiresorptive drug</a>, prevent falls, stop smoking and reduce alcohol. Look for a cause that needs its own treatment: hyperthyroidism, granulomatous disease or infection.
 
 ## Book quirks
 
@@ -337,26 +340,41 @@ In **diffuse idiopathic skeletal hyperostosis (DISH)** the ligaments calcify, in
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Neurogenic claudication (spinal stenosis) | Walking distance varies. Relief often takes 15 minutes to hours.<br>Worse on the treadmill, eased on the bicycle. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a>, <a href="?chapter=102#p1636">p. 1636</a>, Chapter 78 <a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2026</span> |
-| Vascular claudication | Pain after a fairly fixed distance, gone within 10 minutes of stopping.<br>It persists on the treadmill and on the bicycle. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a>, <a href="?chapter=102#p1636">p. 1636</a>, Chapter 78 <a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2026</span> |
-| What eases or worsens stenosis pain | Flexion eases it: sitting, bending forward, leaning on a walker.<br>Extension worsens it: standing, walking, going downhill. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification along at least 4 contiguous vertebrae.<br>Discs are preserved, without apophyseal ankylosis. | <span class="study-source-link"><a href="?chapter=102#p1633">p. 1633</a></span> |
+
+### Types
+
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | How long before pain is a red flag | More than 6 weeks.<br>Two weeks of isolated pain alone is not a red flag. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2024</span> |
 | Other red flags for back pain | Age over 70. Now over 50. Trauma, or milder trauma over 50.<br>Fever, weight loss, cancer or immunosuppression.<br>Osteoporosis, long steroid use, drug injection, progressive deficit. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2024, 2022</span> |
-| Pain that suggests a spinal tumor | Gradual, progressive and worse at night, often nonpositional.<br>It lasts more than 4 weeks, with constitutional symptoms. | <span class="study-source-link"><a href="?chapter=102#p1630">p. 1630</a>, <a href="?chapter=102#p1631">p. 1631</a></span> · <span class="exam-chip">2023</span> |
-| How lumbar spinal stenosis presents | Leg pain, mostly neurogenic claudication: heaviness, numbness, cramps or burning on standing and walking. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2023</span> |
-| Cause and level of acquired stenosis | Spinal osteoarthritis, typically at 50 years and older.<br>Most often L4–L5 (L5 root), then L3–L4 and L5–S1. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2022</span> |
-| MRI of a spine without pain | Over 60: degenerative disc disease in 93%, herniation in 36%, stenosis in 21%.<br>So never diagnose from imaging alone. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2021</span> |
-| Silent vertebral compression fractures | Only about 30% to 40% cause symptoms.<br>Slow ones in the mid and upper thoracic spine are often silent. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> · <span class="exam-chip">2024</span> |
 | Fracture with a new neurologic deficit | Abrupt back pain with sensory loss, weakness or clonus needs urgent MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1635">p. 1635</a></span> |
+| Pain that suggests a spinal tumor | Gradual, progressive and worse at night, often nonpositional.<br>It lasts more than 4 weeks, with constitutional symptoms. | <span class="study-source-link"><a href="?chapter=102#p1630">p. 1630</a>, <a href="?chapter=102#p1631">p. 1631</a></span> · <span class="exam-chip">2023</span> |
 | Spinal infection | Pain is not relieved by rest. Fever may be absent.<br>MRI with and without contrast of the entire neural axis. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
-| Course of a compression fracture | Pain typically resolves in 4 to 6 weeks.<br>Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| Silent vertebral compression fractures | Only about 30% to 40% cause symptoms.<br>Slow ones in the mid and upper thoracic spine are often silent. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> · <span class="exam-chip">2024</span> |
 | Sacral insufficiency fracture | About 50% had a preceding fall.<br>If X-rays are negative and suspicion is high: MRI or CT. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
+| How lumbar spinal stenosis presents | Leg pain, mostly neurogenic claudication: heaviness, numbness, cramps or burning on standing and walking. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2023</span> |
+| What eases or worsens stenosis pain | Flexion eases it: sitting, bending forward, leaning on a walker.<br>Extension worsens it: standing, walking, going downhill. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Neurogenic claudication (spinal stenosis) | Walking distance varies. Relief often takes 15 minutes to hours.<br>Worse on the treadmill, eased on the bicycle. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a>, <a href="?chapter=102#p1636">p. 1636</a>, Chapter 78 <a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2026</span> |
+| Vascular claudication | Pain after a fairly fixed distance, gone within 10 minutes of stopping.<br>It persists on the treadmill and on the bicycle. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a>, <a href="?chapter=102#p1636">p. 1636</a>, Chapter 78 <a href="?chapter=78#p1209">p. 1209</a>, <a href="?chapter=78#p1210">p. 1210</a></span> · <span class="exam-chip">2026</span> |
+| Cause and level of acquired stenosis | Spinal osteoarthritis, typically at 50 years and older.<br>Most often L4–L5 (L5 root), then L3–L4 and L5–S1. | <span class="study-source-link"><a href="?chapter=102#p1632">p. 1632</a></span> · <span class="exam-chip">2022</span> |
 | Normal passive hip motion, lying down | Abduction 40°, flexion over 100°.<br>External rotation 50° to 60°, internal rotation 20°. | <span class="study-source-link"><a href="?chapter=102#p1634">p. 1634</a></span> |
+| MRI of a spine without pain | Over 60: degenerative disc disease in 93%, herniation in 36%, stenosis in 21%.<br>So never diagnose from imaging alone. | <span class="study-source-link"><a href="?chapter=102#p1636">p. 1636</a></span> · <span class="exam-chip">2021</span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Surgery for spinal stenosis | In a large trial (SPORT), surgery was better from 3 months to 2 years.<br>Complications run from 1.8% to 18%. | <span class="study-source-link"><a href="?chapter=102#p1639">p. 1639</a></span> |
+| Course of a compression fracture | Pain typically resolves in 4 to 6 weeks.<br>Over 20% have another fracture within 5 years. | <span class="study-source-link"><a href="?chapter=102#p1631">p. 1631</a></span> |
 | Calcitonin and vertebroplasty for a fracture | A 2 to 4 week course of calcitonin adds some acute pain relief.<br>Do not offer vertebroplasty routinely. Avoid it after stopping denosumab. | <span class="study-source-link"><a href="?chapter=102#p1638">p. 1638</a>, Harrison 22e, p. 3310</span> |
-| Diffuse idiopathic skeletal hyperostosis (DISH) | Flowing ossification along at least 4 contiguous vertebrae.<br>Discs are preserved, without apophyseal ankylosis. | <span class="study-source-link"><a href="?chapter=102#p1633">p. 1633</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=102#p1629">Hazzard pp. 1629–1639</a> · <a href="?chapter=78#p1209">Hazzard Ch. 78, p. 1209</a> · <a href="?chapter=78#p1210">p. 1210</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1524e05c07475dd26f840cbe,mcq-60e7630654ad0fc27ec35f4e,mcq-084128e675755a60218e946b,mcq-5499a1a5873a040ffca8d896,mcq-79bfe3e8ec7ff4a5fc6fbe82,mcq-8a514bfc5ba51ab24031b86b,mcq-e2a9158c86980c885a07c5d2,mcq-a41da8d2368fbd84594bf843,mcq-1dbdcd14969d75c22327d1d7,mcq-9512d5398ddbd032e93d9aa1">Asked 10x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

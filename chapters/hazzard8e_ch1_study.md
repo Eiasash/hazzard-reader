@@ -4,6 +4,8 @@
 
 Biogerontology asks whether an intervention truly slows the underlying rate of aging across multiple organ systems, prevents a single fatal disease, or simply reflects a healthier population.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## What is aging?
 
 **Aging** converts mostly healthy young adults into older adults with declining physiologic fitness. This decline brings rising risks of illness and death, though aging itself is not a disease. Aging also lowers aerobic capacity, muscle mass, and strength, while many diseases affect young people.
@@ -33,7 +35,9 @@ By contrast, wolves keep clear lenses for a decade. In ancestral humans, surviva
 | Caloric restriction (CR; 60% of voluntary intake) | ~40% longer rodent lifespan; repeated in >12 species | Neoplasia, immune senescence, cartilage loss, and cognitive/endocrine decline across gut, lymphocytes, neurons, lens, and collagen |
 | Ames and Snell dwarf mice (growth hormone [GH] deficiency) | Mean and maximal lifespan longer: Ames >40%, Snell about 40% | Kidney pathology, arthritis, cancer, immune senescence, collagen cross-linking, cataracts, and cognitive decline |
 
-Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin. This tissue synchrony reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
+Ames dwarf mice carry a pituitary defect impairing GH, thyrotropin, and prolactin.
+
+This tissue synchrony, the delay of so many diseases together (the table above), reflects shared damage-slowing mechanisms across organs, not a developmental "clock." Three core tenets follow:
 
 - One coordinating mechanism can postpone aging.
 - Mammalian aging rate can slow.
@@ -45,19 +49,50 @@ The key comparison is between young or middle-aged adults known to age at differ
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–5</a>, <a href="?chapter=1#p15">15</a></p>
 
+## Normal organ aging changes across body systems
+
+Several past-exam questions filed under Chapter 1 come from organ-system chapters.
+
+A **true aging change** meets four criteria:
+
+- Absent in the young
+- Increases with age
+- Nearly universal in the very old
+- Not caused by a specific disease
+
+**Normal organ aging changes across body systems**
+
+| System | Normal Aging Changes & Key Distinctions |
+|---|---|
+| Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
+| Drug handling | Absorption is largely unchanged;<br>higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution;<br>hepatic phase I metabolism (not phase II) and renal clearance decline. |
+| Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost;<br>90% of healthy 80-year-olds have mild central valvular regurgitation;<br>electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation;<br>arterial stiffness widens pulse pressure;<br>atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
+| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink at greater ages while keeping a larger proportion of well-known social partners. |
+| Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise;<br>neutrophil chemotaxis and phagocytosis fall;<br>naïve T cells decline while memory-phenotype T cells expand proportionally. |
+| Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC);<br>total lung capacity (TLC) stays unchanged or falls slightly;<br>diffusing capacity for carbon monoxide (DLCO) declines. |
+| Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR);<br>most lose ~10% per decade after age 40;<br>afferent and efferent arteriolar resistance both rise;<br>proteinuria is always pathologic. |
+| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
+| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
+
+**Brain protection:** Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain.
+
+<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Medicine Today, 2024.</p>
+
+<div hidden data-reader-metadata="part" data-part="Diet"></div>
+
 ## Dietary restriction in animals and humans
 
 Mice or rats fed 30% to 40% less food live up to 40% longer than freely fed controls. Restricted animals stay physically, sensorially, and cognitively active when most controls have died. This longevity response is conserved across daphnia, worms, flies, spiders, and rodents.
 
 In mice (median lifespan about 28 months), restriction works when started at weaning or 6 months. Starting past half the median lifespan remains controversial.
 
-### Primates and human evidence
+### Dietary restriction in monkeys and humans
 
 In rhesus monkeys, reduced food intake delays many aging and disease indices. However, monkey lifespan results differed between studies. Disagreements may have stemmed from diet composition, how much the control animals ate, and veterinary care differences.
 
 In humans, dietary restriction (DR) strongly improves blood pressure, lipids, and cardiovascular risk. Whether DR without malnutrition extends human lifespan remains unknown, although population studies suggest benefit. **Current data do not justify prescribing food or protein restriction** to older patients for longevity.
 
-### Proposed mechanisms
+### How dietary restriction may work
 
 How DR works remains **unproven**. In invertebrates, DR alters stress resistance, mitochondrial respiration, and protein synthesis, partly via nutrient perception. In rodents, leanness and lower global metabolism do not fully explain the benefit. Mitochondrial respiration rises in some tissues and electron transport efficiency rises, while reactive oxygen species (ROS) damage falls in tissues such as liver.
 
@@ -85,6 +120,8 @@ Brief food or protein restriction before ischemia, surgery, or chemotherapy also
 
 <p class="section-sources">Sources: <a href="?chapter=1#p5">Hazzard pp. 5–7</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b50ef7b89d34aea2228e11f4">Asked 1x · 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Mechanisms"></div>
 
 ## Insulin/IGF signaling and growth hormone mutants
 
@@ -174,19 +211,12 @@ Human diploid fibroblasts divide about 50 times (the Hayflick limit) before ente
 
 Critically shortened, uncapped telomeres trigger two distinct pathways (<a href="?chapter=1#book-figure-1-7">Figure 1-7</a>). Checkpoint status determines whether cells arrest or become malignant:
 
-**Senescence versus neoplasia pathways and pathologic consequences**
-
-| Pathway | Mechanism | Clinical / Pathologic Consequence |
-|---|---|---|
-| Senescence (intact checkpoints) | DNA damage response induces permanent arrest and impairs mitochondrial function | Promotes bone marrow failure, pulmonary fibrosis, atherosclerosis, and hepatic cirrhosis |
-| Neoplasia (absent checkpoints such as p53) | Loss of checkpoint control leads to end-to-end chromosomal fusions | Drives genomic instability and malignant transformation |
-
 **Pathway — fate of critically shortened telomeres by checkpoint status (p. 14)**
 
 ```flow
 Cells divide again and again without telomerase, or are damaged by ROS -> The telomeres, made of TTAGGG repeats, become critically short
 Is p53 intact?
-yes: The cell stops dividing for good (senescence), and its mitochondria fail. This promotes marrow failure, pulmonary fibrosis, atherosclerosis and cirrhosis
+yes: The DNA damage response induces permanent arrest: the cell stops dividing for good (senescence), and its mitochondria fail. This promotes bone marrow failure, pulmonary fibrosis, atherosclerosis and hepatic cirrhosis
 no: The bare chromosome ends fuse with each other. The genome becomes unstable, and the cell can turn malignant
 ```
 
@@ -225,35 +255,7 @@ No pathway is yet proven a master clock, and vertebrate replication takes 5 to 1
 
 <p class="section-sources">Sources: <a href="?chapter=1#p14">Hazzard pp. 14–17</a>.</p>
 
-## Drugs that extend mouse lifespan
-
-The **Interventions Testing Program (ITP)** evaluates three to six agents yearly across three laboratories in genetically heterogeneous mice. All chow concentrations below are experimental laboratory-diet findings, not human doses or prescriptions (<a href="?chapter=1#book-figure-1-10">Figure 1-10</a>).
-
-**Mouse lifespan-extending drugs, mechanisms, and health effects**
-
-| Agent | Mechanism / Chow Dose | Mouse Lifespan & Health Effect |
-|---|---|---|
-| Rapamycin | mTOR inhibitor; 4.7, 14, or 42 mg/kg food from 9 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Up to 26% longer lifespan in both sexes at the highest dose tested;<br>works in young or older adults;<br>delays tendon aging and 4 late-life pathologies |
-| Acarbose | Blunts postprandial glucose surges; 1,000 mg/kg food from 4 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Increases male lifespan by 22% (smaller but significant female gain); remains effective when started in midlife |
-| Canagliflozin | Sodium–glucose cotransporter 2 (SGLT2) inhibitor | Extends male median lifespan by 14%; no benefit in females |
-| 17-α-Estradiol | Nonfeminizing estrogen isoform | Increases male lifespan by 19% even when started in midlife; no benefit in females |
-| Nordihydroguaiaretic acid (NDGA) | Antioxidant and anti-inflammatory agent | Extends lifespan in males only |
-| High-glycine diet | Amino acid supplementation | Extends lifespan in both sexes |
-
-```chart
-type: bar
-title: Mouse lifespan extension in Interventions Testing Program drugs (%)
-Rapamycin, both sexes (up to) | 26% | p. 17
-Acarbose, males (smaller female gain) | 22% | p. 17
-17-alpha-estradiol, males only | 19% | p. 17
-Canagliflozin, males median only | 14% | p. 17
-```
-
-Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Diabetes is quite rare in the ITP mice, and most of them die of cancer. The acarbose and canagliflozin results should therefore prompt study of how brief glucose surges affect aging.
-
-In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
+<div hidden data-reader-metadata="part" data-part="Human genes"></div>
 
 ## Human longevity genetics
 
@@ -284,6 +286,29 @@ In **Werner syndrome**, rare mesenchymal tumors occur about 100-fold more often,
 
 <p class="section-sources">Sources: <a href="?chapter=1#p20">Hazzard p. 20</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Drugs and research"></div>
+
+## Drugs that extend mouse lifespan
+
+The **Interventions Testing Program (ITP)** evaluates three to six agents yearly across three laboratories in genetically heterogeneous mice. All chow concentrations below are experimental laboratory-diet findings, not human doses or prescriptions (<a href="?chapter=1#book-figure-1-10">Figure 1-10</a>).
+
+**Mouse lifespan-extending drugs, mechanisms, and health effects**
+
+| Agent | Mechanism / Chow Dose | Mouse Lifespan & Health Effect |
+|---|---|---|
+| Rapamycin | mTOR inhibitor; 4.7, 14, or 42 mg/kg food from 9 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Up to 26% longer lifespan in both sexes at the highest dose tested;<br>works in young or older adults;<br>delays tendon aging and 4 late-life pathologies |
+| Acarbose | Blunts postprandial glucose surges; 1,000 mg/kg food from 4 months (<a href="?chapter=1#book-figure-1-9">Figure 1-9</a>) | Increases male lifespan by 22% (smaller but significant female gain); remains effective when started in midlife |
+| Canagliflozin | Sodium–glucose cotransporter 2 (SGLT2) inhibitor | Extends male median lifespan by 14%; no benefit in females |
+| 17-α-Estradiol | Nonfeminizing estrogen isoform | Increases male lifespan by 19% even when started in midlife; no benefit in females |
+| Nordihydroguaiaretic acid (NDGA) | Antioxidant and anti-inflammatory agent | Extends lifespan in males only |
+| High-glycine diet | Amino acid supplementation | Extends lifespan in both sexes |
+
+Rapamycin, acarbose, 17-α-estradiol, and low-methionine diets all extend mouse lifespan even when started well into the second third of life. Diabetes is quite rare in the ITP mice, and most of them die of cancer. The acarbose and canagliflozin results should therefore prompt study of how brief glucose surges affect aging.
+
+In older humans, pharmacologic mTOR inhibition improved influenza vaccine responses, but immunosuppression, impaired wound healing, proteinuria and hypercholesterolemia are likely to limit rapamycin as a longevity drug<span class="study-source-link"> (Harrison 22e, p. 3875, 2025)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=1#p17">Hazzard pp. 17–19</a>, <a href="?chapter=1#p21">21</a></p>
+
 ## Aging research, preventive medicine and ethics
 
 ### Demographic payoff and trial design
@@ -300,32 +325,6 @@ Every intervention extending rodent lifespan also lengthens healthspan. Longer h
 
 <p class="section-sources">Sources: <a href="?chapter=1#p20">Hazzard pp. 20–22</a>.</p>
 
-## Organ aging asked with this chapter — from other chapters
-
-Several past-exam questions filed under Chapter 1 come from organ-system chapters. A **true aging change** meets four criteria:
-
-- Absent in the young
-- Increases with age
-- Nearly universal in the very old
-- Not caused by a specific disease
-
-**Normal organ aging changes across body systems**
-
-| System | Normal Aging Changes & Key Distinctions |
-|---|---|
-| Water and salt | Baseline and hyperosmolar antidiuretic hormone (ADH, arginine vasopressin) rise, but renal ADH responsiveness and concentrating ability drop; renin, aldosterone, and thirst fall, promoting salt wasting, dehydration, and hypernatremia. |
-| Drug handling | Absorption is largely unchanged;<br>higher body fat raises lipid-soluble drug (e.g. benzodiazepine) volume of distribution;<br>hepatic phase I metabolism (not phase II) and renal clearance decline. |
-| Heart and vessels | Left ventricular mass is unchanged, cavity shrinks with sigmoid septum, left atrium dilates, valves calcify, coronary arteries dilate/calcify, and ~75% of sinoatrial pacemaker cells are lost;<br>90% of healthy 80-year-olds have mild central valvular regurgitation;<br>electrocardiogram (ECG) PR, QRS, and QT lengthen with left axis deviation;<br>arterial stiffness widens pulse pressure;<br>atherosclerosis is disease, whereas Mönckeberg medial calcification probably reflects aging. |
-| Cognition and social life | Vocabulary, comprehension, and syntax stay preserved while spontaneous word finding and verbal fluency decline; social networks shrink at greater ages while keeping a larger proportion of well-known social partners. |
-| Brain protection | Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a modestly lower-calorie diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain. |
-| Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise;<br>neutrophil chemotaxis and phagocytosis fall;<br>naïve T cells decline while memory-phenotype T cells expand proportionally. |
-| Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC);<br>total lung capacity (TLC) stays unchanged or falls slightly;<br>diffusing capacity for carbon monoxide (DLCO) declines. |
-| Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR);<br>most lose ~10% per decade after age 40;<br>afferent and efferent arteriolar resistance both rise;<br>proteinuria is always pathologic. |
-| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
-| Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024); dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
-
-<p class="section-sources">Sources: Hazzard 8e, pp. 50–51, 56, 68, 302, 513, 586, 666, 848 (Table 56-4), 855, 1116, 1120–1121, 1131, 1237–1238 (Table 81-1), 1267–1269, 1270, 1296, 1300, 1338, 1348 (Table 86-7), 1530, 1533; Medicine Today, 2024.</p>
-
 ## Book quirks
 
 - Figure 1-4 caption prints "an 8-week period" for early growth hormone injections in Ames dwarf mice, whereas the underlying study treated mice for 6 weeks (ages 2 to 8 weeks) (Hazzard p. 10).
@@ -333,20 +332,42 @@ Several past-exam questions filed under Chapter 1 come from organ-system chapter
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
+| Delay of late-life diseases | Evolved human alleles postpone major late-life diseases by roughly 50 to 60 years. | <span class="study-source-link"><a href="?chapter=1#p4">p. 4</a></span> |
+| Water balance in normal aging | Aldosterone tends to be lower, and the kidney may respond less to antidiuretic hormone (ADH). | <span class="study-source-link"><a href="?chapter=39#p586">Ch. 39, p. 586</a>, <a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2020</span> |
+| Drugs in the aging body | Absorption stays largely unchanged.<br>Lipid-soluble drugs have a larger volume of distribution. | <span class="study-source-link"><a href="?chapter=22#p302">Ch. 22, p. 302</a></span> · <span class="exam-chip">2020</span> |
 | Heart and lung in normal aging | Mild central valve regurgitation: 90% of healthy 80-year-olds have it. Left ventricular mass is unchanged.<br>Air is trapped: residual volume and functional residual capacity rise. | <span class="study-source-link"><a href="?chapter=73#p1116">Ch. 73, p. 1116</a>, <a href="?chapter=73#p1120">p. 1120</a>, <a href="?chapter=80#p1231">Ch. 80, p. 1231</a></span> · <span class="exam-chip">2022, 2021, 2020</span> |
 | Kidney in normal aging | About 30% keep their filtration rate.<br>In most it falls about 10% per decade after the fourth decade. | <span class="study-source-link"><a href="?chapter=82#p1268">Ch. 82, p. 1268</a></span> · <span class="exam-chip">2022</span> |
-| Water balance in normal aging | Aldosterone tends to be lower, and the kidney may respond less to antidiuretic hormone (ADH). | <span class="study-source-link"><a href="?chapter=39#p586">Ch. 39, p. 586</a>, <a href="?chapter=39#p588">p. 588</a></span> · <span class="exam-chip">2020</span> |
 | Pancreas, skin and immunity in normal aging | The weight of the pancreas and its exocrine function fall.<br>After menopause, collagen loss is marked in the first 5 years.<br>Neutrophil chemotaxis falls. Naïve T cells decline. | <span class="study-source-link">2022 exam key, 2021 exam key, <a href="?chapter=3#p50">Ch. 3, p. 50</a>, <a href="?chapter=3#p56">p. 56</a></span> · <span class="exam-chip">2022, 2021</span> |
-| Drugs in the aging body | Absorption stays largely unchanged.<br>Lipid-soluble drugs have a larger volume of distribution. | <span class="study-source-link"><a href="?chapter=22#p302">Ch. 22, p. 302</a></span> · <span class="exam-chip">2020</span> |
 | Protecting the aging brain | Physical exercise preserves brain volume and neurogenesis. | <span class="study-source-link">2020 exam key</span> · <span class="exam-chip">2020</span> |
+
+### Diet
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Diet and long life in animals | Rodents on 60% of usual intake live about 40% longer. The effect in humans is unknown.<br>In flies and mice, a diet relatively low in protein commonly gives the longest life. | <span class="study-source-link"><a href="?chapter=1#p3">p. 3</a>, <a href="?chapter=1#p4">p. 4</a>, <a href="?chapter=1#p5">p. 5</a>, <a href="?chapter=1#p6">p. 6</a></span> · <span class="exam-chip">2022</span> |
-| Genes and human lifespan | Genetics explains 15% to 20% of the variation.<br>Of the genes linked to long life, only APOE was found again in several studies. | <span class="study-source-link"><a href="?chapter=1#p17">p. 17</a>, <a href="?chapter=1#p19">p. 19</a></span> · <span class="exam-chip">2022</span> |
-| What slowing aging could bring | Slowing aging as in rodents would add 10-fold more mean life expectancy than ending cancer or myocardial infarction. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
-| Delay of late-life diseases | Evolved human alleles postpone major late-life diseases by roughly 50 to 60 years. | <span class="study-source-link"><a href="?chapter=1#p4">p. 4</a></span> |
-| Werner syndrome tumors | Mesenchymal tumors are about 100-fold more frequent. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
+
+### Mechanisms
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Telomerase in cancer | It is turned on in about 90% of human malignant tumors. | <span class="study-source-link"><a href="?chapter=1#p13">p. 13</a></span> |
+
+### Human genes
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Genes and human lifespan | Genetics explains 15% to 20% of the variation.<br>Of the genes linked to long life, only APOE was found again in several studies. | <span class="study-source-link"><a href="?chapter=1#p17">p. 17</a>, <a href="?chapter=1#p19">p. 19</a></span> · <span class="exam-chip">2022</span> |
+| Werner syndrome tumors | Mesenchymal tumors are about 100-fold more frequent. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
+
+### Drugs and research
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| What slowing aging could bring | Slowing aging as in rodents would add 10-fold more mean life expectancy than ending cancer or myocardial infarction. | <span class="study-source-link"><a href="?chapter=1#p20">p. 20</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=1#p3">Hazzard pp. 3–21</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f365a90a91b0e154885b1034,mcq-b50ef7b89d34aea2228e11f4">Asked 2x · 2022</a></p>

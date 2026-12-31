@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1131",
+      "date": "2026-12-31",
+      "changes": [
+        "Every Summary and every Revision page now goes in one order: basics, types, diagnosis, treatment, follow-up, prognosis. A bar with the name of each part shows where you are, and the Sections page follows the same order.",
+        "Long tables on the phone stand as cards, and long sentences with a list in them stand as lists.",
+        "About 20 sentences are corrected against their source, for example loperamide for diarrhea on irinotecan, and allopurinol with azathioprine.",
+        "The hidden record of sources is put right for 334 sentences."
+      ]
+    },
+    {
       "version": "v1130",
       "date": "2026-12-31",
       "changes": [

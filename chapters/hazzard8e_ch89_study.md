@@ -4,7 +4,9 @@
 
 Breast cancer is common in older women and becomes commoner with age, yet older women are screened, treated and studied less well than younger women. The idea that organizes the chapter is to decide every step, screening, surgery, radiation, systemic therapy and follow-up, by tumor biology, life expectancy apart from the cancer, function and the woman's own preferences, never by chronological age alone.
 
-## Epidemiology
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common breast cancer is
 
 In Israel, breast cancer is the commonest malignancy in women in every population group, about one-third of new cancers in women each year, mostly at age 50 and older. It is also the leading cause of cancer death in women, about 20% of cancer deaths (Israel Center for Disease Control [ICDC] report 437, 2025, National Cancer Registry data). Hazzard stresses that incidence and mortality rise steeply with age.
 
@@ -17,6 +19,8 @@ In Israel, breast cancer is the commonest malignancy in women in every populatio
 <span data-exam-ids="mcq-e761fdbaf9a3e692c91a5d37" data-exam-read-page="1396" data-reader-metadata="exam"></span>
 
 ### Established and modifiable risk factors
+
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e761fdbaf9a3e692c91a5d37">Asked 1x · 2024</a></p>
 
 **Alcohol and prolonged estrogen exposure increase risk.** Moderate-to-excessive alcohol intake raises breast cancer risk. Late menarche, underweight and many births are not risk factors; women with five or more births have half the risk of women with none<span class="study-source-link"> (National Cancer Institute, 2016)</span>.
 
@@ -42,6 +46,8 @@ Offer germline BRCA testing to every patient with breast cancer diagnosed at 65 
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>; Harrison 22e, pp. 633–634 (relative risks, gene share, germline testing), p. 3145 (hormone therapy); Bedrosian et al., <em>J Clin Oncol</em> 2024 (germline testing age).</p>
 
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
 ## Histology and tumor biology in older women
 
 **Older women tend to have favorable tumor biology, yet mortality remains high.** Most breast cancers arise from ductal epithelium. Infiltrating ductal carcinoma accounts for 75% to 80% of cases at every age. Lobular carcinoma accounts for about 5% to 10%.
@@ -54,25 +60,19 @@ Still, breast cancer mortality is not lower in older women. Later presentation, 
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard p. 1395–1396</a>, <a href="?chapter=89#p1399">1399</a>.</p>
 
-## Screening older women
+## Carcinoma in situ
 
-### Screening performance and trial evidence
+**In situ disease carries two distinct implications.** Ductal carcinoma in situ (DCIS) stays within the ducts, and local therapy prevents invasive recurrence. Mastectomy cures nearly all patients, while lumpectomy plus breast radiation matches it for smaller lesions. Excision alone may suit lesions smaller than 2.5 cm with margins wider than 1 cm.
 
-**Mammography performs better after menopause.** As estrogen falls, glandular and ductal tissue decreases and fat increases. Cysts and fibroadenomas also become fewer. The fattier breast gives better contrast around small cancers and fewer false-negative mammograms.
+Axillary dissection or sentinel lymph node biopsy (SLNB) finds metastases in under 1% of DCIS cases. Axillary staging is therefore generally omitted. Most DCIS is ER- and PR-positive, and tamoxifen lowers ipsilateral recurrence and contralateral cancer.
 
-**Randomized trials do not prove a benefit after age 75.** Screening mammography cuts breast cancer mortality by 20% to 25% at age 50 and older without lowering overall mortality. Only one trial enrolled a few women aged 70–74, showing no breast cancer mortality reduction. No randomized trial included women older than 75.
+Because tamoxifen does not improve survival, its use in older women is decided case by case. In many of them the risks are likely to exceed the benefits.
 
-Detecting a cancer is immediate, yet preventing one breast cancer death per 1,000 screened takes 10.7 years. Overdiagnosis also rises with age. Among women aged 75 and older screened biennially, 14% to 27% have a false-positive over 10 years. That 10-year false-positive risk nearly doubles with yearly screening.
+Classic LCIS is commoner before menopause and usually found incidentally on biopsy. It is nonpalpable, mammographically occult, and bilateral in 25% to 35% of cases. LCIS signals bilateral risk, as 20% to 40% later develop invasive cancer in either breast. Prefer close observation over aggressive surgery, considering tamoxifen case by case to markedly lower invasive risk.
 
-### Decisions after age 75 and physical exams
+<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399</a></p>
 
-**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms.
-
-In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
-
-In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit. Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves.
-
-<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison 22e, p. 634 (20% to 25% mortality reduction); Lee et al., BMJ 2013 (10.7 years); Walter and Schonberg, JAMA 2014.</p>
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Presentation and diagnosis
 
@@ -93,7 +93,7 @@ Promptly evaluate suspicious findings regardless of screening intervals:
 
 **Core needle biopsy is preferred over fine-needle aspiration (FNA).** It demonstrates invasion, separates invasive from in situ disease, and supplies tissue for receptor testing. Nonpalpable lesions undergo ultrasound first for ultrasound-guided core biopsy. Lesions invisible on ultrasound require stereotactic or wire-localized biopsy.
 
-Reassess any negative or inconclusive biopsy that fails to explain a suspicious lesion. Repeat the biopsy, preferably by excision, unless the mass is a cyst that resolves on aspiration. Atypical ductal hyperplasia on core biopsy requires excisional biopsy because some lesions harbor in situ or invasive cancer.
+Reassess any negative or inconclusive biopsy that fails to explain a suspicious lesion. Repeat the biopsy after any negative or inconclusive core biopsy, preferably by excision, unless the mass is a cyst that resolves on aspiration. Atypical ductal hyperplasia on core biopsy requires excisional biopsy because some lesions harbor in situ or invasive cancer.
 
 **Preoperative work-up.** Once carcinoma is confirmed, obtain a history, physical examination, complete blood count (CBC), chemistry profile, and chest radiograph. Also obtain bilateral mammography to check both breasts for other nonpalpable lesions. Breast magnetic resonance imaging (MRI) helps in selected settings but is not routine.
 
@@ -120,17 +120,7 @@ Tumor markers and circulating tumor cells are not recommended for staging. Avoid
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399</a>.</p>
 
-## Carcinoma in situ
-
-**In situ disease carries two distinct implications.** Ductal carcinoma in situ (DCIS) stays within the ducts, and local therapy prevents invasive recurrence. Mastectomy cures nearly all patients, while lumpectomy plus breast radiation matches it for smaller lesions. Excision alone may suit lesions smaller than 2.5 cm with margins wider than 1 cm.
-
-Axillary dissection or sentinel lymph node biopsy (SLNB) finds metastases in under 1% of DCIS cases. Axillary staging is therefore generally omitted. Most DCIS is ER- and PR-positive, and tamoxifen lowers ipsilateral recurrence and contralateral cancer.
-
-Because tamoxifen does not improve survival, its use in older women is decided case by case. In many of them the risks are likely to exceed the benefits.
-
-Classic LCIS is commoner before menopause and usually found incidentally on biopsy. It is nonpalpable, mammographically occult, and bilateral in 25% to 35% of cases. LCIS signals bilateral risk, as 20% to 40% later develop invasive cancer in either breast. Prefer close observation over aggressive surgery, considering tamoxifen case by case to markedly lower invasive risk.
-
-<p class="section-sources">Sources: <a href="?chapter=89#p1399">Hazzard p. 1399</a></p>
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
 ## Surgery and the axilla
 
@@ -147,9 +137,12 @@ Neoadjuvant therapy can shrink large tumors to permit breast conservation. It ma
 
 ### Axillary management
 
-Clinically suspicious axillary nodes require preoperative biopsy. A clinically negative axilla typically receives SLNB at surgery. With one or two positive sentinel nodes, ALND can be omitted without harming survival or local control. Three or more positive sentinel nodes still indicate axillary dissection.
-
-If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size. Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors of 2 cm or less treated with at least 5 years of endocrine therapy.
+- Clinically suspicious axillary nodes require preoperative biopsy.
+- A clinically negative axilla typically receives SLNB at surgery.
+- With one or two positive sentinel nodes, ALND can be omitted without harming survival or local control.
+- Three or more positive sentinel nodes still indicate axillary dissection.
+  - If adjuvant chemotherapy will not be given, axillary dissection is not worth its prognostic yield regardless of tumor size.
+- Axillary staging may be omitted at age 70 or older for selected low-risk tumors. Specifically, omit it for clinically node-negative, ER-positive tumors of 2 cm or less treated with at least 5 years of endocrine therapy.
 
 > Current practice (not the book): Exam: axillary staging of a small ER-positive tumor may be omitted from age 70. Now: also from age 50 after menopause, with breast conservation, if axillary ultrasound is negative and the tumor is 2 cm or less, grade 1–2 and HER2-negative. <span class="study-source-link">— ASCO, 2025</span>
 
@@ -188,16 +181,6 @@ One trial studied women aged 70 and older on tamoxifen<span class="study-source-
 - **Early stages vs cancer-free peers (~49%):** DCIS (~67%) and Stage I (~60%) show high 10-year survival. Illnesses other than breast cancer drive most deaths in localized disease.
 - **Advanced stages:** survival drops sharply in Stage II (~42%), Stage III (~18%), and Stage IV (~4% at 10 years, ~10% at 5 years). Only in stage IV does breast cancer dominate mortality.
 
-```chart
-type: bar
-title: Ten-year overall survival by breast cancer stage at age 67 and older (%)
-DCIS (~) | 67% | p. 1401
-Stage I (~) | 60% | p. 1401
-Stage II (~) | 42% | p. 1401
-Stage III (~) | 18% | p. 1401
-Stage IV (~) | 4% | p. 1401
-```
-
 **Estimate benefit and tolerance separately.** Base treatment on tumor biology, stage, overall health, and patient preference rather than chronological age.
 
 Adjuvant chemotherapy improves survival in fit older women. It is for those in whom it adds at least a few percent of survival to the other treatment. Trials show efficacy at ages 50–70 and good tolerance in healthy patients older than 70.
@@ -225,9 +208,10 @@ The Cancer and Aging Research Group–Breast Cancer (CARG-BC) score predicts gra
 | Crisis advice available none, a little, or some of the time | 3 |
 | Planned anthracycline | 1 |
 
+**Risk bands:** **0–5** = low risk, **6–11** = intermediate risk, **≥12** = high risk for grade 3–5 chemotherapy toxicity.
+
 **How to read CARG-BC point scores (stage I–III breast, age ≥65)**
 
-- **Risk bands:** **0–5** = low risk, **6–11** = intermediate risk, **≥12** = high risk for grade 3–5 chemotherapy toxicity.
 - **Heaviest drivers (4 points each):** planned therapy **>3 months** and **≥1 fall in the past 6 months** each score 4 points; five clinical/functional/social items score **3 points** each (stage II–III, low hemoglobin, abnormal liver function tests, limited >1.6 km walk, low crisis support), and anthracycline adds **1 point**.
 - **Clinical takeaway:** CARG-BC outperforms general toxicity scores and physician-rated performance status alone.
 - **Memory hook:** CARG-BC's two **4-point** items are "**Long** treatment and a **Fall**" (over 3 months of chemotherapy, any fall in 6 months); bands break at **6** and **12**.
@@ -287,6 +271,8 @@ no: Start systemic chemotherapy for visceral crisis, endocrine-refractory diseas
 
 ### Cytotoxic and HER2-targeted toxicities
 
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-550fdfd2885a7718c788d9b9,mcq-6b33c388396f05e09b68141c">Asked 2x · 2026, 2025</a></p>
+
 <span data-exam-ids="mcq-6b33c388396f05e09b68141c" data-exam-read-page="1404" data-reader-metadata="exam"></span>
 
 **Cyclophosphamide causes cystitis, myelosuppression, and nausea and vomiting.** Its hepatic metabolite acrolein injures the bladder mucosa, causing chemical cystitis. Maintain excellent hydration during cyclophosphamide therapy. Methotrexate causes mucositis, renal injury, and occasional myelosuppression.
@@ -307,6 +293,12 @@ Other cytotoxic and HER2-targeted agents in Table 89-4 carry distinct toxicity p
 
 | Drug | Characteristic toxicities |
 | --- | --- |
+| Cyclophosphamide | Cystitis, myelosuppression, nausea and vomiting |
+| Trastuzumab | Cardiomyopathy and infusion reactions; the highest incidence of cardiac dysfunction with an anthracycline |
+| Paclitaxel | Peripheral neuropathy, hypersensitivity reactions, myelosuppression |
+| Methotrexate | Mucositis, renal injury, occasional myelosuppression |
+| Cisplatin | Myelosuppression, substantial nausea, vomiting, nephrotoxicity |
+| Carboplatin | Myelosuppression |
 | Docetaxel | Myelosuppression, neuropathy, fluid retention, rash, alopecia, rare hypersensitivity |
 | Nab-paclitaxel, ixabepilone | Myelosuppression, neuropathy, joint or muscle pain, alopecia |
 | Eribulin | Myelosuppression, fatigue, neuropathy |
@@ -328,19 +320,41 @@ Chapter 88 adds the bone plan at aromatase inhibitor start: assess fracture risk
 
 *Systemic breast cancer drug toxicities (Table 89-4, p1404).*
 
-[June 2025 Q67](?chapter=bank&q=mcq-6b33c388396f05e09b68141c)
-
-[June 2026 Basic Q145](?chapter=bank&q=mcq-550fdfd2885a7718c788d9b9)
-
 <p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison 22e, p. 563 (cyclophosphamide acrolein cystitis and hydration); European Medicines Agency Herceptin (trastuzumab) SmPC; Herceptin (trastuzumab) prescribing information.</p>
 
-## Prevention
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## How to lower the risk of breast cancer
 
 **Risk-reducing endocrine drugs halve incidence without improving survival.** Both SERMs and aromatase inhibitors cut breast cancer incidence by about half. However, no large prevention trial has shown an overall survival advantage. Carefully weigh baseline risk, thrombotic or skeletal harms, and time to benefit.
 
 Hazzard reserves preventive medication for select high-risk older women with at least 10 years of life expectancy. Encourage an ideal body weight and regular exercise. Routine prophylactic contralateral mastectomy is not recommended. Known BRCA1 or BRCA2 carriers require individualized counseling regarding prophylactic surgery.
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1405">Hazzard p. 1405</a>.</p>
+
+## Screening older women
+
+### Screening performance and trial evidence
+
+**Mammography performs better after menopause.** As estrogen falls, glandular and ductal tissue decreases and fat increases. Cysts and fibroadenomas also become fewer. The fattier breast gives better contrast around small cancers and fewer false-negative mammograms.
+
+**Randomized trials do not prove a benefit after age 75.** Screening mammography cuts breast cancer mortality by 20% to 25% at age 50 and older without lowering overall mortality. Only one trial enrolled a few women aged 70–74, showing no breast cancer mortality reduction. No randomized trial included women older than 75.
+
+Detecting a cancer is immediate, yet preventing one breast cancer death per 1,000 screened takes 10.7 years. Overdiagnosis also rises with age. Among women aged 75 and older screened biennially, 14% to 27% have a false-positive over 10 years. That 10-year false-positive risk nearly doubles with yearly screening.
+
+### Decisions after age 75 and physical exams
+
+**Base screening decisions after age 75 on life expectancy and preferences.** Consider annual or biennial mammography if life expectancy is at least 10 years and the patient wants treatment. With 5 to 10 years, mortality benefit is unlikely, so use shared decision-making and decision aids. Those aids should outline risk, benefits, harms, and values. Walter and Schonberg (2014) add that advice to stop below 10 years should stress the added harms.
+
+In Israel, routine screening is a mammogram every 2 years for average-risk women aged 50–74<span class="study-source-link"> (Ministry of Health, 2026)</span>.
+
+In women over 70, a yearly clinical breast exam finds about 15% of cancers missed by mammography. It helps most when mammography is declined or unlikely to benefit.
+
+Monthly breast self-examination has uncertain value and no proven survival benefit. Still, many breast cancers are first noticed by patients themselves. In Israel the Ministry of Health recommends a breast self-examination at home once a month.
+
+<p class="section-sources">Sources: <a href="?chapter=89#p1396">Hazzard p. 1396–1398</a> (Table 89-1); <a href="?chapter=11#p161">Hazzard ch. 11, p. 161</a>; Harrison 22e, p. 634 (20% to 25% mortality reduction); Lee et al., BMJ 2013 (10.7 years); Walter and Schonberg, JAMA 2014.</p>
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
 ## Follow-up after early breast cancer
 
@@ -399,19 +413,44 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 ## Key numbers
 
+### Basics
+
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| When the breast cannot be conserved | A mass over 5 cm, tumors in 2 or more quadrants, earlier chest radiation, diffuse suspicious microcalcifications, or margins that stay positive.<br>Tumor size is judged against breast size. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Positive sentinel nodes | 1 or 2: axillary dissection can be omitted.<br>3 or more: dissect. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| When axillary staging may be omitted | Age 70 or older, clinically node-negative, ER-positive tumor of 2 cm or less.<br>With at least 5 years of endocrine therapy. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Radiation after mastectomy | Standard for tumors over 5 cm, or 4 or more positive nodes.<br>It cuts local recurrence by 70%. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Scores before chemotherapy | Screen those older than 70 years or with several illnesses. Use VES-13 or G8.<br>CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
+| Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
+| Drug and the organ it harms | Cyclophosphamide: the bladder. Keep the patient well hydrated, and mesna may prevent severe cystitis.<br>Trastuzumab: the heart, most often with an anthracycline. | <span class="study-source-link"><a href="?chapter=89#p1404">p. 1404</a></span> · <span class="exam-chip">2025, 2026</span> |
+
+### Prevention
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Screening mammography | After 75, no trial shows that it lowers mortality. Consider it if the patient has more than 10 years to live and wants treatment.<br>Israel: every 2 years at 50 to 74, for average risk. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a>, Ministry of Health, 2026</span> · <span class="exam-chip">2020</span> |
-| Drug and the organ it harms | Cyclophosphamide: the bladder. Keep the patient well hydrated, and mesna may prevent severe cystitis.<br>Trastuzumab: the heart, most often with an anthracycline. | <span class="study-source-link"><a href="?chapter=89#p1404">p. 1404</a></span> · <span class="exam-chip">2025, 2026</span> |
-| A palpable lump with a normal mammogram | Up to 15% of palpable cancers do not show.<br>Biopsy every new mass after menopause. | <span class="study-source-link"><a href="?chapter=89#p1397">p. 1397</a></span> |
-| When axillary staging may be omitted | Age 70 or older, clinically node-negative, ER-positive tumor of 2 cm or less.<br>With at least 5 years of endocrine therapy. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| Positive sentinel nodes | 1 or 2: axillary dissection can be omitted.<br>3 or more: dissect. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| Radiation after mastectomy | Standard for tumors over 5 cm, or 4 or more positive nodes.<br>It cuts local recurrence by 70%. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| When the breast cannot be conserved | A mass over 5 cm, tumors in 2 or more quadrants, earlier chest radiation, diffuse suspicious microcalcifications, or margins that stay positive.<br>Tumor size is judged against breast size. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| Ductal carcinoma in situ (DCIS) | Excision alone may suit under 2.5 cm with margins over 1 cm.<br>Axillary nodes are positive in under 1%. | <span class="study-source-link"><a href="?chapter=89#p1399">p. 1399</a></span> |
-| Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
-| Scores before chemotherapy | Screen those older than 70 years or with several illnesses. Use VES-13 or G8.<br>CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Follow-up after breast cancer | Mammography every 1 to 2 years while life expectancy is at least 5 to 10 years.<br>On tamoxifen with an intact uterus: a yearly gynecologic exam. | <span class="study-source-link"><a href="?chapter=89#p1405">p. 1405</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1395">Hazzard pp. 1395–1406</a></p>
@@ -423,7 +462,9 @@ Adjuvant tamoxifen lasts five years; if it is contraindicated, give an aromatase
 
 בדוח התוכנית הלאומית מתואר גם מסלול שנתי מגיל 40 לנשים בסיכון מוגבר בשל מחלת שד שפירה או קרובת משפחה מדרגה ראשונה שחלתה בסרטן השד. נשאיות של שינוי פתוגני בגנים BRCA1/2 ושל תסמונות תורשתיות ידועות אחרות הוחרגו מהגדרת המסלול הזה. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, 23.9.2026](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר, בדיקות תקופתיות](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/) · [המרכז הלאומי לבקרת מחלות, פרסום 437, עמ׳ 10–11](https://www.gov.il/BlobFolder/reports/breast-cancer-2015-2021/he/files_publications_units_ICDC_breast_cancer-2015-2021.pdf#page=10).
 
-בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק. אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש.
+בשאלת הבחינה מ־2020 אישה בת 84 מבקשת הפניה לממוגרפיה. בגיל 84 אפשר להסביר מהי קבוצת הגיל שאליה מופנה הסקר השגרתי, ולברר בנפרד את התועלת האפשרית לאישה שמבקשת להמשיך להיבדק.
+
+אם היא מתארת גוש חדש או ממצא חריג בשד, יש לפנות לבירור גם כאשר טרם הגיע מועד בדיקת הסקר. משרד הבריאות מציין במפורש את הצורך לפנות לרופא במקרה של ממצא חריג, וממליץ גם על בדיקה עצמית בבית אחת לחודש.
 
 אנשים שיש להם סיפור משפחתי של סרטן אצל קרובי משפחה מדרגה ראשונה ושנייה צריכים לקבל ייעוץ גנטי והמלצות פרטניות לבדיקות סקר ומעקב. [משרד הבריאות, בדיקות תקופתיות בגיל השלישי, ממוגרפיה, ״מתי בודקים״ ו״מי מממן״](https://me.health.gov.il/older-adult/services-rights/benefits-and-eligibilities/checkups/) · [משרד הבריאות, סרטן בגיל המבוגר](https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/cancer/).
 

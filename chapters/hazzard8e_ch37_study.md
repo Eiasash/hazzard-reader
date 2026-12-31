@@ -4,13 +4,15 @@
 
 Sexuality remains a core component of quality of life into late life, yet clinical communication lags far behind patient interest: in a large sample study, 70% of adults viewed sexual matters as an appropriate topic for a general clinician or geriatrician, whereas sexual problems appeared in fewer than 2% of primary care notes (<a href="?chapter=37#p547">p. 547</a>). <br><br>Evaluating an older man's sexual health starts by separating expected age-related slowing from treatable dysfunction, recognizing new erectile dysfunction (ED) under age 70 as a vascular warning sign, checking reversible systemic and medication causes before prescribing direct therapy, and restricting testosterone replacement strictly to men with confirmed symptomatic hypogonadism.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Sexuality, sexual physiology, and aging men
 
 ### Sexual behaviors and normal physiological aging
 
 Many older men stay sexually active into late life, though partnered activity gradually declines with age. In a population-based cohort of men aged 75 to 95, about **40% of those aged 75 to 79** reported partnered sex in the past 12 months, with fewer in each older age band (<a href="?chapter=37#book-figure-37-1">Figure 37-1A</a>).
 
-Although 70% of adults welcome clinician discussion of sexuality, sexual problems appear in under 2% of primary care notes. Reasons for stopping vary; common ones are:
+Reasons for stopping sexual activity vary; common ones are:
 
 - Partner factors: no available partner, an uninterested partner, or a partner with physical limitations.
 - Psychological factors: anxiety or depression.
@@ -34,13 +36,161 @@ Normal male aging slows response times across arousal, climax, and recovery. Thi
 
 Between 1.4% and 2.4% of older men identified as gay, bisexual, or transgender (GBT) in 2017.
 
-Older GBT men experience the same sexual disorders as heterosexual peers. They may also face discrimination, poorly prepared clinicians, and added stress finding a partner, especially after moving into assisted living or a nursing home. Take an inclusive, non-assuming history that covers sexual orientation and practices:
+Older GBT men experience the same sexual disorders as heterosexual peers. They may also face discrimination, poorly prepared clinicians, and added stress finding a partner, especially after moving into assisted living or a nursing home. Take an inclusive, non-assuming history that covers sexual orientation and practices.
+
+What to look for and arrange:
 
 - About 10% of older gay men report unprotected sex, yet receive less sexually transmitted disease (STD) testing. Incidence of human immunodeficiency virus and acquired immunodeficiency syndrome (HIV/AIDS) is rising in older men.
 - Older men with prior anal sex need regular anal cancer examination because prevalence rises.
 - Encourage advance directives and a formal enduring health-care proxy so partners can join medical decisions.
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard p. 547–549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1A</a>; <a href="?chapter=37#book-table-37-1">Table 37-1</a>)</p>
+
+<div hidden data-reader-metadata="part" data-part="Erectile dysfunction"></div>
+
+## Categories and etiologies of erectile dysfunction
+
+### Categories of male sexual dysfunction
+
+**Erectile dysfunction (ED)** is the most prevalent male sexual disorder. It means an inability to obtain and sustain an erection adequate for intercourse. The four major dysfunction categories in older men are:
+
+- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age. In the Massachusetts Male Aging Study, some ED affected 55% of men at age 60 and 65% at age 70. Total ED affected 15% at age 70.<br><br>In the Olmsted County cohort, ED prevalence rose from 6% (ages 50–59) to 17% (60–69) and 39% (≥ 70) (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
+- **Low libido:** Depends on learned responses, health-related quality of life, and, to some extent, serum testosterone. Androgen deprivation therapy (ADT) for prostate cancer, producing severe testosterone deficiency, can be associated with loss of libido.
+- **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
+- **Inability to climax or resolution without ejaculation:** becomes more common with age, from about 16% at ages 57 to 64 to 33% at age 75 and older in one large survey.
+
+### Vascular disease: erectile dysfunction as a cardiac warning
+
+**Vascular disease is the most common cause of ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It includes atherosclerotic arterial occlusive disease and corpora cavernosal venous leak. Penile hypoxia replaces cavernosal smooth muscle with connective tissue. This impairs sinusoidal expansion and compression of draining subtunical venules.
+
+ED requires high arterial flow and shares key risk factors with cardiovascular disease (CVD). **ED is a sentinel symptom of occult CVD, especially under age 70** (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
+
+- Shared vascular risk factors: diabetes mellitus, hypertension, hyperlipidemia, and smoking.
+- Screen all men under age 70 presenting with ED for occult CVD.
+- Before starting ED therapy, ask about chest discomfort on exertion and exercise tolerance, and stabilize unstable or severely symptomatic heart disease first<span class="study-source-link"> (EAU, 2026)</span>.
+
+### Diabetes as a cause of erectile dysfunction
+
+**Diabetes mellitus is the most common single disease causing ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It acts through both vascular injury and autonomic neuropathy. Age, diabetes duration, autonomic neuropathy, and complications predict ED better than hyperglycemia severity alone. Because ED can be the first presenting sign, evaluate all newly diagnosed men for diabetes.
+
+### Other causes of erectile dysfunction, including drugs
+
+| Etiology group | Specific causes and clinical rules |
+| --- | --- |
+| **Neurologic disorders** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>) | Peripheral neuropathy, spinal cord injury, stroke (frequently with ejaculatory problems), temporal lobe epilepsy, and Parkinson disease.<br>About half of men developing multiple sclerosis (MS) present initially with ED, which may appear in exacerbations, resolve in remission, and recur at relapse. |
+| **Chronic renal failure** | Causes ED via vascular disease and autonomic neuropathy;<br>many men with end-stage renal disease (ESRD) are severely hypogonadal.<br>Neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure. |
+| **Hypoxemic COPD** | Chronic obstructive pulmonary disease (COPD) with low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide; oxygen therapy may improve erectile function in some hypoxemic men. |
+| **Non-testosterone endocrine** | Hypercortisolemia, hypothyroidism (delayed ejaculation), and hyperthyroidism (premature ejaculation) are associated with low libido and ED. Normalizing thyroid status often improves function, taking up to 6 months after achieving a euthyroid state. |
+| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED,<br>whereas **2026 European Association of Urology (EAU) guidelines** find no proof it raises unassisted recovery.<br>**Pelvic radiation** causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
+| **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight.<br>Smoking impairs smooth muscle and accelerates atherosclerosis;<br>heavy alcohol (> 3 drinks/day) is linked to ED. |
+| **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially selective serotonin reuptake inhibitors [SSRIs], venlafaxine, and tricyclics). |
+
+**How to read the causes of erectile dysfunction**
+
+- **Rows are cause groups:** in a new case, run down every group; causes often coexist, and diabetes works through both vessels and nerves.
+- **Look for the correctable:** thyroid disease, hypoxemia, lifestyle, and offending drugs may improve when corrected; in renal failure neither dialysis nor testosterone has been shown to help.
+
+<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>)</p>
+
+## Evaluation and treatments for erectile dysfunction
+
+### Evaluating erectile dysfunction: history and examination
+
+Initiating the sexual conversation is often the hardest step. Brief normalizing questions legitimize the topic for patients. Try asking one of these simple prompts:
+
+- *"Are you satisfied with your sexual activity?"*
+- *"How has your illness affected your sex life?"*
+- *"Many male patients your age notice changes in sexual function. How about you?"*
+
+Once dysfunction is identified, take a thorough medical, sexual, and partner history. Complete a targeted physical exam and medical review before starting direct therapy:
+
+- Examine vascular, neurologic, genital, and prostate findings.
+- Screen for vascular disease and diabetes, and assess depression or relationship issues.
+- Review all medications and correct lifestyle factors, offending drugs, and reversible causes first.
+
+### Oral phosphodiesterase-5 inhibitors
+
+Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (<a href="?chapter=37#book-table-37-3">Table 37-3</a>). The four agents are sildenafil, vardenafil, tadalafil, and avanafil. Pooled trial data show similar 45% to 90% efficacy, ease of use, and good tolerability. All require sexual stimulation to release nitric oxide and block cyclic guanosine monophosphate breakdown.
+
+- **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
+- **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
+- **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
+- **Nitrate after a PDE-5 inhibitor: earliest time, and only if life-threatening.** He took one and now needs a nitrate to save his life: wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
+- **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
+
+> Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
+
+**Algorithm — evaluation and stepped management of erectile dysfunction (p. 551)**
+
+```flow
+Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates?
+yes: Do not give a PDE-5 inhibitor
+no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with alpha-blockers. Sildenafil and vardenafil need an empty stomach
+If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
+```
+
+### Local pharmacotherapy, vacuum devices, implants, and rarely used oral agents
+
+| Modality | Reported efficacy | Key rules and adverse effects |
+| --- | --- | --- |
+| **Intracavernous injection:** alprostadil (prostaglandin E1, PGE1) or papaverine ± phentolamine | 65%–90% (<a href="?chapter=37#book-table-37-3">Table 37-3</a>) | PGE1 relaxes smooth muscle via cyclic adenosine monophosphate and avoids the PDE-5 inhibitor and nitrate interaction in cardiac-cleared men still needing nitrates.<br>**Side effects** include mild penile pain (10%–15%), penile fibrosis, and prolonged erections/priapism. |
+| **Transurethral alprostadil (PGE1)** | 45%–65% | Inserted into the urethra followed by vigorous penile massage. Side effects include mild pain, minor urethral bleeding, dizziness, and hypotension. |
+| **Vacuum erection devices (VEDs)** | 75%–90% erection (65%–70% satisfaction) | Negative pressure draws blood into the penis;<br>the base constriction ring must not stay on for **> 30 minutes**.<br>Only ~12% choose VEDs initially (pain, inconvenience, premature loss of rigidity);<br>Hazzard advises caution with anticoagulants, whereas 2026 EAU guidelines consider anticoagulation and bleeding disorders a contraindication. |
+| **Penile prosthetic implants** | 5-year failure rates for the inflatable prosthesis are low | Semirigid (noninflatable) or inflatable designs. **Infection (< 1% to 16%)** is the most significant complication. |
+| **Oral alpha-adrenergic blockers** (yohimbine, phentolamine) | 10%–20% | Rarely used because of low efficacy. |
+
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>)</p>
+
+<div hidden data-reader-metadata="part" data-part="Low testosterone"></div>
+
+## Testosterone, hypogonadism, and male sexual function
+
+### Androgen physiology and threshold effects
+
+Both **testosterone and its active metabolite estradiol** support normal male sexual function. Severe castration-range suppression from ADT reduces libido, sexual activity, and erectile function.
+
+A 16-week gonadotropin-releasing hormone (GnRH) agonist suppression and add-back trial in healthy older men revealed a low threshold. Desire and erections fell slightly below 6.9 nmol/L (200 ng/dL). However, significant declines versus controls waited until testosterone dropped below **3.5 nmol/L (100 ng/dL)**.
+
+Studies linking age-related testosterone decline to ED show inconsistent results. By contrast, **libido correlates more consistently with serum testosterone** in healthy older men:
+
+**Cohort studies linking testosterone levels and erectile dysfunction**
+
+| Cohort | Population | Testosterone and ED finding |
+| --- | --- | --- |
+| **Massachusetts Male Aging Study** | Men without baseline ED (8 years) | 16% developed ED: 22% of men in the lowest testosterone tertile vs 12% in the highest |
+| **Concord Health and Ageing in Men** | Men aged ≥ 70 years | No association between testosterone and ED |
+| **European Male Ageing Study** | Men aged 40–79 years | Linked incident hypogonadism (total testosterone < 10.5 nmol/L) to ED |
+
+### Diagnosing hypogonadism and addressing reversible functional causes
+
+Hazzard requires both of the following for a diagnosis of hypogonadism:
+
+- **Compatible clinical manifestations:** Symptoms and signs such as low libido, loss of spontaneous erections, ED, and reduced sexual activity.
+- **Consistently low morning testosterone:** Low morning (preferably fasting) serum testosterone levels on at least two separate occasions. Trial limit: below 275 ng/dL. In the European study 10.5 nmol/L was the limit. That is 303 ng/dL.
+
+Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
+
+Active prostate or breast cancer is a contraindication to testosterone. Use caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>. A baseline hematocrit of 48–50% calls for assessment, while **54% or more** rules out starting therapy — Maccabi and European Association of Urology (EAU), 2026.
+
+### Trial evidence and limits of testosterone benefit
+
+- **Meta-analysis of hypogonadal trials:** Across 1,779 symptomatic men with morning testosterone ≤ 10.4 nmol/L (≤ 300 ng/dL), treatment lasted ≥ 12 weeks. Testosterone yielded modest, significant gains in libido, erectile function, and sexual satisfaction.
+- **Testosterone Trials (Sexual Function Trial):** Enrolled 459 older men (mean age 72) with low libido. Two morning mass-spectrometry testosterone levels were < 9.5 nmol/L (< 275 ng/dL). One year of therapy gave moderate, sustained gains in sexual activity, libido, and erectile function.
+- International Index of Erectile Function (IIEF) gains were clinically meaningful yet smaller than PDE-5 inhibitors. IIEF gains did not track sex-steroid rises, whereas libido and activity did without a single threshold.
+- **Eugonadal men:** Testosterone does NOT improve libido, sexual activity, or erectile function with normal testosterone. For PDE-5 inhibitor nonresponders, adding testosterone may help men with severe hypogonadism, not eugonadal men.
+- In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
+
+**Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
+
+```flow
+Are there symptoms or signs of low testosterone, such as low libido, ED or no spontaneous erections? -> Is the morning testosterone, preferably fasting, low on at least 2 occasions?
+yes: This is hypogonadism. Testosterone improves libido, activity and ED modestly to moderately
+no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
+```
+
+<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Dementia and consent"></div>
 
 ## Sex in long-term care and dementia
 
@@ -71,155 +221,6 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 
 <p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549</a> (<a href="?chapter=37#book-figure-37-1">Figure 37-1B</a>)</p>
 
-## Categories and etiologies of erectile dysfunction
-
-### Categories of male sexual dysfunction
-
-**Erectile dysfunction (ED)** is the most prevalent male sexual disorder. It means an inability to obtain and sustain an erection adequate for intercourse. The four major dysfunction categories in older men are:
-
-- **ED:** age alone is a major risk factor; incidence, prevalence, and severity all rise with age. In the Massachusetts Male Aging Study, some ED affected 55% of men at age 60 and 65% at age 70.
-- Total ED affected 15% at age 70. In the Olmsted County cohort, ED prevalence rose from 6% (ages 50–59) to 17% (60–69) and 39% (≥ 70) (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
-- **Low libido:** Depends on learned responses, health-related quality of life, and, to some extent, serum testosterone. Androgen deprivation therapy (ADT) for prostate cancer, producing severe testosterone deficiency, can be associated with loss of libido.
-- **Performance anxiety and widower's syndrome:** Equating masculinity with sexual speed and magnitude fuels self-reinforcing anxiety, depression, and stress. Widower's syndrome is failure to achieve erection after a spouse's death.
-- **Inability to climax or resolution without ejaculation:** becomes more common with age, from about 16% at ages 57 to 64 to 33% at age 75 and older in one large survey.
-
-```chart
-type: bar
-title: Erectile dysfunction prevalence by age group (Olmsted County cohort, %)
-50–59 | 6% | p. 550
-60–69 | 17% | p. 550
-70+ | 39% | p. 550
-```
-
-### Vascular disease and sentinel cardiovascular risk
-
-**Vascular disease is the most common cause of ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It includes atherosclerotic arterial occlusive disease and corpora cavernosal venous leak. Penile hypoxia replaces cavernosal smooth muscle with connective tissue. This impairs sinusoidal expansion and compression of draining subtunical venules.
-
-ED requires high arterial flow and shares key risk factors with cardiovascular disease (CVD). **ED is a sentinel symptom of occult CVD, especially under age 70** (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
-
-- Shared vascular risk factors: diabetes mellitus, hypertension, hyperlipidemia, and smoking.
-- Screen all men under age 70 presenting with ED for occult CVD.
-- Before starting ED therapy, ask about chest discomfort on exertion and exercise tolerance, and stabilize unstable or severely symptomatic heart disease first<span class="study-source-link"> (EAU, 2026)</span>.
-
-### Diabetes mellitus
-
-**Diabetes mellitus is the most common single disease causing ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It acts through both vascular injury and autonomic neuropathy. Age, diabetes duration, autonomic neuropathy, and complications predict ED better than hyperglycemia severity alone. Because ED can be the first presenting sign, evaluate all newly diagnosed men for diabetes.
-
-### Neurologic, systemic, endocrine, urologic, lifestyle, and medication causes
-
-| Etiology group | Specific causes and clinical rules |
-| --- | --- |
-| **Neurologic disorders** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>) | Peripheral neuropathy, spinal cord injury, stroke (frequently with ejaculatory problems), temporal lobe epilepsy, and Parkinson disease.<br>About half of men developing multiple sclerosis (MS) present initially with ED, which may appear in exacerbations, resolve in remission, and recur at relapse. |
-| **Chronic renal failure** | Causes ED via vascular disease and autonomic neuropathy;<br>many men with end-stage renal disease (ESRD) are severely hypogonadal.<br>Neither hemodialysis nor testosterone replacement has been shown to improve ED in renal failure. |
-| **Hypoxemic COPD** | Chronic obstructive pulmonary disease (COPD) with low arterial oxygen tension (PaO2) reduces cavernosal nitric oxide; oxygen therapy may improve erectile function in some hypoxemic men. |
-| **Non-testosterone endocrine** | Hypercortisolemia, hypothyroidism (delayed ejaculation), and hyperthyroidism (premature ejaculation) are associated with low libido and ED. Normalizing thyroid status often improves function, taking up to 6 months after achieving a euthyroid state. |
-| **Urologic, surgical, and radiation** | Often coexists with lower urinary tract symptoms (LUTS) from benign prostatic hyperplasia (BPH);<br>sildenafil improved both in one study.<br>Transurethral resection of the prostate (TURP) seldom causes ED.<br>Radical prostatectomy causes some ED in ~60%, though nerve-sparing helps.<br><br>Hazzard notes immediate phosphodiesterase type 5 (PDE-5) inhibitor rehabilitation helps prevent complete ED,<br>whereas **2026 European Association of Urology (EAU) guidelines** find no proof it raises unassisted recovery.<br>**Pelvic radiation** causes ED in up to 36%, and Peyronie disease (cavernosal fibrosis) impairs mechanics. |
-| **Lifestyle factors** | Obesity alone raises ED risk by 20% (weight loss may help), and physical activity lowers risk regardless of weight.<br>Smoking impairs smooth muscle and accelerates atherosclerosis;<br>heavy alcohol (> 3 drinks/day) is linked to ED. |
-| **Medications** | Drug-induced dysfunction is largely a medication class effect unmasking mild preexisting ED. Common offenders are beta blockers, diuretics, antiandrogens, chronic opioids, and antidepressants (especially SSRIs, venlafaxine, and tricyclics). |
-
-**How to read the causes of erectile dysfunction**
-
-- **Rows are cause groups:** in a new case, run down every group; causes often coexist, and diabetes works through both vessels and nerves.
-- **Look for the correctable:** thyroid disease, hypoxemia, lifestyle, and offending drugs may improve when corrected; in renal failure neither dialysis nor testosterone has been shown to help.
-
-<p class="section-sources">Sources: <a href="?chapter=37#p549">Hazzard p. 549–551</a> (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>; <a href="?chapter=37#book-table-37-2">Table 37-2</a>)</p>
-
-## Evaluation and treatments for erectile dysfunction
-
-### Initial clinical evaluation
-
-Initiating the sexual conversation is often the hardest step. Brief normalizing questions legitimize the topic for patients. Try asking one of these simple prompts:
-
-- *"Are you satisfied with your sexual activity?"*
-- *"How has your illness affected your sex life?"*
-- *"Many male patients your age notice changes in sexual function. How about you?"*
-
-Once dysfunction is identified, take a thorough medical, sexual, and partner history. Complete a targeted physical exam and medical review before starting direct therapy:
-
-- Examine vascular, neurologic, genital, and prostate findings.
-- Screen for vascular disease and diabetes, and assess depression or relationship issues.
-- Review all medications and correct lifestyle factors, offending drugs, and reversible causes first.
-
-### Oral phosphodiesterase-5 inhibitors
-
-Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (<a href="?chapter=37#book-table-37-3">Table 37-3</a>). The four agents are sildenafil, vardenafil, tadalafil, and avanafil. Pooled trial data show similar 45% to 90% efficacy, ease of use, and good tolerability. All require sexual stimulation to release nitric oxide and block cyclic guanosine monophosphate breakdown.
-
-- **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
-- **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
-- **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
-- **He took one and now needs a nitrate to save his life:** wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
-- **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
-
-> Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
-
-**Algorithm — evaluation and stepped management of erectile dysfunction (p. 551)**
-
-```flow
-Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates?
-yes: Do not give a PDE-5 inhibitor. Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
-no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with alpha-blockers. Sildenafil and vardenafil need an empty stomach
-```
-
-### Local pharmacotherapy, vacuum devices, implants, and rarely used oral agents
-
-| Modality | Reported efficacy | Key rules and adverse effects |
-| --- | --- | --- |
-| **Intracavernous injection:** alprostadil (prostaglandin E1, PGE1) or papaverine ± phentolamine | 65%–90% (<a href="?chapter=37#book-table-37-3">Table 37-3</a>) | PGE1 relaxes smooth muscle via cyclic adenosine monophosphate and avoids the PDE-5 inhibitor and nitrate interaction in cardiac-cleared men still needing nitrates.<br>**Side effects** include mild penile pain (10%–15%), penile fibrosis, and prolonged erections/priapism. |
-| **Transurethral alprostadil (PGE1)** | 45%–65% | Inserted into the urethra followed by vigorous penile massage. Side effects include mild pain, minor urethral bleeding, dizziness, and hypotension. |
-| **Vacuum erection devices (VEDs)** | 75%–90% erection (65%–70% satisfaction) | Negative pressure draws blood into the penis;<br>the base constriction ring must not stay on for **> 30 minutes**.<br>Only ~12% choose VEDs initially (pain, inconvenience, premature loss of rigidity);<br>Hazzard advises caution with anticoagulants, whereas 2026 EAU guidelines consider anticoagulation and bleeding disorders a contraindication. |
-| **Penile prosthetic implants** | Low 5-year inflatable failure | Semirigid (noninflatable) or inflatable designs. **Infection (< 1% to 16%)** is the most significant complication. |
-| **Oral alpha-adrenergic blockers** (yohimbine, phentolamine) | 10%–20% | Rarely used because of low efficacy. |
-
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–552</a> (<a href="?chapter=37#book-table-37-3">Table 37-3</a>)</p>
-
-## Testosterone, hypogonadism, and male sexual function
-
-### Androgen physiology and threshold effects
-
-Both **testosterone and its active metabolite estradiol** support normal male sexual function. Severe castration-range suppression from ADT reduces libido, sexual activity, and erectile function.
-
-A 16-week GnRH-agonist suppression and add-back trial in healthy older men revealed a low threshold. Desire and erections fell slightly below 6.9 nmol/L (200 ng/dL). However, significant declines versus controls waited until testosterone dropped below **3.5 nmol/L (100 ng/dL)**.
-
-Studies linking age-related testosterone decline to ED show inconsistent results. By contrast, **libido correlates more consistently with serum testosterone** in healthy older men:
-
-**Cohort studies linking testosterone levels and erectile dysfunction**
-
-| Cohort | Population | Testosterone and ED finding |
-| --- | --- | --- |
-| **Massachusetts Male Aging Study** | Men without baseline ED (8 years) | 16% developed ED: 22% of men in the lowest testosterone tertile vs 12% in the highest |
-| **Concord Health and Ageing in Men** | Men aged ≥ 70 years | No association between testosterone and ED |
-| **European Male Ageing Study** | Men aged 40–79 years | Linked incident hypogonadism (total testosterone < 10.5 nmol/L) to ED |
-
-### Diagnosing hypogonadism and addressing reversible functional causes
-
-Hazzard requires both of the following for a diagnosis of hypogonadism:
-
-- **Compatible clinical manifestations:** Symptoms and signs such as low libido, loss of spontaneous erections, ED, and reduced sexual activity.
-- **Consistently low morning testosterone:** Low morning (preferably fasting) serum testosterone levels on at least two separate occasions.
-
-Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
-
-Active prostate or breast cancer is a contraindication to testosterone. Use caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>. A baseline hematocrit of 48–50% calls for assessment, while **54% or more** rules out starting therapy — Maccabi and European Association of Urology (EAU), 2026.
-
-### Trial evidence and limits of testosterone benefit
-
-- **Meta-analysis of hypogonadal trials:** Across 1,779 symptomatic men with morning testosterone ≤ 10.4 nmol/L (≤ 300 ng/dL), treatment lasted ≥ 12 weeks. Testosterone yielded modest, significant gains in libido, erectile function, and sexual satisfaction.
-- **Testosterone Trials (Sexual Function Trial):** Enrolled 459 older men (mean age 72) with low libido. Two morning mass-spectrometry testosterone levels were < 9.5 nmol/L (< 275 ng/dL). One year of therapy gave moderate, sustained gains in sexual activity, libido, and erectile function.
-- International Index of Erectile Function (IIEF) gains were clinically meaningful yet smaller than PDE-5 inhibitors. IIEF gains did not track sex-steroid rises, whereas libido and activity did without a single threshold.
-- **Eugonadal men:** Testosterone does NOT improve libido, sexual activity, or erectile function with normal testosterone. For PDE-5 inhibitor nonresponders, adding testosterone may help men with severe hypogonadism, not eugonadal men.
-
-**Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
-
-```flow
-Are there symptoms or signs of low testosterone, such as low libido, ED or no spontaneous erections? -> Is the morning testosterone, preferably fasting, low on at least 2 occasions?
-yes: This is hypogonadism. Testosterone improves libido, activity and ED modestly to moderately
-no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
-```
-
-In a later, larger trial in men with cardiovascular disease or high risk, testosterone caused no more myocardial infarctions or strokes but more atrial fibrillation, acute kidney injury, pulmonary embolism, and fractures<span class="study-source-link"> (Lincoff, 2023; Snyder, 2024; Harrison 22e, p. 3122, 2025)</span>. Desire and activity improved there, but erections did not<span class="study-source-link"> (Pencina, 2024)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; <a href="https://www.maccabi4u.co.il/maccabi_circles/longevity/testosterone/">Maccabi, low testosterone (2026)</a>; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
-
 ## Book quirks
 
 - Hazzard p. 551 words the Massachusetts Male Aging Study result as "of the men who developed ED, 22% were in the lowest tertile … but 12% were in the highest," which would leave 66% in the middle tertile. Read as the ED rate within each tertile, 22% and 12% fit the overall 16%.
@@ -227,16 +228,28 @@ In a later, larger trial in men with cardiovascular disease or high risk, testos
 
 ## Key numbers
 
+### Basics
+
+
+### Erectile dysfunction
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Erectile dysfunction (ED) | Under age 70, screen for hidden cardiovascular disease. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a></span> |
+| Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
 | Oral PDE-5 inhibitors | Sildenafil and its class (PDE-5 inhibitors): never with nitrates. Take care with alpha-blockers.<br>They work in 45% to 90%. A high-fat meal delays sildenafil and vardenafil. | <span class="study-source-link"><a href="?chapter=37#p551">p. 551</a>, <a href="?chapter=37#p552">p. 552</a></span> |
+| When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+| Penile implant infection | From less than 1% to 16%. Failure at 5 years is low. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+
+### Low testosterone
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| How much testosterone sex needs | Below 200 ng/dL: a slight drop. Below 100 ng/dL: a significant loss. |  |
 | Diagnosing hypogonadism | Symptoms or signs, plus consistently low testosterone on at least 2 morning samples.<br>Trial limit: below 275 ng/dL. In the European study 10.5 nmol/L was the limit. That is 303 ng/dL. |  |
 | Testosterone and fracture | Hazard ratio 1.43 in the TRAVERSE trial.<br>Major cardiovascular events were not more frequent: 7.0% and 7.3%. |  |
-| When pills cannot be used | Injection into the penis: works in 65% to 90%, with no nitrate interaction.<br>Urethral alprostadil: 45% to 65%.<br>Vacuum device: 75% to 90%. The ring stays on for no more than 30 minutes. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
-| Causes that can be corrected | Over 3 drinks a day is linked to erectile dysfunction.<br>After thyroid function returns to normal, erections can take up to 6 months to improve. | <span class="study-source-link"><a href="?chapter=37#p550">p. 550</a>, <a href="?chapter=37#p551">p. 551</a></span> |
-| How much testosterone sex needs | Below 200 ng/dL: a slight drop. Below 100 ng/dL: a significant loss. |  |
-| Penile implant infection | From less than 1% to 16%. Failure at 5 years is low. | <span class="study-source-link"><a href="?chapter=37#p552">p. 552</a></span> |
+
+### Dementia and consent
 
 <p class="section-sources">Sources: <a href="?chapter=37#p547">Hazzard pp. 547–553</a>; TRAVERSE trial (Lincoff et al., 2023); <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (Snyder et al., 2024)</a></p>
 

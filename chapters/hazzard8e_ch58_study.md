@@ -4,6 +4,113 @@
 
 Delirium is an acute, fluctuating disorder of **attention and awareness** signaling underlying illness. Confirm baseline from an informant, treat the precipitants, and start with care without drugs. Drugs are only for symptoms that would interrupt needed treatment, endanger the patient or others, or cause intractable distress.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Why delirium happens, and how common it is
+
+**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. In sepsis, inflammation in the body sets off inflammation in the brain and impairs its blood flow. Delirium and dementia share low acetylcholine, inflammation and low brain metabolism. **Exam:** norepinephrine suppression was wrong.
+
+Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
+
+**How often, by place**
+
+- intensive care: 16% to 82%
+- surgical wards: 8% to 58%
+- nursing homes and postacute care: up to 48%
+- emergency department: 8% to 27%
+- end of life: up to 83%
+
+<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a>, <a href="?chapter=58#p890">890</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8">Asked 1x · 2025</a></p>
+
+## Causes of delirium: drugs, risk factors, hospital triggers
+
+Delirium is usually multifactorial, so treating one trigger alone often fails.
+
+**Medications** contribute to **30% or more** of cases, and they are the most common remediable cause. They can harm even at customary doses and therapeutic blood levels.
+
+Look for a drug added or changed recently. Ask about over-the-counter drugs: some sleep aids contain an antihistamine.
+
+**Drugs that bring on delirium**
+
+| The drug | Examples | What you do |
+|---|---|---|
+| **Anticholinergics** | Bladder drugs: trospium (Spasmex), oxybutynin<br>First-generation antihistamines: promethazine (Phenergan), chlorpheniramine, diphenhydramine<br>Muscle relaxant: orphenadrine (in Muscol), which also sedates<br>Antidepressants: tricyclics, paroxetine<br>Antiemetic: prochlorperazine | Avoid. Stop the one he takes if possible. They can cause dry mouth and constipation. |
+| **Z-drugs** | Zolpidem (Zodorm) | Avoid. In dementia a single dose can be enough.<br>If he eats, phones or walks about while not fully awake, stop it at once. |
+| **Benzodiazepines** | Oxazepam (Vaben) | Avoid. If withdrawal is possible, taper carefully.<br>If he cannot sleep during the taper, pause it at the present dose, then go on more slowly. |
+| **Opioids** | All of them<span class="study-source-link"> (Beers, 2023)</span>, meperidine above all | Avoid meperidine. Treat pain with nondrug measures too, to keep opioids low. |
+| **Antipsychotics** | All of them. Regular or as needed. | They can worsen delirium. Avoid for behavior, unless nondrug care has failed or is impossible and he threatens substantial harm to himself or others. |
+| **Corticosteroids** | All of them. Oral or by injection. | If needed, give the lowest dose for the shortest time and watch for delirium. |
+| **H2 blockers** | Famotidine | Avoid.<br>If he still needs acid suppression, give a proton pump inhibitor, beyond 8 weeks only for a reason such as erosive esophagitis. |
+
+**The sign that names the drug**
+
+| You see | Think of, and do |
+|---|---|
+| Small pupils, slow breathing | **An opioid**<br>Tramadol builds up when kidney function falls. |
+| Jerks (myoclonus) | **Cefepime**, even at a dose adjusted to the kidney: stop it and change the antibiotic.<br>**Morphine**, if light touch hurts too: change to fentanyl. A higher dose can make it worse. |
+| Clonus with sweating or agitation | **Serotonin toxicity**, for example after tramadol was added to an SSRI |
+| Drowsiness and vomiting on valproate | Measure **ammonia**, also with normal liver tests, above all after topiramate was added. |
+| Tremor and poor coordination on lithium | **Lithium toxicity**, for example after an NSAID, even close to the usual blood level |
+| Drowsiness on gabapentin or pregabalin | **Check kidney function.** If it has fallen, reduce the dose. With an opioid, breathing can fail. |
+
+The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids. Any psychoactive drug raises it fourfold, and two or more raise it fivefold.
+
+### What the patient brings (predisposing)
+
+**Dementia** is the strongest predisposing factor and carries a **two- to fivefold** risk. It is present in up to two-thirds of cases. The others:
+
+- age over 70
+- severe illness
+- functional impairment
+- depression
+- poor vision or hearing
+- an earlier delirium
+- stroke or TIA
+- hypertension or carotid artery disease
+- alcohol abuse
+
+### What the hospital adds (precipitating)
+
+The validated hospital precipitants each raise the risk two- to fourfold, and their effects add up:
+
+- **physical restraints**
+- an **indwelling bladder catheter**
+- **malnutrition**
+- **more than three drugs added the day before**
+- **any iatrogenic event**
+
+Major iatrogenic events, such as bleeding from over-anticoagulation, double the risk.
+
+**Act at once:**
+
+- fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
+- bleeding, such as a soaked dressing and a rising pulse after surgery: check the hemoglobin first
+- vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
+- carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
+- myocardial infarction or heart failure, with little pain or dyspnea
+- respiratory failure, often without dyspnea or tachypnea
+
+Look for these too:
+
+- infection, sometimes without fever or leukocytosis
+- COVID-19, where delirium can come without the typical symptoms
+- new diarrhea during an antibiotic: test for *Clostridioides difficile*
+- **abnormal albumin**, sodium, glucose or potassium, a high urea-to-creatinine ratio, or metabolic acidosis
+- hypercalcemia, thyroid or adrenal disease
+- renal or hepatic failure
+- dehydration, major surgery, trauma, an urgent admission, coma, or more than 10 days in the ICU
+- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
+
+Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
+
+**After surgery, delirium is the most common complication** in older adults, in up to half of them. Confusion from the anesthetic comes right after waking and resolves quickly. Postoperative delirium may appear a week after surgery.
+
+<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=29#p402">Ch. 29 p. 402</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2300745d4729a76c5c6eaf36,mcq-af7e2902ab0c68c1979a7e51,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 6x · 2023, 2021, 2020</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Is it delirium
 
 The DSM-5 criteria:
@@ -42,7 +149,7 @@ Some patients show only part of the picture, above all while a delirium is resol
 - **Charles Bonnet syndrome:** a patient with severe sight loss sees formed images, such as faces or animals, and often knows that they are not real.
 - **Transient global amnesia:** for hours he keeps nothing new in mind, but he is alert and knows who he is. It clears within 24 hours.
 
-### When you cannot tell
+### When the diagnosis stays uncertain
 
 **Delirium is diagnosed at the bedside**, even when no cause is clear yet and brain CT is normal.
 
@@ -93,90 +200,7 @@ End-stage dementia itself impairs attention and alertness. Find out what changed
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–886</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a>; NICE Delirium Guideline CG103, 2023; Voyer et al., RADAR validation, 2015; Harrison 22e, p. 2298</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-e0b0fade0816cdb5edd41071,mcq-db4fae1b49abb4c1cb9d0127,mcq-8c8695c6e0e9292f086c2501">Asked 4x · 2026, 2024</a></p>
 
-## What brought it on: drugs first
-
-Delirium is usually multifactorial, so treating one trigger alone often fails.
-
-**Medications** contribute to **30% or more** of cases, and they are the most common remediable cause. They can harm even at customary doses and therapeutic blood levels.
-
-Look for a drug added or changed recently. Ask about over-the-counter drugs: some sleep aids contain an antihistamine.
-
-**Drugs that bring on delirium**
-
-| The drug | Examples | What you do |
-|---|---|---|
-| **Anticholinergics** | Bladder drugs: trospium (Spasmex), oxybutynin<br>First-generation antihistamines: promethazine (Phenergan), chlorpheniramine, diphenhydramine<br>Muscle relaxant: orphenadrine (in Muscol), which also sedates<br>Antidepressants: tricyclics, paroxetine<br>Antiemetic: prochlorperazine | Avoid. Stop the one he takes if possible. They can cause dry mouth and constipation. |
-| **Z-drugs** | Zolpidem (Zodorm) | Avoid. In dementia a single dose can be enough.<br>If he eats, phones or walks about while not fully awake, stop it at once. |
-| **Benzodiazepines** | Oxazepam (Vaben) | Avoid. If withdrawal is possible, taper carefully.<br>If he cannot sleep during the taper, pause it at the present dose, then go on more slowly. |
-| **Opioids** | All of them<span class="study-source-link"> (Beers, 2023)</span>, meperidine above all | Avoid meperidine. Treat pain with nondrug measures too, to keep opioids low. |
-| **Antipsychotics** | Regular or as needed | They can worsen delirium. Avoid for behavior, unless nondrug care has failed or is impossible and he threatens substantial harm to himself or others. |
-| **Corticosteroids** | Oral or by injection | If needed, give the lowest dose for the shortest time and watch for delirium. |
-| **H2 blockers** | Famotidine | Avoid.<br>If he still needs acid suppression, give a proton pump inhibitor, beyond 8 weeks only for a reason such as erosive esophagitis. |
-
-**The sign that names the drug**
-
-| You see | Think of, and do |
-|---|---|
-| Small pupils, slow breathing | **An opioid**<br>Tramadol builds up when kidney function falls. |
-| Jerks (myoclonus) | **Cefepime**, even at a dose adjusted to the kidney: stop it and change the antibiotic.<br>**Morphine**, if light touch hurts too: change to fentanyl. A higher dose can make it worse. |
-| Clonus with sweating or agitation | **Serotonin toxicity**, for example after tramadol was added to an SSRI |
-| Drowsiness and vomiting on valproate | Measure **ammonia**, also with normal liver tests, above all after topiramate was added. |
-| Tremor and poor coordination on lithium | **Lithium toxicity**, for example after an NSAID, even close to the usual blood level |
-| Drowsiness on gabapentin or pregabalin | **Check kidney function.** If it has fallen, reduce the dose. With an opioid, breathing can fail. |
-
-The associated risk is 5- to 12-fold with anticholinergics, 3- to 12-fold with sedative-hypnotics and threefold with opioids. Any psychoactive drug raises it fourfold, and two or more raise it fivefold.
-
-### What the patient brings (predisposing)
-
-**Dementia** is the strongest predisposing factor and carries a **two- to fivefold** risk. It is present in up to two-thirds of cases. The others:
-
-- age over 70
-- severe illness
-- functional impairment
-- depression
-- poor vision or hearing
-- an earlier delirium
-- stroke or TIA
-- hypertension or carotid artery disease
-- alcohol abuse
-
-### What the hospital adds (precipitating)
-
-The validated hospital precipitants each raise the risk two- to fourfold, and their effects add up:
-
-- **physical restraints**
-- an **indwelling bladder catheter**
-- **malnutrition**
-- **more than three drugs added the day before**
-- **any iatrogenic event**
-
-Major iatrogenic events, such as bleeding from over-anticoagulation, double the risk.
-
-Look for these too:
-
-- infection, sometimes without fever or leukocytosis
-- COVID-19, where delirium can come without the typical symptoms
-- fever with low blood pressure and no clear source: broad antibiotics, not the one chosen for an old urine culture
-- new diarrhea during an antibiotic: test for *Clostridioides difficile*
-- myocardial infarction or heart failure, with little pain or dyspnea
-- bleeding, such as a soaked dressing and a rising pulse after surgery: check the hemoglobin first
-- respiratory failure, often without dyspnea or tachypnea
-- **abnormal albumin**, sodium, glucose or potassium, a high urea-to-creatinine ratio, or metabolic acidosis
-- hypercalcemia, thyroid or adrenal disease
-- vomiting or low blood pressure in a patient on steroids: suspect **adrenal crisis**, and give hydrocortisone by injection and fluids
-- carbon monoxide, often with headache and nausea: 100% oxygen at once, and do not trust the ordinary oximeter
-- renal or hepatic failure
-- dehydration, major surgery, trauma, an urgent admission, coma, or more than 10 days in the ICU
-- untreated pain and constipation<span class="study-source-link"> (Ham's 8e, p. 216)</span>
-
-Delirium is often the **only sign of a life-threatening illness**, such as sepsis, pneumonia or myocardial infarction. In a nursing home resident, new delirium often announces an acute illness that ends in hospital or in death.
-
-**After surgery, delirium is the most common complication** in older adults, in up to half of them. Confusion from the anesthetic comes right after waking and resolves quickly. Postoperative delirium may appear a week after surgery.
-
-<p class="section-sources">Sources: <a href="?chapter=58#p881">Hazzard pp. 881–883</a>, <a href="?chapter=58#p885">885</a>, <a href="?chapter=27#p379">Ch. 27 p. 379</a>, <a href="?chapter=28#p389">Ch. 28 p. 389</a>, <a href="?chapter=29#p402">Ch. 29 p. 402</a>, <a href="?chapter=47#p713">Ch. 47 p. 713</a>, <a href="?chapter=60#p922">Ch. 60 p. 922</a>; <a href="?chapter=articles#law-card-ima-article-beers-2023">AGS Beers Criteria, 2023, Tables 2, 3 and 7</a>; Ham's 8e, p. 216; <a href="?chapter=58#p889">Hazzard pp. 889</a>, <a href="?chapter=58#p890">890</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2300745d4729a76c5c6eaf36,mcq-af7e2902ab0c68c1979a7e51,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-1ad50c81f4e5e743efca813b">Asked 6x · 2023, 2021, 2020</a></p>
-
-## Which tests
+## Tests to find the cause of delirium
 
 Simultaneously confirm delirium, look for its causes, rule out the life-threatening ones, and manage the symptoms safely.
 
@@ -209,6 +233,8 @@ The EEG alone does not settle it: it misses **17%** of delirious patients and is
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p882">882</a>, <a href="?chapter=58#p884">884–885</a>, <a href="?chapter=58#p887">887</a>, <a href="?chapter=63#p984">Ch. 63 p. 984</a>; Harrison 22e, pp. 85, 185, 191, 737, 3409, 3417, 3531</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc0464bd4d984c0b0a739fe8,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-ac5dbf93b93126b7b23d4967,mcq-64427e17545bbfb4d2df9118">Asked 5x · 2024, 2022, 2020</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Care without drugs, and prevention
 
 Care without drugs comes before drugs for every delirious patient, while you look for the cause. **Exam:** finding the cause and guiding the family were both accepted next steps.
@@ -230,9 +256,15 @@ These measures, now the Hospital Elder Life Program (HELP), cut delirium by **40
 
 The warm drink, relaxing music and back massage cut the use of sleeping medicines in hospital from 54% to 31%.
 
-**After a hip fracture**, proactive geriatric consultation also cut it, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as tachycardia that fluids do not correct.
+### After a hip fracture
+
+**After a hip fracture**, proactive geriatric consultation also cut delirium, by a third to **40%**. Early mobilization lowers the risk. Transfusing to a hemoglobin above 10 g/dL probably does not. Transfuse above 8 g/dL too when the anemia gives symptoms, such as tachycardia that fluids do not correct.
+
+### Pain
 
 **Continuous pain** needs analgesia **around the clock** with rescue doses. He may be unable to report pain. **Exam:** for severe breakthrough pain, avoiding opioids was wrong.
+
+### Physical restraint
 
 **Avoid physical restraints.** They increase agitation, injury and delirium.
 
@@ -254,6 +286,10 @@ A nurse assesses him **every other hour**. Staff visit at least every half hour,
 **Quietness alone is no reason for one**<span class="study-source-link"> (AGS, 2015)</span>. But ask the quiet patient what he sees and fears. If he is distressed and calming him has failed, consider haloperidol for a week or less<span class="study-source-link"> (NICE, 2023)</span>.
 
 **Exam:** fighting only during dressing changes was no reason to start one. Look for pain and treat it<span class="study-source-link"> (NICE, 2023)</span>.
+
+**Avoid antipsychotics in Parkinson disease and Lewy body dementia.** Clozapine and quetiapine worsen parkinsonism less, but clozapine can cause agranulocytosis.
+
+**Benzodiazepines** worsen delirium. They are the treatment of choice only for seizures and alcohol or medication withdrawal. **Exam:** an agitated alcoholic after surgery, refusing oral drugs, got **IV lorazepam** first.
 
 **Before the first dose of haloperidol,** take an ECG and correct the electrolytes. **A long QTc rules it out**<span class="study-source-link"> (MHRA, 2021)</span>. With a long QTc or low potassium avoid quetiapine too. If palpitations come just before a faint, put him on a heart monitor, even after a normal ECG<span class="study-source-link"> (ESC, 2018)</span>.
 
@@ -281,20 +317,18 @@ It can cause extrapyramidal symptoms and acute dystonia.
 
 Antipsychotics do not shorten delirium or lower mortality, and may prolong it. In dementia they are linked to higher mortality.
 
-**Avoid them in Parkinson disease and Lewy body dementia.** Clozapine and quetiapine worsen parkinsonism less, but clozapine can cause agranulocytosis.
+In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>. The choice over propofol holds when light sedation or less delirium matters most. Clonidine was safe but had no effect on delirium.
 
-**Benzodiazepines** worsen delirium. They are the treatment of choice only for seizures and alcohol or medication withdrawal. **Exam:** an agitated alcoholic after surgery, refusing oral drugs, got **IV lorazepam** first.
-
-In ventilated ICU patients, **dexmedetomidine** shortens delirium and ICU stay, helps haloperidol-resistant agitation and is preferred to propofol for sedation<span class="study-source-link"> (SCCM, 2025)</span>; melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium<span class="study-source-link"> (APA, 2025)</span>. Clonidine was safe but had no effect on delirium.
-
-The choice over propofol holds when light sedation or less delirium matters most. In the ICU, another guideline suggests melatonin<span class="study-source-link"> (SCCM, 2025)</span>.
+**APA 2025:** melatonin/ramelteon trials are mixed, and neither should be used to prevent or treat delirium. In the ICU, another guideline, **SCCM 2025**, suggests melatonin.
 
 **Exam:** dexmedetomidine and slowly titrated **IV haloperidol** were both accepted for a ventilated patient pulling at his tube.
 
 <p class="section-sources">Sources: <a href="?chapter=58#p887">Hazzard pp. 887–889</a>, <a href="?chapter=60#p928">Ch. 60 p. 928</a>; NICE Delirium Guideline CG103, 2023; AGS Postoperative Delirium Guideline, 2015; SCCM ICU Pain, Agitation and Delirium Guideline (PADIS) update, 2025; British Heart Rhythm Society, QT prolongation on antipsychotics, 2019</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-535b7272267f485ef68e8cac,mcq-6b8ad9219ef01f065f26f949,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15">Asked 4x · 2026, 2024</a></p>
 
-## Can he consent
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Consent to treatment during delirium
 
 Capacity fluctuates with the delirium. Return during a **lucid interval** and check that he can:
 
@@ -312,23 +346,9 @@ Neither a delirium diagnosis nor Mini-Cog settles capacity. When a decision cann
 <p class="section-sources">Sources: <a href="?chapter=58#p889">Hazzard pp. 889–890</a>, <a href="?chapter=10#p151">Ch. 10 pp. 151–153</a>, <a href="?chapter=10#p155">155</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-48b3e914fdc09c76a0914ec8">Asked 1x · 2022</a></p>
 
-## Delirium at the end of life
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
 
-1. Agree with the patient and family how far to investigate, and whether **alertness or comfort** matters more.
-2. Look for a **reversible cause**: medication (including an opioid), dehydration, hypoglycemia or hypoxia.
-3. Give everyone non-drug care. If a drug is needed, **haloperidol** comes first, although a recent trial did not support it.
-4. If severe agitated delirium persists, a **short-acting sedative** titrated to effect may be added. Decide with the family: it can reduce contact, worsen confusion and depress breathing.
-
-The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or subcutaneously.
-
-> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
-
-**In Israel**, midazolam sedation is for a dying patient whom other palliative treatment did not relieve enough. A specialist trained in palliative medicine recommends it. The patient consents. If he cannot and had not refused it, his proxy or guardian does, or doctors may decide under the Patient's Rights Law<span class="study-source-link"> (Circular 04/2015)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=58#p890">Hazzard p. 890</a>; European Association for Palliative Care, Palliative Sedation Framework, 2024; Israel Ministry of Health Palliative Sedation Circular 04/2015</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9">Asked 2x · 2026, 2025</a></p>
-
-## What happens afterwards
+## Course and outlook after delirium
 
 Symptoms typically last a month or more, and as few as 20% of patients have recovered fully at 6 months. Cognition can suffer for up to a year.
 
@@ -343,22 +363,21 @@ Of patients admitted to postacute care with delirium, over 50% were still deliri
 <p class="section-sources">Sources: <a href="?chapter=58#p880">Hazzard pp. 880</a>, <a href="?chapter=58#p883">883–884</a>, <a href="?chapter=58#p890">890</a>, <a href="?chapter=59#p905">Ch. 59 p. 905</a>; Ham's 8e, p. 209</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-b14f606286b7110d9c822ade,mcq-d764e07a9fdb51c47a768144">Asked 2x · 2026, 2022</a></p>
 
-## Why it happens, and how common it is
+## Delirium at the end of life
 
-**Dopamine is high and acetylcholine is low**, or their balance is disturbed. Serotonin may be raised or lowered. Physostigmine can reverse anticholinergic delirium. Severe illness activates the sympathetic system. In sepsis, inflammation in the body sets off inflammation in the brain and impairs its blood flow. Delirium and dementia share low acetylcholine, inflammation and low brain metabolism. **Exam:** norepinephrine suppression was wrong.
+1. Agree with the patient and family how far to investigate, and whether **alertness or comfort** matters more.
+2. Look for a **reversible cause**: medication (including an opioid), dehydration, hypoglycemia or hypoxia.
+3. Give everyone non-drug care. If a drug is needed, **haloperidol** comes first, although a recent trial did not support it.
+4. If severe agitated delirium persists, a **short-acting sedative** titrated to effect may be added. Decide with the family: it can reduce contact, worsen confusion and depress breathing.
 
-Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates are highest in ventilated intensive care patients. Up to 70%–85% of cases are unrecognized.
+The book's sedative is **lorazepam**, starting at 0.5–1.0 mg by mouth, IV or subcutaneously.
 
-**How often, by place**
+> Current practice (not the book): Exam and now: titrate short-acting **midazolam**. Lorazepam is the alternative. The first dose of midazolam is 2.5 mg subcutaneously or 1.25 mg IV for light sedation, 5–10 mg subcutaneously or 2.5–5 mg IV for deep sedation.<br><br>Halve the initial dose over age 60, below 60 kg, or with severe kidney or liver disease, very low albumin or another sedative. <span class="study-source-link">— European Association for Palliative Care, 2024</span>
 
-- intensive care: 16% to 82%
-- surgical wards: 8% to 58%
-- nursing homes and postacute care: up to 48%
-- emergency department: 8% to 27%
-- end of life: up to 83%
+**In Israel**, midazolam sedation is for a dying patient whom other palliative treatment did not relieve enough. A specialist trained in palliative medicine recommends it. The patient consents. If he cannot and had not refused it, his proxy or guardian does, or doctors may decide under the Patient's Rights Law<span class="study-source-link"> (Circular 04/2015)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a>, <a href="?chapter=58#p890">890</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-6b6488b782c2b2fe03cb2ac8">Asked 1x · 2025</a></p>
+<p class="section-sources">Sources: <a href="?chapter=58#p890">Hazzard p. 890</a>; European Association for Palliative Care, Palliative Sedation Framework, 2024; Israel Ministry of Health Palliative Sedation Circular 04/2015</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-eccca84830066af8dba63fda,mcq-72a9aa156cbc5b8eae1840a9">Asked 2x · 2026, 2025</a></p>
 
 ## Book quirks
 
@@ -367,36 +386,53 @@ Delirium affects up to **half** of hospitalized patients aged 65 and over. Rates
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change that began in the past 2 weeks and is still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
-| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
-| What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
-| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
-| Confusion Assessment Method (CAM) | Sensitivity is 94% to 100%.<br>Specificity is 90% to 95%.<br>Its ultra-brief form starts with the day of the week and the months backward. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> |
-| Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
-| Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
-| Lumbar puncture, brain imaging and EEG | Probably indicated in fewer than 5% to 10% of cases.<br>Lumbar puncture is for fever with suspected meningitis or encephalitis. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2020</span> |
 | Drugs as a cause | Drugs contribute to 30% or more of cases.<br>Anticholinergics raise the risk 5- to 12-fold.<br>Any psychoactive drug raises it fourfold, two or more fivefold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
+| Delirium and dementia | Dementia raises the risk of delirium two- to fivefold.<br>Delirium can speed up existing dementia, and raises the risk of a later dementia. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2026</span> |
+| What tips a patient in the hospital | Restraints, malnutrition, a bladder catheter, any iatrogenic event, and more than three new drugs the day before.<br>Each raises the risk two- to fourfold. | <span class="study-source-link"><a href="?chapter=58#p882">p. 882</a></span> · <span class="exam-chip">2023, 2021</span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Confusion Assessment Method (CAM) | Sensitivity is 94% to 100%.<br>Specificity is 90% to 95%.<br>Its ultra-brief form starts with the day of the week and the months backward. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> |
 | Ultra-Brief CAM (UB-CAM) | Ask for the day of the week and the months backward.<br>A mistake leads to the 3-minute diagnostic CAM. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> |
-| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
-| Other antipsychotics | The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
-| Delirium at the end of life | It occurs in more than 80% of patients. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a></span> |
-
-Table 58-3 (p. 884): the delirium screening tests side by side, with their steps and scoring.
-
-![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+| Bedside screen: the 4 A's Test (4AT) | 4 or more suggests possible delirium.<br>1 to 3 suggests possible cognitive impairment.<br>A change that began in the past 2 weeks and is still evident in the past 24 hours scores 4 alone. | <span class="study-source-link"><a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=15#p211">Ch. 15 p. 211</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Lumbar puncture, brain imaging and EEG | Probably indicated in fewer than 5% to 10% of cases.<br>Lumbar puncture is for fever with suspected meningitis or encephalitis. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2020</span> |
 
 Table 58-4 (p. 886): delirium against dementia, depression and acute psychosis, feature by feature.
 
 ![Table 58-4: Differential diagnosis of altered mental status (p. 886)](hazzard8e_ch58_table58-4_p886.webp)
 
+Table 58-3 (p. 884): the delirium screening tests side by side, with their steps and scoring.
+
+![Table 58-3: Selected delirium screening tests (p. 884)](hazzard8e_ch58_table58-3.webp)
+
 Figure 58-2 (p. 887): the delirium work-up and treatment algorithm with starting doses; benzodiazepines stay first choice for seizures and for alcohol or drug withdrawal.
 
 ![Figure 58-2: Flowchart for evaluation of suspected delirium in an older person (p. 887)](hazzard8e_ch58_figure58-2.webp)
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prevention of delirium | Up to 50% of cases are preventable.<br>The Hospital Elder Life Program cuts the risk by 40%.<br>So does geriatric consultation after hip fracture.<br>The chapter on hip fractures gives one third. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p886">p. 886</a>, <a href="?chapter=58#p887">p. 887</a></span> · <span class="exam-chip">2023</span> |
+| Haloperidol for dangerous agitation | Medication is the last resort, only when severe agitation threatens safety or essential treatment, or causes intractable distress.<br>Start with 0.25 mg orally or IM, IV only with monitoring.<br>Stop it when the QTc passes 500 ms (British Heart Rhythm Society, 2019). | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol: repeat and stop | It may be repeated every 30 minutes, each time after a new check of the vital signs.<br>The end point is an awake but manageable patient. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> · <span class="exam-chip">2026, 2024</span> |
+| Haloperidol after the first doses | Most patients new to antipsychotics need at most 2.5 mg in all.<br>Half of the total loading dose is then divided over 24 hours and tapered over 48 hours. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a>, <a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Haloperidol as needed, another regimen | 0.25 to 0.5 mg by mouth or intravenously every 6 hours, from the chapter on behavioral symptoms. | <span class="study-source-link"><a href="?chapter=60#p923">Ch. 60, p. 923</a></span> |
+| Other antipsychotics | The most in a day: quetiapine 25 mg, olanzapine 10 mg, risperidone 1.5 mg. | <span class="study-source-link"><a href="?chapter=58#p889">p. 889</a></span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Mortality with delirium | Intensive care unit: fourfold in the hospital, sixfold at 6 months.<br>Emergency department: sevenfold at 6 months. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a>, <a href="?chapter=58#p881">p. 881</a>, <a href="?chapter=58#p884">p. 884</a>, <a href="?chapter=58#p885">p. 885</a></span> · <span class="exam-chip">2022</span> |
+| Delirium at the end of life | It occurs in more than 80% of patients. | <span class="study-source-link"><a href="?chapter=58#p880">p. 880</a></span> |
+| Severe agitation at the end of life | When it is refractory, titrated midazolam comes first. Over age 60, halve the initial dose.<br>Hazzard lists lorazepam, starting at 0.5 to 1.0 mg. | <span class="study-source-link">[<a href="?chapter=58#p880">pp. 880, 890</a>] · <span class="exam-chip">2026, 2025</span></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=58#p879">Hazzard pp. 879–881</a> · <a href="?chapter=58#p882">pp. 882–886</a> · <a href="?chapter=58#p887">pp. 887–890</a> · <a href="?chapter=15#p211">Ch. 15, p. 211</a> · <a href="?chapter=60#p928">Ch. 60, p. 928</a> · <a href="?chapter=laws#law-card-moh-physical-restraint-15-2009">Israel Ministry of Health Circular 15/2009</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-36c1dda6663cb9192906f6ae,mcq-eccca84830066af8dba63fda,mcq-b14f606286b7110d9c822ade,mcq-951c823a478f4026c20d4bad,mcq-535b7272267f485ef68e8cac,mcq-dfc6865b46f8f70ea32d00cb,mcq-72a9aa156cbc5b8eae1840a9,mcq-6b6488b782c2b2fe03cb2ac8,mcq-dbb934b7ace8c448489dcf01,mcq-e0b0fade0816cdb5edd41071,mcq-6b8ad9219ef01f065f26f949,mcq-dc0464bd4d984c0b0a739fe8,mcq-db4fae1b49abb4c1cb9d0127,mcq-729fbafd5c19ea7d160566e7,mcq-5f192d8d33ffd433758e1fc3,mcq-8c8695c6e0e9292f086c2501,mcq-f50f078f4e52cacdf4dd1730,mcq-274382e2c38144a8f8c22a15,mcq-af7e2902ab0c68c1979a7e51,mcq-44875ac01536e75940855557,mcq-2300745d4729a76c5c6eaf36,mcq-194c7693fedb20234ecb92da,mcq-ac5dbf93b93126b7b23d4967,mcq-d764e07a9fdb51c47a768144,mcq-48b3e914fdc09c76a0914ec8,mcq-392a084da2a4b39dd0a1eaed,mcq-816b58388ce467ec350c72c3,mcq-04351e8011b5f96dae499b8d,mcq-179fc62f1a0fa33f6358d88b,mcq-598f048abb98dabbd6c59fd5,mcq-13dba157a8b968526f8555b0,mcq-ce0328117dbe2b4d9dd6b779,mcq-1ad50c81f4e5e743efca813b,mcq-64427e17545bbfb4d2df9118,mcq-ac16b91fc581bb67ba82ac50">Asked 35x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

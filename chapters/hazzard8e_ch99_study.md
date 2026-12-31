@@ -4,7 +4,116 @@
 
 Many adults older than 75 with diabetes remain healthy enough for preventive care, while frail or cognitively impaired patients face high risk from hypoglycemia. Match **health-status glycemic targets**, cardiorenal drugs, and regimen simplicity to function and prognosis.
 
-## How tight should the goal be
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Why glucose rises with age
+
+In normal aging fasting glucose rises only slightly, but after a glucose load glucose **returns to normal much more slowly**.
+
+The reasons:
+
+- **Insulin resistance rises.** The gain in body fat, above all central fat, appears to explain much of it, and less physical activity adds to it.
+- **β-cells fail to compensate for insulin resistance.** Insulin levels should rise, yet they stay like those of insulin-sensitive young people.
+
+**Exam trap:** normal aging does **not** lower fasting glucose or insulin levels, and it does not improve insulin sensitivity.
+
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-f705217fdbb945bd5ee28a3c">Asked 2x · 2026, 2024</a></p>
+
+## Drugs and diseases that raise glucose
+
+- **Drugs:** glucocorticoids, diuretics, beta-blockers, calcium channel blockers, estrogen and progesterone, phenytoin, NSAIDs, and antipsychotics such as clozapine and quetiapine.
+- **Also** alpha-adrenergic agonists, growth hormone, nicotinic acid, pentamidine, alcohol, caffeine and nicotine.
+- **Endocrine diseases:** Cushing syndrome, acromegaly, glucagonoma, pheochromocytoma and aldosterone-producing tumors.
+- **Diseases of the exocrine pancreas**
+- **Any acute illness:** stress hormones cause insulin resistance and hold back insulin secretion.
+
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Type 2 or type 1 diabetes
+
+About **90%** of older adults with diabetes have type 2.
+
+Ketoacidosis is not part of the usual picture of **type 2 diabetes**.
+
+**Type 1 diabetes** seldom begins in late life, but it can begin at any age. High glucose may then last a long time before ketoacidosis appears. Think of it when he loses weight without trying, has ketoacidosis or soon needs insulin. Then test islet autoantibodies and consider C-peptide. Negative antibodies do not exclude it<span class="study-source-link"> (ADA, 2027)</span>.
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Is it diabetes: diagnosis and screening
+
+**How common diabetes is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
+
+In late life type 2 diabetes is most often found as a high glucose on a **routine blood test**. The classic thirst, frequent urination and hunger are relatively uncommon.
+
+The first sign can also be:
+
+- falls, urinary incontinence, fatigue or confusion
+- gradual, unexplained weight loss
+- a complication, such as visual loss, proteinuria or symptomatic neuropathy
+
+### Test values for diabetes and prediabetes
+
+**Diagnostic cutoffs, the same at every age**
+
+| Test | Prediabetes | Diabetes |
+| --- | --- | --- |
+| HbA1c | 5.7%–6.4% | ≥6.5% |
+| Fasting plasma glucose (FPG) | 100–125 mg/dL | ≥126 mg/dL |
+| 2-hour oral glucose tolerance test (OGTT) | 140–199 mg/dL | ≥200 mg/dL |
+
+A random plasma glucose of at least 200 mg/dL with classic symptoms such as thirst and frequent urination establishes diabetes<span class="study-source-link"> (Harrison 22e, p. 3197)</span>. No second test is needed<span class="study-source-link"> (ADA, 2027)</span>.
+
+Without classic symptoms even a glucose this high has to be confirmed, for example when he is only short of breath on exertion.
+
+Fasting means no calories for at least 8 hours. The OGTT uses 75 g of glucose. HbA1c needs no fasting.
+
+### Confirming the result
+
+Confirm asymptomatic diabetes with two abnormal results: two tests such as HbA1c and fasting glucose, even taken at the same time, or one test repeated<span class="study-source-link"> (ADA, 2027)</span>.
+
+When results disagree, **repeat whichever test exceeded the cutoff**. If HbA1c is 6.5% or more but fasting glucose is below 126 mg/dL, repeat HbA1c.
+
+**Exam:** a woman of 77 without symptoms has a nonfasting glucose of 184 mg/dL and an HbA1c of 6.2%. This is **prediabetes**, and it does not exclude diabetes: a fasting glucose or an OGTT can still find it. The key accepted both: prediabetes and further tests.
+
+**HbA1c** finds the fewest people with diabetes. **Fasting glucose** misses many older adults whose glucose is abnormal only after a glucose load. The Endocrine Society suggests adding a 2-hour OGTT in prediabetes, above all at high risk.
+
+### When HbA1c misleads
+
+Conditions that shorten red blood cell survival falsely lower HbA1c. Check glucose directly in:
+
+- Acute or chronic blood loss and hemolysis
+- Hemoglobinopathies, thalassemia, spherocytosis
+- Severe hepatic or renal disease
+
+Do the same in anemia and after a transfusion or erythropoietin<span class="study-source-link"> (ADA, 2027)</span>.
+
+### Who to screen, and how often
+
+Age 65 does **not** end diabetes screening. Test everyone older than 65 with fasting glucose, HbA1c or both, and repeat **every 2 to 3 years**, depending on the patient's situation.
+
+Consider testing **every year** in prediabetes and in anyone with any of these:
+
+- body mass index (BMI) of 25 kg/m² or more
+- a parent, sibling or child with diabetes
+- cardiovascular disease
+- blood pressure of 140/90 mm Hg or more, or treated hypertension
+- HDL cholesterol below 35 mg/dL or triglycerides above 250 mg/dL
+- past gestational diabetes or polycystic ovary syndrome
+- physical inactivity
+- glucocorticoid treatment, acanthosis nigricans or another condition with insulin resistance
+- antiretroviral treatment for HIV
+- high-risk ethnicity, such as African American, Latino or Asian
+
+With impaired fasting glucose (100 to 125 mg/dL), test annually even if HbA1c is normal<span class="study-source-link"> (Harrison 22e, pp. 3197–3198)</span>.
+
+After an **organ transplant**, screen with an OGTT rather than HbA1c<span class="study-source-link"> (Harrison 22e, p. 3198)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025; <a href="?chapter=99#p1562">Hazzard pp. 1562</a>, <a href="?chapter=99#p1585">1585</a>; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-d4c5ed16d4adcbcec8e93954,mcq-90bbae3292be580263244c30">Asked 2x · 2022, 2021</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## HbA1c goal: how tight, by the patient's health
 
 For the exam, **choose the health group first**, then check for insulin, a sulfonylurea or a glinide before choosing the HbA1c range.
 
@@ -58,9 +167,11 @@ If he cannot reach the goal on these drugs without clinically significant hypogl
 | Intermediate | Fasting 90–150<br>Bedtime 100–180 | Fasting 100–150<br>Bedtime 150–180 |
 | Poor | Fasting 100–180<br>Bedtime 110–200 | Fasting 100–180<br>Bedtime 150–250 |
 
-### When the question names the ADA
+### Which table for the exam
 
 **Exam:** the two tables above, which Hazzard takes from the Endocrine Society.
+
+### Goals of the American Diabetes Association (ADA)
 
 **Now:** the American Diabetes Association (ADA) avoids relying on HbA1c in very complex or poor health: prevent hypoglycemia and symptomatic hyperglycemia<span class="study-source-link"> (ADA, 2027)</span>.
 
@@ -72,29 +183,15 @@ If he cannot reach the goal on these drugs without clinically significant hypogl
 | Complex or intermediate | Below 8.0% | Fasting or before meals 90–150<br>Bedtime 100–180 |
 | Very complex or poor | No number | Fasting or before meals 100–180<br>Bedtime 110–200 |
 
-**Older exam papers:** the earlier ADA table used BP below 140/90 mm Hg in healthy and intermediate health and below 150/90 mm Hg in very complex or poor health. Its HbA1c goals were below 7.5%, 8.0% and 8.5%, the same upper limits as in Hazzard<span class="study-source-link"> (ADA, 2020)</span>.
+**Older exam papers:** the earlier ADA table had these goals. For HbA1c they were the same upper limits as in Hazzard<span class="study-source-link"> (ADA, 2020)</span>.
+
+- **Healthy:** HbA1c below 7.5%, BP below 140/90 mm Hg
+- **Intermediate:** HbA1c below 8.0%, BP below 140/90 mm Hg
+- **Very complex or poor health:** HbA1c below 8.5%, BP below 150/90 mm Hg
 
 **Exam:** for an independent woman with intact cognition, the credited answer was HbA1c below 7.5%, **fasting glucose up to 150 mg/dL and BP 140/80 mm Hg**.
 
 The ADA healthy row gave fasting glucose **90 to 130 mg/dL** and BP below 140/90 mm Hg. That choice earned no credit. In that row **150 mg/dL was the bedtime limit**.
-
-### Cognition and depression
-
-Dementia, both Alzheimer disease and vascular dementia, is about **twice as common** in people with diabetes as in others of the same age.
-
-Testing often uncovers **frontal-lobe executive dysfunction**, impairing attention, planning, organization, reasoning, and problem solving.
-
-Cognitive impairment goes with poorer glucose control and with a higher risk of severe hypoglycemia.
-
-A routine visit may miss even moderate impairment, so screen every older patient with diabetes.
-
-> Current practice (not the book): Exam: screen cognition at diagnosis, then every 2 to 3 years if normal, yearly if borderline. Now: at the first visit and every year from age 65. <span class="study-source-link">— ADA, 2027</span>
-
-When a question names the ADA Standards, choose **every year**: the ADA asked for yearly screening already in 2020<span class="study-source-link"> (ADA, 2020)</span>.
-
-When cognition is impaired, simplify the treatment<span class="study-source-link"> (ADA, 2027)</span>. In moderate or advanced impairment, the family or home care must support him with meals, medicines and glucose checks.
-
-**Depression** is twice as common in diabetes. It goes with poorer self-care and a higher HbA1c<span class="study-source-link"> (ADA, 2027)</span>.
 
 ### When the endocrinologist leads
 
@@ -107,13 +204,64 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 - hyperglycemia that needs treatment in hospital
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1567">Hazzard pp. 1567–1571</a>, <a href="?chapter=99#p1574">p. 1574</a> (<a href="?chapter=99#book-table-99-6">Table 99-6</a>); ADA Standards of Care 2020, section 12; ADA Standards of Care 2027, sections 5 and 13; <a href="?chapter=82#p1269">Ch. 82 p. 1269</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-dfd19ed053a8fd2e83f6dd49,mcq-fb7008659f533ecc9b813801,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-1b9947447ef263b529e44bd0">Asked 7x · 2026, 2025, 2024, 2022, 2021, 2020</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-25bc482e2e15dfa244621080,mcq-dfd19ed053a8fd2e83f6dd49,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-1b9947447ef263b529e44bd0">Asked 5x · 2026, 2025, 2022, 2021, 2020</a></p>
 
-## Which drug for this patient
+## Exercise, food and weight in diabetes
+
+### Exercise
+
+The ADA advises at least **150 minutes per week** of moderate aerobic activity, spread over at least 3 days, with **no more than 2 days in a row without exercise**. Add resistance training at least twice a week, and flexibility and balance exercises.
+
+At least 75 minutes a week of vigorous exercise may be enough only for fitter people<span class="study-source-link"> (ADA, 2027)</span>. For others even light activity may improve glucose tolerance, above all when it is longer or more frequent.
+
+| The patient has | What you change (ADA, 2027) |
+|---|---|
+| An open sore or injury of the foot | Only exercise without weight on the foot, for example seated. |
+| Peripheral neuropathy with intact skin | He may walk at moderate intensity in proper footwear. |
+| Insulin, a sulfonylurea or a glinide | Adjust the dose or the carbohydrate. Hypoglycemia after exercise may last for several hours. |
+
+### Food and weight
+
+| The patient | Fewer calories? |
+|---|---|
+| Overweight or obese, otherwise healthier | Yes, with exercise, which may preserve muscle.<br>The ADA's goal is to lose 5% to 7% of body weight. |
+| Normal weight with a normal waist | **No.** Keep the calories and change what the food is made of. |
+| Frail, undernourished with other illnesses, or in poor health | **No**, even if he is overweight.<br>Match the glucose-lowering drugs to regular meals.<br>In frailty the diet is rich in protein and energy. |
+| In a nursing home, losing weight on a diabetic diet | **No.** Lift the restriction first and offer meals he likes<span class="study-source-link"> (ADA, 2027)</span>. |
+
+Protein each day<span class="study-source-link"> (ADA, 2027)</span>:
+
+- **Older adults with diabetes in general:** 0.8 to 1.2 g/kg.
+- **Frailty or sarcopenia, osteoporosis or hip fracture, acute illness or a risk of malnutrition:** 1.2 to 1.5 g/kg may be appropriate. In sarcopenia, protein works best with resistance training.
+
+On insulin, keep meals consistent in timing, composition and carbohydrate.
+
+Vitamins C, E or B, zinc and chromium have no convincing effect on glucose or complications.
+
+When he eats poorly, look for:
+
+- poor access to food or financial strain: a social worker may help
+- taste loss, poor dentition or a dry mouth
+- cognitive decline or depression
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1565">Hazzard pp. 1565–1566</a>, <a href="?chapter=99#p1574">1574–1576</a>, <a href="?chapter=99#p1585">p. 1585</a>; ADA Standards of Care 2027, sections 5 and 13; Knowler et al., Diabetes Prevention Program 21-year follow-up, 2025; <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (26.11.2026)</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-00447e6d3dddf948ba023322">Asked 1x · 2026</a></p>
+
+## Diabetes drugs: which one for which patient
 
 **Exam:** metformin is the first oral drug in type 2 diabetes, unless it is contraindicated. When it is not enough, add a GLP-1 agonist, especially with previous cardiovascular disease or chronic kidney disease (CKD).
 
 **Now:** SGLT2 inhibitors and GLP-1 agonists generally come before metformin. With cardiovascular disease, a high risk of it or CKD, give one of these two **whatever the HbA1c**<span class="study-source-link"> (ADA, 2027)</span>.
+
+| The patient has | Choose | Avoid or watch |
+|---|---|---|
+| **Coronary disease or a past stroke** | An SGLT2 inhibitor such as empagliflozin, or a GLP-1 agonist such as semaglutide. Both reduce cardiovascular events. | A DPP-4 inhibitor does not reduce them.<br>Metformin has no cardiovascular outcome trial of its own<span class="study-source-link"> (ESC, 2026)</span>.<br>**Exam:** giving it to prevent another stroke was a wrong choice. |
+| **Heart failure** | An SGLT2 inhibitor, at any ejection fraction and any HbA1c.<br>Consider semaglutide or tirzepatide too when he has symptoms, an ejection fraction of at least 45% and a BMI of at least 30 kg/m²<span class="study-source-link"> (ESC, 2026)</span>. | Pioglitazone is not used.<br>Saxagliptin brought more admissions for heart failure. |
+| **CKD or albuminuria** | An SGLT2 inhibitor or a GLP-1 agonist, to slow the kidney disease. | Sulfonylureas are not used in renal insufficiency. |
+| **Weight loss, poor eating or gastroparesis** | Consider a DPP-4 inhibitor. It does not cause weight loss. | A GLP-1 agonist causes nausea and weight loss, and slows the stomach.<br>An SGLT2 inhibitor causes weight loss and can deplete volume.<br>Metformin can reduce the appetite. |
+| **A high risk of low glucose**, as in dementia or irregular meals | Metformin, a DPP-4 inhibitor, an SGLT2 inhibitor or a GLP-1 agonist, without insulin or a sulfonylurea. | Insulin, sulfonylureas and glinides (repaglinide, nateglinide) cause low glucose. |
+| **Steatohepatitis** | A GLP-1 agonist or pioglitazone. | In hepatic insufficiency, avoid pioglitazone. |
+| **Decompensated cirrhosis** | Insulin, with the dose adjusted. | Sulfonylureas and pioglitazone are avoided.<br>Acarbose is contraindicated in any cirrhosis. |
 
 **How each class lowers glucose**
 
@@ -127,16 +275,6 @@ From age 65, an endocrinologist should lead the diabetes care, when feasible, fo
 | **Glinides**<br>repaglinide, nateglinide | The pancreas releases insulin quickly, at the meal.<br>They cause hypoglycemia. |
 | **Pioglitazone** | The tissues and the liver respond better to insulin.<br>Weight gain. |
 | **Acarbose** | The gut digests carbohydrates more slowly.<br>Lows are rare. |
-
-| The patient has | Choose | Avoid or watch |
-|---|---|---|
-| **Coronary disease or a past stroke** | An SGLT2 inhibitor such as empagliflozin, or a GLP-1 agonist such as semaglutide. Both reduce cardiovascular events. | A DPP-4 inhibitor does not reduce them.<br>Metformin has no cardiovascular outcome trial of its own<span class="study-source-link"> (ESC, 2026)</span>.<br>**Exam:** giving it to prevent another stroke was a wrong choice. |
-| **Heart failure** | An SGLT2 inhibitor, at any ejection fraction and any HbA1c.<br>Consider semaglutide or tirzepatide too when he has symptoms, an ejection fraction of at least 45% and a BMI of at least 30 kg/m²<span class="study-source-link"> (ESC, 2026)</span>. | Pioglitazone is not used.<br>Saxagliptin brought more admissions for heart failure. |
-| **CKD or albuminuria** | An SGLT2 inhibitor or a GLP-1 agonist, to slow the kidney disease. | Sulfonylureas are not used in renal insufficiency. |
-| **Weight loss, poor eating or gastroparesis** | Consider a DPP-4 inhibitor. It does not cause weight loss. | A GLP-1 agonist causes nausea and weight loss, and slows the stomach.<br>An SGLT2 inhibitor causes weight loss and can deplete volume.<br>Metformin can reduce the appetite. |
-| **A high risk of low glucose**, as in dementia or irregular meals | Metformin, a DPP-4 inhibitor, an SGLT2 inhibitor or a GLP-1 agonist, without insulin or a sulfonylurea. | Insulin, sulfonylureas and glinides (repaglinide, nateglinide) cause low glucose. |
-| **Steatohepatitis** | A GLP-1 agonist or pioglitazone. | In hepatic insufficiency, avoid pioglitazone. |
-| **Decompensated cirrhosis** | Insulin, with the dose adjusted. | Sulfonylureas and pioglitazone are avoided.<br>Acarbose is contraindicated in any cirrhosis. |
 
 ### Kidney limits
 
@@ -193,11 +331,11 @@ A possible bladder cancer signal was seen with dapagliflozin<span class="study-s
 
 Liraglutide, semaglutide and dulaglutide reduce cardiovascular events and may slow CKD, with no dose change in kidney disease. Avoid exenatide and lixisenatide below an eGFR of 30.
 
-**Usual subcutaneous dose:**
+**Usual dose:**
 
-- **Liraglutide:** 0.6 to 1.8 mg once a day
-- **Semaglutide:** 0.25 to 1 mg once a week, or 3 to 14 mg a day as a tablet
-- **Dulaglutide:** 0.75 mg once a week. Trials went up to 4.5 mg.
+- **Liraglutide:** subcutaneous, 0.6 to 1.8 mg once a day
+- **Semaglutide:** subcutaneous, 0.25 to 1 mg once a week, or as a tablet, 3 to 14 mg a day
+- **Dulaglutide:** subcutaneous, 0.75 mg once a week. Trials went up to 4.5 mg.
 
 In type 2 diabetes at high cardiovascular risk, semaglutide reduced cardiovascular events. The same trial found more retinopathy complications with semaglutide<span class="study-source-link"> (SUSTAIN-6 and Harrison 22e, p. 3213)</span>.
 
@@ -290,13 +428,15 @@ Give rapid-acting insulin just before the meal, or within 20 minutes after it st
 
 Change the dose that was acting at the time of the reading<span class="study-source-link"> (Gloucestershire Hospitals NHS, 2022)</span>.
 
+**Low or high at this hour: which dose to change**
+
 | Reading | What you change |
 | --- | --- |
 | **Low overnight or on waking** | Lower the basal dose.<br>If it is NPH at bedtime, prefer a long-acting insulin without a peak. |
 | **Low before a meal** | Lower the insulin of the meal before. |
 | **High after one meal, with fasting glucose at goal** | Add rapid-acting insulin at that meal. Do not raise the basal dose past the fasting goal. |
 
-### When the plan is too much for him
+### Simplifying the insulin plan
 
 If he cannot set the dose and inject safely, a caregiver injects.
 
@@ -321,6 +461,89 @@ Automated insulin delivery is an option if his cognition and support allow it<sp
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1568">Hazzard pp. 1568–1569</a>, <a href="?chapter=99#p1579">p. 1579</a>, <a href="?chapter=99#p1581">pp. 1581–1582</a> (<a href="?chapter=99#book-table-99-12">Table 99-12</a>); Harrison 22e, p. 3220; ADA Standards of Care 2027, sections 9, 13 and 16; ADA Standards of Care 2026, section 13; ADA Standards of Care 2022, section 13; Gloucestershire Hospitals NHS basal-bolus insulin leaflet, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-8180581eed958ca16d78940c,mcq-7df358e819f02b4a8d3dd0d7">Asked 2x · 2023</a></p>
+
+## Heart and vessels: statin, blood pressure, aspirin
+
+### Statin
+
+A statin may be indicated for nearly all older adults with diabetes, except with end-stage disease and very limited life expectancy. Then, stopping it may be reasonable.
+
+> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: in primary prevention at age 50 to 75, treating 100 people for about 2.5 years avoids one major cardiovascular event. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
+
+- **With cardiovascular disease, at any age:** give a high-intensity statin and aim for LDL **below 55 mg/dL**<span class="study-source-link"> (ADA, 2027)</span>.
+- **Older than 75, no cardiovascular disease:** starting a moderate-intensity statin may be reasonable, after discussing benefits and risks<span class="study-source-link"> (ADA, 2027)</span>.
+
+- **Anyone on a statin with an LDL goal:** if LDL stays higher, add **ezetimibe** or a PCSK9 inhibitor<span class="study-source-link"> (ADA, 2027)</span>.
+
+Statins cause slightly more new diabetes, but the benefit far outweighs this.
+
+### High triglycerides
+
+Look first for a secondary cause. Below 500 mg/dL, do not add a fibrate to a statin<span class="study-source-link"> (ADA, 2027)</span>.
+
+- **Above 500 mg/dL, fasting:** give fenofibrate, fish oil or both to help prevent pancreatitis. Fish oil can be the first drug. Fibrates are associated with gallstones<span class="study-source-link"> (Harrison 22e, p. 3250)</span>.
+- **Above 880 mg/dL:** always act to prevent acute pancreatitis<span class="study-source-link"> (ESC/EAS, 2019)</span>.
+
+### Blood pressure
+
+Measure it **lying and standing** before you add a drug or choose a lower goal.
+
+<span id="diabetes-bp"></span>Hazzard and the current ADA guideline set different goals.
+
+| The patient | Exam (Hazzard) | Now (ADA, 2027) |
+|---|---|---|
+| Most older adults | **Below 140/90 mm Hg** | **Below 130/80 mm Hg** if safe |
+| High cardiovascular or kidney risk | Consider 130/80 mm Hg, for example after a stroke or when kidney disease progresses. | Systolic below 120 mm Hg is encouraged if safe. |
+| Poor health | A higher systolic goal may be right. | Below 140/90 mm Hg may be used, also with limited life expectancy or high risk of side effects. |
+
+**In Israel**, the Israeli Medical Association (2026) aims for:
+
+- **In general:** not below 120/70 mm Hg. If the diastolic is low and the systolic still high, a diastolic around 60 may be allowed with caution, once coronary ischemia is excluded<span class="study-source-link"> (p. 8)</span>.
+- **Age 65 to 79:** below 130/80 mm Hg if tolerated, but not below 120/60<span class="study-source-link"> (p. 3)</span>.
+- **Age 80 or older:** systolic **around 140 mm Hg**. If tolerated, 130 to 139 is allowed, with caution when the diastolic is below 60<span class="study-source-link"> (p. 8)</span>.
+
+Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular risk. A diastolic pressure below 70 mm Hg may itself raise the risk of death in older adults.
+
+**Exam:** in the ACCORD blood pressure trial a systolic goal below 120 instead of 140 mm Hg lowered **stroke**, but not major cardiovascular events together. The later BPROAD trial in patients at high risk did lower them.
+
+### Aspirin
+
+**With known cardiovascular disease**, give aspirin 75 to 162 mg a day, after you assess the bleeding risk.
+
+**To prevent a first event**, aspirin is not routine, because bleeding may outweigh the benefit.
+
+Years after a stent, without a new event, do not add clopidogrel to aspirin<span class="study-source-link"> (ESC, 2024)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard pp. 1571–1572</a>, <a href="?chapter=99#p1586">p. 1586</a>, <a href="?chapter=79#p1222">Ch. 79 p. 1222</a>; Harrison 22e, pp. 3250–3251; ADA Standards of Care 2027, sections 10 and 13; ESC/EAS dyslipidaemia guideline, 2019; ESC chronic coronary syndromes guideline, 2024; Yourman et al., time to benefit of statins, 2021; Israeli position paper on hypertension in older adults, 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2816a676311ac49e2dafcfb5,mcq-d7ff82fae1e71a1c17a2a0fe">Asked 2x · 2024, 2022</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Prediabetes: how to prevent diabetes
+
+From age 65, offer a patient with prediabetes a **lifestyle program** of fewer calories and more exercise, not metformin first.
+
+In the Diabetes Prevention Program (DPP), lifestyle cut progression by **more than 70%** over 3 years in adults older than 60. A weight loss of only **5% to 7%** was enough.
+
+Metformin had somewhat less effect after age 60 than in younger adults. In the long term it did not prevent diabetes in people aged 60 or older at the start<span class="study-source-link"> (DPP Outcomes Study, 2025)</span>.
+
+![Figure 99-6: Diabetes Prevention Program incidence rates by age showing superior lifestyle protection over age 60 (p. 1566)](hazzard8e_ch99_figure99-6.webp)
+
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4521ba287fc28c4115f1d742,mcq-f603c1f000f2b50035e3edce">Asked 2x · 2025, 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## HbA1c and glucose monitoring
+
+Measure HbA1c **at least twice a year** when the patient meets his goal, and more often when he does not or after a treatment change.
+
+Check routinely that he can measure his glucose and treat hypoglycemia: hand arthritis, poor vision or cognitive impairment can hinder him. Continuous glucose monitoring (CGM) may help when someone else must follow his glucose<span class="study-source-link"> (ADA, 2027)</span>.
+
+> Current practice (not the book): Exam: fingerstick self-monitoring, with CGM for selected patients. Now: CGM from diagnosis for every older adult on insulin or another drug that can cause hypoglycemia. <span class="study-source-link">— ADA, 2027</span>
+
+On CGM, keep time below 70 mg/dL to at most 4% in good health and below 1% in all others<span class="study-source-link"> (ADA, 2027)</span>.
+
+Time in range means glucose of 70 to 180 mg/dL. The goal is at least **70%** of the time in good health and at least **50%** in frailty or complex illness<span class="study-source-link"> (ADA, 2027)</span>.
 
 ## Low glucose: who is at risk and what to do
 
@@ -390,7 +613,7 @@ In HHS, **intravenous volume and sodium replacement** is the focus of treatment.
 1. **Fluid.** Start with 0.9% saline. In older adults, and in heart failure or dialysis, give smaller boluses, such as 250 mL, with frequent hemodynamic checks.
 2. **Sodium.** In HHS a normal measured sodium can hide a large lack of water. Add 1.6 mmol/L to it for each 100 mg/dL rise in glucose. Change to 0.45% saline only if the osmolality does not fall although he got enough fluid and insulin. An early rise in sodium is expected and is no reason to change. Harrison changes when serum sodium is above 150 mmol/L<span class="study-source-link"> (Harrison 22e, p. 3219)</span>.
 3. **Potassium.** It falls during treatment. Below 3.5 mmol/L on admission, replace it first and delay the insulin. Otherwise, once he passes enough urine, replace it below 5.0 mmol/L.
-4. **Insulin.** In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously.
+4. **Insulin.** In DKA, and in HHS with significant ketonemia, infuse 0.1 units/kg/h intravenously. In HHS without acidosis and with at most mild or moderate ketonemia, start at 0.05 units/kg/h without a routine bolus.
 5. **Dextrose.** In DKA, add 5% to 10% dextrose when glucose falls to 250 mg/dL. Continue insulin because ketoacidosis resolves more slowly than hyperglycemia<span class="study-source-link"> (Harrison 22e, p. 3218)</span>.
 6. **Bicarbonate.** Consider it only below pH 7.0.
 7. **The trigger.** In HHS, look for infection (mostly urinary or pneumonia), stroke and corticosteroids.
@@ -402,160 +625,6 @@ Monitor glucose closely to avoid hypoglycemia: it can fall precipitously as volu
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard p. 1585</a>; Harrison 22e, pp. 3218–3219; ADA Standards of Care 2027, section 16; Umpierrez et al., hyperglycemic crises consensus report, 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ab8aa14b6cb35dc299bb7f20,mcq-404df6b6e3e250f64badb08a,mcq-beb097c831ad72e5aa36d24b">Asked 3x · 2026, 2023, 2022</a></p>
-
-## Is it diabetes: diagnosis and screening
-
-In late life type 2 diabetes is most often found as a high glucose on a **routine blood test**. The classic thirst, frequent urination and hunger are relatively uncommon.
-
-The first sign can also be:
-
-- falls, urinary incontinence, fatigue or confusion
-- gradual, unexplained weight loss
-- a complication, such as visual loss, proteinuria or symptomatic neuropathy
-
-### Reading the tests
-
-**Diagnostic cutoffs, the same at every age**
-
-| Test | Prediabetes | Diabetes |
-| --- | --- | --- |
-| HbA1c | 5.7%–6.4% | ≥6.5% |
-| Fasting plasma glucose (FPG) | 100–125 mg/dL | ≥126 mg/dL |
-| 2-hour oral glucose tolerance test (OGTT) | 140–199 mg/dL | ≥200 mg/dL |
-
-A random plasma glucose of at least 200 mg/dL with classic symptoms such as thirst and frequent urination establishes diabetes<span class="study-source-link"> (Harrison 22e, p. 3197)</span>. No second test is needed<span class="study-source-link"> (ADA, 2027)</span>.
-
-Without classic symptoms even a glucose this high has to be confirmed, for example when he is only short of breath on exertion.
-
-Fasting means no calories for at least 8 hours. The OGTT uses 75 g of glucose. HbA1c needs no fasting.
-
-### Confirming the result
-
-Confirm asymptomatic diabetes with two abnormal results: two tests such as HbA1c and fasting glucose, even taken at the same time, or one test repeated<span class="study-source-link"> (ADA, 2027)</span>.
-
-When results disagree, **repeat whichever test exceeded the cutoff**. If HbA1c is 6.5% or more but fasting glucose is below 126 mg/dL, repeat HbA1c.
-
-**Exam:** a woman of 77 without symptoms has a nonfasting glucose of 184 mg/dL and an HbA1c of 6.2%. This is **prediabetes**, and it does not exclude diabetes: a fasting glucose or an OGTT can still find it. The key accepted both: prediabetes and further tests.
-
-**HbA1c** finds the fewest people with diabetes. **Fasting glucose** misses many older adults whose glucose is abnormal only after a glucose load. The Endocrine Society suggests adding a 2-hour OGTT in prediabetes, above all at high risk.
-
-### When HbA1c misleads
-
-Conditions that shorten red blood cell survival falsely lower HbA1c. Check glucose directly in:
-
-- Acute or chronic blood loss and hemolysis
-- Hemoglobinopathies, thalassemia, spherocytosis
-- Severe hepatic or renal disease
-
-Do the same in anemia and after a transfusion or erythropoietin<span class="study-source-link"> (ADA, 2027)</span>.
-
-**How common it is:** about 27% of Americans from age 65 have diabetes, and nearly 50% prediabetes. In nursing homes it is 26% of the men and 22% of the women.
-
-### Who to screen, and how often
-
-Age 65 does **not** end diabetes screening. Test everyone older than 65 with fasting glucose, HbA1c or both, and repeat **every 2 to 3 years**, depending on the patient's situation.
-
-Consider testing **every year** in prediabetes and in anyone with any of these:
-
-- body mass index (BMI) of 25 kg/m² or more
-- a parent, sibling or child with diabetes
-- cardiovascular disease
-- blood pressure of 140/90 mm Hg or more, or treated hypertension
-- HDL cholesterol below 35 mg/dL or triglycerides above 250 mg/dL
-- past gestational diabetes or polycystic ovary syndrome
-- physical inactivity
-- glucocorticoid treatment, acanthosis nigricans or another condition with insulin resistance
-- antiretroviral treatment for HIV
-- high-risk ethnicity, such as African American, Latino or Asian
-
-With impaired fasting glucose (100 to 125 mg/dL), test annually even if HbA1c is normal<span class="study-source-link"> (Harrison 22e, pp. 3197–3198)</span>.
-
-After an **organ transplant**, screen with an OGTT rather than HbA1c<span class="study-source-link"> (Harrison 22e, p. 3198)</span>.
-
-### What else raises glucose
-
-- **Drugs:** glucocorticoids, diuretics, beta-blockers, calcium channel blockers, estrogen and progesterone, phenytoin, NSAIDs, and antipsychotics such as clozapine and quetiapine.
-- **Also** alpha-adrenergic agonists, growth hormone, nicotinic acid, pentamidine, alcohol, caffeine and nicotine.
-- **Endocrine diseases:** Cushing syndrome, acromegaly, glucagonoma, pheochromocytoma and aldosterone-producing tumors.
-- **Diseases of the exocrine pancreas**
-- **Any acute illness:** stress hormones cause insulin resistance and hold back insulin secretion.
-
-### Type 2 or type 1
-
-About **90%** of older adults with diabetes have type 2.
-
-Ketoacidosis is not part of the usual picture of **type 2 diabetes**.
-
-**Type 1 diabetes** seldom begins in late life, but it can begin at any age. High glucose may then last a long time before ketoacidosis appears. Think of it when he loses weight without trying, has ketoacidosis or soon needs insulin. Then test islet autoantibodies and consider C-peptide. Negative antibodies do not exclude it<span class="study-source-link"> (ADA, 2027)</span>.
-
-### Why glucose rises with age
-
-In normal aging fasting glucose rises only slightly, but after a glucose load glucose **returns to normal much more slowly**.
-
-The reasons:
-
-- **Insulin resistance rises.** The gain in body fat, above all central fat, appears to explain much of it, and less physical activity adds to it.
-- **β-cells fail to compensate for insulin resistance.** Insulin levels should rise, yet they stay like those of insulin-sensitive young people.
-
-**Exam trap:** normal aging does **not** lower fasting glucose or insulin levels, and it does not improve insulin sensitivity.
-
-<p class="section-sources">Sources: <a href="?chapter=99#p1559">Hazzard pp. 1559–1561</a>, <a href="?chapter=99#p1563">1563–1566</a> (<a href="?chapter=99#book-table-99-1">Table 99-1</a>); Harrison 22e, pp. 3197–3198; ADA Standards of Care 2027, section 2; Seroquel (quetiapine) label (FDA), 2025; <a href="?chapter=99#p1562">Hazzard pp. 1562</a>, <a href="?chapter=99#p1585">1585</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2c6e1f31c4d665fa00c72e98,mcq-f705217fdbb945bd5ee28a3c,mcq-d4c5ed16d4adcbcec8e93954,mcq-90bbae3292be580263244c30">Asked 4x · 2026, 2024, 2022, 2021</a></p>
-
-## Heart and vessels: statin, blood pressure, aspirin
-
-### Statin
-
-A statin may be indicated for nearly all older adults with diabetes, except with end-stage disease and very limited life expectancy. Then, stopping it may be reasonable.
-
-> Current practice (not the book): Exam: statin benefit appears within 1 to 2 years, especially after cardiovascular disease. Now: in primary prevention at age 50 to 75, treating 100 people for about 2.5 years avoids one major cardiovascular event. <span class="study-source-link">— Yourman et al., 2021; ADA, 2027</span>
-
-- **With cardiovascular disease, at any age:** give a high-intensity statin and aim for LDL **below 55 mg/dL**<span class="study-source-link"> (ADA, 2027)</span>.
-- **Older than 75, no cardiovascular disease:** starting a moderate-intensity statin may be reasonable, after discussing benefits and risks<span class="study-source-link"> (ADA, 2027)</span>.
-
-- **Anyone on a statin with an LDL goal:** if LDL stays higher, add **ezetimibe** or a PCSK9 inhibitor<span class="study-source-link"> (ADA, 2027)</span>.
-
-Statins cause slightly more new diabetes, but the benefit far outweighs this.
-
-### High triglycerides
-
-Look first for a secondary cause. Below 500 mg/dL, do not add a fibrate to a statin<span class="study-source-link"> (ADA, 2027)</span>.
-
-- **Above 500 mg/dL, fasting:** give fenofibrate, fish oil or both to help prevent pancreatitis. Fish oil can be the first drug. Fibrates are associated with gallstones<span class="study-source-link"> (Harrison 22e, p. 3250)</span>.
-- **Above 880 mg/dL:** always act to prevent acute pancreatitis<span class="study-source-link"> (ESC/EAS, 2019)</span>.
-
-### Blood pressure
-
-Measure it **lying and standing** before you add a drug or choose a lower goal.
-
-<span id="diabetes-bp"></span>Hazzard and the current ADA guideline set different goals.
-
-| The patient | Exam (Hazzard) | Now (ADA, 2027) |
-|---|---|---|
-| Most older adults | **Below 140/90 mm Hg** | **Below 130/80 mm Hg** if safe |
-| High cardiovascular or kidney risk | Consider 130/80 mm Hg, for example after a stroke or when kidney disease progresses. | Systolic below 120 mm Hg is encouraged if safe. |
-| Poor health | A higher systolic goal may be right. | Below 140/90 mm Hg may be used, also with limited life expectancy or high risk of side effects. |
-
-**In Israel**, the Israeli Medical Association (2026) aims for:
-
-- **Age 65 to 79:** below 130/80 mm Hg if tolerated, but not below 120/60<span class="study-source-link"> (p. 3)</span>.
-- **Age 80 or older:** systolic **around 140 mm Hg**. If tolerated, 130 to 139 is allowed, with caution when the diastolic is below 60<span class="study-source-link"> (p. 8)</span>.
-- **In general:** not below 120/70 mm Hg<span class="study-source-link"> (p. 8)</span>.
-
-Lowering systolic pressure from about 170 to 150 mm Hg reduces cardiovascular risk. A diastolic pressure below 70 mm Hg may itself raise the risk of death in older adults.
-
-**Exam:** in the ACCORD blood pressure trial a systolic goal below 120 instead of 140 mm Hg lowered **stroke**, but not major cardiovascular events together. The later BPROAD trial in patients at high risk did lower them.
-
-### Aspirin
-
-**With known cardiovascular disease**, give aspirin 75 to 162 mg a day, after you assess the bleeding risk.
-
-**To prevent a first event**, aspirin is not routine, because bleeding may outweigh the benefit.
-
-Years after a stent, without a new event, do not add clopidogrel to aspirin<span class="study-source-link"> (ESC, 2024)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard pp. 1571–1572</a>, <a href="?chapter=99#p1586">p. 1586</a>, <a href="?chapter=79#p1222">Ch. 79 p. 1222</a>; Harrison 22e, pp. 3250–3251; ADA Standards of Care 2027, sections 10 and 13; ESC/EAS dyslipidaemia guideline, 2019; ESC chronic coronary syndromes guideline, 2024; Yourman et al., time to benefit of statins, 2021; Israeli position paper on hypertension in older adults, 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2816a676311ac49e2dafcfb5,mcq-d7ff82fae1e71a1c17a2a0fe">Asked 2x · 2024, 2022</a></p>
 
 ## Kidneys, eyes, nerves and feet: what to look for each year
 
@@ -659,7 +728,7 @@ One warm, swollen or red foot in a patient with neuropathy is an active **Charco
 
 With known cardiovascular disease, consider an exercise stress test before a structured exercise program<span class="study-source-link"> (ESC, 2023)</span>.
 
-### Also every year
+### Other yearly checks
 
 Screen for:
 
@@ -675,70 +744,27 @@ The general evaluation also includes an ECG, lipids, an ultrasound for abdominal
 <p class="section-sources">Sources: <a href="?chapter=99#p1562">Hazzard pp. 1562–1563</a>, <a href="?chapter=99#p1566">1566–1567</a>, <a href="?chapter=99#p1572">1572–1574</a>, <a href="?chapter=99#p1580">p. 1580</a>, <a href="?chapter=47#p705">Ch. 47 p. 705</a>; Harrison 22e, pp. 3224, 3226–3227; ADA Standards of Care 2027, sections 4, 5, 10, 11, 12 and 13; KDIGO diabetes and CKD guideline, 2022; KDIGO CKD guideline, 2024; ESC diabetes cardiovascular guideline, 2023; American Geriatrics Society Beers Criteria, 2023; NICE guideline CG173 (neuropathic pain); Israeli guideline on pain treatment in older adults, 2025; <a href="?chapter=99#p1565">Hazzard p. 1565</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2d103bb25f66fd57f375f554,mcq-d3d6c26e0d495cd5b61653e7,mcq-c2279ef45642c96c7994044f">Asked 3x · 2026, 2025, 2024</a></p>
 
-## Preventing diabetes, exercise, food and monitoring
+## Cognition and depression in diabetes
 
-### Prediabetes
+Dementia, both Alzheimer disease and vascular dementia, is about **twice as common** in people with diabetes as in others of the same age.
 
-From age 65, offer a patient with prediabetes a **lifestyle program** of fewer calories and more exercise, not metformin first.
+Testing often uncovers **frontal-lobe executive dysfunction**, impairing attention, planning, organization, reasoning, and problem solving.
 
-In the Diabetes Prevention Program (DPP), lifestyle cut progression by **more than 70%** over 3 years in adults older than 60. A weight loss of only **5% to 7%** was enough.
+Cognitive impairment goes with poorer glucose control and with a higher risk of severe hypoglycemia.
 
-Metformin had somewhat less effect after age 60 than in younger adults. In the long term it did not prevent diabetes in people aged 60 or older at the start<span class="study-source-link"> (DPP Outcomes Study, 2025)</span>.
+A routine visit may miss even moderate impairment, so screen every older patient with diabetes.
 
-![Figure 99-6: Diabetes Prevention Program incidence rates by age showing superior lifestyle protection over age 60 (p. 1566)](hazzard8e_ch99_figure99-6.webp)
+> Current practice (not the book): Exam: screen cognition at diagnosis, then every 2 to 3 years if normal, yearly if borderline. Now: at the first visit and every year from age 65. <span class="study-source-link">— ADA, 2027</span>
 
-### Exercise
+When a question names the ADA Standards, choose **every year**: the ADA asked for yearly screening already in 2020<span class="study-source-link"> (ADA, 2020)</span>.
 
-The ADA advises at least **150 minutes per week** of moderate aerobic activity, spread over at least 3 days, with **no more than 2 days in a row without exercise**. Add resistance training at least twice a week, and flexibility and balance exercises.
+When cognition is impaired, simplify the treatment<span class="study-source-link"> (ADA, 2027)</span>. In moderate or advanced impairment, the family or home care must support him with meals, medicines and glucose checks.
 
-At least 75 minutes a week of vigorous exercise may be enough only for fitter people<span class="study-source-link"> (ADA, 2027)</span>. For others even light activity may improve glucose tolerance, above all when it is longer or more frequent.
+**Depression** is twice as common in diabetes. It goes with poorer self-care and a higher HbA1c<span class="study-source-link"> (ADA, 2027)</span>.
 
-| The patient has | What you change (ADA, 2027) |
-|---|---|
-| An open sore or injury of the foot | Only exercise without weight on the foot, for example seated. |
-| Peripheral neuropathy with intact skin | He may walk at moderate intensity in proper footwear. |
-| Insulin, a sulfonylurea or a glinide | Adjust the dose or the carbohydrate. Hypoglycemia after exercise may last for several hours. |
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-fb7008659f533ecc9b813801">Asked 2x · 2026, 2024</a></p>
 
-### Food and weight
-
-| The patient | Fewer calories? |
-|---|---|
-| Overweight or obese, otherwise healthier | Yes, with exercise, which may preserve muscle.<br>The ADA's goal is to lose 5% to 7% of body weight. |
-| Normal weight with a normal waist | **No.** Keep the calories and change what the food is made of. |
-| Frail, undernourished with other illnesses, or in poor health | **No**, even if he is overweight.<br>Match the glucose-lowering drugs to regular meals.<br>In frailty the diet is rich in protein and energy. |
-| In a nursing home, losing weight on a diabetic diet | **No.** Lift the restriction first and offer meals he likes<span class="study-source-link"> (ADA, 2027)</span>. |
-
-Protein each day<span class="study-source-link"> (ADA, 2027)</span>:
-
-- **Older adults with diabetes in general:** 0.8 to 1.2 g/kg.
-- **Frailty or sarcopenia, osteoporosis or hip fracture, acute illness or a risk of malnutrition:** 1.2 to 1.5 g/kg may be appropriate. In sarcopenia, protein works best with resistance training.
-
-On insulin, keep meals consistent in timing, composition and carbohydrate.
-
-Vitamins C, E or B, zinc and chromium have no convincing effect on glucose or complications.
-
-When he eats poorly, look for:
-
-- poor access to food or financial strain: a social worker may help
-- taste loss, poor dentition or a dry mouth
-- cognitive decline or depression
-
-### HbA1c and glucose monitoring
-
-Measure HbA1c **at least twice a year** when the patient meets his goal, and more often when he does not or after a treatment change.
-
-Check routinely that he can measure his glucose and treat hypoglycemia: hand arthritis, poor vision or cognitive impairment can hinder him. Continuous glucose monitoring (CGM) may help when someone else must follow his glucose<span class="study-source-link"> (ADA, 2027)</span>.
-
-> Current practice (not the book): Exam: fingerstick self-monitoring, with CGM for selected patients. Now: CGM from diagnosis for every older adult on insulin or another drug that can cause hypoglycemia. <span class="study-source-link">— ADA, 2027</span>
-
-On CGM, keep time below 70 mg/dL to at most 4% in good health and below 1% in all others<span class="study-source-link"> (ADA, 2027)</span>.
-
-Time in range means glucose of 70 to 180 mg/dL. The goal is at least **70%** of the time in good health and at least **50%** in frailty or complex illness<span class="study-source-link"> (ADA, 2027)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=99#p1565">Hazzard pp. 1565–1566</a>, <a href="?chapter=99#p1574">1574–1576</a>, <a href="?chapter=99#p1585">p. 1585</a>; ADA Standards of Care 2027, sections 5 and 13; Knowler et al., Diabetes Prevention Program 21-year follow-up, 2025</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-00447e6d3dddf948ba023322,mcq-4521ba287fc28c4115f1d742,mcq-f603c1f000f2b50035e3edce">Asked 3x · 2026, 2025, 2024</a></p>
-
-## Nursing home and the end of life
+## Diabetes in the nursing home
 
 In a nursing home, observational data show better survival at A1C 8% to 9%. Usually aim for basic diabetes care, not tight goals.
 
@@ -757,7 +783,11 @@ For a community patient in short rehabilitation at a skilled nursing facility, a
 
 When a resident loses weight, look for depression, dysphagia, poor dentition, a restrictive diet or occult infection.
 
-### Treatment at the end of life
+<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2027, section 13; Diabetes UK end-of-life guidance, 2024</p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Diabetes treatment at the end of life
 
 The goal is comfort, without hypoglycemia or symptoms of high glucose. Strict glucose, blood pressure and lipid control is not necessary.
 
@@ -773,7 +803,9 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 | Days, type 2 diabetes | On diet or metformin: stop glucose monitoring.<br>On other drugs: stop the tablets and the GLP-1 agonist. | Consider stopping insulin too, depending on the dose. |
 | Days, type 1 diabetes | Continue insulin at a reduced dose. | Never stop it. |
 
-### Insulin in the last days
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
+
+## Insulin in the last days
 
 **If insulin is stopped (type 2 diabetes):**
 
@@ -788,9 +820,6 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 - Check glucose once a day, after an afternoon snack.
 - Below 144 mg/dL, reduce insulin by 10% to 20%. Above 360 mg/dL, increase it by as much.
 
-<p class="section-sources">Sources: <a href="?chapter=99#p1585">Hazzard pp. 1585–1586</a> (<a href="?chapter=99#book-table-99-16">Table 99-16</a>); ADA Standards of Care 2027, section 13; Diabetes UK end-of-life guidance, 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-803bd75b3c3a8ecbbb228d97">Asked 1x · 2025</a></p>
-
 ## Book quirks
 
 - Text states only insulin and sulfonylureas pose significant hypoglycemia risk, whereas Tables 99-6 and 99-11 also include meglitinides<span class="study-source-link"> (p. 1576)</span>. Table 99-11 misprints DPP-4 as increasing glucagon (they decrease it<span class="study-source-link">, ADA, 2027</span>). It also misprints SGLT-2 as causing hyperkalemia (they lower its risk<span class="study-source-link">, Neuen et al., 2022</span>), and avoids SGLT-2 <25–30 vs text <30<span class="study-source-link"> (pp. 1578, 1580)</span>.
@@ -799,28 +828,50 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 
 ## Key numbers
 
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Diagnosis | Diabetes: A1C of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
+| Screening after age 65 | Fasting glucose or A1C every 2 to 3 years, every year at high risk. | <span class="study-source-link"><a href="?chapter=99#p1561">p. 1561</a></span> · <span class="exam-chip">2024</span> |
+
+### Treatment
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | HbA1c in good health | **Exam:** below 7.5%, fasting glucose 90 to 130 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.0% to below 7.5%, fasting 90 to 150 mg/dL.<br>**Now:** the ADA individualizes the upper goal within 7.0% to 7.5%. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2021, 2020</span> |
-| HbA1c in poor health | **Exam:** below 8.5%, fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 8.0% to below 8.5%.<br>**Now:** avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
-| Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book. Now they are started from 20.<br>Chronic kidney disease by eGFR: stage 3 is 30 to 59, stage 4 is 15 to 29, stage 5 is below 15. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
-| Simplifying mealtime insulin | In type 2 diabetes, at 10 units a dose or less, stop it and add a noninsulin drug.<br>Above 10 units a dose, halve it and add a noninsulin drug.<br>The basal insulin goes on. | <span class="study-source-link">ADA Standards of Care 2027, Section 13</span> · <span class="exam-chip">2023</span> |
-| Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.<br>All insulin in a day, in the end: 0.5 to 1.0 units/kg in a thin patient with type 1, sometimes up to 1.0 to 2.0 with insulin resistance. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
-| Glucose at the end of life | On insulin or drugs that may cause hypoglycemia, keep it between 108 and 270 mg/dL.<br>From 350 mg/dL it may bring thirst, dehydration, infections, incontinence and falls. | <span class="study-source-link"><a href="?chapter=99#p1586">p. 1586</a></span> · <span class="exam-chip">2025</span> |
 | HbA1c in intermediate health | **Exam:** below 8.0%, fasting glucose 90 to 150 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 7.5% to below 8.0%, fasting 100 to 150 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> |
-| Diagnosis | Diabetes: A1C of 6.5%, fasting glucose of 126 mg/dL or 2-hour glucose of 200 mg/dL, or more.<br>Prediabetes: A1C 5.7% to 6.4%, fasting 100 to 125 or 2-hour 140 to 199 mg/dL. | <span class="study-source-link"><a href="?chapter=99#p1560">p. 1560</a></span> · <span class="exam-chip">2021</span> |
-| Cognitive screening | **Exam:** at diagnosis, then every 2 to 3 years if normal, every year if borderline.<br>**Now:** every year from age 65.<br>Dementia is about twice as likely with diabetes. So is depression. | <span class="study-source-link"><a href="?chapter=99#p1568">p. 1568</a></span> · <span class="exam-chip">2026</span> |
-| Prevention after age 60 | Diet and exercise cut progression to type 2 diabetes by more than 70% over 3 years.<br>A weight loss of only 5% to 7% was enough. | <span class="study-source-link"><a href="?chapter=99#p1565">p. 1565</a>, <a href="?chapter=99#p1566">p. 1566</a></span> · <span class="exam-chip">2025, 2024</span> |
+| HbA1c in poor health | **Exam:** below 8.5%, fasting glucose 100 to 180 mg/dL.<br>On insulin, a sulfonylurea or a glinide: 8.0% to below 8.5%.<br>**Now:** avoid relying on HbA1c. Prevent hypoglycemia and symptomatic hyperglycemia. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2026, 2025, 2022</span> |
 | Exercise each week | At least 150 minutes of moderate aerobic activity, on at least 3 days.<br>No more than 2 days off in a row. Resistance training at least twice. | <span class="study-source-link"><a href="?chapter=99#p1574">p. 1574</a></span> · <span class="exam-chip">2026</span> |
-| Blood pressure in diabetes | **Exam:** below 140/90 mm Hg for most.<br>After stroke or with progressive CKD, consider 130/80 mm Hg.<br>**Now:** below 130/80 mm Hg if safe, below 140/90 in poor health.<br>**In Israel:** from age 80, aim for systolic BP around 140 mm Hg. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a>, <a href="?chapter=99#p1572">p. 1572</a></span> · <span class="exam-chip">2020</span> |
-| Screening after age 65 | Fasting glucose or A1C every 2 to 3 years, every year at high risk. | <span class="study-source-link"><a href="?chapter=99#p1561">p. 1561</a></span> · <span class="exam-chip">2024</span> |
-| Statins | The benefit shows within 1 to 2 years. Now, in primary prevention: about 2.5 years. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2024</span> |
+| Kidney limits of the drugs | Metformin: not with an estimated glomerular filtration rate (eGFR) below 30 mL/min/1.73 m². Now do not start it below 45.<br>SGLT2 inhibitors: the same limit in the book. Now they are started from 20.<br>Chronic kidney disease by eGFR: stage 3 is 30 to 59, stage 4 is 15 to 29, stage 5 is below 15. | <span class="study-source-link"><a href="?chapter=99#p1577">p. 1577</a>, <a href="?chapter=99#p1578">p. 1578</a>, <a href="?chapter=99#p1580">p. 1580</a>, ADA, 2027</span> · <span class="exam-chip">2026, 2024, 2023</span> |
 | Ketoacidosis on SGLT2 inhibitors | They can cause it, but rarely in type 2 diabetes. Surgery can trigger it. | <span class="study-source-link">[<a href="?chapter=99#p1578">p. 1578</a>], [<a href="?chapter=99#p1580">p. 1580</a>]; <span class="study-source-link">FDA empagliflozin (Jardiance) label, 2026</span></span> · <span class="exam-chip">2026, 2020</span> |
-| Retinopathy | It may begin as early as 7 years before diabetes is diagnosed. | <span class="study-source-link"><a href="?chapter=99#p1563">p. 1563</a></span> |
+| Starting basal insulin | Type 2 diabetes: begin with 0.1 to 0.2 units/kg once a day. The book's example is 10 to 20 units.<br>Change it by 2 to 5 units every 3 to 5 days, or every 7 days with a long-acting analog.<br>All insulin in a day, in the end: 0.5 to 1.0 units/kg in a thin patient with type 1, sometimes up to 1.0 to 2.0 with insulin resistance. | <span class="study-source-link"><a href="?chapter=99#p1581">p. 1581</a>, <a href="?chapter=99#p1582">p. 1582</a></span> · <span class="exam-chip">2023</span> |
+| Simplifying mealtime insulin | In type 2 diabetes, at 10 units a dose or less, stop it and add a noninsulin drug.<br>Above 10 units a dose, halve it and add a noninsulin drug.<br>The basal insulin goes on. | <span class="study-source-link">ADA Standards of Care 2027, Section 13</span> · <span class="exam-chip">2023</span> |
+| Statins | The benefit shows within 1 to 2 years. Now, in primary prevention: about 2.5 years. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a></span> · <span class="exam-chip">2024</span> |
+| Blood pressure in diabetes | **Exam:** below 140/90 mm Hg for most.<br>After stroke or with progressive CKD, consider 130/80 mm Hg.<br>**Now:** below 130/80 mm Hg if safe, below 140/90 in poor health.<br>**In Israel:** from age 80, aim for systolic BP around 140 mm Hg. | <span class="study-source-link"><a href="?chapter=99#p1571">p. 1571</a>, <a href="?chapter=99#p1572">p. 1572</a></span> · <span class="exam-chip">2020</span> |
 
 Table 99-6 (p. 1571): the three health groups with their criteria, and fasting, bedtime and hemoglobin A1C targets with and without drugs that cause hypoglycemia.
 
 ![Table 99-6: Conceptual framework for considering overall health and patient values in determining clinical targets in adults aged 65 and older (p. 1571)](hazzard8e_ch99_table99-6_p1571.webp)
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Prevention after age 60 | Diet and exercise cut progression to type 2 diabetes by more than 70% over 3 years.<br>A weight loss of only 5% to 7% was enough. | <span class="study-source-link"><a href="?chapter=99#p1565">p. 1565</a>, <a href="?chapter=99#p1566">p. 1566</a></span> · <span class="exam-chip">2025, 2024</span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Retinopathy | It may begin as early as 7 years before diabetes is diagnosed. | <span class="study-source-link"><a href="?chapter=99#p1563">p. 1563</a></span> |
+| Cognitive screening | **Exam:** at diagnosis, then every 2 to 3 years if normal, every year if borderline.<br>**Now:** every year from age 65.<br>Dementia is about twice as likely with diabetes. So is depression. | <span class="study-source-link"><a href="?chapter=99#p1568">p. 1568</a></span> · <span class="exam-chip">2026</span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Glucose at the end of life | On insulin or drugs that may cause hypoglycemia, keep it between 108 and 270 mg/dL.<br>From 350 mg/dL it may bring thirst, dehydration, infections, incontinence and falls. | <span class="study-source-link"><a href="?chapter=99#p1586">p. 1586</a></span> · <span class="exam-chip">2025</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1560">Hazzard pp. 1560–1563</a> · <a href="?chapter=99#p1565">pp. 1565–1568</a> · <a href="?chapter=99#p1571">pp. 1571–1584</a> · <a href="?chapter=99#p1586">p. 1586</a>; ADA Standards of Care 2027, Section 13 (Older Adults, Fig. 13.3); <a href="?chapter=82#p1269">Ch. 82 p. 1269</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-2d103bb25f66fd57f375f554,mcq-ab8aa14b6cb35dc299bb7f20,mcq-37b56e13ad45cb6e9d57eec9,mcq-2c6e1f31c4d665fa00c72e98,mcq-25bc482e2e15dfa244621080,mcq-05fcd2cc3d52e4ec75c5cf4b,mcq-00447e6d3dddf948ba023322,mcq-d3d6c26e0d495cd5b61653e7,mcq-803bd75b3c3a8ecbbb228d97,mcq-dfd19ed053a8fd2e83f6dd49,mcq-4521ba287fc28c4115f1d742,mcq-120672035ba2e91f922d8ff3,mcq-e8ffe5e4732e7d63293662ad,mcq-c2279ef45642c96c7994044f,mcq-f705217fdbb945bd5ee28a3c,mcq-fb7008659f533ecc9b813801,mcq-2d266bac558345e208370988,mcq-2816a676311ac49e2dafcfb5,mcq-f603c1f000f2b50035e3edce,mcq-2e8b0536cb4bfe34d45e5e24,mcq-404df6b6e3e250f64badb08a,mcq-8180581eed958ca16d78940c,mcq-e3682940da67f696841ee7d2,mcq-7df358e819f02b4a8d3dd0d7,mcq-56a18f5157de81e337b3769d,mcq-5e41e7a32048963dcee0a671,mcq-eab9b27c6d0193e1d23c6a83,mcq-90bbae3292be580263244c30,mcq-1b9947447ef263b529e44bd0,mcq-04182e576b08982e7e75a1af">Asked 31x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -974,12 +1025,6 @@ no: Ham's does not ask to hold it</code></pre>
 <p class="section-sources">Sources: Ham's 8e, pp. 459–460</p>
 
 </div>
-
-## Israeli context
-
-**אבחון והיפוגליקמיה (משרד הבריאות):** אבחון ב־HbA1c ≥6.5%, צום ≥126, העמסת 75 ג׳ שעתיים ≥200 או אקראי ≥200 עם תסמינים. מתחת ל־**70 מ״ג/ד״ל** כשהמטופל ער ובולע בבטחה — **15 ג׳ פחמימה מהירה ובדיקה אחרי 15 דקות**; בהפרעת הכרה/בליעה — אפס דרך הפה ועזרה דחופה.
-
-<p class="section-sources">מקורות: <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/diabetes-type-2/">משרד הבריאות, סוכרת סוג 2 (09.10.2024)</a> · <a href="https://me.health.gov.il/older-adult/keep-me-healthy/common-conditions/nutrition-and-diabetes/">תזונה וסוכרת בגיל המבוגר (26.11.2026)</a></p>
 
 ## Test yourself
 

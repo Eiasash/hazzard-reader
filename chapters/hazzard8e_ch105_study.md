@@ -4,7 +4,37 @@
 
 In older adults with pneumonia or tuberculosis, fever and cough are less common than in the young. The place of treatment and the antibiotic depend on **how ill the patient is**, his earlier function and risk of resistant organisms. Vaccination against influenza and pneumococcus goes with fewer infections and deaths.
 
-## Could this be pneumonia
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## How common pneumonia and tuberculosis are, how they start
+
+### Pneumonia
+
+Above age 65 there are 25 to 40 cases per 1,000 people a year, and 7% to 35% of the patients die. Thirty-day mortality is **three times higher** over age 85 than at ages 65 to 74 years. Of patients admitted with pneumonia 23% die within 30 days. Between 10% and 20% need intensive care, and about 20% are readmitted within 30 days.
+
+Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Silent microaspiration occurs in up to half of older adults hospitalized for pneumonia.
+
+Less often the organism is inhaled (tuberculosis, viruses, fungi), spreads from nearby, enters through an endotracheal tube or comes through the blood. Staphylococcal pneumonia after influenza does not come through the blood.
+
+With age the rib cage stiffens, the breathing muscles and the immune system weaken, and the brain responds less to low oxygen and high carbon dioxide. So an older patient feels less breathless, the infection advances faster, and respiratory failure comes more easily.
+
+### Tuberculosis
+
+About 25% of the world's population carries the infection. Tuberculosis (TB) incidence is **bimodal**, peaking at ages 15 to 35 years and after age 65 years. As immunity changes in old age, an old infection can become active. Long-term care facilities carry increased transmission.
+
+Inhaled bacilli usually settle under the pleura, in the **middle or lower lobes**. Larger droplets stop higher up in the airways and do not infect.
+
+Macrophages then carry bacilli through the hilar nodes into the blood, which spreads them above all to the upper back part of the lungs, the long bones, vertebrae, kidneys and meninges.
+
+In about 95% of cases, immunity halts replication around 3 weeks. This establishes noncontagious **latent infection**.
+
+The scars have names. A **Ghon focus** is the small first lesion in the lung, with its lymph node a **Ghon complex**, and once calcified a **Ranke complex**. **Simon foci** are scars at the top of the lungs, seeded through the blood.
+
+<p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1680</a>, <a href="?chapter=105#p1691">1691–1692</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Pneumonia"></div>
+
+## Signs of pneumonia in old age, and chest X-ray
 
 In an older patient with suspected infection, **tachypnea** and altered consciousness may be the only early signs of severe illness. Look for pneumonia. Fever, tachycardia and high white cells are less common than in the young.
 
@@ -21,17 +51,23 @@ Missing fever, hypoxemia or respiratory symptoms do not rule out pneumonia.
 
 Examination alone is unreliable, so confirm with a chest X-ray. Initial radiographs miss signs in up to 30% of patients, especially with dehydration or neutropenia. Repeat imaging in 24 to 48 hours if suspicion remains.
 
-Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
+Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the X-ray.
 
-Tap a significant effusion beside a pneumonia (by tradition at least 10 mm). **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+Dullness with faint breath sounds suggests **pleural fluid**. Bedside ultrasound can show it and guide thoracentesis. In skilled hands it may also replace the chest X-ray<span class="study-source-link"> (ATS, 2025, conditional)</span>.
 
 CT is usually kept for an atypical X-ray or no response to treatment.
 
+### Fluid beside the pneumonia: when to drain
+
+Tap a significant effusion beside a pneumonia (by tradition at least 10 mm). **Drain it** when it lies in chambers, when its pH is below **7.20** or its glucose below **60 mg/dL**, and when it holds bacteria or pus<span class="study-source-link"> (Harrison p. 2268)</span>.
+
+### Aspiration: pneumonitis or pneumonia
+
 A patient who aspirates stomach contents, for example after vomiting, has **aspiration pneumonitis**. Many patients recover within 24 to 48 hours with supportive treatment, without antibiotics<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
-<p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard p. 1680</a>, <a href="?chapter=105#p1684">p. 1684</a>; Harrison 22e, p. 2200; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026)</p>
+<p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard p. 1679</a>, <a href="?chapter=105#p1680">p. 1680</a>, <a href="?chapter=105#p1684">p. 1684</a>; Harrison 22e, p. 2200; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026)</p>
 
-## How sick is he: home, hospital or intensive care
+## Severity of pneumonia: home, hospital or intensive care
 
 ### CURB-65
 
@@ -52,14 +88,14 @@ Add a point for each item:
 | **3 points** | 15% | Admit. |
 | **4 or 5 points** | Above 40% | Admit and consider intensive care. |
 
-### Mistakes in counting
+### Mistakes in counting CURB-65
 
 - **Diastolic blood pressure 60 mm Hg or lower** scores 1 point even when systolic pressure exceeds 90 mm Hg.
 - Urea counts, creatinine does not. Fever, pulse, white cells, CRP and sodium give no points.
 - Age alone is 1 point, so with support he may go home.
 - A missing urea can only raise the score, and improvement after treatment does not lower it.
 
-### SCAP
+### SCAP severity score
 
 SCAP (Severity of Community-Acquired Pneumonia) predicts death in hospital and the need for ventilation or inotropes. Above 20 points the risk is high.
 
@@ -76,17 +112,6 @@ SCAP (Severity of Community-Acquired Pneumonia) predicts death in hospital and t
 Below 10 points the risk is low, 10 to 19 intermediate.
 
 **Arterial pH below 7.30** weighs most (13 points), then systolic below 90 mm Hg (11 points). Confusion gives 5 points, age 5 only from 80. White cells and CRP do not count.
-
-### What the scores leave out
-
-**A low score does not send home** a patient who vomits his tablets or takes them unreliably, eats or drinks too little, or has nobody to help him.
-
-- **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
-- **Earlier function.** Patients with moderate to severe dependence die more often.
-- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more. What they ask: [Emergency Department Care](?chapter=15s&focus=full).
-- **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
-
-CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
 
 ### Pneumonia Severity Index
 
@@ -113,9 +138,20 @@ CRP and white cells may underestimate the severity in old age. Procalcitonin may
 
 ATS/IDSA prefer this index to CURB-65, with clinical judgment<span class="study-source-link"> (2019, conditional)</span>. It gives age too much weight and leaves out COPD.
 
+### What the scores leave out
+
+**A low score does not send home** a patient who vomits his tablets or takes them unreliably, eats or drinks too little, or has nobody to help him.
+
+- **Oxygen.** CURB-65 leaves it out, yet it may be the best predictor in older adults.
+- **Earlier function.** Patients with moderate to severe dependence die more often.
+- **Frailty.** A screen (ISAR or TRST) or a comprehensive geriatric assessment helps to choose the place. Both screens are short checklists of the emergency room, positive at 2 or more. What they ask: [Emergency Department Care](?chapter=15s&focus=full).
+- **Lactate.** A serum lactate of 2 mmol/L or higher predicts 30-day mortality.
+
+CRP and white cells may underestimate the severity in old age. Procalcitonin may help to judge it.
+
 ### Who needs intensive care
 
-CURB-65 and this index do not answer that well. **1 major or 3 minor** criteria mean intensive care.
+CURB-65 and this index, the Pneumonia Severity Index, do not answer that well. **1 major or 3 minor** criteria mean intensive care.
 
 **ATS/IDSA criteria**
 
@@ -161,7 +197,7 @@ In advanced dementia with a limited prognosis, IV antibiotics have no proven cle
 <p class="section-sources">Sources: <a href="?chapter=105#p1685">Hazzard pp. 1685–1687</a> (<a href="?chapter=105#book-table-105-4">Tables 105-4</a>, <a href="?chapter=105#book-table-105-5">105-5</a>, <a href="?chapter=105#book-table-105-6">105-6</a>, <a href="?chapter=105#book-table-105-7">105-7</a>, <a href="?chapter=105#book-figure-105-2">Figure 105-2</a>), <a href="?chapter=105#p1690">p. 1690</a>, <a href="?chapter=67#p1048">Ch. 67 p. 1048</a>; Harrison 22e, p. 1029; Lim et al., CURB-65 derivation study, <em>Thorax</em> 2003; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026); Goldstein et al., frailty in the emergency department, 2012; ISAR manual, 2022</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-227a6daa38612e9f01223419,mcq-d9bbf859bdecffecf6be2702,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-ffcc81375b777601f194e52e,mcq-c982624ebb3a0cc1c5b9af74">Asked 6x · 2026, 2024, 2023, 2022, 2021, 2020</a></p>
 
-## Which organism is likely
+## Organisms of pneumonia: clues, hospital-acquired, resistant
 
 Pneumonia usually has a single cause, most often *Streptococcus pneumoniae*. It causes 20% to 65% of cases, and viruses 12% to 18%. In some studies 10% to 15% were mixed infections.
 
@@ -172,7 +208,7 @@ With age *Legionella*, *Mycoplasma* and *Chlamydophila* become less frequent, wh
 | Think of | The patient has | What helps you decide |
 | --- | --- | --- |
 | *Pseudomonas aeruginosa* | Severe COPD with **FEV₁ below 35%** predicted<br>COPD with **more than 4 antibiotic courses** in the last year<br>Bronchiectasis with earlier colonization<br>Feeding by nasogastric tube<br>Admission to intensive care<br>Earlier colonization with *Pseudomonas* | Bronchiectasis by itself is already a reason to suspect it. |
-| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where it gives 1 point and only in a woman. In hospital-acquired pneumonia it is a risk factor for *S. aureus* (Table 105-1). |
+| ESBL-producing *Enterobacteriaceae* | Earlier antibiotics<br>Hemodialysis<br>Long-term urinary catheter<br>Long-stay residence<br>Recent hospitalization<br>**Diabetes**<br>Recurrent urinary tract infections | Diabetes points here, not to MRSA, where in the Shorr score for MRSA (below the table) it gives 1 point and only in a woman. In hospital-acquired pneumonia it is a risk factor for *S. aureus* (Table 105-1). |
 | MRSA | **Care for bedsores or wounds**<br>Earlier colonization<br>All four together: serious illness, recent hospitalization, earlier IV antibiotics, living in an institution<br>Superinfection during an influenza epidemic | Suspect it also when infiltrates on both sides have cavities, primarily in severe disease. |
 | *Enterobacteriaceae* and anaerobes | Functional dependence<br>Dysphagia, reflux or vomiting<br>Stroke or dementia<br>Periodontal disease or poor oral hygiene | Dependence goes with more gram-negative colonization. |
 | *Legionella pneumophila* | Chronic steroid treatment<br>Hematologic cancer<br>Cooling towers or air conditioning<br>Contaminated water<br>Earlier *Legionella* cases in the hospital | A recent hotel stay raises the risk<span class="study-source-link"> (Harrison 22e, p. 1024)</span>. |
@@ -211,6 +247,8 @@ The book's treatment table counts day 5 itself as late.
 
 ### Health care–associated pneumonia and resistant organisms
 
+**What is called HCAP**
+
 **Exam:** Health care–associated pneumonia (HCAP) is pneumonia in a patient who meets **one** of these criteria:
 
 - Hospitalization for 2 days or more within 90 days
@@ -222,6 +260,8 @@ The book's treatment table counts day 5 itself as late.
 
 Assisted living, earlier antibiotic tablets and a discharge half a year ago do not count.
 
+**Cover resistant bacteria with two of these (the book)**
+
 Resistant bacteria cause only 10% to 30% of these pneumonias. So the book covers them only when **at least two** of these are present:
 
 - Severe pneumonia (intensive care or Pneumonia Severity Index class V)
@@ -231,7 +271,12 @@ Resistant bacteria cause only 10% to 30% of these pneumonias. So the book covers
 - Immunosuppression
 - Antibiotics within 6 months
 
-Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant organisms are unlikely (negative predictive value 84%). The Shorr scale for resistant organisms gives these four 4, 3, 2 and 1 points in this order.
+Without recent hospitalization, long-term care, hemodialysis or critical illness, resistant organisms are unlikely (negative predictive value 84%). The Shorr scale for resistant organisms gives these four 4, 3, 2 and 1 points in this order:
+
+- recent hospitalization: 4
+- long-term care: 3
+- hemodialysis: 2
+- critical illness: 1
 
 **Now:** HCAP is abandoned. Extra cover for MRSA or *Pseudomonas* needs locally validated risk factors<span class="study-source-link"> (ATS/IDSA, 2019)</span>. The main ones:
 
@@ -241,7 +286,7 @@ Without recent hospitalization, long-term care, hemodialysis or critical illness
 <p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard pp. 1680–1683</a> (<a href="?chapter=105#book-table-105-1">Tables 105-1</a>, <a href="?chapter=105#book-table-105-2">105-2</a>, <a href="?chapter=105#book-table-105-3">105-3</a>), <a href="?chapter=105#p1688">p. 1688</a> (<a href="?chapter=105#book-table-105-10">Table 105-10</a>); Harrison 22e, p. 1024; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016; <a href="?chapter=105#p1689">Hazzard p. 1689</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-5d2910508d3a03b9779ece99">Asked 3x · 2024, 2021</a></p>
 
-## What the cultures, the urine antigen and the virus test tell me
+## Cultures, urine antigens and virus test in pneumonia
 
 **What a result is worth**
 
@@ -265,7 +310,7 @@ A low procalcitonin does not exclude bacteria either.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1685">Hazzard p. 1685</a>; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026)</p>
 
-## Which antibiotic do I start
+## First antibiotic in pneumonia
 
 Is the pneumonia severe, or an unusual organism likely? Is he frail? If neither, treat him like a younger adult, whatever his age.
 
@@ -280,7 +325,7 @@ Is the pneumonia severe, or an unusual organism likely? Is he frail? If neither,
 | Hospital-acquired, before day 5 | Without risk factors: ceftriaxone, cefotaxime, ceftaroline or a fluoroquinolone. | Cover *Pseudomonas* too, also on a ventilator<span class="study-source-link"> (IDSA/ATS, 2016)</span>. |
 | Hospital-acquired, from day 5 | Also earlier, with risk factors: cefepime, ceftazidime or another antipseudomonal β-lactam,<br>**plus** ciprofloxacin, levofloxacin, amikacin or tobramycin.<br>Risk of MRSA: add linezolid or vancomycin. | One antipseudomonal drug for most.<br>Two classes after intravenous antibiotics within 90 days, in bronchiectasis, septic shock or ventilation for the pneumonia<span class="study-source-link"> (IDSA/ATS, 2016)</span>. |
 
-In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate alone is for the frail, clindamycin for anaerobes. In mild frailty, weigh aspiration and resistance risk carefully.
+**Exam (Hazzard):** In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate alone is for the frail, clindamycin for anaerobes. In mild frailty, weigh aspiration and resistance risk carefully.
 
 **Which drugs cover *Pseudomonas***
 
@@ -309,7 +354,7 @@ In the fit patient either β-lactam needs its partner. Amoxicillin-clavulanate a
 <p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard pp. 1687–1689</a> (<a href="?chapter=105#book-table-105-8">Tables 105-8</a>, <a href="?chapter=105#book-table-105-9">105-9</a>, <a href="?chapter=105#book-table-105-10">105-10</a>); Harrison 22e, pp. 1175, 1379, 1387; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026); IDSA/ATS HAP/VAP guideline, 2016; IDSA antimicrobial-resistant gram-negative infections guidance, 2026; IDSA fever and neutropenia guideline (Freifeld et al.), 2011</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-f547478edb34790220a0c2ec">Asked 2x · 2026, 2022</a></p>
 
-## Kidney doses and drug dangers
+## Antibiotic doses in renal impairment, and drug dangers
 
 **Dose by creatinine clearance (mL/min)**
 
@@ -336,7 +381,7 @@ With a prolonged QT interval, doxycycline is an option for *Mycoplasma*. Azithro
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1689">Hazzard p. 1689</a> (<a href="?chapter=105#book-table-105-11">Table 105-11</a>); Harrison 22e, pp. 1172, 1177, 1466; levofloxacin label (FDA), 2024; cefepime label (FDA), 2023</p>
 
-## Day 3 to 4: home, longer, or failure
+## Pneumonia on day 3 to 4: discharge, duration, failure
 
 Most patients stabilize in 3 to 4 days, or up to 7 days if frail. He may go home when all of these hold:
 
@@ -352,7 +397,7 @@ Most patients stabilize in 3 to 4 days, or up to 7 days if frail. He may go home
 
 ### Tablets and length of treatment
 
-Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment. Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
+Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia does not extend intravenous treatment, but it argues against the short course of less than 5 days (below). Once the organism is known, narrow to it: oral amoxicillin for a susceptible pneumococcus<span class="study-source-link"> (Harrison 22e, p. 1194)</span>.
 
 **Exam:** 5 to 7 days are enough. Treat longer for *Legionella*, resistant gram-negative bacilli or MRSA. Fever over 72 hours, more than one sign of instability, inadequate first cover or complications may also lengthen it.
 
@@ -365,6 +410,8 @@ Once stable, switch to tablets: a shorter stay, the same outcome. Bacteremia doe
 ### Treatment failure
 
 Failure is no stability after 3 to 4 days, or deterioration, respiratory failure or septic shock within 72 hours. Mortality is fivefold higher.
+
+**No failure:** he improves slowly after severe pneumonia, or with severe COPD or untreated heart failure. Frail patients may need up to 7 days to stabilize.
 
 **Not well on day 3 to 4**
 
@@ -381,7 +428,7 @@ Failure is no stability after 3 to 4 days, or deterioration, respiratory failure
 <p class="section-sources">Sources: <a href="?chapter=105#p1687">Hazzard p. 1687</a>, <a href="?chapter=105#p1690">p. 1690</a>; Harrison 22e, pp. 619, 1029, 1194, 2159, 2161; ATS CAP 2025 update (summary for clinicians, <em>Ann Am Thorac Soc</em> 2026); IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f3014e4124339403b1e47209">Asked 1x · 2022</a></p>
 
-## How do I prevent the next one
+## Preventing pneumonia: risk factors, mouth care, vaccines
 
 **What raises the risk of pneumonia**
 
@@ -394,7 +441,7 @@ Failure is no stability after 3 to 4 days, or deterioration, respiratory failure
 | **Tubes** | Nasogastric tube<br>Urinary catheter |
 | **Drugs** | Sedatives<br>Antipsychotics<br>Proton pump inhibitors |
 
-### What lowers the risk
+### What lowers the risk of pneumonia
 
 - **Mouth care.** It may reduce pneumonia in patients at risk of aspiration, and the exam accepts it. A good randomized trial did not show this in those at highest risk, such as nursing home residents.
 - **How to do it.** Brush and sponge the mucosa and lips twice a day, floss once a day, and check the mouth every week. Give saliva substitutes for a dry mouth. Brush dentures, leave them in a cleaning solution for 10 minutes and rinse them.
@@ -403,7 +450,7 @@ Failure is no stability after 3 to 4 days, or deterioration, respiratory failure
 - **Care of his other diseases.** Good control of diabetes and heart failure and better nutrition can reduce infections.
 - **Head of the bed raised** during the meal and until 2 hours after it. This makes sense, but rigorous trials have not proven that it works.
 
-### What does not help
+### What does not prevent pneumonia
 
 - **A proton pump inhibitor** such as omeprazole. It is linked with microaspiration, and without acid bacteria grow in the stomach. Its use is debated and needs a clear reason.
 - **Chlorhexidine rinses.** They treat gingivitis, but were not shown to prevent pneumonia in nursing home residents. Asked what does not lower the risk, the exam accepted them as well as omeprazole.
@@ -423,6 +470,8 @@ The vaccines against COVID-19 and RSV have their own chapters<span class="study-
 <p class="section-sources">Sources: <a href="?chapter=105#p1680">Hazzard p. 1680</a>, <a href="?chapter=105#p1682">p. 1682</a> (<a href="?chapter=105#book-table-105-2">Table 105-2</a>), <a href="?chapter=105#p1690">pp. 1690–1691</a>, <a href="?chapter=31#p451">Ch. 31 p. 451</a>, <a href="?chapter=67#p1048">Ch. 67 p. 1048</a>; Juthani-Mehta et al., oral care trial in nursing homes, <em>Clin Infect Dis</em> 2015; Israel Ministry of Health, Immunization Guide, Pneumococcal Vaccines, May 2025; Ham's 8e, p. 546</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c3fda6b97055d09bfccf60c,mcq-0bb518af51e4c54d65f5c097,mcq-1fc7887b9f88109afaaaf18b">Asked 3x · 2025, 2021, 2020</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Tuberculosis"></div>
+
 ## Tuberculosis: when to suspect it, and which test
 
 A healthy infected adult has a **5% to 10%** lifetime risk of active disease. Of those who fall ill, 50% to 80% do so within 2 years, others decades later. Untreated HIV raises the risk to **10% a year**.
@@ -433,19 +482,19 @@ A healthy infected adult has a **5% to 10%** lifetime risk of active disease. Of
 - Head and neck cancer, gastrectomy, jejunoileal bypass
 - Corticosteroids, tumor necrosis factor (TNF) inhibitors, organ transplantation
 
-### How it looks in old age
+### Signs of tuberculosis in old age
 
 - **Symptoms:** cough, weight loss, fever or night sweats<span class="study-source-link"> (Harrison 22e, p. 1387)</span>. They may be few and go unnoticed for weeks to months. In old age fever, night sweats and cough are less common; dizziness, general pain or mental dullness may come instead.
 - **Lungs:** often in the middle or lower lobes, sometimes on both sides, with fewer cavities. Empyema, pneumothorax and massive hemoptysis are dangerous complications.
 - **Outside the lungs:** most often the lymph nodes. Miliary tuberculosis and tuberculous meningitis are also more common in old age.
 
-### How it is proved
+### Proving active tuberculosis
 
 - **Chest X-ray** in every suspected patient.
 - **Sputum smear and culture** when he has lung symptoms or a suspicious X-ray. If no sputum comes, consider induction or bronchoscopy, weighing its risk in a frail patient. A culture may take up to 6 weeks. A negative smear does not exclude it, because the smear needs many bacilli to turn positive.
 - **Biopsy**, for example of a lymph node. **Caseating granulomas** strongly support active tuberculosis, even with a clear chest X-ray.
 
-### Skin test or IGRA
+### Skin test or interferon-gamma release assay (IGRA)
 
 **What each test tells**
 
@@ -527,7 +576,7 @@ A sputum culture still positive after **4 to 5 months** means treatment failure.
 
 > Current practice (not the book): Exam: multidrug-resistant TB gets four or five active drugs for 18 to 24 months. Now: in rifampin-resistant pulmonary disease from age 14, 6 months of bedaquiline, pretomanid and linezolid (if never taken before) plus moxifloxacin. Omit moxifloxacin if the strain resists fluoroquinolones. <span class="study-source-link">— ATS/CDC/ERS/IDSA, 2025; Harrison 22e, p. 1395, 2025</span>
 
-### With HIV
+### Tuberculosis with HIV
 
 If he takes no antiretroviral drugs yet, start them by the CD4 count:
 
@@ -538,7 +587,7 @@ After antiretroviral drugs start, fever, bigger nodes and more infiltrates can b
 
 With a protease inhibitor, rifabutin replaces rifampin.
 
-### The liver
+### Tuberculosis drugs and the liver
 
 - **Before treatment:** bilirubin, alkaline phosphatase and transaminases.
 - **A transaminase rise without symptoms** occurs in about 20% and usually settles by itself.
@@ -546,34 +595,6 @@ With a protease inhibitor, rifabutin replaces rifampin.
 - **Restart** one by one once liver tests are back to baseline or below twice normal, with tests between drugs.
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1694">Hazzard pp. 1694–1696</a> (<a href="?chapter=105#book-table-105-12">Table 105-12</a>); Harrison 22e, pp. 1395, 1397, 1402; ATS/CDC/ERS/IDSA tuberculosis treatment guideline, 2025; <a href="https://www.gov.il/he/pages/epid-495640526">Israel Ministry of Health, latent tuberculosis tests</a></p>
-
-## Background: how common, how it starts, how the lung ages
-
-### Pneumonia
-
-Above age 65 there are 25 to 40 cases per 1,000 people a year, and 7% to 35% of the patients die. Thirty-day mortality is **three times higher** over age 85 than at ages 65 to 74 years. Of patients admitted with pneumonia 23% die within 30 days. Between 10% and 20% need intensive care, and about 20% are readmitted within 30 days.
-
-Microaspiration of oropharyngeal and sinus flora causes most pneumonia cases. Silent microaspiration occurs in up to half of older adults hospitalized for pneumonia.
-
-Less often the organism is inhaled (tuberculosis, viruses, fungi), spreads from nearby, enters through an endotracheal tube or comes through the blood. Staphylococcal pneumonia after influenza does not come through the blood.
-
-With age the rib cage stiffens, the breathing muscles and the immune system weaken, and the brain responds less to low oxygen and high carbon dioxide. So an older patient feels less breathless, the infection advances faster, and respiratory failure comes more easily.
-
-Heart failure, vasculitis, pulmonary infarction, a drug reaction or atelectasis can also give a new shadow on the X-ray.
-
-### Tuberculosis
-
-About 25% of the world's population carries the infection. Tuberculosis (TB) incidence is **bimodal**, peaking at ages 15 to 35 years and after age 65 years. As immunity changes in old age, an old infection can become active. Long-term care facilities carry increased transmission.
-
-Inhaled bacilli usually settle under the pleura, in the **middle or lower lobes**. Larger droplets stop higher up in the airways and do not infect.
-
-Macrophages then carry bacilli through the hilar nodes into the blood, which spreads them above all to the upper back part of the lungs, the long bones, vertebrae, kidneys and meninges.
-
-In about 95% of cases, immunity halts replication around 3 weeks. This establishes noncontagious **latent infection**.
-
-The scars have names. A **Ghon focus** is the small first lesion in the lung, with its lymph node a **Ghon complex**, and once calcified a **Ranke complex**. **Simon foci** are scars at the top of the lungs, seeded through the blood.
-
-<p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1680</a>, <a href="?chapter=105#p1691">1691–1692</a></p>
 
 ## Book quirks
 
@@ -596,37 +617,49 @@ The scars have names. A **Ghon focus** is the small first lesion in the lung, wi
 
 ## Key numbers
 
+### Basics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Who is prone to pneumonia | Diabetes, COPD, cancer, and heart, liver or kidney disease.<br>Drugs: sedatives, antipsychotics and proton pump inhibitors. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a></span> · <span class="exam-chip">2021</span> |
+
+### Pneumonia
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | CURB-65: the points | One point each: confusion, urea above 44 mg/dL (blood urea nitrogen above 20), 30 breaths/min or more.<br>Age 65 or more. Systolic below 90 or diastolic 60 mmHg or less. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
 | CURB-65: death risk and where to treat | 0 or 1 point. 0.7% to 2.1% die. Home may be possible.<br>2 points. 9.2% die. Consider hospital.<br>3 points. 15% die. Admit.<br>4 or 5 points. Over 40% die. Admit, consider intensive care. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a>, <a href="?chapter=105#p1687">p. 1687</a></span> · <span class="exam-chip">2026, 2024, 2023, 2022, 2020</span> |
-| Antibiotics for a non-frail outpatient | Amoxicillin-clavulanate or a second-generation cephalosporin, plus azithromycin or a fluoroquinolone.<br>Now: amoxicillin or doxycycline alone if healthy. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2022</span> |
-| Preventing aspiration pneumonia | Oral hygiene may reduce it, but a good trial in nursing homes did not show this.<br>A proton pump inhibitor is linked with microaspiration. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a>, <a href="?chapter=105#p1690">p. 1690</a></span> · <span class="exam-chip">2025, 2020</span> |
+| Pneumonia Severity Index (PSI) | 30-day mortality: class III (71 to 90 points) 2.8%, class IV 8.2%, class V (over 130) 29.2%.<br>Admit from class III.<br>Class I: 0.1%. Class II, up to 70 points: 0.6%. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> |
+| SCAP severity score | Heaviest item: arterial pH below 7.30, 13 points.<br>Then systolic pressure below 90 mmHg, 11 points.<br>Above 20 points the risk is high.<br>More than 30 breaths/min gives 9 points, low oxygen 6.<br>Confusion, blood urea nitrogen above 30, more than one lobe and age 80 or more give 5 each.<br>Below 10 points the risk is low, 10 to 19 intermediate. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> · <span class="exam-chip">2021</span> |
+| Who needs intensive care | One major or three minor criteria of the American thoracic and infectious diseases societies.<br>SMART-COP 7 or more: very high risk of needing vasopressors or respiratory support.<br>SMART-COP up to 2 is low risk, 3 or 4 moderate, 5 or 6 high. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a></span> |
 | Risk of Pseudomonas | COPD with FEV1 below 35% or more than 4 antibiotic courses a year.<br>Bronchiectasis, nasogastric feeding, or intensive care. | <span class="study-source-link"><a href="?chapter=105#p1682">p. 1682</a></span> · <span class="exam-chip">2021</span> |
 | Hospital-acquired pneumonia (HAP) | It starts after more than 48 hours in the hospital. Book: also within 10 to 14 days of discharge.<br>Early is before day 5, late from day 5 on. Now cover Pseudomonas in both. | <span class="study-source-link"><a href="?chapter=105#p1681">p. 1681</a>, <a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2026</span> |
-| Cefepime and ceftazidime | Both cover Pseudomonas aeruginosa.<br>Neither covers methicillin-resistant Staphylococcus aureus (MRSA) or Legionella. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2026</span> |
-| Tuberculin skin test | Under 10 mm: test again after 2 weeks.<br>Positive at 10 mm or more with a rise of at least 6 mm.<br>Bacillus Calmette-Guerin (BCG) vaccination can make it falsely positive. | <span class="study-source-link"><a href="?chapter=105#p1693">p. 1693</a></span> · <span class="exam-chip">2025</span> |
 | Health care-associated pneumonia (HCAP) | One is enough: chronic dialysis within 30 days, a nursing home, 2 days or more in hospital in the last 90, home infusions or wound care, or a resistant organism in the family.<br>Now abandoned. | <span class="study-source-link"><a href="?chapter=105#p1682">p. 1682</a></span> · <span class="exam-chip">2024</span> |
+| Antibiotics for a non-frail outpatient | Amoxicillin-clavulanate or a second-generation cephalosporin, plus azithromycin or a fluoroquinolone.<br>Now: amoxicillin or doxycycline alone if healthy. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2022</span> |
+| Cefepime and ceftazidime | Both cover Pseudomonas aeruginosa.<br>Neither covers methicillin-resistant Staphylococcus aureus (MRSA) or Legionella. | <span class="study-source-link"><a href="?chapter=105#p1688">p. 1688</a></span> · <span class="exam-chip">2026</span> |
 | Fit for discharge | Heart rate below 100, respiratory rate below 24, axillary temperature below 37.2 °C.<br>Systolic above 90 mmHg and saturation above 90%.<br>Good awareness, takes drugs by mouth. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a></span> · <span class="exam-chip">2022</span> |
-| SCAP severity score | Heaviest item: arterial pH below 7.30, 13 points.<br>Then systolic pressure below 90 mmHg, 11 points.<br>Above 20 points the risk is high.<br>More than 30 breaths/min gives 9 points, low oxygen 6.<br>Confusion, blood urea nitrogen above 30, more than one lobe and age 80 or more give 5 each.<br>Below 10 points the risk is low, 10 to 19 intermediate. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> · <span class="exam-chip">2021</span> |
-| Who is prone to pneumonia | Diabetes, COPD, cancer, and heart, liver or kidney disease.<br>Drugs: sedatives, antipsychotics and proton pump inhibitors. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a></span> · <span class="exam-chip">2021</span> |
 | Length of antibiotic treatment | 5 to 7 days are enough. Longer for Legionella, MRSA or resistant gram-negative bacilli, perhaps for fever over 72 hours.<br>Now: if nonsevere and stable, under 5 days, at least 3. | <span class="study-source-link"><a href="?chapter=105#p1690">p. 1690</a></span> |
 | Treatment failure | No stability after 3 to 4 days, or worse within 72 hours.<br>Frail patients may need up to 7 days to stabilize.<br>Mortality rises fivefold. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a>, <a href="?chapter=105#p1690">p. 1690</a></span> |
-| Pneumonia Severity Index (PSI) | 30-day mortality: class III (71 to 90 points) 2.8%, class IV 8.2%, class V (over 130) 29.2%.<br>Admit from class III.<br>Class I: 0.1%. Class II, up to 70 points: 0.6%. | <span class="study-source-link"><a href="?chapter=105#p1686">p. 1686</a></span> |
-| Who needs intensive care | One major or three minor criteria of the American thoracic and infectious diseases societies.<br>SMART-COP 7 or more: very high risk of needing vasopressors or respiratory support.<br>SMART-COP up to 2 is low risk, 3 or 4 moderate, 5 or 6 high. | <span class="study-source-link"><a href="?chapter=105#p1687">p. 1687</a></span> |
+| Preventing aspiration pneumonia | Oral hygiene may reduce it, but a good trial in nursing homes did not show this.<br>A proton pump inhibitor is linked with microaspiration. | <span class="study-source-link"><a href="?chapter=105#p1680">p. 1680</a>, <a href="?chapter=105#p1690">p. 1690</a></span> · <span class="exam-chip">2025, 2020</span> |
 | Pneumococcal vaccine | Book: the 13-valent first, then the 23-valent after 6 to 12 months. The shortest gap is 8 weeks.<br>Now in Israel: one 20-valent dose, at least 1 year after any earlier one. | <span class="study-source-link"><a href="?chapter=11#p165">Ch. 11, p. 165</a>, <a href="?chapter=105#p1690">p. 1690</a></span> |
-| Treating active tuberculosis | Four drugs for 2 months, then isoniazid and rifampin for at least 4 more months.<br>Pyridoxine 10 to 50 mg/day if at risk of neuropathy. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
-| When tuberculosis needs 9 months | A cavity with a culture still positive after 2 months.<br>Or no pyrazinamide in the first phase. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
-| Treating latent tuberculosis (LTBI) | Older adults: generally only if the skin test grew by 15 mm or more after a negative one.<br>Isoniazid for 9 months. Rifampin for 4 months for isoniazid resistance or intolerance. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a></span> |
-| Tuberculosis drugs and the liver | Stop all but ethambutol at bilirubin 3 mg/dL or more, or transaminases over 5 times normal (3 times with symptoms).<br>Isoniazid is toxic in up to 4% to 5% after 65.<br>Below 65 it is less than 1%. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1696">p. 1696</a></span> |
+
+Figure 105-2 (p. 1686): Pneumonia Severity Index points, risk classes and mortality.
+
+![Figure 105-2: Pneumonia Severity Index scoring and 30-day mortality by risk class (p. 1686)](hazzard8e_ch105_figure105-2.webp)
 
 In Table 105-7 one major or three minor criteria are enough for intensive care.
 
 ![Table 105-7: Prognostic scales: American Thoracic Society/Infectious Diseases Society of America (ATS/IDSA) criteria (p. 1687)](hazzard8e_ch105_table105-7_p1687.webp)
 
-Figure 105-2 (p. 1686): Pneumonia Severity Index points, risk classes and mortality.
+### Tuberculosis
 
-![Figure 105-2: Pneumonia Severity Index scoring and 30-day mortality by risk class (p. 1686)](hazzard8e_ch105_figure105-2.webp)
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Tuberculin skin test | Under 10 mm: test again after 2 weeks.<br>Positive at 10 mm or more with a rise of at least 6 mm.<br>Bacillus Calmette-Guerin (BCG) vaccination can make it falsely positive. | <span class="study-source-link"><a href="?chapter=105#p1693">p. 1693</a></span> · <span class="exam-chip">2025</span> |
+| Treating latent tuberculosis (LTBI) | Older adults: generally only if the skin test grew by 15 mm or more after a negative one.<br>Isoniazid for 9 months. Rifampin for 4 months for isoniazid resistance or intolerance. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a></span> |
+| Treating active tuberculosis | Four drugs for 2 months, then isoniazid and rifampin for at least 4 more months.<br>Pyridoxine 10 to 50 mg/day if at risk of neuropathy. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
+| When tuberculosis needs 9 months | A cavity with a culture still positive after 2 months.<br>Or no pyrazinamide in the first phase. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1695">p. 1695</a></span> |
+| Tuberculosis drugs and the liver | Stop all but ethambutol at bilirubin 3 mg/dL or more, or transaminases over 5 times normal (3 times with symptoms).<br>Isoniazid is toxic in up to 4% to 5% after 65.<br>Below 65 it is less than 1%. | <span class="study-source-link"><a href="?chapter=105#p1694">p. 1694</a>, <a href="?chapter=105#p1696">p. 1696</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=105#p1679">Hazzard pp. 1679–1696</a> · <a href="?chapter=105#p1681">Pathogens p. 1681</a> · <a href="?chapter=105#p1685">Severity p. 1685</a> · <a href="?chapter=105#p1688">Regimens p. 1688</a> · <a href="?chapter=105#p1691">Tuberculosis p. 1691</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dd3ca4e7f3e974c9a3ac3e3f,mcq-227a6daa38612e9f01223419,mcq-4c3fda6b97055d09bfccf60c,mcq-cb2418301a941a2746f83dca,mcq-d9bbf859bdecffecf6be2702,mcq-58ac2b29058e672521531e55,mcq-3877d8bf6c827ba155cc74d5,mcq-a755639ae8845f1d1ee36a9e,mcq-2248e492e6c2e7ba57331629,mcq-f3014e4124339403b1e47209,mcq-f547478edb34790220a0c2ec,mcq-ffcc81375b777601f194e52e,mcq-0bb518af51e4c54d65f5c097,mcq-5d2910508d3a03b9779ece99,mcq-1fc7887b9f88109afaaaf18b,mcq-c982624ebb3a0cc1c5b9af74">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

@@ -8,7 +8,9 @@
 
 **The papers ask:** who is at risk, which treatment his bowel forbids, what he gets first for painful metastases, and which drug protects the bone.
 
-## Should he be tested
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Prostate cancer: who gets it, and whom to test
 
 **Exam:** what is a risk factor? **A father or a brother who had it.** Not Moroccan origin, not a diet with little fat, and not finasteride. **Only three risks are certain:** old age, African-American origin, and the family. One relative of the first degree makes the risk 2.5 times as high.
 
@@ -46,7 +48,9 @@ Most men have no complaint when it is found. Urinary symptoms are rare, because 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1412</a>, <a href="?chapter=90#book-table-90-1">Table 90-1</a>; EAU, 2026; AUA, 2023; ERSPC (N Engl J Med 2025); PLCO (Pinsky 2019); Harrison 22e, p. 695; Ministry of Health, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-b6010174acb8db2434926ba0">Asked 1x · 2020</a></p>
 
-## His PSA is high: how dangerous is it
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
+## Biopsy, Gleason grade, stage and risk group
 
 **PSA comes from the prostate, not only from cancer.** An enlarged, inflamed or infected prostate raises it too. The limit is 4, but 15% of the men below it have cancer all the same. When it doubles fast, go on also below 4.
 
@@ -56,9 +60,11 @@ Most men have no complaint when it is found. Urinary symptoms are rare, because 
 
 > Current practice (not the book): Exam: refer for ultrasound-guided biopsy after an abnormal PSA or DRE; now: prostate MRI first, and no biopsy when the MRI is negative and clinical suspicion is low. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 697, 2025</span>
 
-**The Gleason score is two numbers, and the first counts more.** So 3 + 4 is better than 4 + 3, although both make 7. Today the total runs from 6 to 10.
+**The Gleason score is two numbers, and the first counts more.** The pathologist grades the cancer from 1 to 5. The first number is the most frequent grade in the specimen, the second the next most frequent. So 3 + 4 is better than 4 + 3, although both make 7.
 
-The pathologist grades the cancer from 1 to 5. The first number is the most frequent grade in the specimen, the second the next most frequent. In the book the total runs from 2 to 10, and 10 is the most aggressive.
+In the book the total runs from 2 to 10, and 10 is the most aggressive. Today the total runs from 6 to 10.
+
+A grade is not a grade group: 3 + 4 is grade group 2.
 
 **The five grade groups**
 
@@ -86,21 +92,20 @@ The pathologist grades the cancer from 1 to 5. The first number is the most freq
 | **Very low.** All of these: T1c, grade group 1, PSA below 10, fewer than 3 cores with cancer (at most half of each), PSA density below 0.15 | None |
 | **Low.** All of these: PSA below 10, grade group 1, and no more than half of one lobe (T1 to T2a) | None |
 | **Intermediate.** PSA 10 to 20, or grade group 2 or 3, or T2b to T2c | Abdomen and pelvis. Bones too when it is unfavorable, T2 and the PSA above 10. |
-| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a) | Abdomen and pelvis, **and bones** |
+| **High. One of these is enough:** PSA above 20, grade group 4 or 5, or growth through the capsule (T3a). So a PSA above 20 is high risk also when the Gleason score is low. | Abdomen and pelvis, **and bones** |
+| **Very high. One of these is enough:** T3b or T4, a first Gleason number of 5, or more than 4 cores of grade group 4 or 5 | Abdomen and pelvis, **and bones** |
 
-So a PSA above 20 is high risk also when the Gleason score is low.
+**Favorable, in the intermediate group,** means only one of the three (PSA 10 to 20, grade group 2 or 3, T2b to T2c), grade group 1 or 2, and cancer in fewer than half of the cores. **Unfavorable** means two or three of them, or grade group 3, or half of the cores or more.
 
 PSA density is the PSA divided by the volume of the prostate.
-
-**Favorable** means only one of the three, grade group 1 or 2, and cancer in fewer than half of the cores. **Unfavorable** means two or three of them, or grade group 3, or half of the cores or more.
-
-**Very high,** with the same scans: T3b or T4, a first Gleason number of 5, or more than 4 cores of grade group 4 or 5.
 
 > Current practice (not the book): Exam: pelvic and abdominal imaging in favorable intermediate risk, plus a bone scan in high risk. Now: no staging imaging in favorable intermediate risk; PSMA PET/CT, if available, in unfavorable intermediate and high risk. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 698, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1412">Hazzard pp. 1412–1413</a>, <a href="?chapter=90#book-table-90-2">Table 90-2</a>; Harrison 22e, pp. 697, 698</p>
 
-## The cancer is only in the prostate
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Treatment of cancer limited to the prostate
 
 **Exam:** an old independent man with Crohn disease at rest chooses between the local treatments. **Crohn disease, also at rest, speaks against radiation from outside.** Open surgery is not better than through the laparoscope, seeds do not make him incontinent for years, and hormones before the operation bring nothing.
 
@@ -113,14 +118,14 @@ PSA density is the PSA divided by the volume of the prostate.
 | **Watchful waiting** | He will probably die of something else. | No routine tests. You treat when it hurts him. |
 | **Active surveillance** | Low risk, and he wants a cure if it grows. **Today the first choice there.** | **Exam:** PSA every 3 months, rectal exam every 6, biopsy up to every year |
 | **Operation** | More than 10 years to live, and fit | He may lose urine. |
-| **Radiation from outside** | None of the three things above | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
+| **Radiation from outside** | None of the three things above: no Crohn disease or ulcerative colitis, no active connective tissue disease, no small vessels damaged by hypertension or diabetes. All three are relative: weigh them. | 8 to 9 weeks, every day. The bladder burns for a time, and the bowel can suffer. |
 | **Seeds (brachytherapy)** | Alone: low risk and a prostate below 60 g. Intermediate risk: together with radiation from outside. High risk: a poor candidate in Hazzard. Now it may be added to radiation from outside and hormones<span class="study-source-link"> (EAU, 2026)</span>. | Once, under anesthesia. More trouble when he had a TURP before. |
 
 **Waiting until it hurts has a price:** more bone pain, fractures, spinal cord compression and blocked ureters.
 
 **For an operation** choose a surgeon and a hospital that do many. Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more.
 
-**The erection is lost in up to half of the men with each of the three,** after radiation from outside only later.
+**The erection is lost in up to half of the men with each of the three (an operation, radiation from outside, seeds),** after radiation from outside only later.
 
 > Current practice (not the book): Exam: watchful waiting with at least 5 years to live in low or intermediate risk, 5 years or less in asymptomatic high risk. Now: with under 10 years to live and no complaints, whatever the risk group. <span class="study-source-link">— EAU, 2026</span>
 
@@ -141,47 +146,13 @@ In the book: 70 to 75 Gy in low risk, and 75 to 80 Gy in intermediate and high r
 <p class="section-sources">Sources: <a href="?chapter=90#p1413">Hazzard pp. 1413–1415</a>; EAU, 2026; AUA/ASTRO, 2022; review of radiation in bowel disease, 2023.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-44ec5232c3b70be5ec3546a8">Asked 1x · 2021</a></p>
 
-## After the treatment the PSA rises
-
-**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone. Hormones after an operation are only for cancer in the lymph nodes.
-
-**How often to look:**
-
-- high risk, and he would accept more treatment: PSA every 1 to 3 months, rectal exam at least once a year
-- low risk, or he would not: every 4 to 6 months for 5 years, then once a year
-
-Most of the recurrences after an operation come within 5 years, and 96% within 9.
-
-**When the cancer is back**
-
-| He had | It is back when |
-| --- | --- |
-| **An operation** | PSA of 0.2 or more, rising in 2 tests |
-| **Radiation** | PSA 2 above its lowest value |
-
-**Now look how fast it doubles.** In 3 months or less, the cancer may kill him: talk about hormones now. When it rises slowly, 1 to 3 years after an operation, radiation can still cure 20% to 25%. Back within 6 months means that it had probably spread before.
-
-**Radiation helps longest** when the Gleason score was 7 or less, the surgical margins were positive, the nodes and the seminal vesicles were free, and the PSA rises slowly.
-
-**The cancer is back after radiation:** hormones or watching, and for a few selected men an operation. Today seeds can also be an option for a few, when a biopsy proves that it came back in the prostate<span class="study-source-link"> (EAU, 2026)</span>. **Which scan:** PSMA PET/CT, when the result will change what you do.
-
-<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard pp. 1415–1416</a>; EAU, 2026.</p>
-
-## It has spread to the bones
-
-**Any new back pain:** suspect the spinal cord, **also when legs and bladder still work.** The pain is often severe and comes before the weakness. MRI of the whole spine **today.**
-
-No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
-
-**The steroid, exam:** as soon as you suspect it, before the scan, typically intravenous dexamethasone 10 mg, then 4 mg by mouth every 6 hours. **Stop it when the scan shows no compression.**
-
-**The steroid, now** (NICE, 2023): with leg weakness or another neurologic sign at once. Without any sign only for severe pain.
-
-**Pain in the hip or thigh when he stands, and a bright spot there on the bone scan:** an X-ray at once. He does not put weight on it until the surgeon and the radiotherapist have seen him.
+## Hormone therapy for metastases: drugs and side effects
 
 **Exam:** a very old man with a clear head has pain in all his bones, metastases and a huge PSA. He gets an **LHRH agonist.** Not only comfort care, no operation, and no fluorouracil. He is not too old for it: it takes away the pain.
 
 > Current practice (not the book): Exam: ADT, usually an LHRH agonist. Now: in fit men, ADT plus abiraterone, apalutamide, enzalutamide or darolutamide. <span class="study-source-link">— EAU, 2026; Harrison 22e, p. 702, 2025</span>
+
+**Beside the first hormones** in new metastases docetaxel is given only together with abiraterone or darolutamide.
 
 **The hormone drugs by name**
 
@@ -215,10 +186,37 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 > Current practice (not the book): Exam: during androgen deprivation, supplement with 500 mg of calcium and 400 IU of vitamin D daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard pp. 1416–1417</a>, <a href="?chapter=90#book-table-90-3">Table 90-3</a>; Harrison 22e, pp. 701, 725, 3562; EAU, 2026; NICE NG234, 2023; Prolia label, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ac3eccdcd0b272b7e74ac6e3">Asked 1x · 2023</a></p>
 
-## The bones hurt and break
+## Castration-resistant cancer: when hormones no longer work
+
+**Prove it first (castration-resistant prostate cancer, CRPC; with metastases mCRPC):** the PSA rises or new metastases come **although testosterone is below 50 ng/dL.** Does he take an antiandrogen? Stop that first.
+
+Stopping the antiandrogen helps for 5 months at most.
+
+**Another hormone drug or chemotherapy?** A weak man, or one in whom the first hormones worked long, gets another hormone drug. A fit man whose PSA doubles fast gets docetaxel.
+
+**The drugs, when testosterone is already low**
+
+| The drug, and for whom | Look out for |
+| --- | --- |
+| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Leg edema, hypertension, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
+| **Enzalutamide,** without prednisone | Tired, headaches, hot flashes. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
+| **Docetaxel** for a fit man, then **cabazitaxel** | Too heavy for a man who needs help with washing and dressing |
+| **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea, poor appetite, fatigue |
+| **Sipuleucel-T,** when he has few or no complaints | The PSA does not fall, but he lives longer<br>By 4.1 months in one trial |
+
+**They ease pain but do not prolong life:** mitoxantrone, which comes only after cabazitaxel, and samarium-153 or strontium-89, which also press the blood count down.
+
+**When a BRCA gene is damaged** and the hormones have failed, olaparib can also be given together with abiraterone.
+
+Rucaparib is another such drug, for a BRCA mutation after a newer hormone drug and chemotherapy with a taxane.
+
+Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival in PSMA-positive mCRPC after conventional treatments<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span>.
+
+<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard pp. 1417–1418</a>; Harrison 22e, p. 703; Xtandi label, 2026; EAU, 2026.</p>
+
+## Bone metastases: bone drugs and pain relief
 
 **Exam:** which supportive drug is right for his bone metastases? **Zoledronic acid is the only bisphosphonate that was proven to help.** Not all of them are the same, denosumab works too, and renal impairment is no reason for pamidronate.
 
@@ -226,7 +224,7 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 
 | | Zoledronic acid | Denosumab |
 | --- | --- | --- |
-| **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks |
+| **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks. This is for bone metastases; for thin bone under hormones, without metastases, it is 60 mg every 6 months |
 | **Renal impairment** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
 | **Before the first dose** | Dentist | Dentist. Correct a low calcium. |
 | **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL,** or by 1.0 if it was 1.4 or more at the start; go on when it is back within 10%. Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
@@ -250,35 +248,49 @@ No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
 <p class="section-sources">Sources: <a href="?chapter=90#p1418">Hazzard pp. 1418–1419</a>; Fizazi 2011; Smith 2014; Hazzard pp. 1062, 1074; labels of zoledronic acid, Xgeva and Xofigo, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1679665a965ea90eade835b">Asked 1x · 2024</a></p>
 
-## The hormones no longer work
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
-**Prove it first:** the PSA rises or new metastases come **although testosterone is below 50 ng/dL.** Does he take an antiandrogen? Stop that first.
+## Follow-up after local treatment, and recurrence
 
-Stopping the antiandrogen helps for 5 months at most.
+**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone.
 
-**Another hormone drug or chemotherapy?** A weak man, or one in whom the first hormones worked long, gets another hormone drug. A fit man whose PSA doubles fast gets docetaxel.
+Hormones after an operation, when the PSA has fallen as it should, are only for cancer in the lymph nodes.
 
-**The drugs, when testosterone is already low**
+**How often to look:**
 
-| The drug, and for whom | Look out for |
+- high risk, and he would accept more treatment: PSA every 1 to 3 months, rectal exam at least once a year
+- low risk, or he would not: every 4 to 6 months for 5 years, then once a year
+
+Most of the recurrences after an operation come within 5 years, and 96% within 9.
+
+**When the cancer is back**
+
+| He had | It is back when |
 | --- | --- |
-| **Abiraterone,** always with prednisone. Also when he has epilepsy. | **Leg edema, hypertension, low potassium.** Liver, heart rhythm.<br>Edema in 31%, hypokalemia in 17%, hypertension in 10%. |
-| **Enzalutamide,** without prednisone | Tired, headaches, hot flashes. **Falls in 12% against 6%, fractures in 13% against 6% with placebo.** Seizures in 1%: with epilepsy rather abiraterone. After a seizure stop it for good. |
-| **Docetaxel** for a fit man, then **cabazitaxel** | Too heavy for a man who needs help with washing and dressing |
-| **Olaparib,** when a gene for DNA repair is damaged and abiraterone or enzalutamide has failed | Anemia, nausea, poor appetite, fatigue |
-| **Sipuleucel-T,** when he has few or no complaints | The PSA does not fall, but he lives longer<br>By 4.1 months in one trial |
+| **An operation** | PSA of 0.2 or more, rising in 2 tests |
+| **Radiation** | PSA 2 above its lowest value |
 
-**They ease pain but do not prolong life:** mitoxantrone, which comes only after cabazitaxel, and samarium-153 or strontium-89, which also press the blood count down.
+**Now look how fast it doubles.** In 3 months or less, the cancer may kill him: talk about hormones now. When it rises slowly, 1 to 3 years after an operation, radiation can still cure 20% to 25%. Back within 6 months means that it had probably spread before.
 
-**When a BRCA gene is damaged** and the hormones have failed, olaparib can also be given together with abiraterone.
+**Radiation helps longest** when the Gleason score was 7 or less, the surgical margins were positive, the nodes and the seminal vesicles were free, and the PSA rises slowly.
 
-Rucaparib is another such drug, for a BRCA mutation after a newer hormone drug and chemotherapy with a taxane.
+**The cancer is back after radiation:** hormones or watching, and for a few selected men an operation. Today seeds can also be an option for a few, when a biopsy proves that it came back in the prostate<span class="study-source-link"> (EAU, 2026)</span>. **Which scan:** PSMA PET/CT, when the result will change what you do.
 
-**Beside the first hormones** in new metastases docetaxel is given only together with abiraterone or darolutamide.
+<p class="section-sources">Sources: <a href="?chapter=90#p1415">Hazzard pp. 1415–1416</a>; EAU, 2026.</p>
 
-Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival in PSMA-positive mCRPC after conventional treatments<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span>.
+## Bone metastasis emergencies: spinal cord compression, threatened fracture
 
-<p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard pp. 1417–1418</a>; Harrison 22e, p. 703; Xtandi label, 2026; EAU, 2026.</p>
+**Any new back pain:** suspect the spinal cord, **also when legs and bladder still work.** The pain is often severe and comes before the weakness. MRI of the whole spine **today.**
+
+No MRI possible: CT myelography. An X-ray or a bone scan does not rule it out.
+
+**The steroid, exam:** as soon as you suspect it, before the scan, typically intravenous dexamethasone 10 mg, then 4 mg by mouth every 6 hours. **Stop it when the scan shows no compression.**
+
+**The steroid, now** (NICE, 2023): with leg weakness or another neurologic sign at once. Without any sign only for severe pain.
+
+**Pain in the hip or thigh when he stands, and a bright spot there on the bone scan:** an X-ray at once. He does not put weight on it until the surgeon and the radiotherapist have seen him.
+
+<p class="section-sources">Sources: <a href="?chapter=90#p1416">Hazzard pp. 1416–1417</a>, <a href="?chapter=90#book-table-90-3">Table 90-3</a>; Harrison 22e, pp. 701, 725, 3562; EAU, 2026; NICE NG234, 2023; Prolia label, 2026</p>
 
 ## Book quirks
 
@@ -292,21 +304,38 @@ Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival i
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | PSA screening | With under 10 to 15 years to live, testing prostate-specific antigen (PSA) may give no benefit.<br>The usual cutoff is 4 ng/mL. 15% of men with a normal PSA have cancer, and 2% have high-grade cancer. | <span class="study-source-link"><a href="?chapter=90#p1411">p. 1411</a>, <a href="?chapter=90#p1412">p. 1412</a></span> |
-| First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
-| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate. Exam: renal insufficiency rules it out. Label: not in severe renal impairment.<br>Denosumab is noninferior to it. Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
-| Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Gleason 7: two grades | 3 + 4 is grade group 2. 4 + 3 is grade group 3 and does worse.<br>The first pattern carries the prognosis. | <span class="study-source-link"><a href="?chapter=90#p1412">p. 1412</a></span> |
-| High risk | PSA above 20 ng/mL, or T3a, or grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
 | Very low risk | T1c, grade group 1, PSA under 10, fewer than 3 cores, at most 50% in each.<br>PSA density below 0.15 ng/mL per cc. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
+| High risk | PSA above 20 ng/mL, or T3a, or grade group 4 or 5. | <span class="study-source-link"><a href="?chapter=90#p1413">p. 1413</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Active surveillance schedule | PSA every 3 months, rectal exam every 6 months.<br>Now: PSA at least every 6 months, rectal exam at least yearly. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, EAU, 2026</span> |
+| Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, AUA/ASTRO, 2022</span> |
+| First treatment for painful metastases | Androgen deprivation therapy (ADT), usually with a luteinizing hormone-releasing hormone (LHRH) agonist.<br>Start an antiandrogen 7 to 10 days before it, against the flare. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a>, <a href="?chapter=90#p1417">p. 1417</a></span> · <span class="exam-chip">2023</span> |
+| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Castration-resistant cancer | PSA rises or imaging progresses although testosterone is castrate.<br>Castrate means below 50 ng/dL (1.7 nmol/L). | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
+| Bone drugs for metastases | Zoledronic acid is the only proven bisphosphonate. Exam: renal insufficiency rules it out. Label: not in severe renal impairment.<br>Denosumab is noninferior to it. Below a creatinine clearance of 30 mL/min it risks severe hypocalcemia. | <span class="study-source-link"><a href="?chapter=90#p1418">p. 1418</a>, Xgeva label, 2026</span> · <span class="exam-chip">2024</span> |
+| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1419">p. 1419</a></span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Biochemical recurrence | After prostatectomy: PSA 0.2 ng/mL or more, rising on 2 or more tests.<br>After external radiation: 2 ng/mL or more above the nadir. | <span class="study-source-link"><a href="?chapter=90#p1415">p. 1415</a></span> |
 | Fast PSA doubling after recurrence | A doubling time of 3 months or less predicts death from prostate cancer. | <span class="study-source-link"><a href="?chapter=90#p1416">p. 1416</a></span> |
-| Hormone therapy with radiation | Intermediate risk: 4 to 6 months. High risk: 2 to 3 years.<br>Now: 4 to 6 months in unfavorable intermediate risk only.<br>Now in high risk: 18 to 36 months. | <span class="study-source-link"><a href="?chapter=90#p1414">p. 1414</a>, AUA/ASTRO, 2022</span> |
-| Bone loss on hormone therapy | Hip and spine lose 2% to 3% a year early on.<br>**Exam supplement:** calcium 500 mg and vitamin D 400 IU a day.<br>**Current total intake:** calcium 1,000 to 1,200 mg and vitamin D 800 to 1,000 IU a day. <a href="?chapter=30s&amp;focus=full#bone-intake">Calcium and vitamin D by indication</a>. | <span class="study-source-link"><a href="?chapter=90#p1417">p. 1417</a></span> |
-| Radiation for bone pain | 1 to 10 fractions give durable relief in 80% to 90%. | <span class="study-source-link"><a href="?chapter=90#p1419">p. 1419</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1409">Hazzard pp. 1409–1419</a> · EAU prostate cancer guideline 2026 (active surveillance follow-up)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-e1679665a965ea90eade835b,mcq-ac3eccdcd0b272b7e74ac6e3,mcq-44ec5232c3b70be5ec3546a8,mcq-b6010174acb8db2434926ba0">Asked 4x · 2024, 2023, 2021, 2020</a></p>

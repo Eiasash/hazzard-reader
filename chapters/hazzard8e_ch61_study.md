@@ -6,6 +6,35 @@ Parkinson disease (PD) is slow movement (**bradykinesia**) with a tremor at rest
 
 **After age 70, start with levodopa.** If he slows down before the next dose, shorten the interval. If dance-like movements come at the peak of a dose, make each dose smaller. If he sees things, first look for an acute illness, then cut the other Parkinson drugs before levodopa.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Why Parkinson disease happens, and who gets it
+
+The defining lesion is the loss of dopaminergic neurons in the substantia nigra. The cells that remain hold **Lewy bodies**, clumps of misfolded alpha-synuclein. The loss of cholinergic neurons adds to the failing memory, not to the slowness.
+
+When the motor signs appear, **over 60% to 80%** of the dopamine nerve endings in the posterior putamen are already lost. Without dopamine the direct pathway, which starts movement, is weaker, and the indirect pathway, which holds it back, is stronger.
+
+**Lewy bodies climb upward (Braak):** first the medulla and the sense of smell, in stages 1 and 2, with lost smell, bad sleep and constipation before any motor sign. In stage 3 they reach the nigra and the motor signs begin. In stages 5 and 6 they reach the cortex, with cognitive impairment and dementia.
+
+**Alpha-synuclein** marks PD, dementia with Lewy bodies and multiple system atrophy, where it lies in glial cells. **Tau** marks progressive supranuclear palsy and corticobasal degeneration.
+
+**PD is more common** in men (1.5 to 1) and in older age. Head injury and contact with manganese, pesticides, solvents or well water go with a higher risk too. **It is less common** in smokers, coffee drinkers, and people with high uric acid or long exposure to estrogen.
+
+It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of the genes, *GBA1* and *LRRK2* are common in Ashkenazi Jews, *LRRK2* also in North Africans, and *GBA1* goes with more dementia. Autopsy proves 10% to 20% of the clinical diagnoses wrong.
+
+**The other genes:** *SNCA* and *LRRK2* are dominant. *PRKN* (parkin), *PINK1* and *DJ-1* are recessive and begin at a young age.
+
+**How it ends:** mortality is slightly higher than in others of the same age, and dementia raises it. Tremor-dominant disease worsens the slowest.
+
+**How common the others are:** progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together are only 5% to 10% as common as PD. Dementia with Lewy bodies is more common than these. Progressive supranuclear palsy starts in the sixth and seventh decades.
+
+**Exam:** contact sport goes with a higher risk of dementia with Lewy bodies.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–939</a>, <a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p948">p. 948</a>; <a href="?chapter=61#book-table-61-2">Table 61-2</a>; <a href="?chapter=64#p999">Ch. 64, p. 999</a>; Ham's 8e, ch. 53, p. 585.; Harrison 22e, p. 3498</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-66ccc4806be30db38956eb5f,mcq-c52415f4d7c73e695361110a,mcq-5461c18463aace56c08459fe">Asked 3x · 2024</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Is it Parkinson disease
 
 Look for six motor signs: **bradykinesia**, tremor at rest, rigidity, loss of the balance reflexes, a bent posture, and freezing, when the feet stick to the floor for a moment. Bradykinesia is the central one, and every set of criteria asks for it.
@@ -59,7 +88,7 @@ Lost smell, constipation, acting out dreams or depression can come years before 
 <p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard p. 935</a>, <a href="?chapter=61#p939">pp. 939–942</a>; <a href="?chapter=61#book-table-61-3">Table 61-3</a>; <a href="?chapter=61#book-table-61-4">Table 61-4</a>; Postuma et al., MDS clinical diagnostic criteria, 2015; Harrison 22e, pp. 3495, 3501.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-13fabc9f0d6f8fd34d20852e,mcq-639704ca0a2e07b231f57fca,mcq-fe0fe26539d3780822b8f018">Asked 3x · 2026, 2024, 2023</a></p>
 
-## Is it only a tremor
+## Essential tremor and other movements that imitate Parkinson disease
 
 **Parkinson tremor or essential tremor**
 
@@ -91,7 +120,7 @@ Figure 61-1 (p. 942): dopamine transporter scans, normal in essential tremor (A)
 <p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard pp. 939–942</a>; <a href="?chapter=61#book-figure-61-1">Figure 61-1</a>; Harrison 22e, pp. 3509–3516; atypical parkinsonism algorithm, 2024.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a107f1d68006598cfe6fe356,mcq-c1a3dda929d99ddfdddc6b5c,mcq-592ed9671a2804086a3079b9">Asked 3x · 2025, 2024, 2021</a></p>
 
-## Which other parkinsonism is it
+## Other causes of parkinsonism
 
 **What else causes parkinsonism**
 
@@ -116,7 +145,9 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 <p class="section-sources">Sources: <a href="?chapter=61#p936">Hazzard p. 936</a>, <a href="?chapter=61#p939">pp. 939–943</a>; <a href="?chapter=61#book-table-61-1">Table 61-1</a>; <a href="?chapter=61#book-table-61-3">Table 61-3</a>; <a href="?chapter=61#book-table-61-4">Table 61-4</a>; <a href="?chapter=9#p148">Ch. 9, p. 148</a>; Harrison 22e, pp. 179–180, 3496–3497; Ham's 8e, ch. 53; Rehab - Gait, falls and Parkinson 2020, p. 7; normal pressure hydrocephalus guideline, 2021.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-67b7012b2c6b8397c06e1497,mcq-4856c7ff9699788b6989204c,mcq-5aff8ef3237b31ebc14818a4,mcq-7a1406b4b7eebfa0139f33f4">Asked 4x · 2026, 2025, 2021, 2020</a></p>
 
-## Which drug first
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
+## Parkinson drugs: which first, and their side effects
 
 **After age 70, or with cognitive impairment, start with levodopa**, given with carbidopa or benserazide. It is the strongest drug. At this age an agonist more often causes hallucinations and confusion.
 
@@ -129,7 +160,7 @@ A high-pitched noise at night (**stridor**) in multiple system atrophy can threa
 | **Strength** | The strongest | Weaker, but it lasts longer |
 | **Place** | First after age 70 | In a younger patient it can come first: it brings less wearing-off and dyskinesia. |
 | **Happens more often** | **Wearing-off and dyskinesia**: in over half of patients after 5 years | **Sudden sleep**, even at the wheel. **Gambling, shopping, binge eating, hypersexuality**. Hallucinations. Ankle edema. |
-| **What to do then** | See the next section. | Lower the agonist or stop it, step by step. He must not drive as long as he has sudden sleep attacks. |
+| **What to do then** | See <a href="?chapter=61s&amp;focus=full#wearing-off-and-dyskinesia-on-levodopa">Wearing-off and dyskinesia on levodopa</a>. | Lower the agonist or stop it, step by step. He must not drive as long as he has sudden sleep attacks. |
 
 Both can lower the blood pressure on standing.
 
@@ -150,14 +181,12 @@ The rotigotine **patch** suits a patient who cannot swallow well or is stiff at 
 
 **Nausea from levodopa:** give at least 25 mg carbidopa with each 100 mg levodopa (Ham's), then add domperidone for a short time. Domperidone can prolong the QT interval.
 
-**Vomiting in hospital: ondansetron, but not to a patient on apomorphine.** Together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
-
 **Meals:** protein competes with levodopa for absorption, so he takes it before a meal rich in protein, not with it. Calcium and iron tablets hinder it too: give them at another time (Ham's).
 
 <p class="section-sources">Sources: <a href="?chapter=61#p939">Hazzard p. 939</a>, <a href="?chapter=61#p943">pp. 943–947</a>; <a href="?chapter=61#book-table-61-5">Table 61-5</a>; <a href="?chapter=61#book-table-61-7">Table 61-7</a>; Harrison 22e, pp. 3503, 3507; Ham's 8e, ch. 53; German Society of Neurology, 2024; Parkinson guideline, 2026; Beers, 2023; amantadine label.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-991b3e62e78d2629cd03bad6,mcq-584a3091801f4b8f87c4f086,mcq-3ed537d091c4ac13b638e895,mcq-16cdb9d2de9f736383dda397,mcq-7a90308e12b3ad9cc1b6f81a">Asked 5x · 2026, 2025, 2024, 2022</a></p>
 
-## He slows down between doses, or moves too much
+## Wearing-off and dyskinesia on levodopa
 
 **What he feels, and when**
 
@@ -215,29 +244,27 @@ The electrodes lie in the subthalamic nucleus or the internal globus pallidus. *
 <p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–949</a>.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5fc8a91de7d78511b9bbba72,mcq-7c399ddd1ed048f9ccb52dbf">Asked 2x · 2025, 2021</a></p>
 
-## He sees things or is confused
+## Hallucinations and confusion in Parkinson disease
 
-Hallucinations from the drugs are mostly visual, mild and not frightening. Go step by step:
+Hallucinations from the drugs are mostly visual, mild and not frightening. Go step by step (the book's order, and the exam's):
 
 1. **Look for an acute cause:** delirium, infection, a metabolic problem. Go through all his drugs and stop those that confuse him, the newest first: anticholinergics such as oxybutynin, benzodiazepines, opioids.
 2. **Cut the Parkinson drugs** as far as his movement allows, in this order: anticholinergic, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor<span class="study-source-link"> (German Society of Neurology, 2024)</span>. **Levodopa comes last.**
 3. **If he still suffers, add quetiapine**, 25 mg at bedtime at first, or pimavanserin 34 mg once a day, which prolongs the QT interval.
 4. **If these fail or the hallucinations frighten him, give clozapine**, the strongest. It causes agranulocytosis in about 1% to 2%, so check his blood count every week. By the clozapine label (2025) it is every 2 weeks after 6 months, and every month after a year, as long as the count stays normal.
 
-**Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
-
 **Exam:** for frightening hallucinations quetiapine was the answer. Clozapine was not among the choices.
 
 **Now:** when the first steps fail, clozapine comes first. Quetiapine is the off-label alternative, only without cognitive impairment. With cognitive impairment, a change to a cholinesterase inhibitor can be offered<span class="study-source-link"> (German Society of Neurology, 2024)</span>.
 
-**Delirium during an infection:** treat the infection first. If he pulls at the oxygen or the line in spite of all care, quetiapine may be given. Clozapine and benzodiazepines can make a delirium worse.
+**Only quetiapine, pimavanserin and clozapine spare his movement.** Never give him another antipsychotic, such as haloperidol, risperidone or olanzapine.
 
-**In hospital give every dose of levodopa on time, and never stop it at once.** Fever, rigidity and confusion after missed doses are an emergency that looks like neuroleptic malignant syndrome. Give levodopa back at once, by nasogastric tube if he cannot swallow. If severe psychosis forces a temporary stop, do it in steps over **3 days**.
+**Delirium during an infection:** treat the infection first. If he pulls at the oxygen or the line in spite of all care, quetiapine may be given. Clozapine and benzodiazepines can make a delirium worse.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p946">Hazzard pp. 946–947</a>; <a href="?chapter=60#p922">Ch. 60, p. 922</a>; German Society of Neurology, 2024; Parkinson guideline, 2026; Beers, 2023; Nuplazid label, 2026; clozapine label, 2025; hospital care review, 2025.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c422e711b9b76e815a130a7a,mcq-b722617aa8858adb7209c45d">Asked 2x · 2026, 2021</a></p>
 
-## Memory, mood, sleep and blood pressure
+## Nonmotor problems: memory, mood, sleep, blood pressure
 
 **Exam:** constipation is a **nonmotor** sign. Dysphagia, drooling, a soft voice and a masked face are **motor** signs. The book itself counts drooling as nonmotor.
 
@@ -269,44 +296,29 @@ Midodrine, fludrocortisone and droxidopa can all raise the pressure when he lies
 <p class="section-sources">Sources: <a href="?chapter=61#p942">Hazzard p. 942</a>, <a href="?chapter=61#p947">pp. 947–948</a>; <a href="?chapter=61#book-table-61-7">Table 61-7</a>; <a href="?chapter=60#p931">Ch. 60, p. 931</a>; <a href="?chapter=45#p675">Ch. 45, p. 675</a>; <a href="?chapter=44#p652">Ch. 44, pp. 652</a>, <a href="?chapter=44#p655">655</a>; <a href="?chapter=47#p715">Ch. 47, p. 715</a>; <a href="?chapter=60#p930">Ch. 60, p. 930</a>; <a href="?chapter=63#p985">Ch. 63, p. 985</a>; Harrison 22e, p. 3494; American Academy of Sleep Medicine, 2023 and 2025; Parkinson guidelines, 2024 and 2026; droxidopa label, 2026; bupropion label, 2026; Circadin product information.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-fb38ffdddc5df94e127de7f1,mcq-d6cc2532e17ec18447c17651,mcq-d1250479506c48ee2bf3b920,mcq-dac49a0a832949e5496bfde8">Asked 4x · 2025, 2024, 2022</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Parkinson disease in hospital: doses on time, forbidden drugs
+
+**In hospital give every dose of levodopa on time, and never stop it at once.** Fever, rigidity and confusion after missed doses are an emergency that looks like neuroleptic malignant syndrome. Give levodopa back at once, by nasogastric tube if he cannot swallow. If severe psychosis forces a temporary stop, do it in steps over **3 days**.
+
+**Vomiting in hospital: ondansetron, but not to a patient on apomorphine.** Together they can drop the blood pressure and cause loss of consciousness. Metoclopramide, prochlorperazine and promethazine block dopamine and make PD worse.
+
+<p class="section-sources">Sources: <a href="?chapter=61#p946">Hazzard pp. 946–947</a>; Parkinson guideline, 2026; Beers, 2023; hospital care review, 2025.</p>
+
 ## Walking, exercise and late care
 
 **Exercise starts when the diagnosis is made** and helps at every stage: endurance, strength and balance, for example Tai Chi. In moderate or advanced PD add physical therapy with gait training, to keep him walking and prevent falls.
 
-**LSVT LOUD** trains his soft voice, which sounds normal to him. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
+**LSVT LOUD** trains his soft voice, which sounds normal to him. Send him to a speech therapist when he has dysphagia. **LSVT BIG** trains large movements. When he freezes, lines on the floor lengthen his steps, and a beat keeps them regular.
 
-**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. Send him to a speech therapist when he has dysphagia. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
+**For falls**, time his walk (Timed Up and Go), have his home checked, and look for <a href="?chapter=51s&amp;focus=full">osteoporosis</a>. **The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down.
 
-**The Timed Up and Go:** he gets up from a chair, walks 3 meters, turns, walks back and sits down. Twelve seconds or more means a risk of falling.
+Twelve seconds or more means a risk of falling. **Exam:** for freezing with falls backward, a walker with two wheels, not a rollator with four.
 
 A neurologist should follow him too, because that is linked to lower mortality. Start **palliative care** when he needs a wheelchair, swallows worse or plans to enter a nursing home. Talk about his goals before a feeding tube.
 
 <p class="section-sources">Sources: <a href="?chapter=61#p948">Hazzard pp. 948–950</a>, <a href="?chapter=55#p828">Ch. 55, p. 828</a>; Rehab - Gait, falls and Parkinson 2020, pp. 11–13.; CDC STEADI, Timed Up and Go, 2017</p>
-
-## Why it happens and who gets it
-
-The defining lesion is the loss of dopaminergic neurons in the substantia nigra. The cells that remain hold **Lewy bodies**, clumps of misfolded alpha-synuclein. The loss of cholinergic neurons adds to the failing memory, not to the slowness.
-
-When the motor signs appear, **over 60% to 80%** of the dopamine nerve endings in the posterior putamen are already lost. Without dopamine the direct pathway, which starts movement, is weaker, and the indirect pathway, which holds it back, is stronger.
-
-**Lewy bodies climb upward (Braak):** first the medulla and the sense of smell, in stages 1 and 2, with lost smell, bad sleep and constipation before any motor sign. In stage 3 they reach the nigra and the motor signs begin. In stages 5 and 6 they reach the cortex, with cognitive impairment and dementia.
-
-**Alpha-synuclein** marks PD, dementia with Lewy bodies and multiple system atrophy, where it lies in glial cells. **Tau** marks progressive supranuclear palsy and corticobasal degeneration.
-
-**PD is more common** in men (1.5 to 1) and in older age. Head injury and contact with manganese, pesticides, solvents or well water go with a higher risk too. **It is less common** in smokers, coffee drinkers, and people with high uric acid or long exposure to estrogen.
-
-It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of the genes, *GBA1* and *LRRK2* are common in Ashkenazi Jews, *LRRK2* also in North Africans, and *GBA1* goes with more dementia. Autopsy proves 10% to 20% of the clinical diagnoses wrong.
-
-**The other genes:** *SNCA* and *LRRK2* are dominant. *PRKN* (parkin), *PINK1* and *DJ-1* are recessive and begin at a young age.
-
-**How it ends:** mortality is slightly higher than in others of the same age, and dementia raises it. Tremor-dominant disease worsens the slowest.
-
-**How common the others are:** progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together are only 5% to 10% as common as PD. Dementia with Lewy bodies is more common than these. Progressive supranuclear palsy starts in the sixth and seventh decades.
-
-**Exam:** contact sport goes with a higher risk of dementia with Lewy bodies.
-
-<p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–939</a>, <a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p948">p. 948</a>; <a href="?chapter=61#book-table-61-2">Table 61-2</a>; <a href="?chapter=64#p999">Ch. 64, p. 999</a>; Ham's 8e, ch. 53, p. 585.; Harrison 22e, p. 3498</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-66ccc4806be30db38956eb5f,mcq-c52415f4d7c73e695361110a,mcq-5461c18463aace56c08459fe">Asked 3x · 2024</a></p>
 
 ## Book quirks
 
@@ -316,25 +328,39 @@ It affects 1% to 2% of people over 60, and over 90% of cases are sporadic. Of th
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| First drug over age 70 | In Parkinson disease (PD), levodopa is the safer first drug.<br>Avoid antimuscarinics (trihexyphenidyl, benztropine) in patients older than 70. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2024</span> |
-| Lewy dementias: the 1-year rule | Dementia before the motor signs or within 1 year of them: dementia with Lewy bodies.<br>More than 1 year after them: Parkinson disease dementia. | <span class="study-source-link"><a href="?chapter=61#p939">[p. 939</a>], <a href="?chapter=61#p942">[p. 942</a>], <a href="?chapter=61#p947">[p. 947</a>] · <span class="exam-chip">2026, 2025</span></span> |
-| Wearing-off | An adequate dose of levodopa lasts less than 6 hours.<br>Over half of patients develop fluctuations or dyskinesias after 5 years of levodopa. | <span class="study-source-link"><a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p944">p. 944</a></span> · <span class="exam-chip">2026, 2025</span> |
-| Drugs for psychosis in Parkinson disease | First cut the drugs, in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor (German guideline, 2024).<br>Then quetiapine, at first 25 mg at bedtime, or pimavanserin 34 mg a day.<br>If they fail or the hallucinations frighten him: clozapine.<br>Clozapine needs weekly blood counts. It causes agranulocytosis in about 1% to 2%. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2026, 2021</span> |
-| Stopping antiparkinsonian drugs | Reduce them first, as far as tolerated.<br>If severe psychosis forces a temporary stop, do it stepwise over 3 days, to avoid a reaction like neuroleptic malignant syndrome. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> |
-| Movement Disorder Society (MDS) criteria: established disease | Bradykinesia with rest tremor or rigidity, no absolute exclusion, no red flag, and at least 2 of 4 supportive criteria. | <span class="study-source-link"><a href="?chapter=61#p940">p. 940</a>; MDS 2015</span> · <span class="exam-chip">2024, 2023</span> |
-| Early falls and freezing | Falls in the first year favor progressive supranuclear palsy.<br>More than one fall a year from poor balance, or freezing, within 3 years of onset argues against Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p940">pp. 940–941</a>, MDS 2015</span> · <span class="exam-chip">2026, 2024</span> |
-| When tablets fail | With six or more doses of levodopa a day that do not hold, consider duodenal infusion or deep brain stimulation.<br>The exam credited the pump for disabling peak-dose dyskinesia with good movement. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
-| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p948">p. 948</a></span> · <span class="exam-chip">2025</span> |
-| Entacapone and amantadine | Entacapone 200 mg goes with each dose of levodopa, or only with the dose before a fixed off time.<br>Amantadine starts at 100 mg twice daily. Against dyskinesia it is usually 300 to 400 mg a day.<br>Give less amantadine from age 65 and in poor kidney function. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a>, amantadine label</span> |
-| Drugs for dream enactment | Melatonin first, as in Sleep Disorders and the exam.<br>Then clonazepam 0.5 to 2 mg at bedtime, this chapter's mainstay. In Parkinson disease often from 0.25 mg.<br>Melatonin has fewer side effects.<br>Now: immediate-release melatonin, 3 to 15 mg (2023). The exam's Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=61#p947">p. 947</a>, <a href="?chapter=44#p655">Ch. 44, p. 655</a></span> · <span class="exam-chip">2024</span> |
 | Loss before the first motor sign | Over 60% to 80% of the dopaminergic terminals in the posterior putamen. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
 | How common the look-alikes are | Progressive supranuclear palsy, multiple system atrophy and corticobasal syndrome together: 5% to 10% of the prevalence of Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p938">p. 938</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Movement Disorder Society (MDS) criteria: established disease | Bradykinesia with rest tremor or rigidity, no absolute exclusion, no red flag, and at least 2 of 4 supportive criteria. | <span class="study-source-link"><a href="?chapter=61#p940">p. 940</a>; MDS 2015</span> · <span class="exam-chip">2024, 2023</span> |
+| Early falls and freezing | Falls in the first year favor progressive supranuclear palsy.<br>More than one fall a year from poor balance, or freezing, within 3 years of onset argues against Parkinson disease. | <span class="study-source-link"><a href="?chapter=61#p940">pp. 940–941</a>, MDS 2015</span> · <span class="exam-chip">2026, 2024</span> |
+| Lewy dementias: the 1-year rule | Dementia before the motor signs or within 1 year of them: dementia with Lewy bodies.<br>More than 1 year after them: Parkinson disease dementia. | <span class="study-source-link"><a href="?chapter=61#p939">[p. 939</a>], <a href="?chapter=61#p942">[p. 942</a>], <a href="?chapter=61#p947">[p. 947</a>] · <span class="exam-chip">2026, 2025</span></span> |
 
 In Table 61-4 more plus signs, up to (+++), stand for a stronger link with the disease and a minus sign (–) for a feature that speaks against it; REM sleep behavior disorder, printed there as only supportive, is now a core feature of dementia with Lewy bodies.
 
 ![Table 61-4: Comparison of diagnostic features for PD and other atypical parkinsonian conditions (p. 941)](hazzard8e_ch61_table61-4.webp)
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| First drug over age 70 | In Parkinson disease (PD), levodopa is the safer first drug.<br>Avoid antimuscarinics (trihexyphenidyl, benztropine) in patients older than 70. | <span class="study-source-link"><a href="?chapter=61#p944">p. 944</a>, <a href="?chapter=61#p947">p. 947</a></span> · <span class="exam-chip">2024</span> |
+| Wearing-off | An adequate dose of levodopa lasts less than 6 hours.<br>Over half of patients develop fluctuations or dyskinesias after 5 years of levodopa. | <span class="study-source-link"><a href="?chapter=61#p943">p. 943</a>, <a href="?chapter=61#p944">p. 944</a></span> · <span class="exam-chip">2026, 2025</span> |
+| Entacapone and amantadine | Entacapone 200 mg goes with each dose of levodopa, or only with the dose before a fixed off time.<br>Amantadine starts at 100 mg twice daily. Against dyskinesia it is usually 300 to 400 mg a day.<br>Give less amantadine from age 65 and in poor kidney function. | <span class="study-source-link"><a href="?chapter=61#p944">pp. 944–946</a>, amantadine label</span> |
+| When tablets fail | With six or more doses of levodopa a day that do not hold, consider duodenal infusion or deep brain stimulation.<br>The exam credited the pump for disabling peak-dose dyskinesia with good movement. | <span class="study-source-link"><a href="?chapter=61#p945">p. 945</a></span> · <span class="exam-chip">2022</span> |
+| Drugs for psychosis in Parkinson disease | First cut the drugs, in this order: anticholinergics, amantadine, MAO-B inhibitor, dopamine agonist, COMT inhibitor (German guideline, 2024).<br>Then quetiapine, at first 25 mg at bedtime, or pimavanserin 34 mg a day.<br>If they fail or the hallucinations frighten him: clozapine.<br>Clozapine needs weekly blood counts. It causes agranulocytosis in about 1% to 2%. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> · <span class="exam-chip">2026, 2021</span> |
+| Stopping antiparkinsonian drugs | Reduce them first, as far as tolerated.<br>If severe psychosis forces a temporary stop, do it stepwise over 3 days, to avoid a reaction like neuroleptic malignant syndrome. | <span class="study-source-link"><a href="?chapter=61#p946">p. 946</a></span> |
+| Dementia in Parkinson disease | It develops in about 50% within 10 years of the diagnosis.<br>Cholinesterase inhibitors help the cognitive symptoms at every stage. | <span class="study-source-link"><a href="?chapter=61#p942">p. 942</a>, <a href="?chapter=61#p948">p. 948</a></span> · <span class="exam-chip">2025</span> |
+| Drugs for dream enactment | Melatonin first, as in Sleep Disorders and the exam.<br>Then clonazepam 0.5 to 2 mg at bedtime, this chapter's mainstay. In Parkinson disease often from 0.25 mg.<br>Melatonin has fewer side effects.<br>Now: immediate-release melatonin, 3 to 15 mg (2023). The exam's Circadin is prolonged-release. | <span class="study-source-link"><a href="?chapter=61#p947">p. 947</a>, <a href="?chapter=44#p655">Ch. 44, p. 655</a></span> · <span class="exam-chip">2024</span> |
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=61#p935">Hazzard pp. 935–950</a>, <a href="?chapter=64#p999">Chapter 64, p. 999</a>; Postuma et al., MDS clinical diagnostic criteria for PD, 2015.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-704a1bc1d1352115cfd1c494,mcq-c422e711b9b76e815a130a7a,mcq-5aff8ef3237b31ebc14818a4,mcq-fe0fe26539d3780822b8f018,mcq-584a3091801f4b8f87c4f086,mcq-7c399ddd1ed048f9ccb52dbf,mcq-d6cc2532e17ec18447c17651,mcq-592ed9671a2804086a3079b9,mcq-7a90308e12b3ad9cc1b6f81a,mcq-8967c8cfe2bde76fda19ff30,mcq-dac49a0a832949e5496bfde8,mcq-16cdb9d2de9f736383dda397,mcq-5461c18463aace56c08459fe,mcq-c52415f4d7c73e695361110a,mcq-639704ca0a2e07b231f57fca,mcq-d1250479506c48ee2bf3b920,mcq-991b3e62e78d2629cd03bad6,mcq-a107f1d68006598cfe6fe356,mcq-66ccc4806be30db38956eb5f,mcq-13fabc9f0d6f8fd34d20852e,mcq-3ed537d091c4ac13b638e895,mcq-229f23d07885f884509c55bc,mcq-fb38ffdddc5df94e127de7f1,mcq-c1a3dda929d99ddfdddc6b5c,mcq-7a1406b4b7eebfa0139f33f4,mcq-b722617aa8858adb7209c45d,mcq-5fc8a91de7d78511b9bbba72">Asked 27x · 2026, 2025, 2024, 2023, 2022, 2021</a></p>

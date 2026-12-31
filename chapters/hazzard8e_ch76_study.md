@@ -4,11 +4,214 @@
 
 Heart failure (HF) occurs when structural or functional heart disease impairs ventricular filling or ejection. In older patients, **atypical symptoms** are common. Clinicians divide HF by systolic function. Treatment separates heart failure with reduced ejection fraction (HFrEF) from heart failure with preserved ejection fraction (HFpEF).
 
-## Is it heart failure, and which kind
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
 
-Heart failure (HF) is a clinical syndrome. A low ejection fraction without symptoms or signs is not yet heart failure but asymptomatic left ventricular (LV) systolic dysfunction.
+## How common heart failure is
 
-### Symptoms in an older patient
+Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes after age 80. HF is the leading cause of hospitalization above age 65. Globally, roughly 56.2 million people live with HF, and lifetime risk has reached 24%. <span class="study-source-link">(Harrison 22e, p. 1976)</span>
+
+## The stiff ventricle of old age
+
+Healthy aging hardly changes the ejection fraction and cardiac output at rest. The response to stress falls: high catecholamine levels desensitize the beta-adrenergic receptors, so heart rate and contractility rise less.
+
+**Four changes that lower the reserve of the old heart**
+
+- The heart answers less to catecholamines.
+- The large arteries stiffen, so the ventricle pumps against a higher load and systolic pressure rises.
+- The left ventricle relaxes and fills more slowly.
+- The mitochondria make less energy under stress.
+
+Normal aging delays early Doppler mitral inflow (E-wave) and causes left atrial (LA) enlargement. A stronger atrial contraction (A-wave) compensates and supplies **up to 30% to 40%** of left ventricular (LV) end-diastolic volume.
+
+So new atrial fibrillation can set off heart failure, because the atrial kick is lost. A rapid rate also shortens the filling time.
+
+![Figure 76-5: Doppler echocardiographic mitral valve inflow patterns showing normal, impaired, and restrictive filling (p. 1169)](hazzard8e_ch76_figure76-5.webp)
+
+A is the normal pattern in the young, B the pattern of old age, and C the restrictive pattern, with very little flow after the early filling.
+
+In the restrictive pattern the E-wave is tall and narrow and the A-wave is below 50% of it. This almost always means advanced cardiac disease, not age alone.
+
+## Causes of heart failure
+
+Hypertension and coronary heart disease cause **more than 70%** of cases. In older adults the most common cause is ischemic cardiomyopathy after one or more infarctions.
+
+- **Calcific aortic stenosis** is the valve disease that most often needs an intervention.
+- **Prosthetic valve dysfunction** is possible after any valve repair or replacement.
+- **Mitral regurgitation** comes from a prolapsing valve, a calcified annulus, vegetations, an ischemic papillary muscle or a dilated ventricle.
+- **Infective endocarditis** can be cured with drugs. Suspect it with persistent fever and a prosthetic or diseased valve. Consider it with fever, recent dental work or another procedure, and a new or worse murmur. Absence of fever or a murmur does not exclude it.
+- **Hypertensive hypertrophic cardiomyopathy** affects mostly older women, often with a calcified mitral annulus. Diastolic dysfunction is often severe, and the outflow tract may be obstructed.
+- **Myocarditis** can follow immune checkpoint inhibitors.
+- **Nonischemic dilated cardiomyopathy** is mostly idiopathic or genetic, or comes from chronic alcohol abuse or cancer drugs (anthracyclines, trastuzumab).
+- **Pericardial disease:** an effusion occasionally looks like heart failure. Constrictive pericarditis, for example after tuberculosis or radiation, is a rare cause.
+- **Takotsubo cardiomyopathy** is acute heart failure, usually after physical or psychological stress and mostly in women.
+
+In takotsubo cardiomyopathy no treatment is proven, but nitrates are reasonable for pulmonary edema, and magnesium for arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
+
+### High-output heart failure
+
+<span data-exam-ids="mcq-3b316d09c1a5d91bc326475c" data-reader-metadata="exam"></span>High-output failure is **high flow through low-resistance vessels** and is often missed. Its causes include:
+
+- Chronic anemia
+- Hyperthyroidism
+- **Thiamine (vitamin B1) deficiency**
+- Arteriovenous (AV) shunting (such as a dialysis fistula)
+- Morbid obesity
+
+Not causes of high output:
+
+- Hypothyroidism can precipitate an episode, but it is hyperthyroidism that causes high output.
+- Amyloidosis makes the heart stiff.
+- Cachexia is a late result of long-standing, severe failure.
+
+### Thiamine and diuretics
+
+Malnutrition and diuretics are the main risk factors for thiamine loss. The deficiency first causes high-output failure (wet beriberi), which can later progress to low output.
+
+In reduced ejection fraction, small exploratory studies **suggested a benefit** of thiamine, with better cardiac function. Routine supplements have no proven benefit. Give thiamine only to correct a deficiency<span class="study-source-link"> (Harrison 22e, p. 1997 and AHA/ACC/HFSA, 2022)</span>.
+
+**Exam:** thiamine can help a patient with heart failure who takes a diuretic.
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1171">Hazzard pp. 1171–1172</a> (<a href="?chapter=76#book-table-76-3">Table 76-3</a>), <a href="?chapter=76#p1188">p. 1188</a>; Harrison 22e, pp. 1982, 1997, 2018–2019, 2021–2023, 2607; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3b316d09c1a5d91bc326475c,mcq-e21515dd83a262fc0568e173">Asked 2x · 2024, 2022</a></p>
+
+## What makes heart failure worse: triggers and drugs
+
+Once heart failure is diagnosed, ask what caused it and what set it off. When known heart failure gets worse, look for the trigger. **Medication or dietary nonadherence** is the most common one, and it may contribute to up to two-thirds of exacerbations.
+
+Cognitive impairment, depression, poor mobility or little social support can make a complex treatment plan hard to follow, so involve the family.
+
+Other triggers:
+
+- **Myocardial ischemia or infarction, and new or recurrent atrial fibrillation (AF) or flutter**, the most common cardiac triggers
+- Ventricular tachycardia, marked sinus bradycardia or advanced atrioventricular block
+- Acute infection, especially pneumonia or sepsis
+- Pulmonary embolism or a COPD flare
+- Uncontrolled hypertension
+- Anemia, thyroid disease, thiamine deficiency or worsening kidney function
+- Alcohol
+- Fluids given in hospital
+
+### Breathless after intravenous fluids
+
+A stiff ventricle is often **volume sensitive**. Even a small volume, from a salty meal or an intravenous infusion, can raise its pressure abruptly and cause breathlessness.
+
+When the patient becomes breathless after fluids for an infection or after surgery, suspect pulmonary congestion. The chest X-ray may show enlarged hila with blurred margins.
+
+A nearly normal X-ray fits pulmonary embolism better. Acute respiratory distress syndrome (ARDS) is diagnosed only when heart failure or fluid is not the main cause.
+
+**Exam:** after fluids for an infection, the answer was congestion and furosemide, not broader antibiotics for pneumonia.
+
+### Drugs that worsen heart failure
+
+About **30% to 50%** of older adults with heart failure take at least one drug that can cause or worsen it. Ask also about over-the-counter drugs.
+
+**The drug and what to do**
+
+| The drug | What it does | What you do |
+|---|---|---|
+| **NSAIDs**, such as ibuprofen and naproxen, and **COX-2 inhibitors** | Retain sodium and water, and weaken ACE inhibitors | Avoid both kinds<span class="study-source-link"> (ESC, 2026)</span>. |
+| **Diltiazem and verapamil** | Weaken contraction | Avoid in reduced ejection fraction. |
+| **Pioglitazone and rosiglitazone** | Retain fluid | Avoid when the ejection fraction is below 50%<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
+| **Corticosteroids, estrogens and minoxidil** | Retain fluid | Check whether he still needs them. |
+| **Clonidine** | May disturb the circulation | Check whether he still needs it. |
+| **Too much beta blocker**, including eye drops such as timolol | Weakens contraction and slows the heart | Do not give it when the resting pulse is below 50. |
+| **Class Ia and Ic antiarrhythmics**<br>Ia: quinidine, procainamide, disopyramide<br>Ic: flecainide, propafenone | Depress the heart muscle | Avoid class Ic in reduced ejection fraction: it may raise mortality<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
+
+A proton-pump inhibitor lowers the gastrointestinal bleeding risk of an NSAID, but NSAIDs often worsen heart failure and hypertension. COX-2 inhibitors carry a cardiovascular risk too. Below a creatinine clearance of 30 mL/min, avoid NSAIDs in any patient.
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1170">Hazzard p. 1170</a>, <a href="?chapter=76#p1172">pp. 1172–1174</a> (<a href="?chapter=76#book-table-76-4">Table 76-4</a>), <a href="?chapter=76#p1177">p. 1177</a>, <a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1183">p. 1183</a>, <a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=52#p787">Ch. 52 pp. 787–788</a>, <a href="?chapter=68#p1062">Ch. 68 p. 1062</a>, <a href="?chapter=69#p1074">Ch. 69 p. 1074</a>; Harrison 22e, pp. 1990, 2160, 2300; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Ham's 8e, p. 512</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-38f357fdf35289d175b07a3e,mcq-0081f896ab2a7645732697e6,mcq-6109da3d3d42107aafeb13c6">Asked 3x · 2024, 2023</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Types"></div>
+
+## Reduced or preserved ejection fraction
+
+Heart failure comes with a reduced (HFrEF) or a preserved (HFpEF) ejection fraction. The bedside favors one but cannot prove it, so the ventricle must be imaged.
+
+**What favors each kind at the bedside**
+
+| Look for | Favors HFrEF | Favors HFpEF |
+|---|---|---|
+| Extra heart sound | **S3 gallop** | **S4 gallop** |
+| Apex beat | Displaced | In place |
+| Neck veins | Distended | Often not distended |
+| Leg edema | Pitting edema | Often absent |
+| Blood pressure | May be normal or low | Often high |
+| Age and sex | Below 60, male | Above 70, female |
+| Other illnesses | Prior infarction<br>Alcoholism<br>Valvular insufficiency | Chronic hypertension<br>Renal disease<br>Obesity<br>Diabetes<br>Aortic stenosis<br>Amyloidosis |
+| ECG | Q waves of a prior infarction | Left ventricular hypertrophy |
+
+The **S4** is heard at the apex at the end of diastole, when the atrium contracts forcefully to fill a **stiff ventricle**. It is not present in atrial fibrillation<span class="study-source-link"> (Harrison 22e, pp. 1864–1865, 2037)</span>.
+
+The **S3** comes early in diastole, typically when the ventricle has dilated and contracts poorly<span class="study-source-link"> (Harrison 22e, pp. 1865, 2037)</span>.
+
+> Current practice (not the book): Exam: HFrEF is an ejection fraction below 45%, HFpEF 45% or more. Now: in the European guideline, HFrEF is below 50%, HFpEF 50% or more. The American classes stand in the table below. <span class="study-source-link">— ESC, 2026</span>
+
+**Ejection fraction classes in the guidelines**
+
+| Ejection fraction | AHA/ACC/HFSA 2022 | ESC 2026 |
+|---|---|---|
+| 40% or less | Reduced (HFrEF) | Reduced (HFrEF) |
+| 41% to 49% | Mildly reduced (HFmrEF) | Reduced (HFrEF) |
+| 50% or more | Preserved (HFpEF) | Preserved (HFpEF) |
+| Was 40% or less, now above 40% | Improved (HFimpEF) | Improved, if it rose by at least 10 percentage points |
+
+A patient whose ejection fraction has improved continues the treatment for HFrEF, even if he no longer has symptoms<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
+
+## Transthyretin cardiac amyloidosis
+
+Transthyretin (TTR) amyloidosis is an increasingly recognized cause of heart failure with preserved ejection fraction (HFpEF). The wild-type form is diagnosed after age 60, **mainly in men**. The inherited variant also typically shows only after age 60.
+
+Suspect TTR amyloidosis when patients have these red flags:
+
+- **Carpal tunnel syndrome** (often bilateral)
+- Lumbar spinal stenosis
+- Biceps tendon rupture
+- AF, above all when it resists treatment
+- Low QRS voltage despite thick left ventricular walls
+- NT-proBNP (a fragment of B-type natriuretic peptide) higher than the degree of heart failure would suggest
+
+Test for a monoclonal protein (serum free light chains, and immunofixation of serum and urine) and order a technetium-99m scan.
+
+- **No monoclonal protein, and strong tracer uptake in the heart:** if the echocardiogram or cardiac MRI fits, this is TTR amyloidosis and no biopsy is needed. Sequence the TTR gene to distinguish hereditary from wild-type disease<span class="study-source-link"> (Harrison 22e, p. 2023 and AHA/ACC/HFSA, 2022)</span>.
+- **With a monoclonal protein, a positive scan alone cannot identify the amyloid type**, because light chain disease can take up the tracer too. Obtain tissue and type the deposits. Abdominal fat is a possible biopsy site when light chain disease is suspected. If it is negative, a heart biopsy is reasonable<span class="study-source-link"> (Harrison 22e, p. 2023)</span>.
+
+**Tafamidis** stabilizes transthyretin. Compared with placebo it lowered all-cause mortality (29.5% versus 42.9%) and cardiovascular hospitalizations (by 32%). In NYHA class III (symptoms with less than ordinary activity) these hospitalizations were more frequent than on placebo, so **diagnose and treat early**.
+
+Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily (one capsule) are bioequivalent. The two are not milligram-substitutable.
+
+In NYHA class I to III, acoramidis (also a stabilizer) and vutrisiran (a silencer) are recommended equally with tafamidis<span class="study-source-link"> (ESC, 2026)</span>.
+
+**In cardiac amyloidosis:** With AF, anticoagulate whatever the stroke risk score, and generally avoid digoxin<span class="study-source-link"> (ESC, 2026)</span>.
+
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-ad8f9b04acffdb6278c04c33">Asked 1x · 2022</a></p>
+
+## Right heart failure
+
+
+### Isolated right heart failure
+
+Chronic right-sided HF comes most often from the left heart. It is seldom isolated.
+
+The signs are distended neck veins, abdominojugular reflux, a right ventricular heave, hepatomegaly, leg edema and sometimes ascites.
+
+**What causes isolated right heart failure**
+
+| Onset | Think of |
+|---|---|
+| Acute | Right ventricular infarction<br>Massive or submassive pulmonary embolism<br>Severe lung disease, such as pneumonia or ARDS |
+| Chronic | Pulmonary hypertension from chronic lung disease<br>Chronic pulmonary thromboembolic disease<br>Sleep-disordered breathing<br>Primary pulmonary vascular disease<br>Tricuspid or, less often, pulmonic valve disease |
+| Rarely | Atrial septal defect<br>A tumor of the right heart, such as a myxoma<br>Arrhythmogenic right ventricular dysplasia |
+
+Chronic thromboembolic disease can follow a pulmonary embolism, so consider it in a breathless patient who had one. The first embolism may have gone unnoticed<span class="study-source-link"> (Harrison 22e, pp. 2154, 2192)</span>.
+
+Treat the cause first, then relieve congestion with cautious diuretics. Whether beta blockers or renin-angiotensin blockers help here is unknown.
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1191</a>; Harrison 22e, pp. 2154, 2192; SPRINT final report, 2021</p>
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
+
+## Symptoms of heart failure in an older patient
 
 Exertional dyspnea, orthopnea, edema, bloating, and fatigue are classic HF symptoms. However, **atypical presentations** are common, particularly after age 80.
 
@@ -42,7 +245,7 @@ In a seated patient with leg edema, jugular pulsations above the clavicle point 
 
 The class decides on some of the drugs and devices below.
 
-### Physical signs
+## Physical signs of heart failure
 
 The examination may be unremarkable even when the heart performs very poorly. Altered sensorium or Cheyne-Stokes breathing may be the only clue. These signs are **highly specific** for heart failure:
 
@@ -52,60 +255,11 @@ The examination may be unremarkable even when the heart performs very poorly. Al
 
 Without them the diagnosis often remains in doubt, and more tests are needed.
 
-### Reduced or preserved ejection fraction
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
-Heart failure comes with a reduced (HFrEF) or a preserved (HFpEF) ejection fraction. The bedside favors one but cannot prove it, so the ventricle must be imaged.
+## Is it heart failure: natriuretic peptides and first tests
 
-**What favors each kind at the bedside**
-
-| Look for | Favors HFrEF | Favors HFpEF |
-|---|---|---|
-| Extra heart sound | **S3 gallop** | **S4 gallop** |
-| Apex beat | Displaced | In place |
-| Neck veins | Distended | Often not distended |
-| Leg edema | Pitting edema | Often absent |
-| Blood pressure | May be normal or low | Often high |
-| Age and sex | Below 60, male | Above 70, female |
-| Other illnesses | Prior infarction<br>Alcoholism<br>Valvular insufficiency | Chronic hypertension<br>Renal disease<br>Obesity<br>Diabetes<br>Aortic stenosis<br>Amyloidosis |
-| ECG | Q waves of a prior infarction | Left ventricular hypertrophy |
-
-The **S4** is heard at the apex at the end of diastole, when the atrium contracts forcefully to fill a **stiff ventricle**. It is not present in atrial fibrillation<span class="study-source-link"> (Harrison 22e, pp. 1864–1865, 2037)</span>.
-
-The **S3** comes early in diastole, typically when the ventricle has dilated and contracts poorly<span class="study-source-link"> (Harrison 22e, pp. 1865, 2037)</span>.
-
-> Current practice (not the book): Exam: HFrEF is an ejection fraction below 45%, HFpEF 45% or more. Now: HFrEF is below 50%, HFpEF 50% or more. <span class="study-source-link">— ESC, 2026</span>
-
-**Ejection fraction classes in the guidelines**
-
-| Ejection fraction | AHA/ACC/HFSA 2022 | ESC 2026 |
-|---|---|---|
-| 40% or less | Reduced (HFrEF) | Reduced (HFrEF) |
-| 41% to 49% | Mildly reduced (HFmrEF) | Reduced (HFrEF) |
-| 50% or more | Preserved (HFpEF) | Preserved (HFpEF) |
-| Was 40% or less, now above 40% | Improved (HFimpEF) | Improved, if it rose by at least 10 percentage points |
-
-A patient whose ejection fraction has improved continues the treatment for HFrEF, even if he no longer has symptoms<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
-
-### The stiff ventricle of old age
-
-Healthy aging hardly changes the ejection fraction and cardiac output at rest. The response to stress falls: high catecholamine levels desensitize the beta-adrenergic receptors, so heart rate and contractility rise less.
-
-**Four changes that lower the reserve of the old heart**
-
-- The heart answers less to catecholamines.
-- The large arteries stiffen, so the ventricle pumps against a higher load and systolic pressure rises.
-- The left ventricle relaxes and fills more slowly.
-- The mitochondria make less energy under stress.
-
-Normal aging delays early Doppler mitral inflow (E-wave) and causes left atrial (LA) enlargement. A stronger atrial contraction (A-wave) compensates and supplies **up to 30% to 40%** of LV end-diastolic volume.
-
-So new atrial fibrillation can set off heart failure, because the atrial kick is lost. A rapid rate also shortens the filling time.
-
-![Figure 76-5: Doppler echocardiographic mitral valve inflow patterns showing normal, impaired, and restrictive filling (p. 1169)](hazzard8e_ch76_figure76-5.webp)
-
-A is the normal pattern in the young, B the pattern of old age, and C the restrictive pattern, with very little flow after the early filling.
-
-In the restrictive pattern the E-wave is tall and narrow and the A-wave is below 50% of it. This almost always means advanced cardiac disease, not age alone.
+Heart failure (HF) is a clinical syndrome. A low ejection fraction without symptoms or signs is not yet heart failure but asymptomatic left ventricular (LV) systolic dysfunction.
 
 ### BNP and NT-proBNP
 
@@ -149,8 +303,9 @@ If echocardiography cannot show the heart even with contrast, radionuclide angio
 | Suspected ischemia or myocarditis | Troponin |
 | Possible sleep-disordered breathing | Sleep-apnea testing |
 | A suspected disease that would change treatment | Myocardial biopsy, never as a routine test |
-| A suspected rheumatologic disease, HIV or pheochromocytoma | The test for that disease |
 | Acute heart failure with symptoms that persist | Invasive hemodynamic monitoring, in selected patients |
+
+Test also for rheumatologic disease, HIV or pheochromocytoma when you suspect them.
 
 Angiography and the stress test are for patients who could undergo revascularization.
 
@@ -159,133 +314,28 @@ Weigh each test against the patient's other diseases, disability and goals. In a
 <p class="section-sources">Sources: <a href="?chapter=76#p1165">Hazzard pp. 1165–1170</a>, <a href="?chapter=76#p1173">1173–1175</a> (<a href="?chapter=76#book-table-76-5">Tables 76-5</a>, <a href="?chapter=76#book-table-76-6">76-6</a>, <a href="?chapter=76#book-table-76-7">76-7</a>); Harrison 22e, pp. 1864–1865, 1982, 2037; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Taylor et al., ESC Heart Failure 2025 (age-adjusted NT-proBNP thresholds); <a href="?chapter=76#p1181">Hazzard p. 1181</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-551b3101ea16a79edb40dc20,mcq-1464838102c98ff3a34184c7,mcq-b2813530d13478a3f7078dae">Asked 3x · 2024, 2023, 2020</a></p>
 
-## What set it off
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
 
-Once heart failure is diagnosed, ask what caused it and what set it off. When known heart failure gets worse, look for the trigger. **Medication or dietary nonadherence** is the most common one, and it may contribute to up to two-thirds of exacerbations.
+## Acute heart failure: the first treatment
 
-Cognitive impairment, depression, poor mobility or little social support can make a complex treatment plan hard to follow, so involve the family.
-
-Other triggers:
-
-- **Myocardial ischemia or infarction, and new or recurrent atrial fibrillation (AF) or flutter**, the most common cardiac triggers
-- Ventricular tachycardia, marked sinus bradycardia or advanced atrioventricular block
-- Acute infection, especially pneumonia or sepsis
-- Pulmonary embolism or a COPD flare
-- Uncontrolled hypertension
-- Anemia, thyroid disease, thiamine deficiency or worsening kidney function
-- Alcohol
-- Fluids given in hospital
-
-### Breathless after intravenous fluids
-
-A stiff ventricle is often **volume sensitive**. Even a small volume, from a salty meal or an intravenous infusion, can raise its pressure abruptly and cause breathlessness.
-
-When the patient becomes breathless after fluids for an infection or after surgery, suspect pulmonary congestion. The chest X-ray may show enlarged hila with blurred margins.
-
-A nearly normal X-ray fits pulmonary embolism better. Acute respiratory distress syndrome (ARDS) is diagnosed only when heart failure or fluid is not the main cause.
-
-**Exam:** after fluids for an infection, the answer was congestion and furosemide, not broader antibiotics for pneumonia.
-
-For congestion:
+For congestion, for example after intravenous fluids for an infection:
 
 1. Stop the extra fluids.
 2. Give an **intravenous loop diuretic**. If he takes no diuretic, intravenous furosemide 40 mg usually works. If he takes a loop diuretic, consider an intravenous dose of twice his usual oral dose<span class="study-source-link"> (ESC, 2026)</span>.
 3. Give oxygen if the saturation is **below 90%**<span class="study-source-link"> (ESC, 2026)</span>.
 4. Go on treating the infection.
 
+**Weak response to an intravenous dose** of the loop diuretic (urine sodium below 70 mmol/L at 2 hours, and urine below 100 mL/h in the first 6 hours): the dose can be doubled, or another diuretic added<span class="study-source-link"> (ESC, 2026)</span>.
+
 In pulmonary edema with high blood pressure and little or no extra fluid, intravenous nitroglycerin can reduce the congestion. Monitor the pressure closely<span class="study-source-link"> (ESC, 2026)</span>.
-
-### Drugs that worsen heart failure
-
-About **30% to 50%** of older adults with heart failure take at least one drug that can cause or worsen it. Ask also about over-the-counter drugs.
-
-**The drug and what to do**
-
-| The drug | What it does | What you do |
-|---|---|---|
-| **NSAIDs**, such as ibuprofen and naproxen, and **COX-2 inhibitors** | Retain sodium and water, and weaken ACE inhibitors | Avoid both kinds<span class="study-source-link"> (ESC, 2026)</span>. |
-| **Diltiazem and verapamil** | Weaken contraction | Avoid in reduced ejection fraction. |
-| **Pioglitazone and rosiglitazone** | Retain fluid | Avoid when the ejection fraction is below 50%<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
-| **Corticosteroids, estrogens and minoxidil** | Retain fluid | Check whether he still needs them. |
-| **Clonidine** | May disturb the circulation | Check whether he still needs it. |
-| **Too much beta blocker**, including eye drops such as timolol | Weakens contraction and slows the heart | Do not give it when the resting pulse is below 50. |
-| **Class Ia and Ic antiarrhythmics**: quinidine, procainamide, disopyramide, flecainide, propafenone | Depress the heart muscle | Avoid class Ic in reduced ejection fraction: it may raise mortality<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
-
-A proton-pump inhibitor lowers the gastrointestinal bleeding risk of an NSAID. NSAIDs often worsen heart failure and hypertension. COX-2 inhibitors carry a cardiovascular risk too. Below a creatinine clearance of 30 mL/min, avoid NSAIDs in any patient.
-
-<p class="section-sources">Sources: <a href="?chapter=76#p1170">Hazzard p. 1170</a>, <a href="?chapter=76#p1172">pp. 1172–1174</a> (<a href="?chapter=76#book-table-76-4">Table 76-4</a>), <a href="?chapter=76#p1177">p. 1177</a>, <a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1183">p. 1183</a>, <a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=52#p787">Ch. 52 pp. 787–788</a>, <a href="?chapter=68#p1062">Ch. 68 p. 1062</a>, <a href="?chapter=69#p1074">Ch. 69 p. 1074</a>; Harrison 22e, pp. 1990, 2160, 2300; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; Ham's 8e, p. 512</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-38f357fdf35289d175b07a3e,mcq-0081f896ab2a7645732697e6,mcq-6109da3d3d42107aafeb13c6">Asked 3x · 2024, 2023</a></p>
-
-## Causes that change the treatment
-
-Hypertension and coronary heart disease cause **more than 70%** of cases. In older adults the most common cause is ischemic cardiomyopathy after one or more infarctions.
-
-- **Calcific aortic stenosis** is the valve disease that most often needs an intervention.
-- **Prosthetic valve dysfunction** is possible after any valve repair or replacement.
-- **Mitral regurgitation** comes from a prolapsing valve, a calcified annulus, vegetations, an ischemic papillary muscle or a dilated ventricle.
-- **Infective endocarditis** can be cured with drugs. Suspect it with persistent fever and a prosthetic or diseased valve. Consider it with fever, recent dental work or another procedure, and a new or worse murmur. Absence of fever or a murmur does not exclude it.
-- **Hypertensive hypertrophic cardiomyopathy** affects mostly older women, often with a calcified mitral annulus. Diastolic dysfunction is often severe, and the outflow tract may be obstructed.
-- **Myocarditis** can follow immune checkpoint inhibitors.
-- **Nonischemic dilated cardiomyopathy** is mostly idiopathic or genetic, or comes from chronic alcohol abuse or cancer drugs (anthracyclines, trastuzumab).
-- **Pericardial disease:** an effusion occasionally looks like heart failure. Constrictive pericarditis, for example after tuberculosis or radiation, is a rare cause.
-- **Takotsubo cardiomyopathy** is acute heart failure, usually after physical or psychological stress and mostly in women.
-
-In takotsubo cardiomyopathy no treatment is proven, but nitrates are reasonable for pulmonary edema, and magnesium for arrhythmias related to a prolonged QT interval<span class="study-source-link"> (Harrison 22e, p. 2019)</span>.
-
-### High-output heart failure
-
-<span data-exam-ids="mcq-3b316d09c1a5d91bc326475c" data-reader-metadata="exam"></span>High-output failure is **high flow through low-resistance vessels** and is often missed. Its causes include:
-
-- Chronic anemia
-- Hyperthyroidism
-- **Thiamine (vitamin B1) deficiency**
-- Arteriovenous (AV) shunting (such as a dialysis fistula)
-- Morbid obesity
-
-Hypothyroidism can precipitate an episode, but it is hyperthyroidism that causes high output. Amyloidosis makes the heart stiff. Cachexia is a late result of long-standing, severe failure.
-
-### Thiamine and diuretics
-
-Malnutrition and diuretics are the main risk factors for thiamine loss. The deficiency first causes high-output failure (wet beriberi), which can later progress to low output.
-
-In reduced ejection fraction, small exploratory studies **suggested a benefit** of thiamine, with better cardiac function. Routine supplements have no proven benefit. Give thiamine only to correct a deficiency<span class="study-source-link"> (Harrison 22e, p. 1997 and AHA/ACC/HFSA, 2022)</span>.
-
-**Exam:** thiamine can help a patient with heart failure who takes a diuretic.
-
-### Transthyretin cardiac amyloidosis
-
-Transthyretin (TTR) amyloidosis is an increasingly recognized cause of heart failure with preserved ejection fraction (HFpEF). The wild-type form is diagnosed after age 60, **mainly in men**. The inherited variant also typically shows only after age 60.
-
-Suspect TTR amyloidosis when patients have these red flags:
-
-- **Carpal tunnel syndrome** (often bilateral)
-- Lumbar spinal stenosis
-- Biceps tendon rupture
-- AF, above all when it resists treatment
-- Low QRS voltage despite thick left ventricular walls
-- NT-proBNP higher than the degree of heart failure would suggest
-
-Test for a monoclonal protein (serum free light chains, and immunofixation of serum and urine) and order a technetium-99m scan.
-
-- **No monoclonal protein, and strong tracer uptake in the heart:** if the echocardiogram or cardiac MRI fits, this is TTR amyloidosis and no biopsy is needed. Sequence the TTR gene to distinguish hereditary from wild-type disease<span class="study-source-link"> (Harrison 22e, p. 2023 and AHA/ACC/HFSA, 2022)</span>.
-- **With a monoclonal protein, a positive scan alone cannot identify the amyloid type**, because light chain disease can take up the tracer too. Obtain tissue and type the deposits. Abdominal fat is a possible biopsy site when light chain disease is suspected. If it is negative, a heart biopsy is reasonable<span class="study-source-link"> (Harrison 22e, p. 2023)</span>.
-
-**Tafamidis** stabilizes transthyretin. Compared with placebo it lowered all-cause mortality (29.5% versus 42.9%) and cardiovascular hospitalizations (by 32%). In NYHA class III these hospitalizations were more frequent than on placebo, so **diagnose and treat early**.
-
-Tafamidis meglumine 80 mg daily (four 20-mg capsules) and free acid 61 mg daily (one capsule) are bioequivalent. The two are not milligram-substitutable.
-
-In NYHA class I to III, acoramidis (also a stabilizer) and vutrisiran (a silencer) are recommended equally with tafamidis<span class="study-source-link"> (ESC, 2026)</span>. With AF, anticoagulate whatever the stroke risk score, and generally avoid digoxin<span class="study-source-link"> (ESC, 2026)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=76#p1171">Hazzard pp. 1171–1172</a> (<a href="?chapter=76#book-table-76-3">Table 76-3</a>), <a href="?chapter=76#p1188">p. 1188</a>; Harrison 22e, pp. 1982, 1997, 2018–2019, 2021–2023, 2607; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-3b316d09c1a5d91bc326475c,mcq-e21515dd83a262fc0568e173,mcq-ad8f9b04acffdb6278c04c33">Asked 3x · 2024, 2022</a></p>
 
 ## Reduced ejection fraction: the drugs that save lives
 
-Every patient with a reduced ejection fraction gets four kinds of drug together, unless one is contraindicated or not tolerated<span class="study-source-link"> (ESC, 2026)</span>:
+**Now:** Every patient with a reduced ejection fraction gets four kinds of drug together, unless one is contraindicated or not tolerated<span class="study-source-link"> (ESC, 2026)</span>:
 
 - a beta blocker with proven benefit
 - sacubitril/valsartan, or else an ACE inhibitor or an angiotensin receptor blocker (ARB)
-- a mineralocorticoid receptor antagonist (MRA), which is spironolactone or eplerenone
+- a mineralocorticoid receptor antagonist (MRA), which is spironolactone or eplerenone (the book: NYHA class II to IV HF with an ejection fraction of 35% or less; after a myocardial infarction with HF, 40% or less)
 - a sodium-glucose cotransporter-2 (SGLT2) inhibitor
 
 In an older patient, weigh each drug against frailty, cognitive impairment, life expectancy and his own priorities.
@@ -301,7 +351,7 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 | **Dapagliflozin, empagliflozin** | Lower the risk of death and of HF admission | They work about as well above age 75, and without diabetes too. |
 | **Diuretics** | Relieve congestion and edema | No data show that they lower deaths. |
 | **Digoxin** | Fewer HF admissions | No effect on deaths. |
-| **Diltiazem, verapamil** | Linked to worse outcomes | Contraindicated in reduced ejection fraction. |
+| **Diltiazem, verapamil** | Linked to worse outcomes | Contraindicated in reduced ejection fraction. The book makes one exception, fast atrial fibrillation when other drugs fail; now not at an ejection fraction below 40%<span class="study-source-link"> (ACC/AHA, 2023)</span>. |
 
 **Start low and raise to the target dose, as tolerated**
 
@@ -312,8 +362,8 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 | Bisoprolol | 1.25 to 2.5 mg daily | 10 mg daily |
 | Enalapril | 2.5 to 5 mg twice daily | 10 to 20 mg twice daily |
 | Captopril | 6.25 to 12.5 mg three times daily | 50 mg three times daily |
-| Lisinopril | A low dose | 20 to 40 mg daily |
-| Ramipril | A low dose | 10 mg daily |
+| Lisinopril | A low dose: 2.5 to 5 mg daily<span class="study-source-link"> (Harrison 22e, p. 1995)</span> | 20 to 40 mg daily |
+| Ramipril | A low dose: 1.25 to 2.5 mg daily<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span> | 10 mg daily |
 | Valsartan | 20 to 40 mg twice daily | 160 mg twice daily |
 | Candesartan | 4 to 8 mg daily | 32 mg daily |
 | Losartan | 25 to 50 mg daily | Up to 150 mg daily |
@@ -369,7 +419,7 @@ Compared with enalapril, it cut cardiovascular death or HF admission by 20% and 
 
 Versus enalapril, sacubitril/valsartan causes **less creatinine elevation**, hyperkalemia, and cough. However, it carries higher rates of hypotension and nonserious angioedema.
 
-Always require at least a **36-hour** washout after stopping an ACE inhibitor. Start at 24/26 mg twice daily and raise it over time, unless he comes from a high dose of an ACE inhibitor or ARB. Be careful when his blood pressure is low.
+Always require at least a **36-hour** washout after stopping an ACE inhibitor. Start at 24/26 mg twice daily and raise it over time, unless he comes from a high dose of an ACE inhibitor or ARB (that start stands in the dose table above). Be careful when his blood pressure is low.
 
 A patient who has **ever had angioedema** gets neither sacubitril/valsartan nor an ACE inhibitor. An ARB may be used, with caution<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
@@ -403,64 +453,10 @@ Do not start it at an eGFR below 20 mL/min/1.73 m²<span class="study-source-lin
 
 An early, reversible dip in eGFR is generally no reason to stop<span class="study-source-link"> (KDIGO, 2024)</span>. Lower the diuretic if that is needed to prevent volume depletion<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>.
 
-### Vaccines
+<p class="section-sources">Sources: <a href="?chapter=76#p1172">Hazzard p. 1172</a>, <a href="?chapter=76#p1176">pp. 1176–1183</a>; Harrison 22e, pp. 358, 1994–1995; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guidelines, 2021 and 2026; KDIGO CKD guideline, 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-cb7d90148e8999fdf9097145,mcq-df621afa3901e0520fadaaf0,mcq-76f3b29a2645cc4b4f17fd4d,mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066">Asked 5x · 2026, 2025, 2023, 2022</a></p>
 
-**Influenza vaccination is associated with lower mortality** in patients with HF.
-
-**Exam:** The accepted answer says that influenza vaccination is **proven** to lower mortality in reduced ejection fraction.
-
-Pneumococcal vaccination is recommended too. Vaccines are safe and effective in older adults with HF, who are particularly vulnerable to pneumonia, influenza and SARS-CoV-2.
-
-In one randomized trial, yearly influenza vaccination lowered pneumonia and all-cause hospitalizations. Deaths were lower only in the weeks of peak influenza<span class="study-source-link"> (IVVE; Loeb et al., 2022, not from Hazzard)</span>.
-
-### Salt, fluid and food
-
-The patient should avoid more than **2 to 3 g of sodium** and more than **2 L of fluid** a day. The fluid limit matters most when serum sodium is below 130 mEq/L.
-
-The sodium limit rests mainly on expert consensus, and a stricter one can do harm. Aggressive sodium restriction can cause hypovolemia, orthostasis and poorer renal perfusion, and it goes with poor calorie intake. A target below 1,500 mg/day did not reduce deaths or cardiovascular admissions<span class="study-source-link"> (Ezekowitz, Lancet, 2022)</span>.
-
-In postmenopausal women with heart failure the DASH diet and, a little less, the Mediterranean diet went with lower long-term mortality. DASH is rich in potassium, so take care in chronic kidney disease.
-
-A malnourished patient gains from intensive individual dietary counseling after discharge. In one trial, after 6 months of it, 27% had died or been hospitalized for HF at 1 year, against 61% in the comparison group.
-
-### Follow-up after discharge
-
-In one study, 47% of patients aged 70 or older were back in hospital within 90 days.
-
-Disease management programs lower readmissions and deaths. Ideally, one designated provider coordinates education, daily weights, medication simplification, and social support.
-
-- **Medicines:** stop what he does not need and fit the rest into few daily doses.
-- **Daily weight:** write down the change at which he calls. A sudden gain of more than **2 kg in 3 days** is one<span class="study-source-link"> (ESC, 2021)</span>.
-- **Family:** involve them, above all when his memory is poor. Only selected patients adjust the diuretic themselves by weight.
-- **Contact:** phone calls, clinic visits, home visits as needed, and a number that answers 24 hours a day.
-- **Palliative care:** consult when symptoms are advanced or admissions are frequent.
-
-### Exercise
-
-Regular exercise is recommended for most patients. It may significantly improve functional capacity and quality of life, in reduced and in preserved ejection fraction. Too much rest worsens function through deconditioning.
-
-**Exam:** in 2023 the credited answer said that exercise improves quality of life and lowers mortality. **Now:** a review found no evidence of fewer deaths, but probably fewer hospital admissions<span class="study-source-link"> (Cochrane, 2024)</span>.
-
-- **What:** stretching, elastic bands or light weights, and walking, cycling or swimming.
-- **How often:** daily if possible, at least 3 times a week.
-- **How long:** many start with as little as 2 to 5 minutes of slow walking. Add 1 to 2 minutes a session each week.
-- **How hard:** begin very light, then light. After several weeks, once he walks 20 to 30 minutes comfortably, he may raise the effort to moderate, not beyond.
-
-Judge the effort by how it feels, above all on a beta blocker, which slows the pulse. If he is unduly tired afterwards, it was too much. Without such a drug the highest pulse he can reach is about 208 minus 0.7 times his age.
-
-**Exercise waits when the patient has:**
-
-- a myocardial infarction or unstable angina in the last 2 weeks
-- severe decompensated HF (NYHA class IV)
-- a life-threatening arrhythmia that is not adequately treated
-- severe aortic stenosis or hypertrophic cardiomyopathy
-- an acute serious illness, such as pneumonia
-- any other condition that makes exercise unsafe
-
-<p class="section-sources">Sources: <a href="?chapter=76#p1172">Hazzard p. 1172</a>, <a href="?chapter=76#p1176">pp. 1176–1183</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>); Harrison 22e, pp. 358, 1994–1995; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guidelines, 2021 and 2026; KDIGO CKD guideline, 2024; Loeb et al., Lancet Glob Health 2022 (influenza vaccine trial)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-cb7d90148e8999fdf9097145,mcq-d034cd9715f2f2dd845cca98,mcq-df621afa3901e0520fadaaf0,mcq-76f3b29a2645cc4b4f17fd4d">Asked 4x · 2023, 2022</a></p>
-
-## Choosing and checking a drug
+## Diuretics, digoxin and other drugs, and their checks
 
 **Which drug explains the change**
 
@@ -498,7 +494,6 @@ Added to standard treatment, it lowered mortality in Black patients with NYHA cl
 
 - **Still congested, not dizzy, creatinine a little higher:** consider raising the loop diuretic, and tell him that creatinine may rise. Fluid had diluted the creatinine, so this may not be kidney injury.
 - **Dizzy or lightheaded:** this can be a sign of overdiuresis, so consider a lower dose.
-- **Weak response to an intravenous dose** (urine sodium below 70 mmol/L at 2 hours, and urine below 100 mL/h in the first 6 hours): the dose can be doubled, or another diuretic added<span class="study-source-link"> (ESC, 2026)</span>.
 
 Diuretics lower potassium and sodium and cause metabolic alkalosis. Check electrolytes at every dose change.
 
@@ -551,7 +546,7 @@ For iron deficiency in symptomatic reduced ejection fraction, give **intravenous
 - **Red cells** are considered below a hemoglobin of 7 g/dL in a stable hospital patient. With cardiovascular disease, the threshold may be 8 g/dL<span class="study-source-link"> (AABB, 2023)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1179">Hazzard pp. 1179–1184</a>, <a href="?chapter=99#p1578">Ch. 99 p. 1578</a>; Harrison 22e, pp. 1926, 1991, 1994, 1996, 1998; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guidelines, 2021 and 2026; McMurray et al., 2014 (PARADIGM-HF, sacubitril/valsartan trial); digoxin toxicity consensus, 2023; AABB red cell transfusion guideline, 2023</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-6e91c4e856e00e206896813b,mcq-81577a261d274597c2f04b65">Asked 6x · 2026, 2025, 2024, 2022, 2021</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-6e91c4e856e00e206896813b,mcq-81577a261d274597c2f04b65">Asked 4x · 2024, 2022, 2021</a></p>
 
 ## Preserved ejection fraction
 
@@ -592,11 +587,11 @@ Check the pulse during activity, not only at rest.
 
 | The drug | What the trials showed | When you give it |
 |---|---|---|
-| **SGLT2 inhibitor** | **Exam:** The accepted answer credits empagliflozin with fewer admissions and lower mortality.<br>**Now:** It lowers cardiovascular death or heart failure admission combined, mainly through fewer admissions, with or without diabetes. | It is the only class with a clear major benefit in Hazzard. |
+| **SGLT2 inhibitor** | **Exam:** The accepted answer credits empagliflozin with fewer admissions and lower mortality.<br>**Now:** It lowers cardiovascular death or heart failure admission combined, mainly through fewer admissions, with or without diabetes.<br>It is the only class with a clear major benefit in Hazzard. | **Now:** For symptomatic HFpEF, if eligible. Check the renal limits for each drug<span class="study-source-link"> (ESC, 2026)</span>. |
 | **Digoxin** | **Exam:** It lowers admissions but not mortality.<br>**Now:** The fall in heart failure admissions was only a trend, and admissions for unstable angina tended to rise. | Only as an add-on to control the heart rate in atrial fibrillation. |
 | **Beta blocker** | There was no benefit at an ejection fraction of 50% or more. | Give or continue it for another reason: angina, prior myocardial infarction or atrial fibrillation. Weigh bradycardia and conduction disease. |
 | **ARB** | Candesartan left mortality unchanged. Hazzard's text counts fewer heart failure admissions, but its table shows no significant fall. | It is reasonable for preventing heart failure admissions. |
-| **MRA (spironolactone)** | Admissions for heart failure fell by 17%.<br>Total mortality and admissions for any cause did not change.<br>A later analysis of the patients from the Americas alone found fewer cardiovascular deaths. | It may help. |
+| **MRA (spironolactone)** | Admissions for heart failure fell by 17%.<br>Total mortality and admissions for any cause did not change.<br>A later analysis of the patients from the Americas alone found fewer cardiovascular deaths. | **Exam:** It may help.<br>**Now:** For symptomatic HFpEF, if eligible. Check kidney function and potassium before choosing spironolactone or finerenone<span class="study-source-link"> (ESC, 2026)</span>. |
 | **ACE inhibitor** | Perindopril lowered heart failure admissions and improved functional class and exercise tolerance in the first year.<br>Mortality did not fall significantly. | It may be reasonable, especially with hypertension or diabetes. |
 | **Sacubitril/valsartan** | Heart failure admissions and cardiovascular deaths together did not fall significantly. | It may help women and patients with an ejection fraction of 40% to 50%. |
 | **Long-acting nitrate** | Isosorbide mononitrate did not improve quality of life or exercise capacity, and might reduce activity. | Not routinely. With a diuretic, it may relieve congestion, particularly orthopnea. |
@@ -606,7 +601,7 @@ Calcium channel blockers have no large trials in HFpEF. They may help in atrial 
 <p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">pp. 1184–1188</a> (<a href="?chapter=76#book-table-76-11">Table 76-11</a>); AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=articles#law-card-ima-article-beers-2023">American Geriatrics Society Beers Criteria, 2023</a>; Ahmed et al., Circulation 2006 (digoxin in diastolic heart failure)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-edd8a3bd4e1d30138e1e61de,mcq-84d3d5742962924755e8f0b3">Asked 2x · 2024, 2022</a></p>
 
-## When drugs are not enough: CRT, clip, LVAD
+## Devices and transplant, when drugs are not enough
 
 **Next step in reduced ejection fraction (HFrEF) on full drug treatment**
 
@@ -635,7 +630,7 @@ For primary prevention, the ejection fraction must still be 35% or less after at
 - A meta-analysis suggests that the benefit declines with age, most likely because older patients die of other causes.
 - From age 80, major complications of implantation are twice as likely as in younger patients.
 
-Before implantation, and again at routine visits, agree on when he would want the shocks turned off at the end of life. When the battery runs out, discuss the option of not replacing the generator.
+Before implantation, and again at routine visits, agree on when he would want the shocks turned off at the end of life, to spare him pain. When the battery runs out, discuss the option of not replacing the generator.
 
 Before each generator change, weigh again whether he still needs the defibrillator<span class="study-source-link"> (ESC, 2026)</span>. If CRT eased his dyspnea and he now wants comfort care, CRT-P is an option: it paces without the defibrillator and its painful shocks.
 
@@ -647,7 +642,7 @@ Secondary mitral regurgitation often depends on the load, and may no longer be s
 
 If it is still at least moderate-to-severe and he has symptoms, a multidisciplinary heart team that includes a geriatrician decides on the clip.
 
-### Is it really refractory?
+### Refractory heart failure: what to check, and options
 
 Refractory (advanced) heart failure does not respond to aggressive treatment, and has no cause left to correct, for example by valve replacement or revascularization. Before you call it refractory, check:
 
@@ -676,7 +671,80 @@ A palliative care consultation on the goals of care is part of the evaluation fo
 <p class="section-sources">Sources: <a href="?chapter=76#p1182">Hazzard p. 1182</a>, <a href="?chapter=76#p1184">p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1190</a>, <a href="?chapter=77#p1199">Ch. 77 p. 1199</a>; Harrison 22e, pp. 1999, 2054; AHA/ACC/HFSA heart failure guideline, 2022; ESC heart failure guideline, 2026; <a href="?chapter=76#p1171">Hazzard p. 1171</a>; <a href="?chapter=75#p1158">Ch. 75 p. 1158</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-78efef2ee60d19f031350bbc,mcq-61c1dacfc6182349c975f40d,mcq-eb45fa8e6fd33a1b05b2b1d4">Asked 3x · 2025, 2024, 2020</a></p>
 
-## Prognosis and talking about it
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Preventing heart failure
+
+Treating hypertension lowers the incidence of HF by **50% or more**. In patients aged 80 or older, it was associated with 64% less new HF.
+
+A systolic target below 120 mm Hg, rather than below 140 mm Hg, lowered acute decompensated HF by 36% in SPRINT, which excluded diabetes and previous stroke. When follow-up after the trial was added, the rates no longer differed<span class="study-source-link"> (SPRINT final report, 2021)</span>.
+
+Natriuretic peptide screening with targeted prevention can also reduce HF. So can treating hyperlipidemia. Smoking cessation and regular exercise likely help too.
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
+
+## Vaccines, salt, exercise and follow-up after discharge
+
+### Vaccines
+
+**Influenza vaccination is associated with lower mortality** in patients with HF.
+
+**Exam:** The accepted answer says that influenza vaccination is **proven** to lower mortality in reduced ejection fraction.
+
+Pneumococcal vaccination is recommended too. Vaccines are safe and effective in older adults with HF, who are particularly vulnerable to pneumonia, influenza and SARS-CoV-2.
+
+In one randomized trial, yearly influenza vaccination lowered pneumonia and all-cause hospitalizations. Deaths were lower only in the weeks of peak influenza<span class="study-source-link"> (IVVE; Loeb et al., 2022, not from Hazzard)</span>.
+
+### Salt, fluid and food
+
+The patient should avoid more than **2 to 3 g of sodium** and more than **2 L of fluid** a day. The fluid limit matters most when serum sodium is below 130 mEq/L.
+
+The sodium limit rests mainly on expert consensus, and a stricter one can do harm. Aggressive sodium restriction can cause hypovolemia, orthostasis and poorer renal perfusion, and it goes with poor calorie intake. A target below 1,500 mg/day did not reduce deaths or cardiovascular admissions<span class="study-source-link"> (Ezekowitz, Lancet, 2022)</span>.
+
+In postmenopausal women with heart failure the DASH diet and, a little less, the Mediterranean diet went with lower long-term mortality. DASH is rich in potassium, so take care in chronic kidney disease.
+
+A malnourished patient gains from intensive individual dietary counseling after discharge. In one trial, after 6 months of it, 27% had died or been hospitalized for HF at 1 year, against 61% in the comparison group.
+
+### Follow-up after discharge
+
+In one study, 47% of patients aged 70 or older were back in hospital within 90 days.
+
+Disease management programs lower readmissions and deaths. Ideally, one designated provider coordinates education, daily weights, medication simplification, and social support.
+
+- **Medicines:** stop what he does not need and fit the rest into few daily doses.
+- **Daily weight:** write down the change at which he calls, for example a sudden gain of more than **2 kg in 3 days**<span class="study-source-link"> (ESC, 2021)</span>.
+- **Family:** involve them, above all when his memory is poor. Only selected patients adjust the diuretic themselves by weight.
+- **Contact:** phone calls, clinic visits, home visits as needed, and a number that answers 24 hours a day.
+- **Palliative care:** consult when symptoms are advanced or admissions are frequent.
+
+### Exercise
+
+Regular exercise is recommended for most patients. It may significantly improve functional capacity and quality of life, in reduced and in preserved ejection fraction. Too much rest worsens function through deconditioning.
+
+**Exam:** in 2023 the credited answer said that exercise improves quality of life and lowers mortality. **Now:** a review found no evidence of fewer deaths, but probably fewer hospital admissions<span class="study-source-link"> (Cochrane, 2024)</span>.
+
+- **What:** stretching, elastic bands or light weights, and walking, cycling or swimming.
+- **How often:** daily if possible, at least 3 times a week.
+- **How long:** many start with as little as 2 to 5 minutes of slow walking. Add 1 to 2 minutes a session each week.
+- **How hard:** begin very light, then light. After several weeks, once he walks 20 to 30 minutes comfortably, he may raise the effort to moderate, not beyond.
+
+Judge the effort by how it feels, above all on a beta blocker, which slows the pulse. If he is unduly tired afterwards, it was too much. Without such a drug the highest pulse he can reach is about 208 minus 0.7 times his age.
+
+**Exercise waits when the patient has:**
+
+- a myocardial infarction or unstable angina in the last 2 weeks
+- severe decompensated HF (NYHA class IV)
+- a life-threatening arrhythmia that is not adequately treated
+- severe aortic stenosis or hypertrophic cardiomyopathy
+- an acute serious illness, such as pneumonia
+- any other condition that makes exercise unsafe
+
+<p class="section-sources">Sources: <a href="?chapter=76#p1172">Hazzard p. 1172</a>, <a href="?chapter=76#p1176">pp. 1176–1183</a> (<a href="?chapter=76#book-table-76-8">Tables 76-8</a>, <a href="?chapter=76#book-table-76-9">76-9</a>, <a href="?chapter=76#book-table-76-10">76-10</a>); ESC heart failure guideline, 2021; Loeb et al., Lancet Glob Health 2022 (influenza vaccine trial)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d034cd9715f2f2dd845cca98">Asked 1x · 2023</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prognosis"></div>
+
+## Prognosis, advance care planning and the end of life
 
 Survival in established heart failure (HF) is lower than with most cancers. **Five-year survival is below 50%** in older adults. Of patients hospitalized with HF at age 80 or older, fewer than 25% survive more than 5 years.
 
@@ -694,7 +762,7 @@ Prognosis is worse in men than in women, so **female sex is a favorable sign**. 
 
 In chronic HF, 40% to 50% of patients die of progressive HF, 40% of arrhythmias, and 10% to 20% of other causes, such as myocardial infarction or a noncardiac disease. The share of noncardiac deaths rises with age.
 
-**Four domains it may be reasonable to consider when prognosis guides a decision**
+**Look at four domains when prognosis guides a decision**
 
 | Domain | What to look for |
 |---|---|
@@ -707,7 +775,7 @@ In chronic HF, 40% to 50% of patients die of progressive HF, 40% of arrhythmias,
 
 Cardiac arrest can come suddenly even in mild or well-compensated HF. So discuss the intensity of treatment and end-of-life care early, **while the patient can still understand and decide**. Encourage advance directives and a health care proxy, and revisit preferences periodically.
 
-Before an implantable defibrillator (ICD) is placed, and again at clinic visits, agree when the patient would want **its shocks turned off** at the end of life, to spare him pain.
+When to have the shocks of an implantable defibrillator (ICD) turned off: [The defibrillator (ICD) in old age](?chapter=76s&focus=full#the-defibrillator-icd-in-old-age).
 
 Before intensive care or intubation, weigh realistically what he can gain and suffer. When aggressive treatment offers little or no hope of a better quality of life, it is often right to offer palliative care and consult a specialist. Palliative goals apply as early as the diagnosis<span class="study-source-link"> (Ham's 8e, p. 518)</span>.
 
@@ -717,37 +785,7 @@ As the end nears, ask where the patient wants to spend his last days:
 - **In the hospital or an inpatient hospice:** some patients prefer it. Try for a private room with open visiting hours.
 - **In intensive care:** avoid this whenever possible.
 
-### Preventing heart failure
-
-Treating hypertension lowers the incidence of HF by **50% or more**. In patients aged 80 or older, it was associated with 64% less new HF.
-
-A systolic target below 120 mm Hg, rather than below 140 mm Hg, lowered acute decompensated HF by 36% in SPRINT, which excluded diabetes and previous stroke. When follow-up after the trial was added, the rates no longer differed<span class="study-source-link"> (SPRINT final report, 2021)</span>.
-
-Natriuretic peptide screening with targeted prevention can also reduce HF. So can treating hyperlipidemia. Smoking cessation and regular exercise likely help too.
-
-### Isolated right heart failure
-
-Chronic right-sided HF comes most often from the left heart. It is seldom isolated.
-
-The signs are distended neck veins, abdominojugular reflux, a right ventricular heave, hepatomegaly, leg edema and sometimes ascites.
-
-**What causes isolated right heart failure**
-
-| Onset | Think of |
-|---|---|
-| Acute | Right ventricular infarction<br>Massive or submassive pulmonary embolism<br>Severe lung disease, such as pneumonia or ARDS |
-| Chronic | Pulmonary hypertension from chronic lung disease<br>Chronic pulmonary thromboembolic disease<br>Sleep-disordered breathing<br>Primary pulmonary vascular disease<br>Tricuspid or, less often, pulmonic valve disease |
-| Rarely | Atrial septal defect<br>A tumor of the right heart, such as a myxoma<br>Arrhythmogenic right ventricular dysplasia |
-
-Chronic thromboembolic disease can follow a pulmonary embolism, so consider it in a breathless patient who had one. The first embolism may have gone unnoticed<span class="study-source-link"> (Harrison 22e, pp. 2154, 2192)</span>.
-
-Treat the cause first, then relieve congestion with cautious diuretics. Whether beta blockers or renin-angiotensin blockers help here is unknown.
-
-### How common heart failure is
-
-Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes after age 80. HF is the leading cause of hospitalization above age 65. Globally, roughly 56.2 million people live with HF, and lifetime risk has reached 24%. <span class="study-source-link">(Harrison 22e, p. 1976)</span>
-
-<p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1191</a>; Harrison 22e, pp. 1977, 2154, 2192; SPRINT final report, 2021; Ham's 8e, p. 518</p>
+<p class="section-sources">Sources: <a href="?chapter=76#p1184">Hazzard p. 1184</a>, <a href="?chapter=76#p1189">pp. 1189–1191</a>; Harrison 22e, p. 1977; Ham's 8e, p. 518</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-df5594e108f43358e8380f42">Asked 1x · 2021</a></p>
 
 ## Book quirks
@@ -766,32 +804,62 @@ Prevalence doubles each decade after age 40 and **exceeds 10%** in both sexes af
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an angiotensin-converting enzyme (ACE) inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
-| Heart failure (HF) with preserved ejection fraction (HFpEF) | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
-| B-type natriuretic peptide (BNP) | Below 100 pg/mL in a nonobese patient, active HF is much less likely.<br>Above 500 pg/mL, it is very likely if the clinical picture fits.<br>NT-proBNP in acute dyspnea over age 74: heart failure is likely above 1800 pg/mL and unlikely below 300. | <span class="study-source-link"><a href="?chapter=76#p1174">p. 1174</a></span> |
-| Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
-| Biventricular pacing (CRT) | Cardiac resynchronization therapy: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
-| Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
-| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
-| Aldosterone blockers: for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
-| Salt and water | Avoid more than 2 to 3 g of sodium a day.<br>Avoid more than 2 L of fluid a day, above all when serum sodium is below 130 mEq/L. | <span class="study-source-link"><a href="?chapter=76#p1177">p. 1177</a></span> · <span class="exam-chip">2022</span> |
-| Five-year survival | Fewer than 50% of older adults with HF.<br>After an admission at age 80 or older, fewer than 25%. | <span class="study-source-link"><a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2021</span> |
-| Skipped treatment | Nonadherence may contribute to up to two-thirds of exacerbations. | <span class="study-source-link"><a href="?chapter=76#p1172">p. 1172</a></span> · <span class="exam-chip">2023</span> |
+| How common it is | It doubles with each decade after age 40 and passes 10% after 80. | <span class="study-source-link"><a href="?chapter=76#p1166">p. 1166</a></span> |
 | Atrial kick | The atrial contraction gives up to 30% to 40% of the left ventricular end-diastolic volume. | <span class="study-source-link"><a href="?chapter=76#p1169">p. 1169</a></span> · <span class="exam-chip">2024</span> |
+| Restrictive filling on Doppler | The A-wave is less than 50% of the E-wave. This is almost always advanced disease, not aging alone. | <span class="study-source-link"><a href="?chapter=76#p1169">p. 1169</a>, <a href="?chapter=76#p1170">p. 1170</a></span> |
+| Causes and harmful drugs | Hypertension and coronary disease cause more than 70% of cases.<br>30% to 50% of patients take a drug that can cause or worsen HF. | <span class="study-source-link"><a href="?chapter=76#p1170">p. 1170</a>, <a href="?chapter=76#p1173">p. 1173</a></span> |
+| Skipped treatment | Nonadherence may contribute to up to two-thirds of exacerbations. | <span class="study-source-link"><a href="?chapter=76#p1172">p. 1172</a></span> · <span class="exam-chip">2023</span> |
+
+### Types
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Reduced or preserved | Hazzard: below 45% is reduced (HFrEF), 45% or more is preserved.<br>Now, in the European guideline, below 50% is reduced, and 50% or more is preserved. | <span class="study-source-link"><a href="?chapter=76#p1175">p. 1175</a></span> |
+| Transthyretin amyloid, wild type | Diagnosed after age 60.<br>Found in 13% of patients admitted with preserved ejection fraction (HFpEF) and a wall thicker than 12 mm. | <span class="study-source-link"><a href="?chapter=76#p1171">p. 1171</a></span> |
+
+### Signs
+
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| B-type natriuretic peptide (BNP) | Below 100 pg/mL in a nonobese patient, active HF is much less likely.<br>Above 500 pg/mL, it is very likely if the clinical picture fits.<br>NT-proBNP in acute dyspnea over age 74: heart failure is likely above 1800 pg/mL and unlikely below 300. | <span class="study-source-link"><a href="?chapter=76#p1174">p. 1174</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg.<br>Metoprolol succinate 12.5 to 25 mg a day. Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | When a beta blocker must wait | Severe decompensated HF, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
+| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an angiotensin-converting enzyme (ACE) inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
 | ACE inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: 10 to 20 mg twice a day, or 50 mg three times a day.<br>Other targets: quinapril 40 mg twice a day, fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms. Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | Angiotensin receptor blockers | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
-| Reduced or preserved | Hazzard: below 45% is reduced (HFrEF), 45% or more is preserved.<br>Now, in the European guideline, below 50% is reduced, and 50% or more is preserved. | <span class="study-source-link"><a href="?chapter=76#p1175">p. 1175</a></span> |
-| Exercise in stable HF | Start with 2 to 5 minutes of slow walking, at least three times a week. Add 1 to 2 minutes a session each week.<br>After an infarction, wait 2 weeks.<br>Highest pulse without a beta blocker: about 208 minus 0.7 times the age. | <span class="study-source-link"><a href="?chapter=76#p1178">p. 1178</a></span> |
-| Causes and harmful drugs | Hypertension and coronary disease cause more than 70% of cases.<br>30% to 50% of patients take a drug that can cause or worsen HF. | <span class="study-source-link"><a href="?chapter=76#p1170">p. 1170</a>, <a href="?chapter=76#p1173">p. 1173</a></span> |
-| How common it is | It doubles with each decade after age 40 and passes 10% after 80. | <span class="study-source-link"><a href="?chapter=76#p1166">p. 1166</a></span> |
-| Transthyretin amyloid, wild type | Diagnosed after age 60.<br>Found in 13% of patients admitted with HFpEF and a wall thicker than 12 mm. | <span class="study-source-link"><a href="?chapter=76#p1171">p. 1171</a></span> |
-| Restrictive filling on Doppler | The A-wave is less than 50% of the E-wave. This is almost always advanced disease, not aging alone. | <span class="study-source-link"><a href="?chapter=76#p1169">p. 1169</a>, <a href="?chapter=76#p1170">p. 1170</a></span> |
+| Aldosterone blockers: for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
+| Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
+| Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |
+| Heart failure (HF) with preserved ejection fraction (HFpEF) | Empagliflozin lowered cardiovascular death or HF admission (hazard ratio 0.79), mainly the admissions.<br>No drug trial significantly cut all-cause mortality alone, except tafamidis in transthyretin amyloidosis. | <span class="study-source-link"><a href="?chapter=76#p1186">p. 1186</a>, <a href="?chapter=76#p1188">p. 1188</a></span> · <span class="exam-chip">2024, 2022</span> |
+| Biventricular pacing (CRT) | Cardiac resynchronization therapy: reduced ejection fraction (HFrEF) of 35% or less, class II to IV, and a QRS of 150 ms or more.<br>It helps most in left bundle branch block. | <span class="study-source-link"><a href="?chapter=76#p1184">p. 1184</a></span> · <span class="exam-chip">2024</span> |
+| Assist device or transplant: the age limit | A left ventricular assist device (LVAD) helps selected patients even in their 70s and early 80s.<br>Most centers do not transplant above age 70 to 75. | <span class="study-source-link"><a href="?chapter=76#p1189">p. 1189</a>, <a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2025, 2020</span> |
+
+### Follow-up
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Salt and water | Avoid more than 2 to 3 g of sodium a day.<br>Avoid more than 2 L of fluid a day, above all when serum sodium is below 130 mEq/L. | <span class="study-source-link"><a href="?chapter=76#p1177">p. 1177</a></span> · <span class="exam-chip">2022</span> |
 | Team care | In 33 trials it cut HF readmissions by 42% and deaths by 20%. | <span class="study-source-link"><a href="?chapter=76#p1176">p. 1176</a></span> |
+| Exercise in stable HF | Start with 2 to 5 minutes of slow walking, at least three times a week. Add 1 to 2 minutes a session each week.<br>After an infarction, wait 2 weeks.<br>Highest pulse without a beta blocker: about 208 minus 0.7 times the age. | <span class="study-source-link"><a href="?chapter=76#p1178">p. 1178</a></span> |
+
+### Prognosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Five-year survival | Fewer than 50% of older adults with HF.<br>After an admission at age 80 or older, fewer than 25%. | <span class="study-source-link"><a href="?chapter=76#p1190">p. 1190</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=76#p1166">Hazzard pp. 1166–1191</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-538cb2dab0c6ea72540a81e9,mcq-777d91eb7840ca302219d066,mcq-78efef2ee60d19f031350bbc,mcq-65f1b2348078e99a77093d23,mcq-d6f42ab8d1be3a2ddc5790b8,mcq-3b316d09c1a5d91bc326475c,mcq-551b3101ea16a79edb40dc20,mcq-61c1dacfc6182349c975f40d,mcq-edd8a3bd4e1d30138e1e61de,mcq-38f357fdf35289d175b07a3e,mcq-6109da3d3d42107aafeb13c6,mcq-cb7d90148e8999fdf9097145,mcq-1464838102c98ff3a34184c7,mcq-d034cd9715f2f2dd845cca98,mcq-0081f896ab2a7645732697e6,mcq-e21515dd83a262fc0568e173,mcq-df621afa3901e0520fadaaf0,mcq-ad8f9b04acffdb6278c04c33,mcq-84d3d5742962924755e8f0b3,mcq-df5594e108f43358e8380f42,mcq-81577a261d274597c2f04b65,mcq-eb45fa8e6fd33a1b05b2b1d4,mcq-b2813530d13478a3f7078dae">Asked 23x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

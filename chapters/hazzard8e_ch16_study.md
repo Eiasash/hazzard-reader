@@ -6,9 +6,11 @@ Caring for older adults in a nursing home (NH) is not hospital medicine delivere
 
 Moving from goals of care and resident trajectories to interdisciplinary assessment, documentation, preventive care, hospital transitions, ethical dilemmas, and outbreak preparedness, the chapter shows how clinicians tailor clinical intensity and the living environment to what each resident can achieve and values most.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Goals of nursing home care and resident subgroups
 
-Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Traditional disease management rests on **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>):
+Many older adults who previously would have lived in a nursing home (`NH`) now reside in assisted living or at home. Modern NHs therefore deliver both short-term post-acute care and long-term residential care. Beside the traditional goals of medical care stand **eight** person-centered goals (<a href="?chapter=16#book-table-16-1">Table 16-1</a>), grouped here in six rows:
 
 **Core clinical goal domains in nursing home care**
 
@@ -29,7 +31,7 @@ Grouping residents by clinical trajectory focuses care planning on realistic goa
 
 **Long-stay residents** also form three distinct groups. These are primarily cognitively impaired, cognitively and physically impaired, and primarily physically impaired residents.
 
-### Care environment by trajectory
+### Care environment for short-stay and long-stay residents
 
 A facility label such as "rehab" describes the building rather than an individual prognosis. Short-stay and long-stay groups overlap in multimorbidity and medication risk. Residents often move between groups without changing buildings.
 
@@ -46,43 +48,18 @@ yes: Focus on active treatment and rehabilitation toward going home. Put off the
 no: This is long-stay care. If an illness limits the life of the resident, give flexible, homelike comfort care, palliative care or hospice, and leave out routine screening whose benefit would come too late. Otherwise give active primary care in a homelike place, with prevention that fits the resident
 ```
 
-### Israeli long-term care scale and functional classification
-
-In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing. Nationally, 95% of older Israelis needing long-term care receive it at home.
-
-Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents. Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
-
-**Israeli nursing home resident categories and defining criteria**
-
-| Category (Hebrew term) | Core defining criteria | Placement & notes |
-|---|---|---|
-| **Frail** (תשוש) | Partial help needed in basic activities of daily living (`ADLs`), without nursing criteria | Ministry of Welfare framework; not an MoH nursing ward |
-| **Nursing** (סיעודי) | Chronic illness or permanent impairment needing prolonged skilled medical follow-up, plus bedbound/wheelchair status, incontinence, or severe pathologic gait difficulty | Regular nursing ward; pressure ulcers grade 2 or lower stay here |
-| **Cognitively Frail** (תשוש נפש) | Ambulatory resident with severe decline in memory, orientation, and intellect needing full ADL help and 24-hour safety supervision | Dedicated cognitively frail ward |
-| **Complex Nursing** (סיעודי מורכב) | Permanently Nursing or Cognitively Frail, plus one of seven high medical or nursing burden conditions | Complex nursing ward; dialysis or ulcer alone without permanent dependence does not qualify |
-| **Chronic Ventilated** (מונשם כרוני) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
-| **Mentally Disabled** (נכה נפש) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
-
-<p id="care-classification" data-content-block="how-to-read"><strong>How to read the Israeli care classifications for older adults</strong></p>
-
-- **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
-- **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).
-- **What it means:** the category, not the diagnosis, sets placement and funding; a high-burden condition alone (for example dialysis or an ulcer) without permanent dependence does not make complex nursing.
-- **Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
-- **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
-
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–224, 234</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circulars 26/2010, 4/2010</a>; Central Bureau of Statistics 2026 (institution residents); State Comptroller 2026 (care at home); Myers-JDC-Brookdale yearbook 2025 (beds).</p>
 
 ## Clinical aspects of nursing home care
 
-NH assessment and treatment differ from office and hospital care across **ten** clinical and organizational factors (<a href="?chapter=16#book-table-16-2">Table 16-2</a>). Mental and functional status are often as important as medical diagnoses, or more important. Effective care requires an interdisciplinary team spanning core and consultative services:
+NH assessment and treatment differ from office and hospital care across **ten** clinical and organizational factors (the ten are listed in the book's <a href="?chapter=16#book-table-16-2">Table 16-2</a>). Mental and functional status are often as important as medical diagnoses, or more important. Effective care requires an interdisciplinary team spanning core and consultative services:
 
 - Core services: nursing, psychosocial care, rehabilitation, nutrition, and pharmacy.
 - Consultative services: dental, podiatry, audiology, ophthalmology, and spiritual care.
 
 Direct-care workers know each resident's daily mobility, intake, and behavior best. **Certified nursing assistants (`CNAs`)** are especially vital to bedside observation. Including CNAs in designing and carrying out individualized care plans is essential for high-quality care.
 
-### Therapeutic margins and clinical problems
+### Common clinical problems and narrow therapeutic margins
 
 Fragmented information and narrow therapeutic margins constrain clinical decisions. Residents often cannot localize symptoms, and hospital transfer summaries are frequently incomplete. Staff with limited assessment training often report acute changes by telephone. Many residents also lack decision-making capacity without prior directives or an appointed surrogate.
 
@@ -106,6 +83,8 @@ A single fall shows why a diagnosis list cannot replace bedside interdisciplinar
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 223–227</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Daily care"></div>
+
 ## Process of care and interdisciplinary assessment
 
 Many physicians visit NHs intermittently, often once or twice monthly across multiple facilities. Many sites also lack rapid laboratory, radiology, or pharmacy services. Safe care therefore depends on structured schedules, timely onsite evaluation, and early goal setting.
@@ -119,7 +98,7 @@ On admission, the team helps the resident or surrogate define the overall care g
 | **Medical** | Within 72 hours to 1 week; monthly for 90 days, then every 1–2 months; major annual exam | Verify diagnoses, reconcile drugs, record baseline status and skin, trim unnecessary orders, screen remediable decline |
 | **Nursing** | Admission, daily checks, weekly summary, major status changes | Record baseline function; monitor first days closely for relocation distress and sensory deficits |
 | **Psychosocial** | Within 1 to 2 weeks and as needed | Screen mental health, address family concerns, clarify preferences and discharge potential |
-| **Physical (`PT`) & occupational therapy (`OT`)** | On admission, then daily or weekly per plan | Evaluate basic ADLs, set time-framed goals, target small gains, maintenance, or home modifications |
+| **Physical (`PT`) & occupational therapy (`OT`)** | On admission, then daily or weekly per plan | Evaluate basic activities of daily living (ADLs), set time-framed goals, target small gains, maintenance, or home modifications |
 | **Nutritional** | Within days, then periodically | Assess intake, preferences, swallowing, dentition, and weight loss; avoid overly restrictive diets |
 | **Pharmacy** | Within days, then periodically | Reconcile medications, review high-risk drugs, interactions, stop dates, and monitoring |
 | **Capacity & preferences** | Within days; reassess capacity with status changes | Identify decision-specific capacity, treat reversible barriers, encourage surrogate appointment |
@@ -130,9 +109,15 @@ On admission, the team helps the resident or surrogate define the overall care g
 Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
 ```
 
-### Acute changes, daily care, and review schedule
+### Meetings and review schedule
+
+The interdisciplinary team meets with the resident and family **within 1 to 2 weeks** of admission. This group includes nursing, social services, dietary, activities, and rehabilitation staff. They reconvene quarterly (every 3 months) to update an actionable care plan. Standardized tools flag problems, yet acute deterioration always requires immediate evaluation rather than waiting.
+
+### Acute changes: examine on site
 
 Acute changes demand **onsite evaluation by a physician, nurse practitioner (`NP`), or physician assistant (`PA`)**. Onsite assessment yields better diagnoses, more accurate treatment, and fewer emergency department (`ED`) visits than telephone management. Infection, dehydration, and adverse drug effects top the differential. Clinicians must promptly check vital signs, oral intake, and mental status.
+
+### Capacity and daily care
 
 Daily care plans must balance medical targets with comfort and autonomy. Restrictive diets may not be medically necessary and can be unappetizing, and weight loss should be reported to nursing and medical staff. Direct meal observation helps distinguish dysphagia or poor dentition from unappealing menus.
 
@@ -142,8 +127,6 @@ Residents with varying degrees of dementia may still be capable of participating
 - Fear
 - Metabolic shifts
 - Medications
-
-The interdisciplinary team meets with the resident and family **within 1 to 2 weeks** of admission. This group includes nursing, social services, dietary, activities, and rehabilitation staff. They reconvene quarterly (every 3 months) to update an actionable care plan. Standardized tools flag problems, yet acute deterioration always requires immediate evaluation rather than waiting.
 
 <p class="section-sources">Sources: <a href="?chapter=16#p223">Hazzard pp. 223–227</a>.</p>
 
@@ -168,7 +151,20 @@ Strong leadership from a trained **medical director** sets clinical standards an
 | **Subjective, objective, assessment, plan (`SOAP`) notes** (<a href="?chapter=16#book-table-16-5">Table 16-5</a>) | Replaces scanty entries like "stable"; records symptoms, weights, vitals, exam, team reports, presumptive diagnoses, psychotropic response, deprescribing, nursing orders, and discharge plans |
 | **Permanent advance care planning log** | Files all capacity and preference discussions legibly in a dedicated EHR or chart section without removal |
 
-### Screening, health maintenance, and infection prevention
+### Collaborative practice and quality improvement
+
+Partnering with **NPs and PAs** appears cost-effective, and physician–NP teams have been shown to improve care and family satisfaction and reduce hospitalizations. They deliver preventive care and communicate with families when physicians are offsite. They also evaluate acute changes using structured care paths.
+
+Recurring adverse events stem from flawed processes rather than individual carelessness. **Quality assessment and assurance (`QAA`)** committees and Quality Assurance and Performance Improvement (`QAPI`) programs address these gaps. Both apply continuous quality improvement (`CQI`) and rapid-cycle performance improvement projects (`PIPs`).
+
+Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They also identify work processes that can be modified to continuously improve those outcomes. Administrators, directors of nursing, and medical directors create incentives for ongoing quality activities to maintain these programs.
+
+<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Harrison 22e, p. 1403 (excluding active tuberculosis)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
+## Screening and health maintenance in nursing home residents
 
 Preventive care must always be **individualized to prognosis and goals** (<a href="?chapter=16#book-table-16-6">Table 16-6</a>). Some annual screening examinations are inappropriate for short-stay patients. They are also inappropriate for many long-stay residents with end-stage dementia or other life-limiting illness whose time to benefit exceeds life expectancy:
 
@@ -183,7 +179,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 | **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | **Stop iron and erythropoietin** once hemoglobin stabilizes |
 | **Narrow-index medications** | Anticonvulsant, digoxin, or lithium blood levels every 3–6 months (more often at initiation) | Prevent toxicity when clearance or nutrition changes |
 
-### Vaccination and tuberculosis prophylaxis
+## Vaccination and tuberculosis prophylaxis
 
 Give **influenza vaccine yearly** to all residents and close-contact staff. Start oseltamivir or zanamivir within 24 to 48 hours of a suspected outbreak. Continue antiviral prophylaxis throughout the outbreak duration.
 
@@ -191,16 +187,18 @@ Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wo
 
 > Current practice (not the book): Exam: Hazzard lists 250 to 500 units of tetanus immune globulin. Now: when wound prophylaxis calls for it, the CDC recommends 250 international units intramuscularly. <span class="study-source-link">— CDC, 2025</span>
 
-<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents. High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
+<a href="?chapter=16#book-table-16-6">Table 16-6</a> lists pneumococcal and zoster vaccines once for unvaccinated or selected residents.
+
+> Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
+
+High-risk residents with **latent TB skin-test conversion** receive isoniazid 300 mg/day for 9 to 12 months. High-risk criteria include:
 
 - Abnormal chest radiograph beyond a granuloma
 - Diabetes mellitus or end-stage renal disease
 - Hematologic malignancy or immunosuppression
 - Malnutrition
 
-> Current practice (not the book): Exam: pneumococcal vaccine once, for residents who have not had it. Now: in Israel, one dose of PCV20 also after an older pneumococcal vaccine, at least 1 year later. <span class="study-source-link">— Ministry of Health, May 2025</span>
-
-### Catheter management and environmental safety
+## Urinary catheters and environmental safety
 
 **Chronically catheterized residents should not receive continuous antibiotic prophylaxis.** Short-term prophylaxis still applies to selected dental, genitourinary, or surgical procedures. Chronic indwelling catheterization over months to years increases chronic bacteriuria. It also increases risks of bladder stones, periurethral abscess, urethral injury, and bladder cancer.
 
@@ -229,18 +227,9 @@ Ongoing physical and environmental safety measures complete daily prevention. St
 
 ![Screening, health maintenance, and preventive practices for long-stay residents: part 2, p232](hazzard8e_ch16_table-16-6_p232.webp)
 
-### Collaborative practice and quality improvement
+<div hidden data-reader-metadata="part" data-part="Hospital transfer"></div>
 
-Partnering with **NPs and PAs** appears cost-effective, and physician–NP teams have been shown to improve care and family satisfaction and reduce hospitalizations. They deliver preventive care and communicate with families when physicians are offsite. They also evaluate acute changes using structured care paths.
-
-Recurring adverse events stem from flawed processes rather than individual carelessness. **Quality assessment and assurance (`QAA`)** committees and Quality Assurance and Performance Improvement (`QAPI`) programs address these gaps. Both apply continuous quality improvement (`CQI`) and rapid-cycle performance improvement projects (`PIPs`).
-
-Frontline teams routinely track falls, incontinence, ADRs, and skin breakdown. They also identify work processes that can be modified to continuously improve those outcomes. Administrators, directors of nursing, and medical directors create incentives for ongoing quality activities to maintain these programs.
-
-<p class="section-sources">Sources: <a href="?chapter=16#p224">Hazzard pp. 224–225, 228–232</a>; <a href="?chapter=47#p715">Hazzard Ch 47, pp. 715–716</a>; Harrison 22e, p. 1403 (excluding active tuberculosis)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-911d970243b87dbe2fe1c675">Asked 1x · 2025</a></p>
-
-## Post-acute care and the hospital interface
+## Transfers between nursing home and hospital
 
 Transitions between NHs and acute hospitals carry substantial risk. Newly admitted residents experience frequent adverse events during the **first 1 to 2 months**. Common events include medication side effects, falls, electrolyte disturbances, and infections. Early post-acute hospital readmissions are also common.
 
@@ -278,8 +267,10 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 **How to read nursing home immediate notification triggers**
 
 - **Any-one rule:** crossing **any single** threshold (temperature >38.1°C, heart rate (`HR`) >100 or <50, respiratory rate (`RR`) >28 or <10, systolic BP (`SBP`) <90 or >200, SpO₂ <90%, glucose <70 or >300, unable to eat/drink, acute mental/exam change, or critical labs) requires immediate clinician notification.
-- **Trap:** typical fever is absent in more than half of residents with serious infection<span class="study-source-link"> (IDSA, 2009)</span>, so do not wait for it when mental status, SpO₂, or oral intake worsens.
-- **Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
+
+**Fever in long-term care:** one oral reading above 37.8 °C, repeated oral readings above 37.2 °C, rectal readings above 37.5 °C, or a rise of more than 1.1 °C over baseline<span class="study-source-link"> (Hazzard p. 1705; revised McGeer criteria, 2012)</span>.
+
+**Trap:** typical fever is absent in more than half of residents with serious infection<span class="study-source-link"> (IDSA, 2009)</span>, so do not wait for it when mental status, SpO₂, or oral intake worsens.
 
 When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral, IV, or subcutaneous hydration, give oxygen or nebulizers, consider antibiotics, and update advance directives. Set clear escalation triggers in advance. If transfer is necessary, send the clinical face sheet to the receiving facility.
 
@@ -295,105 +286,9 @@ yes: Check vital signs every 4 to 8 hours. Give fluids, oxygen, nebulizers or an
 no: Transfer with the clinical face sheet
 ```
 
-### Israeli hospital-to-facility transfer criteria
-
-Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
-
-**Authorized clinicians by inpatient long-term care status**
-
-| Inpatient status | Authorized clinician |
-|---|---|
-| **Nursing or Cognitively Frail (no Code)** | Geriatrics specialist |
-| **Nursing or Cognitively Frail (for MoH "Code")** | **MoH District Geriatrician only** (hospital geriatrician recommends; cannot approve Code directly) |
-| **Complex Nursing (סיעודי מורכב)** | Geriatrics specialist |
-| **Rehabilitation (שיקומי)** | Geriatrics specialist or rehabilitation specialist |
-| **Subacute (תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
-| **Chronic Ventilated (מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
-
-**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
-
-- **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
-- **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.
-- **Exam trap:** Chronic Ventilated (מונשם כרוני) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
-
-Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must decide within **2 working days**. Unresolved cases go to the Head of the Geriatrics Division. Rehabilitation disputes require an inpatient rehabilitation evaluation or an agreed second opinion from a geriatrics or rehabilitation specialist.
-
-### Complex nursing and geriatric rehabilitation
-
-**Complex Nursing (סיעודי מורכב, Circular 4/2010)** requires permanent Nursing or Cognitively Frail status first. The resident must also meet one of seven high-burden criteria:
-
-- Unstable nursing status requiring continuous monitoring.
-- Grade 3 to 4 pressure ulcer (lower grades stay in regular nursing).
-- Prolonged IV fluids or medications.
-- Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy.
-- Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
-- Permanent peritoneal dialysis or hemodialysis.
-- Active malignancy treatment or blood transfusions more than once monthly.
-
-A 36-bed Complex Nursing ward must meet strict licensing and staffing standards. Facilities must satisfy all four operational requirements:
-
-- Hospital licensed for at least 72 nursing or cognitively frail beds operating 1 year or more.
-- 24/7 house physician and geriatrics on-call coverage, plus at least 3 consultants including mandatory Infectious Diseases.
-- 24/7 laboratory and X-ray access with urgent results within 4 hours or less.
-- 1.0 full-time equivalent (`FTE`) director or deputy (director at least 0.5 FTE geriatrics), 2 house-physician FTEs, and palliative training.
-
-### Geriatric rehabilitation
-
-**Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
-
-Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
-
-- Home or social barriers, such as living alone
-- Prolonged medical-nursing supervision
-- Complex motor, cognitive, speech, or behavioral deficits
-- No suitable community facility
-- Non-weight-bearing status
-- **Post-stroke or neurological Functional Independence Measure (`FIM`) below 75 or Barthel Index below 16**
-
-Hospitals notify the health maintenance organization (`HMO`) at least **2 working days** before discharge. The HMO specialist replies within 2 working days. Minimum inpatient stays are 14 days for orthopedic and 25 days for neurological rehabilitation.
-
-### Israeli Code financing and HMO coverage
-
-Financing rules under Circulars 20/2009 and 8/2018 and Procedure 0.4.4 divide coverage by care setting. Rehabilitation, subacute, and prolonged ventilation carry no patient copayment, whereas Complex Nursing and MoH "Code" care require copayments:
-
-**Post-acute and nursing care payers and copayment rules**
-
-| Care setting | Primary payer & copayment rule |
-|---|---|
-| **Rehabilitation, Subacute, Prolonged Ventilation** | HMO under 2nd Schedule (no patient copayment) |
-| **Complex Nursing** | HMO with statutory patient or family copayment |
-| **Nursing & Cognitively Frail** | Private pay or MoH "Code" (3rd Schedule; District Health Bureau approval, budget quota, means-tested copayment) |
-
-Code means-testing evaluates household resources in a strict sequence. Assessment draws from four sources:
-
-- Patient and spouse income.
-- Real-estate rental or value when no spouse or dependents live there, with a **5-year** gift lookback.
-- Financial assets, leaving 100 credit points exempt.
-- Income of adult children aged 21 years or older in Israel.
-
-Copayments start at **37%** of a single old-age pension up to the MoH rate. A spouse at home retains 18 tax credit points, personal benefits, and housing or supplemental insurance costs. The spouse also retains 3 credit points for home help and 0.5 for telephone. Rules from 2018 abolished entrance fees and guarantors and widened exempt stipends.
-
-Circular 20/2009 defines urgent admission (הכרח אשפוז) and strict administrative timelines. Teams must track five operational deadlines:
-
-- District Geriatrician approves immediate urgent admission for self or other danger, abuse or neglect, or unlicensed facilities.
-- Living-alone referrals are reported the same working day, and files transfer within **2 working days**.
-- Nurse and social-worker meetings occur within 14 working days; medical updates are required at 3 months.
-- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14, and copay 10.
-- Admissions report within 24 hours, dormant files close after 60 days, and private-to-Code transitions bar extra fees.
-
-### HMO responsibilities under Procedure 0.4.4
-
-Under Procedure 0.4.4, the **HMO** finances five domains for nursing and cognitively frail residents. Covered items include:
-
-- Health-basket medications, such as Duodart
-- Laboratory tests, X-rays, and imaging
-- Specialist consults and outpatient clinics, such as urologist evaluation
-- Inpatient hospital, subacute, rehabilitation, complex nursing, and prolonged ventilation care
-- Health-basket equipment and consumables, including hearing aids, continuous positive airway pressure (`CPAP`), `BiPAP` devices, and eligible catheter supplies
-
-Facility doctors act like primary-care physicians without extra pre-authorization beyond community rules. Disputes escalate via the HMO coordinating clinic to the MoH Geriatrics Division or District Geriatrician.
-
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221, 228–233</a>; <a href="?chapter=law#law-complex-nursing">Israel MoH Procedure 0.2.1 &amp; Circular 4/2010</a>; <a href="?chapter=laws&amp;lawCard=ima-2026-02#law-card-ima-2026-02">MoH Circulars 26/2010 &amp; 4/2009</a>; <a href="?chapter=laws&amp;lawCard=circular-20-2009#law-card-circular-20-2009">MoH Circulars 20/2009, 8/2018, Procedure 0.4.4 &amp; HMO Circular 2/2026</a>; High et al., Clinical Infectious Diseases, 2009 (absent fever).</p>
+
+<div hidden data-reader-metadata="part" data-part="Ethics and outbreaks"></div>
 
 ## Ethical issues and outbreak preparedness
 
@@ -422,6 +317,133 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 <p class="section-sources">Sources: <a href="?chapter=16#p227">Hazzard pp. 227, 234–235</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Israeli law"></div>
+
+## Israeli long-term care scale and functional classification
+
+In Israel, about **54,000** adults aged 65 years or older lived in institutions in 2025. This represents around 4% of older adults, with roughly two-thirds in nursing homes or sheltered housing. Nationally, 95% of older Israelis needing long-term care receive it at home.
+
+Israel Ministry of Health (`MoH`) institutions held 21,492 supervised beds at the end of 2022. Of these, 78.5% were nursing beds and 21.5% were for cognitively frail residents. Israeli MoH Procedure 0.2.1 and related circulars classify adult placement into six functional categories:
+
+**Israeli nursing home resident categories and defining criteria**
+
+| Category (Hebrew term) | Core defining criteria | Placement & notes |
+|---|---|---|
+| **Frail** (תשוש) | Partial help needed in basic activities of daily living (`ADLs`), without nursing criteria | Ministry of Welfare framework; not an MoH nursing ward |
+| **Nursing** (סיעודי) | Chronic illness or permanent impairment needing prolonged skilled medical follow-up, plus bedbound/wheelchair status, incontinence, or severe pathologic gait difficulty | Regular nursing ward; pressure ulcers grade 2 or lower stay here |
+| **Cognitively Frail** (תשוש נפש) | Ambulatory resident with severe decline in memory, orientation, and intellect needing full ADL help and 24-hour safety supervision | Dedicated cognitively frail ward |
+| **Complex Nursing** (סיעודי מורכב) | Permanently Nursing or Cognitively Frail, plus one of seven high medical or nursing burden conditions | Complex nursing ward; dialysis or ulcer alone without permanent dependence does not qualify |
+| **Chronic Ventilated** (מונשם כרוני) | Prolonged mechanical ventilation via tracheostomy after at least 1 month in a general hospital and at least 3 failed weaning attempts | Prolonged mechanical ventilation ward |
+| **Mentally Disabled** (נכה נפש) | Daily-living disability from chronic psychiatric illness (e.g. schizophrenia) with intact basic ADLs and instrumental ADL (`IADL`) or sheltered-work support | Mental-health community rehabilitation basket; not geriatric wards |
+
+<p id="care-classification" data-content-block="how-to-read"><strong>How to read the Israeli care classifications for older adults</strong></p>
+
+- **What it is for:** the categories that decide which framework and ward an older adult enters in Israel and who funds it; the geriatrician defines the category and the district geriatrician approves it.
+- **The categories:** frail: partial help with basic daily activities, still mobile, continent and oriented (Ministry of Welfare framework); nursing: chronic illness needing prolonged medical follow-up plus bed- or wheelchair-bound state, incontinence or severe gait difficulty (nursing ward); mentally frail: walking but with severe decline in memory, orientation and intellect, needing full help with daily activities and 24-hour supervision (dedicated ward); complex nursing: a permanent nursing or mentally frail baseline plus one of seven high-burden conditions (for example tracheostomy, noninvasive ventilation, stage 3–4 pressure injury).
+- **What it means:** the category, not the diagnosis, sets placement and funding; a high-burden condition alone (for example dialysis or an ulcer) without permanent dependence does not make complex nursing.
+- **Memory hook:** **Frail** needs a **hand**, **nursing** needs a **bed or chair**, **mentally frail** needs a **watcher**, **complex nursing** needs a **machine**.
+
+**Exam trap:** a bedbound person with dementia is classified as nursing, not mentally frail, because mentally frail requires the person to walk; psychiatric disability with independent basic activities is outside the nursing wards.
+
+## Hospital to facility in Israel: who decides the status
+
+Circular 26/2010 governs functional status determination for adult general-hospital inpatients who cannot return home. It applies to ward and ED patients, but not community-dwelling patients:
+
+**Who may decide the patient's status**
+
+| Inpatient status | Authorized clinician |
+|---|---|
+| **Nursing or Cognitively Frail (no Code)** | Geriatrics specialist |
+| **Nursing or Cognitively Frail (for MoH "Code")** | **MoH District Geriatrician only** (hospital geriatrician recommends; cannot approve Code directly) |
+| **Complex Nursing (סיעודי מורכב)** | Geriatrics specialist |
+| **Rehabilitation (שיקומי)** | Geriatrics specialist or rehabilitation specialist |
+| **Subacute<br>(תת־אקוטי)** | Any attending physician (geriatrics specialist recommended) |
+| **Chronic Ventilated<br>(מונשם כרוני)** | Respiratory intensive care unit (`ICU`) and/or pulmonology specialist (**outside geriatrics specialist authority alone**) |
+
+**How to read Israeli inpatient LTC status tiers (Circular 26/2010)**
+
+- **Standard vs MoH Code:** a hospital geriatrics specialist can classify Nursing, Cognitively Frail, or Complex Nursing, but **only the MoH District Geriatrician** can approve a MoH Code.
+- **Rehabilitation vs Subacute:** Rehabilitation (שיקומי) requires a geriatrics or rehabilitation specialist; Subacute (תת־אקוטי) can be assigned by any attending physician.
+
+**Exam trap:** Chronic Ventilated (מונשם כרוני) requires respiratory ICU and/or pulmonology — **outside a geriatrics specialist's sole authority**; non-rehab disputes go to the District Geriatrician (2 working days).
+
+Non-rehabilitation disputes escalate to the MoH District Geriatrician, who must decide within **2 working days**. Unresolved cases go to the Head of the Geriatrics Division. Rehabilitation disputes require an inpatient rehabilitation evaluation or an agreed second opinion from a geriatrics or rehabilitation specialist.
+
+## Complex nursing: who qualifies, and ward standards
+
+**Complex Nursing (סיעודי מורכב, Circular 4/2010)** requires permanent Nursing or Cognitively Frail status first. The resident must also meet one of seven high-burden criteria:
+
+- Unstable nursing status requiring continuous monitoring.
+- Grade 3 to 4 pressure ulcer (lower grades stay in regular nursing).
+- Prolonged IV fluids or medications.
+- Respiratory burden: tracheostomy requiring regular nursing and medical care (excluding active weaning after prolonged ventilation), or noninvasive bilevel positive airway pressure (`BiPAP`) without tracheostomy. Respiratory care also qualifies if inhalations or suction exceed once daily, or shift oxygenation monitoring is needed.
+- Permanent peritoneal dialysis or hemodialysis.
+- Active malignancy treatment.
+- Blood transfusions more than once monthly.
+
+A 36-bed Complex Nursing ward must meet strict licensing and staffing standards. Facilities must satisfy all four operational requirements:
+
+- Hospital licensed for at least 72 nursing or cognitively frail beds operating 1 year or more.
+- 24/7 house physician and geriatrics on-call coverage, plus at least 3 consultants including mandatory Infectious Diseases.
+- 24/7 laboratory and X-ray access with urgent results within 4 hours or less.
+- 1.0 full-time equivalent (`FTE`) director or deputy (director at least 0.5 FTE geriatrics), 2 house-physician FTEs, and palliative training.
+
+## Geriatric rehabilitation: who qualifies
+
+**Geriatric Rehabilitation (שיקומי, Circular 4/2009)** covers orthopedic, brain neurological, spinal or peripheral neuromuscular, and post-illness deconditioning groups. Prior partial deficits do not disqualify cooperative patients with recovery potential. Pressure ulcers (including stage 3) and nasogastric (`NG`) or percutaneous endoscopic gastrostomy (`PEG`) feeding that do not prevent therapy, and temporary non-weight-bearing, do not bar referral.
+
+Six criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
+
+- Home or social barriers, such as living alone
+- Prolonged medical-nursing supervision
+- Complex motor, cognitive, speech, or behavioral deficits
+- No suitable community facility
+- Non-weight-bearing status, unless the patient agreed to community rehabilitation and the community services give the optimal answer
+- **Post-stroke or neurological Functional Independence Measure (`FIM`) below 75 or Barthel Index below 16**, or the matching grade on any other assessment tool (the circular does not say which Barthel form it means)
+
+Hospitals notify the health maintenance organization (`HMO`) at least **2 working days** before discharge. The HMO specialist replies within 2 working days. Minimum inpatient stays are 14 days for orthopedic and 25 days for neurological rehabilitation.
+
+## Israeli Code financing and HMO coverage
+
+Financing rules under Circulars 20/2009 and 8/2018 and Procedure 0.4.4 divide coverage by care setting. Rehabilitation, subacute, and prolonged ventilation carry no patient copayment, whereas Complex Nursing and MoH "Code" care require copayments:
+
+**Post-acute and nursing care payers and copayment rules**
+
+| Care setting | Primary payer & copayment rule |
+|---|---|
+| **Rehabilitation, Subacute, Prolonged Ventilation** | HMO under 2nd Schedule (no patient copayment) |
+| **Complex Nursing** | HMO with statutory patient or family copayment |
+| **Nursing & Cognitively Frail** | Private pay or MoH "Code" (3rd Schedule; District Health Bureau approval, budget quota, means-tested copayment) |
+
+Code means-testing evaluates household resources in a strict sequence. Assessment draws from four sources:
+
+- Patient and spouse income.
+- Real-estate rental or value when no spouse or dependents live there, with a **5-year** gift lookback.
+- Financial assets, leaving 100 credit points exempt.
+- Income of adult children aged 21 years or older in Israel.
+
+Copayments start at **37%** of a single old-age pension up to the MoH rate. A spouse at home retains 18 tax credit points, personal benefits, and housing or supplemental insurance costs. The spouse also retains 3 credit points for home help and 0.5 for telephone. Rules from 2018 abolished entrance fees and guarantors and widened exempt stipends.
+
+Circular 20/2009 defines urgent admission (הכרח אשפוז) and strict administrative timelines. Teams must track five operational deadlines:
+
+- District Geriatrician approves immediate urgent admission for self or other danger, abuse or neglect, or unlicensed facilities.
+- Living-alone referrals are reported the same working day, and files transfer within **2 working days**.
+- Nurse and social-worker meetings occur within 14 working days; medical and nursing updates are required if at 3 months or more the Code has not yet been given.
+- Classification committees meet at least every 2 weeks. Decisions take 10 working days, appeals 14 working days, and working out the copay 10 working days from receipt of all the documents.
+- Admissions report within 24 hours, dormant files close after 60 days, and private-to-Code transitions bar extra fees.
+
+## HMO responsibilities under Procedure 0.4.4
+
+Under Procedure 0.4.4, the **HMO** finances five domains for nursing and cognitively frail residents. Covered items include:
+
+- Health-basket medications, such as Duodart
+- Laboratory tests, X-rays, and imaging
+- Specialist consults and outpatient clinics, such as urologist evaluation
+- Inpatient hospital, subacute, rehabilitation, complex nursing, and prolonged ventilation care
+- Health-basket equipment and consumables, including hearing aids, continuous positive airway pressure (`CPAP`), `BiPAP` devices, and eligible catheter supplies
+
+Facility doctors act like primary-care physicians without extra pre-authorization beyond community rules. Disputes escalate via the HMO coordinating clinic to the MoH Geriatrics Division or District Geriatrician.
+
 ## Book quirks
 
 - Chapter prose mentions five basic resident categories, whereas Figure 16-1 depicts six subgroups—three short-stay and three long-stay (pp. 221–222).
@@ -429,23 +451,46 @@ The **coronavirus disease 2019 (`COVID-19`)** pandemic exposed widespread NH vul
 
 ## Key numbers
 
+### Basics
+
+
+### Daily care
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Medical visits in a nursing home | First assessment within 72 hours, at most 1 week.<br>Then monthly visits for 90 days.<br>Care plan in 1 to 2 weeks, then every 3 months. |  |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Catheter for a neurogenic bladder | Intermittent catheterization brings less symptomatic infection than a chronic one.<br>2 to 4 or more times a day. Residual under 300 to 400 mL. | <span class="exam-chip">2025</span> |
+
+### Hospital transfer
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Vital signs that need a clinician now | Oxygen saturation below 90%.<br>Pulse above 100 or below 50.<br>Breathing above 28 or below 10.<br>Systolic below 90 or above 200 mmHg. |  |
+| Blood results that need a clinician now | Glucose below 70 or above 300 mg/dL.<br>White cells above 14,000 per microliter, or neutrophils above 90%. |  |
+
+### Ethics and outbreaks
+
+
+### Israeli law
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Frail patient (תשוש) | Needs only partial help in daily activities.<br>Placement goes through the Welfare Ministry or is private. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2026, 2025</span> |
-| Mental disability (נכה נפש) | A functional disability from chronic mental illness.<br>It goes to mental health services, not to a geriatric ward. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
 | Cognitively frail (תשוש נפש) | Walks, has marked cognitive decline, and needs full help with daily activities.<br>Needs safety supervision at all hours. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2022, 2020</span> |
+| Mental disability (נכה נפש) | A functional disability from chronic mental illness.<br>It goes to mental health services, not to a geriatric ward. | <span class="study-source-link">MoH procedure 0.2.1</span> · <span class="exam-chip">2024</span> |
 | Who approves a status | For a Health Ministry Code: only the district geriatrician.<br>Without a Code: a geriatrics specialist in the hospital.<br>Never while the functional state is only temporary. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2023, 2021, 2020</span> |
+| Status of a ventilated patient | Long-term ventilation is set by an intensive respiratory care or lung specialist, not by a geriatrician alone. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2022</span> |
 | Complex nursing: who qualifies | A permanent status of nursing or cognitively frail, plus a heavy care need.<br>Unstable condition, stage 3 to 4 pressure ulcer, long intravenous therapy, dialysis, or active cancer treatment. | <span class="study-source-link">MoH circular 4/2010</span> · <span class="exam-chip">2026, 2024, 2022</span> |
-| Rehabilitation or complex nursing | Rehabilitation potential rules out complex nursing.<br>An ulcer that does not prevent therapy, a weight-bearing ban or tube feeding does not delay rehabilitation. | <span class="study-source-link">MoH circular 4/2010, MoH circular 4/2009</span> · <span class="exam-chip">2025, 2020</span> |
 | Complex nursing: breathing and blood | Tracheostomy, BiPAP, or suction more than once a day.<br>Transfusions more than once a month. | <span class="study-source-link">MoH circular 4/2010</span> · <span class="exam-chip">2024</span> |
 | Pressure ulcer and the ward | Stage 2 or lower: a regular nursing ward.<br>Stage 3 to 4 in a permanently dependent patient: complex nursing. | <span class="exam-chip">2026, 2025, 2023, 2022</span> |
-| What the health fund pays in a ward | Drugs, tests, specialists and equipment such as hearing aids.<br>Rehabilitation, subacute, complex nursing and ventilation. | <span class="study-source-link">MoH procedure 0.4.4</span> · <span class="exam-chip">2023, 2022</span> |
+| Rehabilitation or complex nursing | Rehabilitation potential rules out complex nursing.<br>An ulcer that does not prevent therapy, a weight-bearing ban or tube feeding does not delay rehabilitation. | <span class="study-source-link">MoH circular 4/2010, MoH circular 4/2009</span> · <span class="exam-chip">2025, 2020</span> |
 | Paying for a nursing ward | A Health Ministry Code, with a copay set by the income of the patient, spouse and adult children. | <span class="study-source-link">MoH circular 8/2018</span> · <span class="exam-chip">2020</span> |
-| Status of a ventilated patient | Long-term ventilation is set by an intensive respiratory care or lung specialist, not by a geriatrician alone. | <span class="study-source-link">MoH circular 26/2010</span> · <span class="exam-chip">2022</span> |
-| Catheter for a neurogenic bladder | Intermittent catheterization brings less symptomatic infection than a chronic one.<br>2 to 4 or more times a day. Residual under 300 to 400 mL. | <span class="exam-chip">2025</span> |
-| Medical visits in a nursing home | First assessment within 72 hours, at most 1 week.<br>Then monthly visits for 90 days.<br>Care plan in 1 to 2 weeks, then every 3 months. |  |
-| Vital signs that need a clinician now | Oxygen saturation below 90%.<br>Pulse above 100 or below 50.<br>Breathing above 28 or below 10.<br>Systolic below 90 or above 200 mmHg. |  |
-| Blood results that need a clinician now | Glucose below 70 or above 300 mg/dL.<br>White cells above 14,000 per microliter, or neutrophils above 90%. |  |
+| What the health fund pays in a ward | Drugs, tests, specialists and equipment such as hearing aids.<br>Rehabilitation, subacute, complex nursing and ventilation. | <span class="study-source-link">MoH procedure 0.4.4</span> · <span class="exam-chip">2023, 2022</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=16#p221">Hazzard pp. 221–235</a>; <a href="?chapter=47#p715">Ch. 47, p. 715</a> (intermittent catheterization); Israel MoH Procedure 0.2.1; MoH Circulars 4/2010 &amp; 4/2009; MoH Mental Health Rehabilitation Basket Eligibility (≥40% mental disability)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-911d970243b87dbe2fe1c675,mcq-1bbe7663ed422d20fc60e429,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-fb612354b8ab97a21a687655,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-9af80dd50d3021366172470f,mcq-f7cdd68518d6671b51791c12,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 18x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

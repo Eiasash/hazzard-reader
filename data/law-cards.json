@@ -10206,99 +10206,6 @@
     "note": "Required journal articles and cited clinical guidelines for the geriatrics board exam.",
     "cards": [
       {
-        "id": "ima-article-beers-2023",
-        "title": "AGS Beers Criteria 2023: medication risks and alternatives",
-        "direction": "ltr",
-        "bullets": [
-          "Use the criteria from age 65 in outpatient, hospital and residential care, excluding hospice and end-of-life care. Discuss the patient’s priorities before changing treatment."
-        ],
-        "sources": [
-          {
-            "document": "American Geriatrics Society Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults (JAGS), 2023"
-          },
-          {
-            "document": "American Geriatrics Society Alternatives to Selected Medications in the 2023 AGS Beers Criteria (JAGS), 2025"
-          },
-          {
-            "document": "Celexa prescribing information §5.3, serotonin syndrome"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-96e73d093ad671f5ad7ae40e",
-            "sitting": "2020",
-            "number": 19,
-            "reference": "2019 AGS Beers Criteria / Pocket Guide"
-          },
-          {
-            "id": "mcq-b7bab775e701c6dacdbdbbcc",
-            "sitting": "2020",
-            "number": 56,
-            "reference": "2019 AGS Beers Criteria / Pocket Guide"
-          },
-          {
-            "id": "mcq-13327a29535d18ffb684c32a",
-            "sitting": "2022-Jun",
-            "number": 21,
-            "reference": "2019 AGS Beers Criteria"
-          },
-          {
-            "id": "mcq-4641bad3c4f4169ea022ed51",
-            "sitting": "2024-Sep",
-            "number": 94,
-            "reference": "Beers Criteria; Hazzard 8e · p. 929 · Table 60-9"
-          },
-          {
-            "id": "mcq-a542a3a627e208dabd1e6265",
-            "sitting": "2026-Jun",
-            "number": 10,
-            "reference": "Beers Criteria; Hazzard 8e · ch. 11 p. 169; ch. 22 p. 319"
-          },
-          {
-            "id": "mcq-102e4ab82b9fd8d644e4dbbb",
-            "sitting": "2026-Jun",
-            "number": 30,
-            "reference": "Beers Criteria"
-          },
-          {
-            "id": "mcq-1003c2e78dcf195a31c9d5a2",
-            "sitting": "2026-Jun",
-            "number": 76,
-            "reference": "Beers Criteria"
-          },
-          {
-            "id": "mcq-2d928ababba95770cc9cd5c7",
-            "sitting": "2025-Jun",
-            "number": 84,
-            "reference": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2"
-          }
-        ],
-        "articleItem": 1,
-        "studyTitle": "AGS Beers Criteria 2023: key exam points"
-      },
-      {
-        "id": "ima-article-hearing-loss-2024",
-        "articleItem": 6,
-        "title": "Age-Related Hearing Loss · NEJM 2024",
-        "direction": "ltr",
-        "bullets": [
-          "The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary."
-        ],
-        "sources": [
-          {
-            "document": "Age-Related Hearing Loss (Lin, New England Journal of Medicine), 2024"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-4c92ab23f4ca6e471480cf69",
-            "sitting": "2026-Jun",
-            "number": 39,
-            "reference": "Supplied hearing-loss article; title not specified in IMA list or question paper"
-          }
-        ]
-      },
-      {
         "id": "ima-article-vascog-2-wso-2025",
         "articleItem": 2,
         "title": "VASCOG-2-WSO 2025: vascular cognitive impairment and dementia",
@@ -10324,7 +10231,8 @@
             "number": 65,
             "reference": "Revised Diagnostic Criteria for Vascular Cognitive Impairment and Dementia—The VasCog-2-WSO Criteria. JAMA Neurology (supplied article 2)"
           }
-        ]
+        ],
+        "topic": "Dementia"
       },
       {
         "id": "ima-article-iwg-2024",
@@ -10349,7 +10257,8 @@
             "number": 43,
             "reference": "Alzheimer Disease as a Clinical-Biological Construct—An International Working Group Recommendation. JAMA Neurology (supplied article 3)"
           }
-        ]
+        ],
+        "topic": "Dementia"
       },
       {
         "id": "ima-article-aa-2024",
@@ -10377,7 +10286,8 @@
             "number": 73,
             "reference": "Revised criteria for diagnosis and staging of Alzheimer’s disease (supplied article 4; Table 6 for Q73)"
           }
-        ]
+        ],
+        "topic": "Dementia"
       },
       {
         "id": "ima-article-dementia-prevention-treatment-2024",
@@ -10402,7 +10312,8 @@
             "number": 16,
             "reference": "Dementia Prevention and Treatment — A Narrative Review (supplied article 5)"
           }
-        ]
+        ],
+        "topic": "Dementia"
       },
       {
         "id": "cited-lancet-dementia-2024",
@@ -10452,7 +10363,8 @@
           }
         ],
         "citedInPastPapers": true,
-        "studyTitle": "Lancet dementia risk · 2020 and 2024"
+        "studyTitle": "Lancet dementia risk · 2020 and 2024",
+        "topic": "Dementia"
       },
       {
         "id": "cited-mitchell-advanced-dementia-2015",
@@ -10493,66 +10405,8 @@
           }
         ],
         "citedInPastPapers": true,
-        "studyTitle": "Advanced dementia · Mitchell 2015"
-      },
-      {
-        "id": "cited-ebrsr-2020-ch1",
-        "title": "Stroke Rehabilitation Clinician Handbook 2020: clinical consequences",
-        "direction": "ltr",
-        "bullets": [
-          "Check that the patient understands and can move the limb before diagnosing apraxia."
-        ],
-        "sources": [
-          {
-            "document": "Stroke Rehabilitation Clinician Handbook: Clinical Consequences of Stroke (Teasell et al.), 2020"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-76c3fe4d0034388d48825975",
-            "sitting": "2022-Jun",
-            "number": 83,
-            "reference": "Rehabilitation Clinical Handbook 2020 · p. 7"
-          },
-          {
-            "id": "mcq-1c216c76c7ca78a420618afe",
-            "sitting": "2023-Jun",
-            "number": 5,
-            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12"
-          },
-          {
-            "id": "mcq-04094d640ab7256b38fe0c81",
-            "sitting": "2023-Jun",
-            "number": 48,
-            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17"
-          },
-          {
-            "id": "mcq-87d97d9a7a60602c31a10797",
-            "sitting": "2023-Jun",
-            "number": 76,
-            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17; Hazzard 8e · p. 958"
-          },
-          {
-            "id": "mcq-de35ec8f8613614fad033467",
-            "sitting": "2024-Sep",
-            "number": 36,
-            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 15"
-          },
-          {
-            "id": "mcq-f8e2b002ef51e8ed9620074a",
-            "sitting": "2024-Sep",
-            "number": 48,
-            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 11"
-          },
-          {
-            "id": "mcq-2bf17228f99344b4887b156b",
-            "sitting": "2025-Jun",
-            "number": 72,
-            "reference": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9"
-          }
-        ],
-        "citedInPastPapers": true,
-        "studyTitle": "Stroke rehabilitation · 2020 handbook"
+        "studyTitle": "Advanced dementia · Mitchell 2015",
+        "topic": "Dementia"
       },
       {
         "id": "cited-ada-older-adults-2026",
@@ -10605,83 +10459,31 @@
           }
         ],
         "citedInPastPapers": true,
-        "studyTitle": "Diabetes · 2020 Q62 compared with ADA 2026"
+        "studyTitle": "Diabetes · 2020 Q62 compared with ADA 2026",
+        "topic": "Diabetes"
       },
       {
-        "id": "cited-acute-hip-fracture-2017",
-        "title": "Management of Acute Hip Fracture · NEJM 2017",
+        "id": "ima-article-hearing-loss-2024",
+        "articleItem": 6,
+        "title": "Age-Related Hearing Loss · NEJM 2024",
         "direction": "ltr",
         "bullets": [
-          "Use coordinated geriatric care, prevent venous thrombosis and infection, and address osteoporosis."
+          "The implant stimulates the cochlear nerve directly. Surgery takes about two hours and adaptation takes six to twelve months. Results vary."
         ],
         "sources": [
           {
-            "document": "Management of Acute Hip Fracture (Bhandari & Swiontkowski, New England Journal of Medicine), 2017"
+            "document": "Age-Related Hearing Loss (Lin, New England Journal of Medicine), 2024"
           }
         ],
         "questions": [
           {
-            "id": "mcq-85ecd5f34b95bd4208559b25",
-            "sitting": "2020",
-            "number": 25,
-            "reference": "Management of Acute Hip Fracture"
-          },
-          {
-            "id": "mcq-75d3bab7b0cbdfbc7293b06a",
-            "sitting": "2020",
-            "number": 57,
-            "reference": "Management of Acute Hip Fracture"
-          },
-          {
-            "id": "mcq-5b3939c33f45491551d8ea87",
-            "sitting": "2021-Dec",
-            "number": 58,
-            "reference": "Management of Acute Hip Fracture"
-          },
-          {
-            "id": "mcq-03f2d251e63e4dd9a8c4925b",
-            "sitting": "2021-Dec",
-            "number": 60,
-            "reference": "Management of Acute Hip Fracture"
-          },
-          {
-            "id": "mcq-5b0c5d8693a2a6b69ff477c9",
-            "sitting": "2022-Jun",
-            "number": 82,
-            "reference": "Management of Acute Hip Fracture"
+            "id": "mcq-4c92ab23f4ca6e471480cf69",
+            "sitting": "2026-Jun",
+            "number": 39,
+            "reference": "Supplied hearing-loss article; title not specified in IMA list or question paper"
           }
         ],
-        "citedInPastPapers": true,
-        "studyTitle": "Acute hip fracture · Bhandari and Swiontkowski 2017"
-      },
-      {
-        "id": "cited-ags-choosing-wisely-2014",
-        "title": "AGS Choosing Wisely: Ten Things Physicians and Patients Should Question",
-        "direction": "ltr",
-        "bullets": [
-          "Reserve antipsychotics for dangerous behavior when nondrug measures have failed and there is imminent risk of harm. Address the triggers first."
-        ],
-        "sources": [
-          {
-            "document": "AGS Choosing Wisely: Ten Things Physicians and Patients Should Question, 2014"
-          }
-        ],
-        "questions": [
-          {
-            "id": "mcq-0763892c4fe5cc16609cece1",
-            "sitting": "2020",
-            "number": 42,
-            "reference": "Choosing Wisely"
-          },
-          {
-            "id": "mcq-5f5bd52885b3e44f366df72b",
-            "sitting": "2020",
-            "number": 92,
-            "reference": "Choosing Wisely"
-          }
-        ],
-        "citedInPastPapers": true,
-        "studyTitle": "Choosing Wisely · Geriatrics recommendations"
+        "topic": "Hearing"
       },
       {
         "id": "valve-esc-eacts-2025",
@@ -10901,7 +10703,8 @@
             "reference": "הריסון עמוד 1026 טבלה 128-3"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "topic": "Heart valves"
       },
       {
         "id": "valve-acc-aha-2020",
@@ -11121,7 +10924,218 @@
             "reference": "הריסון עמוד 1026 טבלה 128-3"
           }
         ],
-        "citedInPastPapers": true
+        "citedInPastPapers": true,
+        "topic": "Heart valves"
+      },
+      {
+        "id": "cited-acute-hip-fracture-2017",
+        "title": "Management of Acute Hip Fracture · NEJM 2017",
+        "direction": "ltr",
+        "bullets": [
+          "Use coordinated geriatric care, prevent venous thrombosis and infection, and address osteoporosis."
+        ],
+        "sources": [
+          {
+            "document": "Management of Acute Hip Fracture (Bhandari & Swiontkowski, New England Journal of Medicine), 2017"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-85ecd5f34b95bd4208559b25",
+            "sitting": "2020",
+            "number": 25,
+            "reference": "Management of Acute Hip Fracture"
+          },
+          {
+            "id": "mcq-75d3bab7b0cbdfbc7293b06a",
+            "sitting": "2020",
+            "number": 57,
+            "reference": "Management of Acute Hip Fracture"
+          },
+          {
+            "id": "mcq-5b3939c33f45491551d8ea87",
+            "sitting": "2021-Dec",
+            "number": 58,
+            "reference": "Management of Acute Hip Fracture"
+          },
+          {
+            "id": "mcq-03f2d251e63e4dd9a8c4925b",
+            "sitting": "2021-Dec",
+            "number": 60,
+            "reference": "Management of Acute Hip Fracture"
+          },
+          {
+            "id": "mcq-5b0c5d8693a2a6b69ff477c9",
+            "sitting": "2022-Jun",
+            "number": 82,
+            "reference": "Management of Acute Hip Fracture"
+          }
+        ],
+        "citedInPastPapers": true,
+        "studyTitle": "Acute hip fracture · Bhandari and Swiontkowski 2017",
+        "topic": "Hip fracture"
+      },
+      {
+        "id": "ima-article-beers-2023",
+        "title": "AGS Beers Criteria 2023: medication risks and alternatives",
+        "direction": "ltr",
+        "bullets": [
+          "Use the criteria from age 65 in outpatient, hospital and residential care, excluding hospice and end-of-life care. Discuss the patient’s priorities before changing treatment."
+        ],
+        "sources": [
+          {
+            "document": "American Geriatrics Society Updated AGS Beers Criteria for Potentially Inappropriate Medication Use in Older Adults (JAGS), 2023"
+          },
+          {
+            "document": "American Geriatrics Society Alternatives to Selected Medications in the 2023 AGS Beers Criteria (JAGS), 2025"
+          },
+          {
+            "document": "Celexa prescribing information §5.3, serotonin syndrome"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-96e73d093ad671f5ad7ae40e",
+            "sitting": "2020",
+            "number": 19,
+            "reference": "2019 AGS Beers Criteria / Pocket Guide"
+          },
+          {
+            "id": "mcq-b7bab775e701c6dacdbdbbcc",
+            "sitting": "2020",
+            "number": 56,
+            "reference": "2019 AGS Beers Criteria / Pocket Guide"
+          },
+          {
+            "id": "mcq-13327a29535d18ffb684c32a",
+            "sitting": "2022-Jun",
+            "number": 21,
+            "reference": "2019 AGS Beers Criteria"
+          },
+          {
+            "id": "mcq-4641bad3c4f4169ea022ed51",
+            "sitting": "2024-Sep",
+            "number": 94,
+            "reference": "Beers Criteria; Hazzard 8e · p. 929 · Table 60-9"
+          },
+          {
+            "id": "mcq-a542a3a627e208dabd1e6265",
+            "sitting": "2026-Jun",
+            "number": 10,
+            "reference": "Beers Criteria; Hazzard 8e · ch. 11 p. 169; ch. 22 p. 319"
+          },
+          {
+            "id": "mcq-102e4ab82b9fd8d644e4dbbb",
+            "sitting": "2026-Jun",
+            "number": 30,
+            "reference": "Beers Criteria"
+          },
+          {
+            "id": "mcq-1003c2e78dcf195a31c9d5a2",
+            "sitting": "2026-Jun",
+            "number": 76,
+            "reference": "Beers Criteria"
+          },
+          {
+            "id": "mcq-2d928ababba95770cc9cd5c7",
+            "sitting": "2025-Jun",
+            "number": 84,
+            "reference": "American Geriatrics Society 2023 updated AGS Beers Criteria for potentially inappropriate medication use in older adults. J Am Geriatr Soc. 2023;71:2052–2081. · p. 2057 · Table 2"
+          }
+        ],
+        "articleItem": 1,
+        "studyTitle": "AGS Beers Criteria 2023: key exam points",
+        "topic": "Polypharmacy"
+      },
+      {
+        "id": "cited-ags-choosing-wisely-2014",
+        "title": "AGS Choosing Wisely: Ten Things Physicians and Patients Should Question",
+        "direction": "ltr",
+        "bullets": [
+          "Reserve antipsychotics for dangerous behavior when nondrug measures have failed and there is imminent risk of harm. Address the triggers first."
+        ],
+        "sources": [
+          {
+            "document": "AGS Choosing Wisely: Ten Things Physicians and Patients Should Question, 2014"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-0763892c4fe5cc16609cece1",
+            "sitting": "2020",
+            "number": 42,
+            "reference": "Choosing Wisely"
+          },
+          {
+            "id": "mcq-5f5bd52885b3e44f366df72b",
+            "sitting": "2020",
+            "number": 92,
+            "reference": "Choosing Wisely"
+          }
+        ],
+        "citedInPastPapers": true,
+        "studyTitle": "Choosing Wisely · Geriatrics recommendations",
+        "topic": "Polypharmacy"
+      },
+      {
+        "id": "cited-ebrsr-2020-ch1",
+        "title": "Stroke Rehabilitation Clinician Handbook 2020: clinical consequences",
+        "direction": "ltr",
+        "bullets": [
+          "Check that the patient understands and can move the limb before diagnosing apraxia."
+        ],
+        "sources": [
+          {
+            "document": "Stroke Rehabilitation Clinician Handbook: Clinical Consequences of Stroke (Teasell et al.), 2020"
+          }
+        ],
+        "questions": [
+          {
+            "id": "mcq-76c3fe4d0034388d48825975",
+            "sitting": "2022-Jun",
+            "number": 83,
+            "reference": "Rehabilitation Clinical Handbook 2020 · p. 7"
+          },
+          {
+            "id": "mcq-1c216c76c7ca78a420618afe",
+            "sitting": "2023-Jun",
+            "number": 5,
+            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 12"
+          },
+          {
+            "id": "mcq-04094d640ab7256b38fe0c81",
+            "sitting": "2023-Jun",
+            "number": 48,
+            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17"
+          },
+          {
+            "id": "mcq-87d97d9a7a60602c31a10797",
+            "sitting": "2023-Jun",
+            "number": 76,
+            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 17; Hazzard 8e · p. 958"
+          },
+          {
+            "id": "mcq-de35ec8f8613614fad033467",
+            "sitting": "2024-Sep",
+            "number": 36,
+            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 15"
+          },
+          {
+            "id": "mcq-f8e2b002ef51e8ed9620074a",
+            "sitting": "2024-Sep",
+            "number": 48,
+            "reference": "Stroke Rehabilitation Clinician Handbook 2020 · p. 11"
+          },
+          {
+            "id": "mcq-2bf17228f99344b4887b156b",
+            "sitting": "2025-Jun",
+            "number": 72,
+            "reference": "Teasell et al. Stroke Rehabilitation Clinician Handbook 2020. 1. Clinical Consequences of Stroke. · pp. 6–9"
+          }
+        ],
+        "citedInPastPapers": true,
+        "studyTitle": "Stroke rehabilitation · 2020 handbook",
+        "topic": "Stroke rehabilitation"
       }
     ],
     "entries": [

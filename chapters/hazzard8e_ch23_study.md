@@ -4,15 +4,13 @@
 
 Unhealthy substance use—spanning alcohol, tobacco, cannabis, illicit drugs, and hazardous or nonmedical use of prescription medications—is rising among older adults, who experience greater harm at lower doses because of physiologic aging, multimorbidity, and polypharmacy. Effective geriatric care links nonstigmatizing screening and age-sensitive diagnosis to brief behavioral interventions, safe withdrawal or tapering plans, evidence-based pharmacotherapy, and longitudinal follow-up.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Spectrum of unhealthy substance use and epidemiology
 
 Unhealthy substance use spans **hazardous (at-risk) use**, harmful use, and substance use disorders (SUDs). Hazardous use increases the risk of medical harm. Harmful use and SUDs already cause physical or social consequences.
 
-A standard drink holds 14 g (about 18 mL) of pure ethanol. This equals 355 mL of beer, 148 mL of table wine, or 44 mL of distilled spirits. Cannabis potency is rising, and the at-risk amount for adults is unclear. Any cannabis use could therefore be considered at-risk in older adults.
-
-Older benchmarks for healthy adults aged 65 or older taking no medications advised no more than 3 drinks a day and 7 a week. The 2020–2025 Dietary Guidelines replaced this with 2 drinks or less a day for men and 1 or less for women, for all adults, on drinking days.
-
-> Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
+A standard drink holds 14 g (about 18 mL) of pure ethanol. Cannabis potency is rising, and the at-risk amount for adults is unclear. Any cannabis use could therefore be considered at-risk in older adults.
 
 Complete abstinence remains advised whenever alcohol poses heightened risk, as in these situations:
 - Driving
@@ -26,11 +24,13 @@ Complete abstinence remains advised whenever alcohol poses heightened risk, as i
 | Alcohol benchmark | Threshold |
 |---|---|
 | Standard drink (14 g ethanol) | 355 mL beer, 148 mL table wine, or 44 mL distilled spirits |
-| Earlier older-adult limit (healthy, no medications) | No more than 3 drinks a day and 7 a week. |
-| 2020–2025 Dietary Guidelines (all adults) | Up to 2 drinks a day for men, and up to 1 for women. |
+| Earlier older-adult limit (healthy, aged 65 or older, no medications) | No more than 3 drinks a day and 7 a week. |
+| 2020–2025 Dietary Guidelines (all adults) | Replaced this: Up to 2 drinks a day for men, and up to 1 for women, on drinking days. |
 | Binge drinking | At least 5 drinks for men, or 4 for women, on a single occasion. |
 
-### Epidemiology and prescription misuse
+> Current practice (not the book): Exam: on drinking days, up to 2 drinks for men and 1 for women. Now: no set amount, less is better; in Israel older adults are advised to avoid alcohol, to prevent falls. <span class="study-source-link">— Dietary Guidelines, 2025–2030; Israel Ministry of Health, 2026</span>
+
+### Which substances are most common
 Alcohol and tobacco (mainly cigarettes) are the two most common substances used in later life. **Alcohol use disorder (AUD)** is frequently underdiagnosed. Smoking rates have stayed stable in older adults while falling in the general adult population.
 
 Late-life cannabis use has risen markedly alongside higher potency and broader access. Concurrent use of cannabis and alcohol has increased as well.
@@ -49,7 +49,7 @@ Unintentional misuse often stems from clinical and prescribing pitfalls. Key dri
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard p. 317–319</a>; <a href="https://me.health.gov.il/older-adult/specialist-advice/fall-prevention/how-to-prevent-falls/tips/">Israel Ministry of Health, fall prevention, 2026</a></p>
 
-## Risk factors, age-related vulnerability, and clinical presentation
+## Risk factors and age-related vulnerability
 
 Unhealthy alcohol use is more common at ages 65–74 than ≥75. It is more frequent in men, though rates are rising sharply in older women. Risk is also higher among single, divorced, separated, or affluent adults.
 
@@ -72,7 +72,13 @@ Multiple central and clearance changes further increase sensitivity and lower to
 - White-matter loss and increased blood-brain barrier (BBB) permeability
 - Altered dopaminergic, glutaminergic, and serotoninergic signaling
 
-### Clinical presentation and drug interactions
+<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Signs"></div>
+
+## Clinical presentation and drug interactions
+
 Because impairment goes unrecognized, substance harm often presents atypically in later life. Common clinical presentations include:
 - Delirium and functional decline
 - Falls, fractures, and motor vehicle crashes
@@ -96,22 +102,7 @@ Co-prescribing multiplies adverse events, compounded by multiple prescribers, bo
 | Alcohol and benzodiazepines | Magnified injury and cognitive impairment. |
 | Smoking + cytochrome P450 (CYP450) 1A2 substrates (clozapine, olanzapine, theophylline) | Smoking lowers drug levels;<br>stopping, including during a hospital stay, raises them.<br>Watch for toxicity and review the dose |
 
-### Benzodiazepines and physical dependence
-Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
-- Seizure disorders
-- Rapid eye movement (REM) sleep behavior disorder
-- Benzodiazepine or ethanol withdrawal
-- Severe generalized anxiety disorder
-- Periprocedural anesthesia
-
-Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam are also 3 or more CNS-active drugs, a combination to avoid because of falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
-
-Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>.
-
-Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
-
-<p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318–321</a>; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023</a>; <a href="https://www.nice.org.uk/guidance/ng215/chapter/Recommendations">NICE NG215, withdrawal management (2022)</a>; <a href="?chapter=81#p1255">Hazzard Ch. 81 p. 1255</a> (theophylline and smoking); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_20_26391625.pdf">Leponex (clozapine), 2025</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum02_1_194437826.pdf">Zyprexa (olanzapine), 2026</a></p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
 
 ## Nonstigmatizing communication, screening, and diagnosis
 
@@ -149,14 +140,6 @@ Clinicians often miss unhealthy substance use during routine visits. Common barr
 - **Best sensitivity vs clinical context:** MAST-G (95% sens) targets late-life stressors, while CARET (91% sens) captures alcohol–drug and comorbidity interactions even at lower intake.
 - **Exam trap:** CAGE does poorly at identifying binge drinking, cannot separate past from current drinking, and CAGE-AID has not been studied in older adults.
 
-```chart
-type: bar
-title: Sensitivity of older-adult alcohol screening tools (%)
-MAST-G (cutoff ≥5 of 24 items) | 95% | p. 322
-CARET (comorbidity and medication algorithm) | 91% | p. 323
-CAGE (cutoff ≥1, lifetime AUD) | 86% | p. 323
-```
-
 ### Screening follow-up and assessment
 The National Institute on Drug Abuse (NIDA) Quick Screen V1.0 screens four past-year categories. These include alcohol, tobacco, nonmedical prescriptions, and illicit drugs.
 
@@ -187,6 +170,8 @@ Several clinical pitfalls further obscure the diagnosis. Clinicians must watch f
 
 <p class="section-sources">Sources: <a href="?chapter=23#p318">Hazzard p. 318</a>, <a href="?chapter=23#p321">p. 321–323</a>; Harrison 22e, p. 2629</p>
 
+<div hidden data-reader-metadata="part" data-part="Treatment"></div>
+
 ## Psychosocial interventions, withdrawal care, and pharmacotherapy
 
 ### Psychosocial interventions
@@ -201,7 +186,7 @@ Problem-solving therapy (PST) defines one problem, selects a feasible solution, 
 ```flow
 Screen in words that do not shame, with a tool adjusted for age such as AUDIT, AUDIT-C, MAST-G or CARET -> Then do a full assessment by the DSM-5. Go through the drugs and other diseases, and test cognition and the risk of falls
 Do you suspect a disorder, or a risk of acute withdrawal from alcohol or benzodiazepines?
-yes: Arrange inpatient or closely monitored care for the withdrawal, refer to specialist care for older adults, and offer drug treatment
+yes: Acute withdrawal, or severe withdrawal likely: Arrange inpatient or closely monitored care for the withdrawal. A suspected disorder, also without withdrawal: refer to specialist care for older adults, and offer drug treatment. Regular benzodiazepine use without a disorder: a slow taper agreed with the patient, usually as an outpatient
 no: Give brief advice without judging, or a brief intervention of 15 minutes to four 1-hour sessions, with MI, adapted CBT or PST
 Stay in touch over time. If the patient returns to use, adjust the care and bring the patient back in
 ```
@@ -209,10 +194,12 @@ Stay in touch over time. If the patient returns to use, adjust the care and brin
 ### Acute withdrawal care
 Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
-Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they may increase seizure risk.
+Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
 
 ### Medications for alcohol and opioid use disorders
 Evidence-based medications are severely underutilized in older adults. Approved drugs exist for AUD, opioid use disorder (OUD), and tobacco. However, none have long-term randomized controlled trials (RCTs) exclusively in older adults.
+
+**Medications for alcohol use disorder**
 
 | AUD medication | Dose | Key profile and contraindications |
 |---|---|---|
@@ -239,24 +226,28 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
-| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse.<br><br>The book lists buprenorphine–naloxone as FDA approved for pain<span class="study-source-link"> (Hazzard Table 23-4, p. 325)</span>.<br>The Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic.<br>The combination is not recommended in severe hepatic impairment. |
+| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse. |
 | Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
 
-### Opioid overdose reversal and smoking cessation
-Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
+> Current practice (not the book): Exam: the book lists buprenorphine–naloxone as FDA approved for pain. Now: the Suboxone label specifies treatment of opioid dependence and warns against use as an analgesic. <span class="study-source-link">— Hazzard Table 23-4, p. 325; Suboxone label</span>
 
 **Pain on a stable daily dose of buprenorphine:** divide the same dose over the day. It relieves pain for a shorter time than it prevents withdrawal<span class="study-source-link"> (CDC, 2022)</span>.
 
-Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
+### Opioid overdose: naloxone
+Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
 
 **How much naloxone:** only until he breathes well. More brings on sudden withdrawal in a dependent patient<span class="study-source-link"> (Harrison p. 3691)</span>.
+
+Provide naloxone (in Israel, the prescription nasal spray Nyxoid) and overdose education to patients, families, and caregivers when overdose risk is elevated, and teach them to call emergency services immediately, as intranasal naloxone does not replace emergency medical care<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024)</span>. High-risk situations include:
 - Daily opioid doses ≥50 morphine milligram equivalents (MME)
 - Concurrent benzodiazepine use
 - Chronic obstructive pulmonary disease (COPD) or obstructive sleep apnea (OSA)
 - Other substance use disorders
 - Co-occurring mental health disorders
+
+### Stopping smoking
 
 Offer all smokers without contraindications behavioral counseling plus at least one of **7 approved therapies**. E-cigarettes have not been proven effective for quitting at the population level. The approved pharmacotherapies include:
 - Five nicotine replacement therapies (NRTs): patch, gum, lozenge, nasal spray, and inhaler
@@ -268,6 +259,23 @@ In adult studies (none tested explicitly in older adults), varenicline is the mo
 Starting varenicline before the quit date may increase quit rates. Start it 1 week before: 0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7. Continue with 1 mg twice daily to complete 12 weeks.
 
 <p class="section-sources">Sources: <a href="?chapter=23#p323">Hazzard p. 323–326</a>; Harrison 22e, pp. 3679–3680 (alcohol withdrawal); US product labels (naltrexone, disulfiram, buprenorphine–naloxone); Israeli drug registry leaflets: <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_1_1314596121.pdf">Suboxone, 2021</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_19_702105624.pdf">Nyxoid, 2024</a>, <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline), 2024</a>; <a href="https://www.who.int/news-room/questions-and-answers/item/tobacco-e-cigarettes">World Health Organization, e-cigarettes, 2024</a></p>
+
+## Benzodiazepines: when to avoid and how to taper
+
+Under the 2023 American Geriatrics Society (AGS) Beers Criteria, avoid all benzodiazepines **even when cognition is intact**. This rule includes clonazepam because benzodiazepines increase delirium, cognitive impairment, falls, fractures, and crashes. Acceptable exceptions include:
+- Seizure disorders
+- Rapid eye movement (REM) sleep behavior disorder
+- Benzodiazepine or ethanol withdrawal
+- Severe generalized anxiety disorder
+- Periprocedural anesthesia
+
+Consider an alert older adult taking venlafaxine, mirtazapine, quetiapine, and scheduled clonazepam. Here, clonazepam is the top deprescribing priority. Venlafaxine, quetiapine, and clonazepam are also 3 or more CNS-active drugs, a combination to avoid because of falls and fractures. However, quetiapine carries an exception as adjunctive major-depression therapy when cognition is preserved.
+
+Regular benzodiazepine use can cause physical dependence without SUD. Never stop it abruptly: agree a slow taper with the patient, usually as an outpatient, and admit when severe withdrawal is likely<span class="study-source-link"> (ASAM, 2025)</span>.
+
+Start by cutting the current dose by 5% to 10% every 2 to 4 weeks<span class="study-source-link"> (ASAM, 2025)</span>. Do not exceed 25% every 2 weeks, make smaller cuts as the dose falls, and slow down or pause if withdrawal symptoms are hard to bear<span class="study-source-link"> (ASAM, 2025; NICE, 2022)</span>.
+
+<div hidden data-reader-metadata="part" data-part="Follow-up"></div>
 
 ## Follow-up and long-term outcomes
 
@@ -286,19 +294,33 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
-| Alcohol withdrawal | Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a></span> |
+| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
+
+### Diagnosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Screening cutoffs for older drinkers | Geriatric Michigan Alcoholism Screening Test (MAST-G): 5 or more yes answers.<br>AUDIT-C, the short Alcohol Use Disorders Identification Test: 3 or more. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
 | Substance use disorder: criteria | Two or more of the DSM-5 criteria in the last 12 months.<br>2 to 3 criteria is mild, 4 to 5 moderate, 6 or more severe. | <span class="study-source-link"><a href="?chapter=23#p322">p. 322</a></span> |
+
+### Treatment
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 3679–3680 (drugs)</span> |
 | Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Acamprosate | 666 mg three times daily. With creatinine clearance 30 to 50 mL/min, give 333 mg. Avoid below 30. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Disulfiram | Generally avoid in older adults, and avoid with liver or heart disease. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
-| Standard drink and binge | One standard drink is 14 g of ethanol.<br>Binge: at least 5 drinks on one occasion for men, 4 for women. | <span class="study-source-link"><a href="?chapter=23#p317">p. 317</a></span> |
 | Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all. | <span class="study-source-link">FDA label</span> |
+| Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
+
+### Follow-up
 
 <p class="section-sources">Sources: <a href="?chapter=23#p317">Hazzard pp. 317–326</a>; Harrison 22e, pp. 3679–3680; <a href="https://doi.org/10.1111/jgs.18372">AGS Beers Criteria 2023, Table 5</a>; US varenicline product label (FDA); <a href="https://pharmaceuticalreg.health.gov.il/api/pharmaregistration/IsraelDrugs/Rishum01_17_270163524.pdf">Champix (varenicline) leaflet, 2024</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265">Asked 1x · 2026</a></p>

@@ -8,6 +8,8 @@ Two realities anchor this chapter: because geriatricians' backgrounds and traini
 
 Understanding how demographic pressure, training pathways, clinical settings, standardized assessments, and national policies fit together lets a clinician compare systems without misreading denominators or mistaking a policy title for bedside access.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Global population aging and the decline of the disease model
 
 ### Increasing life expectancy, falling fertility and population projections
@@ -22,10 +24,14 @@ Older adults are the fastest-growing population group. Their numbers grow faster
 
 **Global older adult population growth and 2050 projections**
 
-| Region (ages 65–79 / 80+) | 2000 → 2020 (millions) | 2050 projected (millions) |
-| --- | --- | --- |
-| Developed countries | 171 (134 / 37) → 238 (173 / 65) | 327 (206 / 121) |
-| Developing countries | 249 (215 / 34) → 476 (396 / 80) | 1,175 (870 / 305) |
+| Region and age | 2000 (millions) | 2020 (millions) | 2050 projected (millions) |
+| --- | --- | --- | --- |
+| Developed countries, all 65+ | 171 | 238 | 327 |
+| Developed countries, ages 65–79 | 134 | 173 | 206 |
+| Developed countries, ages 80+ | 37 | 65 | 121 |
+| Developing countries, all 65+ | 249 | 476 | 1,175 |
+| Developing countries, ages 65–79 | 215 | 396 | 870 |
+| Developing countries, ages 80+ | 34 | 80 | 305 |
 
 Planning depends on population scale and internal age structure. Between 2000 and 2050, the **80-or-older segment triples** in developed countries and grows nearly ninefold in developing ones. An older population of 1,175 million creates vastly different demands than the same share in a small nation. Still, population growth does not imply every older adult needs a geriatrician.
 
@@ -45,12 +51,14 @@ Aging brings a progressive, exponential rise in most chronic, degenerative, and 
 - Chronic obstructive pulmonary disease (COPD)
 - Dementia
 
-In complex older adults, interacting illnesses produce **overlapping deficits and geriatric syndromes**. Inadequate social support and limited financial resources often compound these problems:
+In complex older adults, interacting illnesses produce **overlapping deficits and geriatric syndromes**:
 
 - Functional deficits and lost mobility
 - Cognitive deterioration and delirium
 - Nutritional problems
 - Falls and incontinence
+
+Inadequate social support and limited financial resources often compound these problems.
 
 After surgical fracture repair, a patient may still fail to return home. Delirium, lost mobility, and missing meal assistance often block discharge. Both universal-coverage and private health systems struggle with this complexity. Clinical responses across clinicians, nursing homes, and home care remain uneven and non-standardized.
 
@@ -108,6 +116,8 @@ Use the same kind of standardized tool, such as interRAI, at home, in hospital a
 
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–181</a>, <a href="?chapter=13#p189">p. 189</a>.</p>
 
+<div hidden data-reader-metadata="part" data-part="Training and workforce"></div>
+
 ## International survey: training, certification and workforce
 
 ### Survey design, income coverage and limitations
@@ -141,13 +151,13 @@ Some emerging countries largely import trained specialists. The "other" category
 
 | Country | Route & standardized exam | Programs, output & density per 100,000 aged 65+ |
 | --- | --- | --- |
+| Israel | 2 years after IM or FM, or combined IM/geriatrics; exam | 20 programs (50/year; non-physician not applicable); density >100 |
 | Australia | 3 years after IM; no exam | 1 multisite program (250 positions, all years); density 24 |
 | Canada | 2 years after IM or 1–2 year care of the elderly (COE) for FM; exam | 11 programs (28–29 geriatrics, 16–24 COE); density 5 |
 | Cuba | Combined IM and geriatrics; exam | 1 multisite program (>270 output); density 24 |
 | Finland | 5 years after medical school; exam | 5 programs (50/year); density 2.5 |
 | France | Combined with IM and other specialties; no exam | 1 multisite program (200 residents, ~500 specialists); density 32 |
 | Germany | 18 months after IM, FM, neurology, or psychiatry; exam | >200 qualified departments (100–150/year); density 8 |
-| Israel | 2 years after IM or FM, or combined IM/geriatrics; exam | 20 programs (50/year; non-physician not applicable); density >100 |
 | Italy | 4 years including residency; exam | 36 programs (160/year); density 60 |
 | Japan | 2–3 years after IM and other specialties; exam | 273 programs (60/year); density 5 |
 | Netherlands | 3 years combined IM, geriatrics, psychiatry, neurology; exam | 50–100 programs (38/year); density 10 |
@@ -165,21 +175,15 @@ Density per 100,000 aged 65 or older spans over two orders of magnitude in <a hr
 - Americas: Brazil, Chile, Guatemala
 - Asia and Africa: India, Indonesia, Korea, South Africa, Thailand
 
-Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older. That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
+Hazzard cites a Royal College of Physicians (RCP) target of 2 geriatricians per 100,000 aged 75 or older (whereas the underlying 2013 report cited a British Geriatrics Society minimum of 1 whole-time-equivalent consultant per 50,000 total population, about 25 per 100,000 aged >75).
+
+That consultative model target cannot be compared directly with <a href="?chapter=13#book-table-13-1">Table 13-1</a>. Both the **age denominator (75+ versus 65+)** and clinical role differ. Consultative caseloads differ from long-term care management, and trainee output cannot replace practicing counts.
 
 Even where national ratios appear high, **geographic maldistribution** persists. Geriatricians concentrate in larger hospitals, academic centers, and cities. This leaves rural communities and smaller care facilities underserved.
 
-**Workflow — interpreting national geriatrician workforce and training data (p. 181)**
-
-```flow
-Look at the training: 1-4 years after internal or family medicine, or 4-5 years combined, and whether there is an exam
-Check denominator age (65+ vs 75+) and clinical role (consultative vs direct long-term care) (p. 181)
-Are there many geriatricians in the country, but mostly in cities and academic centers?
-yes: Close the gaps in rural areas and smaller hospitals, and link the places of care
-no: Train more geriatricians, and train other professions in geriatrics
-```
-
 <p class="section-sources">Sources: <a href="?chapter=13#p180">Hazzard p. 180–186</a>, <a href="?chapter=13#book-figure-13-2">Figure 13-2</a>, <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Where they work"></div>
 
 ## Geriatrics practice settings and clinical collaboration
 
@@ -199,17 +203,6 @@ Across the 63 surveyed countries, geriatricians practice in multiple overlapping
 | Hospice and palliative care | ~59% | End-of-life and symptom support |
 | Other settings | ~21% | Public health, regional variation, emergency room, mobile teams, life care communities |
 
-```chart
-type: bar
-title: Geriatric practice sites across 63 surveyed countries (% reporting)
-Hospital (approximately) | 97% | p. 187
-Outpatient clinics (approximately) | 87% | p. 187
-Long-term care (approximately) | 81% | p. 187
-Home services (approximately) | 68% | p. 187
-Post-acute and rehabilitation (approximately) | 62% | p. 187
-Hospice and palliative care (approximately) | 59% | p. 187
-```
-
 ### Hospital wards, collaborative specialty teams and outpatient clinics
 
 Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, panel B). On these wards, the team holds direct responsibility for an inpatient cohort. Collaborative teams also co-manage older patients admitted under other specialty services. Reporting dedicated beds does not prove collaborative teams exist, and patients can receive input without transfer.
@@ -228,6 +221,8 @@ Inside hospitals, geriatricians usually staff **dedicated geriatrics wards** (<a
 Syndrome-specific outpatient clinics concentrate expertise while primary care continues broader management. General geriatrics is the most common outpatient service, alongside dementia, falls/balance/mobility, incontinence, and other specialized clinics [p. 186].
 
 <p class="section-sources">Sources: <a href="?chapter=13#p186">Hazzard p. 186–188</a>, <a href="?chapter=13#book-figure-13-3">Figure 13-3</a>, <a href="?chapter=13#book-figure-13-4">Figure 13-4</a></p>
+
+<div hidden data-reader-metadata="part" data-part="Payment and policy"></div>
 
 ## Payment, eligibility and national policy initiatives
 
@@ -259,12 +254,19 @@ Nations also adopt standardized assessment tools and legislative reforms. These 
 
 | Country or region | Initiative or law | Focus |
 | --- | --- | --- |
-| Belgium & Taiwan | bel-RAI and day clinics; Integrated Care for Older People (ICOPE) | Comprehensive assessment and community screening |
-| Thailand & Singapore | National agenda & Association of Southeast Asian Nations (ASEAN) center; 4 Regional Healthcare Systems | Active aging innovation; population health focus |
-| China & Ireland | Geriatric ward expansion; Sláintecare | Broader hospital wards; shift toward community care |
-| Panama & Nicaragua | Coordinated home care; *Todos con Vos* (aged 60 or older) | Health and social security partnerships; retiree rehabilitation |
-| Peru, Costa Rica & Mexico | Dementia laws; integrated-care laws; National Institute of Geriatrics | Legal mandates; nationwide Departments of Geriatrics |
-| Serbia & Luxembourg | National older-adult health program; national plan | Coordinated national aging strategies |
+| Belgium | bel-RAI and day clinics | Comprehensive assessment |
+| Taiwan | Integrated Care for Older People (ICOPE) | Community screening |
+| Thailand | National agenda & Association of Southeast Asian Nations (ASEAN) center | Active aging innovation |
+| Singapore | 4 Regional Healthcare Systems | Population health focus |
+| China | Geriatric ward expansion | Broader hospital wards |
+| Ireland | Sláintecare | Shift toward community care |
+| Panama | Coordinated home care | Health and social security partnerships |
+| Nicaragua | *Todos con Vos* (aged 60 or older) | Health and social security partnerships; retiree rehabilitation |
+| Peru | Dementia laws | Legal mandates |
+| Costa Rica | Integrated-care laws | Legal mandates |
+| Mexico | National Institute of Geriatrics | Nationwide Departments of Geriatrics |
+| Serbia | National older-adult health program | Coordinated national aging strategies |
+| Luxembourg | National plan, still being developed | Coordinated national aging strategies |
 
 Across reforms, passing laws, funding programs, assigning teams, and achieving patient access remain distinct milestones. Overall, geriatrics remains a **small field almost everywhere**. It is more developed in high-income than developing nations. Still, training programs and clinical oversight continue expanding worldwide.
 
@@ -277,19 +279,44 @@ Across reforms, passing laws, funding programs, assigning teams, and achieving p
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Most geriatricians | Israel, Argentina, Belgium and Portugal report the most for their older population. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
-| Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
-| Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
 | Growth of the older population | It tripled over the past 50 years.<br>It is projected to more than triple again over the next 50. | <span class="study-source-link"><a href="?chapter=13#p179">p. 179</a></span> |
+
+### Training and workforce
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Certified training in geriatrics | Required in 55 of 63 surveyed countries.<br>Often 1 to 4 years after internal or family medicine. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+| Most geriatricians | Israel, Argentina, Belgium and Portugal report the most for their older population. | <span class="study-source-link"><a href="?chapter=13#p181">p. 181</a></span> |
+
+### Where they work
+
+
+### Payment and policy
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Geriatricians in hip fracture care | Germany: obligatory from age 70.<br>United Kingdom: for all hip fracture patients. | <span class="study-source-link"><a href="?chapter=13#p189">p. 189</a></span> |
+| Long-term care in Israel | About 392,000 people received the National Insurance benefit at the end of 2025.<br>95% of care-dependent older people are cared for at home. | <span class="study-source-link">State Comptroller, 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=13#p179">Hazzard pp. 179–189</a></p>
 
 ## Israeli context
 
-In the 63-country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training—either **2 years** after IM or FM residency or a **combined IM and geriatrics** track—plus a **standardized certification examination**, reporting **20 certified programs**, **50** geriatricians trained per year, non-physician geriatric certification listed as not applicable, and **more than 100 geriatricians per 100,000 persons aged 65 or older** (placing Israel among four nations in the top band alongside Argentina, Belgium, and Portugal).
+In the country survey (<a href="?chapter=13#book-table-13-1">Table 13-1</a>), **Israel** requires certified postgraduate geriatrics training:
+
+- Either **2 years** after IM or FM residency or a **combined IM and geriatrics** track
+- Plus a **standardized certification examination**
+
+Israel reports:
+
+- **20 certified programs**
+- **50** geriatricians trained per year
+- Non-physician geriatric certification listed as not applicable
+- **More than 100 geriatricians per 100,000 persons aged 65 or older**
 
 In current national reporting, Israel's State Comptroller records **1.05 geriatricians per 1,000 people aged at least 75 in 2024**, down slightly from **1.07 in 2020** ([Israel State Comptroller, 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Pages/Reports/10588-3.aspx))—a metric that cannot be equated directly with Hazzard's table because the denominator shifts from aged **65 or older** to aged **75 or older**.
 
@@ -297,9 +324,15 @@ People aged 65 or older accounted for **38.8%** of general hospital admissions i
 
 Geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation.
 
-Current national long-term care data underscore the scale of home-based support: by end-2025, approximately **392,000** people received the National Insurance long-term care benefit (**about 30%** of pension-age adults versus an **Organisation for Economic Co-operation and Development [OECD]** average of **about 12%**), structured across **6 levels** since the 2018 reform and costing **21.1 billion new Israeli shekels (NIS)** in 2025, with **95%** of care-dependent older adults cared for at home (versus **about 70%** across the OECD) and **97%** of 2024 dependence assessments completed from medical documents rather than home visits (State Comptroller special report on population aging, June 2026).
+Current national long-term care data underscore the scale of home-based support (State Comptroller special report on population aging, June 2026):
 
-<a href="?chapter=13#p184">p184, p186</a> · <a href="?chapter=13#book-table-13-1">Table 13-1</a>
+- By end-2025, approximately **392,000** people received the National Insurance long-term care benefit (**about 30%** of pension-age adults versus an **Organisation for Economic Co-operation and Development [OECD]** average of **about 12%**)
+- The benefit is structured across **6 levels** since the 2018 reform
+- The benefit cost **21.1 billion new Israeli shekels (NIS)** in 2025
+- **95%** of care-dependent older adults cared for at home (versus **about 70%** across the OECD)
+- **97%** of 2024 dependence assessments completed from medical documents rather than home visits
+
+<p class="section-sources">Sources: Hazzard <a href="?chapter=13#p184">p184, p186</a> · <a href="?chapter=13#book-table-13-1">Table 13-1</a></p>
 
 ## Test yourself
 

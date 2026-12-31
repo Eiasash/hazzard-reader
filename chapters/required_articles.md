@@ -1,275 +1,5 @@
 # Required articles
 
-<h2 data-article-card="ima-article-beers-2023">AGS Beers Criteria 2023: medication risks and alternatives</h2>
-
-Look for drugs to stop: aspirin for primary prevention and systemic estrogen. Count the drugs that act on the brain: three or more together raise the risk of falls and fractures.
-
-### Who the list is for
-
-<div data-article-note></div>
-
-"Avoid" is not an absolute contraindication: a listed drug can be chosen with the patient, for example after a safer one failed.
-
-Harm is usually greater in the very old and the frail. Doctors in other countries should consider adapting the list, because the approval and use of drugs differ.
-
-### Benzodiazepines
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Which drug is cut first?</a></p>
-
-**Exam:** clonazepam is cut or stopped first in an alert 90-year-old also taking venlafaxine, mirtazapine and quetiapine.
-
-Avoid benzodiazepines: they raise the risk of cognitive impairment, delirium, falls, fractures and crashes.
-
-Benzodiazepines may be appropriate for seizures, REM sleep behavior disorder, alcohol or benzodiazepine withdrawal, severe generalized anxiety disorder and periprocedural anesthesia.
-
-After more than 4 weeks of use, withdraw gradually, because a sudden stop can cause a withdrawal syndrome<span class="study-source-link"> (STOPP/START version 3)</span>.
-
-The other drugs in the clonazepam question: quetiapine may be justified as an add-on in major depression, venlafaxine is avoided after falls or fractures, and mirtazapine calls for sodium checks.
-
-### Sleep drugs
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b7bab775e701c6dacdbdbbcc"><span>2020 Q56</span> How much do Z-drugs help?</a></p>
-
-Very little: the gain in time to fall asleep and in sleep duration is minimal. Avoid them: their harms are similar to those of benzodiazepines.
-
-**What to offer instead**<span class="study-source-link"> (AGS alternatives paper, 2025)</span>**:** look for causes, then start with cognitive behavioral therapy for insomnia. If that fails, low-dose doxepin (up to 6 mg), ramelteon or an orexin receptor antagonist may be safer, but not completely safe, for short-term use. Evidence for melatonin, trazodone and mirtazapine is insufficient.
-
-### Antipsychotics
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96e73d093ad671f5ad7ae40e"><span>2020 Q19</span> When can an antipsychotic be appropriate?</a></p>
-
-**Exam:** bipolar disorder. The 2019 exceptions were schizophrenia, bipolar disorder and short-term use against vomiting during chemotherapy.
-
-**Now:** the 2023 exceptions also include Parkinson disease psychosis and add-on treatment of major depression. Short-term antiemetic use is no longer tied to chemotherapy.
-
-For behavioral problems of dementia or delirium, consider an antipsychotic only if nondrug measures have failed or are not possible and the patient threatens substantial harm to self or others. Try periodically to stop it or lower the dose; in delirium, treat for hours to days<span class="study-source-link"> (AGS alternatives paper, 2025)</span>. In people with dementia, antipsychotics raise the risk of stroke and death and speed cognitive decline.
-
-### Antidepressants
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4641bad3c4f4169ea022ed51"><span>September 2024 Q94</span> Harm of antidepressants?</a></p>
-
-**Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
-
-Avoid paroxetine: it is strongly anticholinergic and can bring on or worsen delirium. Serotonin syndrome is a risk of SSRIs as a group, and an MAO inhibitor with an SSRI is contraindicated for this reason<span class="study-source-link"> (Harrison)</span>.
-
-Citalopram prolongs the QT interval at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
-
-### Anticoagulants
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Drug for new atrial fibrillation?</a></p>
-
-**Apixaban.** Avoid rivaroxaban for long-term treatment: it appears to cause more major and gastrointestinal bleeding than other DOACs, particularly apixaban (observational studies and network meta-analyses).
-
-Rivaroxaban may be reasonable in special situations, for example when once-daily dosing is needed for adherence.
-
-Be cautious about choosing dabigatran over other DOACs: it causes more major and gastrointestinal bleeding than apixaban, and is avoided at a creatinine clearance (CrCl) below 30 mL/min.
-
-**Exam:** avoiding apixaban in end-stage kidney disease was a wrong choice. The 2023 criteria removed their earlier limit, a CrCl below 25 mL/min.
-
-**In Israel:** for atrial fibrillation, the apixaban physician guide gives 2.5 mg twice daily at a CrCl of 15 to 29 mL/min. It does not recommend apixaban below 15 mL/min or on dialysis.
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2d928ababba95770cc9cd5c7"><span>June 2025 Q84</span> Starting or continuing warfarin?</a></p>
-
-Do not start warfarin for nonvalvular atrial fibrillation or venous thromboembolism unless DOACs are contraindicated or there are substantial barriers to their use. A long-term user may reasonably continue, particularly with more than 70% of time in range and no adverse effects.
-
-Warfarin causes more major bleeding than DOACs, particularly intracranial, and is similarly or less effective.
-
-### Blood pressure drugs
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1003c2e78dcf195a31c9d5a2"><span>June 2026 Q76</span> Which drug causes near-syncope?</a></p>
-
-**Clonidine.** Avoid it as first-line or routine treatment for hypertension: the risk of central nervous system effects is high, and it may cause bradycardia and orthostatic hypotension.
-
-When stopping clonidine, lower the dose gradually over 2 to 4 days to avoid withdrawal<span class="study-source-link"> (clonidine label)</span>.
-
-A thiazide-type diuretic, an ACE inhibitor or an angiotensin receptor blocker (ARB) is a suitable first drug<span class="study-source-link"> (Hazzard)</span>.
-
-Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) are also to be avoided as antihypertensives, because the risk of orthostatic hypotension is high. Guanfacine is avoided for hypertension too. Avoid immediate-release nifedipine: it may cause hypotension and precipitate myocardial ischemia.
-
-### Acid suppression
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13327a29535d18ffb684c32a"><span>June 2022 Q21</span> When is long-term acid suppression justified?</a></p>
-
-Avoid scheduled proton pump inhibitors for more than 8 weeks, except for:
-
-- high-risk patients, for example on oral corticosteroids or chronic NSAIDs
-- erosive or Barrett esophagitis, or a pathologic hypersecretory condition
-- a demonstrated need for maintenance, for example after a failed attempt to stop
-
-Risks: *C. difficile* infection, pneumonia, gastrointestinal malignancy, bone loss and fractures.
-
-Other choices: amiodarone is avoided as first-line, not second-line, treatment of atrial fibrillation. It may even come first in heart failure or substantial left ventricular hypertrophy if rhythm control is preferred. The laxative to avoid is oral mineral oil, because of aspiration.
-
-### Sulfonylureas
-
-**Exam:** the 2019 edition avoided only long-acting sulfonylureas.
-
-**Now:** avoid all sulfonylureas, gliclazide included, as first- or second-line treatment unless there are substantial barriers to safer drugs. They carry higher risks of hypoglycemia, cardiovascular events and death than the alternatives. If one is used, choose a short-acting one such as glipizide; glibenclamide and glimepiride cause more prolonged hypoglycemia.
-
-<details class="reading-extra reading-guide"><summary>Other drugs to avoid: a table and a list</summary>
-
-| Drug | What to do | Why |
-| --- | --- | --- |
-| **Three or more brain-acting drugs:** antiepileptics (gabapentinoids too), tricyclics, SSRIs, SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, muscle relaxants | Avoid, for example venlafaxine, quetiapine and clonazepam together;<br>use as few as possible | Falls and fractures |
-| **More than one anticholinergic** | Avoid | Cognitive decline, delirium, falls and fractures |
-| **Opioid with a benzodiazepine** | Avoid | Respiratory depression, coma and death |
-| **Opioid with gabapentin or pregabalin** | Avoid, except to replace the opioid or lower its dose, and then with caution | Severe sedation, respiratory depression and death |
-| **Aspirin, primary prevention** | Do not start;<br>consider stopping in current users.<br>Keep it for established cardiovascular disease | Major bleeding rises markedly with age;<br>probably no net benefit |
-| **Systemic estrogen** (tablets, patches) | Do not start;<br>consider stopping in current users | May cause breast and endometrial cancer.<br>Started at age 60 or over: more heart disease, stroke, clots and dementia |
-| **Oral NSAIDs** (not COX-2 selective) | No long-term use unless alternatives fail and a proton pump inhibitor or misoprostol is added.<br>Same rule for short scheduled courses with a corticosteroid, anticoagulant or antiplatelet | Ulcer, gross bleeding or perforation in about 1% of patients treated for 3 to 6 months and 2% to 4% treated for 1 year.<br>Risk is higher above age 75;<br>stomach protection does not remove it.<br>Can raise blood pressure and injure the kidney |
-| **Digoxin** | Not first-line in atrial fibrillation or heart failure.<br>At most 0.125 mg/day, perhaps less in stage 4 or 5 kidney disease | Higher doses add no benefit in heart failure and may be toxic.<br>Stopping it in heart failure with reduced ejection fraction needs caution |
-| **Metoclopramide** | Only for gastroparesis, at most 12 weeks except in rare cases | Tardive dyskinesia, other extrapyramidal effects;<br>the risk may be greater in the frail and with longer use |
-| **Baclofen** | Avoid if eGFR is below 60 mL/min or on dialysis.<br>If unavoidable: lowest effective dose, watch for altered mental status | Encephalopathy that needs hospital admission |
-
-- **First-generation antihistamines** (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine, dimenhydrinate, doxylamine): strongly anticholinergic, and cleared more slowly with age. Diphenhydramine may be appropriate for an acute severe allergic reaction.
-- **Anticholinergic antidepressants** (amitriptyline, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin above 6 mg/day): also sedation and orthostatic hypotension. Doxepin up to 6 mg/day is about as safe as placebo.
-- **Other strong anticholinergics to count:** bladder antimuscarinics, olanzapine, clozapine, chlorpromazine, prochlorperazine, cyclobenzaprine, orphenadrine, scopolamine.
-- **Benztropine, trihexyphenidyl:** strongly anticholinergic, and not for extrapyramidal effects of antipsychotics; better drugs exist for Parkinson disease.
-- **Muscle relaxants for musculoskeletal complaints:** anticholinergic effects, sedation, fractures and doubtful benefit. The rule excludes baclofen and tizanidine, which can also do substantial harm.
-- **Meperidine (pethidine):** usual oral doses do not work, and neurotoxicity, including delirium, may be more frequent than with other opioids.
-- **Indomethacin, ketorolac (also parenteral):** gastrointestinal bleeding, ulcers and acute kidney injury.
-- **Dronedarone in permanent atrial fibrillation:** worse outcomes.
-- **Sliding-scale insulin** without basal or long-acting insulin, in any care setting: more hypoglycemia without better glucose control.
-- **Testosterone,** unless hypogonadism is confirmed and symptomatic: possible cardiac problems, and risks in prostate cancer.
-- **Megestrol:** minimal weight gain, more thrombosis, possibly more deaths.
-- **Desmopressin for nocturia or nocturnal polyuria:** high risk of hyponatremia.
-- **Allowed: low-dose vaginal estrogen** (such as estradiol below 25 mcg twice weekly) for dyspareunia, recurrent lower urinary infections and other vaginal symptoms. After breast cancer, discuss risks and benefits if nonhormonal treatment fails.
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Drugs to avoid with a given disease</summary>
-
-- **Heart failure:** cilostazol and dextromethorphan-quinidine. With reduced ejection fraction, also diltiazem and verapamil. With symptoms, also NSAIDs, COX-2 inhibitors and pioglitazone; without symptoms, use these with caution. Dronedarone if severe or recently decompensated; for milder symptoms the article says both "caution" and "avoid".
-- **Syncope:** cholinesterase inhibitors if bradycardia may be the cause, and non-selective alpha-1 blockers (such as doxazosin) if orthostatic hypotension may be the cause. Also chlorpromazine, olanzapine and tertiary tricyclics such as amitriptyline.
-- **Delirium or high risk of it:** anticholinergics, benzodiazepines, Z-drugs, opioids, antipsychotics, H2 blockers and systemic corticosteroids. If a corticosteroid is needed, give the lowest dose for the shortest time and watch for delirium. For pain, use a validated pain tool and nondrug measures to keep opioids low.
-- **Dementia or cognitive impairment:** anticholinergics, benzodiazepines, Z-drugs, and antipsychotics given chronically or repeatedly as needed.
-- **Past falls or fractures:** anticholinergics, antidepressants (SSRI, SNRI, tricyclic), antiepileptics, antipsychotics, benzodiazepines, Z-drugs and opioids, unless nothing safer is available. If one must be given, consider cutting the other brain-acting drugs. Antiepileptics may stay for seizures and mood disorders, and opioids for severe acute pain. Short-acting benzodiazepines are not safer.
-- **Parkinson disease:** metoclopramide, prochlorperazine, promethazine and antipsychotics, except clozapine, pimavanserin and quetiapine.
-- **Past gastric or duodenal ulcer:** aspirin and nonselective NSAIDs, unless alternatives fail and stomach protection is given.
-- **Urinary incontinence in women:** alpha-1 blockers and oral or transdermal estrogen.
-- **Prostatic hyperplasia or lower urinary tract symptoms in men:** strong anticholinergics, except antimuscarinics for urinary incontinence.
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Drugs to use with caution, and pairs to avoid</summary>
-
-- **Hyponatremia:** check sodium closely when starting or changing SSRIs, SNRIs, tricyclics, mirtazapine, carbamazepine, oxcarbazepine, antipsychotics, diuretics or tramadol.
-- **Prasugrel, ticagrelor:** more major bleeding than clopidogrel, especially from age 75, though cardiovascular benefit may offset it. At that age consider prasugrel 5 mg.
-- **SGLT2 inhibitors:** watch early for urogenital infection, above all in women in the first month, and for euglycemic ketoacidosis. The panel recognizes their value.
-- **Trimethoprim-sulfamethoxazole with an ACE inhibitor, ARB or ARNI:** hyperkalemia when CrCl is reduced.
-
-**Pairs to avoid**
-
-- **Two renin-angiotensin blockers, or one with amiloride or triamterene,** from stage 3a kidney disease, as a routine: hyperkalemia. Spironolactone has its own limit, below.
-- **Lithium** with an ACE inhibitor, ARB, ARNI or loop diuretic: lithium toxicity; monitor levels.
-- **Non-selective alpha-1 blocker with a loop diuretic** in older women, unless both are needed: urinary incontinence.
-- **Phenytoin** with trimethoprim-sulfamethoxazole: phenytoin toxicity.
-- **Theophylline** with cimetidine or ciprofloxacin: theophylline toxicity.
-- **Warfarin** with amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim-sulfamethoxazole or SSRIs: bleeding; if used together, monitor INR closely.
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Kidney dosing</summary>
-
-Limits are CrCl in mL/min.
-
-- **Avoid below 30:** spironolactone, amiloride and triamterene (hyperkalemia). All NSAIDs, oral or parenteral (kidney injury). Fondaparinux (bleeding). Duloxetine (nausea, diarrhea) and probenecid (stops working). Nitrofurantoin, which is also avoided for long-term suppression (lung, liver and nerve toxicity).
-- **Reduce below 30:** enoxaparin (bleeding), ciprofloxacin (seizures, confusion, tendon rupture) and colchicine, with monitoring (gut, neuromuscular and marrow toxicity). Tramadol immediate-release; avoid extended-release.
-- **Reduce at 15 to 29, avoid below 15:** trimethoprim-sulfamethoxazole.
-- **Reduce at 15 to 50, avoid below 15:** rivaroxaban (by indication) and edoxaban. Edoxaban is also avoided above 95.
-- **Reduce at 20 to 59, avoid below 20:** dofetilide (torsades de pointes).
-- **Reduce below 50:** famotidine, cimetidine, nizatidine (mental status changes).
-- **Reduce below 60:** gabapentin, pregabalin (central nervous system effects).
-- **Reduce at 80 or below:** levetiracetam (central nervous system effects).
-
-</details>
-
-<p class="section-sources">Sources: AGS Beers Criteria 2023 (J Am Geriatr Soc 2023;71:2052–2081, Tables 2–8) · AGS Beers Criteria 2019, Table 2 · AGS Alternative Treatments to Selected Medications in the 2023 Beers Criteria (J Am Geriatr Soc 2025; doi:10.1111/jgs.19500, Table 3 &amp; Section 3.5) · STOPP/START version 3 (2023) · Harrison 22e pp. 3660, 3666–3667 · Hazzard pp. 929, 1225 · Apixaban Taro physician guide (Israel) · Clonidine label (2026)</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-102e4ab82b9fd8d644e4dbbb,mcq-1003c2e78dcf195a31c9d5a2,mcq-2d928ababba95770cc9cd5c7,mcq-4641bad3c4f4169ea022ed51,mcq-13327a29535d18ffb684c32a,mcq-96e73d093ad671f5ad7ae40e,mcq-b7bab775e701c6dacdbdbbcc">Asked 8x · 2026, 2025, 2024, 2022, 2020</a></p>
-
-<h2 data-article-card="ima-article-hearing-loss-2024">Age-related hearing loss: New England Journal of Medicine 2024</h2>
-
-A patient who wears well-fitted hearing aids and still cannot follow speech may need a cochlear implant: refer. Before you blame age, look in the ear and ask about red flags.
-
-### Cochlear implant
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69"><span>June 2026 Q39</span> What if hearing aids fail?</a></p>
-
-**Exam:** refer for **cochlear implant evaluation**. The patient had a pure-tone average (PTA4) of 70 decibels (dB) in the better ear and still struggled to understand speech in quiet, despite well-fitted hearing aids.
-
-The article asks for both: a PTA4 of generally **at least 60 dB** in one or both ears, and too little benefit from hearing aids for daily communication.
-
-<div data-article-note></div>
-
-### What hearing aids achieve
-
-Hearing aids make sound louder but cannot fully make up for the poor signal from a damaged cochlea.
-
-- **Quality of life:** better, hearing-specific and general, in adults with mild to moderate loss (Cochrane review).
-- **Cognition, whole ACHIEVE trial** (hearing aids with audiology support): no benefit over 3 years, compared with health education, in 977 people aged 70 to 84.
-- **Cognition, the 238 at higher risk of decline:** 48% less decline (relative) over 3 years, in a prespecified sensitivity analysis. A test score, not dementia, changed by −0.211 against −0.402 standard deviations.
-- **Cognition, healthy volunteers at low risk:** no effect.
-
-**For whom it does not hold.** ACHIEVE took people in the community with untreated hearing loss and without substantial cognitive impairment: not people with dementia or in nursing homes.
-
-In mild cognitive impairment, hearing aids did not significantly reduce dementia-level impairment over 24 months: 3.09% against 4.74% with education<span class="study-source-link"> (CHOICE trial, 2026)</span>.
-
-### Presentation, tests and screening
-
-**How common:** more than two thirds of people from age 60 have a clinically significant hearing loss. It nearly doubles with every decade of life.
-
-**Presentation:** gradual, in both ears, worst at high frequencies, trouble following speech in noise first. A patient with mild loss often blames others for not speaking clearly.
-
-**Strongest risk factors:** older age, lighter skin color, male sex and noise exposure.
-
-**Tests:** audiometry finds the softest sound he hears, from 125 to 8000 Hz. Bone conduction and speech tests help to show a conductive or central (brain) cause. A smartphone app can measure and track the PTA4 ("hearing number"), but an audiologist confirms the loss.
-
-**Screening at 50 or older without symptoms:** the US Preventive Services Task Force (2021) found too little evidence to weigh benefit against harm. Clinical update: AAO-HNSF (2024) recommends screening adults aged ≥50 at healthcare encounters and obtaining or referring for audiometry when screening suggests hearing loss.
-
-### Hearing loss and dementia
-
-**Dementia link:** the Lancet Commission put hearing loss at 8% of dementia cases in 2020 and at 7% in 2024. That is a population share, not one patient's risk.
-
-<details class="reading-extra reading-guide"><summary>What each finding calls for: red flags, sudden loss, wax, noise</summary>
-
-| Finding | What to do |
-| --- | --- |
-| **Red flags requiring ENT referral**<br>Ear drainage or abnormal otoscopy<br>Unremitting tinnitus or vertigo<br>Fluctuating or asymmetric hearing | Ear, nose and throat (ENT) specialist, before hearing aids |
-| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete.<br>About 1 person in 10,000 a year, mostly from age 40. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it began in the past 30 days |
-| **Sensorineural loss, one ear worse by at least 15 dB**<br>At any 2 adjacent test frequencies<br>No localizing signs | Consider **MRI of the internal auditory canals**<span class="study-source-link"> (NICE NG98)</span><br>An equal PTA4 can hide this: it stops at 4000 Hz, the audiogram at 8000 Hz |
-| **Wax blocking the whole canal, or otitis media** | Treat it in primary care |
-| **Normal whispered-voice or finger-rub test**<br>Older patient with symptoms, no other findings | Presume age-related loss anyway<br>Refer to an audiologist to confirm |
-| **Speech lost in background noise** | Talk face to face, at arm's length<br>Reduce the noise<br>More advanced aids lift the voice above it, with directional microphones and digital processing |
-| **Speech lost in a quiet room with a high ceiling and hard surfaces** | This is reverberation<br>Choose a room with carpets, upholstered furniture and a lower ceiling |
-
-</details>
-
-<details class="reading-extra reading-guide"><summary>Hearing grades and device options</summary>
-
-**WHO grades by PTA4 in the better ear (average of 500, 1000, 2000 and 4000 Hz)**
-
-| PTA4 | Grade and conversation |
-| --- | --- |
-| Below 20 dB | **Normal** |
-| 20 to under 35 dB | **Mild:** clear in quiet, may be difficult in noise |
-| 35 to under 50 dB | **Moderate:** difficult in noise, may be difficult in quiet |
-| 50 to under 65 dB | **Moderately severe:** difficult in quiet and in noise, raised voices are heard |
-| 65 to under 80 dB | **Severe:** mostly not heard in quiet |
-| 80 to under 95 dB | **Profound:** even raised voices extremely difficult |
-| At least 95 dB | **Complete:** no speech heard |
-
-Device ranges overlap:
-
-- **Any level:** communication strategies, internet phone calls, captions.
-- **Over-the-counter aids, about 10 to 60 dB:** for adults who notice mild to moderate loss. Below 60 dB lie 90% to 95% of all people with hearing loss.
-- **Prescription aids, about 20 to 90 dB:** higher output, fitted through a hearing professional.
-- **Cochlear implant, when aids are not enough:** it stimulates the cochlear nerve directly. Outpatient surgery takes about 2 hours. Getting used to it takes 6 to 12 months, and results vary.
-
-</details>
-
-<p class="section-sources">Sources: Lin, Age-Related Hearing Loss (N Engl J Med 2024;390:1505–1512) · NICE NG98 · ACHIEVE (Lancet 2023) · CHOICE (JAMA Neurol 2026) · Lancet Commission 2024 · AAO-HNSF 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
-
 <h2 data-article-card="ima-article-vascog-2-wso-2025">VasCog-2-WSO 2025: vascular cognitive impairment and dementia</h2>
 
 Once testing confirms a decline that the patient, the family or the doctor noticed, judge its level by independence, and call the cause vascular only when **both the clinical picture and the scan** fit.
@@ -304,7 +34,7 @@ Once testing confirms a decline that the patient, the family or the doctor notic
 - The experts reached no consensus on a time limit after stroke (3 months 39%, 6 months 30%); beyond 3 months was kept as the most supported.
 - Microbleeds, cortical superficial siderosis and cerebral amyloid angiopathy support a vascular cause but are not sufficient alone.
 - **New vascular markers** on imaging, in blood or in the retina: the experts agreed not to use them for the diagnosis.
-- **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
+- **White matter changes**, particularly if extensive and confluent, may be enough on the scan. **Fazekas by region:** 3 around the ventricles and/or 2 or 3 in the deep white matter.
 
 Vascular lesions are common incidental findings in cognitively healthy older people, and their severity relates only modestly to impairment.
 
@@ -333,6 +63,13 @@ For Alzheimer disease, **phosphorylated** tau or amyloid in CSF or plasma gives 
 
 Besides language and executive function, the domains are attention and processing speed, learning and memory, perceptual-motor function (visual perception, construction, coordination) and social cognition (recognizing emotions, insight).
 
+**Vascular MCI or vascular dementia**
+
+| Level | What it takes |
+| --- | --- |
+| **Vascular MCI (vaMCI)** | Independence is kept, if needed with more effort or strategies.<br>At least one domain is typically **1 to 2 SD** below norms (3rd to 16th percentile) and/or below the person's earlier level. |
+| **Vascular dementia (VaD)** | Cognition costs independence: the patient needs help at least with tasks such as money or medicines.<br>Help needed only because of weakness does not count.<br>At least one domain is typically **at least 2 SD** below norms (under the 3rd percentile) and/or below the person's earlier level. |
+
 **Preclinical or at-risk** means incidental vascular disease on MRI (preferred) or CT that meets the scan criterion, with no impairment and no concern from patient, informant or clinician. The preclinical category is primarily for research and prevention.
 
 ### Names, frequency and limits
@@ -343,14 +80,12 @@ Besides language and executive function, the domains are attention and processin
 
 **Limits:** these are expert consensus criteria that remain to be tested in the field. They come from three Delphi rounds: a statement was accepted when at least 75% of the 49 to 54 experts agreed.
 
-<details class="reading-extra reading-guide"><summary>Level, cause and certainty in one table</summary>
+<details class="reading-extra reading-guide"><summary>Cause and certainty in one table</summary>
 
-**VasCog-2-WSO: level, cause and certainty**
+**VasCog-2-WSO: cause and certainty**
 
 | Decision | What it takes |
 | --- | --- |
-| **Vascular MCI (vaMCI)** | Independence is kept, if needed with more effort or strategies.<br>At least one domain is typically **1 to 2 SD** below norms (3rd to 16th percentile) and/or below the person's earlier level. |
-| **Vascular dementia (VaD)** | Cognition costs independence: the patient needs help at least with tasks such as money or medicines.<br>Help needed only because of weakness does not count.<br>At least one domain is typically **at least 2 SD** below norms (under the 3rd percentile) and/or below the person's earlier level. |
 | **Decline after a stroke** | Onset is abrupt, and the deficits are still there **beyond 3 months** after the stroke. |
 | **Scan, apart from lacunes** (MRI preferred, or CT) | One of these may be enough: multiple infarcts, or a single one that is extensive or strategic;<br>white matter changes, particularly if extensive and confluent (may correspond to **Fazekas 2 or 3**);<br>at least 2 intracerebral hemorrhages, or a single one that is large, lobar or strategic. |
 | **Probable** | The clinical criteria are supported by the scan, or by a proven genetic vessel disease such as CADASIL. |
@@ -419,7 +154,7 @@ Almost everyone with Down syndrome develops AD dementia. Once memory has decline
 - Predictive values depend on how common the disease is. When a healthy person buys a test that was validated in a memory clinic, a positive result is more often false.
 - **Now:** in an impaired patient in specialized memory care, a blood test with sensitivity and specificity of at least 90% can replace amyloid PET or CSF, but not the clinical evaluation<span class="study-source-link"> (Alzheimer's Association, 2025)</span>.
 
-### What to tell a patient with a positive biomarker
+### What to tell a patient with normal cognition and a positive biomarker
 
 - Say clearly that a positive amyloid test does not equal AD.
 - Diagnosing AD in a person who never develops symptoms can do psychological and social harm.
@@ -492,17 +227,17 @@ Still look for other causes of the symptoms: in old age, mixed disease is the ru
 
 ### When a result misleads
 
-- **Between the two cut-offs:** indeterminate, so test further.
+- **Between the two cut-offs** of a CSF, blood or PET result (one for confidently normal, one for confidently abnormal values)**:** indeterminate, so test further.
 - **Head trauma or cardiac arrest** may raise p-tau for a time, so a sample soon after can mislead.
 - **Renal impairment, some drugs and disorders of CSF flow** can alter plasma results.
 - **A recent brain infarct, head trauma or anoxia** raises total tau sharply, so the total tau/Aβ42 ratio can mislead. An abnormal amyloid PET still diagnoses AD.
 - **After anti-amyloid antibodies** a negative amyloid PET is not a cure (treatment-related amyloid clearance, TRAC): the disease process is still active, and the stages no longer show its natural course. Faster brain shrinkage or ventricular enlargement is common then and does not prove faster neuron loss.
 
-### Combined stage, Down syndrome and antibody risk
+### Down syndrome, antibody risk and combined stage
 
-- **Combined stage** (number clinical, letter biological): the usual path is 1A, 2B, 3C, 4–6D. A patient clinically worse than this often has a second disease; one who is better may have exceptional cognitive reserve.
 - **Down syndrome:** virtually all have AD pathology by their mid-40s; symptoms start on average in the mid-50s. Judge loss of independence against the person's own baseline.
 - **Before lecanemab, test for `APOE ε4`:** two copies carry a substantially greater risk of amyloid-related imaging abnormalities (ARIA). Microbleeds or siderosis on MRI raise it too.
+- **Combined stage** (number clinical, letter biological): the usual path is 1A, 2B, 3C, 4–6D. A patient clinically worse than this often has a second disease; one who is better may have exceptional cognitive reserve. What the numbers and letters mean: “Clinical stages and scan findings”, below.
 
 <details class="reading-extra reading-guide"><summary>Which biomarkers diagnose and which help stage disease?</summary>
 
@@ -572,11 +307,6 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 - Combined exercise with strength training improved cognition, especially in mild cognitive impairment. More social activity gave small gains on some tests. Computerized training improves the tasks trained, without convincing benefit for cognition.
 - Stopping smoking was associated with less dementia over 8 years (observational).
 - Treating major depression can improve psychomotor speed and delayed recall. No trial has shown that it prevents dementia.
-
-### For whom it does not hold
-
-- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
-- Lecanemab is unproven in moderate disease and when memory loss does not lead.
 - With increasing age, the risk-benefit balance of prevention may worsen.
 
 ### Distressing behavior
@@ -592,6 +322,10 @@ Treating modifiable risks may bring other health benefits, but do not promise th
 
 The 2024 review calls trazodone, carbamazepine and valproate ineffective for agitation. Its potential first drug, if behavioral approaches fail and symptoms are dangerous, is short-term risperidone; the evidence for atypical antipsychotics is modest.
 
+- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
+- Apathy: methylphenidate may help; antidepressants do not.
+- Quetiapine: most prescribed antipsychotic, among the least proven.
+
 Fever, rigidity and altered mental state on an antipsychotic suggest neuroleptic malignant syndrome: stop it immediately.
 
 ### Cognitive drugs
@@ -603,9 +337,6 @@ Fever, rigidity and altered mental state on an antipsychotic suggest neuroleptic
 
 - Both delay institutionalization and reduce caregiver burden. Cholinesterase inhibitors are associated with modest lasting cognitive benefit and lower mortality.
 - Lewy body and vascular dementia: small benefit, weak evidence. Frontotemporal dementia: neither is recommended.
-- Parkinson disease psychosis: pimavanserin, not with other QT-prolonging drugs.
-- Apathy: methylphenidate may help; antidepressants do not.
-- Quetiapine: most prescribed antipsychotic, among the least proven.
 
 ### Types of dementia
 
@@ -617,8 +348,10 @@ Over 18 months the Clinical Dementia Rating sum of boxes (0 to 18) rose 1.21 poi
 
 An amyloid PET result below about **30 centiloids** was negative in the trial. A higher Clinical Dementia Rating sum of boxes still means clinical decline.
 
-- In trials of both, decline was 27–40% slower (relative), perhaps a 5-month delay.
+- In trials of both lecanemab and donanemab, decline was 27–40% slower (relative), perhaps a 5-month delay.
 - Aducanumab was withdrawn in November 2024.
+- Antibodies were not tested in mixed dementia, present in more than 50% of diagnosed Alzheimer disease.
+- Lecanemab is unproven in moderate disease and when memory loss does not lead.
 
 ### Lecanemab · European prescribing guidance
 
@@ -780,9 +513,9 @@ Before treating, ask the proxy what the patient would want. Over 90% choose comf
 Hospice criteria (survival under 6 months) need **both**:
 
 - **Loss of independent walking** (stage 7c), with all the losses before it: dressing, bathing, using the toilet, urine, stool (6a to 6e) and speech, down to one word a day (7a, 7b). Not enough: bathing help (6b), few words (7a).
-- **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
 
-The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
+  The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. After 7c he can no longer sit up (7d), smile (7e) or hold up his head (7f). The full scale: [Dementia](?chapter=59).
+- **A complication in the past year:** aspiration pneumonia, upper urinary infection, septicemia, recurrent fever after antibiotics, multiple stage 3–4 pressure ulcers, or intake too low to sustain life.
 
 **In tube-fed patients**, that means albumin below 2.5 g/dL or weight loss over 10% in 6 months.
 
@@ -790,7 +523,7 @@ The stages are those of the Functional Assessment Staging (FAST), from 1 to 7f. 
 
 <div data-article-note></div>
 
-These criteria predict survival poorly; offer palliative care when comfort is wanted.
+These criteria do not reliably predict survival over the next six months; offer palliative care when comfort is wanted.
 
 ### Eating problems and infections
 
@@ -799,6 +532,8 @@ These criteria predict survival poorly; offer palliative care when comfort is wa
 **Eating problems (86%) and infections** (pneumonia 41%), over 18 months in nursing home residents. Incontinence and immobility are the stage itself.
 
 Feed by hand for comfort and contact with caregivers. Tube feeding is not recommended: no proven benefit, more pressure ulcers.
+
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, below.
 
 ### Antibiotics for pneumonia
 
@@ -814,93 +549,13 @@ In the terminal stage (at most two weeks to live), if he suffers significantly a
 
 ### When should a resident go to hospital?
 
+Hospital or not depends on the goal of care the proxy chose:
+
 - **Comfort:** relieve symptoms; transfer rarely, as for hip fracture or unavailable palliative care.
 - **Middle road:** antibiotics in the nursing home, least invasive route.
 - **Everything, including ventilation:** for pneumonia, antibiotics there first; transfer if he deteriorates.
 
 <p class="section-sources">Sources: Mitchell 2015; <a href="?chapter=laws#law-card-ima-2026-05">Dying Patient Law</a></p>
-
-<h2 data-article-card="cited-ebrsr-2020-ch1">Stroke rehabilitation · Clinical findings</h2>
-
-On day 2, ask the patient to straighten his fingers and lift his arm sideways. If both move even slightly, **98%** have some dexterity at 6 months, otherwise **25%**. Full arm recovery is less certain: 60% if fingers extend within 72 hours.
-
-**Encourage self-feeding** when oral intake is safe. Being fed by someone else, generally too fast, raises the risk of aspiration pneumonia **20-fold**.
-
-### Aphasia
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Halting speech, good comprehension</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> And he repeats poorly?</a></p>
-
-- Halting speech, good comprehension: **Broca** if he cannot repeat, **transcortical motor** if he can.
-- Halting, poor comprehension, cannot repeat: **global**.
-- Fluent, good comprehension: **conduction** if he cannot repeat, **anomic** if he can but cannot find words.
-- Fluent, poor comprehension, cannot repeat: **Wernicke**. Invented words suggest it, but comprehension decides.
-
-**Exam:** a man who understood, could not express himself, invented words and repeated poorly had Broca aphasia.
-
-### Middle cerebral artery stroke
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> Left middle cerebral artery stroke</a></p>
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> Right middle cerebral artery stroke</a></p>
-
-**Exam:** in some patients neglect, after a right middle cerebral artery stroke.
-
-**Either side:** weakness (mostly face and arm), sensory loss and loss of half the visual field, all opposite the lesion. Double vision suggests brainstem.
-
-- **Left:** aphasia. In 99% of right-handers language sits here.
-- **Right:** left neglect. Neglect follows 42% of right-sided but 8% of left-sided lesions. Food may stay on the left of the plate.
-
-**Tactile extinction** is mild neglect: he feels touch on either side alone but misses the affected side when both are touched.
-
-Slow down the impulsive eater, often after right hemisphere stroke.
-
-### Apraxia
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Strong, but cannot dress?</a></p>
-
-**Apraxia** is inability to carry out purposeful learned movements despite intact strength, mobility, sensation, coordination and comprehension. The lesion is most often left-sided.
-
-<div data-article-note></div>
-
-**Constructional apraxia** (parts do not form a picture) and dressing apraxia are more often right-sided.
-
-### Anterior cerebral artery stroke
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> Leg weaker than the arm?</a></p>
-
-**Anterior cerebral artery stroke** affects the opposite leg more than the arm. Look for abulia, urinary incontinence and difficulty initiating walking. Emboli cause it more often than atheroma.
-
-### Brainstem stroke
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> Sixth nerve palsy: which level?</a></p>
-
-**Lower pons** (Raymond), on the side of the eye palsy. Third nerve palsy means midbrain, tongue palsy medial medulla.
-
-### Recovery after stroke
-
-**Functional Independence Measure (FIM):** 18 items, 13 motor and 5 cognitive. Each is scored from 1 (dependent) to 7 (independent), so the total runs from 18 to 126. What each level means: [Rehabilitation](?chapter=55).
-
-- **Best neurological recovery:** 95% of survivors within 11 weeks.
-- **Best daily function:** 95% of survivors within 12.5 weeks, with severe disability 16, very severe 17.
-- **Hemorrhagic against ischemic stroke** in rehabilitation: start lower (FIM 51 against 59), gain more (28 against 23.3 points) and end alike.
-- **The hand:** some finger extension and shoulder abduction on day 2 gives a 98% chance of some dexterity at 6 months. Without them it is 25%.
-
-**Limits:** Up to 5% keep recovering for up to one year. Age alone predicts recovery poorly.
-
-### From assessment to practice
-
-- **Berg Balance Scale** below 45 of 56 suggests impaired balance or fall risk. It is too easy for active older people.
-- **Now (AHA/ASA 2026):** resistance training of both legs, not the better leg alone, can improve walking endurance and balance. The 2020 handbook credited only balance.
-- **Trunk restraint during reaching practice** reduces leaning forward and improves arm function (Canada 2025).
-
-### Functional Independence Measure (FIM) · 2012 scoring manual
-
-- If performance varies, **record the lowest, most dependent level**, unless only the ward limits him.
-- **Eating** scores 1 if the patient relies even partly on gastrostomy feeds and someone else gives them.
-
-<p class="section-sources">Sources: Teasell et al., Stroke Rehabilitation Clinician Handbook 2020 · Hazzard 8e · Harrison 22e · AHA/ASA 2026 · Canadian Stroke Best Practices 2025 · IRF-PAI Training Manual 2012</p>
 
 <h2 data-article-card="cited-ada-older-adults-2026">Diabetes in older adults · ADA 2027</h2>
 
@@ -972,126 +627,88 @@ Consider insulin for symptoms of hyperglycemia, HbA1c above 10% or glucose of at
 
 <p class="section-sources">Sources: ADA 2027, sections 9, 13 · ADA 2020, section 12</p>
 
-<h2 data-article-card="cited-acute-hip-fracture-2017">Acute hip fracture · Bhandari and Swiontkowski 2017</h2>
+<h2 data-article-card="ima-article-hearing-loss-2024">Age-related hearing loss: New England Journal of Medicine 2024</h2>
 
-The site of the break, its displacement and the patient's condition choose the operation; needing a walker does not cancel it. If surgery is too dangerous, mobilize early: bed rest carried 3.8 times the 30-day risk of death (73% died).
+A patient who wears well-fitted hearing aids and still cannot follow speech may need a cochlear implant: refer. Before you blame age, look in the ear and ask about red flags.
 
-### Fixation or joint replacement
+### Cochlear implant
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-03f2d251e63e4dd9a8c4925b"><span>December 2021 Q60</span> Garden I: which operation?</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4c92ab23f4ca6e471480cf69"><span>June 2026 Q39</span> What if hearing aids fail?</a></p>
 
-**Internal fixation**, as for Garden II: both are nondisplaced. Garden III and IV are displaced. A basicervical or vertical line needs a sliding hip screw.
+**Exam:** refer for **cochlear implant evaluation**. The patient had a pure-tone average (PTA4) of 70 decibels (dB) in the better ear and still struggled to understand speech in quiet, despite well-fitted hearing aids.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
-
-**Joint replacement** is usually preferred in older adults (the trials were from age 65, the article's figure starts above 60): displacement risks avascular necrosis and nonunion. Aim for surgery within 48 hours of injury and mobilize early.
-
-At 60 or younger, fixation comes first.
-
-Against fixation, replacement means fewer reoperations (relative risk 0.23) but more infections (1.81).
-
-### Total or partial replacement
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Total or half replacement?</a></p>
-
-**Exam:** Total replacement gave better function than hemiarthroplasty over 12 to 48 months. Dislocations were commoner, 9% against 3%.
-
-**Now:** HEALTH (2019) found this gain clinically unimportant, and repeat procedures similar.
-
-Consider total replacement in a healthy person who walked independently and has intact cognition. Limited walking ability or cognitive impairment favors hemiarthroplasty.
-
-### Nail or sliding hip screw
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-75d3bab7b0cbdfbc7293b06a"><span>2020 Q57</span> When is a nail the answer?</a></p>
-
-**An intramedullary nail** suits reverse obliquity or a large posteromedial fragment. A sliding hip screw suits a stable intertrochanteric fracture.
-
-The fracture on the exam's X-ray, subtrochanteric (below the lesser trochanter), also gets a nail: fewer reoperations than plates, similar 1-year mortality.
-
-### Timing of surgery
-
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> Does early surgery save lives?</a></p>
-
-**Exam:** Surgery within 24 hours of admission was associated with lower mortality in observational studies (relative risk 0.81).
-
-**Now:** HIP ATTACK (2020): surgery at 6 instead of 24 hours after diagnosis did not significantly lower 90-day deaths.
-
-Sicker patients were also more likely to wait.
-
-### Care after surgery
+The article asks for both: a PTA4 of generally **at least 60 dB** in one or both ears, and too little benefit from hearing aids for daily communication.
 
 <div data-article-note></div>
 
-**Start a bisphosphonate** promptly, whatever the bone density. Give a zoledronic acid infusion at least 2 weeks after the repair, with enough vitamin D and calcium. Within 90 days of repair it lowered deaths: 9.6%, placebo 13.3% (median 1.9 years).
+### What hearing aids achieve
 
-**After home therapy**, he may continue rehabilitation in an outpatient clinic if he can travel and still has goals<span class="study-source-link"> (Hazzard p. 800)</span>.
+Hearing aids make sound louder but cannot fully make up for the poor signal from a damaged cochlea.
 
-<p class="section-sources">Sources: NEJM 2017, HEALTH 2019, HIP ATTACK 2020, Lyles 2007, BHOF 2022</p>
+- **Quality of life:** better, hearing-specific and general, in adults with mild to moderate loss (Cochrane review).
+- **Cognition, whole ACHIEVE trial** (hearing aids with audiology support): no benefit over 3 years, compared with health education, in 977 people aged 70 to 84.
+- **Cognition, the 238 at higher risk of decline:** 48% less decline (relative) over 3 years, in a prespecified sensitivity analysis. A test score, not dementia, changed by −0.211 against −0.402 standard deviations.
+- **Cognition, healthy volunteers at low risk:** no effect.
 
-<h2 data-article-card="cited-ags-choosing-wisely-2014">Choosing Wisely · Geriatrics recommendations</h2>
+**For whom it does not hold.** ACHIEVE took people in the community with untreated hearing loss and without substantial cognitive impairment: not people with dementia or in nursing homes.
 
-In advanced dementia, feed by hand; do not recommend a feeding tube. Before adding a drug, review all drugs for risk, interactions and ended indications.
+In mild cognitive impairment, hearing aids did not significantly reduce dementia-level impairment over 24 months: 3.09% against 4.74% with education<span class="study-source-link"> (CHOICE trial, 2026)</span>.
 
-### Tube feeding
+### Presentation, tests and screening
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0763892c4fe5cc16609cece1"><span>2020 Q42</span> What harm can tube feeding cause?</a></p>
+**How common:** more than two thirds of people from age 60 have a clinically significant hearing loss. It nearly doubles with every decade of life.
 
-**Exam:** Tube feeding sometimes requires physical or chemical restraint.
+**Presentation:** gradual, in both ears, worst at high frequencies, trouble following speech in noise first. A patient with mild loss often blames others for not speaking clearly.
 
-The lists associate it with more restraint, agitation and worsening pressure injuries, and it does not improve nutritional status. Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort.
+**Strongest risk factors:** older age, lighter skin color, male sex and noise exposure.
 
-### Appetite
+**Tests:** audiometry finds the softest sound he hears, from 125 to 8000 Hz. Bone conduction and speech tests help to show a conductive or central (brain) cause. A smartphone app can measure and track the PTA4 ("hearing number"), but an audiologist confirms the loss.
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> Poor appetite: what comes first?</a></p>
+**Screening at 50 or older without symptoms:** the US Preventive Services Task Force (2021) found too little evidence to weigh benefit against harm. Clinical update: AAO-HNSF (2024) recommends screening adults aged ≥50 at healthcare encounters and obtaining or referring for audiometry when screening suggests hearing loss.
 
-**Exam:** Stop medicines that impair appetite (2015 list: that may interfere with eating).
+### Hearing loss and dementia
 
-Offer appealing food, company and help with meals, and discuss goals.
+**Dementia link:** the Lancet Commission put hearing loss at 8% of dementia cases in 2020 and at 7% in 2024. That is a population share, not one patient's risk.
 
-Avoid prescription appetite stimulants and high-calorie supplements for anorexia or cachexia. Supplements raise weight, without evidence of better mood, function, quality of life or survival.
+<details class="reading-extra reading-guide"><summary>What each finding calls for: red flags, sudden loss, wax, noise</summary>
 
-- **Megestrol:** 1 in 12 gains weight; 1 in 23 has a fatal adverse event.
-- **Mirtazapine:** likely to raise appetite or weight when treating depression; little evidence otherwise.
-
-**Now:** Offer oral supplements to malnourished or at-risk inpatients, and after hip fracture (ESPEN 2022).
-
-### Antipsychotics
-
-<div data-article-note></div>
-
-### Glucose goals
-
-**HbA1c:** in most older adults, avoid drugs other than metformin to get below 7.5% (2014: metformin too); tight control causes more hypoglycemia.
-
-- 7.0–7.5%: healthy, long life expectancy
-- 7.5–8.0%: moderate comorbidity, life expectancy under 10 years
-- 8.0–9.0%: multiple morbidities, shorter life expectancy
-
-**Now:** no HbA1c goal in very complex illness (ADA 2027).
-
-### Drugs for dementia
-
-**Cholinesterase inhibitors:** agree on practical goals, then reassess cognitive benefit and gastrointestinal effects periodically. Stop if no desired effect (stable cognition counts) within about 12 weeks (2014: consider stopping).
-
-### Screened to avoid one death
-
-- Breast or colorectal: 1,000 at 10 years.
-- Prostate: 1,055 men, 37 treated, at 11 years.
-
-**Now:** prostate, 456 screened, 12 treated, at 23 years (EAU 2026).
-
-<details class="reading-extra reading-guide"><summary>Sedatives, bacteriuria and other treatment decisions</summary>
-
-**Other rules, 2015 list**
-
-| Problem | Rule | Limits |
-| --- | --- | --- |
-| Bacteriuria | Do not treat asymptomatic bacteriuria with antibiotics in older adults:<br>no benefit, more adverse effects | Treat if specific urinary symptoms<br>Before urologic procedures with expected mucosal bleeding: screen and treat |
-| Insomnia, agitation, delirium | Do not use benzodiazepines or other sedative-hypnotics as first choice:<br>risk of serious crashes, falls and hip fractures can more than double | Benzodiazepines for:<br>alcohol withdrawal symptoms<br>refractory severe generalized anxiety<br>seizure or REM sleep behavior disorder (Beers 2023) |
-| Inpatient delirium | No physical restraints:<br>can cause serious injury or death, may worsen agitation and delirium<br>Relieve discomfort | Last resort:<br>least restrictive, shortest time |
-| Cancer screening | Do not recommend breast, colorectal, or prostate (PSA) cancer screening, or lung, without weighing life expectancy, harms, overdiagnosis and overtreatment | Life expectancy under 10 years:<br>little chance of benefit (2014; not lung) |
+| Finding | What to do |
+| --- | --- |
+| **Red flags requiring ENT referral**<br>Ear drainage or abnormal otoscopy<br>Unremitting tinnitus or vertigo<br>Fluctuating or asymmetric hearing | Ear, nose and throat (ENT) specialist, before hearing aids |
+| **Sudden loss without a conductive cause**<br>Often painless, one ear, near-complete.<br>About 1 person in 10,000 a year, mostly from age 40. | ENT specialist urgently, ideally **within 3 days after onset**<br>Early glucocorticoids may improve the chance of recovery.<br>NICE NG98 is stricter: refer at once, seen within 24 hours, if it began in the past 30 days |
+| **Sensorineural loss, one ear worse by at least 15 dB**<br>At any 2 adjacent test frequencies<br>No localizing signs | Consider **MRI of the internal auditory canals**<span class="study-source-link"> (NICE NG98)</span><br>An equal PTA4 can hide this: it stops at 4000 Hz, the audiogram at 8000 Hz |
+| **Wax blocking the whole canal, or otitis media** | Treat it in primary care |
+| **Normal whispered-voice or finger-rub test**<br>Older patient with symptoms, no other findings | Presume age-related loss anyway<br>Refer to an audiologist to confirm |
+| **Speech lost in background noise** | Talk face to face, at arm's length<br>Reduce the noise<br>More advanced aids lift the voice above it, with directional microphones and digital processing |
+| **Speech lost in a quiet room with a high ceiling and hard surfaces** | This is reverberation<br>Choose a room with carpets, upholstered furniture and a lower ceiling |
 
 </details>
+
+<details class="reading-extra reading-guide"><summary>Hearing grades and device options</summary>
+
+**WHO grades by PTA4 in the better ear (average of 500, 1000, 2000 and 4000 Hz)**
+
+| PTA4 | Grade and conversation |
+| --- | --- |
+| Below 20 dB | **Normal** |
+| 20 to under 35 dB | **Mild:** clear in quiet, may be difficult in noise |
+| 35 to under 50 dB | **Moderate:** difficult in noise, may be difficult in quiet |
+| 50 to under 65 dB | **Moderately severe:** difficult in quiet and in noise, raised voices are heard |
+| 65 to under 80 dB | **Severe:** mostly not heard in quiet |
+| 80 to under 95 dB | **Profound:** even raised voices extremely difficult |
+| At least 95 dB | **Complete:** no speech heard |
+
+Device ranges overlap:
+
+- **Any level:** communication strategies, internet phone calls, captions.
+- **Over-the-counter aids, about 10 to 60 dB:** for adults who notice mild to moderate loss. Below 60 dB lie 90% to 95% of all people with hearing loss.
+- **Prescription aids, about 20 to 90 dB:** higher output, fitted through a hearing professional.
+- **Cochlear implant, when aids are not enough:** it stimulates the cochlear nerve directly. Outpatient surgery takes about 2 hours. Getting used to it takes 6 to 12 months, and results vary.
+
+</details>
+
+<p class="section-sources">Sources: Lin, Age-Related Hearing Loss (N Engl J Med 2024;390:1505–1512) · NICE NG98 · ACHIEVE (Lancet 2023) · CHOICE (JAMA Neurol 2026) · Lancet Commission 2024 · AAO-HNSF 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-4c92ab23f4ca6e471480cf69">Asked 1x · 2026</a></p>
 
 <h2 data-article-card="valve-esc-eacts-2025">Valve disease · Choosing a procedure</h2>
 
@@ -1430,3 +1047,398 @@ In regurgitation America uses the same echo intervals as in aortic stenosis.
 <p class="section-sources">Sources: ESC/EACTS 2025 PDF p. 64 · ACC/AHA 2020 PDF p. 11 · AHA wallet card 2026</p>
 
 </details>
+
+<h2 data-article-card="cited-acute-hip-fracture-2017">Acute hip fracture · Bhandari and Swiontkowski 2017</h2>
+
+The site of the break, its displacement and the patient's condition choose the operation; needing a walker does not cancel it. If surgery is too dangerous, mobilize early: bed rest carried 3.8 times the 30-day risk of death (73% died).
+
+### Fixation or joint replacement
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-03f2d251e63e4dd9a8c4925b"><span>December 2021 Q60</span> Garden I: which operation?</a></p>
+
+**Internal fixation**, as for Garden II: both are nondisplaced. Garden III and IV are displaced. A basicervical or vertical line needs a sliding hip screw.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-85ecd5f34b95bd4208559b25"><span>2020 Q25</span> Displaced femoral neck fracture?</a></p>
+
+**Joint replacement** is usually preferred in older adults (the trials were from age 65, the article's figure starts above 60): displacement risks avascular necrosis and nonunion.
+
+At 60 or younger, fixation comes first.
+
+Against fixation, replacement means fewer reoperations (relative risk 0.23) but more infections (1.81).
+
+### Total or partial replacement
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b3939c33f45491551d8ea87"><span>December 2021 Q58</span> Total or half replacement?</a></p>
+
+**Exam:** Total replacement gave better function than hemiarthroplasty over 12 to 48 months. Dislocations were commoner, 9% against 3%.
+
+**Now:** HEALTH (2019) found this gain clinically unimportant, and repeat procedures similar.
+
+Consider total replacement in a healthy person who walked independently and has intact cognition. Limited walking ability or cognitive impairment favors hemiarthroplasty.
+
+### Nail or sliding hip screw
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-75d3bab7b0cbdfbc7293b06a"><span>2020 Q57</span> When is a nail the answer?</a></p>
+
+**An intramedullary nail** suits reverse obliquity or a large posteromedial fragment. A sliding hip screw suits a stable intertrochanteric fracture.
+
+The fracture on the exam's X-ray, subtrochanteric (below the lesser trochanter), also gets a nail: fewer reoperations than plates, similar 1-year mortality.
+
+### Timing of surgery
+
+Aim for surgery within 48 hours of injury and mobilize early.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5b0c5d8693a2a6b69ff477c9"><span>June 2022 Q82</span> Does early surgery save lives?</a></p>
+
+**Exam:** Surgery within 24 hours of admission was associated with lower mortality in observational studies (relative risk 0.81). Sicker patients were also more likely to wait.
+
+**Now:** HIP ATTACK (2020): surgery at 6 instead of 24 hours after diagnosis did not significantly lower 90-day deaths.
+
+### Care after surgery
+
+<div data-article-note></div>
+
+**Start a bisphosphonate** promptly, whatever the bone density. Give a zoledronic acid infusion at least 2 weeks after the repair, with enough vitamin D and calcium. Within 90 days of repair it lowered deaths: 9.6%, placebo 13.3% (median 1.9 years).
+
+**After home therapy**, he may continue rehabilitation in an outpatient clinic if he can travel and still has goals<span class="study-source-link"> (Hazzard p. 800)</span>.
+
+<p class="section-sources">Sources: NEJM 2017, HEALTH 2019, HIP ATTACK 2020, Lyles 2007, BHOF 2022</p>
+
+<h2 data-article-card="ima-article-beers-2023">AGS Beers Criteria 2023: medication risks and alternatives</h2>
+
+Look for drugs to stop: aspirin for primary prevention and systemic estrogen. Count the drugs that act on the brain: three or more together raise the risk of falls and fractures.
+
+### Who the list is for
+
+<div data-article-note></div>
+
+"Avoid" is not an absolute contraindication: a listed drug can be chosen with the patient, for example after a safer one failed.
+
+Harm is usually greater in the very old and the frail. Doctors in other countries should consider adapting the list, because the approval and use of drugs differ.
+
+### Benzodiazepines
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-a542a3a627e208dabd1e6265"><span>June 2026 Q10</span> Which drug is cut first?</a></p>
+
+**Exam:** clonazepam is cut or stopped first in an alert 90-year-old also taking venlafaxine, mirtazapine and quetiapine.
+
+Avoid benzodiazepines: they raise the risk of cognitive impairment, delirium, falls, fractures and crashes.
+
+Benzodiazepines may be appropriate for seizures, REM sleep behavior disorder, alcohol or benzodiazepine withdrawal, severe generalized anxiety disorder and periprocedural anesthesia.
+
+After more than 4 weeks of use, withdraw gradually, because a sudden stop can cause a withdrawal syndrome<span class="study-source-link"> (STOPP/START version 3)</span>.
+
+The other drugs in the clonazepam question: quetiapine may be justified as an add-on in major depression, venlafaxine is avoided after falls or fractures, and mirtazapine calls for sodium checks.
+
+### Sleep drugs
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b7bab775e701c6dacdbdbbcc"><span>2020 Q56</span> How much do Z-drugs help?</a></p>
+
+Very little: the gain in time to fall asleep and in sleep duration is minimal. Avoid them: their harms are similar to those of benzodiazepines.
+
+**What to offer instead**<span class="study-source-link"> (AGS alternatives paper, 2025)</span>**:** look for causes, then start with cognitive behavioral therapy for insomnia. If that fails, low-dose doxepin (up to 6 mg), ramelteon or an orexin receptor antagonist may be safer, but not completely safe, for short-term use. Evidence for melatonin, trazodone and mirtazapine is insufficient.
+
+### Antipsychotics
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-96e73d093ad671f5ad7ae40e"><span>2020 Q19</span> When can an antipsychotic be appropriate?</a></p>
+
+**Exam:** bipolar disorder. The 2019 exceptions were schizophrenia, bipolar disorder and short-term use against vomiting during chemotherapy.
+
+**Now:** the 2023 exceptions also include Parkinson disease psychosis and add-on treatment of major depression. Short-term antiemetic use is no longer tied to chemotherapy.
+
+For behavioral problems of dementia or delirium, consider an antipsychotic only if nondrug measures have failed or are not possible and the patient threatens substantial harm to self or others. Try periodically to stop it or lower the dose; in delirium, treat for hours to days<span class="study-source-link"> (AGS alternatives paper, 2025)</span>. In people with dementia, antipsychotics raise the risk of stroke and death and speed cognitive decline.
+
+### Antidepressants
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-4641bad3c4f4169ea022ed51"><span>September 2024 Q94</span> Harm of antidepressants?</a></p>
+
+**Exam:** delirium from paroxetine and serotonin syndrome from citalopram were both accepted.
+
+Avoid paroxetine: it is strongly anticholinergic and can bring on or worsen delirium. Serotonin syndrome is a risk of SSRIs as a group, and an MAO inhibitor with an SSRI is contraindicated for this reason<span class="study-source-link"> (Harrison)</span>.
+
+Citalopram prolongs the QT interval at doses above 20 mg, whereas venlafaxine raises blood pressure as the dose rises<span class="study-source-link"> (Hazzard)</span>.
+
+### Anticoagulants
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-102e4ab82b9fd8d644e4dbbb"><span>June 2026 Q30</span> Drug for new atrial fibrillation?</a></p>
+
+**Apixaban.** Avoid rivaroxaban for long-term treatment: it appears to cause more major and gastrointestinal bleeding than other DOACs, particularly apixaban (observational studies and network meta-analyses).
+
+Rivaroxaban may be reasonable in special situations, for example when once-daily dosing is needed for adherence.
+
+Be cautious about choosing dabigatran over other DOACs: it causes more major and gastrointestinal bleeding than apixaban, and is avoided at a creatinine clearance (CrCl) below 30 mL/min.
+
+**Exam:** avoiding apixaban in end-stage kidney disease was a wrong choice. The 2023 criteria removed their earlier limit, a CrCl below 25 mL/min.
+
+**In Israel:** for atrial fibrillation, the apixaban physician guide gives 2.5 mg twice daily at a CrCl of 15 to 29 mL/min. It does not recommend apixaban below 15 mL/min or on dialysis.
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2d928ababba95770cc9cd5c7"><span>June 2025 Q84</span> Starting or continuing warfarin?</a></p>
+
+Do not start warfarin for nonvalvular atrial fibrillation or venous thromboembolism unless DOACs are contraindicated or there are substantial barriers to their use. A long-term user may reasonably continue, particularly with more than 70% of time in range and no adverse effects.
+
+Warfarin causes more major bleeding than DOACs, particularly intracranial, and is similarly or less effective.
+
+### Blood pressure drugs
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1003c2e78dcf195a31c9d5a2"><span>June 2026 Q76</span> Which drug causes near-syncope?</a></p>
+
+**Clonidine.** Avoid it as first-line or routine treatment for hypertension: the risk of central nervous system effects is high, and it may cause bradycardia and orthostatic hypotension.
+
+When stopping clonidine, lower the dose gradually over 2 to 4 days to avoid withdrawal<span class="study-source-link"> (clonidine label)</span>.
+
+A thiazide-type diuretic, an ACE inhibitor or an angiotensin receptor blocker (ARB) is a suitable first drug<span class="study-source-link"> (Hazzard)</span>.
+
+Non-selective peripheral alpha-1 blockers (doxazosin, prazosin, terazosin) are also to be avoided as antihypertensives, because the risk of orthostatic hypotension is high. Guanfacine is avoided for hypertension too. Avoid immediate-release nifedipine: it may cause hypotension and precipitate myocardial ischemia.
+
+### Acid suppression
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-13327a29535d18ffb684c32a"><span>June 2022 Q21</span> When is long-term acid suppression justified?</a></p>
+
+Avoid scheduled proton pump inhibitors for more than 8 weeks, except for:
+
+- high-risk patients, for example on oral corticosteroids or chronic NSAIDs
+- erosive or Barrett esophagitis, or a pathologic hypersecretory condition
+- a demonstrated need for maintenance, for example after a failed attempt to stop
+
+Risks: *C. difficile* infection, pneumonia, gastrointestinal malignancy, bone loss and fractures.
+
+The other answers in this question: amiodarone is avoided as first-line, not second-line, treatment of atrial fibrillation. It may even come first in heart failure or substantial left ventricular hypertrophy if rhythm control is preferred. The laxative to avoid is oral mineral oil, because of aspiration.
+
+### Sulfonylureas
+
+**Exam:** the 2019 edition avoided only long-acting sulfonylureas.
+
+**Now:** avoid all sulfonylureas, gliclazide included, as first- or second-line treatment unless there are substantial barriers to safer drugs. They carry higher risks of hypoglycemia, cardiovascular events and death than the alternatives. If one is used, choose a short-acting one such as glipizide; glibenclamide and glimepiride cause more prolonged hypoglycemia.
+
+<details class="reading-extra reading-guide"><summary>Other drugs to avoid: a table and a list</summary>
+
+| Drug | What to do | Why |
+| --- | --- | --- |
+| **Three or more brain-acting drugs:** antiepileptics (gabapentinoids too), tricyclics, SSRIs, SNRIs, antipsychotics, benzodiazepines, Z-drugs, opioids, muscle relaxants | Avoid, for example venlafaxine, quetiapine and clonazepam together;<br>use as few as possible | Falls and fractures |
+| **More than one anticholinergic** | Avoid | Cognitive decline, delirium, falls and fractures |
+| **Opioid with a benzodiazepine** | Avoid | Respiratory depression, coma and death |
+| **Opioid with gabapentin or pregabalin** | Avoid, except to replace the opioid or lower its dose, and then with caution | Severe sedation, respiratory depression and death |
+| **Aspirin, primary prevention** | Do not start;<br>consider stopping in current users.<br>Keep it for established cardiovascular disease | Major bleeding rises markedly with age;<br>probably no net benefit |
+| **Systemic estrogen** (tablets, patches) | Do not start;<br>consider stopping in current users | May cause breast and endometrial cancer.<br>Started at age 60 or over: more heart disease, stroke, clots and dementia |
+| **Oral NSAIDs** (not COX-2 selective) | No long-term use unless alternatives fail and a proton pump inhibitor or misoprostol is added.<br>Same rule for short scheduled courses with a corticosteroid, anticoagulant or antiplatelet | Ulcer, gross bleeding or perforation in about 1% of patients treated for 3 to 6 months and 2% to 4% treated for 1 year.<br>Risk is higher above age 75;<br>stomach protection does not remove it.<br>Can raise blood pressure and injure the kidney |
+| **Digoxin** | Not first-line in atrial fibrillation or heart failure.<br>At most 0.125 mg/day, perhaps less in stage 4 or 5 kidney disease | Higher doses add no benefit in heart failure and may be toxic.<br>Stopping it in heart failure with reduced ejection fraction needs caution |
+| **Metoclopramide** | Only for gastroparesis, at most 12 weeks except in rare cases | Tardive dyskinesia, other extrapyramidal effects;<br>the risk may be greater in the frail and with longer use |
+| **Baclofen** | Avoid if eGFR is below 60 mL/min or on dialysis.<br>If unavoidable: lowest effective dose, watch for altered mental status | Encephalopathy that needs hospital admission |
+
+- **First-generation antihistamines** (diphenhydramine, hydroxyzine, chlorpheniramine, promethazine, meclizine, dimenhydrinate, doxylamine): strongly anticholinergic, and cleared more slowly with age. Diphenhydramine may be appropriate for an acute severe allergic reaction.
+- **Anticholinergic antidepressants** (amitriptyline, clomipramine, desipramine, imipramine, nortriptyline, paroxetine, doxepin above 6 mg/day): also sedation and orthostatic hypotension. Doxepin up to 6 mg/day is about as safe as placebo.
+- **Other strong anticholinergics to count:** bladder antimuscarinics, olanzapine, clozapine, chlorpromazine, prochlorperazine, cyclobenzaprine, orphenadrine, scopolamine.
+- **Benztropine, trihexyphenidyl:** strongly anticholinergic, and not for extrapyramidal effects of antipsychotics; better drugs exist for Parkinson disease.
+- **Muscle relaxants for musculoskeletal complaints:** anticholinergic effects, sedation, fractures and doubtful benefit. The rule excludes baclofen and tizanidine, which can also do substantial harm.
+- **Meperidine (pethidine):** usual oral doses do not work, and neurotoxicity, including delirium, may be more frequent than with other opioids.
+- **Indomethacin, ketorolac (also parenteral):** gastrointestinal bleeding, ulcers and acute kidney injury.
+- **Dronedarone in permanent atrial fibrillation:** worse outcomes.
+- **Sliding-scale insulin** without basal or long-acting insulin, in any care setting: more hypoglycemia without better glucose control.
+- **Testosterone,** unless hypogonadism is confirmed and symptomatic: possible cardiac problems, and risks in prostate cancer.
+- **Megestrol:** minimal weight gain, more thrombosis, possibly more deaths.
+- **Desmopressin for nocturia or nocturnal polyuria:** high risk of hyponatremia.
+- **Allowed: low-dose vaginal estrogen** (such as estradiol below 25 mcg twice weekly) for dyspareunia, recurrent lower urinary infections and other vaginal symptoms. After breast cancer, discuss risks and benefits if nonhormonal treatment fails.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Drugs to avoid with a given disease</summary>
+
+- **Heart failure:** cilostazol and dextromethorphan-quinidine. With reduced ejection fraction, also diltiazem and verapamil. With symptoms, also NSAIDs, COX-2 inhibitors and pioglitazone; without symptoms, use these with caution. Dronedarone if severe or recently decompensated; for milder symptoms the article says both "caution" and "avoid".
+- **Syncope:** cholinesterase inhibitors if bradycardia may be the cause, and non-selective alpha-1 blockers (such as doxazosin) if orthostatic hypotension may be the cause. Also chlorpromazine, olanzapine and tertiary tricyclics such as amitriptyline.
+- **Delirium or high risk of it:** anticholinergics, benzodiazepines, Z-drugs, opioids, antipsychotics, H2 blockers and systemic corticosteroids. If a corticosteroid is needed, give the lowest dose for the shortest time and watch for delirium. For pain, use a validated pain tool and nondrug measures to keep opioids low.
+- **Dementia or cognitive impairment:** anticholinergics, benzodiazepines, Z-drugs, and antipsychotics given chronically or repeatedly as needed.
+- **Past falls or fractures:** anticholinergics, antidepressants (SSRI, SNRI, tricyclic), antiepileptics, antipsychotics, benzodiazepines, Z-drugs and opioids, unless nothing safer is available. If one must be given, consider cutting the other brain-acting drugs. Antiepileptics may stay for seizures and mood disorders, and opioids for severe acute pain. Short-acting benzodiazepines are not safer.
+- **Parkinson disease:** metoclopramide, prochlorperazine, promethazine and antipsychotics, except clozapine, pimavanserin and quetiapine.
+- **Past gastric or duodenal ulcer:** aspirin and nonselective NSAIDs, unless alternatives fail and stomach protection is given.
+- **Urinary incontinence in women:** alpha-1 blockers and oral or transdermal estrogen.
+- **Prostatic hyperplasia or lower urinary tract symptoms in men:** strong anticholinergics, except antimuscarinics for urinary incontinence.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Drugs to use with caution, and pairs to avoid</summary>
+
+- **Hyponatremia:** check sodium closely when starting or changing SSRIs, SNRIs, tricyclics, mirtazapine, carbamazepine, oxcarbazepine, antipsychotics, diuretics or tramadol.
+- **Prasugrel, ticagrelor:** more major bleeding than clopidogrel, especially from age 75, though cardiovascular benefit may offset it. At that age consider prasugrel 5 mg.
+- **SGLT2 inhibitors:** watch early for urogenital infection, above all in women in the first month, and for euglycemic ketoacidosis. The panel recognizes their value.
+- **Trimethoprim-sulfamethoxazole with an ACE inhibitor, ARB or ARNI:** hyperkalemia when CrCl is reduced.
+
+**Pairs to avoid**
+
+- **Two renin-angiotensin blockers, or one with amiloride or triamterene,** from stage 3a kidney disease, as a routine: hyperkalemia. Spironolactone has its own limit, below.
+- **Lithium** with an ACE inhibitor, ARB, ARNI or loop diuretic: lithium toxicity; monitor levels.
+- **Non-selective alpha-1 blocker with a loop diuretic** in older women, unless both are needed: urinary incontinence.
+- **Phenytoin** with trimethoprim-sulfamethoxazole: phenytoin toxicity.
+- **Theophylline** with cimetidine or ciprofloxacin: theophylline toxicity.
+- **Warfarin** with amiodarone, ciprofloxacin, macrolides (not azithromycin), trimethoprim-sulfamethoxazole or SSRIs: bleeding; if used together, monitor INR closely.
+
+</details>
+
+<details class="reading-extra reading-guide"><summary>Kidney dosing</summary>
+
+Limits are CrCl in mL/min.
+
+- **Avoid below 30:** spironolactone, amiloride and triamterene (hyperkalemia). All NSAIDs, oral or parenteral (kidney injury). Fondaparinux (bleeding). Duloxetine (nausea, diarrhea) and probenecid (stops working). Nitrofurantoin, which is also avoided for long-term suppression (lung, liver and nerve toxicity).
+- **Reduce below 30:** enoxaparin (bleeding), ciprofloxacin (seizures, confusion, tendon rupture) and colchicine, with monitoring (gut, neuromuscular and marrow toxicity). Tramadol immediate-release; avoid extended-release.
+- **Reduce at 15 to 29, avoid below 15:** trimethoprim-sulfamethoxazole.
+- **Reduce at 15 to 50, avoid below 15:** rivaroxaban (by indication) and edoxaban. Edoxaban is also avoided above 95.
+- **Reduce at 20 to 59, avoid below 20:** dofetilide (torsades de pointes).
+- **Reduce below 50:** famotidine, cimetidine, nizatidine (mental status changes).
+- **Reduce below 60:** gabapentin, pregabalin (central nervous system effects).
+- **Reduce at 80 or below:** levetiracetam (central nervous system effects).
+
+</details>
+
+<p class="section-sources">Sources: AGS Beers Criteria 2023 (J Am Geriatr Soc 2023;71:2052–2081, Tables 2–8) · AGS Beers Criteria 2019, Table 2 · AGS Alternative Treatments to Selected Medications in the 2023 Beers Criteria (J Am Geriatr Soc 2025; doi:10.1111/jgs.19500, Table 3 &amp; Section 3.5) · STOPP/START version 3 (2023) · Harrison 22e pp. 3660, 3666–3667 · Hazzard pp. 929, 1225 · Apixaban Taro physician guide (Israel) · Clonidine label (2026)</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-a542a3a627e208dabd1e6265,mcq-102e4ab82b9fd8d644e4dbbb,mcq-1003c2e78dcf195a31c9d5a2,mcq-2d928ababba95770cc9cd5c7,mcq-4641bad3c4f4169ea022ed51,mcq-13327a29535d18ffb684c32a,mcq-96e73d093ad671f5ad7ae40e,mcq-b7bab775e701c6dacdbdbbcc">Asked 8x · 2026, 2025, 2024, 2022, 2020</a></p>
+
+<h2 data-article-card="cited-ags-choosing-wisely-2014">Choosing Wisely · Geriatrics recommendations</h2>
+
+In advanced dementia, feed by hand; do not recommend a feeding tube.
+
+**In Israel**, a dying patient by law (at most six months to live) who is no longer competent must also get food and fluids, by artificial means if feeding by mouth is not enough, unless contraindicated. In the terminal stage (at most two weeks to live) the rule differs: see The law in Israel, under Advanced dementia · Mitchell 2015.
+
+Before adding a drug, review all drugs for risk, interactions and ended indications.
+
+### Tube feeding
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0763892c4fe5cc16609cece1"><span>2020 Q42</span> What harm can tube feeding cause?</a></p>
+
+**Exam:** Tube feeding sometimes requires physical or chemical restraint.
+
+The lists associate it with more restraint, agitation and worsening pressure injuries, and it does not improve nutritional status. Careful hand feeding is at least as good for survival, aspiration pneumonia, function and comfort.
+
+### Appetite
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5f5bd52885b3e44f366df72b"><span>2020 Q92</span> Poor appetite: what comes first?</a></p>
+
+**Exam:** Stop medicines that impair appetite (2015 list: that may interfere with eating).
+
+Offer appealing food, company and help with meals, and discuss goals.
+
+Avoid prescription appetite stimulants and high-calorie supplements for anorexia or cachexia. Supplements raise weight, without evidence of better mood, function, quality of life or survival.
+
+- **Megestrol:** 1 in 12 gains weight; 1 in 23 has a fatal adverse event.
+- **Mirtazapine:** likely to raise appetite or weight when treating depression; little evidence otherwise.
+
+**Now:** Offer oral supplements to malnourished or at-risk inpatients, and after hip fracture (ESPEN 2022).
+
+### Antipsychotics
+
+<div data-article-note></div>
+
+### Glucose goals
+
+**HbA1c:** in most older adults, avoid drugs other than metformin to get below 7.5% (2014: metformin too); tight control causes more hypoglycemia.
+
+**Choosing Wisely list.** The goals in use now stand in Diabetes in older adults · ADA 2027.
+
+- 7.0–7.5%: healthy, long life expectancy
+- 7.5–8.0%: moderate comorbidity, life expectancy under 10 years
+- 8.0–9.0%: multiple morbidities, shorter life expectancy
+
+**Now:** no HbA1c goal in very complex illness (ADA 2027).
+
+### Drugs for dementia
+
+**Cholinesterase inhibitors:** agree on practical goals, then reassess cognitive benefit and gastrointestinal effects periodically. Stop if no desired effect (stable cognition counts) within about 12 weeks (2014: consider stopping).
+
+### Screened to avoid one death: how many people
+
+- Breast or colorectal: 1,000 at 10 years.
+- Prostate: 1,055 men, 37 treated, at 11 years.
+
+**Now:** prostate, 456 screened, 12 treated, at 23 years (EAU 2026).
+
+<details class="reading-extra reading-guide"><summary>Sedatives, bacteriuria and other treatment decisions</summary>
+
+**Other rules, 2015 list**
+
+| Problem | Rule | Limits |
+| --- | --- | --- |
+| Bacteriuria | Do not treat asymptomatic bacteriuria with antibiotics in older adults:<br>no benefit, more adverse effects | Treat if specific urinary symptoms<br>Before urologic procedures with expected mucosal bleeding: screen and treat |
+| Insomnia, agitation, delirium | Do not use benzodiazepines or other sedative-hypnotics as first choice:<br>risk of serious crashes, falls and hip fractures can more than double | Benzodiazepines for:<br>alcohol withdrawal symptoms<br>refractory severe generalized anxiety<br>seizure or REM sleep behavior disorder (Beers 2023) |
+| Inpatient delirium | No physical restraints:<br>can cause serious injury or death, may worsen agitation and delirium<br>Relieve discomfort | Last resort:<br>least restrictive, shortest time |
+| Cancer screening | Do not recommend breast, colorectal, or prostate (PSA) cancer screening, or lung, without weighing life expectancy, harms, overdiagnosis and overtreatment | Life expectancy under 10 years:<br>little chance of benefit (2014; not lung) |
+
+</details>
+
+<h2 data-article-card="cited-ebrsr-2020-ch1">Stroke rehabilitation · Clinical findings</h2>
+
+On day 2, ask the patient to straighten his fingers and lift his arm sideways (finger extension and shoulder abduction). If both move even slightly, **98%** have some dexterity at 6 months, otherwise **25%**. Full arm recovery is less certain: 60% if fingers extend within 72 hours.
+
+**Encourage self-feeding** when oral intake is safe. Being fed by someone else, generally too fast, raises the risk of aspiration pneumonia **20-fold**.
+
+### Aphasia
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-1c216c76c7ca78a420618afe"><span>June 2023 Q5</span> Halting speech, good comprehension</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-f8e2b002ef51e8ed9620074a"><span>September 2024 Q48</span> And he repeats poorly?</a></p>
+
+- Halting speech, good comprehension: **Broca** if he cannot repeat, **transcortical motor** if he can.
+- Halting, poor comprehension, cannot repeat: **global**.
+- Fluent, good comprehension: **conduction** if he cannot repeat, **anomic** if he can but cannot find words.
+- Fluent, poor comprehension, cannot repeat: **Wernicke**. Invented words suggest it, but comprehension decides.
+
+**Exam:** a man who understood, could not express himself, invented words and repeated poorly had Broca aphasia.
+
+### Middle cerebral artery stroke
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-76c3fe4d0034388d48825975"><span>June 2022 Q83</span> Left middle cerebral artery stroke</a></p>
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-2bf17228f99344b4887b156b"><span>June 2025 Q72</span> Right middle cerebral artery stroke</a></p>
+
+**Exam:** in some patients neglect, after a right middle cerebral artery stroke.
+
+**Either side:** weakness (mostly face and arm), sensory loss and loss of half the visual field, all opposite the lesion. Double vision suggests brainstem.
+
+- **Left:** aphasia. In 99% of right-handers language sits here.
+- **Right:** left neglect. Neglect follows 42% of right-sided but 8% of left-sided lesions. Food may stay on the left of the plate.
+
+**Tactile extinction** is mild neglect: he feels touch on either side alone but misses the affected side when both are touched.
+
+Slow down the impulsive eater, often after right hemisphere stroke.
+
+### Apraxia
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-de35ec8f8613614fad033467"><span>September 2024 Q36</span> Strong, but cannot dress?</a></p>
+
+**Apraxia** is inability to carry out purposeful learned movements despite intact strength, mobility, sensation, coordination and comprehension. The lesion is most often left-sided.
+
+<div data-article-note></div>
+
+**Constructional apraxia** (parts do not form a picture) and dressing apraxia are more often right-sided.
+
+### Anterior cerebral artery stroke
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-87d97d9a7a60602c31a10797"><span>June 2023 Q76</span> Leg weaker than the arm?</a></p>
+
+**Anterior cerebral artery stroke** affects the opposite leg more than the arm. Look for abulia, urinary incontinence and difficulty initiating walking. Emboli cause it more often than atheroma.
+
+### Brainstem stroke
+
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-04094d640ab7256b38fe0c81"><span>June 2023 Q48</span> Sixth nerve palsy: which level?</a></p>
+
+**Lower pons** (Raymond), on the side of the eye palsy. Third nerve palsy means midbrain, tongue palsy medial medulla.
+
+### Recovery after stroke
+
+**Functional Independence Measure (FIM):** 18 items, 13 motor and 5 cognitive. Each is scored from 1 (dependent) to 7 (independent), so the total runs from 18 to 126. What each level means: [Rehabilitation](?chapter=55).
+
+- **Best neurological recovery:** 95% of survivors within 11 weeks.
+- **Best daily function:** 95% of survivors within 12.5 weeks, with severe disability 16, very severe 17.
+- **Hemorrhagic against ischemic stroke** in rehabilitation: start lower (FIM 51 against 59), gain more (28 against 23.3 points) and end alike.
+
+**Limits:** Up to 5% keep recovering for up to one year. Age alone predicts recovery poorly.
+
+### From assessment to practice
+
+- **Berg Balance Scale** below 45 of 56 suggests impaired balance or fall risk. It is too easy for active older people.
+- **Now (AHA/ASA 2026):** resistance training of both legs, not the better leg alone, can improve walking endurance and balance. The 2020 handbook credited only balance.
+- **Trunk restraint during reaching practice** reduces leaning forward and improves arm function (Canada 2025).
+
+### Functional Independence Measure (FIM) · 2012 scoring manual
+
+- If performance varies, **record the lowest, most dependent level**, unless only the ward limits him.
+- **Eating** scores 1 if the patient relies even partly on gastrostomy feeds and someone else gives them.
+
+<p class="section-sources">Sources: Teasell et al., Stroke Rehabilitation Clinician Handbook 2020 · Hazzard 8e · Harrison 22e · AHA/ASA 2026 · Canadian Stroke Best Practices 2025 · IRF-PAI Training Manual 2012</p>

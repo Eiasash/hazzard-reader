@@ -448,7 +448,8 @@ function tableTitle(table,wrap,scan,above,chapter){
       return {caption:label,source:above};
     }
   }
-  if(wrap.closest('.study-numbers'))return {caption:section()};
+  // Under the name of its part the table is called what it is.
+  if(wrap.closest('.study-numbers'))return {caption:reader.cid==='laws'?section():'Key numbers'};
   for(let node=above,i=0;node&&i<4&&!node.matches('h1,h2,h3,h4,h5,h6,figure,table,.table-wrap');node=node.previousElementSibling,i++){
     if(!node.matches('p,figcaption'))continue;
     const title=titleOf(node);

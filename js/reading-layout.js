@@ -492,15 +492,23 @@ window.HazzardReading = (() => {
       }
     }
   }
-  // The printed tables behind the Key numbers follow the Memory hooks under a title of their own.
-  // The sources and the exam link stay with the numbers.
-  function printedTables(numbers){
-    const parts=[...numbers.children],from=parts.findIndex(el=>el.matches('table,.table-wrap')),to=parts.findLastIndex(el=>el.querySelector('img'));
-    if(from<0||to<from)return null;
-    const section=document.createElement('section');
-    section.className='study-tables';section.id='study-tables';section.dataset.readingExtra='tables';
-    section.append(meta('h2','hook-heading','Tables'),...parts.slice(from+1,to+1));
-    return section;
+  // One order on every page (Eias, 31.12.2026). The chapter file names a part over its first section,
+  // and the same parts divide the Key numbers. Each memory hook joins its part.
+  function nameParts(copy){
+    for(const mark of copy.querySelectorAll('[data-reader-metadata="part"]')){
+      let first=mark.nextElementSibling;while(first&&!first.matches('h2'))first=first.nextElementSibling;
+      if(first)first.dataset.part=mark.dataset.part;
+      mark.remove();
+    }
+  }
+  function placeHooks(numbers,hooks){
+    for(const heading of numbers.querySelectorAll(':scope>h3')){
+      heading.dataset.part=clean(heading.textContent);
+      const table=heading.nextElementSibling?.matches('table,.table-wrap')?heading.nextElementSibling:heading;
+      table.after(...[...hooks?.querySelectorAll('.memory-aid')||[]].filter(hook=>hook.dataset.revisionGroup===heading.dataset.part));
+    }
+    if(hooks?.querySelector('.memory-aid'))return hooks;
+    hooks?.remove();return null;
   }
   function arrange(copy,ch,register){
     if(copy.dataset.readingArranged)return;
@@ -515,6 +523,7 @@ window.HazzardReading = (() => {
     labelTableGuidance(copy,study,ch);
     if(!study)return;
     copy.dataset.readingArranged=ch;
+    nameParts(copy);
     const he=ch==='laws',title=copy.querySelector(':scope>h1');
     const originals=[...copy.children];
     const late=[];
@@ -535,7 +544,7 @@ window.HazzardReading = (() => {
         lookup.dir=lookup.firstElementChild.dir='rtl';lookup.lang='he';
         continue;
       }
-      if(el.id==='hams-8e'||!he&&(HazzardStudyPage.israelHeading(el)||/^(?:israeli? context|in israel)/i.test(text))){
+      if(el.id==='hams-8e'||!he&&HazzardStudyPage.israelHeading(el)){
         const d=foldRun(el,'reading-extra');d.dataset.readingExtra=el.id==='hams-8e'?'hams':'israel';late.push(d);
         // A second book beside the chapter: closed until asked for.
         if(el.id==='hams-8e')d.classList.add('reading-guide');
@@ -546,8 +555,8 @@ window.HazzardReading = (() => {
     const numbers=copy.querySelector(':scope > #study-key-numbers');
     const test=copy.querySelector(':scope > details.study-test,:scope > details[data-study-group="recall"]');
     if(test)test.dataset.readingExtra='test';
-    const hooks=copy.querySelector(':scope > #chapter-cram');
-    const tables=numbers&&printedTables(numbers);
+    let hooks=copy.querySelector(':scope > #chapter-cram');
+    if(numbers&&!he)hooks=placeHooks(numbers,hooks);
     if(numbers)numbers.dataset.readingExtra='numbers';
     if(hooks)hooks.dataset.readingExtra='hooks';
     if(he){
@@ -574,7 +583,7 @@ window.HazzardReading = (() => {
     }
     const summaryExtras=['quirks','hams','israel'].flatMap(kind=>late.filter(el=>el.dataset.readingExtra===kind));
     const quickExtras=late.filter(el=>el.dataset.readingExtra==='exam-topics');
-    for(const e of [numbers,hooks,tables,...quickExtras,...summaryExtras,test].filter(Boolean))copy.append(e);
+    for(const e of [numbers,hooks,...quickExtras,...summaryExtras,test].filter(Boolean))copy.append(e);
     for(const box of copy.querySelectorAll('details.study-current-practice')){
       if(box._combinedPracticeFold)continue;
       for(let duplicate=box.nextElementSibling;duplicate?.matches('details.study-current-practice');duplicate=duplicate.nextElementSibling){
@@ -590,7 +599,7 @@ window.HazzardReading = (() => {
       [...copy.querySelectorAll(':scope > :is(.note,blockquote)')].find(note=>/\bP005-2026\b/.test(note.textContent));
     sourceSections(copy);
     for(const part of copy.querySelectorAll('details.study-group,details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
-    const revision=[numbers,hooks,tables,...quickExtras].filter(Boolean);
+    const revision=[numbers,hooks,...quickExtras].filter(Boolean);
     for(const el of copy.children){
        if(el!==title&&el!==syllabus&&!revision.includes(el))el.dataset.readingFullOnly='1';
     }

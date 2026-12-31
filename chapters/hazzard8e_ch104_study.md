@@ -6,6 +6,26 @@
 
 If the infection is serious, give the **full first dose** of the antibiotic promptly. Adjust the next doses for kidney and liver function and for drug interactions.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
+## Infection risk in old age and in nursing homes
+
+### Why older adults get infections
+
+**Comorbid disease accumulation** is the single most important risk factor for infection in older adults.
+
+With age, skin, cough and stomach acid often protect less, and neutrophils act more slowly.
+
+### Infections in nursing homes
+
+Close contact spreads influenza, respiratory syncytial virus (RSV) and *Clostridioides difficile* between residents and staff. Outbreaks can be severe, with high mortality, as in COVID-19.
+
+Residents with a urinary catheter or a feeding tube, and those with marked functional impairment, are at highest risk of resistant organisms.
+
+<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1670</a>, <a href="?chapter=104#p1672">1672</a>, <a href="?chapter=104#p1676">1676</a>; Harrison 22e, pp. 307, 1015, 1019; Ham's 8e, p. 550</p>
+
+<div hidden data-reader-metadata="part" data-part="Diagnosis"></div>
+
 ## Is it an infection, and what to culture
 
 About half of infected older adults have no localizing symptoms or findings<span class="study-source-link"> (Ham's 8e)</span>. Compare mental status, oral intake, and daily function against the patient's baseline.
@@ -30,13 +50,15 @@ With cognitive impairment and subtle symptoms, needless cultures can detect harm
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1669">Hazzard pp. 1669</a>, <a href="?chapter=104#p1671">1671</a>, <a href="?chapter=106#p1703">Ch. 106 pp. 1703–1704</a>, <a href="?chapter=106#p1706">1706</a>, <a href="?chapter=106#p1708">1708</a>; Ham's 8e, p. 537; revised McGeer criteria (Stone et al.), 2012; IDSA asymptomatic bacteriuria guideline, 2019</p>
 
+<div hidden data-reader-metadata="part" data-part="Sepsis and antibiotics"></div>
+
 ## Sepsis and the first dose
 
 The 30-day death rate from sepsis is 50% higher after age 65 than in younger adults. In one study, about 40% of survivors older than 65 needed long-term care, against 15% of younger ones. Moderate to severe cognitive impairment rose from 6% before the admission to almost 17% after it.
 
 In old age the organism is more often gram-negative, from the gut or the urinary tract.
 
-### The first hours
+### Sepsis: the first hours
 
 **Sepsis or septic shock**
 
@@ -62,7 +84,7 @@ In septic shock at age 65 or older, aim first for a mean arterial pressure of 60
 
 Give full initial and loading doses promptly, then adjust maintenance for renal or hepatic function and interactions.
 
-Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. In renal impairment the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min (the label, 2023: 11 to 29), give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#kidney-doses-and-drug-dangers">Chapter 105</a>)</span>.
+Against *Pseudomonas*, the full cefepime dose is 2 g every 8 hours. In renal impairment the interval lengthens first: at a creatinine clearance of 10 to 30 mL/min (the label, 2023: 11 to 29), give 2 g every 24 hours<span class="study-source-link"> (<a href="?chapter=105s&amp;focus=full#antibiotic-doses-in-renal-impairment-and-drug-dangers">Chapter 105</a>)</span>.
 
 ### The organism is susceptible and he does not improve
 
@@ -84,9 +106,9 @@ Intravenous vancomycin treats methicillin-resistant *Staphylococcus aureus* (MRS
 
 **Now:** A hospital stay alone is no reason for such breadth. With IV antibiotics in the last 90 days it is one, if the pneumonia is severe and this is a proven risk in your hospital. Take cultures and a nasal MRSA test, and narrow<span class="study-source-link"> (ATS/IDSA, 2019)</span>.
 
-Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This chapter also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
+Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapter=105s&focus=full). This infection chapter (the page you are on) also allows a respiratory fluoroquinolone alone, at home or in moderate pneumonia on the ward.
 
-### The other sites
+### First antibiotic by site of infection
 
 **The book's first antibiotic, by site**
 
@@ -103,9 +125,13 @@ Community-acquired pneumonia: see [Bacterial Pneumonia and Tuberculosis](?chapte
 
 Urinary infection without a catheter: see [Urinary Tract Infections](?chapter=106s&focus=full).
 
-After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam. Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
+### Allergy, and which carbapenem covers Pseudomonas
+
+After anaphylaxis to ceftazidime, use caution with the structurally related drug aztreonam<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
 **To prove an anaphylaxis** take serum tryptase. It is highest 60 to 90 minutes after the onset and can be measured for up to 5 hours<span class="study-source-link"> (Harrison p. 2813)</span>.
+
+Meropenem covers susceptible Pseudomonas, but ertapenem has poor activity<span class="study-source-link"> (Harrison 22e, pp. 1175–1176)</span>.
 
 ### Tablets, treatment at home and comfort
 
@@ -120,44 +146,7 @@ In palliative care, limit tests for infection that neither change the longer-ter
 <p class="section-sources">Sources: <a href="?chapter=104#p1670">Hazzard pp. 1670–1673</a>, <a href="?chapter=105#p1681">Ch. 105 p. 1681</a>; Harrison 22e, pp. 991, 1084, 1175–1176, 1710, 2513; <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6812437/">ATS/IDSA CAP 2019</a>; IDSA/ATS HAP/VAP guideline, 2016</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-f487d5826d3f57bd7350d653">Asked 1x · 2023</a></p>
 
-## Skin and soft tissue: which organism, which drug
-
-**The usual organism** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
-
-| The infection | The organism | What helps you decide |
-|---|---|---|
-| Folliculitis | *Staphylococcus aureus* is the usual cause of localized folliculitis. | After a hot tub: *Pseudomonas aeruginosa*. |
-| Erysipelas | *Streptococcus pyogenes* | In erysipelas, swelling may spread despite penicillin even as fever, pain and redness improve. Flaccid blisters may appear on the second or third day. |
-| Cellulitis after fish or swine | **Erysipelothrix rhusiopathiae**, mainly in fishmongers and bone processors | It is sensitive to penicillin but resistant to vancomycin and sulfonamides. |
-| Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. Not *Pseudomonas*. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything. Kidney injury can precede shock. Seek urgent surgical exploration even if imaging shows no gas. |
-| Gas gangrene | Gas gangrene without a penetrating wound suggests **Clostridium septicum** above all. After a penetrating dirty wound: *Clostridium perfringens*, among others. | Without a wound, look for neutropenia, gastrointestinal cancer, diverticulosis or recent abdominal radiation. |
-| Hand-foot-and-mouth disease | Coxsackievirus A16 | Parapoxvirus causes orf. |
-
-**The book's first drug**
-
-| What you find | What to give |
-|---|---|
-| Cellulitis, at home | Amoxicillin-clavulanate or cephalexin.<br>If MRSA is suspected, include TMP-SMX or minocycline. |
-| Cellulitis, in hospital | Ampicillin-sulbactam.<br>Add vancomycin if MRSA is suspected, clindamycin if group A streptococci are strongly suspected.<br>Mild-to-moderate: single-dose drugs such as dalbavancin or oritavancin may replace admission. |
-| Neuropathic ulcer | Not inflamed: no antibiotic.<br>Superficial inflammation: TMP-SMX, doxycycline or clindamycin alone may be used.<br>Deep inflammation: amoxicillin-clavulanate plus TMP-SMX, or a fluoroquinolone plus linezolid. |
-| Infected diabetic foot | Ampicillin-sulbactam or ertapenem, plus vancomycin.<br>Septic from the foot: vancomycin plus piperacillin-tazobactam or a carbapenem. |
-
-### Worse in spite of treatment
-
-If cellulitis spreads after days of tablets, reliably taken, **admit him** for intravenous treatment. Look again for deeper infection<span class="study-source-link"> (IDSA, 2014)</span>.
-
-Call a surgeon at once for:
-
-- pain out of proportion
-- wooden-hard tissue
-- blisters, typically purple
-- crepitus
-- systemic toxicity
-
-**A cool, infected diabetic foot with weak pulses** may get too little of the right antibiotic. Urgently call surgical and vascular specialists, and image the leg arteries<span class="study-source-link"> (IWGDF/IDSA, 2023; ACC/AHA, 2024)</span>. The deep specimen guides the drug, not the surface swab.
-
-<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668</a>, <a href="?chapter=104#p1670">1670</a>, <a href="?chapter=104#p1672">1672–1673</a>; Harrison 22e, pp. 1049–1054; IDSA skin and soft tissue infection guideline, 2014; IWGDF/IDSA diabetic foot infection guideline, 2023; ACC/AHA peripheral artery disease guideline, 2024</p>
-<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6c56dd7544c3a3d32fba186">Asked 1x · 2022</a></p>
+<div hidden data-reader-metadata="part" data-part="Diarrhea"></div>
 
 ## Diarrhea: is it C. difficile, how bad, what to give
 
@@ -199,13 +188,13 @@ Fidaxomicin cures as many patients as vancomycin, with fewer relapses.
 
 <span data-exam-ids="mcq-9314de1137fde9d2d0386670" data-exam-read-page="1675" data-reader-metadata="exam"></span>
 
-### Relapse
+### Relapse of C. difficile
 
 Relapse occurs in 15% to 30% of treated patients overall and is **much higher after age 65**. Age changes the risk of relapse, not the drugs: treatment follows severity, as in the young.
 
 Treat first recurrences with a prolonged oral vancomycin taper or fidaxomicin. When vancomycin treated the first infection, fidaxomicin comes first now<span class="study-source-link"> (AGA, 2026)</span>. For **multiple** recurrences, fecal microbiota transplantation (FMT) achieves an 80% to 90% cure rate; offer it after treating the second recurrence<span class="study-source-link"> (AGA, 2026)</span>. After age 65 it may be considered already after the first recurrence<span class="study-source-link"> (AGA, 2026)</span>.
 
-### Carriers
+### Carriers of C. difficile
 
 Asymptomatic *Clostridioides difficile* carriage rises from 2% in community dwellers to 10% with outpatient health care exposure. Rates reach 20% to 50% in hospitals or long-term care.
 
@@ -213,7 +202,7 @@ About 15% of carriers develop CDI after antibiotics, so **most carriers do not f
 
 <span data-exam-ids="mcq-1eb064d03b4a7940c7ca9ab5" data-exam-read-page="1675" data-reader-metadata="exam"></span><a id="cdi-recurrence-prevention"></a>
 
-### Prevention during a later antibiotic
+### Preventing C. difficile during a later antibiotic
 
 When a patient with **recent** *C. difficile* colitis needs another antibiotic, the book gives **oral vancomycin prophylaxis**. It cuts recurrence from 26% to 4%.
 
@@ -228,15 +217,17 @@ One exception: after multiple recurrences, vancomycin 125 mg daily may be consid
 <p class="section-sources">Sources: <a href="?chapter=104#p1672">Hazzard pp. 1672–1673</a>, <a href="?chapter=104#p1675">1675</a>; Harrison 22e, p. 1085; AGA C. difficile practice update, 2026</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-9314de1137fde9d2d0386670">Asked 2x · 2026, 2025</a></p>
 
-## Fever that nobody explains
+<div hidden data-reader-metadata="part" data-part="Unexplained fever"></div>
+
+## Fever of unknown origin: causes and workup
 
 <span data-exam-ids="mcq-c8b02247f79a908e51cd5f6b" data-exam-read-page="1675" data-reader-metadata="exam"></span><span data-exam-ids="mcq-69627e46d0dee853a8d53e0e" data-exam-read-page="1675" data-reader-metadata="exam"></span>
 
 Fever of unknown origin (FUO) means fever above 38.3 °C for **at least 3 weeks**, undiagnosed after 1 week of evaluation. **Exam:** that a week of fever is enough in older adults was a wrong choice.
 
-> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: 38.3 °C or more at least twice over that time, in a patient who is not immunocompromised, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
+> Current practice (not the book): Exam: above 38.3 °C for at least 3 weeks, undiagnosed after 1 week of evaluation. Now: 38.3 °C or more at least twice over at least 3 weeks, in a patient who is not immunocompromised, undiagnosed after a fixed set of baseline tests. <span class="study-source-link">— Harrison 22e, p. 149, 2025</span>
 
-### Causes in older adults
+### Causes of unknown fever in older adults
 
 **What is behind the fever**
 
@@ -250,18 +241,20 @@ Fever of unknown origin (FUO) means fever above 38.3 °C for **at least 3 weeks*
 
 The largest **group** is infections, at 35%. The commonest **single** cause is temporal arteritis or polymyalgia rheumatica, at 19%.
 
+These are the shares of the book's table. The book's text puts it in words: autoimmune disease is nearly 1 in 4 FUOs above age 60, and giant cell arteritis alone nearly 1 in 6 FUOs at age 60 or older.
+
 **Deep venous thrombosis (DVT)**, with or without recurrent pulmonary embolism, also occasionally causes FUO.
 
 Infections lead in these older adults and in non-Western cohorts, whereas noninfectious inflammatory diseases lead in Western cohorts<span class="study-source-link"> (Harrison 22e, p. 150, 2025)</span>.
 
-### What differs from the young
+### Unknown fever: what differs from the young
 
-- **Autoimmune disease** is a more frequent cause above age 60 than in young adults, nearly 1 in 4 FUOs.
-- **Giant cell arteritis (GCA)** causes nearly 1 in 6 FUOs at age 60 or older. It is absent under age 50 in the published series.
+- **Autoimmune disease** is a more frequent cause above age 60 than in young adults.
+- **Giant cell arteritis (GCA)** causes FUOs at age 60 or older. It is absent under age 50 in the published series.
 - **Systemic lupus erythematosus (SLE)**, common in young adults, is essentially absent in older cohorts. GCA and polyarteritis nodosa replace it.
 - **Malignancy** is about a fifth of the cases, not half.
 
-### Workup
+### Workup of unknown fever
 
 <span data-exam-ids="mcq-69627e46d0dee853a8d53e0e" data-exam-read-page="1676" data-reader-metadata="exam"></span><span data-exam-ids="mcq-c8b02247f79a908e51cd5f6b" data-exam-read-page="1676" data-reader-metadata="exam"></span>
 
@@ -292,9 +285,50 @@ Start corticosteroids at once in **anyone suspected of GCA**, before the biopsy,
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668</a>, <a href="?chapter=104#p1675">1675–1676</a>, <a href="?chapter=100#p1605">Ch. 100 p. 1605</a>; Harrison 22e, p. 153; EULAR large vessel vasculitis imaging update, 2023; EULAR polymyalgia rheumatica and large vessel vasculitis recommendations, 2025</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c8b02247f79a908e51cd5f6b,mcq-69627e46d0dee853a8d53e0e,mcq-863336ec5faa197f470aa3e6">Asked 3x · 2026, 2024, 2021</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Skin, joint, valve"></div>
+
+## Skin and soft tissue: which organism, which drug
+
+**Skin infection: The usual organism** <span class="study-source-link">(Harrison 22e, pp. 1049–1053)</span>
+
+| The infection | The organism | What helps you decide |
+|---|---|---|
+| Folliculitis | *Staphylococcus aureus* is the usual cause of localized folliculitis. | After a hot tub: *Pseudomonas aeruginosa*. |
+| Erysipelas | *Streptococcus pyogenes* | In erysipelas, swelling may spread despite penicillin even as fever, pain and redness improve. Flaccid blisters may appear on the second or third day. |
+| Cellulitis after fish or swine | **Erysipelothrix rhusiopathiae**, mainly in fishmongers and bone processors | It is sensitive to penicillin but resistant to vancomycin and sulfonamides. |
+| Necrotizing fasciitis | Group A streptococci, MRSA, clostridia, or mixed aerobes and anaerobes. Not *Pseudomonas*. | Fever and severe deep pain after a minor bruise can signal streptococcal necrotizing fasciitis before the skin shows anything. Kidney injury can precede shock. Seek urgent surgical exploration even if imaging shows no gas. |
+| Gas gangrene | Gas gangrene without a penetrating wound suggests **Clostridium septicum** above all. After a penetrating dirty wound: *Clostridium perfringens*, among others. | Without a wound, look for neutropenia, gastrointestinal cancer, diverticulosis or recent abdominal radiation. |
+| Hand-foot-and-mouth disease | Coxsackievirus A16 | Parapoxvirus causes orf. |
+
+**Skin infection: The book's first drug**
+
+| What you find | What to give |
+|---|---|
+| Cellulitis, at home | Amoxicillin-clavulanate or cephalexin.<br>If MRSA is suspected, include TMP-SMX or minocycline. |
+| Cellulitis, in hospital | Ampicillin-sulbactam.<br>Add vancomycin if MRSA is suspected, clindamycin if group A streptococci are strongly suspected.<br>Mild-to-moderate: single-dose drugs such as dalbavancin or oritavancin may replace admission. |
+| Neuropathic ulcer | Not inflamed: no antibiotic.<br>Superficial inflammation: TMP-SMX, doxycycline or clindamycin alone may be used.<br>Deep inflammation: amoxicillin-clavulanate plus TMP-SMX, or a fluoroquinolone plus linezolid. |
+| Infected diabetic foot | Ampicillin-sulbactam or ertapenem, plus vancomycin.<br>Septic from the foot: vancomycin plus piperacillin-tazobactam or a carbapenem. |
+
+### Skin infection that gets worse in spite of treatment
+
+If cellulitis spreads after days of tablets, reliably taken, **admit him** for intravenous treatment. Look again for deeper infection<span class="study-source-link"> (IDSA, 2014)</span>.
+
+Call a surgeon at once for:
+
+- pain out of proportion
+- wooden-hard tissue
+- blisters, typically purple
+- crepitus
+- systemic toxicity
+
+**A cool, infected diabetic foot with weak pulses** may get too little of the right antibiotic. Urgently call surgical and vascular specialists, and image the leg arteries<span class="study-source-link"> (IWGDF/IDSA, 2023; ACC/AHA, 2024)</span>. The deep specimen guides the drug, not the surface swab.
+
+<p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668</a>, <a href="?chapter=104#p1670">1670</a>, <a href="?chapter=104#p1672">1672–1673</a>; Harrison 22e, pp. 1049–1054; IDSA skin and soft tissue infection guideline, 2014; IWGDF/IDSA diabetic foot infection guideline, 2023; ACC/AHA peripheral artery disease guideline, 2024</p>
+<p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-d6c56dd7544c3a3d32fba186">Asked 1x · 2022</a></p>
+
 ## Infected joint, implant or heart valve
 
-### The native joint
+### Infection of a native joint
 
 In rheumatoid arthritis, bacterial infection can mimic a flare in several joints. Fever may be absent, especially on immunosuppressants. Joint fluid with around 100,000 white cells/µL and over 90% neutrophils favors bacterial infection. Counts from **25,000** also fit.
 
@@ -306,7 +340,7 @@ An infected knee may be drained by repeated needle aspiration, if the joint empt
 
 Treat staphylococcal infection of a native joint for 4 weeks. Without endocarditis, oral therapy can complete the course after 7 to 14 days intravenously<span class="study-source-link"> (Harrison 22e, pp. 1055–1059)</span>.
 
-### The prosthetic joint
+### Infection of a prosthetic joint
 
 Renewed pain and a draining wound after joint replacement suggest an infected prosthesis.
 
@@ -325,13 +359,13 @@ Function decides the strategy, never age alone.
 
 | Strategy | When | Antibiotics |
 |---|---|---|
-| Debridement, implant kept | Within one of the time limits.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
-| One-step exchange | Past one limit or both.<br>Highly susceptible organism. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
-| Two-step exchange | Both limits passed.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant.<br>Then antibiotics until the cultures from the operating room are negative. |
-| Suppression | Both limits passed.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | Debridement, then 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
+| Debridement, implant kept | Within one of the time limits: symptoms under 3 weeks, or under 30 days since implantation.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
+| One-step exchange | Past one limit or both: symptoms of 3 weeks or more, or 30 days or more since implantation.<br>Highly susceptible organism.<br>When keeping the implant fits too: a loose implant is exchanged. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |
+| Two-step exchange | Both limits passed: symptoms of 3 weeks or more, and 30 days or more since implantation.<br>**Highest cure rate**, particularly with resistant organisms, but long immobility without a joint. | 4 to 6 weeks intravenous.<br>At least 2 weeks without, then the new implant.<br>Then antibiotics until the cultures from the operating room are negative. |
+| Suppression | Both limits passed: symptoms of 3 weeks or more, and 30 days or more since implantation.<br>**Stable** implant.<br>Life expectancy under 5 years, or no surgery for cure. | Debridement, then 2 to 6 weeks intravenous.<br>Then prolonged or lifelong oral. |
 | Palliative care | Any symptom duration.<br>To avoid sepsis or relieve pain. | Lifelong oral.<br>Consider amputation. |
 
-### The heart valve
+### Endocarditis: infection of the heart valve
 
 In endocarditis from age 65, fever occurs in **55% and leukocytosis in 25%**, against 80% and 60% in younger adults. Streptococci and staphylococci lead native-valve disease, though enterococci and gram-negative rods rise with age.
 
@@ -351,6 +385,8 @@ Age alone never changes endocarditis prophylaxis.
 > Current practice (not the book): Exam: with a prosthetic valve or, by extension, a vascular graft, prophylaxis before dental, gastrointestinal and genitourinary procedures, particularly in the first 12 to 24 months; consider it for a joint placed within 2 years, infected before, or in immunosuppression, diabetes, rheumatoid arthritis or malnutrition. A past basic question keys none before colonoscopy. Now: only in at-risk heart patients, for work on gum or tooth root or through the mouth mucosa, without clindamycin, and generally not for joints. <span class="study-source-link">— Harrison 22e, p. 1048, 2025; American Dental Association, 2015</span>
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1671">Hazzard pp. 1671</a>, <a href="?chapter=104#p1673">1673–1675</a>; Harrison 22e, pp. 1045, 1048, 1055–1057, 1066–1067; <a href="https://doi.org/10.1093/eurheartj/ehad193">European Society of Cardiology (ESC) endocarditis guideline</a>, 2023; American Dental Association guideline on prosthetic joints (Sollecito et al.), 2015</p>
+
+<div hidden data-reader-metadata="part" data-part="Tuberculosis"></div>
 
 ## Testing for tuberculosis
 
@@ -372,6 +408,8 @@ Advanced age raises active TB risk, yet classic fever, night sweats, cough, and 
 <p class="section-sources">Sources: <a href="?chapter=104#p1675">Hazzard p. 1675</a>, <a href="?chapter=105#p1693">Ch. 105 p. 1693</a>; <a href="https://www.gov.il/he/pages/epid-495640526">Israel Ministry of Health, latent tuberculosis tests</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-cb2418301a941a2746f83dca">Asked 1x · 2025</a></p>
 
+<div hidden data-reader-metadata="part" data-part="Prevention"></div>
+
 ## Vaccines, and why they work less well
 
 ### Pneumococcal vaccine with no record
@@ -384,14 +422,14 @@ If neither the family nor the family doctor can confirm an earlier pneumococcal 
 
 ### Nutrition and the aging T cell
 
-Naive T cells become fewer with age, which is linked to weaker vaccine responses.
+Naive T cells become fewer with age, which is linked to weaker vaccine responses. The loss of naive T cells is also linked to tuberculosis and zoster.
 
 **What is low, and what follows for infection and vaccines**
 
 | What is low | What follows |
 |---|---|
 | Vitamin B12 | Antibodies after the pneumococcal polysaccharide vaccine are weaker, in one small study.<br>**Exam:** credited, like low albumin. |
-| Albumin | **Exam:** the response to vaccines starts to fall below 3 g/dL.<br>The book: in outpatients, mild malnutrition (3.0 to 3.5 g/dL) already reduces it. |
+| Albumin | **Exam:** the response to vaccines starts to fall below 3 g/dL.<br>The book: in outpatients, mild malnutrition (3.0 to 3.5 g/dL) already reduces it.<br>Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which goes with pressure ulcers, pneumonia and higher mortality. |
 | Vitamin D | The lack, not an excess, is linked to infection: tuberculosis, *C. difficile* and SARS-CoV-2. |
 | Interleukin-2 | T cells make less of it with age, not more. Interleukin-6 rises. |
 
@@ -411,31 +449,13 @@ The vaccine schedules have a page of their own, [Prevention and Screening](?chap
 <p class="section-sources">Sources: <a href="?chapter=104#p1668">Hazzard pp. 1668</a>, <a href="?chapter=104#p1676">1676</a>, <a href="?chapter=11#p165">Ch. 11 p. 165</a>, <a href="?chapter=105#p1680">Ch. 105 p. 1680</a>; Israel Ministry of Health pneumococcal vaccine guide 330, May 2025; Tomczyk et al., ACIP pneumococcal vaccine recommendations, 2014; Fata et al., Ann Intern Med 1996 (vitamin B12)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-80b1b47e42e14b119b805b9f,mcq-4022e7f03af5b3eaeb7ba769">Asked 2x · 2021, 2020</a></p>
 
-## Background: aging defenses, nursing homes, travel
+## Travel: yellow fever vaccine, malaria and diarrhea
 
-### Aging and nutrition
-
-**Comorbid disease accumulation** is the single most important risk factor for infection in older adults.
-
-With age, skin, cough and stomach acid often protect less, and neutrophils act more slowly. The loss of naive T cells is also linked to tuberculosis and zoster.
-
-Of patients above 65 admitted to hospital, 30% to 60% are malnourished, which goes with pressure ulcers, pneumonia and higher mortality.
-
-### Nursing homes
-
-Close contact spreads influenza, RSV and *C. difficile* between residents and staff. Outbreaks can be severe, with high mortality, as in COVID-19.
-
-Residents with a urinary catheter or a feeding tube, and those with marked functional impairment, are at highest risk of resistant organisms.
-
-### Travel
-
-- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare one resembles yellow fever itself and can be fatal. One dose protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>. When the risk on the journey is low, a doctor's letter of exemption is often accepted.
+- **Live yellow fever vaccine:** Older adults face 6 times the risk of serious adverse events of young adults, and those aged 60 or older should weigh risk and benefit carefully. A rare adverse event is one that resembles yellow fever itself and can be fatal. One dose of the vaccine protects most travelers for the long term, and only certain groups need a booster after 10 years<span class="study-source-link"> (Harrison 22e, p. 1015, 2025)</span>. When the risk on the journey is low, a doctor's letter of exemption is often accepted.
 - **Malaria prevention:** Mefloquine may cause dizziness, confusion, bradycardia or a long QT. Take care with heart disease and cardiac drugs.
 - **Travelers' diarrhea:** Fluids and electrolytes come first. Give no antibiotic when Shiga toxin is found.
 
 > Current practice (not the book): Exam: a quinolone when travelers' diarrhea brings fever or bloody stools or is prolonged, and loperamide may be added. Now: azithromycin first, 500 mg daily for 3 days or a single 1000 mg dose. A quinolone is second choice, and only without bloody stools or high fever. Give no loperamide with bloody stools. <span class="study-source-link">— Harrison 22e, p. 1019, 2025</span>
-
-<p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1670</a>, <a href="?chapter=104#p1672">1672</a>, <a href="?chapter=104#p1676">1676</a>; Harrison 22e, pp. 307, 1015, 1019; Ham's 8e, p. 550</p>
 
 ## Book quirks
 
@@ -455,22 +475,57 @@ Residents with a urinary catheter or a feeding tube, and those with marked funct
 
 ## Key numbers
 
+### Basics
+
+
+### Diagnosis
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Serious infection without fever | Fever means 38 °C or more. It is absent in up to a third of older adults.<br>The usual temperature of frail patients is often below 37 °C. | <span class="study-source-link"><a href="?chapter=104#p1669">p. 1669</a></span> |
-| C. difficile: not fulminant | Exam: oral vancomycin 125 mg four times daily for 10 days.<br>Fidaxomicin cures as well, with fewer relapses.<br>Now fidaxomicin 200 mg twice daily comes first. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2022</span> |
-| Fulminant C. difficile | Hypotension, shock, ileus or toxic megacolon.<br>Enteral vancomycin 500 mg every 6 hours, plus metronidazole 500 mg IV every 8 hours. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2020</span> |
-| Preventing a second C. difficile | After recent colitis, oral vancomycin during a later antibiotic lowers the risk from 26% to 4%.<br>Now routine vancomycin prevention is not advised. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a>, AGA, 2026</span> · <span class="exam-chip">2026, 2023</span> |
-| C. difficile in old age | Relapse is much more likely above 65. Treatment still follows severity.<br>Carriers: 20% to 50% in hospital or long-term care. About 15% of carriers develop disease after antibiotics. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2025</span> |
-| Causes of fever of unknown origin | Commonest single cause: temporal arteritis or polymyalgia rheumatica, at 19%.<br>Infections 35%. Inflammatory disorders 28%. Malignancy 19%. No diagnosis is found in 13%. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2026, 2024, 2021</span> |
-| Autoimmune fever of unknown origin | Above age 60, autoimmune disease causes nearly 1 in 4 cases.<br>Giant cell arteritis causes nearly 1 in 6, and it is absent under age 50. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a>, <a href="?chapter=104#p1668">p. 1668</a></span> · <span class="exam-chip">2026, 2021</span> |
-| Fever of unknown origin | Above 38.3 °C for at least 3 weeks, with no diagnosis after 1 week of evaluation. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2026</span> |
-| Screening for latent tuberculosis | Blood test (IGRA) sensitivity about 75%, skin test 70%.<br>The blood test needs one draw and ignores BCG vaccination. BCG can make the skin test falsely positive. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2025</span> |
-| Albumin that weakens vaccines | Exam: below 3 g/dL.<br>The book: 3.0 to 3.5 g/dL already weakens the response. | <span class="study-source-link"><a href="?chapter=104#p1668">p. 1668</a></span> · <span class="exam-chip">2021</span> |
+
+### Sepsis and antibiotics
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Sepsis: when to start antibiotics | Septic shock or probable sepsis: ideally within 1 hour.<br>Possible sepsis without shock: within 3 hours if concern persists. | <span class="study-source-link">Surviving Sepsis Campaign, 2026</span> |
 | First dose in a serious infection | Do not "start low, go slow". Give the full first dose promptly, then adjust the later doses. | <span class="study-source-link"><a href="?chapter=104#p1667">p. 1667</a></span> |
-| Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>A transesophageal echo finds 45% more than a transthoracic one. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
+
+### Diarrhea
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| C. difficile: not fulminant | Exam: oral vancomycin 125 mg four times daily for 10 days.<br>Fidaxomicin cures as well, with fewer relapses.<br>Now fidaxomicin 200 mg twice daily comes first. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2022</span> |
+| Fulminant C. difficile | Hypotension, shock, ileus or toxic megacolon.<br>Enteral vancomycin 500 mg every 6 hours, plus metronidazole 500 mg IV every 8 hours. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a></span> · <span class="exam-chip">2020</span> |
+| C. difficile in old age | Relapse is much more likely above 65. Treatment still follows severity.<br>Carriers: 20% to 50% in hospital or long-term care. About 15% of carriers develop disease after antibiotics. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2025</span> |
+| Preventing a second C. difficile | After recent colitis, oral vancomycin during a later antibiotic lowers the risk from 26% to 4%.<br>Now routine vancomycin prevention is not advised. | <span class="study-source-link"><a href="?chapter=104#p1672">p. 1672</a>, AGA, 2026</span> · <span class="exam-chip">2026, 2023</span> |
+
+### Unexplained fever
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Fever of unknown origin | Above 38.3 °C for at least 3 weeks, with no diagnosis after 1 week of evaluation. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2026</span> |
+| Causes of fever of unknown origin | Commonest single cause: temporal arteritis or polymyalgia rheumatica, at 19%.<br>Infections 35%. Inflammatory disorders 28%. Malignancy 19%. No diagnosis is found in 13%. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2026, 2024, 2021</span> |
+| Autoimmune fever of unknown origin | Above age 60, autoimmune disease causes nearly 1 in 4 cases.<br>Giant cell arteritis causes nearly 1 in 6, and it is absent under age 50. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a>, <a href="?chapter=104#p1668">p. 1668</a></span> · <span class="exam-chip">2026, 2021</span> |
+
+### Skin, joint, valve
+
+| Measure | Value | Page / Asked |
+|---|---|---|
 | Infected joint: the implant | Symptoms under 3 weeks, or within 30 days of surgery: debride, keep if stable and the organism is sensitive to a well-absorbed tablet.<br>Later: exchange in one or two steps.<br>No cure, or under 5 years to live: long-term antibiotics if stable.<br>If the patient will not walk again, the book does not ask for a stable implant. | <span class="study-source-link"><a href="?chapter=104#p1674">p. 1674</a></span> |
+| Endocarditis from age 65 | Fever in 55% and leukocytosis in 25%, against 80% and 60% in younger adults.<br>A transesophageal echo finds 45% more than a transthoracic one. | <span class="study-source-link"><a href="?chapter=104#p1671">p. 1671</a></span> |
+
+### Tuberculosis
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Screening for latent tuberculosis | Blood test (IGRA) sensitivity about 75%, skin test 70%.<br>The blood test needs one draw and ignores BCG vaccination. BCG can make the skin test falsely positive. | <span class="study-source-link"><a href="?chapter=104#p1675">p. 1675</a></span> · <span class="exam-chip">2025</span> |
+
+### Prevention
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Albumin that weakens vaccines | Exam: below 3 g/dL.<br>The book: 3.0 to 3.5 g/dL already weakens the response. | <span class="study-source-link"><a href="?chapter=104#p1668">p. 1668</a></span> · <span class="exam-chip">2021</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=104#p1667">Hazzard pp. 1667–1676</a> · <a href="?chapter=104#book-table-104-1">Table 104-1</a> · <a href="?chapter=104#book-table-104-2">Table 104-2</a> · <a href="?chapter=104#book-figure-104-3">Figure 104-3</a> · <a href="?chapter=105#p1693">Hazzard pp. 1693–1694</a></p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-1eb064d03b4a7940c7ca9ab5,mcq-c8b02247f79a908e51cd5f6b,mcq-cb2418301a941a2746f83dca,mcq-9314de1137fde9d2d0386670,mcq-69627e46d0dee853a8d53e0e,mcq-f487d5826d3f57bd7350d653,mcq-a7798f290b31f35764fbf6d8,mcq-80b1b47e42e14b119b805b9f,mcq-863336ec5faa197f470aa3e6,mcq-2f8468da786ef8f8b77c15fe,mcq-4022e7f03af5b3eaeb7ba769">Asked 11x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>

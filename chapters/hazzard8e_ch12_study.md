@@ -6,6 +6,8 @@ An aging population with complex multimorbidity and a constrained health care wo
 
 Age-Friendly Health Systems (AFHS) pair high-functioning interprofessional teams with four evidence-based elements—the **4Ms**: **What Matters, Medication, Mentation, and Mobility**—delivered together as a set across every setting and care transition to improve patient experience, population health, and value.
 
+<div hidden data-reader-metadata="part" data-part="Basics"></div>
+
 ## Interprofessional teams and the Age-Friendly Health Systems movement
 
 ### The Triple Aim, the AFHS framework, and team outcomes
@@ -15,8 +17,6 @@ Older adults with multiple chronic conditions and functional decline require rel
 Geriatric IPT care is associated with better function and cognition, less depression, and better well-being, and has been shown to cut readmissions and outpatient visits. Specialized teams targeting heart failure, stroke, myocardial infarction, or dementia likewise improve outcomes.
 
 Workforce shortages spurred **Age-Friendly Health Systems (AFHS)** (<a href="?chapter=12#book-figure-12-1">Figure 12-1</a>). The John A. Hartford Foundation and the Institute for Healthcare Improvement (IHI) founded the initiative. It grew from the IHI Triple Aim: better care experience, population health, and lower per capita cost.
-
-These three domains measure distinct aspects of care. Asking what matters tracks process, whereas lower treatment burden is a patient-reported outcome. Shorter hospital stays reflect care utilization.
 
 ### What makes a team high-functioning
 
@@ -37,7 +37,7 @@ High-functioning teams excel across two pillars: operational function and team r
 
 ## The 4Ms framework as an integrated set
 
-### Shifting from disease to function across handoffs
+### The 4Ms: core practices and use at handoffs
 
 An AFHS delivers the **4Ms as an integrated set** across every setting (<a href="?chapter=12#book-figure-12-2">Figure 12-2</a>). Implementing them together shifts focus from isolated diseases to function, wellness, and capabilities. It also reduces team cognitive load and prevents contradictory care plans.
 
@@ -45,26 +45,22 @@ An AFHS delivers the **4Ms as an integrated set** across every setting (<a href=
 
 | Element | Core clinical practice across settings |
 | :--- | :--- |
-| What Matters | Know and align care with each older adult's outcome goals and care preferences, including but not limited to end-of-life care |
-| Medication | Use only necessary, age-friendly drugs that do not interfere with What Matters, Mentation, or Mobility |
+| What Matters | Know and align care with each older adult's outcome goals and care preferences, including but not limited to end-of-life care. Elicit and document specific outcome goals, daily priorities, and advance care preferences |
+| Medication | Use only necessary, age-friendly drugs that do not interfere with What Matters, Mentation, or Mobility. Review necessity, affordability, and Beers or STOPP/START alerts |
 | Mentation | Prevent, identify, treat, and manage dementia, depression, and delirium |
-| Mobility | Ensure safe daily movement to maintain function and support What Matters |
+| Mobility | Ensure safe daily movement to maintain function and support What Matters, through sensory exams, exercise, and avoiding sedatives |
 
 Older adults with **multiple chronic conditions or advanced illnesses** gain the most from this shift. A related framework, the "5Ms of geriatrics," adds multicomplexity to mentation, medication, mobility, and matters most. Social determinants of health are a further, separate consideration.
 
-Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted. Discharge planning then unites all four elements.
+Checking four boxes records activity but does not prove anyone adjusted treatment. The 4Ms have the **greatest impact when teams share progress at every handoff**. For example, suppose a hospitalized patient wants to reach the bathroom unassisted.
 
-The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
-
-**Workflow — integrating age-friendly care across every setting and handoff (p. 172–176)**
-
-```flow
-What Matters: elicit and document specific outcome goals, daily priorities, and advance care preferences (p. 172–173) -> Medication: review necessity, affordability, and Beers or STOPP/START alerts so drugs do not impair goals, mentation, or mobility (p. 173–175) -> Mentation: prevent, identify, and manage dementia, delirium, and depression across settings (p. 173, 175–176) -> Mobility: preserve safe daily movement through sensory exams, exercise, and avoiding sedatives (p. 173, 176) -> Handoffs: communicate progress across all 4Ms at every care transition (p. 172)
-```
+Discharge planning then unites all four elements. The team stops sedating acute drugs and checks home walking paths. Clinicians also confirm caregiver support and flag attention changes needing urgent contact.
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–173</a> · <a href="?chapter=12#book-figure-12-2">Figure 12-2</a> · Harrison 22e, pp. 3876–3878</p>
 
-## What Matters
+<div hidden data-reader-metadata="part" data-part="The four Ms"></div>
+
+## What Matters: the patient's goals and wishes
 
 ### Aligning everyday priorities and reducing treatment burden
 
@@ -90,6 +86,8 @@ In a large university hospital randomized controlled trial (RCT), trained facili
 - Strengthening relationships
 - Relieving family burden
 
+In Israel an enduring power of attorney does not cover decisions under the Dying Patient Act: advance medical directives, or a separate power of attorney under that Act, are needed. See [Israeli context](#israeli-context).
+
 ### Culturally appropriate conversations
 
 Language barriers, low literacy, distrust, past trauma, and cultural norms can derail goal discussions. <a href="?chapter=12#book-table-12-1">Table 12-1</a> outlines a **10-point checklist** for culturally appropriate What Matters conversations.
@@ -108,7 +106,7 @@ Language barriers, low literacy, distrust, past trauma, and cultural norms can d
 
 <p class="section-sources">Sources: <a href="?chapter=12#p172">Hazzard p. 172–174</a> · <a href="?chapter=12#book-table-12-1">Table 12-1</a></p>
 
-## Medication
+## Medication: safe prescribing and stopping drugs
 
 ### Medication overload, adherence barriers, and age-friendly prescribing
 
@@ -121,11 +119,22 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 **Computerized decision support (CDS)** systems reduce potentially inappropriate prescriptions (PIP) and drug–drug interactions in multimorbid older adults. Explicit prescribing tools also guide safer choices:
 
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
-- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START) improved prescribing and lowered falls and all-cause mortality.
+- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START). STOPP lists potentially inappropriate medications; START lists potential prescribing omissions, that is, beneficial medication that is inappropriately unprescribed. The two improved prescribing and lowered falls and all-cause mortality.
 
-By the Beers Criteria, do not start aspirin for primary prevention or a sulfonylurea as first- or second-line therapy; in atrial fibrillation or venous thromboembolism, do not start warfarin when a direct oral anticoagulant is possible, and avoid long-term rivaroxaban, because apixaban is safer<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>.
+By the Beers Criteria<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>:
 
-Also avoid baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min, and remember that opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
+**Do not start:**
+
+- aspirin for primary prevention
+- a sulfonylurea as first- or second-line therapy
+- warfarin in atrial fibrillation or venous thromboembolism, when a direct oral anticoagulant is possible
+
+**Avoid:**
+
+- long-term rivaroxaban in atrial fibrillation or venous thromboembolism, because apixaban is safer
+- baclofen when the estimated glomerular filtration rate (eGFR) is below 60 mL/min
+
+**Remember:** opioids can worsen delirium<span class="study-source-link"> (AGS, 2023)</span>.
 
 Explicit lists and alerts flag review opportunities rather than automatic stops. Clinicians must weigh each drug's indication, prognosis, function, and patient preference. They should also communicate changes so stopped agents are not restarted.
 
@@ -140,7 +149,7 @@ In the D-PRESCRIBE trial, educating patients and prescribers stopped target drug
 
 <p class="section-sources">Sources: <a href="?chapter=12#p174">Hazzard p. 174–175</a></p>
 
-## Mentation
+## Mentation: delirium, dementia and depression
 
 ### Distinguishing the three Ds and person-centered dementia care
 
@@ -175,6 +184,8 @@ Hospitalized patients with delirium face major postoperative complications and p
 
 The **Tailored, Family-Involved Hospital Elder Life Program (t-HELP)** improves detection and speeds delirium treatment. It can also reduce or prevent postoperative delirium, aids recovery, and shortens hospital stays. Evidence-based protocols target mobilization, orientation, sensory adaptation, social interaction, and meal or hydration support.
 
+### Preventing and treating delirium: today's practice
+
 Within 24 hours of admission, look for what could cause delirium in each at-risk patient and fit the prevention to it<span class="study-source-link"> (National Institute for Health and Care Excellence [NICE], 2023)</span>. Do not use antipsychotics to prevent or shorten delirium; consider haloperidol, usually for 1 week or less, only if distress or danger persists after de-escalation, and with extra caution in Parkinson disease or dementia with Lewy bodies<span class="study-source-link"> (NICE, 2023; APA, 2025)</span>.
 
 ### Screening and following up on depression
@@ -194,13 +205,13 @@ A positive screen triggers fuller assessment and a follow-up treatment plan rath
 ```flow
 Learn from the family or caregiver what mood, thinking and daily function are normal for the patient
 Has attention and awareness changed within hours to days, and does it fluctuate?
-yes: Look at once for a medical illness or a drug that harms. Follow t-HELP: movement, orientation, glasses and hearing aids, and fluids
+yes: Look at once for a medical illness or a drug that harms. Follow t-HELP: movement, orientation, glasses and hearing aids, and fluids. Do not use antipsychotics to prevent or shorten delirium
 no: If a slow decline limits ADL, look for dementia and give person-centered care. Screen for depression every year or when there are symptoms, with the PHQ-2, PHQ-9 or GDS
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=12#p175">Hazzard p. 175–176</a> · <a href="?chapter=12#book-table-12-2">Table 12-2</a></p>
 
-## Mobility
+## Mobility: safe movement and preventing falls
 
 ### Safe daily movement, chronic illness, and fall prevention
 
@@ -212,11 +223,15 @@ Preventing loss combines vision and hearing exams, medication review, and balanc
 
 <p class="section-sources">Sources: <a href="?chapter=12#p176">Hazzard p. 176</a></p>
 
-## Measuring value and health-system implementation
+<div hidden data-reader-metadata="part" data-part="Results"></div>
+
+## Results and implementation of Age-Friendly care
 
 ### Clinical outcomes, preventive visits, and program evaluation
 
 Reliable AFHS implementation can reduce hospital length of stay and readmissions. Preventing falls and medication overload also lowers avoidable harm and long-term system burden. In primary care, **structured preventive visits** offer a coordinated setting to review all 4Ms and advance care planning. Clinicians discuss What Matters, Medication, Mentation, and Mobility with patients and families.
+
+Measures differ: Asking what matters tracks process, whereas lower treatment burden is a patient-reported outcome. Shorter hospital stays reflect care utilization.
 
 Local program evaluations require rigorous interpretation. Observational between-group differences do not equal intervention effects, and local workflow gains are not guaranteed everywhere. Higher screening rates measure care processes and must be paired with clinical and patient-centered outcomes.
 
@@ -240,15 +255,6 @@ These observational gaps may partly reflect differences in baseline frailty and 
 
 The hospital has since taken steps to scale up the program, with potential expansion to post-acute and home care and a focus on underserved primary care clinics.
 
-```chart
-type: bar
-title: Mean hospital length of stay by delirium status and ADAPT pathway (days)
-Without delirium | 4 | p. 177
-With delirium | 12 | p. 177
-Delirium before ADAPT | 16 | p. 177
-Delirium after ADAPT | 10.6 | p. 177
-```
-
 ### Primary care integration: the Providence example
 
 Providence St. Joseph Health was one of the **original five AFHS development sites**. In 2017, it launched workflows for falls, mobility, dementia, high-risk drugs, and What Matters. In 2018, a Geriatric Mini-Fellowship scaled these practices across 12 primary care clinics.
@@ -266,14 +272,23 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 
 ## Key numbers
 
+### Basics
+
 | Measure | Value | Page / Asked |
 |---|---|---|
 | The 4Ms of age-friendly care | What Matters, Medication, Mentation and Mobility.<br>They work as a set in every setting and handoff. | <span class="study-source-link"><a href="?chapter=12#p172">p. 172</a></span> |
+
+### The four Ms
+
+| Measure | Value | Page / Asked |
+|---|---|---|
+| Polypharmacy | About 20% of older adults take 10 or more drugs.<br>It is a risk factor for delirium after emergency admission. | <span class="study-source-link">p. 174, p. 175</span> |
+| Who the Beers Criteria are for | Patients 65 or older.<br>Not in hospice or at the end of life. | <span class="study-source-link">AGS Beers 2023</span> |
 | Drugs Beers says not to start | Aspirin for primary prevention. A sulfonylurea as first or second line.<br>Warfarin when a direct oral anticoagulant is possible.<br>Baclofen with an eGFR below 60 mL/min. | <span class="study-source-link">AGS Beers 2023</span> |
 | Delirium onset and rescreening | It starts over hours to days and fluctuates.<br>In Hartford's program, screening was repeated 3 times a day. | <span class="study-source-link">p. 175, p. 177</span> |
 | Depression screening | Screen every year and whenever there are symptoms.<br>Persistent depressive disorder needs at least 2 years of symptoms. | <span class="study-source-link"><a href="?chapter=12#p176">p. 176</a></span> |
-| Polypharmacy | About 20% of older adults take 10 or more drugs.<br>It is a risk factor for delirium after emergency admission. | <span class="study-source-link">p. 174, p. 175</span> |
-| Who the Beers Criteria are for | Patients 65 or older.<br>Not in hospice or at the end of life. | <span class="study-source-link">AGS Beers 2023</span> |
+
+### Results
 
 <p class="section-sources">Sources: <a href="?chapter=12#p171">Hazzard pp. 171–178</a>; American Geriatrics Society Beers Criteria, 2023</p>
 
