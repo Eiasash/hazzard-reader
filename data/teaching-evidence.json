@@ -1023863,6 +1023863,18 @@
           "sha256": "45a7fee9d4c20deca64c005b884406dffac27be3afdcbe4598e2f30bbff32520"
         }
       ]
+    },
+    "study/62s/sentence/7f1e94dc3240b37c4e07@7f1e94dc3240b37c4e071fa5fba9906289ebc778a28558ac1012710c8d83d156": {
+      "source": "Hazzard 8e",
+      "locator": "p. 973",
+      "firstSix": "There is also no clear evidence",
+      "sha256": "54f8185474c981c4ed6db539a4c88e4b4bd84658f6a560d671feb6981b4e0ffe"
+    },
+    "study/62s/sentence/c1d7dce5087eebe34fda@c1d7dce5087eebe34fdadd72eeba972ba93aeb6262304ad84315140fae0ec923": {
+      "source": "guidelines/PubMed-41985132-Sharma-2026-asundexian-OCEANIC-STROKE.md",
+      "locator": "section: Abstract",
+      "firstSix": "Patients had at least one of",
+      "sha256": "04aa8baae01acead21f255b4627b03b74d0923ff33df2a77f9af8841c0a285ba"
     }
   },
   "corrections": {

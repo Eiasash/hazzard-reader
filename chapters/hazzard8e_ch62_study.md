@@ -453,7 +453,7 @@ Give both for **21 days**, then continue with one<span class="study-source-link"
 
 **Now:** **asundexian** 50 mg once a day, a new drug beside the antiplatelet drugs, lowered the risk of another ischemic stroke by 26% when it was started within 72 hours. Above age 75 and in the first 90 days there was more major bleeding.
 
-Asundexian is not for atrial fibrillation. Approved by the FDA<span class="study-source-link"> (November 2026)</span>, not yet in Europe or Israel.
+Asundexian is not for atrial fibrillation. Approved by the FDA<span class="study-source-link"> (November 2026)</span>, not yet in Europe or Israel. After a lacunar stroke the trial took only patients with atherosclerosis<span class="study-source-link"> (OCEANIC-STROKE, 2026)</span>. The older anticoagulants have no clear benefit there.
 
 **Where a stronger drug does not help**
 
