@@ -89,7 +89,7 @@ nursing or assisted-living facility. Because of the many available frailty scale
 ADLs: activities of daily living.
 Note: This table shows the domains that make up the more commonly used frailty assessment instruments and associated postoperative outcomes.
 
-*Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains scored on 11 items to a maximum score of 17].*
+*Note: Printed table lists the Edmonton Frail Scale as “17 deficits” [sic — the scale's own publication (Rolfson et al., 2006, Age Ageing 35:526) gives 10 domains (Hazzard p. 621 counts 9) scored on 11 items to a maximum score of 17].*
 
 <p data-content-block="how-to-read"><strong>How to read the frailty scales used in surgical risk estimation</strong></p>
 

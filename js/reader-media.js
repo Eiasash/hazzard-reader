@@ -609,7 +609,8 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
     previous?.matches('p:not([hidden],.section-sources,.study-question-row,.article-question)')&&
     !previous.querySelector('img,svg,button,.exam-chip')&&previous.previousElementSibling?.matches(heading)&&
     sameTitle(previous.previousElementSibling)?previous:null;
-  const shared=intro?.previousElementSibling||previous;
+  // A section title stays a section title. A table without a name of its own under it shows only its icon.
+  const near=intro?.previousElementSibling||previous,shared=near?.matches('h2')&&/s$/.test(reader.cid)?null:near;
   if(shared?.matches(heading+',p:has(>strong:only-child)')&&sameTitle(shared)&&
       !subject.matches('[data-marked],:has([data-marked])')){
     if(subject!==source){
@@ -629,7 +630,7 @@ function readingTableFrame(item,wrap,bar,caption,source,he=false){
   }
   // A table without a title of its own took the title of its section. The heading above already says it: not a second time.
   if(!source&&item.matches('table')&&subject.parentElement===title){
-    const above=[...wrap.closest('#copy')?.querySelectorAll('h2,h3,h4')||[]].filter(node=>!node.closest('[hidden],details:not([open]),.reading-table-title')&&
+    const above=[...wrap.closest('#copy')?.querySelectorAll('h2,h3,h4')||[]].filter(node=>!node.closest('.reading-table-title')&&(node.closest('[hidden],details:not([open])')?.contains(wrap)??true)&&
       node.compareDocumentPosition(wrap)&Node.DOCUMENT_POSITION_FOLLOWING).at(-1);
     if(sameTitle(above)&&!subject.matches('[data-marked],:has([data-marked])')){
       subject.hidden=true;title.removeAttribute('role');title.removeAttribute('aria-level');title.dataset.saidAbove='';

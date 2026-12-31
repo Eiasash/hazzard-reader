@@ -228,7 +228,7 @@
     ["91s", "line", "", "In ES-SCLC, adding a", "patients, HR 0.53).", null]
   ],
   "atorvastatin": [
-    ["107s", "key", "Statins with HIV", "Ages 40 to 75: give", null, null]
+    ["107s", "key", "Statins with HIV", "From 40 (the trial:", null, null]
   ],
   "atropine": [
     ["H286s", "line", "", "If the slow rate", "1 mg IV.", "Slow pulse after an infarction"],
@@ -866,7 +866,7 @@
     ["91s", "row", "ROS1 rearrangement (1%–2%)", "CNS-penetrant entrectinib (ORR 77%, median PFS 19.0 months)", "", null]
   ],
   "enzalutamide": [
-    ["90s", "row", "Enzalutamide, without prednisone", "Tired. Falls in 12%", null, "@"]
+    ["90s", "row", "Enzalutamide, without prednisone", "Tired, headaches, hot", null, "@"]
   ],
   "epinephrine": [
     ["H314s", "row", "Epinephrine", "First-line lifesaving agent in anaphylactic shock", null, null],
@@ -1955,7 +1955,7 @@
   ],
   "phenobarbital": [
     ["63s", "line", "", "Choose a drug with", "or valproic acid", "First seizure in old age"],
-    ["81s", "line", "", "Falls with smoking, carbamazepine,", null, "Theophylline level"]
+    ["81s", "line", "", "Falls with smoking, cabbage", null, "Theophylline level"]
   ],
   "phentolamine": [
     ["37s", "hook", "", "Implants come last, with infection", null, "Erectile dysfunction"]
@@ -2092,7 +2092,7 @@
     ["47s", "line", "", "Pseudoephedrine tightens the urethra,", "and cardiovascular disease.", null]
   ],
   "psyllium": [
-    ["87s", "row", "Psyllium", "Adds bulk; the only", null, "@"],
+    ["87s", "row", "Psyllium", "Adds bulk; of the", null, "@"],
     ["87s", "row", "Psyllium", "Bloating and gas. Impaction", null, "@"],
     ["87s", "key", "Fiber and psyllium", "Psyllium: 5 mL up", "fluids are low.", null],
     ["87s", "key", "Laxative with the best evidence", "Polyethylene glycol (PEG) is Level", null, null]
@@ -2542,7 +2542,7 @@
     ["H120s", "line", "", "Gp IIb/IIIa inhibitors (abciximab, eptifibatide,", "naturally occurring cross-reacting antibodies.", null]
   ],
   "tizanidine": [
-    ["68s", "row", "Muscle relaxant", "For spasm only: tizanidine", null, "+"],
+    ["68s", "row", "Muscle relaxant", "For spasm or spasticity only:", null, "+"],
     ["68s", "line", "", "tizanidine (often better tolerated, but risks orthostatic hypotension)", "", "Muscle relaxants"]
   ],
   "tobramycin": [

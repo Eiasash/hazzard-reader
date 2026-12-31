@@ -31,7 +31,7 @@
 
 **A large left atrium** is not harmless, even when it comes with age alone: it goes with atrial fibrillation and with a higher risk of stroke and death.
 
-**A sigmoid septum** can be mistaken for hypertrophic cardiomyopathy. In that disease the septum is at least 15 mm in men and 13 mm in women. **A lower TAPSE** means that the right ventricle shortens less along its length.
+**A sigmoid septum** can be mistaken for hypertrophic cardiomyopathy. In that disease the septum is at least 15 mm in men and 13 mm in women. In relatives of a patient, or with a positive genetic test, 13 to 14 mm may be enough. **A lower TAPSE** means that the right ventricle shortens less along its length.
 
 In the report write "delayed relaxation" or "normal for age", not "impaired relaxation".
 
@@ -61,7 +61,9 @@ About 35% of normal hearts under age 30 have a PFO and 20% at age 80, but in old
 
 **Fat in the atrial septum** (lipomatous hypertrophy) can look like a tumor. The dumbbell shape gives it away.
 
-**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific. Calcium in the aortic cusps, the mitral annulus and the coronary arteries often comes together in old age.
+**The coronary arteries** get wider and winding. Calcium in the middle layer of their wall (Mönckeberg) is probably age, atheroma is disease. After age 75 the coronary calcium score is less specific.
+
+Calcium in the aortic cusps, the mitral annulus and the coronary arteries often comes together in old age, and in end-stage renal failure. In the old the calcium metabolism is normal.
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1121</a>, <a href="?chapter=73#p1123">1123–1124</a>, <a href="?chapter=73#p1131">1131</a>; <a href="?chapter=73#book-table-73-1">Table 73-1</a>, <a href="?chapter=73#book-table-73-2">Table 73-2</a>; <a href="?chapter=75#p1150">Hazzard p. 1150</a>; Harrison 22e, pp. 2002, 2038; ACC/AHA valvular heart disease guideline, 2020</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-16df878cdfb1631a3395a00d,mcq-f121837cfb50e262575eef98,mcq-658204486ccbe771d799fa34,mcq-5eb797ed9d3cec22b634c30d">Asked 4x · 2024, 2022, 2021, 2020</a></p>
@@ -96,13 +98,13 @@ The report compares two waves: **E** is the early filling, **A** the atrial cont
 
 - **Delayed relaxation** (mild): E is lower than A.
 - **Pseudonormal** (moderate): E is higher than A again.
-- **Restrictive** (severe): E is more than 1.5 times A.
+- **Restrictive** (severe): E is more than 1.5 times A (Harrison; other limits say 2).
 
 On peak effort the wedge pressure of healthy people over 60 is about 8 mm Hg. A wedge pressure of **25 mm Hg or more on effort**, with a ventricle that contracts well, means HFpEF, the commonest heart failure in old age<span class="study-source-link"> (ESC, 2026)</span>. A large left atrium alone does not prove it. More: <a href="?chapter=76s&amp;focus=full">Heart Failure</a>.
 
 **Amyloid** is found in more than 90% of hearts over age 90 and is uncommon before 60. Mostly it stays in the atria. In some patients there is so much that the heart fails: that is a disease, wild-type transthyretin amyloid cardiomyopathy.
 
-**Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Thick means a wall of 12 mm or more. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
+**Think of amyloid** in heart failure with thick walls when a red flag is there too, above all after age 65<span class="study-source-link"> (ESC, 2026)</span>. Thick means a wall of 12 mm or more<span class="study-source-link"> (ESC, 2021)</span>. Red flags are, for example, small voltages on the ECG, carpal tunnel syndrome in both hands, and a low-normal pressure after years of hypertension.
 
 When you suspect it, first exclude light-chain amyloidosis with serum free light chains and serum and urine immunofixation; only then does a positive bone scan make the diagnosis<span class="study-source-link"> (Harrison 22e, p. 2023, 2025)</span>. Tafamidis or acoramidis slows the disease, and vutrisiran is another option<span class="study-source-link"> (Harrison 22e, p. 2027, 2025; ESC, 2026)</span>. More: <a href="?chapter=76s&amp;focus=full#transthyretin-cardiac-amyloidosis">Transthyretin cardiac amyloidosis</a>.
 
@@ -140,13 +142,13 @@ From age 20 to 80 the **pulse-wave velocity (PWV) doubles**, whatever the blood 
 
 **Systolic hypertension is therefore common in old age**, but common is not harmless. When to treat: <a href="?chapter=79s&amp;focus=full">Hypertension</a>. A part of the rise is lifestyle: blood pressure rises with age in the Yekwana of Venezuela, who know the western way of life, but not in the isolated Yanomami.
 
-**What arterial stiffness goes with:** stroke, kidney disease, HFpEF, cognitive decline, frailty, sarcopenia and a slow walk. The young aorta stores half of the blood of each beat and lets it flow on evenly. The stiff one sends the full pulse into the small vessels.
+**What arterial stiffness goes with:** coronary and peripheral artery disease, stroke, kidney disease, HFpEF, cognitive decline, frailty, sarcopenia and a slow walk. The young aorta stores half of the blood of each beat and lets it flow on evenly. The stiff one sends the full pulse into the small vessels.
 
 **What makes them stiff:** broken elastin, cross-linked collagen, and calcium in the middle layer. The aorta also gets wider and longer, so on the chest X-ray it winds and shifts to the right.
 
 **The lining fails too.** Old arteries still open fully to nitroprusside, which brings its own nitric oxide. They open less to acetylcholine, which needs a healthy endothelium. This is also a part of why arginine supplements help so little.
 
-**What lowers the stiffness:** hard endurance training. Classic drugs for hypertension did not change the PWV. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people, but in heart failure it improved neither exercise capacity nor cardiac function<span class="study-source-link"> (European Journal of Heart Failure, 2011)</span>.
+**What lowers the stiffness:** hard endurance training. Classic drugs for hypertension did not change the PWV. The cross-link breaker alagebrium lowered PWV and AIx in older primates and people, but in heart failure with an ejection fraction of 45% or less it improved neither exercise capacity nor cardiac function<span class="study-source-link"> (European Journal of Heart Failure, 2011)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=73#p1115">Hazzard pp. 1115–1116</a>, <a href="?chapter=73#p1129">1129–1131</a>; <a href="?chapter=73#book-table-73-4">Table 73-4</a>.</p>
 

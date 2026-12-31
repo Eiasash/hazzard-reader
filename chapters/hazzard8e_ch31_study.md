@@ -96,7 +96,7 @@ Sarcopenia weakens swallowing muscles, and anterior and posterior isometric tong
 
 Poor dentition, ill-fitting dentures, periodontal disease, and **xerostomia** impair bolus preparation. Salivary flow falls with age and xerostomia-inducing drugs, alongside lower secretory immunoglobulin A (IgA) and mucoglycoproteins. Dry mouth becomes noticeable once salivary flow drops by about 50%. Weak masticatory muscles, temporomandibular joint (TMJ) or laryngeal arthritis, jaw osteoporosis, and blunted oral sensation disrupt bolus formation.
 
-Major **aspiration risk factors** include delirium during feeding, impaired oropharyngeal sensation, mechanical ventilation, and feeding-tube placement. Even asymptomatic aging subtly alters lower esophageal sphincter (LES) function. Both gastroesophageal reflux across an incompetent LES and intraesophageal proximal reflux predispose older adults to micro- or macroaspiration.
+Major **aspiration risk factors** include delirium during feeding, impaired oropharyngeal sensation, feeding problems, mechanical ventilation, and feeding-tube placement. Even asymptomatic aging subtly alters lower esophageal sphincter (LES) function. Both gastroesophageal reflux across an incompetent LES and intraesophageal proximal reflux predispose older adults to micro- or macroaspiration.
 
 ### Neurologic, structural, and iatrogenic causes
 
@@ -114,7 +114,7 @@ Neurologic and neuromuscular conditions are the leading causes of dysphagia (<a 
 
 Between **50% and 75%** of patients with recent acute stroke develop eating and swallowing problems, driving malnutrition and pneumonia. Brainstem and bilateral hemispheric strokes predictably cause dysphagia. Unilateral hemispheric lesions can also contribute. In dementia, impaired self-feeding from table to mouth compounds pharyngeal dysfunction and precipitates pneumonia.
 
-**Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, and cachexia. Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
+**Vertebral osteophytes** rarely cause dysphagia alone. Symptoms emerge when neuromuscular weakness or comorbidities exhaust functional reserve. Contributing comorbidities include diabetes, chronic obstructive pulmonary disease (COPD), heart failure, renal failure, an immunocompromised status, and cachexia. Head and neck carcinoma, complex infections, thyroid disease, and diabetes also impair swallowing effectors.
 
 Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwelling NG tubes, recurrent laryngeal nerve injury, and chemoradiation. Feeding a delirious patient "may be disastrous."
 
@@ -124,7 +124,7 @@ Iatrogenic triggers include drug-induced delirium, prolonged intubation, indwell
 
 Symptoms worsen late in the day and improve with rest. Deep tendon reflexes and sensation remain preserved. Weakness generalizes in about 85% of cases.
 
-Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassay first. If negative, test for anti-muscle-specific tyrosine kinase (MuSK) and lipoprotein receptor-related protein 4 (LRP4) antibodies.
+Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassay first. If negative, test for anti-muscle-specific tyrosine kinase (MuSK) and lipoprotein receptor-related protein 4 (LRP4) antibodies. Test LRP4 only when the picture and the nerve tests are clear for myasthenia, because it has a low specificity.
 
 **Myasthenia gravis autoantibodies, sensitivity, and diagnostic notes**
 
@@ -136,13 +136,13 @@ Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassa
 
 ### Electrophysiologic testing, imaging, and MG mimics
 
-Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. It is more sensitive but less specific when repetitive stimulation is normal or symptoms are purely ocular.
+Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
 
 An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries.
 
 Obtain head computed tomography (CT) or magnetic resonance imaging (MRI) in ocular or cranial MG to exclude an intracranial lesion. Chest imaging is required after diagnosis because **10% to 15%** of patients have a thymoma.
 
-Several autoimmune disorders mimic MG bulbar or ocular weakness. Targeted serology and cerebrospinal fluid testing help exclude them:
+Several autoimmune disorders mimic MG bulbar or ocular weakness. So do Lambert-Eaton syndrome, hyperthyroidism, botulism, an intracranial mass, oculopharyngeal dystrophy, mitochondrial myopathy, and drug-induced or congenital myasthenia<span class="study-source-link"> (Harrison 22e, p. 3627)</span>. Targeted serology and cerebrospinal fluid testing help exclude them:
 - Miller Fisher syndrome (anti-GQ1b immunoglobulin G [IgG] in >90%)
 - Multiple sclerosis (oligoclonal bands in >90%)
 - Anti-N-methyl-D-aspartate (NMDA) receptor encephalitis
@@ -175,7 +175,7 @@ Cognitive or communication deficits often mask dysphagia. Clinicians must screen
 | Warning domain | Key clinical signs |
 | :--- | :--- |
 | **Alertness & cognition** | Stupor, sedation, delirium, sundowning, dementia, agitation, playing with food, inappropriate bite size, talking while swallowing |
-| **Approach to food** | Avoiding social meals, leaving food, prolonged meals with pauses or frequent wash downs, compensatory head movements, laborious chewing, coughing or throat clearing |
+| **Approach to food** | Avoiding social meals or foods of a certain consistency, special preparation of food, leaving food, prolonged meals with pauses or frequent wash downs, compensatory head movements, laborious chewing, repetitive swallowing, choking, coughing or throat clearing |
 | **Oropharyngeal function** | Dysarthria, wet or hoarse voice, facial asymmetry, abnormal reflexes, dystonia, dyskinesias, fasciculations, drooling, food pocketing |
 | **Patient complaints** | Trouble initiating swallows, throat or chest sticking, food or acid regurgitation, secretion intolerance, unexplained weight loss, postmeal dyspnea, odynophagia, tracheostomy leakage |
 
@@ -239,8 +239,8 @@ The SLP typically performs a **two-part evaluation** (<a href="?chapter=31#book-
 | :--- | :--- |
 | **History** | Patient and caregiver report, pneumonia, neurologic insult, nutrition, gastrointestinal history, prior surgery, medications |
 | **Speech & voice** | Breathiness, harshness, wet or gurgly quality, strained voice, dysphonia or aphonia, resonance |
-| **Oropharyngeal exam** | Tongue strength and range, lip seal, jaw movement, palatal symmetry, dysarthria, oral apraxia, volitional cough, secretion control |
-| **Trial swallows & meal** | Thin liquid, thick liquid, puree, and solid trials (transit, laryngeal elevation, postswallow voice, spontaneous cough) plus meal observation |
+| **Oropharyngeal exam** | Ability to follow directions, structural abnormality, tongue strength and range, lip seal, jaw movement, palatal symmetry, dysarthria, oral apraxia, volitional cough, secretion control |
+| **Trial swallows & meal** | Thin liquid, thick liquid, puree, and solid trials (transit, laryngeal elevation, postswallow voice, spontaneous cough) plus meal observation, with the ability to feed himself |
 
 **Videofluoroscopy versus FEES for instrumental swallowing evaluation**
 
@@ -274,7 +274,7 @@ Adherence to thickened liquids and swallowing exercises is often poor due to lim
 | **General alignment** | Eat upright so gravity assists vertical bolus transit; eliminate distractions such as television |
 | **Hemiparesis** | Turn the head toward the weaker (hemiparetic) side to close it off and route food down the stronger channel; place food on the stronger side |
 | **Oral-pharyngeal uncoupling** | Use a **45-degree chin tuck** to slow bolus transit until pharyngeal airway protection initiates |
-| **Fatigue & pacing** | Eat slowly when rested; use small teaspoon-sized bites (unless diminished sensation requires a larger bolus to trigger swallowing); do not mix solids and liquids in one mouthful |
+| **Fatigue & pacing** | Eat slowly when rested; use small teaspoon-sized bites (unless diminished sensation requires a larger bolus to trigger swallowing); do not mix solids and liquids in one mouthful, but alternate them |
 | **Dry particles & head tilt** | Use sauces or gravies for bolus cohesion; use cut-out cups or straws to prevent backward neck extension |
 
 Speech-language pathologists recommend adaptive equipment, while occupational therapists assist with procurement. Every compensatory posture should be verified individually.
@@ -294,7 +294,7 @@ The **European Society for Clinical Nutrition and Metabolism (ESPEN)** recommend
 
 In Israel, write the texture as a level (0–7) of the International Dysphagia Diet Standardisation Initiative (**IDDSI**), not as "nectar-thick" or "honey-thick"<span class="study-source-link"> (Ministry of Health, 2021; Cichero et al., 2017)</span>.
 
-**Free-water protocols** pair intensive oral care with plain thin water between meals. Patients still receive thickened liquids during meals to prevent dehydration. Small studies in ambulatory, cognitively intact rehabilitation inpatients showed no rise in pulmonary complications and low-quality evidence that fluid intake may rise. Broader use in frail geriatric populations still requires study.
+**Free-water protocols** pair intensive oral care with plain thin water between meals, to prevent dehydration. Patients still receive thickened liquids during meals. Small studies in ambulatory, cognitively intact rehabilitation inpatients showed no rise in pulmonary complications and low-quality evidence that fluid intake may rise. Broader use in frail geriatric populations still requires study.
 
 ### Rehabilitative swallowing exercises
 
@@ -354,7 +354,7 @@ The American Geriatrics Society advises against feeding tubes in advanced dement
 
 AGS Choosing Wisely Recommendation 8 advises against prescription appetite stimulants or high-calorie supplements for anorexia or cachexia. High-calorie supplements raise weight without improving QOL, mood, function, or survival. Care should instead focus on stopping medications that may interfere with eating, appealing food, feeding assistance, social support and patient goals.
 
-**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); avoid it with cyproheptadine under Beers Criteria.
+**Megestrol acetate** adds minimal weight while raising thrombosis, fluid retention, and mortality. In the Choosing Wisely Cochrane meta-analysis versus placebo (mainly cancer/AIDS trials), it yielded one additional patient with weight gain per 12 treated (NNT 12) and one additional death per 23 treated (NNH 23); the Beers Criteria say to avoid both megestrol and cyproheptadine.
 
 Mirtazapine may improve appetite when treating depression, but it lacks evidence for weight gain without depression.
 
@@ -372,13 +372,13 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, p. 3625</span> · <span class="exam-chip">2025, 2023</span> |
+| Testing for myasthenia gravis | Order acetylcholine receptor antibodies first.<br>Sensitivity is 85% in generalized and 50% in ocular disease.<br>Image the chest for thymoma. | <span class="study-source-link">Harrison 22e, pp. 3627–3628</span> · <span class="exam-chip">2025, 2023</span> |
 | Silent aspiration after stroke | Up to a third of dysphagia after a stroke. There is no cough. |  |
 | Aspiration risk after surgery | Hiatal hernias are more frequent with age.<br>A weaker lower esophageal sphincter adds to it. | <span class="study-source-link"><a href="?chapter=27#p376">Ch. 27, p. 376</a></span> |
 | Swallow screen in acute stroke | Screen before any food, drink or medicine by mouth.<br>If abnormal: specialist assessment within 24 hours, 72 at most. | <span class="study-source-link">NICE 2022</span> |
 | Texture levels in Israel | Write the texture as an IDDSI level, 0 to 7. | <span class="study-source-link">MoH 2021</span> |
-| Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link"><a href="?chapter=31#p451">p. 451</a></span> |
-| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third. | <span class="exam-chip">2020</span> |
+| Megestrol for weight loss | Per 12 treated, 1 more gains weight. Per 23 treated, 1 more dies. | <span class="study-source-link">American Geriatrics Society, Choosing Wisely, 2015</span> |
+| How common dysphagia is | In the community, rates are near 15%. In institutions, over 40%.<br>Pneumonia admissions: 55% to 86%. Acute stroke: 50% to 75%.<br>Advanced dementia: about a third (2020 exam); eating or swallowing problems in up to 90% (Ministry of Health). | <span class="exam-chip">2020</span> |
 | Normal and aging swallow | A normal swallow takes 2 seconds or less.<br>Over 65 years, the pharyngeal phase starts later. | <span class="study-source-link"><a href="?chapter=31#p442">p. 442</a></span> |
 | Readmission for pneumonia | From age 70, dysphagia independently predicts it after an acute geriatric stay. |  |
 
@@ -433,7 +433,7 @@ Mirtazapine may improve appetite when treating depression, but it lacks evidence
 <div lang="he" dir="rtl">
 <p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור.<br><br>המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
 <p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה.<br><br>בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה. רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
-<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
+<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). בשלב הסופי חובה לספק נוזלים בלבד, ולא מזון (החלטה ב).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, כגון סיכונים או סיבוכים רפואיים או סבל משמעותי, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
 
 <p>הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח).</p>
 

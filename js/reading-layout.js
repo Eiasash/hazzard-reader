@@ -590,18 +590,6 @@ window.HazzardReading = (() => {
       [...copy.querySelectorAll(':scope > :is(.note,blockquote)')].find(note=>/\bP005-2026\b/.test(note.textContent));
     sourceSections(copy);
     for(const part of copy.querySelectorAll('details.study-group,details.study-numbers,details.study-current-practice,details.reading-extra,.law-lesson'))sourceSections(part);
-    for(const list of copy.querySelectorAll('ul,ol')){
-      for(const row of list.children){
-        const walker=document.createTreeWalker(row,NodeFilter.SHOW_TEXT);
-        let node;while((node=walker.nextNode())&&!node.textContent.trim()){}
-        if(!node||node.parentElement.closest('[hidden]'))continue;
-        const years=node.data.match(/^\s*((?:20\d{2},?\s*)+):\s*/);
-        if(!years)continue;
-        // Keep the original words and mark coordinates; only the visual label moves.
-        const rest=node.splitText(years[0].length),original=document.createElement('span');original.hidden=true;
-        rest.before(original);original.append(node);
-      }
-    }
     const revision=[numbers,hooks,tables,...quickExtras].filter(Boolean);
     for(const el of copy.children){
        if(el!==title&&el!==syllabus&&!revision.includes(el))el.dataset.readingFullOnly='1';
@@ -1668,7 +1656,8 @@ window.HazzardReading = (() => {
     sicNotes(copy);
     editorialNotes(copy,copy.hasAttribute('data-reading-book'));
     for(const item of copy.querySelectorAll('li')){
-      if(/^\s*(?:\d+[.)]|[a-zA-Z][.)])\s+/.test(clean(item.textContent)))item.classList.add('printed-list-marker');
+      // "H. pylori" and "C. difficile" begin with a name, not with a printed letter.
+      if(/^\s*(?:\d+[.)]|[a-zA-Z][.)])\s+/.test(clean(item.textContent))&&!/^\s*[A-Z]\.\s+[a-z]{4}/.test(clean(item.textContent)))item.classList.add('printed-list-marker');
     }
     for(const label of copy.querySelectorAll('p[data-reader-metadata="exam"]'))if(/^Linked exam questions\s*·/i.test(label.textContent))label.hidden=true;
     for(const p of copy.querySelectorAll('p'))if(/\(see crop for /i.test(p.textContent)&&!p.querySelector('[data-marked]')){

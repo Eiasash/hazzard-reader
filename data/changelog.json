@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1130",
+      "date": "2026-12-31",
+      "changes": [
+        "Summaries, Revision, Book pages, memory hooks and the explanations of questions were read against the book, Harrison and the guidelines. What was wrong or missing is corrected. Every answer key stays.",
+        "Doses, limits and numbers that differed between two places now agree, and where today's guideline says something else than the book, the line says both.",
+        "The link from a question to the summary opens the sentence that teaches it in more places.",
+        "Small repairs of the new look: a section title is never taken for the name of a table, a list line that begins with H. pylori has its bullet, and a list line that begins with a year shows the year."
+      ]
+    },
+    {
       "version": "v1129",
       "date": "2026-12-31",
       "changes": [

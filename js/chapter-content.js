@@ -1431,7 +1431,8 @@ function foldPractice(copy,register=()=>{}){
   markLines(copy);
 }
 // A paragraph that holds only a short bold name is a subtitle. A paragraph that begins with Exam: is what the exam wants;
-// beside a Now line it belongs to the Current practice box and keeps its place.
+// beside a Now line it belongs to the Current practice box and keeps its place, and one that ends with a colon stays with
+// its list. A bold name right under a subtitle stays bold text: two subtitles never follow each other. So does one that its list completes.
 function markLines(copy){
   const plain=el=>sourceText(el).replace(/\s+/g,' ').trim();
   for(const p of copy.querySelectorAll('p:has(strong,b)')){
@@ -1440,9 +1441,9 @@ function markLines(copy){
     if(!bold||!text.startsWith(plain(bold)))continue;
     if(/^(?:Exam|בבחינה):/.test(text)){
       const next=p.nextElementSibling;
-      if(/(?:^|\s)(?:Now|היום):/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue;
+      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue;
       p.classList.add('exam-line');bold.classList.add('exam-word');
-    }else if(text===plain(bold)&&!/[.:]$/.test(text)&&text.split(' ').length<=9)p.classList.add('reading-subtitle');
+    }else if(text===plain(bold)&&!/(?:[.:]|\b(?:and|or|when|if|with|has|about))$/.test(text)&&text.split(' ').length<=9&&!p.previousElementSibling?.matches('h3,h4'))p.classList.add('reading-subtitle');
   }
 }
 function markTraps(root){

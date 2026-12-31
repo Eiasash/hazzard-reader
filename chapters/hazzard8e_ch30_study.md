@@ -58,7 +58,7 @@ In hospital, measure intake daily, until she eats enough again, when she is:
 
 ### Is it malnutrition, and how severe
 
-The **short MNA** (Mini-Nutrition Assessment) has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index. The **MUST** looks at the body mass index, the weight lost, and how long he has eaten too little.
+The **short MNA** (Mini-Nutrition Assessment) has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index. The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days.
 
 Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA). Proposed adult malnutrition criteria require at least 2 of these 6 features:
 
@@ -133,9 +133,9 @@ Olanzapine has a high risk of weight gain. Empagliflozin may lower weight a litt
 
 | Category | Key contributors to poor intake |
 | --- | --- |
-| Socioeconomic | Fixed income, limited food access, social isolation, poor nutrition knowledge, dependency |
+| Socioeconomic | Fixed income, limited food access, social isolation, poor nutrition knowledge, dependency, poor storage or cooking facilities |
 | Physiologic | Poor strength, mobility, dexterity, dentition, or senses; malabsorption; chronic illness; alcohol; medications |
-| Psychological | Depression, bereavement, anxiety, dementia |
+| Psychological | Depression, bereavement, anxiety, fear, paranoia, dementia |
 | Acute illness or hospital | Unrecorded intake or weight, unrecognized higher needs, nothing-by-mouth orders for tests, delayed feeding |
 
 - Dropping **restrictive diets**, such as low-salt or low-cholesterol plans, may help, since they often make meals less appetizing and may add little benefit.
@@ -269,7 +269,7 @@ Always confirm tube placement radiologically before feeding. Endoscopic or radio
 
 Start at 10 to 30 mL/h. Outside intensive care, advance by 25 mL/h every 6 to 12 hours as tolerated. At risk of refeeding syndrome, the calories allowed for the day set the pace, not this rate.
 
-In intensive care there are two ways. One is a small ("trophic") feed, 25% to 30% of the needs for 6 days. The other goes up to the full rate within 24 to 48 hours, and ASPEN prefers it for the severely malnourished.
+In intensive care there are two ways. One is a small ("trophic") feed, 25% to 30% of the needs for 6 days. The other goes up to the full rate within 24 to 48 hours, and ASPEN prefers it for the severely malnourished and for those at high nutritional risk.
 
 No formula covers the basal water need (about 30 mL/kg a day), so most patients need extra. A formula is at most 70% to 80% water. Fever adds 300 to 400 mL per degree Celsius.
 
@@ -290,7 +290,7 @@ Once her daily needs are met, feeding mainly at night can free her to move by da
 
 | What you see | What to do | Do not miss |
 |---|---|---|
-| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid. Metoclopramide is an option, but not the first in old age: it can cause tardive dyskinesia. |
+| **Nausea, distension, pain or a clinical change** | Only now check the gastric residual: investigate > 250 mL; hold > 500 mL. | First look for a drug that slows the stomach, such as an opioid, or a formula high in fat. Metoclopramide is an option, but not the first in old age: it can cause tardive dyskinesia. |
 | **Diarrhea** | First exclude infection, above all *Clostridioides difficile*. Then slow the rate. | Fiber or an antidiarrheal comes later. |
 | **Aspiration** | Raise the head of the bed at least 30°, ideally 45°. Keep the mouth clean. | Even postpyloric feeding cannot prevent secretion aspiration, the usual cause of aspiration pneumonia. |
 | **High glucose during an overnight feed** | Consider isophane (NPH) insulin when the feed starts. | Usually keep the basal dose. |
@@ -443,7 +443,7 @@ MMA may also be high in renal failure, and homocysteine depends on folate too.
 **Food-cobalamin malabsorption is the usual cause of B12 deficiency.** In atrophic gastritis B12 is poorly absorbed from food, but the crystalline B12 of supplements is absorbed well. Pernicious anemia is a rare cause. Other causes include:
 
 - Acid-suppressing drugs (proton pump inhibitors [PPIs] and histamine-2 [H2] blockers) and metformin
-- Gastric or ileal surgery, *Helicobacter pylori*, pancreatic insufficiency, bacterial overgrowth, or *Diphyllobothrium latum*
+- Gastric or ileal surgery, *Helicobacter pylori*, pancreatic insufficiency, bacterial overgrowth, *Diphyllobothrium latum*, or disease of the small intestine and terminal ileum (Crohn disease, sprue)
 - Strict vegetarianism, AIDS, or AIDS treatment such as zidovudine
 
 Folate deficiency goes with general malnutrition, above all with alcohol abuse, or with folate antagonists:
@@ -474,7 +474,7 @@ The upper limit of vitamin D is 4,000 IU/day. Choosing Wisely advises against ro
 | **B6** | 1.7 mg men, 1.5 mg women | 100 mg |
 | **B12** | 2.4 µg | Not known |
 | **Folic acid** | 400 µg | 1000 µg |
-| **C** | 90 mg men, 75 mg women | 2000 mg |
+| **C** | 90 mg men, 75 mg women; smokers 35 mg more | 2000 mg |
 | **Selenium** | 55 µg | 400 µg |
 
 ### Choosing a calcium supplement
@@ -524,9 +524,11 @@ Adjust the electrolytes for heart failure, renal dysfunction and renal or gut fl
 
 **What to check, and how often**
 
+- **Three times a day until stable:** vital signs
 - **Every day:** weight, fluid input and output, and the line site
 - **QID until stable:** bedside glucose
-- **Every day until stable, then twice a week:** electrolytes, creatinine, calcium, phosphorus and magnesium
+- **Every day until stable, then twice a week:** electrolytes, urea nitrogen, creatinine, glucose, calcium, phosphorus and magnesium
+- **Every week:** liver tests, albumin, blood count, PT and triglycerides
 
 Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 
@@ -534,14 +536,14 @@ Taper and stop PN once oral or enteral intake supplies over 60% of energy needs.
 
 | Problem | What to do |
 | --- | --- |
-| High glucose | Lower the dextrose (rate and concentration) and give insulin IV.<br>If it persists, think of infection and volume depletion. |
+| High glucose | Lower the dextrose (rate and concentration) and give insulin IV.<br>If it persists, think of infection and volume depletion, and consider more of the energy from fat. |
 | Low glucose | Prevent it: do not stop or interrupt PN suddenly. |
 | High triglycerides | Lower the fat infusion rate, the frequency of lipids, or both. |
 | High carbon dioxide | Lower total calories and give more of the energy as fat. |
 | Fatty liver or raised liver tests | Avoid carbohydrate overfeeding and rule out other causes.<br>Cholestasis comes later, after 3 weeks or more. Even a little enteral feeding may help. |
 | Line infection | Hand hygiene and maximal barrier precautions at insertion<br>Single-lumen catheter<br>A line used only for PN<br>Aseptic line care |
 | Fluid overload | Give less volume with more concentrated nutrients. |
-| Acidosis or alkalosis | Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
+| Acidosis or alkalosis | Look for a cause in the kidney or the gut.<br>Acidosis with high chloride: more acetate, less chloride.<br>Alkalosis: replace potassium, less acetate. |
 
 **To keep the line open,** flush it regularly and draw no blood from it. Urokinase can open a blocked line.
 
@@ -573,16 +575,16 @@ Nutrition alone has not been shown to restore muscle, strength or endurance in f
 | Refeeding in the first days | Glucose rises. Phosphate, potassium and magnesium fall, because they move into the cells.<br>At risk: thiamine before the first feed.<br>First three days: check them and thiamine, and replace even mild deficiency. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022, NICE</span> · <span class="exam-chip">2023, 2020</span> |
 | Drugs that cut appetite | Suspect any drug being taken. Levetiracetam can cause anorexia.<br>Also antidepressants, cardiac drugs, antimicrobials and antiparkinsonian drugs. | <span class="study-source-link"><a href="?chapter=30#p410">p. 410</a>, <a href="?chapter=30#p422">p. 422</a></span> · <span class="exam-chip">2022</span> |
 | Anorexia or cachexia: first steps | Stop drugs that interfere with eating, help with feeding and clarify the goals.<br>Avoid prescription appetite stimulants and high-calorie supplements. | <span class="study-source-link"><a href="?chapter=30#p422">p. 422</a>, AGS Choosing Wisely</span> · <span class="exam-chip">2020</span> |
-| Obesity by body mass index | 30 or more is obesity. From 25 to under 30 is overweight.<br>Class II starts at 35, class III at 40.<br>Excess weight can cause or worsen urinary incontinence. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
+| Obesity by body mass index | 30 or more is obesity. From 25 to under 30 is overweight.<br>Class II starts at 35, class III at 40.<br>Excess weight can cause or worsen urinary incontinence. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p413">p. 413</a>; Harrison 22e, p. 3188</span> · <span class="exam-chip">2021</span> |
 | Low body mass index in old age | Below 19: higher mortality.<br>Now, from age 70, below 22 counts as low and below 20 as severely low. | <span class="study-source-link"><a href="?chapter=30#p411">p. 411</a>, <a href="?chapter=30#p412">p. 412</a></span> · <span class="exam-chip">2021</span> |
 | Albumin and prealbumin | Albumin: a half-life of about 20 days.<br>Prealbumin: 2 to 3 days.<br>Both fall with inflammation alone.<br>**Now:** neither is recommended to diagnose malnutrition. | <span class="study-source-link"><a href="?chapter=30#p423">p. 423</a></span> · <span class="exam-chip">2024</span> |
 | Severe protein-energy malnutrition | Read together: more than 20% weight loss, albumin below 21 g/L, transferrin below 1 g/L and lymphocytes below 800/µL. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a>, <a href="?chapter=30#p427">p. 427</a></span> |
 | Energy and protein per day | **Maintenance:** 25 to 30 kcal/kg.<br>**Adult protein allowance:** 0.8 g/kg.<br>**Older adults:** at least 1.0 g/kg.<br>**Acute illness or major surgery:** 1.5 g/kg or more. The book gives less when the kidney or liver is failing.<br>**Now:** in cirrhosis 1.2 to 1.5 g/kg. | <span class="study-source-link"><a href="?chapter=30#p415">p. 415</a>, <a href="?chapter=30#p425">p. 425</a></span> |
 | Oral nutritional supplements | 1.5 to 2.0 kcal/mL, between meals.<br>They may reduce complications and deaths in malnourished inpatients aged 75 or older. | <span class="study-source-link"><a href="?chapter=30#p428">p. 428</a></span> |
 | When to start hospital feeding | Early. At the latest after 5 to 7 days of severely limited intake, or over 10% weight loss. | <span class="study-source-link"><a href="?chapter=30#p425">p. 425</a></span> |
-| Vitamin D and calcium per day | **Vitamin D intake:** 600 IU through age 70, then 800 IU.<br>**Calcium intake:** 1,000 to 1,200 mg.<br>**Osteoporosis chapter:** 1,200 to 1,500 mg/day of calcium for postmenopausal women and men over 65.<br>**Calcium upper limit over age 50:** 2,000 mg/day. | <span class="study-source-link"><a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=30#p421">p. 421</a></span> |
-| Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a></span> |
-| Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>More than 4 weeks expected: gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p429">p. 429</a>, <a href="?chapter=30#p430">p. 430</a></span> |
+| Vitamin D and calcium per day | **Vitamin D intake:** 600 IU through age 70, then 800 IU.<br>**Calcium intake:** 1,000 to 1,200 mg.<br>**Osteoporosis chapter:** 1,200 to 1,500 mg/day of calcium for postmenopausal women and men over 65.<br>**Calcium upper limit over age 50:** 2,000 mg/day. | <span class="study-source-link"><a href="?chapter=30#p418">p. 418</a>, <a href="?chapter=30#p420">p. 420</a>, <a href="?chapter=51#p772">Ch. 51, p. 772</a></span> |
+| Folate and vitamin B12 | B12 below 200 pg/mL is deficient.<br>Exclude it before giving folate alone. | <span class="study-source-link"><a href="?chapter=30#p419">p. 419</a>, <a href="?chapter=30#p420">p. 420</a></span> |
+| Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>More than 4 weeks expected: gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
 | Tube feeding and aspiration | Raise the head of the bed at least 30°, ideally 45°.<br>Gastric residual, only with symptoms: investigate above 250 mL, hold above 500 mL. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
 | Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Lipid at most 2.5 g/kg a day. Blood glucose: avoid above 200 mg/dL.<br>Stop once oral or enteral intake passes 60% of energy needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
 
@@ -612,7 +614,7 @@ Nutrition alone has not been shown to restore muscle, strength or endurance in f
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Daily energy and protein** | Cites **0.8 g/kg/day** protein RDA (noting 1.0–1.25 g/kg/day is advised by many experts) and 25–30 kcal/kg/day maintenance | Sets healthy older-adult targets at **30 kcal/kg** energy and **1.0 g/kg** protein daily (LOE C), adjusted for malnutrition and physiologic stress |
+| **Daily energy and protein** | Cites **0.8 g/kg/day** protein RDA (noting 1.0–1.25 g/kg/day is advised by some experts) and 25–30 kcal/kg/day maintenance | Sets healthy older-adult targets at **30 kcal/kg** energy and **1.0 g/kg** protein daily (LOE C), adjusted for malnutrition and physiologic stress |
 
 - **Micronutrient monitoring:** Alongside macronutrient repletion, Ham's notes monitoring for absorption-related deficiencies and supplementing **vitamin B12, calcium, and iron** when indicated.
 
