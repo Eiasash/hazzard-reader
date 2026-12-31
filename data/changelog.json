@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1139",
+      "date": "2027-01-01",
+      "changes": [
+        "Function and daily activities is written new: it follows the patient from turning in bed to the stairs, with household tasks, the kinds of help side by side, what brings function back, and rehabilitation or a ward.",
+        "66 exam questions are linked from it, each beside the line that answers it; before there were 9."
+      ]
+    },
+    {
       "version": "v1138",
       "date": "2027-01-01",
       "changes": [
