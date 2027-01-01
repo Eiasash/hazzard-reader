@@ -5,7 +5,8 @@
       "version": "v1143",
       "date": "2027-01-01",
       "changes": [
-        "Since version 1141, 36 printed Harrison questions showed their table in wrong cells after you answered, and in others our note was missing. Both are right again; your answers are not touched."
+        "Since version 1141, 36 printed Harrison questions showed their table in wrong cells after you answered, and in others our note was missing. Both are right again; your answers are not touched.",
+        "The Key note under an explanation now has the same size and color as the text. It was small and grey."
       ]
     },
     {

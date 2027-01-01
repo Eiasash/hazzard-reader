@@ -172,7 +172,7 @@ def fit_review_layout(q):
             continue
         size = part
         # A note stands with the words in front of it, a note on its own line at the end stands for itself below.
-        while notes and notes[0][0] - read <= size and not (notes[0][1] == len(text) and text[notes[0][0]] == '\n'):
+        while notes and notes[0][0] - read <= size and not (text[notes[0][0]] == '\n' and not REVIEW_NOTE.sub('', text[notes[0][0]:]).strip()):
             size += notes[0][1] - notes[0][0]
             notes.pop(0)
         fitted.append(size)
