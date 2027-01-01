@@ -377,6 +377,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       if(part==='/table')return '</table></div>';
       const cell=/^(th|td):(\d+):(\d+)$/.exec(part);
       if(cell)return '<'+cell[1]+' rowspan="'+cell[2]+'" colspan="'+cell[3]+'">';
+      // A power is written with raised digits (10⁵): raised once more it is too small to read.
+      const beside=part==='sup'?layout[partIndex+1]:part==='/sup'&&layout[partIndex-1];
+      if(typeof beside==='number'&&/^[⁰¹²³⁴-⁹]+$/.test(part==='sup'?text.slice(at,at+beside):text.slice(at-beside,at)))return '';
       return /^\/?(p|i|strong|sup|sub|ul|ol|li|thead|tbody|tr|td|th)$/.test(part)?'<'+part+'>':'';
     }).join('');
   }
