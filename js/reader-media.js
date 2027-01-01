@@ -2200,7 +2200,7 @@ function mountFigure(figure){
     }
   }
   title=plainName(title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2'));
-  const notes=reader.copy._readingMaterial?.corrections,wrong=notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]? \(continued\)/i.exec(title)?.[0].toLowerCase()]||notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0].toLowerCase()];
+  const notes=reader.copy._readingMaterial?.corrections,wrong=notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]? \(continued\)/i.exec(image.alt||title)?.[0].toLowerCase()]||notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0].toLowerCase()];
   if(wrong)title=title.replace(/\s*\[sic\b(?:[^[\]]|\[[^[\]]*\])*\]/giu,'').trim();
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const figureNumber=(figure.id||'').match(/^book-figure-(\d+-\d+[a-z]?)/i)?.[1]||

@@ -345,8 +345,11 @@ function mergeBookContinuations(root){
       // A frame and its labels can be moved whole. Do not replace a paragraph
       // element that owns a highlight unit directly.
       if([...inline,next].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))break;
+      // A box under the second half speaks of this paragraph, not of the table that the page break put between.
+      const boxes=[];
+      if(media.length)for(let box=next.nextElementSibling;box?.matches('.study-current-practice,.note')||box?.matches('.book-section-notes')&&box.textContent.trim()==='Current practice';box=box.nextElementSibling)boxes.push(box);
       for(const part of [...inline,next])takeInto(p,part,part!==next&&bookPageBreak(part));
-      if(media.length){tail.after(...media);tail=media.at(-1);}
+      if(media.length){tail.after(...boxes,...media);tail=media.at(-1);}
     }
   }
   joinSplitSentences(root);

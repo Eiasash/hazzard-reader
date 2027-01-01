@@ -37,7 +37,8 @@ window.HazzardCreateNotebook=reader=>{
     for(const [node,offset] of index.first){
       const block=node.parentElement.closest(blockSelector)||node.parentElement;
       const previous=runs.at(-1);
-      const join=previous&&(last!==block||node.previousSibling?.nodeName==='BR');
+      let first=node;while(!first.previousSibling&&first.parentElement!==block)first=first.parentElement;
+      const join=previous&&(last!==block||first.previousSibling?.nodeName==='BR');
       if(previous)previous.end=offset;
       lookup.set(node,runs.length);
       runs.push({block,offset,end:index.s.length,join,foot:node.parentElement.closest('sup')&&/^[a-z]$/i.test(node.data.trim())});
@@ -75,7 +76,7 @@ window.HazzardCreateNotebook=reader=>{
     // different paragraphs. The token holds no reference to the chapter DOM.
     const key=[from,to,l,r].join(':');
     if(!sentences.has(key))sentences.set(key,{});
-    return {sentence:sentences.get(key),start,left:text.slice(l,a),quote:text.slice(a,b),right:text.slice(b,r),
+    return {sentence:sentences.get(key),start,left:text.slice(l,a).replace(/^[•◦▪]\s*/,''),quote:text.slice(a,b),right:text.slice(b,r),
       footnotes:footnotes.map(i=>i-a)};
   }
   // A verified move can point to a sentence whose wording has changed. Keep
