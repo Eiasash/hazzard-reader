@@ -263,7 +263,7 @@ Look first for impaired renal excretion. **Hyporeninemic hypoaldosteronism** is 
 | Hypokalemia definition, ECG threshold, & deficit ratio | <3.5 mM (20% inpatients, 10× mortality); ECG <2.7 mM; ~0.27 mM per 100 mmol | pp. 354, 356–357 · 2024 |
 | Peripheral vs central IV KCl limits (always in saline) | 20–40 mmol/L peripheral; 10–20 mmol/h central (if K+ <2.5 mM) | p. 357 · 2024 |
 | Hyperkalemia definition, emergency cutoff, & TTKG | ≥5.5 mM (10% inpatients); urgent if ECG changes or ≥6.5 mM; TTKG >7–8 | pp. 358–360 · 2024 |
-| Acute hyperkalemia Ca gluconate & insulin + dextrose | 10% Ca gluconate 10 mL IV over 2–3 min. Onset 1–3 min. Insulin 10 U + 50 mL 50% dextrose (onset 10–20 min). | [pp. 360–361] · 2024 |
+| Acute hyperkalemia Ca gluconate & insulin + dextrose | 10% Ca gluconate 10 mL IV over 2–3 min. Onset 1–3 min. See the current doses in step 1 of the hyperkalemia table. Insulin 10 U + 50 mL 50% dextrose (onset 10–20 min). | [pp. 360–361] · 2024 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 56, pp. 344–361.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-354d74ff31d21666ea940f05,mcq-4c63596ac17af5fe30a92887,mcq-ca9751d3f6b173e4c9ea6fad,mcq-2cf219f745c2137c537e9179,mcq-4ad821566fb38aba47438d71,mcq-58a04b283657962e9f907d32,mcq-ff19c1f7f610de55dfb31dfc,mcq-2f1d2b2cbe993080e401288d">Asked 8x · 2026, 2025, 2024, 2023</a></p>

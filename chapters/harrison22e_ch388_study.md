@@ -48,7 +48,9 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
 
 | Endocrine axis | Paired basal pattern | Interpretation (p. 2980) |
 | :--- | :--- | :--- |
-| **Thyroid (first-line: TSH)** | High TSH with low free thyroxine / low TSH with high free thyroxine / **low or normal TSH with low free thyroxine** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
+| **Thyroid (first-line: TSH)** | High TSH with low free thyroxine | Primary hypothyroidism |
+| **Thyroid (first-line: TSH)** | low TSH with high free thyroxine | thyrotoxicosis |
+| **Thyroid (first-line: TSH)** | **low or normal TSH with low free thyroxine** | **secondary hypopituitarism** (hypothalamic–pituitary disease) |
 | **Male gonadal** | Low testosterone with **high LH**, or low testosterone with **low or inappropriately normal LH** | **Primary gonadal disease** vs **hypothalamic–pituitary disorder** |
 | **Calcium–PTH** | High calcium with **high or inappropriately normal PTH**, or high calcium with **suppressed PTH** | **Hyperparathyroidism** vs **malignancy or granulomatous disease** |
 | **Adrenal–ACTH** | ↑ Cortisol (or ↑ 24-h UFC) + **suppressed ACTH** | **Hyperfunctioning adrenal adenoma** (ACTH-independent) |

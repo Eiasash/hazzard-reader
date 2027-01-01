@@ -206,7 +206,7 @@ Without fluid or tissue, chondrocalcinosis on radiographs or ultrasound supports
 
 <details class="study-self-check" data-check-key="h384:recall-1"><summary>How do polarized microscopy, typical joint sites, and imaging separate MSU, CPP, apatite, and CaOx arthropathies?</summary>
 
-<strong>MSU</strong> is needle-shaped and strongly negatively birefringent (1st MTP 70–90%, ultrasound double-contour sign, DECT); <strong>CPP</strong> is rhomboid/rod-shaped and weakly positively birefringent or nonbirefringent (knee > wrist, linear/punctate chondrocalcinosis); <strong>apatite</strong> forms nonbirefringent alizarin red S–positive clumps visible individually only by EM (WBC &lt;2000/μL, Milwaukee shoulder); <strong>CaOx</strong> forms strongly birefringent bipyramidal alizarin red S–positive crystals (WBC &lt;2000/μL, dialysis patients taking vitamin C). (Harrison 22e, pp. 2958–2962)
+<strong>MSU</strong> is needle-shaped and strongly negatively birefringent (1st MTP 70–90%, ultrasound double-contour sign, DECT);<br><br><strong>CPP</strong> is rhomboid/rod-shaped and weakly positively birefringent or nonbirefringent (knee > wrist, linear/punctate chondrocalcinosis);<br><br><strong>apatite</strong> forms nonbirefringent alizarin red S–positive clumps visible individually only by EM (WBC &lt;2000/μL, Milwaukee shoulder);<br><br><strong>CaOx</strong> forms strongly birefringent bipyramidal alizarin red S–positive crystals (WBC &lt;2000/μL, dialysis patients taking vitamin C). (Harrison 22e, pp. 2958–2962)
 
 </details>
 

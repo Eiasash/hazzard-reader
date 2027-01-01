@@ -72,7 +72,7 @@ Observe spontaneously first: restlessness, crossing legs, yawning, or coughing i
 ## Diagnostic workup and differential diagnosis of coma
 
 Harrison divides coma into **three clinical categories (Table 30-1, p. 191)**:
-1. **No focal brainstem or lateralizing signs (CT often normal):** Intoxications, metabolic disturbances (anoxia, Na/Ca/glucose/osmolar/uremic/hepatic/hypercarbia/Addisonian/thyroid/nutritional), severe systemic infections/sepsis, shock, status epilepticus/NCSE/postictal states, hyperperfusion syndromes (hypertensive encephalopathy, eclampsia, PRES), severe hypothermia/hyperthermia, concussion, and acute hydrocephalus.
+1. **No focal brainstem or lateralizing signs (CT often normal):** Intoxications, metabolic disturbances (anoxia, Na/<wbr>Ca/<wbr>glucose/<wbr>osmolar/<wbr>uremic/<wbr>hepatic/<wbr>hypercarbia/<wbr>Addisonian/<wbr>thyroid/<wbr>nutritional), severe systemic infections/<wbr>sepsis, shock, status epilepticus/<wbr>NCSE/<wbr>postictal states, hyperperfusion syndromes (hypertensive encephalopathy, eclampsia, PRES), severe hypothermia/<wbr>hyperthermia, concussion, and acute hydrocephalus.
 2. **Focal brainstem or lateralizing cerebral signs (CT typically abnormal):** Hemispheric hemorrhage (basal ganglionic, thalamic) or large MCA infarction with secondary edema/compression, basilar artery thrombosis/embolism, abscess/subdural empyema, epidural/subdural hematoma or contusion, tumor with edema, cerebellar/pontine hemorrhage or infarct, widespread TBI, or metabolic coma superimposed on preexisting focal damage.
 3. **Meningeal irritation (± fever) with excess CSF WBC or RBC:** Subarachnoid hemorrhage (aneurysm, AVM, trauma), infectious meningitis/meningoencephalitis, autoimmune/paraneoplastic encephalitis, and carcinomatous/lymphomatous meningitis.
 
@@ -129,7 +129,7 @@ Harrison divides coma into **three clinical categories (Table 30-1, p. 191)**:
 
 <details class="study-self-check" data-check-key="h30:recall-1"><summary>How do you distinguish locked-in syndrome, akinetic mutism, and catatonia at the bedside?</summary>
 
-<strong>Locked-in syndrome</strong> (bilateral ventral pons) preserves voluntary vertical eye movements, blinking, and pupillary reactivity despite quadriplegia and loss of horizontal gaze; <strong>akinetic mutism</strong> (medial thalamus/frontal lobes/hydrocephalus) leaves an awake, immobile, mute patient able to form impressions; <strong>catatonia</strong> (psychiatric) shows active lid resistance, waxy flexibility, absent UMN signs, and brief reversal with <strong>lorazepam</strong>. (Harrison 22e, p. 187)
+<strong>Locked-in syndrome</strong> (bilateral ventral pons) preserves voluntary vertical eye movements, blinking, and pupillary reactivity despite quadriplegia and loss of horizontal gaze;<br><br><strong>akinetic mutism</strong> (medial thalamus/frontal lobes/hydrocephalus) leaves an awake, immobile, mute patient able to form impressions;<br><br><strong>catatonia</strong> (psychiatric) shows active lid resistance, waxy flexibility, absent UMN signs, and brief reversal with <strong>lorazepam</strong>. (Harrison 22e, p. 187)
 
 </details>
 

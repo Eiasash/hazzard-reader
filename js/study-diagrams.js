@@ -51,7 +51,8 @@ window.HazzardDiagrams=(()=>{
         const key=branch[1].toLowerCase();
         if(!decision||decision[key])return null;
         // "clue -> action; clue -> action" are two ways of their own inside one branch.
-        const ways=branch[2].trim().split(/;\s*/),apart=ways.length>1&&ways.every(way=>/->|→/.test(way));
+        const breaks=branch[2].trim().split(/(?<=\.) (?=If (?:daily |his daily |he only )|Physical exercise, cognitive stimulation|A suspected disorder,|Regular benzodiazepine use)/);
+        const ways=breaks.length>1?breaks:branch[2].trim().split(/;\s*/),apart=breaks.length>1||ways.length>1&&ways.every(way=>/->|→/.test(way));
         const chains=(apart?ways:[branch[2].trim()]).map(way=>way.split(/\s*(?:->|→)\s*/)),stages=chains.flat();
         if(stages.some(value=>!value))return null;
         if(apart){stages.starts=new Set();chains.reduce((at,chain)=>{stages.starts.add(at);return at+chain.length;},0);stages.chains=chains;}
@@ -80,7 +81,7 @@ window.HazzardDiagrams=(()=>{
       }
       return h;
     }
-    function wideBranches(step,top,continues){
+    function wideBranches(step,top,continues,noOnly){
       // Each alternative is fed from the same fork. A separate rail rejoins them only if another step follows.
       const rail=rtl?width-8:8,tip=rtl?width-26:26,sign=rtl?-1:1;
       const destinations=[],fork=top+12;let next=fork+12;
@@ -92,8 +93,8 @@ window.HazzardDiagrams=(()=>{
         destinations.push(port);next+=h+12;
       }
       if(!continues)return next-12;
-      for(const port of destinations)svg.append(node('path',{d:'M'+(width-tip)+' '+port+' H'+(width-rail),class:'diagram-edge'}));
-      svg.append(node('path',{d:'M'+(width-rail)+' '+destinations[0]+' V'+next+' H'+center,class:'diagram-edge'}));
+      for(const port of noOnly?destinations.slice(1):destinations)svg.append(node('path',{d:'M'+(width-tip)+' '+port+' H'+(width-rail),class:'diagram-edge'}));
+      svg.append(node('path',{d:'M'+(width-rail)+' '+destinations[noOnly?1:0]+' V'+next+' H'+center,class:'diagram-edge'}));
       return next;
     }
     for(const [i,step] of steps.entries()){
@@ -103,7 +104,8 @@ window.HazzardDiagrams=(()=>{
         const column=width/2-12,space=column-28;
         const longBranch=[step.yes,step.no].some(stages=>stages.length>1||lines(stages[0],space).length>8||
           stages[0].split(/\s+/).some(word=>measure.measureText(word).width>space));
-        if(longBranch)y=wideBranches(step,y,i+1<steps.length);
+        const noOnly=/^If not, /i.test(steps[i+1]?.value||'')&&/^Go on to the next question/i.test(step.no[0]);
+        if(longBranch)y=wideBranches(step,y,i+1<steps.length,noOnly);
         else{
           const top=y+42,centers=rtl?[3*width/4,width/4]:[width/4,3*width/4],ends=[];
           for(const [k,key] of ['yes','no'].entries()){
@@ -113,7 +115,7 @@ window.HazzardDiagrams=(()=>{
           }
           y=Math.max(...ends);
           if(i+1<steps.length){
-            ends.forEach((end,k)=>svg.append(node('path',{d:'M'+centers[k]+' '+end+' V'+(y+10)+' H'+center,class:'diagram-edge'})));
+            ends.forEach((end,k)=>(!noOnly||k===1)&&svg.append(node('path',{d:'M'+centers[k]+' '+end+' V'+(y+10)+' H'+center,class:'diagram-edge'})));
             y+=10;
           }
         }

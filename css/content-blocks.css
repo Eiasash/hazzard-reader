@@ -385,9 +385,11 @@ body #reader #copy h1.chapter-canonical-title {
   & :is([data-long-field],[data-shared-value])::before {margin-block-end:3px}
   /* A text that holds for several cards stands once, in the first of them. A mark keeps its own copy in sight. */
   & tr > [data-shared-above]:not(:has([data-marked],[data-mark-key])) {display:none}
+  & tr > [data-trial-repeat]:not(:has([data-marked],[data-mark-key])) {display:none!important}
   & [data-long-field] .row-band[data-owner]::before {content:attr(data-owner) " · "}
+  &[data-value-only] tr > [data-field="1"]::before {content:none}
   /* A quiet name at the side, its text beside it. */
-  &:not([data-columns="2"],[data-one-value],[data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],[data-long-field],[data-shared-value],[data-dashes],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
+  &:not([data-columns="2"]:not([data-paired-labels]),[data-value-only],[data-one-value],[data-key-number-grid],[data-omit-head],[data-wound-figure]) tr > [data-column]:not([data-column=""],[data-long-field],[data-shared-value],[data-dashes],.row-name,.row-band,[hidden],:has(> .table-upper-name)) {
     display:grid;grid-template-columns:var(--field-width,78px) minmax(0,1fr);column-gap:10px;align-items:baseline;
     & > * {grid-column:2;min-inline-size:0}
   }
@@ -560,8 +562,9 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
   & > thead .table-case-word[data-case=exact]::before {font-size:var(--card-size)}
   & > tfoot {order:9999;border-block-start:1px solid var(--grid-line)}
 }
+#copy .section-jumps a[href^="#"] {display:inline-flex;align-items:center;min-block-size:44px;padding-inline:4px;max-inline-size:100%;vertical-align:middle}
 /* One value column: the two names stand once, over the cards, and the value has the whole width. */
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:is([data-columns="2"],[data-one-value]):not([data-key-number-grid],[data-omit-head],[data-wound-figure],[data-parallel-prefix],[data-shared-head]) {
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:is([data-columns="2"],[data-one-value]):not([data-paired-labels],[data-key-number-grid],[data-omit-head],[data-wound-figure],[data-parallel-prefix],[data-shared-head]) {
   & > thead:not([hidden]) {display:block!important}
   /* A table without a name is called by these names. They stand above it once. */
   &[data-head-said] > thead:not([hidden]) {display:none!important}
@@ -623,8 +626,8 @@ body :is(#reader #copy,#tableViewer) .dose-note-open::before {content:'Note';dis
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards .row-band .table-case-word[data-case=exact]::before {font-size:var(--card-size)}
 :is(#copy,#tableViewer) table.visual-grid .cell-line:not(.row-band) .table-case-word[data-case=exact]::before {font-size:var(--table-size)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) .table-field-note-label {display:none}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
-:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:not([data-columns="2"]) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;grid-column:1;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:not([data-columns="2"]:not([data-paired-labels])) td[data-column-note]:not(:has(.table-upper-name))::before {content:none}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards:not([data-columns="2"]:not([data-paired-labels])) td[data-column-note]:not(:has(.table-upper-name)) > .table-field-note-label {display:block;grid-column:1;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
 
 .bidi-clinical [data-bidi-edge],.bidi-clinical bdi[dir=ltr] {unicode-bidi:normal}
 .bidi-clinical [data-bidi-edge=start]::before,.bidi-clinical [data-bidi-edge=end]::after {content:none}
@@ -636,8 +639,10 @@ body :is(#reader #copy,#tableViewer) .dose-note-open::before {content:'Note';dis
 :is(#copy,#tableViewer) .parallel-pair-row {border-block-start:1px solid var(--grid-line)}
 :is(#copy,#tableViewer) .parallel-pair-row > :first-child {font-weight:600}
 :is(#copy,#tableViewer) .parallel-pair-list[data-pair-columns="1"] :is(.parallel-pair-heading,.parallel-pair-row) {grid-template-columns:minmax(0,1fr)}
+:is(#copy,#tableViewer) table.visual-grid.visual-cards[data-statistic]::before {content:attr(data-statistic);display:block;padding:6px 8px;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+#copy table[data-blank-grid='33-3'] {margin-inline:0;inline-size:100%}
 #copy .blank-grid-scroll {overflow-x:auto;max-inline-size:100%}
-:is(#copy,#tableViewer) table.visual-grid[data-blank-grid] {
+:is(#copy,#tableViewer) table.visual-grid[data-blank-grid='44-4'] {
   min-inline-size:calc(820px * var(--fs,1));table-layout:fixed;margin:0;overflow:visible;
   /* The questions stay in sight beside each day, the keys of the two scales under the days. */
   & :is(thead,tbody) tr > :first-child {inline-size:calc(160px * var(--fs,1));position:sticky;inset-inline-start:0;z-index:1;background:var(--pale)}
@@ -650,6 +655,8 @@ body :is(#reader #copy,#tableViewer) .dose-note-open::before {content:'Note';dis
 :is(#copy,#tableViewer,#mcqViewport) table.visual-grid :is(div,span)[data-table-level="1"] {padding-inline-start:14px}
 :is(#copy,#tableViewer,#mcqViewport) table.visual-grid :is(div,span)[data-table-level="2"] {padding-inline-start:28px}
 :is(#copy,#tableViewer,#mcqViewport) table.visual-grid tr[data-table-level="1"] > :first-child {padding-inline-start:22px;font-weight:400}
+:is(#copy,#tableViewer) table.visual-grid tr[data-table-level="2"] > :first-child {padding-inline-start:36px}
+:is(#copy,#tableViewer) table.visual-grid tr[data-table-level="3"] > :first-child {padding-inline-start:50px}
 :is(#copy,#tableViewer) table.visual-grid .table-scale-caption {font-weight:400;color:var(--text);padding-block-start:6px}
 :is(#copy,#tableViewer) table.visual-grid.visual-cards[data-uniform-fields] tbody td[data-column] {grid-column:1/-1}
 .reader-symbol::before {content:attr(data-shown)}
@@ -698,6 +705,8 @@ body :is(#reader #copy,#tableViewer) .dose-note-open::before {content:'Note';dis
 .source-dates {display:inline-block;max-width:100%}
 table.visual-grid:not(.visual-cards) [data-grid-name]::before {content:attr(data-grid-name);display:block;font-weight:700}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid tr > .group-label {padding-block:7px 0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+#copy table.visual-grid:not(.visual-cards) .card-direction,#copy table.visual-cards .grid-direction,
+#tableViewer table.visual-grid:not(.visual-cards) .card-direction,#tableViewer table.visual-cards .grid-direction {display:none}
 .legend-panel {display:block}
 .legend-panel + .legend-panel {margin-top:4px}
 /* These printed plates carry their caption inside the picture, and the page prints it below: the page shows the artwork, Full screen the whole plate. */
@@ -716,3 +725,12 @@ table.visual-grid:not(.visual-cards) [data-grid-name]::before {content:attr(data
 #copy figure > img[src*="ch3_figure-3-6_"] {object-view-box:inset(0 0 30.6% 0)}
 #copy figure > img[src*="ch3_figure-3-7_"] {object-view-box:inset(0 0 19.9% 0)}
 #copy figure > img[src*="ch3_figure-3-8_"] {object-view-box:inset(0 0 23.4% 0)}
+#copy figure > img[src*="ch77_figure77-2a.webp"] {object-view-box:inset(0 25% 0 0)}
+#copy figure > img[src*="ch77_figure77-2b.webp"] {object-view-box:inset(0 25% 0 0)}
+#copy figure > img[src*="ch77_figure77-3a.webp"] {object-view-box:inset(0 39% 0 0)}
+#copy figure > img[src*="ch77_figure77-3b.webp"] {object-view-box:inset(0 47% 0 0)}
+#copy figure > img[src*="ch77_figure77-5a.webp"] {object-view-box:inset(0 31% 0 0)}
+#copy figure > img[src*="ch77_figure77-5b.webp"] {object-view-box:inset(0 42% 0 0)}
+#copy figure > img[src*="ch52_figure52-3.webp"] {object-view-box:inset(0 49% 0 0)}
+#copy figure > img[src*="ch36_figure-36-1_"] {object-view-box:inset(0 52% 0 0)}
+#copy figure > img[src*="ch35_figure-35-4_"] {object-view-box:inset(0 49% 0 0)}

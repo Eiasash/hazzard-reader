@@ -159,7 +159,7 @@ Integrated **clinical decision pathways (CDPs)** combining clinical variables (t
 
 <details class="study-self-check" data-check-key="h15:recall-4"><summary>When might a very low initial hs-cTn rule out MI? When should you repeat high-sensitivity or conventional troponin?</summary>
 
-For patients presenting <strong>more than 2–3 hours after symptom onset</strong>, a very low initial hs-cTn <strong>may</strong> rule out MI (negative predictive value >99%). Now: only after more than 3 hours (ESC, 2023). Repeat hs-cTn after <strong>1–3 hours</strong> or conventional troponin after <strong>3–6 hours</strong>. Rapid hs-cTn protocols use 1–2 hours [p. 107].
+For patients presenting <strong>more than 2–3 hours after symptom onset</strong>, a very low initial hs-cTn <strong>may</strong> rule out MI (negative predictive value >99%).<br><strong>Now: only after more than 3 hours (ESC, 2023).</strong><br> Repeat hs-cTn after <strong>1–3 hours</strong> or conventional troponin after <strong>3–6 hours</strong>. Rapid hs-cTn protocols use 1–2 hours [p. 107].
 
 </details>
 

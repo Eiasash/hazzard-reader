@@ -118,7 +118,7 @@ window.HazzardDrugs = (() => {
         '#medicine-'+encodeURIComponent(line.cue+(line.row?'~'+line.row:''));
       link.className='drug-study-link';
       link.append(el('span',' ↗'));
-      item.append(link,...line.text.split('\n').map(fact=>el('div',HazzardChapterContent.keepQuantities(fact),'drug-fact')));
+      item.append(link,...line.text.replace(/ *\[pp?\. \d+(?:[–,-] *\d+)*\]/g,'').split('\n').map(fact=>el('div',HazzardChapterContent.keepQuantities(fact),'drug-fact')));
       if(line.years)item.append(el('small','Asked in '+line.years));
       list.append(item);
     }

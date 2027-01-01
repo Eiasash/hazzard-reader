@@ -177,7 +177,7 @@ window.HazzardSections = (() => {
   function sectionNodes(copy) {
     // Source cards and study Memory aids belong in the chapter outline.
     return [...copy.querySelectorAll(headings + ',p.reading-subtitle:not(.reading-table-subject,.memory-hook *,li *,table *),' + cardTitles + ',section.study-numbers:has(> h2.sr-only):not(:has(> h3[data-part]))')].filter(node => {
-       if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
+       if (!HazzardChapterContent.isProseNode(node)||window.HazzardRevisionFocus?.hides(node)||node.closest('.sr-only,[hidden],[data-table-heading-copy],.reading-past-list,.reading-section-footer')||node.matches('h1'))return false;
       const owner=node.parentElement.closest('summary');
       if(owner?.matches(cardTitles))return false;
       return !node.closest('[data-reader-metadata]') || node.closest('.law-cards,#chapter-cram,.study-tables,.chapter-exam-membership[data-exam-list-standalone]');

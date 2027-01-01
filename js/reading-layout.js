@@ -113,6 +113,9 @@ window.HazzardReading = (() => {
         if(!/[\p{L}\p{N}]/u.test(label))continue;
         label=label.replace(/^not in Hazzard\s+(?:chapter|ch\.?)\s*\d+\s*:\s*/i,'');
         if(hasBook){
+          const range=/^pp?\.\s*(\d+)(?:\s*[–—-]\s*(\d+))?$/.exec(label);
+          if(range&&!v.href&&pages.some(first=>first.page===Number(range[1])&&
+            Number(range[2]||range[1])-first.page+1===pages.filter(p=>p.chapter===first.chapter&&p.page>=first.page&&p.page<=Number(range[2]||range[1])).length))continue;
           label=label.replace(/;\s*Hazzard(?:['’]s)?\s+8e\s*$/i,'').replace(/^Hazzard\s+(?=ch(?:apter)?\.?\s*\d)/i,'');
           if(/^(?:not from Hazzard|Hazzard|pp?\.?|table|figure)$/i.test(label)||pages.some(v=>String(v.page)===label))continue;
         }
@@ -201,7 +204,7 @@ window.HazzardReading = (() => {
       // An external link is a source when labelled as a citation or placed at the end of a teaching block.
       // An address that is what its cell is for (Web address, "search online here:") stays in the table.
       const own=cite.matches('a[href^="http"]')&&cite.closest('td');
-      if(own&&(clean(own.textContent)===clean(cite.textContent)||/:\s*$/.test(cite.previousSibling?.textContent||'')))continue;
+      if(own&&(cite.previousElementSibling?.matches('br')||cite.parentElement.matches('.cell-line')&&clean(cite.parentElement.textContent)===clean(cite.textContent)||clean(own.textContent)===clean(cite.textContent)||/:\s*$/.test(cite.previousSibling?.textContent||'')))continue;
       if(cite.matches('a[href^="http"]')&&!cite.closest('.memory-aid-source,.clinical-sources,.law-sources')&&
         !/(?:source|guidelin|circular|label|trial|study|review|MoH|Harrison|Hazzard|et al|20\d{2}|עמ[׳״']|ברוקדייל|למ[״״\u0022]ס|משרד הבריאות|חוזר|נוהל|תקנות|חוק)/i.test(sourceLabel(cite))){
         const after=document.createRange();after.selectNodeContents(node);after.setStartAfter(cite);
@@ -946,7 +949,7 @@ window.HazzardReading = (() => {
     final.classList.add('reading-guide'); // starts closed, like every note about the text
     final.classList.add('chapter-sources');final.dataset.readerMetadata='chapter-sources';
     if(copy.dataset.readingArranged)final.dataset.readingFullOnly='1';
-    const seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};
+    const citations=new Set(),seen=new Set(),hams={pages:new Map(),locators:new Set(),cited:false};
     collectHamsSources(final,hams);
     for(const fold of folds){
       collectHamsSources(fold,hams);
@@ -958,7 +961,17 @@ window.HazzardReading = (() => {
         if(!seen.has(id)){
           seen.add(id);
           const row=document.createElement('div');row.append(...entries);
-          separateSourceItems(row);final.append(row);
+          separateSourceItems(row);
+          // Retain each distinct target. A page range is one reference, including the links in its popover.
+          for(const item of row.querySelectorAll('.reading-book-pages,.source-item')){
+            if(item.parentElement.closest('.reading-book-pages,.source-item')||item.closest('[dir=rtl]')||item.matches('[data-marked],:has([data-marked])'))continue;
+            const targets=[item,...item.querySelectorAll('a[href]')].map(a=>a.getAttribute('href')||'');
+            const key=JSON.stringify([clean(item.textContent),targets]);
+            if(!citations.has(key)){citations.add(key);continue;}
+            const divider=[item.nextSibling,item.previousSibling].find(n=>n?.nodeType===3&&/^\s*·\s*$/.test(n.data));
+            if(divider){divider.remove();item.remove();}
+          }
+          final.append(row);
         }
       }
       fold.hidden=true;
@@ -1413,13 +1426,28 @@ window.HazzardReading = (() => {
   }
   // A printed table drawn away from its Book page (in Summary and Revision, or opened by its name from another chapter)
   // carries the same corrections. They are made in a page of its own, and the table goes back to its place with its notes.
-  function correctTable(frame,chapter,material){
+  function correctTable(frame,chapter,material,number){
     const page=document.createElement('article'),place=document.createComment(''),{hidden,parentNode}=frame;
     page.dataset.chapterId=chapter;page._readingMaterial=material;
     if(parentNode)frame.replaceWith(place);
     page.append(frame);frame.hidden=false;
+    const entry=material?.tables?.[number];
+    if(number)frame.dataset.printedObject='table '+number;
     applyDoseCorrections(page);sicNotes(page);smallPrint(page);
-    for(const part of page.children)part.hidden=hidden;
+    // Off the Book page there is no next paragraph to hold a loose correction.
+    // Keep each bracketed note together, including two printed on the same line.
+    for(const line of entry?.remarks||[]){
+      const text=line.replace(/\*+\[sic\]\*+\s*/gi,'').replace(/\*+\[sic\s*[-—–:]\s*(.*?)\]\*+/gi,'$1');
+      const box=document.createElement('div');box.className='note';box.innerHTML=marked.parse(text);
+      if(/^\*\[sic\b/.test(line)&&!line.includes(']* *[')&&rowCorrection(frame,box,clean(box.textContent)))continue;
+      frameNotes(frame,[box]);
+    }
+    if(entry?.practice){
+      const box=document.createElement('div');box.className='study-current-practice';
+      box.innerHTML=marked.parse(entry.practice.replace(/^Current practice \(not the book\): /,''));
+      box.prepend(meta('strong','hook-heading','Current practice'));box._readingNoteOwner=frame;page.append(box);
+    }
+    if(hidden)for(const part of page.children)part.hidden=true;
     if(parentNode)place.replaceWith(...page.childNodes);
   }
   function editorialNotes(copy,book){
@@ -1853,8 +1881,7 @@ window.HazzardReading = (() => {
       box._subject=box._readingNoteOwner=frame;
       const line=row&&[...frame.querySelectorAll('tbody tr')].find(tr=>clean(shownText(tr.cells[0]))===row);
       if(!line){frame.after(box);continue;}
-      const strip=document.createElement('tr'),cell=strip.insertCell();strip.dataset.practiceRow='';
-      cell.colSpan=Number(line.closest('table').dataset.columns)||line.cells.length;cell.append(box);line.after(strip);
+      placePracticeRow(line,box);
     }
   }
   // The notes of a printed table can stand on the next page of the print, in the middle of the text. They belong into the
@@ -2041,6 +2068,57 @@ window.HazzardReading = (() => {
       }
     }
   }
+  // A qualification authored apart from its row must travel with the row in both viewer layouts.
+  // Match the chapter and the actual wording on both sides. Never pick the nearest unrelated table.
+  const tableRemarks={
+    '14':[['[Editorial note: In Table 14-4','Significantly lower rate of a first adjudicated']],
+    '107s':[['Intravenous acyclovir at 25','10 mg/kg every 12 hours']],
+    '78s':[['A procedure? Only if','Which stenosis gets a procedure','foot']],
+    '108s':[['The 48 hours in the table','Influenza antiviral dosing','foot']],
+    '84s':[['prints a greater-than sign for sodium','sodium below 136 mmol/L']],
+    '69s':[['for fatigue in advanced illness','Methylphenidate or modafinil'],['Psychostimulants should not be used','Methylphenidate or modafinil']],
+    '23s':[['Note on Table 35.2','Q1: How often did you have a drink'],['naltrexone needs 7 to 10 opioid-free days','It is the only AUD drug tested in short-term']],
+    '89s':[['lists cisplatin alongside carboplatin','Carboplatin or cisplatin'],['CARG-BC outperforms','CARG-BC breast','foot']],
+    '28s':[['for nausea after surgery, metoclopramide','Postoperative nausea and vomiting (PONV)']],
+    '38s':[['a normal peak flow excludes obstruction','Peak urinary flow rate']],
+    H56s:[['UK Kidney Association gives different doses','1. Protect the heart']],
+    H436s:[['is counted in phenytoin equivalents','Step 2 — IV antiseizure drug','guide']],
+    '85s':[['A is 5 or 6 points','Child-Pugh: the points','foot']],
+    '15s':[['HEART score disposition','HEART score for acute chest pain','foot']],
+    '30s':[['DETERMINE score interpretation','DETERMINE Your Nutritional Health','foot']]
+  };
+  function placeTableRemarks(copy,ch){
+    const rules=tableRemarks[ch];
+    if(!rules)return;
+    const blocks=[...copy.querySelectorAll('p,li')].filter(p=>!p.closest('table,.chapter-sources,.study-self-check,.content-note.reading-guide,.reading-source-former,.chapter-misprints'));
+    for(const [words,target,kind] of rules){
+      const part=blocks.find(p=>clean(p.textContent).includes(words));
+      if(!part)continue;
+      const box=part.closest('.study-current-practice,.note')||part;
+      const foot=kind==='foot',list=copy.querySelectorAll(foot?'.reading-table-title':'table.visual-grid > tbody > tr');
+      const matches=[...list].filter(e=>!e.hidden&&!e.closest('tr[hidden]')&&clean(e.textContent).includes(target));
+      if(matches.length!==1)continue;
+      const line=matches[0],frame=line.closest('.reading-table-frame'),table=frame?.querySelector('table');
+      if(!table||box.contains(frame))continue;
+      const parent=box.parentElement;
+      if(foot){
+        const cell=HazzardTables.noteCell(table);
+        if(box.matches('li')){const ul=document.createElement('ul');ul.append(box);cell.append(ul);}
+        else cell.append(box);
+      }else{
+        placePracticeRow(line,box);
+        if(kind==='guide'){
+          const guide=[...copy.querySelectorAll('.reading-guide li')].find(li=>clean(li.textContent).startsWith('The stages: impending'));
+          if(guide)guide.after(meta('li','',shownText(box)));
+        }
+      }
+      if(parent.matches('ul,ol')&&!parent.children.length)parent.remove();
+    }
+  }
+  function placePracticeRow(line,box){
+    const strip=document.createElement('tr'),cell=strip.insertCell();strip.dataset.practiceRow='';
+    cell.colSpan=Number(line.closest('table').dataset.columns)||line.cells.length;cell.append(box);line.after(strip);
+  }
   async function compose(copy,ch){
     looseStops(copy);
     openReadingSections(copy);
@@ -2060,8 +2138,14 @@ window.HazzardReading = (() => {
       }
     }
     examBoxes(copy);
+    for(const list of copy.querySelectorAll('ul:has(> li > a[href^="#"])')){
+      if(![...list.children].some(li=>li.querySelectorAll(':scope > a[href^="#"]').length>=4))continue;
+      list.classList.add('section-jumps');
+      for(const link of list.querySelectorAll('li > a[href^="#"]'))link.dataset.standaloneLink='';
+    }
     if(!copy.matches('[data-reading-arranged],[data-reading-book]')){
       readingBoxes(copy);
+      placeTableRemarks(copy,ch);
       // The page never waits for the list of questions, and opens without it when that list cannot be loaded.
       if(ch==='articles'||/^H\d+s$/.test(ch)){
         const past=[...HazzardEvidence.chapterExams(copy)?.keys()||[]];
@@ -2086,6 +2170,7 @@ window.HazzardReading = (() => {
       openBlock(fold,'h2').firstElementChild.classList.add('part-title');
     for(const old of copy.querySelectorAll('.book-section-notes'))old.remove();
     readingBoxes(copy);
+    placeTableRemarks(copy,ch);
     const years=await sittings();
     function group(links,host,small=false){
       const ids=readingIds(links.flatMap(link=>(new URL(link.href).searchParams.get('session')||'').split(',').filter(Boolean)));

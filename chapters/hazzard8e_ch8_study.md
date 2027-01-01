@@ -176,7 +176,7 @@ Check the list also against the Screening Tool of Older Persons' Prescriptions (
 | General Practitioner Assessment of Cognition (GPCOG; 2–5 min patient, 1–3 min informant) | 96% / 62% | Little education bias;<br>indeterminate score needs informant input;<br>informant section alone has low specificity |
 | Brief Alzheimer Screen (BAS; under 5 min) | 92% / 97% | It needs no visual tasks.<br>Clinicians find the items hard to remember.<br>It is insensitive to mild cognitive impairment (MCI). |
 | Mini-Mental State Examination (MMSE; 7–10 min) | 88% / 94% | Requires purchase;<br>affected by education, age, language and culture;<br>highly educated patients can pass although impaired |
-| Montreal Cognitive Assessment (MoCA; 10–15 min) | 94%<br>94% | It was designed for MCI.<br>Certification is no longer needed when the MoCA only screens and only the total score is read.<br>It is still required to interpret single tasks, sub-scores or domains.<br>It is paid, but free in publicly operated institutions<span class="study-source-link"> (MoCA, 2026)</span>.<br>Schooling of 12 years or less biases the result. |
+| Montreal Cognitive Assessment (MoCA; 10–15 min) | 94% / 94% | It was designed for MCI.<br>Certification is no longer needed when the MoCA only screens and only the total score is read.<br>It is still required to interpret single tasks, sub-scores or domains.<br>It is paid, but free in publicly operated institutions<span class="study-source-link"> (MoCA, 2026)</span>.<br>Schooling of 12 years or less biases the result. |
 | Rowland Universal Dementia Assessment Scale (RUDAS; 10 min) | 89% / 98% | Easily translated for diverse groups;<br>needs in-person testing and education adjustment for cube drawing |
 
 **How to read brief cognitive screens**

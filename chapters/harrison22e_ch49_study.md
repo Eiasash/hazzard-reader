@@ -30,7 +30,13 @@ On a typical Western diet, diarrhea is defined by stool weight **>200 g/d**, str
 
 **Etiology (pp. 305–306):** **>90%** of acute cases are **infectious** (worldwide, >1 billion episodes/year and ~525,000 deaths/year in children <5 y, p. 302).
 
-Five high-risk groups are **travelers** (ETEC, enteroaggregative *E. coli*, *Campylobacter*, *Shigella*, *Aeromonas*, norovirus, *Salmonella*; *Giardia*/*Cyclospora* in campers/swimmers), **food-exposure clusters** (chicken → *Salmonella*/*Campylobacter*/*Shigella*; undercooked hamburger → EHEC O157:H7; reheated fried rice → *Bacillus cereus*; mayonnaise/creams → *S. aureus*/*Salmonella*; raw seafood → *Vibrio*/HAV), **immunodeficient or iron-overloaded hosts** (hemochromatosis predisposes to invasive/fatal *Vibrio* and *Yersinia*—avoid raw fish and seawater), **daycare contacts**, and **institutionalized patients** (nosocomial ***Clostridioides difficile***, which can also occur without prior antibiotics or be community-acquired).
+Five high-risk groups
+
+- **travelers** (ETEC, enteroaggregative *E. coli*, *Campylobacter*, *Shigella*, *Aeromonas*, norovirus, *Salmonella*; *Giardia*/*Cyclospora* in campers/swimmers)
+- **food-exposure clusters** (chicken → *Salmonella*/*Campylobacter*/*Shigella*;<br>undercooked hamburger → EHEC O157:H7;<br>reheated fried rice → *Bacillus cereus*;<br>mayonnaise/creams → *S. aureus*/*Salmonella*;<br>raw seafood → *Vibrio*/HAV)
+- **immunodeficient or iron-overloaded hosts** (hemochromatosis predisposes to invasive/fatal *Vibrio* and *Yersinia*—avoid raw fish and seawater)
+- **daycare contacts**
+- **institutionalized patients** (nosocomial ***Clostridioides difficile***, which can also occur without prior antibiotics or be community-acquired).
 
 **~10%** are **noninfectious**, led by **medications** (antibiotics, NSAIDs, antiarrhythmics, antihypertensives, antidepressants, chemotherapy, antacids, laxatives), **ischemic colitis** (typically **age >50 y**; acute lower abdominal pain preceding watery then bloody diarrhea in sigmoid/left colon, **sparing the rectum**), diverticulitis, toxins (ciguatera, scombroid, *Amanita*, organophosphates), and alpha-gal meat allergy (p. 306).
 

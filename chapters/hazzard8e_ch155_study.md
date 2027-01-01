@@ -430,7 +430,8 @@ Write which kind he needs, for each action. "Needs help" can mean any of these:
 | **A word** | "Now the other sleeve." You do not touch him. | **5** |
 | **Standing by** | You stand at the shower in case he slips. | **5** |
 | **Light help** | A steadying hand as he turns. He does 75% or more. | **4** |
-| **Hands** | You lift, or do part of it for him. He does 50% to 74%, or 25% to 49%. | **3** or **2** |
+| **Hands** | You lift, or do part of it for him. He does 50% to 74%. | **3** |
+| **Hands** | You lift, or do part of it for him. He does 25% to 49%. | **2** |
 | **Full help** | He does less than 25%. | **1** |
 
 **Give the least that works, and in this order.** First set things out, then a word, then a hand.

@@ -168,7 +168,7 @@ Audiograms plot frequency from 250 to 8000 Hz horizontally and decibel intensity
 
 One cited definition of hearing loss requires at least **25 dB** threshold loss at any frequency between 250 and 8000 Hz. However, functional disability depends on the frequency pattern.
 
-The audiograms of the figure contrast three classic patterns<span class="study-source-link"> (Figure 34-5)</span>:
+The audiograms in [Figure 34-5](?chapter=34#book-figure-34-5) contrast three classic patterns:
 
 - Panel A (62-year-old man) slopes bilaterally at high frequencies. In Hazzard's sloping example, low frequencies stay audible while high-frequency thresholds drop sharply. Preserved low-frequency thresholds can coexist with disabling high-frequency and speech-in-noise loss.
 - Panel B (64-year-old man) shows a broad flat loss tied to metabolic support failure.

@@ -162,7 +162,7 @@ Risk is high with rapidly proliferating cancers such as Burkitt lymphoma, other 
 
 | Management step (Fig. 80-4) | Protocol & thresholds | Key caveats & contraindications |
 | :--- | :--- | :--- |
-| **Standard prophylaxis** | **IV normal or 1/2-normal saline at 3000 mL/m²/day**.<br>**Allopurinol 300 mg/m-squared/day** (PO or IV).<br>Monitor electrolytes, Cr, Ca, phosphate, uric acid **every 6–12 h** once chemotherapy starts [p. 594]. | **Do NOT alkalinize urine with sodium bicarbonate**—alkaline pH lowers xanthine, hypoxanthine, and calcium phosphate solubility, promoting tubular crystallization [pp. 593–594]. |
+| **Standard prophylaxis** | **IV normal or 1/2-normal saline at 3000 mL/m²/day**.<br>**Allopurinol 300 mg/m²/day** (PO or IV).<br>Monitor electrolytes, Cr, Ca, phosphate, uric acid **every 6–12 h** once chemotherapy starts [p. 594]. | **Do NOT alkalinize urine with sodium bicarbonate**—alkaline pH lowers xanthine, hypoxanthine, and calcium phosphate solubility, promoting tubular crystallization [pp. 593–594]. |
 | **Allopurinol alternative** | **Febuxostat** (selective nonpurine xanthine oxidase inhibitor) | Use for **allopurinol allergy or mild–moderate renal failure** (no dose adjustment; fewer hypersensitivity reactions; superior uric acid control) |
 | **Rapid urate reduction** | **Rasburicase** (recombinant urate oxidase) **0.2 mg/kg IV daily** — high-risk prophylaxis or if after 24–48 h **uric acid >8.0 mg/dL** or **Cr >1.6 mg/dL** | Converts uric acid to soluble allantoin within hours; **STRICTLY CONTRAINDICATED in G6PD deficiency** (H2O2 end product causes severe hemolysis); cool lab samples |
 | **Hemodialysis triggers** | **K+ >6.0 mEq/L**, **uric acid >10 mg/dL**, **Cr >10 mg/dL**, **PO4 >10 mg/dL** (or rising), or **symptomatic hypocalcemia** | Hemodialysis is preferred (hemofiltration gives gradual continuous clearance); rule out urinary obstruction by ultrasound/CT if baseline renal dysfunction |
@@ -236,7 +236,7 @@ Consider neutropenic enterocolitis in acute leukemia and after high-dose chemoth
 | Neoplastic meningitis false-negative CSF cytology | Up to 40% (repeat LP); median survival 10–12 weeks | pp. 590–591 |
 | Leukostasis blast threshold & massive hemoptysis cutoff | Blasts >100,000/μL (AML chapter [p. 828]; oncologic emergencies text misprints /mL [p. 591]). Massive hemoptysis >200–600 mL/24 h. BAE controls 75–90%. | [pp. 591–592, 828] |
 | TLS timing, high-risk LDH, urinary urate:Cr ratio | 1–5 days post-chemo; LDH >1500 U/L; urinary uric acid:Cr >1 | p. 593 · 2022, 2024, 2025 |
-| TLS prophylaxis hydration, allopurinol, rasburicase dose | Saline 3000 mL/m2/d; allopurinol 300 mg/m2/d; rasburicase 0.2 mg/kg IV daily | p. 594 |
+| TLS prophylaxis hydration, allopurinol, rasburicase dose | Saline 3000 mL/m²/day; allopurinol 300 mg/m²/day; rasburicase 0.2 mg/kg IV daily | p. 594 |
 | TLS hemodialysis thresholds | K+ >6.0 mEq/L; uric acid, Cr, or PO4 >10 mg/dL; symptomatic hypoCa | p. 594 |
 | Chemotherapy-HUS timing & platelet count | 4–8 weeks post-chemo; platelets <100,000/μL | p. 595 |
 | ICI pneumonitis rate & radiation pneumonitis timing | ~10% ICI pneumonitis; radiation pneumonitis 2–6 months post-RT | p. 596 |

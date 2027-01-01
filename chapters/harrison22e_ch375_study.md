@@ -134,7 +134,7 @@ Check <strong>TPMT enzyme activity</strong> before <strong>azathioprine</strong>
 
 <details class="study-self-check" data-check-key="h375:recall-4"><summary>Outline the immediate treatment of suspected GCA with vs without visual symptoms, and explain the monitoring caveat with tocilizumab.</summary>
 
-<strong>Never delay glucocorticoids for biopsy</strong> (temporal artery biopsy may still be positive even after <strong>~14 days</strong>). Start <strong>prednisone 40–60 mg/d</strong> without visual loss, or consider <strong>IV methylprednisolone 1000 mg/d × 3 days</strong> if ocular symptoms are present, plus consider <strong>tocilizumab 162 mg SC q1–2wk</strong> (especially with diabetes/HTN/GC toxicity) and <strong>aspirin 81 mg/d</strong>. Aspirin is now not routine. Because IL-6 receptor blockade directly suppresses hepatic acute-phase reactants, <strong>ESR and CRP normalize and cannot be used to monitor relapse or infection</strong>. (Harrison 22e, pp. 2902–2903)
+<strong>Never delay glucocorticoids for biopsy</strong> (temporal artery biopsy may still be positive even after <strong>~14 days</strong>). Start <strong>prednisone 40–60 mg/d</strong> without visual loss, or consider <strong>IV methylprednisolone 1000 mg/d × 3 days</strong> if ocular symptoms are present, plus consider <strong>tocilizumab 162 mg SC q1–2wk</strong> (especially with diabetes/HTN/GC toxicity) and <strong>aspirin 81 mg/d</strong>.<br><strong>Aspirin is now not routine.</strong><br> Because IL-6 receptor blockade directly suppresses hepatic acute-phase reactants, <strong>ESR and CRP normalize and cannot be used to monitor relapse or infection</strong>. (Harrison 22e, pp. 2902–2903)
 
 </details>
 

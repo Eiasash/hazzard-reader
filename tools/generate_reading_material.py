@@ -155,6 +155,24 @@ def attached_footer(lines, start):
     return '\n'.join(footer).strip()
 
 
+# A projected Book table has no surrounding paragraphs. Keep the adjacent editorial
+# notes separately from the printed key. The Book itself uses the original nodes.
+def projection_notes(lines, start):
+    notes = []
+    while start < len(lines):
+        line = lines[start].strip()
+        start += 1
+        if not line:
+            continue
+        if PRINT_NOTE.match(line) or line.startswith('> **US drug information.**'):
+            notes.append(line.removeprefix('> ').strip())
+        elif (line.startswith('<sub>') and line.endswith('</sub>')) or line.startswith('M, myelosuppression;'):
+            notes.append(line)
+        elif not attached_footer([line], 0):
+            break
+    return notes
+
+
 def printed_rows(text, number, photo_anchors=True):
     lines = text.splitlines()
     captions = [(i,caption[1]) for i,line in enumerate(lines)
@@ -171,11 +189,14 @@ def printed_rows(text, number, photo_anchors=True):
     # The crop, its caption, and repeat citations can locate the same rows.
     # An explicit continuation with matching headers adds all its body rows.
     blocks = {}
+    remarks = []
     for i in sorted(starts):
         if block := table_block(lines, i+1, number):
             rows, lead, end = block
             if rows not in blocks or lead:
                 blocks[rows] = (lead, attached_footer(lines,end))
+                if photo_anchors and number in {'60-9','61-4','68-6','89-4','95-1','97-9','106-6'}:
+                    remarks.extend(projection_notes(lines, end))
     if not blocks:
         return None
 
@@ -202,6 +223,11 @@ def printed_rows(text, number, photo_anchors=True):
         if start is not None and LIST_LINE.match(lines[start]):
             footers.append('\n'.join((lines[i], '', *grid_or_list(lines,start,False))))
             break
+    for line in dict.fromkeys(remarks):
+        if line.startswith(('<sub>', 'M, myelosuppression;')):
+            footers.append(line)
+        else:
+            result.setdefault('remarks', []).append(line)
     if footers:
         result['afterRows'] = '\n\n'.join(dict.fromkeys(footers))+'\n'
     return result
@@ -242,7 +268,7 @@ def figure_tables(text):
     return files,tables
 
 
-def reading_sections():
+def reading_sections(parallel=None):
     manifest = json.loads((ROOT/'manifest.json').read_bytes())
     files = {str(c['number']): ROOT/'chapters'/c['file'] for c in manifest['chapters']}
     texts = {number:path.read_text(encoding='utf-8') for number,path in files.items() if re.fullmatch(r'\d+s?',number)}
@@ -271,6 +297,12 @@ def reading_sections():
             if grid:
                 # A bare number over the typed rows: the caption as it is printed under the picture names the table.
                 grid['title'] = grid['title'] or next((name for plate in by_number.get(key, []) if (name := original_captions.get(plate.file))), '')
+                layout = (parallel or {}).get(key)
+                if isinstance(layout, dict) and layout.get('practice'):
+                    line = next((line for line in texts[owner].splitlines()
+                                 if line.startswith('> Current practice') and layout['practice'] in line), None)
+                    if line:
+                        grid['practice'] = line[2:]
                 grids[key] = grid
                 typed_photos.update((plate.file,key) for plate in by_number.get(key,[]))
                 continue
@@ -322,7 +354,8 @@ def reading_sections():
 
 def reading_material():
     target = ROOT/'data/reading-material.json'
-    sections = reading_sections()
+    parallel = json.loads((ROOT/'data/reading-parallel-tables.json').read_text(encoding='utf-8'))
+    sections = reading_sections(parallel)
     placements = json.loads((ROOT/'data/reading-placements.json').read_text(encoding='utf-8'))
     for chapter, entries in placements.items():
         sections.setdefault(chapter, {})['placements'] = entries
@@ -332,7 +365,6 @@ def reading_material():
     doses = json.loads((ROOT/'data/reading-dose-notes.json').read_text(encoding='utf-8'))
     for chapter, entries in doses.items():
         sections.setdefault(chapter.rstrip('s'), {}).setdefault('doseNotes', {})[chapter] = entries
-    parallel = json.loads((ROOT/'data/reading-parallel-tables.json').read_text(encoding='utf-8'))
     for chapter, section in sections.items():
         # A table that the book sets as a list has no typed table: its box still belongs to it.
         layouts = {number:layout for number,layout in parallel.items() if number in section.get('tables', {})

@@ -99,7 +99,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 | Minimum ascitic fluid detected by physical exam vs ultrasound | ≥1500 mL (exam) vs 100 mL (ultrasound) | p. 327 |
 | Cirrhosis share of ascites / cardiac + malignant + mixed share | 84% / 10–15% | p. 328 |
 | Chylous ascites triglyceride cutoff | >200 mg/dL (often >1000 mg/dL) | p. 328 |
-| SAAG portal hypertension cutoff / high-SAAG ascitic protein split | ≥1.1 g/dL / ≥2.5 g/dL (cardiac) vs <2.5 g/dL (cirrhosis) | pp. 328–329 · 2025 |
+| SAAG and ascitic protein | SAAG portal hypertension cutoff: ≥1.1 g/dL<br>high-SAAG ascitic protein split: ≥2.5 g/dL (cardiac) vs <2.5 g/dL (cirrhosis) | pp. 328–329 · 2025 |
 | Secondary peritonitis ascitic glucose / pancreatic ascitic amylase | Glucose <50 mg/dL (LDH > serum) / Amylase >1000 IU/L | p. 328 |
 | Cytology minimum volume / TB noncirrhotic ADA cutoff (>90% sens.) | ≥50 mL / 30–45 U/L (AFB smear 0–3%, culture 35–50%) | pp. 328–329 |
 | Cirrhotic ascites sodium restriction & max diuretics (40:100 ratio) | Na⁺ 2 g/d; furosemide max 160 mg/d, spironolactone max 400 mg/d | p. 329 |

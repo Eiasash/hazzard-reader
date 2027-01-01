@@ -100,7 +100,7 @@ function openZoom(src,fromNotebook=false,tap=null){
   const wrong=src.closest('figure')?.querySelector(':scope > .figure-correction'),correction=zoom.querySelector('.zoom-correction');
   correction.hidden=!wrong;correction.textContent=wrong?tableText(wrong).replace(/^Correction\s*/,''):'';
   const caption=zoom.querySelector('.zoom-caption');
-  const figureCaption=src.closest('figure')?.querySelector('figcaption:not([data-table-heading-copy])')?.innerText?.trim()||'';
+  const figureCaption=[...src.closest('figure')?.querySelectorAll('figcaption:not([data-table-heading-copy])')||[]].map(c=>c.innerText.trim()).join(' ');
   caption.textContent=/^figure\s+\d+(?:[-–‑]\w+)+\.?$/i.test(figureCaption)?'':figureCaption;
   caption.hidden=!caption.textContent;
   if(src.tagName.toLowerCase()==='img'){loadReadingImage(src);zEl=new Image();zEl.draggable=false;zEl.src=src.src||src.currentSrc;zEl.alt=src.alt||'';zEl._w=src.naturalWidth||Number(src.getAttribute('width'))||src.width;zEl._h=src.naturalHeight||Number(src.getAttribute('height'))||src.height}
@@ -285,10 +285,10 @@ function reopenSavedTable(root,route){
 }
 // Keep measurements together without altering the text used for bookmarks,
 // marks and search. Slash-separated lists still have normal break points.
-const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\d+(?:[.,]\d+)?)?%|(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?%[–−-]\d+(?:[.,]\d+)?%|(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s|ממ[״"]כ|סמ[״"]ר|מ[״"][גלמ]|ס[״"]מ|ק[״"]ג|מ\/ש)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|(?:[<>≤≥±=]=?[ \u00a0]*[−–-]?|[−–-])\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})|(?<=\/min)\/(?=1[.,]73)/giu;
+const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\d+(?:[.,]\d+)?)?%|(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?%[–−-]\d+(?:[.,]\d+)?%|(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|dB|nm|Gy|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s|ממ[״"]כ|סמ[״"]ר|מ[״"][גלמ]|ס[״"]מ|ק[״"]ג|מ\/ש)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|(?:[<>≤≥±=]=?[ \u00a0]*[−–-]?|[−–-])\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})|(?<=\/min)\/(?=1[.,]73)/giu;
 // The slash of a unit (mg/dL) is no place to break a field name, the slash between two words is.
 const unitSlash=/(?<=(?:^|[\s(/])(?:mc|[mkµμnp])?(?:g|L|mol|Eq|U|IU|units?|cells?))\/(?=\p{L})/gu;
-const fieldName=text=>text.replace(unitSlash,'/\u2060').replace(/\/(?=\p{L})/gu,'/\u200b');
+const fieldName=text=>text.replace(/\bmm Hg\b/g,'mm\u00a0Hg').replace(unitSlash,'/\u2060').replace(/\/(?=\p{L})/gu,'/\u200b');
 function prepareReadingGrid(table){
   for(const row of table.tHead?.rows||[]){
     if(!tableText(row)&&!row.querySelector('img,svg,math,button'))row.hidden=true;
@@ -307,6 +307,9 @@ function prepareReadingGrid(table){
       continue;
     }
     const heading=node.parentElement.closest('th');
+    if(heading&&/^\d+(?:–\d+|\+)$/.test(node.data.trim())&&/[\u05d0-\u05ea]/.test(heading.parentElement.textContent)){
+      heading.dir='ltr';continue;
+    }
     if(heading&&/^AHA\/ACC\/HFSA 2022$/.test(node.data.trim())){
       const group=text=>{
         const span=document.createElement('span');span.className='reading-heading-piece';span.textContent=text;return span;
@@ -315,7 +318,13 @@ function prepareReadingGrid(table){
       continue;
     }
     if(!/[\d/]/.test(node.data)||node.parentElement.closest('code,pre,button,[data-reader-metadata]'))continue;
-    for(const match of node.data.matchAll(quantity))parts.push([node,match]);
+    if(heading&&/^(?:mL\/min|mL\/min\/1\.73 m²|mm Hg|mg\/dL)\)?$/.test(node.data.trim().replace(/^\(/,''))){
+      const span=document.createElement('span');span.className='reading-quantity';node.before(span);span.append(node);continue;
+    }
+    for(const match of node.data.matchAll(quantity)){
+      if(heading&&match[0]==='/'&&/(?:mL|mg|mmol|kg)$/.test(node.data.slice(0,match.index)))continue;
+      parts.push([node,match]);
+    }
   }
   for(const [node,match] of parts.reverse()){
     const end=match.index+match[0].length;
@@ -379,6 +388,8 @@ function bookTableAddress(wrap,caption,source){
     const number=printedNumber(name);
     return number&&material?.tables?.[number]?number:null;
   }
+  // The activity scale has its directions and a numbered key between the caption and the response grid.
+  if(material?.tables?.['33-3']&&/^ACTIVITYLEVELOFDIFFICULTY$/i.test(tableText(wrap.querySelector('thead')).replace(/\s+/g,'')))return '33-3';
   const explicit=recorded(caption,source);
   if(explicit)return explicit;
   for(let node=neighbor(wrap,'previousElementSibling'),attempt=0;
@@ -466,7 +477,7 @@ tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
 tableCaptionNames.set('HFREF','HFrEF');
 tableCaptionNames.set('PYLORI','pylori');
-for(const word of 'AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF NMDA SIG'.split(' '))tableCaptionInitials.add(word);
+for(const word of 'DKA HHS AMI SAAG FTLD ATS ERS GLI GOLD FLIPI MIPI PIT IPS CHD NGS HRQOL PT APTT CTE PLISSIT LUTS AAPT ACC ACO ACP ACR ACS ACTTION AML ANA APS AUA BMD CAD CHF CIDP CRP CSF CVP DFA DLCO EFS EIA ESC ESR FPG GBS GDS HCC HFSA HMO IFA IGRA IPMN IPSS IRB ITT LES LOE LOS LVEF MCN MPI NSAID OGTT ORR PCR PCWP PTH QICH RDI RRR RSV RTC SARC SAVR SCN SNRI SVR TAVR TNM TRM TST URL USPSTF NMDA SIG'.split(' '))tableCaptionInitials.add(word);
 for(const word of 'Bilbao-Garay Blatchford Bosch Broca Crohn Glasgow Hispanic Huerta Lankisch Levine Lewy Marton Metalidis Rabinovitz Rockall Thompson Wernicke Bayes Hodgkin McKee'.split(' '))tableCaptionNames.set(word.toUpperCase(),word);
 for(const [old,display] of Object.entries({'APTT':'aPTT','HEP-2':'HEp-2','METS':'METs','MPH':'mph','IIA':'IIa','IIX':'IIx'}))tableCaptionNames.set(old,display);
 
@@ -661,9 +672,11 @@ function guideFor(box,nodes){
     const content=nodes.filter(node=>node.matches('.figure-words,[data-reader-metadata="figure-words"]')===isWords);
     if(!content.length)continue;
     const footer=readingMediaFooter(box);
-    let button=[...footer.querySelectorAll('.visual-help')].find(b=>b.textContent===label);
+    const topic=!isWords&&tableText(content[0].querySelector('summary')).replace(/\s*\(Tables? .+$/,'');
+    const name=/^How to (?:manage chronic noncancer opioids|separate extraabdominal mimics)/i.test(topic)?topic:label;
+    let button=[...footer.querySelectorAll('.visual-help')].find(b=>b.textContent===name);
     if(!button){
-      button=visualAction(label,'visual-help',()=>HazzardStudyPage.showReadingNote(button,button._guidance));
+      button=visualAction(name,'visual-help',()=>HazzardStudyPage.showReadingNote(button,button._guidance));
       button._guidance=[];footer.prepend(button);
     }
     for(const node of content){
@@ -915,6 +928,10 @@ function groupRepeatedTableLabels(table){
     const groups=[];
     for(const row of rows){
       const cell=row.cells[0],label=tableText(cell);
+      // The print abbreviates an AUDIT-C question to Q1, Q2 or Q3 after its first response.
+      if(/^Q[1-3]$/.test(label)&&groups.at(-1)?.label.startsWith(label+':')){
+        groups.at(-1).rows.push(row);continue;
+      }
       if(groups.at(-1)?.label===label)groups.at(-1).rows.push(row);
       else groups.push({label,rows:[row]});
     }
@@ -1009,7 +1026,7 @@ function columnGroups(table){
   }
   const first=table.tBodies[0]?.rows[0];
   const hasGroups=groups.some(group=>group.indices.length>1);
-  const subhead=hasGroups&&first&&[...first.cells].some(c=>tableText(c))&&[...first.cells].every(c=>!tableText(c)||c.querySelector('strong:only-child')&&tableText(c)===tableText(c.querySelector('strong')));
+  const subhead=hasGroups&&first&&[...first.cells].some(c=>tableText(c))&&(!['38-7','18-4'].includes(tableNumber(table))||[...first.cells].filter(c=>tableText(c)).length>1)&&[...first.cells].every(c=>!tableText(c)||c.querySelector('strong:only-child')&&tableText(c)===tableText(c.querySelector('strong')));
   if(subhead){
     table.tHead.append(first);
     first.classList.add('table-subhead');
@@ -1418,7 +1435,9 @@ function sharedReadingCells(table,number){
   const rows=[...table.tBodies].flatMap(b=>[...b.rows]);
   const groups=number==='89-4'?[{first:/^Anastrozole\b/i,last:/^Exemestane\b/i,col:1}]:
     number==='101-4'?[{first:/^Etanercept\b/i,last:/^Golimumab\b/i,col:2,whose:'All five TNF inhibitors'}]:
-    [{first:/^Barbiturate.*Thiopental/i,last:/^Benzodiazepine.*Midazolam/i,col:4}];
+    [{first:/^Barbiturate.*Thiopental/i,last:/^Benzodiazepine.*Midazolam/i,col:4},
+     {first:/^Opioid, naturally occurring/i,last:/^Synthetic opioid: short-acting/i,col:4},
+     {first:/^Nondepolarizing Pancuronium/i,last:/^Depolarizing Succinylcholine/i,col:4}];
   for(const group of groups){
     const start=rows.findIndex(r=>group.first.test([...r.cells].map(tableText).join(' ')));
     const end=rows.findIndex((r,i)=>i>=start&&group.last.test([...r.cells].map(tableText).join(' ')));
@@ -1433,7 +1452,7 @@ function sharedReadingCells(table,number){
       const strip=document.createElement('tr');strip.dataset.groupBand='';
       const cell=strip.insertCell();cell.colSpan=rows[start].cells.length;cell.className='table-shared-text';
       const label=document.createElement('strong');label.dataset.readerMetadata='table';label.textContent=group.whose||columnLabel(table.tHead.rows[0].cells[group.col]);
-      cell.append(label,...(group.whose?[document.createElement('br')]:[]),...source.childNodes);rows[start].before(strip);
+      cell.append(label,...(group.whose||source.querySelector('br')?[document.createElement('br')]:[]),...source.childNodes);rows[start].before(strip);
     }
   }
 }
@@ -1493,7 +1512,50 @@ function groupSpecificFields(table,number){
       post.hidden=true;next.hidden=true;(table.tFoot||table.createTFoot()).append(next);i++;
     }
   }
-  if(number==='44-4')table.dataset.blankGrid='';
+  if(number==='44-4'||number==='33-3')table.dataset.blankGrid=number;
+  if(number==='33-3'){
+    const frame=table.closest('.reading-table-frame'),note=frame?.previousElementSibling;
+    const scale=note?.previousElementSibling,intro=scale?.previousElementSibling;
+    if(scale?.matches('ol')&&/^Directions:/.test(tableText(intro))&&/^Note:/.test(tableText(note))){
+      table.createCaption().append(intro,scale,note);
+    }
+  }
+  if(number==='38-2'){
+    // The AUA response row and its scores are printed in register. Only the first seven questions have scores.
+    for(const [i,row] of rows.entries()){
+      const points=rows[i+1];
+      if(row.cells.length!==7||!points||[...points.cells].map(tableText).join('|')!=='0|1|2|3|4|5|')continue;
+      for(const [j,cell] of [...row.cells].slice(0,6).entries()){
+        const score=document.createElement('strong');score.append(...points.cells[j].childNodes);
+        cell.prepend(score,' · ');
+      }
+      points.hidden=true;
+    }
+  }
+  if(number==='16-6'){
+    let parent;
+    for(const row of rows){
+      const [first,...rest]=row.cells;
+      if(rest.some(c=>tableText(c)))parent=/^(Laboratory tests|Blood level of drug)/i.test(tableText(first))?first:null;
+      else if(first.querySelector('strong'))parent=null;
+      else if(parent){
+        parent.append(document.createElement('br'),...first.childNodes);row.hidden=true;
+      }
+    }
+  }
+  if(number==='91-2'||number==='91-3'){
+    // The age and HR fields vary. A trial's common lines stand once on the cards, while Grid retains the print.
+    let last;
+    for(const row of rows){
+      const cells=[...row.cells],key=[0,1,2,5,6].map(i=>tableText(cells[i])).join('|');
+      if(cells.length!==7||!tableText(cells[4])||!tableText(cells[2])){last=null;continue;}
+      if(last?.key===key){
+        for(const i of [1,2])cells[i].dataset.trialRepeat='';
+        last.cells.slice(5).forEach(c=>c.dataset.trialRepeat='');
+      }
+      last={key,cells};
+    }
+  }
 }
 // "In high-risk patients (...)" between two lists is the title of the list under it.
 function listLeads(table){
@@ -1504,7 +1566,7 @@ function listLeads(table){
 }
 function layoutTableHierarchy(table,number){
   const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
-  const singleGroups=new Set(['36-2','102-3','9-7','62-1']);
+  const singleGroups=new Set(['36-2','102-3','9-7','62-1','16-3']);
   if(singleGroups.has(number)){
     for(const row of rows){
       const cell=row.cells[0];if(!cell)continue;
@@ -1516,6 +1578,29 @@ function layoutTableHierarchy(table,number){
         line.dataset.tableLevel=/^(?:Primary|Secondary)\b/i.test(tableText(line))&&number==='36-2'?'2':'1';
       }
     }
+  }
+  if(number==='18-2')for(const row of rows){
+    const cell=row.cells[0];cellList(cell);
+    for(const line of cell.querySelectorAll('.cell-line')){
+      const words=tableText(line);
+      if(/^(Wound care|Peripherally inserted central catheter line care|Discharge medication list|Significant medication changes|Scheduled appointments|Laboratory results)$/.test(words))line.classList.add('table-hierarchy-parent','cell-plain');
+      if(/^(Dressing type|Dressing schedule|Flushing schedule|Drug name|Dose|Diagnosis and rationale for every medication|Start and stop dates and last dose administered|Change in |Withdrawal of medication|Who$|When$|Where$|Telephone number|Pending results|Follow-up laboratory tests)/.test(words))line.dataset.nested=1;
+    }
+  }
+  if(number==='6-1'){
+    const walker=document.createTreeWalker(table,NodeFilter.SHOW_TEXT);
+    while(walker.nextNode()){
+      const node=walker.currentNode,match=/items to the right/.exec(node.data);
+      if(!match)continue;
+      const tail=node.splitText(match.index+match[0].length),grid=node.splitText(match.index);
+      const phrase=document.createElement('span');phrase.className='grid-direction';phrase.append(grid);
+      const cards=document.createElement('span');cards.dataset.readerMetadata='table';cards.className='card-direction';cards.textContent='items below';
+      tail.before(phrase,cards);break;
+    }
+  }
+  if(number==='38-4')for(const row of rows){
+    const cell=row.cells[0],name=tableText(cell);
+    if(!cell.querySelector('strong'))row.dataset.tableLevel=/^\d+\./.test(name)?3:/^(?:i+|iv|v)\./.test(name)?2:1;
   }
   if(number==='104-2')for(const row of rows){
     const label=tableText(row.cells[0]);
@@ -1639,9 +1724,9 @@ function layoutGrid(table){
   listLeads(table);
   if(number==='41-1')consolidateScheduleColumns(table);
   if(/^קל להתבלבל: תשוש/.test(tableHeadings.get(table)?.caption||''))table.dataset.uniformFields='';
-  const keyTable=!!table.closest('.study-numbers,.cram-numbers');
   const headRows=[...table.tHead?.rows||[]];
   const finalHead=headRows.at(-1);
+  const keyTable=!number&&!!table.closest('.study-numbers,.cram-numbers');
   if(keyTable&&finalHead){
     const source=[...finalHead.cells].find(c=>/^Source\s*\/\s*Asked$/i.test(tableText(c)));
     if(source){
@@ -1690,7 +1775,7 @@ function layoutGrid(table){
   }
   for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
     const entries=[...row.cells].filter(c=>!c.hidden);
-    if(!table.hasAttribute('data-blank-grid')&&entries.length>1&&tableText(entries[0])&&entries.slice(1).every(c=>!tableText(c)&&!c.querySelector('img,svg,a,button,[data-marked]'))){
+    if(!row.hidden&&!(number==='37-2'&&tableText(entries[0])==='Medications')&&!table.hasAttribute('data-blank-grid')&&entries.length>1&&tableText(entries[0])&&entries.slice(1).every(c=>!tableText(c)&&!c.querySelector('img,svg,a,button,[data-marked]'))){
       entries[0].colSpan=entries.reduce((n,c)=>n+c.colSpan,0);entries[0].classList.add('row-band');
       row.dataset.groupBand='';for(const c of entries.slice(1))c.hidden=true;
     }
@@ -1711,6 +1796,7 @@ function layoutGrid(table){
   const fieldNotes=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
   const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
+  const covered=upper.length?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(c.colSpan>1?c:null)):[];
   const clearLower=clearLowerHeadingTables.has(number);
   if(clearLower)for(let i=0;i<upper.length;i++)if(!fields[i])fields[i]=upper[i];
   if(number==='17-2'&&fields[2]==='Setting')fields[2]='Study design';
@@ -1718,6 +1804,14 @@ function layoutGrid(table){
   if(number==='20-3')table.dataset.sharedOverview='';
   // One long heading for every value (Table 22-3): the headings stand once over the cards, and each value has its first word.
   if(parallelLayout?.shortNames){table.dataset.headKey='';for(const [i,name] of parallelLayout.shortNames.entries())fields[i+1]=name;}
+  if(fields.length>2&&fields.slice(1).every(field=>/, median % \(range\)$/i.test(field))){
+    const suffix=', median % (range)';
+    fields=fields.map((field,i)=>i?field.slice(0,-suffix.length):field);
+    table.dataset.statistic=suffix.slice(2);
+  }
+  if(fields[1]?.startsWith('Favors respiratory')&&fields[2]?.startsWith('Favors cardiovascular'))for(const row of rows){
+    for(const cell of row.cells)if(tableText(cell)==='—')cell.dataset.emptyDetail='';
+  }
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
   // In the card form the column names stand small at the side, in a column as wide as their longest word.
@@ -1745,13 +1839,18 @@ function layoutGrid(table){
   if(fields.length>1&&tableHeadings.get(table)?.caption===fields.slice(0,3).join(' · ')&&fields.length<=3)table.dataset.headSaid='';
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
-  const keyNumbers=table.closest('.study-numbers,.cram-numbers'),keyNumberGrid=columns===2&&keyNumbers;
+  const keyNumbers=keyTable,keyNumberGrid=columns===2&&keyNumbers;
+  // Harrison puts the exam year in the value field already. Keep its visible label and the full grid heading.
+  if(!number&&fields[0]==='Measure'&&fields[1]==='Value'&&/^Page\s*\/\s*Asked$/i.test(tableText(finalHead?.cells[2])))table.dataset.valueOnly='';
   if(keyNumberGrid)table.dataset.keyNumberGrid='';
   if(keyNumberGrid||fields.every(x=>!x))table.dataset.omitHead='';
   let carry='',span=0;
   const namedFields=new Set();
   const hebrew=/[\u05D0-\u05EA]/.test(table.rows[0]?.textContent||'');
   const items=groupedNames(table,rows,cells);
+  // Two independent fields under a group, or a criterion followed by an imaging choice, need their own labels.
+  const paired=columns===2&&(number==='36-1'||number==='38-6'||fields[1]==='Which scan');
+  if(paired)table.dataset.pairedLabels='';
   for(const row of rows){
     const shown=cells(row);
     if(!shown.length)continue;
@@ -1763,10 +1862,10 @@ function layoutGrid(table){
     }
     if(span>0){row.dataset.rowName=carry;span--;}
     let col=row.dataset.rowName?1:0;
-    const dashes=[];
+    const dashGroups=new Map();
     for(const cell of shown){
       const text=tableText(cell);
-      if((col>0||variableHeadingTables.has(number)||number==='57-3')&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-marked]')){
+      if((col>0||paired||variableHeadingTables.has(number)||number==='57-3')&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-marked]')){
         cell.dataset.emptyDetail='';
       }
       cellList(cell);
@@ -1806,7 +1905,7 @@ function layoutGrid(table){
           // "**Zoster** (recombinant)": the name is the bold part, and what stands beside it is plain.
           if([...cell.children].some(node=>node.matches('strong')&&tableText(node)&&tableText(node)!==text))cell.dataset.rowNameLead='';
         }else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
-      }else if(col===0&&items.has(cell))cell.classList.add('item-name');
+      }else if(!paired&&col===0&&items.has(cell))cell.classList.add('item-name');
       else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
         let label=rowFields[col];
         if(number==='5-1'&&/^Age-adjusted ratio/i.test(tableText(row.cells[0]))){
@@ -1819,8 +1918,12 @@ function layoutGrid(table){
         cell.dataset.column=namedFields.has(col)?label.replace(/\s*(\([^()]+\)|\[[^\[\]]+\])\s*$/u,(suffix,aside)=>
           HazzardChapterContent.isCitationAside(aside)?'':suffix):label;
         cell.dataset.field=col;
+        if(hebrew&&/^\d+(?:–\d+|\+)$/.test(label))cell.dataset.column='\u2066'+label+'\u2069';
         if(rowNotes[col])cell.dataset.columnNote=rowNotes[col];
         namedFields.add(col);
+      }
+      if(paired&&col===0&&!row.hasAttribute('data-group-band')&&!cell.classList.contains('row-name')){
+        cell.dataset.column=fieldName(rowFields[0]);cell.dataset.field=0;
       }
       if(col===0&&(descriptiveRowNames.has(number)||/^SAAG\b/i.test(rowFields[0]||''))&&text&&rowFields[0]&&!row.hasAttribute('data-group-band')){
         const label=document.createElement('span');label.dataset.readerMetadata='table';
@@ -1828,7 +1931,11 @@ function layoutGrid(table){
         label.textContent=field.replace(/walking speed\s*m\/s/i,'Walking speed, m/s')+': ';
         (cell.querySelector(':scope > .row-band')||cell).prepend(label);
       }
-      if(col>0&&cell.dataset.column&&/^[—–-]$/.test(text))dashes.push(cell);
+      if(col>0&&cell.dataset.column&&!cell.dataset.columnNote&&/^[—–-]$/.test(text)){
+        const group=covered[col]||null;
+        if(!dashGroups.has(group))dashGroups.set(group,[]);
+        dashGroups.get(group).push(cell);
+      }
       if(single&&cell.querySelector(':scope>strong:first-child + ul'))cell.firstElementChild.classList.add('row-band');
       if(cell.matches('.row-name')&&/\([^)]{40,}\)\s*$/u.test(text)){
         const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);
@@ -1860,9 +1967,13 @@ function layoutGrid(table){
       }
       col+=cell.colSpan;
     }
-    // Two dashes or more stand on one line of the card, under all their names.
-    if(dashes.length>1){
-      dashes[0].dataset.dashes=dashes.map(cell=>cell.dataset.column).join(', ')+': ';
+    // Join empty fields only within the same printed group. Its heading stays above the combined label.
+    for(const dashes of dashGroups.values()){
+      if(dashes.length<2||tall.length>2)continue;
+      const label=dashes.map(cell=>cell.dataset.column).join(', ')+': ';
+      const first=dashes[0],lower=first.querySelector(':scope > .table-lower-name');
+      if(lower)lower.textContent=label;
+      else first.dataset.dashes=label;
       for(const cell of dashes.slice(1))cell.dataset.emptyDetail='';
     }
   }
@@ -1930,7 +2041,7 @@ const correctionHeight=cell=>[...cell.querySelectorAll('.cell-correction')].redu
 function placeCardFields(table,line){
   const cells=[...table.querySelectorAll('tbody td[data-field]')];
   for(const cell of cells)cell.removeAttribute('data-long-field');
-  if(table.dataset.columns==='2'||table.hasAttribute('data-one-value'))return;
+  if(table.dataset.columns==='2'&&!table.hasAttribute('data-paired-labels')||table.hasAttribute('data-one-value'))return;
   const shown=cells.filter(cell=>cell.offsetWidth&&!cell.hasAttribute('data-shared-value')),names=new Map(shown.map(cell=>[cell.dataset.field,cell.dataset.column]));
   // A name whose longest word would take more than two fifths of the card stands above its text. It is never cut.
   const size=shown.length?parseFloat(getComputedStyle(shown[0],'::before').fontSize):0,above=new Set([...names].filter(([,name])=>
@@ -2235,13 +2346,29 @@ function mountFigure(figure){
       // Two plates of chapter 1 print their panels side by side, the picture sets them one above the other.
       if(/^(?:1-4|1-8)$/.test(figureNumber))legend=legend.replace(/\b(left) panel(?: \(A\))?/i,'$& (A, above)').replace(/\b(right) panel(?: \(B\))?/i,'$& (B, below)').replace(/\(([AB])\) \(\1, /g,'($1, ');
       // Each panel of the picture (A. ... B. ...) begins a line of its own.
-      const marks=[...legend.matchAll(/(?<=^|[.;)\w] )([A-H])\. (?=[A-Z])/g)].filter((m,i)=>m[1]==='ABCDEFGH'[i]);
+      const marks=[...legend.matchAll(/(?<=^|[.?;)\w] )([A-H])\. (?=[A-Z])/g)].filter((m,i)=>m[1]==='ABCDEFGH'[i]);
       if(marks.length>1)for(const [i,at] of [0,...marks.map(m=>m.index),legend.length].entries()){
         const next=[0,...marks.map(m=>m.index),legend.length][i+1];
         if(next===undefined||next===at)continue;
         const line=document.createElement('span');line.className='legend-panel';line.textContent=legend.slice(at,next);rest.append(line);
       }else rest.textContent=legend;
-      figure.append(rest);
+      // In the country survey each panel answers a different question. Keep a single original for zoom and marks.
+      const edges={'13-2':[0,482,1392,1882],'13-3':[0,917,1560,2624],'13-4':[0,817,1359,1912]}[figureNumber];
+      if(edges&&rest.children.length===3&&image.matches('img')){
+        const captions=[...rest.children];
+        for(const [i,line] of captions.entries()){
+          const part=i?document.createElement('img'):image;
+          if(i){
+            part.src=image.dataset.src||image.src;part.alt='';part.loading='lazy';
+            part.dataset.readerMetadata='panel';part.addEventListener('click',event=>{event.stopPropagation();openZoom(image);});
+            figure.append(part);
+          }
+          const top=edges[i]/edges[3]*100,bottom=100-edges[i+1]/edges[3]*100;
+          part.style.objectViewBox='inset('+top+'% 0 '+bottom+'% 0)';
+          part.style.aspectRatio='1072 / '+(edges[i+1]-edges[i]);
+          const panel=document.createElement('figcaption');panel.dataset.readerMetadata='legend';panel.append(line);part.before(panel);
+        }
+      }else figure.append(rest);
     }
   }
   if(wrong){
@@ -2540,7 +2667,7 @@ function summaryProjection(copy,partner,book,number,order){
   const record={kind:'table',chapter:book,route,tableId:'table-'+HazzardTextKey('book-'+number)+'-0',title:caption};
   tableRecords.set(grid,record);tableRoots.set(record,copy);
   tableHeadings.set(grid,{chapter:notebookTitle(book),caption});
-  wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,copy._readingMaterial);
+  wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,copy._readingMaterial,number);
   return grid;
 }
 // In the running text of the Book the name of a table opens that table (Eias, 31.12.2026). The words stay where they are:
@@ -2572,7 +2699,7 @@ async function linkTableNames(copy,order){
     const wrap=document.createElement('div');
     wrap.className='reading-table-frame';
     tableHeadings.set(grid,{chapter:notebookTitle(book),caption:printedCaption(number,entry)});
-    wrap.append(grid);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,chapters[book]);
+    wrap.append(grid);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,chapters[book],number);
     shown.set(number,grid);return grid;
   }
   for(const nodes of blocks.values()){
@@ -2627,7 +2754,7 @@ function linkSummaryTables(copy,mounted,book,order){
   const quick=item=>!!item.wrap.closest('[data-reading-quick-only]');
   const typed=mounted.filter(item=>item.grid&&!item.image&&!quick(item)&&!item.wrap.closest('[data-non-hazzard]'));
   const printed=mounted.filter(item=>item.image&&item.grid&&!item.wrap.closest('[data-non-hazzard]'));
-  for(const item of printed)HazzardReading.correctTable(item.wrap,book,copy._readingMaterial);
+  for(const item of printed)HazzardReading.correctTable(item.wrap,book,copy._readingMaterial,item.number);
   const full=new Map(printed.filter(item=>!quick(item)).map(item=>[item.number,item]));
   const labelFor=number=>'See the book\u2019s full table (Table '+number+')';
   for(const [number,title] of Object.entries(pairs)){

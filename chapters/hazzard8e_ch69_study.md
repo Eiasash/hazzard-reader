@@ -255,7 +255,7 @@ In cancer:
 |---|---|---|
 | Vitamin D3 | It has shown some promise. | Only in vitamin D deficiency |
 | Corticosteroid | A low dose may be considered, typically for no longer than 2 weeks<span class="study-source-link"> (Li et al., 2026)</span>. | Moderate to severe fatigue in cancer near the end of life, without a contraindication |
-| Methylphenidate or modafinil | In single trials, methylphenidate helped in prostate cancer, not advanced cancer. | Advanced illness: see Current practice, below the table. |
+| Methylphenidate or modafinil | In single trials, methylphenidate helped in prostate cancer, not advanced cancer. | Advanced illness: see Current practice below. |
 | Donepezil | No benefit in a trial | Fatigue from an opioid in cancer |
 | Thyroid hormone | No benefit shown | Subclinical hypothyroidism |
 | Testosterone | No benefit shown | Men |
