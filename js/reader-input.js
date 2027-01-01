@@ -445,7 +445,6 @@ function syncPointBadges(root){
       marker.prepend(badge);
     }
     if(badge.textContent!==String(number))badge.textContent=String(number);
-    badge.dataset.number=String(number);
     badge.dataset.ink=ink;
     badge.style.setProperty('--badge-ink','var(--hl-'+ink+')');
   }

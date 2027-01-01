@@ -11,6 +11,7 @@
 <style>
 *{box-sizing:border-box}
 :root{--app-column:100%;--app-gutter:max(var(--gutter),var(--safe-side));--row-pad-inline:12px;--s1:4px;--s2:8px;--s3:12px}
+@media(min-width:1200px){:root{--app-column:calc(40 * var(--type-body) + 2 * var(--app-gutter))}}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)}
 main{max-width:500px;margin:0 auto;padding:var(--heading-gap) max(var(--gutter),env(safe-area-inset-right)) calc(3.75rem + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}

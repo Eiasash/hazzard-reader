@@ -1360,7 +1360,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   });
   // After an answer the reason usually stands below the edge of the screen. Its deciding words wait on the lower edge,
   // over the page and without moving it, until the reader reaches the Key point itself. A tap goes there.
-  function answerStrip(section,q,order,accepted,right){
+  function answerStrip(section,q,order,accepted,right,chosen){
     const question=section.closest('.mcq-question'),host=section.closest('#mcqViewport');
     const head=section.querySelector('.mcq-explanation-head');
     // A printed review opens with "The answer is C.", sometimes in a line of its own. The strip has said that already.
@@ -1376,8 +1376,10 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     strip.setAttribute('aria-hidden','true');button.type='button';button.tabIndex=-1;
     if(right)word.textContent=he?'נכון. ':'Right. ';
     else{
-      const letter=document.createElement('bdi');letter.textContent=accepted.map(i=>letters[order.indexOf(i)]).join(', ');
-      word.append(he?'התשובה ':'Answer ',letter,'. ');
+      // The strip can lie over the choice he made, so it names that one too.
+      const named=list=>{const letter=document.createElement('bdi');letter.textContent=list.map(i=>letters[order.indexOf(i)]).join(', ');return letter;};
+      if(chosen!=null)word.append(he?'בחרת ':'You chose ',named([chosen]),' · ');
+      word.append(he?'התשובה ':'Answer ',named(accepted),'. ');
     }
     lines.append(word,text);button.append(lines);strip.append(button);question.append(strip);
     // Whole sentences from the start, as many as four lines hold. A short first sentence that would stand alone
@@ -1432,7 +1434,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
     if(verdict||result){
       const right=verdict?verdict.correct:result.classList.contains('correct');
       // A question opened anew gets its footer, on which the strip stands, only after this.
-      requestAnimationFrame(()=>{if(section.isConnected)answerStrip(section,q,order,accepted,right);});
+      requestAnimationFrame(()=>{if(section.isConnected)answerStrip(section,q,order,accepted,right,verdict?.chosen);});
     }
   }
   return {rich, reviewHTML, stemHTML, questionImagesHTML, sourceLine, revealAnswerMark, explanationSection, finishExplanation};

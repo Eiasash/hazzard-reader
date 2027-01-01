@@ -74,7 +74,8 @@ button.tip:active{background:var(--tint)}
 .card-status>span{flex:1 1 auto;min-inline-size:0}
 .card-status>.ic{color:var(--muted)}
 .card-actions{display:flex;flex-wrap:wrap;align-items:flex-start;gap:2px 18px}
-.card-actions button{display:inline-flex!important;flex-wrap:wrap;align-items:center;gap:5px;inline-size:auto!important;margin:0!important}
+.card-actions button{display:inline-flex!important;align-items:center;gap:5px;inline-size:auto!important;margin:0!important;text-align:start}
+.card-actions button[data-unavailable]{flex-wrap:wrap}
 .card-actions button[hidden]{display:none!important}
 .card-actions button[data-unavailable]::after{flex:0 0 100%}
 /* The filled main action is slimmer too. */

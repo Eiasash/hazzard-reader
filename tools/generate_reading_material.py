@@ -283,6 +283,10 @@ def reading_sections():
         words = {}
         for match in re.finditer(r'^\*\*In words \((Figure [\d–.-]+[a-z]?)\)\*\*\s*\n(.+?)(?=\n\n|\Z)', book, re.S|re.I|re.M):
             words[match[1].lower()] = match[2]
+        # A correction that names its figure goes with the picture wherever it opens.
+        corrections = {}
+        for match in re.finditer(r'^<strong>(Route correction\b[^\n]*?\b(Figure [\d–-]+[a-z]?)\b[^\n]*?)</strong>', book, re.M):
+            corrections[match[2].lower()] = match[1]
         figure_titles = {}
         for text in (summary, book):
             for image in re.finditer(r'!\[(Figure [\d–.-]+[a-z]?\s*[:. —–-]\s*[^\]\n]+)\]\(([^)\s]+)\)', text, re.I):
@@ -292,7 +296,7 @@ def reading_sections():
         typed_figures, figure_grids = figure_tables(book)
         if grids or words or quirks or figure_titles or chapter_pairs or photo_only or figure_grids:
             sections[number] = {'tables':grids, 'typedPhotoFiles':typed_photos, 'photoOnlyTables':photo_only,
-                                'words':words, 'figureTitles':figure_titles, 'pairs':chapter_pairs,
+                                'words':words, **({'corrections':corrections} if corrections else {}), 'figureTitles':figure_titles, 'pairs':chapter_pairs,
                                 'typedFigureFiles':typed_figures, 'figureTables':figure_grids,
                                 'quirks':quirks[1].strip() if quirks else ''}
     return sections

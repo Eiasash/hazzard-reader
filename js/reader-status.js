@@ -166,7 +166,7 @@
           }).then(list=>{
             if(list.version!==VERSION)throw Error('Offline list changed');
             const bytes=list.packs.reduce((total,pack)=>total+pack.bytes,0);
-            downloadSize=' (about '+Math.ceil(bytes/1000000)+' MB)';
+            downloadSize=' (about '+Math.ceil(bytes/1000000)+'\u00a0MB)';
           }).catch(()=>{downloadSize='';}).finally(render);
         }
         const label=downloadSize===null?'Checking download size…':'Download again'+downloadSize;

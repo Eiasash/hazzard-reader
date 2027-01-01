@@ -265,7 +265,7 @@ function startReaderRequests(){
 <link rel="apple-touch-icon" href="icons/hazzard-192.png">
 <!-- The reading font is fetched with the page: when it arrived after the text, paragraphs re-wrapped and the page jumped. -->
 <link rel="preload" href="fonts/noto-sans-latin-400.woff2" as="font" type="font/woff2" crossorigin>
-<template id="readerBoot"><script src="js/reader-app.js?release=v1139" integrity="sha256-ZprjGTW9FPWNUynUtZjK0e/Rc3/4eWOcxmAinZZJod0= sha256-yB3+vdM4I9TunIuQUVReFyfojOEoh+pd6a7t6y7nyV4="></script></template>
+<template id="readerBoot"><script src="js/reader-app.js?release=v1139" integrity="sha256-iyYAqDGgBCeKDfws7Y/lfFmHIv7lSsQ0xGuJH0SkIGw= sha256-n2jxmodJlg5XZHftiCJYR97g+SU7xHCw359n0U4qbag="></script></template>
 <script>
 if(!new URLSearchParams(location.search).has('readerRetry')){
   const boot=document.querySelector('#readerBoot').content.firstElementChild;
@@ -623,7 +623,7 @@ body.finding #findToggle,#findBar [hidden]{display:none!important}
 #panel[data-current-pane="tools"] *{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 #panel[data-current-pane="tools"] [data-pane="tools"]{flex:1;overflow:auto;padding:0;min-width:0}
 #panel[data-current-pane="tools"] .settings-controls button:focus-visible{outline-offset:-3px}
-#panel[data-current-pane="tools"] button:not(.choice-chips>button,.settings-row){min-height:44px;min-block-size:44px;height:44px;font:400 var(--type-label)/var(--type-subhead) var(--ui);padding:0 8px}
+#panel[data-current-pane="tools"] button:not(.choice-chips>button,.settings-row){min-height:44px;min-block-size:44px;height:auto;font:400 var(--type-label)/var(--type-subhead) var(--ui);padding:0 8px}
 #panel[data-current-pane="tools"] .meta{font:var(--type-label)/var(--type-body) var(--ui);margin:6px 0}
 #panel #closePanel{min-width:44px;min-height:44px;font:var(--type-title)/1 var(--ui);padding:4px}
 

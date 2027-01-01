@@ -17,11 +17,30 @@
   "85-1": true,
   "85-2": true,
   "85-3": true,
+  "59-4": {
+    "itemsInHead": true
+  },
   "9-5": {
     "before": "Site of lesion",
     "firstHeading": "Miosis (pupillary constriction)"
   },
   "named": [
+    {
+      "chapter": "58s",
+      "name": "Predisposing and precipitating risk factors for delirium among older adults",
+      "headers": [
+        "Predisposing risk factor",
+        "Precipitating risk factor"
+      ]
+    },
+    {
+      "chapter": "8s",
+      "name": "Activities and instrumental activities of daily living",
+      "headers": [
+        "Basic ADLs",
+        "Instrumental ADLs"
+      ]
+    },
     {
       "chapter": "H15s",
       "name": "History likelihood ratios (Figure 15-2) and physical examination",

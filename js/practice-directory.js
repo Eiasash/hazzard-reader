@@ -132,6 +132,14 @@ window.HazzardPracticeDirectory = (() => {
     const text=element('strong','directory-stem',stem||'Open question');
     text.dir=script.dir;text.lang=script.lang;
     HazzardChapterContent.isolateMixedText(text,{stem:true});
+    // The dots at the end of the second line would take its first letter: COPD read "…OPD".
+    if(text.dir==='rtl')for(const term of text.querySelectorAll('bdi[dir=ltr]')){
+      if(!/[A-Za-z]/.test(term.textContent)||term.textContent.length>24)continue;
+      const before=term.previousSibling,after=term.nextSibling,whole=element('span','whole-term');
+      term.before(whole);whole.append(term);
+      if(before?.nodeType===Node.TEXT_NODE&&before.data.endsWith('('))whole.prepend(before.splitText(before.length-1));
+      if(after?.nodeType===Node.TEXT_NODE&&/^[),.?:;]/.test(after.data)){after.splitText(1);whole.append(after);}
+    }
     const meta=element('span','directory-meta');
     // The source and status line stays in English even under a Hebrew stem.
     meta.dir='ltr';meta.lang='en';
@@ -386,8 +394,8 @@ window.HazzardPracticeDirectory = (() => {
     const sheet=HazzardControls.sheet('Topics','directory-topic-sheet');
     sheet.dataset.expanded=true;
     const header=element('div','directory-topic-header'),find=element('input','directory-search');
-    find.type='search';find.placeholder='Find a chapter or topic';HazzardControls.field(find);
-    find.setAttribute('aria-label',find.placeholder);
+    find.type='search';find.placeholder='Chapter or topic';HazzardControls.field(find);
+    find.setAttribute('aria-label','Find a chapter or topic');
     const actions=element('div','directory-topic-actions'),count=element('span');
     count.setAttribute('role','status');
     const all=button('All'),none=button('None'),done=button('Done');
@@ -565,6 +573,7 @@ window.HazzardPracticeDirectory = (() => {
     const pictures=only('picture','Only with a picture'),kept=only('saved','Only saved');
     pictures.one.dataset.picture='';kept.one.dataset.filterList='saved';
     const sheet=HazzardControls.sheet('Filter','directory-filter-sheet');
+    sheet.dataset.expanded=true;
     const filters=element('div','sheet-list directory-filter-body');
     const trigger=element('button','directory-filter-trigger');trigger.type='button';
     const detail=element('small');

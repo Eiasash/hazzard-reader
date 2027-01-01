@@ -1,7 +1,7 @@
 window.HazzardCreateMedia=reader=>{
   const {router,BOOKMARK_KEY,loadReadingImage,readingChapterId,markBar,readerScroll,visibleReadingAnchor,holdReadingAnchor,readingTopEdge,readJSON,writeJSON,flash,scrollPositions,setHeaderHidden,currentPrimaryScroller,refreshSavedPlaces,removals,notebookBaseChapter,notebookTitle}=reader;
 // ---------- images: tap or double-tap to open a zoomable view ----------
- const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
+ const zoom=document.createElement('dialog');zoom.id='imageZoom';zoom.setAttribute('aria-label','Zoomed figure');zoom.dataset.readerMetadata='zoom';zoom.innerHTML='<div class="zoom-stage"></div><div class="zoom-bar action-bar"><strong class="zoom-title" dir="auto" hidden></strong><p class="zoom-correction" hidden></p><span class="table-zoom-controls action-bar"><button type="button" class="zoom-fit">Fit</button><button type="button" class="zoom-actual">Actual size</button><button type="button" class="zoom-out" aria-label="Zoom out">−</button><button type="button" class="zoom-in" aria-label="Zoom in">+</button></span><button type="button" class="zoom-close">Close</button></div><p class="zoom-caption" dir="auto"></p>';document.body.append(zoom);
 // zoomEntry: the URL of the same-URL history entry the viewer pushed (Back closes it); zoomEntryClosing: Close took it off.
 let zs={scale:1,x:0,y:0,base:1,opened:0},zEl=null,zoomPlace=null,zoomEntry=null,zoomEntryClosing=false;const zPtr=new Map();let zLastTap={t:0,x:0,y:0},zPrev=null;
 function zApply(){
@@ -74,10 +74,14 @@ function tableRoute(url,key,value,state){
   router.commitUI(url,{...current,...state},false);
 }
 const typedForPhoto=new WeakMap();
+// A flowchart or a plate of boxes has its own account in words, or comes from Ham's, whose plates are all drawings.
+function writtenPicture(image){
+  return !!image.closest('figure')?.querySelector('[data-reader-metadata="figure-words"],.figure-words')||/(?:^|\/)hams8e_/.test(image.dataset.src||image.getAttribute('src')||'');
+}
 function replacementFor(node){
   return node&&(typedForPhoto.get(node)||typedForPhoto.get(node.closest?.('[data-table-image-alias]')));
 }
-function openZoom(src,fromNotebook=false){
+function openZoom(src,fromNotebook=false,tap=null){
   const typed=typedForPhoto.get(src);
   if(typed){showTable(typed);return;}
   window.HazzardDebug?.study?.media('figure',src,tableHeadings.get(src)?.caption);
@@ -93,6 +97,8 @@ function openZoom(src,fromNotebook=false){
   title.textContent=individual?[...new Set([rowTitle,label].filter(Boolean))].join(' · '):
     src.closest('figure')?.querySelector('.reading-table-subject')?.textContent||label;
   zoom.setAttribute('aria-label',label);
+  const wrong=src.closest('figure')?.querySelector(':scope > .figure-correction'),correction=zoom.querySelector('.zoom-correction');
+  correction.hidden=!wrong;correction.textContent=wrong?tableText(wrong.querySelector(':scope > strong:not(.hook-heading)')):'';
   const caption=zoom.querySelector('.zoom-caption');
   const figureCaption=src.closest('figure')?.querySelector('figcaption:not([data-table-heading-copy])')?.innerText?.trim()||'';
   caption.textContent=/^figure\s+\d+(?:[-–‑]\w+)+\.?$/i.test(figureCaption)?'':figureCaption;
@@ -104,7 +110,15 @@ function openZoom(src,fromNotebook=false){
   zoom.querySelector('.table-bookmark')?.remove();
   if(tableRecords.has(src))zoom.querySelector('.zoom-close').before(tableBookmarkButton(tableRecords.get(src)));
   HazzardControls.viewer(zoom);
+  const shown=src.getBoundingClientRect();
   zFit(false,true);
+  // A diagram drawn at less than half its size cannot be read whole. The tap says which part he wants, large enough to read
+  // and small enough to show its neighbours. Fit shows it all.
+  if(tap&&shown.width&&zEl._w>=2*shown.width&&zs.base<.6&&writtenPicture(src)){
+    const stage=zoom.querySelector('.zoom-stage'),space=stage.clientHeight-zoom.querySelector('.zoom-caption').offsetHeight;
+    zs.scale=.8;zs.opened=0;
+    zs.x=stage.clientWidth/2-(tap.x-shown.x)/shown.width*zEl._w*zs.scale;zs.y=space/2-(tap.y-shown.y)/shown.height*zEl._h*zs.scale;zApply();
+  }
   try{
     if(!fromNotebook){HazzardScreenResume.push({hazzardZoom:1});zoomEntry=location.href;}
   }catch{}
@@ -178,7 +192,7 @@ zStage.addEventListener('pointerup',e=>{const info=zPtr.get(e.pointerId);zPtr.de
 zStage.addEventListener('pointercancel',e=>{zPtr.delete(e.pointerId);zPrev=null});
 zStage.addEventListener('dblclick',e=>{if(e.target===zStage||e.sourceCapabilities?.firesTouchEvents)return;if(zs.scale>zs.base*1.05)zFit();else zAbout(e.clientX,e.clientY,2.5);});
 zStage.addEventListener('wheel',e=>{e.preventDefault();zAbout(e.clientX,e.clientY,e.deltaY<0?1.2:1/1.2)},{passive:false});
-readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig)},true);
+readerScroll.addEventListener('click',e=>{const im=e.target.closest('img,svg');if(!im||!reader.copy.contains(im)||im.closest('button,a,summary'))return;const fig=im.closest('svg')||im;e.preventDefault();e.stopPropagation();openZoom(fig,false,e.detail?{x:e.clientX,y:e.clientY}:null)},true);
  const tableVersions=new WeakMap();
  let tableDialog,tableDialogURL,tablePlace,tableScale=1,tableFit=1;
  const tableRecords=new WeakMap(),tableBookmarkRecords=new WeakMap(),tableRoots=new WeakMap();
@@ -262,8 +276,15 @@ function reopenSavedTable(root,route){
 }
 // Keep measurements together without altering the text used for bookmarks,
 // marks and search. Slash-separated lists still have normal break points.
-const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\d+(?:[.,]\d+)?)?%|(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?%[–−-]\d+(?:[.,]\d+)?%|(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|(?:[<>≤≥±=]=?[ \u00a0]*[−–-]?|[−–-])\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})/giu;
+const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\d+(?:[.,]\d+)?)?%|(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?%[–−-]\d+(?:[.,]\d+)?%|(?:(?:[<>≤≥±=]=?[ \u00a0]*)?[−-]?\d+(?:[.,–−-]\d+)*[ \u00a0]+(?:mm ?Hg|mL|dL|L|mEq|mmol|µmol|μmol|mol|mcg|[µμ]g|mg|ng|kg|g|cm|mm|km|m|IU|units?|U|kcal|bpm|beats|Hz|°[CF]|%|hours?|hrs?|minutes?|mins?|seconds?|secs?|days?|weeks?|months?|years?|yrs?|h|min|s|ממ[״"]כ|סמ[״"]ר|מ[״"][גלמ]|ס[״"]מ|ק[״"]ג|מ\/ש)(?:\/(?:mL|dL|L|kg|m[²2]?|min|h|day))*(?![\p{L}\d]))|(?:[<>≤≥±=]=?[ \u00a0]*[−–-]?|[−–-])\d+(?:[.,–−-]\d+)*(?:[ \u00a0]*%)?|\/(?=\p{L}{2})|(?<=\/min)\/(?=1[.,]73)/giu;
+// The slash of a unit (mg/dL) is no place to break a field name, the slash between two words is.
+const unitSlash=/(?<=(?:^|[\s(/])(?:mc|[mkµμnp])?(?:g|L|mol|Eq|U|IU|units?|cells?))\/(?=\p{L})/gu;
+const fieldName=text=>text.replace(unitSlash,'/\u2060').replace(/\/(?=\p{L})/gu,'/\u200b');
 function prepareReadingGrid(table){
+  for(const line of table.querySelectorAll('tfoot p')){
+    const small=line.firstElementChild;
+    if(small?.matches('sub')&&tableText(small)===tableText(line))small.classList.add('small-print');
+  }
   for(const row of table.tHead?.rows||[]){
     if(!tableText(row)&&!row.querySelector('img,svg,math,button'))row.hidden=true;
   }
@@ -297,6 +318,13 @@ function prepareReadingGrid(table){
     if(end<node.length)node.splitText(end);
     const value=match.index?node.splitText(match.index):node;
     const span=document.createElement('span');span.className='reading-quantity';value.before(span);span.append(value);
+  }
+  // In a Hebrew cell the number stands in a run of its own, and its unit begins the next one: 20 ממ״כ.
+  for(const unit of textNodes){
+    const own=/^[ \u00a0]*(?:ממ[״"]כ|סמ[״"]ר|מ[״"][גלמ]|ס[״"]מ|ק[״"]ג|מ\/ש)(?!\p{L})/u.exec(unit.data),number=unit.previousSibling;
+    if(!own||number?.nodeType!==Node.ELEMENT_NODE||!/\d$/.test(number.textContent))continue;
+    if(own[0].length<unit.length)unit.splitText(own[0].length);
+    const span=document.createElement('span');span.className='reading-quantity';number.before(span);span.append(number,unit);
   }
   // A column of phrases needs more space than one holding short values.
   // Let the browser measure actual words, typeface and usable column width.
@@ -619,7 +647,7 @@ function readingMediaFooter(box){
   return footer;
 }
 function guideFor(box,nodes){
-  const thing=box.dataset.printedObject?.startsWith('figure')||box.matches('figure')?'figure':'table';
+  const thing=/^(?:figure|table)/.exec(box.dataset.printedObject)?.[0]||(box.matches('figure')?'figure':'table');
   for(const [isWords,label] of [[false,'How to read this '+thing],[true,'This '+thing+' in words']]){
     const content=nodes.filter(node=>node.matches('.figure-words,[data-reader-metadata="figure-words"]')===isWords);
     if(!content.length)continue;
@@ -735,6 +763,9 @@ function linesOfCell(cell){
       if(/:$/.test(value(line))&&!cell.querySelector('.cell-line ~ .cell-line'))block.classList.add('cell-lead');
       if(/^(?!or\b|and\b|to\b|mg\b|vs\b)[a-z]+(?![A-Za-z\d])/.test(value(line))&&!/^\d+$/.test(reader.cid))HazzardChapterContent.capitalizeBoxStart(block);
     }
+    // "3" over "Heavy" is one entry: the score, then what it stands for.
+    const pair=cell.querySelectorAll('.cell-line');
+    if(pair.length===2&&/^\d{1,2}$/.test(tableText(pair[0]))&&/^\p{L}/u.test(tableText(pair[1])))for(const line of pair)line.classList.add('cell-score');
     // In the Book a bold name without a full stop heads the points under it (Table 18-2: Medications).
     if(/^\d+$/.test(reader.cid)){
       const blocks=[...cell.querySelectorAll('.cell-line')],name=block=>!/^[“"]|[.;:]$/.test(tableText(block))&&tableText(block)&&
@@ -751,6 +782,8 @@ function linesOfCell(cell){
     if(!value(line))continue;
     let level=levels.indexOf(value(line)[0]);
     if(level===0&&/^•\s*Elevated BUN\/creatinine ratio\b/i.test(value(line))&&/^Physiologic$/i.test(lists[0]?.lastElementChild?.textContent.trim()||''))level=1;
+    // "the third and fourth infusion ..." goes on with the points above it. A title begins with a capital.
+    if(level<0&&lists.length&&/^\p{Ll}/u.test(value(line)))level=lists.length-1;
     if(level<0){
       const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);lists=[];continue;
     }
@@ -785,17 +818,23 @@ function groupRepeatedTableLabels(table){
   for(const body of table.tBodies){
     const rows=[...body.rows].filter(row=>!row.hidden&&!row.hasAttribute('data-table-heading-copy'));
     const columns=rows[0]?.cells.length||0;
-    if(columns<3||rows.some(row=>row.cells.length!==columns||[...row.cells].some(cell=>cell.rowSpan!==1||cell.colSpan!==1)))continue;
+    if(columns<2||rows.some(row=>row.cells.length!==columns||[...row.cells].some(cell=>cell.rowSpan!==1||cell.colSpan!==1)))continue;
     const groups=[];
     for(const row of rows){
       const cell=row.cells[0],label=tableText(cell);
       if(groups.at(-1)?.label===label)groups.at(-1).rows.push(row);
       else groups.push({label,rows:[row]});
     }
-    if(groups.some(g=>!g.label)||!groups.some(g=>g.rows.length>1)||
+    if(groups.some(g=>!g.label)||!groups.some(g=>g.rows.length>1)||columns===2&&(groups.length>rows.length/2||/^[\d\W]+$/u.test(groups[0].label))||
        groups.some(g=>g.rows.slice(1).some(row=>row.cells[0].matches('[data-marked],[data-mark-key],:has([data-marked],[data-mark-key])'))))continue;
     table.dataset.groupedRows='';
-    for(const row of table.tHead?.rows||[])if(row.cells.length===columns)row.cells[0].hidden=true;
+    for(const row of table.tHead?.rows||[])if(row.cells.length===columns){
+      row.cells[0].hidden=true;
+      if(columns===2&&tableText(row.cells[0])){
+        const name=document.createElement('span');name.dataset.readerMetadata='table';name.textContent=columnLabel(row.cells[0])+' · ';
+        row.cells[1].prepend(name);
+      }
+    }
     for(const group of groups){
       const first=group.rows[0],band=document.createElement('tr');
       band.dataset.groupBand='';
@@ -908,15 +947,17 @@ function parallelColumns(table,layout){
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
   const allRows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
-  if(!allRows.length||!layout&&(allRows.length>1||tableHeadings.get(table)?.joinedRows))return;
+  if(!allRows.length||!layout&&(allRows.length>1||comparesEditions(tableHeadings.get(table)?.caption||'')))return;
   if(layout?.groups){pairedParallelLists(table,heads,allRows,layout);return;}
   const same=(a,b)=>a.toLowerCase()===b.toLowerCase();
   const boundary=layout?.before&&allRows.find(row=>same(tableText(row.cells[0]),layout.before));
   if(layout?.before&&!boundary&&!same(tableText(bottom.cells[0]),layout.firstHeading))return;
-  const rows=boundary?allRows.slice(0,allRows.indexOf(boundary)):allRows;
+  const rows=boundary?allRows.slice(0,allRows.indexOf(boundary)):[...allRows];
   if(!rows.length)return;
   const headings=[...bottom.cells].filter(c=>!c.hidden&&(!layout?.before||tableText(c)));
-  const unnamed=headings.every(c=>!tableText(c));
+  // Table 59-4 prints no column names: what stands on top are the first two entries of its lists.
+  const unnamed=layout?.itemsInHead||headings.every(c=>!tableText(c));
+  if(layout?.itemsInHead)for(const row of heads.splice(0)){for(const cell of row.cells)renderColumnCase(cell);rows.unshift(row);}
   const span=boundary?boundary.cells.length:1;
   const strongOnly=cell=>{
     const strong=cell.querySelector('strong,b');
@@ -949,7 +990,7 @@ function parallelColumns(table,layout){
     let previous='';
     for(const old of sourceRows){
       const cell=[...old.cells].filter(c=>!c.hidden)[column],text=tableText(cell);
-      if(!cell||!text||layout?.deduplicate&&text===previous)continue;
+      if(!cell||!text||/^[–—-]$/.test(text)||layout?.deduplicate&&text===previous)continue;
       previous=text;
       const lines=splitTableLines(cell);
       if(tableNumber(table)==='83-1')for(let i=0;i<lines.length-1;i++){
@@ -1082,6 +1123,7 @@ function pairDrugLines(table){
         const value=document.createElement('div');value.className='paired-value';
         if(columns.length>1){const label=document.createElement('small');label.dataset.readerMetadata='table';label.textContent=antibodyPair?(j?'Frequency (%)':'Target autoantigen') :sentenceCaseHeading(labels[columns[j]]);value.append(label);}
         for(const line of group[i])addLine(value,line);
+        if(group[i].map(tableLineText).join(' ').length>60)value.classList.add('paired-wide');
         pair.append(value);
       }
       first.append(pair);
@@ -1264,11 +1306,37 @@ function tableHeadingMatchesLaw(table){
   const labels=[...table.tHead?.rows?.[0]?.cells||[]].map(tableText);
   return labels[0]==='סיווג'&&labels[1]==='ההגדרה בנוהל'&&labels[2]==='מה מכריע'&&labels[3]==='סמכות ומימון';
 }
+// "46%." in a Hebrew cell shows its full stop in front of the number, where it reads as a decimal point.
+function hideLastStop(cell){
+  const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);let last;
+  while(walker.nextNode())if(walker.currentNode.data.trim())last=walker.currentNode;
+  const at=last.data.lastIndexOf('.');
+  if(at<0||last.data.slice(at+1).trim())return;
+  const stop=at?last.splitText(at):last,hidden=document.createElement('span');
+  hidden.hidden=true;stop.before(hidden);hidden.append(stop);
+}
 let boldRuler;
 // The width of a bold text in em, measured in the reading font.
 function boldWidth(text){
   if(!boldRuler){boldRuler=document.createElement('canvas').getContext('2d');boldRuler.font='700 100px '+getComputedStyle(document.body).fontFamily;}
   return boldRuler.measureText(text).width/100;
+}
+const bareValue=/^(?:(?:below|above|under|over|at least|at most|less than|more than|up to)\s+)?[<>≤≥]?\s*\d[\d.,]*\s*(?:%|°C)?(?:\s*(?:[–−-]|to)\s*(?:(?:below|under)\s+)?[<>≤≥]?\s*\d[\d.,]*\s*(?:%|°C)?|\s+or (?:more|less|above|below))?(?:\s*\([^)]*\))?$/i;
+// The name of a card has to say what it is. "30 to below 45" needs its eGFR: a short column name stands in front of every
+// value, a longer one or one with its unit once above the cards. A bare number of a list joins the name beside it.
+function nameCards(table,rows,fields,cells){
+  const own=rows.filter(row=>!row.hasAttribute('data-group-band')&&cells(row).length>1),names=own.map(row=>tableText(cells(row)[0]));
+  if(fields.length<3||own.length<2||table.hasAttribute('data-grouped-rows')||own.some(row=>cells(row).some(cell=>cell.colSpan>1||cell.rowSpan>1||cell.hasAttribute('data-paired-fields'))))return;
+  const name=fields[0];
+  if(/^(?:#|no\.?|number|item|מספר|מס[׳'])?$/iu.test(name)&&names.every(text=>/^\d{1,3}(?:\s*[–,-]\s*\d{1,3})*[.)]?$/.test(text))&&own.every(row=>tableText(cells(row)[1]).length>3)){
+    table.dataset.numberedNames='';
+    if(fields.length===3)table.dataset.oneValue='';
+    for(const row of own)cells(row)[1].classList.add('numbered-name');
+  }else if(name&&names.every(text=>bareValue.test(text))&&!/\b(?:year|date|time)\b/i.test(name)){
+    const short=name.replace(/\s*\([^()]*\)\s*$/,''),before=short.length<=12&&!/^the\s/i.test(short);
+    if(short!==name||!before)table.dataset.nameAbove='';
+    if(before)for(const row of own)cells(row)[0].dataset.nameOf=short;
+  }
 }
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
@@ -1340,9 +1408,11 @@ function layoutGrid(table){
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
   // In the card form the column names stand small at the side, in a column as wide as their longest word.
-  const field=Math.max(0,...fields.slice(1).flatMap(text=>[...text.split(/\s+|(?<=[/–-])/).map(boldWidth),boldWidth(text)*.56]));
-  if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,8.6).toFixed(2)+' * var(--field-size) + 2px)');
+  sideColumn(table,fields.slice(1).map(fieldName));
   if(columns===2){
+    // A grade beside its advice (High, Low) is lost on a line of its own: such a table stays a table.
+    const values=rows.filter(row=>!row.hasAttribute('data-group-band')&&row.cells.length===2).map(row=>tableText(row.cells[1]));
+    if(values.length&&values.every(text=>text.length<=24)&&!table.closest('.study-numbers,.cram-numbers'))table.dataset.shortValues='';
     const lengths=rows.filter(row=>row.cells.length===2).map(row=>[...row.cells].map(cell=>tableText(cell).length));
     const [names,details]=lengths.reduce(([a,b],[name,detail])=>[a+name,b+detail],[0,0]);
     if(lengths.length&&names<details/2&&lengths.every(([name])=>name<=75))table.dataset.shortLabelColumn='';
@@ -1356,6 +1426,8 @@ function layoutGrid(table){
       table.style.setProperty('--name-em',Math.max(...words,Math.min(4.8,Math.max(...labels.map(boldWidth)))).toFixed(2));
     }
   }
+  if(!descriptiveRowNames.has(number))nameCards(table,rows,fields,cells);
+  if(fields.length>1&&tableHeadings.get(table)?.caption===fields.slice(0,3).join(' · ')&&fields.length<=3)table.dataset.headSaid='';
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
   const keyNumbers=table.closest('.study-numbers,.cram-numbers'),keyNumberGrid=columns===2&&keyNumbers;
@@ -1372,16 +1444,18 @@ function layoutGrid(table){
     const single=shown.length===1,parallelList=row.hasAttribute('data-parallel-list-body'),rowFields=row._readingFields||fields,rowNotes=row._readingNotes||fieldNotes;
     if(span>0){row.dataset.rowName=carry;span--;}
     let col=row.dataset.rowName?1:0;
+    const dashes=[];
     for(const cell of shown){
       const text=tableText(cell);
       if((col>0||variableHeadingTables.has(number)||number==='57-3')&&!text&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-marked]')){
         cell.dataset.emptyDetail='';
       }
-      if(hebrew&&/^[\d.,%–−\-]*\d%?\.$/.test(text))cell.dataset.numberCell='';
       cellList(cell);
+      const lines=hebrew?cell.querySelectorAll('.cell-line,li'):[];
+      for(const part of hebrew?lines.length?lines:[cell]:[])if(tableText(part).length<=40&&/[\d%]\.$/.test(tableText(part)))hideLastStop(part);
       for(const hr of cell.querySelectorAll('hr'))hr.hidden=true;
       const heading=cell.querySelector(':scope > strong:only-child');
-      if(row.hasAttribute('data-group-band')||!parallelList&&single&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
+      if(row.hasAttribute('data-group-band')||!parallelList&&single&&!cell.hasAttribute('data-paired-fields')&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
         cell.classList.add('row-band');
         if(row.hasAttribute('data-group-band'))renderColumnCase(cell);
       }else if(!parallelList&&!cell.hasAttribute('data-paired-fields')&&!table.hasAttribute('data-grouped-rows')&&col===0&&columns>1){
@@ -1404,9 +1478,10 @@ function layoutGrid(table){
         else if(number==='105-12'&&col===1)label='Intensive phase (2 months) · Daily dose';
         else if(number==='105-12'&&cell.hasAttribute('data-continuation-dose'))label='Continuation phase (6 months) · Daily dose';
         else if(number==='81-5'&&col===1&&row.cells[2]&&!tableText(row.cells[2])&&!tableText(row.cells[3]))label='Chronic airflow obstruction';
-        label=label.replace(/\/(?=\p{L})/gu,'/\u200b');
+        label=fieldName(label);
         cell.dataset.column=namedFields.has(col)?label.replace(/\s*(\([^()]+\)|\[[^\[\]]+\])\s*$/u,(suffix,aside)=>
           HazzardChapterContent.isCitationAside(aside)?'':suffix):label;
+        cell.dataset.field=col;
         if(rowNotes[col])cell.dataset.columnNote=rowNotes[col];
         namedFields.add(col);
       }
@@ -1416,6 +1491,7 @@ function layoutGrid(table){
         label.textContent=field.replace(/walking speed\s*m\/s/i,'Walking speed, m/s')+': ';
         (cell.querySelector(':scope > .row-band')||cell).prepend(label);
       }
+      if(col>0&&cell.dataset.column&&/^[—–-]$/.test(text))dashes.push(cell);
       if(single&&cell.querySelector(':scope>strong:first-child + ul'))cell.firstElementChild.classList.add('row-band');
       if(cell.matches('.row-name')&&/\([^)]{40,}\)\s*$/u.test(text)){
         const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);
@@ -1447,6 +1523,60 @@ function layoutGrid(table){
       }
       col+=cell.colSpan;
     }
+    // Two dashes or more stand on one line of the card, under all their names.
+    if(dashes.length>1){
+      dashes[0].dataset.dashes=dashes.map(cell=>cell.dataset.column).join(', ')+': ';
+      for(const cell of dashes.slice(1))cell.dataset.emptyDetail='';
+    }
+  }
+  sayAbove(table,rows,cells);
+}
+// "Same as above" on a card sends him back past other cards: the card shows the words it means, and whose they are.
+function sayAbove(table,rows,cells){
+  const said=new Map();
+  for(const row of rows){
+    const list=cells(row),name=tableText(list[0]).split(/\s*\(/)[0];
+    for(const [i,cell] of list.entries()){
+      const value=i&&cell.querySelector(':scope > .cell-value');
+      if(!value||!tableText(value))continue;
+      if(!/^same as above\.?$/i.test(tableText(value))){said.set(i,{name,value});continue;}
+      const source=said.get(i);
+      if(!source||!source.name)continue;
+      const words=document.createElement('div');words.className='said-above';words.dataset.readerMetadata='table';
+      words.append('(same as '+source.name+') ',...source.value.cloneNode(true).childNodes);
+      for(const node of words.querySelectorAll('[id],[data-unit],[data-mark-key],[data-marked]'))for(const key of ['id','data-unit','data-mark-key','data-marked'])node.removeAttribute(key);
+      value.after(words);
+    }
+  }
+}
+function sideColumn(table,names){
+  const field=Math.max(0,...names.flatMap(text=>[...text.split(/[\s\u200b]+|(?<=[–-])/).map(boldWidth),boldWidth(text)*.56]));
+  if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,8.6).toFixed(2)+' * var(--field-size) + 2px)');
+  else table.style.removeProperty('--field-width');
+}
+// A text stands beside the name of its field. Where one is longer than eight lines, the texts of its
+// table that wrap stand under their names with the whole width, and the titles inside them say again whose they are.
+const LONG_FIELD=8;
+function placeCardFields(table,line){
+  const cells=[...table.querySelectorAll('tbody td[data-field]')];
+  for(const cell of cells)cell.removeAttribute('data-long-field');
+  if(table.dataset.columns==='2'||table.hasAttribute('data-one-value'))return;
+  const shown=cells.filter(cell=>cell.offsetWidth),names=new Map(shown.map(cell=>[cell.dataset.field,cell.dataset.column]));
+  sideColumn(table,[...names.values()]);
+  // A column moves only if a text of it gets shorter there: lists of single words gain nothing from the whole width.
+  const high=cell=>Math.round(Math.max(0,...[...cell.querySelectorAll(':scope > :is(.cell-value,.said-above)')].map(text=>text.offsetHeight))/line);
+  const beside=new Map(shown.map(cell=>[cell,high(cell)]).filter(([,lines])=>lines>1));
+  if(![...beside.values()].some(lines=>lines>LONG_FIELD))return;
+  for(const cell of beside.keys())cell.dataset.longField='';
+  const won=new Map([...beside].map(([cell,lines])=>[cell,lines-high(cell)]));
+  const worth=[...beside].some(([cell,lines])=>lines>LONG_FIELD&&won.get(cell)>1),gains=new Set([...won].filter(([,lines])=>lines>0).map(([cell])=>cell.dataset.field)),
+    long=worth?[...beside.keys()].filter(cell=>gains.has(cell.dataset.field)):[];
+  for(const cell of beside.keys())if(!long.includes(cell))cell.removeAttribute('data-long-field');
+  if(!long.length)return;
+  sideColumn(table,[...new Set(shown.filter(cell=>!long.includes(cell)).map(cell=>names.get(cell.dataset.field)))]);
+  for(const cell of long){
+    const title=cell.parentElement.querySelector(':scope > .row-name'),owner=title&&(title.hasAttribute('data-row-name-lead')?tableText(title.querySelector('strong')):tableText(title)).split(/\s*\(/)[0];
+    for(const band of cell.querySelectorAll('.row-band'))if(owner&&owner.length<=32&&!tableText(band).includes(owner))band.dataset.owner=owner;
   }
 }
 function separateCardField(value,line){
@@ -1508,6 +1638,7 @@ function fitCardFields(table){
   }
   const fields=[...table.querySelectorAll('tr > :is(td,th) > .cell-value')];
   const line=parseFloat(getComputedStyle(table).lineHeight);
+  placeCardFields(table,line);
   for(const value of fields)if(value.offsetWidth)separateCardField(value,line);
 }
 // The form of a table (Eias, 31.12.2026). Key numbers are cards. Any other table stays a table while each of its cells
@@ -1516,7 +1647,7 @@ function fitCardFields(table){
 function outgrown(table,limit,line){
   if(table.offsetWidth>limit+1)return true;
   const columns=Number(table.dataset.columns)||1,measure=document.createRange();
-  const lines=columns===1?25:6;
+  const lines=columns===1?25:table.hasAttribute('data-short-values')?12:6;
   return [...table.rows].some(row=>row.offsetWidth&&[...row.cells].some(cell=>{
     if(cell.scrollWidth>cell.clientWidth+1)return true;
     if(row.parentElement===table.tFoot||columns>1&&cell.colSpan>=columns||row.offsetHeight-17<=lines*line+2)return false;
@@ -1579,7 +1710,9 @@ function previewRows(box,grid){
   if(entries.length<=12||/^\d+$/.test(box.closest('#copy')?.dataset.chapterId||''))return;
   const kept=8;
   const he=box.dir==='rtl';
-  const hidden=[...new Set(entries.slice(kept).map(row=>tableText(row.cells[0]).replace(/\s+/g,' ').trim()).filter(Boolean))];
+  // Under group names it is the groups that are hidden.
+  const named=row=>{if(grid.hasAttribute('data-grouped-rows'))while(row&&!row.hasAttribute('data-group-band'))row=row.previousElementSibling;return tableText(row?.cells[0]);};
+  const hidden=[...new Set(entries.slice(kept).map(named).filter(Boolean))];
   let names='';
   for(const name of hidden){if(names&&names.length+name.length>110){names+=' …';break;}names+=(names?', ':'')+name;}
   const all=names?he?'עוד '+(entries.length-kept)+' שורות: '+names:'Show '+(entries.length-kept)+' more: '+names:
@@ -1719,6 +1852,11 @@ function mountFigure(figure){
       figure.append(rest);
     }
   }
+  const wrong=id&&reader.copy._readingMaterial?.corrections?.[id.toLowerCase()];
+  if(wrong){
+    const box=document.createElement('p');box.className='study-current-practice figure-correction';box.dataset.readerMetadata='correction';
+    box.innerHTML='<strong class="hook-heading">Correction</strong><strong>'+wrong+'</strong>';image.before(box);
+  }
   const words=[...figure.querySelectorAll('.figure-words')];
   if(!words.length&&id){
     const source=reader.copy._readingMaterial?.words?.[id.toLowerCase()];
@@ -1727,6 +1865,7 @@ function mountFigure(figure){
       note.dataset.readerMetadata='figure-words';figure.append(note);words.push(note);
     }
   }
+  if(wrong)for(const note of words)note.prepend(figure.querySelector('.figure-correction').cloneNode(true));
   if(before?.matches('p')&&(figure._nameLine===before||image.matches('svg')&&tableText(before)===heading)&&!before.querySelector('[data-marked]')){
     before.dataset.tableHeadingCopy='';
   }
@@ -1749,6 +1888,21 @@ function noteCell(table){
   notes.className='printed-notes';notes.colSpan=Number(table.dataset.columns)||table.rows[0].cells.length;
   return notes;
 }
+const raisedLetter=/^[ᵃ-ᵛᶜᶠᶻʰ-ʸⁱⁿ]/u;
+// The lines right behind a printed table, or behind the part of it on the next page, that explain it.
+function noteLines(wrap){
+  const lines=[];
+  for(let p=wrap.nextElementSibling;p?.matches('p');p=p.nextElementSibling){
+    const text=tableText(p),marker=p.querySelector('sup');
+    if(p.querySelector('img,svg,a.pg,button,details')||
+       !(marker&&text.startsWith(tableText(marker))||raisedLetter.test(text)||
+         /^(?:[*†‡]+|Note:|Footnotes?:|Abbreviations?:|Source:|(?:Includes )?Data from |(?:Reproduced|Modified|Adapted) (?:with permission|from) )/i.test(text)||
+         /^(?:[A-Z][A-Z\d-]+|[a-z][A-Z]{2,}), [a-z]/.test(text)||
+         /^[A-Z], [a-z][^;]+; [A-Z][A-Z\d +\-]*, [a-z]/.test(text)))break;
+    lines.push(p);
+  }
+  return lines;
+}
 // The transcription ends at the first ordinary paragraph. Keep the printed
 // notes and abbreviation key in the same table, outside the body row count.
 function printedNotes(table,wrap,number){
@@ -1760,14 +1914,16 @@ function printedNotes(table,wrap,number){
   }
   if(!scan){
     for(const note of table.parentElement.querySelectorAll(':scope > .book-table-footnote'))append(note);
-    while(wrap.nextElementSibling?.matches('p')){
-      const p=wrap.nextElementSibling,text=tableText(p),marker=p.querySelector('sup');
-      if(p.querySelector('img,svg,a.pg,button,details')||
-         !(marker&&text.startsWith(tableText(marker))||
-           /^(?:[*†‡]+|Note:|Footnotes?:|Abbreviations?:|Source:|(?:Includes )?Data from |(?:Reproduced|Modified|Adapted) (?:with permission|from) )/i.test(text)||
-           /^(?:[A-Z][A-Z\d-]+|[a-z][A-Z]{2,}), [a-z]/.test(text)||
-           /^[A-Z], [a-z][^;]+; [A-Z][A-Z\d +\-]*, [a-z]/.test(text)))break;
-      append(p);
+    for(const line of [...noteLines(wrap),...wrap._laterNotes||[]])append(line);
+  }
+  // The print can set a paragraph between the table and its notes. Its own letters, not yet explained, still name them.
+  if(!scan){
+    const open=new Set([...table.querySelectorAll('thead sup,tbody sup')].map(tableText).filter(letter=>/^[a-z]$/.test(letter)));
+    for(const sup of notes?.querySelectorAll('sup')||[])open.delete(tableText(sup));
+    for(let node=wrap.nextElementSibling,i=0;open.size&&node&&i<4&&!node.matches('h2,h3,h4,h5,figure,table,.table-wrap,.reading-table-frame,:has(img,table)');i++){
+      const next=node.nextElementSibling,sup=node.matches('p')&&node.querySelector('sup'),letter=sup&&tableText(sup);
+      if(open.has(letter)&&tableText(node).startsWith(letter)){append(node);open.delete(letter);}
+      node=next;
     }
   }
   if(number==='106-5'){
@@ -1925,6 +2081,7 @@ function mountReadingTable(parts,order){
       else{const anchor=document.createElement('a');anchor.id=item.wrap.id;wrap.prepend(anchor);}
       item.wrap.removeAttribute('id');
     }
+    if(!item.scan)(wrap._laterNotes||=[]).push(...noteLines(item.wrap));
     rest.push(...[...item.wrap.childNodes].filter(n=>n!==item.table&&n!==source));
     item.wrap.remove();
   }
@@ -2417,7 +2574,11 @@ function showTable(table,markId,switching=false){
    enlarged.classList.remove('visual-cards');
    const padding=getComputedStyle(stage);
    const width=stage.clientWidth-parseFloat(padding.paddingLeft)-parseFloat(padding.paddingRight);
-   setTableLayout(visit?.layout||(table.classList.contains('visual-cards')||needsCards(enlarged,width)?'cards':'grid'),visit?.scale);
+   // A table that stands as a table on the page opens as one, with the same columns, a little smaller where the frame is narrower.
+   const stands=table.classList.contains('visual-grid')&&!!table.clientWidth&&!table.classList.contains('visual-cards');
+   const open=visit?.layout||(!stands&&(table.classList.contains('visual-cards')||needsCards(enlarged,width))?'cards':'grid');
+   enlarged.toggleAttribute('data-as-on-page',stands);
+   setTableLayout(open,visit?visit.scale:stands?0:1);
   if(visit)[...enlarged.querySelectorAll('.exam-count-toggle')].forEach((b,i)=>{if(Boolean(visit.expanded?.[i])!==(b.getAttribute('aria-expanded')==='true'))b.click();});
    stage.scrollTo(visit?.left||0,visit?.top||0);
   const mark=markId&&enlarged.querySelector('[data-mark-key="'+CSS.escape(markId)+'"]');
@@ -2510,14 +2671,7 @@ async function installTableViewer(){
   const groups=new Map();
   mountTables(reader.copy,reader.cid,route,null,'table',false,groups);
   mountTables(reader.copy,reader.cid,route,null,'scan',false,groups);
-  // These fragments become one table. A single topic must keep the same three
-  // cells as the longer fragments, or it will fill only their first column.
-  const parts=[...groups.values()];
-  const comparisons=parts.map(group=>group[0]).filter(item=>!item.scan&&comparesEditions(item.caption));
-  if(comparisons.length>1&&comparisons.some(({table})=>table.tBodies[0]?.rows.length>1)){
-    for(const {table} of comparisons)tableHeadings.get(table).joinedRows=true;
-  }
-  const mounted=parts.map(group=>mountReadingTable(group,tables));
+  const mounted=[...groups.values()].map(group=>mountReadingTable(group,tables));
   if(/^\d+s$/.test(reader.cid))linkSummaryTables(copy,mounted,reader.cid.slice(0,-1),tables);
   pairTables(copy);
   for(const figure of copy.querySelectorAll('figure:not(.reading-table-frame)'))mountFigure(figure);

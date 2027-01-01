@@ -131,6 +131,8 @@ window.HazzardReading = (() => {
     if(exam.size)footer.prepend(asked(exam,undefined,he));
     return footer;
   }
+  // "(2026)", "of 2026" or "(label, 2026)" among the sources names nothing. It stays in its sentence, beside what it dates.
+  const bareYear=/^\(?\s*(?:(?:of|in|from)\s+|label,\s*)?(?:19|20)\d{2}(?:\s+label)?\s*\)?$/i;
   const sourcesSelect='.inline-cite-group,.study-source-cite,cite.study-locator,.study-source-link,a.cite-line,a.pg-cite,a[href^="http"]';
   const hamsPage=String.raw`\d+(?:\.e\d+)?`;
   const hamsRange=String.raw`${hamsPage}(?:\s*[\u2013\u2014\u2212-]\s*${hamsPage})?`;
@@ -189,6 +191,7 @@ window.HazzardReading = (() => {
       if(cite.closest('details')!==node.closest('details')&&node.tagName!=='DETAILS')continue;
       if(cite.querySelector('img')||cite.matches('a')&&cite.closest('summary'))continue;
       const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]:not(.study-abbr)')];
+      if(!links.length&&bareYear.test(clean(cite.textContent)))continue;
       // An external link is a source when labelled as a citation or placed at the end of a teaching block.
       if(cite.matches('a[href^="http"]')&&!cite.closest('.memory-aid-source,.clinical-sources,.law-sources')&&
         !/(?:source|guidelin|circular|label|trial|study|review|MoH|Harrison|Hazzard|et al|20\d{2}|עמ[׳״']|ברוקדייל|למ[״״\u0022]ס|משרד הבריאות|חוזר|נוהל|תקנות|חוק)/i.test(sourceLabel(cite))){
@@ -1313,6 +1316,9 @@ window.HazzardReading = (() => {
       if(!/^Route correction\b/i.test(clean(line.textContent))||line.closest('.study-current-practice'))continue;
       const box=line.closest('.note')||line;box.classList.add('study-current-practice');
       box.prepend(meta('strong','hook-heading','Correction'));
+      // In the Book the printed page's own line takes the place of the copy that stands over the picture.
+      const figure=/\bFigure (\d+-\d+[a-z]?)/i.exec(line.textContent)?.[1],copyOfIt=figure&&copy.querySelector('[data-printed-object="figure '+figure.toLowerCase()+'"] > .figure-correction');
+      if(copyOfIt){box.classList.add('figure-correction');copyOfIt.replaceWith(box);}
     }
     for(const box of copy.querySelectorAll('.note:not([hidden],.reader-guidance,.study-current-practice,.mistake-trap)')){
       if(box.closest('table,figure,.read-editorial-notes,.edition-note,.book-section-notes,[data-reader-metadata]')||box.matches('.dose-note-open,:has(.dose-note-open)'))continue;
@@ -1723,6 +1729,11 @@ window.HazzardReading = (() => {
       for(const p of group){if(known.includes(clean(p.textContent))&&!p.querySelector('[data-marked]'))p.hidden=true;else cell.append(p);}
     }
     // Each note letter begins its line.
+    for(const foot of copy.querySelectorAll('.printed-notes')){
+      const walker=HazzardChapterContent.proseWalker(foot),nodes=[];
+      while(walker.nextNode())nodes.push(walker.currentNode);
+      for(const node of nodes)for(const hit of [...node.data.matchAll(/(?<=[.;)]\s)[ᵃ-ᵛᶜᶠᶻʰⁱ](?=[A-Z<>≥≤(“])/gu)].reverse())node.splitText(hit.index).before(document.createElement('br'));
+    }
     for(const sup of copy.querySelectorAll('.printed-notes sup')){
       const before=sup.previousSibling;
       if(/^[a-z*†‡§]$/.test(clean(sup.textContent))&&before?.nodeType===Node.TEXT_NODE&&/[.;)]\s*$/.test(before.data)&&/^\s*[A-Z<>≥≤(“]/.test(sup.nextSibling?.textContent||''))sup.before(document.createElement('br'));

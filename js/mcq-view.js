@@ -1389,7 +1389,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
       for(const image of content.querySelectorAll(keepQuestion?'.mcq-explanation img':'img'))image.onerror=()=>{image.parentElement.replaceWith(Object.assign(document.createElement('p'),{textContent:HazzardHealth.trouble.questionImage}));for(const b of content.querySelectorAll('[data-option]'))b.disabled=true;};
       sourceLine(content,targets);
       content.toggleAttribute('data-mark-prompt',!!q.he);
-      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref,highlights:true,actions:tryAgain,verdict:shown&&state.checked&&!mockUnscored?{text:resultMessage,correct}:null});
+      if(showExplanation)finishExplanation(content.querySelector('.mcq-explanation'),q,order,{accepted,summary:targets?.studyHref,highlights:true,actions:tryAgain,verdict:shown&&state.checked&&!mockUnscored?{text:resultMessage,correct,chosen:state.selected}:null});
       else if(q.he)window.HazzardAnswerHighlights?.attach(content,q,order);
        window.HazzardTables?.question(content,q);
         restoreSourceLink(content,q);

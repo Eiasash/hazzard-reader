@@ -212,6 +212,7 @@ body .question-list-entry>.directory-question[data-question-id] {
   display:block;text-align:start;min-inline-size:0;
   font:inherit;unicode-bidi:plaintext;white-space:normal;overflow-wrap:normal;word-break:normal;
 }
+.directory-stem .whole-term {display:inline-block}
 .directory-meta,.question-list-entry small {
   color:var(--muted);font:400 var(--type-small)/1.25 var(--ui);
 }
