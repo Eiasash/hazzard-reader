@@ -231,5 +231,5 @@ body #mcqViewport .today-complete .saved-reading > a {
 body #mcqViewport .practice-result :is(.finish-actions>*,.saved-reading>a,.practice-missed-list>li)[hidden] {display:none!important}
 body #mcqViewport .practice-result .show-all {display:block;min-block-size:44px;padding:0 2px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:start}
 @media(min-width:1200px){
-  html body.with-section-outline {--reader-outline-width:clamp(224px,var(--preferred-sections,max(min(16vw,256px),224px * var(--fs,1))),35vw)}
+  html body.with-section-outline {--reader-outline-width:clamp(224px,var(--preferred-sections,max(min(16vw,256px),244px,224px * var(--fs,1))),35vw)}
 }

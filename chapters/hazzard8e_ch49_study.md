@@ -125,11 +125,11 @@ Without a machine, measure the calf with a tape: a thin calf speaks for muscle l
 
 **Limits of the three definitions**
 
-| The group | Low grip, men and women | What else it needs |
+| The group | Low grip | What else it needs |
 |---|---|---|
-| **Europe (EWGSOP2)**, used here | Below 27 and 16 kg | Low mass or poor muscle quality |
-| **Asia (AWGS)** | Below 28 and 18 kg | Low mass with a weak grip or a slow gait (2019). Low gait speed is below 1.0 m/s. |
-| **SDOC** (Sarcopenia Definition and Outcomes Consortium) | Below 35.5 and 20 kg | A slow gait. It leaves the mass out. |
+| **Europe (EWGSOP2)**, used here | Men: below 27 kg<br>Women: below 16 kg | Low mass or poor muscle quality |
+| **Asia (AWGS)** | Men: below 28 kg<br>Women: below 18 kg | Low mass with a weak grip or a slow gait (2019). Low gait speed is below 1.0 m/s. |
+| **SDOC** (Sarcopenia Definition and Outcomes Consortium) | Men: below 35.5 kg<br>Women: below 20 kg | A slow gait. It leaves the mass out. |
 
 **Poor muscle quality** means little force for the size of the muscle, or fat inside it. It is not yet defined well enough for daily use.
 

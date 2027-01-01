@@ -3,7 +3,7 @@
 Run with Python 3 and Node (the reader's vendored marked is reused). This does not
 edit chapters, questions, answers or highlight identities.
 """
-from collections import defaultdict
+from collections import Counter, defaultdict
 from difflib import SequenceMatcher
 from functools import cache
 import argparse
@@ -367,6 +367,12 @@ def rendered_chapters(include_study=False):
         yield entry,re.sub(r'<h([123])>([\s\S]*?)</h\1>',heading,html)
 
 
+def run_in(owner):
+    """The bold title that the book sets in front of the first sentence of a paragraph."""
+    first=next((c for c in owner.children if isinstance(c,Node) or c.strip()),None) if owner is not None and owner.tag=='p' else None
+    return clean(first.text()) if isinstance(first,Node) and first.tag in ('strong','b') else ''
+
+
 def blocks_for(entry,html,bounds,anchors=None,root=None):
     """Walk source order. A page break inside a paragraph changes only later words."""
     ch = entry['number']
@@ -432,7 +438,7 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
             if text and not SKIP_START.search(text) and not re.fullmatch(r'(?:Answer|Show answer|\d+\.)',text,re.I):
                 output.append({'chapter':ch,'kind':'study' if study else 'chapter','anchor':anchor if study else 'p'+str(page),
                                'section':table if table and (tag=='tr' or tag=='li' and table) else section(),'heading':heading,'page':page,'text':text,'raw':raw,'ordinal':len(output),
-                               'tag':tag,'notes':notes,'row':row,'within':within(owner) if tag in ('p','li') else '','item':listed(owner),
+                               'tag':tag,'opens':run_in(owner),'notes':notes,'row':row,'within':within(owner) if tag in ('p','li') else '','item':listed(owner),
                                'termText':'\x1f'.join(cells),
                                'sourceType':'bibliography' if bibliography else 'prose','searchable':owner is not None and owner.tag!='tr' and not any(c is not owner and c.tag in {'p','li','td','th','details','h1','h2','h3','h4'} for c in owner.walk())})
 
@@ -602,7 +608,7 @@ GENERAL=re.compile(r'(?:(?:medical|drug|pharmacologic(?:al)?|nonpharmacologic(?:
 KIND=r'(?:agents?|drugs?|medications?|medicines?|conditions?|disorders?|patients?|individuals|persons|people|cases?|settings?|situations?|circumstances|scenarios?|cohort|groups?|populations?|class(?:es)?|regimens?|approach(?:es)?|therap(?:y|ies)|treatments?|trials?|stud(?:y|ies)|effects?|complications?|reasons?|criteria|doses?|dosages?|combinations?|options?|interventions?|procedures?|measures|recommendations?|products?|preparations?|formulations?|compounds?|antibodies|infections?|syndromes?|diseases?|inhibitors?|symptoms?|findings|changes)'
 LEAD=r'(?:(?:Overall|In addition|Additionally|Moreover|Furthermore|Therefore|Thus|Hence|Consequently|Also|Indeed|Notably|Of note|In general|Generally|Typically|Usually|Finally|Currently|Unfortunately|Importantly|As such|Fortunately|Because of this|For this reason|When used alone|Used alone|Like [^,.]{3,60}|Unlike [^,.]{3,60}),?\s+)?'
 LEANS=re.compile(LEAD+r'(?:(?:They|Them|Their|Its|These|Those(?! (?:who|whom|whose|with|without|in|aged|taking|receiving|on|at|older|younger|patients who)\b)|This|Such|(?:Both|Neither|Each|Either)(?! [^,.]{2,60}? (?:and|or|nor) )|The (?:former|latter|others?|same|(?:drug|agent|medication|dose|effect)(?! of))|Here|(?:The |These )?(?:side |adverse )?(?:effects?|response|benefits?|results?) (?:are|is|were|was|include)|(?:Patients|Individuals|Those) who (?:do not|did not|fail|cannot|respond|are not))\b'
-    r'|It\b(?! (?:is|was|has been|may be|remains|should be|seems|appears|would be)\s+(?:\w+\s+){0,3}(?:to|that|whether|if|for|how|why|when)\b| (?:seems|appears) )'
+    r'|It\b(?! (?:is|was|has been|may be|remains|should be|seems|appears|would be)\s+(?!(?:approved|licensed|used|given|taken|available|indicated|contraindicated|effective|prescribed|excreted|metabolized|administered)\b)(?:\w+\s+){0,3}(?:to|that|whether|if|for|how|why|when)\b| (?:seems|appears) )'
     r'|(?:In|For|Under|With|At|After|During|By|From|To|Among|Of) (?:this|these|such|those(?! (?:who|whom|whose|with|without|in|aged|taking|receiving|on|at|older|younger|patients who)\b)|that)\b|If (?:this|these|so|not|they|it|neither|either)\b|When (?:this|these|they|it)\b'
     r')',re.I)
 JOINS=re.compile(r'(?:(?:Patients|Participants|Subjects) were (?:randomi[sz]ed|assigned|followed)|All (?:patients|participants|subjects) (?:received|were)|The (?:study|trial|investigators|authors|results|findings|primary (?:outcome|end ?point))(?! of)|There (?:was|were) no|(?:A |In )?(?:subgroup|secondary|post[ -]?hoc) analys[ei]s|However|But|Yet|Another|Others?|Nevertheless|Nonetheless|Conversely|Otherwise|Instead|Alternatively|Similarly|Likewise|In contrast(?! to)|On the other hand|In comparison(?! (?:to|with))|Even so|Still|Rather(?! than)|Then|Subsequently|Thereafter|For example|For instance|Specifically|In particular|In fact|As a result|Accordingly)\b',re.I)
@@ -636,7 +642,8 @@ def window(paragraph,hit):
         """Cannot be read without the one before it."""
         sentence=text[found[i][0]:found[i][1]].strip().lstrip('(“"')
         joined=JOINS.match(sentence)
-        if LEANS.match(sentence) or joined and LEANS.match(sentence[joined.end():].lstrip(' ,')):return True
+        # "when these two DOACs are used": the sentence before names them.
+        if LEANS.match(sentence) or re.search(r'\bthese (?:two|three|four) ',sentence) or joined and LEANS.match(sentence[joined.end():].lstrip(' ,')):return True
         shown=text[found[i][0]:found[last][1]]
         return shown.count('”')>shown.count('“') or shown.count(')')>shown.count('(')+len(re.findall(r'(?:^|\s)\(?\w{1,2}\)',shown))
     def joins(i):
@@ -853,7 +860,7 @@ def stable_key(block):
 
 ROUTE_WORDS={'PER OS':'oral','ORAL':'oral','I.V':'IV','I.V.':'IV','I.M':'IM','S.C':'SC','I.V. INFUSION':'IV','I.V INJECTION':'IV','OCULAR':'eye','OTIC':'ear','TOPICAL- SCALP':'scalp','INHALATION WITH NEBULISER':'nebuliser','NASAL SPRAY':'nasal','TOPICAL ANNAL':'rectal','INTRAVAGINAL':'vaginal','DERMAL':'skin','CUTANEOUS':'skin','EXTERNAL':'skin','TOPICAL':'topical','ORAL TRANSMUCOSAL':'oromucosal','MUCOSAL':'oromucosal','LOCAL ORAL':'mouth'}
 ROUTES=(('Under the tongue or in the cheek',r'SUBLINGUAL|BUCCAL|OROMUCOSAL|TRANSMUCOSAL'),('Oral',r'^(?:PER OS|ORAL)$'),('Injection or infusion',r'^I\.[VM]|^S\.C|INTRA-?\s?(?!VAG|VES|RECT|PERIOD)|EPIDURAL|SPINAL|DENTAL|INFILTRATION|BLOCK|PERINEURAL|CAUDAL|SACRAL|SUBMUCOSAL|PERIARTICULAR|EXTRACORPOREAL|CYST AND|PARACERVICAL|PUDENTAL'),
-        ('Patch or gel through the skin',r'TRANSDERMAL'),('Inhaled',r'INHALATION'),('Nasal',r'NASAL'),('Eye',r'OCULAR'),('Ear',r'OTIC'),('Rectal',r'RECTAL|ANNAL|PERIANAL'),('Vaginal',r'VAGINAL'),('Bladder or urethra',r'VESICAL|URETHRAL|PYELO'),('Into the bowel',r'INTESTINAL'),('On the skin or mucosa',r''))
+        ('Patch or gel through the skin',r'TRANSDERMAL'),('Inhaled',r'INHALATION'),('Nasal',r'NASAL'),('Eye',r'OCULAR'),('Ear',r'OTIC'),('Rectal',r'RECTAL|ANNAL|PERIANAL'),('Vaginal',r'VAGINAL'),('Renal pelvis and calyces',r'PYELO'),('Bladder or urethra',r'VESICAL|URETHRAL'),('Into the bowel',r'INTESTINAL'),('On the skin or mucosa',r''))
 
 
 def brand_view(brand):
@@ -1225,7 +1232,8 @@ def study_hooks(chapter, aids):
 # last words, display heading]. Null last words select the entire block.
 # Null heading keeps the row name, @ the column name, + keeps both.
 # A seventh value names the row by its second cell, where a table groups
-# its rows by the first column.
+# its rows by the first column. A heading that ends in [A / B] gives each
+# of the values, set apart by the same strokes, its own name and line.
 # Always take the text from the actual page. A revised or ambiguous
 # source must not silently attach the old regimen to a different row.
 def study_words(text):
@@ -1260,6 +1268,16 @@ def selected_line(records, locator):
         # The page shows its mark "Harrison [p. 2565]" as a citation; a study line shows its words.
         shown_text=re.sub(r'\b(Harrison(?: 22e)?,?) \[(pp?\. [\d–, -]+)\]',r'\1 \2',shape[start:start+len(text)])
         name={None:heading,'@':context,'+':heading+' · '+context}.get(label,label)
+        # The years a line was asked in stand in grey below it, for every kind of line.
+        asked=re.search(r'(?:\s*(?:Asked|Again) in \d{4}(?:(?:, | and )\d{4})*\.)+$',shown_text)
+        if asked and asked.start():shown_text=shown_text[:asked.start()]
+        else:asked=None
+        if pairs:=re.fullmatch(r'(.*?)\s*\[([^\]]+ / [^\]]+)\]',label or ''):
+            name,names=pairs[1],pairs[2].split(' / ')
+            values,_,rest=shown_text.partition('; ')
+            values=values.split(' / ')
+            if len(values)!=len(names):raise ValueError(f'Medicines: {label} does not fit {shown_text}')
+            shown_text='\n'.join([f'{n}: {v}' for n,v in zip(names,values)]+([rest[0].upper()+rest[1:]] if rest else []))
         rev=kind in ('key','hook','cue') and re.fullmatch(r'\d+s',chapter)
         # A printed locator is not visible in the study line.
         words=study_words(text.split('): ',1)[-1] if '(p. ' in text else text)
@@ -1273,12 +1291,14 @@ def selected_line(records, locator):
         line={'chapter':chapter,'focus':'revision' if rev else 'full','text':shown_text,
               'cue':distinctive(records,chapter,words) if not row else ' '.join(words[:5])}
         if name:line['label']=name
+        if asked:line['years']=', '.join(re.findall(r'\d{4}',asked[0]))
+        line['topic']=context
         if kind=='key' and re.fullmatch(r'20\d\d(?:,\s*20\d\d)*',context):
             line['years']=context
         if kind in ('row','key') and row:
             line['row']=' '.join(study_words(shown[0] if shown else row)[:5])
         matches.append(line)
-    if matches and all(row==matches[0] for row in matches):
+    if matches and all({**row,'topic':''}=={**matches[0],'topic':''} for row in matches):
         return matches[0]
 
 
@@ -1292,6 +1312,11 @@ def add_study_lines(source, medicines):
     for identity,locators in selections.items():
         if identity not in medicines:continue
         chosen=[line for ref in locators if (line:=selected_line(records,ref))]
+        # Two links to one chapter say where in it each of them goes.
+        bare=Counter(line['chapter'] for line in chosen if 'label' not in line)
+        for line in chosen:
+            topic=line.pop('topic')
+            if topic and 'label' not in line and bare[line['chapter']]>1:line['label']=topic
         if chosen:medicines[identity]['studyLines']=chosen
         lost+=[identity+' '+json.dumps(ref,ensure_ascii=False) for ref in locators if not selected_line(records,ref)]
     # A rewritten sentence once took 394 doses and warnings out of Medicines
@@ -1501,6 +1526,8 @@ def build(destination=None, audit=None, book=None):
                     passage['target']={'q':b['text'][s:e],'offset':s-offset,'excerpt':selected}
                 if shown:
                     passage['excerpt']=display_quote(item,display_passage(shown['text'],read.get('heading',passage['section'])))
+                    title=read.get('opens','')
+                    if title and len(title)<=80 and re.match(re.escape(title)+r'\s+[A-Z]',passage['excerpt']):passage['title']=title
                     if shown['notes']:passage['notes']=shown['notes']
                     passage['key']=shown['key'];passage['same']=shown.get('same',passage['excerpt'])
                 else:

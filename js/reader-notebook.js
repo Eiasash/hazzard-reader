@@ -37,7 +37,8 @@ window.HazzardCreateNotebook=reader=>{
     for(const [node,offset] of index.first){
       const block=node.parentElement.closest(blockSelector)||node.parentElement;
       const previous=runs.at(-1);
-      const join=previous&&(last!==block||node.previousSibling?.nodeName==='BR');
+      let first=node;while(!first.previousSibling&&first.parentElement!==block)first=first.parentElement;
+      const join=previous&&(last!==block||first.previousSibling?.nodeName==='BR');
       if(previous)previous.end=offset;
       lookup.set(node,runs.length);
       runs.push({block,offset,end:index.s.length,join,foot:node.parentElement.closest('sup')&&/^[a-z]$/i.test(node.data.trim())});
@@ -75,7 +76,7 @@ window.HazzardCreateNotebook=reader=>{
     // different paragraphs. The token holds no reference to the chapter DOM.
     const key=[from,to,l,r].join(':');
     if(!sentences.has(key))sentences.set(key,{});
-    return {sentence:sentences.get(key),start,left:text.slice(l,a),quote:text.slice(a,b),right:text.slice(b,r),
+    return {sentence:sentences.get(key),start,left:text.slice(l,a).replace(/^[•◦▪]\s*/,''),quote:text.slice(a,b),right:text.slice(b,r),
       footnotes:footnotes.map(i=>i-a)};
   }
   // A verified move can point to a sentence whose wording has changed. Keep
@@ -143,6 +144,27 @@ window.HazzardCreateNotebook=reader=>{
     if(!heading||heading.matches('h1'))return '';
     return HazzardChapterContent.headingLabel(compact(heading.textContent),root.dataset.chapterId);
   }
+  // The names of the columns a mark runs over, when it holds more than one cell of a row.
+  function rowFields(index,start,end){
+    const first=index.nodes[start]?.parentElement?.closest('td'),last=index.nodes[end-1]?.parentElement?.closest('td'),row=first?.parentElement;
+    if(!last||first===last||last.parentElement!==row)return '';
+    const names=[],taken=[];
+    for(const [line,cells] of [...row.closest('table').tHead?.rows||[]].map(head=>head.cells).entries()){
+      let at=0;
+      for(const cell of cells){
+        while(taken[line]?.[at])at++;
+        const text=compact(cell.textContent);
+        for(const stop=at+cell.colSpan;at<stop;at++){
+          if(text||!names[at])names[at]=text;
+          for(let under=line;under<line+cell.rowSpan;under++)(taken[under]||=[])[at]=true;
+        }
+      }
+    }
+    // The layout lifts the name of a group out of its first row, so the cells are counted from the end of the row.
+    let at=names.length;const columns=new Map();
+    for(const cell of [...row.cells].reverse())columns.set(cell,at-=cell.colSpan);
+    return [...row.cells].slice(first.cellIndex,last.cellIndex+1).map(cell=>names[columns.get(cell)]).filter(Boolean).join(' · ');
+  }
   function notebookPlacements(root,units,items){
     const index=bookTextIndex(root),ranges=new Map(),unitsFor=new Map();
     for(const span of root.querySelectorAll('[data-range]')){
@@ -167,7 +189,7 @@ window.HazzardCreateNotebook=reader=>{
         continue;
       }
       const {start,end}=offsets,target=index.nodes[start]?.parentElement;
-      result.set(item.id,{start,context:displayContext(item,passage(index,start,end),items),heading:sectionTitle(root,index,start),
+      result.set(item.id,{start,context:displayContext(item,passage(index,start,end),items),heading:sectionTitle(root,index,start),fields:rowFields(index,start,end),
         displaySource:target?.closest(REVISION_TEXT)?'Revision':''});
     }
     return result;
@@ -583,13 +605,15 @@ window.HazzardCreateNotebook=reader=>{
         }
         line.append(text.slice(end));
       }else{
-        const context=peers||r.unplaced||order==='recent'&&!short?{quote:m.text}:r.context||savedContext(m,[m]);
+        const context=peers||r.unplaced?{quote:m.text}:order==='recent'&&!short?{quote:r.context?.quote||m.text,footnotes:r.context?.footnotes}:r.context||savedContext(m,[m]);
         if(short)line.classList.add('nb-fragment');
         line.append(context.left||'',quoted(r,context,true,compact(context.left)||compact(context.right)),context.right||'');
       }
     }else{
       line.append(el('span','nb-quote-text',clean(r.title)));
     }
+    // A row of a table says what its values are.
+    if(r.fields){const fields=el('small','nb-fields',r.fields);fields.dir=sideOf(r.fields);link.append(fields);}
     line.dir=sideOf(line.textContent);link.append(line);
     if(m.note){
       const note=el('small','nb-typed-note',m.note);note.dir='auto';link.append(note);

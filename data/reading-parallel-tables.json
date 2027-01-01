@@ -5,10 +5,82 @@
   "51-2": true,
   "68-1": true,
   "72-2": true,
+  "9-4": {
+    "byColumn": true
+  },
   "75-3": true,
-  "83-1": true,
+  "83-1": {
+    "levels": [
+      [0, 0, 1, 2, 2, 2, 1, 2, 1, 1, 2, 2, 2, 2, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0],
+      [0, 0, 0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0],
+      [0, 0, 1, 1, 1, 2, 2, 1, 0, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+    ]
+  },
   "84-12": true,
   "96-4": true,
+  "95-5": true,
+  "77-8": {
+    "practice": "apixaban is not recommended below 15"
+  },
+  "30-8": {
+    "practice": "at least 2 features of Table 30-8"
+  },
+  "47-14": {
+    "practice": "clean technique is an acceptable alternative"
+  },
+  "50-2": {
+    "practice": "a Timed Up and Go under 20 seconds"
+  },
+  "63-3": {
+    "practice": "the 2005 table requires two core features"
+  },
+  "75-2": {
+    "practice": "with none of the triggers above"
+  },
+  "75-7": {
+    "practice": "severe MS is a valve area below 1.0"
+  },
+  "75-13": {
+    "practice": "the table gives prophylaxis"
+  },
+  "77-7": {
+    "practice": "which counts female sex"
+  },
+  "79-4": {
+    "practice": "peripheral artery disease is a caution"
+  },
+  "86-4": {
+    "practice": "a positive hepatitis C antibody means infection"
+  },
+  "90-2": {
+    "practice": "pelvic and abdominal imaging in favorable intermediate risk"
+  },
+  "97-10": {
+    "practice": "operate when urine calcium is above 400"
+  },
+  "99-6": {
+    "practice": "in poor health A1C below 8.5%"
+  },
+  "103-6": {
+    "practice": "at most 20 mg of citalopram"
+  },
+  "105-9": {
+    "practice": "ertapenem for ESBL; for Pseudomonas"
+  },
+  "54-3": {
+    "practice": "balance exercises for frequent fallers"
+  },
+  "104-1": {
+    "practice": "for any prosthetic valve",
+    "row": "Prosthetic valve endocarditis"
+  },
+  "22-3": {
+    "shortNames": [
+      "All",
+      "Preventable",
+      "Nonpreventable"
+    ]
+  },
   "97-9": true,
   "99-4": true,
   "101-10": true,
@@ -48,6 +120,15 @@
     "firstHeading": "Miosis (pupillary constriction)"
   },
   "named": [
+    {
+      "chapter": "97",
+      "name": "Common nonspecific symptoms and signs of testosterone deficiency in older men",
+      "headers": [
+        "Sexual",
+        "Psychological",
+        "Physical"
+      ]
+    },
     {
       "chapter": "58s",
       "name": "Predisposing and precipitating risk factors for delirium among older adults",

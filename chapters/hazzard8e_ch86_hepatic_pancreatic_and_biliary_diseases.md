@@ -160,7 +160,7 @@ Hepatitis A virus (HAV) is an RNA virus spread via fecal-oral transmission. Acut
 | | GENOME | ROUTE OF TRANSMISSION | OUTCOME | SEROLOGIES | SEROLOGY INTERPRETATION | PREVENTION; TREATMENT |
 |---|---|---|---|---|---|---|
 | HAV | RNA | Fecal-oral | Acute only | HAV IgG and IgM | (+) IgM = acute infection<br>(+) IgG = prior exposure or vaccination and immunity | HAV vaccine; supportive |
-| HBV | DNA | Parenteral | Acute and chronic | HBV core Ab, surface Ag, surface Ab, quantitative DNA | (+) core Ab only = prior exposure (+) surface Ab only = immunity<br>(+) core Ab and surface = prior exposure and immunity<br>(+) surface Ag = infection | HBV vaccine; entecavir, adefovir, tenofovir, telbivudine |
+| HBV | DNA | Parenteral | Acute and chronic | HBV core Ab, surface Ag, surface Ab, quantitative DNA | (+) core Ab only = prior exposure<br>(+) surface Ab only = immunity<br>(+) core Ab and surface = prior exposure and immunity<br>(+) surface Ag = infection | HBV vaccine; entecavir, adefovir, tenofovir, telbivudine |
 | HCV | RNA | Parenteral | Acute and chronic | HCV Ab, quantitative RNA | (+) Ab = infection; check RNA with negative Ab and high suspicion for HCV | No vaccine; sofosbuvir and other new agents |
 | HDV | RNA | Parenteral | Acute and chronic | HDV Ag, IgM Ab, IgG Ab, quant. RNA | (+) Ag = infection | HBV vaccine; PEG-IFN-α +/- HBV meds |
 | HEV | RNA | Fecal-oral | Acute and chronic | HEV IgM Ab, IgG Ab, quant. RNA | HEV RNA most reliable marker of infection | Supportive; PEG-IFN-α and ribavirin with chronic HEV |

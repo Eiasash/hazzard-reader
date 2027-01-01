@@ -334,7 +334,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // plates. Numbers consume characters from the same plain text used in
   // search and saved work. Never interpret the source text as markup.
   function reviewHTML(q,text,layout,feedback=false){
-    let at=0;
+    let at=0,lone=false;
     return layout.map((part,partIndex)=>{
       if(typeof part==='number'){
         const start=at;
@@ -353,7 +353,9 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
           if(title)return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table').trim())+'</p>';
         }
-        return escape(clean);
+        // The export kept the title of a printed table and not the table. Alone at the end it names nothing.
+        lone||=feedback&&/^\s*TABLE [IVX]+-\d+[^\n]*$/.test(clean)&&!layout.slice(partIndex).some(next=>next==='table'||/^image/.test(next));
+        return lone?'<span hidden>'+escape(clean)+'</span>':escape(clean);
       }
       const image=/^image(\d+)$/.exec(part);
       if(image){

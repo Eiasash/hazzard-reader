@@ -419,6 +419,8 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 ![Figure 15-2 (continued): 4AT and Richmond Agitation-Sedation Scale panels of the emergency department delirium screening instruments (p. 211)](hazzard8e_ch15_figure-15-2-continued_p211.webp)
 
+*[sic — The RASS panel prints “Score other than 0 = Delirium”; a score other than 0 only raises suspicion of delirium.]*
+
 ### Dementia
 
 | Measure | Value | Page / Asked |

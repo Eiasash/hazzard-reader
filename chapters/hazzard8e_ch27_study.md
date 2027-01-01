@@ -165,7 +165,7 @@ Do not open a coronary artery only to make the operation safer.
 | **Aspirin** | After a stent: go on, unless a bleed would be a catastrophe.<br>No stent: only if the heart risk is greater than the bleeding risk (AHA/ACC, 2026). | Go on. |
 | **SGLT2 inhibitor** | Stop 3 days before, ertugliflozin 4 days: danger of ketoacidosis with a normal glucose. | When he eats normally again and nothing favors ketoacidosis any more<span class="study-source-link"> (ADA, 2027)</span> |
 | **GLP-1 agonist** | Weekly dose: stop more than 1 week before.<br>Daily dose: 1 day.<br>Now: at low risk of slow stomach emptying he may go on (ADA, 2027). | When he eats again |
-| **Other glucose-lowering tablets** | No glucose-lowering tablets on the morning of surgery. | See **Glucose** under Care after surgery. |
+| **Other glucose-lowering tablets** | No glucose-lowering tablets on the morning of surgery. | See [Glucose](?chapter=27s&focus=full#blood-and-glucose-when-to-transfuse-when-to-give-insulin) under Care after surgery. |
 | **Beta-blocker, statin** | Go on. Never start a beta-blocker on the day of surgery. If a beta-blocker is newly needed, start it more than 7 days before.<br>No clonidine to protect the heart. | Go on. |
 | **ACE inhibitor or ARB** | For blood pressure: leave it out for 24 hours before a big operation.<br>In heart failure go on. | For blood pressure: start again as soon as clinically reasonable<span class="study-source-link"> (AHA/ACC, 2026)</span>.<br>In heart failure: Go on. |
 
@@ -501,7 +501,7 @@ Old patients die most often after an **emergency** operation, because the diseas
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c69b8e39936a3e480b518b24"><span>2020 Q12</span> Cardiac perioperative mortality</a> <a class="study-source-link" href="?chapter=27#p375" aria-label="Related teaching, p375">p375</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77f06f1660813e299868c240"><span>December 2021 Q36</span> Creatinine and cardiac risk</a> <a class="study-source-link" href="?chapter=27#ch27-rcri" aria-label="Related teaching">Related teaching</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77f06f1660813e299868c240"><span>December 2021 Q36</span> Creatinine and cardiac risk</a> <a class="study-source-link" href="?chapter=27#ch27-rcri" aria-label="Cardiac risk index">Cardiac risk index</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-368d1c6ff706583ac2c3f156"><span>June 2023 Q31</span> Stroke history and cardiac risk</a> <a class="study-source-link" href="?chapter=27#p375" aria-label="exam reference, p375">p375</a></p>
 
@@ -527,9 +527,9 @@ Hazzard defers cardiac evaluation to ACC/AHA guidelines [<a href="?chapter=27#p3
 
 </details>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b6cc300fca7b2feb736490d"><span>June 2022 Q4</span> Preoperative stress imaging</a> <a class="study-source-link" href="?chapter=27#ch27-stress-imaging" aria-label="Related teaching">Related teaching</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b6cc300fca7b2feb736490d"><span>June 2022 Q4</span> Preoperative stress imaging</a> <a class="study-source-link" href="?chapter=27#ch27-stress-imaging" aria-label="Stress imaging">Stress imaging</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0bc3f87851eec6c1dbe14f6a"><span>June 2022 Q11</span> When to stop clopidogrel</a> <a class="study-source-link" href="?chapter=27#ch27-clopidogrel" aria-label="Related teaching">Related teaching</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-0bc3f87851eec6c1dbe14f6a"><span>June 2022 Q11</span> When to stop clopidogrel</a> <a class="study-source-link" href="?chapter=27#ch27-clopidogrel" aria-label="Clopidogrel before surgery">Clopidogrel before surgery</a></p>
 
 <details class="study-self-check" data-check-key="27s:recall-7"><summary>How common are postoperative pulmonary complications and pneumonia mortality, and which patient factors drive perioperative aspiration?</summary>
 

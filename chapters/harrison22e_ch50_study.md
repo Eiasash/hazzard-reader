@@ -76,7 +76,7 @@
 
 ## Test yourself
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b70f07311595f68ed7aa9ea"><span>Practice</span> Dysphagia and unintentional weight loss from achalasia in an older adult unsuitable for myotomy or dilation</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7b70f07311595f68ed7aa9ea"><span>Practice</span> When to test swallowing in a patient who is confused in the morning</a></p>
 
 <details class="study-self-check" data-check-key="h50:recall-1"><summary>What defines clinically important UWL, and which screening domains are mandatory in all older adults presenting with it?</summary>
 

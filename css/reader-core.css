@@ -790,6 +790,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
   display:inline-block;inline-size:max-content;max-inline-size:100%;
   white-space:normal;overflow-wrap:anywhere;vertical-align:top;
 }
+.reading-sources .source-aside bdi[dir=ltr] {white-space:nowrap}
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(#copy[data-summary-mode],#tableViewer,.cram-numbers) table:not(.visual-grid) tbody tr>:first-child {font-weight:700}
@@ -1019,6 +1020,8 @@ body #panel .backup-explainer{color:var(--muted);font:400 var(--type-small)/1.5 
 body:has(#library:not([hidden])) #findToggle{display:none!important}
 
 #reader #copy :is(h1,h2,h3,a,strong,span,small,p,li,summary) {font-synthesis:weight}
+/* A key says what the slanted names of its table are (Table 95-8). */
+#reader #copy table[data-italics-mean] :is(em,em *) {font-synthesis:weight style}
 #reader #copy :is(strong,b):not(.trap-label,.hook-heading),#mcqViewport :is(strong,b),#panel :is(strong,b),#library :is(strong,b),#desk :is(strong,b),#statsViewport :is(strong,b){font-weight:600}
 
 #copy .study-abbr{scroll-margin-top:var(--active-header-height,52px)}
@@ -1525,7 +1528,7 @@ body #mcqViewport .today-complete .saved-reading > a {
 body #mcqViewport .practice-result :is(.finish-actions>*,.saved-reading>a,.practice-missed-list>li)[hidden] {display:none!important}
 body #mcqViewport .practice-result .show-all {display:block;min-block-size:44px;padding:0 2px;border:0;background:none;color:var(--accent);font:600 var(--type-label)/1.3 var(--ui);text-align:start}
 @media(min-width:1200px){
-  html body.with-section-outline {--reader-outline-width:clamp(224px,var(--preferred-sections,max(min(16vw,256px),224px * var(--fs,1))),35vw)}
+  html body.with-section-outline {--reader-outline-width:clamp(224px,var(--preferred-sections,max(min(16vw,256px),244px,224px * var(--fs,1))),35vw)}
 }
 /* css/reader-chrome.css */
 /* App and guide navigation. */
@@ -2273,6 +2276,10 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
   & :is(.cell-line,li).cell-lettered {margin-inline-start:18px}
   & :is(.cell-line,li):is(.cell-aside,.cell-alone,.cell-plain)::before {content:none}
   & .cell-line.cell-plain {padding-inline-start:0}
+  & tr[data-practice-row] .study-current-practice {margin:0!important}
+  & .cell-line[data-nested="1"] {margin-inline-start:14px}
+  & .cell-line[data-nested="2"] {margin-inline-start:28px}
+  & .cell-line[data-nested="3"] {margin-inline-start:42px}
   /* (A or B) + (C or D): a thin line between the two groups of choices. */
   & .cell-line.cell-group {margin-block-start:10px;padding-block-start:8px;border-block-start:1px solid var(--grid-line)}
   /* The title of a list inside a cell stands nearer to its list than to the one before. */
@@ -2319,12 +2326,19 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid .table-subhead td {background:var(--table-head);font-weight:700;color:var(--title)}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards > thead {display:none!important}
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards {
+  /* The long headings of the columns, once over the cards. */
+  &[data-head-key] > thead:not([hidden]) {display:block!important}
+  &[data-head-key] > thead > tr:last-child {display:block;padding:6px 8px;border:0}
+  &[data-head-key] > thead > tr > * {display:block;padding:0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+  &[data-head-key] > thead > tr > :first-child {display:none}
+  &[data-head-key] > thead .table-case-word::before {font-size:var(--field-size)!important}
   /* The unit of the values that name the cards stands once above them, its short name in front of each. */
   &[data-name-above] > thead:not([hidden]) {display:block!important}
   &[data-name-above] > thead > tr:last-child {display:block;padding:6px 8px;border:0}
   &[data-name-above] > thead > tr:not(:last-child),&[data-name-above] > thead > tr:last-child > :not(:first-child) {display:none}
   &[data-name-above] > thead > tr:last-child > :first-child {display:inline;padding:0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
   & .row-name[data-name-of]::before {content:attr(data-name-of) " "}
+  & .row-name[data-name-runs-on] {text-transform:lowercase;&::before {text-transform:none}}
   /* The number of a line and its name are one title. */
   &[data-numbered-names] tr:has(> .numbered-name) {
     grid-template-columns:auto minmax(0,1fr);
@@ -2351,6 +2365,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
   & > thead > tr:not(:last-child) {display:none}
   & > thead > tr:last-child > :is(th,td):not([hidden]) {display:inline;padding:0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
   & > thead > tr:last-child > :is(th,td):not([hidden]) ~ :is(th,td):not([hidden])::before {content:" · "}
+  /* A word written with a small letter is drawn by its own rule: here too as small as the names around it. */
+  & > thead .table-case-word::before {font-size:var(--field-size)!important}
   & tbody tr > [data-column]::before {content:none}
 }
 :is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid.visual-cards tr>[data-row-title-detail] {grid-column:1/-1}
@@ -2474,6 +2490,28 @@ body :is(#reader #copy,#tableViewer) .dose-note-open::before {content:'Note';dis
 #copy .table-name::highlight(reader-yellow),#copy .table-name::highlight(reader-blue),#copy .table-name::highlight(reader-pink),#copy .table-name::highlight(reader-purple) {color:#0037b0}
 #copy .table-name [data-marked]::highlight(reader-yellow),#copy .table-name [data-marked]::highlight(reader-blue),#copy .table-name [data-marked]::highlight(reader-pink),#copy .table-name [data-marked]::highlight(reader-purple) {color:#0037b0}
 #copy .wound-detail:not(:has([data-marked],[data-mark-key])):not(.reading-revealed-target) {display:none}
+.source-remark {white-space:nowrap}
+.source-dates {display:inline-block;max-width:100%}
+table.visual-grid:not(.visual-cards) [data-grid-name]::before {content:attr(data-grid-name);display:block;font-weight:700}
+:is(#copy,#tableViewer,#mcqViewport,#flashcardView,#cramBody) table.visual-grid tr > .group-label {padding-block:7px 0;border:0;background:none;color:var(--muted);font:500 var(--field-size)/var(--field-line) var(--ui)}
+.legend-panel {display:block}
+.legend-panel + .legend-panel {margin-top:4px}
+/* These printed plates carry their caption inside the picture, and the page prints it below: the page shows the artwork, Full screen the whole plate. */
+#copy figure > img[src*="ch34_figure-34-1_"] {object-view-box:inset(0 0 29.5% 0)}
+#copy figure > img[src*="ch34_figure-34-2_"] {object-view-box:inset(0 0 40.6% 0)}
+#copy figure > img[src*="ch34_figure-34-3_"] {object-view-box:inset(0 0 52.2% 0)}
+#copy figure > img[src*="ch34_figure-34-4_"] {object-view-box:inset(0 0 35.5% 0)}
+#copy figure > img[src*="ch34_figure-34-5_"] {object-view-box:inset(0 0 20.7% 0)}
+#copy figure > img[src*="ch34_figure-34-6_"] {object-view-box:inset(0 0 29.4% 0)}
+#copy figure > img[src*="ch3_figure-3-1_"] {object-view-box:inset(0 0 16.6% 0)}
+#copy figure > img[src*="ch3_figure-3-2_"] {object-view-box:inset(0 0 12.4% 0)}
+#copy figure > img[src*="ch3_figure-3-3_"] {object-view-box:inset(0 0 22.7% 0)}
+#copy figure > img[src*="ch3_figure-3-4a_"] {object-view-box:inset(0 0 29.7% 0)}
+#copy figure > img[src*="ch3_figure-3-4b_"] {object-view-box:inset(0 0 21.7% 0)}
+#copy figure > img[src*="ch3_figure-3-5_"] {object-view-box:inset(0 0 16.0% 0)}
+#copy figure > img[src*="ch3_figure-3-6_"] {object-view-box:inset(0 0 30.6% 0)}
+#copy figure > img[src*="ch3_figure-3-7_"] {object-view-box:inset(0 0 19.9% 0)}
+#copy figure > img[src*="ch3_figure-3-8_"] {object-view-box:inset(0 0 23.4% 0)}
 /* css/reader-controls.css */
 /* Selected controls share a visible face and a separate, non-overlapping hit box. */
 :root {

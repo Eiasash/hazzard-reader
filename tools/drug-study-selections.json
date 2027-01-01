@@ -1270,7 +1270,7 @@
     ["92s", "line", "", "Late diarrhea on irinotecan,", null, null]
   ],
   "iron-sucrose": [
-    ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "200–300 mg / 125", null, "Iron sucrose / iron gluconate: dose"],
+    ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "200–300 mg / 125", null, "Dose [Iron sucrose / Iron gluconate]"],
     ["H102s", "row", "IV: Iron sucrose / Iron gluconate", "Older stable IV preparations requiring multiple smaller doses", null, null]
   ],
   "isoflurane": [
@@ -1329,7 +1329,7 @@
   ],
   "lansoprazole": [
     ["85s", "row", "Lansoprazole", "30 mg", null, "Standard dose"],
-    ["85s", "row", "Lansoprazole", "15 mg / 60", null, "Half / double dose"],
+    ["85s", "row", "Lansoprazole", "15 mg / 60", null, "Other doses [Half / Double]"],
     ["84s", "hook", "", "Exclude infection and advise the", null, "Microscopic colitis"]
   ],
   "lanthanum-carbonate": [
@@ -1673,7 +1673,7 @@
     ["68s", "key", "Nonsteroidal anti-inflammatory drugs", "At most a day: ibuprofen", null, null]
   ],
   "natalizumab": [
-    ["H142s", "key", "PML natalizumab risk (overall / JCV− / JCV+ >24 mo + prior IS)", "~4/1000 / <0.1/1000 / >1.3/100", null, null]
+    ["H142s", "key", "PML natalizumab risk (overall / JCV− / JCV+ >24 mo + prior IS)", "~4/1000 / <0.1/1000 / >1.3/100", null, "PML risk [Overall / JCV negative / JCV positive, over 24 months and prior immunosuppression]"]
   ],
   "nateglinide": [
     ["99s", "row", "Meglitinides (repaglinide, nateglinide)", "Hypoglycemia; weight gain; frequent dosing schedule", null, "+"]
@@ -1788,7 +1788,7 @@
   "omeprazole": [
     ["105s", "hook", "", "Starting omeprazole does not protect", null, null],
     ["85s", "row", "Omeprazole", "20 mg", null, "Standard dose"],
-    ["85s", "row", "Omeprazole", "10 mg / 40", null, "Half / double dose"],
+    ["85s", "row", "Omeprazole", "10 mg / 40", null, "Other doses [Half / Double]"],
     ["85s", "line", "", "Clopidogrel: no omeprazole and", null, null]
   ],
   "ondansetron": [
@@ -1855,7 +1855,7 @@
     ["88s", "row", "Serotonin (5-HT₃) antagonists", "From age 65, palonosetron", null, null]
   ],
   "pamidronate": [
-    ["H57s", "key", "Zoledronic acid / pamidronate IV doses & GFR cutoff", "4 mg (~30 min) /", null, "Hypercalcemia · Zoledronic acid / pamidronate IV doses & GFR cutoff"],
+    ["H57s", "key", "Zoledronic acid / pamidronate IV doses & GFR cutoff", "4 mg (~30 min) /", null, "Hypercalcemia · IV doses and GFR cutoff [Zoledronic acid / Pamidronate]"],
     ["95s", "hook", "", "Myeloma with lytic lesions and", null, null]
   ],
   "pancuronium": [
@@ -2079,7 +2079,7 @@
   ],
   "rabeprazole": [
     ["85s", "row", "Rabeprazole", "20 mg", null, "Standard dose"],
-    ["85s", "row", "Rabeprazole", "10 mg / 40", null, "Half / double dose"]
+    ["85s", "row", "Rabeprazole", "10 mg / 40", null, "Other doses [Half / Double]"]
   ],
   "raloxifene": [
     ["51s", "row", "Raloxifene", "60 mg by mouth", null, "Osteoporosis: dose, effect, trap"]
@@ -2670,7 +2670,7 @@
   ],
   "warfarin": [
     ["77s", "row", "Warfarin target INR in older adults", "Target INR", null, "Hazzard: target INR"],
-    ["77s", "row", "Warfarin target INR in older adults", "States older adults typically", null, "Ham’s: dose and INR in old age"],
+    ["77s", "row", "Warfarin target INR in older adults", "Older adults typically need", null, "Ham’s: dose and INR in old age"],
     ["77s", "key", "Valvular atrial fibrillation", "Warfarin, whatever the score. Moderate", null, null],
     ["106s", "hook", "", "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria).", null, null]
   ],

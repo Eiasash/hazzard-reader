@@ -108,7 +108,7 @@ window.HazzardDrugs = (() => {
     const list=el('section','','drug-study-lines');
     list.setAttribute('aria-label','Study lines');
     for(const line of entry.studyLines){
-      const item=el('div','','drug-study-line'),text=el('p',line.text);
+      const item=el('div','','drug-study-line');
       const ch=line.chapter.replace(/s$/,'');
       const where=line.focus==='revision'?'Revision':ch.startsWith('H')?'Harrison '+ch.slice(1):'Summary';
       const title=titleOf.get(ch)||line.title||'';
@@ -118,7 +118,7 @@ window.HazzardDrugs = (() => {
         '#medicine-'+encodeURIComponent(line.cue+(line.row?'~'+line.row:''));
       link.className='drug-study-link';
       link.append(el('span',' ↗'));
-      item.append(link,text);
+      item.append(link,...line.text.split('\n').map(fact=>el('div',HazzardChapterContent.keepQuantities(fact),'drug-fact')));
       if(line.years)item.append(el('small','Asked in '+line.years));
       list.append(item);
     }
@@ -282,9 +282,16 @@ window.HazzardDrugs = (() => {
       function renderPassageItem(p) {
         const row = el('li'), link = el('a', locationLabel(p)); link.href = passageURL(p);
         row.append(link);
-        const excerpt=p.excerpt||'';
+        const excerpt=HazzardChapterContent.keepQuantities(p.excerpt);
+        // The bold title in front of a paragraph has its own line, as on the page.
+        const quoted=lead=>{
+          const quote=el('blockquote','','drug-excerpt content-note');
+          if(p.title)quote.append(el('strong',p.title),el('br'),HazzardChapterContent.keepQuantities(p.excerpt.slice(p.title.length).trimStart()));
+          else quote.textContent=lead+excerpt;
+          return quote;
+        };
         if(p.sourceLocator){
-          if(excerpt)row.append(el('blockquote',excerpt,'drug-excerpt content-note'));
+          if(excerpt)row.append(quoted(''));
           else if(!p.pageArt?.length)row.append(el('small','Mention on the printed page'));
           const seenArt=new Map();
           for(const asset of p.pageArt||[]){
@@ -307,7 +314,7 @@ window.HazzardDrugs = (() => {
               if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
             });
           }
-        }else if(excerpt)row.append(el('blockquote', (p.image ? 'Table entry · ' : '') + excerpt, 'drug-excerpt content-note'));
+        }else if(excerpt)row.append(quoted(p.image?'Table entry · ':''));
         return withNotes(row,p);
       }
       for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Summary passages', studyPassages]]) {
@@ -380,7 +387,7 @@ window.HazzardDrugs = (() => {
           const subPanel=el('details','','drug-links'),subList=el('ul');subPanel.open=true;
           subPanel.append(foldLabel('Included subclasses · '+subclasses.length,'pill'),subList);
           for(const sub of subclasses){
-            const row=el('li'),link=el('a',sub.name);
+            const row=el('li'),link=el('a',sub.name,'drug-member');link.dataset.standaloneLink='';
             link.href='?chapter=drugs&drug='+encodeURIComponent(sub.id);row.append(link);subList.append(row);
           }
           body.append(subPanel);
@@ -395,7 +402,7 @@ window.HazzardDrugs = (() => {
           const panel=el('details','','drug-links'),list=el('ul');panel.open=true;
           panel.append(foldLabel('Drugs in this class · '+members.length,'pill'),list);
           for(const member of members){
-            const row=el('li'),link=el('a',member.displayName);
+            const row=el('li'),link=el('a',member.displayName,'drug-member');link.dataset.standaloneLink='';
             link.href='?chapter=drugs&drug='+encodeURIComponent(member.id);row.append(link);list.append(row);
           }
           body.append(panel);
@@ -413,9 +420,10 @@ window.HazzardDrugs = (() => {
           const row=el('li'),link=el('a','','drug-brand-name');
           link.dataset.standaloneLink='';link.href=brand.sourceUrl;
           if(/^https?:\/\//i.test(brand.sourceUrl||'')){link.target='_blank';link.rel='noopener noreferrer';}
-          link.append(el('bdi',brand.name));
+          link.append(el('bdi',HazzardChapterContent.keepQuantities(brand.name)));
           if(brand.hebrewName){
-            const hebrew=el('bdi',brand.hebrewName);
+            // Both names can end in the strength, and side by side it reads "100 100": then the Hebrew name has its own line.
+            const hebrew=el('bdi',brand.hebrewName,/\d\W*$/.test(brand.hebrewName)&&/\d\W*(?:[A-Za-z%]+\W*)?$/.test(brand.name)?'drug-brand-below':'');
             hebrew.dir=HazzardChapterContent.textDir(brand.hebrewName);hebrew.lang='he';link.append(' ',hebrew);
           }
           const use=el('small',brand.form);
