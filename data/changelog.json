@@ -2,6 +2,13 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1143",
+      "date": "2027-01-01",
+      "changes": [
+        "Since version 1141, 36 printed Harrison questions showed their table in wrong cells after you answered, and in others our note was missing. Both are right again; your answers are not touched."
+      ]
+    },
+    {
       "version": "v1142",
       "date": "2027-01-01",
       "changes": [
