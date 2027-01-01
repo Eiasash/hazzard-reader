@@ -86,6 +86,8 @@ Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** f
 - **Most reliable discriminators:** Prolonged motor activity (**30–60 s** vs. **never >15 s**), cyanosis vs. pallor, prolonged postictal confusion (**minutes to hours** vs. **<5 min**), and **post-event muscle aching** (often in seizure) (pp. 3418–3419). Older patients can stay confused longer after syncope <span class="study-source-link">(Hazzard p. 669)</span>.
 - **Do not overcall convulsive syncope:** Brief myoclonic/clonic jerks (**1–10 s**) frequently occur at syncope onset (especially if kept upright) due to cerebral hypoperfusion, and **incontinence or headache** cannot reliably separate syncope from seizure (pp. 3418–3419).
 
+<!-- end of table guide -->
+
 - **Psychogenic nonepileptic seizures:** Clues include side-to-side head turning, ictal eye closure, asynchronous large-amplitude limb shaking, four-limb twitching without loss of consciousness, pelvic thrusting, and prolonged waxing-and-waning duration; video-EEG during generalized-appearing spells stays normal, and the 30-min postictal serum prolactin rise seen in most GTC seizures is absent (though unreliable alone). Psychogenic events and true epilepsy often coexist (p. 3419).
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 436, pp. 3415–3419; Tables 436-6, 436-7; Figs. 436-2–436-4.</p>

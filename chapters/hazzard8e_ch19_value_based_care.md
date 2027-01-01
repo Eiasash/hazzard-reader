@@ -56,12 +56,12 @@ While models of value-based care are variable and there are no one-size-fits-all
 
 ![Table 19-1](hazzard8e_ch19_table-19-1_p264.webp)
 
-*TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES* *[sic — the book prints item 1 (no percutaneous feeding tubes in advanced dementia; offer oral assisted feeding) again as item 2.]*
+*TABLE 19-1 ■ AMERICAN GERIATRICS SOCIETY CHOOSING WISELY GUIDELINES*
 
 | |
 |---|
 | 1. Don’t recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding. |
-| 2. Don’t recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding. |
+| 2. Don’t recommend percutaneous feeding tubes in patients with advanced dementia; instead offer oral assisted feeding. *[sic — the book prints item 1 (no percutaneous feeding tubes in advanced dementia; offer oral assisted feeding) again as item 2.]* |
 | 3. Avoid using medications other than metformin to achieve hemoglobin A1c < 7.5% in most older adults; moderate control is generally better. |
 | 4. Don’t use benzodiazepines or other sedative-hypnotics in older adults as first choice for insomnia, agitation or delirium. |
 | 5. Don’t use antimicrobials to treat bacteriuria in older adults unless specific urinary tract symptoms are present. |

@@ -199,6 +199,14 @@ improvement approach is the e-geriatrician consultation and an automated electro
 
 *FIGURE 14-2. The ACE Tracker.*
 
+**In words (Figure 14-2)**
+
+1. Patient, Gender, CSN and Pat Class.
+2. Trauma=Fx, Hosp Admsn DT, Surgical Date and Last BM DT.
+3. Room/Bed, Age, LOS/ICU, Cog, Help, Dem Sx, Delirium Rx, Meds, Beers, Morse and Hx Falls.
+4. Mobility Lst 24h, Therapy, ADL, CVC, CATH, pressure injury stage, wound care and Braden.
+5. BMI, GOC, advance directive, pain score, 30-day readmission and risks.
+
 ### ACE Consult Service
 
 In the ACE consult service, the consultation model applies the same core principles as ACE without the unique environment. Consultation is performed by a geriatrician who often utilizes the expertise of the interdisciplinary team to comprehensively assess the patient’s overall medical and functional status and post-discharge care needs. Inpatient geriatric consultations focus on clarifying diagnoses, identifying goals of care, and addressing polypharmacy, delirium, dementia, cognitive impairment, frailty, elder abuse, neglect, malnutrition, dementia with behavioral and psychological symptoms, falls, functional decline, and depression. Through a detailed review of the medical record and by obtaining key information from caregivers and family,

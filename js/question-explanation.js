@@ -334,9 +334,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // plates. Numbers consume characters from the same plain text used in
   // search and saved work. Never interpret the source text as markup.
   function reviewHTML(q,text,layout,feedback=false){
-    let at=0,lone=false,said=-1;
+    let at=0,lone=false,captionEnd=-1;
     return layout.map((part,partIndex)=>{
-      if(partIndex<=said){if(typeof part==='number')at+=part;return '';}
       if(typeof part==='number'){
         const start=at;
         at+=part;
@@ -350,18 +349,14 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           if(offset>=0)return escape(clean.slice(0,offset))+'<p class="review-printed-table-title">'+
             '<a href="'+escape(HazzardEvidence.teachingLink(q.id,'study-target'))+'">'+escape(reference.label)+'</a></p>';
         }
-        // The title may end in an italic name or in the raised letter of a footnote.
-        let next=partIndex+1,rest='',read=at;const open=[];
-        for(;typeof layout[next]==='number'||/^\/?(?:sup|sub|i)$/.test(layout[next]||'');next++){
-          const more=layout[next];
-          if(typeof more==='number'){rest+=escape(text.slice(read,read+more));read+=more;}
-          else{if(more[0]==='/'&&open.pop()!==more.slice(1))break;if(more[0]!=='/')open.push(more);rest+='<'+more+'>';}
-        }
-        if(layout[next]==='table'&&!open.length){
-          const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
-          if(title){
-            said=next-1;
-            return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(rest?title[0].replace(/^TABLE/i,'Table'):title[0].replace(/^TABLE/i,'Table').trim())+rest+'</p>';
+        // The title may contain emphasis and end with a raised footnote. Keep those tags inside its one heading.
+        const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
+        if(title&&captionEnd<partIndex){
+          let end=partIndex+1;
+          while(typeof layout[end]==='number'||/^\/?(?:i|sup|strong|sub)$/.test(layout[end]))end++;
+          if(layout[end]==='table'){
+            captionEnd=end;
+            return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table'));
           }
         }
         // The export kept the title of a printed table and not the table. Alone at the end it names nothing.
@@ -373,7 +368,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         const i=Number(image[1]);
         return q.images[i]&&(i>=q.stemImageCount)===feedback?questionImageHTML(q.images[i],i,feedback):'';
       }
-      if(part==='table')return '<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="Review table"><table class="mcq-lab-table" dir="ltr">';
+      if(part==='table')return (captionEnd===partIndex?'</p>':'')+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="Review table"><table class="mcq-lab-table" dir="ltr">';
       if(part==='/table')return '</table></div>';
       const cell=/^(th|td):(\d+):(\d+)$/.exec(part);
       if(cell)return '<'+cell[1]+' rowspan="'+cell[2]+'" colspan="'+cell[3]+'">';
@@ -1019,6 +1014,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       for(const [i,{index,segment}] of sentences.entries()){
         const named=proseOnly&&segment.match(/^(?:Option|Choice) ([A-J])\b/u);
         if(!i||(!named&&i-start<(reasons?2:3)))continue;
+        const before=concept.textContent.slice(0,index);
+        if(before.lastIndexOf('(')>before.lastIndexOf(')')||/^\s*[,;:)]/.test(segment))continue;
         start=i;
         const single=named&&!/\b(?:option|choice)s?\s+[A-J]\b/iu.test(segment.slice(named[0].length));
         breaks.push({index,named:single?named:null});

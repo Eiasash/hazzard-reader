@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1146",
+      "date": "2027-01-01",
+      "changes": [
+        "Tables: a correction or a warning now stands in the row that it is about, and a value that holds several numbers gives each its own line.",
+        "Scores: the points stand beside each answer of the prostate symptom score, and the boundary notes stand beside blood pressure and duration in the ABCD² score.",
+        "Figures with several panels show each panel under its own question. Flow charts for low testosterone and for stopping cervical screening end where they should.",
+        "Red flags of back pain, clotting factor deficiencies and the types of shock: each finding stands beside its own cause."
+      ]
+    },
+    {
       "version": "v1144",
       "date": "2027-01-01",
       "changes": [

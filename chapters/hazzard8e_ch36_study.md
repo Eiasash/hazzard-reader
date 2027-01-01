@@ -312,8 +312,11 @@ Many women do not know whether their cervix remains, so inspect directly and obt
 **Algorithm — discontinuing cervical cancer screening in older women (p. 537)**
 
 ```flow
-Check by examination or in the pathology report whether there is a cervix. After a total hysterectomy for benign disease, no screening is needed, unless she had CIN 2 or worse in the past 25 years
-Does the woman have a cervix, is she 65 or older, at low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer or DES), and was her earlier screening negative often enough?
+Check by examination or in the pathology report whether there is a cervix.
+Has she had a total hysterectomy for benign disease without CIN 2 or worse in the past 25 years?
+yes: No screening is needed
+no: Go on to the next question
+If not, does the woman have a cervix, is she 65 or older, at low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer or DES), and was her earlier screening negative often enough?
 yes: Stop routine cervical screening, if 3 cytology tests, or 2 with an HPV test, were negative in the past 10 years and the last was within 5 years. A new sexual partner after 65 does not start it again
 no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, Hazzard screens every year without end; now every 3 years after 3 normal yearly tests, with HPV negative where it was tested (CDC, 2021)
 ```

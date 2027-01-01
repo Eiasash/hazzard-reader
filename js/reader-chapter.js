@@ -304,7 +304,7 @@ function joinSplitSentences(root){
     let node=next.previousElementSibling;
     for(let steps=0;node&&steps<24;steps++,node=node.previousElementSibling){
       if(node.matches('h1,h2,h3')&&!node.hidden)break;
-      if(node.hidden||!node.matches('p,ul,ol')||node.matches(bookMediaAccessory+',.reading-subtitle'))continue;
+      if(node.hidden||!node.matches('p,ul,ol')||node.matches(bookMediaAccessory+',.reading-subtitle')||node.matches('p')&&looseTableNote(node))continue;
       const p=node.matches('p')?node:[...node.querySelectorAll('li')].at(-1),text=p?paragraphText(p).text.trim():'';
       if(text.length<=60&&!/;$/.test(text)||/[.!?:]["”’)\]]*$/.test(text)||/=/.test(text))continue;
       // The text of a point can stand in a paragraph of its own inside the point.
@@ -317,7 +317,7 @@ const shownStart=p=>paragraphText(p).text.trimStart();
 function mergeBookContinuations(root){
   const transcripts=bookTableTranscripts(root);
   for(const p of root.querySelectorAll(':scope > '+bookParagraph)){
-    if(!root.contains(p)||transcripts.has(p)||p.matches(bookMediaAccessory))continue;
+    if(!root.contains(p)||transcripts.has(p)||p.matches(bookMediaAccessory)||looseTableNote(p))continue;
     let tail=p;
     while(true){
       let next=tail.nextSibling,frame=null,mediaEnd=-1;

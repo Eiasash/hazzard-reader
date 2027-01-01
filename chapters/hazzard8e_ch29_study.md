@@ -166,9 +166,7 @@ Delirium worsens outcomes as severely as major surgical complications. One cohor
 | :--- | :--- | :--- |
 | Major complication without delirium | Prolonged stay relative risk (RR) 2.8 (95% confidence interval [CI] 1.9–4.0) | The book gives no figures |
 | Delirium without major complication | Prolonged stay RR 1.9 (95% CI 1.4–2.7) | Institutional discharge RR 1.5 (95% CI 1.3–1.7); readmission RR 2.3 (95% CI 1.4–3.7) |
-| Both major complication and delirium | In days, below the table | Institutional discharge RR 1.8 (95% CI 1.4–2.5); readmission RR 3.0 (95% CI 1.3–6.8) |
-
-Patients who had both a major complication and delirium had the highest rates of adverse outcomes, with a mean length of stay of 13 days (standard deviation [SD] 11).
+| Both major complication and delirium | Patients who had both a major complication and delirium had the highest rates of adverse outcomes, with a mean length of stay of 13 days (standard deviation [SD] 11). | Institutional discharge RR 1.8 (95% CI 1.4–2.5); readmission RR 3.0 (95% CI 1.3–6.8) |
 
 Delirium can follow an uncomplicated operation, while surgical complications can occur in cognitively clear patients. Screen for both independently and communicate delirium status at care transitions.
 

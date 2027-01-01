@@ -255,7 +255,7 @@ Portosystemic shunting and reduced liver mass let gut-derived toxins reach the b
 
 <details class="study-self-check" data-check-key="h355:recall-4"><summary>How is HRS-AKI distinguished from prerenal azotemia, and what is its stepwise treatment?</summary>
 
-<strong>Stop all diuretics</strong> and give an <strong>IV albumin challenge (1 g/kg/d for 48 h)</strong> while excluding intrinsic and obstructive AKI; lack of improvement supports HRS-AKI. Now: reassess within 24 hours of adequate volume replacement; a routine 48-hour albumin course is not required.
+<strong>Stop all diuretics</strong> and give an <strong>IV albumin challenge (1 g/kg/d for 48 h)</strong> while excluding intrinsic and obstructive AKI; lack of improvement supports HRS-AKI.<br><strong>Now: reassess within 24 hours of adequate volume replacement; a routine 48-hour albumin course is not required.</strong>
 
 Treat with <strong>vasoconstrictors</strong> (<strong>terlipressin</strong> first-line, or low-dose norepinephrine in ICU; midodrine + octreotide + albumin third-line) plus albumin, with <strong>liver transplantation</strong> as definitive curative therapy. (Harrison 22e, p. 2716)
 

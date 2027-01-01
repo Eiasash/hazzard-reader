@@ -1710,12 +1710,12 @@
   "nirmatrelvir": [
     ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with", null, null],
     ["108s", "row", "30 to 59", "150 mg and 100 mg,", null, "eGFR 30 to 59 mL/min, for 5 days"],
-    ["108s", "row", "Below 30, also on dialysis", "On day 1 300 mg", null, "eGFR below 30 mL/min, also on dialysis"]
+    ["108s", "row", "Below 30, also on dialysis", "On day 1", null, "eGFR below 30 mL/min, also on dialysis"]
   ],
   "nirmatrelvir-ritonavir": [
     ["108s", "key", "Nirmatrelvir–ritonavir for COVID-19", "Nirmatrelvir 300 mg with", null, null],
     ["108s", "row", "30 to 59", "150 mg and 100 mg,", null, "eGFR 30 to 59 mL/min, for 5 days"],
-    ["108s", "row", "Below 30, also on dialysis", "On day 1 300 mg", null, "eGFR below 30 mL/min, also on dialysis"]
+    ["108s", "row", "Below 30, also on dialysis", "On day 1", null, "eGFR below 30 mL/min, also on dialysis"]
   ],
   "nitrofurantoin": [
     ["106s", "key", "Nitrofurantoin for simple cystitis", "A first-line choice: 100 mg", null, null],

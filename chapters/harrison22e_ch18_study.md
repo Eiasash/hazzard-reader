@@ -65,9 +65,15 @@ Physical examination guides triage for urgent imaging and targeted interventions
 
 | Red flag category (Table 18-4, p. 126) | Specific finding | Suspected serious pathology |
 | :--- | :--- | :--- |
-| **Demographics** | **Age >50 years**; age ≤18 years | **Tumor, fracture, vascular abnormality (aortic aneurysm)** (>50 y); congenital defect, tumor, spondylolysis/spondylolisthesis (≤18 y) |
-| **Social & treatment** | **History of cancer**; IV drug use / immunocompromised; **anticoagulant use**; recent spine procedure; **trauma** | **Tumor**; **infection**; **epidural hematoma**; **fracture** |
-| **Symptoms** | Fever, night sweats, chills, weight loss;<br>**pain not relieved by rest or at night**;<br>**saddle anesthesia, new urinary retention, urinary/rectal incontinence, sexual dysfunction, rapidly progressive or severe neurologic deficits** | **Infection or tumor**; **cauda equina syndrome** (assess perianal sensation and rectal tone; **urgent MRI**, p. 120) |
+| **Demographics** | **Age >50 years** | **Tumor, fracture, vascular abnormality (aortic aneurysm)** (>50 y) |
+| **Demographics** | Age ≤18 years | Congenital defect, tumor, spondylolysis/spondylolisthesis (≤18 y) |
+| **Social & treatment** | **History of cancer** | **Tumor** |
+| **Social & treatment** | IV drug use / immunocompromised | **Infection** |
+| **Social & treatment** | **Anticoagulant use** | **Epidural hematoma** |
+| **Social & treatment** | Recent spine procedure | Hematoma or infection |
+| **Social & treatment** | **Trauma** | **Fracture** or hematoma |
+| **Symptoms** | Fever, night sweats, chills, weight loss or **pain not relieved by rest or at night** | **Infection or tumor** |
+| **Symptoms** | **Saddle anesthesia, new urinary retention, urinary/rectal incontinence, sexual dysfunction, rapidly progressive or severe neurologic deficits** | **Cauda equina syndrome** (assess perianal sensation and rectal tone, **urgent MRI**, p. 120) |
 | **Physical exam** | **Saddle anesthesia**, **decreased rectal tone** | **Cauda equina syndrome** [p. 126] |
 
 - **Imaging and ancillary studies (pp. 122, 126):**

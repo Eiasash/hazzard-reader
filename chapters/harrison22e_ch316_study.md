@@ -28,19 +28,35 @@ Stabilization and diagnostic evaluation proceed simultaneously (pp. 2326–2327)
 - **Immediate echocardiography (Class IC; Table 316-2, pp. 2326, 2328–2329):** Indispensable first test to distinguish LV, RV, or biventricular dysfunction and immediately detect **mechanical complications (VSR, acute MR, free wall rupture/tamponade)**, dynamic LVOT obstruction, **Takotsubo syndrome**, valvular lesions, proximal aortic dissection, acute PE clues, IVC volume status, and lung edema.
 - **Pulmonary artery catheter (PAC) & hemodynamic profiling (pp. 2326–2327, 2329):** Routine PAC shows no RCT mortality benefit, so reserve it for **diagnostic/management uncertainty**, **severe CS unresponsive to initial therapy**, or differentiating high-pressure (cardiogenic) vs normal-pressure (noncardiogenic) pulmonary edema. PAC hemodynamic data confirm CS severity, right ventricular involvement, left-to-right shunting, pulmonary/systemic vascular resistance, and cardiac index [pp. 2326, 2329].
 
-**Hemodynamics by condition**
+**Hemodynamics by condition (RA and PCW in mmHg, CI in L/min/m², SVR in dyn·s/cm⁵)**
 
-| Condition (Table 316-3, p. 2329) | RA (mmHg) | PCW (mmHg) | CI (L/min/m²) | SVR (dyn·s/cm⁵) | Distinguishing hemodynamic note |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **Normal values** | <6 | <6–12 | ≥2.5 | 800–1600 | MI without pulmonary edema: PCW ~13, CI ~2.7 |
-| **Pulmonary edema** | ↔↑ | **↑** | ↔↓ | **↑** | High filling pressure (PAS/PAD ↑) |
-| **CS: LV failure** | ↔↑ | **↑** | **↓** | ↔↑ | Low CI with elevated PCW and PAD |
-| **CS: Isolated RV failure** | **↑** | ↓↔↑\* | **↓** | **↑** | High RA/RVD; \*PCW may rise after volume load via septal shift |
-| **Cardiac tamponade** | **↑** | ↔↑ | **↓** | **↑** | Equalization of diastolic pressures (echo is definitive) |
-| **Acute mitral regurgitation** | ↔↑ | **↑** | ↔↓ | ↔↑ | Markedly elevated RVS, PAS, PAD, and PCW |
-| **Ventricular septal rupture** | **↑** | ↔↑ | **↑PBF / ↓SBF** | ↔↑ | Left-to-right shunt increases pulmonary blood flow over systemic |
-| **Hypovolemic shock** | **↓** | **↓** | **↓** | **↑** | Low filling pressures, low output, high resistance |
-| **Septic shock** | **↓** | **↓** | **↑** | **↓** | Low filling pressures, high output, low resistance |
+| Condition | RA | PCW | CI | SVR |
+| :--- | :--- | :--- | :--- | :--- |
+| **Normal values** | <6 | <6–12 | ≥2.5 | 800–1600 |
+| **Pulmonary edema** | ↔↑ | **↑** | ↔↓ | **↑** |
+| **CS: LV failure** | ↔↑ | **↑** | **↓** | ↔↑ |
+| **CS: Isolated RV failure** | **↑** | ↓↔↑\* | **↓** | **↑** |
+| **Cardiac tamponade** | **↑** | ↔↑ | **↓** | **↑** |
+| **Acute mitral regurgitation** | ↔↑ | **↑** | ↔↓ | ↔↑ |
+| **Ventricular septal rupture** | **↑** | ↔↑ | **↑PBF / ↓SBF** | ↔↑ |
+| **Hypovolemic shock** | **↓** | **↓** | **↓** | **↑** |
+| **Septic shock** | **↓** | **↓** | **↑** | **↓** |
+
+\*PCW may rise after volume load via septal shift.
+
+**Distinguishing hemodynamic findings**
+
+| Condition (Table 316-3, p. 2329) | Distinguishing hemodynamic note |
+| :--- | :--- |
+| **Normal values** | MI without pulmonary edema: PCW ~13, CI ~2.7 |
+| **Pulmonary edema** | High filling pressure (PAS/PAD ↑) |
+| **CS: LV failure** | Low CI with elevated PCW and PAD |
+| **CS: Isolated RV failure** | High RA/RVD |
+| **Cardiac tamponade** | Equalization of diastolic pressures (echo is definitive) |
+| **Acute mitral regurgitation** | Markedly elevated RVS, PAS, PAD, and PCW |
+| **Ventricular septal rupture** | Left-to-right shunt increases pulmonary blood flow over systemic |
+| **Hypovolemic shock** | Low filling pressures, low output, high resistance |
+| **Septic shock** | Low filling pressures, high output, low resistance |
 
 <p data-content-block="how-to-read"><strong>How to read Table 316-3 and the IABP-SHOCK II prognosis score</strong></p>
 
