@@ -16938,7 +16938,7 @@
     "id": "ch15-study-recall-4",
     "chapter": "15",
     "front": "How is the 4AT scored, and what thresholds define possible delirium versus cognitive impairment?",
-    "back": "≥4 possible delirium, 1–3 cognitive impairment, 0 unlikely (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (p. 211)",
+    "back": "≥4 possible delirium, 1–3 cognitive impairment, 0 delirium or severe impairment unlikely (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (p. 211)",
     "questionIds": [],
     "recallKeys": [
       "15s:recall-4"
@@ -19930,7 +19930,7 @@
     "id": "ch89-study-recall-5",
     "chapter": "89",
     "front": "Which older women may be spared radiotherapy after breast-conserving surgery, and what is the cost in recurrence?",
-    "back": "Women with HR-positive, node-negative tumors ≤3 cm taking endocrine therapy; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (p. 1400)",
+    "back": "Women with HR-positive, node-negative tumors ≤3 cm and clear margins, taking endocrine therapy; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (p. 1400)",
     "questionIds": [],
     "recallKeys": [
       "89s:recall-5"
@@ -24600,7 +24600,7 @@
     "id": "ch86-study-4",
     "chapter": "86",
     "front": "How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?",
-    "back": "MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation/stenting, and annual cholangiocarcinoma surveillance because no approved medical therapy exists. (pp. 1342–1343)",
+    "back": "MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation (a stent only if needed), and annual cholangiocarcinoma surveillance because no approved medical therapy exists. (pp. 1342–1343)",
     "questionIds": [],
     "recallKeys": [
       "86s:4"
