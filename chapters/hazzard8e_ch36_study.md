@@ -271,7 +271,7 @@ Two-thirds of lesions arise in the upper vagina and are initially asymptomatic, 
 
 ### Examination and cervical cancer
 
-In older women, the squamocolumnar junction usually recedes into the endocervical canal and is not visible. Nabothian cysts represent trapped mucus and require no biopsy. **Cytology is only a screening tool and cannot evaluate a visible cervical lesion.** Any visible lesion requires biopsy or specialist referral.
+In older women, the squamocolumnar junction usually recedes into the endocervical canal and is not visible. Nabothian cysts represent trapped mucus and require no biopsy. **Cytology is only a screening tool and cannot evaluate a visible cervical lesion.** Any visible lesion that is not clearly benign requires biopsy or specialist referral.
 
 In Hazzard, cervical cancer is the fourth most common cancer in women worldwide; now the fifth<span class="study-source-link"> (WHO, 2026)</span>. About **87%** of deaths occur in less-developed regions lacking screening. Incidence and case fatality rise with age, mainly among unscreened or under-screened women.
 
@@ -303,19 +303,19 @@ Age alone never defines low risk. Low-risk status excludes women with any of the
 - Human immunodeficiency virus (HIV) or other immunosuppression
 - Prior genital tract cancer or in utero DES exposure
 
-Continue screening at least **25 years** after treating or documenting regression of CIN 2 or worse. Women with HIV: Hazzard screens every year, indefinitely. Now: after 3 normal yearly tests, every 3 years<span class="study-source-link"> (CDC, 2021; Harrison 22e, p. 1530)</span>. A new sexual partner after age 65 does not require resuming screening.
+Continue screening at least **25 years** after treating or documenting regression of CIN 2 or worse. Women with HIV: Hazzard screens every year, indefinitely. Now: after 3 normal yearly tests, with HPV negative where it was tested, every 3 years<span class="study-source-link"> (CDC, 2021; Harrison 22e, p. 1530)</span>. A new sexual partner after age 65 does not require resuming screening.
 
-Do not screen after a total hysterectomy for benign disease. Vaginal cuff cytology has virtually zero positive predictive value.
+Do not screen after a total hysterectomy for benign disease, unless she had CIN 2 or worse in the past 25 years. Vaginal cuff cytology has virtually zero positive predictive value.
 
 Many women do not know whether their cervix remains, so inspect directly and obtain pathology records before stopping. Continue annual internal pelvic exams indefinitely for DES daughters. Biopsy any visually suspicious cervix regardless of age.
 
 **Algorithm — discontinuing cervical cancer screening in older women (p. 537)**
 
 ```flow
-Check by examination or in the pathology report whether there is a cervix. After a total hysterectomy for benign disease, no screening is needed
+Check by examination or in the pathology report whether there is a cervix. After a total hysterectomy for benign disease, no screening is needed, unless she had CIN 2 or worse in the past 25 years
 Does the woman have a cervix, is she 65 or older, at low risk (no CIN 2/3 in 25 years, HIV, immunosuppression, genital cancer or DES), and was her earlier screening negative often enough?
 yes: Stop routine cervical screening, if 3 cytology tests, or 2 with an HPV test, were negative in the past 10 years and the last was within 5 years. A new sexual partner after 65 does not start it again
-no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, Hazzard screens every year without end; now every 3 years after 3 normal yearly tests (CDC, 2021)
+no: Go on until the criteria are met. After CIN 2+ this is at least 25 years. With HIV, Hazzard screens every year without end; now every 3 years after 3 normal yearly tests, with HPV negative where it was tested (CDC, 2021)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=36#p535">Hazzard pp. 535–537, 539</a></p>
@@ -345,7 +345,7 @@ Hysterectomy with bilateral salpingo-oophorectomy and lymph node sampling, now u
 
 ### Uterine sarcoma
 
-Leiomyosarcoma and other myometrial sarcomas bleed less often early. They typically present as an enlarging uterus, pelvic mass, or incidental post-hysterectomy finding. Incidence peaks in the sixth and seventh decades. These aggressive tumors require surgery, chemotherapy, and radiation, with poor prognosis once metastatic beyond the uterus.
+Leiomyosarcoma and other myometrial sarcomas bleed less often early. They typically present as an enlarging uterus, pelvic mass, or incidental post-hysterectomy finding. Incidence peaks in the sixth and seventh decades. These aggressive tumors are treated by surgery, with chemotherapy or radiation by type and stage. The prognosis is poor once metastatic beyond the uterus.
 
 ### Evaluating postmenopausal bleeding
 
@@ -371,7 +371,7 @@ Office biopsy sensitivity exceeds 99% for some devices. Hazzard (citing ACOG) al
 
 Cancers missed by ultrasound are frequently of the more aggressive type [p. 527]. A focal lesion on ultrasound calls for hysteroscopy<span class="study-source-link"> (Irish guideline, 2023)</span>. If bleeding persists or recurs after a negative workup, consider hysteroscopy with a repeat biopsy<span class="study-source-link"> (Irish guideline, 2023)</span>.
 
-> Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, at 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
+> Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, with the whole lining seen and 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
 
 No formal guidelines govern frail, impaired older women, yet understanding the diagnosis improves palliative care. **Endometrial evaluation including biopsy can always be offered, guided by clinical judgment and patient wishes.**
 
@@ -525,7 +525,7 @@ A urethral diverticulum causes the classic triad of **dysuria, dyspareunia, and 
 
 Interstitial cystitis (IC), or painful bladder syndrome, causes lifelong urinary urgency, frequency, and pelvic pain. It is typically diagnosed in the 30s or 40s. **Pain worsening with bladder filling and relieved temporarily by voiding separates IC from overactive bladder.**
 
-In older women with persistent symptoms and negative cultures, perform cystoscopy with hydrodistension. This excludes bladder cancer, carcinoma in situ, infection, and stones. Refer refractory cases to urology.
+In older women with persistent symptoms and negative cultures, perform cystoscopy; hydrodistension under anesthesia can be added. Bladder cancer, carcinoma in situ, infection, and stones must be ruled out. Cystoscopy shows cancer and stones, but carcinoma in situ may need bladder wash cytology or biopsies. Refer refractory cases to urology.
 
 <p class="section-sources">Sources: <a href="?chapter=36#p541">Hazzard p. 541</a>.</p>
 
@@ -579,7 +579,7 @@ When pain disrupts sleep, exercise, or intimacy, start with a supportive brassie
 
 Clarify whether nipple discharge is spontaneous or expressed, and unilateral or bilateral. Check for single-duct versus multiduct origin, bloody versus serous fluid, and any subareolar mass. **Pathologic discharge is spontaneous, single-duct, and bloody or serous.**
 
-Without other findings, pathologic discharge carries roughly a 2% malignancy risk in young women and 20% in older women. Benign intraductal papillomas cause most cases. Refer all bloody or recurrent spontaneous discharge.
+Without other findings, pathologic discharge carries roughly a 2% malignancy risk in young women and 20% in older women. Benign intraductal papillomas cause most cases. Refer all bloody or recurrent spontaneous discharge, and from age 50 any discharge from one nipple only<span class="study-source-link"> (NICE, 2026)</span>.
 
 Bilateral, expressed, non-bloody multiduct discharge does not indicate cancer. Duct ectasia is the most common cause of blood-stained discharge from multiple ducts; a thick gray or green discharge may also indicate it. Check serum prolactin if galactorrhea is suspected, and inspect the skin because eczema can imitate nipple discharge.
 

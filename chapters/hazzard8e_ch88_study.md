@@ -310,7 +310,7 @@ The alternative, an **aromatase inhibitor** (anastrozole, letrozole), raises the
 
 - A T-score below **−2.0**
 - A T-score below **−1.5** with one additional risk factor
-- Two or more risk factors, only when bone density was not measured
+- Two or more risk factors, also without a bone density
 
 Yearly zoledronic acid is contraindicated below a creatinine clearance of 35 mL/min, and oral bisphosphonates in achalasia. When neither can be given, consider denosumab every 6 months and check calcium before each dose<span class="study-source-link"> (NOGG, 2024; <a href="?chapter=51">chapter 51</a>)</span>.
 
@@ -502,7 +502,7 @@ In an immunocompromised patient, white plaques that scrape off, with painful swa
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Androgen deprivation in prostate cancer | It is linked to later dementia<span class="study-source-link"> (Jayadevappa, 2019)</span>.<br>First-line response typically lasts 18 to 24 months.<br>PSA returns to normal in 60% to 70%. | <span class="study-source-link"><a href="?chapter=90#p1416">Ch. 90, p. 1416</a>, Harrison 22e, p. 702</span> · <span class="exam-chip">2022</span> |
-| Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Without a bone density: 2 or more risk factors. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
+| Bone drug with an aromatase inhibitor | T-score below −2.0, or below −1.5 with 1 more risk factor.<br>Or 2 or more risk factors, also without a bone density. | <span class="study-source-link"><a href="?chapter=88#p1390">p. 1390</a></span> |
 
 ### Basics
 

@@ -156,7 +156,7 @@ Before surgery look for the risk factors: older age, comorbidity, and a Mini-Men
 
 If nondrug measures fail and the patient is in severe distress or a danger to himself or others, use low-dose haloperidol for a short time<span class="study-source-link"> (ESAIC, 2023; AGS, 2015)</span>.
 
-Take an ECG first, and never give it in Parkinson disease, dementia with Lewy bodies or a long QT<span class="study-source-link"> (MHRA, 2021)</span>. Avoid benzodiazepines except in alcohol or benzodiazepine withdrawal<span class="study-source-link"> (AGS, 2015)</span>.
+Take an ECG and correct the electrolytes first, and never give it in Parkinson disease, dementia with Lewy bodies or a long QT, or beside another QT-prolonging drug<span class="study-source-link"> (MHRA, 2021)</span>. Avoid benzodiazepines except in alcohol or benzodiazepine withdrawal<span class="study-source-link"> (AGS, 2015)</span>.
 
 Delirium worsens outcomes as severely as major surgical complications. One cohort studied patients aged 70 years or older undergoing major orthopedic, vascular, or abdominal surgery. Overall, 8.3% developed a major complication and 24% developed delirium:
 
@@ -164,7 +164,7 @@ Delirium worsens outcomes as severely as major surgical complications. One cohor
 
 | Cohort subgroup | Length of stay | Institutional discharge and 30-day readmission |
 | :--- | :--- | :--- |
-| Major complication without delirium | Prolonged stay relative risk (RR) 2.8 (95% confidence interval [CI] 1.9–4.0) | Not reported |
+| Major complication without delirium | Prolonged stay relative risk (RR) 2.8 (95% confidence interval [CI] 1.9–4.0) | The book gives no figures |
 | Delirium without major complication | Prolonged stay RR 1.9 (95% CI 1.4–2.7) | Institutional discharge RR 1.5 (95% CI 1.3–1.7); readmission RR 2.3 (95% CI 1.4–3.7) |
 | Both major complication and delirium | In days, below the table | Institutional discharge RR 1.8 (95% CI 1.4–2.5); readmission RR 3.0 (95% CI 1.3–6.8) |
 
@@ -270,7 +270,7 @@ Minimally invasive surgery does not guarantee better long-term QOL. In laparosco
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Delirium after surgery | The most common complication, in up to half of patients.<br>After heart surgery the book gives 30% in one chapter<span class="study-source-link"> (p. 379)</span> and 15% pooled in another<span class="study-source-link"> (p. 389)</span>.<br>Simple changes in care prevent up to 40%.<br>Even alone, it makes readmission within 30 days 2.3 times as likely. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
-| Drugs for postoperative delirium | No drug for routine prevention.<br>If nondrug measures fail and he is in severe distress or a danger: low-dose haloperidol for a short time, after an ECG. Never in Parkinson disease, dementia with Lewy bodies or a long QT.<br>No benzodiazepines, except in alcohol or benzodiazepine withdrawal. | <span class="study-source-link">ESAIC 2023, AGS 2015, MHRA 2021</span> |
+| Drugs for postoperative delirium | No drug for routine prevention.<br>If nondrug measures fail and he is in severe distress or a danger: low-dose haloperidol for a short time, after an ECG and with electrolytes corrected. Never in Parkinson disease, dementia with Lewy bodies or a long QT, or beside another QT-prolonging drug.<br>No benzodiazepines, except in alcohol or benzodiazepine withdrawal. | <span class="study-source-link">ESAIC 2023, AGS 2015, MHRA 2021</span> |
 | Cognitive decline after cancer surgery | At 3 months, from age 65: 12%.<br>Over age 75 or with major surgery: 18%. With a lower MMSE as well: 37%.<br>Major surgery meant anesthesia over 210 minutes. | <span class="study-source-link"><a href="?chapter=29#p402">p. 402</a></span> |
 
 ### Recovery
@@ -298,7 +298,7 @@ Minimally invasive surgery does not guarantee better long-term QOL. In laparosco
 </ul>
 
 <p><strong>רכיבי ההערכה, חישוב הסיכון וההכנה הרב-צוותית.</strong> ההערכה הגריאטרית הטרום-ניתוחית כוללת סקירת תחלואה, ריבוי תרופות ותרופות ברות-סיכון (בעיקר מעלות סיכון לדליריום), הערכה קוגניטיבית וסיכון לדליריום, איתור חרדה ודיכאון, תפקוד וניידות, תזונה (כולל עירוב מוקדם של דיאטנית ובחינת השהיית ניתוח לטיוב תזונתי בניתוחי ושט, קיבה, לבלב וראש-צוואר), תמיכה סוציאלית (עירוב מוקדם של עו״ס למיצוי זכויות וחוק סיעוד ותכנון שיקום או שיקום בית), ודיון מתועד על מה חשוב למטופל (what matters most), כולל הפניה לשקילת <strong>ייפוי כוח מתמשך</strong> ו<strong>הנחיות מקדימות</strong>.<br><br>בסיום ההערכה מומלץ דיון רב-צוותי (כירורגיה, גריאטריה, הרדמה ואונקולוגיה), ובנספח ב׳ ממליצה ההנחיה להיעזר בכלי הערכת סיכון כירורגי וב-<strong>ePrognosis</strong>.</p>
-<p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה.</p>
+<p><strong>זכאות בסל הבריאות.</strong> לפי משרד הבריאות (דצמבר 2023), ייעוץ רפואי גריאטרי והערכה גריאטרית כוללנית רב-מקצועית כלולים בסל הבריאות ונמצאים באחריות קופות החולים בהפניית רופא המשפחה. לקראת ניתוח מפנה הכירורג המטפל.</p>
 </div>
 
 ## Test yourself

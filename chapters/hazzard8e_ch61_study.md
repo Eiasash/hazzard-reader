@@ -71,7 +71,7 @@ Lost smell, constipation, acting out dreams or depression can come years before 
 **Absolute exclusions.** Any one of them rules PD out:
 
 - Cerebellar signs
-- He cannot look down, or his eyes move down slowly
+- A supranuclear palsy of downward gaze, or only the downward saccades are slow
 - Frontotemporal dementia (behavioral form) or primary progressive aphasia within the first 5 years
 - Signs only in the legs for more than 3 years
 - A drug that blocks or depletes dopamine and fits the time of onset

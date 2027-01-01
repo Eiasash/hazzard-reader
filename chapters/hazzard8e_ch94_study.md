@@ -51,7 +51,7 @@ Cause distributions vary across cohorts. Roughly one-third to nearly half of lat
 2. Hemodilution from extravascular fluid shifts and intravenous (IV) fluids
 3. Marrow recovery with reticulocytosis
 
-Iron deficiency develops only when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
+Iron deficiency develops gradually when bleeding is protracted. In one hip-fracture cohort (Halm et al., 2004), mean hemoglobin fell by **2.8 ± 1.6 g/dL** after surgery. At the postoperative nadir, 93.0% were anemic (hemoglobin <12 g/dL).
 
 **Exam:** a man of 75 without other diseases has anemia after the fixation of a hip fracture. What is the most likely cause? Isolated normocytic anemia right after hip fixation points to postoperative blood loss.
 
@@ -331,7 +331,7 @@ Aging reshapes every intrinsic and niche feature. The table below contrasts youn
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Causes of anemia in late life | Unexplained in 34% to 44%.<br>Iron deficiency 12% to 20%, inflammation 6% to 20%, myelodysplasia 9% to 16%, kidney disease 4% to 8%. | <span class="study-source-link"><a href="?chapter=94#p1480">p. 1480</a></span> |
-| Anemia after hip fracture surgery | Hemoglobin falls by 2.8 ± 1.6 g/dL on average.<br>Acute blood loss gives normocytic anemia. Iron runs out only if bleeding is protracted. | <span class="exam-chip">2022</span> |
+| Anemia after hip fracture surgery | Hemoglobin falls by 2.8 ± 1.6 g/dL on average.<br>Acute blood loss gives normocytic anemia. Iron runs out if bleeding is protracted. | <span class="exam-chip">2022</span> |
 | Anemia of inflammation | Treating the underlying disease controls it, rather than giving iron. | <span class="study-source-link">Harrison 22e, IMA 2025</span> · <span class="exam-chip">2020</span> |
 | Kidney anemia | Below an eGFR of 30 mL/min, anemia is almost always present by Harrison, and in more than half by KDIGO. The main cause is too little erythropoietin. | <span class="study-source-link">Harrison 22e, KDIGO 2026</span> · <span class="exam-chip">2024, 2022</span> |
 

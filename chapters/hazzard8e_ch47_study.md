@@ -96,7 +96,7 @@ In every sudden leakage think of a **high residual**. Sudden retention may mean 
 | **Urgency after the dose** | Loop diuretic (furosemide) | Try a morning dose<span class="study-source-link"> (NHS, 2026)</span>, another hour or a lower dose. |
 | **Night leakage, leg edema** | Calcium channel blocker<br>Gabapentin, pregabalin<br>Glitazone | Replace it when feasible. |
 | **Woman with any leakage** | Nonselective alpha blocker (doxazosin, prazosin, terazosin) relaxes the urethra. | Avoid it<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. |
-| **Woman on or starting oral estrogen or a patch** | Systemic estrogen. Higher risk of new or worse leakage, also with a progestin. | Avoid it, patches too. Vaginal estrogen is different: it may help urgency in atrophic vaginitis (see Urgency incontinence). |
+| **Woman on or starting oral estrogen or a patch** | Systemic estrogen. Higher risk of new or worse leakage, also with a progestin. | Avoid it, patches too. Vaginal estrogen is different: it may help urgency in atrophic vaginitis (see [Urgency incontinence](?chapter=47s&focus=full#urgency-incontinence-train-the-bladder-then-a-drug)). |
 | **Sleepy patient** | Sedative-hypnotic (also relaxes the urethra)<br>Antidepressant, antipsychotic (also anticholinergic) | Stop or replace it when feasible. |
 
 When a drug causes retention, **stop that drug first** if feasible. An alpha blocker usually does not help. **Exam:** stop oxybutynin, not tamsulosin, which relaxes the outlet.

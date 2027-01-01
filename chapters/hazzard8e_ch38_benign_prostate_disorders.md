@@ -378,7 +378,7 @@ Management of benign prostate disease and LUTS in older men should incorporate i
 
 > Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope — AGS Beers Criteria, 2023.
 
-• Appropriate prescribing: These principles include starting at the lowest possible dose, and avoidance of drug-drug and drug-disease interactions. For example, all α-blockers can cause significant hypotension (especially in patients with hypertension), several interact with other drugs that induce or inhibit the P450 system, and doxazosin can exacerbate congestive heart failure. The half-lives of silodosin (34 hours) and tamsulosin (15 hours) may allow for off-label, less than daily dosing.
+• Appropriate prescribing: These principles include starting at the lowest possible dose, and avoidance of drug-drug and drug-disease interactions. For example, all α-blockers can cause significant hypotension (especially in patients with hypertension), several interact with other drugs that induce or inhibit the P450 system, and doxazosin can exacerbate congestive heart failure. The half-lives of silodosin (34 hours) *[sic: about 11 hours for silodosin itself, 18 for its metabolite; give it daily]* and tamsulosin (15 hours) may allow for off-label, less than daily dosing.
 
 ### <span id="ch38-retention"></span>Indications for Urology Referral
 
@@ -407,7 +407,7 @@ Time to onset of action for all α-blockers is 2 to 4 weeks. Randomized controll
 | | |
 |---|---|
 | **α-Blockers** | |
-| Nonselective | Doxazosin 4–8 mg once daily<br>Terazosin 2–10 mg once daily |
+| Nonselective | Doxazosin 4–8 mg once daily<br>Terazosin 2–10 mg once daily *[treatment doses; both start with 1 mg at bedtime, p. 713]* |
 | Selective | Alfuzosin 10 mg once daily<br>Silodosin 4–8 mg once daily<br>Tamsulosin 0.4–0.8 mg once daily |
 | **5α-Reductase inhibitors** | Dutasteride 0.5 mg once daily<br>Finasteride 5 mg once daily |
 | **Antimuscarinic agents**<sup>a</sup> | Darifenacin 7.5–15 mg once daily<br>Fesoterodine 4–8 mg once daily<br>Solifenacin 5–10 mg once daily<br>Tolterodine ER 4 mg once daily |
@@ -452,7 +452,7 @@ tamsulosin caused increased symptoms only for men with severe baseline LUTS. The
 
 <span id="ch38-combination"></span>α-Adrenergic blockers and PDE-5 inhibitors. There is no clear benefit from adding PDE-5Is to α-blockers. A meta-analysis including 11 RCTs and a total of 855 patients found statistically but not clinically significant decrease in IPSS (pooled mean difference −1.66, 95% CI −3.03 to −0.29; minimum clinically significant difference is 3 or more). Tadalafil is approved as a single agent for treating LUTS and ED.
 
-> Current practice (not the book): Exam: do not add daily tadalafil to an α-blocker, no clear benefit; now: the pair may be used for bothersome symptoms, mainly in men who also want better erections; the added benefit is modest — EAU male LUTS guideline, 2026.
+> Current practice (not the book): Exam: do not add daily tadalafil to an α-blocker, no clear benefit; now: the pair may be used for bothersome symptoms, mainly in men who also want better erections; the added benefit is modest; not with doxazosin (Israeli Cialis leaflet) — EAU male LUTS guideline, 2026.
 
 <span id="ch38-plant-extracts"></span>Phytotherapy Saw palmetto, β-sitosterols, and cernilton are some of the plant-derived compounds used to treat BPH-related LUTS, especially outside of the United States. Most phytotherapy trials suffer from short-term treatment (typically 4–24 weeks) and lack of standardized preparations. Although a Cochrane systematic review concluded that saw palmetto significantly improved LUTS and decreased nocturia, a subsequent RCT found no difference from placebo in men with moderate to severe LUTS. Cochrane meta-analyses also found that β-sitosterols and cernilton statistically significantly reduce LUTS, but the source trials were heterogeneous and small. Phytotherapeutic agents have few reported side effects in the data that exist, yet more rigorous and long-term data are lacking.
 

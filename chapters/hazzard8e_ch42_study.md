@@ -145,7 +145,7 @@ The Frailty Index is higher in women and predicts dementia and death. It has a *
 
 | You have | Use | How it is scored |
 |---|---|---|
-| Only a telephone | **FRAIL**<span class="study-source-link"> (Morley, 2012)</span> | One point each, no grip test:<br>F: fatigue<br>R, resistance: cannot climb one flight of stairs<br>A, ambulation: cannot walk one block<br>I, illnesses: more than 5 illnesses in the book, 5 or more in Morley<br>L, loss of weight: weight loss over 5%<br>**3 or more** is frail, 1 or 2 intermediate. |
+| Only a telephone | **FRAIL**<span class="study-source-link"> (Morley, 2012)</span> | One point each, no grip test:<br>F: fatigue<br>R, resistance: difficulty climbing one flight of stairs<br>A, ambulation: difficulty walking one block<br>I, illnesses: more than 5 illnesses in the book, 5 or more in Morley<br>L, loss of weight: weight loss over 5%<br>**3 or more** is frail, 1 or 2 intermediate. |
 | Little time, no geriatric training | **Edmonton Frail Scale** | 0 to 17, higher is more frail. Nine domains include cognition (clock drawing), mobility (Timed Up and Go) and mood<span class="study-source-link"> (Rolfson, 2006)</span>.<br>The others: general health status, functional independence, social support, medication use, nutrition and continence. |
 | Only a questionnaire about age, health and function | **VES-13** (Vulnerable Elders Survey) | 0 to 10: age, self-rated health, physical function and daily activities.<br>**3 or more** is frail. |
 | A chair and a corridor | **Gill measure** | He walks 3 m and back quickly, and stands up from a chair with his arms folded.<br>Over 10 seconds for the walk, or he cannot stand up: moderately frail.<br>Both: severely frail. |

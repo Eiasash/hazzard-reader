@@ -48,7 +48,7 @@ Bleeding into both adrenals comes perhaps more often on an anticoagulant. Autoim
 
 Definitive testing uses intramuscular (IM) or intravenous (IV) corticotropin (ACTH). Peak serum cortisol at 30 to 60 minutes should exceed **18 µg/dL** (about 500 nmol/L), depending on the assay. Urinary cortisol and dexamethasone tests look for excess.
 
-After steroid treatment, morning cortisol comes first (see Stopping long-term steroids, below).
+After steroid treatment, morning cortisol comes first (see [Stopping long-term steroids](?chapter=97s&focus=full#stopping-long-term-steroids), below).
 
 Once insufficiency is proved, measure ACTH. If it is high, test adrenal autoantibodies before a CT.
 

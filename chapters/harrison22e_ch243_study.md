@@ -61,14 +61,14 @@ Evaluate every murmur across its major attributes (**timing, duration, intensity
 <div class="mistake-trap"><p><strong>Exam trap:</strong> An asymptomatic patient with a <strong>grade II diastolic murmur</strong> and completely normal exam, ECG, and CXR still requires <strong>echocardiography</strong>—only soft (grade I–II/VI) <strong>midsystolic</strong> murmurs without cardiac findings, symptoms, or ECG/CXR abnormalities can forego further workup (Fig. 243-1, pp. 1842–1843).</p></div>
 
 - **Three classic pitfalls in cardiovascular medicine (p. 1843):**
-  1. **Missing cardiac manifestations of systemic illness:** Check for **mitral stenosis, patent foramen ovale (PFO), or transient atrial arrhythmia** in stroke, and **pulmonary hypertension / cor pulmonale** in **scleroderma or Raynaud's syndrome**.
+  1. **Missing cardiac manifestations of systemic illness:** Consider **mitral stenosis, patent foramen ovale (PFO), or transient atrial arrhythmia** in stroke, and **pulmonary hypertension / cor pulmonale** in **scleroderma or Raynaud's syndrome**.
   2. **Missing systemic disorders behind heart disease:** Consider **hyperthyroidism** in an **elderly patient with atrial fibrillation and unexplained heart failure**, **Lyme disease** in unexplained (fluctuating) **AV block**, and **tuberculosis or neoplasm** in an unexplained **pericardial effusion**.
   3. **Overreliance on invasive testing:** Coronary arteriography supplements—never replaces—careful history and noninvasive evaluation. Angiographic narrowing alone does not prove chest pain is ischemic or mandate revascularization; perform invasive tests **only when results are expected to modify management**.
 - **Four prevention and management rules (p. 1843):**
   1. **No evidence of heart disease:** Inform the patient clearly and **do not schedule repeated follow-up exams** (avoids iatrogenic cardiac anxiety).
   2. **Risk factors without manifest CVD:** Address weight, physical activity, and smoking cessation plus aggressive treatment of **hypertension, hyperlipidemia, and diabetes**, with periodic retesting for adherence and efficacy.
-  3. **Asymptomatic or mildly symptomatic anatomically severe valvular disease:** Reevaluate clinically and noninvasively **every 6–12 months** to detect early LV deterioration before disabling symptoms, irreversible myocardial damage, or excessive surgical risk.
-  4. **CAD revascularization:** Never reflexive from angina or angiographic stenosis alone; limit revascularization to settings proven to improve natural history (e.g., **acute coronary syndrome** or **multivessel CAD with LV dysfunction**).
+  3. **Asymptomatic or mildly symptomatic anatomically severe valvular disease:** Reevaluate clinically and noninvasively **every 6–12 months** to detect early LV deterioration before disabling symptoms, irreversible myocardial damage, or excessive surgical risk. Severe aortic stenosis with any symptom is not watched: it needs intervention if life expectancy exceeds 1 year (ESC/EACTS 2025).
+  4. **CAD revascularization:** Never reflexive from angina or angiographic stenosis alone; limit revascularization to settings proven to improve natural history (e.g., **acute coronary syndrome** or **multivessel CAD with LV dysfunction**). Now also to relieve angina that persists despite full drug treatment, when the narrowing limits flow (ESC 2024).
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Echo triggers &amp; systemic–cardiac pairs</strong></summary><div class="memory-hook-body"><ul><li><strong>Always echo:</strong> <strong>D</strong>iastolic, <strong>C</strong>ontinuous, <strong>H</strong>olosystolic, <strong>L</strong>ate systolic, <strong>≥III/VI</strong> systolic, or any soft midsystolic with symptoms/signs/abnormal ECG or CXR (pp. 1842–1843).</li><li><strong>Systemic behind cardiac:</strong> Elder AF + unexplained HF → <strong>hyperthyroidism</strong>; fluctuating AV block → <strong>Lyme</strong>; unexplained pericardial effusion → <strong>TB or cancer</strong> (p. 1843).</li></ul></div></details>
 
@@ -103,12 +103,14 @@ CVD is the leading cause of death in both sexes, but absolute CVD deaths have <s
 
 <details class="study-self-check" data-check-key="h243:recall-3"><summary>Which systemic diseases should be suspected in (a) an elderly patient with AF and unexplained HF, (b) fluctuating AV block, and (c) unexplained pericardial effusion?</summary>
 
-(a) <strong>Hyperthyroidism</strong>, (b) <strong>Lyme disease</strong>, and (c) <strong>tuberculosis or neoplasm</strong>. Conversely, stroke warrants screening for mitral stenosis, PFO, or transient atrial arrhythmia, and scleroderma/Raynaud's warrants checking for pulmonary hypertension/cor pulmonale. (Harrison 22e, p. 1843)
+(a) <strong>Hyperthyroidism</strong>, (b) <strong>Lyme disease</strong>, and (c) <strong>tuberculosis or neoplasm</strong>. Conversely, in stroke consider mitral stenosis, PFO, or transient atrial arrhythmia, and in scleroderma/Raynaud's consider pulmonary hypertension/cor pulmonale. (Harrison 22e, p. 1843)
 
 </details>
 
 <details class="study-self-check" data-check-key="h243:recall-4"><summary>How frequently should asymptomatic severe valvular disease be followed, and when is coronary revascularization indicated?</summary>
 
-Reevaluate asymptomatic or mildly symptomatic anatomically severe valvular disease clinically and noninvasively <strong>every 6–12 months</strong> to detect early LV dysfunction before irreversible damage. Restrict coronary revascularization to settings proven to improve natural history (e.g., <strong>ACS</strong> or <strong>multivessel CAD with LV dysfunction</strong>), never reflexively from angina or stenosis alone. (Harrison 22e, p. 1843)
+Reevaluate asymptomatic or mildly symptomatic anatomically severe valvular disease clinically and noninvasively <strong>every 6–12 months</strong> to detect early LV dysfunction before irreversible damage. Severe aortic stenosis with any symptom is not watched: it needs intervention if life expectancy exceeds 1 year (ESC/EACTS 2025).
+
+Restrict coronary revascularization to settings proven to improve natural history (e.g., <strong>ACS</strong> or <strong>multivessel CAD with LV dysfunction</strong>), never reflexively from angina or stenosis alone. Now also to relieve angina that persists despite full drug treatment, when the narrowing limits flow (ESC 2024). (Harrison 22e, p. 1843)
 
 </details>

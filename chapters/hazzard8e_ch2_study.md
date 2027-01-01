@@ -50,7 +50,7 @@ Extreme longevity studies require validated age records and an appropriate birth
 
 Polymorphisms in **Apolipoprotein E (APOE)** and forkhead box O3 (FOXO3) associate consistently with extreme longevity. By contrast, geographic clusters such as Sardinia lack a validated causal explanation.
 
-Fries's **compression of morbidity** hypothesis proposes expanding health span so illness compresses near death. Data near the human lifespan limit support this, though general-population compression remains debated. Most centenarians remain disability-free until their 90s. Supercentenarians aged 105+ show markedly less disability and disease than those dying younger.
+Fries's **compression of morbidity** hypothesis proposes expanding health span so illness compresses near death. Data near the human lifespan limit support this, though general-population compression remains debated. Most centenarians remain disability-free until their 90s. People who reach 105+ show markedly less disability and disease than those dying younger.
 
 <div hidden data-reader-metadata="part" data-part="Disease statistics"></div>
 
@@ -116,7 +116,7 @@ Measure function at the exact level where difficulty occurs. Impaired balance or
 
 The **Short Physical Performance Battery (SPPB)** tests standing balance, a 4-meter walk, and repeated chair rises. Some experts define dismobility as a measured gait speed below 0.6 meters per second (m/s) or inability to walk 400 meters. Adapted environments can preserve independence despite low capacity. Therefore, assess impairment, task limitation, and reliance on help separately.
 
-Figure 2-13 separates prevalent mobility disability from incidence and recovery. Here mobility disability means inability to walk 800 meters or climb stairs. Women have higher prevalence than men mainly because disabled women have lower 1-year mortality. They also have slightly lower recovery, rather than large differences in incidence.
+Prevalent mobility disability is separated from incidence and recovery in Figure 2-13. Here mobility disability means inability to walk 800 meters or climb stairs. Women have higher prevalence than men, in part because disabled women have lower 1-year mortality. They also have slightly lower recovery. The sexes differ in incidence too, but less than in prevalence.
 
 The 2014 **Lifestyle Interventions and Independence for Elders (LIFE)** trial tested structured exercise in at-risk older adults. Aerobic, resistance, and flexibility training cut major mobility disability (loss of the ability to walk 400 meters) by ~20% over 2.6 years.
 
@@ -213,13 +213,13 @@ Racial and ethnic comparisons reflect lifelong exposures, migration histories, a
 
 בסוף 2025 חיו בישראל כ־**1.317 מיליון** בני 65 ומעלה, שהם 13.3% מהאוכלוסייה. מספרם צפוי להגיע לכ־1.9 מיליון בשנת 2040. בני 65 ומעלה מהווים 15.3% מהיהודים ואחרים לעומת 6.1% מהערבים, על פי הלשכה המרכזית לסטטיסטיקה (למ״ס).
 
-<span id="ch2s-il-aging" data-practice-ids="mcq-c94fa29e4b2ba5f1c341cbc1" data-reader-metadata="exam"></span>גם אוכלוסיית המבוגרים עוברת הזדקנות פנימית. בסוף 2025 היו כ־46% מבני 65 ומעלה בני 75 ומעלה וכ־13% בני 85 ומעלה. בנתוני 2015 היו 26% מבני 65 ומעלה בני 80 ומעלה, לעומת 23% בסוף 2023. שיעור זה צפוי לעלות ל־34% בשנת 2035.
+<span id="ch2s-il-aging" data-practice-ids="mcq-c94fa29e4b2ba5f1c341cbc1" data-reader-metadata="exam"></span>גם אוכלוסיית המבוגרים עוברת הזדקנות פנימית. בסוף 2025 היו כ־46% מבני 65 ומעלה בני 75 ומעלה וכ־13% בני 85 ומעלה. בנתוני 2015 היו 26% מבני 65 ומעלה בני 80 ומעלה, והתחזית אז הייתה 34% בשנת 2035. בסוף 2023 היו 23.7%.
 
 ### הסדרי מגורים, מוסדות, שירותי רווחה ומצב כלכלי ותעסוקתי
 
 <span id="ch2s-il-living" data-practice-ids="mcq-ba59a9ce44a01ad7c2566471" data-reader-metadata="exam"></span>בשנת 2025 התגוררו כ־**4%** מבני 65 ומעלה במוסדות, מהם כ־67% בבתי אבות ובדיור מוגן. בקרב הגרים במשקי בית, מגורים לבד שכיחים יותר אצל נשים. צורת המגורים השכיחה ביותר היא זוג ללא ילדים: 48.9% (2022).<br><br>כ־24% מבני 65 ומעלה גרו לבד: כ־32% מהנשים לעומת כ־14% מהגברים. בשנת 2022 גרו כ־12% (11.6%) במשק בית של זוג עם ילדים. כ־5% (4.9%) גרו במשק בית של הורה יחיד עם ילדים.
 
-בשנת 2025 היו כ־201,200 בני 65 ומעלה רשומים בשירותי הרווחה, ולכ־90% מהם נזקקות מוגדרת. בשנת 2015 היו כ־30% רשומים במחלקות לשירותים חברתיים, לפני העברת גמלת הסיעוד לביטוח הלאומי. בסוף 2022 היו רשומים 16.4% מבני 65 ומעלה. בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה. <span id="ch2s-il-income" data-practice-ids="mcq-b43997ccbaf4ab24fb543218 mcq-53129c84f608ac807da5bc14" data-reader-metadata="exam"></span>שיעור מקבלי השלמת ההכנסה ירד מ־27.0% ב־2005 ל־19.7% ב־2018 ול־17.3% ב־2024.
+בשנת 2025 היו כ־201,200 בני 65 ומעלה רשומים בשירותי הרווחה, ולכ־90% מהם נזקקות מוגדרת. בשנת 2015 היו כ־30% רשומים במחלקות לשירותים חברתיים, לפני שהופסק ב־2019 הרישום האוטומטי של זכאי גמלת הסיעוד. בסוף 2022 היו רשומים 16.4% מבני 65 ומעלה. בשנת 2025 השתתפו בכוח העבודה 21.8% מבני 65 ומעלה. <span id="ch2s-il-income" data-practice-ids="mcq-b43997ccbaf4ab24fb543218 mcq-53129c84f608ac807da5bc14" data-reader-metadata="exam"></span>שיעור מקבלי השלמת ההכנסה ירד מ־27.0% ב־2005 ל־19.7% ב־2018 ול־17.3% ב־2024.
 
 ### תוחלת חיים, תמותה, מוגבלות תפקודית, גמלת סיעוד ותאונות דרכים
 

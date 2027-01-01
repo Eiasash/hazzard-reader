@@ -70,7 +70,7 @@ Vague notes such as "wants to do well" offer little guidance. Specific, shared p
 
 Shared decision-making builds trust while cutting fragmented care and clinician burden. A Yale network trial used three preference surveys, including the Treatment Burden Questionnaire (TBQ). Priorities-aligned care increased deprescribing of unnecessary medications.
 
-Patients needed fewer tests, referrals, and procedures, achieving a **5-point TBQ score decrease from baseline at 6 months**. Still, lower perceived burden does not prove prevented events or justify skipping needed evaluation.
+The book says patients needed fewer tests, referrals, and procedures; in the trial itself only tests were clearly fewer. At 6 months the **TBQ score had fallen 5 points more than with usual care**<span class="study-source-link"> (Tinetti et al., 2019)</span>. Still, lower perceived burden does not prove prevented events or justify skipping needed evaluation.
 
 ### Advance care planning in serious illness and end of life
 
@@ -86,7 +86,7 @@ In a large university hospital randomized controlled trial (RCT), trained facili
 - Strengthening relationships
 - Relieving family burden
 
-In Israel an enduring power of attorney does not cover decisions under the Dying Patient Act: advance medical directives, or a separate power of attorney under that Act, are needed. See [Israeli context](#israeli-context).
+In Israel an enduring power of attorney does not cover decisions under the Dying Patient Act: advance medical directives, or a separate power of attorney under that Act, are needed to plan ahead. Without them, a capable patient's own word or a close person's declaration still counts. See [Israeli context](#israeli-context).
 
 ### Culturally appropriate conversations
 
@@ -119,7 +119,7 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 **Computerized decision support (CDS)** systems reduce potentially inappropriate prescriptions (PIP) and drug–drug interactions in multimorbid older adults. Explicit prescribing tools also guide safer choices:
 
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
-- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START). STOPP lists potentially inappropriate medications; START lists potential prescribing omissions, that is, beneficial medication that is inappropriately unprescribed. The two improved prescribing and lowered falls and all-cause mortality.
+- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START). STOPP lists potentially inappropriate medications; START lists potential prescribing omissions, that is, beneficial medication that is inappropriately unprescribed.<br><br>The two improved prescribing. The book says they also lowered falls and all-cause mortality; now it is uncertain whether patients do better<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
 
 By the Beers Criteria<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>:
 
@@ -204,7 +204,7 @@ A positive screen triggers fuller assessment and a follow-up treatment plan rath
 
 ```flow
 Learn from the family or caregiver what mood, thinking and daily function are normal for the patient
-Has attention and awareness changed within hours to days, and does it fluctuate?
+Has attention and awareness changed within hours to days, or does it fluctuate?
 yes: Look at once for a medical illness or a drug that harms. Follow t-HELP: movement, orientation, glasses and hearing aids, and fluids. Do not use antipsychotics to prevent or shorten delirium
 no: If a slow decline limits ADL, look for dementia and give person-centered care. Screen for depression every year or when there are symptoms, with the PHQ-2, PHQ-9 or GDS
 ```
@@ -301,7 +301,7 @@ Participating clinics doubled fall-risk and cognitive screening, quadrupled fall
 <p>השירות מיועד במיוחד למטופלים בסיכון גבוה להידרדרות בריאותית ותפקודית, למי שמתמודדים עם תסמונות גריאטריות שלא אובחנו וטופלו (כגון נפילות חוזרות וירידה חדשה ולא מוסברת בתפקוד), לנוטלים בקביעות <strong>6 תרופות או יותר</strong>, לסובלים מאשפוזים חוזרים ולנזקקים לפניות מרובות למומחים.<br><br>ההערכה כוללת סקירת תרופות ותוספי תזונה (כולל המלצות להפסקת תרופות), תזונה, קוגניציה, תפקוד יומיומי, מצב נפשי וחברתי, ובמידת הצורך סקירת סביבת המגורים; ההמלצות מועברות חזרה לרופא המשפחה. הדף מציין כי כיום אין בישראל התמחות מוכרת בפסיכוגריאטריה.</p>
 <p><strong>תכנון טיפול מוקדם ושרשרת ההסכמה הרפואית.</strong> בניגוד למסמך אחיד אחד, הדין הישראלי מפריד בין החלטות רפואיות שוטפות לבין החלטות סוף חיים: בגיר בעל כשירות רשאי למנות מיופה כוח לענייני בריאות באמצעות <strong>ייפוי כוח מתמשך</strong> (חוק הכשרות המשפטית והאפוטרופסות, תשכ״ב–1962, סעיפים 32א–32ב) או <strong>ייפוי כוח רפואי בלבד</strong> (סעיף 32טו, שניתן לחתום עליו גם בפני רופא, אח מוסמך, עובד סוציאלי או פסיכולוג).</p>
 
-<p>ואולם מיופה כוח מתמשך <strong>אינו מוסמך</strong> לבצע פעולה או להביע רצון לפי חוק החולה הנוטה למות (סעיף 32ו(ב)(5)) — לשם כך נדרשים הנחיות רפואיות מקדימות או ייפוי כוח נפרד לפי סעיף 37 לחוק החולה הנוטה למות, תשס״ו–2005.<br><br>לבגיר המסוגל להחליט בעזרת סיוע קיימת גם חלופת <strong>תמיכה בקבלת החלטות</strong> (סעיף 67ב), שבה התומך מסייע בהנגשת מידע ומימוש החלטות בעוד האדם עצמו נשאר בעל הסמכות להחליט.</p>
+<p>ואולם מיופה כוח מתמשך <strong>אינו מוסמך</strong> לבצע פעולה או להביע רצון לפי חוק החולה הנוטה למות (סעיף 32ו(ב)(5)) — לשם כך נדרשים הנחיות רפואיות מקדימות או ייפוי כוח נפרד לפי סעיף 37 לחוק החולה הנוטה למות, תשס״ו–2005. גם בלעדיהם מכבדים את רצונו של חולה כשיר, ושוקלים הצהרה של אדם קרוב אם אינו כשיר.<br><br>לבגיר המסוגל להחליט בעזרת סיוע קיימת גם חלופת <strong>תמיכה בקבלת החלטות</strong> (סעיף 67ב), שבה התומך מסייע בהנגשת מידע ומימוש החלטות בעוד האדם עצמו נשאר בעל הסמכות להחליט.</p>
 <p><strong>נגישות כלכלית לתרופות.</strong> לצד בדיקת עלות התרופות במסגרת המרכיב התרופתי של ה-4Ms, דף משרד הבריאות ״תרופות והשתתפות עצמית״ (16 בנובמבר 2026) מפרט זכאות להנחות בקניית תרופות בין היתר לאזרחים ותיקים מגיל <strong>72 ומעלה</strong>, למקבלי קצבת זקנה עם השלמת הכנסה, למקבלי קצבת זקנה לנכה, לוותיקי מלחמת העולם השנייה ולניצולי שואה, ומפנה למאגר התרופות של משרד הבריאות ולאתר ״כל הבריאות״ לבירור חלופות, מחירים והשתתפות עצמית.</p>
 </div>
 
@@ -323,7 +323,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="12s:3"><summary>What outcomes changed in the Yale priorities-aligned care trial?</summary>
 
-<strong>More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire</strong> score at 6 months, reflecting fewer unneeded interventions. (p. 173)
+<strong>More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire</strong> score at 6 months than with usual care, reflecting fewer unneeded interventions. [p. 173] In the trial itself only tests were clearly fewer.
 
 </details>
 

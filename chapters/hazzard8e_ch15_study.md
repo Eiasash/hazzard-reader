@@ -159,7 +159,7 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 - **Step II, inattention:** the months backward from December to July. **More than 1 error** is positive, and so is a patient too agitated or sedated to test.
 - **Step III:** after positive steps I and II, any RASS score other than 0 makes bCAM positive. If it is 0, Step IV decides. At −4 or −5 he is in coma and cannot be tested.
 - **Step IV, disorganized thinking:** four yes/no questions and a two-finger command. **1 error** is enough.
-  - **The four questions:** Does a stone sink in water? Are there fish in the sea? Do 2 pounds weigh more than 1? Can you use a hammer to pound a nail?
+  - **The four questions:** Does a stone float on water? Are there fish in the sea? Does 1 pound weigh more than 2? Can you use a hammer to pound a nail?
   - **The command:** show him two fingers and ask for the same. Then with the other hand, without showing it.
 
 A negative bCAM does not exclude delirium: its sensitivity was 78% to 84%<span class="study-source-link"> (Han et al., 2013)</span>.

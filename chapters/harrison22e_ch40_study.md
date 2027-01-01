@@ -2,7 +2,7 @@
 
 # Cough
 
-In older adults, **impaired cough** drives retained secretions, aspiration, atelectasis, and recurrent pneumonia, whereas **excessive chronic cough** provokes **rib fractures, syncope, hernias, urinary incontinence, and exhaustion** (p. 272). Evaluating chronic cough (>8 weeks) requires two immediate bedside habits: **always obtain a chest radiograph** (to exclude lung cancer, tuberculosis, and structural cardiopulmonary disease) and **stop any ACE inhibitor for a 1-month trial** regardless of when the cough started relative to drug initiation (pp. 272–273).
+In older adults, **impaired cough** drives retained secretions, aspiration, atelectasis, and recurrent pneumonia, whereas **excessive chronic cough** provokes **rib fractures, syncope, hernias, urinary incontinence, and exhaustion** (p. 272). Evaluating chronic cough (>8 weeks) requires two immediate bedside habits: **always obtain a chest radiograph** (to look for lung cancer, tuberculosis, and structural cardiopulmonary disease) and **stop any ACE inhibitor for a 1-month trial** regardless of when the cough started relative to drug initiation [pp. 272–273].
 
 ## Cough reflex physiology and impaired airway clearance
 
@@ -54,7 +54,7 @@ Although **ACE inhibitors, postnasal drainage, GERD, and asthma** are classicall
 
 - **Symptom-based antitussives (p. 274):** Empiric ICS, inhaled anticholinergics, and macrolides lack consistent efficacy in chronic idiopathic cough, and current antitussives are only modestly effective:
   - **Opioids (codeine, hydrocodone, morphine):** Most potent (act on brainstem "cough center"), but **drowsiness, constipation, and dependence** limit long-term use—especially hazardous in older adults.
-  - **Dextromethorphan:** OTC central antitussive with fewer side effects and lower efficacy; acts at a different site and can be combined with opioids.
+  - **Dextromethorphan:** OTC central antitussive with fewer side effects and lower efficacy; acts at a different site and can be combined with opioids if necessary.
   - **Benzonatate:** Inhibits sensory nerve activity; minimal side effects but unpredictable efficacy.
   - **Inhaled lidocaine:** Blocks voltage-gated Na⁺ channels for transient suppression, but causes oropharyngeal anesthesia and **increases aspiration risk**.
   - **Investigational targets:** NK-1 receptor, TRPV1 channel, and P2X3 channel antagonists (p. 274).

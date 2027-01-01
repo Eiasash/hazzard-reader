@@ -399,6 +399,8 @@ Both AChI and memantine are generally well tolerated. Common side effects of ACh
 
 **Stimulants** Modafinil, a wakefulness-promoting medication, and methylphenidate, a stimulant, have both been evaluated as possible treatments for apathy associated with AD. Modafinil is FDA-approved to treat narcolepsy, shift work sleep disorder, and obstructive sleep apnea. One small randomized controlled trial in people with mild to moderate AD and clinically significant apathy at baseline did not observe statistically significant benefit over placebo for improving apathy or caregiver burden. Common side effects include headaches, nausea, diarrhea, anxiety, dyspepsia, and insomnia.
 
+> **Correction.** In obstructive sleep apnea modafinil is approved only for the sleepiness that remains on CPAP, not for the apnea itself (p. 650).
+
 Methylphenidate is a dopamine reuptake inhibitor which is FDA-approved for treatment of attention deficit/hyperactivity disorder. Methylphenidate has been associated with significant reductions in apathy symptoms in AD in a 6-week and 12-week randomized, double-blind, placebo-controlled trial. Though generally well tolerated, side effects of methylphedniate include cardiovascular effects, insomnia, headaches, and decreased appetite. Psychiatric side effects may include increased impulsivity, hallucinations, and affect lability. As a result, methylphenidate and other stimulants should be avoided in individuals with a history of schizophrenia, bipolar disease, or impulse control disorders.
 
 > **Printed wording.** "methylphedniate" (sic): the book spells the drug "methylphenidate" on the same page (p931). Use the standard spelling when identifying the term.

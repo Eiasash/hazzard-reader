@@ -15,7 +15,7 @@ Population aging increases the number of older adults needing invasive and minim
 | Technique | Agents and airway | Clinical role |
 | --- | --- | --- |
 | General anesthesia (GA) | Inhalational agents (isoflurane, sevoflurane, desflurane, nitrous oxide, xenon), total intravenous anesthesia (TIVA, such as propofol plus opioid), or balanced combinations; endotracheal tube or laryngeal mask airway | Reversible unconsciousness, amnesia, analgesia, and muscle relaxation; maintenance pairs weak-analgesic volatile agents with short-acting opioids (fentanyl, sufentanil, alfentanil) and neuromuscular blocking agents (NMBAs) |
-| Regional and neuraxial anesthesia | Single-injection or continuous spinal, lumbar or thoracic epidural, or peripheral nerve blocks (upper extremity, lower extremity, or truncal including transverse abdominal plane block, or TAP) | Targeted analgesia and motor block without routine airway instrumentation |
+| Regional and neuraxial anesthesia | Single-injection or continuous spinal, lumbar or thoracic epidural, or peripheral nerve blocks (upper extremity, lower extremity, or truncal including transversus abdominis plane block, or TAP) | Targeted analgesia and motor block without routine airway instrumentation |
 | Combined regional and general | Regional analgesia paired with GA | Multimodal analgesia for major surgery |
 | Conscious sedation or monitored anesthesia care (MAC) | Intravenous (IV) short-acting sedatives and analgesics | Minor procedures not requiring GA |
 
@@ -88,7 +88,9 @@ Favor organ-independent agents whenever possible. Before extubation, confirm ful
 
 Pancuronium is a long-acting nondepolarizer excreted **30% to 70%** unchanged in urine. Avoid it in renal disease, and note it can transiently raise heart rate.
 
-Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reversed by neostigmine or sugammadex. Sugammadex reverses steroidal agents, not benzylisoquinoliniums. Succinylcholine is a short-acting depolarizer given IV or intramuscularly. Use it for rapid sequence induction, ECT, and breaking laryngospasm.
+Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reversed by neostigmine or sugammadex. Sugammadex reverses these two, not benzylisoquinoliniums. Neostigmine works only once recovery has begun (TOF ratio above 0.2)<span class="study-source-link"> (European Society of Anaesthesiology, 2023)</span>.
+
+Succinylcholine is a short-acting depolarizer given IV or intramuscularly. Use it for rapid sequence induction, ECT, and breaking laryngospasm, but not with hyperkalemia, nerve or muscle injury, or long immobility.
 
 <p class="section-sources">Sources: <a href="?chapter=28#p385">Hazzard pp. 385–387</a> (<a href="?chapter=28#book-table-28-1">Table 28-1</a>).</p>
 
@@ -98,7 +100,9 @@ Rocuronium and vecuronium are intermediate-acting steroidal nondepolarizers reve
 
 ### Regional blocks and hip fracture evidence
 
-Regional anesthesia targets peripheral nerves (axillary, femoral, interscalene, intercostal) or the spinal and epidural spaces. Sodium-channel blockade can last **8 to 12 hours**, depending on the dose, or continuously via catheter. It improves pain control while reducing opioid nausea, ileus, and respiratory depression. Incremental IV fentanyl or remifentanil eases positioning, paired with low-dose propofol or dexmedetomidine.
+Regional anesthesia targets peripheral nerves (axillary, femoral, interscalene, intercostal) or the spinal and epidural spaces. Sodium-channel blockade can last **8 to 12 hours**, depending on the dose, or continuously via catheter. It improves pain control while reducing opioid nausea, ileus, and respiratory depression.
+
+Small, incremental IV doses of fentanyl or remifentanil can help with positioning. During surgery, low-dose propofol or dexmedetomidine gives conscious sedation as needed.
 
 Hip fracture data, now including large randomized trials, show no clear mortality or delirium advantage for regional anesthesia over GA<span class="study-source-link"> (Neuman, N Engl J Med, 2021; Li, JAMA, 2022)</span>. The International Fragility Fracture Network has no preference for general or neuraxial anesthesia.
 
@@ -192,7 +196,7 @@ Now: EEG guidance of depth is suggested to lower the risk of POD, a weak recomme
 
 Counsel patients that POD and long-term POCD appear to be **distinct entities**. In one study, cognitive decline set in at 12 months after surgery in patients with delirium, and at 36 months in those without it.
 
-In another cohort of 560 noncardiac surgery patients, 24% had POD. Among those with delirium, POCD was found in 47% at 1 month, 23% at 2 months, and 16% at 6 months. POCD can also occur without prior delirium.
+In another cohort of 560 noncardiac surgery patients, 24% had POD. POCD was found in 47% at 1 month, 23% at 2 months, and 16% at 6 months. POCD can also occur without prior delirium.
 
 ### Long-term dementia risk and surgical extent
 
@@ -277,7 +281,7 @@ MitraClip performs transcatheter edge-to-edge repair (TEER) for MR in patients a
 
 Atrial fibrillation (AF) has a **75-year** median age. It likely causes more than 20% of strokes. Prevalence rises with age: 2.3% over 40, 5.9% over 65, and 10% over 80 years.
 
-After ablation, AF recurs in less than 50%, against 80% on antiarrhythmic drugs. Ablation uses GA and arterial access, with TEE possible to check for left atrial thrombus. Heparin maintains an activated clotting time (ACT) of 250 seconds.
+After ablation, AF recurs in less than 50%, against 80% on antiarrhythmic drugs. Ablation reaches the heart through the femoral vein. It uses GA and arterial access for pressure monitoring, with TEE possible to check for left atrial thrombus. Heparin maintains an activated clotting time (ACT) of 250 seconds; **now** at least 300<span class="study-source-link"> (EHRA/HRS, 2024)</span>.
 
 Left atrial appendage (LAA) occluders target the site where **90%** of left atrial thrombi arise. They require similar GA, TEE, and arterial monitoring. Cardiac implantable electrical devices (CIEDs) are commonly placed for sinus node dysfunction. Use sedation if patients lie still, or GA for anxiety, obstructive sleep apnea, pain, or dyspnea.
 
@@ -289,6 +293,7 @@ During surgery, protect cardiac rhythm devices with strict precautions. Follow t
 - Keep urgent pacing, defibrillation, or cardioversion immediately available
 - Place electrosurgical return pads away from the generator and leads
 - Use bipolar cautery
+- Pacemaker-dependent with an ICD: reprogram it; a magnet does not secure pacing<span class="study-source-link"> (AHA/ACC, 2026)</span>
 
 <p class="section-sources">Sources: <a href="?chapter=28#p384">Hazzard pp. 384</a>, <a href="?chapter=28#p392">392–395</a>, <a href="?chapter=28#p395">395–396</a></p>
 
@@ -386,12 +391,12 @@ Reassure the patient and family that an AND order does not mean "do not treat": 
 
 תכנית ההכנה לניתוח כוללת:
 
-- צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן.
-- השלמת בדיקות מעבדה ותיקון חסרים (אנמיה מחסר ברזל, TSH וויטמין B12).
+- צמצום תרופות ובפרט תרופות מעלות סיכון לדליריום והפסקתן ככל הניתן. בנזודיאזפין קבוע מפסיקים רק בהדרגה.
+- השלמת בדיקות מעבדה, כולל TSH עדכני, ותיקון חסרים (אנמיה מחסר ברזל, ויטמין B12).
 - שיחה עם המטופל ומשפחתו על הטיפול המוצע והשלכותיו, ושיחה עם המשפחה והסבר על דליריום לאחר הניתוח.
 - ותיאום פרוטוקול מניעת דליריום עם הצוות המטפל (הוצאת קטטר שתן, נקזים ועירויים ברגע שאינם נחוצים, הורדה מוקדמת מהמיטה, איזון כאב, שמירה על מעגל ערות-שינה, אוריינטציה תדירה, מניעת עצירות ואצירת שתן, איזון מלחים, והקפדה על שימוש במכשירי שמיעה, שיניים תותבות ומשקפיים).
 
-לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בניתוחי ושט/קיבה/לבלב/ראש-צוואר, עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.
+לצד זאת מומלצים פיזיותרפיה טרום-ניתוחית כולל נשימתית ("טריפלואו"), עירוב דיאטנית מוקדם בתת-תזונה או בסיכון לה, ובכל מקרה בניתוחי ושט/קיבה/לבלב/ראש-צוואר (שם שוקלים גם דחיית ניתוח לשיפור התזונה), עירוב עובדת סוציאלית מוקדם (חוק סיעוד ומיצוי זכויות), ותיעוד "מה חשוב למטופל" (what matters most) עם הפניה לעו"ס למילוי ייפוי כוח מתמשך והנחיות מקדימות.
 
 מקור: ההסתדרות הרפואית בישראל — המכון לאיכות ברפואה, הנחיות קליניות: המלצות להערכה והכנה של המטופל המבוגר לקראת ניתוח (דצמבר 2024), עמ׳ 1–8.
 

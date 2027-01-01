@@ -100,10 +100,10 @@ Professional observation measures reflect the opinion of an experienced assessor
 
 - **What it is for:** chooses a mobility measure for an older adult by the range of mobility it covers (nonambulatory, ambulatory, vigorous) and by how it is gathered: self-report, professional observation or a timed performance test.
 - **Self-report scores:** PROMIS mobility and SF-36 physical function: higher is better (SF-36 0–100, insensitive at low mobility); Avlund Mob-T and Mob-H 0–6, 6 independent in all six activities; mobility modifications pick up early (preclinical) limitation.
-- **Observation scores:** Barthel 10 items scored 0/5/10/15, total 100 = independent (meaningful change 9.8 points); Functional Independence Measure (FIM) items 1 (total assistance) to 7 (complete independence); Minimum Data Set (MDS) items 0 (helper does all) to 6 (no help).
+- **Observation scores:** Barthel 10 items scored 0/5/10/15, total 100 = independent (meaningful change 9.8 points); Functional Independence Measure (FIM) items 1 (total assistance) to 7 (complete independence); Minimum Data Set (MDS) items 1 (helper does all) to 6 (no help).
 - **Performance cut-offs:** Short Physical Performance Battery (SPPB) 0–12, under 10 predicts disability, 1 point is a substantial change; gait speed over 1.2 m/s desired, under 1.0 m/s risk of disability, under 0.6 slow, under 0.4 very slow, change of 0.05 small and 0.10 m/s substantial; Timed Up and Go (TUG) under 10 s normal, under 20 s able to move in the community, over 30 s needs help; 6-minute walk at least 300 m for a community walker (change 20 m small, 50 m substantial).
 - **Exam trap:** the direction differs: the Rosow-Breslau scores 1 for each task he cannot do (higher is worse), while Avlund, Barthel, FIM and MDS score what he can do (higher is better); on timed tests a longer time is worse.
-- **Memory hook:** **TUG** in tens: **10** fine, **20** out the door, **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
+- **Memory hook:** **TUG** in tens: under **10** fine, under **20** out the door, over **30** needs a hand; **SPPB** "Stand, Pace, Poise, Balance": under 10 of 12 flags trouble.
 
 > Current practice (not the book): Exam: a Timed Up and Go under 20 seconds is enough to move about in the community. Now: more than 15 seconds already marks a raised fall risk — World Falls Guidelines, 2022.
 

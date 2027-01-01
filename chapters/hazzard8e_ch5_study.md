@@ -52,7 +52,7 @@ Across that same century, mortality doubling time from age 50 remained virtually
 
 In 1900 Sweden and 1947 Japan, life expectancy neared 50 years, and post-infancy sex differences were small. In many, but not all, countries, modern male mortality exceeds female mortality from **age 20** onward, peaking in the 20s–30s from accidents, homicides, and suicides.
 
-Always separate a mortality rate from a rate ratio. A high young-age ratio causes fewer total deaths than a smaller older-age ratio.
+Always separate a mortality rate from a rate ratio. A high young-age ratio can cause fewer total deaths than a smaller older-age ratio.
 
 Where the largest absolute mortality gap falls varies across countries and cohorts. In modern Japan, male mortality roughly doubles female mortality in the 20s and 30s. Yet the widest absolute differences occur at ages **60–80**.
 
@@ -181,7 +181,7 @@ Asking whether one sex **ages more slowly** therefore has no single answer. The 
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| How big the longevity gap is | Sweden about 3.5 years, Russia nearly 12, from behavior and alcohol.<br>Japan about 7.5 years, stable since the 2000s.<br>The gap probably cannot fall below 3 to 4 years. | <span class="study-source-link"><a href="?chapter=5#p87">p. 87</a>, <a href="?chapter=5#p86">p. 86</a></span> |
+| How big the longevity gap is | Sweden about 3.5 years, Russia nearly 12, from behavior and alcohol.<br>Japan about 7.5 years in the 2000s.<br>The gap probably cannot fall below 3 to 4 years. | <span class="study-source-link"><a href="?chapter=5#p87">p. 87</a>, <a href="?chapter=5#p86">p. 86</a></span> |
 
 ### Causes of death
 

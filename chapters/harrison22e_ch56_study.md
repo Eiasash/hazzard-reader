@@ -77,7 +77,7 @@ In June 2023 Q101, glucose of 452 mg/dL raises the corrected sodium from 144 to 
 **Acute symptomatic hyponatremia is an emergency.** Acute means less than 48 hours. Premenopausal women are particularly vulnerable to brain injury after surgery and in other acute cases. Seizures, brainstem herniation, coma and death can develop rapidly.
 
 - **Harrison:** give a **100 mL bolus of 3% saline** (513 mM). A bolus improves symptoms faster than an infusion. Aim for a rise of 1 to 2 mM per hour until sodium has risen by **4 to 6 mM in total**. Check sodium every 2 to 4 hours during treatment.
-- **European guideline:** for severe symptoms, the initial dose is **150 mL of 3% saline over 20 minutes**. This is an alternative protocol.
+- **European guideline:** for severe symptoms, in acute or chronic hyponatremia, the initial dose is **150 mL of 3% saline over 20 minutes**. This is an alternative protocol.
 - **Sodium deficit:** the traditional calculation is 0.6 × weight in kg × (target sodium minus starting sodium).
 - **Neurogenic pulmonary edema** can occur with a normal wedge pressure. Provide oxygen and ventilatory support and give an IV loop diuretic for pulmonary edema.
 - **Vaptans have no role in acute hyponatremia.**

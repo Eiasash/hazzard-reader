@@ -131,7 +131,7 @@ Hot emotions also decline with age. In cross-sectional surveys, fewer older than
 
 Tables 4-2 and 4-3 examine the Women's Health and Aging Study I. It followed over 1,000 women aged 65 or older in the most disabled third of the community.
 
-A **Geriatric Depression Scale (GDS) score above 13** marked high symptom severity rather than a clinical diagnosis. Depressive symptoms varied little with age but rose sharply with disability, while purpose and meaning stayed near 76%.
+A **Geriatric Depression Scale (GDS) score above 13** of 30 marked high symptom severity rather than a clinical diagnosis. Depressive symptoms varied little with age but rose sharply with disability, while purpose and meaning stayed near 76%.
 
 **Depression, resilience, and helplessness across older adult subgroups**
 
@@ -187,7 +187,7 @@ Dignity therapy complements advance planning through guided reflection on meanin
 ```flow
 Check for sensory, physical and cognitive barriers to understanding -> Make sure that the patient feels informed, and ask how much the patient wants to take part
 Is there severe distress or a wish to hasten death?
-yes: Ask first whether the distress or the wish comes from a depression that can be treated, or from a low valuation of life and from existential distress. In a life-limiting illness, consider dignity therapy
+yes: Ask first about a suicide plan, and keep the patient safe. Then ask whether the distress or the wish comes from a depression that can be treated, or from a low valuation of life and from existential distress. In a life-limiting illness, consider dignity therapy
 no: Fit the care to the quality of life, the valuation of life and the wishes in advance care planning
 ```
 
@@ -223,7 +223,7 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 |---|---|---|
 | Complicated grief | It develops in an estimated 9% to 25% of bereaved older people.<br>Targeted psychotherapy works better than standard therapy. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 | Depression in late life | Compared with younger adults, it often brings more chronicity, relapse, treatment resistance and suicide risk.<br>Check cognition. | <span class="study-source-link"><a href="?chapter=4#p67">p. 67</a></span> |
-| Depressed mood in older women with a disability | Share with a Geriatric Depression Scale above 13.<br>By disability: 13% with a moderate limitation, 16% with ADL difficulty and no help, 29% with personal help.<br>By age: 19% at 65 to 74, 17% at 75 to 84, 14% from 85. | <span class="study-source-link">p. 72, p. 73</span> |
+| Depressed mood in older women with a disability | Share with a Geriatric Depression Scale above 13 of 30.<br>By disability: 13% with a moderate limitation, 16% with ADL difficulty and no help, 29% with personal help.<br>By age: 19% at 65 to 74, 17% at 75 to 84, 14% from 85. | <span class="study-source-link">p. 72, p. 73</span> |
 | Life satisfaction | It is lowest at ages 40 to 50, when depressed mood is highest. | <span class="study-source-link"><a href="?chapter=4#p72">p. 72</a></span> |
 
 ### Home and activity
@@ -236,7 +236,7 @@ During comprehensive geriatric assessment, link psychosocial history directly to
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Death risk in very old age | 8% to 10% a year from age 85, over 30% from 90.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
+| Death risk in very old age | The book: 8% to 10% a year from age 85, over 30% from 90.<br>Now in Israel, at 90: 13% of men and 12% of women<span class="study-source-link"> (CBS, 2020–2024)</span>.<br>Clarifying end-of-life preferences is a priority. | <span class="study-source-link"><a href="?chapter=4#p80">p. 80</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=4#p65">Hazzard pp. 65–80</a>; <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter3_2025-1.pdf">Brookdale 2025 (chapter 3)</a>; <a href="https://www.btl.gov.il/benefits/old_age/Conditions_of_eligibility/gilMezake/Pages/gilPrisha.aspx">National Insurance Institute (pension age)</a></p>
 

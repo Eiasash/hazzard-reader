@@ -368,7 +368,7 @@ With an NSAID he cannot do without, a proton pump inhibitor or misoprostol makes
 |---|---|
 | **Above 95** | Edoxaban |
 | **Below 60** | Baclofen (eGFR below 60) |
-| **Below 30** | Dabigatran, fondaparinux.<br>Amiloride, triamterene, spironolactone.<br>All NSAIDs (STOPP: already below 50), duloxetine, extended-release tramadol.<br>Probenecid, nitrofurantoin (STOPP: already below 45).<br>Avoid nitrofurantoin for long-term suppression at any clearance. |
+| **Below 30** | Dabigatran, fondaparinux.<br>Amiloride, triamterene, spironolactone.<br>All NSAIDs (STOPP: already below an eGFR of 50), duloxetine, extended-release tramadol.<br>Probenecid, nitrofurantoin (STOPP: already below an eGFR of 45).<br>Avoid nitrofurantoin for long-term suppression at any clearance. |
 | **Below 20** | Dofetilide: long QTc, torsades de pointes |
 | **Below 15** | Rivaroxaban, edoxaban<br>Apixaban, in Israel<br>Trimethoprim-sulfamethoxazole (TMP-SMX) |
 
@@ -446,7 +446,7 @@ After transfer from hospital to a nursing home, **20%** of patients had an adver
 - **R**eview every bottle and blister pack, with over-the-counter products, herbals, eye drops and ointments. In one survey **almost 75%** of patients had not mentioned unconventional treatments.
 - **U**se tools: Beers, STOPP, an anticholinergic scale. Ask when and why each drug was started, to find a cascade.
 - **G**eriatric approach: match each drug to an illness and each illness to a drug.
-- **S**top by the CEASE steps (see Stopping any drug).
+- **S**top by the CEASE steps (see [Stopping any drug](?chapter=22s&focus=full#stopping-any-drug-the-cease-steps)).
 
 ### Missed doses, and how women and men differ
 
@@ -621,14 +621,14 @@ A tube is linked to agitation, physical and chemical restraint, and worse pressu
 | Clonidine | Not first-line for hypertension: it may bring sedation, bradycardia and a fall in pressure on standing. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=79#p1225">Ch. 79, p. 1225</a></span> · <span class="exam-chip">2026</span> |
 | Digoxin in old age | Avoid doses above 0.125 mg/day, and as first line in atrial fibrillation or heart failure. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a>, AGS Beers 2023</span> · <span class="exam-chip">2026</span> |
 | Proton pump inhibitor limits and harms | Beers: no scheduled use over 8 weeks without a high-risk indication.<br>Use for 1 year or more raises fracture risk.<br>Clostridioides difficile infection doubles. | <span class="study-source-link">AGS Beers 2023, <a href="?chapter=85#p1323">Ch. 85, p. 1323</a></span> · <span class="exam-chip">2022</span> |
-| Drugs to avoid in renal impairment | Creatinine clearance below 30: NSAIDs (STOPP: below 50), nitrofurantoin (STOPP: below 45), dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023, STOPP version 3</span> |
+| Drugs to avoid in renal impairment | Creatinine clearance below 30: NSAIDs (STOPP: eGFR below 50), nitrofurantoin (STOPP: eGFR below 45), dabigatran, potassium-sparing diuretics.<br>Baclofen: avoid below eGFR 60. | <span class="study-source-link">AGS Beers 2023, STOPP version 3</span> |
 
 ### Review and stopping
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Stopping digoxin | In stable sinus rhythm with a normal ejection fraction and no heart failure, consider stopping it. | <span class="study-source-link"><a href="?chapter=22#p313">p. 313</a></span> · <span class="exam-chip">2026</span> |
-| Trial of a cholinesterase inhibitor | Stop it if the desired effect is not seen within about 12 weeks.<br>Now: benefit beyond a year is seen, but only in observational studies. | <span class="study-source-link">AGS Choosing Wisely 2015, Lancet Commission 2024</span> |
+| Trial of a cholinesterase inhibitor | Stop it if the desired effect is not seen within about 12 weeks.<br>Now: observational studies see benefit for years beyond that. | <span class="study-source-link">AGS Choosing Wisely 2015, Lancet Commission 2024</span> |
 
 ### Treatment goals
 

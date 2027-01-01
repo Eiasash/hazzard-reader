@@ -351,7 +351,7 @@ Keep the good mattress, but turn him less often if turning is a burden. If turni
 
 ## Preventing a pressure injury: skin, incontinence, devices, surgery
 
-- Mattress, turning, heels and chair come first: see **Take the pressure off**, under Treatment.
+- Mattress, turning, heels and chair come first: see [**Take the pressure off**](?chapter=46s&focus=full#take-the-pressure-off-mattress-turning-heels-chair), under Treatment.
 - Inspect the skin daily. **Never massage reddened skin**: it can impair perfusion.
 - In incontinence, use prompted voiding, or check and change if he does not respond. Cleanse gently and use barrier ointments.
 - Dry skin: wash it with warm water and a gentle cleanser, then moisturize.

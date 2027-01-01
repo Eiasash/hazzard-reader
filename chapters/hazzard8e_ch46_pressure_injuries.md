@@ -365,7 +365,7 @@ The BWAT evaluates 13 wound characteristics using a five-point numerical rating 
 
 ![Figure 46-4](hazzard8e_ch46_figure46-4.webp)
 
-> *FIGURE 46-4. Bates-Jensen Wound Assessment Tool.*
+> *FIGURE 46-4. Bates-Jensen Wound Assessment Tool. (The book prints items 1 to 7 of the 13. Not shown: exudate amount, surrounding skin color, peripheral tissue edema, peripheral tissue induration, granulation tissue, epithelialization.)*
 
 <p data-content-block="how-to-read"><strong>How to read the Bates-Jensen Wound Assessment Tool (BWAT)</strong></p>
 
