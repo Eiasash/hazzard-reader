@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1149",
+      "date": "2027-01-01",
+      "changes": [
+        "The questions that you marked, flagged or answered wrong have their full explanations: every box now teaches something that an examiner could ask, with the names, numbers and reasons that had been lost.",
+        "Explanations say where Hazzard and today's guideline differ, because the exam follows the book.",
+        "A second reader went over these explanations with the books open, and about 120 sentences were corrected."
+      ]
+    },
+    {
       "version": "v1148",
       "date": "2027-01-01",
       "changes": [
