@@ -64,14 +64,15 @@ PAGE = re.compile(r"(?<!\w)(?:pp?\.|pages?\b|עמודים|עמוד|עמ[׳'״.]?
 SOURCE_IN_STEM = re.compile(
     r"\b(?:Hazzard|Harrison|Ham['’]s|Kaplan|USMLE|the book|(?:the|this) chapter|according to|Beers|"
     r"(?:table|figure|chapter|ch\.)\s*\d+)\b|לפי הספר|לפי הפרק|על פי הספר|הריסון|האזרד", re.I)
+# Hazzard, Harrison and "the book" may be named: the exam follows the book, so a doctor must know where the book and
+# today's guideline differ (Eias, 01.01.2027). Talk about the key or about our own work stays out.
 SOURCE_TALK = re.compile(
-    r"\b(?:Hazzard|Harrison|Ham['’]s|the book|the chapter|official key|answer key|the source (?:says|states|gives|lists|reports|names|prints)|"
-    r"according to (?:the )?(?:book|chapter|text|source|key)|full text unavailable|exam (?:also )?accepts)\b"
-    r"|לפי הספר|המפתח הרשמי|לפי המפתח", re.I)
+    r"\b(?:official key|answer key|the source (?:says|states|gives|lists|reports|names|prints)|"
+    r"according to (?:the )?(?:source|key)|full text unavailable|exam (?:also )?accepts)\b"
+    r"|המפתח הרשמי|לפי המפתח", re.I)
 LETTER_TALK = re.compile(
     r"\b(?i:options?|answers?|choices?|responses?)\s+(?:(?i:is|are)\s+)?[A-Jא-י]\b"
     r"|(?<![\w)])\([A-Jא-י]\)(?!\w)|(?:אפשרות|תשובה|חלופה)\s+(?:הנכונה\s+)?(?:היא\s+)?[א-יA-J]\b")
-SYMBOL = re.compile(r"[<>≤≥~≈×±]|(?<![A-Za-z])\d+(?:\.\d+)?\s?[xX]\b|\bvs\.?(?=\s)")
 US_UNITS = re.compile(
     r"(?:\d\s*(?:°\s*F\b|fahrenheit|lbs?\.?\b|pounds?\b|oz\b|ounces?\b|inches\b|"
     r"feet\b|ft\b|miles?\b|gallons?\b)|\d+\s*(?:['′])\s*\d+\s*[\"″])", re.I)
@@ -186,28 +187,9 @@ def teaches(reason):
 AGE = re.compile(
     r"\b\d{1,3}[- ](?:years?[- ]old|y[/ ]?o)\b|\b(?:aged?|age of)\s*\d+\b|"
     r"\b(?:man|woman|patient),?\s+\d{2,3}\b|(?:ב?[הל]?ב[ןת])\s*[-־]?\s*\d{1,3}\b", re.I)
-SETTING = re.compile(
-    r"\b(?:clinic|ward|hospital\w*|admitted|outpatient|inpatient|home|emergency department|"
-    r"long-term care|rehab\w*|facility|hospice|surgery|postoperative|consultation|"
-    r"resident|patient|caregiver|intubated|on dialysis|follow-up|nursing)\b|"
-    r"מאושפז|אשפוז|מחלקה|בית אבות|בקופה|במוסד|בקהילה|במרפאה|מטופל|בדייר|בחדר מיון|בבית", re.I)
-FINDING = re.compile(
-    r"\d|\b(?:new|taking|takes|started|receives|history|exam\w*|has|reports|known|presents|"
-    r"shows?|finds?|reveals?|found|remains|after|abnormal|unable|difficulty|develop\w*|"
-    r"denies|progressive|worsening|decline|falls?|pain|loss|risk|intoleran\w*|"
-    r"positive|negative|on [a-z]+ therapy|with [a-z-]+ [a-z-]+)\b|"
-    r"סובל|עם |יש |לאחר|ברקע|בבדיק|אובח|נמצא|מסרב|חשד|מתקשה|זקוק|ירידה|לוקה|נקבע|נוטל|מבקש", re.I)
 ASK = re.compile(
     r"\b(?:what|which|how|when|who|why|where|should|would|recommend|choose|select|most likely)\b"
     r"|(?:^|\s)(?:מה|מהו|מהי|מתי|מהם|מי|ממי|כיצד|איך|איזה|איזו|אילו|האם|למי|באיזה|באיזו|לאן|לאיזה|לאיזו|אל מי)\b", re.I)
-RECALL = re.compile(
-    r"\b(?:by definition|definition of|defined as|what (?:does|do) .* stand for|"
-    r"which (?:description|definition|pair of|listed .{0,28} belongs to)|"
-    r"what (?:percentage|proportion|fraction) of|in what proportion|which intervention achieved this|"
-    r"which (?:of the following )?(?:statement|option)s? (?:about .{0,40} )?(?:is|are) (?:true|false|correct))\b"
-    r"|^(?:what is (?!the .{0,30}(?:step|treatment|management|approach|action|strategy|test|plan|diagnosis|"
-    r"cause|dose|drug|setting|placement|referral|disposition|goal))"
-    r"[\w -]{1,30}\?|which .{0,36} belongs to)|מהי ההגדרה|מה פירוש|מה נכון לגבי|מה קובע חוק", re.I)
 NEGATIVE_ASK = re.compile(r"\b(?:not|except|least|incorrect|false|never)\b|(?:^|\s)(?:לא|אינו|אינה|מלבד|חוץ|שגוי|שגויה)\b", re.I)
 ABSOLUTE = re.compile(
     r"\b(?:always|never|only|all|none|must|exclusively|regardless|impossible|every patient)\b"
@@ -252,23 +234,16 @@ CONTRAST = re.compile(r"\b(?:mild|severe|before|after|prior to|following|קל|ק
 
 
 def stem_rules(stem):
-    """Screen for interpretable case data and an actual decision, independent of the options."""
+    """The last line asks, and it does not ask for the exception.
+
+    A patient story, a least number of words and "no plain knowledge" are no rules (Eias, 01.01.2027): of the 1,100
+    questions of the board 42%, 39% and 33% break them, and they made writers pad a simple question."""
     faults = set()
-    clauses = re.split(r"(?<=[.!?])\s+", stem.strip())
-    ask = clauses[-1]
-    # A bare age in a query is not an observation.
-    case = " ".join(clauses[:-1]) or stem
-    context = AGE.search(case) or SETTING.search(case)
-    if not context or not FINDING.search(AGE.sub("", case)):
-        faults.add("stem.case")
+    ask = re.split(r"(?<=[.!?])\s+", stem.strip())[-1]
     if not ASK.search(ask) or "?" not in ask:
         faults.add("stem.decision")
-    if RECALL.search(ask) or (not context and ASK.match(stem.strip())):
-        faults.add("stem.recall")
     if NEGATIVE_ASK.search(ask):
         faults.add("stem.negative")
-    if len(stem.split()) < (16 if language(stem) == "he" else 22):
-        faults.add("stem.short")
     return faults
 
 
@@ -629,8 +604,6 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("fixed-letter")
     if US.search(all_text):
         bad.add("us")
-    if SYMBOL.search(prose):
-        bad.add("relations")
     if US_UNITS.search(all_text):
         bad.add("units")
     if unexplained(prose, EXAM_ABBREVIATIONS | set(ABBREVIATION.findall("\n".join([q["q"], *q["o"]])))):
@@ -668,8 +641,6 @@ def item_rules(q, reference=None, *, revision=True):
             rules.add("choices.us")
         if US_UNITS.search(material):
             rules.add("choices.units")
-        if SYMBOL.search(material):
-            rules.add("choices.relations")
         if unexplained(material, EXAM_ABBREVIATIONS):
             rules.add("stem.abbreviation")
         if (language(material) == "he") != (source_language(q, reference) == "he"):
@@ -722,7 +693,7 @@ def form_rules(q):
 
 
 BLIND_TEST_SCREENS = frozenset({
-    "stem.case", "stem.decision", "stem.recall", "choices.hedge",
+    "stem.decision", "choices.hedge",
 })
 
 
@@ -731,7 +702,7 @@ def blind_test_passed(q):
 
 
 def form_cues(q):
-    """Screen new wording for a lone stop/wait or a lone mixed plan."""
+    """For the reader's eye: a lone stop/wait or a lone mixed plan is the key."""
     for cue, pattern in (
         ("choices.odd-one-out", r"^(?:stop|hold|defer|wait|watch|withdraw|pause|discontinue|observe|להפסיק|להמתין|לדחות)\b"),
         ("choices.middle-ground", r"\b(?:both|combine|plus|individuali[sz]e|לשלב|שניהם)\b|\s\+\s"),
@@ -1042,10 +1013,7 @@ def compare(old, bank, observed, *, approvals=None, additions=None):
         for qid in set(edited).intersection(ids):
             if rule in edited[qid] or rule.split(".", 1)[0] in edited[qid]:
                 issues.append(f"{qid}: revised field still fails {rule}")
-    # Previously reader-only cues apply to revised wording, never the pending backlog.
-    for q in revised:
-        if not blind_test_passed(q):
-            issues.extend(f"{q['id']}: needs blind test for {cue}" for cue in form_cues(q))
+    # A lone "Stop" or a lone mixed plan is looked at by eye (form_cues) and stops nothing: most of them are good questions.
     for rule in sorted(key_spread(revised)):
         issues.append(f"release: changed practice batch fails {rule} ({len(revised)} questions)")
     return issues
