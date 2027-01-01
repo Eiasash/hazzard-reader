@@ -180,7 +180,9 @@ Limited late-life PTSD data support citalopram and mirtazapine, plus prazosin fo
 
 Gabapentin and, to a lesser extent, pregabalin appear helpful, can be given as needed, and add analgesic benefit. The book sees little habit-forming potential.
 
-Now: gabapentin can cause dependence even at therapeutic doses, so never stop it abruptly<span class="study-source-link"> (UK label)</span>. For generalized anxiety the AGS<span class="study-source-link"> (2025)</span> names pregabalin, not gabapentin. Pregabalin can still be misused, mainly by patients with a history of drug abuse. Combining opioids with gabapentinoids raises respiratory-depression and death risk.
+Now: gabapentin can cause dependence even at therapeutic doses, so never stop it abruptly<span class="study-source-link"> (UK label)</span>. For generalized anxiety the AGS<span class="study-source-link"> (2025)</span> names pregabalin, not gabapentin. It is then taken every day in divided doses, not as needed.
+
+Pregabalin can still be misused, mainly by patients with a history of drug abuse. Combining opioids with gabapentinoids raises respiratory-depression and death risk.
 
 ### Anxiety: drugs to avoid
 
@@ -205,7 +207,7 @@ Psychosis impairs reality testing through positive and negative symptoms. Positi
 
 | Syndrome | Diagnostic features & onset | Key geriatric pattern |
 | :--- | :--- | :--- |
-| Schizophrenia | At least two characteristic symptoms are needed, one of which must be delusions, hallucinations or disorganized speech.<br>They persist **at least 6 months**.<br>Other explanations, such as delirium or mood disorders, must be ruled out. | Prevalence is **0.6%** at ages 45 to 64 and **0.1% to 0.5%** in older people. About 20% of cases start after age 40. |
+| Schizophrenia | At least two characteristic symptoms are needed, one of which must be delusions, hallucinations or disorganized speech.<br>The illness lasts **at least 6 months**.<br>Other explanations, such as delirium or mood disorders, must be ruled out. | Prevalence is **0.6%** at ages 45 to 64 and **0.1% to 0.5%** in older people. About 20% of cases start after age 40. |
 | Late-onset schizophrenia (LOS) | Late-onset schizophrenia (LOS) begins between the ages of 40 and 60.<br>LOS is not a separate diagnosis in the Diagnostic and Statistical Manual of Mental Disorders<span class="study-source-link"> (DSM-5)</span>. | Most of those patients are women.<br>Its positive symptoms are milder and it needs lower doses.<br>Its prognosis is better. |
 | Delusional disorder | Persistent delusions **≥1 month** without other primary schizophrenia symptoms (diagnosis of exclusion) | Lifetime prevalence **0.2%**;<br>average onset 40–49 years in men and 60–69 years in women;<br>antipsychotics are primary pharmacotherapy |
 | Neurocognitive psychosis | Occurs in **41%** of Alzheimer disease (AD) patients at some point in the illness; visual hallucinations predominate in Lewy body disease | AD favors delusions (misidentification, suspiciousness, theft); Lewy body disease carries severe antipsychotic sensitivity even with very low-potency agents such as quetiapine; if one is unavoidable, only quetiapine or clozapine<span class="study-source-link"> (STOPP version 3, 2023)</span> |
@@ -221,7 +223,9 @@ Psychosocial interventions improve function in older adults with schizophrenia o
 
 ### Care without drugs
 
-**Nonpharmacological interventions should be attempted first-line** for behavioral and psychological symptoms of dementia (BPSD), though evidence that they are safer or more effective than antipsychotics is limited. Avoid antipsychotics unless nonpharmacological measures fail or the patient threatens substantial harm to self or others. The American Psychiatric Association (APA) Council on Geriatric Psychiatry resource document guides this decision.
+**Nonpharmacological interventions should be attempted first-line** for behavioral and psychological symptoms of dementia (BPSD), though evidence that they are safer or more effective than antipsychotics is limited.
+
+Avoid antipsychotics unless the symptoms stay severe in spite of nonpharmacological measures, or the patient threatens substantial harm to self or others. The American Psychiatric Association (APA) Council on Geriatric Psychiatry resource document guides this decision.
 
 Small dementia trials evaluate several nonpharmacological approaches, though high placebo responses limit certainty. Promising options with limited large-trial evidence include:
 - One-to-one interaction
@@ -375,9 +379,9 @@ On melatonin the guidelines differ: the European one accepts it, and the AGS fin
 | :--- | :--- | :--- |
 | Obstructive sleep apnea (OSA) | Sleep-disordered breathing means apneas plus hypopneas (apnea-hypopnea index, AHI) of **more than 15 events per hour, or more than 5 with symptoms** (this chapter: more than 5 to 10 an hour, out of date). Now: 15 or more, or 5 or more with symptoms.<br>OSA syndrome adds excessive daytime sleepiness.<br>Confirm by polysomnography (PSG). A home test is enough only when OSA is very likely and he has no significant heart or lung disease<span class="study-source-link"> (Chapter 44)</span>. | Continuous positive airway pressure (CPAP), weight loss if appropriate, avoid respiratory depressants. |
 | Advanced sleep phase disorder | Early-evening sleepiness and early waking; evaluate with **sleep diary** (actigraphy optional) | Evening bright light **7:00–9:00 PM** plus morning outdoor sunglasses |
-| Periodic limb movements in sleep (PLMS) / Periodic limb movement disorder (PLMD) | Affects up to 45% of adults >65 years.<br>PLMS occur **during sleep** and can cause arousals.<br>Overnight PSG required (PLMD **at least 15/h** plus disturbed sleep or daytime sleepiness). | Dopamine agonists (ropinirole, pramipexole) are the textbook choice for PLMS and restless legs; see current practice below. |
+| Periodic limb movements in sleep (PLMS) / Periodic limb movement disorder (PLMD) | Affects up to 45% of adults >65 years.<br>PLMS occur **during sleep** and can cause arousals.<br>Overnight PSG required (PLMD **at least 15/h** plus disturbed sleep or daytime sleepiness that nothing else explains better). | Dopamine agonists (ropinirole, pramipexole) are the textbook choice for PLMS and restless legs; see current practice below. |
 | Restless legs syndrome (RLS) | It affects **8.7% to 19%** of older adults.<br>There is an evening urge to move the legs or arms, worse at rest and relieved by movement.<br>The diagnosis is clinical, after excluding neuropathy, akathisia and vascular insufficiency.<br>It may be secondary to anemia or end-stage renal disease (ESRD). | Treat the underlying disease in secondary RLS. Otherwise dopamine agonists (ropinirole, pramipexole) are the textbook choice (see current practice below).<br>Now: gabapentin or pregabalin first, and iron when ferritin is 75 ng/mL or less or transferrin saturation is below 20%<span class="study-source-link"> (AASM, 2025)</span>. |
-| REM sleep behavior disorder (RBD) | REM atonia is lost at times, and dreams are enacted.<br>It is strongly linked to α-synucleinopathies (Parkinson disease, Lewy body disease, multiple-system atrophy) and may precede them by years.<br>Screen with the 10-item questionnaire.<br>Confirm with **video PSG**. | Educate the patient and bed partner about injury precautions, such as bedrails or separate beds.<br>Melatonin first<span class="study-source-link"> (Chapter 44)</span>, asked in 2024 and 2025. Now: the immediate-release form<span class="study-source-link"> (American Academy of Sleep Medicine, 2023)</span>.<br>Clonazepam is often used, despite the risks of sedation, falls and cognitive symptoms. |
+| REM sleep behavior disorder (RBD) | REM atonia is lost at times, and dreams are enacted.<br>It is strongly linked to α-synucleinopathies (Parkinson disease, Lewy body disease, multiple-system atrophy) and may precede them by years.<br>Screen with the 10-item questionnaire.<br>Confirm with **video PSG**. | Educate the patient and bed partner about injury precautions, such as a cleared bedside and separate beds. Use bedrails, which the book names, only after weighing that he may be trapped or climb over.<br>Melatonin first<span class="study-source-link"> (Chapter 44)</span>, asked in 2024 and 2025. Now: the immediate-release form<span class="study-source-link"> (American Academy of Sleep Medicine, 2023)</span>.<br>Clonazepam is often used, despite the risks of sedation, falls and cognitive symptoms. |
 
 > Current practice (not the book): Exam: sleep apnea means more than 15 events per hour, or more than 5 with symptoms, as the book's own sleep chapter says. Now: 15 or more, or 5 or more with symptoms. The "more than 5 to 10" of this chapter is out of date. <span class="study-source-link">— Hazzard p. 645; Harrison 22e, p. 2277, 2025</span>
 
@@ -454,7 +458,7 @@ At least one personality disorder affects **11% to 15%** of older adults, compar
 
 Confirm an enduring lifelong pattern starting in adolescence or early adulthood using multisource longitudinal history. First treat comorbid psychiatric and medical illnesses.
 
-**Somatic symptoms without a medical cause.** Somatic symptoms that persist after medical causes are excluded point first to somatic symptom disorder. Also consider fibromyalgia or an underlying personality disorder.
+**Somatic symptoms without a medical cause.** When somatic symptoms persist after medical causes are excluded, consider somatic symptom disorder, fibromyalgia or an underlying personality disorder. In somatic symptom disorder the symptom rules his thoughts and disturbs daily life<span class="study-source-link"> (Harrison 22e, p. 3670)</span>.
 
 **Borderline personality disorder (BPD)** carries high medical comorbidity, including chronic pain, fibromyalgia, and migraines. BPD shows up to 80% suicidal behavior and 60% to 70% suicide attempts. Criterion remission does not guarantee functional recovery.
 
@@ -516,7 +520,7 @@ Maintain consistent structure, clear boundaries, scheduled check-ins, and unifie
 | Insomnia disorder | Sleep complaints with distress at least 3 nights a week for at least 3 months. | <span class="study-source-link"><a href="?chapter=66#p1034">p. 1034</a></span> |
 | Apnea-hypopnea index cutoff | Exam: more than 15 events per hour, or more than 5 with symptoms.<br>Now: 15 or more, or 5 or more with symptoms.<br>This chapter: more than 5 to 10 events an hour, out of date. | <span class="study-source-link"><a href="?chapter=44#p645">Ch. 44, p. 645</a>, <a href="?chapter=66#p1034">p. 1034</a>, Harrison 22e, p. 2277</span> |
 | Evening light for early sleepers | Bright light from 7:00 PM to 9:00 PM for advanced sleep phase. | <span class="study-source-link"><a href="?chapter=66#p1036">p. 1036</a></span> |
-| Periodic limb movements | The disorder: at least 15 an hour, with disturbed sleep or daytime function. | <span class="study-source-link"><a href="?chapter=44#p651">Ch. 44, p. 651</a></span> |
+| Periodic limb movements | The disorder: at least 15 an hour, with disturbed sleep or daytime function that nothing else explains better. | <span class="study-source-link"><a href="?chapter=44#p651">Ch. 44, p. 651</a></span> |
 
 ### Substance use
 

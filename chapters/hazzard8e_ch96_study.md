@@ -95,7 +95,7 @@ HIT typically appears **5 to 14 days** after starting heparin. It can come earli
 **The steps in heparin-induced thrombocytopenia**
 
 1. Score with the 4Ts: thrombocytopenia, timing of the fall, thrombosis, and no other cause. A low score, 3 or less, needs no laboratory test. The highest score is 8: 4 or 5 points are intermediate, 6 to 8 are high.
-2. At an intermediate or high score, 4 or more, stop **all heparin at once**, also low-molecular-weight, and do not wait for the test. Start another anticoagulant if the bleeding risk does not outweigh the clotting risk.
+2. At an intermediate or high score, 4 or more, stop **all heparin at once**, also low-molecular-weight, and do not wait for the test. Start another anticoagulant if the bleeding risk does not outweigh the clotting risk. With 4 or 5 points, no clot and a high bleeding risk, a preventive dose.
 3. Test for the antibody by immunoassay: sensitive, not specific. The **serotonin release assay** is the most specific.
 
 What not to give:
@@ -182,7 +182,7 @@ The bleeding of acquired hemophilia A requires a bypassing agent: activated prot
 
 - **It corrects and stays corrected:** a factor is missing, such as factor XI.
 - **It may correct at first, but is long after incubation:** an antibody against factor VIII, and he bleeds.
-- **It does not correct:** a lupus anticoagulant, and he clots. Heparin in the sample can look the same.
+- **It does not correct:** mostly a lupus anticoagulant, and he clots. Heparin in the sample can look the same. If he bleeds, measure factor VIII: its antibody may not correct either.
 
 ### Abnormal platelet function
 
@@ -224,9 +224,9 @@ Think of antiphospholipid syndrome when a clot, or a stroke before 55, comes wit
 
 Test for lupus anticoagulant, anticardiolipin and anti-β2-glycoprotein I. Repeat a positive test after at least 12 weeks: an acute clot can make it transiently positive. Do not screen older adults routinely.
 
-In antiphospholipid syndrome, after a first unprovoked venous clot, give lifelong warfarin, INR 2 to 3. After an arterial clot, clotting and bleeding risk decide: 2 to 3 or 3 to 4, with or without aspirin 75 to 100 mg. In two trials a higher target protected no better and bled more<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
+In antiphospholipid syndrome, after a first unprovoked venous clot, give lifelong warfarin, INR 2 to 3. After an arterial clot, clotting and bleeding risk decide: 3 to 4, or 2 to 3 with or without aspirin 75 to 100 mg. In two trials a higher target protected no better and bled more<span class="study-source-link"> (Harrison 22e, p. 952)</span>.
 
-In antiphospholipid syndrome direct oral anticoagulants increase the risk of arterial events, especially with triple-positive antibodies. Never use one after an arterial clot. In a few cases, a single venous clot or intolerance to warfarin may allow one<span class="study-source-link"> (Harrison 22e, pp. 2446, 2839)</span>.
+In antiphospholipid syndrome direct oral anticoagulants increase the risk of arterial events, especially with triple-positive antibodies. Never use one after an arterial clot. In a few cases, a single venous clot or intolerance to warfarin may allow one, but not with all three antibodies<span class="study-source-link"> (Harrison 22e, pp. 2446, 2839)</span>.
 
 **Other thrombophilias**
 
@@ -388,7 +388,7 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 Give an IV bolus of 80 U/kg of UFH followed by 18 U/kg/h, monitored every 6 hours until stable. Aim for an anti-Xa level of 0.35 to 0.7 U/mL, which is typically 1.5 to 2.5 times the control aPTT.
 
-Harrison gives 0.3 to 0.7. When he comes from a direct oral anticoagulant, follow the aPTT, not the anti-Xa<span class="study-source-link"> (Harrison 22e, p. 2162)</span>.
+Harrison gives 0.3 to 0.7. When he comes from a direct oral anticoagulant, follow the aPTT, not the anti-Xa<span class="study-source-link"> (Harrison 22e, p. 2162)</span>. Not after dabigatran: it prolongs the aPTT itself, so ask the laboratory for another test.
 
 UFH can also be given subcutaneously in a fixed dose without monitoring: 333 U/kg first, then 250 U/kg every 12 hours. This is rarely used, for a short time and in some patients.
 
@@ -476,7 +476,7 @@ A HAS-BLED score of **3 or more** means high bleeding risk<span class="study-sou
 
 **Serious bleeding now:**
 
-- Stop the anticoagulant and any antiplatelet drug.
+- Stop the anticoagulant and any antiplatelet drug. In a gut bleed, though, aspirin for known vascular disease goes on, and with a stent call the cardiologist.
 - Give fluids and blood as needed, and find and treat the site.
 - Reverse the drug when the bleeding threatens life, sits in a critical organ or a closed space, or goes on.
 
@@ -608,7 +608,7 @@ Doses by INR in brain hemorrhage are in [Cerebrovascular Disease](?chapter=62s&f
 
 ### Bleeding risk assessment and anticoagulant reversal
 
-- **Reversal caveats:** For emergency warfarin bleeding, **plasma** is an option when 4F-PCC is unavailable, but carries higher transfusion volume and transfusion-reaction risk. Monitor **aPTT** to assess response after reversing heparin with protamine sulfate.<br><br>When andexanet alfa is unavailable for factor Xa inhibitor bleeding, Ham's notes **PCC and recombinant factor VIIa** can be used. Give PCC: factor VIIa is unlikely to work against these drugs and raises thrombosis<span class="study-source-link"> (review, 2025)</span>. Harrison<span class="study-source-link"> (22e, p. 954)</span> considers it only if bleeding goes on after PCC.
+- **Reversal caveats:** For emergency warfarin bleeding, **plasma** is an option when 4F-PCC is unavailable, but carries higher transfusion volume and transfusion-reaction risk. Monitor **aPTT** to assess response (unfractionated heparin only; for enoxaparin it is unreliable) after reversing heparin with protamine sulfate.<br><br>When andexanet alfa is unavailable for factor Xa inhibitor bleeding, Ham's notes **PCC and recombinant factor VIIa** can be used. Give PCC: factor VIIa is unlikely to work against these drugs and raises thrombosis<span class="study-source-link"> (review, 2025)</span>. Harrison<span class="study-source-link"> (22e, p. 954)</span> considers it only if bleeding goes on after PCC.
 - **Bleeding risk, falls, and deprescribing in older adults:** HAS-BLED has limited predictive power; combining dual antiplatelet therapy with anticoagulation in coronary heart disease raises bleeding risk. In a 2018 cohort of adults **≥90 years** (atrial fibrillation context), anticoagulation averted **15 strokes per 1,000** (**NNT = 67**), and oral anticoagulants lowered both ischemic stroke and intracranial hemorrhage. <br><br>Conversely, in one study of older adults with **frequent falls**, overall bleeding rates did not differ by anticoagulant use, but among patients who **did bleed**, mortality was higher on anticoagulants (**NNH = 7**). Consider **deprescribing** anticoagulants in severe frailty, limited life expectancy, and elevated bleeding risk through shared decision-making.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 184–187</p>

@@ -106,6 +106,27 @@ def bank_text(value):
     return plain(re.sub(r'\*{1,2}','',value))
 
 
+def listed(node):
+    """Stands in a list."""
+    while node is not None and node.tag!='li':node=node.parent
+    return node is not None
+
+
+def within(node):
+    """What the list items around a nested item say of it: "Thyrotropin level 4.5–6.9 mU/L:" holds for every line below it."""
+    said=[]
+    while node is not None and node.parent is not None:
+        node,inner=node.parent,node
+        if node.tag!='li':continue
+        before=node.children[:next(i for i,c in enumerate(node.children) if c is inner)]
+        text=clean(''.join(c if isinstance(c,str) else '' if c.tag in ('ul','ol','table','details') else c.text()+' ' for c in before))
+        # A full sentence above stands for itself, a label or an opening is the condition of what follows.
+        if text and not re.search(r'[.!?][)”"’]*$',text):
+            text=text[sentences(text)[-1][0]:].strip()
+            said.insert(0,text if re.search(r'[:;,–—]$',text) else text+':')
+    return ' '.join(said)
+
+
 DROP_FOOTNOTES = str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠᵍʰ')
 DASHES = str.maketrans('‐‑–—−','     ')
 
@@ -411,7 +432,7 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
             if text and not SKIP_START.search(text) and not re.fullmatch(r'(?:Answer|Show answer|\d+\.)',text,re.I):
                 output.append({'chapter':ch,'kind':'study' if study else 'chapter','anchor':anchor if study else 'p'+str(page),
                                'section':table if table and (tag=='tr' or tag=='li' and table) else section(),'heading':heading,'page':page,'text':text,'raw':raw,'ordinal':len(output),
-                               'tag':tag,'notes':notes,'row':row,
+                               'tag':tag,'notes':notes,'row':row,'within':within(owner) if tag in ('p','li') else '','item':listed(owner),
                                'termText':'\x1f'.join(cells),
                                'sourceType':'bibliography' if bibliography else 'prose','searchable':owner is not None and owner.tag!='tr' and not any(c is not owner and c.tag in {'p','li','td','th','details','h1','h2','h3','h4'} for c in owner.walk())})
 
@@ -590,8 +611,13 @@ LIMITS=re.compile(r'(?:However|But|Although|Though|Except|Unless|Nevertheless|No
 FORBIDS=re.compile(LEAD+r'(?:They|It|This|These|Its|Their|The (?:drug|agent|dose|medication)s?)\b[^.]*\b(?:not be|avoid(?:ed)?|contraindicated|not recommended|caution(?:ed)?|discontinued|only (?:if|in|for|when|after))\b',re.I)
 STUDY=re.compile(r'\b(?:this|these|the same) (?:cohort|trial|study|analysis|studies|trials)\b',re.I)
 STUDIED=re.compile(r'\b(?:trials?|stud(?:y|ies)|cohorts?|analys[ie]s|randomi[sz]ed|investigat\w+)\b',re.I)
+WARNS=re.compile(r'\b(?:avoid(?:ed)?|contraindicat\w+|(?:should|must|may|can) not\b(?! only)|not recommended|not (?:be )?(?:use|exceed)\w*|reserved? (?:for|to)|restricted to|(?:with|extreme|exercise|use) (?:\w+ )?caution|cautio(?:n|us)\w*|only (?:if|in|for|when|after|with|under)|torsades|(?:black |boxed )?warning|toxicity|monitor(?:ed|ing)?)\b',re.I)
+RESTRICTS=re.compile(r'\b(?:us|giv|prescrib|consider|recommend|indicat|approv)\w*\W+(?:\w+\W+){0,4}only\b|\bonly\W+(?:be\W+)?(?:us|giv|prescrib|consider|recommend|indicat|approv)\w*|\breserved? (?:for|to)\b|\brestricted to\b|\bcontraindicated\b',re.I)
+DOSE=re.compile(r'\d\s?(?:mg|g|mcg|μg|µg|units?|mEq|mmol|mL|IU)\b',re.I)
 NAMELESS=re.compile(r'condition|\bcases?\b|cohort|setting|scenario|treatment|procedure',re.I)
 LONGEST=110
+# The opening of a list that only says a list is coming holds no condition for its items.
+ANNOUNCES=re.compile(r'(?:Table \d+[-–.]\d+ (?:footnotes|represents)\b|We propose\b|However, [^.]* summarized here)',re.I)
 
 
 def whole_sentence(text):
@@ -633,9 +659,20 @@ def window(paragraph,hit):
             break
         if first==0 or words_of(first-1,last)>LONGEST:break
         first-=1
+    # "Use only in severely agitated patients. Initial dosing: ...": whom the dose is for goes with the dose.
+    while first and DOSE.search(text[found[first][0]:found[last][1]]) and RESTRICTS.search(text[found[first-1][0]:found[first-1][1]]):
+        if words_of(first-1,last)>LONGEST+60:return None
+        first-=1
     while last+1<len(found):
         after=text[found[last+1][0]:found[last+1][1]].strip()
-        if not (LIMITS.match(after) or FORBIDS.match(after)) or words_of(first,last+1)>LONGEST:break
+        # A remark in brackets belongs to the sentence before it, and a dose never stands without the warning that follows it.
+        bracket=re.match(r'[(\[](?!\w{1,2}[)\]])(?![^)\]]*\b(?:see|figure|fig|table|chapter|data from|reproduced|adapted|courtesy|evidence level)\b).*[.!?][)\]]?$',after,re.I)
+        warns=WARNS.search(after) and DOSE.search(text[found[first][0]:found[last][1]])
+        if not (bracket or warns or LIMITS.match(after) or FORBIDS.match(after)):break
+        if words_of(first,last+1)>LONGEST+(60 if warns or bracket else 0):
+            # Too long to take along. Without a warning the passage still holds, with one it stays on its page.
+            if warns or bracket:return None
+            break
         last+=1
     if first<own and not whole_sentence(text[found[first][0]:found[last][1]].strip()) and not leans(own):first=own
     start,end=found[first][0],found[last][1]
@@ -674,11 +711,11 @@ def paragraphs(blocks,asides):
             b['paragraph'],b['at']=whole,at
         else:
             b['paragraph'],b['at']={'text':b['text'],'blocks':[b]},0
-            if b['tag']=='li' and lead and lead['heading']==b['heading']:
-                b['paragraph']['lead']=lead['text'][sentences(lead['text'])[-1][0]:].strip()
+            above=[lead['text'][sentences(lead['text'])[-1][0]:].strip()] if b['item'] and lead and lead['heading']==b['heading'] else []
+            if above or b['within']:b['paragraph']['lead']=' '.join(filter(None,above+[b['within']]))
         if b['tag']=='p':
             if len(b['text'].split())>7 and not re.match(r'(?:table|figure)\s+\d',b['text'],re.I):previous=b
-            lead=b if b['text'].endswith(':') else None
+            if not b['item']:lead=b if b['text'].endswith(':') else None
     for note in asides:
         words_of=lambda text:{w for w in re.findall(r'[a-z]{4,}|\d[\d.,/–-]*\d|\d',norm(text)) if w not in COMMON}
         said=note.get('text') or note['mark']
@@ -764,7 +801,10 @@ def passage_of(block,hit,line=False):
     if not found and line and not re.match(r'Table \d',whole['text'],re.I) and len(whole['text'].split())<=30 and not LEANS.match(whole['text']):found=(0,len(whole['text']),whole.get('lead',''))
     if not found:return None
     text,notes=told(whole,found[0],found[1])
-    return {'text':(found[2]+' ' if found[2] else '')+text,'notes':notes,'key':(id(whole),found[0],found[1])}
+    # The opening of the list is the condition of its items. One too long to repeat keeps the passage on its page.
+    lead=found[2] or ('' if ANNOUNCES.match(whole.get('lead','')) else whole.get('lead',''))
+    if len(lead.split())>60:return None
+    return {'text':(lead+' ' if lead else '')+text,'notes':notes,'key':(id(whole),found[0],found[1])}
 
 
 def complete_quote(text,start,end):

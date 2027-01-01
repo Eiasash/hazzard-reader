@@ -143,7 +143,7 @@ CRP, leukopenia, and polymorphonuclear infiltrates are not 1990 criteria.
 
 The 2022 ACR/EULAR criteria, points from age 50:
 
-- **5 points:** a positive biopsy or an ultrasound halo
+- **5 points:** a positive biopsy or an ultrasound halo, both of the temporal artery
 - **3 points:** ESR of 50 mm/h or more, or CRP of 10 mg/L or more
 - **3 points:** sudden visual loss
 - **2 points each:**
@@ -207,7 +207,7 @@ Under tocilizumab, ESR and CRP turn normal and no longer show a flare or infecti
 
 **Raise the dose**, then try to wean again. With ischemia or new large-vessel damage, treat as new disease: with jaw claudication 40 to 60 mg a day, with a visual symptom the intravenous pulses. Otherwise go up to at least the last dose that worked<span class="study-source-link"> (EULAR, 2025)</span>.
 
-Add tocilizumab. Upadacitinib 15 mg once daily is another option, also in new disease. Prefer tocilizumab after a cardiovascular disease or a cancer, or when a clot is likely<span class="study-source-link"> (EULAR, 2025)</span>.
+Add tocilizumab. Upadacitinib 15 mg once daily is another option, also in new disease. Prefer tocilizumab from age 65<span class="study-source-link"> (EMA, upadacitinib)</span>, and at any age after a cardiovascular disease or a cancer, or when a clot is likely<span class="study-source-link"> (EULAR, 2025)</span>.
 
 Methotrexate may offer a modest steroid-sparing benefit, though steroid side effects are not reduced. Infliximab is not steroid-sparing.
 
@@ -371,6 +371,7 @@ Symptoms start after a median of 6 months, but can start as late as 4 years. Onc
 ### What raises the risk of statin myopathy
 
 - **Drugs that share the CYP3A4 pathway**, such as **amiodarone**, cyclosporine, HIV protease inhibitors, erythromycin and clarithromycin. With amiodarone, give at most 20 mg of simvastatin a day<span class="study-source-link"> (ACC/AHA, 2026)</span>.
+- **Never simvastatin** with clarithromycin, erythromycin, cyclosporine or an HIV protease inhibitor.
 - **The statin and what goes with it:** a higher dose, a lipophilic statin, fibrates and grapefruit juice.
 - **Host and metabolic risks:** older age, female sex, renal or hepatic disease, hypothyroidism, biliary obstruction, and underlying muscle disease.
 - **Genetic risk:** carriers of the *SLCO1B1* c.521T>C variant keep more statin in the blood<span class="study-source-link"> (CPIC, 2022)</span>.

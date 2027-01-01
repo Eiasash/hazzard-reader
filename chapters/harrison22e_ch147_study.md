@@ -86,7 +86,7 @@ Indwelling devices and surgery breach host barriers; preventing these infections
 | Community-acquired vs nosocomial onset cutoff after admission | ≤48–72 h (community/transfer) vs >48–72 h (nosocomial) | p. 1147 |
 | Ventilator-associated pneumonia incidence in ventilated patients | Up to 10% | p. 1147 |
 | CLABSI impact on in-hospital mortality | Triples risk of in-hospital death | p. 1148 |
-| ICU central line daily bath concentration & dressing interval | 2% chlorhexidine gluconate daily; dressing ≥every 7 days | p. 1148 · 2025 |
+| ICU central line daily bath concentration & dressing interval | 2% chlorhexidine gluconate daily; dressing changed at least every 7 days, sooner if soiled or loose | p. 1148 · 2025 |
 | Surgical antibiotic prophylaxis timing & OR airflow | Within 1 h pre-op (stop immediately post-op); positive pressure, ≥20 ACH, 20–60% humidity | p. 1148 |
 | VAP head-of-bed elevation | 30–45° | p. 1148 |
 | Respiratory droplet vs aerosol particle size cutoff | Droplets ≥100 μm vs aerosols <100 μm | p. 1148 |

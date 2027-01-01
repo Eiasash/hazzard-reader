@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1140",
+      "date": "2027-01-01",
+      "changes": [
+        "Another reading of Summary, Revision and the practice answers: about 1,000 places have their missing condition, dose or limit back, or the newer guideline beside the book. No answer key was changed.",
+        "Medicine cards: where the book misprints a dose, the corrected one stands in the sentence; a dose stands with its condition, and rows of tables are whole.",
+        "Brand names show the form and the route: tablet, patch, drops, injection.",
+        "Long paragraphs are divided, and ten practice questions open the book at the new line."
+      ]
+    },
+    {
       "version": "v1139",
       "date": "2027-01-01",
       "changes": [

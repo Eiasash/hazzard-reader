@@ -42,7 +42,7 @@ HSCs in the bone marrow give rise to all blood cell lineages (Figure 3-1) and as
 2. Common lymphoid progenitor (in Bone marrow), then branches to B cell, T cell, and NK cell (in Blood).
 3. In Blood to Lymph nodes: B cell then to B cell (in Lymph nodes); T cell then to T cell (in Lymph nodes); NK cell then to NK cell (in Lymph nodes).
 4. Common myeloid progenitor cell (in Bone marrow), then branches to Neutrophil, Eosinophil, Dendritic cell, Monocyte, and Basophil (in Blood), and to Erythroblast and Megakaryocyte (in Bone marrow).
-5. In Blood to Lymph nodes and Tissue: Dendritic cell then branches to Dendritic cell (in Lymph nodes) and Dendritic cell (in Tissue); Monocyte then to Macrophage (in Tissue); Basophil then to Mast cell (in Tissue).
+5. In Blood to Lymph nodes and Tissue: Dendritic cell then branches to Dendritic cell (in Lymph nodes) and Dendritic cell (in Tissue); Monocyte then to Macrophage (in Tissue); Basophil then to Mast cell (in Tissue). *[sic — mast cells do not come from basophils; they circulate as progenitors of their own; Harrison 22e, p2805]*
 6. In Bone marrow to Blood: Erythroblast then to Erythrocyte (in Blood); Megakaryocyte then to Platelets (in Blood).
 
 Aging is associated with impaired differentiation and repopulation of blood cell lineages upon transplantation; this has been most clearly demonstrated in model mouse systems, although the substantial effect of donor age on outcomes from HSC transplantation suggests a similar effect in humans. Notably, there appears to be a significant bias favoring development of progenitor stem cells for the myeloid lineage (which give rise to granulocytes, monocytes, macrophages, erythrocytes, and platelets) and diminished numbers of lymphoid progenitors responsible for B and T lymphocyte development. This likely contributes to the impairment in B and T cell development found in older adults, and it is attractive to speculate that increases in myeloid progenitors could contribute to age-associated myeloproliferative disorders. The mechanisms underlying these alterations in hematopoiesis remain incompletely understood, but likely involve stem cell-intrinsic changes such as the accumulation of cellular and DNA damage (with age-related chronic inflammation likely playing a contributing role) and telomere shortening in HSCs with age, as well as inefficient DNA replication and alterations in signaling pathways mediating the response to DNA damage. In addition, changes in the bone marrow microenvironment that interacts with HSCs to facilitate their maintenance, renewal, and differentiation are also likely to contribute; one example of this is the increased fat cell content of bone marrow with age, which may alter the production of cytokines, chemokines, and other factors influencing HSC function.
@@ -154,7 +154,7 @@ To accomplish this, the lymphocyte-specific recombinase activating genes (RAG) m
 
 1. Ig heavy chain: VH, DH, JH, and CH (Cμ, Cδ, Cγ3).
 2. VDJ recombination (RAG mediated; DNA cleavage; KU 70, KU 80, ARTEMIS nuclease, DNA-PK, XRCC4, DNA ligase IV; DNA repair of RAG mediated breaks), then joined VH, DH, and JH segments with Cμ, Cδ, Cγ3.
-3. AID mediated, then two branches: Cμ, Cδ, Cγ3 (IgM); or Somatic hypermutation in germinal centers (U, U).
+3. Then two branches: Cμ, Cδ, Cγ3 (IgM, the first to be expressed); or, AID mediated, Somatic hypermutation in germinal centers (U, U).
 4. From IgM: AID mediated and Class switch, then three branches: Cε (IgE), Cγ3 (IgG), or Cα (IgA).
 
 ![Figure 3-4B](hazzard8e_ch3_figure-3-4b_p54.webp)

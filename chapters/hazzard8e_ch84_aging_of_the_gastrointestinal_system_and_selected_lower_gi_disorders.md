@@ -277,7 +277,9 @@ Both lymphocytic and collagenous colitis occur most commonly in people in their 
 
 | |
 |---|
-| • Review medications and consider elimination of those associated with microscopic colitis (NSAIDs, lansoprazole, acarbose, ranitidine, sertraline, ticlopidine)<br>• Recommend discontinue smoking<br>• Antidiarrheals (Kayopectate, Pepto-Bismol, loperamide). Avoid lomotil, which contains atropine<br>• Stool bulking agents such as psyllium<br>• Corticosteroids (budesonide best due to low systemic absorption)<br>• Other anti-inflammatory medications: mesalamine, sulfadiazine, immunomodulators, anti-TNF therapies |
+| • Review medications and consider elimination of those associated with microscopic colitis (NSAIDs, lansoprazole, acarbose, ranitidine, sertraline, ticlopidine)<br>• Recommend discontinue smoking<br>• Antidiarrheals (Kayopectate, Pepto-Bismol, loperamide). Avoid lomotil, which contains atropine<br>• Stool bulking agents such as psyllium<br>• Corticosteroids (budesonide best due to low systemic absorption)<br>• Other anti-inflammatory medications: mesalamine, sulfadiazine *[sic — sulfasalazine]*, immunomodulators, anti-TNF therapies |
+
+*[sic — "sulfadiazine" in the table is presumably sulfasalazine, an aminosalicylate; sulfadiazine is an antibiotic and does not treat colitis]*
 
 and consists of exacerbations and remissions over years. Crampy abdominal pain is common, and symptoms often improve with fasting. Patients are more likely to be active smokers and use drugs such as NSAIDs and acid-suppressing medications for heartburn. Physical examination is usually unremarkable, and occult blood in the stool is uncommon. Colonoscopy is usually normal. It is important to exclude infectious causes of diarrhea by testing the stool for ova and parasites, bacterial pathogens, and C difficile toxin prior to making the diagnosis of microscopic colitis. The diagnosis relies on histopathologic evaluation of biopsied material from the diseased colon.
 

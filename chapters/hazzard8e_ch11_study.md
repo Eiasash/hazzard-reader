@@ -140,7 +140,7 @@ Unlike those age-based vaccines (influenza, pneumococcus and zoster), **meningoc
 - Asplenia, including before elective splenectomy
 - Complement deficiency or complement-inhibitor therapy
 - Human immunodeficiency virus (HIV) infection
-- Laboratory work with *Neisseria meningitidis*, contact with a case or an outbreak, or travel to epidemic areas
+- Laboratory work with *Neisseria meningitidis*, contact with a case or an outbreak, or travel to epidemic areas. A close contact of a case also needs an antibiotic at once.
 
 **COVID-19, twice a year** means again after 6 months: from 75, and from 65 in a nursing home, an old-age home or sheltered housing, and at any age with severe immunosuppression. In autumn it goes together with the influenza vaccine.
 
@@ -463,7 +463,7 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 
 **קורונה.** משרד הבריאות ממליץ על חיסון נגד קורונה לבני 65 ומעלה ולדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן, בין אם חוסנו או חלו בעבר ובין אם לא. מומלץ לתת אותו בסתיו, ובמידת האפשר יחד עם החיסון נגד שפעת.
 
-מנה נוספת לאחר 6 חודשים (שתי מנות בשנה) מומלצת מגיל 75, ומגיל 65 לדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן. בדיכוי חיסוני חמור מומלצות שתי מנות בשנה בכל גיל, בהפרש של 6 חודשים<span class="study-source-link"> ([משרד הבריאות, תדריך החיסונים, נובמבר 2026, סעיפים 1.1 ו־3.1–3.3 ו־3.4](https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf))</span>.
+מנה נוספת לאחר 6 חודשים (שתי מנות בשנה) מומלצת מגיל 75, ומגיל 65 לדיירי מוסדות גריאטריים, בתי אבות ודיור מוגן. בדיכוי חיסוני חמור מומלצות שתי מנות בשנה בכל גיל, בהפרש של 6 חודשים; אחרי השתלת מח עצם או CAR-T מתחילים בסדרה בסיסית חדשה<span class="study-source-link"> ([משרד הבריאות, תדריך החיסונים, נובמבר 2026, סעיפים 1.1 ו־3.1–3.3 ו־3.4](https://www.gov.il/BlobFolder/policy/v-corona/he/files_publications_units_epidemiology_vaccine_guidelines_365_Corona.pdf))</span>.
 
 ## Test yourself
 

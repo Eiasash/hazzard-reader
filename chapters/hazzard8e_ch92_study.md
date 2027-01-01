@@ -197,16 +197,16 @@ The mismatch-repair genes are MLH1, MSH2, MSH6 and PMS2. An inherited mutation i
 | ***KRAS* codon 12 or 13 mutated** | Fluorouracil-based chemotherapy. Bevacizumab can be added, in old age too. | **Not** cetuximab or panitumumab (anti-EGFR antibodies). |
 | ***RAS* and *BRAF* not mutated, left-sided** | Cetuximab or panitumumab with the first chemotherapy, if mismatch repair is intact. | A severe acne-like rash early on predicts a better response and longer survival. |
 | ***RAS* not mutated, right-sided** | Chemotherapy with bevacizumab. | Cetuximab and panitumumab hardly work on the right side. |
-| ***BRAF* V600E mutated** | Encorafenib with cetuximab<span class="study-source-link"> (ASCO, 2023)</span>. | After progression on an earlier line. |
+| ***BRAF* V600E mutated** | Encorafenib with cetuximab<span class="study-source-link"> (ASCO, 2023)</span>. | After progression on an earlier line.<br>**Now also first,** together with chemotherapy<span class="study-source-link"> (encorafenib label)</span>. |
 | **HER2 3+, third line** | Consider trastuzumab deruxtecan. | Its trial excluded patients with **interstitial lung disease**, because of toxicity. |
 
-> Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: first-line, give them with chemotherapy for left-sided tumors with intact mismatch repair and no *RAS* or *BRAF* mutation; later, cetuximab with encorafenib for *BRAF* V600E disease. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
+> Current practice (not the book): Exam: withhold anti-EGFR antibodies if *KRAS* codon 12 or 13 is mutated. Now: first-line, give them with chemotherapy for left-sided tumors with intact mismatch repair and no *RAS* or *BRAF* mutation; for *BRAF* V600E disease, cetuximab with encorafenib: first with chemotherapy, later without. <span class="study-source-link">— ASCO, 2023; Harrison 22e, p. 658, 2025</span>
 
 ### Side effects of the colorectal cancer drugs, and what to check before
 
 **Before bevacizumab** ask about a recent operation and a bleed. It can cause bleeding, bowel perforation, hypertension and poor wound healing.
 
-**Before capecitabine** test for *DPYD* variants, which can make it deadly. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established, and the Israeli leaflet forbids it. With warfarin check the INR more often, because patients have bled to death.
+**Before capecitabine** test for *DPYD* variants, which can make it deadly, and before IV fluorouracil too. At a creatinine clearance of 30 to 50 mL/min give 25% less; below 30 no dose is established, and the Israeli leaflet forbids it. With warfarin check the INR more often, because patients have bled to death.
 
 In frail and older patients one trial (FOCUS2) started every drug at 80% of the usual dose. Median survival was 10 to 12 months.
 
@@ -253,7 +253,7 @@ Median survival was 54.4 months with modified FOLFIRINOX against 35.0 with gemci
 | **FOLFIRINOX** | Fit for intensive chemotherapy | Median survival is 11.1 months, against 6.8 with gemcitabine alone.<br>It can cause **febrile neutropenia**, **diarrhea** and neuropathy. |
 | **Gemcitabine with nab-paclitaxel** | Alternative to FOLFIRINOX | Survival is longer than with gemcitabine alone. The median was 8.5 against 6.7 months.<br>It can cause neuropathy and low counts. |
 | **Gemcitabine alone** | Not fit for more | Median survival is 5 to 7 months.<br>It can raise liver enzymes.<br>Rarely it causes **hemolytic uremic syndrome**: anemia with schistocytes, low platelets and kidney failure. |
-| **Maintenance olaparib** | Germline *BRCA* mutation, not progressed after at least **16 weeks** of first-line platinum | 300 mg twice daily delays progression. Survival is not significantly longer. |
+| **Maintenance olaparib** | Germline *BRCA* mutation, not progressed after at least **16 weeks** of first-line platinum | 300 mg twice daily delays progression. At a creatinine clearance of 31 to 50 mL/min 200 mg. Survival is not significantly longer. |
 
 From age 65, adding erlotinib to gemcitabine gave no survival advantage.
 
@@ -281,7 +281,7 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 
 ## Liver cancer: diagnosis, stages, and what can be done in old age
 
-**Is it liver cancer? When is a biopsy needed?** In cirrhosis, in a nodule of 1 cm or more, enhancement in the arterial phase with washout is proof enough. Without cirrhosis take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
+**Is it liver cancer? When is a biopsy needed?** In cirrhosis, in a nodule of 1 cm or more, enhancement in the arterial phase with washout is proof enough. Without cirrhosis, or when only the rim enhances, take a biopsy<span class="study-source-link"> (Harrison p. 661)</span>.
 
 **The Child–Pugh score** adds up bilirubin, albumin, clotting (INR), ascites and encephalopathy: high is bad. Class A is 5 or 6 points, B is 7 to 9 and C is 10 to 15. The points for each: [Child-Pugh](?chapter=H347s&focus=full).
 
@@ -290,7 +290,7 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 | Stage | What it is | Treatment |
 |---|---|---|
 | **Early (0–A)** | One tumor, or up to 3 nodules of 3 cm or less, without symptoms | Resection, transplantation, or ablation |
-| **Intermediate (B)** | Several nodules, only in the liver, without symptoms | Transarterial chemoembolization (TACE), if liver function is preserved |
+| **Intermediate (B)** | Several nodules, more or larger than in stage A, only in the liver, without symptoms | Transarterial chemoembolization (TACE), if liver function is preserved |
 | **Advanced (C)** | Cancer symptoms, vascular invasion, or spread | Systemic therapy |
 | **End stage (D)** | Child–Pugh C who cannot have a transplant, or severe symptoms | Best supportive care |
 
@@ -320,7 +320,7 @@ With inoperable HCC and Child–Pugh A, sorafenib prolonged survival. Lenvatinib
 
 Hand–foot syndrome appears more common in older adults on sorafenib, and hypertension on lenvatinib. Let **sore feet** or **hypertension** guide the choice.
 
-Regorafenib and cabozantinib showed benefit after **sorafenib**. So did ramucirumab, if alpha-fetoprotein exceeds 400 ng/mL<span class="study-source-link"> (Harrison 22e, p. 664)</span>. The book adds nivolumab; Harrison gives it only together with ipilimumab<span class="study-source-link"> (Harrison 22e, p. 666)</span>.
+Regorafenib and cabozantinib showed benefit after **sorafenib**. So did ramucirumab, if alpha-fetoprotein equals or exceeds 400 ng/mL<span class="study-source-link"> (Harrison 22e, p. 664)</span>. The book adds nivolumab; Harrison gives it only together with ipilimumab<span class="study-source-link"> (Harrison 22e, p. 666)</span>.
 
 > Current practice (not the book): Exam: sorafenib or lenvatinib first for advanced HCC. Now: with Child–Pugh A a **combination** first, atezolizumab–bevacizumab or durvalumab–tremelimumab; sorafenib or lenvatinib only when immunotherapy is contraindicated. <span class="study-source-link">— AASLD, 2023; Harrison 22e, p. 664, 2025</span>
 
@@ -379,7 +379,7 @@ When the cancer has spread:
 
 - In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months). Measure the ejection fraction before the first dose and every 3 months. Pembrolizumab may be added<span class="study-source-link"> (Harrison 22e, p. 649)</span>, but only when the PD-L1 combined positive score is 1 or more<span class="study-source-link"> (pembrolizumab label)</span>.
 - In HER2-negative disease, nivolumab can be added to first-line chemotherapy, above all when the PD-L1 combined positive score is **above 5**<span class="study-source-link"> (Harrison 22e, p. 649)</span>.
-- **Ramucirumab**, alone or with paclitaxel, comes only after progression on platinum and a fluoropyrimidine.
+- **Ramucirumab**, alone or with paclitaxel, comes only after progression on platinum or a fluoropyrimidine.
 
 In advanced disease, age did not predict survival. A pooled analysis found more severe toxicity from 65, another did not. Dose platinum by kidney function.
 
@@ -457,7 +457,7 @@ Cisplatin with fluorouracil is for advanced disease. Metastatic disease may resp
 | Gene testing in pancreatic cancer | Almost 10% carry an inherited variant. Test regardless of age. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
 | Age at pancreatic cancer diagnosis | Median age at presentation is 70. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> |
 | Pancreatic cancer surgery in old age | One selected series over 70: 6% mortality, 45% major complications. | <span class="study-source-link"><a href="?chapter=92#p1445">p. 1445</a></span> · <span class="exam-chip">2023</span> |
-| Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
+| Olaparib in pancreatic cancer | Metastatic, germline BRCA, controlled by at least 16 weeks of platinum: 300 mg twice daily, at a creatinine clearance of 31 to 50 mL/min 200 mg. | <span class="study-source-link"><a href="?chapter=92#p1446">p. 1446</a></span> |
 
 ### Liver cancer
 

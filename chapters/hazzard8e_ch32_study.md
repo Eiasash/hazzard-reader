@@ -184,7 +184,7 @@ When residual gland tissue remains, suggest sugar-free gum or mints, but not in 
 
 Do not give pilocarpine or cevimeline in uncontrolled asthma, narrow-angle glaucoma, or acute iritis<span class="study-source-link"> (US labels, 2024 and 2026)</span>. Do not give pilocarpine in severe hepatic impairment<span class="study-source-link"> (US label, 2024)</span>.
 
-Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. Start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment<span class="study-source-link"> (US label, 2024)</span>.
+Use them with caution in significant cardiovascular disease, chronic obstructive pulmonary disease, gallstones, and kidney stones. Do not give pilocarpine when heart or kidney disease is uncontrolled<span class="study-source-link"> (UK leaflet, 2025)</span>. Start pilocarpine lower (5 mg twice daily) in moderate hepatic impairment<span class="study-source-link"> (US label, 2024)</span>.
 
 In Sjögren syndrome, build pilocarpine up from 5 mg once daily<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>. Anti-tumor necrosis factor (anti-TNF) agents are not recommended for its dryness<span class="study-source-link"> (British Society for Rheumatology, 2025)</span>.
 
@@ -247,7 +247,7 @@ Olfaction can be measured with the University of Pennsylvania Smell Identificati
 
 Treat **mild oropharyngeal candidiasis** for 7 to 14 days with clotrimazole troches 10 mg 5 times daily or a miconazole 50-mg buccal tablet once daily<span class="study-source-link"> (IDSA, 2016)</span>. The alternative is nystatin suspension (100&nbsp;000 units/mL), 4 to 6 mL 4 times daily<span class="study-source-link"> (IDSA, 2016)</span>.
 
-For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>.
+For moderate-to-severe disease, give oral fluconazole 100 to 200 mg daily for 7 to 14 days<span class="study-source-link"> (IDSA, 2016)</span>. Below a creatinine clearance of 50 mL/min fluconazole needs a lower dose<span class="study-source-link"> (IDSA, 2016)</span>.
 
 **Oral candidiasis with pain behind the sternum on swallowing** means that the esophagus is probably infected too. Give fluconazole 200 to 400 mg daily for 14 to 21 days, by mouth if he can swallow<span class="study-source-link"> (IDSA, 2016)</span>. Harrison gives 400 mg on the first day, then 200 mg daily, for 7 to 14 days<span class="study-source-link"> (Harrison 22e, p. 2513)</span>.
 
@@ -266,7 +266,7 @@ Aging epithelium thins and renews more slowly, sometimes forming lingual varicos
 
 ### Lichenoid reactions
 
-Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers are drugs for arthritis, hypertension, arrhythmias, seizures, and dementia.
+Stop culprit medications causing oral lichenoid reactions, which typically resolve within 2 to 3 weeks. Common triggers are drugs for arthritis, hypertension, arrhythmias, seizures, and dementia. Never simply stop a drug for seizures or arrhythmia: replace it first.
 
 ### Drug-related jaw osteonecrosis: risk and prevention
 
@@ -274,7 +274,7 @@ Bisphosphonates for cancer metastasis and osteoporosis, especially intravenous o
 
 Denosumab and angiogenesis inhibitors can cause it too, so it is now called medication-related osteonecrosis of the jaw (MRONJ): exposed or probeable jawbone for more than 8 weeks, without jaw radiation or metastasis<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>.
 
-Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>.
+Before cancer doses, treat dental infection and finish extractions, then avoid elective dentoalveolar surgery during treatment<span class="study-source-link"> (MASCC/ISOO/ASCO, 2019)</span>. Do not start denosumab before the wound in the mouth has healed<span class="study-source-link"> (European label, Xgeva)</span>.
 
 In osteoporosis, examine the teeth before starting antiresorptive therapy or soon afterward; routine dental checkup should not delay it<span class="study-source-link"> (European Calcified Tissue Society, 2022; Hazzard, p. 777)</span>. With risk factors, such as corticosteroids, cancer or diseased teeth, the dentist comes before denosumab<span class="study-source-link"> (US label)</span>.
 
@@ -300,7 +300,11 @@ no: Take a biopsy to rule out squamous cell carcinoma of the mouth. If you suspe
 
 <span id="ch32s-bullous-pemphigoid" data-practice-ids="mcq-2035d983cbbeddc401646b0e" data-reader-metadata="exam"></span>**Bullous pemphigoid** causes absent-to-severe pruritus and tense blisters over normal or urticarial skin. A subepidermal split shows linear immunoglobulin G and complement C3 at the basement membrane. Blisters typically heal without scarring. Common drug triggers include furosemide, dipeptidyl peptidase-4 inhibitors, and immune checkpoint inhibitors.
 
-<span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital. The eyes are rarely involved, with dry eyes or fine scars under the lids<span class="study-source-link"> (Kate et al., 2021)</span>. By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures.
+<span id="ch32s-pemphigoid-mucosa" data-practice-ids="mcq-b53c26359f2994f24955cccd" data-reader-metadata="exam"></span>In a northern Israeli cohort of 328 bullous pemphigoid patients, 17.1% had mucosal lesions: 13.7% oral, 4.9% laryngeal, and 3.0% genital.
+
+The eyes are rarely involved, with dry eyes or fine scars under the lids<span class="study-source-link"> (Kate et al., 2021)</span>.
+
+By contrast, mucous membrane pemphigoid causes chronic scarring erosions mainly on the oral mucosa, especially gingiva, and conjunctiva. These scarring lesions risk blindness or laryngeal and esophageal strictures. With the eyes, larynx or esophagus involved, treat systemically at once<span class="study-source-link"> (Harrison 22e, p. 413)</span>.
 
 ### Treating erosive oral lesions
 
@@ -369,7 +373,9 @@ Report signs of abscess or infection **immediately**. Document any physician-sta
 
 ### Anticoagulants and aspirin before dental procedures
 
-Do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 mg) for dental procedures, because embolic complications and deaths have been reported during subtherapeutic anticoagulation. With direct oral anticoagulants, simple extraction of 1 to 3 teeth, periodontal surgery, abscess drainage, and implant placement do not typically require interruption.
+Do not routinely interrupt therapeutic warfarin or low-dose aspirin (81 to 325 mg) for dental procedures, because embolic complications and deaths have been reported during subtherapeutic anticoagulation.
+
+With direct oral anticoagulants, simple extraction of 1 to 3 teeth, periodontal surgery, abscess drainage, and implant placement do not typically require interruption. More extensive surgery may need a dose delayed or held<span class="study-source-link"> (Harrison 22e, p. 266)</span>.
 
 ### Antibiotic prophylaxis before dental procedures
 
@@ -384,9 +390,9 @@ After complications of a joint replacement antibiotics may be considered before 
 | Prophylaxis element | Specific criteria or regimen |
 | :--- | :--- |
 | Highest-risk cardiac conditions | Prior infective endocarditis;<br>prosthetic valves (surgical or transcatheter) or prosthetic valve repair material;<br>untreated cyanotic congenital heart disease, or repair with shunts, conduits, or residual defects;<br>the first 6 months after a complete repair or a closure device (septal defect, left atrial appendage);<br>ventricular assist devices.<br>Consider it after transcatheter mitral or tricuspid repair;<br>it may be considered after heart transplant |
-| Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies;<br>scaling and root canal treatment.<br>Other situations do not need it |
+| Procedures needing prophylaxis | Dental extractions; periodontal, implant, or other oral surgery and oral biopsies;<br>scaling and root canal treatment;<br>any other work on the gum or around the root tip.<br>Other situations do not need it |
 | Standard adult oral regimen (30–60 min prior) | Amoxicillin 2 g orally |
-| Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously |
+| Unable to take oral (30–60 min prior) | Ampicillin 2 g, or cefazolin/ceftriaxone 1 g intramuscularly or intravenously.<br>None of the three after penicillin anaphylaxis, angioedema, or urticaria |
 | Penicillin-allergic oral (30–60 min prior) | Cephalexin 2 g (avoid if anaphylaxis, angioedema, or urticaria),<br>azithromycin or clarithromycin 500 mg,<br>or doxycycline 100 mg<br>(clindamycin not recommended) |
 
 <p class="section-sources">Sources: Hazzard 8e, <a href="?chapter=32#p463">pp. 463–465</a>; Harrison 22e, p. 266 (anticoagulants and dental procedures); ESC endocarditis guideline, 2023</p>
@@ -447,7 +453,7 @@ Near the end of life, dental goals shift toward **comfort, safety, dignity, and 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Bullous pemphigoid and the mucosa | The mucosa of the mouth and eyes can be affected.<br>In an Israeli cohort of 328, 17.1% had mucosal lesions. | <span class="study-source-link">Kridin, JAMA Dermatology, 2019</span> · <span class="exam-chip">2024, 2022</span> |
-| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or a miconazole 50 mg buccal tablet once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day.<br>All for 7 to 14 days.<br>Harrison lists fluconazole first for thrush. | <span class="study-source-link">IDSA 2016, Harrison 22e, p. 1710</span> |
+| Oral candidiasis | Mild: clotrimazole 10 mg 5 times a day, or a miconazole 50 mg buccal tablet once daily.<br>Moderate or severe: fluconazole 100 to 200 mg/day, less below a creatinine clearance of 50 mL/min.<br>All for 7 to 14 days.<br>Harrison lists fluconazole first for thrush. | <span class="study-source-link">IDSA 2016, Harrison 22e, p. 1710</span> |
 | Jaw osteonecrosis | From drugs: jawbone that stays exposed or probeable for more than 8 weeks, without jaw radiation or metastasis. | <span class="study-source-link">Yarom, J Clin Oncol, 2019</span> |
 | Unhealed oral lesion | Biopsy a lesion that has not healed after 2 to 3 weeks. | <span class="study-source-link"><a href="?chapter=32#p460">p. 460</a>, <a href="?chapter=32#p461">p. 461</a></span> |
 
@@ -462,7 +468,7 @@ Near the end of life, dental goals shift toward **comfort, safety, dignity, and 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Dental antibiotic against endocarditis | Amoxicillin 2 g, 30 to 60 minutes before, only for the highest-risk heart conditions.<br>Exam, penicillin allergy: clindamycin 600 mg.<br>Exam, penicillin allergy: azithromycin 500 mg was accepted too. Now: no clindamycin. | <span class="study-source-link">ESC 2023, AHA 2026</span> |
-| Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
+| Prophylaxis with penicillin allergy | Azithromycin or clarithromycin 500 mg, doxycycline 100 mg, or cephalexin 2 g.<br>No cephalexin or other cephalosporin after penicillin anaphylaxis, angioedema or urticaria. | <span class="study-source-link">ESC 2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=32#p453">Hazzard pp. 453–466</a>; Yarom et al., J Clin Oncol 2019; Shiboski et al., Arthritis Rheumatol 2017; Infectious Diseases Society of America candidiasis guideline, 2016; ESC endocarditis guideline, 2023; Kridin and Bergman, JAMA Dermatol 2019; Kate et al., 2021</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-2035d983cbbeddc401646b0e,mcq-b53c26359f2994f24955cccd">Asked 2x · 2024, 2022</a></p>

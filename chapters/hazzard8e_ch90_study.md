@@ -189,9 +189,9 @@ Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more 
 
 | The group | The drugs |
 |---|---|
-| **LHRH agonist** (luteinizing hormone-releasing hormone) | Leuprolide, goserelin, triptorelin: an injection every 3 to 4 months |
+| **LHRH agonist** (luteinizing hormone-releasing hormone) | Leuprolide, goserelin, triptorelin: an injection every 3 to 4 months; some products every month or every 6 months |
 | **LHRH antagonist** | Degarelix (injection), relugolix (tablet).<br>No rise of testosterone at the start. |
-| **First antiandrogens** | Bicalutamide, nilutamide, flutamide: a tablet every day |
+| **First antiandrogens** | Bicalutamide, nilutamide: a tablet every day. Flutamide: a tablet three times a day |
 | **Newer antiandrogens** | Enzalutamide, apalutamide, darolutamide |
 | **CYP17 inhibitor** | Abiraterone: it blocks androgen synthesis. |
 
@@ -213,7 +213,7 @@ Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more 
 | **Sugar, weight, heart** | Watch glucose, blood pressure and weight |
 | **Hot flashes<br>insomnia<br>no desire<br>erectile dysfunction<br>fluid retention<br>weak muscles<br>low mood** | Ask, he will not tell you by himself |
 | **Breasts grow or hurt** | A few radiation treatments stop the growth, but do not undo it |
-| **Liver, with an antiandrogen** | Liver tests after 1 month, then every 3 months.<br>The antiandrogen can also cause nausea, diarrhea or constipation |
+| **Liver, with an antiandrogen** | Liver tests after 1 month, then every 3 months. With flutamide, now every month for the first 4 months.<br>The antiandrogen can also cause nausea, diarrhea or constipation |
 
 > Current practice (not the book): Exam: during androgen deprivation, supplement with 500 mg of calcium and 400 IU of vitamin D daily. Now: total calcium intake 1,000 mg (1,200 mg from age 71) and vitamin D 800 to 1,000 IU daily. <span class="study-source-link">— BHOF, 2022</span>
 
@@ -223,7 +223,7 @@ Almost half of the tumors with Gleason 6 on the biopsy turn out to be 7 or more 
 
 **Prove it first (castration-resistant prostate cancer, CRPC; with metastases mCRPC):** the PSA rises or new metastases come **although testosterone is below 50 ng/dL.**
 
-Does he take an antiandrogen? Stop that first. Stopping the antiandrogen helps for 5 months at most.
+Does he take an old antiandrogen, such as bicalutamide, beside the injection? Stop that first. Stopping the antiandrogen helps for 5 months at most.
 
 **Another hormone drug or chemotherapy?** A weak man, or one in whom the first hormones worked long, gets another hormone drug. A fit man whose PSA doubles fast gets docetaxel. **Now:** when he already had abiraterone or a newer antiandrogen, another of them is not the first choice; offer chemotherapy if he is fit for it<span class="study-source-link"> (EAU, 2026)</span>.
 
@@ -255,7 +255,7 @@ Does he take an antiandrogen? Stop that first. Stopping the antiandrogen helps f
 | --- | --- | --- |
 | **How** | Intravenous, 4 mg every 3 to 4 weeks | Subcutaneous, 120 mg every 4 weeks. This is for bone metastases; for thin bone under hormones, without metastases, it is 60 mg every 6 months |
 | **Renal impairment** | 3.5 to 3.0 mg from a clearance of 60 down, **none below 30** | Allowed, but **below 30 the calcium can fall dangerously** |
-| **Before the first dose** | Dentist | Dentist. Correct a low calcium. |
+| **Before the first dose** | Dentist. Correct a low calcium. | Dentist. Correct a low calcium. |
 | **With every dose** | Creatinine: **no dose when it rose by 0.5 mg/dL,** or by 1.0 if it was 1.4 or more at the start; go on when it is back within 10%. Calcium 500 mg and vitamin D 400 IU a day. | Calcium and vitamin D. Measure the calcium, above all in the first weeks. |
 
 **Zoledronic acid and denosumab both put off fractures and other harm of the bone,** denosumab a little longer than zoledronic acid (about 21 against 17 months). The jaw bone dies in 2% (denosumab) against 1% (zoledronic acid). Neither drug makes him live longer.
@@ -274,7 +274,7 @@ Does he take an antiandrogen? Stop that first. Stopping the antiandrogen helps f
 - **Many places, and opioids are not enough:** radium-223. It eases pain and he lives longer. In one trial by 3.6 months.
   - Only when hormones have failed and there are no metastases in other organs.
   - **Never together with abiraterone and prednisone:** more fractures and deaths.
-  - **Now, in Europe,** radium comes only after docetaxel and one of the newer hormone drugs; the guideline also offers it together with enzalutamide when he has few or no complaints and no visceral metastases. **Always with a bone drug** (zoledronic acid or denosumab), because of fractures<span class="study-source-link"> (EAU, 2026)</span>.
+  - **Now, in Europe,** radium comes only after docetaxel and one of the newer hormone drugs, or when he cannot have them; the guideline also offers it together with enzalutamide when he has few or no complaints and no visceral metastases. **Always with a bone drug** (zoledronic acid or denosumab), because of fractures<span class="study-source-link"> (EAU, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1418">Hazzard pp. 1418–1419</a>; Fizazi 2011; Smith 2014; Hazzard pp. 1062, 1074; labels of zoledronic acid, Xgeva and Xofigo, 2026.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-e1679665a965ea90eade835b">Asked 1x · 2024</a></p>
@@ -317,7 +317,7 @@ Most of the recurrences after an operation come within 5 years, and 96% within 9
 
 **Now look how fast the PSA doubles.**
 
-- In 3 months or less, the cancer may kill him: talk about hormones now. **Now** already at 9 months or less, without metastases on the scans: hormones together with enzalutamide. Above 12 months no hormones<span class="study-source-link"> (EAU, 2026)</span>.
+- In 3 months or less, the cancer may kill him: talk about hormones now. **Now** already at 9 months or less, without metastases on the scans and, after an operation, with a PSA of 1 or more: hormones together with enzalutamide. Above 12 months no hormones<span class="study-source-link"> (EAU, 2026)</span>.
 - When the PSA rises slowly, 1 to 3 years after an operation, radiation can still cure 20% to 25%.<br><br>**Now**<span class="study-source-link"> (EAU, 2026)</span>: offer it early, after 2 rises in a row, also when it rises fast, if he has years to live. Treated before the PSA is above 0.5, more than 60% get an undetectable PSA again. With a low risk he may also be watched.
 - Back within 6 months means that the cancer had probably spread before.
 
