@@ -87,9 +87,9 @@ The book adds modestly fewer calories, but do not restrict food in an older pati
 ## Israeli context: how many older people, and how long they live
 
 <div dir="rtl" lang="he">
-<p dir="rtl"><strong>גודל האוכלוסייה.</strong> בסוף 2025 חיו בישראל כ־1.317 מיליון בני 65 ומעלה, שהם 13.3% מהאוכלוסייה. כ־46% מהם היו בני 75 ומעלה. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=4">למ״ס, 2026</a></p>
-<p dir="rtl"><strong>תוחלת חיים בגיל 65.</strong> בשנת 2025 נותרו בממוצע 20.2 שנים לגברים ו־23.0 לנשים. מתוכן, 11.7 שנים לגברים ו־11.0 לנשים היו שנות חיים בריאים. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=2">למ״ס, 2026</a></p>
-<p dir="rtl"><strong>מוגבלות.</strong> בשנת 2025 היו כ־583,700 בני 65 ומעלה במרשם האנשים עם מוגבלות. הם היוו 42.2% מכלל הרשומים במרשם. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=3">למ״ס, 2026</a></p>
+<p dir="rtl"><strong>גודל האוכלוסייה.</strong> בסוף 2025 חיו בישראל כ־1.317 מיליון בני 65 ומעלה, שהם 13.3% מהאוכלוסייה. כ־46% מהם היו בני 75 ומעלה. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=4">למ״ס, 2026, עמ׳ 4</a></p>
+<p dir="rtl"><strong>תוחלת חיים בגיל 65.</strong> בשנת 2025 נותרו בממוצע 20.2 שנים לגברים ו־23.0 לנשים. מתוכן, 11.7 שנים לגברים ו־11.0 לנשים היו שנות חיים בריאים. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=2">למ״ס, 2026, עמ׳ 2</a></p>
+<p dir="rtl"><strong>מוגבלות.</strong> בשנת 2025 היו כ־583,700 בני 65 ומעלה במרשם האנשים עם מוגבלות. הם היוו 42.2% מכלל הרשומים במרשם. <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=3">למ״ס, 2026, עמ׳ 3</a></p>
 <p dir="rtl"><strong>נתוני הבחינה.</strong> בסוף 2022 חיו בישראל 1,201,800 בני 65 ומעלה, 12.4% מהאוכלוסייה. <a href="https://brookdale.jdc.org.il/wp-content/uploads/2025/02/shnaton-2024-internet.pdf#page=50">ברוקדייל, 2024, לוח 1.1</a></p>
 </div>
 

@@ -335,7 +335,7 @@ The Ministry of Health advises the COVID-19 vaccine from age 65 and for resident
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions.<br>eGFR 30 to 59: nirmatrelvir 150 mg with ritonavir 100 mg, twice a day.<br>eGFR below 30, also on dialysis<span class="study-source-link"> (label, 2026)</span> (Harrison still says avoid it): on day 1 300 mg and 100 mg once, on days 2 to 5 150 mg and 100 mg once a day; on each dialysis day, also day 1, after the dialysis. | Paxlovid label, 2026, <span class="study-source-link">Harrison 22e, p. 1542</span> |
+| Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions.<br>eGFR 30 to 59: nirmatrelvir 150 mg with ritonavir 100 mg, twice a day.<br>eGFR below 30, also on dialysis<span class="study-source-link"> (label, 2026)</span> (Harrison still says avoid it): on dialysis days, also day 1, give it after the dialysis.<br>Below 30, day 1: nirmatrelvir 300 mg with ritonavir 100 mg, once.<br>Below 30, days 2 to 5: nirmatrelvir 150 mg with ritonavir 100 mg, once a day. | Paxlovid label, 2026, <span class="study-source-link">Harrison 22e, p. 1542</span> |
 
 ### RSV
 

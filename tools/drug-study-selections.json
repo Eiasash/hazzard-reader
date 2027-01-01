@@ -2670,7 +2670,7 @@
   ],
   "warfarin": [
     ["77s", "row", "Warfarin target INR in older adults", "Target INR", null, "Hazzard: target INR"],
-    ["77s", "row", "Warfarin target INR in older adults", "States older adults typically", null, "Ham’s: dose and INR in old age"],
+    ["77s", "row", "Warfarin target INR in older adults", "Older adults typically need", null, "Ham’s: dose and INR in old age"],
     ["77s", "key", "Valvular atrial fibrillation", "Warfarin, whatever the score. Moderate", null, null],
     ["106s", "hook", "", "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria).", null, null]
   ],
