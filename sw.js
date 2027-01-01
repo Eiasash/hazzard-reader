@@ -436,7 +436,7 @@ async function canRefresh(source, receipt, reloadStartedAt) {
     .filter(client => client.url.startsWith(self.registration.scope));
   return windows.length === 1 && windows[0].id === source.id;
 }
-// Readers v1137 to v1148 put a release in while they are away, never while one of their windows is being read.
+// The readers from v1137 until Update came back put a release in while they are away, never while one of their windows is being read.
 async function inSight() {
   return (await self.clients.matchAll({type:'window',includeUncontrolled:true}))
     .some(client => client.url.startsWith(self.registration.scope) && client.visibilityState === 'visible');
