@@ -611,6 +611,9 @@ LIMITS=re.compile(r'(?:However|But|Although|Though|Except|Unless|Nevertheless|No
 FORBIDS=re.compile(LEAD+r'(?:They|It|This|These|Its|Their|The (?:drug|agent|dose|medication)s?)\b[^.]*\b(?:not be|avoid(?:ed)?|contraindicated|not recommended|caution(?:ed)?|discontinued|only (?:if|in|for|when|after))\b',re.I)
 STUDY=re.compile(r'\b(?:this|these|the same) (?:cohort|trial|study|analysis|studies|trials)\b',re.I)
 STUDIED=re.compile(r'\b(?:trials?|stud(?:y|ies)|cohorts?|analys[ie]s|randomi[sz]ed|investigat\w+)\b',re.I)
+WARNS=re.compile(r'\b(?:avoid(?:ed)?|contraindicat\w+|(?:should|must|may|can) not\b(?! only)|not recommended|not (?:be )?(?:use|exceed)\w*|reserved? (?:for|to)|restricted to|(?:with|extreme|exercise|use) (?:\w+ )?caution|cautio(?:n|us)\w*|only (?:if|in|for|when|after|with|under)|torsades|(?:black |boxed )?warning|toxicity|monitor(?:ed|ing)?)\b',re.I)
+RESTRICTS=re.compile(r'\b(?:us|giv|prescrib|consider|recommend|indicat|approv)\w*\W+(?:\w+\W+){0,4}only\b|\bonly\W+(?:be\W+)?(?:us|giv|prescrib|consider|recommend|indicat|approv)\w*|\breserved? (?:for|to)\b|\brestricted to\b|\bcontraindicated\b',re.I)
+DOSE=re.compile(r'\d\s?(?:mg|g|mcg|μg|µg|units?|mEq|mmol|mL|IU)\b',re.I)
 NAMELESS=re.compile(r'condition|\bcases?\b|cohort|setting|scenario|treatment|procedure',re.I)
 LONGEST=110
 # The opening of a list that only says a list is coming holds no condition for its items.
@@ -656,9 +659,20 @@ def window(paragraph,hit):
             break
         if first==0 or words_of(first-1,last)>LONGEST:break
         first-=1
+    # "Use only in severely agitated patients. Initial dosing: ...": whom the dose is for goes with the dose.
+    while first and DOSE.search(text[found[first][0]:found[last][1]]) and RESTRICTS.search(text[found[first-1][0]:found[first-1][1]]):
+        if words_of(first-1,last)>LONGEST+60:return None
+        first-=1
     while last+1<len(found):
         after=text[found[last+1][0]:found[last+1][1]].strip()
-        if not (LIMITS.match(after) or FORBIDS.match(after)) or words_of(first,last+1)>LONGEST:break
+        # A remark in brackets belongs to the sentence before it, and a dose never stands without the warning that follows it.
+        bracket=re.match(r'[(\[](?!\w{1,2}[)\]])(?![^)\]]*\b(?:see|figure|fig|table|chapter|data from|reproduced|adapted|courtesy|evidence level)\b).*[.!?][)\]]?$',after,re.I)
+        warns=WARNS.search(after) and DOSE.search(text[found[first][0]:found[last][1]])
+        if not (bracket or warns or LIMITS.match(after) or FORBIDS.match(after)):break
+        if words_of(first,last+1)>LONGEST+(60 if warns or bracket else 0):
+            # Too long to take along. Without a warning the passage still holds, with one it stays on its page.
+            if warns or bracket:return None
+            break
         last+=1
     if first<own and not whole_sentence(text[found[first][0]:found[last][1]].strip()) and not leans(own):first=own
     start,end=found[first][0],found[last][1]
