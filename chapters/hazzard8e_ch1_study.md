@@ -75,7 +75,7 @@ A **true aging change** meets four criteria:
 | Immunity | Basal interleukin-6 (IL-6) and tumor necrosis factor-α (TNF-α) rise;<br>neutrophil chemotaxis and phagocytosis fall;<br>naïve T cells decline while memory-phenotype T cells expand proportionally. |
 | Lung | Loss of elastic recoil causes air trapping, raising residual volume (RV) and functional residual capacity (FRC);<br>total lung capacity (TLC) stays unchanged or falls slightly;<br>diffusing capacity for carbon monoxide (DLCO) declines. |
 | Kidney | About 30% of older adults have no decline in glomerular filtration rate (GFR).<br>Most lose ~10% per decade after the fourth decade of life.<br>Afferent and efferent arteriolar resistance both rise.<br>Proteinuria is not part of normal aging (so in the 2023 exam too). Harrison: a small one can pass, as with fever, exercise or heart failure<span class="study-source-link"> (22e, p. 2414)</span>. |
-| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>maximal secretin–cholecystokinin (CCK) output rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
+| Pancreas | Fat, fibrosis, and lower weight appear after age 70;<br>bicarbonate output falls after age 40;<br>the maximal amount of juice after secretin and cholecystokinin (CCK) rises until age 50 then falls;<br>duct widens slightly; overt exocrine insufficiency is rare without disease. |
 | Skin | Estrogen loss may remove about 30% of skin collagen in the first 5 years after menopause (Medicine Today, 2024);<br>dry, cracked, itchy leg skin (asteatotic eczema) responds to moisturizers and avoiding irritants. |
 
 **Brain protection:** Physical exercise (preserving brain volume and neurogenesis), intellectual activity, a diet rich in fruit and vegetables, and treating hypertension, diabetes, and hypercholesterolemia protect the aging brain.
@@ -160,7 +160,7 @@ In these mice, age-related changes in T cells, skin collagen, the kidney, the le
 
 Snell dwarf mice (<a href="?chapter=1#book-figure-1-3">Figure 1-3</a>) are one-third normal size, live 40% longer, and resist Huntington-mutation motor deficits. They also develop milder glomerular basement-membrane kidney lesions at death.
 
-Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain. Pregnancy-associated plasma protein A (PAPP-A) is a protease that frees active IGF-1 from binding proteins. Deleting PAPP-A extends lifespan without changing GH levels. Neutralizing IGF-1 with an antibody also extends lifespan in older female mice.
+Whether GH loss itself or lower hepatic IGF-1 drives longevity remains uncertain. Pregnancy-associated plasma protein A (PAPP-A) is a protease that frees active IGF-1 from binding proteins. Deleting PAPP-A extends lifespan without changing GH levels. Blocking IGF-1 signaling with an antibody also extends lifespan in older female mice.
 
 ### Early-life growth hormone and milk shape adult aging
 
@@ -307,7 +307,7 @@ Centenarians carry fewer risk alleles for heart disease, Alzheimer disease, stro
 
 ## Progeroid syndromes
 
-Rare "accelerated aging" disorders mimic selected aging traits early while sparing or diverging from others. The main examples are **Hutchinson-Gilford progeria syndrome (HGPS) and Werner syndrome (WS)**. HGPS usually results from mutations in lamin A, a nuclear-membrane structural protein. WS usually results from mutations in WRN, a DNA helicase and endonuclease.
+Rare "accelerated aging" disorders mimic selected aging traits early while sparing or diverging from others. The main examples are **Hutchinson-Gilford progeria syndrome (HGPS) and Werner syndrome (WS)**. HGPS usually results from mutations in lamin A, a nuclear-membrane structural protein. WS usually results from mutations in WRN, a DNA helicase (it unwinds coiled DNA).
 
 **Werner syndrome, like normal aging but early:** Cataracts and graying, plus early-thirties osteoporosis, diabetes, and atherosclerosis.
 

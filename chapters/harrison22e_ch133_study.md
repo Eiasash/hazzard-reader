@@ -55,7 +55,7 @@ Organisms deep inside vegetations have little metabolic activity. Their relative
 - **Arterial emboli** are apparent in 20% to 50%. Half occur before diagnosis. Independent risks include *S. aureus*, a mobile vegetation larger than 10 mm and anterior mitral leaflet involvement.
 - **Clinical stroke** occurs in 15% to 35%. MRI detects silent emboli in 30% to 65% of left-sided IE.
 
-**When does the stroke risk fall?** The rate is 8 per 1,000 patient-days in the week before diagnosis. It falls to 4.8 during the first week of effective therapy and 1.7 during the second, per 1,000 patient-days. Only 3% of strokes occur after the first week. A late embolus alone does not establish treatment failure.
+**When does the stroke risk fall?** The rate is 8 per 1,000 patient-days in the week before diagnosis. It falls to 4.8 during the first week of effective therapy and 1.7 during the second, per 1,000 patient-days. Only about 3% of patients have a stroke after the first week. A late embolus alone does not establish treatment failure.
 
 - **Metastatic infection** such as spondylodiscitis occurs in 10% to 15%. Immune complex deposition can cause diffuse glomerulonephritis with low complement.
 - **Laboratory clues:** CRP is elevated in over 90% and ESR in 60% to 90%. Anemia occurs in 70% to 90% and rheumatoid factor is positive in 50%.
@@ -128,12 +128,12 @@ With limited excised tissue, prioritize molecular testing over culture. Options 
 
 | Organism / setting | Preferred adult regimen (Table 133-5, pp. 1043–1045) | Key clinical rules & pitfalls |
 | :--- | :--- | :--- |
-| **Penicillin-susceptible streptococci** (MIC ≤0.12 μg/mL) | NVE: Pen G 2–3 mU IV q4h × **4 wk**. Or ceftriaxone 2 g IV once daily × **4 wk**. Or **2 wk + gentamicin** 3 mg/kg daily (uncomplicated NVE only). **PVE:** Pen G **4 mU IV q4h** or ceftriaxone 2 g once daily × **6 wk** (± gentamicin first **2 wk**). | Vancomycin (15 mg/kg IV q12h) for immediate/severe penicillin allergy. Avoid 2-wk regimen in PVE, abscess, or nephrotoxicity risk |
+| **Penicillin-susceptible streptococci** (MIC ≤0.12 μg/mL) | NVE: Pen G 2–3 million units IV q4h × **4 wk**. Or ceftriaxone 2 g IV once daily × **4 wk**. Or **2 wk + gentamicin** 3 mg/kg daily (uncomplicated NVE only). **PVE:** Pen G **4 million units IV q4h** or ceftriaxone 2 g once daily × **6 wk** (± gentamicin first **2 wk**). | Vancomycin (15 mg/kg IV q12h) for immediate/severe penicillin allergy. Avoid 2-wk regimen in PVE, abscess, or nephrotoxicity risk |
 | **Relatively / moderately resistant streptococci** | MIC >0.12 to <0.5 μg/mL: Pen G/ceftriaxone 4 wk + gentamicin 2 wk. MIC ≥0.5 to <8 μg/mL or *Granulicatella/Abiotrophia/Gemella*: Pen G/ceftriaxone + gentamicin × **6 wk** (or vancomycin 6 wk) | Groups B/C/G follow relatively resistant regimen; PVE with MIC >0.12 μg/mL gets 6 wk + 2 wk gentamicin |
-| ***Enterococcus faecalis*** | **Ampicillin 2 g IV q4h + ceftriaxone 2 g IV q12h × 6 wk**. Or Pen G/ampicillin **4–6 wk** + gentamicin **2–6 wk**. | **Ampicillin + ceftriaxone preferred** in CKD/elderly (avoids nephrotoxicity) and high-level gentamicin resistance (≥500 μg/mL).<br>**Not for *E. faecium***; **never** combine vancomycin + ceftriaxone (no synergy).<br>VRE (*E. faecium*): high-dose daptomycin 10–12 mg/kg daily ± β-lactam |
+| ***Enterococcus faecalis*** | **Ampicillin 2 g IV q4h + ceftriaxone 2 g IV q12h × 6 wk**. Or Pen G/ampicillin **4–6 wk** + gentamicin **2–6 wk** (now only 2 wk). | **Ampicillin + ceftriaxone preferred** in CKD/elderly (avoids nephrotoxicity) and high-level gentamicin resistance (≥500 μg/mL).<br>**Not for *E. faecium***; **never** combine vancomycin + ceftriaxone (no synergy).<br>VRE (*E. faecium*): high-dose daptomycin 10–12 mg/kg daily ± β-lactam |
 | **MSSA NVE** | **Nafcillin/oxacillin/flucloxacillin 2 g IV q4h** OR **cefazolin 2 g IV q8h × 4–6 wk** (left-sided **≥6 wk**) | **Monotherapy only—do NOT add gentamicin or rifampin** (nephrotoxicity, no survival gain).<br>Uncomplicated right-sided MSSA: 2 wk antistaphylococcal penicillin (not vancomycin).<br>Watch cefazolin inoculum effect in high-inoculum infection |
-| **MRSA NVE** | **Vancomycin** (trough 15–20 μg/mL or AUC:MIC >400) OR **daptomycin 8–10 mg/kg/d** (left-sided; 6 mg/kg/d right-sided) × 4–6 wk | Salvage for persistent bacteremia (≥4 d) / hVISA (MIC 2 μg/mL): high-dose daptomycin + nafcillin or ceftaroline, or ceftaroline 600 mg IV q8h ± TMP-SMX |
-| **Staphylococcal PVE** (MSSA or MRSA) | Antistaphylococcal penicillin (or vancomycin) **× 6–8 wk** + **gentamicin** (first 2 wk) + **rifampin** 300 mg PO q8h **× 6–8 wk** | **Delay rifampin until blood cultures clear** and susceptibilities are confirmed to prevent resistance; rifampin increases warfarin dose requirements |
+| **MRSA NVE** | **Vancomycin** (Harrison: trough 15–20 μg/mL or AUC:MIC >400; now: AUC:MIC 400 to 600) OR **daptomycin 8–10 mg/kg/d** (left-sided; 6 mg/kg/d right-sided) × 4–6 wk (left-sided **≥6 wk**) | Salvage for persistent bacteremia (≥4 d) / hVISA (MIC 2 μg/mL): high-dose daptomycin + nafcillin or ceftaroline, or ceftaroline 600 mg IV q8h ± TMP-SMX |
+| **Staphylococcal PVE** (MSSA or MRSA) | Antistaphylococcal penicillin for MSSA, vancomycin for MRSA **× 6–8 wk** + **gentamicin** (first 2 wk) + **rifampin** 300 mg PO q8h **× 6–8 wk** | **Delay rifampin until blood cultures clear** and susceptibilities are confirmed to prevent resistance; rifampin increases warfarin dose requirements |
 | **HACEK / *C. burnetii* / *Bartonella*** | HACEK: **ceftriaxone 2 g IV q24h × 4 wk** (6 wk PVE).<br>*C. burnetii*: **doxycycline + hydroxychloroquine ≥18 mo (NVE) or ≥24 mo (PVE)**.<br>*Bartonella*: **doxycycline 6 wk + gentamicin 2 wk** | *Candida* IE: lipid amphotericin B 5 mg/kg/d ± flucytosine (or high-dose echinocandin) + early surgery (if dysfunction/PVE) + long-term oral azole suppression |
 | **Empirical & culture-negative** <span class="study-source-link">(pp. 1044–1045)</span> | Acute / PWID / health care NVE: **vancomycin + (gentamicin or cefepime)**.<br>Subacute NVE: **vancomycin + ceftriaxone**.<br>**Early PVE (≤1 y)**: **vancomycin + gentamicin + cefepime**.<br>**Late PVE (>1 y)** or **culture-negative subacute NVE (no prior antibiotics)**: **vancomycin + (ceftriaxone or ampicillin-sulbactam) + doxycycline**. | Without prior antibiotics, *S. aureus*/CoNS/enterococci/Enterobacterales rarely yield negative cultures—cover fastidious streptococci, HACEK, and *Bartonella* (doxycycline 100 mg PO bid). TAVR-PVE empirical therapy must cover enterococci |
 
@@ -177,6 +177,8 @@ About **25% to 40%** of patients with left-sided IE undergo surgery during activ
 | **Urgent (within 1–2 days)** | Valve obstruction; **unstable/dehisced prosthesis**;<br>acute AR/MR with NYHA III–IV HF;<br>septal perforation; **paravalvular extension (abscess, fistula, or new ECG conduction block)**;<br>lack of effective antibiotics (molds, *Brucella*, MDR GNB) | Also consider for **>10-mm vegetation** with severe dysfunction or major embolus (early surgery ≤48 h prevents emboli without proven survival gain), or **mobile >30-mm** vegetation |
 | **Elective (earlier preferred)** | Progressive paravalvular prosthetic leak; valve dysfunction with **persistent bacteremia/infection ≥7–10 days** despite optimal therapy; fungal (mold) IE | Also consider for *S. aureus* PVE with intracardiac complications (not routine in uncomplicated *S. aureus* PVE), early PVE (≤2 mo), relapse, or persistent unexplained fever ≥10 d in culture-negative IE |
 
+> Current practice (not the book): Exam: valve dysfunction with infection that persists after 7 to 10 days is operated electively, the earlier the better. Now: an enlarging vegetation is a reason for urgent surgery, and cultures still positive after a week of the right antibiotic are considered one. <span class="study-source-link">European Society of Cardiology 2023, Recommendation Table 12.</span>
+
 **New AV block can signal an abscess.** Also suspect paravalvular extension with persistent unexplained fever or pericarditis. It most often affects the aortic valve and occurs in 10% to 15% of NVE and 45% to 60% of PVE. TEE with color Doppler has a sensitivity of at least 85%.
 
 Isolated tricuspid *S. aureus* IE rarely requires surgery, even with persistent fever.
@@ -198,13 +200,13 @@ Isolated tricuspid *S. aureus* IE rarely requires surgery, even with persistent 
 
 - Remove **all hardware**, preferably by percutaneous extraction. Removal during the initial admission improves survival at 30 days and one year.
 - For CIED endocarditis, use the native valve regimen for the organism for 4 to 6 weeks. A pocket infection alone without bacteremia needs 10 to 14 days.
-- If a device is still needed, reimplant at a new site after at least 10 to 14 days of effective therapy.
+- If a device is still needed, reimplant at a new site after at least 10 to 14 days of effective therapy. Cultures must be negative for 72 hours, or for 2 weeks if there were vegetations.
 
 **Other infection sites and recurrence**
 
 - **Splenic abscess** occurs in 3% to 5% of cases. Drain it percutaneously under imaging guidance or perform splenectomy. A splenic infarct or abscess can hurt in the left upper abdomen, on breathing or in the left shoulder.
 - **Mycotic aneurysms** occur in 2% to 15% of cases. Half are cerebral. Monitor cerebral aneurysms by angiography. Repair those that leak, persist or enlarge if feasible. Extracerebral aneurysms require surgery.
-- **Unusual headache or any neurologic sign:** order an MRI of the brain with MR angiography. It looks for emboli, hemorrhage and mycotic aneurysms.
+- **Unusual headache or any neurologic sign:** order an MRI of the brain with MR angiography, or CT at once if MRI is not possible. It looks for emboli, hemorrhage and mycotic aneurysms.
 - **Opioid use disorder:** start medication treatment during admission. This reduces return to injection drug use and recurrent IE.
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 133, pp. 1045–1047; Tables 133-6, 133-7.</p>
@@ -262,7 +264,7 @@ In patients with **aortic/mitral regurgitation or a prosthetic valve**, treating
 | Duke-ISCVID fever & serology cutoffs | T >38.0°C; *C. burnetii*/*Bartonella* IgG ≥1:800 | p. 1040 · 2024, 2023, 2022 |
 | FDG-PET/CT Major vs Minor window post-implant | >3 mo (Major) vs ≤3 mo (Minor) | p. 1040 |
 | TTE miss rate vs TEE detection sensitivity | TTE misses 20–35%; TEE detects >90% (repeat 7–10 d) | p. 1040 |
-| Stroke after 1 week of effective therapy | Only 3% of strokes | p. 1039 |
+| Stroke after 1 week of effective therapy | Only about 3% of patients | p. 1039 |
 | MSSA blood culture clearance vs surgical persistence cutoff | Clears 3–5 d; surgery if bacteremia ≥7–10 d | pp. 1045–1046 |
 | Vegetations unchanged 3 months after cure | 50% | p. 1045 |
 | Paravalvular extension in NVE vs PVE | 10–15% NVE; 45–60% PVE | p. 1047 |

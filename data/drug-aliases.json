@@ -787,8 +787,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "trospium",
-            "xanomeline"
+            "xanomeline",
+            "trospium"
           ],
           "brands": [
             {
@@ -1891,7 +1891,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "for hair loss"
         }
       ]
     },
@@ -3526,7 +3527,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "to stop smoking"
         }
       ],
       "israeliCombinations": [
@@ -5841,9 +5843,9 @@
       "israeliCombinations": [
         {
           "ingredients": [
+            "levodopa",
             "carbidopa",
-            "entacapone",
-            "levodopa"
+            "entacapone"
           ],
           "brands": [
             {
@@ -6050,9 +6052,9 @@
       "israeliCombinations": [
         {
           "ingredients": [
+            "levodopa",
             "carbidopa",
-            "entacapone",
-            "levodopa"
+            "entacapone"
           ],
           "brands": [
             {
@@ -6520,9 +6522,9 @@
       "israeliCombinations": [
         {
           "ingredients": [
+            "levodopa",
             "carbidopa",
-            "entacapone",
-            "levodopa"
+            "entacapone"
           ],
           "brands": [
             {
@@ -7587,7 +7589,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "opium tincture for severe diarrhea"
         },
         {
           "name": "M.I.R. 15",
@@ -8667,8 +8670,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "naloxone",
-            "oxycodone"
+            "oxycodone",
+            "naloxone"
           ],
           "brands": [
             {
@@ -10776,7 +10779,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLCOLD DAY + NIGHT (48 + 16)",
@@ -11006,7 +11010,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLSINUS DAY + NIGHT ( 48 + 16 )",
@@ -13881,8 +13886,8 @@
         },
         {
           "ingredients": [
-            "metformin",
-            "pioglitazone"
+            "pioglitazone",
+            "metformin"
           ],
           "brands": [
             {
@@ -13904,8 +13909,8 @@
         },
         {
           "ingredients": [
-            "metformin",
-            "sitagliptin"
+            "sitagliptin",
+            "metformin"
           ],
           "brands": [
             {
@@ -14302,8 +14307,8 @@
         },
         {
           "ingredients": [
-            "metformin",
-            "vildagliptin"
+            "vildagliptin",
+            "metformin"
           ],
           "brands": [
             {
@@ -15112,8 +15117,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "metformin",
-            "sitagliptin"
+            "sitagliptin",
+            "metformin"
           ],
           "brands": [
             {
@@ -15579,8 +15584,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "metformin",
-            "vildagliptin"
+            "vildagliptin",
+            "metformin"
           ],
           "brands": [
             {
@@ -16079,7 +16084,8 @@
                 "S.C"
               ]
             }
-          ]
+          ],
+          "use": "for weight loss"
         }
       ],
       "israeliCombinations": [
@@ -16365,7 +16371,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         },
         {
           "name": "WEGOVY 0.5 MG FLEXTOUCH",
@@ -16384,7 +16391,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         },
         {
           "name": "WEGOVY 0.5 MG NEW FLEXTOUCH",
@@ -16403,7 +16411,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         },
         {
           "name": "WEGOVY 1 MG FLEXTOUCH",
@@ -16422,7 +16431,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         },
         {
           "name": "WEGOVY 1.7 MG FLEXTOUCH",
@@ -16441,7 +16451,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         },
         {
           "name": "WEGOVY 2.4 MG FLEXTOUCH",
@@ -16460,7 +16471,8 @@
           "searchNames": [
             "WEGOVY",
             "וויגובי"
-          ]
+          ],
+          "use": "for weight loss"
         }
       ]
     },
@@ -17221,8 +17233,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "metformin",
-            "pioglitazone"
+            "pioglitazone",
+            "metformin"
           ],
           "brands": [
             {
@@ -17921,7 +17933,8 @@
           "searchNames": [
             "NOVOMIX",
             "נובומיקס"
-          ]
+          ],
+          "use": "premixed with protamine"
         },
         {
           "name": "NOVORAPID",
@@ -18247,7 +18260,8 @@
           "searchNames": [
             "ZOLEDRONIC ACID FRESENIUS",
             "זולדרוניק אסיד פרזניוס"
-          ]
+          ],
+          "use": "for cancer in bone"
         },
         {
           "name": "ZOLEDRONIC ACID SEACROSS 4 MG/5 ML",
@@ -18266,7 +18280,8 @@
           "searchNames": [
             "ZOLEDRONIC ACID SEACROSS",
             "זולדרוניק אסיד סיקרוס"
-          ]
+          ],
+          "use": "for cancer in bone"
         },
         {
           "name": "ZOLEDRONIC ACID TARO 4 MG/5 ML",
@@ -18285,7 +18300,8 @@
           "searchNames": [
             "ZOLEDRONIC ACID TARO",
             "זולדרוניק אסיד תרו"
-          ]
+          ],
+          "use": "for cancer in bone"
         },
         {
           "name": "ZOMTU 4 MG/5 ML",
@@ -18304,7 +18320,8 @@
           "searchNames": [
             "ZOMTU",
             "זומטו"
-          ]
+          ],
+          "use": "for cancer in bone"
         }
       ]
     },
@@ -18440,7 +18457,8 @@
           "searchNames": [
             "OSENVELT ®",
             "אוסנוולט"
-          ]
+          ],
+          "use": "120 mg, for bone metastases"
         },
         {
           "name": "PROLIA 60 MG",
@@ -18523,7 +18541,8 @@
                 "S.C"
               ]
             }
-          ]
+          ],
+          "use": "120 mg, for bone metastases"
         },
         {
           "name": "XGEVA",
@@ -18538,7 +18557,8 @@
                 "S.C"
               ]
             }
-          ]
+          ],
+          "use": "120 mg, for bone metastases"
         }
       ]
     },
@@ -20356,8 +20376,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "enalapril",
-            "lercanidipine"
+            "lercanidipine",
+            "enalapril"
           ],
           "brands": [
             {
@@ -21231,8 +21251,8 @@
         },
         {
           "ingredients": [
-            "hydrochlorothiazide",
-            "valsartan"
+            "valsartan",
+            "hydrochlorothiazide"
           ],
           "brands": [
             {
@@ -21568,7 +21588,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "metoprolol tartrate"
         }
       ]
     },
@@ -22980,8 +23001,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "glycopyrronium",
-            "indacaterol"
+            "indacaterol",
+            "glycopyrronium"
           ],
           "brands": [
             {
@@ -23074,7 +23095,8 @@
                     "INHALATION"
                   ]
                 }
-              ]
+              ],
+              "use": "asthma only"
             },
             {
               "name": "TRELEGY ELLIPTA 92/55/22 MCG",
@@ -23112,7 +23134,8 @@
                     "INHALATION"
                   ]
                 }
-              ]
+              ],
+              "use": "asthma only"
             },
             {
               "name": "RELVAR ELLIPTA 92/22 MCG",
@@ -23340,7 +23363,8 @@
                     "INHALATION"
                   ]
                 }
-              ]
+              ],
+              "use": "asthma only"
             },
             {
               "name": "TRELEGY ELLIPTA 92/55/22 MCG",
@@ -23469,8 +23493,8 @@
         },
         {
           "ingredients": [
-            "glycopyrronium",
-            "indacaterol"
+            "indacaterol",
+            "glycopyrronium"
           ],
           "brands": [
             {
@@ -24146,7 +24170,7 @@
         {
           "chapter": "87",
           "page": 1375,
-          "quote": "Lubioprostone (Amitiza)b"
+          "quote": "Lubioprostone (Amitiza)ᵇ"
         }
       ]
     },
@@ -24165,7 +24189,7 @@
         {
           "chapter": "87",
           "page": 1375,
-          "quote": "Linaclotide (Linzess)b"
+          "quote": "Linaclotide (Linzess)ᵇ"
         }
       ]
     },
@@ -24199,7 +24223,7 @@
         {
           "chapter": "87",
           "page": 1375,
-          "quote": "Prucalopridec (Resolor)"
+          "quote": "Prucaloprideᶜ (Resolor)"
         }
       ],
       "israeliBrands": [
@@ -26578,8 +26602,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "fluticasone",
-            "salmeterol"
+            "salmeterol",
+            "fluticasone"
           ],
           "brands": [
             {
@@ -26733,7 +26757,8 @@
           "searchNames": [
             "ANORO ELLIPTA",
             "אנורו אליפטה"
-          ]
+          ],
+          "use": "umeclidinium/vilanterol"
         }
       ]
     },
@@ -27133,8 +27158,8 @@
         },
         {
           "ingredients": [
-            "fluticasone",
-            "salmeterol"
+            "salmeterol",
+            "fluticasone"
           ],
           "brands": [
             {
@@ -27234,7 +27259,8 @@
                     "INHALATION"
                   ]
                 }
-              ]
+              ],
+              "use": "asthma only"
             },
             {
               "name": "TRELEGY ELLIPTA 92/55/22 MCG",
@@ -27272,7 +27298,8 @@
                     "INHALATION"
                   ]
                 }
-              ]
+              ],
+              "use": "asthma only"
             },
             {
               "name": "RELVAR ELLIPTA 92/22 MCG",
@@ -27352,7 +27379,8 @@
                 "INHALATION"
               ]
             }
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "BUDEMOL S.K. 200/6 MCG/DOSE",
@@ -27367,7 +27395,8 @@
                 "INHALATION"
               ]
             }
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "BUDEMOL S.K. 400/12 MCG/DOSE",
@@ -27382,7 +27411,8 @@
                 "INHALATION"
               ]
             }
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "DUORESP ® SPIROMAX ® 160 MCG/4.5 MCG",
@@ -27401,7 +27431,8 @@
           "searchNames": [
             "DUORESP ® SPIROMAX ®",
             "דואו-רספ ® ספירומקס ®"
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "DUORESP ® SPIROMAX ® 320 MCG/9 MCG",
@@ -27420,7 +27451,8 @@
           "searchNames": [
             "DUORESP ® SPIROMAX ®",
             "דואו-רספ ® ספירומקס ®"
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "SYMBICORT TURBUHALER 160/4.5 MCG/DOSE",
@@ -27439,7 +27471,8 @@
           "searchNames": [
             "SYMBICORT TURBUHALER",
             "סימביקורט טורבוהלר"
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "SYMBICORT TURBUHALER 320/9 MCG/DOSE",
@@ -27458,7 +27491,8 @@
           "searchNames": [
             "SYMBICORT TURBUHALER",
             "סימביקורט טורבוהלר"
-          ]
+          ],
+          "use": "budesonide/formoterol"
         },
         {
           "name": "SYMBICORT TURBUHALER 80/4.5 MCG/DOSE",
@@ -27477,7 +27511,8 @@
           "searchNames": [
             "SYMBICORT TURBUHALER",
             "סימביקורט טורבוהלר"
-          ]
+          ],
+          "use": "budesonide/formoterol"
         }
       ]
     },
@@ -27639,7 +27674,8 @@
           "searchNames": [
             "RELVAR ELLIPTA",
             "רלבר אליפטה"
-          ]
+          ],
+          "use": "fluticasone/vilanterol, asthma only"
         },
         {
           "name": "RELVAR ELLIPTA 92/22 MCG",
@@ -27658,7 +27694,8 @@
           "searchNames": [
             "RELVAR ELLIPTA",
             "רלבר אליפטה"
-          ]
+          ],
+          "use": "fluticasone/vilanterol"
         }
       ]
     },
@@ -27706,7 +27743,8 @@
           "searchNames": [
             "TRELEGY ELLIPTA",
             "טרלג'י אליפטה"
-          ]
+          ],
+          "use": "fluticasone/umeclidinium/vilanterol, asthma only"
         },
         {
           "name": "TRELEGY ELLIPTA 92/55/22 MCG",
@@ -27725,7 +27763,8 @@
           "searchNames": [
             "TRELEGY ELLIPTA",
             "טרלג'י אליפטה"
-          ]
+          ],
+          "use": "fluticasone/umeclidinium/vilanterol"
         }
       ]
     },
@@ -31233,7 +31272,7 @@
         {
           "chapter": "81",
           "page": 1260,
-          "quote": "Moderatea,b Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
+          "quote": "Moderateᵃ,ᵇ Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
         }
       ]
     },
@@ -32889,7 +32928,8 @@
                     "CYST AND TENDON SHEATH INJECTION"
                   ]
                 }
-              ]
+              ],
+              "use": "never IV"
             }
           ]
         },
@@ -35259,7 +35299,7 @@
         {
           "chapter": "81",
           "page": 1260,
-          "quote": "Moderatea,b Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
+          "quote": "Moderateᵃ,ᵇ Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
         }
       ]
     },
@@ -35272,7 +35312,7 @@
         {
           "chapter": "81",
           "page": 1260,
-          "quote": "Severec,d Fluoroquinolone, antipseudomonal penicillin, cephalosporin (third generation), vancomycin (if concern for MRSA)"
+          "quote": "Severeᶜ,ᵈ Fluoroquinolone, antipseudomonal penicillin, cephalosporin (third generation), vancomycin (if concern for MRSA)"
         }
       ]
     },
@@ -35950,7 +35990,7 @@
         {
           "chapter": "81",
           "page": 1260,
-          "quote": "Moderatea,b Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
+          "quote": "Moderateᵃ,ᵇ Macrolide, doxycycline, cephalosporin, amoxicillin/clavulanate, bactrim, fluoroquinolone"
         }
       ],
       "israeliBrands": [
@@ -36299,8 +36339,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "atorvastatin",
-            "ezetimibe"
+            "ezetimibe",
+            "atorvastatin"
           ],
           "brands": [
             {
@@ -37469,8 +37509,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "ezetimibe",
-            "rosuvastatin"
+            "rosuvastatin",
+            "ezetimibe"
           ],
           "brands": [
             {
@@ -38456,8 +38496,8 @@
         },
         {
           "ingredients": [
-            "hydrochlorothiazide",
-            "ramipril"
+            "ramipril",
+            "hydrochlorothiazide"
           ],
           "brands": [
             {
@@ -38494,8 +38534,8 @@
         },
         {
           "ingredients": [
-            "hydrochlorothiazide",
-            "valsartan"
+            "valsartan",
+            "hydrochlorothiazide"
           ],
           "brands": [
             {
@@ -38745,8 +38785,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "hydrochlorothiazide",
-            "ramipril"
+            "ramipril",
+            "hydrochlorothiazide"
           ],
           "brands": [
             {
@@ -38860,7 +38900,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "for infants"
         },
         {
           "name": "PROLOL 10",
@@ -39053,7 +39094,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "for pulmonary hypertension"
         },
         {
           "name": "SILDAZEN",
@@ -41153,8 +41195,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "atorvastatin",
-            "ezetimibe"
+            "ezetimibe",
+            "atorvastatin"
           ],
           "brands": [
             {
@@ -41424,8 +41466,8 @@
         },
         {
           "ingredients": [
-            "ezetimibe",
-            "rosuvastatin"
+            "rosuvastatin",
+            "ezetimibe"
           ],
           "brands": [
             {
@@ -43183,7 +43225,7 @@
         {
           "chapter": "81",
           "page": 1260,
-          "quote": "sputum culture. dIf risk factors for Pseudomonas, use pipercillin-tazobactam or ceftazidime, and obtain sputum culture. If risk factors for MRSA, check nasal MRSA swab and obtain sputum culture."
+          "quote": "sputum culture. ᵈIf risk factors for Pseudomonas, use pipercillin-tazobactam or ceftazidime, and obtain sputum culture. If risk factors for MRSA, check nasal MRSA swab and obtain sputum culture."
         }
       ],
       "israeliBrands": [
@@ -46839,8 +46881,8 @@
         },
         {
           "ingredients": [
-            "naloxone",
-            "oxycodone"
+            "oxycodone",
+            "naloxone"
           ],
           "brands": [
             {
@@ -47107,7 +47149,8 @@
           ],
           "searchNames": [
             "דפו מדרול"
-          ]
+          ],
+          "use": "never IV"
         },
         {
           "name": "MEDROL 4 MG",
@@ -47270,7 +47313,8 @@
                     "CYST AND TENDON SHEATH INJECTION"
                   ]
                 }
-              ]
+              ],
+              "use": "never IV"
             }
           ]
         }
@@ -48287,7 +48331,7 @@
         {
           "chapter": "101",
           "page": 1628,
-          "quote": "upadacitinib. aExamples of specific cytokine inhibitors are as follows: IL-6R, sarilumab; tocilizumab; IL-1R. anakinra, canakinumab; IL-17, ixekizumab, secukinumab; IL-12/23, ustekinumab; IL-23"
+          "quote": "upadacitinib. ᵃExamples of specific cytokine inhibitors are as follows: IL-6R, sarilumab; tocilizumab; IL-1R. anakinra, canakinumab; IL-17, ixekizumab, secukinumab; IL-12/23, ustekinumab; IL-23"
         }
       ],
       "israeliBrands": [
@@ -48781,7 +48825,7 @@
         {
           "chapter": "101",
           "page": 1628,
-          "quote": "RTX, rituximab; SQ, subcutaneous; TNFi, tumor necrosis factor inhibitor; JAKi, baricitinib, tofacitinib, upadacitinib. aExamples of specific cytokine inhibitors are as follows: IL-6R, sarilumab;"
+          "quote": "RTX, rituximab; SQ, subcutaneous; TNFi, tumor necrosis factor inhibitor; JAKi, baricitinib, tofacitinib, upadacitinib. ᵃExamples of specific cytokine inhibitors are as follows: IL-6R, sarilumab;"
         }
       ],
       "israeliBrands": [
@@ -50505,8 +50549,8 @@
         },
         {
           "ingredients": [
-            "dydrogesterone",
-            "estradiol"
+            "estradiol",
+            "dydrogesterone"
           ],
           "brands": [
             {
@@ -51621,7 +51665,8 @@
           "searchNames": [
             "PILOCARPINE",
             "פילוקרפין %"
-          ]
+          ],
+          "use": "for glaucoma"
         },
         {
           "name": "SALAGEN",
@@ -52896,7 +52941,8 @@
                 "BUCCAL"
               ]
             }
-          ]
+          ],
+          "use": "never inject"
         },
         {
           "name": "MIDAZOLAM B.BRAUN 1 MG/ML",
@@ -56180,7 +56226,7 @@
         {
           "chapter": "81",
           "page": 1246,
-          "quote": "may also include roflumilast or a macrolide antibiotic. eIncludes thiols (eg, N-acetylcysteine), but indication limited to tenacious sputum production that is refractory to standard therapy. fIn"
+          "quote": "may also include roflumilast or a macrolide antibiotic. ᵉIncludes thiols (eg, N-acetylcysteine), but indication limited to tenacious sputum production that is refractory to standard therapy. ᶠIn"
         }
       ],
       "israeliBrands": [
@@ -64115,8 +64161,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "abiraterone",
-            "niraparib"
+            "niraparib",
+            "abiraterone"
           ],
           "brands": [
             {
@@ -64985,7 +65031,8 @@
                 "PER OS"
               ]
             }
-          ]
+          ],
+          "use": "for brain tumor surgery"
         }
       ]
     },
@@ -65988,7 +66035,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLCOLD DAY + NIGHT (48 + 16)",
@@ -66415,7 +66463,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLCOLD DAY + NIGHT (48 + 16)",
@@ -67342,7 +67391,7 @@
         {
           "chapter": "101",
           "page": 1628,
-          "quote": "TNFi, IL-6R, IL-1R, IL-17, IL-12/23, IL-23, and other cytokine inhibitorsa The Task Force failed to reach consensus"
+          "quote": "TNFi, IL-6R, IL-1R, IL-17, IL-12/23, IL-23, and other cytokine inhibitorsᵃ The Task Force failed to reach consensus"
         }
       ]
     },
@@ -68386,8 +68435,8 @@
       "israeliCombinations": [
         {
           "ingredients": [
-            "enalapril",
-            "lercanidipine"
+            "lercanidipine",
+            "enalapril"
           ],
           "brands": [
             {
@@ -69329,7 +69378,8 @@
                 "RECTAL"
               ]
             }
-          ]
+          ],
+          "use": "for anal fissure"
         }
       ]
     },
@@ -73912,7 +73962,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLCOLD DAY + NIGHT (48 + 16)",
@@ -74166,7 +74217,8 @@
                     "PER OS"
                   ]
                 }
-              ]
+              ],
+              "use": "night caplet adds chlorpheniramine"
             },
             {
               "name": "DEXAMOLSINUS DAY + NIGHT ( 48 + 16 )",
@@ -77102,7 +77154,8 @@
           "searchNames": [
             "JANUET",
             "ג'נואט"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "JANUET 50 MG/500 MG",
@@ -77121,7 +77174,8 @@
           "searchNames": [
             "JANUET",
             "ג'נואט"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "JANUET 50 MG/850 MG",
@@ -77140,7 +77194,8 @@
           "searchNames": [
             "JANUET",
             "ג'נואט"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "JANUET XR 100/1000 MG TABLETS",
@@ -77159,7 +77214,8 @@
           "searchNames": [
             "JANUET XR",
             "ג'נואט אקס. אר"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "JANUET XR 50/1000 MG TABLETS",
@@ -77178,7 +77234,8 @@
           "searchNames": [
             "JANUET XR",
             "ג'נואט אקס.אר"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "JANUET XR 50/500 MG TABLETS",
@@ -77197,7 +77254,8 @@
           "searchNames": [
             "JANUET XR",
             "ג'נואט אקס.אר"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SIMETRIN 50 MG/1000 MG",
@@ -77216,7 +77274,8 @@
           "searchNames": [
             "SIMETRIN",
             "סימטרין"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SIMETRIN 50 MG/850 MG",
@@ -77235,7 +77294,8 @@
           "searchNames": [
             "SIMETRIN",
             "סימטרין"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAFORMIN TEVA 50 MG/1000 MG",
@@ -77254,7 +77314,8 @@
           "searchNames": [
             "SITAFORMIN TEVA",
             "סיטאפורמין טבע"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAFORMIN TEVA 50 MG/500 MG",
@@ -77273,7 +77334,8 @@
           "searchNames": [
             "SITAFORMIN TEVA",
             "סיטאפורמין טבע"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAFORMIN TEVA 50 MG/850 MG",
@@ -77292,7 +77354,8 @@
           "searchNames": [
             "SITAFORMIN TEVA",
             "סיטאפורמין טבע"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAFORMIN VITAMED 50 MG/1000 MG",
@@ -77311,7 +77374,8 @@
           "searchNames": [
             "SITAFORMIN VITAMED",
             "סיטפורמין ויטאמד"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAFORMIN VITAMED 50 MG/850 MG",
@@ -77330,7 +77394,8 @@
           "searchNames": [
             "SITAFORMIN VITAMED",
             "סיטפורמין ויטאמד"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAGLIPTIN COMBO SANDOZ ® 50/1000 MG",
@@ -77349,7 +77414,8 @@
           "searchNames": [
             "SITAGLIPTIN COMBO SANDOZ ®",
             "סיטגליפטין קומבו סנדוז®"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAGLIPTIN COMBO SANDOZ ® 50/850 MG",
@@ -77368,7 +77434,8 @@
           "searchNames": [
             "SITAGLIPTIN COMBO SANDOZ ®",
             "סיטגליפטין קומבו סנדוז®"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAGMET S.K 50 MG/1000 MG",
@@ -77387,7 +77454,8 @@
           "searchNames": [
             "SITAGMET S.K",
             "סיטאגמט אס. קיי"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAGMET S.K 50 MG/850 MG",
@@ -77406,7 +77474,8 @@
           "searchNames": [
             "SITAGMET S.K",
             "סיטאגמט אס. קיי"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAMET - AVENIR 50 MG/1000 MG",
@@ -77425,7 +77494,8 @@
           "searchNames": [
             "SITAMET - AVENIR",
             "סיטמט-אבניר"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAMET - AVENIR 50 MG/850 MG",
@@ -77444,7 +77514,8 @@
           "searchNames": [
             "SITAMET - AVENIR",
             "סיטמט-אבניר"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAMIN 50/1000 MG",
@@ -77463,7 +77534,8 @@
           "searchNames": [
             "SITAMIN",
             "סיטאמין"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAMIN 50/850 MG",
@@ -77482,7 +77554,8 @@
           "searchNames": [
             "SITAMIN",
             "סיטאמין"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAR PLUS 50/1000",
@@ -77501,7 +77574,8 @@
           "searchNames": [
             "SITAR PLUS",
             "סיטאר פלוס"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAR PLUS 50/500",
@@ -77520,7 +77594,8 @@
           "searchNames": [
             "SITAR PLUS",
             "סיטאר פלוס"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITAR PLUS 50/850",
@@ -77539,7 +77614,8 @@
           "searchNames": [
             "SITAR PLUS",
             "סיטאר פלוס"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITFORMIN TARO 50 MG/1000 MG",
@@ -77558,7 +77634,8 @@
           "searchNames": [
             "SITFORMIN TARO",
             "סיטפורמין תרו"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         },
         {
           "name": "SITFORMIN TARO 50 MG/850 MG",
@@ -77577,7 +77654,8 @@
           "searchNames": [
             "SITFORMIN TARO",
             "סיטפורמין תרו"
-          ]
+          ],
+          "use": "sitagliptin/metformin"
         }
       ],
       "bankOnly": true,
@@ -77904,7 +77982,8 @@
                 "OCULAR"
               ]
             }
-          ]
+          ],
+          "use": "for dry eyes"
         }
       ],
       "classSource": {

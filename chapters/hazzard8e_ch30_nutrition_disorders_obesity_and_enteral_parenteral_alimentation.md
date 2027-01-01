@@ -851,6 +851,8 @@ Lipids in the form of 10% to 20% fat emulsions are added to TPN as a source of c
 
 <sup>a</sup>Percent of total calories.
 
+> **[sic]** Table 30-13 prints manganese "0.5 μg" (the usual adult dose in parenteral nutrition is 55 μg a day, ESPEN 2022).
+
 The fat overload syndrome is characterized by hyperlipidemia with diffuse fat deposition that can cause organ and reticuloendothelial system dysfunction and increased risk of sepsis. Newer lipid emulsions that contain omega-3 fatty acids (eg, mixtures that include fish oil as well as olive oil) may have anti-inflammatory properties that could be beneficial during critical illness, but to date evidence is inadequate to recommend their routine use.
 
 **Formula delivery** Infusion rates usually start at 25 to 50 mL/h and are increased every 8 to 12 hours as metabolic status allows until fluid and nutrition goals are met. At some institutions, carbohydrate, fat, and protein TPN components are mixed together into a single bag (total nutrient admixture or 3-in-1 formula), which may have cost and convenience benefits compared to traditional TPN administration of dextrose and amino acids (2-in-1) with separate intravenous (IV) fat emulsion infusions.

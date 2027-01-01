@@ -44,7 +44,7 @@ Hazzard focuses on late TBI consequences rather than acute management. These rul
 
 ### Minor head injury with full alertness: observation and discharge
 
-After minor head injury with full alertness, observe the patient for several hours. Discharge with a companion and written return precautions is then reasonable. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
+After minor head injury with full alertness, observe the patient for several hours. Discharge with written return precautions is then reasonable, if someone stays with the patient for the first day. Persistent severe headache or repeated vomiting warrants computed tomography (CT) and longer observation.
 
 Above 65, full alertness is not enough: Harrison counts the age itself as a reason for CT<span class="study-source-link"> (Harrison 22e, p. 3574)</span>, and the WSES<span class="study-source-link"> (2024)</span> advises CT for every old patient with a head injury, even a minor one.
 
@@ -82,7 +82,9 @@ After severe injury, give prophylactic antiepileptic therapy for 7 days. Stop pr
 
 Large cohort studies show that TBI raises all-cause dementia risk across **all severities**. Harrison's textbook puts the aggregated rise at 63–96%, greatest after severe injury. However, the underlying neuropathology remains largely unknown.
 
-Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia. The autopsy cohorts also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. Braak tangle stage, hippocampal sclerosis, infarcts, microinfarcts, and amyloid angiopathy likewise show no association.
+Clinically, TBI is listed as a risk factor for Alzheimer disease (AD). Yet large autopsy cohorts find no link between TBI with LOC and clinical AD dementia.
+
+The autopsy cohorts also show no link with Consortium to Establish a Registry for Alzheimer's Disease (CERAD) neuritic plaques. In the largest series, of more than 4,000 people, Braak tangle stage, hippocampal sclerosis, infarcts, microinfarcts, and amyloid angiopathy likewise showed no association.
 
 **Exam:** asked what goes with head injury, the paper credited two answers: Alzheimer disease, in spite of these autopsies, and **normal pressure hydrocephalus**. Scars in the meninges after the injury can block the resorption of cerebrospinal fluid<span class="study-source-link"> (Harrison 22e, p. 3483)</span>.
 
@@ -170,7 +172,7 @@ Every patient needs neuropsychological testing of memory, attention, language, a
 
 Amyloid or tau PET may be considered to evaluate differential diagnoses. Cerebrospinal fluid (CSF) assays for amyloid and tau serve the same role. However, none of these tools can resolve perivascular neuronal tau at a cortical sulcal depth.
 
-> Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
+> Current practice (not the book): Exam: amyloid and tau PET could be considered to confirm tau deposition, though only autopsy proves CTE. Now: amyloid PET shows amyloid and not tau, and tau PET tracers made for Alzheimer disease are of limited use for CTE tau. <span class="study-source-link">— Harrison 22e, pp. 3477, 3577, 2025</span>
 
 ### Traumatic encephalopathy syndrome (TES): a research name
 
@@ -228,7 +230,7 @@ Expert neuropathologist consensus exercises show strong reliability for identify
 
 | Cohort or panel | Sample | Key finding |
 | --- | --- | --- |
-| 2015 NINDS–National Institute of Biomedical Imaging and Bioengineering (NIBIB) exercise | 25 tauopathy cases (10 CTE) | Cohen's kappa 0.67 overall, 0.78 CTE;<br>64/70 (91.4%) accuracy;<br>error log fell 0.43 per case (p = 0.024) |
+| 2015 NINDS–National Institute of Biomedical Imaging and Bioengineering (NIBIB) exercise | 25 tauopathy cases (10 CTE) | Cohen's kappa 0.67 overall, 0.78 CTE.<br>The 10 CTE cases were called CTE in 64/70 ratings (91.4%).<br>Error log fell 0.43 per case (p = 0.024) |
 | 2016 validation panel | 27 cases (17 CTE) | Rater–CTE odds ratio 72.11 (95% confidence interval 19.5 to 267.0) blinded;<br>256.91 (95% confidence interval 63.6 to 1558.6) unblinded |
 | Mayo Clinic Brain Bank | 66 athletes vs 198 controls | CTE in 21/66 (32%) contact-sport athletes;<br>0/198 non-trauma controls |
 
@@ -243,13 +245,13 @@ Preliminary criteria came from **68** men with CTE aged 17 to 98 years (mean 59.
 | Stage / Severity | Key pathological distribution |
 | --- | --- |
 | Stage I<br>Mild. | 1–2 isolated sulcal-depth perivascular epicenters (usually frontal; also temporal or parietal).<br>Occasional subpial thorny astrocytes, sparse locus coeruleus NFTs. |
-| Stage II<br>Mild | ≥ 3 larger multiregional lesions, superficial NFTs in adjacent sulcal walls and gyral crests, more locus coeruleus and nucleus basalis of Meynert NFTs;<br>medial temporal lobe spared |
+| Stage II<br>Mild | ≥ 3 larger multiregional lesions, superficial NFTs in adjacent sulcal walls and gyral crests, more locus coeruleus and nucleus basalis of Meynert NFTs;<br>medial temporal lobe largely spared |
 | Stage III<br>Severe. | Confluent sulcal patches, superficial NFTs. Substantial medial temporal spread (CA4, CA2, CA1, entorhinal/perirhinal cortex, amygdala). Also substantia nigra, thalamus, hypothalamus (<a href="?chapter=64#book-figure-64-4">Figure 64-4</a>) |
 | Stage IV<br>Severe. | Dense lesions of the cortex, medial temporal lobe, diencephalon (mammillary bodies) and brainstem.<br>Also cerebellar dentate, basis pontis and spinal cord.<br>Neuronal/myelin loss, gliosis, widespread TDP-43.<br>Calcarine cortex spared in all but the most severe cases (<a href="?chapter=64#book-figure-64-5">Figure 64-5</a>) |
 
 **Memory hook:** McKee stages spread from **spot** to **spread** to **seahorse** to **everywhere**: I one or two frontal spots, II three or more cortical spots, III the hippocampus ("seahorse") and amygdala, IV the whole brain down to the spinal cord.
 
-Both epicenter number and anatomical spread advance across stages. Medial temporal involvement marks the transition to stage III.
+Both epicenter number and anatomical spread advance across stages. Substantial medial temporal involvement marks the transition to stage III.
 
 ### Low and high CTE on tissue blocks
 
@@ -298,7 +300,7 @@ Neuroinflammation, p-tau staining density, and white-matter rarefaction increase
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Head CT after an injury at 65 or older | Any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE).<br>Any injured patient on anticoagulants or non-aspirin antiplatelets: consider CT within 8 hours (or 1 hour if delayed), even without other signs (NICE).<br>WSES goes further: CT for every old patient with a head injury, even a minor one, and promptly on an anticoagulant. | <span class="study-source-link">NICE, 2023; WSES, 2024</span> |
+| Head CT after an injury at 65 or older | Within 1 hour with a seizure, a focal deficit, repeated vomiting or signs of a skull fracture. The same for a GCS below 13 on arrival, or below 15 at 2 hours (NICE).<br>Otherwise, with any loss of consciousness or amnesia: scan within 8 hours, or within 1 hour if the patient comes more than 8 hours after the injury (NICE).<br>Any injured patient on anticoagulants or non-aspirin antiplatelets: consider CT within 8 hours (or 1 hour if delayed), even without other signs (NICE).<br>WSES goes further: CT for every old patient with a head injury, even a minor one, and promptly on an anticoagulant. | <span class="study-source-link">NICE, 2023; WSES, 2024</span> |
 | Reversal for a severe bleed | Dabigatran: idarucizumab 5 g IV.<br>Factor Xa drug: andexanet, or prothrombin concentrate if it is unavailable.<br>Now: four-factor prothrombin concentrate; andexanet's risks outweigh its benefits. | <span class="study-source-link">Harrison 22e, p. 954, FDA, 2025</span> |
 | Seizure drugs after severe injury | Give them for 7 days, then stop unless there are multiple seizures. | <span class="study-source-link">Harrison 22e, p. 3576</span> |
 
@@ -306,7 +308,7 @@ Neuroinflammation, p-tau staining density, and white-matter rarefaction increase
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Dementia after traumatic brain injury (TBI) | All-cause dementia risk rises by 63% to 96%, after injury of any severity, most after severe injury.<br>It is listed as a risk factor for Alzheimer disease (in war veterans a moderate injury doubled the risk, a severe one raised it fourfold: the Dementia page), but large autopsy cohorts find no link. | <span class="study-source-link">Harrison 22e, p. 3576, <a href="?chapter=64#p997">p. 997</a></span> · <span class="exam-chip">2024</span> |
+| Dementia after traumatic brain injury (TBI) | All-cause dementia risk rises by 63% to 96% when mild to severe injuries are counted together, most after severe injury. For a mild injury alone the link is less sure.<br>It is listed as a risk factor for Alzheimer disease (in war veterans a moderate injury doubled the risk, a severe one raised it fourfold: the Dementia page), but large autopsy cohorts find no link. | <span class="study-source-link">Harrison 22e, p. 3576, <a href="?chapter=64#p997">p. 997</a></span> · <span class="exam-chip">2024</span> |
 | Loss of consciousness: how long, and the pathology found later | 1 hour or less went with cortical Lewy bodies.<br>Over 1 hour went with microinfarcts, Lewy bodies and Parkinson disease. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
 | Years of contact sport | More than 8 years best predicted Lewy body disease in the neocortex.<br>That disease went with parkinsonism and dementia. | <span class="study-source-link"><a href="?chapter=64#p999">p. 999</a></span> |
 

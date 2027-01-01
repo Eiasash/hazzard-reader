@@ -213,7 +213,7 @@ Stop the offending antibiotic whenever possible, or narrow its spectrum if treat
 
 Fulminant disease presents with hypotension, shock, ileus, or megacolon. Give vancomycin **500 mg four times daily**, by mouth or nasogastric tube, plus intravenous metronidazole 500 mg every 8 hours. With ileus, add rectal vancomycin 500 mg every 6 hours, because the oral drug may not reach the colon<span class="study-source-link"> (AGA, 2026)</span>.
 
-If oral dosing is impossible, give vancomycin retention enemas (500 mg in 100 mL normal saline) every 6 hours. Intravenous vancomycin does not enter the colonic lumen and is ineffective.
+If neither the mouth nor a nasogastric tube can be used, give vancomycin retention enemas (500 mg in 100 mL normal saline) every 6 hours. Intravenous vancomycin does not enter the colonic lumen and is ineffective.
 
 Probiotics such as *Lactobacillus GG* and *Saccharomyces boulardii* lack proven effectiveness in well-designed studies. A 2017 Cochrane review concluded that probiotics help prevent *C. difficile* infection; the AGA<span class="study-source-link"> (2026)</span> advises against them.
 
@@ -247,7 +247,7 @@ Hazzard presents bezlotoxumab, a monoclonal antibody against toxin B, for refrac
 ```flow
 Stop the antibiotic that caused it if you can, and confirm the C. difficile colitis
 Is the disease fulminant (hypotension, shock, ileus or toxic megacolon)?
-yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours. With ileus, add rectal vancomycin 500 mg every 6 hours. (AGA, 2026) If the oral route is not available, give vancomycin as a retention enema, never intravenously
+yes: Give oral vancomycin 500 mg four times daily plus intravenous metronidazole 500 mg every 8 hours. With ileus, add rectal vancomycin 500 mg every 6 hours. (AGA, 2026) If the mouth and a nasogastric tube are not available, give vancomycin as a retention enema, never intravenously
 no: Give oral fidaxomicin 200 mg twice daily, now the first choice, or oral vancomycin 125 mg four times daily, for 10 days. In older adults metronidazole fails more often
 Does the colitis come back (usually within 28 days), or does it not respond?
 yes: For a first recurrence give fidaxomicin or a vancomycin taper now. The book repeats the first antibiotic and keeps the taper for the second. After a second recurrence, or if severe disease does not respond, consider fecal microbiota transplantation
@@ -331,11 +331,11 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 
 Before azathioprine or 6-mercaptopurine, check thiopurine methyltransferase activity, because low activity raises toxicity<span class="study-source-link"> (Harrison 22e, pp. 2408, 2565, 2025)</span>. Then monitor the complete blood count regularly, since marrow suppression is often delayed<span class="study-source-link"> (Harrison 22e, p. 2565, 2025)</span>.
 
-Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>. Do not combine allopurinol with azathioprine: the result may be severe bone marrow suppression<span class="study-source-link"> (Harrison 22e, p. 3631)</span>.
+Allopurinol blocks xanthine oxidase and slows mercaptopurine breakdown, so reduce the mercaptopurine dose if the drugs are used together<span class="study-source-link"> (Harrison 22e, p. 565)</span>: to one quarter of the usual dose, with frequent blood counts<span class="study-source-link"> (UK allopurinol label, section 4.5)</span>. Do not combine allopurinol with azathioprine: the result may be severe bone marrow suppression<span class="study-source-link"> (Harrison 22e, p. 3631)</span>.
 
 Integrin antagonists, interleukin antagonists, and Janus kinase inhibitors treat both diseases. However, clinical experience in older adults remains limited.
 
-Janus kinase inhibitors come only after an anti-TNF drug has failed, and over age 50, in smokers, or with cardiovascular risk or a past clot, look for another drug first: they raise the risk of heart attack, stroke, clots, cancer and death<span class="study-source-link"> (Harrison 22e, p. 2567)</span>.
+By the American label Janus kinase inhibitors come only after an anti-TNF drug has failed. Over age 50, in smokers, or with cardiovascular risk or a past clot, look for another drug first: they raise the risk of heart attack, stroke, clots, cancer and death<span class="study-source-link"> (Harrison 22e, p. 2567)</span>.
 
 ### Surgery for inflammatory bowel disease
 
@@ -355,7 +355,7 @@ Now the first look comes 8 years after the symptoms began. After it, by risk: ev
 
 With primary sclerosing cholangitis, start as soon as IBD is diagnosed and repeat every year<span class="study-source-link"> (BSG, 2025)</span>, preferably with chromoendoscopy<span class="study-source-link"> (Harrison 22e, p. 2570, 2025)</span>.
 
-Dysplasia or carcinoma prompts consideration of proctocolectomy. An adenoma can be removed through the scope if biopsies of the mucosa around it show no dysplasia<span class="study-source-link"> (Harrison 22e, p. 2570)</span>; after dysplasia, repeat colonoscopy every year<span class="study-source-link"> (BSG, 2025)</span>.
+Dysplasia or carcinoma prompts consideration of proctocolectomy. An adenoma can be removed through the scope if biopsies of the mucosa around it show no dysplasia<span class="study-source-link"> (Harrison 22e, p. 2570)</span>; after dysplasia, repeat colonoscopy every year, but after high-grade dysplasia or a large, flat, multiple or piecemeal lesion the first one at 3 to 6 months<span class="study-source-link"> (BSG, 2025)</span>.
 
 No fixed upper age stops IBD surveillance, which continues until life expectancy falls below 10 years.
 
@@ -461,7 +461,7 @@ Hypokalemia impairs neuronal acetylcholine signaling to smooth muscle, prolongin
 
 For refractory cases, Hazzard recommends the cholinesterase inhibitor **neostigmine at 1 to 2 mg** intravenously or subcutaneously. Monitor closely and repeat a second dose if needed.
 
-> Current practice (not the book): Exam: neostigmine 1 to 2 mg intravenously or subcutaneously for refractory cases. Now: Give neostigmine once conservative care (up to 72 hours) has failed, or at once when the cecum is over 12 cm (call the surgeon too): 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready. <span class="study-source-link">— ASGE, 2020</span>
+> Current practice (not the book): Exam: neostigmine 1 to 2 mg intravenously or subcutaneously for refractory cases. Now: Give neostigmine once conservative care (up to 72 hours) has failed, or at once when the cecum is over 12 cm (call the surgeon too):<br><br>2 mg intravenously over 3 to 5 minutes, with cardiac and respiratory monitoring and atropine ready. <span class="study-source-link">— ASGE, 2020</span>
 
 Absolute contraindications are neostigmine hypersensitivity and mechanical bowel or urinary obstruction; relative contraindications include (<a href="?chapter=84#book-table-84-14">Table 84-14</a>):
 - Recent myocardial infarction.
@@ -470,6 +470,7 @@ Absolute contraindications are neostigmine hypersensitivity and mechanical bowel
 - Bradycardia.
 - Peptic ulcer disease.
 - Beta-blocker use.
+- Renal impairment<span class="study-source-link"> (ASGE, 2020)</span>.
 
 Patients failing medical therapy may undergo careful colonoscopic decompression without excess air insufflation, or surgical cecostomy.
 
@@ -482,7 +483,7 @@ The colon is dilated after surgery or in severe illness. Exclude a mechanical bl
 Over 12 cm, or with ischemia or peritonitis, call the surgeon now. Over 12 cm without ischemia or peritonitis, do not wait 72 hours for neostigmine or decompression (ASGE, 2020)
 Give bowel rest and intravenous fluids, stop the drugs that slow the bowel, and correct oxygen, volume and electrolytes
 Does the dilation persist?
-yes: If there is no absolute contraindication, give neostigmine, now 2 mg intravenously over 3 to 5 minutes (ASGE, 2020; the book: 1-2 mg intravenously or subcutaneously), with cardiac monitoring and atropine ready, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
+yes: If there is no absolute contraindication and the relative ones are weighed, give neostigmine, now 2 mg intravenously over 3 to 5 minutes (ASGE, 2020; the book: 1-2 mg intravenously or subcutaneously), with cardiac and respiratory monitoring and atropine ready, and repeat it once if needed. If this fails, decompress carefully by colonoscopy, or by a surgical cecostomy
 no: Continue the same care and treat the underlying illness. Most patients recover, but overall almost 30% die in the hospital
 ```
 
@@ -502,7 +503,9 @@ Low mean corpuscular volume suggests chronic blood loss. Elevated international 
 
 Now, on warfarin: no plasma and no vitamin K as a routine; consider prothrombin complex when the bleed is life-threatening or the INR far above range<span class="study-source-link"> (ACG–CAG, 2022)</span>. Because older adults tolerate hypotension and anemia poorly, maintain a low admission threshold and review antithrombotics early.
 
-Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A BUN-to-creatinine ratio above 20:1 suggests an upper source. Hazzard relies on a bloodless, bilious nasogastric aspirate, yet it misses 15% of brisk upper bleeds (Harrison [p. 319]). Unstable hematochezia therefore warrants urgent upper endoscopy before colonic evaluation.
+Roughly **12%** of presumed lower GI bleeds originate in the upper GI tract. A BUN-to-creatinine ratio above 20:1 suggests an upper source. Hazzard relies on a bloodless, bilious nasogastric aspirate, yet it misses 15% of brisk upper bleeds (Harrison [p. 319]).
+
+Unstable hematochezia therefore warrants urgent upper endoscopy before colonic evaluation. **Now:** if the patient stays unstable and bleeds on, CT angiography comes first<span class="study-source-link"> (ESGE, 2021)</span>.
 
 ### Lower GI bleeding: Localization and treatment
 
@@ -573,7 +576,7 @@ Endoscopic options include electrocoagulation, injection, heater probe, and argo
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg intravenously or subcutaneously.<br>Now: 2 mg intravenously over 3 to 5 minutes, with cardiac monitoring and atropine ready. Over 12 cm do not wait 72 hours, and call the surgeon<span class="study-source-link"> (ASGE, 2020)</span>. | <span class="study-source-link"><a href="?chapter=84#p1310">p. 1310</a>, <a href="?chapter=84#p1311">p. 1311</a>, <a href="?chapter=87#p1361">p. 1361</a>, <a href="?chapter=87#p1362">p. 1362</a></span> · <span class="exam-chip">2023</span> |
+| Ogilvie pseudo-obstruction | Low potassium is common. Correct it, magnesium and oxygen first.<br>Cecum: dilated from 10 cm, megacolon from 12.<br>Refractory: neostigmine 1 to 2 mg intravenously or subcutaneously.<br>Now: 2 mg intravenously over 3 to 5 minutes, with cardiac and respiratory monitoring and atropine ready. Over 12 cm do not wait 72 hours, and call the surgeon<span class="study-source-link"> (ASGE, 2020)</span>. | <span class="study-source-link"><a href="?chapter=84#p1310">p. 1310</a>, <a href="?chapter=84#p1311">p. 1311</a>, <a href="?chapter=87#p1361">p. 1361</a>, <a href="?chapter=87#p1362">p. 1362</a></span> · <span class="exam-chip">2023</span> |
 
 ### Lower GI bleeding
 
@@ -643,7 +646,7 @@ Endoscopic options include electrocoagulation, injection, heater probe, and argo
 **מעקב לאחר דם סמוי חיובי בצואה (התוכנית הלאומית למדדי איכות ברפואת הקהילה, QICH, נתוני 2025).** שיעור המבוטחים בעלי בדיקת דם סמוי חיובית שעברו קולונוסקופיה בתוך **180 יום** עמד בישראל ב־2025 על **65.6%** ארצית (שקף 95).
 
 **Israeli clinical cohorts in lower GI disease (elderly-onset IBD and fecal microbiota transplantation for C. difficile infection).**
-- **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers. <br><br>Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
+- **Elderly-onset IBD (epi-IIRN, the epidemiology group of the Israeli IBD Research Nucleus, nationwide cohort, 2005–2020):** Across all four Israeli health funds (HMOs) (**2,826** patients diagnosed with IBD at age **≥65** matched to non-IBD older controls and 11,304 adult-onset IBD patients), overall mortality (`292.3` vs `291.2` per 1,000 person-years) and age-related complications (pneumonia, fractures, bacteremia, venous thromboembolism) did **not** differ from non-IBD peers.<br><br>Of the 2,826 older patients 2,162 were matched to controls without IBD, and all of them were compared with the adult-onset patients. <br><br>Compared with adult-onset IBD, older-onset patients had lower exposure to thiopurines (adjusted hazard ratio, `aHR 0.44`) and anti-TNF agents (`aHR 0.37`), **higher abdominal surgery risk** in both Crohn disease (`aHR 1.23`) and ulcerative colitis (`aHR 1.51`), and lower perianal surgery risk in Crohn disease (hazard ratio, `HR 0.27`) ([Clin Gastroenterol Hepatol, 2025](https://pubmed.ncbi.nlm.nih.gov/40089251/)).
 - **Fecal microbiota transplantation (FMT) for recurrent/refractory C. difficile infection (CDI):** In Israel's national five-center cohort (**111** FMTs, median age **70 years**, interquartile range 53–82), overall cure was **87.4%**, with similar efficacy across the routes. Cure meant at least 2 months free of diarrhea from the infection.<br><br>The routes: colonoscopy (45% of the transplants), capsules (33%), and upper-GI routes (22%). Severe CDI (odds ratio, `OR 0.14`) and inpatient FMT (`OR 0.19`) predicted lower success ([World J Gastroenterol, 2018](https://pubmed.ncbi.nlm.nih.gov/30598584/)).
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mr15-2022/he/files_regulation_National_Center_for_Infection_Control_mr15-2022-n2.4.pdf">משרד הבריאות, נספח 2.4 לחוזר מינהל רפואה 15/2022 (08.03.2022), סעיפים 2–7</a> · <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקף 95</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/40089251/">Clin Gastroenterol Hepatol 2025 (PMID:40089251)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/30598584/">World J Gastroenterol 2018 (PMID:30598584)</a></p>

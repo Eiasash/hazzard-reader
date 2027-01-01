@@ -43,7 +43,8 @@
     ["H17s", "key", "IIH diagnostic CSF removal & initial drug dose", "Symptomatic LP removing 20–30 mL", null, null]
   ],
   "acetylcysteine": [
-    ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null]
+    ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null],
+    ["86s", "key", "Acetaminophen overdose", "Start within 8 hours, but", "after 24 to 36 hours (Harrison).", null]
   ],
   "aclidinium": [
     ["81s", "line", "", "Prefer a LAMA first", "long-acting β₂-agonist (LABA).", null],
@@ -349,7 +350,7 @@
     ["23s", "hook", "", "Buprenorphine needs no renal dose", null, "Medications for opioid use disorder"]
   ],
   "bupropion": [
-    ["60s", "key", "Mirtazapine and bupropion doses", "Bupropion XL 150 to 450 mg a day. Not with seizures or psychosis.", "", "Depression in dementia"]
+    ["60s", "key", "Mirtazapine and bupropion doses", "Bupropion XL 150 to 450 mg a day, by the Israeli label at most 300 mg. Not with seizures or psychosis.", "", "Depression in dementia"]
   ],
   "buspirone": [
     ["66s", "hook", "", "Buspirone is no rescue drug.", null, null]
@@ -495,7 +496,7 @@
     ["66s", "row", "Acute alcohol withdrawal", "Chlordiazepoxide is not preferred", "", null]
   ],
   "chlorhexidine": [
-    ["H147s", "key", "ICU central line daily bath concentration & dressing interval", "2% chlorhexidine gluconate daily; dressing ≥every 7 days", null, null]
+    ["H147s", "key", "ICU central line daily bath concentration & dressing interval", "2% chlorhexidine gluconate daily; dressing changed at least every 7 days, sooner if soiled or loose", null, null]
   ],
   "chloroquine": [
     ["H436s", "line", "", "antimalarials (chloroquine, mefloquine)", "", "seizure-provoking drugs"]
@@ -908,7 +909,7 @@
     ["105s", "key", "Tuberculosis drugs and the liver", "Stop all but ethambutol", "times with symptoms).", null]
   ],
   "ethosuximide": [
-    ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
+    ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca²⁺", "for rare marrow suppression", null]
   ],
   "etomidate": [
     ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
@@ -1069,7 +1070,7 @@
     ["99s", "row", "Repaglinide", "It can cause low", null, null]
   ],
   "gentamicin": [
-    ["104s", "hook", "", "A native valve gets vancomycin", null, "Empirical therapy for suspected endocarditis"]
+    ["104s", "hook", "", "A prosthetic valve in the exam:", null, "Empirical therapy for suspected endocarditis"]
   ],
   "ginkgo-biloba-extract": [
     ["22s", "row", "Herbal products", "Ginkgo biloba with warfarin", "may increase bleeding.", null]
@@ -1320,8 +1321,7 @@
   ],
   "lactulose": [
     ["87s", "key", "Lactulose and sorbitol", "Sugars that are not", null, null],
-    ["87s", "row", "Lactulose or sorbitol", "Sweet taste, gas, cramps", null, "@"],
-    ["87s", "key", "Lactulose and sorbitol", "Sugars that are not absorbed.", "bacteria split lactulose.", null]
+    ["87s", "row", "Lactulose or sorbitol", "Sweet taste, gas, cramps", null, "@"]
   ],
   "lamotrigine": [
     ["H436s", "line", "", "Lamotrigine: Slow titration required to", "h to 59 h)", null]
@@ -1484,7 +1484,7 @@
     ["59s", "key", "Memantine dose", "Full dose: 10 mg twice", "can cause headache.", null]
   ],
   "meperidine": [
-    ["H14s", "line", "", "Meperidine (50–100 mg IM/IV q3–4h):", null, null]
+    ["H14s", "line", "", "Meperidine (50–100 mg IM/SC q3–4h):", null, null]
   ],
   "mepolizumab": [
     ["H375s", "line", "", "mepolizumab 300 mg SC monthly", "(NOT for severe/life-threatening disease)", "EGPA management"]
@@ -1749,6 +1749,9 @@
   ],
   "obinutuzumab": [
     ["95s", "line", "", "First-line options include oral Bruton", "1-year venetoclax plus obinutuzumab.", "Combination · B-cell CLL"]
+  ],
+  "obeticholic-acid": [
+    ["86s", "hook", "", "Obeticholic acid, the old add-on", "in America and Europe.", null]
   ],
   "octreotide": [
     ["H51s", "key", "Octreotide regimen for variceal bleeding", "50 μg IV bolus →", null, null]
@@ -2033,6 +2036,7 @@
     ["96s", "line", "", "Monitor aPTT to assess response", "heparin with protamine sulfate.", null]
   ],
   "prothrombin-complex-concentrate": [
+    ["62s", "row", "Warfarin", "INR 2.0 or more: four-factor", "IV vitamin K 10 mg", null],
     ["27s", "key", "Reversing warfarin", "Vitamin K, 1 mg", null, null]
   ],
   "prucalopride": [
@@ -2249,7 +2253,6 @@
     ["87s", "key", "Senna and bisacodyl dose", "Senna 20 mg daily was", null, null],
     ["87s", "row", "Senna", "Stimulates the nerve plexus", null, "@"],
     ["87s", "row", "Senna", "Melanosis coli, cramps.", null, "@"],
-    ["87s", "key", "Senna and bisacodyl dose", "Senna 20 mg daily", "to 12 hours.", null],
     ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null]
   ],
   "sertraline": [
@@ -2431,8 +2434,7 @@
     ["88s", "line", "", "Always prevent and treat constipation", null, null]
   ],
   "theophylline": [
-    ["81s", "key", "Theophylline", "Target 8 to 12 mcg/mL.", null, null],
-    ["81s", "key", "Theophylline", "It can cause tachyarrhythmias and seizures.", "", null]
+    ["81s", "key", "Theophylline", "Target 8 to 12 mcg/mL.", null, null]
   ],
   "thiamine": [
     ["76s", "hook", "", "Thiamine deficiency causes high-output", null, null],
@@ -2514,8 +2516,7 @@
   ],
   "tramadol": [
     ["52s", "key", "Harm from tramadol", "It is linked with higher", null, null],
-    ["103s", "key", "Tramadol", "Start with 25 mg a", null, null],
-    ["52s", "key", "Harm from tramadol", "It is linked with higher mortality.", "", null]
+    ["103s", "key", "Tramadol", "Start with 25 mg a", null, null]
   ],
   "trametinib": [
     ["91s", "hook", "", "With osimertinib watch for pneumonitis", null, null]

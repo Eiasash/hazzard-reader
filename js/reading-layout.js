@@ -1049,12 +1049,11 @@ window.HazzardReading = (() => {
   // What a note of the app gives him (Eias, 31.12.2026). One that changes what he learns opens from the word "note" after
   // its sentence, or under its table. A mere misprint stands only in the list at the end of the chapter, and a line on
   // how the page was made is not shown.
-  const misprint=/spell|\bmisprints?\b|\bis printed here for\b|word omitted|standard (?:abbreviation|symbol)|already listed|ditto|^omit\b|should read|^Printed\b|generic name|^Wording as printed/i;
   const noteText=note=>clean(note.querySelector('[data-reader-metadata=print-note]')?.textContent||note.textContent).replace(/^\[?(?:sic|Note)\b\]?\s*[-—–:]*\s*/i,'').replace(/\]$/,'');
   function noteKind(text){
     if(/^Notes on this chapter/.test(text))return 'made';
     const words=text.split(/\s+/).length;
-    return !text||words<=30&&misprint.test(text)||words<7&&!/\b(?:not|per|gives?|allows|rather|own|cf|says|range)\b/.test(text)?'misprint':'teach';
+    return !text||marked.misprintNote(text)||words<7&&!/\b(?:not|per|gives?|allows|rather|own|cf|says|range)\b/.test(text)?'misprint':'teach';
   }
   function noteWord(){
     const word=meta('button','print-note','note');word.type='button';word._notes=[];
@@ -1095,12 +1094,23 @@ window.HazzardReading = (() => {
     if(next?.matches?.('.print-note')){giveNotes(next,[note]);return;}
     edge.after(word);
   }
+  // "213; see Further Reading" says nothing in a list away from its sentence: the last printed words before the note.
+  function printedBefore(note){
+    const block=note.closest('p,li,td,th,figcaption,h2,h3,h4,h5,h6');if(!block)return '';
+    const range=document.createRange();range.setStart(block,0);range.setEndBefore(note);
+    const before=range.cloneContents();
+    for(const node of before.querySelectorAll('[hidden],[data-reader-metadata],.sic-note,.reading-source-former'))node.remove();
+    for(const line of before.querySelectorAll('br,li,p,div'))line.before(' ');
+    const words=clean(before.textContent.replace(/\s*\[sic\b[^\]]*\]/gi,'')).split(' ').slice(-10);
+    while(words.length>1&&words.join(' ').length>90)words.shift();
+    return words.join(' ');
+  }
   function noteAt(note,target,force=false){
     const copy=note.closest('[data-chapter-id]'),text=noteText(note),kind=noteKind(text);
     if(!force&&(note.matches('[data-marked]')||note.querySelector('[data-marked]')))return;
     if(kind!=='teach'){
       note.hidden=true;
-      if(kind==='misprint'&&copy)(copy._misprints||=[]).push({note,text});
+      if(kind==='misprint'&&copy)(copy._misprints||=[]).push({note,text,place:printedBefore(note)});
       return;
     }
     if(target!==note&&target?.matches('p,li')&&!clean(HazzardChapterContent.sourceText(target))){
@@ -1159,28 +1169,6 @@ window.HazzardReading = (() => {
       }
     }
   }
-  // Exact printed spans confirmed by the coordinator where the local note
-  // names only a correction and the span needs more precise boundaries.
-  const sicExact={
-    3:[['a randomized','a randomized trial']],
-    10:[['indicate who they','indicate who they think']],
-    16:[['one of 10 INTERACT','one of 10 INTERACT care paths']],
-    23:[['accidentally taking more','accidentally taking more of']],
-    33:[['bringing the device','bringing the object or target']],
-    44:[['zalepelon, eszpicolone','zaleplon, eszopiclone']],
-    57:[['previously noted, increased','previously noted, decreased']],
-    63:[['I-metaiodobenzyl guanindine','I-metaiodobenzylguanidine']],
-    70:[['have a least','have at least']],
-    72:[['derive enjoyment','derive enjoyment or'],['resistant organisms as well','resistant organisms as well as']],
-    83:[['urine protein-creatinine protein','urine protein-creatinine']],
-    86:[['and cross-over syndromes','and cross-over syndromes with']],
-    88:[['and congestive heart','and congestive heart failure'],['are more likely to report','are more likely to report poor']],
-    89:[['was developed predict','was developed to predict']],
-    91:[['European Respiratory Society International (IASLC/ATC/ERSI)','European Respiratory Society (IASLC/ATS/ERS)']],
-    95:[['human T lymphoma atrophic virus','human T-lymphotropic virus']],
-    100:[['in the absence','in the absence of']],
-    101:[['baracitinib','baricitinib']]
-  };
   function revealDoseNote(original){
     original.hidden=false;
     const walker=document.createTreeWalker(original,NodeFilter.SHOW_TEXT),nodes=[];
@@ -1242,48 +1230,14 @@ window.HazzardReading = (() => {
       for(const hit of [...text.matchAll(/\[sic(?:\s*[-–—:;]\s*((?:[^[\]]|\[[^[\]]*\])*))?\]/giu)].reverse()){
         const noteRange=rangeFor(hit.index,hit.index+hit[0].length);
         if(!noteRange)continue;
-        const body=(hit[1]||'').replace(/\s*\[sic\]/gi,'').replace(/\[sic\s*[-–—:;]\s*([^\]]*)\]/gi,'(read $1)').trim(),note=document.createElement('span');note.className='sic-note book-sic';
+        const body=marked.noteBody(hit[0]),note=document.createElement('span');note.className='sic-note book-sic';
         const dose=doseRecord(copy,block,body),corrected=dose&&copy._doseTargets.has(dose.line);
-        const clinicalNote=!dose&&body.length>20&&/\b(?:dose|dosage|cut[- ]?off|threshold|contraindicat|mg|mL\/min|µg|micrograms)\b/i.test(body);
+        const clinicalNote=!dose&&marked.clinicalNote(body);
         const explanation=document.createElement('span');explanation.dataset.readerMetadata='print-note';
-        let printed='',shown='',wordRange=null;
-        const noteContext=!!block.closest('.note,.reader-guidance,.edition-note,.read-editorial-notes')||
-          /^(?:Note\b|Printed wording|Book misprint|Table and text)/i.test(text.trim())||
-          /\b(?:prints?|misprints?|printed|wording)\s+[“"']/i.test(text.slice(Math.max(0,hit.index-100),hit.index));
-        const exact=(sicExact[copy.dataset.chapterId?.replace(/s$/,'')]||[]).filter(([old])=>{
-          const at=text.slice(0,hit.index).lastIndexOf(old);return at>=0&&hit.index-at<180;
-        }).sort((a,b)=>text.slice(0,hit.index).lastIndexOf(b[0])-text.slice(0,hit.index).lastIndexOf(a[0]))[0];
-        if(exact&&!noteContext&&!dose){
-          printed=exact[0];shown=exact[1];
-          const at=text.slice(0,hit.index).lastIndexOf(printed);wordRange=rangeFor(at,at+printed.length);
-        }
-        // A short, explicit correction is a replacement; commentary remains a note.
-        if(!wordRange&&!noteContext&&!dose&&!clinicalNote&&body&&body.length<=48&&(/^\[sic\s*[-–—;]/i.test(hit[0])||!body.includes(' '))&&/^[\p{L}\p{N}µμ][\p{L}\p{N}\sµμ/%+.,’'-]*$/u.test(body)&&
-           !/\b(?:see|book|table|figure|printed|text|chapter|says|gives|lists|in the|should|not|standard symbol|word omitted|as in|is|are|p\.)\b/i.test(body)){
-          const words=body.match(/\S+/g)||[];
-          const prior=text.slice(0,hit.index);
-          const parens=prior.match(/\([^()]{1,50}\)\s*$/u);
-          const before=parens?prior.slice(0,parens.index):prior,tokens=[...before.matchAll(/[\p{L}\p{N}µμ][\p{L}\p{N}µμ/%+.,’'-]*/gu)];
-          const last=tokens.at(-1);
-          if(last&&/^[\s"'”’)]*$/u.test(before.slice(last.index+last[0].length))&&!/[.!?]$/.test(last[0])&&words.length<=5){
-            let count=words.length;
-            // An inserted qualifier can retain the existing printed ending.
-            const comparable=t=>t.toLowerCase().replace(/[^\p{L}\p{N}%]/gu,'');
-            for(let n=1;n<=Math.min(words.length,tokens.length);n++){
-              if(comparable(tokens.slice(-n).map(t=>t[0]).join(' '))===comparable(body)){count=n;break;}
-            }
-            if(count===words.length)for(let n=Math.min(words.length-1,tokens.length);n>0;n--){
-              const old=tokens.slice(-n).map(m=>m[0]).join(' ').toLowerCase(),prefix=tokens.slice(-words.length,-n).map(t=>t[0]).join(' ');
-              if(words.slice(-n).join(' ').toLowerCase()===old&&/\b(?:a|an|the|of|to|with|for|have|has|in|on|are|be|associated|by|at|and|or)\b/i.test(prefix)){count=n;break;}
-            }
-            const first=tokens.at(-count);
-            if(first){
-              printed=before.slice(first.index,last.index+last[0].length);
-              shown=body;
-              if(printed.toLowerCase()!==shown.toLowerCase())wordRange=rangeFor(first.index,last.index+last[0].length);
-            }
-          }
-        }
+        const fix=dose?null:marked.printedWord(text,hit.index,hit[0],body,copy.dataset.chapterId?.replace(/s$/,''),{clinicalNote,
+          noteContext:!!block.closest('.note,.reader-guidance,.edition-note,.read-editorial-notes')});
+        const wordRange=fix&&rangeFor(fix.start,fix.end);
+        let {printed='',shown=''}=fix||{};
         const original=document.createElement('span');original.hidden=true;original.append(noteRange.extractContents());note.append(original,explanation);
         noteRange.insertNode(note);
         if(wordRange&&HazzardChapterContent.isProseRange(wordRange)){
@@ -1416,10 +1370,10 @@ window.HazzardReading = (() => {
     }
     const text=copy._readingMaterial?.quirks,bare=words=>words.toLowerCase().replace(/[^\p{L}\p{N}%<>≥≤]+/gu,' ').trim();
     const body=document.createElement('div');if(text)body.innerHTML=marked.parse(text);
-    const listed=bare(body.textContent),more=new Set((copy._misprints||[]).map(({text})=>text).filter(line=>{
+    const listed=bare(body.textContent),more=new Set((copy._misprints||[]).filter(({text:line})=>{
       const words=[...line.matchAll(/“([^”]+)”|"([^"]+)"/g)].map(m=>bare(m[1]||m[2])).filter(Boolean);
       return line&&!/^Wording as printed/.test(line)&&!(words.length?words:[bare(line)]).some(word=>listed.includes(word));
-    }));
+    }).map(({text,place})=>place&&!/[“"]/.test(text)?'“…'+place+'”: '+text:text));
     if(text||more.size){
       const fold=disclosure('Misprints in this chapter','chapter-misprints');
       if(more.size){

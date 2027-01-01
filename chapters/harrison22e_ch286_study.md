@@ -56,11 +56,11 @@ Cytoplasmic markers enter the blood first. Proteins bound to myofilaments contin
 
 **Restore coronary flow as quickly as possible.** While arranging reperfusion, relieve ischemic pain and start antiplatelet and anticoagulant therapy when appropriate.
 
-- **Aspirin:** give 160 to 325 mg to chew, then 75 to 162 mg daily. Aspirin irreversibly inhibits COX-1 and lowers thromboxane A₂. Pooled antiplatelet trials found a 27% relative reduction in mortality.
+- **Aspirin:** give 160 to 325 mg to chew, then 75 to 162 mg daily, with ticagrelor at most 100 mg. Aspirin irreversibly inhibits COX-1 and lowers thromboxane A₂. Pooled antiplatelet trials found a 27% relative reduction in mortality.
 - **Oxygen:** give it only if saturation is below 90%.
 - **Persistent ischemic pain:** sublingual nitroglycerin 0.4 mg every 5 minutes, up to 3 doses. Venodilation reduces preload. Nitrates also dilate coronary arteries and collateral vessels.
-- **Avoid nitrates** if systolic BP is below 90 mm Hg, an RV infarct is suspected or the patient took a PDE-5 inhibitor within 24 hours.
-- **Pressure falls suddenly after a nitrate:** rapid intravenous atropine usually reverses it.
+- **Avoid nitrates** if systolic BP is below 90 mm Hg, an RV infarct is suspected or the patient took a PDE-5 inhibitor within 24 hours (tadalafil: 48 hours).
+- **Pressure and pulse fall suddenly after a nitrate:** rapid intravenous atropine usually reverses it.
 - **Morphine:** Harrison describes 2 to 4 mg IV every 5 minutes if needed. Watch for vagal bradycardia or heart block, especially after inferior MI. The chapter describes 0.5 mg IV atropine for this morphine effect.
 - **Avoid glucocorticoids and NSAIDs other than aspirin.** They can impair healing, promote myocardial rupture, enlarge the scar and increase coronary vascular resistance.
 - **Calcium channel blockers** have no routine benefit. Short-acting dihydropyridines may increase mortality.
@@ -71,8 +71,8 @@ Cytoplasmic markers enter the blood first. Proteins bound to myofilaments contin
 | Reperfusion strategy | Indication & time target | Key clinical rules & caveats |
 | :--- | :--- | :--- |
 | **Primary PCI** | Measure time from first medical contact to device.<br>**PCI hospital:** within 90 minutes.<br>**Transfer:** within 120 minutes, with no more than 30 minutes from arrival to departure at the first hospital.<br>Favor PCI in shock, if bleeding risk is high or the diagnosis uncertain, or if symptoms began over 2 to 3 hours ago. | **Without shock:** treating significant nonculprit lesions at the index procedure or within 45 days reduces events.<br>**Cardiogenic shock:** avoid routine nonculprit PCI during the initial procedure. It increases the risk of death or severe renal failure. |
-| **Fibrinolysis** | For a center without PCI, when PCI is not expected within **120 minutes of the first medical contact**. Give it within **30 minutes** of arrival, if there is no contraindication. | **TNK** is one IV bolus of 0.53 mg/kg.<br>**rPA** is two boluses of 10 units, 30 minutes apart.<br>These and **tPA** open the artery better than **streptokinase**.<br>Streptokinase is 1.5 million units over 1 hour.<br>Do not repeat it from 5 days to 2 years after the first dose.<br>Fibrinolysis may do harm when the ST segment is not elevated. |
-| **After fibrinolysis** | Transfer everyone to a PCI center.<br>**Persistent pain and ST elevation beyond 90 minutes, or reocclusion:** urgent rescue PCI.<br>**Successful reperfusion:** angiography and PCI if indicated at 3 to 24 hours. | Avoid routine angiography or PCI in the first 2 to 3 hours after successful lysis.<br>Consider CABG if PCI is unsuitable and much of the myocardium remains at risk. |
+| **Fibrinolysis** | For symptoms of less than 12 hours at a center without PCI, when PCI is not expected within **120 minutes of the first medical contact**. Give it within **30 minutes** of arrival, if there is no contraindication. | **TNK** is one IV bolus of 0.53 mg/kg, at most 50 mg. Above age 75 consider half the dose.<br>**rPA** is two boluses of 10 units, 30 minutes apart.<br>These and **tPA** open the artery better than **streptokinase**.<br>Streptokinase is 1.5 million units over 1 hour.<br>Do not repeat it from 5 days to 2 years after the first dose.<br>Fibrinolysis may do harm when the ST segment is not elevated. |
+| **After fibrinolysis** | Transfer everyone to a PCI center.<br>**Persistent pain and ST elevation beyond 90 minutes, an ST fall of less than half even without pain, or reocclusion:** urgent rescue PCI.<br>**Successful reperfusion:** angiography and PCI if indicated at 3 to 24 hours. | Avoid routine angiography or PCI in the first 2 to 3 hours after successful lysis.<br>Consider CABG if PCI is unsuitable and much of the myocardium remains at risk. |
 
 ### Who should not receive fibrinolysis?
 
@@ -89,15 +89,17 @@ Cytoplasmic markers enter the blood first. Proteins bound to myofilaments contin
 - Surgery or an invasive procedure less than 2 weeks ago, or CPR lasting more than 10 minutes.
 - A bleeding disorder, pregnancy, hemorrhagic diabetic retinopathy, active peptic ulcer disease or previously severe hypertension now controlled.
 
+> Current practice (not the book): Exam: a bleeding disorder and an INR of at least 2 are relative contraindications. Now: a bleeding disorder rules fibrinolysis out, and any oral anticoagulant is a relative contraindication whatever the INR. <span class="study-source-link">ACC/AHA 2025, Table 14.</span>
+
 Intracranial hemorrhage occurs in about 0.5% to 0.9% of treated patients. Risk is roughly twice as high above age 70 as below age 65. **Age alone does not rule out fibrinolysis** when much of the myocardium is at risk and timely PCI is unavailable.
 
 **What accompanies reperfusion?**
 
 Add a P2Y12 inhibitor to aspirin. Clopidogrel reduces death, reinfarction and stroke and helps keep the artery open after fibrinolysis. During PCI, prasugrel and ticagrelor prevent more ischemic events than clopidogrel but cause more bleeding. Reserve GP IIb/IIIa inhibitors for thrombotic complications of PCI.
 
-**Prasugrel** is generally not recommended from age 75, except in high-risk patients, with diabetes or a previous infarction. It is contraindicated after a stroke or TIA. Below 60 kg consider a maintenance dose of 5 mg a day.
+**Prasugrel** is generally not recommended from age 75, except in high-risk patients, with diabetes or a previous infarction. It is contraindicated after a stroke or TIA. Below 60 kg, or if it is used from age 75, the maintenance dose is 5 mg a day.
 
-- **Unfractionated heparin (UFH):** Harrison describes its use in primary PCI and with fibrinolysis. The regimen in the chapter starts with 60 units/kg IV, up to 4,000 units. The initial infusion is 12 units/kg per hour, up to 1,000 units per hour. Target an aPTT of 1.5 to 2 times control.
+- **Unfractionated heparin (UFH):** Harrison describes its use in primary PCI and with fibrinolysis. The regimen in the chapter, the one for fibrinolysis, starts with 60 units/kg IV, up to 4,000 units. The initial infusion is 12 units/kg per hour, up to 1,000 units per hour.<br><br>Target an aPTT of 1.5 to 2 times control. For primary PCI the bolus is 70 to 100 units/kg.
 - **Enoxaparin with fibrinolysis** has a net clinical advantage over UFH despite more serious bleeding.
 - **Bivalirudin** is an alternative to UFH in primary PCI. Trials found fewer access-site hematomas measuring at least 5 cm.
 - **Never use fondaparinux alone during PCI.** It increases the risk of catheter thrombosis.
@@ -147,7 +149,7 @@ Mortality in classes I to III has fallen by a third to a half. In class IV it ha
 **Stroke after a large anterior MI**
 
 - If ischemic stroke follows a large or unreperfused anterior MI, obtain **echocardiography to look for LV mural thrombus**. Two-dimensional echo detects a thrombus in about a third of anterior infarctions and rarely after inferior or posterior infarction.
-- For a confirmed mural thrombus, give therapeutic heparin unless contraindicated. Oral anticoagulation for 3 to 6 months is reasonable.
+- For a confirmed mural thrombus, give therapeutic heparin unless contraindicated. After a stroke, set the start with the neurologist, by the size of the infarct. Oral anticoagulation for 3 to 6 months is reasonable.
 
 Thromboembolism is clinically evident in about 10% of patients and found in 20% at autopsy. It contributes to a quarter of in-hospital deaths after STEMI.
 - **Left ventricular aneurysm (p. 2125).** A true aneurysm is a scarred, dyskinetic segment, usually apical, with a double, diffuse or displaced apical impulse. Its complications usually emerge **weeks to months** after infarction and include heart failure, arterial embolism and ventricular arrhythmias. Echocardiography can show a mural thrombus. A true aneurysm does not predispose to rupture. A **pseudoaneurysm** is a contained rupture that communicates with the ventricle through a narrow neck. It often ruptures spontaneously and requires surgical repair.
@@ -176,7 +178,7 @@ Most arrhythmic deaths occur in the first hours of ischemia; timely reperfusion,
 
 - **VF or pulseless VT:** defibrillate immediately. Harrison describes an unsynchronized 200 J biphasic shock. For shock-refractory VF or pulseless VT, the arrest algorithm gives amiodarone 300 mg IV or IO, with a further 150 mg if needed.
 - **Unstable monomorphic VT with a pulse:** use synchronized cardioversion. Polymorphic VT requires an unsynchronized shock.
-- **Hemodynamically tolerated sustained VT:** Harrison gives IV amiodarone 150 mg over 10 minutes, then 1 mg/min for 6 hours, then 0.5 mg/min. Procainamide is an alternative.
+- **Hemodynamically tolerated sustained VT:** Harrison gives IV amiodarone 150 mg over 10 minutes, then 1 mg/min for 6 hours, then 0.5 mg/min. Procainamide is a less desirable alternative, and the European guideline of 2022 excludes it in acute infarction.
 
 The STEMI chapter mentions a 150 mg bolus for shock-refractory arrhythmia. For cardiac arrest, follow the arrest algorithm above<span class="study-source-link"> (Harrison, pp. 2123 and 2336–2337)</span>.
 
@@ -300,12 +302,12 @@ Measure LVEF in every patient. Options include echocardiography, cardiac MRI wit
 
 <details class="study-self-check" data-check-key="h286:recall-4"><summary>Which post-STEMI patients should NOT receive prophylactic antiarrhythmics, and what prevents ventricular fibrillation instead?</summary>
 
-<strong>Patients with sporadic VPBs or benign AIVR (60–100/min) should not receive prophylactic lidocaine or oral antiarrhythmics</strong> (increased mortality / complete heart block); prevent VF with <strong>urgent reperfusion, routine oral beta-blockers, and keeping K+ ~4.5 mmol/L and Mg2+ ~2.0 mmol/L</strong>. (Harrison 22e, pp. 2123–2124)
+<strong>Patients with sporadic VPBs or benign AIVR (60–100/min) should not receive prophylactic lidocaine or oral antiarrhythmics</strong> (increased mortality / complete heart block); prevent VF with <strong>urgent reperfusion, routine oral beta-blockers, and keeping K+ ~4.5 mmol/L and Mg2+ above 2.0 mg/dL (about 0.8 mmol/L)</strong>. (Harrison 22e, pp. 2123–2124)
 
 </details>
 
 <details class="study-self-check" data-check-key="h286:recall-5"><summary>What is the management sequence after an ischemic stroke occurs 1 week after an unreperfused anterior STEMI?</summary>
 
-Perform <strong>echocardiography to detect LV mural thrombus</strong> after anterior MI; if thrombus is confirmed, start <strong>systemic anticoagulation for 3–6 months</strong> to prevent recurrent arterial embolism [pp. 2121, 2125].
+Perform <strong>echocardiography to detect LV mural thrombus</strong> after anterior MI; if thrombus is confirmed, start <strong>systemic anticoagulation for 3–6 months</strong>, at a time set with the neurologist, to prevent recurrent arterial embolism [pp. 2121, 2125].
 
 </details>

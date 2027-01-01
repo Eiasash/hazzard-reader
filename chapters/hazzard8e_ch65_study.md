@@ -244,7 +244,7 @@ Any serotonergic antidepressant can cause **serotonin syndrome**, more often wit
 **When he starts a drug**
 
 - Start low, go slow: fewer side effects, more personal attention, better adherence. If a small dose works, keep it.
-- He should drive with extra caution until he knows how it affects him.
+- He should drive with extra caution until he knows how it affects him. Now, by the Israeli leaflet of sertraline: he does not drive at all until then.
 - **New agitation**, also after a change of treatment: ask about suicidal thoughts. If it is marked or lasts, review the drug<span class="study-source-link"> (NICE, 2022)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=60#p929">Hazzard Ch. 60 pp. 929–930</a>; <a href="?chapter=68#p1061">Ch. 68 p. 1061</a>; <a href="?chapter=103#p1653">Ch. 103 p. 1653</a>; Harrison 22e, pp. 1956, 3517, 3666; AGS Beers Criteria, 2023; NICE depression in adults guideline NG222, 2022;</p>

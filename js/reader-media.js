@@ -700,9 +700,11 @@ function cellList(cell){
     for(const node of lines)node.classList.toggle('cell-alone',alone);
   }
   let numbered=false;
-  for(const line of cell.querySelectorAll('.cell-line,li')){
+  const points=[...cell.querySelectorAll('.cell-line,li')],lettered=points.some(line=>/^a[.)]\s+\S/i.test(tableText(line)));
+  for(const line of points){
     const mark=/^(?:(\d{1,2})|[a-zA-Z])[.)]\s+\S/.exec(tableText(line));
-    if(!mark||line.querySelector('li'))continue;
+    // Letters begin with a: "S. aureus" is a name.
+    if(!mark||!mark[1]&&!lettered||line.querySelector('li'))continue;
     line.classList.add(mark[1]||!numbered?'cell-numbered':'cell-lettered');numbered||=!!mark[1];
   }
   // A word between numbered lines (Plus, Or) is no point.
@@ -1450,7 +1452,7 @@ function layoutGrid(table){
 function separateCardField(value,line){
   const area=value.getBoundingClientRect(),limit=24*line;
   if(area.height<=limit)return;
-  const boundaries=[...value.querySelectorAll('p,li,br,.row-band')]
+  const boundaries=[...value.querySelectorAll('p,li,br,.row-band,.cell-line')]
     .filter(node=>node.getClientRects().length).map(node=>({node,top:node.getBoundingClientRect().top}));
   let start=area.top,last;
   const breaks=[];
@@ -1467,23 +1469,24 @@ function separateCardField(value,line){
   if(overflow.length){
     const walker=document.createTreeWalker(value,NodeFilter.SHOW_TEXT);
     const range=document.createRange();
-    let band=0;
+    let band=0,before='';
     for(let node;band<overflow.length&&(node=walker.nextNode());){
       if(node.parentElement.closest('a,abbr,button,[data-reader-metadata]'))continue;
       for(const word of node.data.matchAll(/\S+/gu)){
         range.setStart(node,word.index);range.setEnd(node,word.index+word[0].length);
         const rect=range.getClientRects()[0];
         if(!rect?.width)continue;
+        const opens=/[.!?;:]["”’)\]]*$/.test(before);before=word[0];
         while(band<overflow.length&&rect.top>=overflow[band].end)band++;
         if(band===overflow.length)break;
         const segment=overflow[band];
-        if(rect.top>=segment.top+limit){
+        if(opens&&rect.top>=segment.top+limit){
           missingBreaks.push({node,at:word.index});segment.top=rect.top;
         }
       }
     }
   }
-  // Place a visual break at the next whole word when the source is one long text node.
+  // Place a visual break at the next sentence when the source is one long text node, never inside one.
   for(const {node,at} of missingBreaks.reverse()){
     const tail=at?node.splitText(at):node;
     const separator=document.createElement('span');

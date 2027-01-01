@@ -34,7 +34,7 @@ The share of patients with a symptom that restricts them rose:
 
 - **Edmonton Symptom Assessment Scale:** rates 9 symptoms from 0 to 10.
 - **Memorial Symptom Assessment Scale:** 32 symptoms. For each it asks whether he has it, how severe it is and how much it troubles him.
-- **Brief Symptom Inventory:** 10 symptoms, developed in 1000 older people at home.
+- **Brief Symptom Inventory** (its authors call it the Brief Symptom Screen): 10 symptoms, developed in 1000 older people at home.
 
 <p class="section-sources">Sources: <a href="?chapter=69#p1071">Hazzard pp. 1071–1072</a></p>
 
@@ -58,7 +58,7 @@ Three mechanisms are often the cause.
 | --- | --- |
 | Increased respiratory effort | Obstruction (COPD, asthma, masses) or restriction (obesity, pleural effusion) |
 | Weakness | Multiple sclerosis, amyotrophic lateral sclerosis |
-| Ventilation/perfusion mismatch | Pulmonary embolism, heart failure, anemia |
+| Ventilation/perfusion mismatch | Pulmonary embolism, heart failure. The book adds anemia, but anemia lowers the oxygen that the blood carries |
 
 Neurologic disorders cause breathlessness through respiratory muscle weakness.
 
@@ -198,7 +198,7 @@ The other choices of that question:
 - For the same woman, following kidney function and electrolytes every day was a wrong choice.
 - Morphine as the treatment of choice for pain was a wrong choice too: see Morphine in renal impairment.
 
-Any patient who needs an opioid every day starts a **stimulant laxative**, such as senna, on the first day. Polyethylene glycol is another choice.
+Any patient who needs an opioid every day starts a **stimulant laxative**, such as senna, on the first day, unless the bowel is obstructed. Polyethylene glycol is another choice.
 
 If only liquid stool leaks, suspect overflow around impacted stool and **examine the rectum first**. <a href="?chapter=87s&amp;focus=full">Overflow and impaction</a>.
 
@@ -355,7 +355,7 @@ Hazzard p. 1073 lists anemia under ventilation/perfusion mismatch as a mechanism
 | **Severe pain** | High-potency opioids | Higher doses of high-potency opioids, adjuvants |
 | **Dyspnea** | Moderate-potency opioids | High-potency opioids |
 | **Cough** | Moderate-potency opioids | High-potency opioids |
-| **Nausea/vomiting** | Promethazine, prochlorperazine, ondansetron (Ham's). **Now:** avoid promethazine in old age, it can confuse him<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Start with metoclopramide, haloperidol or olanzapine<span class="study-source-link"> (Li et al., 2026)</span>. In Parkinson disease none of these; for nausea ondansetron is an alternative to metoclopramide (not beside apomorphine). | Benzodiazepines, typical antipsychotics |
+| **Nausea/vomiting** | Promethazine, prochlorperazine, ondansetron (Ham's). **Now:** avoid promethazine in old age, it can confuse him<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Start with metoclopramide (not in a complete bowel obstruction), haloperidol or olanzapine<span class="study-source-link"> (Li et al., 2026)</span>. In Parkinson disease none of these; for nausea ondansetron is an alternative to metoclopramide (not beside apomorphine). | Benzodiazepines, typical antipsychotics |
 | **Delirium** | Trazodone (Ham's only). **Now:** first the cause and care without drugs; a drug only for great distress or danger. Harrison's first drug is haloperidol. | Typical and atypical antipsychotics. In palliative care haloperidol gave more symptoms and shorter survival than placebo<span class="study-source-link"> (Agar, 2017)</span>. |
 | **Fear/anxiety** | Lorazepam, SSRIs | Atypical antipsychotics |
 | **Itching** | Antihistamines (Ham's). They are proven only in urticaria; avoid sedating ones such as hydroxyzine<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>. Uremic itch on hemodialysis: low-dose gabapentin. | Steroids |
@@ -387,7 +387,7 @@ Hazzard p. 1073 lists anemia under ventilation/perfusion mismatch as a mechanism
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Opioid starting regimen** | Reports no efficacy advantage of one opioid over another [<a href="?chapter=81#p1264">p. 1264</a>].<br>Early studies in opioid-naive advanced COPD used oral sustained-release morphine 10–30 mg.<br>Titrate carefully to reported dyspnea [<a href="?chapter=81#p1264">p. 1264</a>]. | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
+| **Opioid starting regimen** | Reports no efficacy advantage of one opioid over another [<a href="?chapter=81#p1264">p. 1264</a>].<br>Early studies in opioid-naive advanced COPD used oral sustained-release morphine 10–30 mg a day.<br>Titrate carefully to reported dyspnea [<a href="?chapter=81#p1264">p. 1264</a>]. | Lists moderate-potency opioids first-line and specifies **oral morphine 2–4 mg** in an opioid-naive patient |
 | **Benzodiazepines and oxygen** | Warns against combining opioids with benzodiazepines; notes nonhypoxic patients gain no extra relief from nasal oxygen over room air | Notes benzodiazepines can relieve breathlessness-related anxiety (cautioning with opioids for oversedation and apnea) and lists supplemental oxygen among low-risk supportive measures regardless of cause |
 
 **Additional low-risk environmental measures and reversible triggers:** Beyond a bedside fan and repositioning, Ham's includes **lowering room temperature** and **introducing humidity** as low-risk comfort measures. In the reversible differential, Ham's also highlights **inability to clear airway secretions** alongside pulmonary edema, anemia, bronchospasm, bronchial obstruction, anxiety, pulmonary embolism, and pneumonia.
@@ -406,7 +406,7 @@ Hazzard p. 1073 lists anemia under ventilation/perfusion mismatch as a mechanism
 
 **שימוש בהוספיס בית וטיפול בתסמינים שאינם כאב בישראל (מחקרי עוקבה שעברו ביקורת עמיתים).**
 - **מעבר בעשור האחרון לדמנציה ולהוספיס בית שאינו אונקולוגי (2014–2023):** מבין **25,673** מטופלים בהוספיס הבית של צבר רפואה, שיעור חולי הסרטן ירד מ־**88.6%** ב־2014 ל־**57.8%** ב־2023, בעוד קבלות בגין **דמנציה** עלו מ־**0%** ל־**19.6%**. משך השהייה החציוני עלה מ־**20 ל־35 ימים**, והארוך ביותר נצפה בדמנציה ובמחלות נוירודגנרטיביות. שחרור בעודם בחיים בקבוצת הדמנציה עלה מ־**12.2% ל־20%**<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/42136049/">J Palliat Med, 2026</a>)</span>.
-- **תת־שימוש ב־morphine לקוצר נשימה בסוף החיים במחלקה לרפואה דחופה (ED):** עוקבה משערי צדק בירושלים (2023–2024) כללה מבוגרים שאושפזו דרך ה־ED עקב קוצר נשימה בסוף החיים ונפטרו באותו אשפוז. העוקבה מנתה **250** מטופלים (גיל ממוצע **83.2 ± 11.5 שנים**). רק **15.2%** קיבלו morphine ב־ED (המתנה ממוצעת **5.8 שעות**), לעומת **68%** בהמשך האשפוז במחלקה. סרטן ריאה (`OR 3.41`) והנחיית DNR (`OR 3.17`) ניבאו מתן ב־ED. מתן morphine ב־ED **לא** קיצר הישרדות (`p = 0.165`)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/42785577/">J Pain Symptom Manage, 2026/2027</a>)</span>.
+- **תת־שימוש ב־morphine לקוצר נשימה בסוף החיים במחלקה לרפואה דחופה (ED):** עוקבה משערי צדק בירושלים (2023–2024) כללה מבוגרים שאושפזו דרך ה־ED עקב קוצר נשימה בסוף החיים ונפטרו באותו אשפוז. העוקבה מנתה **250** מטופלים (גיל ממוצע **83.2 ± 11.5 שנים**). רק **15.2%** קיבלו morphine ב־ED (המתנה ממוצעת **5.8 שעות**), לעומת **68%** בהמשך האשפוז במחלקה. סרטן ריאה (`OR 3.41`) והנחיית DNR (`OR 3.17`) ניבאו מתן ב־ED. **לא נמצא קשר** בין מתן morphine ב־ED לבין קיצור הישרדות (`p = 0.165`)<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/42785577/">J Pain Symptom Manage, 2026/2027</a>)</span>.
 - **פער בקידוד טיפול פליאטיבי במחלה שאינה אונקולוגית:** עוקבת כללית כללה **2,261** נפטרים בני ≥55 עם COPD מתקדם (`FEV1 < 50%`) שקיבלו לפחות שני מרשמי אופיואידים בשנת חייהם האחרונה. מפגשי טיפול פליאטיבי מקודדים נותרו נדירים<span class="study-source-link"> (<a href="https://pubmed.ncbi.nlm.nih.gov/42699708/">Int J Chron Obstruct Pulmon Dis, 2026</a>)</span>.
 
 <p class="section-sources">מקורות: <a href="https://www.gov.il/BlobFolder/policy/mk30-2009/he/files_circulars_mk_mk30_2009.pdf">חוזר מנכ״ל משרד הבריאות 30/2009 (12.07.2009), סעיפים 1, 4–8</a> · <a href="?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04">חוק החולה הנוטה למות, תשס״ו–2005, סעיף 23</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42136049/">J Palliat Med 2026 (PMID:42136049)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42785577/">J Pain Symptom Manage 2026 (PMID:42785577)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/42699708/">Int J Chron Obstruct Pulmon Dis 2026 (PMID:42699708)</a></p>

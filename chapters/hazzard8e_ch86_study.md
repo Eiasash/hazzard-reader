@@ -172,7 +172,7 @@ Oral **direct-acting antivirals (DAAs)** eradicate HCV in over 90% of patients, 
 
 ### Hepatitis D and hepatitis E
 
-**Hepatitis D virus (HDV)** infects only alongside HBV. Diagnosis uses HDV antigen, antibodies, and RNA, while HBV vaccination prevents infection. HDV is treated with pegylated interferon-alpha (PEG-IFN-α). In Europe bulevirtide is authorized too, alone or together with it<span class="study-source-link"> (Harrison 22e, p. 2684)</span>.
+**Hepatitis D virus (HDV)** infects only alongside HBV. Diagnosis uses HDV antigen, antibodies, and RNA, while HBV vaccination prevents infection. HDV is treated with pegylated interferon-alpha (PEG-IFN-α), but not in decompensated cirrhosis. In Europe bulevirtide is authorized too, alone or together with it<span class="study-source-link"> (Harrison 22e, p. 2684)</span>.
 
 Hepatitis E virus (HEV) spreads fecal–orally and is most reliably detected by HEV RNA. For chronic HEV the book gives PEG-IFN-α with ribavirin. Harrison, in transplant patients, first reduces the immunosuppression, and gives ribavirin alone for 3 months if that is not enough<span class="study-source-link"> (22e, p. 2661)</span>.
 
@@ -207,7 +207,7 @@ Presentation is typically nonspecific or subclinical, showing only abnormal live
 
 | Drug | Injury pattern | Key clinical features |
 |---|---|---|
-| Acetaminophen | Zone 3 hepatocellular necrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1C</a>) | Fatal at **15–25 g**; thiol therapy (acetylcysteine) within **12 hours** often prevents major injury. Start within 8 hours, but give it late too: it can still help 24 to 36 hours after the overdose<span class="study-source-link"> (Harrison 22e, p. 2670)</span> |
+| Acetaminophen | Zone 3 hepatocellular necrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1C</a>) | Can be fatal at **15–25 g**; 10 g, sometimes less, can already injure the liver. Thiol therapy (acetylcysteine) within **12 hours** often prevents major injury. Start within 8 hours, but give it late too: it can still help 24 to 36 hours after the overdose<span class="study-source-link"> (Harrison 22e, pp. 2668, 2670)</span> |
 | Isoniazid | Hepatocellular necrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1D</a>) | Hepatitis occurs in 21 of 1000, and 5% to 10% of those cases are fatal.<br>Alanine aminotransferase (ALT) rises in 10% to 36% during the first 10 weeks.<br>It is second only to acetaminophen as a drug cause of liver transplantation (LT). |
 | Methotrexate | Macrovesicular steatosis, periportal fibrosis (<a href="?chapter=86#book-figure-86-1">Figure 86-1A</a>) | Requires regular LFT monitoring and alcohol avoidance |
 | Amiodarone | Phospholipidosis | Abnormal LFTs in **15%–80%**; injury can progress even after stopping |
@@ -246,14 +246,16 @@ Because antimitochondrial M2 antibody (AMA-M2) is highly sensitive and specific,
 
 PSC typically begins in younger persons, but it occurs in old age. Older patients present with pruritus, high alkaline phosphatase, and later hyperbilirubinemia, while autoantibodies offer little diagnostic utility. **Magnetic resonance cholangiopancreatography (MRCP)** provides initial diagnosis, with endoscopic retrograde cholangiopancreatography (ERCP) enabling both diagnosis and therapy. Liver biopsy showing peribiliary "onion skinning" is often nonspecific and rarely needed.
 
-Exclude secondary biliary sclerosis and immunoglobulin G4 (IgG4) cholangiopathy, which looks like PSC but answers to steroids<span class="study-source-link"> (Harrison 22e, pp. 326, 2737)</span>. The book counts IgG4 cholangiopathy among the variants of PSC, beside AIH cross-over syndromes and small-duct PSC. Small-duct PSC lacks IBD and resembles antimitochondrial antibody (AMA)-negative PBC.
+Exclude secondary biliary sclerosis and immunoglobulin G4 (IgG4) cholangiopathy, which looks like PSC but answers to steroids<span class="study-source-link"> (Harrison 22e, pp. 326, 2737)</span>.
+
+The book counts IgG4 cholangiopathy among the variants of PSC, beside AIH cross-over syndromes and small-duct PSC. By the book small-duct PSC is not associated with IBD and may be an antimitochondrial antibody (AMA)-negative PBC. Harrison describes it in patients with IBD whose cholangiogram is normal, so IBD does not exclude it<span class="study-source-link"> (22e, p. 2737)</span>.
 
 **No approved medical therapy exists** for PSC. Management rests on four pillars, with liver transplantation reserved for selected patients:
 1. Control symptoms, particularly cholestatic pruritus.
 2. Recognize and treat episodic ascending cholangitis promptly.
-3. Dilate and stent dominant biliary strictures endoscopically, which develop in roughly 50% of patients.
+3. Dilate dominant biliary strictures endoscopically, which develop in roughly 50% of patients. The book also stents them; Harrison prefers the balloon alone, because stents bring more pancreatitis and cholangitis<span class="study-source-link"> (22e, p. 2737)</span>.
 4. Survey for cholangiocarcinoma, which mostly arises in dominant strictures; no guideline sets the interval, but annual magnetic resonance imaging (MRI) or MRCP is a good option.
-   - Diagnostic tissue options include cytology, ERCP biopsy, cholangioscopy, or endoscopic ultrasound (EUS) with fine-needle aspiration (FNA).
+   - Diagnostic tissue options include cytology, ERCP biopsy, cholangioscopy, or endoscopic ultrasound (EUS) with fine-needle aspiration (FNA). Do not put a needle into a perihilar tumor if a transplant is still possible.
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1342">Hazzard p. 1342–1343</a></p>
 
@@ -402,7 +404,7 @@ Harrison's textbook establishes the diagnosis by two of three criteria:
 
 Lipase is more sensitive and stays elevated longer. Imaging confirms etiology or complications rather than uncomplicated disease.
 
-Severity ranges from mild (no organ failure and no local complication) to moderate (transient failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
+Severity ranges from mild (no organ failure and no local complication) to moderate (failure that passes within 48 hours, or complications without lasting failure) and severe (persistent organ failure). Roughly **20%** develop severe necrotizing pancreatitis, and overall mortality is 5%, worsened by cardiopulmonary comorbidity. Ranson, Acute Physiology and Chronic Health Evaluation (APACHE), Glasgow, and Balthazar CT scores stratify risk.
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a></p>
 
@@ -422,16 +424,16 @@ Provide a brief inpatient AUD intervention and addiction referral for alcohol-re
 
 Severe AP frequently requires intensive care unit (ICU) multiorgan support. **Prophylactic antibiotics are not indicated** for predicted severe AP or sterile necrosis. CT-proven infected necrosis warrants pancreatic-penetrating antibiotics like imipenem, diagnostic aspiration, and drainage or debridement.
 
-**Now** no routine aspiration, and in a stable patient antibiotics first, with drainage preferably after 4 weeks<span class="study-source-link"> (ACG, 2024)</span>. Pseudocysts occur in about 10% of cases and are drained (endoscopic cystogastrostomy, interventional radiology, or surgery) only if symptomatic.
+**Now** no routine aspiration. Give the antibiotics already on strong suspicion of infection, without waiting for the proof. In a stable patient they come first, with drainage preferably after 4 weeks<span class="study-source-link"> (ACG, 2024)</span>. Pseudocysts occur in about 10% of cases and are drained (endoscopic cystogastrostomy, interventional radiology, or surgery) only if symptomatic.
 
 **Algorithm — evaluating and managing acute pancreatitis in older adults (p. 1348)**
 
 ```flow
-Confirm the diagnosis with amylase or lipase at 3 times the upper limit or more. Lipase is more sensitive and stays high longer -> Measure triglycerides on admission, before the fluids lower them
+Confirm the diagnosis with two of three: typical pain, amylase or lipase at 3 times the upper limit or more, typical imaging. Lipase is more sensitive and stays high longer -> Measure triglycerides on admission, before the fluids lower them
 Start bowel rest, pain relief and IV fluids (when given within the first 72 hours of presentation, they can improve outcomes) -> Now, in mild acute pancreatitis, start oral feeding within 24 to 48 hours. In severe disease unable to eat, use enteral rather than parenteral nutrition -> If alcohol is the cause, offer treatment for it -> If there are no gallstones and no heavy drinking, look for a pancreatic tumor with imaging
 Did gallstones cause it, and is there ascending cholangitis or a lasting blockage of the bile duct?
 yes: Do an urgent ERCP with sphincterotomy, and take the stones out
-no: Do not do an urgent ERCP routinely. Do not give preventive antibiotics in sterile necrosis. Keep imipenem and drainage for infected necrosis that CT has proven: in a stable patient imipenem first, and drainage preferably after 4 weeks (ACG, 2024)
+no: Do not do an urgent ERCP routinely. Do not give preventive antibiotics in sterile necrosis. Keep imipenem and drainage for infected necrosis, proven by CT or strongly suspected: in a stable patient imipenem first, and drainage preferably after 4 weeks (ACG, 2024)
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1338">Hazzard p. 1338</a>, <a href="?chapter=86#p1348">p. 1348–1349</a></p>
@@ -499,7 +501,7 @@ The book then performs EUS with FNA to measure cyst cytology, carcinoembryonic a
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acetaminophen overdose | The fatal dose is 15 to 25 g.<br>The antidote is acetylcysteine. Given within 12 hours, it often prevents serious toxicity.<br>Start within 8 hours, but give it late too: it can still help after 24 to 36 hours (Harrison). | <span class="study-source-link"><a href="?chapter=86#p1339">p. 1339, Harrison 22e, p. 2670</a></span> |
+| Acetaminophen overdose | 15 to 25 g can be fatal, and 10 g, sometimes less, can already harm the liver.<br>The antidote is acetylcysteine. Given within 12 hours, it often prevents serious toxicity.<br>Start within 8 hours, but give it late too: it can still help after 24 to 36 hours (Harrison). | <span class="study-source-link"><a href="?chapter=86#p1339">p. 1339, Harrison 22e, pp. 2668, 2670</a></span> |
 | Liver transplant and shunt after 70 | Other diseases often preclude a transplant.<br>A transjugular intrahepatic portosystemic shunt (TIPS) is more hazardous too. | <span class="study-source-link"><a href="?chapter=86#p1343">p. 1343</a></span> |
 | Cancer watch in liver disease | Cirrhosis: ultrasound and alpha-fetoprotein every 6 months, although the interval is controversial.<br>Primary sclerosing cholangitis: yearly magnetic resonance imaging is a good option. | <span class="study-source-link"><a href="?chapter=86#p1344">p. 1344</a>, <a href="?chapter=86#p1343">p. 1343</a></span> |
 
@@ -509,14 +511,14 @@ The book then performs EUS with FNA to measure cyst cytology, carcinoembryonic a
 |---|---|---|
 | Tests for bile duct stones | Ultrasound sensitivity for common bile duct stones is 20% to 38%.<br>Endoscopic ultrasound has 94%.<br>Magnetic resonance duct imaging (MRCP) has 57% to 100%. | <span class="study-source-link"><a href="?chapter=86#p1345">p. 1345</a></span> |
 | Bile duct endoscopy (ERCP) after 80 | ERCP complications were 6.8%, against 5.1% below 80, in one study.<br>Symptomatic duct stones recurred in 20%, against 4% at age 50 or younger. | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> |
-| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Frail or unstable: a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> · <span class="exam-chip">2021</span> |
+| Acute cholecystitis: surgery or drain | Fit: laparoscopic cholecystectomy in the same admission.<br>Too frail or unstable for surgery: antibiotics, and if they are not enough a drain through the skin (percutaneous cholecystostomy). | <span class="study-source-link"><a href="?chapter=86#p1346">p. 1346</a></span> · <span class="exam-chip">2021</span> |
 
 ### Pancreas
 
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Amylase or lipase in pancreatitis | Typical acute pancreatitis: 3 times the upper limit of normal or more. | <span class="study-source-link"><a href="?chapter=86#p1348">p. 1348</a></span> |
-| Pancreatic cyst fluid | Amylase above 250 U/L: pseudocyst.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
+| Pancreatic cyst fluid | Amylase above 250 U/L: typical of a pseudocyst, but no proof.<br>Carcinoembryonic antigen (CEA) under 10 ng/mL: serous.<br>CEA above 192 ng/mL: mucinous. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 | Cancer risk in pancreatic cysts | Up to 20% for a mucinous cystic neoplasm (MCN).<br>50% for a main-duct papillary mucinous neoplasm (IPMN), and 10% for a branch-duct one. | <span class="study-source-link"><a href="?chapter=86#p1350">p. 1350</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=86#p1337">Hazzard pp. 1337–1350</a></p>
@@ -592,7 +594,7 @@ Past-exam questions linked to this chapter (2): [December 2021 Q39](?chapter=ban
 
 <details class="study-self-check" data-check-key="86s:4"><summary>How is suspected primary sclerosing cholangitis usually assessed, and what are the four keys to management?</summary>
 
-<strong>MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation/stenting, and annual cholangiocarcinoma surveillance</strong> because no approved medical therapy exists. (pp. 1342–1343)
+<strong>MRCP/ERCP; manage pruritus, cholangitis, dominant-stricture dilation (a stent only if needed), and annual cholangiocarcinoma surveillance</strong> because no approved medical therapy exists. (pp. 1342–1343)
 
 </details>
 
