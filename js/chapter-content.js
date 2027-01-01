@@ -88,7 +88,7 @@ function smoothPageMarkers(copy){
  const tidyBrackets=text=>String(text).replace(/\([ \t ]*([^()\n]*?\S)[ \t ]*\)/g,'($1)');
  // Clinical measurements, addresses and abbreviations must remain LTR
  // even when an abbreviation link or inline code splits the authored run.
- const clinicalRun=/(?:https?:\/\/[^\s<>()]*[^\s<>().,;:]|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
+ const clinicalRun=/(?:\[[A-Za-z]+(?:[ -][A-Za-z]+)*, [A-Z]{2,6}\]|https?:\/\/[^\s<>()]*[^\s<>().,;:]|[\p{L}\d._%+-]+@[\p{L}\d.-]+\.[A-Za-z]{2,}|\b[A-Za-z][A-Za-z\d-]*(?:[ \t]+[A-Za-z][A-Za-z\d-]*)*[ \t]*[\[(][A-Za-z][A-Za-z\d&/.-]*[\])]|\b[A-Za-z][A-Za-z\d]*(?:[-–/&][A-Za-z\d]+)+\b|\b[A-Za-z]+\d+(?:[.,]\d+)*%|\b[A-Za-z][A-Za-z\d&./-]*(?:[ \t]+[IVX]+(?:[–-][IVX]+)?)?(?:[ \t]*(?:[<>=≤≥±]+[ \t]*[-−]?\d+(?:[.,/]\d+)*%?|[ \t]+\d+(?:[.,/]\d+)*%))|\d+(?:[.,]\d+)*[ \t]*±[ \t]*\d+(?:[.,]\d+)*|\b[A-Za-z]{2,}\s+[IVX]+(?:[–-][IVX]+)?\b|\b\d+[A-Za-z][A-Za-z\d]*\b)/gu;
  function isolateClinicalRuns(root){
    const leaves=[root,...root.querySelectorAll('p,li,td,th,h1,h2,h3,h4,h5,h6')].filter(b=>
      !b.querySelector('p,li,td,th,h1,h2,h3,h4,h5,h6')&&(b.closest?.('[dir=rtl]')||textDir(b.textContent)==='rtl'));
@@ -313,7 +313,7 @@ function layOutReadableBlocks(root,{book=false}={}){
       const points=[...text.matchAll(series)];
       // Two choices joined by OR are a series as well: (1) ..., OR (2) ...
       if(points.length<(points.length===2&&/\bor\s/i.test(points[1][0])&&/[:;]\s*$|\bof\s*$/.test(text.slice(0,points[0].index))?2:3)||points.some((m,i)=>m[1]!==place(i)))continue;
-      const scores=points[0][0].includes('(1)')&&!points.some(m=>/\bor\s/i.test(m[0]))&&!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
+      const scores=!points.some(m=>/^[↑↓]/.test(text.slice(m.index+m[0].length)))&&points[0][0].includes('(1)')&&!points.some(m=>/\bor\s/i.test(m[0]))&&!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
       for(const [i,m] of points.entries()){
         // The word before the first point belongs to the sentence that opens the series.
         const sign=m.index+Math.max(m[0].indexOf('('),m[0].search(/[^\s:;]/)),at=scores?m.index+m[0].length:i?m.index+m[0].search(/[^\s:;]/):sign,mark=scores?at:sign;
@@ -508,12 +508,15 @@ function prepareChapterText(article,id,layout){
   while(walker.nextNode())if(!walker.currentNode.parentElement.closest('[dir=rtl],bdi,[data-reader-metadata]'))nodes.push(walker.currentNode);
   for(const node of nodes){
     const section='\u00a7{1,2}\\s*\\d+[\u05d0-\u05ea]{0,3}(?:\\((?:\\d+|[\u05d0-\u05ea]{1,3})\\))*';
-    const matches=[...node.data.matchAll(new RegExp(section+'|\\([^()\\n\u00a7]*[\u0590-\u05ff][^()\\n\u00a7]*\\)','gu'))].filter(m=>/[\u0590-\u05ff]/u.test(m[0]));
+    const matches=[...node.data.matchAll(new RegExp(section+'(?:[–—-]'+section.replace('\u00a7{1,2}','')+')?|\\([^()\\n\u00a7]*[\u0590-\u05ff][^()\\n\u00a7]*\\)','gu'))].filter(m=>/[\u0590-\u05ff]/u.test(m[0]));
     for(const m of matches.reverse()){
       let tail=node;
       if(m.index+m[0].length<node.length)node.splitText(m.index+m[0].length);
       if(m.index)tail=node.splitText(m.index);
-      const isolate=document.createElement('bdi');isolate.dir='rtl';tail.before(isolate);isolate.append(tail);
+      const isolate=document.createElement('bdi');isolate.dir='rtl';tail.before(isolate);
+      const prefix=/^§+/.exec(tail.data);
+      if(prefix){const digits=tail.splitText(prefix[0].length);isolate.before(tail);isolate.append(digits);}
+      else isolate.append(tail);
     }
   }
 }
@@ -612,9 +615,19 @@ function formatHebrewReferences(block,sourceLine=false){
 }
 // A mixed source list can have both English and Hebrew entries. Group
 // parenthetical locators before the reader registers their highlight units.
+function isolateSectionNumbers(item){
+  const walker=proseWalker(item),nodes=[];
+  while(walker.nextNode())nodes.push(walker.currentNode);
+  for(const node of nodes)for(const hit of [...node.data.matchAll(/(?:§{1,2}\s*)?\d+[\u05d0-\u05ea]{1,3}(?:[–—-]\d+[\u05d0-\u05ea]{1,3})?/gu)].reverse()){
+    if(hit.index+hit[0].length<node.length)node.splitText(hit.index+hit[0].length);
+    const part=hit.index?node.splitText(hit.index):node,group=document.createElement('bdi');
+    group.dir='rtl';part.before(group);group.append(part);
+  }
+}
 function formatSourceItem(item){
   if(!/[\u05d0-\u05ea]/u.test(item.textContent)&&!item.closest('[dir=rtl]'))return;
   item.dir=textDir(item.textContent);
+  if(item.dir!=='rtl')isolateSectionNumbers(item);
   formatHebrewReferences(item,true);
   if(item.dir!=='rtl')return;
   // In a Hebrew line a range reads from the left (6–8), and an English remark is one piece.

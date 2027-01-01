@@ -334,7 +334,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
   // plates. Numbers consume characters from the same plain text used in
   // search and saved work. Never interpret the source text as markup.
   function reviewHTML(q,text,layout,feedback=false){
-    let at=0,lone=false;
+    let at=0,lone=false,captionEnd=-1;
     return layout.map((part,partIndex)=>{
       if(typeof part==='number'){
         const start=at;
@@ -349,9 +349,15 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
           if(offset>=0)return escape(clean.slice(0,offset))+'<p class="review-printed-table-title">'+
             '<a href="'+escape(HazzardEvidence.teachingLink(q.id,'study-target'))+'">'+escape(reference.label)+'</a></p>';
         }
-        if(layout[partIndex+1]==='table'){
-          const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
-          if(title)return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table').trim())+'</p>';
+        // The title may contain emphasis and end with a raised footnote. Keep those tags inside its one heading.
+        const title=clean.match(/\bTABLE [IVX]+-\d+[A-Z]?\.?[^\n]*$/i);
+        if(title&&captionEnd<partIndex){
+          let end=partIndex+1;
+          while(typeof layout[end]==='number'||/^\/?(?:i|sup|strong|sub)$/.test(layout[end]))end++;
+          if(layout[end]==='table'){
+            captionEnd=end;
+            return escape(clean.slice(0,title.index))+'<p class="review-printed-table-title">'+escape(title[0].replace(/^TABLE/i,'Table'));
+          }
         }
         // The export kept the title of a printed table and not the table. Alone at the end it names nothing.
         lone||=feedback&&/^\s*TABLE [IVX]+-\d+[^\n]*$/.test(clean)&&!layout.slice(partIndex).some(next=>next==='table'||/^image/.test(next));
@@ -362,7 +368,7 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
         const i=Number(image[1]);
         return q.images[i]&&(i>=q.stemImageCount)===feedback?questionImageHTML(q.images[i],i,feedback):'';
       }
-      if(part==='table')return '<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="Review table"><table class="mcq-lab-table" dir="ltr">';
+      if(part==='table')return (captionEnd===partIndex?'</p>':'')+'<div class="mcq-lab-scroll" tabindex="0" role="region" aria-label="Review table"><table class="mcq-lab-table" dir="ltr">';
       if(part==='/table')return '</table></div>';
       const cell=/^(th|td):(\d+):(\d+)$/.exec(part);
       if(cell)return '<'+cell[1]+' rowspan="'+cell[2]+'" colspan="'+cell[3]+'">';
@@ -1005,6 +1011,8 @@ window.HazzardCreateQuestionExplanation=({answerLabels, isProseNode, isProseRang
       for(const [i,{index,segment}] of sentences.entries()){
         const named=proseOnly&&segment.match(/^(?:Option|Choice) ([A-J])\b/u);
         if(!i||(!named&&i-start<(reasons?2:3)))continue;
+        const before=concept.textContent.slice(0,index);
+        if(before.lastIndexOf('(')>before.lastIndexOf(')')||/^\s*[,;:)]/.test(segment))continue;
         start=i;
         const single=named&&!/\b(?:option|choice)s?\s+[A-J]\b/iu.test(segment.slice(named[0].length));
         breaks.push({index,named:single?named:null});
