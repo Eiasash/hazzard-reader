@@ -119,6 +119,8 @@ Many people with multiple chronic conditions experience disease-focused, not pat
 
 Data from Boyd CM, Darer J, Boult C, et al. Clinical practice guidelines and quality of care for older patients with multiple comorbid diseases: implications for pay for performance. JAMA. 2005;294(6):716–724.
 
+> *[sic — in Table 41-1, “Calcium + vitamin D 500 mg” means 500 mg of calcium with 200 IU of vitamin D at each dose.]* [Boyd et al., JAMA, 2005](https://pubmed.ncbi.nlm.nih.gov/16091574/).
+
 A study that delineated the treatment regimen that would arise from implementation of clinical practice guidelines for an older woman with five common chronic conditions (COPD, hypertension, diabetes, osteoarthritis, and hypertension) resulted in 12 different medicines, in 19 doses per day, with a high degree of medication regimen complexity (Table 41-1)
 
 > *[sic — Hypertension is listed twice. The book’s own Table 41-1, p. 610, includes osteoporosis care (alendronate, DEXA scan, weight-bearing exercise); the five conditions in Boyd et al.’s case were hypertension, diabetes, COPD, osteoarthritis, and osteoporosis.]* [Boyd et al., JAMA, 2005](https://pubmed.ncbi.nlm.nih.gov/16091574/).

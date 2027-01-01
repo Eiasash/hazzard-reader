@@ -129,7 +129,7 @@ Laboratory tests also cannot confirm abuse because these markers remain unvalida
 | 1 (patient) | Reliance on others for bathing, dressing, shopping, banking, or meals |
 | 2 (patient) | Prevented from getting food, clothes, medication, glasses, hearing aids, care, or company |
 | 3 (patient) | Upset because someone talked in a shaming or threatening way |
-| 4 (patient) | Forced to sign papers or use money against your will |
+| 4 (patient) | Someone tried to force you to sign papers or use your money against your will |
 | 5 (patient) | Made afraid, touched in unwanted ways, or hurt physically |
 | 6 (physician) | Poor eye contact, withdrawal, poor hygiene, malnourishment, cuts, bruises, or non-adherence |
 
@@ -162,7 +162,7 @@ A structured assessment covers history, behavior, physical findings, and labs (<
 | General and skin | Hygiene, inappropriate dress, dehydration, lesions in multiple healing stages, pressure injuries, implement-shaped bruises, wrist or ankle restraint marks, stocking-glove immersion burns |
 | Head and trauma | Traumatic alopecia (non-male-pattern distribution), scalp hematomas, occult fractures, pain, abnormal gait |
 | Genitourinary and neurologic | Rectal or vaginal bleeding, infestations, focal neurologic deficits, depression, anxiety |
-| Cognition and labs | Formal cognitive testing (such as the Mini-Mental State Examination, MMSE) for delirium, dementia, and capacity;<br>drug levels, toxicology, albumin, blood urea nitrogen, creatinine;<br>social and financial review |
+| Cognition and labs | Formal cognitive testing (such as the Mini-Mental State Examination, MMSE): impairment suggests delirium or dementia, but the score alone does not decide capacity;<br>drug levels, toxicology, albumin, blood urea nitrogen, creatinine;<br>social and financial review |
 
 **Algorithm — clinical evaluation of suspected elder mistreatment (p. 722–725)**
 
@@ -233,7 +233,7 @@ Suppose a dehydrated patient with dementia arrives with hypernatremia, renal imp
 
 Staff-on-resident abuse is probably far less common under scrutiny, whereas resident-to-resident verbal, physical, and sexual mistreatment is probably far more common. Hazzard notes no prevalence data, only indirect evidence that it is highly prevalent; a later study measured it.
 
-Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The most common forms were verbal (9.1%), physical (5.2%), and sexual (0.6%)<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
+Resident-to-resident mistreatment is also common: in a 1-month study of 2,011 nursing-home residents, 20.2% experienced at least one mistreatment event. The forms were verbal (9.1%), physical (5.2%), sexual (0.6%), and other (5.3%), such as invasion of privacy or menacing gestures<span class="study-source-link"> (Lachs et al., Ann Intern Med, 2016)</span>.
 
 Over 50% of nursing aides report being hit by a resident in the past year. These blows typically come during direct care; with dementia and behavioral disturbance common in long-term care, similar aggression between residents is likely frequent.
 
@@ -451,7 +451,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 | Broken windows |
 
 - **Imaging and laboratory clues:** Unlike pediatric abuse, **no fracture or injury pattern is diagnostic** of elder mistreatment. However, fractures unlikely from ground-level falls or in bones unaffected by osteoporosis—such as **upper rib, skull, or sternal fractures**—warrant calling the reading **radiologist** to evaluate force mechanism and rule out pathologic fracture. <br><br>**Extreme hypernatremia (often >165 mEq/L)** strongly suggests caregiver neglect (after excluding causes like diabetes insipidus). **New STIs** in vulnerable or cognitively impaired older adults not known to be sexually active raise substantial concern but are **not diagnostic** (older adults are rarely screened routinely, so infections may be longstanding).
-- On **toxicology**, watch both for **unprescribed sedating substances** (chemical restraint) and for **absence of prescribed opioids** in a patient with acute pain (**drug diversion**).
+- On **toxicology**, watch both for **unprescribed sedating substances** (chemical restraint) and for **absence of prescribed opioids** in a patient with acute pain (possible **drug diversion**, but a routine opiate screen does not detect fentanyl).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 254–257</p>
 
@@ -562,7 +562,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 - **בדיקה רפואית והערכה סוציאלית מיידיות (סעיפים 8.1–8.4, עמ׳ 6):** בכל חשד להתעמרות מזמינים **מיד רופא** לבדיקה מיידית, יסודית, **ביחידות ללא נוכחות מלווים** (לפי שיקול דעת המטפל) **ובשפת דיבורו של הנפגע**, ומזמינים **מיד עובד סוציאלי** לשיחה מתועדת עם הנפגע והמלווים המתמקדת בהיבטים הפסיכוסוציאליים, באירועים דומים בעבר ובהערכת הסיכון להמשך התעמרות. [חוזר 22/03, סעיפים 8.1–8.4 ונספח 1ב](?chapter=48#ch48-il-interview).
 - **הודעה מיידית ותיעוד (סעיפים 8.5–8.8 ו־12, עמ׳ 6–7):** כאשר הפגיעה בחסר ישע נעשתה בידי המטפל העיקרי או אחראי אחר לפי החוק, נמסרת **הודעה מיידית לפקיד סעד ו/או למשטרה**. מומלץ **לצלם את הנפגע והפגיעות לאחר קבלת הסכמתו**, ובודקים אם היו פניות קודמות לבתי חולים באזור.
-- האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.<br><br>**היום:** המנהל הרפואי מודיע למשרד הבריאות גם על כל חשד בנפרד, במקביל לדיווח לפקיד סעד או למשטרה [חוזר 20/2012, סעיף 3.1]. ההודעה נמסרת לא יאוחר מ־24 שעות מהאירוע, ואם אירע ביום מנוחה או בשבתון, בתוך 48 שעות [חוזר 2/2021, סעיף 4.2.1].
+- האירוע מתועד בתיק הרפואי וב**טופס דיווח פרטני ייעודי (נספח 2)**; אחת ל**שלושה חודשים** נאספים הנתונים הפרטניים ומועברים באופן מרוכז ליו״ר ועדת האלימות במשרד הבריאות (נספח 3), ו**פעמיים בשנה** מתקיימת ישיבת הנהלה עם ועדת האלימות ונציג השירות לעבודה סוציאלית, שסיכומה מועבר למשרד הבריאות.<br><br>**היום:** המנהל הרפואי מודיע למשרד הבריאות גם על כל חשד בנפרד, במקביל לדיווח לפקיד סעד או למשטרה [חוזר 20/2012, סעיף 3.1]. ההודעה נמסרת לא יאוחר מ־24 שעות מהאירוע, ואם אירע ביום מנוחה או בשבתון, בתוך 48 שעות [חוזר 2/2021, סעיף 4.2.1]. אחרי פטירה, מוות מוחי או נזק חמור מדווחים גם בטלפון, תמיד בתוך 24 שעות [סעיף 4.2.2].
 
 <span data-practice-ids="mcq-632ba530eb4611e16d60adfe" data-reader-metadata="exam"></span>
 

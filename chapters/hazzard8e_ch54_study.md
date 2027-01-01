@@ -16,7 +16,7 @@ Much of the decline attributed to aging reflects disuse, lifestyle, disease, and
 - Even modest activity confers a mortality benefit compared with inactivity.
 - Elite fitness (>2 standard deviations above the mean for age and sex) is associated with 80% lower mortality than the lowest fitness.
 - Older adults doing guideline-concordant strength training had 46% lower odds of all-cause mortality.
-- In a meta-analysis of >1,400 studies, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise.
+- In a meta-analysis that found >1,400 studies and included 11, any resistance training was associated with 21% lower mortality, versus **40%** when combined with aerobic exercise.
 - Older women doing strength training plus ≥150 minutes/week of aerobic activity had 46% lower all-cause mortality.
 
 Only 35% of adults over 60 meet exercise recommendations, and participation drops further with age.
@@ -116,7 +116,7 @@ Hazzard lists **seven cardiac conditions** in which exercise training may be con
 
 In <a href="?chapter=75s&amp;focus=full#as-severity">severe AS</a>, evaluate the valve before any training: symptoms call for valve intervention, not an exercise test; when the patient reports none, a supervised exercise test can unmask them<span class="study-source-link"> (ESC/EACTS, 2025)</span>.
 
-**Severe aortic stenosis** is a valve area of 1 cm² or less, a peak velocity of 4.0 m/s or more and a mean gradient of 40 mm Hg or more. All grades: [Valvular Heart Disease](?chapter=75s&focus=full).
+**Severe aortic stenosis** is a valve area of 1 cm² or less, a peak velocity of 4.0 m/s or more and a mean gradient of 40 mm Hg or more. A small area with a low gradient can be severe too. All grades: [Valvular Heart Disease](?chapter=75s&focus=full).
 
 > Current practice (not the book): Exam: a recent myocardial infarction may be a contraindication to exercise training; now: start cardiac rehabilitation in hospital and continue it after discharge. <span class="study-source-link">— Harrison 22e, p. 2126, 2025</span>
 
@@ -168,9 +168,9 @@ Even low-to-moderate activity lowers CVD death without extra benefit from vigoro
 
 | Condition | Recommended approach | Key clinical outcomes |
 | --- | --- | --- |
-| Stable coronary artery disease (CAD) | Combined aerobic and strength training | Improves aerobic capacity; outperformed percutaneous coronary intervention (PCI) in one trial for fitness and event-free survival |
+| Stable coronary artery disease (CAD) | Combined aerobic and strength training | Improves aerobic capacity; in one trial daily cycling alone outperformed percutaneous coronary intervention (PCI) for fitness and event-free survival |
 | Chronic heart failure (HF) | Supervised aerobic exercise | Exam: associated with **35%** lower mortality and 28% fewer readmissions. Now: fewer admissions, but no evidence of fewer deaths<span class="study-source-link"> (Cochrane, 2024)</span>. Exercise training was safe in the HF-ACTION trial |
-| Peripheral arterial disease (PAD) | Supervised walking program that gradually increases speed and distance, as the initial noninvasive approach (<a href="?chapter=54#book-table-54-1">Table 54-1</a>); current dose at least 3 times/week, 30 minutes or more, for ≥12 weeks | Intensity set by claudication pain; extends absolute claudication distance (ACD); resistance data remain insufficient |
+| Peripheral arterial disease (PAD) with claudication | Supervised walking program that gradually increases speed and distance, as the initial noninvasive approach (<a href="?chapter=54#book-table-54-1">Table 54-1</a>); current dose at least 3 times/week, 30 minutes or more, for ≥12 weeks. Pain at rest or a foot wound: to the vascular surgeon at once | Intensity set by claudication pain; extends absolute claudication distance (ACD); resistance data remain insufficient |
 
 ### Cardiac and lipid adaptations
 
@@ -190,7 +190,9 @@ Limited data suggest low-to-moderate activity may lower BP more than vigorous ex
 
 In Hazzard, progressive resistance training cut SBP and DBP by ~3 mm Hg overall. However, reductions were smaller and not significant for systolic BP in adults >50 years and for both in hypertension. Use low-to-moderate resistance loads and **avoid the Valsalva maneuver** to prevent excessive BP spikes.
 
-In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>. The target is below 130/80 mm Hg if tolerated, and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
+In Israel, drug treatment at ages 65–79 starts at an office BP of 140/90 mm Hg or more<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
+
+The target is below 130/80 mm Hg if tolerated (partly dependent or with dementia: 140 to 150 systolic), and activity adapted to ability is part of treatment at every age<span class="study-source-link"> (Israeli Society of Hypertension and Israeli Geriatrics Society, 2026)</span>.
 
 את לחץ הדם מודדים בישיבה ובעמידה, כדי לא להחמיץ תת־לחץ דם אורתוסטטי. חוסמי בטא וחוסמי אלפא אינם קו ראשון, כי במבוגרים תופעות הלוואי שלהם שכיחות יותר<span class="study-source-link"> (הר״י, 2026)</span>.
 
@@ -244,7 +246,7 @@ Low physical activity independently predicts new depressive symptoms. Structured
 
 ### Impaired cognition
 
-Higher physical activity predicts lower dementia risk in longitudinal cohorts. Aerobic training shows moderate gains in cognitively normal adults (8 of 11 trials positive, tracking VO₂max gains).
+Higher physical activity predicts lower dementia risk in longitudinal cohorts. In the book, aerobic training shows moderate gains in cognitively normal adults (8 of 11 trials positive, tracking VO₂max gains); **now** a review of 12 trials finds no benefit for cognition<span class="study-source-link"> (Cochrane, 2015)</span>.
 
 A 16-trial dementia meta-analysis was also positive, though heterogeneity was high. But the good trials in people with dementia did not improve cognition or function<span class="study-source-link"> (Lancet Commission, 2024)</span>. **Mixed training** gives the largest cognitive effects, strongest in executive control; animal studies point to neuroplasticity, brain-derived neurotrophic factor, and neurogenesis.
 
@@ -312,7 +314,7 @@ Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditio
 |---|---|---|
 | Strength training and the heart | Cardiovascular deaths were fewest at 1 to 50 minutes a week. The curve may be J-shaped. | <span class="study-source-link"><a href="?chapter=54#p807">p. 807</a></span> |
 | Chronic heart failure | Exam: supervised aerobic training: 35% lower mortality and 28% fewer readmissions.<br>Now: fewer admissions, no evidence of fewer deaths<span class="study-source-link"> (Cochrane, 2024)</span>. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a></span> |
-| Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: about 3 mmHg overall, less in hypertension. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
+| Blood pressure fall with training | Aerobic training in stage 1 hypertension: 4 to 10 mmHg systolic and 3 to 8 diastolic.<br>Resistance training: exam: about 3 mmHg overall, less in hypertension. Now: from age 60 about 7/3 mmHg, and more in hypertension<span class="study-source-link"> (Henkin, 2023)</span>. | <span class="study-source-link"><a href="?chapter=54#p808">p. 808</a>, <a href="?chapter=54#p809">p. 809</a></span> |
 | Weight target to prevent diabetes | 7% weight loss with exercise, in the Diabetes Prevention Program. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
 | Bone after menopause | Exercise adds 1% to 3% on average, up to 5% against controls. | <span class="study-source-link"><a href="?chapter=54#p810">p. 810</a></span> |
 
@@ -340,7 +342,7 @@ Roughly 20%–25% of stroke survivors require ADL assistance, fueling deconditio
 
 <details class="study-self-check" data-check-key="54s:3"><summary>Which group in LIFE showed the larger reduction in mobility disability?</summary>
 
-<strong>Participants with lower baseline physical function</strong> had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807]. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).
+<strong>Participants with lower baseline physical function</strong> had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807], but the difference was not statistically significant. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).
 
 </details>
 

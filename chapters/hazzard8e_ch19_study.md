@@ -68,7 +68,7 @@ Across all recommendations, avoiding low-value care requires active reassessment
 
 **Choosing Wisely (the table above):** in most older adults, do not bring HbA1c below 7.5% with any drug but metformin. Moderate control is generally better.
 
-**Targets of Chapter 99, by health:** Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>).
+**Targets of Chapter 99, by health:** Set the glucose target by health and function, not age alone. Aim for **HbA1c below 7.5%** (<58 mmol/mol) in good health, below 8.0% (<64 mmol/mol) in intermediate health, and below 8.5% (<69 mmol/mol) in poor health (<a href="?chapter=99#p1571">Chapter 99, p. 1571</a>). On insulin, a sulfonylurea or a glinide there is a lower limit too: 7.0%, 7.5% and 8.0%.
 
 Israel's National Diabetes Council likewise sets targets by the risk of functional decline rather than by age, and Israel's national community quality indicator accepts up to 8% at ages 75–84. In poor health, prevent hypoglycemia and symptomatic hyperglycemia.
 
@@ -78,7 +78,7 @@ Israel's National Diabetes Council likewise sets targets by the risk of function
 Find out which outcomes matter to the patient, and review the current drugs before you prescribe
 Is the benefit of the test or drug clearly greater than the harm?
 yes: Give the care, and watch the benefit that the patient feels and the side effects
-no: Avoid care of low value: feeding tubes in dementia, benzodiazepines as the first choice, antibiotics for bacteria in the urine without urinary symptoms, and physical restraints. Use an alternative that fits
+no: Avoid care of low value: feeding tubes in advanced dementia, benzodiazepines as the first choice, antibiotics for bacteria in the urine without urinary symptoms, and physical restraints. Use an alternative that fits
 ```
 
 <div hidden data-reader-metadata="part" data-part="How it works"></div>

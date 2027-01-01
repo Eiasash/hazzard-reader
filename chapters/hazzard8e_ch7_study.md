@@ -142,7 +142,7 @@ A systematic review of 41 studies (2,541 symptomatic patients) compared noninvas
 
 Noncontrast MRA and DUS both have **84%** specificity. Relying on MRA alone risks inappropriate surgery in up to 1 in 7 patients.
 
-> Current practice (not the book): Exam: noninvasive tests alone cannot justify endarterectomy; intra-arterial angiography is likely needed. Now: confirm the duplex by CTA, MRA or a second operator's duplex; angiography only if results clearly disagree. <span class="study-source-link">— European Society for Vascular Surgery, 2023</span>
+> Current practice (not the book): Exam: noninvasive tests alone cannot justify endarterectomy; intra-arterial angiography is likely needed. Now: confirm the duplex by CTA, MRA or a second operator's duplex (before a stent, only by CTA or MRA); angiography only if results clearly disagree. <span class="study-source-link">— European Society for Vascular Surgery, 2023</span>
 
 <p class="section-sources">Sources: <a href="?chapter=7#p111">Hazzard pp. 111–113</a> (Tables 7-1, 7-2); European Society for Vascular Surgery carotid guideline, 2023</p>
 
@@ -286,7 +286,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 <span data-exam-ids="mcq-7fbd59a824fc038d8fdb2a37" data-reader-metadata="exam"></span>**הוא אינו כשיר: חולה שאינו בעל כשרות וסובל סבל משמעותי, ההבדל בין חולה נוטה למות לחולה בשלב סופי, ומצבי חירום**<span class="study-source-link"> (סעיפים 16–18)</span>
 
-כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב או בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
+כאשר נקבע כדין שהחולה אינו רוצה בהארכת חייו — על פי הנחיות מקדימות, מיופה כוח או ועדה מוסדית/ארצית (סעיף 5(ב)), ובהיעדרם בהחלטת רופא אחראי המתחשב בהצהרה מפורשת של אדם קרוב, ורק בהיעדרה בעמדת אפוטרופוס שהוא אדם קרוב (סעיף 5(ג)):
 
 **ממה נמנעים: חולה נוטה למות לעומת חולה בשלב סופי**
 
@@ -297,7 +297,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 | **טיפול מקל** | **אסור להימנע**, גם אם החולה ביקש מראש | על הרופא האחראי להבטיח כל טיפול מקל, **בכפוף לרצון החולה** (סעיף 23(א)). בשלב הסופי נמנעים גם ממנו, אם כך רצה (סעיף 17) |
 | **מזון, הזנה מלאכותית** | **אסור להימנע** ממזון, אף באמצעים מלאכותיים, גם אם החולה ביקש מראש | נמנעים בהתאם לרצונו גם מ**הזנה מלאכותית** |
 | **נוזלים, אף באמצעים מלאכותיים** | **אסור להימנע**, גם אם החולה ביקש מראש | **עם זאת, אין להימנע ממתן נוזלים**, **אלא אם כן קבע הרופא האחראי שמתן הנוזלים גורם לחולה סבל או נזק** |
-| **מצבי חירום (סעיף 18)** | פועלים לפי סעיף 15(3) לחוק זכויות החולה אלא אם נודע שסירב (סעיף 18(א)) | **מותר להימנע** מטיפול מציל חיים אלא אם נודע שהוא רוצה בו (סעיף 18(ב)) |
+| **מצבי חירום (סעיף 18)** | פועלים לפי סעיף 15(3) לחוק זכויות החולה אלא אם נודע שסירב לטיפול במצב חירום כזה (סעיף 18(א)) | **מותר להימנע** מטיפול מציל חיים אלא אם נודע שהוא רוצה בו (סעיף 18(ב)) |
 
 דוגמה לנוזלים: במטופל מעורפל הכרה עם דמנציה מתקדמת, דלקת ריאות עמידה ואי־ספיקת כליות בשלב סופי אין להימנע ממתן נוזלים, אלא אם כן הם גורמים לו סבל או נזק.
 
@@ -325,7 +325,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 התוקף הוא **5 שנים** (או פחות אם נקבע) וניתן להארכה עד **5 שנים** בכל פעם (תוספת שלישית), עם תזכורת ממאגר משרד הבריאות (Ministry of Health [MoH]) לפחות אחת ל־**5 שנים** (סעיפים 34(א), 39(א), 44(ג)).
 
-מסמך מאוחר גובר; ביטול נעשה בתוספת רביעית בפני **2 עדים** (או בעל פה בפני **עד אחד** בחירום לטובת הרצון לחיות; סעיף 43). בסתירה ללא הוראת עדיפות **ההנחיה המקדימה עדיפה**, אלא אם ייפוי הכוח ניתן תקופה משמעותית לאחריה — ואז מכריעה **הוועדה המוסדית** (סעיף 42(ג)).
+מסמך מאוחר גובר; ביטול נעשה בתוספת רביעית בפני **2 עדים** (או בעל פה בפני **עד אחד** בחירום לטובת הרצון לחיות, ומתעדים בכתב; אחרי החירום המסמך ככלל נשאר בתוקפו; סעיף 43). בסתירה ללא הוראת עדיפות **ההנחיה המקדימה עדיפה**, אלא אם ייפוי הכוח ניתן תקופה משמעותית לאחריה — ואז מכריעה **הוועדה המוסדית** (סעיף 42(ג)).
 
 **ועדה מוסדית** (סעיפים 22, 45–47) מונה **9 חברים** (3 רופאים מומחים שאינם מטפלים, פסיכיאטר לא מטפל, אחות מוסמכת, עובד סוציאלי [social worker, SW] או פסיכולוג קליני, איש אקדמיה בפילוסופיה/אתיקה, משפטן הכשיר לשופט מחוזי ואיש דת לפי דת החולה); קוורום **לפחות 5** (משפטן, רופא ושניים שאינם רופאים), ובהליך דחוף **לפחות 3** (רופא, אחות/עו״ס/פסיכולוג, ואקדמאי/משפטן/איש דת). היא מכריעה במחלוקות על כשרות, רצון לחיות, הגדרת חולה נוטה למות/שלב סופי, אדם קרוב, הנחיות לא ברורות, מיופה כוח, עדיפות בין מסמכים, קטינים וחסויים; עד להכרעה משמרים את חיי החולה, ככל האפשר בטיפול שאינו רציף (סעיף 22).
 
@@ -335,7 +335,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 ### חוק הכשרות המשפטית והאפוטרופסות (1962), הפעלה דחופה ומקבל החלטות זמני
 
-<span data-exam-ids="mcq-e72e8a76b8db84bd613defc5" data-practice-ids="mcq-2420c29631c2ef60e0dcfac5 mcq-46770db589a259ce0b35d4b0 mcq-30ca809d5327e7a3f40fa96f mcq-34851c7f12c60ea021445215" data-reader-metadata="exam"></span>**ייפוי כוח מתמשך כללי מול רפואי בלבד (סעיפים 32א–32יז).** כל בגיר (**בן 18+**) בעל כשירות רשאי לערוך **ייפוי כוח מתמשך (enduring power of attorney [EPOA])** לענייניו האישיים (הכוללים עניינים רפואיים אלא אם הוחרגו; סעיף 32יג(ג)), לעניינים רפואיים בלבד, או לרכושו.<br><br>מיופה הכוח הוא **יחיד בן 18+** (לא תאגיד), שאינו פסול/מיוצג, משמש ל־**3 לכל היותר** שאינם קרוביו, אינו מספק לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, ואינו עורך הדין או בעל המקצוע שבפניו נחתם המסמך (סעיף 32ג); ניתן למנות כמה מיופי כוח במשותף או בנפרד וכן מחליף (סעיפים 32ד–32ה).
+<span data-exam-ids="mcq-e72e8a76b8db84bd613defc5" data-practice-ids="mcq-2420c29631c2ef60e0dcfac5 mcq-46770db589a259ce0b35d4b0 mcq-30ca809d5327e7a3f40fa96f mcq-34851c7f12c60ea021445215" data-reader-metadata="exam"></span>**ייפוי כוח מתמשך כללי מול רפואי בלבד (סעיפים 32א–32יז).** כל בגיר (**בן 18+**) בעל כשירות רשאי לערוך **ייפוי כוח מתמשך (enduring power of attorney [EPOA])** לענייניו האישיים (הכוללים עניינים רפואיים אלא אם הוחרגו; סעיף 32יג(ג)), לעניינים רפואיים בלבד, או לרכושו.<br><br>מיופה הכוח הוא **יחיד בן 18+** (לא תאגיד), שאינו פסול/מיוצג, משמש ל־**3 לכל היותר** שאינם קרוביו, אינו מספק לממנה טיפול רפואי/סוציאלי/סיעודי/שיקומי בתשלום, אינו מספק לו מגורים בתשלום (אלא אם הוא קרובו), ואינו עורך הדין או בעל המקצוע שבפניו נחתם המסמך (סעיף 32ג); ניתן למנות כמה מיופי כוח במשותף או בנפרד וכן מחליף (סעיפים 32ד–32ה).
 
 **ייפוי כוח מתמשך כללי** נחתם רק בפני **עורך דין שעבר הכשרה ייעודית** של האפוטרופוס הכללי ואין לו עניין אישי (סעיף 32יד(א)), ואילו **ייפוי כוח רפואי בלבד** (טופס ד׳) יכול להיחתם בפני **כל עורך דין, רופא מורשה, אח/אחות מוסמכים, עובד סוציאלי או פסיכולוג רשום** (סעיף 32טו(א); [משרד הבריאות והאפוטרופוס הכללי, 07.08.2023](https://www.gov.il/BlobFolder/generalpage/info_210823/he/medical%20directors.pdf)).
 
@@ -349,7 +349,7 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 
 ברירת המחדל להוכחת אי־המסוגלות היא **חוות דעת מומחה** אלא אם הממנה קבע אחרת — אך לעולם לא בידי מיופה הכוח בלבד (סעיף 32יט(ג)); רק ברכוש מותר לקבוע תחילה מוקדמת בעודו מבין (סעיף 32יט(ב)).
 
-מיופה הכוח מיידע את הממנה, את מי שקבע הממנה בייפוי הכוח ואת הקרוב/מנהל המעון (סעיף 32יט(ד)) ומגיש הצהרה וחוות דעת לקבלת **אישור כניסה לתוקף** מהאפוטרופוס הכללי (בדרך כלל תוך **3 ימי עסקים**).
+מיופה הכוח מיידע את הממנה, את מי שקבע הממנה בייפוי הכוח ואת הקרוב/מנהל המעון שאצלו הוא גר דרך קבע (סעיף 32יט(ד)) ומגיש הצהרה וחוות דעת לקבלת **אישור כניסה לתוקף** מהאפוטרופוס הכללי (בדרך כלל תוך **3 ימי עסקים**).
 
 ההפעלה **אינה שוללת כשרות משפטית** (סעיף 32כ): יש לשתף את הממנה, להסביר בפשטות, לפעול לפי הנחיותיו המקדימות, **ובעניין אישי או רפואי מהותי אסור לפעול בניגוד להתנגדותו העכשווית** (סעיפים 32ח, 32ט(ה), 32לא(ד)(2)).
 
@@ -362,6 +362,8 @@ Never assume group identity predicts individual wishes. Provide literacy- and la
 **מקבל החלטות זמני**<span class="study-source-link"> (חוק זכויות החולה סעיפים 14א–14ג)</span>
 
 כאשר נדרש טיפול דחוף ואין מיופה כוח פעיל או אפוטרופוס רפואי, רופא מומחה קובע דחיפות ואי־מסוגלות לאחר הנגשה, ועובד סוציאלי (לאחר בדיקת מסמכים ועמדות המשפחה ובאישור מנהל המוסד) נותן לבן משפחה (בן זוג, ילד, הורה, אח, או מוסכם; ואם הופקד ייפוי כוח מתמשך שטרם הופעל — למי שנקוב בו) אישור כתוב לשמש **מקבל החלטות זמני** למשך **6 חודשים**, תוך בדיקה חוזרת של יכולת המטופל לפני כל טיפול ([חוק זכויות החולה, סעיפים 14א–14ג](https://fs.knesset.gov.il/25/law/25_ls2_3949949.pdf), תיקון 16 מ־15.01.2024; [משרד הבריאות, 15.02.2024](https://emda.org.il/wp-content/uploads/2024/04/%D7%9E%D7%A7%D7%91%D7%9C-%D7%94%D7%97%D7%9C%D7%98%D7%95%D7%AA-%D7%96%D7%9E%D7%A0%D7%99-%D7%9C%D7%A2%D7%A0%D7%99%D7%99%D7%A0%D7%99%D7%9D-%D7%A8%D7%A4%D7%95%D7%90%D7%99%D7%99%D7%9D.pdf)).
+
+האישור ניתן רק אם המטופל לא התנגד לאותו אדם, והוא פוקע קודם אם מונה אפוטרופוס רפואי או נכנס לתוקף ייפוי כוח מתמשך.
 
 Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?chapter=bank&q=mcq-25977eff884454c1df2ec0a8) · [2020 Q64](?chapter=bank&q=mcq-5ad0bdc999886ea23dd577f8) · [2020 Q66](?chapter=bank&q=mcq-46770db589a259ce0b35d4b0) · [December 2021 Q8](?chapter=bank&q=mcq-1491a19270cfe5e385a4c663) · [December 2021 Q22](?chapter=bank&q=mcq-30ca809d5327e7a3f40fa96f) · [December 2021 Q33](?chapter=bank&q=mcq-4f69e7c2f0d4c3517a8f1e6b) · [December 2021 Q95](?chapter=bank&q=mcq-09467962fb342d44fd6b55fc) · [June 2022 Q5](?chapter=bank&q=mcq-34851c7f12c60ea021445215) · [June 2023 Q22](?chapter=bank&q=mcq-558754bdd0a7904a5c8cdd50) · [May 2024 Q15](?chapter=bank&q=mcq-2420c29631c2ef60e0dcfac5) · [May 2024 Q86](?chapter=bank&q=mcq-ece2bd90f12d03c630b999f9) · [September 2024 Q38](?chapter=bank&q=mcq-e72e8a76b8db84bd613defc5) · [June 2025 Q37](?chapter=bank&q=mcq-a5af01dd00d786e51c85ce5b) · [June 2025 Q52](?chapter=bank&q=mcq-347194b95c71c6d4fcbb34f4) · [June 2026 Q93](?chapter=bank&q=mcq-7fbd59a824fc038d8fdb2a37) · [June 2026 Q95](?chapter=bank&q=mcq-8ceb825522dee040d6bc0a79)
 
@@ -397,7 +399,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 | Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist. | <span class="exam-chip">2020</span> |
 | When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent hospital care: the attorney consents before the formal approval. | <span class="exam-chip">2024, 2022, 2021, 2020</span> |
 | Who is a close person | Two conditions together: a family or emotional tie with devotion, and continuous contact that gave good knowledge of the patient.<br>By the regulations, close contact for at least 2 years in a row. A paid caregiver does not count. | <span class="exam-chip">2025</span> |
-| Declaring a dying patient incompetent | Only the responsible physician does it, by a reasoned and documented decision. | <span class="exam-chip">2021, 2020</span> |
+| Declaring a dying patient incompetent | Only the responsible physician does it, after consulting the treating team and relevant doctors, by a reasoned and documented decision. | <span class="exam-chip">2021, 2020</span> |
 | Wish of a capable dying patient | It overrides earlier directives. Honor a refusal, and gently encourage food and fluids.<br>An expired proxy still guides: consult the close person named in it. | <span class="exam-chip">2026, 2023, 2021</span> |
 | Stopping or not renewing treatment | The next cyclic session, such as dialysis, may be withheld.<br>Continuous care is not stopped if stopping could cause death. | <span class="exam-chip">2020</span> |
 | Food and fluids in the final stage | If the patient is not capable, suffers significantly and did not want life prolonged, food is withheld.<br>Fluids go on unless the responsible doctor finds that they cause suffering or harm. | <span class="exam-chip">2026</span> |
@@ -455,7 +457,7 @@ Tested: [2020 Q21](?chapter=bank&q=mcq-9356163afe4cd0cf36ad01a6) · [2020 Q61](?
 
 <details class="study-self-check" data-check-key="7s:3"><summary>Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?</summary>
 
-<strong>Up to 70%</strong> lose decision-making capacity before death, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>; Silveira et al., 2010)
+<strong>About 70%</strong> of them lack decision-making capacity, making early advance care planning essential. (<a href="?chapter=7#p111">p. 111</a>; Silveira et al., 2010)
 
 </details>
 

@@ -89,7 +89,7 @@ Multi-ingredient supplements carry high adulteration risk. This applies especial
 
 ### Herb–drug interactions
 
-Botanicals can also trigger major herb-drug interactions, classically **St. John's wort** (*Hypericum perforatum*). Its constituent hyperforin activates the pregnane X receptor (PXR). This induces hepatic oxidative, conjugative, and efflux enzymes, lowering concentrations of indinavir, irinotecan, and cyclosporine. Special scrutiny is essential in patients taking narrow-therapeutic-index drugs, including:
+Botanicals can also trigger major herb-drug interactions, classically **St. John's wort** (*Hypericum perforatum*). Its constituent hyperforin activates the pregnane X receptor (PXR). This induces hepatic oxidative, conjugative, and efflux enzymes, lowering concentrations of indinavir, irinotecan, and cyclosporine. Do not combine it with any of these three. Special scrutiny is essential in patients taking narrow-therapeutic-index drugs, including:
 
 - Anticoagulants and antiseizure medications
 - Antibiotics
@@ -131,11 +131,11 @@ no: Stop supplements of low value, and do not add new ones
 
 ### Vitamin D and magnesium
 
-**Vitamin D.** Supplementation **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in <a href="?chapter=43s&amp;focus=full#what-prevents-the-next-fall-at-home">Chapter 43</a>: in the community vitamin D does not improve function or prevent falls, even in a patient who is deficient. It may reduce falls in residential care residents, who commonly have deficiency.
+**Vitamin D.** Supplementation together with calcium **increases bone mineral density and reduces fractures in institutionalized older adults**. Falls are detailed in <a href="?chapter=43s&amp;focus=full#what-prevents-the-next-fall-at-home">Chapter 43</a>: in the community vitamin D does not improve function or prevent falls, even in a patient who is deficient. It may reduce falls in residential care residents, who commonly have deficiency.
 
 Evidence is inconsistent for muscle strength and mixed for cancer prevention. Supplements do not appear to help mild depression, and cognitive benefit is unclear despite observational links to deficiency.
 
-> Current practice (not the book): Israeli Ministry of Health: Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient. Endocrine Society: From age 75, daily vitamin D may lower mortality and needs no blood test first. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Daily doses of vitamin D</a>. <span class="study-source-link">— Israeli Ministry of Health, 2023; Endocrine Society, 2024</span>
+> Current practice (not the book): Israeli Ministry of Health: Older people should get enough vitamin D from food or supplements, and need a supplement when they are deficient. Endocrine Society: From age 75, daily vitamin D may lower mortality and needs no blood test first. <a href="?chapter=97s&amp;focus=full#vitamin-d-treatment">Doses for a vitamin D deficiency</a>. <span class="study-source-link">— Israeli Ministry of Health, 2023; Endocrine Society, 2024</span>
 
 Vitamin D is a fat-soluble vitamin. It supports bone health, serum calcium and phosphate balance, and inflammation modulation. Older adults face deficiency from indoor living, lower skin synthesis, and reduced intake.
 
@@ -189,7 +189,7 @@ CoQ10 has also been studied in hypertension, diabetes, obesity, migraine, Parkin
 
 Distinguish behavioral relief in established dementia from dementia prevention. **Overall cognitive evidence conflicts**, and ginkgo did not prevent dementia in a trial of over 3,000 people aged 75 or older.
 
-Ginkgo inhibits platelet-activating factor in vitro, and bleeding case reports exist (often confounded by age or antithrombotics). Clinical trials show no bleeding complications. Still, **use caution in bleeding disorders or with aspirin, NSAIDs, warfarin, anticoagulants, or bleeding-risk botanicals**. Skin reactions, gastrointestinal upset, and headaches occur in under 2% of patients.
+Ginkgo inhibits platelet-activating factor in vitro, and bleeding case reports exist (often confounded by age or antithrombotics). Clinical trials show no more bleeding than with placebo. Still, **use caution in bleeding disorders or with aspirin, NSAIDs, warfarin, anticoagulants, or bleeding-risk botanicals**. Skin reactions, gastrointestinal upset, and headaches occur in under 2% of patients.
 
 The best-studied preparation is **standardized extract EGb761** (24% flavonoid glycosides and 6% terpene lactones). The German Commission E approves it for cognitive impairment and intermittent claudication.
 
@@ -235,7 +235,7 @@ Dosing is 200 to 1,600 mg/day in divided doses. Take on an empty stomach (30 to 
 
 Much of the melatonin literature includes adults aged 55 to 80. In a 12-RCT meta-analysis, the strongest evidence supported shorter sleep-onset latency in primary insomnia and delayed sleep-phase syndrome. It also supported sleep-wake rhythm stabilization in blind patients. Ramelteon is a selective melatonin receptor agonist improving sleep latency, efficiency, and total sleep time.
 
-Two trials enrolled adults aged 55 and older. Taking 2 mg nightly (1 to 2 hours pre-bed for 13 to 24 weeks) was well tolerated. However, efficacy in Alzheimer disease remains mixed.
+Two trials enrolled adults aged 55 and older. Taking melatonin 2 mg nightly (1 to 2 hours pre-bed for 13 to 24 weeks) was well tolerated. However, efficacy in Alzheimer disease remains mixed.
 
 ### Melatonin dosing and safety
 
@@ -265,7 +265,7 @@ Typical dosing is 300 to 900 mg extract (0.8% valerenic acid) or 2 to 3 g dried 
 
 A 2012 Cochrane review analyzed 16 RCTs of black cohosh (median 40 mg a day, mean 23 weeks). It found insufficient high-quality evidence for menopausal symptoms, though newer trials reported composite gains over placebo.
 
-Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known drug interactions. However, **safety beyond 6 months is unknown**. Exercise caution whenever estrogen is contraindicated, such as in breast cancer history. Hepatotoxicity concerns lack strong evidence.
+Black cohosh causes mainly mild gastrointestinal upset and rashes, with no known drug interactions. However, **safety beyond 6 months is unknown**. Exercise caution whenever estrogen is contraindicated, such as in breast cancer history. Hepatotoxicity concerns lack strong evidence. Still, with jaundice or dark urine stop it and test the liver.
 
 The best-studied product is Remifemin, a 20-mg tablet containing 1 mg of 27-deoxyactein. Typical dosing is 1 to 2 tablets daily.
 
@@ -302,7 +302,7 @@ Older-adult RCTs spanned community and long-term care settings, typically 1 to 3
 - Gait speed, Timed Up and Go, balance, strength, and flexibility
 - Fear of falling, mood, loneliness, and quality of life
 
-A 12-study meta-analysis evaluated 912 older adults, roughly 70% cognitively impaired. Yoga improved memory, executive function, attention, and processing speed. Neuroimaging also shows thicker gray matter in long-term practitioners.
+A 12-study meta-analysis evaluated 912 older adults, 239 of them cognitively impaired (the book prints about 70%). Yoga improved memory, executive function, attention, and processing speed. Neuroimaging also shows thicker gray matter in long-term practitioners.
 
 For chronic low back pain, a 2017 Cochrane review showed small-to-moderate functional gains at 3 and 6 months. Accordingly, the 2017 **American College of Physicians (ACP) guideline** strongly recommended yoga as an initial nonpharmacologic treatment. Yoga is also a conditionally recommended option for knee OA<span class="study-source-link"> (ACR, 2026)</span>.
 
@@ -325,7 +325,7 @@ Stroke-prevention data remain mixed. However, growing evidence supports tai chi 
 - Cognition (normal and MCI)
 - Knee OA and chronic neck or back pain
 
-Systematic reviews (153 RCTs in 2014; 256 RCTs in 2019) confirm safety even for frail older adults. Inactive heart-failure controls experienced more serious adverse events than tai chi participants.
+Tai chi is considered safe even for frail older adults. Systematic reviews (153 RCTs in 2014; 256 RCTs in 2019) found no excess of serious harm, but only a minority of the trials reported side effects. Inactive heart-failure controls experienced more serious adverse events than tai chi participants.
 
 Community programs, often Yang style, typically meet twice weekly for 3 to 6 months. Medically complex adults should observe a class first and choose clinically trained instructors. Tai chi thus serves as a safe **"gateway exercise"** for sedentary older adults.
 
@@ -333,7 +333,7 @@ Community programs, often Yang style, typically meet twice weekly for 3 to 6 mon
 
 **Meditation** includes focused-attention (anchoring on breath) and open-monitoring (nonjudgmental awareness of sensations and thoughts) practices. Physiologic effects include autonomic and HPA-axis modulation plus lower cortisol and pro-inflammatory cytokines. Meditation also induces neuroplastic changes in fronto-limbic and interoceptive regions, alongside telomere and epigenetic shifts. Pain relief occurs via nonopioidergic neural pathways distinct from placebo.
 
-Clinical programs include **mindfulness-based stress reduction (MBSR)**, an 8-week secular program. Another program is mindfulness-based cognitive therapy (MBCT) for recurrent major depression. Meditation-based interventions (MBIs) are safe adjuncts for anxiety, depression, and cancer-related symptoms. A 2020 meta-analysis showed cancer anxiety reductions lasting at least 6 months.
+Clinical programs include **mindfulness-based stress reduction (MBSR)**, an 8-week secular program. Another program is mindfulness-based cognitive therapy (MBCT) for recurrent major depression. Meditation-based interventions (MBIs) are safe adjuncts for anxiety, depression, and cancer-related symptoms. A 2020 meta-analysis showed cancer anxiety reductions for up to 6 months, but not beyond (the book prints "at least 6 months").
 
 Meta-analyses in hypertension show blood-pressure reductions of 7 mm Hg systolic and 4 mm Hg diastolic. These drops are striking over age 70. However, trials often have small samples and variable adherence.
 
@@ -359,7 +359,7 @@ For chronic neck pain, a 2015 Cochrane review analyzed 51 RCTs (2,920 participan
 
 A trial in older adults (> 65 years) treated chronic mechanical neck pain for 12 weeks. SMT plus home exercise outperformed supervised rehabilitative exercise (SRE) plus home exercise or home exercise alone. Extending SMT plus SRE from 12 to 36 weeks added **no important extra disability reduction**. Longer care did improve neck pain, function, balance, and self-efficacy.
 
-Nonserious musculoskeletal soreness was common and warrants upfront discussion. No serious trial-related adverse events occurred. Studies link cervical manipulation with cervical artery dissection, yet causality remains unproven. Arterial strain during manipulation is lower than normal range of motion.
+Spinal manipulation is not for a patient with osteoporosis or a fragility fracture. Nonserious musculoskeletal soreness was common and warrants upfront discussion. No serious trial-related adverse events occurred. Studies link cervical manipulation with cervical artery dissection, yet causality remains unproven. Arterial strain during manipulation is lower than normal range of motion.
 
 ### Acupuncture
 

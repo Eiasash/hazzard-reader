@@ -104,7 +104,7 @@ Preclinical studies establish proof-of-concept for pharmacologic geroscience. In
 - Frailty and sarcopenia
 - Late-life osteoporosis
 
-The **National Institute on Aging (NIA)** runs the Interventions Testing Program (ITP) across three mouse sites. It uses genetically heterogeneous mice to test candidate drugs. Out of 26 drugs tested up to publication, 7 single agents extended lifespan. Combining rapamycin with metformin also produced synergistic gains.
+The **National Institute on Aging (NIA)** runs the Interventions Testing Program (ITP) across three mouse sites. It uses genetically heterogeneous mice to test candidate drugs. Out of 26 drugs tested up to publication, 7 single agents extended lifespan. Combining rapamycin with metformin also extended lifespan.
 
 How to read the table below<span class="study-source-link"> (<a href="?chapter=40#book-table-40-3">Table 40-3</a>)</span>: each row says which endpoint was extended in model organisms. The book's footnotes warn that a healthspan-only or lifespan-only listing may simply mean the other endpoint was not measured, and one drug can sit in two rows (rapamycin, metformin).
 
@@ -188,7 +188,7 @@ Strong data from animals, or from a human disease where the drug acts in many wa
 Is the aim to recover from an acute stress such as surgery, trauma or myocardial infarction?
 yes: Do a resilience trial, which measures short-term recovery, 30-day survival or length of stay. Its weak points are that the stressors differ, and that harm is more likely with very serious stressors
 no: Do a healthspan trial, which measures the time to new chronic diseases from different families, and also function and biomarkers of aging
-Take in different kinds of older people, and group them by function, comorbidities or biomarkers. Leave out those whom no treatment can help, and the very healthy, who have few events
+Take in different kinds of older people, and group them by function, comorbidities or biomarkers. Weigh with care those whom no treatment can help, and the very healthy, who have few events
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=40#p598">Hazzard pp. 598–601</a></p>

@@ -294,7 +294,7 @@ Start palliative care **early**, beside cancer treatment: it improved quality of
 | **Advanced (C)** | Cancer symptoms, vascular invasion, or spread | Systemic therapy |
 | **End stage (D)** | Child–Pugh C who cannot have a transplant, or severe symptoms | Best supportive care |
 
-**In an early tumor the liver decides:** resection only with Child–Pugh A and no portal hypertension. Otherwise ablation, or transplantation if he is fit for it, also with Child–Pugh C.
+**In an early tumor the liver decides:** resection best with Child–Pugh A and no portal hypertension. Otherwise ablation, or transplantation if he is fit for it, also with Child–Pugh C.
 
 ### Treatment of liver cancer in old age
 
@@ -378,7 +378,7 @@ At 80 or older complications were as frequent as at 60 to 69 (23.2%). But twice 
 When the cancer has spread:
 
 - In HER2-positive disease, adding **trastuzumab** to chemotherapy improved median overall survival (13.8 vs 11.1 months). Measure the ejection fraction before the first dose and every 3 months. Pembrolizumab may be added<span class="study-source-link"> (Harrison 22e, p. 649)</span>, but only when the PD-L1 combined positive score is 1 or more<span class="study-source-link"> (pembrolizumab label)</span>.
-- In HER2-negative disease, nivolumab can be added to first-line chemotherapy, above all when the PD-L1 combined positive score is **above 5**<span class="study-source-link"> (Harrison 22e, p. 649)</span>.
+- In HER2-negative disease, nivolumab can be added to first-line chemotherapy, above all when the PD-L1 combined positive score is **5 or more**<span class="study-source-link"> (Harrison 22e, p. 649)</span>.
 - **Ramucirumab**, alone or with paclitaxel, comes only after progression on platinum or a fluoropyrimidine.
 
 In advanced disease, age did not predict survival. A pooled analysis found more severe toxicity from 65, another did not. Dose platinum by kidney function.

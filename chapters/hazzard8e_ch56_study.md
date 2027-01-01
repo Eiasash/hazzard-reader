@@ -75,7 +75,7 @@ Microscopically, all major brain cell populations remodel with age (<a href="?ch
 
 | Structural category | Hallmarks of the aging brain (Table 56-1) |
 | --- | --- |
-| Neurons and synapses | Neuronal loss (no substantial loss of total neurons in memory-forming regions, see Synaptic remodeling and excitotoxicity).<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
+| Neurons and synapses | Neuronal loss (no substantial loss of total neurons in memory-forming regions, see [Synaptic remodeling and excitotoxicity](?chapter=56s&focus=full#synaptic-remodeling-and-excitotoxicity)).<br>Dendritic branches and spines are reduced, but cell bodies are unchanged.<br>Synapses are fewer and altered in shape. |
 | Glia and organelles | There are more activated astrocytes and microglia, and mitochondria change shape. |
 | Protein deposits | Parenchymal amyloid plaques (β-amyloid);<br>intraneuronal NFTs (phosphorylated tau) |
 | Macroscopic & vascular | Reduced gray-matter volumes;<br>increased atherosclerosis and arteriosclerosis |
@@ -315,7 +315,7 @@ Across rodents, nonhuman primates, and humans, normal brain aging alters **only 
 
 ### Genetics of Alzheimer disease
 
-In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk (`APOE`: see Longevity genes above).
+In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk (`APOE`: see [Longevity genes](?chapter=56s&focus=full#longevity-genes) above).
 
 Down syndrome (trisomy 21): the extra `APP` dose causes AD pathology in practically all who live past age 40.
 

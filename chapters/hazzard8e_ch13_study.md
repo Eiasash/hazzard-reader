@@ -165,7 +165,7 @@ Some emerging countries largely import trained specialists. The "other" category
 
 Workforce capacity also depends on interdisciplinary clinicians. Formal non-physician certification appears most often for **nurses**, followed by physical therapists (PT). Occupational therapists (OT) and social workers (SW) follow next. Lacking formal certification does not imply absence of multidisciplinary teams.
 
-Individual country entries note additional non-physician credentials. These include paramedics in the United Kingdom and psychiatry in Canada and South Africa. Brazil, Costa Rica, and El Salvador also report gerontology certificates or master's degrees.
+Individual country entries note additional credentials in other disciplines. These include paramedics in the United Kingdom and psychiatry in Canada and South Africa. Brazil, Costa Rica, and El Salvador also report gerontology certificates or master's degrees.
 
 ### Workforce density, denominators and geographic distribution
 
@@ -322,7 +322,7 @@ In current national reporting, Israel's State Comptroller records **1.05 geriatr
 
 People aged 65 or older accounted for **38.8%** of general hospital admissions in Israel in 2023. [Brookdale, 2025, p. 134](https://brookdale.jdc.org.il/wp-content/uploads/2025/12/Chapter2_2025.pdf)
 
-Geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation.
+Geriatricians in **Israel** can be paid by the **Social Security System** (National Insurance Institute) to evaluate people aged **90 or older** with **functional impairment** to determine eligibility for **home services**—an eligibility-gatekeeping role distinct from continuing clinical care or rehabilitation. Now this test is done only in a public hospital or clinic, and the patient pays nothing<span class="study-source-link"> (National Insurance Institute)</span>.
 
 Current national long-term care data underscore the scale of home-based support (State Comptroller special report on population aging, June 2026):
 

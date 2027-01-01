@@ -349,7 +349,7 @@ An abnormal appearing cervix warrants biopsy. Bimanual and rectal examinations w
 
 Regardless of other findings, the endometrium must be evaluated with a biopsy or transvaginal ultrasound in the setting of postmenopausal bleeding. Office biopsy can have greater than 99% sensitivity, but not all devices achieve this. ACOG states that endometrial sampling may be deferred if the endometrial thickness is 4 mm or less. However, biopsy for tissue diagnosis is preferable to sonography to evaluate the endometrium in older women or in those with recurrent or persistent bleeding regardless of imaging.
 
-> Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, at 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
+> Current practice (not the book): Exam: ultrasound or biopsy; biopsy may be deferred at 4 mm or less, but is preferred in older women. Now: both for most women; ultrasound alone only after a single bleed, with the whole lining seen and 4 mm or less, without strong risk factors. <span class="study-source-link">— ACOG, 2026</span>
 
 No guidelines have been established for the evaluation of vaginal bleeding in frail, impaired older women. Even if aggressive treatments are not an option, palliative management improves when the disease process is understood. Evaluation of vaginal bleeding including biopsy can always be recommended, guided by clinical judgement and the patient’s wishes.
 

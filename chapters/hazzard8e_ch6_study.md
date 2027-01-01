@@ -199,7 +199,7 @@ Match the service to the household's real constraint, such as work-hour respite 
 
 ## Israeli context
 
-Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes, rising to 19.9% among older people living alone versus 8.5% among those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29).
+Late-life poverty remains common in Israel. In 2023, 14.8% of families headed by someone aged 65 or older were poor after transfers and taxes. Counted as persons, 12.9% of those aged 65 or older were poor: 19.9% of those living alone versus 8.5% of those living with a spouse or children (Myers-JDC-Brookdale Institute yearbook 2025, tables 3.28-3.29).
 
 In Israel, about 201,200 people aged 65 or older were registered with social welfare services in 2025 (Central Bureau of Statistics (CBS) release 344/2026).
 

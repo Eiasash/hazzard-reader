@@ -361,7 +361,7 @@ They lower HbA1c modestly, less than metformin does. Urticaria and angioedema ar
 **In kidney disease:**
 
 - **Linagliptin** needs no renal adjustment.
-- **Sitagliptin**, 100 mg a day, falls to 50 mg at an eGFR of 30 to below 45, and to 25 mg below 30<span class="study-source-link"> (Januvia prescribing information)</span>.
+- **Sitagliptin**, 100 mg a day, falls to 50 mg at an eGFR of 30 to below 45, and to 25 mg below 30<span class="study-source-link"> (Januvia prescribing information)</span>. The fixed tablet with metformin (Januet) does not fit an eGFR of 30 to 44.
 - **Saxagliptin** and **alogliptin** also need a lower dose. **Vildagliptin** is given only once a day, 50 mg, below a creatinine clearance of 50 mL/min (EMA).
 
 ### Sulfonylureas
@@ -381,7 +381,7 @@ They can cause hyponatremia, so avoid a thiazide when that is a concern.
 | The drug | When it helps | What it costs: side effects and limits |
 |---|---|---|
 | **Repaglinide** | Repaglinide just before meals can limit postmeal glucose rises.<br>Dose: 0.5 to 4 mg before each meal. | It can cause low glucose and weight gain.<br>Never combine it with gemfibrozil, which raises its level. Avoid it beside clopidogrel for the same reason.<br>Use it cautiously in CKD<span class="study-source-link"> (Harrison 22e, p. 3213)</span>. |
-| **Pioglitazone** | It rarely causes low glucose.<br>Dose: 15 to 45 mg once a day. | It causes edema and weight gain.<br>Avoid it with a risk of osteoporosis, falls, fractures or macular edema, and in renal impairment. |
+| **Pioglitazone** | It rarely causes low glucose.<br>Dose: 15 to 45 mg once a day. | It causes edema and weight gain.<br>Do not use it in heart failure. Avoid it with a risk of osteoporosis, falls, fractures or macular edema, and in renal impairment. |
 | **Acarbose** | Taken with meals, it limits postmeal glucose rises. HbA1c falls by about 0.5%.<br>Dose: 25 to 100 mg with each main meal. | Flatulence, diarrhea and abdominal discomfort.<br>Treat a low glucose with pure glucose, not with table sugar. |
 
 <p class="section-sources">Sources: <a href="?chapter=99#p1571">Hazzard p. 1571</a>, <a href="?chapter=99#p1576">pp. 1576–1581</a>, <a href="?chapter=99#p1583">1583–1584</a> (<a href="?chapter=99#book-table-99-11">Table 99-11</a>), <a href="?chapter=76#p1182">Ch. 76 p. 1182</a>; Harrison 22e, pp. 3211–3215; ADA Standards of Care 2027, sections 9, 10, 11, 13 and 16; KDIGO CKD guideline, 2024; ESC heart failure guideline, 2026; American Geriatrics Society Beers Criteria, 2023; Israeli position paper on iodinated contrast and kidney disease, 2023; European Medicines Agency metformin review, 2016; Marso et al., SUSTAIN-6 semaglutide trial, 2016; Jardiance (empagliflozin) label (FDA), 2026; Januvia (sitagliptin) label (FDA), 2026; ADA Standards of Care 2027, section 13</p>
@@ -834,7 +834,7 @@ On insulin or drugs that may cause hypoglycemia, keep glucose between **108 and 
 
 **If insulin continues:**
 
-- In type 2 diabetes give glargine once each morning, 25% below the previous total daily insulin dose.
+- In type 2 diabetes give glargine once each morning if insulin is to continue, 25% below the previous total daily insulin dose.
 - Check glucose once a day, after an afternoon snack.
 - Below 144 mg/dL, reduce insulin by 10% to 20%. Above 360 mg/dL, increase it by as much.
 
@@ -1020,7 +1020,7 @@ no: Ham's does not ask to hold it</code></pre>
 | **Biguanide** (metformin) | ↓Hepatic glucose production; ↑insulin-mediated glucose uptake in muscles | No weight gain; minimal hypoglycemia; likely ↓micro- and macrovascular events | GI side effects (diarrhea, abdominal discomfort); lactic acidosis; contraindicated in renal insufficiency and liver failure |
 | **GLP-1 receptor agonists** (liraglutide, dulaglutide, albiglutide, lixisenatide) | ↑Glucose-dependent insulin secretion; ↓glucagon slowing gastric emptying; ↑satiety | Minimal hypoglycemia; weight reduction; ↓postprandial glucose excursions | GI adverse effects (nausea, vomiting);<br>↑heart rate; acute pancreatitis;<br>C-cell hyperplasia / medullary thyroid tumors in animals |
 | **SGLT-2 inhibitors** (canagliflozin, empagliflozin, dapagliflozin) | ↓Renal glucose reabsorption; ↑urinary glucose excretion | Minimal hypoglycemia; weight reduction;<br>↓BP; effective at all T2D stages;<br>once-daily dosing; improved HF outcomes;<br>slower DKD progression. | Caution in renal insufficiency;<br>genitourinary and genital yeast infections;<br>polyuria; hyperkalemia (Ham’s; by KDIGO and the ADA they lower its risk)<span class="study-source-link"> (KDIGO, 2024; ADA, 2027)</span>; orthostatic hypotension;<br>pancreatitis; euglycemic DKA |
-| **DPP-4 inhibitors** (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin) | ↑Glucose-dependent insulin secretion; ↓glucose-dependent glucagon secretion | Minimal hypoglycemia; well tolerated; once-daily dosing | Urticaria / angioedema; possible ↑pancreatitis risk; ↑HF hospitalization with saxagliptin, not shown with sitagliptin; high cost |
+| **DPP-4 inhibitors** (sitagliptin, saxagliptin, vildagliptin, linagliptin, alogliptin) | ↑Glucose-dependent insulin secretion; ↓glucose-dependent glucagon secretion | Minimal hypoglycemia; well tolerated; once-daily dosing (vildagliptin mostly twice) | Urticaria / angioedema; possible ↑pancreatitis risk; ↑HF hospitalization with saxagliptin, not shown with sitagliptin; high cost |
 | **TZDs** (pioglitazone, rosiglitazone) | ↑Insulin sensitivity | Minimal hypoglycemia; ↑HDL-C; ↓triglycerides (pioglitazone) | Weight gain; edema / heart failure; bone fractures; ↑LDL-C (rosiglitazone); possible ↑MI |
 | **Sulfonylureas** (glipizide, glimepiride, glyburide) | ↑Insulin secretion from pancreatic β-cells | ↓Microvascular events | Hypoglycemia (especially longer half-life: glyburide); weight gain; skin rash (including photosensitivity) |
 | **Meglitinides** (repaglinide, nateglinide) | ↑Insulin secretion from pancreatic β-cells | ↓Postprandial glucose excursions; dosing flexibility before meals | Hypoglycemia; weight gain; frequent dosing schedule |

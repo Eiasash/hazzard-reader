@@ -347,7 +347,7 @@ The synopsis of recommendations for stroke prevention in AF is described in **Ta
 
 > Current practice (not the book): Exam: warfarin or apixaban when CrCl is below 15 mL/min. Now: in Israel apixaban is not recommended below 15 mL/min or on dialysis. <span class="study-source-link">— Israeli apixaban physician guide, 2026</span>
 
-> *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9, p. 1205, reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL. Table 77-9 prints the weight criterion as '< 60 kg'; Harrison 22e Table 258-2 (p. 1951) and the 2024 ESC AF guideline (Table 11) give ≤ 60 kg.]*
+> *[sic — Table 77-8 lists apixaban dose reduction under serum creatinine ≥ 1.5 mg/dL alone; the book's own Table 77-9, p. 1205, reduces apixaban to 2.5 mg twice daily only with at least two of age ≥ 80, low body weight and serum creatinine ≥ 1.5 mg/dL. Table 77-9 prints the weight criterion as '< 60 kg'; Harrison 22e Table 258-2 (p. 1951) and the 2024 ESC AF guideline (Table 11) give ≤ 60 kg. In Israel a creatinine clearance of 15 to 29 mL/min alone also lowers the dose to 2.5 mg twice daily.]*
 
 > *[sic — Table 77-8 also gives rivaroxaban reduction at CrCl ≤ 50 mL/min and edoxaban at 15 to 50 mL/min, while Table 77-9 prints 30–49 and 30–50 mL/min; the 2023 ACC/AHA/ACCP/HRS AF guideline (Table 19) and the US labels use 15–50 mL/min for edoxaban and 50 mL/min or less for rivaroxaban; Harrison 22e Table 258-2 and the 2024 ESC AF guideline (Table 11) give rivaroxaban 15–49 mL/min.]*
 

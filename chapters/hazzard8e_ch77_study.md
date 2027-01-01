@@ -187,9 +187,9 @@ When nothing slows the heart, ablate the AV node and give a pacemaker: the AF an
 |---|---|---|
 | **Heart failure or a reduced ejection fraction** | **Amiodarone**, or **dofetilide** (not marketed in Israel) | **Dronedarone, flecainide, propafenone**<br>Dronedarone also not in permanent AF. |
 | **Coronary disease** | Sotalol, dofetilide, dronedarone, amiodarone | **Flecainide, propafenone** |
-| **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. Amiodarone only later: it harms thyroid, lung, liver and skin. | – |
+| **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. Amiodarone only later: it harms thyroid, lung, liver and skin.<br>Beside flecainide or propafenone give a beta-blocker or diltiazem against fast flutter (not with a delta wave). | – |
 
-Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long or large U waves appear, stop it and check potassium at once.
+Start dofetilide or sotalol in hospital, with normal potassium and magnesium, and watch the QT. When the QT grows long or large U waves appear, stop it and check potassium at once.
 
 ### Cardioversion: the anticoagulant before and after it
 

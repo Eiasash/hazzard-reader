@@ -142,7 +142,7 @@ Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SC
 
 **How to read NSCLC 8th-edition stages and operability thresholds**
 
-- **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 68%–92%) → **Stage II** (>4–7 cm or N1: 53%–60%) → **Stage III** (T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
+- **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 68%–92%) → **Stage II** (>4–7 cm N0, or T1–T2 N1: 53%–60%) → **Stage III** (T3 N1, T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
 - **Pulmonary resection cutoffs (Harrison 22e):** **FEV₁ >2 L (>80%)** may tolerate pneumonectomy and **>1.5 L** lobectomy; resection is contraindicated if **FEV₁ <1 L**, **PCO₂ >45 mm Hg**, or **DLCO <40%**; predicted postoperative FEV₁ <0.8 L or **VO₂max <10–15 mL/kg/min** flag high surgical risk.
 - **Cardiac contraindications:** MI within **3 months** (relative within 6 months), uncontrolled arrhythmia, or severe pulmonary hypertension preclude major thoracic resection.
 - **Memory hook:** "**I** is **I**n place, **II** reaches the **nodes** nearby, **III** the **mediastinum**, **IV** goes **far**"; small-cell is only "**limited** (one radiation field) or **extensive**".
@@ -198,17 +198,17 @@ Seminal adjuvant trials had median ages 60–65 and excluded adults aged `≥75`
 **Algorithm — early-stage (I–II) NSCLC curative management (pp. 1425–1426)**
 
 ```flow
-Confirm stage I–II NSCLC with PET/CT and with tissue from the mediastinum
+Confirm stage I–II NSCLC with PET/CT. Take tissue from the mediastinum if nodes are enlarged, or if the tumor is large or in the inner third of the lung
 Do the other diseases and the lung function allow an operation?
 yes: Do a lobectomy, preferably by VATS. In stage II, add adjuvant chemotherapy
-no: Give stereotactic body radiotherapy (SBRT), which controls the tumor locally in over 92%
+no: If the nodes are clean, give stereotactic body radiotherapy (SBRT), which controls the tumor locally in over 92%. If hilar nodes are involved, give radiotherapy with or without chemotherapy
 ```
 
-> Current practice (not the book): Exam: in resectable stage II, operate first, then give cisplatin-based chemotherapy. Now: at stages II to IIIA without an *EGFR* or *ALK* change, nivolumab or pembrolizumab with chemotherapy before surgery. <span class="study-source-link">— Harrison 22e, p. 625, 2025; CheckMate 816, 2025; KEYNOTE-671, 2024</span>
+> Current practice (not the book): Exam: in resectable stage II, operate first, then give cisplatin-based chemotherapy. Now: at stages II to IIIA without an *EGFR* or *ALK* change, nivolumab or pembrolizumab with chemotherapy before surgery; pembrolizumab continues alone after it. <span class="study-source-link">— Harrison 22e, p. 625, 2025; CheckMate 816, 2025; KEYNOTE-671, 2024</span>
 
-> Current practice (not the book): Exam: after resection of *EGFR*-mutated disease, osimertinib delays recurrence, but its use is debated. Now: give it for 3 years at stages IB to IIIA; it prolongs survival. <span class="study-source-link">— Harrison 22e, p. 625, 2025; Tsuboi et al., NEJM, 2023</span>
+> Current practice (not the book): Exam: after resection of *EGFR*-mutated disease, osimertinib delays recurrence, but its use is debated. Now: with an exon 19 deletion or L858R, give it for 3 years at stages IB to IIIA; it prolongs survival. <span class="study-source-link">— Harrison 22e, p. 625, 2025; Tsuboi et al., NEJM, 2023</span>
 
-After resection of *ALK*-positive disease at stages IB to IIIA, give alectinib for 24 months in place of platinum chemotherapy, because it delays recurrence better<span class="study-source-link"> (ALINA, <em>NEJM</em>, 2024)</span>.
+After resection of *ALK*-positive disease at stages IB (tumor `≥4` cm) to IIIA, give alectinib for 24 months in place of platinum chemotherapy, because it delays recurrence better<span class="study-source-link"> (ALINA, <em>NEJM</em>, 2024)</span>.
 
 ### Stage III management and consolidation immunotherapy
 
@@ -218,9 +218,9 @@ Selected lobectomy (not pneumonectomy) patients after chemoradiation reach 2–3
 
 In unresectable stage IIIA/IIIB NSCLC, fitter patients are offered **concurrent chemoradiation**; in subset analyses its modest gain over sequential therapy was still seen in select adults aged `≥70` years. Acute esophagitis and neutropenia occur more often with concurrent therapy. Consolidation cytotoxic chemotherapy may not benefit older adults.
 
-In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%).
+In **PACIFIC** (*n* = 713), consolidation durvalumab (10 mg/kg every 2 weeks × 12 months) followed concurrent chemoradiation when the cancer had not progressed. Durvalumab prolonged median progression-free survival (PFS; 16.8 vs 5.6 months, HR 0.52). Three-year median OS improved (not reached vs 29.1 months, HR 0.69), with similar grade 3–4 toxicity (29.9% vs 26.1%).
 
-Geriatric assessment helps select older adults for intensive stage III multimodality treatment, since no prospective data guide this choice. If the unresectable tumor is *EGFR*-mutated, consolidate with osimertinib until progression<span class="study-source-link"> (LAURA, <em>NEJM</em>, 2024)</span>.
+Geriatric assessment helps select older adults for intensive stage III multimodality treatment, since no prospective data guide this choice. If the unresectable tumor has an *EGFR* exon 19 deletion or L858R, consolidate with osimertinib until progression<span class="study-source-link"> (LAURA, <em>NEJM</em>, 2024)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1425">Hazzard pp. 1425–1427</a>; Harrison 22e, Chap. 83 (LACE; p. 625, Table 83-10, ADAURA DFS); Lung ART (<em>Lancet Oncol</em>, 2022); sources named in the text.</p>
 
@@ -258,7 +258,7 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 | Patient subgroup | Trial and regimen | Key efficacy and safety |
 | --- | --- | --- |
 | PD-L1 TPS `≥50%` (no *EGFR*/*ALK*) | **Pembrolizumab**.<br>KEYNOTE-024: pembrolizumab (programmed cell death protein 1 [PD-1] inhibitor; 53.8% `≥65` years) vs platinum chemotherapy. | ORR 45%, median PFS 10.3 vs 6.0 months (HR 0.50), median OS 30.0 vs 14.2 months (HR 0.60).<br>Severe adverse events (AEs) 27% vs 53%. |
-| Nonsquamous (any PD-L1) | **Platinum + pemetrexed + pembrolizumab**.<br>KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed ± pembrolizumab (49.4% `≥65` years). | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3–4 AEs 67.2% vs 65.8%. |
+| Nonsquamous (any PD-L1) | **Platinum + pemetrexed + pembrolizumab**.<br>KEYNOTE-189: platinum + pemetrexed + pembrolizumab → maintenance pemetrexed + pembrolizumab (49.4% `≥65` years). | ORR 48%, median OS not reached vs 11.3 months (HR 0.49; `≥65` HR 0.64); grade 3 or higher AEs 67.2% vs 65.8%. |
 | Nonsquamous (alternative) | **Carboplatin + paclitaxel + atezolizumab + bevacizumab**<br>IMpower150: carboplatin + paclitaxel + atezolizumab + bevacizumab | ORR 64%, median OS 19.2 vs 14.7 months (HR 0.78); bevacizumab adds hypertension, proteinuria, hemorrhage, thrombosis, impaired wound healing |
 | Squamous | **Carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab**<br>KEYNOTE-407: carboplatin + paclitaxel or nab-paclitaxel + pembrolizumab (54.6% `≥65` years) | ORR 58%, median OS 15.9 vs 11.3 months (HR 0.64) |
 
@@ -267,7 +267,7 @@ Without an actionable driver, first-line treatment follows histology and **PD-L1
 ```flow
 Test the tumor tissue for many genes at once (NGS) and for PD-L1
 Is there a driver mutation that a drug can target, such as EGFR, ALK, ROS1, BRAF, RET, MET or NTRK?
-yes: Start the oral drug that fits it, such as osimertinib for EGFR
+yes: Start the drug that fits it, mostly by mouth, such as osimertinib for an EGFR exon 19 deletion or L858R
 no: Give pembrolizumab alone if PD-L1 is at least 50%. If it is lower, give platinum chemotherapy with immunotherapy. If immunotherapy is contraindicated, give chemotherapy
 Start palliative care early, and use a geriatric assessment to weigh the treatment
 ```
@@ -288,7 +288,9 @@ Exam: **interstitial lung disease (ILD)** and pre-existing autoimmune disease ar
 
 Age alone is not a contraindication to systemic therapy. Fit older adults benefit from 4–6 cycles of platinum doublet therapy. Favor **pemetrexed in nonsquamous NSCLC**, because squamous tumors express high thymidylate synthase (Harrison). In a subgroup analysis at age `≥70` years, overall survival was longer with weekly nab-paclitaxel plus carboplatin than with every-3-week solvent-bound paclitaxel (19.9 vs 10.4 months).
 
-Maintenance pemetrexed (PARAMOUNT, 17% `>70` years) reduced progression in older adults (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2). Adding ramucirumab to docetaxel showed no OS benefit at age `≥70` years (HR 0.96 vs 0.74 in `<70`). Second-line nivolumab, pembrolizumab, or atezolizumab all outperform docetaxel when no first-line ICI was given.
+Maintenance pemetrexed (PARAMOUNT, 17% `≥70` years) lengthened OS in the whole trial. In these older adults it reduced progression (HR 0.35) without an OS gain. Second-line **ramucirumab** blocks vascular endothelial growth factor receptor 2 (VEGFR-2).
+
+Adding ramucirumab to docetaxel showed no clear OS benefit at age `≥65` years (HR 0.96 vs 0.74 in `<65`; the book prints 70). Second-line nivolumab, pembrolizumab (at a PD-L1 of 1% or more), or atezolizumab all outperform docetaxel when no first-line ICI was given.
 
 <p class="section-sources">Sources: <a href="?chapter=91#p1427">Hazzard pp. 1427–1431</a>; Harrison 22e, Chap. 83 (p. 629: thymidylate synthase; p. 628: driver frequencies and CROWN; p. 617, Table 83-1: RET frequency)</p>
 
@@ -342,7 +344,7 @@ Only 25% of NLST participants were aged 65–74 years, and <1% were aged ≥75 y
 - Higher false-positive rates and biopsy or surgical complications
 - Competing mortality, lead-time bias, and overdiagnosis
 
-> Current practice (not the book): Exam: yearly LDCT at ages 55 to 80 with 30 pack-years. Now: in Israel, ages 60 to 74 with 20 pack-years. A normal scan is repeated every two years. <span class="study-source-link">— Ministry of Health circular 1/2026</span>
+> Current practice (not the book): Exam: yearly LDCT at ages 55 to 80 with 30 pack-years. Now: in Israel, ages 60 to 74 with 20 pack-years. A normal scan is repeated every two years; after a finding cleared of cancer, the next comes a year later. <span class="study-source-link">— Ministry of Health circular 1/2026</span>
 
 ## Lung cancer screening in Israel
 
@@ -399,8 +401,8 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Early stage, not operable | Stereotactic body radiotherapy: local control over 92%.<br>Fit patients get lobectomy. Now: a limited resection for a small peripheral node-negative tumor. | <span class="study-source-link"><a href="?chapter=91#p1425">p. 1425</a>, Altorki, NEJM 2023</span> |
-| Durvalumab in stage III | After concurrent chemoradiation: 10 mg/kg every 2 weeks for 12 months. | <span class="study-source-link"><a href="?chapter=91#p1427">p. 1427</a></span> |
+| Early stage, not operable | Stereotactic body radiotherapy if the nodes are clean: local control over 92%.<br>Fit patients get lobectomy. Now: a limited resection for a small peripheral node-negative tumor. | <span class="study-source-link"><a href="?chapter=91#p1425">p. 1425</a>, Altorki, NEJM 2023</span> |
+| Durvalumab in stage III | After concurrent chemoradiation: 10 mg/kg every 2 weeks for 12 months, if the cancer has not progressed and has no EGFR exon 19 deletion or L858R. | <span class="study-source-link"><a href="?chapter=91#p1427">p. 1427</a></span> |
 | Pembrolizumab alone | For metastatic non-small-cell cancer without a driver: programmed death-ligand 1 (PD-L1) of 50% or more. | <span class="study-source-link"><a href="?chapter=91#p1430">p. 1430</a></span> |
 | Treatment in old age | Age alone does not rule out chemotherapy. Fit patients get 4 to 6 cycles of a platinum doublet.<br>From 70, concurrent chemoradiation still helps selected fit patients. | <span class="study-source-link">p. 1427, p. 1431</span> |
 | Cranial irradiation | Limited-stage small-cell cancer: 3-year survival gain of 5.4%. Late cognitive decline is a concern. | <span class="study-source-link"><a href="?chapter=91#p1432">p. 1432</a></span> |
@@ -426,7 +428,7 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Screening with low-dose CT | Now in Israel: 60 to 74 with 20 pack-years, every two years.<br>Book: yearly at 55 to 80 with 30 pack-years.<br>Both: current smokers, or quit 15 years ago or less. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a>, MOH circular 1/2026</span> |
+| Screening with low-dose CT | Now in Israel: 60 to 74 with 20 pack-years, every two years after a normal scan.<br>Book: yearly at 55 to 80 with 30 pack-years.<br>Both: current smokers, or quit 15 years ago or less. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a>, MOH circular 1/2026</span> |
 | Screening trial results | NLST cut lung cancer deaths by 20%, and NELSON by 24% in men.<br>In NLST, 25% were aged 65 to 74, and under 1% were 75 or older. | <span class="study-source-link"><a href="?chapter=91#p1421">p. 1421</a></span> |
 
 ### Follow-up
@@ -444,7 +446,7 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 <details class="study-self-check" data-check-key="91s:1"><summary>Hazzard screens yearly with low-dose CT at ages 55–80 with 30 pack-years: what did NLST and NELSON show, and who qualifies in Israel?</summary>
 
-<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (<a href="?chapter=91#p1422">p. 1422</a>)
+<strong>LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men)</strong>; Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years after a normal scan. (<a href="?chapter=91#p1422">p. 1422</a>)
 
 </details>
 
@@ -490,7 +492,7 @@ Targeted symptom management improves treatment tolerance. Key supportive measure
 
 <details class="study-self-check" data-check-key="91s:10"><summary>How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?</summary>
 
-<strong>PD-L1 ≥50% gets pembrolizumab alone; &lt;50% adds pemetrexed (nonsquamous) or taxane</strong> [<a href="?chapter=91#p1427">pp. 1427, 1429–1430</a>]. At age ≥70, weekly nab-paclitaxel improved overall survival [<a href="?chapter=91#p1429">p. 1429</a>]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [<a href="?chapter=91#p1431">p. 1431</a>]. Docetaxel-ramucirumab lacked OS gain at age ≥70 (HR 0.96) [<a href="?chapter=91#p1431">p. 1431</a>].
+<strong>PD-L1 ≥50% gets pembrolizumab alone; &lt;50% adds pemetrexed (nonsquamous) or taxane</strong> [<a href="?chapter=91#p1427">pp. 1427, 1429–1430</a>]. At age ≥70, weekly nab-paclitaxel improved overall survival [<a href="?chapter=91#p1429">p. 1429</a>]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [<a href="?chapter=91#p1431">p. 1431</a>]. Docetaxel-ramucirumab lacked a clear OS gain at age ≥65 (HR 0.96; the book prints 70) [<a href="?chapter=91#p1431">p. 1431</a>].
 
 </details>
 

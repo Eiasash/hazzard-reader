@@ -322,6 +322,8 @@ Ultimately, the diagnosis of Crohn disease is confirmed by findings from CT or M
 
 *Management* The principles of IBD management are the same regardless of the age of the patient and are summarized in Table 84-10. The most commonly used medications in the treatment of Crohn disease include sulfasalazine, mesalamine (5-aminosalicylic acid), and corticosteroids; all of these are well tolerated in the older adult population. However, corticosteroid use confers a higher risk of complications.
 
+> Current practice (not the book): Exam: sulfasalazine, mesalamine and corticosteroids are the usual drugs for Crohn disease. Now: biologics come first; mesalamine is not adequate for Crohn disease, and corticosteroids are no longer a mainstay — Ham's 8e, p. 478
+
 Immunomodulators such as azathioprine, 6-mercaptopurine, and methotrexate can be used effectively to maintain remission of Crohn disease. Although these agents are usually well tolerated in older adults, their use in older patients is low compared to younger patients. Concerns include increased risk of infection or malignancy such as nonmelanoma skin cancers associated with their use. Biologic agents, such as anti-Tumor Necrosis Factor (TNF) drugs infliximab and adalimumab, have been used to manage moderate to severe Crohn disease; however, their use is also less common in older adults. Anti-TNF agents are contraindicated in patients with class III and IV heart failure. Other newer agents such as integrin antagonists, interleukin antagonists, and Janus Kinase inhibitors have shown benefit in treating both Crohn disease and UC; however, use in older patients is very limited.
 
 Antibiotics such as metronidazole and ciprofloxacin are effective in inducing and maintaining remission, as well as for healing perineal fistulas, in patients with Crohn disease. The long-term use of antibiotics typically is limited by the occurrence of significant side effects. Specifically, irreversible peripheral neuropathy can occur with the use of metronidazole, while antibiotic-associated diarrhea may be a complication of prolonged ciprofloxacin use.
@@ -367,6 +369,8 @@ Endoscopic examination can demonstrate the classic findings of diffuse erythema,
 In addition to aminosalicylates, corticosteroids are effective in achieving remission. As steroid use is associated with frequent side effects, they should only be used temporarily in UC as a means to induce remission. Steroids have not been shown to be effective at preventing relapses, and their side effect profile makes prolonged use unsatisfactory.
 
 In patients who do not respond to aminosalicylates, immunomodulators such as azathioprine or 6-mercaptopurine should be used. Patients may require up to 6 to 12 weeks to see an effect from these agents. However, once a response is achieved, they are effective at maintaining remission. Use of other immune agents and biologics, as discussed above for Crohn disease, should be individualized as there is limited data on efficacy and tolerance in older adults.
+
+> Current practice (not the book): Exam: azathioprine or 6-mercaptopurine when ulcerative colitis does not respond to aminosalicylates. Now: only as an addition in severe disease; above 65 these drugs carry the highest risk of lymphoma — Ham's 8e, p. 478; Harrison 22e, p. 2565, 2025
 
 *[sic — Harrison 22e, p2565, gives efficacy of azathioprine and mercaptopurine from 3–4 weeks but up to 4–6 months]*
 

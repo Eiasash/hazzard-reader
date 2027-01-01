@@ -63,7 +63,7 @@ What to look for and arrange:
 
 **Vascular disease is the most common cause of ED** (<a href="?chapter=37#book-table-37-2">Table 37-2</a>). It includes atherosclerotic arterial occlusive disease and corpora cavernosal venous leak. Penile hypoxia replaces cavernosal smooth muscle with connective tissue. This impairs sinusoidal expansion and compression of draining subtunical venules.
 
-ED requires high arterial flow and shares key risk factors with cardiovascular disease (CVD). **ED is a sentinel symptom of occult CVD, especially under age 70** (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
+An erection requires high arterial flow, and ED shares key risk factors with cardiovascular disease (CVD). **ED is a sentinel symptom of occult CVD, especially under age 70** (<a href="?chapter=37#book-figure-37-2">Figure 37-2</a>).
 
 - Shared vascular risk factors: diabetes mellitus, hypertension, hyperlipidemia, and smoking.
 - Screen all men under age 70 presenting with ED for occult CVD.
@@ -114,8 +114,8 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 
 - **Pharmacokinetics and food:** Tadalafil acts longer, and avanafil may act faster. Take sildenafil and vardenafil on an empty stomach because high-fat meals or alcohol delay absorption. Food does not significantly interfere with tadalafil or avanafil.
 - **Reduced responders:** Men with diabetes or prior radical prostatectomy usually have more severe baseline ED and so often respond less well. Hypogonadal men may respond better when testosterone is combined with a PDE-5 inhibitor.
-- **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension.
-- **Nitrate after a PDE-5 inhibitor: earliest time, and only if life-threatening.** He took one and now needs a nitrate to save his life: wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil.
+- **Contraindications and interactions:** Strictly contraindicated with nitrates, and with riociguat or vericiguat<span class="study-source-link"> (Stendra label, 2022)</span>, because synergistic vasodilation causes severe hypotension. Use caution with alpha-adrenergic blockers for LUTS/BPH due to additive hypotension: he must be stable on the alpha-blocker, then start with the lowest dose<span class="study-source-link"> (Stendra label, 2022)</span>.
+- **Nitrate after a PDE-5 inhibitor: earliest time, and only if life-threatening.** He took one and now needs a nitrate to save his life: wait at least 24 hours after sildenafil or vardenafil, 48 hours after tadalafil and 12 hours after avanafil. Even then it is given only under close monitoring; he does not use his own spray.
 - **Adverse effects:** Headache, flushing, rhinitis, dyspepsia, myalgias, dizziness, back pain, and lowered blood pressure. Sildenafil and vardenafil cross-react with retinal phosphodiesterase type 6 (PDE-6), which may explain reported visual disturbances, usually a "blue haze."
 
 > Current practice (not the book): Exam: take sildenafil and vardenafil on an empty stomach; now: with or without food, though a high-fat meal delays the effect. <span class="study-source-link">— Viagra label, 2023; EAU, 2026</span>
@@ -126,7 +126,7 @@ Oral **phosphodiesterase type 5 (PDE-5) inhibitors** are first-line ED therapy (
 Ask about ED, take the history from the patient and the partner, and look for diabetes, hidden cardiovascular disease (under 70 years), depression and drugs -> First correct the lifestyle, the drugs and reversible causes -> Does the patient take nitrates, nicorandil, riociguat or vericiguat?
 yes: Do not give a PDE-5 inhibitor
 no: Offer a PDE-5 inhibitor first, which works in 45% to 90%. Be careful with alpha-blockers. Sildenafil and vardenafil need an empty stomach
-If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
+If a PDE-5 inhibitor is forbidden or does not work: Consider a vacuum device (not on anticoagulants, EAU 2026) with the ring on for 30 minutes at most, or alprostadil by injection or into the urethra. Keep a penile implant for when nothing else works
 ```
 
 ### Local pharmacotherapy, vacuum devices, implants, and rarely used oral agents
@@ -170,7 +170,7 @@ Hazzard requires both of the following for a diagnosis of hypogonadism:
 
 Check calculated or equilibrium-dialysis free testosterone when sex hormone-binding globulin (SHBG) is altered, as in obesity or aging. Measure luteinizing hormone and follicle-stimulating hormone to separate primary from secondary causes. Evaluate potentially reversible functional hypogonadism, such as obesity or chronic opioids.
 
-Active prostate or breast cancer is a contraindication to testosterone. Use caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>.
+Active prostate or breast cancer is a contraindication to testosterone. Hazzard asks for caution with an unexplained prostate-specific antigen elevation, high hematocrit, severe untreated sleep apnea, uncontrolled heart failure, recent infarction or stroke, or thrombophilia<span class="study-source-link"> (<a href="?chapter=97#p1534">Ch. 97 p. 1534</a>)</span>. Now: do not start testosterone with any of these<span class="study-source-link"> (Endocrine Society, 2018; Harrison 22e, p. 3121)</span>.
 
 Baseline hematocrit: Harrison does not start testosterone at **50% or more**<span class="study-source-link"> (22e, p. 3121)</span>. The European Association of Urology (EAU, 2026) calls 48–50% a relative and **54% or more** an absolute contraindication; between the two Harrison's limit holds: do not start.
 
@@ -187,7 +187,7 @@ Baseline hematocrit: Harrison does not start testosterone at **50% or more**<spa
 ```flow
 Are there symptoms or signs of low testosterone, such as low libido, ED or no spontaneous erections? -> Is the morning testosterone, preferably fasting, low on at least 2 occasions?
 yes: This is hypogonadism. Testosterone improves libido, activity and ED modestly to moderately
-no: The level is normal, and testosterone does not improve libido, activity or ED. Treat the ED directly
+no: Hypogonadism is not proven. Repeat a single low value, and check free testosterone if SHBG is altered. With a normal level testosterone does not improve libido, activity or ED. Treat the ED directly
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=37#p551">Hazzard p. 551–553</a>; <a href="?chapter=97#p1534">Ch. 97 p. 1534</a>; Harrison 22e, p. 3121; <a href="https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism">EAU, male hypogonadism, Table 3.4 (2026)</a>; <a href="https://pubmed.ncbi.nlm.nih.gov/38231621/">TRAVERSE fracture substudy (2024)</a></p>
@@ -269,7 +269,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
 ### Categories and etiologies of erectile dysfunction
 
 - **Primary care prevalence and IIEF-5 grading:** In a convenience sample of male primary care patients, ED affected **40%–60%** by age 70, most of whom had never discussed it with their clinician.
-- The **IIEF-5** grades severity across five domains (erectile function, orgasmic function, sexual desire, intercourse satisfaction, overall satisfaction): **1–7** severe ED, **8–11** moderate ED, **12–16** mild–moderate ED, **17–21** mild ED, and **22–25** no ED.
+- The **IIEF-5** grades severity with five questions (the five domains, erectile function, orgasmic function, sexual desire, intercourse satisfaction and overall satisfaction, belong to the full 15-question form): **1–7** severe ED, **8–11** moderate ED, **12–16** mild–moderate ED, **17–21** mild ED, and **22–25** no ED.
 - **Medication burden and antihypertensive hierarchy:** Medication adverse effects may account for up to **25%** of all ED cases. Among antihypertensives, **clonidine** and **spironolactone** carry higher ED incidence, whereas **ACE inhibitors** and **ARBs** carry lower rates.<br><br>Additional culprits beyond Hazzard's list include **antipsychotics** (typical and atypical), **fibrates** (Ham's adds possibly statins, but in meta-analyses statins improved erections: EAU, 2026), **acid-suppressing drugs** (**cimetidine**, **omeprazole**), and over-the-counter **antihistamines**.
 - **Endocrine share and psychogenic terminology:** Fewer than **5%** of ED cases are caused by endocrine disorders (hypogonadism, hypothyroidism, hyperprolactinemia). Psychogenic ED correlates inversely with age, and what was formerly termed widower syndrome is now framed under **prolonged grief disorder (PGD)**.
 
@@ -290,7 +290,7 @@ ISB creates ethical tension between patient autonomy and preventing trauma to fa
   - **Gradual onset + intact libido (most common):** suggests **vascular** (femoral bruit, diminished/absent pedal pulses; penile plaques in Peyronie disease for venous leak) or **neurogenic** disease (orthostatic hypotension, absent **bulbocavernosus reflex**).
 - **At-home PDE-5 trial and dosing strategy:** An at-home trial of low-dose sildenafil (**25–50 mg**) or vardenafil (**5–10 mg**) serves as both first-line evaluation and therapy in suspected neurogenic ED; inadequate response suggests vasculogenic ED, which may respond to escalating to sildenafil **100 mg** or vardenafil **20 mg**.
 - Because daily regimens cost more and as-needed dosing acts quickly, **as-needed dosing** is preferable for most patients. Penile Doppler ultrasound, dynamic cavernosometry, and arteriography are rarely needed in older men.
-- **PDE-5 class interactions and ocular adverse effects:** In addition to nitrate contraindication and additive α-blocker hypotension, **potent CYP3A4 inhibitors** slow PDE-5 inhibitor metabolism and raise toxicity risk. Beyond blue haze/photophobia, reported ocular adverse effects include ocular surface abnormalities, elevated intraocular pressure/glaucoma, uveitis, non-arteritic anterior ischemic optic neuropathy (NAION), chorioretinopathy, retinal occlusion, and visual field changes.
+- **PDE-5 class interactions and ocular adverse effects:** In addition to nitrate contraindication and additive α-blocker hypotension, **potent CYP3A4 inhibitors** slow PDE-5 inhibitor metabolism and raise toxicity risk. Avanafil is not given with strong ones such as clarithromycin<span class="study-source-link"> (Stendra label, 2022)</span>.<br><br>Beyond blue haze/photophobia, reported ocular adverse effects include ocular surface abnormalities, elevated intraocular pressure/glaucoma, uveitis, non-arteritic anterior ischemic optic neuropathy (NAION), chorioretinopathy, retinal occlusion, and visual field changes.
 
 **Treatment options for erectile dysfunction**
 

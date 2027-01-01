@@ -37,7 +37,7 @@ In that cohort (332 patient–caregiver pairs), EOL talks were associated with l
 - Mechanical ventilation: adjusted odds ratio (OR) 0.26
 - Cardiopulmonary resuscitation (CPR): OR 0.16
 - Intensive care unit (ICU) admission: OR 0.35
-- Earlier hospice referral: OR 1.65
+- Earlier hospice enrollment: OR 1.65
 
 American Society of Clinical Oncology (ASCO) guidelines also recommend early interdisciplinary specialist palliative care. Clinicians should provide it alongside active disease-directed therapy and caregiver support.
 
@@ -129,7 +129,7 @@ The VitalTalk GUIDE framework offers a concise alternative roadmap. GUIDE stands
 
 ## Discussing prognosis in multimorbidity
 
-Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, a life-limiting illness, needing help with ≥1 instrumental activity of daily living [IADL]). Among those whose physician had never discussed prognosis, **over half wanted to discuss it** (60%; the other 40% did not want to).
+Multimorbidity makes survival harder to predict than metastatic cancer. One study surveyed frail older adults (mean age 73, a life-limiting illness, needing help with ≥1 instrumental activity of daily living [IADL]). Among those who recalled no talk about life expectancy, **over half wanted one**, and 40% did not.
 
 Always ask permission before sharing prognostic estimates. Prognosis guides clinical decisions on chronic disease targets, cancer screening, dialysis, and ACP. It also supports personal planning for finances, housing or long-term care, and family time.
 
@@ -180,9 +180,9 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 
 | Israeli statute | Key thresholds | Clinical decision rules |
 | --- | --- | --- |
-| Patient's Rights Law (1996) | Temporary medical decision-maker valid **6 months** for urgent care (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
-| Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year** (§32יז(ב)) | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); does not authorize Dying Patient Law actions. |
-| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage: several vital systems have failed and **≤2 weeks** to live, even with treatment (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding or non-renewal of cyclic treatment (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if the responsible doctor finds that they cause suffering or harm (§§16–17). |
+| Patient's Rights Law (1996) | Temporary medical decision-maker: approved for urgent care, valid **6 months**, also for other treatment needed while the patient cannot decide (§14א). | Informed consent requires disclosing diagnosis, prognosis, risks, benefits, and alternatives (§13); withholding info for serious harm needs ethics committee approval. |
+| Legal Capacity Law (1962, Ch. 2-1) | Enduring or medical power of attorney (POA; §32); unfiled medical POA valid **1 year**, longer if it came into force within that year (§32יז(ב)) | Follows four-step ladder (prior directives, current wishes, prior worldview, best interest); in a major medical matter never against the patient's present objection (§32ט(ה)); does not authorize Dying Patient Law actions. |
+| Dying Patient Law (2005) | Dying patient **≤6 months** (§8(a));<br>final stage: several vital systems have failed and **≤2 weeks** to live, even with treatment (§8(b));<br>capacity age **17** (§6); AD/POA binding **5 years** (renewable, §§34, 39) | Bans active euthanasia, assisted suicide, and stopping continuous treatment;<br>allows withholding, and not renewing cyclic treatment or continuous treatment that stopped unintentionally, if the patient does not want life prolonged (§§19–21).<br>Without capacity: food may be withheld only in the final stage;<br>fluids only if the responsible doctor finds that they cause suffering or harm (§§16–17). |
 
 <p class="section-sources">Sources: <a href="?chapter=71#p1092">Hazzard p. 1092–1094</a>; Givens et al. <em>JAGS</em> 2009; Mitchell et al. <em>NEJM</em> 2009; Fried et al. <em>JAGS</em> 2003.</p>
 
@@ -193,7 +193,7 @@ In Israel, three statutes govern informed consent, surrogate authority, and end-
 
 ### Tube feeding in advanced dementia
 
-Advanced dementia means bed-bound, nonambulatory status, minimal speech, and dysphagia or food refusal. Here, **careful hand feeding is similar to, and in some cases better than, tube feeding** for survival, aspiration pneumonia, function, and comfort.
+Advanced dementia typically means bed-bound, nonambulatory status, minimal speech, and dysphagia or food refusal. Here, **careful hand feeding is similar to, and in some cases better than, tube feeding** for survival, aspiration pneumonia, function, and comfort.
 
 By contrast, the risks of hospitalization, ED visits, and agitation appear higher with tube feeding. Physical or chemical restraints and pressure ulcers also appear more common.
 
@@ -226,7 +226,7 @@ In the **final stage** (several vital systems have failed, ≤2 weeks to live, e
 
 The Ministry of Health (MoH) National Panel (11.08.2016) prefers slow multidisciplinary oral feeding without automatic PEG obligation. Artificial feeding may be avoided when there is clear medical contraindication or harm. PEG placement is prohibited during acute illness or the ≤2-week final stage.
 
-Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible diagnoses include cancer and end-stage heart, lung, liver, kidney, stroke, and advanced neurodegenerative disease.
+Meanwhile, MoH Circular 30/2009 covers 24/7 home palliative and hospice care in the health-fund basket. Eligible are cancer with marked physical or emotional distress at any stage, end-stage heart, lung, liver or kidney failure, severe stroke, advanced neurodegenerative disease, and the unconscious patient.
 
 ### End-of-life preferences beyond resuscitation
 
@@ -239,7 +239,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 ## Book quirks
 
 - p. 1089: Chronic obstructive pulmonary disease (COPD) is misprinted as "chronic obstructive pulmonary failure" [sic].
-- p. 1089–1090: The Academy of Communication in Healthcare is printed under its former name, "American Academy of HealthCare Communication."
+- [pp. 1089–1090] The Academy of Communication in Healthcare is misprinted as "American Academy of HealthCare Communication" [sic].
 - p. 1091: In the ASK–TELL–ASK comprehension check, the second "ASK" is misprinted as 'The second "TELL"' [sic].
 - p. 1092: "Inferences" is misprinted as "interferences" [sic], and "hearing aids" is misprinted as "hearing aides" [sic].
 - p. 1093: The ePrognosis website is misprinted as "www.eprognosis.com" [sic] (correct: eprognosis.org), and "advanced dementia" is misprinted as "advance dementia" [sic].
@@ -273,7 +273,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Age of medical capacity | From 17 years, under the Dying Patient Act. |  |
-| How long each paper is valid | Advance directive: at most 5 years, renewable.<br>Medical power of attorney not filed with the Administrator General: 1 year.<br>Temporary decision maker: 6 months. |  |
+| How long each paper is valid | Advance directive: at most 5 years, renewable.<br>Medical power of attorney not filed with the Administrator General: 1 year, longer if it came into force within that year.<br>Temporary decision maker: 6 months. |  |
 | Who decides for the patient | First the written advance directive, then substituted judgment, then best interest. | <span class="study-source-link"><a href="?chapter=71#p1093">p. 1093</a></span> |
 
 ### End of life
@@ -295,9 +295,9 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 **ייפוי כוח מתמשך וייפוי כוח רפואי (חוק הכשרות המשפטית והאפוטרופסות, תשכ"ב-1962, פרק שני1).** בגיר בעל כשירות רשאי למנות מיופה כוח ב**ייפוי כוח מתמשך** לעניינים אישיים ובריאותיים או ב**ייפוי כוח רפואי** ייעודי (סעיפים 32ב, 32טו; סעיף 16 לחוק זכויות החולה).
 
-על ייפוי כוח רפואי ניתן לחתום גם בפני רופא, אחות מוסמכת, עובד סוציאלי או פסיכולוג, ולא רק בפני עורך דין; אם לא הופקד אצל האפוטרופוס הכללי, תוקפו **לשנה אחת** בלבד (סעיף 32יז(ב)).
+על ייפוי כוח רפואי ניתן לחתום גם בפני רופא, אחות מוסמכת, עובד סוציאלי או פסיכולוג, ולא רק בפני עורך דין; אם לא הופקד אצל האפוטרופוס הכללי, תוקפו **לשנה אחת**, אלא אם נכנס לתוקף במהלכה (סעיף 32יז(ב)).
 
-סעיף 32ט(ב) קובע מדרג החלטות המקביל למדרג הקליני בפרק:<br><br>(1) הנחיות מקדימות,<br><br>(2) בירור רצון הממנה ככל שניתן,<br><br>(3) רצונו הקודם, השקפת עולמו ואורח חייו (שיפוט חלופי),<br><br>ו-(4) טובת הממנה.<br><br>**הבחנה משפטית קריטית:** לפי סעיף 32ו(ב)(5), ייפוי כוח מתמשך רגיל **אינו מסמיך** לבצע פעולה או להביע רצון לפי **חוק החולה הנוטה למות** — לצורך החלטות סוף חיים יש לערוך טפסים ייעודיים לפי חוק החולה הנוטה למות.
+סעיף 32ט(ב) קובע מדרג החלטות המקביל למדרג הקליני בפרק:<br><br>(1) הנחיות מקדימות,<br><br>(2) בירור רצון הממנה ככל שניתן,<br><br>(3) רצונו הקודם, השקפת עולמו ואורח חייו (שיפוט חלופי),<br><br>ו-(4) טובת הממנה.<br><br>בעניין רפואי מהותי אין לפעול נגד רצונו של ממנה שמתנגד בשעת המעשה (סעיף 32ט(ה)(2)).<br><br>**הבחנה משפטית קריטית:** לפי סעיף 32ו(ב)(5), ייפוי כוח מתמשך רגיל **אינו מסמיך** לבצע פעולה או להביע רצון לפי **חוק החולה הנוטה למות** — לצורך החלטות סוף חיים יש לערוך טפסים ייעודיים לפי חוק החולה הנוטה למות.
 
 **חוק החולה הנוטה למות (תשס"ו-2005).** החוק מגדיר **חולה הנוטה למות** כמי שסובל מבעיה רפואית חשוכת מרפא ותוחלת חייו, אף אם יינתן לו טיפול רפואי, אינה עולה על **6 חודשים** (סעיף 8(א)), ו**חולה בשלב סופי** כחולה הנוטה למות שבו כשלו כמה מערכות חיוניות ותוחלת חייו אינה עולה על **שבועיים** (סעיף 8(ב)).
 
@@ -311,13 +311,13 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 **הזנה מלאכותית (PEG) בדמנציה מתקדמת — הבדל מהותי מהפרק האמריקאי (סעיפים 16(ב), 17 לחוק והמלצות מותב הוועדה הארצית, 11.08.2016).**
 
-בניגוד לגישה האמריקאית הרואה בהזנה אנטרלית טיפול רפואי שניתן להימנע ממנו על פי הנחיות מקדימות, החוק הישראלי מסווג מזון ונוזלים כ**טיפול נלווה** וצורך חיוני לקיום החיים: בחולה הנוטה למות שאינו כשיר **אין להימנע ממתן מזון ונוזלים**, אפילו באמצעים מלאכותיים, אף אם הורה כך בהנחיות מקדימות (סעיף 16(ב)(2)); רק בחולה **בשלב סופי** (עד שבועיים) מותר להימנע ממזון, ומהזנת נוזלים רק אם קבע הרופא האחראי שהיא גורמת סבל או נזק (סעיף 17).
+בניגוד לגישה האמריקאית הרואה בהזנה אנטרלית טיפול רפואי שניתן להימנע ממנו על פי הנחיות מקדימות, החוק הישראלי מסווג מזון ונוזלים כ**טיפול נלווה** וצורך חיוני לקיום החיים: בחולה הנוטה למות שאינו כשיר **אין להימנע ממתן מזון ונוזלים**, אפילו באמצעים מלאכותיים, אף אם הורה כך בהנחיות מקדימות (סעיף 16(ב)(2)); רק בחולה **בשלב סופי** (עד שבועיים), הסובל סבל משמעותי ושידוע כי אינו רוצה שחייו יוארכו, מותר להימנע ממזון, ומהזנת נוזלים רק אם קבע הרופא האחראי שהיא גורמת סבל או נזק (סעיף 17).
 
 עם זאת, מותב הוועדה הארצית לחוק החולה הנוטה למות (11.08.2016) הבהיר כי **הדרך המועדפת היא האכלה זהירה, איטית וסבלנית דרך הפה** בהכוונת צוות רב-מקצועי (רופא, אחות, תזונאית וקלינאית תקשורת), כי **אין חובה אוטומטית להתקנת גסטרוסטומיה אנדוסקופית מלעורית (PEG)**, וכי ניתן להימנע מהזנה מלאכותית כאשר קיימת **הוריית נגד רפואית** ברורה (סיכון, סיבוך או סבל משמעותי) — אך לא מטעמי שיפוט ערך החיים הקוגניטיבי.
 
 בכל מקרה **אין להתקין PEG** בזמן מחלה חריפה או בחולה בשלב סופי; וכאשר קיימת התוויה רפואית להזנה ממושכת בחולה יציב, מועדף PEG על פני זונדה קבועה.
 
-**שירות פליאטיבי והוספיס בית בישראל <span class="study-source-link">(חוזר מינהל הרפואה 30/2009)</span>:** השירות נמצא בסל הבריאות לפי חוק ביטוח בריאות ממלכתי, וקופות החולים נותנות אותו. בצוות יש לפחות רופא, אחות, פסיכולוג ועובדת סוציאלית. לכל קופה יש **מערך פליאטיבי לבית המטופל, הזמין 24 שעות ביממה**. <br><br>השירות מיועד לחולי סרטן, אבל גם לחולים עם אי-ספיקת לב סופנית, אי-ספיקת ריאות סופנית, אי-ספיקת כבד סופנית, אי-ספיקת כליות סופנית, שבץ מוחי קשה, או מחלת עצבים ניוונית מתקדמת.
+**שירות פליאטיבי והוספיס בית בישראל <span class="study-source-link">(חוזר מינהל הרפואה 30/2009)</span>:** השירות נמצא בסל הבריאות לפי חוק ביטוח בריאות ממלכתי, וקופות החולים נותנות אותו. בצוות יש לפחות רופא, אחות, פסיכולוג ועובדת סוציאלית. לכל קופה יש **מערך פליאטיבי לבית המטופל, הזמין 24 שעות ביממה**. <br><br>השירות מיועד לחולי סרטן עם מצוקה גופנית או נפשית ניכרת, בכל שלב של המחלה, אבל גם לחולים עם אי-ספיקת לב סופנית, אי-ספיקת ריאות סופנית, אי-ספיקת כבד סופנית, אי-ספיקת כליות סופנית, שבץ מוחי קשה, או מחלת עצבים ניוונית מתקדמת. גם חולה מחוסר הכרה זכאי לשירות.
 
 ## Test yourself
 
@@ -359,7 +359,7 @@ Revisit preferences as health evolves, and include surrogates so they grasp **nu
 
 <details class="study-self-check" data-check-key="71s:7"><summary>How should a clinician deliver a goal-concordant recommendation in Step 5?</summary>
 
-<strong>Confirm goals, ask permission, offer only goal-concordant options</strong>—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (<a href="?chapter=71#p1091">p. 1091</a>)
+<strong>Confirm goals, ask permission, recommend only goal-concordant options</strong>—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (<a href="?chapter=71#p1091">p. 1091</a>)
 
 </details>
 

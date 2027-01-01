@@ -228,7 +228,7 @@ LGBT older adults often form an invisible population shaped by lifetime discrimi
 
 Discrimination and delayed care drive **higher rates of disability, mental distress, excessive drinking, and poorer physical health**. Intersecting marginalized identities further compound lifetime discrimination. In one study, African-American LGBT older adults had more lifetime LGBT-related discrimination than White ones. It was linked to worse health-related quality of life, including vitality, mobility, pain, sleep satisfaction, daily activities, and work capacity.
 
-**Transgender older adults** carry higher risks of poor physical health, disability, depression, and stress than cisgender peers. They also report particularly high rates of discrimination in health care. Many meet insurance barriers to gender-affirming care.
+**Transgender older adults** carry higher risks of poor physical health, disability, depressive symptoms, and stress than cisgender peers. They also report particularly high rates of discrimination in health care. Many meet insurance barriers to gender-affirming care.
 
 For LGBT older adults generally, unclear laws often limit access. Some providers have refused them care.
 
@@ -236,7 +236,7 @@ Many LGBT older adults sustain resilient informal caregiving networks of partner
 
 ### Older adults living with human immunodeficiency virus
 
-Older adults encounter human immunodeficiency virus and acquired immunodeficiency syndrome (**HIV/AIDS**) as patients or caregivers. Their risk factors are the same as in younger people. Rates are particularly high in LGBT older adults and transgender people of color. Many newly diagnosed older adults are "late testers" who lived with undiagnosed HIV for years. Late diagnosis brings immediate medical and psychosocial challenges.
+Older adults encounter human immunodeficiency virus and acquired immunodeficiency syndrome (**HIV/AIDS**) as patients or caregivers. Their risk factors are the same as in younger people. Rates are particularly high in LGBT older adults and transgender people of color. Many newly diagnosed older adults are "late testers" who likely lived with undiagnosed HIV for years. Late diagnosis brings immediate medical and psychosocial challenges.
 
 Although older adults visit physicians frequently, they are **less likely to discuss sexual behavior** with clinicians. Because late-diagnosed older adults face immediate clinical challenges, clinicians should avoid overlooking sexual health in older patients. Social workers help identify older HIV/AIDS patients, educate patients, strengthen medical and informal care, and coordinate respite, home health, hospice, counseling, and financial aid.
 
@@ -268,7 +268,7 @@ Victims often fail to recognize mistreatment or fear losing a sole caregiver. So
 
 ```flow
 Recognize red flags (injuries, pressure wounds, withdrawal, sudden asset transfers) in community or institutional settings (p. 283)
-Interview the older adult alone, across multiple contacts if needed, and take complaints from cognitively impaired adults seriously [p. 283]
+In immediate danger, protect and treat first. Then interview the older adult alone, across multiple contacts if needed, and take complaints from cognitively impaired adults seriously [p. 283]
 Report according to local reporting laws and evaluate risk of mistreatment (p. 284)
 Does the older adult have decision-making capacity (p. 284)?
 yes: Respect voluntary acceptance or refusal of help while addressing power imbalances and protection strategies (p. 284)
@@ -283,7 +283,7 @@ no: Engage local authorities and protective personnel in safety planning for an 
 Dementia affects **approximately 7%** of adults older than 65 years (<a href="?chapter=20#book-table-20-5">Table 20-5</a>). Older adults with high cognitive reserve can remain intact in some activities while impaired in others. Formal cognitive screening therefore helps clarify suspected decline. Major risk factors include:
 
 - Age, family history, and mild cognitive impairment
-- Poverty and educational attainment
+- Poverty and low educational attainment
 - Heart disease, diabetes, smoking, and alcohol use
 
 A screening score alone is insufficient. Social work evaluation places cognition in daily context across five areas:
@@ -309,7 +309,7 @@ Anxiety and depression are the most common mental health conditions in older adu
 | **Depression** | **5%** overall, and up to **44%** in some groups, such as homebound and isolated people. Risks: poverty, poor health, earlier depression, low cognitive function, and loss of a spouse. | Older adults more often report cognitive and affective concerns. Those treated before tend to respond better. |
 | **Anxiety** | About **5%**. Risks are like those of depression, with a strong link to early-life experiences. It very often occurs with depression. | Often presents as "problems with nerves," restlessness, or difficulty concentrating. |
 | **Bipolar disorder (I and II)** | Under **1%**. Risks: family history, high stress, and substance misuse. | Untreated illness tends to worsen with age.<br>Anxiety and substance use disorders very often occur with it.<br>**Older men, especially if untreated, are at especially high risk for suicide.** |
-| **Schizophrenia** | About **1%**. Risks: family history, complications at birth, and early substance misuse. It is usually first diagnosed in the 20s and 30s. A first diagnosis after age **40** is rare. | Late-onset disease is believed to be more common in women, with milder positive symptoms.<br>Late-onset patients generally have less impairment.<br>Depression and substance misuse are common. |
+| **Schizophrenia** | About **1%**. Risks: family history, complications at birth, and early substance misuse. It is usually first diagnosed in the 20s and 30s. A first diagnosis after age **40** is rare. The chapter on psychiatry differs: about 20% begin after 40, and 0.1% to 0.5% of older people have it. | Late-onset disease is believed to be more common in women, with milder positive symptoms.<br>Late-onset patients generally have less impairment.<br>Depression and substance misuse are common. |
 | **Intellectual disabilities and autism spectrum disorder** | Starts in childhood.<br>Risks: family history, birth complications, and parents' health and behavior.<br>For autism, also an older mother.<br>Prevalence is hard to estimate. | Independent adults may be undiagnosed, especially with autism. Link to community services, involve family and advocates, and monitor health closely. |
 
 Stigma keeps many older adults suffering in silence, compounded by language barriers and limited culturally appropriate services. Ask about onset, distress, and functional change rather than attributing symptoms to normal aging or dementia. Social workers collaborate with prescribers and deliver structured **cognitive-behavioral therapy (CBT)**, interpersonal therapy, and problem-solving treatments. Both pharmacologic and psychosocial therapies are effective in older adults.
@@ -358,7 +358,7 @@ Social workers identify concrete exposures and harms. They explore the pain, iso
 | Measure | Value | Page / Asked |
 |---|---|---|
 | How common mental illness is | Dementia: about 7%. Depression: 5%, but up to 44% in the homebound and isolated.<br>Anxiety: about 5%, very often with depression.<br>Substance use disorders: about 4%. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
-| Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare. | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
+| Bipolar disorder and schizophrenia | Bipolar: under 1%. Older men with it, above all untreated, are at high suicide risk.<br>Schizophrenia: about 1%. A first diagnosis after age 40 is rare (by the chapter on psychiatry about 20% begin after 40). | <span class="study-source-link"><a href="?chapter=20#p284">p. 284</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=20#p281">Hazzard pp. 281–285</a></p>
 
@@ -368,13 +368,13 @@ Social workers identify concrete exposures and harms. They explore the pain, iso
 
 - המטופל אינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות.
 - אין לו מיופה כוח פעיל או אפוטרופוס לעניינים רפואיים.
-- רופא מומחה קבע צורך בטיפול רפואי דחוף (שאינו אשפוז פסיכיאטרי).
+- רופא מומחה במוסד המטפל קבע בחוות דעת גם את חוסר היכולת להבין וגם צורך בטיפול רפואי דחוף (שאינו אשפוז פסיכיאטרי).
 
 הליך האישור ותוקפו:
 
-- העובד הסוציאלי בודק אם קיים ייפוי כוח מתמשך שטרם הופעל או מסמך הנחיות מקדימות לאפוטרופוס (אזי האישור ניתן למועמד המפורט בהם, סעיף 14ב(ה)); בהיעדרם, סדר הקדימויות הוא **בן/בת זוג, ילד, הורה ואח** (לפי סדר זה) (ובני המשפחה רשאים להסכים על בחירה אחרת, סעיף 14ב(ד)).
+- העובד הסוציאלי בודק אם קיים ייפוי כוח מתמשך שטרם הופעל או מסמך הנחיות מקדימות לאפוטרופוס (אזי האישור ניתן למועמד המפורט בהם, סעיף 14ב(ה)); בהיעדרם, סדר הקדימויות הוא **בן/בת זוג, ילד, הורה ואח** (לפי סדר זה) (בחירה אחרת דורשת הסכמה של הקודמים בסדר ושל הקרובים באותה דרגה, סעיף 14ב(ד)).
 - העובד הסוציאלי מוודא שהמועמד פועל לטובת המטופל ושהמטופל אינו מתנגד, מחתים על הסכמה והצהרה בכתב, ומקבל אישור **מנהל המוסד הרפואי** (או **הרופא המחוזי** בקופת חולים) (סעיף 14א(ב)).
-- תוקף האישור הוא **6 חודשים** מיום נתינתו (סעיף 14א(ג)), כולל לפעולות בקהילה, בכפוף לבדיקה חוזרת של כשירות המטופל לפני כל טיפול. הודעה על כוונה לבקש מינוי אפוטרופוס מעכבת או משהה את האישור ל־**24 שעות**, והגשת בקשה לבית משפט או הפעלת ייפוי כוח מתמשך מפקיעה אותו (סעיף 14ב(ו)). העובד הסוציאלי מתעד את האישור והמסמכים ברשומה (סעיף 14ג). ראו גם [מקבל החלטות זמני](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09).
+- תוקף האישור הוא **6 חודשים** מיום נתינתו (סעיף 14א(ג)), כולל לפעולות בקהילה, בכפוף לבדיקה חוזרת של כשירות המטופל לפני כל טיפול. הודעה על כוונה לבקש מינוי אפוטרופוס מעכבת או משהה את האישור ל־**24 שעות**, והגשת הבקשה למינוי אפוטרופוס או הפעלת ייפוי כוח מתמשך מפקיעה אותו (סעיף 14ב(ו)). העובד הסוציאלי מתעד את האישור והמסמכים ברשומה (סעיף 14ג). ראו גם [מקבל החלטות זמני](?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09).
 
 **תפקיד העובד הסוציאלי בישראל, לפי מסגרת**
 
@@ -384,7 +384,7 @@ Social workers identify concrete exposures and harms. They explore the pain, iso
 | אשפוז סיעודי מסובסד (״קוד״) | חבר חובה בוועדת הסיווג (גריאטר מחוזי, אחות ועו״ס); בירור סוציו־כלכלי | התכנסות לפחות **אחת לשבועיים**; דיון חוזר תוך **14 ימי עבודה** (חוזר 20/2009; מנכ״ל 8/2018) |
 | מחלקת סיעוד מורכב (36 מיטות) | ליווי מטופלים ומשפחות וייעוץ בטיפול תומך במחלקה ובבית החולים | תקן **0.5 משרת עו״ס** ל־36 מיטות, עם חובת הכשרה פליאטיבית (חוזר 4/2010, עמ׳ 5) |
 | מינוי אפוטרופוס באשפוז ממושך | ריכוז ההליך, איסוף תעודת מומחה ודו״ח סוציאלי והנחיית המשפחה | פנייה לבית המשפט לענייני משפחה ([כרטיס אפוטרופסות](?chapter=laws&lawCard=ima-2026-06#law-card-ima-2026-06)) |
-| חשד להתעללות והזנחת זקנים | הערכה, דיווח חובה לפקיד סעד או למשטרה ותיאום שחרור בטוח | שחרור הזקן מבית החולים בעצה אחת עם פקיד הסעד והצוות ([נוהל 22/03](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)) |
+| חשד להתעללות והזנחת זקנים | הערכה, דיווח חובה לפקיד סעד או למשטרה ותיאום שחרור בטוח. פצוע או מחוסר הכרה בחשש סביר לאלימות: הודעה מיידית למשטרה | שחרור הזקן מבית החולים בעצה אחת עם פקיד הסעד והצוות ([נוהל 22/03](?chapter=laws&lawCard=ima-2026-12#law-card-ima-2026-12)) |
 
 <p class="section-sources">מקורות: חוק זכויות החולה, תשנ״ו–1996 (עדכון 06.04.2025), סעיפים 14א–14ג · <a href="https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf">למ״ס, הודעה לתקשורת 344/2026 (01.11.2026)</a> · חוזר מינהל רפואה 20/2009 · חוזר מנכ״ל 8/2018 · חוזר מינהל רפואה 4/2010, סעיף 8, עמ׳ 5 · <a href="?chapter=laws&lawCard=ima-2026-09#law-card-ima-2026-09">כרטיסי חוק באתר</a></p>
 

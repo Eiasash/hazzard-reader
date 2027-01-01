@@ -27,7 +27,7 @@ Identify the cause even when the complications look similar. Specific treatment 
 
 <p data-content-block="how-to-read"><strong>How to calculate the alcoholic hepatitis discriminant function (DF)</strong></p>
 
-**Formula [pp. 2709–2710]:** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − upper limit of control PT, in seconds)**. Restrict glucocorticoids to **DF >32 without infection**; stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
+**Formula [pp. 2709–2710]:** **DF = total bilirubin (mg/dL) + 4.6 × (patient PT − upper limit of control PT, in seconds)**. Restrict glucocorticoids to **DF >32 without infection** (Chapter 353: DF of 32 or more, or MELD above 20); stop at day 7 if bilirubin does not improve, otherwise complete **28 days**.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not confuse <strong>chronic HCV infection (~80%)</strong> with <strong>HCV progression to cirrhosis (~20–30% over 20–30 years)</strong>, or underestimate <strong>AMA sensitivity in PBC (~95%, not 20–40%)</strong>. Positive AMA with cholestasis establishes PBC (biopsy optional unless AMA-negative or overlap suspected), whereas <strong>MRCP</strong> is diagnostic for <strong>PSC</strong> (pp. 2710–2712).</p></div>
 
@@ -58,7 +58,7 @@ Identify the cause even when the complications look similar. Specific treatment 
 
 - **First choice if tolerated:** a nonselective beta blocker (NSBB). Carvedilol also blocks alpha-1 receptors and lowers portal pressure without a heart rate target. It may prevent decompensation and improve survival in CSPH.
 - **Propranolol or nadolol:** aim for 55 to 60 beats/min with systolic pressure above 90 mm Hg.
-- **Endoscopic variceal ligation (EVL)** is similarly effective in preventing a first bleed. Once primary prophylaxis is established, repeat endoscopy solely for surveillance is unnecessary.
+- **Endoscopic variceal ligation (EVL)** is similarly effective in preventing a first bleed. Repeat it until the varices are gone, then check for their return. Once primary prophylaxis with a beta blocker is established, repeat endoscopy solely for surveillance is unnecessary.
 
 **What comes first in acute variceal bleeding?**
 
@@ -67,7 +67,7 @@ Identify the cause even when the complications look similar. Specific treatment 
 2. **Start IV somatostatin or octreotide immediately.** These drugs improve bleeding control and reduce transfusion requirements and mortality. Do not start a nonselective beta blocker during acute bleeding because hypotension can worsen<span class="study-source-link"> (Boregowda et al., 2019)</span>.
 3. **Start prophylactic IV ceftriaxone before endoscopy** in cirrhosis with upper GI bleeding, even without fever. Prophylaxis reduces infection, rebleeding and mortality.
 4. **Arrange urgent upper endoscopy.** Band ligation is first-line treatment for bleeding esophageal varices. Balloon tamponade with a Sengstaken-Blakemore or Minnesota tube, or a self-expanding metal stent, can bridge to definitive treatment.
-5. **Consider a transjugular intrahepatic portosystemic shunt (TIPS)** if endoscopic treatment fails or the varices are gastric. A splenorenal shunt can allow balloon-occluded retrograde transvenous obliteration (BRTO).
+5. **Consider a transjugular intrahepatic portosystemic shunt (TIPS)** if endoscopic treatment fails or the varices are gastric. **Now:** also within 72 hours after control in Child-Pugh C with 10 to 13 points, or B above 7 points with active bleeding at endoscopy<span class="study-source-link"> (Baveno VIII, 2026)</span>. A splenorenal shunt can allow balloon-occluded retrograde transvenous obliteration (BRTO).
 
 **What prevents another bleed?**
 
@@ -77,7 +77,7 @@ Identify the cause even when the complications look similar. Specific treatment 
 - **Portal hypertensive gastropathy** produces a mosaic or snakeskin appearance. Treat bleeding with an NSBB and iron. Consider TIPS if bleeding persists.
 - **Hypersplenism** can be an early sign of portal hypertension. Thrombocytopenia and leukopenia are typical. It needs no specific treatment.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> In acute variceal hemorrhage, give <strong>IV somatostatin or octreotide</strong> plus <strong>prophylactic IV ceftriaxone before endoscopy</strong> and transfuse only if <strong>Hb &lt;7 g/dL</strong>—never start <strong>propranolol</strong> acutely, never withhold antibiotics because fever is absent, and never underestimate the <strong>20–30% per-episode mortality</strong> despite initial hemodynamic stability (pp. 2713–2714).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> In acute variceal hemorrhage, give <strong>IV somatostatin or octreotide</strong> plus <strong>prophylactic IV ceftriaxone before endoscopy</strong> and transfuse only if <strong>Hb &lt;7 g/dL</strong>, earlier with cardiac ischemia or unstable circulation—never start <strong>propranolol</strong> acutely, never withhold antibiotics because fever is absent, and never underestimate the <strong>20–30% per-episode mortality</strong> despite initial hemodynamic stability [pp. 2713–2714].</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 355, pp. 2713–2715; Tables 355-2, 355-3; Fig. 355-3.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-116b6d95fc7148bc9c1ae24b,mcq-ef148976c34a2adcb6f4d8f2">Asked 2x · 2024, 2022</a></p>
@@ -127,7 +127,7 @@ Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 
 
 **Is this hepatorenal syndrome (HRS)?** Renal vasoconstriction can reduce filtration without intrinsic renal disease. Harrison reports HRS in about 10% of patients with advanced cirrhosis or acute liver failure.
 
-- **HRS-AKI**, formerly type 1, progresses rapidly. A creatinine rise of at least 0.3 mg/dL within 48 hours or at least 50% above baseline meets the creatinine criterion for AKI.
+- **HRS-AKI**, formerly type 1, progresses rapidly. A creatinine rise of at least 0.3 mg/dL within 48 hours or at least 50% above baseline within 7 days meets the creatinine criterion for AKI.
 - **HRS-CKD**, formerly type 2, has a persistently low but stable GFR and a better prognosis.
 - Exclude volume depletion, obstruction, acute tubular necrosis, interstitial nephritis and glomerulonephritis.
 
@@ -135,7 +135,7 @@ Give prophylaxis **at presentation with upper gastrointestinal bleeding**. June 
 
 **Treatment**
 
-- Terlipressin is first line. If unavailable, use low-dose norepinephrine with ICU monitoring.
+- In HRS-AKI terlipressin is first line. It can cause ischemia and pulmonary edema, so check oxygen saturation and volume first. If unavailable, use low-dose norepinephrine with ICU monitoring.
 - Midodrine plus octreotide and IV albumin is third line. Kidney replacement therapy may be necessary if treatment fails.
 - Liver transplantation is definitive and usually restores kidney function.
 
@@ -255,7 +255,9 @@ Portosystemic shunting and reduced liver mass let gut-derived toxins reach the b
 
 <details class="study-self-check" data-check-key="h355:recall-4"><summary>How is HRS-AKI distinguished from prerenal azotemia, and what is its stepwise treatment?</summary>
 
-<strong>Stop all diuretics</strong> and give an <strong>IV albumin challenge (1 g/kg/d for 48 h)</strong> while excluding intrinsic and obstructive AKI; lack of improvement confirms HRS-AKI. Treat with <strong>vasoconstrictors</strong> (<strong>terlipressin</strong> first-line, or low-dose norepinephrine in ICU; midodrine + octreotide + albumin third-line) plus albumin, with <strong>liver transplantation</strong> as definitive curative therapy. (Harrison 22e, p. 2716)
+<strong>Stop all diuretics</strong> and give an <strong>IV albumin challenge (1 g/kg/d for 48 h)</strong> while excluding intrinsic and obstructive AKI; lack of improvement supports HRS-AKI. Now: reassess within 24 hours of adequate volume replacement; a routine 48-hour albumin course is not required.
+
+Treat with <strong>vasoconstrictors</strong> (<strong>terlipressin</strong> first-line, or low-dose norepinephrine in ICU; midodrine + octreotide + albumin third-line) plus albumin, with <strong>liver transplantation</strong> as definitive curative therapy. (Harrison 22e, p. 2716)
 
 </details>
 

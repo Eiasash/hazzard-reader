@@ -80,7 +80,7 @@ Unless there are extenuating circumstances, treat both definite and possible IE.
 
 | Category | Major criteria (Table 133-3, p. 1040) | Minor criteria (Table 133-3, p. 1040) |
 | :--- | :--- | :--- |
-| **Microbiology** | **Typical organism in ≥2 separate blood culture sets:**<br>*S. aureus*, *S. lugdunensis*, *E. faecalis* (any source),<br>all streptococci *except* *S. pneumoniae* and *S. pyogenes*,<br>*Granulicatella/Abiotrophia/Gemella*, HACEK —<br>**plus, with intracardiac prosthetic material:**<br>CoNS, *C. striatum*, *C. jeikeium*, *C. acnes*, *S. marcescens*, *P. aeruginosa*, NTM, *Candida*.<br>**Nontypical organism in ≥3 sets.**<br>**Non-culture:** blood PCR for *C. burnetii*, *Bartonella*, or *T. whipplei*;<br>**single *C. burnetii* culture** or phase I IgG ≥1:800;<br>*B. henselae/quintana* IFA IgG ≥1:800 | Positive blood culture not meeting major threshold (e.g., **1 positive viridans set**);<br>positive culture/PCR from non-endovascular site or single skin-bacterium valve/wire PCR without supporting evidence;<br>metagenomic sequencing for organisms other than *C. burnetii/Bartonella/T. whipplei* (p. 1040) |
+| **Microbiology** | **Typical organism in ≥2 separate blood culture sets:**<br>*S. aureus*, *S. lugdunensis*, *E. faecalis* (any source),<br>all streptococci *except* *S. pneumoniae* and *S. pyogenes*,<br>*Granulicatella/Abiotrophia/Gemella*, HACEK —<br>**plus, with intracardiac prosthetic material:**<br>CoNS, *C. striatum*, *C. jeikeium*, *C. acnes*, *S. marcescens*, *P. aeruginosa*, NTM, *Candida*.<br>**Nontypical organism in ≥3 sets.**<br>**Non-culture:** blood PCR for *C. burnetii*, *Bartonella*, or *T. whipplei*;<br>**single *C. burnetii* culture** or phase I IgG >1:800;<br>*B. henselae/quintana* IFA IgG ≥1:800 | Positive blood culture not meeting major threshold (e.g., **1 positive viridans set**);<br>positive culture/PCR from non-endovascular site or single skin-bacterium valve/wire PCR without supporting evidence;<br>metagenomic sequencing for organisms other than *C. burnetii/Bartonella/T. whipplei* (p. 1040) |
 | **Imaging & surgery** | **Echo or cardiac CT:** vegetation, leaflet perforation/aneurysm, abscess, pseudoaneurysm, intracardiac fistula;<br>**new valvular regurgitation on echo**;<br>new prosthetic dehiscence/insufficiency.<br>**FDG-PET/CT:** abnormal metabolic activity on native/prosthetic valve, aortic graft, or CIED leads (**>3 mo** post-implant).<br>**Surgical:** direct intraoperative inspection | **FDG-PET/CT** abnormal activity **within 3 months** of prosthetic valve, aortic graft, or CIED implantation (false-positive window); **physical exam:** new valvular regurgitation on auscultation alone (murmur is NOT major) |
 | **Clinical / host** | — | **Predisposition:** prior IE, IDU, prosthetic valve/repair, CHD (e.g., bicuspid AV), CIED, **>mild regurgitation or stenosis**, HCM.<br>**Fever >38.0°C.**<br>**Vascular:** arterial emboli, septic pulmonary infarcts, mycotic aneurysm, ICH, conjunctival hemorrhage, Janeway lesions, cerebral/splenic abscess, purulent purpura.<br>**Immunologic:** glomerulonephritis, Osler nodes, Roth spots, **positive RF** |
 
@@ -146,7 +146,9 @@ With limited excised tissue, prioritize molecular testing over culture. Options 
 
 **Who can finish treatment outside hospital?**
 
-The oral switch trial enrolled stable patients with left-sided IE due to streptococci, enterococci or MSSA. It included no MRSA. Patients had received at least 10 days of IV treatment or at least 7 days after surgery. Median IV treatment before switching was 16 days. Mortality was 6.5% after a partial oral switch and 7.5% with IV treatment throughout.
+The oral switch trial enrolled stable patients with left-sided IE due to streptococci, enterococci or MSSA. It included no MRSA. Patients had received at least 10 days of IV treatment or at least 7 days after surgery.
+
+Median IV treatment before switching was 16 days. Mortality was 3.5% after a partial oral switch and 6.5% with IV treatment throughout. Harrison prints 6.5% and 7.5%.
 
 Decide with an infectious diseases specialist. In selected stable patients with negative cultures, options include outpatient parenteral treatment or dalbavancin. Evidence for dalbavancin is limited.
 
@@ -261,7 +263,7 @@ In patients with **aortic/mitral regurgitation or a prosthetic valve**, treating
 | Early (<2 mo) vs late (>12 mo) PVE leading causes | CoNS 33% vs Streptococci 31% | p. 1037 · 2026 |
 | TAVR-PVE enterococcal proportion | 24% | p. 1037 |
 | Culture-negative IE frequency | 5–15% (1/3–1/2 prior antibiotics) | p. 1037 · 2026 |
-| Duke-ISCVID fever & serology cutoffs | T >38.0°C; *C. burnetii*/*Bartonella* IgG ≥1:800 | p. 1040 · 2024, 2023, 2022 |
+| Duke-ISCVID fever & serology cutoffs | T >38.0°C; *C. burnetii* phase I IgG >1:800; *Bartonella* IgG ≥1:800 | p. 1040 · 2024, 2023, 2022 |
 | FDG-PET/CT Major vs Minor window post-implant | >3 mo (Major) vs ≤3 mo (Minor) | p. 1040 |
 | TTE miss rate vs TEE detection sensitivity | TTE misses 20–35%; TEE detects >90% (repeat 7–10 d) | p. 1040 |
 | Stroke after 1 week of effective therapy | Only about 3% of patients | p. 1039 |

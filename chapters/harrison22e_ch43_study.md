@@ -18,7 +18,7 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
   - **Decreased cardiac output (Fig. 43-1A):** Low-output heart failure, **pericardial tamponade**, **constrictive pericarditis** (as well as ↓ECF volume or ↓oncotic pressure / ↑capillary permeability).
   - **Decreased systemic vascular resistance (Fig. 43-1B):** High-output heart failure, **sepsis**, **cirrhosis**, **arteriovenous fistula** (including **beriberi**), **pregnancy**, and **arterial vasodilators**.
 - **Neurohumoral effectors (pp. 279–281):**
-  - **RAAS:** Reduced renal blood flow stimulates **juxtaglomerular cells** (around the afferent arteriole) to release **renin (~40,000 Da)** → cleaves hepatic **angiotensinogen** (α₂-globulin) to **angiotensin I** (decapeptide) → converted to **angiotensin II (AII, octapeptide)**. <br><br>AII preferentially constricts **efferent arterioles**, lowering peritubular capillary hydrostatic pressure while raising filtration fraction and peritubular oncotic pressure → enhances Na⁺ and water reabsorption in the **proximal tubule** and **ascending loop of Henle**. AII also stimulates adrenal **zona glomerulosa aldosterone** → collecting tubule Na⁺ reabsorption (and K⁺ excretion). Blocked by ACE inhibitors/ARBs, **spironolactone/eplerenone**, or **amiloride** (ENaC blocker).
+  - **RAAS:** Reduced renal blood flow stimulates **juxtaglomerular cells** (around the afferent arteriole) to release **renin (~40,000 Da)** → cleaves hepatic **angiotensinogen** (α₂-globulin) to **angiotensin I** (decapeptide) → converted to **angiotensin II (AII, octapeptide)**. <br><br>AII preferentially constricts **efferent arterioles**, lowering peritubular capillary hydrostatic pressure while raising filtration fraction and peritubular oncotic pressure → enhances Na⁺ and water reabsorption in the **proximal tubule** and Na⁺ reabsorption in the **ascending loop of Henle**, which lets almost no water through [p. 2369].<br><br>AII also stimulates adrenal **zona glomerulosa aldosterone** → collecting tubule Na⁺ reabsorption (and K⁺ excretion). Blocked by ACE inhibitors/ARBs, **spironolactone/eplerenone**, or **amiloride** (ENaC blocker).
   - **Sympathetic nervous system (SNS):** Causes systemic and renal vasoconstriction and directly enhances proximal tubular Na⁺/fluid transport (Fig. 43-1).
   - **Arginine vasopressin (AVP):** Posterior pituitary hormone acting on **V₂ receptors** in distal tubules and collecting ducts to reabsorb free water. In heart failure, **nonosmotic AVP stimulation** (from ↓EABV and ↓left atrial compliance) prevents normal suppression as osmolality falls → **edema and hyponatremia**.
   - **Endothelin-1:** Potent endothelial vasoconstrictor elevated in severe heart failure → renal vasoconstriction and Na⁺ retention.
@@ -62,7 +62,7 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 | Mechanism (p. 282) | Culprit drugs listed in Table 43-2 |
 | :--- | :--- |
 | **Renal vasoconstriction** | **NSAIDs**, **cyclosporine** |
-| **Arteriolar dilation (antihypertensives & vasodilators)** | Direct arterial/arteriolar vasodilators (**hydralazine, clonidine, methyldopa, guanethidine, minoxidil**), **calcium channel antagonists**, **α-adrenergic antagonists** |
+| **Arteriolar dilation (antihypertensives & vasodilators)** | Arterial/arteriolar vasodilators (**hydralazine, clonidine, methyldopa, guanethidine, minoxidil**; clonidine and methyldopa act through the brain), **calcium channel antagonists**, **α-adrenergic antagonists** |
 | **Augmented renal Na⁺ reabsorption / hormonal** | **Steroid hormones** (**glucocorticoids, anabolic steroids, estrogens, progestins**), **thiazolidinediones** |
 | **Capillary damage / immunotherapies** | **Interleukin 2**, **OKT3 monoclonal antibody** |
 
@@ -85,11 +85,11 @@ Approximately **two-thirds** of total body water is **intracellular** and **one-
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Body water distribution (intracellular / extracellular) | ~2/3 intracellular / ~1/3 extracellular (1/4 plasma, 3/4 interstitial) | p. 279 |
-| Renin molecular mass | ~40,000 Da (converts angiotensinogen → decapeptide AI → octapeptide AII) | p. 280 |
+| Renin molecular mass | ~40,000 Da (converts angiotensinogen → decapeptide AI; ACE then makes octapeptide AII) | p. 280 |
 | Atrial natriuretic peptide (ANP) molecular mass | 3,000 Da | p. 280 |
 | Weight gain preceding overt generalized edema | Several kilograms | p. 281 |
 | Nephrotic-range proteinuria threshold | ≥3.5 g/d | p. 281; Table 43-1 |
-| Serious hypoalbuminemia threshold (nephrotic / generalized edema workup) | <3.0 g/dL | pp. 281–282 · 2024 |
+| Serious hypoalbuminemia threshold (nephrotic / generalized edema workup) | <3.0 g/dL.<br>The kidney chapter counts nephrotic syndrome from <3.5 g/dL [p. 2357]. | pp. 281–282 · 2024 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 43, pp. 279–282.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-5e224d34c3d2b7e3865cd3c8,mcq-13523c30343d2366ceefd494">Asked 2x · 2025, 2024</a></p>

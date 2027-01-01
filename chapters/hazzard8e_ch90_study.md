@@ -41,7 +41,7 @@ Most men have no complaint when it is found. Urinary symptoms are rare, because 
 | --- | --- | --- |
 | **From when** | At 55 to 69, decided together | From 50. From 45 with African origin or a relative who got it before 60, from 40 with BRCA2. |
 | **How often** | Every 2 years or more | Every 2 years if the PSA is above 1 at age 40 or above 2 at age 60. If not, up to 8 years. |
-| **Until when** | Above 70, the USPSTF advises against routine screening.<br>The AUA advises against it if life expectancy is under 10 to 15 years.<br>Above 75, the NCCN would test only a very healthy man. | With at least 15 years to live |
+| **Until when** | From 70 on, the USPSTF advises against routine screening.<br>The AUA advises against it if life expectancy is under 10 to 15 years.<br>Above 75, the NCCN would test only a very healthy man. | With at least 15 years to live |
 
 USPSTF: US Preventive Services Task Force. AUA: American Urological Association. NCCN: National Comprehensive Cancer Network.
 
@@ -241,7 +241,7 @@ Does he take an old antiandrogen, such as bicalutamide, beside the injection? St
 
 - **When a BRCA gene is damaged** and the hormones have failed, olaparib can also be given together with abiraterone. Rucaparib is another such drug, for a BRCA mutation after a newer hormone drug and chemotherapy with a taxane.
 - Radioactive lutetium (vipivotide tetraxetan), aimed at PSMA, prolongs survival in PSMA-positive mCRPC after conventional treatments<span class="study-source-link"> (Harrison 22e, p. 703, 2025)</span>.
-- **They ease pain but do not prolong life:** mitoxantrone, which comes only after cabazitaxel, and samarium-153 or strontium-89, which also press the blood count down.
+- **They ease pain but do not prolong life:** mitoxantrone, which comes after cabazitaxel or when he cannot have it, and samarium-153 or strontium-89, which also press the blood count down.
 
 <p class="section-sources">Sources: <a href="?chapter=90#p1417">Hazzard pp. 1417–1418</a>; Harrison 22e, p. 703; Xtandi label, 2026; EAU, 2026.</p>
 
@@ -297,7 +297,7 @@ MRI of the whole spine **today.** No MRI possible: CT myelography. An X-ray or a
 
 ## Follow-up after local treatment, and recurrence
 
-**After an operation the PSA must fall until it cannot be measured.** If it does not, there is residual cancer: think of radiation, with or without hormones, or of hormones alone.
+**After an operation the PSA must fall until it cannot be measured.** If it does not, measure it again. If it stays, suspect residual cancer: think of radiation, with or without hormones, or of hormones alone.
 
 Hormones after an operation, when the PSA has fallen as it should, are only for cancer in the lymph nodes.
 

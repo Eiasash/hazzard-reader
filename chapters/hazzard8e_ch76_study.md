@@ -361,17 +361,17 @@ In an older patient, weigh each drug against frailty, cognitive impairment, life
 
 | The drug | Start | Target |
 |---|---|---|
-| Carvedilol | 3.125 to 6.25 mg twice daily | 25 mg twice daily; 50 mg twice daily only above 85 kg<span class="study-source-link"> (ESC, 2026)</span>. The book: 25 to 50 mg. |
+| Carvedilol | 3.125 to 6.25 mg twice daily; now start with 3.125 mg<span class="study-source-link"> (ESC, 2026)</span> | 25 mg twice daily; 50 mg twice daily only above 85 kg<span class="study-source-link"> (ESC, 2026)</span>. The book: 25 to 50 mg. |
 | Metoprolol succinate | 12.5 to 25 mg daily | 100 to 200 mg daily |
-| Bisoprolol | 1.25 to 2.5 mg daily | 10 mg daily |
+| Bisoprolol | 1.25 to 2.5 mg daily; now start with 1.25 mg<span class="study-source-link"> (ESC, 2026)</span> | 10 mg daily |
 | Sacubitril/valsartan | 24/26 mg twice daily.<br>From a high dose of an ACE inhibitor or ARB: 49/51 mg twice daily, but half that dose with severe renal or moderate hepatic impairment<span class="study-source-link"> (label, 2026)</span>. | 97/103 mg twice daily<span class="study-source-link"> (label, 2026)</span> |
-| Enalapril | 2.5 to 5 mg twice daily | 10 to 20 mg twice daily |
-| Captopril | 6.25 to 12.5 mg three times daily | 50 mg three times daily |
+| Enalapril | 2.5 to 5 mg twice daily; now start with 2.5 mg<span class="study-source-link"> (ESC, 2026)</span> | 10 to 20 mg twice daily |
+| Captopril | 6.25 to 12.5 mg three times daily; now start with 6.25 mg<span class="study-source-link"> (ESC, 2026)</span> | 50 mg three times daily |
 | Lisinopril | A low dose: 2.5 to 5 mg daily<span class="study-source-link"> (Harrison 22e, p. 1995)</span> | 20 to 40 mg daily |
 | Ramipril | A low dose: 1.25 to 2.5 mg daily<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span> | 10 mg daily |
 | Valsartan | 20 to 40 mg twice daily | 160 mg twice daily |
 | Candesartan | 4 to 8 mg daily | 32 mg daily |
-| Losartan | 25 to 50 mg daily | Up to 150 mg daily |
+| Losartan | 25 to 50 mg daily; now also from 12.5 mg<span class="study-source-link"> (ESC, 2026)</span> | Up to 150 mg daily |
 
 Targets of other ACE inhibitors: quinapril 20 mg twice daily<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>, where the book prints 40 mg, fosinopril 40 mg daily, trandolapril 4 mg daily.
 
@@ -426,7 +426,7 @@ An ARB can cause the same hypotension, renal insufficiency and high potassium. C
 |---|---|
 | **Dry cough** | An ARB |
 | **Angioedema, ever** | An ARB, with caution. Never an ACE inhibitor or sacubitril/valsartan<span class="study-source-link"> (AHA/ACC/HFSA, 2022)</span>. |
-| **High potassium or renal insufficiency** | **Hydralazine with isosorbide dinitrate**. An ARB has the same risk. |
+| **High potassium or renal insufficiency** | **Hydralazine with isosorbide dinitrate**. An ARB has the same risk as an ACE inhibitor. |
 
 In an older patient start hydralazine 12.5 to 25 mg with isosorbide dinitrate 10 mg, each TID to QID, and raise gradually.
 
@@ -823,12 +823,12 @@ As the end nears, ask where the patient wants to spend his last days:
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day (slow release; Neobloc is the tartrate and does not replace it). Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
+| Beta blockers: start and target | Carvedilol 3.125 to 6.25 mg (now 3.125 mg) twice a day. Target: 25 to 50 mg (50 mg only above 85 kg)<span class="study-source-link"> (ESC, 2026)</span>.<br>Metoprolol succinate 12.5 to 25 mg a day (slow release; Neobloc is the tartrate and does not replace it). Target: 100 to 200 mg.<br>Bisoprolol 1.25 to 2.5 mg (now 1.25 mg) a day. Target: 10 mg. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
 | When a beta blocker must wait | Severe decompensated HF (but if he already takes it, continue unless he is poorly perfused)<span class="study-source-link"> (ESC, 2026)</span>, heart rate below 50, systolic pressure below 90 to 100 mmHg, a block beyond the first degree, significant bronchospastic lung disease (asthma, not COPD)<span class="study-source-link"> (ESC, 2026)</span>, or known intolerance. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a></span> |
-| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg twice a day, or captopril at 6.25 to 12.5 mg three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 20 mg twice a day (the book prints 40), fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
+| ACE (angiotensin-converting enzyme) inhibitors: start and target | Start enalapril at 2.5 to 5 mg (now 2.5 mg) twice a day, or captopril at 6.25 to 12.5 mg (now 6.25 mg) three times a day.<br>Targets: enalapril 10 to 20 mg twice a day, or captopril 50 mg three times a day.<br>Other targets: quinapril 20 mg twice a day (the book prints 40), fosinopril 40 mg and trandolapril 4 mg once a day. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
 | When to cut the ACE inhibitor | Potassium passes 5.5 mEq/L, creatinine stays up by 1 mg/dL or more, or the blood pressure is low and causes symptoms.<br>Now, in heart failure, a creatinine rise below 50% is accepted if eGFR stays above 15.<br>A dry cough makes 5% to 10% stop. | <span class="study-source-link"><a href="?chapter=76#p1179">p. 1179</a>, <a href="?chapter=76#p1180">p. 1180</a></span> |
-| Angiotensin receptor blockers (ARB): start and target | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50, then up to 150 mg. These are heart failure doses.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
-| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an ACE inhibitor.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
+| Angiotensin receptor blockers (ARB): start and target | Valsartan 20 to 40 mg, then 160 mg twice a day.<br>Daily: candesartan 4 to 8, then 32 mg; losartan 25 to 50 (now also from 12.5), then up to 150 mg. These are heart failure doses.<br>Not with an ACE inhibitor. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a></span> |
+| Sacubitril with valsartan | Start with 24/26 mg twice a day. Wait at least 36 hours after an ACE inhibitor. Never after any angioedema.<br>Against enalapril: 20% fewer cardiovascular deaths or HF admissions. | <span class="study-source-link"><a href="?chapter=76#p1180">p. 1180</a>, <a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2024</span> |
 | Aldosterone blockers (MRA: spironolactone, eplerenone): for whom | Class II to IV with an ejection fraction of 35% or less.<br>After an infarction with HF, 40% or less.<br>Now only with a filtration rate (eGFR) above 30 and potassium below 5.0. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
 | Aldosterone blockers: dose and checks | Spironolactone 12.5 to 50 mg or eplerenone 25 to 50 mg a day. Now half of it at an eGFR of 31 to 49.<br>Not with creatinine of 2.5 mg/dL or more, or hyperkalemia.<br>Check creatinine and potassium within 3 to 14 days of starting or raising the dose. Now after 1 week and 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1181">p. 1181</a></span> · <span class="exam-chip">2022</span> |
 | Digoxin | Aim for 0.5 to 0.9 ng/mL. It can be toxic even at a therapeutic level.<br>0.125 mg a day is usually enough with normal kidneys. Check the level after 2 to 4 weeks. | <span class="study-source-link"><a href="?chapter=76#p1182">p. 1182</a>, <a href="?chapter=76#p1183">p. 1183</a></span> · <span class="exam-chip">2021</span> |

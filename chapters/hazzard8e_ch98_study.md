@@ -29,10 +29,10 @@ Measure **TSH first**, then free T4 if TSH is abnormal. A normal TSH means norma
 | The tests show | The name | What you do |
 |---|---|---|
 | High TSH, low free T4 | **Overt hypothyroidism** | Treat. |
-| High TSH, normal free T4 | **Subclinical hypothyroidism**<br>From age 80, see “Normal aging”. | Repeat first: see “Subclinical thyroid disease: treat or wait”. |
+| High TSH, normal free T4 | **Subclinical hypothyroidism**<br>From age 80, see “[Normal aging](?chapter=98s&focus=full#normal-aging)”. | Repeat first: see “[Subclinical thyroid disease: treat or wait](?chapter=98s&focus=full#subclinical-thyroid-disease-treat-or-wait)”. |
 | Low TSH, high free T4 or T3 | **Overt hyperthyroidism** | Find the cause and treat. High T3 alone suggests autonomous nodules, also called hot or toxic nodules.<br>High free T4 alone: he may have a severe illness as well. |
-| Low TSH, normal free T4 and T3 | **Subclinical hyperthyroidism** | Repeat first: see “Subclinical thyroid disease: treat or wait”. |
-| Low or normal TSH, low free T4 | **Severe illness** or **central hypothyroidism** (the pituitary fails) | See “Acute illness”. |
+| Low TSH, normal free T4 and T3 | **Subclinical hyperthyroidism** | Repeat first: see “[Subclinical thyroid disease: treat or wait](?chapter=98s&focus=full#subclinical-thyroid-disease-treat-or-wait)”. |
+| Low or normal TSH, low free T4 | **Severe illness** or **central hypothyroidism** (the pituitary fails) | See “[Acute illness](?chapter=98s&focus=full#acute-illness)”. |
 
 ### Normal aging
 
@@ -220,7 +220,7 @@ Graves disease and toxic nodules are usually permanent. The radioiodine scan is 
 
 ### Methimazole and its dangers
 
-**Methimazole** is preferred: propylthiouracil risks fulminant hepatic failure. Only in thyroid storm is propylthiouracil the first choice (Harrison). Graves disease recurs after methimazole in over 60%, even in good candidates. Both drugs can cause:
+**Methimazole** is preferred: propylthiouracil risks fulminant hepatic failure. Only in thyroid storm and in the first trimester of pregnancy is propylthiouracil the first choice (Harrison). Graves disease recurs after methimazole in over 60%, even in good candidates. Both drugs can cause:
 
 - **Skin reactions (rash):** 4% to 6%, the most common
 - **Agranulocytosis:** 0.1% to 0.5%, the most serious
@@ -445,7 +445,7 @@ Some patients need radioactive iodine for residual disease in the neck or spread
 |---|---|---|
 | Hyperthyroid signs commoner in the old | Signs, old versus young (70 and over, 50 and under):<br>Apathy 41% versus 25%.<br>Anorexia 32% versus 4%.<br>Confusion 16% versus 0%.<br>Constipation 15% versus 0%. | <span class="study-source-link"><a href="?chapter=98#p1549">p. 1549</a></span> · <span class="exam-chip">2023</span> |
 | Hyperthyroid signs that fade with age | Signs, old versus young:<br>Sweating 24% versus 95%.<br>Heat intolerance 15% versus 92%.<br>Tachycardia 71% versus 96%.<br>Old means 70 and over, young 50 and under. | <span class="study-source-link"><a href="?chapter=98#p1549">p. 1549</a></span> · <span class="exam-chip">2023</span> |
-| Antithyroid drugs | Methimazole is preferred: propylthiouracil risks liver failure.<br>Only in thyroid storm is propylthiouracil the first choice (Harrison).<br>Skin reactions (rash): 4% to 6%.<br>Agranulocytosis: 0.1% to 0.5%.<br>Graves disease recurs after the drug in over 60%. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a></span> |
+| Antithyroid drugs | Methimazole is preferred: propylthiouracil risks liver failure.<br>Only in thyroid storm and in the first trimester of pregnancy is propylthiouracil the first choice (Harrison).<br>Skin reactions (rash): 4% to 6%.<br>Agranulocytosis: 0.1% to 0.5%.<br>Graves disease recurs after the drug in over 60%. | <span class="study-source-link"><a href="?chapter=98#p1550">p. 1550</a></span> |
 
 ### Drug effects
 
@@ -532,11 +532,12 @@ no: In high coronary risk, consider stress testing before starting levothyroxine
 - Congestive heart failure
 - Cardiac arrhythmia
 
-- **Perioperative management of thyroid dysfunction:**
-  - Do **not** routinely screen asymptomatic surgical patients without prior thyroid disease; in patients with known thyroid disease, check a **preoperative TSH** and consider postponing elective surgery until euthyroid.
-  - **Hypothyroidism:** Optimal preparation before elective surgery is **2–4 weeks**. Missing levothyroxine on the day of surgery rarely causes clinical harm given its long half-life; if oral intake is not possible for **>5 days** postoperatively, give **IV levothyroxine at 60%–80%** of the oral dose.
-  - **Hyperthyroidism (non-thyroidectomy surgery):** Continue antithyroid drugs pre- and postoperatively and continue β-blockers with close cardiac monitoring.
-  - **Thyroidectomy for hyperthyroidism:** Antithyroid drugs until he is euthyroid, before the operation, to avoid a thyroid storm (Harrison). Ham's: discontinue thionamides (it does not say when), resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
+**Perioperative management of thyroid dysfunction**
+
+- Do **not** routinely screen asymptomatic surgical patients without prior thyroid disease; in patients with known thyroid disease, check a **preoperative TSH** and consider postponing elective surgery until euthyroid.
+- **Hypothyroidism:** Optimal preparation before elective surgery is **2–4 weeks**. Missing levothyroxine on the day of surgery rarely causes clinical harm given its long half-life; if oral intake is not possible for **>5 days** postoperatively, give **IV levothyroxine at 60%–80%** of the oral dose.
+- **Hyperthyroidism (non-thyroidectomy surgery):** Continue antithyroid drugs pre- and postoperatively and continue β-blockers with close cardiac monitoring.
+- **Thyroidectomy for hyperthyroidism:** Antithyroid drugs until he is euthyroid, before the operation, to avoid a thyroid storm (Harrison). Ham's: discontinue thionamides (it does not say when), resume/continue β-blockers until clinical and biochemical euthyroidism, and start levothyroxine once **free T4** falls to normal or below.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 626–630</p>
 

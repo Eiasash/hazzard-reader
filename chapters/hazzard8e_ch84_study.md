@@ -323,9 +323,9 @@ Medical therapy follows the same principles across ages, tailored for toxicity (
 | Drug / class | Dose | Key cautions in older adults |
 |---|---|---|
 | Sulfasalazine | **4 to 6 g/day** | Nausea, folate deficiency, hemolysis in glucose-6-phosphate dehydrogenase (G6PD) deficiency |
-| Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated |
+| Mesalamine | Up to **4.8 g/day** | Headaches; generally well tolerated; rarely renal impairment, so check creatinine |
 | Prednisone | Up to **60 mg/day** | Short-term induction only; osteoporosis, avascular necrosis, hyperglycemia, hypertension, cataracts, glaucoma, myopathy, Cushingoid appearance, irritability |
-| Azathioprine / 6-mercaptopurine | Azathioprine **3 mg/kg**, usual 2–3 mg/kg.<br>6-mercaptopurine **1.5 mg/kg**, usual 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset: 6 to 12 weeks in Hazzard. Up to 4 to 6 months in Harrison [p. 2565];<br>pancreatitis, pancytopenia, hepatitis, skin cancer |
+| Azathioprine / 6-mercaptopurine | Azathioprine **3 mg/kg**, usual 2–3 mg/kg.<br>6-mercaptopurine **1.5 mg/kg**, usual 1–1.5 mg/kg (Harrison [p. 2565]). | Slow onset: 6 to 12 weeks in Hazzard. Up to 4 to 6 months in Harrison [p. 2565];<br>pancreatitis, pancytopenia, hepatitis, skin cancer, lymphoma (highest risk above 65, Harrison [p. 2565]) |
 | Infliximab (anti-TNF) | **5 to 10 mg/kg** intravenously | Contraindicated in class III–IV heart failure; infection, lupus-like syndrome, malignancy, headache, nausea, vomiting |
 | Metronidazole / ciprofloxacin | Up to **1 g/day** | Used for perineal Crohn disease;<br>metronidazole: irreversible neuropathy, anorexia, nausea, vomiting, disulfiram-like effect;<br>ciprofloxacin: tendon rupture, diarrhea, nausea, vomiting, rash, hepatitis |
 

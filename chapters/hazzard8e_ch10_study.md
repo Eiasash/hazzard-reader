@@ -16,7 +16,7 @@ Capacity is task-specific and potentially time-limited, resting on four patient 
 - Legal prohibitions
 - The rights of others
 
-**Paternalism** limits autonomy to prevent harm or secure a major benefit. Risky choices alone never justify paternalism. Clinicians may override autonomy only when a patient lacks capacity for that specific choice. The patient must be unable to understand its consequences.
+**Paternalism** limits autonomy to prevent harm or secure a major benefit. Risky choices alone never justify paternalism. Clinicians may override autonomy only when a patient lacks capacity for that specific choice. An example is a patient who is unable to understand its consequences.
 
 A clouded sensorium or cognitive impairment occurs with fixed brain lesions, dementia, or delirium. In these patients, clinicians balance three core imperatives:
 
@@ -143,7 +143,7 @@ Six First-Schedule procedures require **written consent** under Israeli law. If 
 - Surgeries beyond minor surgery
 - Vascular catheterizations
 - Dialysis
-- Ionizing radiation
+- Ionizing radiation treatment (radiotherapy)
 - In vitro fertilization
 - Chemotherapy for malignancy
 
@@ -174,7 +174,7 @@ Clinicians can evaluate problem-solving systematically at the bedside. A **struc
 
 **Finances** represent a distinct domain that can fail while medical and self-care capacities remain intact. Unpaid bills or gross errors in handling money are usually sufficient to warrant supervision. An occupational therapist or neuropsychologist can assist in uncertain cases.
 
-With adequate insight and a reliable helper, a financial power of attorney (POA) suffices. If the patient refuses or judicial oversight is needed, pursue guardianship of finance.
+With adequate insight and a reliable helper, a financial power of attorney (POA) suffices. If a patient who lacks financial capacity refuses, or judicial oversight is needed, pursue guardianship of finance.
 
 <p class="section-sources">Sources: <a href="?chapter=10#p154">Hazzard p. 154</a></p>
 
@@ -182,7 +182,9 @@ With adequate insight and a reliable helper, a financial power of attorney (POA)
 
 Capacity thresholds vary across legal instruments. Clinicians should document the specific instrument evaluated rather than giving a blanket judgment. **Testamentary capacity**, or making or revising a will, is often retained after ongoing financial management is lost.
 
-For a will, recalling what the person is doing with the estate and expressing some distribution logic is usually sufficient. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold. The patient only needs to identify who is best suited and why.
+For a will, recalling what the person is doing with the estate and expressing some distribution logic is usually sufficient. Clinicians must also check voluntarism privately. Appointing a durable POA for health care carries a similarly lower threshold.
+
+By the book, the patient only needs to identify who is best suited and why. Israeli law also asks that the patient understand what the POA means, its purpose and its results.
 
 **Capacity thresholds and Israeli rules for legal documents**
 
@@ -240,7 +242,7 @@ Court appointment provides judicial oversight, though appointed surrogates vary 
 Under Israeli law, adults aged 18 years or older are presumed capable unless restricted by law or court ruling. Courts appoint a **guardian** only as a last resort when three conditions hold:
 
 - Rights or needs would suffer without protection
-- No enduring POA is deposited
+- No enduring POA for the same matters is deposited
 - No less-restrictive alternative suffices
 
 Any guardianship order must minimize scope and duration. Courts must respect advance guardianship directives. Urgent guardianship must never be sought solely to refuse life-prolongation under the Dying Patient Act.
@@ -252,7 +254,7 @@ Any guardianship order must minimize scope and duration. Courts must respect adv
 | Supported decision-making | Family court appoints for an adult able to decide with support; requires mutual consent and a pre-filing Administrator General info session, held within 45 days of the request | Preserves full capacity; 3 types: relative (3-month initial order, 60-day orientation), volunteer (≥5 hours + 6 sessions in 18 months; max 5 adults, or 20 with 40 hours), professional (≥40 hours + 8 sessions in 18 months + ≥3 years experience; max 20 adults) |
 | Enduring POA (full vs medical-only): who signs and who may be a proxy | Principal ≥18 with capacity, who gets the explanation without the proxy in the room.<br>Full POA signed before a trained lawyer.<br>Medical-only POA signed before any lawyer, physician, social worker, psychologist, or nurse. | Proxy ≥18 (not paid provider or drafter; max 3 non-relatives). |
 | Enduring POA: when it is valid | Deposit with Administrator General is a precondition for entry into force (§32יז(א)).<br>An undeposited medical-only POA is valid for a year, unless it entered into force during that year, in which case it remains in force (§32יז(ב)). | Routine approval ~3 business days.<br>As long as it has not entered into force, a reminder every 3 years.<br>Barred under Dying Patient Act: it does not give the proxy power there, that needs its own document.<br>Restricted property acts and fees: the Administrator General answers within 60 days. This came with Amendment 21 (2024).<br>2026 Amendment 24 affirms payment-account authority. |
-| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA.<br>Priority goes to person named in unactivated POA or advance directives. | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection).<br>A specialist documents urgency and incapacity → the social worker verifies the papers and the consent.<br>The hospital director (or health plan district physician) signs.<br>Valid 6 months with re-verification before care and discharge.<br>24-hour stay on court notice (if the patient, a relative on the list or the Attorney General gives notice of going to court, the approval is suspended for 24 hours).<br>Expires immediately on guardianship filing or POA activation. |
+| Temporary medical decision-maker | Urgent non-emergency care (not psychiatric admission) when lacking a guardian or active POA.<br>Priority goes to person named in unactivated POA or advance directives. | Family priority: spouse > adult child > parent > adult sibling (full agreement, no patient objection).<br>A specialist documents urgency and incapacity → the social worker verifies the papers and the consent.<br>The hospital director (or health plan district physician) signs.<br>Valid 6 months with re-verification before care and discharge.<br>24-hour stay on court notice (if the patient, a relative on the list or the Attorney General gives notice of going to court, the approval is suspended for 24 hours).<br>Expires immediately on filing for a medical guardian, or on activation of a POA that covers health. |
 
 ## When the power of attorney comes into force
 
@@ -282,14 +284,14 @@ Supporters must hold documented meetings at least monthly (or as the court order
 Israel's Patient's Rights Law permits treatment without consent in three specific settings. Clinicians must document which legal pathway applies:
 
 - Non-First-Schedule care when the patient cannot consent and has no representative or objection
-- Ethics committee override in grave danger expecting marked improvement and retroactive consent
-- Immediate emergencies, requiring 3 physicians for First-Schedule procedures unless the emergency does not allow it, never for elective or next-day surgery
+- Ethics committee override in grave danger, for treatment needed soon, after hearing the patient, expecting marked improvement and retroactive consent
+- Immediate emergencies when consent cannot be obtained, requiring 3 physicians for First-Schedule procedures unless the emergency does not allow it, never for elective or next-day surgery
 
 **Dying Patient Act vs acute care:** Terminal ≤6 months only. Acute non-terminal intensive care unit (ICU) or surgical incapacity uses enduring/medical POA, not Dying Patient Act; in Israel, medical-only POA is invalid under Dying Patient Act.
 
 Under the **Dying Patient Act 2005**, advance directives and Dying Patient proxies apply only in terminal illness. The responsible physician must certify an incurable condition with up to 6 months life expectancy.
 
-Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a committee ruling. The physician then decides while weighing an explicit declaration from a close person (*adam karov*).
+Sometimes an incapacitated Dying Patient lacks valid directives, a proxy, or a committee ruling. The physician then decides while weighing an explicit declaration from a close person (*adam karov*). If dementia came before the dying stage, an institutional committee may have to decide (s. 29).
 
 An *adam karov* is a devoted relative or close friend with ongoing contact with the patient, for at least 2 years in a row by the regulations. A paid caregiver does not count. Their declaration, an affidavit, states the patient's wish not to prolong life.
 
@@ -321,9 +323,9 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 |---|---|---|
 | Signing a medical power of attorney | Before a lawyer, physician, nurse, social worker or psychologist.<br>Not deposited, it is valid for 1 year. If activated in that year, it stays valid. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2020</span> |
 | When the medical attorney decides | Only when the patient cannot understand the matter, as in delirium.<br>Urgent care: request activation and let the attorney sign.<br>Routine approval: about 3 business days. | <span class="study-source-link">Legal Capacity and Guardianship Law, s. 32</span> · <span class="exam-chip">2026, 2024, 2022, 2021, 2020</span> |
-| Temporary medical decision maker | For urgent care that is not an emergency. Valid for 6 months.<br>First the spouse, then an adult child, a parent, an adult sibling. | <span class="study-source-link">Patient's Rights Act</span> |
+| Temporary medical decision maker | For urgent care that is not an emergency. Valid for 6 months.<br>First whoever the patient named in a deposited POA or advance directives, then the spouse, an adult child, a parent, an adult sibling. | <span class="study-source-link">Patient's Rights Act</span> |
 | What a decision supporter may do | Get medical information, explain the options and accompany the patient.<br>Never decide or sign.<br>Meet the person at least once a month. | <span class="study-source-link">Ministry of Justice, supporter role</span> · <span class="exam-chip">2026</span> |
-| Emergency without consent | Surgery (except minor), catheterization, dialysis, radiation or chemotherapy: three physicians approve, unless the emergency does not allow it.<br>If the patient can consent but cannot sign: two witnesses. In an emergency, spoken consent is enough. Write it down soon after. | <span class="study-source-link">Patient's Rights Act</span> |
+| Emergency without consent | Surgery (except minor), blood vessel catheterization, dialysis, radiotherapy, in vitro fertilization or cancer chemotherapy: three physicians approve, unless the emergency does not allow it.<br>If the patient can consent but cannot sign: two witnesses. In an emergency, spoken consent is enough. Write it down soon after. | <span class="study-source-link">Patient's Rights Act</span> |
 | Dying patient without directives | Dying means an incurable illness with at most 6 months to live.<br>The physician weighs a close person's declaration of what the patient wanted. | <span class="study-source-link">Dying Patient Act, 2005</span> · <span class="exam-chip">2023</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=10#p151">Hazzard pp. 151–155</a> (<a href="?chapter=10#book-table-10-1">Table 10-1</a>); Legal Capacity and Guardianship Law 1962; Supported Decision-Making Regulations 2024; Patient's Rights Law 1996; Dying Patient Act 2005; Administrator General service page (enduring POA entry into force); Joint Ministry of Health & Administrator General Directive (07.08.2023)</p>
@@ -369,7 +371,11 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 ששת הטיפולים ב**תוספת הראשונה** המחייבים הסכמה בכתב (סעיף 14(ב)–(ג)) הם: ניתוחים (למעט כירורגיה זעירה), צנתורי כלי דם, דיאליזה, קרינה מייננת (רדיותרפיה), הפריה חוץ־גופית וכימותרפיה למחלות ממאירות; כשנמנע מהמטופל לחתום ניתנת ההסכמה בפני **2 עדים** ומתועדת בכתב סמוך ככל האפשר.
 
-סעיף **15** מתיר טיפול ללא הסכמה בשלושה מצבים בלבד: (**15(1)**) טיפול **שאינו** בתוספת הראשונה כשאין אפשרות להסכמה, אין התנגדות ידועה ולא ניתן להשיג נציג; (**15(2)**) **אישור ועדת אתיקה** בסכנה חמורה בניגוד לרצון מטופל שקיבל מידע, צפוי שיפור ניכר ויש יסוד להסכמה למפרע; (**15(3)**) **מצב חירום רפואי** (סכנה מיידית לחיים או לנכות קשה בלתי הפיכה) — טיפול דחוף ללא הסכמה, ובטיפולי התוספת הראשונה בהסכמת **3 רופאים** אלא אם נסיבות החירום אינן מאפשרות (אינו חל על פעולה אלקטיבית או מתוכננת למחרת).
+סעיף **15** מתיר טיפול ללא הסכמה בשלושה מצבים בלבד: (**15(1)**) טיפול **שאינו** בתוספת הראשונה כשאין אפשרות להסכמה, אין התנגדות ידועה ולא ניתן להשיג נציג;
+
+(**15(2)**) **אישור ועדת אתיקה** בסכנה חמורה בניגוד לרצון מטופל שקיבל מידע, הטיפול נדרש בהקדם, הוועדה שמעה את המטופל, צפוי שיפור ניכר ויש יסוד להסכמה למפרע;
+
+(**15(3)**) **מצב חירום רפואי** (סכנה מיידית לחיים או לנכות קשה בלתי הפיכה) — טיפול דחוף ללא הסכמה כשלא ניתן לקבל אותה, ובטיפולי התוספת הראשונה בהסכמת **3 רופאים** אלא אם נסיבות החירום אינן מאפשרות (אינו חל על פעולה אלקטיבית או מתוכננת למחרת).
 
 **מקבל החלטות זמני לעניינים רפואיים — תיקון 16 (15.01.2024, סעיפים 14א–14ג; חוזר 15.02.2024).** חלופה מוסדית מהירה לפנייה לבית משפט לטיפול רפואי דחוף (**שאינו חירום רפואי ואינו אשפוז פסיכיאטרי**) בבגיר שאינו מסוגל להבין בענייניו הרפואיים גם לאחר התאמות נגישות, כשאין אפוטרופוס או ייפוי כוח רפואי/מתמשך פעיל.
 
@@ -379,7 +385,7 @@ An *adam karov* is a devoted relative or close friend with ongoing contact with 
 
 המהלך: **רופא מומחה** מתעד דחיפות ואי־מסוגלות (ונועץ בפסיכיאטר/גריאטר בספק) → **עו״ס המוסד הרפואי** מאמת מסמכים והסכמה ומחתים על הצהרה (נספח א׳) → **מנהל המוסד הרפואי** (או **הרופא המחוזי** בקופת חולים) חותם על אישור (נספח ב׳) לתוקף של **6 חודשים** כולל בקהילה, עם חובה **לוודא מחדש אי־מסוגלות לפני כל טיפול** ולבחון כשירות לפני השחרור.
 
-הודעה של המטופל, בן משפחה מנוי או היועץ המשפטי לממשלה על כוונה לפנות לבית המשפט **משהה ל־24 שעות**; הגשת בקשת אפוטרופסות, מינוי אפוטרופוס או כניסת ייפוי כוח מתמשך לתוקף **מפקיעים מיד** את האישור (סעיפים 14א(ז), 14ב(ו), 14ג).
+הודעה של המטופל, בן משפחה מנוי או היועץ המשפטי לממשלה על כוונה לפנות לבית המשפט **משהה ל־24 שעות**; הגשת בקשה דחופה לאפוטרופוס רפואי, מינוי אפוטרופוס רפואי או כניסה לתוקף של ייפוי כוח מתמשך הכולל ענייני בריאות **מפקיעים מיד** את האישור (סעיפים 14א(ז), 14ב(ו), 14ג).
 
 **עקרון המידתיות באפוטרופסות וחוזר 10/2006.** לפי סעיף **33א**, בית המשפט **לא ימנה אפוטרופוס** לבגיר אלא אם בלעדיו עלולים להיפגע זכויות או צרכים, לא הופקד ייפוי כוח מתמשך באותם עניינים, ולא ניתן להשיג את המטרה בדרך מגבילה פחות (לרבות **תומך בקבלת החלטות** לפי סעיף **67ב**); יש לצמצם היקף ומשך ולכבד הנחיות מקדימות לפי סעיף **35א**.
 

@@ -159,8 +159,8 @@ Digital divides compound these clinical limits in Israel, especially at ages 75 
 | Israeli digital access indicator | Adults aged 65+ | Subgroup comparison |
 | :--- | :--- | :--- |
 | Internet use (prior 3 months) | 73.7% (versus 89.0% aged 20+) | 79.9% aged 65–74 versus 64.7% aged 75+ (61.8% women 75+) |
-| Video or phone calls (among internet users) | 67.3% | Not reported |
-| Online health information search (among internet users) | 67.2% | Not reported |
+| Video or phone calls (among internet users) | 67.3% | 65.9% men versus 68.5% women |
+| Online health information search (among internet users) | 67.2% | 66.5% men versus 67.7% women |
 | Household mobile phone ownership | 95.9% | 91.0% among older adults living alone |
 
 Older adults also face steeper technology and comfort barriers when activating patient portals. Adults aged 50 to 64 more often report simply not having taken the time. An unactivated portal is not a refusal of care, so digital-first workflows risk widening inequities. Match the visit modality to the task, lower setup barriers, and **preserve reliable telephone communication**.
@@ -304,14 +304,16 @@ Loneliness is subjective and distinct from living alone or contact frequency alo
 | Living alone (2025) | About 24% (about 292,000) | About 32% women versus about 14% men |
 | Feeling lonely occasionally or often | 26.6% | 32.2% women versus 19.9% men; 23.1% (65–74) versus 31.6% (75+) |
 | No one to rely on in crisis or distress | 7.6% | 9.1% men |
-| Have friends to meet or call | 86.8% | Not reported |
-| Loneliness or lacking support (social-service registrants with defined need, 2025) | 14.9% | Among about 201,200 adults aged 65+ registered |
+| Have friends to meet or call | 86.5% | 89.9% (65–74) versus 81.6% (75+) |
+| Loneliness or lacking support (social-service registrants with defined need, 2025) | 14.9% | Among those with a defined need: 90.3% of about 201,200 adults aged 65+ registered |
 
 Home and neighborhood features also shape whether public health advice is realistic. Safe indoor isolation space, a balcony or yard, and a nature view support well-being. Walkable greenspace also goes with more outdoor activity and less loneliness. However, access varies widely by socioeconomic status, housing type, and health.
 
-In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet 22.3% do not feel safe walking alone after dark. Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
+In Israel, 91.6% of older adults are satisfied with their home and 88.6% with their neighborhood. Yet of those who leave home, 22.3% do not feel safe walking alone in their neighborhood after dark.
 
-<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025 (loneliness and safety 2022–2024, pp. 187, 257; hot meal p. 233); CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
+Before recommending walking, isolation, or digital connection, ask about stairs, safety, sensory or mobility barriers, and available help. Also ask what "walking distance" practically means for that patient.
+
+<p class="section-sources">Sources: <a href="?chapter=21#p294">Hazzard p. 294–300</a> · <a href="?chapter=21#book-table-21-2">Table 21-2</a> · <a href="?chapter=21#book-figure-21-7">Figure 21-7</a> · <a href="?chapter=21#book-figure-21-8">Figure 21-8</a> · <a href="?chapter=21#book-figure-21-9">Figure 21-9</a> · <a href="?chapter=21#book-figure-21-10">Figure 21-10</a>; Myers-JDC-Brookdale Institute yearbook 2025 (loneliness, friends and safety 2022–2024, pp. 187, 248, 257; hot meal p. 233); CBS press release 344/2026; State Comptroller, population-aging report (June 2026)</p>
 
 ## Book quirks
 
@@ -448,7 +450,7 @@ No past-exam questions are currently linked to this chapter.
 
 <details class="study-self-check" data-check-key="21s:15"><summary>Why must clinicians separate subjective loneliness from living alone or raw contact frequency?</summary>
 
-<strong>People living alone reported a lack of companionship more often, but some who lived with others felt it too</strong> [<a href="?chapter=21#p299">p. 299</a>]. In Israel, 86.8% of adults aged 65+ have friends to meet or talk with by phone (2020–2022 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [<a href="?chapter=21#p299">p. 299</a>].
+<strong>People living alone reported a lack of companionship more often, but some who lived with others felt it too</strong> [<a href="?chapter=21#p299">p. 299</a>]. In Israel, 86.5% of adults aged 65+ have friends to meet or talk with by phone (2022–2024 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [<a href="?chapter=21#p299">p. 299</a>].
 
 </details>
 

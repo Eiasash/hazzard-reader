@@ -291,7 +291,7 @@ In addition to opioids analgesics, a number of other medications may be helpful 
 | Ketorolac (Toradol) | **IM:** 120 per day, with 30–60 mg loading dose followed by half the loading dose<br>**PO:** 60 mg per day, with 6-hour dosing | Same as ibuprofen | Beers Criteria (AGS 2019): avoid use due to high risk for GI toxicity and acute kidney injury |
 | Diclofenac 1% topical gel (Voltaren gel) | 2–4 g applied QID PRN | Same as ibuprofen | Topical gel to avoid systemic side effects, can be massaged onto intact skin |
 
-> *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine).
+> *[sic — Table 68-7's ketorolac doses are the under-65 injection maximum (120 mg/day) and an oral 60 mg/day; the US labels limit oral ketorolac to 40 mg/day, injection to 60 mg/day at age 65 or older, and combined use to 5 days.]* [Ketorolac tromethamine prescribing information](https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketorolac+tromethamine). *[In Israel the injection starts at 10 mg, for two days at most. The daily limit is 90 mg, or 60 mg in old age or below 50 kg.]* [Israeli leaflet](https://mohpublic.z6.web.core.windows.net/IsraelDrugs/Rishum_20_527598421.pdf#page=2).
 
 <span id="ch68-renal-neuropathy" data-reader-metadata="exam"></span>
 

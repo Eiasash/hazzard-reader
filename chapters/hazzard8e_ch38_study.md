@@ -109,7 +109,7 @@ First determine whether the patient woke to void or voided after waking from a s
 
 ### Causes of nocturnal polyuria and sleep disruption
 
-Screen for late fluid intake, diabetes, and obstructive sleep apnea (OSA). Continuous positive airway pressure (CPAP) reduces nocturia, so screen using the Epworth Sleepiness Scale or STOP-BANG questionnaire. Also evaluate common sleep-disrupting triggers:
+Screen for late fluid intake, diabetes, and obstructive sleep apnea (OSA). Continuous positive airway pressure (CPAP) reduces nocturia, so screen using the STOP-BANG questionnaire. The Epworth Sleepiness Scale measures only sleepiness, and a low score does not exclude apnea. Also evaluate common sleep-disrupting triggers:
 
 - Medical and sleep conditions: insomnia, depression, pain, heart failure, restless legs, and Parkinson disease
 - Medications: stimulants, β-blockers, steroids, and selective serotonin reuptake inhibitors (SSRIs)
@@ -152,7 +152,7 @@ Pressure-flow voiding studies separate high-pressure, low-flow obstruction from 
 This is a frail older man who wants surgery or in whom drugs failed. Do a filling cystometry and a pressure-flow study, above all in Parkinson disease or spinal cord injury
 Is the bladder pressure high with a low flow, and does the detrusor still work?
 yes: The bladder outlet is obstructed. Without an overactive or a weak detrusor, surgery relieves the symptoms best
-no: A weak detrusor (as in DHIC) adds to the urgency and retention. Expect less benefit from surgery, and tell the patient so
+no: Obstruction is not proven. A weak detrusor (as in DHIC) may add to the urgency and retention. Expect less benefit from surgery, and tell the patient so
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=38#exam-p562-mcq-e2d127b4b2b341b7154a9425">Hazzard p. 562</a>, <a href="?chapter=38#p568">p. 568</a>; <a href="?chapter=47#p701">Hazzard Ch. 47, p. 701</a>.</p>
@@ -198,7 +198,7 @@ Match medical therapy to the patient's primary goal. Choose between rapid sympto
 
 | Drug class and daily dose | Speed and primary effect | Key caveats and harms |
 | :--- | :--- | :--- |
-| α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min), alfuzosin 10 mg with meal | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); not very effective for nocturia |
+| α1-Blockers: tamsulosin 0.4–0.8 mg, silodosin 8 mg (4 mg in renal impairment, none below 30 mL/min), alfuzosin 10 mg with meal (Israeli leaflet: not below 30 mL/min) | 2–4 weeks; relaxes smooth muscle without shrinking gland or preventing AUR | Hypotension, dizziness, ejaculatory effects, intraoperative floppy iris syndrome (IFIS); not very effective for nocturia |
 | 5α-reductase inhibitors (5-ARIs: finasteride 5 mg, dutasteride 0.5 mg). | Works in 6 to 10 months. It shrinks the gland by at most 30% over 6 months. It cuts AUR and surgery. | Lifetime use needed; lowers PSA 40%–60%; sexual dysfunction, gynecomastia |
 | Combination: α-blocker + 5-ARI | Slows clinical BPH progression over several years more than monotherapy.<br>Most effective for large prostates (>40 g). Men with baseline prostate volume greater than 40 mL and/or PSA greater than 4 ng/mL benefited the most<span class="study-source-link"> (Ham's 8e, p. 284; Hazzard p. 567)</span>. | Higher adverse-effect rate than monotherapy |
 | Daily tadalafil 5 mg | Modest IPSS fall; treats concurrent erectile dysfunction (ED) | No peak-flow gain; nitrates contraindicated; additive hypotension with α-blockers |
@@ -218,7 +218,9 @@ STOPP is stricter: with recurrent falls, symptomatic orthostatic hypotension or 
 
 Around 70% of prostatic α1 receptors are the α1A subtype. Tamsulosin and silodosin are α1A-selective, whereas alfuzosin is uroselective without subtype selectivity. Terazosin and doxazosin are nonselective. All agents share similar symptom efficacy, though selective agents cause less hypotension.
 
-Start at minimal doses at bedtime, and avoid using them as first-line antihypertensives. Expect 10%–15% trial withdrawal, and even higher rates in routine practice. Silodosin (34-hour half-life) and tamsulosin (15-hour half-life) may permit off-label less-than-daily dosing in frail men.
+Start at minimal doses at bedtime (doxazosin and terazosin 1 mg), and avoid using them as first-line antihypertensives. Expect 10%–15% trial withdrawal, and even higher rates in routine practice.
+
+The book lets frail men take silodosin (34-hour half-life) and tamsulosin (15-hour half-life) less than daily, off label. For silodosin the 34 hours are wrong: it is about 11 hours, so give it daily.
 
 Acute urinary retention needs urgent catheterization. Starting alfuzosin, tamsulosin, or silodosin before the catheter comes out makes a **trial without catheter** more likely to succeed. In randomized trials, 60% of men on an α1-blocker voided after catheter removal, versus 38% on placebo.
 
@@ -236,7 +238,7 @@ Finasteride inhibits type II 5α-reductase, whereas dutasteride inhibits both ty
 
 In PLESS (Proscar Long-term Efficacy and Safety Study), 4-year finasteride cut catheterized retention from **6.6% to 2.8%**. It also reduced surgery from 10.1% to 4.6%. Benefit was greatest when prostate volume exceeded 58 mL or PSA was ≥ 1.4 ng/mL.
 
-In REDUCE (Reduction by Dutasteride of Prostate Cancer Events), 4-year progression fell from 36% to 21%. The number needed to treat (NNT) was 7.
+In REDUCE (Reduction by Dutasteride of Prostate Cancer Events), 4-year progression fell from 36% to 21% in men with a prostate above 40 mL and a symptom score below 8. The number needed to treat (NNT) was 7.
 
 ### 5-ARI adverse effects and cancer risk
 
@@ -244,13 +246,17 @@ Because 5-ARIs lower PSA by 40%–60%, establish a new PSA baseline after at lea
 
 No link exists with osteoporosis or hip fracture, and cohort data on depression conflict; finasteride can cause suicidal thoughts, so tell the patient to report any mood change<span class="study-source-link"> (European Medicines Agency, 2025)</span>.
 
-The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. However, with longer follow-up the excess was no longer statistically significant, and overall and prostate cancer mortality did not differ. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
+The Prostate Cancer Prevention Trial (PCPT) and REDUCE initially noted more high-grade tumors. In PCPT the excess was no longer statistically significant with longer follow-up, and overall and prostate cancer mortality did not differ.
+
+In REDUCE it came in years 3 and 4, at Gleason 8 to 10: 12 tumors against 1. The label still warns of high-grade cancer, and 5-ARIs are not approved for cancer prevention.
 
 ### Phosphodiesterase type 5 inhibitors, bladder relaxants, and phytotherapy
 
 Daily tadalafil 5 mg treats LUTS and erectile dysfunction (ED) together, whereas nitrates are strictly contraindicated.
 
 Adding a phosphodiesterase type 5 (PDE5) inhibitor to an α-blocker adds only ~1.7 IPSS points while increasing hypotension. This gain is below the 3-point clinical threshold (set by the meta-analysis of 11 trials of this pair), so the book says not to combine them; European guidance allows the pair, mainly for men who also want better erections<span class="study-source-link"> (EAU, 2026)</span>.
+
+The Israeli Cialis leaflet advises against the pair with doxazosin.
 
 Short-term trials of add-on antimuscarinics or mirabegron generally enrolled men with PVR below 200 mL.
 
@@ -282,7 +288,7 @@ After TURP the symptoms fall by 87% at 3 months, and still by 75% at 7 years.
 | Laser vaporization (GreenLight) | Vaporizes tissue and coagulates vessels | Lower transfusion risk, shorter catheterization and stay, similar 2-year reoperation; no pathology specimen |
 | Laser enucleation | Enucleates adenoma for morcellation | Treats even very large glands |
 | Simple prostatectomy | Open or endoscopic enucleation for glands > 60 mL (current guidelines > 80 mL if enucleation unavailable) | Higher morbidity than endoscopic options; reserved for very large glands |
-| Transurethral incision | Incises bladder neck in small glands (< 30 mL) | Less bleeding and shorter procedure than TURP |
+| Transurethral incision | Incises bladder neck in small glands (< 30 mL) without a middle lobe<span class="study-source-link"> (EAU, 2026)</span> | Less bleeding and shorter procedure than TURP |
 | Prostatic urethral lift | Suture implants retract obstructing lobes; for glands < 70 mL without a middle lobe<span class="study-source-link"> (EAU, 2026)</span> | Preserves ejaculation better than TURP, with smaller symptom and flow gains and more repeat surgery in the long term<span class="study-source-link"> (EAU, 2026)</span> |
 
 Newer minimally invasive options are water vapor thermal therapy, Aquablation (a robotic water jet), and prostatic artery embolization<span class="study-source-link"> (AUA, 2023; EAU, 2026)</span>.
@@ -322,7 +328,7 @@ Physical activity, a low-meat, vegetable-rich diet, and managing obesity and dia
 | Finasteride and dutasteride | Finasteride 5 mg, dutasteride 0.5 mg a day.<br>The prostate shrinks by up to 30% in 6 months. Symptoms may need 6 to 10.<br>Sexual dysfunction: 8% above placebo. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2024, 2022</span> |
 | Prostate-specific antigen (PSA) on finasteride | It falls 40% to 60% in the first year, also on dutasteride.<br>Set a new baseline at least 6 months after starting.<br>If it stays stable or rises, and screening makes sense: Exam: biopsy. Now: MRI first<span class="study-source-link"> (EAU, 2026; Harrison 22e, p. 697)</span>. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
 | Tadalafil for urinary symptoms | 5 mg a day. Creatinine clearance 30 to 50: start with 2.5 mg; below 30: not daily<span class="study-source-link"> (label, 2026)</span>. Never with nitrates, and beware of hypotension with alpha-blockers. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> |
-| Urgency with a normal urinalysis | In an older woman: give mirabegron.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
+| Urgency with a normal urinalysis | In an older woman: bladder training first, then mirabegron. Measure her blood pressure before it.<br>Added to a man's prostate drug, it relieves frequency only modestly. | <span class="study-source-link"><a href="?chapter=38#p567">p. 567</a></span> · <span class="exam-chip">2021</span> |
 
 ### Basics
 

@@ -545,7 +545,7 @@ Maintain consistent structure, clear boundaries, scheduled check-ins, and unifie
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **Most prevalent late-life anxiety disorders** | Estimates **GAD (~50%)** ahead of **specific phobia (~40%)**, with PTSD, OCD, and panic disorder making up nearly the remaining 10% | Cites survey data ranking **specific phobia (4.7%)** and **social anxiety disorder (2.3%)** as the highest-prevalence anxiety disorders over age 65 |
-| **Delayed-expression PTSD** | Uses "delayed PTSD" for late-life reemergence of quiescent symptoms after losses or pain | Defines DSM-5-TR **delayed-expression PTSD** as full diagnostic criteria met **>6 months** after the trauma |
+| **Delayed-expression PTSD** | Uses "delayed PTSD" for late-life reemergence of quiescent symptoms after losses or pain | Defines DSM-5-TR **delayed-expression PTSD** as full diagnostic criteria met **>6 months** after the trauma; the criteria themselves say at least 6 months<span class="study-source-link"> (Harrison 22e, p. 3662)</span> |
 
 - **Community vs inpatient prevalence and age gradient:** Anxiety disorders are reported in **15%** of community-dwelling older adults and **28%** of inpatients (varying across cultures), likely underestimated due to atypical presentation.
 - GAD 12-month prevalence declines across age bands (**3.73%** at 55–64, **2.28%** at 65–74, **1.88%** at ≥75), with **2.7%** 6-month prevalence in a Canadian primary-care study of >1,000 adults aged ≥70.

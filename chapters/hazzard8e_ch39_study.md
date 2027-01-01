@@ -106,7 +106,7 @@ Harrison keeps tolvaptan, started in hospital, for SIADH that lasts in spite of 
 
 ## Severe low sodium: treatment, and how fast
 
-Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and repeat it until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once, but only when you are sure that the low sodium caused it. In mild hyponatremia (130 to 135 mmol/L) it rarely did<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
+Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency regardless of cause. Give 150 mL of 3% saline over 20 minutes and measure the sodium. Repeat it at most twice, until the sodium has risen by 5 mmol/L or the symptoms improve. Confusion also gets one such infusion at once, but only when you are sure that the low sodium caused it. In mild hyponatremia (130 to 135 mmol/L) it rarely did<span class="study-source-link"> (European hyponatraemia guideline, 2014)</span>.
 
 **How fast the sodium may rise**
 

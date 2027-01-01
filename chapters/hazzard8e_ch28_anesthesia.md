@@ -48,7 +48,7 @@ To begin with, GA is the state produced when a patient receives medications for 
 
 ![Figure 28-1](hazzard8e_ch28_figure-28-1_p385.webp)
 
-*FIGURE 28-1 Schematic displaying the types of anesthetic techniques for older patients requiring surgery and minimally invasive procedures in and outside the operating room. MAC, monitored anesthesia care; TAP, transverse abdominal plane.*
+*FIGURE 28-1 Schematic displaying the types of anesthetic techniques for older patients requiring surgery and minimally invasive procedures in and outside the operating room. MAC, monitored anesthesia care; TAP, transverse abdominal plane.* *[sic — transversus abdominis plane]*
 
 **In words (Figure 28-1)**
 

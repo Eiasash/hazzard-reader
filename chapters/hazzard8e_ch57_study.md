@@ -134,7 +134,7 @@ PET is not routine: to tell frontotemporal dementia from Alzheimer disease, it i
 | Slow, poor at planning | **Vascular dementia**<br>The scan shows vascular disease. |
 | Good and bad days, sees people | **[Dementia with Lewy bodies](?chapter=63s&focus=full)**<br>He may act out his dreams. **Alpha-synuclein**, as in Parkinson disease dementia. |
 | Disinhibited (rude) or apathetic, craves sweets | **Behavioral variant frontotemporal dementia**<br>Early executive loss sparing memory and visuospatial skills fairly well.<br>**Exam:** **tau**, found in almost half of the group. |
-| Failing within weeks to months | **Prion disease**<br>See below: Prion disease, worse within weeks or months. |
+| Failing within weeks to months | **Prion disease**<br>See below: [Prion disease, worse within weeks or months](?chapter=57s&focus=full#prion-disease-worse-within-weeks-or-months). |
 
 **Behavioral variant frontotemporal dementia**
 

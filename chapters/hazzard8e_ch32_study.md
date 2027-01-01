@@ -285,12 +285,12 @@ Erosive oral disorders fall into three clinical patterns. Distinguish them by on
 - Recurring ulcers: aphthous or traumatic lesions
 - Chronic multiple lesions: pemphigus vulgaris, mucous membrane pemphigoid, lupus, lichen planus, dysplasia, or carcinoma
 
-**Biopsy any oral lesion not fully healed within 2 to 3 weeks** after removing suspected causes. Include a perilesional specimen for direct immunofluorescence whenever an autoimmune blistering or connective tissue disease is suspected.
+**Biopsy any oral lesion not fully healed within 2 to 3 weeks** after removing suspected causes. Do not wait with a lump or a red patch that could be cancer: refer at once<span class="study-source-link"> (NICE NG12)</span>. Include a perilesional specimen for direct immunofluorescence whenever an autoimmune blistering or connective tissue disease is suspected.
 
 **Algorithm — evaluation and biopsy of oral mucosal lesions (p. 459–461, 465)**
 
 ```flow
-Take out all dentures, and look at the whole mucosa with a bright light, a mirror or blade, and dry gauze to hold the tongue -> Remove what may cause it, such as a denture that does not fit or a drug
+Take out all dentures, and look at the whole mucosa with a bright light, a mirror or blade, and dry gauze to hold the tongue. A lump or a red patch that could be cancer: refer at once, do not wait -> Remove what may cause it, such as a denture that does not fit or a drug
 Has the lesion healed completely within 2 to 3 weeks?
 yes: Go on with preventive hygiene and regular visits to the dentist
 no: Take a biopsy to rule out squamous cell carcinoma of the mouth. If you suspect an autoimmune disease, add direct immunofluorescence

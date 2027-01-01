@@ -211,7 +211,7 @@ In another study of people over 65 without back pain, all had disc degeneration,
 
 ## Chronic back pain: exercise, mood and drugs
 
-**Chronic** back pain is meant here, not a fresh fracture (see Fracture of a vertebra or the sacrum).
+**Chronic** back pain is meant here, not a fresh fracture (see [Fracture of a vertebra or the sacrum](?chapter=102s&focus=full#fracture-of-a-vertebra-or-the-sacrum-what-to-do)).
 
 Begin with exercise for strength, flexibility, balance and endurance (also yoga or tai chi), with cautious [analgesics](?chapter=68s). Education, cognitive behavioral therapy (CBT), operant therapy, acupuncture and massage may be offered<span class="study-source-link"> (WHO, 2023)</span>. Nearly all trials of these lasted under 6 months. Choose what he likes, can reach and can afford.
 

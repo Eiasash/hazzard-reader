@@ -106,7 +106,7 @@ On admission, the team helps the resident or surrogate define the overall care g
 **Timeline — nursing home admission and ongoing assessment schedule (p. 225–226)**
 
 ```flow
-Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress (p. 225–226) -> Within 72 hours (up to 1 week): initial medical exam, drug reconciliation, and goals of care (p. 225–226) -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family (p. 225) -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates (p. 225–226) -> Annually: major medical reassessment and individualized preventive review (p. 226)
+Admission: nursing baseline, PT and OT functional assessment, and daily monitoring for relocation distress [p. 225–226] -> Within 72 hours (up to 1 week): initial medical exam, drug reconciliation (the drug list itself is checked on the day of arrival), and goals of care [pp. 225–226] -> Within 2 weeks: interdisciplinary care-plan meeting with resident and family [p. 225] -> Monthly for 90 days, then every 1 to 2 months: periodic medical visits with quarterly team updates [pp. 225–226] -> Annually: major medical reassessment and individualized preventive review [p. 226]
 ```
 
 ### Meetings and review schedule
@@ -178,7 +178,7 @@ Preventive care must always be **individualized to prognosis and goals** (<a hre
 | **Diabetes mellitus** | Fasting/postprandial glucose every 1–2 months when stable; glycosylated hemoglobin (`HbA1c`) every 4–6 months | **Avoid sliding-scale insulin** and excessive glucometer checks in stable residents |
 | **Diuretics or renal insufficiency** | Electrolytes, blood urea nitrogen (`BUN`), and creatinine every 2–3 months | High risk for dehydration, azotemia, hyponatremia, and hypokalemia |
 | **Anemia** | Hemoglobin and hematocrit monthly until stable, then every 2–3 months if on iron or hemoglobin <10 g/dL | Hazzard: **stop iron and erythropoietin** once hemoglobin stabilizes.<br>Now: in renal anemia go on with erythropoietin, hemoglobin below 11.5 g/dL, checked at least every 3 months<span class="study-source-link"> (KDIGO, 2026)</span>.<br>Iron by mouth usually takes at least 3 months, to refill the stores too<span class="study-source-link"> (Harrison 22e, p. 766)</span> |
-| **Narrow-index medications** | Anticonvulsant, digoxin, or lithium blood levels every 3–6 months (more often at initiation) | Prevent toxicity when clearance or nutrition changes |
+| **Narrow-index medications** | Anticonvulsant, digoxin, or lithium blood levels every 3–6 months (more often at initiation; lithium in old age every 3 months) | Prevent toxicity when clearance or nutrition changes |
 
 ## Vaccination and tuberculosis prophylaxis
 
@@ -188,7 +188,9 @@ Now: the ill get the treatment dose at once, the well the preventive dose for at
 
 In Israel, start oseltamivir prophylaxis once an institution has at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff<span class="study-source-link"> (Ministry of Health, 2022)</span>.
 
-Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. For an unvaccinated patient, start tetanus vaccination for any wound. For a dirty or major wound, also give tetanus immune globulin. A clean minor wound never needs immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
+Give a **tetanus booster every 10 years**, or every 5 years for tetanus-prone wounds. For an unvaccinated patient, start tetanus vaccination for any wound. For a dirty or major wound, also give tetanus immune globulin (also with an unknown or incomplete history, HIV or severe immunodeficiency).
+
+A clean minor wound never needs immune globulin. Complete the series with toxoid 4 to 6 weeks later and again 6 to 12 months after the second dose.
 
 > Current practice (not the book): Exam: Hazzard lists 250 to 500 units of tetanus immune globulin. Now: when wound prophylaxis calls for it, the CDC recommends 250 international units intramuscularly. <span class="study-source-link">— CDC, 2025</span>
 
@@ -273,7 +275,7 @@ The program has shown promise in reducing unnecessary transfers [<a href="?chapt
 | **Finger-stick glucose** | Below 70 mg/dL (3.9 mmol/L) or above 300 mg/dL (16.7 mmol/L) |
 | **Oral intake** | Inability to eat or drink |
 | **Symptoms & exam** | Abnormal cough check, abnormal lung sounds, edema, or mental-status change |
-| **Diagnostics (if ordered)** | White blood cell (`WBC`) count above 14,000/µL, neutrophils above 90%, critical CBC or basic metabolic panel (`BMP`) results, or pneumonia on chest radiograph |
+| **Diagnostics (if ordered)** | White blood cell (`WBC`) count above 14,000/µL, neutrophils above 90%, critical CBC or basic metabolic panel (`BMP`) results, or infiltrate or pneumonia on chest radiograph |
 
 **How to read nursing home immediate notification triggers**
 
@@ -291,7 +293,7 @@ When managing on site, monitor vital signs **every 4 to 8 hours**. Provide oral,
 Notice a new or worse cough, sputum, dyspnea, pleuritic pain or lung finding -> Check the vital signs and the oxygen saturation, and the finger-stick glucose in a resident with diabetes
 Immediate notification trigger met: Temp > 38.1 C, HR > 100 or < 50/min, RR > 28 or < 10/min, SBP < 90 or > 200 mm Hg, SpO2 < 90%, glucose < 70 or > 300 mg/dL, unable to eat or drink, or acute exam or mental change (p. 233)?
 yes: Tell the physician, NP or PA at once, for an urgent examination on site or a decision to transfer
-no: Consider a chest X-ray, CBC or BMP. Tell the clinician at once if WBC is above 14,000, neutrophils are above 90%, a result is critical, or there is pneumonia
+no: Consider a chest X-ray, CBC or BMP. Tell the clinician at once if WBC is above 14,000, neutrophils are above 90%, a result is critical, or there is an infiltrate or pneumonia
 Is it safe to treat on site, and does it fit the goals?
 yes: Check vital signs every 4 to 8 hours. Give fluids, oxygen, nebulizers or antibiotics, and update the directives
 no: Transfer with the clinical face sheet
@@ -407,7 +409,7 @@ A 36-bed Complex Nursing ward must meet strict licensing and staffing standards.
 
 Binding criteria qualify patients for inpatient rather than community rehabilitation. Meeting any one criterion supports inpatient referral:
 
-- Home or social barriers, such as living alone
+- Home or social barriers to care at home, such as living alone without a main caregiver
 - Prolonged medical-nursing supervision
 - Complex motor, cognitive, speech, or behavioral deficits
 - No suitable community facility
@@ -432,7 +434,7 @@ Code means-testing evaluates household resources in a strict sequence. Assessmen
 
 - Patient and spouse income.
 - Real-estate rental or value when no spouse or dependents live there, with a **5-year** gift lookback.
-- Financial assets, leaving 100 credit points exempt.
+- Financial assets, leaving 100 credit points exempt. Of savings shared with a spouse, the first 350 points stay with the spouse.
 - Income of adult children aged 21 years or older in Israel.
 
 Copayments start at **37%** of a single old-age pension up to the MoH rate. A spouse at home retains 18 tax credit points, personal benefits, and housing or supplemental insurance costs. The spouse also retains 3 credit points for home help and 0.5 for telephone. Rules from 2018 abolished entrance fees and guarantors and widened exempt stipends.
@@ -543,7 +545,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 - **Delirium recognition and nonpharmacologic prevention:** Delirium is frequently missed—in one long-stay LTC study, **21.3%** of residents developed delirium over 6 months, but nursing staff recognized only **half** of cases. Post-hospital delirium can persist for weeks to months, predisposing to dehydration, pressure injury, urinary retention, malnutrition, aspiration, falls, and subsequent dementia. <br><br>A systematic review showed **antipsychotics** (haloperidol or second-generation) do **not** improve delirium duration, length of stay, or mortality compared with placebo; reserve them strictly for severe agitation posing a safety risk. Feasible NH nonpharmacologic bundles (orientation, hydration/snacks, evening hand or foot massage, quiet music, and warm drinks) reduce delirium, falls, and care costs.
 - **Behavioral symptoms of dementia and DICE:** A systematic review found **nonpharmacologic interventions** are more efficacious than medications for aggression and agitation—specifically multidisciplinary unmet-needs care, massage/touch therapy, and music combined with touch. <br><br>**Individualized music via headphones** connects to long-term memories without creating background noise that agitates nearby residents; other beneficial strategies include lavender or lemon balm aromatherapy, pet therapy, light therapy, Snoezelen multisensory therapy, simulated presence (family recordings), and person-centered bathing. <br><br>Apply the **DICE** framework (**Describe** context, **Investigate** triggers such as pain, hunger, constipation, urinary retention, infection, or routines, **Create** a nonpharmacologic plan, **Evaluate** response); when psychotropics are used, document target behaviors and perform **gradual dosage reductions**.
 - **Pain in dementia:** Residents with dementia do **not** feel less pain despite reporting it less; assess verbal cues, signs of inflammation (erythema, tenderness, swelling), and nonverbal cues (grimacing). Empirically treating pain in moderate-to-severe dementia reduces neuropsychiatric symptoms.
-- **Urinary tract infection criteria vs. asymptomatic bacteriuria:** **Pyuria** is not diagnostically useful (present in **90%** of asymptomatic bacteriuria and **34%** of residents without bacteriuria), and treating asymptomatic bacteriuria increases resistance, adverse drug effects, and cost without improving morbidity or mortality. Minimum criteria for initiating antibiotics require a positive (>10⁵ CFU/mL) or pending urine culture plus:
+- **Urinary tract infection criteria vs. asymptomatic bacteriuria:** **Pyuria** is not diagnostically useful (present in **90%** of asymptomatic bacteriuria and **34%** of residents without bacteriuria), and treating asymptomatic bacteriuria increases resistance, adverse drug effects, and cost without improving morbidity or mortality. Minimum criteria for initiating antibiotics require a positive (>10⁵ CFU/mL; with a catheter sometimes less) or pending urine culture plus:
   - *Without an indwelling catheter:* **dysuria alone**, OR **≥2** of fever (IDSA LTC criteria), new/worsening urgency, frequency, suprapubic pain, gross hematuria, costovertebral angle tenderness, urinary incontinence, or shaking chills.
   - *With an indwelling or suprapubic catheter:* **≥1** of fever, new costovertebral tenderness, rigors, or **new-onset delirium**. Now: for bacteriuria with delirium alone, without fever, unstable circulation or local urinary signs, look for other causes and observe, no antibiotic<span class="study-source-link"> (IDSA, 2019)</span>.
 - **Gastrointestinal infections in LTC:**
@@ -552,7 +554,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
   - Test **only** when diarrhea (**≥3 unformed stools in <24 hours**) lacks another obvious cause (laxatives, norovirus) to avoid false positives from carriage; isolate immediately with gloves/gowns and clean rooms with **bleach or another spore-killing disinfectant**.
 - **Pneumonia and subcutaneous hydration:** Pneumonia is the leading infectious cause of hospitalization and death in LTC; poor oral care contributes to **up to half** of cases, and controlling gingivitis and plaque reduces incidence.
 - Use the **Pneumonia Severity Index** alongside goals of care to guide hospital transfer, and run a rapid influenza molecular assay during community influenza activity. For mild-to-moderate dehydration, **hypodermoclysis** (subcutaneous fluid into leg, abdomen, or chest) carries no more complications than IV therapy while being cheaper, more comfortable, practical with poor venous access, and less nursing-intensive.
-- **Falls and monitoring after a fall:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D** (Ham's; NICE, 2025, finds the evidence insufficient).<br><br>After any fall, check vital signs including **orthostatic blood pressure**, examine for musculoskeletal and neurologic injury, notify the medical clinician, and **observe for at least 72 hours** for delayed injury or subdural hematoma.
+- **Falls and monitoring after a fall:** Most LTC fall-prevention trials are low quality, leaving overall program efficacy uncertain, though **vitamin D supplementation** lowers fall rates in residents with **low vitamin D** (Ham's; NICE, 2025, finds the evidence insufficient).<br><br>After any fall, check vital signs, examine for musculoskeletal and neurologic injury, then take the **orthostatic blood pressure** if standing is safe. Notify the medical clinician (head injury on an anticoagulant: consider CT within 8 hours), and **observe for at least 72 hours** for delayed injury or subdural hematoma.
 - **Opioid use disorder in LTC:** Increasingly seen in residents maintained on buprenorphine, methadone, or naltrexone; key facility barriers include staff training deficits, regulatory oversight, cost, and stigma.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 115–118</p>
@@ -626,7 +628,7 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 - בשנת 2025 חיו במוסדות כ־**54,000** בני 65 ומעלה, כ־**4%** מאוכלוסיית גיל זו. כשני שלישים מדיירי המוסדות התגוררו בבתי אבות ובדיור מוגן. [למ״ס, 2026](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf#page=1).
 - **טיפול בקהילה לעומת מוסד וביטוח סיעודי (דוח מיוחד של מבקר המדינה על הזדקנות האוכלוסייה, יוני 2026).** **95%** מהזקנים תלויי הטיפול בישראל מטופלים בביתם (לעומת ממוצע של כ־**70%** במדינות הארגון לשיתוף פעולה ולפיתוח כלכלי [OECD]).
 - מספר מקבלי גמלת הסיעוד מהמוסד לביטוח לאומי עלה מכ־**180,000** (דצמבר 2018) לכ־**392,000** בסוף **2025** (כ־**30%** מבני גיל הפרישה לעומת כ־**12%** בממוצע ה־OECD, בשש רמות זכאות, בהוצאה של **21.1 מיליארד ש״ח** בשנת 2025).
-- בביטוח הסיעודי הקבוצתי של קופות החולים מבוטחים כ־**5 מיליון** איש (תגמול חודשי של **5,000 ש״ח** בבית או **10,000 ש״ח** באשפוז מוסדי למשך **60 חודשים**).
+- בביטוח הסיעודי הקבוצתי של קופות החולים מבוטחים כ־**5 מיליון** איש (תגמול חודשי של **5,000 ש״ח** בבית או **10,000 ש״ח** באשפוז מוסדי למשך **60 חודשים**, ופחות למי שהצטרף בגיל 49 ומעלה).
 - בסוף 2022 היו במוסדות לטיפול ממושך בפיקוח משרד הבריאות **21,492 מיטות**. מהן **78.5%** נועדו למטופלים סיעודיים ו־**21.5%** לתשושי נפש<span class="study-source-link"> ([ברוקדייל, 2025, לוחות 4.18–4.24](https://brookdale.jdc.org.il/publication/statistical-abstract-elderly-israel-2025/))</span>.
 
 *מקורות: [למ״ס 344/2026 (נתוני סוף 2025)](https://www.cbs.gov.il/he/mediarelease/DocLib/2026/344/11_26_344b.pdf); [מבקר המדינה — הזדקנות האוכלוסייה, יוני 2026](https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-102.pdf); מאיירס־ג׳וינט־ברוקדייל, שנתון 2025, לוחות 4.18–4.24 ו־4.26 (נתוני 2022–2023).*
@@ -711,12 +713,12 @@ Facility doctors act like primary-care physicians without extra pre-authorizatio
 #### חלוקת האחריות המימונית בין המוסדות השונים
 
 - **מטופל תשוש.** סיוע בסידור מוסדי ניתן דרך **משרד הרווחה והמחלקה לשירותים חברתיים ברשות המקומית** (או במימון פרטי) — ולא באמצעות "קוד" של משרד הבריאות.
-- **מטופל סיעודי או תשוש נפש.** האשפוז כלול **בתוספת השלישית** לחוק ביטוח בריאות ממלכתי ומסובסד בידי **משרד הבריאות ("קוד")**, בכפוף לאישור לשכת הבריאות על נחיצות רפואית, סיעודית וסוציאלית, למכסה תקציבית פנויה ולתשלום השתתפות עצמית לפי מבחן הכנסות של המטופל, בן או בת זוגו וילדיו הבגירים (או באשפוז פרטי) (חוזר **8/2018**, סעיף 6, עמ׳ 1–2; חלק 1 סעיף 1).
+- **מטופל סיעודי או תשוש נפש.** האשפוז כלול **בתוספת השלישית** לחוק ביטוח בריאות ממלכתי ומסובסד בידי **משרד הבריאות ("קוד")**, בכפוף לאישור לשכת הבריאות על נחיצות רפואית, סיעודית וסוציאלית, למכסה תקציבית פנויה ולתשלום השתתפות עצמית לפי מבחן הכנסות של המטופל, בן או בת זוגו וילדיו הבגירים המתגוררים בישראל (או באשפוז פרטי) (חוזר **8/2018**, סעיף 6, עמ׳ 1–2; חלק 1 סעיף 1).
 - **שיקום, תת־אקוטי, סיעוד מורכב והנשמה ממושכת.** באחריות **קופת החולים המבטחת** לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי (בשיקום רפואי אשפוזי אין השתתפות עצמית יומית) (חוזרים **4/2009**, **4/2010**, נוהל **0.4.4** סעיף 4.2.4).
 
 #### חישוב ההשתתפות העצמית ל״קוד״ והקלות חוזר 8/2018 (חלק 2, עמ׳ 1–8)
 
-**סדר ניצול המקורות (חלק 2, סעיף ב.1, עמ׳ 5).** כל מקור נגבה רק לאחר מיצוי המקורות הקודמים לו ועד כיסוי מלוא עלות האשפוז בפועל שמשלם המשרד למוסד:<br><br>(**1**) **הכנסות שוטפות** של המטופל ושל בן או בת זוגו;<br><br>(**2**) **הכנסות שוטפות מנכסי מקרקעין** (דמי שכירות או שווי שכירות, כאשר אין בן זוג או תלויים המתגוררים בדירה; העברה ללא תמורה לקרוב בתוך **5 שנים** לפני הפנייה מחייבת את המקבל בשווי דמי השכירות — סעיף 2.2.10);<br><br>(**3**) **נכסים כספיים** של המטופל או בן זוגו (תוך השארת **100 נקודות זיכוי** להוצאות אחרונות של המטופל, והגנות לנכסים משותפים עם בן זוג — סעיף 2.3); ו־(**4**) **הכנסות שוטפות של בנים ובנות בגירים מגיל 21 ומעלה** המתגוררים בישראל.
+**סדר ניצול המקורות (חלק 2, סעיף ב.1, עמ׳ 5).** כל מקור נגבה רק לאחר מיצוי המקורות הקודמים לו ועד כיסוי מלוא עלות האשפוז בפועל שמשלם המשרד למוסד:<br><br>(**1**) **הכנסות שוטפות** של המטופל ושל בן או בת זוגו;<br><br>(**2**) **הכנסות שוטפות מנכסי מקרקעין** (דמי שכירות או שווי שכירות, כאשר אין בן זוג או תלויים המתגוררים בדירה; העברה ללא תמורה לקרוב בתוך **5 שנים** לפני הפנייה מחייבת את המקבל בשווי דמי השכירות — סעיף 2.2.10);<br><br>(**3**) **נכסים כספיים** של המטופל או בן זוגו (תוך השארת **100 נקודות זיכוי** להוצאות אחרונות של המטופל, והגנות לנכסים משותפים עם בן זוג — סעיף 2.3); ו־(**4**) **הכנסות שוטפות של בנים ובנות בגירים מגיל 21 ומעלה** המתגוררים בישראל. מחיסכון משותף עם בן זוג נשארות לבן הזוג 350 הנקודות הראשונות (סעיף 2.3.2).
 
 **רצפה, תקרה והגנות על בן הזוג שבבית (חלק 2, סעיפים 2.1.2–2.1.5, עמ׳ 6–7).** ההשתתפות החודשית לא תפחת מ־**37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל (סעיף 2.1.3). למטופל מושארים **דמי כיס** לפי סעיף 307 לחוק הביטוח הלאומי.
 
