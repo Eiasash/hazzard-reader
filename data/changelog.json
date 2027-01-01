@@ -2,6 +2,14 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1142",
+      "date": "2027-01-01",
+      "changes": [
+        "A table opened in the full screen shows our corrections again, as the page does. Until now 21 tables of the Book showed the misprint there, for example ketorolac without its age limit.",
+        "In the chapter on COPD the cautions on the antibiotics (ciprofloxacin, piperacillin-tazobactam, the MRSA swab) stand under their own table again."
+      ]
+    },
+    {
       "version": "v1141",
       "date": "2027-01-01",
       "changes": [
