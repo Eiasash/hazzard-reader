@@ -504,7 +504,7 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("forbidden-source")
 
     letters, reasons, body, section_order = [], [], [], []
-    blocks_at, traps, notes, updates, under, goes_on = [], [], [], [], [], []
+    blocks_at, traps, notes, updates, under = [], [], [], [], []
     # Only byte-identical official choice quotations are exempt. Keeping the rest
     # of the same line ensures a US claim after the header is still checked.
     authored = []
@@ -541,13 +541,6 @@ def explanation_rules(q, reference=None, *, revision=True):
             # A second line of the Key note or Current practice above it, drawn in the same box.
             under.append(i)
             section_order.append(section_order[-1])
-        elif section_order and section_order[-1] in (1, 2) and lines[i - 1].strip():
-            # A choice or the Trap goes on in the next line, so that a long box can be read on a phone (Eias, 01.01.2027).
-            if section_order[-1] == 1:
-                reasons[-1] += " " + line.strip()
-            goes_on.append(i)
-            body.append(line)
-            section_order.append(section_order[-1])
         else:
             body.append(line)
             section_order.append(0)
@@ -561,21 +554,20 @@ def explanation_rules(q, reference=None, *, revision=True):
             bad.add("capital")
         if sentence_count(reason) < 1 or not re.search(r"""[.!?]['"’”)]*$""", reason):
             bad.add("sentences")
-    if blocks_at and any(not lines[j].strip() for j in range(blocks_at[0], blocks_at[-1])):
+    if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
     if section_order != sorted(section_order) or len(notes) > 1 or len(updates) > 1:
         bad.add("order")
     if (len(traps) != 1 and q["id"] not in TRAP_EXEMPT) or len(traps) > 1:
         bad.add("trap")
     for i in traps:
-        last = next((j for j in range(i + 1, len(lines)) if j not in goes_on), len(lines)) - 1
-        trap = " ".join(lines[i:last + 1]).partition(":")[2].strip()
+        trap = lines[i].partition(":")[2].strip()
         if not lines[i].startswith(TRAP[he]):
             bad.add("trap-label")
         # Whether it meets the mistake a doctor would really make is for the read: a forced echo of the choice hid it.
         if not trap or not teaches(trap):
             bad.add("trap-content")
-        if last + 1 >= len(lines) or lines[last + 1].strip():
+        if i + 1 >= len(lines) or lines[i + 1].strip():
             bad.add("trap-spacing")
     if revision and any(any(prefix in line for prefix in KEY_NOTE) and not line.startswith(KEY_NOTE)
                         for line in lines):
