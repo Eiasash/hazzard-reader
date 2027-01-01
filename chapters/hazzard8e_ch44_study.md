@@ -159,7 +159,7 @@ Consider a pill after an acute event, or when CBT-I fails. Decide together: lowe
 
 | His problem | The drug, and what to watch |
 |---|---|
-| Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal.<br>An option in America<span class="study-source-link"> (AGS, 2025)</span>, not recommended in Europe<span class="study-source-link"> (European guideline, 2023)</span>. |
+| Cannot fall asleep | **Ramelteon 8 mg**<br>Dizziness, but no significant withdrawal.<br>**Not with fluvoxamine**, which raises its level<span class="study-source-link"> (Brazilian guideline, 2023)</span>.<br>An option in America<span class="study-source-link"> (AGS, 2025)</span>, not recommended in Europe<span class="study-source-link"> (European guideline, 2023)</span>. |
 | Wakes and lies awake | **Low-dose doxepin 3 mg, at most 6 mg**<br>Not within 3 hours of a meal.<br>Above 6 mg/day, strongly anticholinergic.<br>**No doxepin** with severe urinary retention, untreated narrow-angle glaucoma, or an MAO inhibitor in the past two weeks. |
 | Either problem | **Orexin antagonists (DORAs)**<br>Suvorexant 5 mg, then 10 to 20 mg. Its label starts at 10 mg (5 mg with a moderate CYP3A4 inhibitor, not recommended with a strong one)<span class="study-source-link"> (Belsomra label, 2025)</span>.<br>Lemborexant 5 to 10 mg<br>Daridorexant 25 to 50 mg<br>Drowsy next day.<br>CYP3A4 interactions: no lemborexant with a moderate or strong inhibitor; daridorexant only 25 mg with a moderate one, none with a strong one. |
 | Depression | **Trazodone from 25 mg after food**<br>Standing pressure falls.<br>Priapism.<br>Low sodium: new confusion, weakness, falls. |

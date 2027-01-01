@@ -2,7 +2,7 @@
 
 <h2 data-article-card="ima-article-vascog-2-wso-2025">VasCog-2-WSO 2025: vascular cognitive impairment and dementia</h2>
 
-Once testing confirms a decline that the patient, the family or the doctor noticed, judge its level by independence, and call the cause vascular only when **both the clinical picture and the scan** fit.
+Once testing confirms a decline that the patient, the family or the doctor noticed, judge its level by independence, and call the cause vascular when **both the clinical picture and the scan** fit. A proven genetic vessel disease can stand in for the scan.
 
 ### Vascular dementia without a stroke
 
@@ -382,7 +382,7 @@ An amyloid PET result below about **30 centiloids** was negative in the trial.
 
 **What the prevention studies found**
 
-| Measure | Result | In whom |
+| Measure | Result | Study details |
 | --- | --- | --- |
 | Systolic goal below 120, against below 140 mm Hg (SPRINT MIND) | Dementia 17% lower (relative), not significant: 7.2 against 8.6 per 1000 person-years<br>Mild cognitive impairment significantly lower: 14.6 against 18.3 | Hypertension without diabetes or stroke, age 50 or over |
 | Goal below 130/80 mm Hg, against usual care (2025) | Dementia significantly lower: risk ratio 0.85 | Uncontrolled hypertension, age 40 or over, rural China |

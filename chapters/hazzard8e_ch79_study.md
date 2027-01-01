@@ -318,7 +318,7 @@ Hazzard prefers a **thiazide-type drug** for most older patients, because it low
 | High potassium | CCB: no metabolic effect | ACE inhibitor<br>ARB |
 | Leaking urine | ARB: Hazzard lists no effect on continence | Thiazide-type drug |
 | Swollen ankles | Another class | Amlodipine |
-| Prostate symptoms | Doxazosin for the symptoms.<br>With repeated falls, after syncope or with postural hypotension: only silodosin<span class="study-source-link"> (STOPP, 2023)</span> | Doxazosin in heart failure |
+| Prostate symptoms | Doxazosin for the symptoms.<br>With repeated falls, after syncope or with postural hypotension: better no α-blocker; if one is needed, silodosin<span class="study-source-link"> (STOPP, 2023)</span> | Doxazosin in heart failure |
 | Bradycardia or heart block | Amlodipine: acts mainly on vessels | β-blocker<br>Verapamil<br>Diltiazem<br>Clonidine |
 
 <p class="section-sources">Sources: <a href="?chapter=79#p1224">Hazzard pp. 1224–1226</a>, <a href="?chapter=47#p703">Ch. 47 p. 703</a>, <a href="?chapter=74#p1143">Ch. 74 p. 1143</a>; Harrison 22e, pp. 2143–2144; Giacona &amp; Vongpatanasin, Curr Cardiol Rep 2026 (2025 AHA/ACC); AHA/ACC/HFSA heart failure guideline, 2022; ACC/AHA peripheral artery disease guideline, 2024; Khorsandi et al., 2024 (2023 AHA/ACC chronic coronary disease guideline); AGS Beers Criteria, 2023</p>
@@ -364,7 +364,7 @@ Dry cough is an ACE-inhibitor effect that usually resolves after switching to an
 
 ### Calcium channel blockers
 
-Calcium channel antagonists lower peripheral resistance without CNS or metabolic effects. Clearance falls with age, so use **lower doses**. Long-acting dihydropyridines (such as amlodipine) are best studied.
+Calcium channel antagonists lower peripheral resistance without significant CNS or metabolic effects. Clearance falls with age, so use **lower doses**. Long-acting dihydropyridines (such as amlodipine) are best studied.
 
 Dihydropyridines cause **peripheral edema** (roughly 10%) and are not recommended as a treatment in heart failure with reduced ejection fraction (HFrEF): amlodipine does not treat the heart failure.
 

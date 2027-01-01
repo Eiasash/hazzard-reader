@@ -147,7 +147,7 @@ Controlled trials, systematic reviews, and meta-analyses demonstrate meaningful 
 | **Transitional care** | Hospital-to-home discharges | Lower mortality, fewer ED visits, and fewer **30-day** hospital readmissions via education and medication management |
 | **Community paramedicine / mobile integrated health (MIH)** | High-utilizer patients | Early evidence shows fewer ED visits and hospitalizations plus higher satisfaction |
 | **Preventive home visits** | Community-dwelling older adults | Less functional decline when multidimensional exams are included; lower mortality at **<77 years** (not **>80 years**) |
-| **Community Aging in Place, Advancing Better Living for Elders (CAPABLE)** | Older adults with ADL impairment | Five-month intervention improved ADLs and reduced hospital use, LTC use, and overall costs |
+| **Community Aging in Place, Advancing Better Living for Elders (CAPABLE)** | Older adults with ADL impairment | Five-month intervention improved ADLs and reduced hospital use, LTC use, and public-insurance costs |
 | **Maximizing Independence (MIND) at Home** | Older adults with cognitive disorders | Delayed transition from home, reduced unmet needs, improved QoL, and lowered inpatient and LTSS costs |
 
 > Current practice (not the book): In older people, hospital at home in place of admission probably lowers costs and later moves to residential care, with little or no difference in mortality or readmission. <span class="study-source-link">— Cochrane review, 2024</span>
@@ -246,7 +246,7 @@ Hazzard Table 17-2 (p. 244) prints the transitional-care review author as 'LaBer
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Home programs that help | Transitional care: fewer readmissions, emergency visits and deaths in the 30 days after discharge.<br>Preventive home visits: lower mortality under age 77, with no benefit over 80. | <span class="study-source-link"><a href="?chapter=17#p243">p. 243</a>, <a href="?chapter=17#p244">p. 244</a></span> |
+| Home programs that help | Transitional care: fewer readmissions, emergency visits and deaths in the 30 days after discharge.<br>Preventive home visits: lower mortality under age 77, but not over 80. | <span class="study-source-link"><a href="?chapter=17#p243">p. 243</a>, <a href="?chapter=17#p244">p. 244</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=17#p238">Hazzard pp. 238–245</a>; Ministry of Health, procedure 0.2.1 (2019) and circular 4/2010; Brookdale, 2018 and 2025; Edgar et al. 2024</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-f236daa600ddb2c31e2d699f,mcq-ff5dff1131122d86e4378271,mcq-a02930b506592f438ff8cb02,mcq-3743629a1b555477421d2cd9,mcq-ab246d8a80dcfd2a5a047994,mcq-4b44b39c5b0c8af6453401f9,mcq-971cda5e21170c33b0d0b53a,mcq-693f1143542d4d4e9cf87a06,mcq-ddef9cf1f78256b78075c984,mcq-f5025ceee46f239e675bf3b4,mcq-e67fa2aa6374604736fbf3dd,mcq-914ae4da60a23fa3609f9656,mcq-265a3f4cda33cedc748cb1e7,mcq-9af80dd50d3021366172470f,mcq-64017e896e68192670a11fe2,mcq-08f6970a2d4d053f15197beb">Asked 16x · 2026, 2025, 2024, 2023, 2022, 2021, 2020</a></p>
@@ -396,9 +396,9 @@ Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires 
 | תשושים (מעון לזקנים) | פרטי או לשכת הרווחה ברשות המקומית, ולא ב״קוד״ | כן: המאושפז ובני משפחתו |
 
 - **אשפוז סיעודי או תשושי נפש ב״קוד״ משרד הבריאות** (חוזר מנכ״ל **8/2018**; חוזר **20/2009**): מבוסס על התוספת השלישית לחוק ביטוח בריאות ממלכתי (תשנ״ד־1994). **הסיווג הרפואי־תפקודי בוועדת הסיווג בראשות הגריאטר המחוזי קודם למבחן ההכנסות.** <br><br>משרד הבריאות משלם למוסד וגובה השתתפות עצמית מהמטופל ומבני משפחתו — **לא פחות מ־37% מקצבת זקנה ליחיד** ועד למלוא עלות האשפוז בפועל — לפי ארבעה מקורות מדורגים:<br><br>**(1)** הכנסות שוטפות של המטופל ובן/בת זוגו (כולל קצבאות, תוך השארת דמי כיס והחרגת גמלאות ייעודיות כגון ביטוח סיעודי, הטבות ניצולי שואה, נפגעי גזזת/פוליו וסיוע בשכר דירה),<br><br>**(2)** הכנסות מנכסי מקרקעין שלהם,<br><br>**(3)** נכסים כספיים שלהם, ורק לאחר מכן<br><br>**(4)** הכנסות שוטפות של **ילדים בגירים מגיל 21 ומעלה** המתגוררים בישראל (המשתתפים רק אם השתתפות המטופל ובן/בת הזוג אינה מכסה את מלוא עלות האשפוז). עדכון **2018** ביטל את **דמי הכניסה** ואת **דרישת הערבות**.
-- לפי חוזר **20/2009**, ועדת הסיווג מתכנסת לפחות **אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמתו (ערעור נדון תוך **14 ימי עבודה**), חישוב ההשתתפות מושלם בתוך **10 ימי עבודה** מקבלת כל המסמכים (בחוברת משרד הבריאות 2024: עד 13 ימי עבודה), ובמקרה של **״הכרח אשפוז״** (סכנה עצמית או לסביבה, חשד להתעללות או מוסד ללא רישוי) ניתן לאשפז מיידית גם לפני תום התהליך.
+- לפי חוזר **20/2009**, ועדת הסיווג מתכנסת לפחות **אחת לשבועיים** ודנה בתיק **בתוך 10 ימי עבודה** מהשלמתו (ערעור נדון תוך **14 ימי עבודה**), חישוב ההשתתפות מושלם בתוך **10 ימי עבודה** מקבלת כל המסמכים (בחוברת משרד הבריאות 2024: עד 13 ימי עבודה), ובמקרה של **״הכרח אשפוז״** (סכנה עצמית או לסביבה, הזנחה, חשד להתעללות או לפגיעה, או מוסד ללא רישוי) ניתן לאשפז מיידית גם לפני תום התהליך.
 - **אשפוז שיקומי** (חוזר **4/2009**): באחריות **קופת החולים** לפי התוספת השנייה לחוק ביטוח בריאות ממלכתי, **ללא השתתפות** של המטופל או המשפחה. בית החולים מודיע לקופה **לפחות 2 ימי עבודה לפני השחרור**, והקופה משיבה **בתוך 2 ימי עבודה**.
-- התוויות מחייבות לשיקום באשפוז כוללות ציון תפקודי לאחר אירוע מוחי מתחת ל־**Functional Independence Measure (FIM) 75** או **Barthel 16**, **עיכוב דריכה** (אלא אם ניתנה הסכמה לשיקום קהילתי אופטימלי) או היעדר תמיכה מתאימה בבית; משך השיקום האשפוזי המזערי הוא **14 יום לפחות** בשיקום אורתופדי ו־**25 ימים לפחות** בשיקום נוירולוגי (אלא אם קוצר בנימוק מתועד).
+- התוויות מחייבות לשיקום באשפוז כוללות ציון תפקודי לאחר אירוע מוחי או בעיה נוירולוגית אחרת מתחת ל־**Functional Independence Measure (FIM) 75** או **Barthel 16**, **עיכוב דריכה** (אלא אם ניתנה הסכמה לשיקום קהילתי אופטימלי) או היעדר תמיכה מתאימה בבית; משך השיקום האשפוזי המזערי הוא **14 יום לפחות** בשיקום אורתופדי ו־**25 ימים לפחות** בשיקום נוירולוגי (אלא אם קוצר בנימוק מתועד).
 - **מחלקה לסיעוד מורכב:** באחריות **קופת החולים**, עם השתתפות המאושפז או משפחתו כקבוע בחוק (טבלת משרד הבריאות; נוהל 0.4.4) — **ולא** במימון משרד הבריאות.
 - **מחלקה תת־אקוטית ומחלקה להנשמה ממושכת:** באחריות **קופת החולים**, **ללא השתתפות** המאושפז או משפחתו (טבלת משרד הבריאות).
 - **מחלקה לתשושים (מעון לזקנים):** המימון פרטי או דרך **לשכת הרווחה ברשות המקומית** (משרד הרווחה), עם השתתפות המאושפז ובני משפחתו — **ולא** באמצעות ״קוד״ או לשכת הבריאות.
@@ -425,7 +425,7 @@ Assigning **chronic mechanical ventilation** (*מונשם כרוני*) requires 
 
 לשם השוואה היסטורית: בסוף **2023** היו **362,119** זכאים (**28.9%** מאוכלוסיית היעד — גברים 67+, נשים 62+; מגיע ל־75.2% בבני 85+, שנתון ברוקדייל 2025, עמ׳ 265), ובנתוני **2015** (״בני 65+ בישראל 2018״, בסיס שאלת הבחינה) היו **160,900** זכאים (**16.2%** בלבד, לא 42%).
 
-בנוסף, **הביטוח הסיעודי הקבוצתי בקופות החולים** מכסה כ־**5 מיליון** מבוטחים (תגמול של **5,000 ש״ח/חודש** בבית או **10,000 ש״ח/חודש** במוסד למשך **60 חודשים**; מבקר המדינה, יוני 2026).
+בנוסף, **הביטוח הסיעודי הקבוצתי בקופות החולים** מכסה כ־**5 מיליון** מבוטחים (תגמול של **5,000 ש״ח/חודש** בבית או **10,000 ש״ח/חודש** במוסד למשך **60 חודשים**, ופחות למי שהצטרף בגיל 49 ומעלה; מבקר המדינה, יוני 2026).
 
 **אוכלוסייה, מוסדות ורישום ברווחה (נתוני 2025 העדכניים לצד 2023 ו־2015):**
 

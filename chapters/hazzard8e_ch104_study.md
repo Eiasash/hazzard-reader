@@ -61,7 +61,7 @@ When a resident is drowsy after his diuretic was raised, and only the dipstick i
 ### Sepsis or septic shock
 
 - **Sepsis:** an infection that damages the organs: the SOFA score of organ failure rises by 2 points or more.
-- **Septic shock:** sepsis that needs a vasopressor to keep the mean pressure above 65 mm Hg, with a lactate above 2 mmol/L in spite of fluids.
+- **Septic shock:** sepsis that needs a vasopressor to keep the mean pressure at 65 mm Hg or more, with a lactate above 2 mmol/L in spite of fluids.
 - **qSOFA**, a quick look at the bedside: 22 breaths a minute or more, a clouded mind, systolic of 100 mm Hg or less. Two of the three warn of a bad outcome. Fewer do not exclude sepsis: to screen, use NEWS, MEWS or SIRS instead<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>.
 
 ### Sepsis: the first hours

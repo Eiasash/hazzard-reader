@@ -26,7 +26,7 @@
 | :--- | :--- | :--- |
 | **Malignancy (~25%)** | Upper GI, colon, hepatobiliary, lung, hematologic, breast, GU, ovarian, prostate | **50%** of cancer patients lose weight, **1/3** lose **>5%**, and **up to 20%** of cancer deaths are directly from **cachexia**;<br>highest in **solid tumors**;<br>smoking (esp. men), localizing symptoms, and abnormal labs signal occult cancer (p. 315) |
 | **GI & oral/dental** | Peptic ulcer, IBD, dysphagia/dysmotility, pancreatitis, celiac disease, constipation, pernicious anemia, atrophic gastritis; caries, dysgeusia, xerostomia, edentulousness | Oral/dental pathology (halitosis, poor occlusion, TMJ pain, reduced masticatory force) is easily overlooked on routine rounds (p. 315) |
-| **Endocrine & metabolic** | Hyperthyroidism, diabetes mellitus, pheochromocytoma, adrenal insufficiency | Older hyperthyroid patients may lack adrenergic signs (**"apathetic hyperthyroidism"** or **T₃ toxicosis**); diabetes causes weight loss via **glucosuria** (p. 315) |
+| **Endocrine & metabolic** | Hyperthyroidism, diabetes mellitus, pheochromocytoma, adrenal insufficiency | Older hyperthyroid patients may lack adrenergic signs (**"apathetic hyperthyroidism"**) or have only T₃ raised (**T₃ toxicosis**); diabetes causes weight loss via **glucosuria** (p. 315) |
 | **Systemic & infectious** | Chronic CHF/ischemia, COPD/emphysema, renal insufficiency (uremia), rheumatologic disease, repeated surgeries; TB, HIV, SBE, fungal/parasitic infections | Cardiopulmonary disease and surgeries combine **increased metabolic demand** with reduced intake; uremia triggers nausea, anorexia, and vomiting (p. 315) |
 | **Neurologic & functional** | Stroke, Parkinson's disease, MS, quadriplegia, neuromuscular disease, **dementia**, visual impairment, ADL disability | **Dysphagia**, autonomic dysfunction, tremor, or poor vision impairs eating; UWL can be one of the **earliest signs of Alzheimer's dementia** (p. 315) |
 | **Psychiatric & social** | **Depression**, bereavement, anxiety, paranoia (food delusions), alcoholism, **isolation**, **poverty**, institutionalization | Depression involves a bidirectional **cytokine-mediated inflammatory cascade**;<br>bereavement-related UWL is often **more pronounced in men**;<br>**30–50%** of nursing home residents have inadequate intake (pp. 315–316) |
@@ -52,7 +52,7 @@
 
 ## Treatment principles
 
-- **Treat underlying causes first (p. 316):** Address metabolic, psychiatric, social/financial, dental, infectious, or systemic disorders, and **stop or substitute drugs** causing anorexia or nausea.
+- **Treat underlying causes first (p. 316):** Address metabolic, psychiatric, social/financial, dental, infectious, or systemic disorders, and **stop or substitute drugs** causing anorexia or nausea, if possible; never stop levodopa suddenly.
 - **Nutritional strategy for unexplained UWL (p. 316):** Encourage **appealing foods** and give **oral high-energy nutritional supplements between meals—NOT with meals**—to minimize satiety/appetite suppression and raise total caloric intake.
 - **Pharmacotherapy & exercise (p. 316):** **Orexigenic, anabolic, and anticytokine agents are NOT generally recommended.** In selected patients, **mirtazapine** increases body weight, fat mass, and leptin, but causes **dizziness, fatigue, or somnolence in ~10%** of patients. An appropriate **exercise program** in compliant wasting patients improves **muscle protein mass, strength, endurance, and ADL performance** (p. 316).
 

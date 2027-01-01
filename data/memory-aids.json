@@ -344,7 +344,7 @@
             "items": [
               "The share of older people receiving income supplement is falling. Asked in 2021. Again in 2024.",
               "People 80 and older were 26% of those 65 and older, with 34% expected later. Asked in 2020.",
-              "About 30% of older people are registered with municipal social services. Asked in 2020."
+              "The exam: about 30% of older people are registered with municipal social services. Now 16.3%. Asked in 2020."
             ]
           }
         ],
@@ -476,8 +476,8 @@
             "title": "",
             "items": [
               "Disablement links pathology, impairment, functional limitation and disability, yet recovery is common.",
-              "Women have more disability mainly because disabled women die less than disabled men, not because many more become disabled.",
-              "Disability in the last year of life follows five trajectories. Structured exercise shows that it is partly preventable."
+              "Women have more disability. Disabled women die less than disabled men, and women also become disabled somewhat more often.",
+              "Disability in the last year of life follows five trajectories. Structured exercise shows that loss of walking ability is partly preventable."
             ]
           }
         ],
@@ -485,7 +485,7 @@
       },
       {
         "title": "Cognition and aging biomarkers",
-        "mnemonic": "Short tests cannot find mild problems in highly educated people. Slow walking shows aging.",
+        "mnemonic": "Short tests can miss mild problems in highly educated people. Slow walking shows aging.",
         "page": "40–42",
         "groups": [
           {
@@ -741,7 +741,7 @@
     "5s": [
       {
         "title": "Female longevity and mortality",
-        "mnemonic": "Women lead at every age.",
+        "mnemonic": "Women lead in every year.",
         "page": "83–85",
         "groups": [
           {
@@ -782,7 +782,7 @@
             "items": [
               "Changing smoking patterns drove much of the gap's historical rise and fall.",
               "In Russia, short-lived men, not long-lived women, drive the gap. Alcohol restrictions shrank it.",
-              "In Japan very few women smoke, so the gap does not close."
+              "In Japan very few women smoke, so the gap was still wide in the 2000s."
             ]
           }
         ],
@@ -798,7 +798,7 @@
             "title": "",
             "items": [
               "Women live longer yet report more physical illness, symptoms and functional limitations.",
-              "Female athletes have 5 to 10 times more anterior cruciate ligament injuries than male athletes. Hormone-sensitive joints may be why, and why knee osteoarthritis rises after menopause.",
+              "In sports such as soccer and basketball, female athletes have 5 to 10 times more anterior cruciate ligament injuries than male athletes. Hormone-sensitive joints may be why, and why knee osteoarthritis rises after menopause.",
               "Trap: laboratory studies in animals and cells still use mostly males."
             ]
           }
@@ -900,7 +900,7 @@
             "items": [
               "In the classic flu problem, 72% chose the certain result when it was put as a gain, and 78% chose to gamble when it was put as a loss.",
               "At age 75 a person averages 3.5 chronic diseases. Relief may be worth more than the search for a single diagnosis.",
-              "Cancer screening gives more false positives with age. Up to 70% of older adults lose the capacity to decide before they die."
+              "Many cancer screening tests give more false positives with age. Of older adults who needed a decision at the end of life, 70% could no longer make it."
             ]
           }
         ],
@@ -1843,13 +1843,13 @@
       },
       {
         "title": "Task-specific capacity domains",
-        "mnemonic": "Bills go before wills: handling money is lost before the ability to make a will.",
+        "mnemonic": "Bills go before wills: handling money is often lost before the ability to make a will.",
         "page": "152–155",
         "groups": [
           {
             "title": "",
             "items": [
-              "The capacity to make a will or to name a health proxy lasts longer than financial capacity.",
+              "The capacity to make a will or to name a health proxy often lasts longer than financial capacity. Check each one by itself.",
               "A medical choice rarely needs a formal test score. A thoughtful interview and a written description are usually enough.",
               "Guardianship can be for the person or for the finances. A power of attorney or informal care may avoid the court."
             ]
@@ -1867,9 +1867,9 @@
           {
             "title": "",
             "items": [
-              "In delirium or after a recent stroke, put off any choice that is not urgent.",
+              "When delirium or a recent stroke takes the capacity away, put off any choice that is not urgent.",
               "Substituted judgment means to decide as the patient would have. When the wishes are unknown, best interests decide.",
-              "Research needs more capacity than ordinary care. The surrogate consents and the patient assents."
+              "Research needs more capacity than ordinary care. When it is lacking, the surrogate consents and the patient assents."
             ]
           }
         ],
@@ -1933,7 +1933,7 @@
             "title": "",
             "items": [
               "תומך החלטות רשאי לקבל מידע רפואי ולעזור בקבלת ההחלטות. נשאל בשנת 2026.",
-              "התומך לעולם אינו מחליט או חותם על ניתוח, הנחיות מקדימות או ניהול בנק.",
+              "התומך פועל רק לבקשת האדם ובעניינים שבצו, ולעולם אינו מחליט או חותם על ניתוח, הנחיות מקדימות או ניהול בנק.",
               "ביצוע החלטה שכבר התקבלה מותר רק בייפוי כוח מפורש."
             ]
           }
@@ -2401,7 +2401,7 @@
           {
             "title": "",
             "items": [
-              "In the Yale model, care follows the patient's priorities. More drugs were stopped, with fewer tests, referrals and procedures.",
+              "In the Yale model, care follows the patient's priorities. More drugs were stopped and fewer tests ordered; the book adds fewer referrals and procedures.",
               "With trained facilitators, advance care planning made end-of-life wishes known and respected more often.",
               "The family or community may decide together. Do not put individual autonomy first automatically."
             ]
@@ -2418,7 +2418,7 @@
           {
             "title": "",
             "items": [
-              "STOPP and START improved prescribing and lowered falls and deaths. The lists tell you to review a drug, not to stop it automatically.",
+              "STOPP and START improved prescribing. The book says they lowered falls and deaths; now this is uncertain. The lists tell you to review a drug, not to stop it automatically.",
               "Barriers to deprescribing are lack of time, poor awareness of harm, and fear of withdrawal symptoms or patient criticism.",
               "In D-PRESCRIBE, pharmacists gave brochures to patients and prescribers, and almost half stopped the medication."
             ]
@@ -2463,7 +2463,7 @@
       },
       {
         "title": "Mobility: safe movement, comorbidities, and falls",
-        "mnemonic": "Upright, not sedated: drop the benzodiazepine, flag diabetes as a fall risk, check eyes and ears, and fit exercise to the person.",
+        "mnemonic": "Upright, not sedated: taper the benzodiazepine, flag diabetes as a fall risk, check eyes and ears, and fit exercise to the person.",
         "page": "176",
         "groups": [
           {
@@ -2615,7 +2615,7 @@
           {
             "title": "",
             "items": [
-              "In Israel, National Insurance can pay a geriatrician to assess people aged 90 or older with functional impairment for home services.",
+              "In Israel, National Insurance can pay a geriatrician to assess people aged 90 or older with functional impairment for home services. Now: only in a public hospital or clinic, and the patient pays nothing.",
               "This is gatekeeping, not ongoing care."
             ]
           }
@@ -2682,7 +2682,7 @@
             "title": "",
             "items": [
               "Trained volunteers or staff carry out the protocols. The better they are followed, the greater the benefit.",
-              "HELP works on surgical, telemetry, intensive care and emergency units, in nursing homes and in home care."
+              "HELP can be run on surgical, telemetry, intensive care and emergency units, in nursing homes and in home care."
             ]
           }
         ],
@@ -3089,7 +3089,7 @@
             "items": [
               "For a neurogenic bladder after paraplegia, the preventive step is intermittent catheterization. Asked in 2025.",
               "Skip a yearly screening test if its benefit comes later than the life expectancy. Never give continuous preventive antibiotics for a chronic catheter.",
-              "Give influenza vaccine yearly to residents and staff. Start antivirals within 24 to 48 hours of a suspected outbreak. Now: go on for at least 2 weeks and until 1 week after the last case."
+              "Give influenza vaccine yearly to residents and staff. Start antivirals within 24 to 48 hours of a suspected outbreak. Now: treat the ill at once; the well take the preventive dose for at least 2 weeks and until 1 week after the last case."
             ]
           }
         ],
@@ -3440,7 +3440,7 @@
             "items": [
               "Unpaid care costs the caregiver wages, productivity, health and later social insurance.",
               "In consumer-directed care, some patients choose, train and pay their caregivers. They feel more in control but carry an employer's duties.",
-              "Physicians or advanced providers lead Hospital at Home, therapists lead home rehabilitation, and nurses lead transitional and preventive care."
+              "Physicians or advanced providers lead Hospital at Home, therapists lead home rehabilitation, and nurses lead transitional care and geriatric assessment. Trained health visitors do the preventive visits."
             ]
           }
         ],
@@ -3781,7 +3781,7 @@
             "title": "",
             "items": [
               "Hospital care uses patient, long-term facilities use resident, and community programs use client or consumer to emphasize agency and autonomy.",
-              "Trained social work care can cut yearly costs by 10%, improve psychosocial outcomes and reduce mortality."
+              "Care by gerontologically trained professionals, including social workers, can cut yearly costs by 10%, improve psychosocial outcomes and reduce mortality."
             ]
           }
         ],
@@ -3968,7 +3968,7 @@
           {
             "title": "",
             "items": [
-              "Many adults aged 50 to 64 worry about dementia. They try brain games or supplements but never ask a physician.",
+              "Many adults aged 50 to 64 worry about dementia. Many try brain games or supplements, but few ask a physician.",
               "No major studies support memory supplements. Check them for interactions and cost.",
               "Ask what started the worry. Tell fear of the future apart from a memory complaint today."
             ]
@@ -4013,7 +4013,7 @@
       },
       {
         "title": "Telehealth and digital equity",
-        "mnemonic": "Clicks can't palpate: a video visit cannot examine. Help with the portal, and keep the phone.",
+        "mnemonic": "Clicks can't palpate: a video visit cannot replace the examining hand. Help with the portal, and keep the phone.",
         "page": "293–294",
         "groups": [
           {
@@ -4420,7 +4420,7 @@
             "title": "",
             "items": [
               "An older adult in alcohol or benzodiazepine withdrawal needs inpatient or closely monitored care.",
-              "Alcohol withdrawal starts within 5 to 10 hours and peaks on day 2 or 3.",
+              "Alcohol withdrawal usually starts within 5 to 10 hours of drinking less, and peaks on day 2 or 3.",
               "Brief interventions suit unhealthy use without a disorder. When you suspect a disorder, refer the patient."
             ]
           }
@@ -4436,7 +4436,7 @@
           {
             "title": "",
             "items": [
-              "Naltrexone can be started while the patient still drinks. Do not give it with prescribed opioids, acute hepatitis or liver failure.",
+              "Naltrexone tablets can be started while the patient still drinks. Do not give naltrexone with any opioid, acute hepatitis or liver failure.",
               "Acamprosate works best after initial abstinence. It can be used in liver disease and with opioids.",
               "Avoid disulfiram. Its reaction with alcohol is dangerous for an older heart and liver."
             ]
@@ -4545,7 +4545,7 @@
           {
             "title": "",
             "items": [
-              "Vitamin D raises bone density and cuts fractures in institutionalized older adults, but does not help mild depression.",
+              "Vitamin D with calcium raises bone density and cuts fractures in institutionalized older adults. Vitamin D does not help mild depression.",
               "The magnesium level in the serum does not show the stores in cells and bone. Supplements appear to help prevent migraine."
             ]
           }
@@ -4577,7 +4577,7 @@
           {
             "title": "",
             "items": [
-              "Ginkgo may ease the behavioral symptoms of dementia, but the evidence on cognition conflicts. Be careful with antithrombotics, although trials showed no bleeds.",
+              "Ginkgo may ease the behavioral symptoms of dementia, but the evidence on cognition conflicts. Be careful with antithrombotics, although trials showed no more bleeding than with placebo.",
               "Vitamin E does not stop mild cognitive impairment from becoming dementia, and high doses may raise mortality. Guidelines use it for nonalcoholic steatohepatitis."
             ]
           }
@@ -4659,7 +4659,7 @@
           {
             "title": "",
             "items": [
-              "In chronic low back pain, spinal manipulation gives modest relief for a short time. Warn about soreness.",
+              "In chronic low back pain, spinal manipulation gives modest relief for a short time. Warn about soreness, and do not use it in osteoporosis.",
               "Acupuncture works best for chronic pain of muscles and joints, headache and osteoarthritis. It may help in stroke rehabilitation.",
               "Ephedra (ma huang) is linked to sudden cardiac death. Aristolochia is linked to kidney disease and bladder cancer."
             ]
@@ -4696,7 +4696,7 @@
             "items": [
               "Patients do most of the care of a chronic disease at home, alone or with a care partner.",
               "Competence in the medical, emotional and role tasks can improve self-efficacy, the confidence in managing the disease.",
-              "Primary prevention comes before any risk. Secondary prevention targets risks. Tertiary prevention relieves symptoms and prevents worsening."
+              "In this chapter, primary prevention comes before any risk. Secondary prevention targets risks. Tertiary prevention relieves symptoms and prevents worsening. In cardiology, treating risk factors before a first event is primary prevention."
             ]
           }
         ],
@@ -4846,7 +4846,7 @@
           {
             "title": "",
             "items": [
-              "One man had six specialists and got mixed messages. When his own doctor lowered a dose, a specialist raised it again.",
+              "One man had six clinicians and got mixed messages. When his own doctor lowered a dose, a specialist raised it again.",
               "First find the goals, such as more energy or going to church. Then simplify the regimen together with all the clinicians.",
               "Put the goals in the shared record, and monitor between visits."
             ]
@@ -4876,13 +4876,13 @@
       },
       {
         "title": "הסכמה מדעת וחירום",
-        "mnemonic": "קרבה אינה סמכות; תוספת ראשונה דורשת כתב – ובחירום שלושה רופאים.",
+        "mnemonic": "קרבה אינה סמכות; תוספת ראשונה דורשת כתב – ובחירום בלי הסכמה, שלושה רופאים.",
         "groups": [
           {
             "title": "",
             "items": [
               "הסכמה מדעת ניתנת בהתנהגות, בעל פה או בכתב, אך ששת טיפולי התוספת הראשונה (ניתוח לא־זעיר, צנתור, דיאליזה, קרינה, הפריה, כימותרפיה) מחייבים כתב.",
-              "בחירום רפואי בתוספת הראשונה נדרשת הסכמת שלושה רופאים, אלא אם הנסיבות מונעות.",
+              "בחירום רפואי, כשאי אפשר לקבל את הסכמת המטופל, טיפול מהתוספת הראשונה מחייב הסכמת שלושה רופאים, אלא אם הנסיבות מונעות.",
               "קרבה משפחתית לבדה אינה מסמיכה להסכים בשם בגיר; דרושים מיופה כוח, אפוטרופוס או מקבל החלטות זמני."
             ]
           }
@@ -4922,7 +4922,7 @@
             "title": "",
             "items": [
               "תומך החלטות רשאי לקבל מידע רפואי ולעזור בקבלת ההחלטות. נשאל בשנת 2026.",
-              "התומך מסייע לקבל מידע, להבין חלופות בשפה פשוטה ולממש החלטות, אך לעולם אינו מחליט או מסכים לניתוח במקום האדם.",
+              "לבקשת האדם ובעניינים שבצו, התומך מסייע לקבל מידע, להבין חלופות בשפה פשוטה ולממש החלטות, אך לעולם אינו מחליט או מסכים לניתוח במקום האדם.",
               "בשינוי מהותי שמונע החלטה גם בעזרה מודיעים לבית המשפט כדי לברר מי מוסמך כעת להחליט."
             ]
           }
@@ -4956,7 +4956,7 @@
       },
       {
         "title": "ייפוי כוח מתמשך ורפואי",
-        "mnemonic": "ייפוי כוח מתמשך חותמים אצל עורך דין שעבר הכשרה. אם הוא רפואי בלבד, אפשר לחתום גם אצל רופא או בעל מקצוע אחר. מפקידים אותו לפני שייכנס לתוקף.",
+        "mnemonic": "ייפוי כוח מתמשך חותמים אצל עורך דין שעבר הכשרה. אם הוא רפואי בלבד, אפשר לחתום גם אצל רופא או בעל מקצוע אחר. את המתמשך מפקידים לפני שייכנס לתוקף.",
         "groups": [
           {
             "title": "",
@@ -5030,7 +5030,7 @@
       },
       {
         "title": "חוק החולה הנוטה למות",
-        "mnemonic": "לפי חוק החולה הנוטה למות, מחליט מיופה כוח שהחולה בחר לפי החוק הזה. אפוטרופוס או מקבל החלטות זמני אינם מחליטים במקום המטופל.",
+        "mnemonic": "לפי חוק החולה הנוטה למות מחליט החולה עצמו כל עוד הוא כשיר, ואחר כך מיופה כוח שבחר לפי החוק הזה. אפוטרופוס או מקבל החלטות זמני אינם מחליטים במקום המטופל.",
         "groups": [
           {
             "title": "",
@@ -5053,7 +5053,7 @@
             "title": "",
             "items": [
               "A truck driver with dementia and poor judgment who refuses to stop: report to the road-safety institute. Asked in 2023.",
-              "Confidentiality may give way to a credible danger to others, such as impaired driving or loaded firearms.",
+              "Confidentiality may give way to a credible danger to others, such as driving or keeping loaded firearms with a serious impairment.",
               "Trap: a subpoena that only the clerk of the court issued cannot force the information."
             ]
           }
@@ -5536,7 +5536,7 @@
       },
       {
         "title": "Intravenous hypnotics and blockers",
-        "mnemonic": "Dose slowly and halve the opioids. Check the twitches before extubation.",
+        "mnemonic": "Dose slowly, and from age 80 halve the opioids. Check the twitches before extubation.",
         "page": "385–387",
         "groups": [
           {
@@ -5608,13 +5608,13 @@
       },
       {
         "title": "Delirium prevention bundles",
-        "mnemonic": "No drug is advised to prevent delirium. Good bedside care does prevent it.",
+        "mnemonic": "No drug is advised as a routine to prevent delirium. Good bedside care does prevent it.",
         "page": "390–392",
         "groups": [
           {
             "title": "",
             "items": [
-              "No drug is advised to prevent delirium. Orientation, glasses, hearing aids, sleep, mobility, fluids and drug review do prevent it.",
+              "No drug is advised as a routine to prevent delirium. Orientation, glasses, hearing aids, sleep, mobility, fluids and drug review do prevent it.",
               "Avoid benzodiazepines, anticholinergics, ketorolac and meperidine.",
               "For nausea, avoid scopolamine and diphenhydramine."
             ]
@@ -6741,7 +6741,7 @@
             "title": "",
             "items": [
               "The risks are age, tobacco, heavy alcohol and human papillomavirus. Men have it more than twice as often as women.",
-              "Look where cancer hides: the floor of the mouth, the soft palate and the retromolar pad.",
+              "Look where cancer hides: the floor of the mouth, the soft palate and the retromolar pad. With a lump or a red patch do not wait three weeks: refer at once.",
               "Treat dental infection before cancer therapy."
             ]
           }
@@ -6921,7 +6921,7 @@
           {
             "title": "",
             "items": [
-              "Patients often do not know that a part of the field is missing, and only perimetry finds it.",
+              "Patients often do not know that a part of the field is missing. Test it with your fingers first, then by perimetry.",
               "Neglect shows as a half-shaved face or a half-dressed body.",
               "After a traumatic brain injury, a visual deficit that nobody noticed makes cognitive and motor tests look worse than they are."
             ]
@@ -7340,7 +7340,7 @@
       },
       {
         "title": "Systemic hormone therapy",
-        "mnemonic": "Start too late, vessels pay: no systemic hormones after 65. Stop too fast, flushes last: do not stop suddenly.",
+        "mnemonic": "Start too late, vessels pay: start no systemic hormones after 65. Stop too fast, flushes flare: do not stop suddenly without need.",
         "page": "540",
         "groups": [
           {
@@ -7446,8 +7446,8 @@
           {
             "title": "",
             "items": [
-              "After a total hysterectomy for benign disease no screening is needed, but make sure that the cervix is really gone.",
-              "A visible lesion needs a biopsy, not cytology.",
+              "After a total hysterectomy for benign disease no screening is needed, unless she had CIN 2 or worse in the past 25 years. Make sure that the cervix is really gone.",
+              "A visible lesion that is not clearly benign needs a biopsy, not cytology.",
               "A new partner after 65 does not restart screening."
             ]
           }
@@ -7541,7 +7541,7 @@
       },
       {
         "title": "Benign breast symptoms",
-        "mnemonic": "A single-duct drip is a cancer tip. Breast pain alone needs no mammogram.",
+        "mnemonic": "A single-duct drip is a cancer tip. Breast pain that is not focal needs no mammogram.",
         "page": "529–530",
         "groups": [
           {
@@ -7549,7 +7549,7 @@
             "items": [
               "The examination cannot tell a benign lump from a malignant lump, or a solid lump from a cyst.",
               "So send every discrete lump to a breast specialist.",
-              "Breast pain alone is no reason for a diagnostic mammography."
+              "Breast pain alone is no reason for a diagnostic mammography, unless it is focal and persists."
             ]
           }
         ],
@@ -7567,7 +7567,7 @@
             "title": "",
             "items": [
               "Most adults think sex fits a doctor's visit, yet it appears in very few notes. Bring it up.",
-              "Less rigidity, shorter orgasm and weaker sense of approaching orgasm may depend somewhat on testosterone. The rest is normal slowing.",
+              "Less rigidity, shorter orgasm, weaker sense of approaching orgasm and ending without ejaculation may depend somewhat on testosterone. The rest is normal slowing.",
               "With gay, bisexual or transgender men, take an open history, test for infections and ask them to name a health-care proxy."
             ]
           }
@@ -7611,7 +7611,7 @@
       },
       {
         "title": "Lifestyle risks and medication-induced dysfunction",
-        "mnemonic": "Drugs unmask it, they rarely make it: the erection problem was there before the pill.",
+        "mnemonic": "Drugs unmask it, they rarely make it: a mild erection problem was usually there before the pill.",
         "page": "551",
         "groups": [
           {
@@ -7652,7 +7652,7 @@
             "title": "",
             "items": [
               "Alprostadil injection can cause mild pain, fibrosis and long erections. After urethral use, massage the penis vigorously.",
-              "With a vacuum device, take care with anticoagulants. Only about 12% choose it first.",
+              "A vacuum device on anticoagulants: the book says with care, the European urologists say no (EAU, 2026). Only about 12% choose it first.",
               "Implants come last, with infection the main risk. Yohimbine and phentolamine work poorly."
             ]
           }
@@ -7703,7 +7703,7 @@
             "items": [
               "With impaired cognition, check capacity for the sexual decision. A formal evaluation may be needed.",
               "Dementia does not end sexuality. Explain conflicts to the spouse as part of dementia, and suggest touch and massage.",
-              "Inappropriate sexual behavior affects 7% to 25% with dementia. No drug trial exists. Try redirection, distraction and single rooms."
+              "Inappropriate sexual behavior affects 7% to 25% with dementia. No drug is proven. Try redirection, distraction and single rooms."
             ]
           }
         ],
@@ -7817,8 +7817,8 @@
           {
             "title": "",
             "items": [
-              "A man with an enlarged prostate who is always wet and dribbles has overflow incontinence. Asked in 2020.",
-              "With urinary retention, first stop the opioid and the antihistamine. Asked in 2021.",
+              "A man with an enlarged prostate who is always wet and dribbles probably has overflow incontinence: measure the residual. Asked in 2020.",
+              "A patient who still voids but keeps 300 mL behind: first stop the opioid and the antihistamine. Asked in 2021. One who cannot void at all gets a catheter at once.",
               "Refer promptly for hematuria, stones, recurrent urinary tract infections, or urinary retention."
             ]
           }
@@ -7898,7 +7898,7 @@
           {
             "title": "",
             "items": [
-              "An older woman with frequency and sudden urgency and a normal urinalysis: mirabegron. Asked in 2021.",
+              "An older woman with frequency and sudden urgency and a normal urinalysis: of the drugs, mirabegron, after bladder training. Asked in 2021.",
               "In the long term, an alpha-blocker together with a five-alpha-reductase inhibitor works better than either alone.",
               "Daily tadalafil treats urinary symptoms alone. Adding it to an alpha-blocker brings no meaningful benefit and risks hypotension."
             ]
@@ -7965,7 +7965,7 @@
             "title": "",
             "items": [
               "Prostatic urethral lift uses office suture implants that preserve ejaculation and erection, though symptom and flow gains trail transurethral resection.",
-              "Transurethral incision suits glands under 30 mL, under local anesthesia.",
+              "Transurethral incision suits glands under 30 mL without a middle lobe, under local anesthesia.",
               "Stents only for surgery-unfit men with recurrent retention."
             ]
           }
@@ -8121,7 +8121,7 @@
           {
             "title": "",
             "items": [
-              "For seizures or coma give 150 mL of 3% saline over 20 minutes at once, whatever the cause. Repeat it until the sodium has risen by 5 mmol/L or the symptoms improve.",
+              "For seizures or coma give 150 mL of 3% saline over 20 minutes at once, whatever the cause. Measure the sodium and repeat it at most twice, until it has risen by 5 mmol/L or the symptoms improve.",
               "Check serum sodium frequently because restoring volume shuts off antidiuretic hormone, triggering rapid water diuresis and dangerous overcorrection."
             ]
           }
@@ -8348,14 +8348,14 @@
       },
       {
         "title": "Preclinical aging drugs and sex-specific findings",
-        "mnemonic": "In mice, rapamycin lengthens life in both sexes. Metformin alone does not.",
+        "mnemonic": "In the large mouse testing program rapamycin lengthens life in both sexes. Metformin alone does not.",
         "page": "597–598",
         "groups": [
           {
             "title": "",
             "items": [
               "Acarbose, protandim and 17-α-estradiol work mainly in males.",
-              "Metformin alone did not lengthen mouse life. Only rapamycin with metformin did."
+              "In the large mouse testing program metformin alone did not lengthen life. Only rapamycin with metformin did."
             ]
           }
         ],
@@ -8371,7 +8371,7 @@
             "title": "",
             "items": [
               "Senolytics block the defenses of senescent cells and kill them. Senomorphics only quiet the signals these cells send.",
-              "A rapamycin analogue improved the influenza vaccine response. Dasatinib plus quercetin was safe in idiopathic pulmonary fibrosis.",
+              "A rapamycin analogue improved the influenza vaccine response. Dasatinib plus quercetin was safe in an open pilot study in idiopathic pulmonary fibrosis.",
               "A later trial of RTB101, a similar drug, missed its endpoint."
             ]
           }
@@ -8389,7 +8389,7 @@
             "items": [
               "The main healthspan endpoint is the time to a new chronic disease from another disease family.",
               "Resilience trials are short, but the stressors differ and the risk of harm is higher.",
-              "Take in very old and multimorbid people. Leave out those near the end of life and the very healthy."
+              "Take in very old and multimorbid people. Weigh with care those near the end of life and the very healthy."
             ]
           }
         ],
@@ -8398,7 +8398,7 @@
       },
       {
         "title": "Aging biomarkers: six validation steps and classes",
-        "mnemonic": "No single accepted endpoint measures aging. A marker must show that changing it changes the outcome.",
+        "mnemonic": "No single accepted endpoint measures aging. A marker must show that when it changes, the risk of the outcome changes too.",
         "page": "601–602",
         "groups": [
           {
@@ -8440,7 +8440,7 @@
           {
             "title": "",
             "items": [
-              "In comorbidity there is always a main disease. In multiple chronic conditions there is none, and the main problem changes from week to week.",
+              "In comorbidity there is always a main disease. In multiple chronic conditions there is often none, and the main problem can change from week to week.",
               "Counting diseases can mislead. Heart failure and chronic kidney disease are linked, so treating the one changes the other."
             ]
           }
@@ -11573,7 +11573,7 @@
       },
       {
         "title": "Aerobic reserve, muscle power, and the functional threshold",
-        "mnemonic": "With age, power fades first. The frail gain most from training.",
+        "mnemonic": "With age, power fades first. The frail can gain most from training.",
         "page": "806–807",
         "groups": [
           {
@@ -11614,7 +11614,7 @@
             "title": "",
             "items": [
               "Short bouts are as good as long sessions when the total energy is the same.",
-              "In peripheral arterial disease, supervised walking comes first. The claudication pain sets the dose.",
+              "In peripheral arterial disease with claudication, supervised walking comes first. The claudication pain sets the dose. Pain at rest or a foot wound: to the vascular surgeon at once.",
               "Now, after an infarction, exercise rehabilitation starts in the hospital."
             ]
           }
@@ -11657,7 +11657,7 @@
       },
       {
         "title": "Obesity, osteoporosis bone loading, and cancer exercise",
-        "mnemonic": "A diet also costs muscle and bone, so add exercise. Bone needs a few fast, hard loads with rest between them.",
+        "mnemonic": "A diet also costs muscle and bone, so add exercise. In animals, bone answers best to a few fast, hard loads with rest between them. After a vertebral fracture, no impact beyond brisk walking.",
         "page": "810–811",
         "groups": [
           {
@@ -11720,7 +11720,7 @@
           {
             "title": "",
             "items": [
-              "The FIM scores the burden of care, so only the FIM shows how much help a patient needs. Asked in 2020.",
+              "The FIM scores the burden of care: the type and amount of help a patient needs. Asked in 2020.",
               "Transfers at 6 with problem solving at 2 still call for supervision. Asked in 2021.",
               "Walking and stairs at the lowest score, with everything else intact, suggest that the leg may not bear weight. Asked in 2026."
             ]
@@ -14737,7 +14737,7 @@
     "64s": [
       {
         "title": "Older-adult head trauma",
-        "mnemonic": "After a head injury in old age: scan early, reverse only a bleed, skip steroids.",
+        "mnemonic": "After a head injury in old age: scan early, reverse for a bleed or urgent surgery and not for the blow alone, skip steroids.",
         "groups": [
           {
             "title": "",
@@ -15073,7 +15073,7 @@
             "title": "",
             "items": [
               "The hallmark of delirium is attention and alertness that fluctuate. Tasks of sustained attention, like those in the Montreal Cognitive Assessment (MoCA), help to detect it.",
-              "Screening tests find a deficit, not its cause. The gold standard for dementia is a full neuropsychological battery, which takes at least 3 to 5 hours."
+              "Screening tests find a deficit, not its cause. The gold standard for dementia is a full neuropsychological battery. It may take 3 to 5 hours or more, so use it when the picture is unclear."
             ]
           }
         ],
@@ -15275,7 +15275,7 @@
             "title": "",
             "items": [
               "In lung cancer with a spinal metastasis, palliative care now can improve quality of life and prolong it. Asked in 2026.",
-              "Starting at diagnosis, not 3 months later, raised 1-year survival (63% against 48%).",
+              "In a trial of several cancers, starting at diagnosis, not 3 months later, raised 1-year survival (63% against 48%).",
               "Noncancer trials saw fewer hospitalizations and symptoms. Dementia results were least promising."
             ]
           }
@@ -16340,7 +16340,7 @@
             "items": [
               "Answer emotion before giving information. Use eye contact, open posture and, when fitting, light touch.",
               "\"You have taken incredible care of your mother\" shows respect. \"I will be here for you\" shows support.",
-              "Trap: do not list options that conflict with the patient's goals. Ask permission before recommending."
+              "Trap: do not recommend options that conflict with the patient's goals. Israeli law still asks you to name the alternatives, and what happens without treatment. Ask permission before recommending."
             ]
           }
         ],
@@ -16424,7 +16424,7 @@
             "items": [
               "Tube feeding does not lower death or aspiration pneumonia. It adds restraints and pressure ulcers.",
               "Talk about feeding early, and ask what the family hopes a feeding tube would do.",
-              "Israel trap: a dying patient without capacity gets food and fluids, even against a directive. In the final stage only fluids must go on, unless the responsible doctor finds that they cause suffering or harm."
+              "Israel trap: a dying patient without capacity gets food and fluids, even against a directive. In the final stage this changes only if he suffers greatly and is known not to want life prolonged. Then only fluids must go on, unless the responsible doctor finds that they cause suffering or harm."
             ]
           }
         ],
@@ -17209,7 +17209,7 @@
       },
       {
         "title": "Mitral regurgitation repair",
-        "mnemonic": "Mend the mitral, don't swap it. Severe but silent: operate below 60% ejection or from 40 mm.",
+        "mnemonic": "Mend the mitral, don't swap it. Severe but silent: operate at 60% ejection or less, or from 40 mm.",
         "page": "1149, 1158–1160, 1163",
         "groups": [
           {
@@ -18819,7 +18819,7 @@
             "items": [
               "In a winter flare, take an influenza swab. If you strongly suspect influenza, start the antiviral while you wait. Asked in 2025.",
               "Treat a positive test for influenza or SARS-CoV-2 as the cause.",
-              "Culture sputum only after outpatient failure or with Pseudomonas risk."
+              "Culture sputum after outpatient failure or with Pseudomonas risk, not routinely."
             ]
           }
         ],
@@ -20171,7 +20171,7 @@
             "items": [
               "In the book, 250 mg clarithromycin equals 500 mg in older adults.",
               "After failure, refer for susceptibility-guided retreatment.",
-              "Current practice: 14-day bismuth quadruple when clarithromycin resistance exceeds 15% or is unknown."
+              "Current practice: 14-day bismuth quadruple when it is unknown whether his strain is sensitive to clarithromycin."
             ]
           }
         ],
@@ -21465,7 +21465,7 @@
       },
       {
         "title": "Painful bone metastases: LHRH agonist, its flare, orchiectomy",
-        "mnemonic": "An antiandrogen first, so the agonist cannot flare.",
+        "mnemonic": "An antiandrogen first, so the agonist flares less.",
         "page": "1416–1417",
         "groups": [
           {
@@ -21662,7 +21662,7 @@
             "items": [
               "Immune side effects were about as common above age 75. Most settle with steroids and a pause of the drug.",
               "With platinum, choose pemetrexed when the tumor is nonsquamous.",
-              "From age 70, ramucirumab added nothing to docetaxel. Maintenance pemetrexed delayed progression without longer survival."
+              "From age 70, ramucirumab added no clear survival to docetaxel (in the trial, from 65). Maintenance pemetrexed lengthened survival in the whole trial; from age 70 it only delayed progression."
             ]
           }
         ],
@@ -21696,7 +21696,7 @@
             "items": [
               "In a never-smoker, think of a woman with adenocarcinoma and a targetable driver (EGFR, ALK).",
               "Ask about asbestos, radon, shipyard or construction work, diesel, cooking smoke and earlier chest radiation.",
-              "Screening trials had few older adults, and over 96% of positive screens were false. Weigh overdiagnosis and biopsy harm."
+              "NLST had few older adults, and over 96% of its positive screens were false. Weigh overdiagnosis and biopsy harm."
             ]
           }
         ],
@@ -22115,7 +22115,7 @@
           {
             "title": "",
             "items": [
-              "Biopsy an actinic keratosis only if it is thick, indurated or not responding."
+              "Biopsy an actinic keratosis if it is thick, indurated or not responding, and also if it ulcerates, bleeds or grows fast."
             ]
           }
         ],

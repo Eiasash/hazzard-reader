@@ -19,7 +19,7 @@ The American Thoracic Society defines dyspnea as a subjective experience of brea
 | mMRC Grade (Table 39-1, p. 268) | Clinical description *(integrated into GOLD COPD classification)* |
 | :--- | :--- |
 | **0** | Not troubled by breathlessness, except with strenuous exercise |
-| **1** | Shortness of breath walking on level ground or walking up a slight hill |
+| **1** | Shortness of breath walking on level ground (hurrying, p. 2256) or walking up a slight hill |
 | **2** | Walks slower than peers of similar age on level ground due to breathlessness, or must stop to rest at own pace on level ground |
 | **3** | Stops to rest after walking **100 m** or after a few minutes on level ground |
 | **4** | Too breathless to leave the house, or breathless with activities of daily living (e.g., dressing/undressing) |
@@ -88,8 +88,8 @@ Because up to **two-thirds** of patients require testing beyond history and exam
 
 Treatment begins by correcting all reversible underlying conditions—often requiring multiple parallel interventions given frequent multifactorial causes (p. 271). Persistent disabling dyspnea despite optimal treatment of underlying pathophysiology is defined by 2017 international consensus as **chronic breathlessness syndrome** (p. 271).
 
-- **Supplemental oxygen (p. 271):** Administer when resting **SpO₂ ≤88%** or when saturation falls to **≤88%** during activity or sleep. In **hypoxemic COPD**, supplemental O₂ **improves mortality**.
-- **Pulmonary rehabilitation and exercise (p. 271):** Structured pulmonary rehabilitation (including home/community **yoga and Tai Chi**) improves dyspnea, exercise capacity, and **hospitalization rates** in COPD; supervised exercise programs similarly improve outcomes in **post-COVID** conditions.
+- **Supplemental oxygen (p. 271):** Administer when resting **SpO₂ ≤88%** or when saturation falls to **≤88%** during activity or sleep. In **hypoxemic COPD**, supplemental O₂ **improves mortality** (shown for low saturation at rest).
+- **Pulmonary rehabilitation and exercise (p. 271):** Structured pulmonary rehabilitation (including home/community **yoga and Tai Chi**) improves dyspnea, exercise capacity, and **hospitalization rates** in COPD; recent studies suggest that supervised exercise programs similarly improve outcomes in **post-COVID** conditions; if exertion worsens the symptoms afterwards, cut it back.
 - **Opioids and anxiolytics [p. 271]:** Opioids can lessen air hunger (suppressing respiratory drive and cortical activity), **but** a recent randomized trial did **not** show benefit from two different doses of daily low-dose extended-release morphine in COPD; weigh individual risk–benefit carefully for **respiratory depression**. **Anxiolytics** have **not** demonstrated consistent benefit for dyspnea.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Do not prescribe routine anxiolytics or reflexive daily extended-release morphine for chronic COPD dyspnea—anxiolytics lack consistent efficacy, and a recent trial did not support regular low-dose extended-release morphine in COPD, so opioid use must be individualized for respiratory depression risk (p. 271).</p></div>
@@ -135,6 +135,6 @@ Treatment begins by correcting all reversible underlying conditions—often requ
 
 <details class="study-self-check" data-check-key="h39:recall-4"><summary>When is supplemental O₂ indicated in chronic dyspnea, and what is the evidence for pulmonary rehab, opioids, and anxiolytics?</summary>
 
-Give <strong>supplemental O₂</strong> if SpO₂ is <strong>≤88%</strong> at rest, with activity, or during sleep (reduces mortality in hypoxemic COPD). <strong>Pulmonary rehabilitation</strong> improves dyspnea, exercise capacity, and hospitalizations; <strong>anxiolytics</strong> lack consistent benefit; and <strong>opioids</strong> require individualized risk–benefit assessment because a recent trial did not support routine daily low-dose extended-release morphine in COPD. (Harrison 22e, p. 271)
+Give <strong>supplemental O₂</strong> if SpO₂ is <strong>≤88%</strong> at rest, with activity, or during sleep (reduces mortality in COPD with low saturation at rest). <strong>Pulmonary rehabilitation</strong> improves dyspnea, exercise capacity, and hospitalizations; <strong>anxiolytics</strong> lack consistent benefit; and <strong>opioids</strong> require individualized risk–benefit assessment because a recent trial did not support routine daily low-dose extended-release morphine in COPD. (Harrison 22e, p. 271)
 
 </details>

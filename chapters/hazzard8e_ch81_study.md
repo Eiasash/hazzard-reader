@@ -280,7 +280,7 @@ The inhaled steroid is also linked to cataracts, skin bruising, and contact derm
 ### Harms of the bronchodilators
 
 - **SABA and LABA:** tremor, tachycardia, arrhythmia, low potassium and high glucose. Beware most in heart disease, asthma and excessive dosing.
-- **Ipratropium, and more mildly tiotropium and the other LAMAs:** dry mouth, constipation, urinary retention, narrow-angle glaucoma and arrhythmia.
+- **Ipratropium, and more mildly tiotropium and the other LAMAs:** dry mouth, constipation, urinary retention, narrow-angle glaucoma and arrhythmia. Retention is as likely with tiotropium, above all in a man with a large prostate<span class="study-source-link"> (Afonso et al., 2011)</span>.
 
 Watch the heart in the first 30 days after starting a LABA or LAMA.
 

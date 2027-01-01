@@ -24756,7 +24756,7 @@
     "id": "ch91-study-1",
     "chapter": "91",
     "front": "Hazzard screens yearly with low-dose CT at ages 55–80 with 30 pack-years: what did NLST and NELSON show, and who qualifies in Israel?",
-    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years. (p. 1422)",
+    "back": "LDCT cut lung cancer deaths 20% (NLST), 24% (NELSON men); Israel's health basket covers ages 60–74 with ≥20 pack-years, smoking now or quit ≤15 years ago, every 2 years after a normal scan. (p. 1422)",
     "questionIds": [],
     "recallKeys": [
       "91s:1"
@@ -24873,7 +24873,7 @@
     "id": "ch91-study-10",
     "chapter": "91",
     "front": "How do PD-L1 TPS, histology, and age ≥70 shape first- and second-line therapy in driver-negative metastatic NSCLC?",
-    "back": "PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane [pp. 1427, 1429–1430]. At age ≥70, weekly nab-paclitaxel improved overall survival [p. 1429]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [p. 1431]. Docetaxel-ramucirumab lacked OS gain at age ≥70 (HR 0.96) [p. 1431].",
+    "back": "PD-L1 ≥50% gets pembrolizumab alone; <50% adds pemetrexed (nonsquamous) or taxane [pp. 1427, 1429–1430]. At age ≥70, weekly nab-paclitaxel improved overall survival [p. 1429]. Nab-paclitaxel achieved 19.9 vs 10.4 mo OS [p. 1431]. Docetaxel-ramucirumab lacked a clear OS gain at age ≥65 (HR 0.96; the book prints 70) [p. 1431].",
     "questionIds": [],
     "recallKeys": [
       "91s:10"
@@ -25562,7 +25562,7 @@
     "id": "ch7-study-3",
     "chapter": "7",
     "front": "Of older adults who need treatment decisions in their final days, what proportion lack decision-making capacity?",
-    "back": "Up to 70% lose decision-making capacity before death, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
+    "back": "About 70% of them lack decision-making capacity, making early advance care planning essential. (p. 111; Silveira et al., 2010)",
     "questionIds": [],
     "recallKeys": [
       "7s:3"
@@ -26407,7 +26407,7 @@
     "id": "ch26-study-recall-10",
     "chapter": "26",
     "front": "In which driving or firearm situation may the duty of confidentiality be outweighed by danger to others?",
-    "back": "Insisting on driving with serious sensory/cognitive impairment, or keeping loaded firearms at home; preventing foreseeable danger to others may outweigh confidentiality. (p. 367)",
+    "back": "Insisting on driving, or keeping loaded firearms at home, with serious sensory/cognitive impairment; preventing foreseeable danger to others may outweigh confidentiality. (p. 367)",
     "questionIds": [],
     "recallKeys": [
       "26s:recall-10"
@@ -27686,7 +27686,7 @@
     "id": "ch54-study-3",
     "chapter": "54",
     "front": "Which group in LIFE showed the larger reduction in mobility disability?",
-    "back": "Participants with lower baseline physical function had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807]. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).",
+    "back": "Participants with lower baseline physical function had greater risk reduction (HR 0.75) than those with moderate baseline impairment (HR 0.95) [p. 807], but the difference was not statistically significant. In the overall LIFE trial, structured physical activity reduced major mobility disability with HR 0.82 (95% CI 0.69–0.98, P = 0.03; Pahor et al., JAMA).",
     "questionIds": [],
     "recallKeys": [
       "54s:3"
@@ -28128,7 +28128,7 @@
     "id": "ch71-study-7",
     "chapter": "71",
     "front": "How should a clinician deliver a goal-concordant recommendation in Step 5?",
-    "back": "Confirm goals, ask permission, offer only goal-concordant options—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (p. 1091)",
+    "back": "Confirm goals, ask permission, recommend only goal-concordant options—explaining jargon-free how the plan fits and revisiting major transitions like hospice. (p. 1091)",
     "questionIds": [],
     "recallKeys": [
       "71s:7"
@@ -29636,7 +29636,7 @@
     "id": "ch12-study-3",
     "chapter": "12",
     "front": "What outcomes changed in the Yale priorities-aligned care trial?",
-    "back": "More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire score at 6 months, reflecting fewer unneeded interventions. (p. 173)",
+    "back": "More deprescribing, fewer tests, referrals, procedures, and 5-point lower Treatment Burden Questionnaire score at 6 months than with usual care, reflecting fewer unneeded interventions. [p. 173] In the trial itself only tests were clearly fewer.",
     "questionIds": [],
     "recallKeys": [
       "12s:3"
@@ -30559,7 +30559,7 @@
     "id": "ch21-study-15",
     "chapter": "21",
     "front": "Why must clinicians separate subjective loneliness from living alone or raw contact frequency?",
-    "back": "People living alone reported a lack of companionship more often, but some who lived with others felt it too [p. 299]. In Israel, 86.8% of adults aged 65+ have friends to meet or talk with by phone (2020–2022 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [p. 299].",
+    "back": "People living alone reported a lack of companionship more often, but some who lived with others felt it too [p. 299]. In Israel, 86.5% of adults aged 65+ have friends to meet or talk with by phone (2022–2024 Central Bureau of Statistics Social Survey). Yet 26.6% of Israelis aged 65+ still feel lonely occasionally or often (2022–2024 Central Bureau of Statistics Social Survey). Support patients in maintaining connections and healthy behaviors [p. 299].",
     "questionIds": [],
     "recallKeys": [
       "21s:15"

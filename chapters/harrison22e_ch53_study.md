@@ -17,7 +17,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
   6. **"Fatal growth":** Neoplasms (including ovarian cancer), abscesses, cysts, hepatomegaly, splenomegaly, abdominal aortic aneurysm, or bladder distention (p. 327).
 - **High-yield physical exam clues (p. 327):**
   - **Metastatic malignancy:** Weight loss, night sweats, anorexia, and **supraclavicular lymphadenopathy (Virchow's node)**.
-  - **Cardiac / right-sided heart failure:** Elevated JVP, **Kussmaul's sign** (JVP rises on inspiration), **pericardial knock** (constrictive pericarditis/HF), **tricuspid regurgitation murmur**, and a **pulsatile liver** on light palpation (pulsations suggesting retrograde vascular flow from the heart, particularly with tricuspid regurgitation).
+  - **Cardiac / right-sided heart failure:** Elevated JVP, **Kussmaul's sign** (JVP rises or does not fall on inspiration), **pericardial knock** (constrictive pericarditis/HF), **tricuspid regurgitation murmur**, and a **pulsatile liver** on light palpation (pulsations suggesting retrograde vascular flow from the heart, particularly with tricuspid regurgitation).
   - **Chronic liver disease:** Spider angiomas, palmar erythema, **caput medusae**, gynecomastia, nodular liver, umbilical venous hum (portal hypertension), or rare harsh hepatic bruit (HCC or alcohol-associated hepatitis).
   - **Percussion limit:** Gas is tympanic and fluid/mass is dull, **but absence of dullness does not exclude ascites** because **≥1500 mL** of fluid is required for detection on physical exam.
 - **Imaging and laboratory workup (p. 327):** **Abdominal ultrasound** detects as little as **100 mL** of ascitic fluid plus hepatosplenomegaly or a nodular liver (though bowel gas limits retroperitoneal/pancreatic views). **CT** can be performed if **malignancy or pancreatic disease** is suspected and may also detect changes associated with advanced cirrhosis and portal hypertension [p. 327]. **Abdominal x-ray** detects dilated loops (obstruction/ileus). <br><br>Order liver biochemistries, serum albumin, PT/INR, CBC, amylase/lipase, and urine protein quantitation (if nephrotic syndrome suspected). Expired **H₂ and methane breath tests** evaluate carbohydrate malabsorption and SIBO (though SIBO reliability is questioned) (p. 327).
@@ -46,7 +46,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 <p data-content-block="how-to-read"><strong>How to read targeted secondary ascitic fluid tests (pp. 328–329)</strong></p>
 
 - **Secondary peritonitis (perforated viscus):** **Ascitic glucose <50 mg/dL**, **ascitic LDH > serum LDH**, and **multiple pathogens** on culture.
-- **Pancreatic ascites:** Ascitic **amylase typically >1000 mg/dL**.
+- **Pancreatic ascites:** Ascitic **amylase typically >1000 IU/L** (the book prints mg/dL).
 - **Peritoneal carcinomatosis:** Send **≥50 mL** immediately for cytology.
 - **Tuberculous peritonitis:** Lymphocytic predominance; AFB smear sensitivity is only **0–3%** and culture **35–50%**. In **noncirrhotic** patients, **ascitic ADA >30–45 U/L** has **>90% sensitivity**; **laparoscopy or laparotomy with peritoneal biopsy** (histology + culture) remains the **gold standard** when uncertain.
 
@@ -62,8 +62,8 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 - **First-line cirrhotic ascites (p. 329):**
   - Moderate **sodium restriction to 2 g/d**.
   - Add oral diuretics when sodium restriction alone is inadequate: **spironolactone + furosemide** in a **100:40 ratio** (Harrison cites furosemide:spironolactone 40:100), titrated up to maximal daily doses of **400 mg spironolactone** and **160 mg furosemide**.
-  - **Spironolactone** (aldosterone antagonist in the distal convoluted tubule) is limited by **hyponatremia, hyperkalemia, and painful gynecomastia**; substitute **amiloride (5–40 mg/d)** for distressing gynecomastia.
-  - Restrict fluid intake only when **serum sodium <125 mEq/L**.
+  - **Spironolactone** (aldosterone antagonist in the distal convoluted tubule) is limited by **hyponatremia, hyperkalemia, and painful gynecomastia**; substitute **amiloride (5–40 mg/d)** for distressing gynecomastia, as amiloride alone and not as Kaluril, which also contains hydrochlorothiazide.
+  - Restrict fluid intake only when **serum sodium <125 mEq/L** and the patient is not volume-depleted.
   - **Avoid NSAIDs, ACE inhibitors, and ARBs** in patients with cirrhosis and ascites.
 - **Refractory cirrhotic ascites (p. 329):** Persists despite sodium restriction + maximal diuretics (**diuretic-resistant**) or diuretic adverse effects preclude maximal dosing (**diuretic-intractable**).
   - **Pharmacologic adjuncts:** Add **midodrine** (α₁-agonist) or **clonidine** (α₂-agonist) to diuretics to counteract splanchnic vasodilation and improve hemodynamics and ascites control.
@@ -82,7 +82,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 - **Spontaneous bacterial peritonitis (SBP) (pp. 329–330):** Common, potentially lethal complication of cirrhotic ascites (rare in malignant ascites; occasionally seen in nephrotic syndrome, HF, acute hepatitis/ALF).
   - **Silent presentation:** Patients note increased abdominal girth, fever, nausea/vomiting, or new/worsening **hepatic encephalopathy**, **but abdominal tenderness is present in only 40%** and rebound is uncommon (p. 329).
   - **Urgent diagnosis:** **Diagnostic paracentesis within 12 hours of admission** in hospitalized patients with ascites **reduces mortality**. SBP is defined by **ascitic PMN ≥250/μL** (p. 329). Cultures (blood-culture bottles) typically yield a **single enteric translocated pathogen** (*E. coli*, *Klebsiella*, streptococci, enterococci). **Several pathogens with a raised PMN count** suggest **secondary peritonitis** from a ruptured viscus or abscess. **Several pathogens without a raised PMN count** suggest **bowel perforation by the needle**.
-  - **Empiric therapy & response check (pp. 329–330):** Traditionally a **third-generation cephalosporin** (e.g., **IV cefotaxime 2 g q12h** or IV ceftriaxone) for **5 days** if clinically improving. Repeat paracentesis at **48 hours** to confirm **≥25% decrease in ascitic PMN**. For **nosocomial/health care-associated** or **critically ill** SBP, guide by local epidemiology and consider an initial **carbapenem** for multidrug-resistant bacteria (pp. 329–330).
+  - **Empiric therapy & response check (pp. 329–330):** Traditionally a **third-generation cephalosporin** (e.g., **IV cefotaxime 2 g q12h** or IV ceftriaxone) for **5 days** if clinically improving. Add **IV albumin 1.5 g/kg on day 1 and 1 g/kg on day 3** to protect the kidneys [p. 2716].<br><br>Repeat paracentesis at **48 hours** to confirm **≥25% decrease in ascitic PMN**. For **nosocomial/health care-associated** or **critically ill** SBP, guide by local epidemiology and consider an initial **carbapenem** for multidrug-resistant bacteria (pp. 329–330).
   - **SBP prophylaxis (p. 330):** Indicated for **(1) prior SBP, (2) ascitic total protein <1 g/dL, or (3) active GI bleeding** using daily oral **ciprofloxacin** (or norfloxacin where available), or **IV ceftriaxone** in hospitalized patients; diuresis increases ascitic opsonin activity and may reduce SBP risk (p. 330).
 - **Hepatic hydrothorax & other complications (p. 330):** Ascites migrating through diaphragmatic fenestrae into the pleural space; suggested by **serum-to-pleural fluid albumin gradient ≥1.1 g/dL**; causes dyspnea, hypoxia, and spontaneous bacterial empyema. Treat with sodium restriction, diuretics, thoracentesis, or TIPS—**avoid chest tube placement** (p. 330). Abdominal wall/inguinal hernias and hepatorenal syndrome also complicate cirrhotic ascites (p. 330).
 
@@ -100,7 +100,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 | Cirrhosis share of ascites / cardiac + malignant + mixed share | 84% / 10–15% | p. 328 |
 | Chylous ascites triglyceride cutoff | >200 mg/dL (often >1000 mg/dL) | p. 328 |
 | SAAG portal hypertension cutoff / high-SAAG ascitic protein split | ≥1.1 g/dL / ≥2.5 g/dL (cardiac) vs <2.5 g/dL (cirrhosis) | pp. 328–329 · 2025 |
-| Secondary peritonitis ascitic glucose / pancreatic ascitic amylase | Glucose <50 mg/dL (LDH > serum) / Amylase >1000 mg/dL | p. 328 |
+| Secondary peritonitis ascitic glucose / pancreatic ascitic amylase | Glucose <50 mg/dL (LDH > serum) / Amylase >1000 IU/L | p. 328 |
 | Cytology minimum volume / TB noncirrhotic ADA cutoff (>90% sens.) | ≥50 mL / 30–45 U/L (AFB smear 0–3%, culture 35–50%) | pp. 328–329 |
 | Cirrhotic ascites sodium restriction & max diuretics (40:100 ratio) | Na⁺ 2 g/d; furosemide max 160 mg/d, spironolactone max 400 mg/d | p. 329 |
 | Amiloride substitute for gynecomastia / fluid restriction Na⁺ threshold | 5–40 mg/d / serum Na⁺ <125 mEq/L | p. 329 |
@@ -126,7 +126,7 @@ Abdominal swelling typically causes fullness or increasing belt size; **abdomina
 
 <details class="study-self-check" data-check-key="h53:recall-2"><summary>Which three ascitic fluid findings differentiate secondary bacterial peritonitis from SBP, and what does a polymicrobial culture with normal PMNs indicate?</summary>
 
-<strong>Secondary peritonitis</strong> shows <strong>ascitic glucose &lt;50 mg/dL</strong>, <strong>ascitic LDH &gt; serum LDH</strong>, and <strong>multiple pathogens</strong> (with elevated PMNs). <strong>Multiple pathogens without an elevated PMN count</strong> indicates <strong>bowel perforation by the paracentesis needle</strong>. (Harrison 22e, pp. 328–329)
+<strong>Secondary peritonitis</strong> shows <strong>ascitic glucose &lt;50 mg/dL</strong>, <strong>ascitic LDH &gt; serum LDH</strong>, and <strong>multiple pathogens</strong> (with elevated PMNs). <strong>Multiple pathogens without an elevated PMN count</strong> suggests <strong>bowel perforation by the paracentesis needle</strong>. (Harrison 22e, pp. 328–329)
 
 </details>
 

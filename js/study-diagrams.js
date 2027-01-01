@@ -50,8 +50,11 @@ window.HazzardDiagrams=(()=>{
       if(branch){
         const key=branch[1].toLowerCase();
         if(!decision||decision[key])return null;
-        const stages=branch[2].trim().split(/\s*(?:->|→)\s*/);
+        // "clue -> action; clue -> action" are two ways of their own inside one branch.
+        const ways=branch[2].trim().split(/;\s*/),apart=ways.length>1&&ways.every(way=>/->|→/.test(way));
+        const chains=(apart?ways:[branch[2].trim()]).map(way=>way.split(/\s*(?:->|→)\s*/)),stages=chains.flat();
         if(stages.some(value=>!value))return null;
+        if(apart){stages.starts=new Set();chains.reduce((at,chain)=>{stages.starts.add(at);return at+chain.length;},0);stages.chains=chains;}
         decision[key]=stages;continue;
       }
       decision=null;
@@ -73,7 +76,7 @@ window.HazzardDiagrams=(()=>{
       for(const [i,rows] of stages.entries()){
         label(svg,rows,x,baseline);
         baseline+=rows.length*21;
-        if(i+1<stages.length){connector(svg,x,baseline-15,x,baseline);baseline+=20;}
+        if(i+1<stages.length){if(!value.starts?.has(i+1))connector(svg,x,baseline-15,x,baseline);baseline+=20;}
       }
       return h;
     }
@@ -117,8 +120,8 @@ window.HazzardDiagrams=(()=>{
       }
       if(i+1<steps.length){connector(svg,center,y,center,y+24);y+=24;}
     }
-    const then=rtl?' ואז ':' then ';
-    const description=steps.map(s=>s.yes?s.value+' '+branchLabels.yes+': '+s.yes.join(then)+' '+branchLabels.no+': '+s.no.join(then):s.value).join('\n');
+    const then=rtl?' ואז ':' then ',told=stages=>(stages.chains||[stages]).map(chain=>chain.join(then)).join('; ');
+    const description=steps.map(s=>s.yes?s.value+' '+branchLabels.yes+': '+told(s.yes)+' '+branchLabels.no+': '+told(s.no):s.value).join('\n');
     return {height:y+12,title:rtl?'תרשים זרימה':'Flowchart',firstStep:steps[0].value,description,pages:[]};
   }
   function chart(svg,text,width,rtl){
@@ -188,8 +191,10 @@ window.HazzardDiagrams=(()=>{
        const heading=HazzardChapterContent.nameLead(previous)?.textContent.replace(/\s+/g,' ').trim();
        // The drawing carries its own name: not the word for what it is, and its page stands with the sources of the section.
        const page=/\s*\((pp?\.\s*[\d\s,;p.–—-]+)\)\s*$/.exec(heading||'');
-       const name0=(page?heading.slice(0,page.index):heading||'').replace(/^(?:Algorithm|Workflow|Pathway|Timeline|Flowchart)\s+—\s+/,'');
-       const authoredTitle=heading&&(isFlow||heading===result.title)?name0[0].toUpperCase()+name0.slice(1):'';
+       let cited=page?'Hazzard '+page[1]:'';
+       const name0=HazzardChapterContent.withoutCitationAsides(page?heading.slice(0,page.index):heading||'',from=>{cited||=from;}).trim().replace(/^(?:Algorithm|Workflow|Pathway|Timeline|Flowchart)\s+—\s+/,'');
+       const plain=text=>HazzardChapterContent.withoutCitationAsides(text).trim();
+       const authoredTitle=heading&&(isFlow||plain(heading)===plain(result.title))?name0[0].toUpperCase()+name0.slice(1):'';
       const title=authoredTitle||result.title;
       const name=isFlow&&!authoredTitle?title+' · '+result.firstStep:title;
       svg.setAttribute('viewBox','0 0 '+width+' '+result.height);
@@ -203,7 +208,7 @@ window.HazzardDiagrams=(()=>{
       });
       const fig=document.createElement('figure');fig.className='study-diagram';layouts.set(fig,layout);
       const caption=document.createElement('figcaption');caption.textContent=title;caption.dir=rtl?'rtl':'ltr';
-      if(authoredTitle){caption.className='sr-only';fig._nameLine=previous;if(page)fig.dataset.printedPage='Hazzard '+page[1];}
+      if(authoredTitle){caption.className='sr-only';fig._nameLine=previous;if(cited)fig.dataset.printedPage=cited;}
       for(const key of ['readingFullOnly','readingQuickOnly','readingPoint'])if(key in pre.dataset)fig.dataset[key]=pre.dataset[key];
       pre.before(fig);fig.append(caption,svg);
        if(!hideSources&&result.pages.length){const cite=document.createElement('small');cite.textContent=result.pages.join(' · ');fig.append(cite);}

@@ -665,7 +665,7 @@ Adapted with permission from Rajkumar SV, Dimopoulos MA, Palumbo A, et al. Inter
 <p data-content-block="how-to-read"><strong>How to read the diagnostic criteria for plasma cell disorders</strong></p>
 
 - **What it is for:** International Myeloma Working Group criteria that separate monoclonal gammopathy of undetermined significance (MGUS), solitary plasmacytoma, smoldering myeloma and multiple myeloma by the size of the monoclonal protein, the share of marrow plasma cells and end-organ damage.
-- **The steps:** non-IgM MGUS: protein under 30 g/L, marrow plasma cells under 10%, no end-organ damage, about 1% a year progress; smoldering myeloma: IgG or IgA protein 30 g/L or more or urine protein 500 mg/24 h or more and/or marrow plasma cells 10–60%, still no damage, about 10% a year for the first 5 years; multiple myeloma: end-organ damage (CRAB) or marrow plasma cells over 60%.
+- **The steps:** non-IgM MGUS: protein under 30 g/L, marrow plasma cells under 10%, no end-organ damage, about 1% a year progress; smoldering myeloma: IgG or IgA protein 30 g/L or more or urine protein 500 mg/24 h or more and/or marrow plasma cells 10% to under 60%, still no damage, about 10% a year for the first 5 years; multiple myeloma: end-organ damage (CRAB) or marrow plasma cells 60% or more.
 - **What it means:** MGUS and smoldering myeloma are watched; myeloma is treated, also without damage when the marrow holds 60% or more; solitary plasmacytoma is a single biopsy-proven lesion with otherwise normal imaging, and minimal marrow involvement raises its progression to myeloma (60% for bone, 20% for soft tissue in 3 years).
 - **Exam trap:** IgM MGUS progresses to Waldenström macroglobulinemia, not myeloma, so look for lymphoproliferative signs (hyperviscosity, nodes, organomegaly) rather than CRAB; light chain MGUS has an abnormal free light chain ratio with urine protein under 500 mg/24 h.
 - **Memory hook:** **CRAB** marks myeloma: **C**alcium high, **R**enal failure, **A**nemia, **B**one lesions; the protein and marrow cut-offs are "**30** and **10**".
@@ -733,6 +733,8 @@ Lenalidomide. Lenalidomide, another immunomodulatory agent, has largely supplant
 <a id="p1505"></a>**[p. 1505]**
 
 tolerability and efficacy. Lenalidomide’s toxicities include venous thromboembolism and cytopenias. A randomized trial demonstrated that continuous lenalidomide with dexamethasone improves progression-free and overall survival over MPT or lenalidomide and dexamethasone of a fixed duration (18 months), establishing this regimen as a standard of care in older adults with multiple myeloma. Dose must be adjusted for renal insufficiency.
+
+> **[sic]** Overall survival was longer only against MPT (median 59.1 against 49.1 months). Against the fixed duration it was similar (62.3 months), and only progression-free survival was longer. [FIRST trial, final analysis, 2018](https://pubmed.ncbi.nlm.nih.gov/29150421/).
 
 Pomalidomide. Pomalidomide is approved in the United States for patients with relapsed or refractory myeloma who have previously been treated with bortezomib and lenalidomide.
 

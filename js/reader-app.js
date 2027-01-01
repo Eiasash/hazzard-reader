@@ -2815,8 +2815,8 @@ async function renderRoute(url,state,back,isCurrent,force,snap,superseded){
      if(readingPage&&currentMode!=='questions'){
        companion?.reserveReadingColumn();
        syncHeaderHeight();
-       if(!revisionFocus&&currentMode==='study'){
-         await Promise.all([prepareChapterDiagrams(copy),copy._abbrReady]);
+       if(currentMode==='study'){
+         await Promise.all([prepareChapterDiagrams(copy),!revisionFocus&&copy._abbrReady]);
          if(!isCurrent())return;
        }
      }

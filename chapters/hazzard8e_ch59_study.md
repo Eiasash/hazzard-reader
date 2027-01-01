@@ -399,7 +399,7 @@ The Lancet Commission advises<span class="study-source-link"> (2020, 2024)</span
 - Systolic pressure **130 mm Hg or below** from age 40.
 - **Hearing aids** for hearing loss.
 - **Stopping smoking**, even in later life (2020). In 2024 a study showed the gain before age 65, not later; still advise it.
-- Limiting alcohol: above 21 UK units a week in midlife (168 g, about 14 US drinks) the risk is higher. **Now:** no amount is recommended for health<span class="study-source-link"> (World Health Organization, 2026)</span>.
+- Limiting alcohol: above 21 UK units a week in midlife (168 g) the risk is higher. **Now:** no amount is recommended for health<span class="study-source-link"> (World Health Organization, 2026)</span>.
 - Preventing **head injury**, for example with a helmet on a bicycle.
 - Physical activity in midlife, and possibly later.
 - Less obesity and diabetes.
@@ -822,12 +822,12 @@ This staging is for dementia already diagnosed. With independence kept, a MoCA o
 
 | Medication | Initial / target / max dose | Key adverse effects | Clinical considerations |
 | --- | --- | --- | --- |
-| **Brexpiprazole** | 0.5 mg / 2 mg / max 3 mg daily, **at most 2 mg if creatinine clearance is below 60 mL/min** or in moderate to severe liver impairment<span class="study-source-link"> (label, 2026)</span> | Sedation, weight gain, EPS | Approved for agitation in AD dementia;<br>taper/stop if inadequate response at **4 weeks**;<br>caution in PD/related dementias and renal impairment; NMS risk |
-| **Aripiprazole** | 2 mg / no target / max 10 mg daily | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
-| **Olanzapine** | 2.5 mg / no target / max 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
-| **Risperidone** | 0.25–0.5 mg / no target / max 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |
-| **Quetiapine** | 12.5–25 mg / no target / max 200 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower EPS risk, QT prolongation | NMS risk |
-| **Pimavanserin** | 34 mg / 34 mg / max 34 mg daily, in one dose; 10 mg with a strong CYP3A4 inhibitor<span class="study-source-link"> (label, 2026)</span> | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
+| **Brexpiprazole** | Initial: 0.5 mg daily<br>Target: 2 mg daily<br>Maximum: 3 mg daily, **at most 2 mg if creatinine clearance is below 60 mL/min** or in moderate to severe liver impairment<span class="study-source-link"> (label, 2026)</span> | Sedation, weight gain, EPS | Approved for agitation in AD dementia;<br>taper/stop if inadequate response at **4 weeks**;<br>caution in PD/related dementias and renal impairment; NMS risk |
+| **Aripiprazole** | Initial: 2 mg daily<br>No target<br>Maximum: 10 mg daily | Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
+| **Olanzapine** | Initial: 2.5 mg daily<br>No target<br>Maximum: 10 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation | Caution in PD/related dementias; NMS risk |
+| **Risperidone** | Initial: 0.25–0.5 mg daily<br>No target<br>Maximum: 1 mg daily | Sedation, weight gain, orthostatic hypotension, EPS, QT prolongation | Caution in PD/related dementias and renal or hepatic disease; NMS risk |
+| **Quetiapine** | Initial: 12.5–25 mg daily<br>No target<br>Maximum: 200 mg daily | Sedation, weight gain, orthostatic hypotension, anticholinergic effects, lower EPS risk, QT prolongation | NMS risk |
+| **Pimavanserin** | Initial: 34 mg daily<br>Target: 34 mg daily<br>Maximum: 34 mg daily, in one dose; 10 mg with a strong CYP3A4 inhibitor<span class="study-source-link"> (label, 2026)</span> | Peripheral edema, confusion, hallucinations, nausea, constipation, QT prolongation | Approved for Parkinson's disease psychosis |
 
 **Illustrative DICE approach for post-fall sitting-triggered mealtime agitation**
 

@@ -79,7 +79,7 @@ In single studies 56% of outpatients with type 2 diabetes were constipated (30% 
 - **Spinal cord disease, stroke and dementia.** In dementia the patient may ignore the urge. Constipation is more likely in the dementia of Parkinson disease, Lewy body and vascular dementia than in Alzheimer disease.
 - **Immobility, dialysis and hypothyroidism.**
 - **High calcium** slows the conduction in the nerves of the gut, both those from outside and those in the bowel wall. He may also be thirsty. If a repeat test confirms it, measure <a href="?chapter=97s&amp;focus=full">parathyroid hormone (PTH)</a> next.
-- **Low potassium** weakens the effect of acetylcholine on the gut muscle and slows the bowel: see Potassium, under Abdominal distension.
+- **Low potassium** weakens the effect of acetylcholine on the gut muscle and slows the bowel: see [Potassium](?chapter=87s&focus=full#potassium-a-low-level-slows-the-bowel), under Abdominal distension.
 - **A blockage,** such as a tumor or a rectocele.
 
 ### Coffee and caffeine
@@ -300,7 +300,7 @@ Repeated purging leaves no stool to fill the rectum, so the urge disappears. Tha
 - **Abdominal massage** for about 10 minutes a day, in gentle circles from right to left. It sped up the bowel in patients with a spinal cord injury.
 - **Let him use the toilet itself**, directly or on a shower chair, rather than a bedside commode. If he cannot hold his trunk, the chair needs back and arm support, and a footstool if his feet hang. Avoid the bedpan.
 
-Clear an impacted rectum first. If he strains and soft stool does not come out, begin with a suppository (see Clearing a fecal impaction, and Suppositories for rectal outlet delay).
+Clear an impacted rectum first. If he strains and soft stool does not come out, begin with a suppository (see [Clearing a fecal impaction](?chapter=87s&focus=full#clearing-a-fecal-impaction), and [Suppositories for rectal outlet delay](?chapter=87s&focus=full#suppositories-for-rectal-outlet-delay)).
 
 **Which laxative first, and the next step**
 
@@ -475,9 +475,9 @@ Constipation, Parkinson disease, long-term neuroleptics and low potassium also g
 
 | Think of | What you find | First treatment |
 | --- | --- | --- |
-| **Ogilvie syndrome** | The colon is wide, above all the cecum, after surgery or in acute illness. | The steps below: Treating Ogilvie syndrome step by step |
+| **Ogilvie syndrome** | The colon is wide, above all the cecum, after surgery or in acute illness. | The steps below: [Treating Ogilvie syndrome step by step](?chapter=87s&focus=full#treating-ogilvie-syndrome-step-by-step) |
 | **Sigmoid volvulus** | One huge loop, folded like a "bent inner tube" or coffee bean, points to the upper abdomen. | Sigmoidoscopic deflation.<br>With peritonitis, perforation or ischemia: surgery at once<span class="study-source-link"> (ASGE, 2020; WSES, 2023)</span>. |
-| **Impaction with obstruction** | Stool in the colon or rectum.<br>Fluid levels when advanced. | Clear it (see above: Clearing a fecal impaction) |
+| **Impaction with obstruction** | Stool in the colon or rectum.<br>Fluid levels when advanced. | Clear it (see above: [Clearing a fecal impaction](?chapter=87s&focus=full#clearing-a-fecal-impaction)) |
 | **Diverticulitis** | Pain low on the left, fever, leukocytosis and rebound tenderness.<br>In the old, rebound may be weak and leukocytosis absent. | CT of the abdomen and pelvis, then medical treatment<span class="study-source-link"> (<a href="?chapter=84#p1303">Chapter 84</a>)</span>. |
 | **Stercoral perforation** | Chronic constipation, then sudden abdominal pain and peritonitis. | Prompt surgery, and treat the peritonitis |
 
@@ -599,7 +599,7 @@ After deflation alone a volvulus comes back in **45% to 71%** of patients<span c
 |---|---|---|
 | Ogilvie syndrome on x-ray | Cecum of 10 cm or more. Air in the rectum suggests it.<br>Imaging, usually CT, must still exclude a blockage.<br>Ischemia and perforation risk rises beyond 10 to 12 cm or 6 days. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2024</span> |
 | Ogilvie syndrome: order of steps | First nothing by mouth, a flatus tube (rectal tube), and potassium and magnesium.<br>Then neostigmine, then endoscopic decompression.<br>Polyethylene glycol only after the dilatation has resolved, against recurrence. | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1310">Ch. 84, p. 1310</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2023, 2022</span> |
-| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously over 3 to 5 minutes, with heart and breathing monitored and atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
+| Neostigmine dose | 1 to 2 mg intravenously or subcutaneously for acute colonic pseudo-obstruction, once mechanical obstruction is excluded.<br>Now after at most 72 hours of failed care: 2 mg intravenously over 3 to 5 minutes, with heart and breathing monitored and atropine ready. | <span class="study-source-link"><a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> · <span class="exam-chip">2025, 2022</span> |
 | When to hold neostigmine (not give it) | Absolute: mechanical obstruction of the bowel or urinary tract, or hypersensitivity to it.<br>Relative: recent myocardial infarction, acidosis, asthma, bradycardia, peptic ulcer or beta-blockers; renal insufficiency (ASGE, 2020). | <span class="study-source-link"><a href="?chapter=87#p1362">p. 1362</a>, <a href="?chapter=84#p1311">Ch. 84, p. 1311</a></span> |
 
 <p class="section-sources">Sources: <a href="?chapter=87#p1353">Hazzard pp. 1353–1380</a>; <a href="?chapter=84#p1310">Ch. 84, pp. 1310–1311</a> · ASGE 2020 (neostigmine dosing in the Test yourself card on Ogilvie syndrome).</p>

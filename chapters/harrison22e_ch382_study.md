@@ -31,7 +31,7 @@ Narrow the differential by answering four clinical questions (Table 382-1; Fig. 
 An age-stratified shortcut considers common conditions first (Fig. 382-2, pp. 2939–2940). After considering trauma/fracture, low back pain, overuse syndromes, and fibromyalgia across all ages, prioritize by age:
 
 - **Age >60 years (highest to lowest prevalence):** Common causes are **OA (most common)**, then crystal arthritis (**gout and pseudogout**), **polymyalgia rheumatica (PMR)**, **osteoporotic fracture** and, uncommonly, septic arthritis (bacterial) <span class="study-source-link">(pp. 2939–2940)</span>.
-- **Age <60 years:** Common causes are repetitive strain (tendinitis, bursitis), gout (men only), RA, spondyloarthritis (psoriatic, reactive, IBD-associated) and, uncommonly, infectious arthritis (gonococcal, viral, bacterial, Lyme) <span class="study-source-link">(pp. 2939–2940)</span>.
+- **Age <60 years:** Common causes are repetitive strain (tendinitis, bursitis), gout (mostly men), RA, spondyloarthritis (psoriatic, reactive, IBD-associated) and, uncommonly, infectious arthritis (gonococcal, viral, bacterial, Lyme) <span class="study-source-link">(pp. 2939–2940)</span>.
 - These common disorders are **10 to 100 times more prevalent** than SLE, systemic sclerosis, polymyositis, or vasculitis (p. 2939).
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> Periarticular bursitis (e.g., elbow or shoulder) causes focal tenderness and pain on <strong>active but not passive</strong> motion; intra-articular arthritis causes deep, diffuse pain limiting <strong>both active and passive</strong> movement (pp. 2938, 2942).</p></div>

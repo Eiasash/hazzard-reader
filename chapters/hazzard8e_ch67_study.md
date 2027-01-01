@@ -253,7 +253,7 @@ The five parts of PAINAD together give 0 to 10 points. The more points, the more
 
 For refractory dyspnea, systemic opioids may help despite mixed trial data, whereas nebulized morphine has not beaten placebo.
 
-No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “Opioids: laxative, kidneys, infusion” below.
+No opioid has proved better than another (for example, morphine versus oxycodone), so titrate carefully to patient-reported dyspnea. In renal impairment see “[Opioids: laxative, kidneys, infusion](?chapter=67s&focus=full#opioids-laxative-kidneys-infusion)” below.
 
 ### Opioids: laxative, kidneys, infusion
 

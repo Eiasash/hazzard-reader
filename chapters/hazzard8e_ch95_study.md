@@ -513,7 +513,7 @@ Selected fit adults, generally under age 75, may have an autologous stem cell tr
 
 | Drug | Use and kidneys | Harm and prevention |
 |---|---|---|
-| Lenalidomide | Given continuously with dexamethasone, 21 days of every 28: a standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | Venous thromboembolism, VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
+| Lenalidomide | Given continuously with dexamethasone, in myeloma: lenalidomide on 21 days of every 28, dexamethasone once a week. A standard treatment in older adults.<br>**Adjust dose for renal insufficiency.** | Venous thromboembolism, VTE (give aspirin, or an anticoagulant at higher risk) and cytopenias. |
 | Bortezomib | Once-weekly subcutaneous better tolerated than twice-weekly intravenous; **no renal adjustment** | Peripheral neuropathy, cytopenias, and herpes zoster (give acyclovir/valacyclovir) |
 | Daratumumab | With lenalidomide and dexamethasone, when no transplantation is planned or in relapse | Infusion reactions and infections (same zoster prophylaxis: acyclovir/valacyclovir) |
 | Dexamethasone | Low dose: 40 mg once a week, **20 mg above age 75**<span class="study-source-link"> (EMA, 2026)</span> | High doses shortened life, by more clots and infections. |
@@ -565,7 +565,7 @@ Roughly 85% of patients present in **chronic phase**, often asymptomatic or with
 
 In Hazzard, blasts climb by tens: under **10%** is **C**hronic (**C**alm), **10% to 19%** is **A**ccelerated (**A**larm), **20%** or more is **B**last (**B**lown). Harrison starts the last two at 15% and 30%.
 
-Without so many blasts these also mean the accelerated phase: platelets below 100,000/µL, or above 1,000,000/µL in spite of treatment, basophils above 20%, a new chromosome change, or a growing spleen or white count on treatment. Blasts outside the marrow mean the blast phase.
+Without so many blasts these also mean the accelerated phase: platelets below 100,000/µL that treatment does not explain, or above 1,000,000/µL in spite of treatment, basophils of 20% or more, a new chromosome change, or a growing spleen or white count on treatment. Blasts outside the marrow mean the blast phase.
 
 Second-generation agents (dasatinib, nilotinib, bosutinib) produce faster and deeper responses than imatinib without an overall-survival advantage.
 

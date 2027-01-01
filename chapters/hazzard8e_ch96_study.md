@@ -376,7 +376,7 @@ After 6 months at full dose, long-term prevention can use apixaban 2.5 mg twice 
 
 | The patient has | The choice |
 | :--- | :--- |
-| Poor kidney function or high bleeding risk | Intravenous unfractionated heparin (UFH), if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate: below a CrCl of 30 mL/min enoxaparin 1 mg/kg **once** a day.<br>No fondaparinux below a CrCl of 30 mL/min. |
+| Poor kidney function or high bleeding risk | Intravenous unfractionated heparin (UFH), if rapid reversal may be needed: half-life 30 to 60 minutes.<br>Low-molecular-weight heparin (LMWH) can accumulate: below a CrCl of 30 mL/min enoxaparin 1 mg/kg **once** a day, below 15 mL/min none.<br>No fondaparinux below a CrCl of 30 mL/min. |
 | CrCl of 15 to 29 mL/min | Apixaban at full clot dose, with caution.<br>In Israel, not recommended below 15 mL/min or on dialysis<span class="study-source-link"> (Israeli apixaban guide, 2026)</span>. |
 | Cancer | A DOAC or LMWH<span class="study-source-link"> (ASH, 2021)</span>, until he is declared cancer-free.<br>For a DVT or pulmonary embolism with an active gastrointestinal cancer, favor LMWH<span class="study-source-link"> (Harrison 22e, p. 2163)</span>. |
 | Antiphospholipid syndrome | Warfarin, not a DOAC. |

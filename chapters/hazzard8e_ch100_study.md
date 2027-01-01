@@ -167,7 +167,7 @@ The 2022 ACR/EULAR criteria, points from age 50:
 | The patient | The dose |
 |---|---|
 | No visual symptom | Prednisone **1 mg/kg (40 to 60 mg)** a day by mouth, as a single morning dose. |
-| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>Then prednisone 40 to 60 mg a day by mouth. |
+| Any active visual symptom | Methylprednisolone **15 mg/kg, such as 1000 mg** a day, intravenously for 3 days.<br>A transient loss of sight or double vision counts too.<br>If the infusion has to wait, give the tablets at once.<br>Then prednisone 40 to 60 mg a day by mouth. |
 
 Prednisone 12.5 to 25 mg a day is a dose for polymyalgia, in Harrison 10 to 20 mg<span class="study-source-link"> (Harrison 22e, p. 2903)</span>, and too little here. **Exam:** 10 to 20 mg a day was a wrong choice when arteritis is suspected.
 

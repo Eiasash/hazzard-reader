@@ -173,7 +173,7 @@ About **1% of cardiac and vascular procedures** lead to AKI requiring dialysis. 
 
 **Markers under study** include KIM-1 and suPAR. NGAL can rise within 2 hours of bypass. Urinary IGFBP7 and TIMP-2 together help predict risk. CXCL9 is under study for AIN.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Never use FeNa >1% or urine osmolality ~340 mOsm/kg to "rule out" prerenal azotemia in an older adult taking <strong>furosemide</strong> or with baseline <strong>CKD</strong>; conversely, never assume <strong>FeNa <1%</strong> equals simple hypovolemia, because <strong>early sepsis, rhabdomyolysis, hemolysis, contrast AKI, and early GN</strong> all yield FeNa <1% (pp. 2379, 2381).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Never use FeNa >1% or a urine osmolality below 500 mOsm/kg to "rule out" prerenal azotemia in an older adult taking <strong>furosemide</strong> or with baseline <strong>CKD</strong>; conversely, never assume <strong>FeNa <1%</strong> equals simple hypovolemia, because <strong>early sepsis, rhabdomyolysis, hemolysis, contrast AKI, and early GN</strong> can all yield FeNa <1% [pp. 2379, 2381].</p></div>
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Intrinsic AKI causes with FeNa &lt;1% ("SCRaP-G")</strong></summary><div class="memory-hook-body"><ul><li><strong>S</strong>epsis (early), <strong>C</strong>ontrast nephropathy, <strong>R</strong>habdomyolysis (and hemolysis), plus <strong>P</strong>rerenal azotemia and early <strong>G</strong>lomerulonephritis (pp. 2379, 2381).</li></ul></div></details>
 

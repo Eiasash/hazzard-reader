@@ -172,7 +172,7 @@ In **Parkinson disease** the tremor is at rest, the start is often one-sided, an
 
 ### MSA: pressure and stridor
 
-The tremor is postural, not at rest. MSA begins at a mean age of 54. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
+The tremor is mostly postural; a rest tremor is less common. MSA begins at a mean age of 54. Brisk reflexes, stridor at night. Up to 60% act out dreams. Thinking is relatively spared early.
 
 **Exam:** The older criteria for orthostatic hypotension in MSA ask for a systolic fall of 30 mm Hg, but in practice 20 systolic or 10 diastolic is enough unless the pulse rises as it should.
 

@@ -272,17 +272,17 @@ body #copy a[data-standalone-link][data-split-link] {display:inline!important;li
 .directory-filter-body h3 {margin:12px 0 0;color:var(--title);font:700 var(--page-size)/1.35 var(--ui)}
 .directory-filter-done {margin:12px}
 .question-modes {flex-wrap:nowrap}
-.question-modes>button {min-inline-size:0;padding-inline:6px;flex:1 1 auto}
+.question-modes>button {min-inline-size:44px;padding-inline:6px;flex:1 1 auto}
 
 .question-tests {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .question-tests a {border:1px solid var(--line);border-radius:var(--radius);justify-content:center;padding:6px}
-#statsViewport .question-modes>button {min-inline-size:0;padding-inline:6px;font-size:13px}
+#statsViewport .question-modes>button {min-inline-size:44px;padding-inline:6px;font-size:13px}
 
 .directory-filter-trigger {position:relative;padding-inline-end:30px}
 .directory-filter-trigger::after {content:"›";position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);font-size:23px}
 
 body #readerViewport .question-modes:not([hidden]) {display:flex;flex-wrap:nowrap;gap:4px;justify-content:flex-start}
-body #readerViewport .question-modes>button:not([hidden]) {font:500 13px/1.35 var(--ui)!important;padding-inline:6px!important;white-space:nowrap;min-inline-size:0!important;flex:0 1 auto!important}
+body #readerViewport .question-modes>button:not([hidden]) {font:500 13px/1.35 var(--ui)!important;padding-inline:6px!important;white-space:nowrap;min-inline-size:44px!important;flex:0 1 auto!important}
 body #readerViewport .question-tests {margin-block:10px}
 body #readerViewport .question-tests a {font:500 13px/1.35 var(--ui);min-inline-size:0;color:var(--ink)}
 .directory-filter-sheet .directory-narrow {display:grid;gap:0}

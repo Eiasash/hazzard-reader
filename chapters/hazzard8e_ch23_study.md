@@ -195,9 +195,11 @@ Stay in touch over time. If the patient returns to use, adjust the care and brin
 ### Acute withdrawal care
 Older adults in **acute alcohol or benzodiazepine withdrawal** require inpatient or closely monitored specialty care. Their risk of medical complications is high.
 
-Alcohol withdrawal starts 5–10 hours after cessation and peaks on days 2–3. It carries about 2% seizure risk and 1% delirium tremens risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays.
+Alcohol withdrawal usually starts within 5–10 hours after drinking falls or stops and peaks on days 2–3. Of people with AUD, about 2% have a withdrawal seizure and 1% delirium tremens. Older age and illness raise the risk. Benzodiazepines and oral thiamine (50–100 mg/day) are mainstays.
 
-Give thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100). Suspected Wernicke: 500 mg IV at once<span class="study-source-link"> (Harrison 22e, p. 2349)</span>. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
+Give thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100).
+
+Suspected Wernicke: 500 mg IV at once, and three times a day for 2 to 3 days. After that 250 mg a day IV or IM for 5 days, then 100 mg by mouth daily<span class="study-source-link"> (Harrison 22e, p. 2349)</span>. Avoid antipsychotics because they may increase seizure risk<span class="study-source-link"> (Harrison 22e, pp. 3679–3680)</span>.
 
 ### Medications for alcohol and opioid use disorders
 Evidence-based medications are severely underutilized in older adults. Approved drugs exist for AUD, opioid use disorder (OUD), and tobacco. However, none have long-term randomized controlled trials (RCTs) exclusively in older adults.
@@ -206,7 +208,7 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 
 | AUD medication | Dose | Key profile and contraindications |
 |---|---|---|
-| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly. | It is the only AUD drug tested in short-term older-adult RCTs.<br>It can be started while the patient still drinks.<br>It is safe with HIV medicines.<br>It needs at least 7 to 10 opioid-free days.<br><br>Avoid it in decompensated cirrhosis, acute hepatitis or liver failure, and use it with caution in hepatitis or compensated cirrhosis.<br>Side effects: nausea, vomiting, headache, fatigue, somnolence.<br>It can also cause injection-site reactions. |
+| Naltrexone | 50–100 mg orally daily or 380 mg deep gluteal intramuscular (IM) monthly. | It is the only AUD drug tested in short-term older-adult RCTs.<br>The tablets can be started while the patient still drinks.<br>It is safe with HIV medicines.<br>It needs at least 7 to 10 opioid-free days.<br><br>Avoid it in decompensated cirrhosis, acute hepatitis or liver failure, and use it with caution in hepatitis or compensated cirrhosis.<br>Side effects: nausea, vomiting, headache, fatigue, somnolence.<br>It can also cause injection-site reactions. |
 | Acamprosate | 666 mg orally three times daily (333 mg three times daily if creatinine clearance [CrCl] 30–50 mL/min). | It eases protracted withdrawal.<br>It works best after initial abstinence.<br>Like naltrexone, it can reduce craving.<br>It is safe in liver disease and with opioids.<br>It can be combined with naltrexone.<br>Avoid it if CrCl is under 30 mL/min (by the US label at 30 too). Taking it three times a day challenges adherence.<br>Side effects: diarrhea, nausea, myalgia, rash, dizziness. |
 | Disulfiram | 250 mg orally daily (range 125–500 mg). | Inhibits aldehyde dehydrogenase, causing flushing, tachycardia, nausea, and blood pressure shifts with alcohol.<br>It requires at least 12 hours of abstinence and full consent.<br>The reaction can still occur up to 14 days after the last dose.<br>Avoid it in liver or cardiovascular disease.<br>It is generally not recommended in older adults. |
 
@@ -216,7 +218,7 @@ Evidence-based medications are severely underutilized in older adults. Approved 
 
 ```flow
 Confirm a moderate-to-severe AUD. Check the liver, the kidneys, and whether the patient needs an opioid
-Does the patient have acute hepatitis or liver failure, or take a prescribed opioid?
+Does the patient have acute hepatitis, decompensated cirrhosis or liver failure, or take any opioid?
 yes: Avoid naltrexone. Consider acamprosate after the patient has stopped drinking. Lower its dose in renal insufficiency, and avoid it in severe renal impairment
 no: Offer naltrexone first, by mouth or as a monthly injection into the muscle. The oral drug can start while the patient still drinks
 In general avoid disulfiram in older adults, because its reaction is dangerous in heart and liver disease
@@ -229,7 +231,7 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 | MOUD option | Regimen and route | Geriatric advantages and risks |
 |---|---|---|
 | Methadone | Full, long-acting μ-opioid agonist via licensed opioid treatment programs (OTPs) | Slight retention advantage over buprenorphine, but higher overdose/respiratory depression risk, QTc prolongation, and CYP450 interactions. Causes sedation, constipation, weight gain, edema, amenorrhea, reduced libido, and lower bone density. |
-| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse. |
+| Buprenorphine–naloxone (4:1) | Sublingual: start 4/1 mg once objective withdrawal signs appear, up to 8/2 mg on day 1.<br>Wait at least 6 hours after a short-acting opioid, 24 hours after methadone (Israeli leaflet).<br>Typical buprenorphine maintenance is 16 to 24 mg daily.<br>The labeled combination dose ranges from 4/1 to 24/6 mg/day. | Partial agonism limits respiratory depression, but sedatives increase overdose risk.<br>Compared with methadone, buprenorphine may be safer for older adults with ventricular arrhythmias.<br>It needs no renal dose adjustment.<br>Naloxone deters injection misuse. |
 | Extended-release naltrexone | 380 mg deep gluteal IM monthly. | It is a full opioid antagonist.<br>It needs at least 7 to 10 opioid-free days; after methadone or buprenorphine up to 2 weeks<span class="study-source-link"> (label)</span>.<br>It suits patients with both AUD and opioid use disorder (OUD).<br>It is contraindicated when opioids are needed for pain.<br>Tolerance is lower after detoxification, so opioids used after a missed dose or after stopping can cause overdose. |
 
 > Current practice (not the book): Exam: buprenorphine may need a lower dose in severe hepatic impairment. Now: in Israel, Suboxone (buprenorphine–naloxone) is contraindicated there; in mild to moderate impairment, start with a lower dose and titrate carefully. <span class="study-source-link">— Suboxone leaflet, Israeli drug registry, 2021</span>
@@ -239,7 +241,9 @@ In general avoid disulfiram in older adults, because its reaction is dangerous i
 **Pain on a stable daily dose of buprenorphine:** divide the same dose over the day. It relieves pain for a shorter time than it prevents withdrawal<span class="study-source-link"> (CDC, 2022)</span>.
 
 ### Opioid overdose: naloxone
-Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults. It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg.
+Naloxone does not treat OUD, but low-dose naloxone safely reverses potentially fatal opioid overdose in older adults.
+
+It can wear off before the opioid does, so keep watching after a good response and repeat the dose, or start a drip, if breathing slows again<span class="study-source-link"> (Nyxoid leaflet, Israeli drug registry, 2024; Harrison 22e, p. 3691, 2025)</span>. One spray of Nyxoid gives 1.8 mg. If there is no response after 2–3 minutes, give a second spray.
 
 **How much naloxone:** only until he breathes well. More brings on sudden withdrawal in a dependent patient<span class="study-source-link"> (Harrison p. 3691)</span>.
 
@@ -303,13 +307,13 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics.<br>Thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100). Suspected Wernicke: 500 mg IV at once. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 2349, 3679–3680 (drugs); NICE CG100</span> |
-| Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Alcohol withdrawal | Older adults require inpatient or closely monitored specialty care.<br>Benzodiazepines and thiamine, 50 to 100 mg a day by mouth. Avoid antipsychotics.<br>Thiamine IV or IM first if he is malnourished or at risk of it, or has decompensated liver disease, and is in hospital or the emergency department with an acute illness or injury (NICE CG100).<br>Suspected Wernicke: 500 mg IV at once, and three times a day for 2 to 3 days. After that 250 mg a day IV or IM for 5 days, then 100 mg by mouth daily. | <span class="study-source-link"><a href="?chapter=23#p324">p. 324</a> (place of care); Harrison 22e, pp. 2349, 3679–3680 (drugs); NICE CG100</span> |
+| Naltrexone | 50 to 100 mg a day by mouth, or 380 mg monthly into a muscle, for alcohol use disorder.<br>It needs at least 7 to 10 opioid-free days. After methadone or buprenorphine: up to 2 weeks. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Acamprosate | 666 mg three times daily. With creatinine clearance 30 to 50 mL/min, give 333 mg. Avoid below 30. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Disulfiram | Generally avoid in older adults, and avoid with liver or heart disease. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
-| Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
+| Buprenorphine with naloxone | Maintenance 16 to 24 mg a day. On day 1, only once withdrawal signs show, start with 4/1 mg, up to 8/2 mg. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
 | Naloxone kit: when | From 50 morphine mg equivalents (MME) a day, or when the patient also takes a benzodiazepine. | <span class="study-source-link"><a href="?chapter=23#p325">p. 325</a></span> |
-| Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all.<br>Creatinine clearance below 30 mL/min: 0.5 mg once daily, at most twice daily. On hemodialysis at most once daily. | <span class="study-source-link">FDA label</span> |
+| Varenicline | 0.5 mg daily on days 1 to 3, twice daily on days 4 to 7, then 1 mg twice daily.<br>Start 1 week before the quit date, for 12 weeks in all, or 24 weeks when smoking is cut down gradually.<br>Creatinine clearance below 30 mL/min: 0.5 mg once daily, at most twice daily. On hemodialysis at most once daily. | <span class="study-source-link">FDA label</span> |
 | Benzodiazepine on a long drug list | Clonazepam goes first, even in an alert, very old patient. Taper it, and never stop abruptly.<br>Avoid 3 or more brain-active drugs together: falls and fractures. | <span class="study-source-link"><a href="?chapter=23#p320">p. 320</a>, AGS Beers, 2023</span> · <span class="exam-chip">2026</span> |
 
 ### Basics
@@ -447,8 +451,8 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **7** | Important social, occupational, or recreational activities given up or reduced because of use |
 | **8** | Recurrent use in physically hazardous situations |
 | **9** | Continued use despite knowledge of a persistent or recurrent physical or psychological problem likely caused or exacerbated by the substance |
-| **10** | Tolerance |
-| **11** | Withdrawal |
+| **10** | Tolerance (not counted for an opioid taken only as prescribed, under proper medical supervision) |
+| **11** | Withdrawal (the same exception as for tolerance) |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 372–375</p>
 
@@ -482,7 +486,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 | **Naltrexone** | Opioid antagonist | Requires abstinence from all opioids for **≥7 days** before initiation; after methadone or buprenorphine wait up to 2 weeks<span class="study-source-link"> (naltrexone label)</span> |
 
 - **Smoking cessation dosing and quit schedules:** Reported NRT failure often reflects inadequate dosing—patients smoking **>10 cigarettes/day** may start at a **21 mg/day** transdermal patch and, if still smoking, escalate to **35 mg/day** (21 + 14 mg patches) or **42 mg/day** (two 21 mg patches).
-- Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12).
+- Adding NRT to **varenicline** or **bupropion** can further reduce cravings. With varenicline, offer either a **fixed quit date** (e.g., day 7) or **gradual reduction with a flexible quit date** (cut smoking **50%** by week 4, an additional **50%** by week 8, and reach complete abstinence by week 12, then go on with the drug to week 24).
 - **Stimulant / cocaine use disorder:** No approved pharmacotherapies exist; **contingency management**—including **voucher-based reinforcement therapy (VBRT)** (escalating vouchers redeemed for goods/services on meeting goals) and equally effective **cash-based reinforcement therapy (CBRT)**—is an evidence-based psychosocial treatment.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 373–374, 376–377</p>
@@ -513,7 +517,7 @@ Stay supportive for patients not yet ready to change. Reinforce progress in thos
 
 **מסגרות טיפול בהתמכרויות (המחלקה לטיפול בהתמכרויות, משרד הבריאות).** טיפול תרופתי אחזקתי לנפגעי אופיאטים מנוהל בפיקוח משרד הבריאות: **מתדון (אדולן)** ניתן בלעדית במרכזי טיפול ציבוריים מפוקחים, בעוד **בופרנורפין/נלוקסון תת-לשוני** וכן **בופרנורפין בזריקה תת-עורית מושהית** (בופרנורפין בלבד, ללא נלוקסון) ניתנים במסגרות הציבוריות או במרפאות אמבולטוריות מורשות בליווי רפואי ופסיכוסוציאלי.
 
-לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות בכפוף להשתתפות עצמית חד-פעמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
+לגמילה גופנית ראשונית בפיקוח רפואי פועלות **אשפוזיות** באחריות משרד הבריאות (בדרך כלל למשך שבועיים עד שלושה שבועות, בסל הבריאות, ללא השתתפות עצמית), וכן **מרפאות ציבוריות לטיפול בהתמכרות לאלכוהול** המספקות הערכה רפואית, תרופות תומכות וליווי פסיכוסוציאלי.
 
 ## Test yourself
 

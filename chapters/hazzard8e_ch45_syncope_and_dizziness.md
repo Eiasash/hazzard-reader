@@ -251,7 +251,7 @@ The treatment of OH and postprandial hypotension (PPH) starts with nonpharmacolo
 
 Pharmacologic treatment for severe forms of OH and PPH includes caffeine consumption, 250 mg (2 cups [480 mL] brewed) in the morning, fludrocortisone 0.1 to 0.5 mg po daily, midodrine 2.5 to 10 mg po TID, and octreotide 50 mg subQ, 30 minutes pre-meal. *[sic — 50 micrograms subcutaneously in Jansen et al., J Clin Endocrinol Metab 1989; 50 mg is a 1,000-fold unit error]*
 
-> Current practice (not the book): Exam: fludrocortisone 0.1 to 0.5 mg daily. Now: 0.05 to 0.2 mg daily, and none in heart failure; midodrine is the safer drug. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36, 2027</span>
+> Current practice (not the book): Exam: fludrocortisone 0.1 to 0.5 mg daily. Now: 0.05 to 0.2 mg daily, and none in heart failure; midodrine is the safer drug, but not in severe organic heart disease. <span class="study-source-link">— Wieling, Lancet Neurol, 2022; American Heart Association, 2024; Ham's 8e, ch. 36, 2027</span>
 
 <span id="ch45-reflex-pacing" data-reader-metadata="exam"></span>For patients with symptomatic cardioinhibitory CSS, atrioventricular sequential (dual chamber) cardiac pacing is the treatment of choice. With appropriate pacing, syncope is abolished in 85% to 90% of patients. For vasodepressor CSS, a recent small randomized controlled trial showed benefit from the alpha-agonist midodrine. Surgical denervation of the carotid sinus may be a treatment option in refractory situations.
 

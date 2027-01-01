@@ -757,7 +757,7 @@
 |---|---|---|
 | אשפוזים כלליים | **38.2%** (12.4% באוכלוסייה), 2022. | **38.8%** (12.7% באוכלוסייה), 2023. |
 | מתוכם בפנימית, האשפוז השכיח ביותר | **41.2%**, 2022. | 44.0%, 2023. |
-| אשפוזים לאלף נפש | עולים עם הגיל: 282 בגיל 65–74, **660** מגיל 85, 2022. | 283 ו־588, 2023. |
+| אשפוזים לאלף נפש | עולים עם הגיל: 282 בגיל 65–74, **660** מגיל 85, 2022. | 283 בגיל 65–74, 588 מגיל 85, 2023. |
 | משך אשפוז ממוצע | **4.9 ימים**, 2022. | 4.7 ימים, 2023. |
 | השהייה הארוכה ביותר | השתלת מוח עצם, גריאטריה חריפה וטיפול נמרץ קורונה, 2022. | אותן מחלקות, 2023. |
 | ביקורים במיון לאלף נפש | 419.0 בגיל 65–74, **1,046.8** מגיל 85: בערך פי 2.5, 2022. | אין נתון חדש יותר. |
@@ -800,7 +800,8 @@
 | גברים מגיל 85 שמקבלים גמלת סיעוד | **63%**. | 68.4%. |
 | גרים במוסד לטיפול ממושך מגיל 65 | **1.8%**. | 1.7%. |
 | גרים במוסד לטיפול ממושך מגיל 85 | **6.5%**. | 5.9%. |
-| גרים עם ילדים, מבני 65 ומעלה בקהילה | זוג עם ילדים 11.6%, הורה יחיד 4.9%.<br>העלון הקודם: **12%** ו־**5%**. | 12.3% ו־4.8%. |
+| זוג שגר עם ילדים, מבני 65 ומעלה בקהילה | 11.6%.<br>העלון הקודם: **12%**. | 12.3%. |
+| הורה יחיד שגר עם ילדים, מבני 65 ומעלה בקהילה | 4.9%.<br>העלון הקודם: **5%**. | 4.8%. |
 
 נשים מקבלות גמלת סיעוד יותר מגברים בכל קבוצת גיל. רוב הנשים מקבלות אותה רק מגיל 80: 59.3% בגיל 80–84 לעומת 33.1% בגיל 75–79 (סוף 2022).
 
@@ -1039,12 +1040,30 @@
 | ילידי ישראל מבין היהודים בני 65 ומעלה | **עולה**: 3% ב־1960, 4% ב־1980, 10% ב־2000, 36% ב־2022. |
 | בני 65 ומעלה בחברה הערבית | **נמוך, וצפוי לעלות**: 5% היום, 11% ב־2045. אצל יהודים ואחרים: 14% ו־16%. |
 
-**ישראל והעולם, 2023**
+**ישראל והעולם, 2023: חלקם של בני 65 ומעלה באוכלוסייה, מהנמוך לגבוה**
 
-| מדד | מהנמוך לגבוה |
+| מדינה | אחוז |
 |---|---|
-| חלקם של בני 65 ומעלה באוכלוסייה בעולם | תורכיה 9%, **ישראל 12%**, ארגנטינה 13%, אוסטרליה 17%, דרום קוריאה 18%, בריטניה 19%, ספרד 21%, איטליה 23%, יפן 29%. |
-| בני 65 ומעלה בכוח העבודה בעולם | צרפת 4%, גרמניה 9%, בריטניה 12%, **ישראל 22%**, יפן 26%, דרום קוריאה 38%. |
+| תורכיה | 9% |
+| **ישראל** | **12%** |
+| ארגנטינה | 13% |
+| אוסטרליה | 17% |
+| דרום קוריאה | 18% |
+| בריטניה | 19% |
+| ספרד | 21% |
+| איטליה | 23% |
+| יפן | 29% |
+
+**ישראל והעולם, 2023: בני 65 ומעלה בכוח העבודה, מהנמוך לגבוה**
+
+| מדינה | אחוז |
+|---|---|
+| צרפת | 4% |
+| גרמניה | 9% |
+| בריטניה | 12% |
+| **ישראל** | **22%** |
+| יפן | 26% |
+| דרום קוריאה | 38% |
 
 **עוד שלושה נתונים**
 
@@ -1255,7 +1274,7 @@
 | קושי רב או חוסר יכולת במשק הבית, בקהילה | **36.3%** מגיל 75, 14.6% בגיל 65–74, סקר 2020–2022.<br>היום: 36.7% ו־17.7%, סקר 2022–2024. |  |
 | מקבלי גמלת סיעוד מגיל 85 | **75%** מהנשים ו־**63%** מהגברים, 2022.<br>היום: 79.4% ו־68.4%, 2023. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-6f21fad051c4bdf45e220b18">2022</a> |
 | מגורים במוסד לטיפול ממושך | **מגיל 65:** 1.8%, סוף 2022. היום: 1.7%, סוף 2023.<br>**מגיל 85:** 6.5%, סוף 2022. היום: 5.9%, סוף 2023. |  |
-| גרים עם ילדים, מבני 65 ומעלה בקהילה | זוג עם ילדים 11.6%, הורה יחיד 4.9%, 2022.<br>העלון הקודם: **12%** ו־**5%**.<br>היום: 12.3% ו־4.8%, 2023. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba59a9ce44a01ad7c2566471">2020</a> |
+| גרים עם ילדים, מבני 65 ומעלה בקהילה | **זוג עם ילדים:** 11.6%, 2022. היום: 12.3%, 2023. העלון הקודם: **12%**.<br>**הורה יחיד עם ילדים:** 4.9%, 2022. היום: 4.8%, 2023. העלון הקודם: **5%**. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-ba59a9ce44a01ad7c2566471">2020</a> |
 | השלמת הכנסה למקבלי קצבת זקנה ושאירים | **יורדת**: 27.0% ב־2005, 19.7% ב־2018, 18.2% ב־2022.<br>היום: 16.7%, 2025. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-53129c84f608ac807da5bc14,mcq-b43997ccbaf4ab24fb543218">2024, 2021</a> |
 | חלקם של בני 80 ומעלה בקרב בני 65 ומעלה | עלון ברוקדייל 2018: **26%** ב־2015, ותחזית של **34%** ב־2035.<br>שנתון 2024: 23.4%, סוף 2022.<br>היום: 23.7%, סוף 2023. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-c94fa29e4b2ba5f1c341cbc1">2020</a> |
 | בני 65 ומעלה בתאונות דרכים | **21%** מההרוגים ו־**19%** מהפצועים קשה, 2022.<br>בשני המדדים חלקם גדול מחלקם באוכלוסייה.<br>היום: 22.0% ו־20.1%, 2025. | <a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-dc794bb08255721e56f05ae8">2021</a> |
@@ -1327,27 +1346,27 @@
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-892e75ca458f60b67b249129"><span>יוני 2023 Q91</span> חובת דיווח למרב״ד על נהג משאית עם דמנציה והפרעת שיפוט</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ba59a9ce44a01ad7c2566471"><span>2020 Q73</span> ברוקדייל: אחוז הזקנים המתגוררים עם ילדיהם</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-living" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-ba59a9ce44a01ad7c2566471"><span>2020 Q73</span> ברוקדייל: אחוז הזקנים המתגוררים עם ילדיהם</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-living" aria-label="ברוקדייל: הסדרי מגורים ומצב כלכלי">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-c94fa29e4b2ba5f1c341cbc1"><span>2020 Q86</span> ברוקדייל: אחוז בני 80+ מכלל בני 65+ והצפי לעתיד</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-aging" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-c94fa29e4b2ba5f1c341cbc1"><span>2020 Q86</span> ברוקדייל: אחוז בני 80+ מכלל בני 65+ והצפי לעתיד</a> <a class="study-source-link" href="?chapter=2s#ch2s-il-aging" aria-label="ברוקדייל: בני 80 ומעלה">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-b43997ccbaf4ab24fb543218"><span>דצמבר 2021 Q15</span> ברוקדייל: מאפיינים כלכליים של הזקנים בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-b43997ccbaf4ab24fb543218"><span>דצמבר 2021 Q15</span> ברוקדייל: מאפיינים כלכליים של הזקנים בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-dc794bb08255721e56f05ae8"><span>דצמבר 2021 Q99</span> ברוקדייל: מאפיינים פסיכו־סוציאליים של הזקנים בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-dc794bb08255721e56f05ae8"><span>דצמבר 2021 Q99</span> ברוקדייל: מאפיינים פסיכו־סוציאליים של הזקנים בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6f21fad051c4bdf45e220b18"><span>יוני 2022 Q63</span> ברוקדייל: מאפייני אוכלוסיית בני 85+ בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6f21fad051c4bdf45e220b18"><span>יוני 2022 Q63</span> ברוקדייל: מאפייני אוכלוסיית בני 85+ בישראל</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6bdf0a9ecbc4429ad722fe0c"><span>יוני 2023 Q25</span> ברוקדייל: הזדקקות קשישים לעזרה בתפקוד היומיומי</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6bdf0a9ecbc4429ad722fe0c"><span>יוני 2023 Q25</span> ברוקדייל: הזדקקות קשישים לעזרה בתפקוד היומיומי</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6e0a38035542e644273558de"><span>יוני 2023 Q92</span> ברוקדייל: תוחלת החיים בישראל והשוואה בינלאומית</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-6e0a38035542e644273558de"><span>יוני 2023 Q92</span> ברוקדייל: תוחלת החיים בישראל והשוואה בינלאומית</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-53129c84f608ac807da5bc14"><span>ספטמבר 2024 Q35</span> ברוקדייל: מגמת השלמת הכנסה בקרב זקנים</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-53129c84f608ac807da5bc14"><span>ספטמבר 2024 Q35</span> ברוקדייל: מגמת השלמת הכנסה בקרב זקנים</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-e5e171a0f9f64094a50ab544"><span>ספטמבר 2024 Q78</span> ברוקדייל: תכנון שירותי בית חולים לאוכלוסייה הזקנה לעשור הקרוב</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-e5e171a0f9f64094a50ab544"><span>ספטמבר 2024 Q78</span> ברוקדייל: תכנון שירותי בית חולים לאוכלוסייה הזקנה לעשור הקרוב</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-d2ff40cf73dadddd2214f235"><span>יוני 2025 Q9</span> ברוקדייל: השוואת תוחלת חיים בין מדינות</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-d2ff40cf73dadddd2214f235"><span>יוני 2025 Q9</span> ברוקדייל: השוואת תוחלת חיים בין מדינות</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
-<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-180704b480f1812b1672abc2"><span>יוני 2026 Q63</span> ברוקדייל: תוחלת החיים הצפויה בגילים שונים (65, 75, לידה)</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="ברוקדייל">ברוקדייל</a></p>
+<p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-180704b480f1812b1672abc2"><span>יוני 2026 Q63</span> ברוקדייל: תוחלת החיים הצפויה בגילים שונים (65, 75, לידה)</a> <a class="study-source-link" href="?chapter=law#law-brookdale-2024" aria-label="שנתון ברוקדייל 2024">ברוקדייל</a></p>
 
 <p class="study-question-row" dir="rtl" lang="he"><a href="?chapter=bank&amp;q=mcq-9976242ecf825d241593f4bd"><span>יוני 2026</span> קבלת החלטות נתמכת — תפקיד התומך ומגבלותיו</a> <a class="study-source-link" href="?chapter=law#law-supported-dm" aria-label="סעיף 67ב">סעיף 67ב</a></p>
 

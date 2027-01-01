@@ -150,7 +150,7 @@ With dysuria or flank pain beside the fever, suspect infection beyond the bladde
 
 **Which sign allows an antibiotic (Loeb)**
 
-Loeb was made for the decision on an antibiotic (see Catheter in place). The three other tools, below, are for comparison.
+Loeb was made for the decision on an antibiotic (see [Catheter in place](?chapter=106s&focus=full#catheter-in-place-infection-or-colonization)). The three other tools, below, are for comparison.
 
 **Without a catheter**, one of these, new or worse:
 

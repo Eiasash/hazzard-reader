@@ -97,7 +97,7 @@ Matching medical acuity, rehabilitation potential, nursing needs, and overnight 
 | --- | --- | --- |
 | Home health care | Intermittent skilled nursing or therapy visits, once daily or less; no 24-hour custodial care | Homebound person with an intermittent skilled need |
 | Assisted living / sheltered residential care | Group living staffed mainly by resident assistants without formal training;<br>minimal licensed nursing;<br>no physician on staff | Wide spectrum of needs with little professional nursing on site |
-| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU);<br>nursing or physician on call 24 hours a day, 7 days a week;<br>no custodial care outside the IPU. | Terminally ill patients, life expectancy <6 months |
+| Hospice / palliative care | Symptom-focused care at home or inpatient unit (IPU);<br>nursing or physician on call 24 hours a day, 7 days a week;<br>no custodial care outside the IPU. | Hospice: terminally ill patients, life expectancy <6 months.<br>Palliative care: by need, at any prognosis. |
 
 **How to read the post-acute and long-term care acuity continuum**
 
@@ -204,7 +204,7 @@ Many transitional care programs position **nurses as clinical leaders** within i
 | Hospital-to-community model | Delivery and staffing | Key findings and limits |
 | --- | --- | --- |
 | Care Transitions Intervention (CTI) | Transition coach (nurse, social worker, or community health worker); home visits | ~1/3 fewer 30- and 90-day readmissions; durable to 180 days; requires home-visit reach |
-| Transitional Care Model (TCM) | Master's-prepared advanced practice nurses (APNs); home visits | ~1/3 fewer readmissions; fewer 52-week heart failure readmissions; requires home-visit reach |
+| Transitional Care Model (TCM) | Master's-prepared advanced practice nurses (APNs); home visits | ~1/3 fewer readmissions; in heart failure, fewer readmissions of any cause at 52 weeks; requires home-visit reach |
 | Coordinated-Transitional Care (C-TraC) | Nurse case manager; hospital visits plus intensive phone calls; spaced retrieval | Preliminary ~1/3 fewer 30-day readmissions;<br>reaches remote and cognitively impaired patients;<br>randomized controlled trial needed |
 | Project Re-Engineered Discharge (RED) | Nurse discharge advocate, booklet, and 2–4 day clinical pharmacist call | Fewer 30-day emergency visits but no significant effect on rehospitalization;<br>combined 30-day utilization incidence rate ratio (IRR) 0.695 (*P* = 0.009);<br>mean age 49.9 years |
 | Project Better Outcomes for Older Adults through Safe Transitions (BOOST) | Toolkit (screening for high-risk patients, patient and caregiver education, better communication) with a physician mentor | Pre–post study, 11 hospitals: 30-day readmissions fell from 14.7% to 12.7% (*P* = 0.010; versus control units *P* = 0.054) |
@@ -390,7 +390,7 @@ Hazzard p. 258 misprints Care Transitions Intervention (CTI) as "Transitions of 
 
 לקראת שחרור מבית חולים כללי תתבצע הערכה תפקודית כוללנית והחלטת גריאטר/רופא שיקום תועבר לקופת החולים ולמטופל **לפחות 2 ימי עבודה לפני השחרור**; נציג הקופה (מומחה בגריאטריה או בשיקום) מחויב להשיב **תוך לא יאוחר מ-2 ימי עבודה**, וכל סטייה מהמלצת בית החולים מחייבת נימוק מתועד ותכנית חלופית (סעיפים 6.2 עד 6.6).
 
-התוויות מחייבות ל**שיקום באשפוז** (ולא בקהילה) כוללות תנאים משפחתיים/סביבתיים שאינם מאפשרים טיפול בבית (כגון היעדר מטפל עיקרי), צורך בהשגחה רפואית-סיעודית ממושכת, היעדר מסגרת קהילתית מתאימה, עיכוב דריכה (אלא בהסכמה מפורשת ומענה קהילתי מיטבי), או לאחר אירוע מוחי/פגיעה נוירולוגית עם ציון **`FIM < 75`** או **`Barthel < 16`** (סעיף 7). משך השיקום המינימלי באשפוז הוא **14 ימים** באורתופדי ו-**25 ימים** בנוירולוגי (סעיף 9.2).
+התוויות מחייבות ל**שיקום באשפוז** (ולא בקהילה) כוללות תנאים משפחתיים/סביבתיים שאינם מאפשרים טיפול בבית (כגון היעדר מטפל עיקרי), צורך בהשגחה רפואית-סיעודית ממושכת, היעדר מסגרת קהילתית מתאימה, עיכוב דריכה (אלא בהסכמה מפורשת ומענה קהילתי מיטבי), או לאחר אירוע מוחי/פגיעה נוירולוגית עם ציון **`FIM < 75`** או **`Barthel < 16`** (סעיף 7). משך השיקום המינימלי באשפוז הוא **14 ימים** באורתופדי ו-**25 ימים** בנוירולוגי (סעיף 9.2). משך קצר יותר מחייב נימוק ברשומה ובמכתב השחרור.
 
 במעבר לשיקום בקהילה תיערך הערכה תוך **2 ימי עבודה** מהשחרור ותותאם תכנית ומסגרת תוך **5 ימי עבודה** מההפניה (סעיף 10.3); בסיום השיקום יימסר סיכום רפואי-תפקודי מפורט לרופא המשפחה ולמסגרת ההמשך (סעיפים 9.3, 11), ורופא המשפחה יבצע מעקב תפקודי **6 חודשים** מסיום השיקום (סעיף 12.1).
 
@@ -398,10 +398,10 @@ Hazzard p. 258 misprints Care Transitions Intervention (CTI) as "Transitions of 
 - **סיעוד מורכב (חוזר מינהל הרפואה 4/2010 ונוהל אגף גריאטריה 0.2.1):** באחריות קופות החולים (בהשתתפות עצמית) עבור מטופל סיעודי או תשוש נפש קבוע הזקוק לניטור וטיפול רפואי-סיעודי פעיל (כגון פצעי לחץ דרגה 3 או 4, עירוי תוך-ורידי ממושך, טרכאוסטומיה או הנשמה לא-פולשנית ב-BiPAP).
 
   מחלקה זו אינה מיועדת למטופלים בעלי פוטנציאל שיקום, למונשמים כרונית או לחולים תת-אקוטיים הנזקקים לאיזון בבית חולים כללי; מחלוקות השמה מוכרעות על ידי **הגריאטר המחוזי** (סעיפים 4 עד 6).
-- **אשפוז סיעודי כרוני ("קוד" משרד הבריאות) וקשר עם קופת החולים (חוזר מינהל הרפואה 20/2009, חוזר מנכ"ל 8/2018 ונהלי אגף גריאטריה 0.4.4 ו-3.4.2):** סיוע במימון אשפוז לחולים **סיעודיים ותשושי נפש** ניתן באישור לשכת הבריאות (רפואי, סיעודי וסוציאלי) ובהשתתפות עצמית מדורגת לפי מבחן הכנסות של המטופל, בן/בת זוגו וילדיו הבגירים מגיל 21 (בחוזר 8/2018 בוטלו דמי הכניסה ודרישת הערבות).
+- **אשפוז סיעודי כרוני ("קוד" משרד הבריאות) וקשר עם קופת החולים (חוזר מינהל הרפואה 20/2009, חוזר מנכ"ל 8/2018 ונהלי אגף גריאטריה 0.4.4 ו-3.4.2):** סיוע במימון אשפוז לחולים **סיעודיים ותשושי נפש** ניתן באישור לשכת הבריאות (רפואי, סיעודי וסוציאלי) ובהשתתפות עצמית מדורגת לפי מבחן הכנסות של המטופל, בן/בת זוגו וילדיו הבגירים מגיל 21 (בחוזר 8/2018 בוטלו דמי הכניסה ודרישת הערבות).<br><br>ילד בגיר שגר בחו"ל אינו חייב בהשתתפות עצמית.
 
   גם בעת שהייה במוסד סיעודי נותר המטופל מבוטח בקופת החולים, והרצף לקבלת תרופות, בדיקות, ייעוצים ואשפוז בבית חולים כללי מוסדר מול **"מרפאה מתאמת"** של הקופה (נוהל 0.4.4).
-- **שירות פליאטיבי והוספיס (חוזר מנכ"ל 30/2009):** כלול בסל השירותים שבאחריות קופות החולים ומחייב הפעלת **מערך פליאטיבי ביתי ייעודי הזמין 24 שעות ביממה**, לצד שירותי ייעוץ ואשפוז פליאטיבי למטופלים עם מחלה חשוכת מרפא מתקדמת (סרטן, אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי ועוד).
+- **שירות פליאטיבי והוספיס (חוזר מנכ"ל 30/2009):** כלול בסל השירותים שבאחריות קופות החולים ומחייב הפעלת **מערך פליאטיבי ביתי ייעודי הזמין 24 שעות ביממה**, לצד שירותי ייעוץ ואשפוז פליאטיבי לחולי סרטן במצוקה ניכרת בכל שלב של המחלה, ולמטופלים עם אי-ספיקת לב, ריאות, כבד או כליות סופנית, שבץ מוחי קשה, מחלת עצבים ניוונית מתקדמת או חוסר הכרה.
 
 ## Test yourself
 

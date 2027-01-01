@@ -28,7 +28,7 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
 
 - **High-yield molecular contrasts in endocrine tumorigenesis & GPCR signaling (pp. 2977–2978):**
   - **MEN1 (loss of function, "two-hit"):** Triad of **parathyroid, pancreatic islet, and pituitary** tumors; inherited inactivation of tumor-suppressor ***MEN1*** on **chromosome 11q13** (**menin**) followed by a somatic **second hit** deleting/mutating the normal allele (p. 2977).
-  - **MEN2 (gain of function, single allele):** Predisposes to **medullary thyroid carcinoma (MTC), pheochromocytoma, and hyperparathyroidism**; **activating single-allele mutation** of the ***RET* protooncogene** (a **receptor tyrosine kinase**) causes childhood C-cell hyperplasia → MTC. Genetic ***RET* screening** identifies candidates for **prophylactic thyroidectomy** plus biochemical screening for pheochromocytoma and hyperparathyroidism (pp. 2977–2978).
+  - **MEN2 (gain of function, single allele):** Predisposes to **medullary thyroid carcinoma (MTC), pheochromocytoma, and hyperparathyroidism**; **activating single-allele mutation** of the ***RET* protooncogene** (a **receptor tyrosine kinase**) causes childhood C-cell hyperplasia → MTC. Genetic ***RET* screening** identifies candidates for **prophylactic thyroidectomy** (after pheochromocytoma is excluded) plus biochemical screening for pheochromocytoma and hyperparathyroidism [pp. 2977–2978].
   - **Activating GPCR / Gsα mutations:** Transmembrane GPCR mutations constitutively couple to **Gsα** → adenylate cyclase/cAMP activation without hormone (e.g., **LH receptor** → dominantly transmitted **male-limited precocious puberty**). Activating **Gsα** mutations cause **McCune-Albright syndrome** (early development) or **GH-secreting adenomas / acromegaly** (when restricted to somatotropes) (p. 2978).
 
 <details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>MEN1 vs MEN2 Genetic Logic</strong></summary><div class="memory-hook-body"><ul><li><strong>MEN1 (11q13, menin):</strong> <strong>T</strong>umor suppressor → needs <strong>Two hits</strong> → 3 Ps (<strong>P</strong>arathyroid, <strong>P</strong>ancreatic islet, <strong>P</strong>ituitary) (p. 2977).</li><li><strong>MEN2 (<em>RET</em> tyrosine kinase):</strong> Proto-oncogene → <strong>Single activating allele</strong> → <strong>MTC</strong> (prophylactic thyroidectomy!), <strong>pheochromocytoma</strong>, hyperparathyroidism (pp. 2977–2978).</li></ul></div></details>
@@ -48,16 +48,16 @@ Endocrine disorders divide into **(1) hormone excess (hyperfunction)**, **(2) ho
 
 | Endocrine axis | Paired basal pattern | Interpretation (p. 2980) |
 | :--- | :--- | :--- |
-| **Thyroid (first-line: TSH)** | High TSH with low free thyroxine / low TSH with high free thyroxine / **low TSH with low free thyroxine** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
-| **Male gonadal** | Low testosterone with **high LH**, or low testosterone with **low LH** | **Primary gonadal disease** vs **hypothalamic–pituitary disorder** |
-| **Calcium–PTH** | High calcium with **high PTH**, or high calcium with **suppressed PTH** | **Hyperparathyroidism** vs **malignancy or granulomatous disease** |
+| **Thyroid (first-line: TSH)** | High TSH with low free thyroxine / low TSH with high free thyroxine / **low or normal TSH with low free thyroxine** | Primary hypothyroidism / thyrotoxicosis / **secondary hypopituitarism** (hypothalamic–pituitary disease) |
+| **Male gonadal** | Low testosterone with **high LH**, or low testosterone with **low or inappropriately normal LH** | **Primary gonadal disease** vs **hypothalamic–pituitary disorder** |
+| **Calcium–PTH** | High calcium with **high or inappropriately normal PTH**, or high calcium with **suppressed PTH** | **Hyperparathyroidism** vs **malignancy or granulomatous disease** |
 | **Adrenal–ACTH** | ↑ Cortisol (or ↑ 24-h UFC) + **suppressed ACTH** | **Hyperfunctioning adrenal adenoma** (ACTH-independent) |
 
 - **Dynamic testing when basal values overlap normal (p. 2980):** Grounded in **feedback regulation**:
   - **Suspected HYPERFUNCTION → SUPPRESSION test** (e.g., **dexamethasone suppression test** for Cushing's syndrome).
-  - **Suspected HYPOFUNCTION → STIMULATION test** (e.g., **ACTH stimulation test** for adrenal insufficiency; **CRH** or **GHRH** for pituitary reserve; **insulin-induced hypoglycemia** evokes pituitary **ACTH and GH** responses). Endogenous-inhibition stimulation tests (**metyrapone** blocking cortisol synthesis; **clomiphene** blocking estrogen feedback) are now rarely used (p. 2980).
+  - **Suspected HYPOFUNCTION → STIMULATION test** (e.g., **ACTH stimulation test** for adrenal insufficiency; **CRH** or **GHRH** for pituitary reserve; **insulin-induced hypoglycemia** evokes pituitary **ACTH and GH** responses, but is contraindicated in active coronary disease or seizure disorders). Endogenous-inhibition stimulation tests (**metyrapone** blocking cortisol synthesis; **clomiphene** blocking estrogen feedback) are now rarely used (p. 2980).
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Never order endocrine imaging (pituitary MRI, adrenal CT, thyroid scan) before <strong>biochemical confirmation</strong>—and never mix up dynamic test direction: <strong>suppress</strong> suspected <strong>hyperfunction</strong>, <strong>stimulate</strong> suspected <strong>hypofunction</strong> (p. 2980).</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> As a rule, do not order endocrine imaging (pituitary MRI, adrenal CT, thyroid scan) before <strong>biochemical confirmation</strong> (exceptions: sudden headache with visual loss, or ultrasound of a thyroid nodule)—and never mix up dynamic test direction: <strong>suppress</strong> suspected <strong>hyperfunction</strong>, <strong>stimulate</strong> suspected <strong>hypofunction</strong> (p. 2980).</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 388, pp. 2978–2980.</p>
 
@@ -69,10 +69,10 @@ High-impact endocrine disorders warrant vigilance on routine exams and targeted 
 
 | Disorder (Table 388-2, p. 2979) | Screening / initial diagnostic testing recommendations |
 | :--- | :--- |
-| **Type 2 diabetes mellitus** | Begin at **age 45, every 3 years** (earlier if high-risk): **FPG >126 mg/dL**, **random plasma glucose >200 mg/dL**, or **elevated HbA₁c**; assess comorbidities |
+| **Type 2 diabetes mellitus** | This table: from **age 45, every 3 years** (earlier if high-risk); the diabetes chapter and the ADA now: from **age 35**.<br>Abnormal: **FPG ≥126 mg/dL**, **HbA₁c ≥6.5%**, or **random plasma glucose ≥200 mg/dL with classic symptoms**; assess comorbidities |
 | **Obesity & metabolic syndrome** | Calculate **BMI** (**≥25 overweight, ≥30 obese**), **waist circumference**, FPG, BP, lipids; exclude secondary causes |
 | **Hyperlipidemia** | Cholesterol screening **at least every 5 years** (more often if high-risk);<br>LDL/HDL lipoprotein analysis for high cholesterol, CAD, or diabetes;<br>exclude secondary causes |
-| **Osteoporosis** | **Bone mineral density (BMD)** in **women >65 years**, or postmenopausal women/men at risk; exclude secondary causes |
+| **Osteoporosis** | **Bone mineral density (BMD)** in **women ≥65 years**, or postmenopausal women/men at risk; exclude secondary causes |
 | **Thyroid disorders & nodules** | **TSH**, confirmed with **free T₄** (hypothyroidism and Graves' disease); exam or **thyroid ultrasound** + **FNA biopsy** for nodules |
 | **Hyperparathyroidism & vitamin D** | **Serum calcium** → **PTH** if elevated (hyperparathyroidism);<br>**serum 25-OH vitamin D** (vitamin D deficiency);<br>evaluate secondary causes/comorbidities |
 | **Pituitary & gonadal disorders** | **Hyperprolactinemia:** PRL, then **MRI if not medication-related**.<br>**Male hypogonadism:** testosterone, LH.<br>**ED:** history, PRL, testosterone, secondary causes (e.g., diabetes).<br>**Gynecomastia:** often no tests (consider Klinefelter's, drugs, hypogonadism, liver disease).<br>**Menopause (median age 51):** FSH.<br>**PCOS/hirsutism:** free testosterone, DHEAS.<br>**Klinefelter's/Turner's:** karyotype |
@@ -85,9 +85,9 @@ High-impact endocrine disorders warrant vigilance on routine exams and targeted 
 | :--- | :--- | :--- |
 | *MEN1* tumor-suppressor locus | Chromosome 11q13 (encodes menin; two-hit inactivation) | p. 2977 |
 | Adult obesity / overweight BMI cutoffs | Overweight BMI ≥25; obese BMI ≥30 | p. 2979 |
-| T2DM screening schedule & glucose cutoffs | Screen every 3 years from age 45, or earlier in high-risk groups. Positive tests are FPG above 126 mg/dL, random glucose above 200 mg/dL, or a raised HbA₁c. | <span class="study-source-link">p. 2979</span> |
+| T2DM screening schedule & glucose cutoffs | This table: every 3 years from age 45, or earlier in high-risk groups. The diabetes chapter and the ADA now: from age 35. Abnormal is FPG of 126 mg/dL or more, HbA₁c of 6.5% or more, or random glucose of 200 mg/dL or more with classic symptoms. | <span class="study-source-link">p. 2979</span> |
 | Cholesterol screening interval | At least every 5 years (more often in high-risk groups) | p. 2979 |
-| Osteoporosis routine BMD age cutoff | Women >65 years (or younger postmenopausal women/men at risk) | p. 2979 |
+| Osteoporosis routine BMD age cutoff | Women ≥65 years (or younger postmenopausal women/men at risk) | p. 2979 |
 | Median age at menopause | 51 years | p. 2979 |
 | Immunoassay detection range (ICMA/IRMA) | Picomolar to nanomolar plasma concentrations | p. 2980 |
 | Normal hormone range variability | Broad: 2- to 10-fold (sex- and age-specific) | p. 2980 |
@@ -99,7 +99,9 @@ High-impact endocrine disorders warrant vigilance on routine exams and targeted 
 
 <details class="study-self-check" data-check-key="h388:recall-1"><summary>How do the genetic mechanisms and clinical screening implications differ between MEN1 and MEN2?</summary>
 
-<strong>MEN1</strong> results from <strong>two-hit inactivation</strong> of the tumor-suppressor gene <em>MEN1</em> (chromosome 11q13, encoding menin), causing parathyroid, pancreatic islet, and pituitary tumors. <strong>MEN2</strong> results from a <strong>single-allele activating mutation</strong> of the <em>RET</em> protooncogene (receptor tyrosine kinase), allowing early <strong><em>RET</em> genetic screening</strong> to guide <strong>prophylactic thyroidectomy</strong> (preventing MTC) and biochemical screening for pheochromocytoma and hyperparathyroidism. (Harrison 22e, pp. 2977–2978)
+<strong>MEN1</strong> results from <strong>two-hit inactivation</strong> of the tumor-suppressor gene <em>MEN1</em> (chromosome 11q13, encoding menin), causing parathyroid, pancreatic islet, and pituitary tumors.
+
+<strong>MEN2</strong> results from a <strong>single-allele activating mutation</strong> of the <em>RET</em> protooncogene (receptor tyrosine kinase), allowing early <strong><em>RET</em> genetic screening</strong> to guide <strong>prophylactic thyroidectomy</strong> (preventing MTC, after pheochromocytoma is excluded) and biochemical screening for pheochromocytoma and hyperparathyroidism. (Harrison 22e, pp. 2977–2978)
 
 </details>
 
@@ -111,12 +113,12 @@ Simultaneous urine creatinine serves as an <strong>internal control for complete
 
 <details class="study-self-check" data-check-key="h388:recall-3"><summary>How does paired basal testing distinguish primary from secondary hypothyroidism and primary from secondary male hypogonadism?</summary>
 
-In <strong>primary</strong> gland failure, the trophic hormone rises (<strong>high TSH + low free T₄</strong>; <strong>high LH + low testosterone</strong>). In <strong>hypothalamic–pituitary (secondary)</strong> disease, both target and trophic hormones are low (<strong>low TSH + low free T₄</strong>; <strong>low LH + low testosterone</strong>). (Harrison 22e, p. 2980)
+In <strong>primary</strong> gland failure, the trophic hormone rises (<strong>high TSH + low free T₄</strong>; <strong>high LH + low testosterone</strong>). In <strong>hypothalamic–pituitary (secondary)</strong> disease, the target hormone is low and the trophic hormone is low or inappropriately normal (<strong>low or normal TSH + low free T₄</strong>; <strong>low or normal LH + low testosterone</strong>). (Harrison 22e, p. 2980)
 
 </details>
 
 <details class="study-self-check" data-check-key="h388:recall-4"><summary>When should dynamic suppression versus stimulation tests be chosen, and when should endocrine imaging be ordered?</summary>
 
-Use <strong>suppression tests</strong> (e.g., dexamethasone suppression) for suspected <strong>hyperfunction</strong> and <strong>stimulation tests</strong> (e.g., ACTH stimulation, CRH/GHRH, or insulin-induced hypoglycemia for ACTH/GH) for suspected <strong>hypofunction</strong> whenever basal values overlap the normal range. Order <strong>imaging (CT, MRI, ultrasound, thyroid scan) only after</strong> biochemical testing establishes a hormonal abnormality. (Harrison 22e, pp. 2979–2980)
+Use <strong>suppression tests</strong> (e.g., dexamethasone suppression) for suspected <strong>hyperfunction</strong> and <strong>stimulation tests</strong> (e.g., ACTH stimulation, CRH/GHRH, or insulin-induced hypoglycemia for ACTH/GH) for suspected <strong>hypofunction</strong> whenever basal values overlap the normal range. Order <strong>imaging (CT, MRI, ultrasound, thyroid scan) generally only after</strong> biochemical testing establishes a hormonal abnormality. (Harrison 22e, pp. 2979–2980)
 
 </details>

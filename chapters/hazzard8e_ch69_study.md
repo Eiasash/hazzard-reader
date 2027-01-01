@@ -196,7 +196,7 @@ The other choices of that question:
 
 - An intravenous diuretic can be part of palliative care.
 - For the same woman, following kidney function and electrolytes every day was a wrong choice.
-- Morphine as the treatment of choice for pain was a wrong choice too: see Morphine in renal impairment.
+- Morphine as the treatment of choice for pain was a wrong choice too: see [Morphine in renal impairment](?chapter=69s&focus=full#morphine-in-renal-impairment).
 
 Any patient who needs an opioid every day starts a **stimulant laxative**, such as senna, on the first day, unless the bowel is obstructed. Polyethylene glycol is another choice.
 

@@ -611,8 +611,7 @@ Hemorrhagic complications are more likely if the INR is greater than 5. Patients
 
 | | MECHANICAL VALVE | BIOPROSTHETIC VALVE |
 |---|---|---|
-| Aortic | INR 2–3 | INR 2–3 *for 3 mo* |
-| | Aspirin 75–325 mg daily | Aspirin 75–100 mg daily |
+| Aortic | INR 2–3<br>Aspirin 75–325 mg daily | INR 2–3 *for 3 mo*<br>Aspirin 75–100 mg daily |
 | Aortic with risk factors<sup>a</sup> | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2–3<br>Aspirin 75–100 mg daily |
 | Mitral | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2–3 *for 3 mo*<br>Aspirin 75–100 mg daily |
 | Mitral with risk factors<sup>a</sup> | INR 2.5–3.5<br>Aspirin 75–325 mg daily | INR 2.5–3.5<br>Aspirin 75–100 mg daily |

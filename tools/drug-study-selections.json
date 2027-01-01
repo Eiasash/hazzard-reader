@@ -53,7 +53,7 @@
   ],
   "acyclovir": [
     ["107s", "key", "Oral antivirals for zoster", "Acyclovir 800 mg five times", null, null],
-    ["107s", "key", "Oral antivirals and the kidneys", "Oral acyclovir every 8 hours at 10 to 25.", "", "Oral antivirals and the kidneys · Creatinine clearance"],
+    ["107s", "key", "Oral antivirals and the kidneys", "Oral acyclovir every 8 hours at 10 to 25.", "Below 10: 800 mg every 12 hours.", "Oral antivirals and the kidneys · Creatinine clearance"],
     ["107s", "hook", "", "Eye pain and blurred", null, null],
     ["107s", "key", "When zoster needs intravenous acyclovir", "Severe immune compromise or dissemination:", null, null]
   ],
@@ -87,7 +87,7 @@
     ["H79s", "row", "T-cell immunodeficiency & systemic corticosteroids (prednisone equivalent ≥20 mg/day", "Common bacteria/viruses plus PJP, HSV/VZV", null, "T-cell immunodeficiency & systemic corticosteroids"]
   ],
   "alendronate": [
-    ["51s", "key", "Alendronate", "70 mg by mouth weekly.", null, null],
+    ["51s", "key", "Alendronate", "70 mg by mouth weekly.", "stricture or achalasia.", null],
     ["51s", "row", "Alendronate", "70 mg PO weekly", null, "Osteoporosis: dose, route, and schedule"],
     ["51s", "row", "Alendronate", "CrCl <35 mL/min", null, "@"],
     ["51s", "key", "Bisphosphonate drug holiday", "May be considered after", null, null]
@@ -199,7 +199,7 @@
     ["81s", "line", "", "Watch the heart in", null, null]
   ],
   "aripiprazole": [
-    ["59s", "row", "Aripiprazole", "2 mg / no target", null, "@"],
+    ["59s", "row", "Aripiprazole", "Initial: 2 mg daily", null, "@"],
     ["59s", "row", "Aripiprazole", "Sedation, orthostatic hypotension, anticholinergic effects, EPS, QT prolongation", null, "@"]
   ],
   "armodafinil": [
@@ -1227,7 +1227,8 @@
   ],
   "insulin-degludec-liraglutide": [
     ["99s", "line", "", "Long-acting insulins cause less", null, "Ingredient · Degludec"],
-    ["99s", "line", "", "Liraglutide, semaglutide and dulaglutide", "in kidney disease.", "Ingredient · Liraglutide"]
+    ["99s", "line", "", "Liraglutide, semaglutide and dulaglutide", "in kidney disease.", "Ingredient · Liraglutide"],
+    ["99s", "row", "Poor kidney function", "The kidney clears part", null, "Ingredient · Degludec"]
   ],
   "insulin-detemir": [
     ["99s", "line", "", "Long-acting insulins cause less", null, null]
@@ -1663,7 +1664,7 @@
   ],
   "naloxone": [
     ["H14s", "key", "Meperidine normeperidine seizure threshold", "Above about 1 g of", null, null],
-    ["H14s", "key", "Chronic opioid MME/day caution & avoidance thresholds", "≥50 MME/d (closer follow-up, consider naloxone); avoid ≥90 MME/d", null, "Chronic opioid exposure · MME/day"]
+    ["H14s", "key", "Chronic opioid MME/day caution & avoidance thresholds", "≥50 MME/d (closer follow-up, offer naloxone); avoid ≥90 MME/d (now a guide, not a rigid limit)", null, "Chronic opioid exposure · MME/day"]
   ],
   "naltrexone": [
     ["23s", "key", "Naltrexone", "50 to 100 mg a", null, null]
@@ -1928,7 +1929,7 @@
   ],
   "pimavanserin": [
     ["60s", "key", "Hallucinations with Lewy bodies", "Try donepezil. Avoid dopamine blockers.", null, null],
-    ["59s", "row", "Pimavanserin", "34 mg / 34 mg", null, "@"]
+    ["59s", "row", "Pimavanserin", "Initial: 34 mg daily", null, "@"]
   ],
   "pindolol": [
     ["45s", "line", "", "Diuretics, beta-blockers, nitrates, and alpha-1 blockers", null, "Class · Orthostatic hypotension and offending drugs"]
@@ -2424,7 +2425,8 @@
     ["97s", "key", "Follow-up on testosterone", "Check the hematocrit after 3", null, null]
   ],
   "tetanus-immune-globulin": [
-    ["16s", "line", "", "For an unvaccinated patient, start", "never needs immune globulin.", null]
+    ["16s", "line", "", "For an unvaccinated patient, start", "HIV or severe immunodeficiency).", null],
+    ["16s", "line", "", "A clean minor wound", "never needs immune globulin.", null]
   ],
   "tetracycline": [
     ["31s", "line", "", "Doxycycline and tetracycline", null, "Pill esophagitis · Common culprits"],
@@ -2667,6 +2669,7 @@
     ["H79s", "row", "CNS infections", "CNS Aspergillus: voriconazole; Mucorales: liposomal", "on echinocandins—poor CNS penetration).", ""]
   ],
   "warfarin": [
+    ["77s", "row", "Warfarin target INR in older adults", "Target INR", null, "Hazzard: target INR"],
     ["77s", "row", "Warfarin target INR in older adults", "States older adults typically", null, "Ham’s: dose and INR in old age"],
     ["77s", "key", "Valvular atrial fibrillation", "Warfarin, whatever the score. Moderate", null, null],
     ["106s", "hook", "", "Trap: avoid trimethoprim-sulfamethoxazole with warfarin when possible (Beers Criteria).", null, null]
@@ -2729,6 +2732,7 @@
     ["22s", "hook", "", "Clonidine is the antihypertensive drug", null, null]
   ],
   "desmopressin": [
+    ["38s", "line", "", "The AGS Beers Criteria avoid desmopressin", null, null],
     ["38s", "line", "", "European urologists: Desmopressin for nocturnal", null, null],
     ["H121s", "line", "", "DDAVP (0.3 μg/kg IV over", null, "Hemophilia A: dose"]
   ],

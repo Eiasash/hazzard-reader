@@ -157,7 +157,7 @@ The core anatomic feature of FTLD is the focal, often asymmetric cortical degene
 
 ![Figure 63-3](hazzard8e_ch63_figure63-3.webp)
 
-> *FIGURE 63-3. T2-weighted axial (_right_) and T1-weighted coronal (_left_) brain magnetic resonance imaging (MRI) in a 59-year-old woman with pathology-confirmed Pick disease.* *[sic — in the figure, the T2-weighted axial scan is on the left and the T1-weighted coronal scan is on the right]*
+> *FIGURE 63-3. T2-weighted axial (_right_ *[sic — left]*) and T1-weighted coronal (_left_ *[sic — right]*) brain magnetic resonance imaging (MRI) in a 59-year-old woman with pathology-confirmed Pick disease.*
 
 Patients who present with isolated language symptoms that exist for at least 2 years in the initial stages of cognitive decline are termed to have primary progressive aphasia (PPA). As a group, patients with PPA have greater atrophy on the left than the right of the perisylvian region, the anterior temporal lobes, and the basal ganglia. Inferior parietal lobule atrophy has also been described in PPA and is associated with predominantly word-finding deficits. Called logopenic aphasia by Gorno-Tempini and colleagues, this form of PPA is usually due to underlying AD pathology. As the syndrome progresses, patients presenting with nfvPPA go on to develop features of PSP or CBD or even amyotrophic lateral sclerosis (ALS). Thus, careful attention to the development of motor symptoms is necessary to help with the prediction of the underlying pathology. The emergence of artistic behavior has been described in some patients with primary language difficulty.
 

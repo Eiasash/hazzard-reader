@@ -200,7 +200,7 @@ def steps(page, url):
     go('?stats=1')
     control('#statsViewport a[href*="simulation=1"]').wait_for()
     yield ('Sit a past exam',
-           'In Questions & progress, tap Past papers and choose one. The list shows how many questions of each paper you have already seen. The clock runs as in the real exam. If you are called away until the time is up, the paper waits where you left it. Create a test, beside it, makes a shorter one from the topics you choose.',
+           'In Questions & progress, tap Past papers and choose one. The list shows how many questions of each paper you have already seen. The clock runs as in the real exam. Called away? Tap Pause. If you only switch to another app and the time runs out, the paper waits where you left it; left open on the screen, it is submitted. Create a test, beside it, makes a shorter one from the topics you choose.',
            HEIGHT, [control('#statsViewport a[href*="simulation=1"]')])
 
     go('?stats=1')
@@ -271,7 +271,7 @@ def steps(page, url):
 
     go('?practice=1')
     yield ('Flashcards and medicines',
-           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines opens a drug on its dose, its kidney limit and what to watch for, then gives the Israeli brands and every page that speaks of it. Tap the magnifying glass at the top to search for another medicine.',
+           'Both are in Practice. Flashcards bring back what you are about to forget. Medicines opens a drug on what the pages teach of it, such as its dose, its kidney limit and what to watch for, then gives the Israeli brands and every page that speaks of it. Tap the magnifying glass at the top to search for another medicine.',
            300, [control('#practicePane a[href*="tab=flashcards"],a[href*="tab=flashcards"]:visible')])
 
     go('?tab=settings&panel=backup')
@@ -345,6 +345,7 @@ PAGE = '''<!doctype html>
 <style>
 *{box-sizing:border-box}
 :root{--app-column:100%;--app-gutter:max(var(--gutter),var(--safe-side));--row-pad-inline:12px;--s1:4px;--s2:8px;--s3:12px}
+@media(min-width:1200px){:root{--app-column:calc(40 * var(--type-body) + 2 * var(--app-gutter))}}
 body{margin:0;background:var(--page);color:var(--ink);font:400 var(--page-size)/var(--page-line) var(--ui)}
 main{max-width:500px;margin:0 auto;padding:var(--heading-gap) max(var(--gutter),env(safe-area-inset-right)) calc(3.75rem + env(safe-area-inset-bottom)) max(var(--gutter),env(safe-area-inset-left))}
 main>p{margin:0 0 18px;color:var(--muted);font-size:var(--type-control)}

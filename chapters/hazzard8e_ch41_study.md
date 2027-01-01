@@ -16,7 +16,7 @@ A **chronic condition** lasts at least 1 year. It requires ongoing medical care 
 
 Comorbidity differs because it describes a second condition relative to one index condition. For example, a clinician treating hypertension considers comorbid chronic kidney disease when choosing therapy.
 
-Treating each illness sequentially as an index condition becomes disjointed and disease-centric. From the patient's perspective, no single disease stays central over time. Breathlessness may dominate one week. Painful arthritis may decide whether the patient reaches the bathroom the next week.
+Treating each illness sequentially as an index condition becomes disjointed and disease-centric. From the patient's perspective, often no single disease stays central over time. Breathlessness may dominate one week. Painful arthritis may decide whether the patient reaches the bathroom the next week.
 
 ### Why counting conditions alone falls short
 
@@ -85,7 +85,7 @@ Functional limitations rise steadily as chronic conditions accumulate. Older adu
 - Physical, social, and work limitations
 - Cognitive function and decision-making capacity
 
-Not all chronic conditions impair quality of life and disability equally. A 2014 Spanish study of adults over age 50 evaluated 10 common conditions. It used the **World Health Organization Quality of Life (WHOQoL)** and Disability Assessment Schedule (WHODAS) tools. Overlapping COPD and asthma have not been shown to worsen quality of life beyond having one.
+Not all chronic conditions impair quality of life and disability equally. A 2014 Spanish study of adults over age 50 evaluated 10 common conditions. It used the **World Health Organization Quality of Life (WHOQoL)** and Disability Assessment Schedule (WHODAS) tools. In this study, overlapping COPD and asthma did not worsen quality of life beyond having one.
 
 **Multimorbidity impact on quality of life and disability**
 
@@ -93,9 +93,9 @@ Not all chronic conditions impair quality of life and disability equally. A 2014
 | --- | --- |
 | Greatest impact on quality of life and disability | Depression, anxiety, and stroke |
 | Least impact on quality of life and disability | Hypertension |
-| Disability score for 2 conditions (by sex; higher is worse) | 9.9 in women versus 7.3 in men |
-| Worse disability in women than in men | Anxiety and angina |
-| Worse disability in men than in women | Edentulism and asthma |
+| Points that 2 conditions add to the disability score, compared with none (by sex; higher is worse) | 9.9 in women versus 7.3 in men |
+| Worse quality of life in women only (the book: worse disability than in men) | Anxiety and angina |
+| Worse quality of life in men only (the book: worse disability than in women) | Edentulism and asthma |
 
 <p class="section-sources">Sources: <a href="?chapter=41#p607">Hazzard p. 607–609</a></p>
 
@@ -122,10 +122,10 @@ The schedule shows the workload and is not a prescription to copy: in older adul
 | Schedule or interval | Medications | Diet, monitoring, and other tasks |
 | --- | --- | --- |
 | 7 AM | Ipratropium metered-dose inhaler (MDI); weekly alendronate 70 mg | Check feet, sit upright 30 minutes, check blood sugar |
-| 8 AM (8 oral drugs) | Hydrochlorothiazide 12.5 mg, lisinopril 40 mg, glyburide 10 mg, aspirin 81 mg, metformin 850 mg, naproxen 250 mg, omeprazole 20 mg, calcium + vitamin D 500 mg | 2.4 g sodium, 90 mmol potassium, adequate magnesium, low cholesterol/saturated fat, diabetes medical nutrition therapy, Dietary Approaches to Stop Hypertension (DASH) diet |
-| 12 PM | Ipratropium MDI; calcium + vitamin D 500 mg | Continue combined diet at lunch |
+| 8 AM (8 oral drugs) | Hydrochlorothiazide 12.5 mg, lisinopril 40 mg, glyburide 10 mg, aspirin 81 mg, metformin 850 mg, naproxen 250 mg, omeprazole 20 mg, calcium + vitamin D 500 mg | 2.4 g sodium, 90 mmol potassium, adequate magnesium, low cholesterol/saturated fat, diabetes medical nutrition therapy, Dietary Approaches to Stop Hypertension (DASH) diet.<br>(The 500 mg is the calcium; the vitamin D is 200 IU.) |
+| 12 PM | Ipratropium MDI; calcium 500 mg + vitamin D 200 IU | Continue combined diet at lunch |
 | 5 PM | None | Eat dinner; continue combined diet |
-| 7 PM | Ipratropium MDI; calcium + vitamin D 500 mg; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | None |
+| 7 PM | Ipratropium MDI; calcium 500 mg + vitamin D 200 IU; metformin 850 mg; naproxen 250 mg; lovastatin 40 mg | None |
 | 11 PM and as needed | Ipratropium MDI at 11 PM; as-needed albuterol MDI | Avoid COPD triggers; proper footwear; limit alcohol; maintain normal weight |
 | All-day exercise | None | Joint protection, energy conservation, strengthening, aerobic, and range-of-motion (ROM) exercises; conflicting advice (non-weight-bearing for severe foot disease versus weight-bearing for osteoporosis) |
 | Periodic care | Pneumonia and yearly influenza vaccines | Visit: glucose review, foot exam, blood pressure (BP).<br>Quarterly: hemoglobin A1c (HbA1c).<br>Biannual: liver function tests (LFTs).<br>Yearly: creatinine, electrolytes, microalbuminuria, cholesterol, eye exam.<br>Every 2 years: dual-energy x-ray absorptiometry (DEXA).<br>Referrals: pulmonary rehab, physical therapy, nutrition, multi-condition education |
@@ -200,10 +200,10 @@ Polypharmacy is 5 or more regular drugs. MCC drives polypharmacy: **about 50%** 
 
 Taking more than four drugs is associated with a higher risk of injurious falls, and fall risk rises further with each added drug regardless of class. Even individually recommended drugs can become unsafe or ineffective when combined.
 
-Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, raising adverse drug events and mortality. Two complementary tool families guide systematic medication review:
+Many patients with polypharmacy take **potentially inappropriate medications (PIMs)**. These are drugs whose risks may outweigh their benefits. Between 20% and 79% of older adults take at least one PIM, which goes with more adverse drug events. The book adds higher mortality; **now** pooled studies do not show it<span class="study-source-link"> (Liew, 2019)</span>. Two complementary tool families guide systematic medication review:
 
 - **Explicit criteria (standardized lists):** The AGS Beers Criteria list drugs whose adverse risks may exceed benefits. The Screening Tool of Older People's Prescriptions (STOPP) flags risky medications. The Screening Tool to Alert to the Right Treatment (START) flags omitted indicated therapies. Beers 2023, examples:
-  - In atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>.
+  - In nonvalvular atrial fibrillation or venous thromboembolism, Beers advises against rivaroxaban for long-term treatment and against warfarin as the first anticoagulant, and favors apixaban<span class="study-source-link"> (AGS, 2023)</span>.
   - Use SGLT2 inhibitors with caution. They raise the risk of genital and urinary infection, and of ketoacidosis with a near-normal glucose, so monitor early in treatment<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
   - In older adults avoid sulfonylureas such as glyburide, do not start aspirin for primary prevention, and avoid regular nonsteroidal anti-inflammatory drugs (NSAIDs) such as naproxen<span class="study-source-link"> (AGS Beers Criteria, 2023)</span>.
 - **Implicit criteria (judgment-based):** The Medication Appropriateness Index (MAI) asks 10 questions per medication using physician judgment. It enables individualized review but takes much more time than explicit tools.
@@ -281,6 +281,7 @@ Programs succeed best when integrated into existing health systems and targeted 
 - On p610, the prose lists hypertension twice among the five chronic conditions, whereas Table 41-1 includes osteoporosis.
 - Table 41-1 on p610 prints 90 mmol potassium as "90 mm K".
 - Table 41-1 on p610 prints as-needed (PRN) albuterol metered-dose inhaler as "PM".
+- Table 41-1 prints "Calcium + vitamin D 500 mg": the 500 mg is the calcium, and each dose also holds 200 IU of vitamin D.
 
 ## Key numbers
 

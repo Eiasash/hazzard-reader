@@ -122,9 +122,9 @@ ATS/IDSA (the American thoracic and infectious diseases societies) prefer this i
 | Points | The patient has |
 |---|---|
 | **30 points** | Cancer<br>Arterial pH below 7.35 |
-| **20 points** | Liver disease<br>Confusion<br>30 breaths/min or more<br>Systolic below 90<br>Urea above 60 mg/dL or creatinine above 1.5 mg/dL<br>Sodium below 130 mmol/L |
-| **15 points** | Temperature below 35 °C or above 40 °C |
-| **10 points** | Heart failure<br>Stroke<br>Kidney disease<br>Nursing home resident<br>Pulse 125/min or more<br>Glucose above 250 mg/dL<br>Hematocrit below 30%<br>PaO₂ below 60 or saturation below 90%<br>Pleural effusion |
+| **20 points** | Liver disease<br>Confusion<br>30 breaths/min or more<br>Systolic below 90<br>Urea above 60 mg/dL or creatinine above 1.5 mg/dL by the book's figure. The original index has no creatinine: only blood urea nitrogen of 30 mg/dL or more<br>Sodium below 130 mmol/L |
+| **15 points** | Temperature below 35 °C, or 40 °C and more |
+| **10 points** | Heart failure<br>Stroke<br>Kidney disease<br>Nursing home resident<br>Pulse 125/min or more<br>Glucose 250 mg/dL or more<br>Hematocrit below 30%<br>PaO₂ below 60 or saturation below 90%<br>Pleural effusion |
 
 **What the sum means**
 
@@ -594,9 +594,7 @@ Give isoniazid, rifampin, pyrazinamide and ethambutol for **2 months**, then iso
 - Stop pyrazinamide if gout develops, but an isolated rise in uric acid usually allows treatment to continue<span class="study-source-link"> (Harrison 22e, p. 1397)</span>.
 - He takes the drugs on an empty stomach if he tolerates it, otherwise with food. That is better than dividing the dose.
 
-**A 4-month course** is a conditional alternative from age 12 in drug-susceptible pulmonary disease: isoniazid, rifapentine and moxifloxacin daily for 17 weeks, with pyrazinamide for the first 8. These he takes with food, not with milk or antacids<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025, Table 1)</span>.
-
-Not with a long QT, below 40 kg, in severe disease outside the lungs, below 100 CD4 cells, or with interacting drugs<span class="study-source-link"> (Harrison 22e, p. 1396)</span>.
+**A 4-month course** is a conditional alternative from age 12 in drug-susceptible pulmonary disease: isoniazid, rifapentine and moxifloxacin daily for 17 weeks, with pyrazinamide for the first 8. These he takes with food, not with milk or antacids<span class="study-source-link"> (ATS/CDC/ERS/IDSA, 2025, Table 1)</span>.<br><br>No one gets this course with a long QT, below 40 kg, in severe disease outside the lungs, below 100 CD4 cells, or with interacting drugs<span class="study-source-link"> (Harrison 22e, p. 1396)</span>.
 
 **When it takes 9 months: active tuberculosis**
 
@@ -624,7 +622,7 @@ A sputum culture still positive after **4 to 5 months** means treatment failure 
 If he takes no antiretroviral drugs yet, start them by the CD4 count:
 
 - **Below 50 cells/µL** without CNS tuberculosis: in the first 2 weeks of treatment.
-- **50 cells/µL or more, or CNS tuberculosis:** at 8 to 12 weeks (Hazzard). Harrison starts sooner at 50 or more: after 2 to 8 weeks, best within the first 2<span class="study-source-link"> (22e, pp. 1597, 1400)</span>. In tuberculous meningitis never in the first 8 weeks, at any CD4<span class="study-source-link"> (22e, p. 1391)</span>.
+- **50 cells/µL or more, or CNS tuberculosis:** at 8 to 12 weeks (Hazzard). Harrison starts sooner at 50 or more: after 2 to 8 weeks, best within the first 2<span class="study-source-link"> (22e, pp. 1597, 1400)</span>. In tuberculous meningitis Harrison delays them for the first 8 weeks, at any CD4<span class="study-source-link"> (22e, p. 1400)</span>.
 
 After antiretroviral drugs start, fever, bigger nodes and more infiltrates can be a passing paradoxical reaction (**10 to 30 days**), not treatment failure.
 

@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1141",
+      "date": "2027-01-01",
+      "changes": [
+        "Tables on the phone: long texts stand under their names with the whole width, each card has its name, a correction stands at its words, and each note begins its line.",
+        "The reading of all subjects from A to Z is finished: about 2,000 more places have their missing condition, dose or limit back, or the newer guideline beside the book.",
+        "Printed Harrison review questions: 213 carry a short editor's note where a newer guideline or the case says otherwise, and two wrong printed keys are corrected (upper motor neuron, air hunger)."
+      ]
+    },
+    {
       "version": "v1140",
       "date": "2027-01-01",
       "changes": [
@@ -547,9 +556,9 @@
         "Osteoarthritis has a new Summary, half as long: is it osteoarthritis, which treatment for which joint, and one table from the patient to the drug.",
         "Respiratory System has a new Summary: what age changes in the lung, which test for whom, and pulmonary fibrosis from the first suspicion to the two drugs with their doses, liver tests and side effects.",
         "Homeostasis: adrenal failure in shock gets hydrocortisone at once and not after the morning test, and after beer or poor food a low sodium can rise too fast, so check it often.",
-        "Clotting and bleeding: when TTP is likely, plasma exchange and a steroid start before the test comes back. When platelets fall on heparin, stop it first and test afterwards.",
+        "Clotting and bleeding: when TTP is likely, plasma exchange and a steroid start before the test comes back. When platelets fall on heparin, count the 4Ts score first: if heparin-induced thrombocytopenia is likely, stop the heparin before the test comes back.",
         "Cancer in old age: fever with few neutrophils, whom to admit and who may stay at home. Metoclopramide stops before haloperidol starts.",
-        "Emergency Department: after a fall first the head on an anticoagulant and weak or numb hands, then the bedside tests.",
+        "Emergency Department: after a fall first a CT of the head in a patient on an anticoagulant and a look for weak or numb hands, then the bedside tests.",
         "Coronary Heart Disease has a new Summary that begins with the patient: chest pressure and which test, the high troponin, the drugs he goes home with, and who needs aspirin and a statin.",
         "Influenza, COVID-19 and RSV have a new Summary: which virus it is, what each one gets, who needs the preventive oseltamivir and until when, and the three vaccines in Israel.",
         "Hypertension: in Israel, from age 80, do not advise weight loss or less salt. The page and its questions name whose limit each number is.",
@@ -699,7 +708,7 @@
         "New there: how much calcium to give for a high potassium, by Harrison and by today's guideline; the 300 mg and the 600 mg clopidogrel loading dose, each with its patients; the shock and the amiodarone dose with and without a pulse.",
         "Harrison prints a wrong unit for magnesium after a myocardial infarction. The lesson says so and gives the right one: above 2.0 mg/dL, about 0.8 mmol/L.",
         "122 facts are back in the explanations of 110 past exam and practice questions: the limit that decides, with this patient's number beside it.",
-        "Rivaroxaban 15 mg has one range everywhere: a creatinine clearance of 15 to 49 mL/min.",
+        "Rivaroxaban 15 mg once daily in atrial fibrillation has one range everywhere: a creatinine clearance of 15 to 49 mL/min.",
         "Tables: when the first cell lists several drugs or findings, all of them stand as the title of the row, not only the first."
       ]
     },
@@ -1154,7 +1163,7 @@
       "changes": [
         "17 practice questions that described an ECG in words now show a real tracing to read.",
         "Eight chapters read in plain sentences: Pressure Injuries, Delirium, Parkinson Disease, Dementia, Falls, Rehabilitation, Heart Failure and Incontinence. The memory hooks and the key numbers changed most.",
-        "Corrected from the book: tissue is at risk after 2 hours at more than 50% strain; low-air-loss is the active surface for full-thickness pressure injuries; motor signs of Parkinson disease begin at Braak stage 3; a walking score of 3 or more on the FIM needs 50 m."
+        "Corrected from the book: tissue is at risk after 2 hours at more than 50% strain; low-air-loss is the active surface for full-thickness pressure injuries; motor signs of Parkinson disease begin at Braak stage 3; a walking score of 3 or more on the FIM needs 50 m, except the household score of 5."
       ]
     },
     {
@@ -1242,7 +1251,7 @@
       "date": "2026-12-25",
       "changes": [
         "The whole app was walked through page by page and button by button; what was found is repaired here.",
-        "Medical corrections: creatinine clearance in µmol/L now gives the factor for women, fecal impaction starts with manual removal, and the 2026 Israeli blood pressure limits read the same everywhere in Chapter 79.",
+        "Medical corrections: the creatinine clearance, reckoned from a serum creatinine in µmol/L, now gives the factor for women, fecal impaction starts with manual removal, and the 2026 Israeli blood pressure limits read the same everywhere in Chapter 79.",
         "FIM: the household exception for stairs shows both numbers, 6 to 8 steps in the required article and 4 to 6 in the scoring manual.",
         "Dementia with Lewy bodies: the book's criteria come first and the 2017 criteria follow in the Now line.",
         "Added where questions ask for it: midazolam at the end of life, the exact Fried cut-offs, the MRSA score, the GOLD groups A, B and E, and mirabegron with digoxin.",
@@ -6049,7 +6058,7 @@
       "version": "v340",
       "date": "2026-11-28",
       "changes": [
-        "Notebook highlights open and remove the saved passage you selected."
+        "A highlight in the Notebook opens its passage; a button beside it removes the highlight."
       ]
     },
     {

@@ -224,7 +224,7 @@ Component-level systematic reviews show how each delivery mode performs. They al
 
 | Delivery mode | Evidence scope | Key findings and limitations |
 | :--- | :--- | :--- |
-| **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Consistently improved blood pressure and hemoglobin A1c (HbA1c);<br>inconclusive on quality of life and mortality;<br>better with trained nurses;<br>**not effective in multimorbidity** |
+| **Nurse-led interventions** | Meta-analysis of **29 international studies** (phone, home, clinic by advanced practice and registered nurses; mainly hypertension and diabetes) | Most often improved blood pressure and hemoglobin A1c (HbA1c);<br>inconclusive on quality of life and mortality;<br>better with trained nurses;<br>**not effective in multimorbidity** |
 | **Peer support** | Diabetes and CVD risk factor studies | Mixed but promising; suggests better glycemic self-management and systolic blood pressure in diabetes, and less smoking in cardiovascular risk groups |
 | **Shared medical visits (group visits)** | Over 20 years of use, mainly in diabetes (**2012** review, updated **2014**, plus broader review) | Some improvement in glycemic control and diabetes knowledge;<br>no difference in satisfaction;<br>unclear subgroup or intensity effects |
 | **Telehealth** | **2017** metareview of **56 systematic reviews and 256 studies** (diabetes, hypertension, HF, COPD, asthma) | **Inconsistent results**: some but not all of the reviews showed improved physiological markers |
@@ -461,7 +461,7 @@ Both PPC and Whole Health rest on one unifying rule. **Adherence to evidence and
 
 בפועל, בדוח מבקר המדינה (יוני 2026) נמצא שב־2024 ביצעו קופות החולים בדיקות מובנות לריבוי תרופות רק לכ־**4%** מבני 65+, למרות שבאחת הקופות ל־**27%** מהם נרשמו מעל 7 תרופות.
 
-**חסמי עלות והנחות בתרופות בגיל המבוגר.** בסקר החברתי (ממוצע 2022–2024, שנתון ברוקדייל 2025), **5.7%** מבני 65+ שנזקקו לתרופות ויתרו עליהן מסיבה כלכלית. משרד הבריאות וקופות החולים מעניקים הנחות ותקרות השתתפות עצמית בתרופות לאזרחים ותיקים מגיל **72 ומעלה**, למקבלי קצבת זקנה עם השלמת הכנסה, למקבלי קצבת זקנה לנכה ולניצולי שואה (אתר משרד הבריאות, נובמבר 2026).
+**חסמי עלות והנחות בתרופות בגיל המבוגר.** בסקר החברתי (ממוצע 2022–2024, שנתון ברוקדייל 2025), **5.7%** מבני 65+ שנזקקו לתרופות ויתרו עליהן מסיבה כלכלית.<br><br>משרד הבריאות וקופות החולים מעניקים הנחות בהשתתפות העצמית בתרופות לאזרחים ותיקים מגיל **72 ומעלה**, למקבלי קצבת זקנה עם השלמת הכנסה, למקבלי קצבת זקנה לנכה ולניצולי שואה (אתר משרד הבריאות, נובמבר 2026). תקרה חודשית לתשלום על תרופות חלה על חולים כרוניים, והגיל לבדו אינו מזכה בה.
 
 <p class="section-sources">מקורות: <a href="https://israelhealthindicators.org/wp-content/uploads/2026/11/Quality-Indicators-in-Community-Healthcare-2025.pdf">QICH — דוח נתוני 2025 (נובמבר 2026), שקפים 31, 34, 37, 39, 42–43, 100</a> · חוזר מינהל רפואה 3/2013, סעיפים 4–5 · <a href="https://library.mevaker.gov.il/sites/DigitalLibrary/Documents/2026/Population-Aging/2026-Population-Aging-103.pdf#page=33">מבקר המדינה (יוני 2026), עמ׳ 33</a> · משרד הבריאות, תרופות והשתתפות עצמית (16.11.2026) · שנתון ברוקדייל 2025</p>
 
