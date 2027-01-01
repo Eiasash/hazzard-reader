@@ -44,7 +44,7 @@
   ],
   "acetylcysteine": [
     ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null],
-    ["86s", "key", "Acetaminophen overdose", "Start within 8 hours, but", null, null]
+    ["86s", "key", "Acetaminophen overdose", "Start within 8 hours, but", "after 24 to 36 hours (Harrison).", null]
   ],
   "aclidinium": [
     ["81s", "line", "", "Prefer a LAMA first", "long-acting β₂-agonist (LABA).", null],
@@ -350,7 +350,7 @@
     ["23s", "hook", "", "Buprenorphine needs no renal dose", null, "Medications for opioid use disorder"]
   ],
   "bupropion": [
-    ["60s", "key", "Mirtazapine and bupropion doses", "Bupropion XL 150 to 450 mg a day. Not with seizures or psychosis.", "", "Depression in dementia"]
+    ["60s", "key", "Mirtazapine and bupropion doses", "Bupropion XL 150 to 450 mg a day, by the Israeli label at most 300 mg. Not with seizures or psychosis.", "", "Depression in dementia"]
   ],
   "buspirone": [
     ["66s", "hook", "", "Buspirone is no rescue drug.", null, null]
