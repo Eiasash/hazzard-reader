@@ -83588,24 +83588,6 @@
       "firstSix": "על מטופלים עם פגיעה כלייתית חמורה",
       "sha256": "032e49e29f48826788af6de248e02de0185fb3a407d5e6f61b9fe1c691089b74"
     },
-    "study/77s/row/2f940ea1a16c133049c5@0d052731f5111308afc5c26466838cfd2a5b8b8376768b56cbac85b13224c0f5": {
-      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
-      "locator": "p. 1161",
-      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
-      "source": "Hazzard 8e"
-    },
-    "study/77s/row/2f940ea1a16c133049c5@b9792b4d9ae6ac9d4616148a533c0022a42eae54b0e3096a5ba7d0442cf2330a": {
-      "firstSix": "The estimated maintenance dose of warfarin",
-      "locator": "PDF p. 4",
-      "sha256": "b03ea373c02dab918d9a0b84ee6f5901060bf29cf98bcf3c69f0f861b6cfc939",
-      "source": "hams/Hams8e-ch18-Anticoagulation.pdf"
-    },
-    "study/77s/row/2f940ea1a16c133049c5@f133b73177954a5aec1d63d64b6758651446e9d24a1ff55b7a078ac55328d264": {
-      "firstSix": "Warfarin for valvular AF regardless of",
-      "locator": "p. 1203",
-      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
-      "source": "Hazzard 8e"
-    },
     "study/77s/row/4b8ca0617ed436a697c3@2191d8149e3d45244525cfbafead46814c36f0334742c40353e8fd5411815a2c": {
       "source": "Hazzard 8e",
       "locator": "p. 1203",
@@ -151548,20 +151530,6 @@
       "locator": "p. 738",
       "firstSix": "Bimagrumab has been shown to increase",
       "sha256": "970fb07b6d2c0f3d188ba91c2a465c977bb54764ef42a29a1f6fd4321f30d129"
-    },
-    "study/49s/row/580568126e1822516972@580568126e1822516972f52c8f75d4d4edd3e3f06f47f7f1208f56955b1384c0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 732",
-          "firstSix": "This advanced definition opted to move",
-          "sha256": "cc14f47891ce9eefffde7ec864e91f373f505f450a0e31a6010f0c3ca2c7f7af"
-        }
-      ]
     },
     "study/49s/row/5f914b6ac82d0927bb46@43e64e0248a91a809e766e45f42b894e399bcdbdd2584866ee939213d8227eec": {
       "source": "Hazzard 8e",
@@ -256048,12 +256016,6 @@
       ]
     },
     "study/77s/row/0bda9ebe58a9b503954c@0bda9ebe58a9b503954c25935daba958d3af8261ce370eca3b26097db42070ff": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1202",
-      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
-      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
-    },
-    "study/77s/row/2073bed8121c8d8406dd@2073bed8121c8d8406dd940660cd3534bfcf37e42f4f4e752bfa6ccd651a54f8": {
       "source": "Hazzard 8e",
       "locator": "p. 1202",
       "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
@@ -925296,18 +925258,6 @@
       "firstSix": "Encourage the patient to delay voiding",
       "sha256": "d0ce22a5a671a20f0636a91aee8723831a77c5537fdd5971daa6879f72b8433e"
     },
-    "study/49s/row/025a82d92bbf81e265cc@25936637f992be2baaa0e500de5977a4224b0af0244190f098f7d5d29c4e7ae4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "b76179434baa334e7333d1f4ba94eabe4f6a823bf8f44f3ad8e7d7afbb366c8b"
-    },
-    "study/49s/row/025a82d92bbf81e265cc@40a98bef32d5ef05e9e50d017ea1bd3d16f445128de116ab5f9a7274c1743579": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
-    },
     "study/49s/sentence/56e53fbe1e44a434673a@56e53fbe1e44a434673a75bb44642cfbaf583f0e1752e8295e803c5d40f9738b": {
       "source": "Hazzard 8e",
       "locator": "p. 736",
@@ -977156,18 +977106,6 @@
       "firstSix": "1 2 3 Chest pain characteristics",
       "sha256": "cce78f23c8e73e53a950fa6662351dc2d26c988085a982191fda69f38adc8f21"
     },
-    "study/49s/row/48526988f1e3014fbac0@1141bb9782e909d5d6f3b52d5b0ddf90071cf55334933c7e9eb52883d9764d58": {
-      "source": "Hazzard 8e",
-      "locator": "p. 735",
-      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
-      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
-    },
-    "study/49s/row/48526988f1e3014fbac0@b79b6a0741089a497d62fdfd2e6e050c2be05ddc099eb68afe0925f17542057e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 732",
-      "firstSix": "This group recommends that low grip",
-      "sha256": "a66665a0d659958c67c04486fa153c260eb2a30c6631de5d66ada1790df0d2af"
-    },
     "study/30s/sentence/a3656126a83e5b40e205@a3656126a83e5b40e205b58360c1e98bace51fbb6f79f7a7685d39c181848230": {
       "source": "Harrison 22e",
       "locator": "p. 2625",
@@ -1014881,50 +1014819,6 @@
         }
       ]
     },
-    "study/108s/row/d60102a7ec589824a8a9@049f58267433f5141d56a10951ae273fa60d131b278991dcf791520dfe7dbc18": {
-      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Moderate renal impairment eGFR 30 to",
-      "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
-    },
-    "study/108s/row/d60102a7ec589824a8a9@4a88009b15d1de7e718fd5cf1849ad4bcd78e81fa491dcda0c0612b80e9a5a7c": {
-      "source": "Harrison 22e",
-      "locator": "p. 1542",
-      "firstSix": "The typical dose is nirmatrelvir 300",
-      "sha256": "f48771f79837540dd3839352b9285671fb2513b85c5f6415113224ec6daa2162"
-    },
-    "study/108s/row/d60102a7ec589824a8a9@68efa78b8bcc309e47bdac097bbbcc09d7e866fa3d3abd9df2134c5f05a5c4e0": {
-      "source": "Harrison 22e",
-      "locator": "p. 1488",
-      "firstSix": "Prophylaxis 200 mg/d Respiratory Ribavirin Inhaled",
-      "sha256": "b02e6415ae50a7c0306bf5704522e4f8380f67ea121397abbefb970b50c4f8d9"
-    },
-    "study/108s/row/d60102a7ec589824a8a9@769c78125c70eed2d619ac5655ba0a48da5041256ee601f17fa346fc432996b1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1542",
-      "firstSix": "As of late 2024 the principal",
-      "sha256": "8db0c50d20357c9509f62f7561976a2a7d041a7497022dac00b77efc8dcbd334"
-    },
-    "study/108s/row/d60102a7ec589824a8a9@c316f1f9dec1c743659b1c3b580268062feaef4e583d4b0257d0aa8818cae0ca": {
-      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "On days patients with severe renal",
-      "sha256": "f5a4a20cb5b035f55e00b729ca3d7e23feec4132889e6494605e293ee7106fab",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "Moderate renal impairment eGFR 30 to",
-          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
-        }
-      ]
-    },
-    "study/108s/row/d60102a7ec589824a8a9@e6f985da69012319e2cb5d0ab0e82576cbcee0761c49421570ea00d919cb1c20": {
-      "source": "Harrison 22e",
-      "locator": "p. 1542",
-      "firstSix": "The typical dose is nirmatrelvir 300",
-      "sha256": "f48771f79837540dd3839352b9285671fb2513b85c5f6415113224ec6daa2162"
-    },
     "study/108s/row/f00d901e74510623d859@3ecaa5f09114dbc74f121b266ba880a00b4ff551cc90b6a7cf5febd1c469c6bd": {
       "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
       "locator": "section: dosage_and_administration",
@@ -1041080,6 +1040974,262 @@
           "sha256": "0750ded2f393ea0ae6af4155594de9ad176803a39bc61958d5519c845a59993f"
         }
       ]
+    },
+    "study/108s/row/1a99f3fe4958587ce712@049f58267433f5141d56a10951ae273fa60d131b278991dcf791520dfe7dbc18": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Moderate renal impairment eGFR 30 to",
+      "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@0d4280685d2bccc3d052f7886902d3b4b21e90b5aaff368b05f26ed1538fad01": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@4a88009b15d1de7e718fd5cf1849ad4bcd78e81fa491dcda0c0612b80e9a5a7c": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "The typical dose is nirmatrelvir 300",
+      "sha256": "f48771f79837540dd3839352b9285671fb2513b85c5f6415113224ec6daa2162"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@68efa78b8bcc309e47bdac097bbbcc09d7e866fa3d3abd9df2134c5f05a5c4e0": {
+      "source": "Harrison 22e",
+      "locator": "p. 1488",
+      "firstSix": "Prophylaxis 200 mg/d Respiratory Ribavirin Inhaled",
+      "sha256": "b02e6415ae50a7c0306bf5704522e4f8380f67ea121397abbefb970b50c4f8d9"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@769c78125c70eed2d619ac5655ba0a48da5041256ee601f17fa346fc432996b1": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "As of late 2024 the principal",
+      "sha256": "8db0c50d20357c9509f62f7561976a2a7d041a7497022dac00b77efc8dcbd334"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@d1fd1b968659877c9ee0658af96a8c0a349455624785a31a49dd5595d43e0754": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Moderate renal impairment eGFR 30 to",
+      "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@e6f985da69012319e2cb5d0ab0e82576cbcee0761c49421570ea00d919cb1c20": {
+      "source": "Harrison 22e",
+      "locator": "p. 1542",
+      "firstSix": "The typical dose is nirmatrelvir 300",
+      "sha256": "f48771f79837540dd3839352b9285671fb2513b85c5f6415113224ec6daa2162"
+    },
+    "study/108s/row/1a99f3fe4958587ce712@fa95ae010be5f38ba660a57cca8aef7f61fd42487f601fa622d62c18d5197c2f": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e"
+    },
+    "study/11s/row/4ab25890ff466f095088@4ab25890ff466f0950882a7a45c41b0835bf1ae916f6273761afb7e17c1177ab": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "If PCV15 is used administer a",
+      "sha256": "c37f73141cff57870216e9a44ea575557adcca37529582b51bf958c26b6995f4"
+    },
+    "study/11s/row/7c2663918a08502f2375@7c2663918a08502f2375533bd34f6365f7e028796d65c27508b8b937a35dec73": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "A minimum interval of 8 weeks",
+      "sha256": "481b73f34915b3df8054d61944ad29ceb86f1e3f5c3de3492a9870670e1ae4b7"
+    },
+    "study/11s/row/9080231bf29711e34700@9080231bf29711e34700909fb1142b44fdb618552e178ff1dfe9367d27c3f5b1": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "A minimum interval of 8 weeks",
+      "sha256": "481b73f34915b3df8054d61944ad29ceb86f1e3f5c3de3492a9870670e1ae4b7",
+      "also": [
+        {
+          "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+          "locator": "section: Recommendations for Use of PCV",
+          "firstSix": "If a decision to administer PCV21",
+          "sha256": "b6658f396fcf5e11ea19b28caad476164b44cad230599189dc727918304d3de5"
+        }
+      ]
+    },
+    "study/11s/row/914ad8038ef2908b5cf0@9d4c39fddb1b0a636298d68df2f6e79d87e255686e5a228de05b7856f0f113ad": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "If PCV21 or PCV20 is used",
+      "sha256": "985321efef2c06c04e2f620af35c5b90973e1280b6af8d5db9229091aca86740"
+    },
+    "study/11s/row/914ad8038ef2908b5cf0@eae418e1ba7c7efb1fa4f3c2d640396fe8ff06ad6b2a42702c66170b972c22e2": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "If PCV15 is administered a single",
+      "sha256": "c960595b619d77e47ec562d54a28b211096a3a63f221c9284f398359297d66cf"
+    },
+    "study/11s/row/e77b5cb9542e052673a1@e77b5cb9542e052673a149712d5565c203e256407a30bf3fca543efa59ed7122": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "A minimum interval of 8 weeks",
+      "sha256": "481b73f34915b3df8054d61944ad29ceb86f1e3f5c3de3492a9870670e1ae4b7"
+    },
+    "study/11s/sentence/14c74f56f0d486ab4fb2@14c74f56f0d486ab4fb2aafa6f9434e580dbb4aac3870abeb8a51459e2020384": {
+      "source": "guidelines/MoH-2025-05-pneumococcal-vaccines-guide-330-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "בהתבסס על המידע הידוע לגבי פרבנר13",
+      "sha256": "8a941dfb211ccb3b9253adb4a0e9f66e11fc4e87cb6e0219514ccd06cd91de97"
+    },
+    "study/11s/sentence/7062799604b1bf3f7e47@7062799604b1bf3f7e4750278c1194946bdf9500a975e1c748bcb02d68429d15": {
+      "source": "hams/Hams8e-ch16-Wellness-and-Prevention.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "Fig 16.1 Pneumococcal vaccination recommendations",
+      "sha256": "6e3b60d5c6ff3d41a4378736ca61516f0ccc79ee9e79577f9c44d3cff9a23cda"
+    },
+    "study/11s/sentence/a2069278b743644ede04@a2069278b743644ede04cbe18bd78799e6627211a973a6e6758f1a1845cfdb30": {
+      "source": "guidelines/PMC11709131-Kobayashi-2025-ACIP-PCV-adults-aged-50-MMWR-fulltext.xml",
+      "locator": "section: Recommendations for Use of PCV",
+      "firstSix": "A minimum interval of 8 weeks",
+      "sha256": "481b73f34915b3df8054d61944ad29ceb86f1e3f5c3de3492a9870670e1ae4b7"
+    },
+    "study/15s/sentence/96b0c3956adea01bc77c@0c7eec3ae403c66650149ffb53122ab1d327772feed9a05d4c15ad6ca3e201ee": {
+      "source": "Hazzard 8e",
+      "locator": "p. 211",
+      "firstSix": "Score other than 0 Delirium",
+      "sha256": "a9b004cded8c28bd9797901a84fe2f1d50ae2208a234b06b2982555e04ca4ff6"
+    },
+    "study/18s/sentence/1f3d2acd49bf5360601d@1f3d2acd49bf5360601de11f58255aa1529a8b98f6981f8477e241f6a2cfb0c1": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 7",
+      "firstSix": "9.3",
+      "sha256": "ea0b5f636bb5858bf9023f958b1d0bbb5ebfd383197ad3e15f9ed1eb1444e0ab",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 7",
+          "firstSix": "עםJהשחרורJמאשפוזJשיקומיJיימסרJלמטופלJמכתבJסיכוםJהמופנהJJלרופאJהמשפחה J J J הסיכום Jוההמלצות",
+          "sha256": "19fae38e631a6d44fab59de859e4208b6e96487960ec1eaa16b4eb696a79e815"
+        },
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "11",
+          "sha256": "dd542b57bc6cb3e7dac3e6fb225e56c96f487e0fc22f5e6db1bf68af5f382964"
+        }
+      ]
+    },
+    "study/18s/sentence/3b6e48f6590b9a05d1d9@3b6e48f6590b9a05d1d9127de62ad8aef871dfad6c5c3a462105fa7ee0d8a2df": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "8 JJ 10.3",
+      "sha256": "260d3fcfb17ae93425b4a90af2dd5cc11e03c4b69f41a8ff2ee3e8949ef551fe",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "כלJמטופלJהמופנהJלקהילהJמביתJחוליםJכלליJאוJאחרJלקבלתJטיפולJשיקומי J יעבורJ הערכהJע יJצוותJהכוללJאישJצוותJאחדJאוJיותרJלפיJהצורךJתוךJ2 JJימיJעבודה",
+          "sha256": "df78691f7581723b2028c083642a5453be8d0db8d6f9b737951650169fca5597"
+        }
+      ]
+    },
+    "study/18s/sentence/5c805b07369e7f1fdd3a@5c805b07369e7f1fdd3a32b9d0f5fbf2e80ade8a1e6b2616bff651e082349b32": {
+      "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+      "locator": "PDF p. 8",
+      "firstSix": "מעקב JJ 12.1",
+      "sha256": "49b9a240ca3f6273bfbf83a8300ef294a8848a8a04f98d06e6c35b096cd16ae3",
+      "also": [
+        {
+          "source": "guidelines/MoH-MR-04-2009-geriatric-rehabilitation-circular-Hebrew.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "6JחודשיםJלאחרJסיוםJהשיקום J יעריךJרופאJהמשפחהJאתJתפקודוJשלJהמטופ J ל זאתJJJ",
+          "sha256": "1f22edbf29f7044d39fb8ea51389919332fe832aaed8c96fa4caed2a580a4a16"
+        }
+      ]
+    },
+    "study/1s/sentence/48ed8aa0b0737248a332@48ed8aa0b0737248a332e768664c6846e5fc6847b65449542533eb8099c23392": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 3",
+      "firstSix": "3 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "6c4f07bb701741e0501ae6e319811e1a9a1a781506898eeaeda23404fcf29ee4"
+    },
+    "study/1s/sentence/cc64caf16d54077d5eaa@cc64caf16d54077d5eaad86c457ee5f3c0e390e238bf871069d2e92df2c8692f": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "4 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "5a2ac8d9e3c4aced504cd6e559f71e7496acb3c42429e7a0065d2a70cf4ef53f"
+    },
+    "study/1s/sentence/d4d25b091669a01ce6c0@d4d25b091669a01ce6c0483dd6c3c3e9869ed87b2751d2e4e277639135f913e6": {
+      "source": "law-sources-2026/cbs344.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "2 חודש האזרח הוותיק2026 מבחר נתונים",
+      "sha256": "a0bf3a586a2f219f282d1debf11df6cabe73da2a2679973aed316ebd61b06137"
+    },
+    "study/49s/row/363de1a5f71457a67e4d@40a98bef32d5ef05e9e50d017ea1bd3d16f445128de116ab5f9a7274c1743579": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270"
+    },
+    "study/49s/row/363de1a5f71457a67e4d@6eecc1f2e9e7ddd81f261b9195b363da2feaac4177ab938b66893fb7241f3fcb": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "b76179434baa334e7333d1f4ba94eabe4f6a823bf8f44f3ad8e7d7afbb366c8b"
+    },
+    "study/49s/row/a9ab2d6406d15d002c8c@9161ea5d6a135d84d06d9097c22349769e5cd14851947d07f7ccfc97a4ce0372": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "b76179434baa334e7333d1f4ba94eabe4f6a823bf8f44f3ad8e7d7afbb366c8b"
+    },
+    "study/49s/row/a9ab2d6406d15d002c8c@b79b6a0741089a497d62fdfd2e6e050c2be05ddc099eb68afe0925f17542057e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 732",
+      "firstSix": "This group recommends that low grip",
+      "sha256": "a66665a0d659958c67c04486fa153c260eb2a30c6631de5d66ada1790df0d2af"
+    },
+    "study/49s/row/e726746041bd4c3e7cd9@e726746041bd4c3e7cd9798136a1b995ac1dff775851215c471f8fa299038b54": {
+      "source": "Hazzard 8e",
+      "locator": "p. 735",
+      "firstSix": "TABLE 49-4 CUTOFF POINTS TO DEFINE",
+      "sha256": "6b0dbcc7978195f64f68efaae9451b0a19021fd224218e5ed954f62eb500f270",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 732",
+          "firstSix": "This advanced definition opted to move",
+          "sha256": "cc14f47891ce9eefffde7ec864e91f373f505f450a0e31a6010f0c3ca2c7f7af"
+        }
+      ]
+    },
+    "study/77s/row/8ff7f276cf96af720be4@0d052731f5111308afc5c26466838cfd2a5b8b8376768b56cbac85b13224c0f5": {
+      "firstSix": "TABLE 75-15 ANTICOAGULATION FOR PROSTHETIC VALVES",
+      "locator": "p. 1161",
+      "sha256": "74f607fc790692b181f5a80778ca8000935437359078765561cef81398fcf545",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/8ff7f276cf96af720be4@aa41df526d5cbdef630599b70470f896028dfbf7b0c22cac9bb5c47824d50b2b": {
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "The estimated maintenance dose of warfarin",
+      "sha256": "b03ea373c02dab918d9a0b84ee6f5901060bf29cf98bcf3c69f0f861b6cfc939"
+    },
+    "study/77s/row/8ff7f276cf96af720be4@c866395cc731831294b8c8ab27e02aa46e4b384562f62f907eb44c34679acd11": {
+      "source": "hams/Hams8e-ch18-Anticoagulation.pdf",
+      "locator": "PDF p. 4",
+      "firstSix": "The estimated maintenance dose of warfarin",
+      "sha256": "b03ea373c02dab918d9a0b84ee6f5901060bf29cf98bcf3c69f0f861b6cfc939"
+    },
+    "study/77s/row/8ff7f276cf96af720be4@f133b73177954a5aec1d63d64b6758651446e9d24a1ff55b7a078ac55328d264": {
+      "firstSix": "Warfarin for valvular AF regardless of",
+      "locator": "p. 1203",
+      "sha256": "75367a9532a48c9756868879c72c6f9c0c6eeb5b279c14f0c3ec0848fbe877c9",
+      "source": "Hazzard 8e"
+    },
+    "study/77s/row/f255ceb4b43607928faa@f255ceb4b43607928faa6cf7e1996b71f762f41a1860a6b7f12b1649cd0cc838": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1202",
+      "firstSix": "Older patients A CHA2DS2-VASC SCORE AND",
+      "sha256": "031f6f75e2fe01a57e470f9ae15ca2f1d918933f11172c8470537948a4557aa6"
+    },
+    "study/91s/sentence/ad883aa6278648d2ef18@f2d6f5a3e7b7e462bda9321822bad1da37f6630846df779513de6a62af5790e5": {
+      "source": "Harrison 22e",
+      "locator": "p. 621",
+      "firstSix": "Patients with a forced expiratory volume",
+      "sha256": "8c6e46638da0a44540dd53596f4679fcd6ef19266dfdeb2123e93b3b396652ed"
     }
   },
   "corrections": {
@@ -1071192,7 +1071342,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-005f6c6ef89d060b": {
-      "change": "56b00c29b49a258af9207772e602405cfa3d261c25c9ec8dcf67b3b52270305e",
+      "change": "8f9f4860d227b76f1d334a542be1faa8268a1d3a32c94fb7c3e33c42ceeb9827",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-0075713216ee38ad": {
@@ -1072116,7 +1072266,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-281bb01b00f1eddf": {
-      "change": "2cdea5b36b18ba64120d5c9e8eaf895d723cd271712690cf3fd69dea3edc9349",
+      "change": "9a88132ea6c8d63db1935fdf364c2b3bceb87399751a4899090feaa3d20ccab1",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-2865174479640e43": {
@@ -1072624,7 +1072774,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-3ca20be97578d30c": {
-      "change": "75763ff64b89deda7d5654710d3733d43624e4a0d880247811e0b23240b74e79",
+      "change": "87f40e731d48ded8cd09e71114e42a56e63f907c2d9362ac7bab497f559b23bf",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-3cc1f70df7e3a883": {
@@ -1072836,7 +1072986,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-45e04a7a364d1311": {
-      "change": "df2d93911d242c36548b3f9881665299e380b6fef15ea862bfd0318fe5a904a2",
+      "change": "d5b577f0eceaca8b60d9ceef510e803918b8704809ad94a0f4c7405dfde535e8",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-46122ddcb02eaf15": {
@@ -1072924,7 +1073074,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-48a45d64594324a6": {
-      "change": "6d4a60bd560650905e8b598fc3d76091a3ffa182658aafa1a4199857327c92ba",
+      "change": "2b4b5e6697485cfefe3cb4726ecde88d0b7a158ed0656f6fe8247d1c91b2be4a",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-48b34b5f356d7079": {
@@ -1073576,7 +1073726,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-649a5251d090558a": {
-      "change": "36297d6b3537e5a83637029bc27ae2a01e2098194514fc76f8bc6a93910bb339",
+      "change": "d35971b2271cdab5a8df404693c4062118dc8db5041081823466bb6a24a05316",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-64bbb64fddb70eea": {
@@ -1073744,7 +1073894,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-6c2f08cc4e525e84": {
-      "change": "158a879abb6ca1cfb6af98fad80f6f5a5a1b35edd2e5c61237ce55a83009266c",
+      "change": "77e82ec9b9b37726bba854da09d2311fad00d0c15ef02916bfd8c38cd2c61edc",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-6c4223a9bdb9f964": {
@@ -1074044,7 +1074194,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-7b29da2cd4ab6398": {
-      "change": "71f0934baff9290742dd1b5684276893c3c91d7228c99b2d5d9bf9f29c0cf458",
+      "change": "b75e806cc63818e419616d4af7330f5fbabc4d941497038df1fd5921b4f2cf1d",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-7b5c1dd727e2beae": {
@@ -1074104,11 +1074254,11 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-7d8a98a0b19c4e65": {
-      "change": "2190000e19a92540095d20a339b407bf147b9035d3308f8789474cabd7c798aa",
+      "change": "9cf2e57221fd960759032483656a0408a724e363ecd35adbd1a7013183915b22",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-7d8e1ba177cf6f5a": {
-      "change": "232b5b701beed099204820c9a36fccb660ba4ebe476e20591555e818dd78e1fa",
+      "change": "07a3d040fc15abff4ffe97318dcc419c67ab723805ddf2f5ea085b9bb2b51dd1",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-7dc6ee03520d2d26": {
@@ -1074236,7 +1074386,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-831d1ad133b24b37": {
-      "change": "5dc0ab83888ee6002bebf94ddea02ac5b18e4de369554abe4fde1e9335683fa8",
+      "change": "d846ebf8e1cb5f29277f8123faeb35bce37934793f7f2c2d41849c4428d88d37",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-833c05e1c9f4ad55": {
@@ -1074284,7 +1074434,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-86095bedf4a3787d": {
-      "change": "4bdd2c1f9b14465de85bc6672966b253d1784e3a96f561394d11184b2efe4d49",
+      "change": "e51a406da02473d902673669a1c64a42e83834a471f905fb684b4c9826b4610e",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-8671011aebd0d954": {
@@ -1074304,11 +1074454,11 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-874ddd84dbab54dd": {
-      "change": "042fcf0ff090983ee443c6e437f34db197543401fbde0e6b0a23d2a0ceab10cd",
+      "change": "1c8e279e57fb63beda4c10ce6840035a697fb4f4e91225b3ae5f5e0e2e2a51b3",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-87501c1baf743b01": {
-      "change": "580adf21f9a95e77a9dccfce3ce66e213a1bb76edec0b089198873fcb07d0522",
+      "change": "43cd91621fd405c334080d4727df777c77406d3988fb3814fc46223ea131dbc1",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-87c5d11e0e2b84e2": {
@@ -1074340,7 +1074490,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-88a1db7643ee42ab": {
-      "change": "c725d8147d1552adca1babb6b232226169b457fc7ecee93a03b20b16dae9320e",
+      "change": "c8e8a75540d669e7c98e76ecffff3576541de8f5f62fff9708d2d1d83040dfde",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-88a6ad4a32fe0fd4": {
@@ -1074384,7 +1074534,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-8a2e6ef7bcd13867": {
-      "change": "82edcc711b3d8b7ff3f868b776875d631e72c551b97166a3857cde2af9ff980e",
+      "change": "be07a45a8afdbccaff58eeef4ab89ddf31c986f167f39417aadded5940417dac",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-8a372f3362458c30": {
@@ -1074416,7 +1074566,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-8cae41e2ff284240": {
-      "change": "0eb4b3393e672774ce1b7785c96e6b9ccd25b775ad08b9fd69807c2bbbdd62e7",
+      "change": "44968e05645d82ec776bcec071da512880bb320a318e64699ba32796f26aebe5",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-8cbd4c6c43c5e71e": {
@@ -1074544,7 +1074694,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-916dfbe67b7c8267": {
-      "change": "84e5f6fc66bad16a652a0675c35b39eddb5be6c037da07ea945ab11898649a82",
+      "change": "61e81b735feb3419bdc356fe4dc9629bde8a053c902870e202f70d3004802d4c",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-916f69b45a36f53b": {
@@ -1074616,7 +1074766,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-966bc52e69e60613": {
-      "change": "e017aa423f045651de96ffb71f48ccc523b25bb4a4d38a2d66ff37fe424c40d7",
+      "change": "22605e8e58f8f5eb55924149562a2edbd0e49ee43e3f1fb9b560714ee394e2b3",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-966db9e9b1a0f81a": {
@@ -1074852,7 +1075002,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-a0f98862a27091bf": {
-      "change": "bc4eb0af8e06ab83afb1e81c49e01d0c5111b918da0a00421686e5b2f4c1e586",
+      "change": "e78b7c58afe8268a400c073585064379e45dbad0533691ef52182a6f9990c8b4",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-a1452f0371318654": {
@@ -1075264,7 +1075414,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-b2d8a74c3d31b049": {
-      "change": "23a283543a9dfd73d313c9885212a8a6a433b0a7ec1f565e4f48547e9abbe337",
+      "change": "69b35dcec8518e4faa970a11719e20f7cf2c86112b51492b18f116e78f53f416",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-b3537a90293e0b50": {
@@ -1075288,7 +1075438,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-b4e87c3f9e93032e": {
-      "change": "a81027540435647282712ca1bae05152b3265dd6ec5ae9152ae1507c23bc3328",
+      "change": "4bb03deb38e38dacf292ad85a2a8710f597854fdccfa7297d9ebdb8f93a55ded",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-b4f786c9d594b588": {
@@ -1075512,7 +1075662,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-bc6c502f02e68a2c": {
-      "change": "218e81037739f1f902630079bdf2238bf371d5146db901da1a8410d7c002353c",
+      "change": "5cc33f83d9381e14a12875988f6e2fec7a801f38ce6507ec262695822adc417e",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-bcde6b1f92ff2d98": {
@@ -1075560,7 +1075710,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-bee5a2cd620d8d20": {
-      "change": "7a3c2bd67a7fa1568097ab4f39acbca8d49e62d4e18d394d44dcfc8fa1b16b82",
+      "change": "f69cdbfe38bf357d9ae401a43398bb337f3048bea627ffeef7810f05c81dff33",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-bef4ad571a906050": {
@@ -1075612,7 +1075762,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-c1b81764cb6b74c6": {
-      "change": "a2bfc0c82f6c5c8c435967f4d9e089a782a2b1ed7f5ef11c02be777e76f16945",
+      "change": "486165356b8f07cc003f9edacf156f9ff7239f042c9d28f998d74885ca7d707b",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-c1e58af70254caca": {
@@ -1075640,7 +1075790,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-c2c72381dcf838bf": {
-      "change": "df1f91ba9aa3bbe46c24ecf6dffc0423d6278d64bcb182ecdca7613708f4bc8b",
+      "change": "a0e38c36b43d65e5ac537d8c89e8edbe8eae29dc181a7c2012032d6b2bac74ac",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-c30f88b89ef052b3": {
@@ -1075880,7 +1076030,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-cba76a3417918614": {
-      "change": "5ea0b348924608b0c587c83cc3108f1b0e616bf29017efb78800710091702cc6",
+      "change": "1eed50d9c52c0b4cec2f05db3859cc36e012d8e36759afc41b24fea39a0fee71",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-cc3e2ea454cf4e8f": {
@@ -1076064,7 +1076214,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-d3a05ae4b29b7be4": {
-      "change": "d79d393ac7703c0ce3b125bb58d7a29d5ff83766c271e2d82a2e7a5594857772",
+      "change": "3954b1003e30d5c276c55e6d80065285db657c2511827e45322404d94ec8ebdf",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-d3b08473210171fa": {
@@ -1076196,7 +1076346,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-d8b30dd307c42b16": {
-      "change": "33fe1ba88cf9790cbeb1d43248d9f1cfb4d7aa8133b1529092d845255905392d",
+      "change": "933506a4af33866609eab2f63d89dafb774c54983938e71089fa6c6dc1d927af",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-d936dc95a9e3a0c5": {
@@ -1076424,7 +1076574,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e11b69704f5be91c": {
-      "change": "f98198698ffa6c372290360e9c9f799131a770129ad003da10196e0c3976582c",
+      "change": "e77ac3f3899a1bb51cad845f16abb39105b2570735c1929a3e6197f622ae8d96",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e14a0731f07309d7": {
@@ -1076440,7 +1076590,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e1e7666fcbea182d": {
-      "change": "3568ea551c51828e2a70543d701729b5da204f3f1d0f7123285eaa3c17ec2c81",
+      "change": "4c5a7e5f98a26171b4464cc498d56e8d474824f31c4118f71f662ea160299345",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e20bf98031cf2692": {
@@ -1076520,7 +1076670,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e3c4255bc7542991": {
-      "change": "1fd5799cd54c50fa8b10faf1641306609bab15f19bbe4532defca15066778ea5",
+      "change": "604fa48f79c9a35dc2e77d3a42b6242f6b25fc126e2b6500bbf4cc5a18698b70",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-e3cfc869ac435070": {
@@ -1076828,7 +1076978,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-ed2546835c2c3cb1": {
-      "change": "fe48b303c21c77310dc6da463fa66d6b0e723f5d33dd8956a2f091ce59501c51",
+      "change": "79afd40ec95cd7cb8bfc79cf70acea279d0cd21eb180964cc8572f057b61b728",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-ed6d0031ddc31fa8": {
@@ -1076968,7 +1077118,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-f30b6142a4a68b97": {
-      "change": "a2bdc6aaa64ae6870f364eb3dcb4263adf0676f5730e1988dc9ed502b93d078d",
+      "change": "17b91581b88d1c2fca7cca8bb02f781711228a900e93298133e20848f8bf6db2",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-f3279b79725853a3": {
@@ -1077224,7 +1077374,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-fd8b138a7cb54ed9": {
-      "change": "3aae8065ef90d7e842023e99d3056f8fc1b0eff60602650d02dcb971e7b45b1e",
+      "change": "75f925e2f23e102f3fa850523c41063fbfcf3d93a318146ba00e98eb1fe997cc",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-fd9a1e143af923dd": {
@@ -1077272,7 +1077422,7 @@
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-fe914489e652e1d9": {
-      "change": "0ab5b222edd6c366372ec7633ab2691c3d8a6ff231e01c38386c1b02b7aa99e6",
+      "change": "4c735b0bca6e7417e159747d475600d56a443af15beb2020aa0c867a26ea0206",
       "issue": "Harrison-review-originals-2412"
     },
     "question/pq-fe9594f6e0e9224f": {
@@ -1077309,7 +1077459,7 @@
     },
     "study/104s": {
       "issue": "coordinator/v1132",
-      "change": "305f3bebc178054f63b5a0cb9816dc8de8bf4d2d7e6c481f72c099583aa8f8d3"
+      "change": "d1621203e2240d0ebd3fcbc0e5afd6e33ccf4c58d72f8ed9a641d9477a0b52e0"
     },
     "study/105s": {
       "issue": "coordinator/v1132",
@@ -1077325,7 +1077475,7 @@
     },
     "study/108s": {
       "issue": "coordinator/v1132",
-      "change": "66a535369df2cad3866c3d1aca719606d8e6cee7ea0e2237131f2bb0327b8f1c"
+      "change": "4d6a39b8c6a301d840db6604d5ac5dd14fbf746ee66db3b5038dd82351e75847"
     },
     "study/10s": {
       "issue": "coordinator/v1132",
@@ -1077361,7 +1077511,7 @@
     },
     "study/18s": {
       "issue": "coordinator/v1131",
-      "change": "916929c4a57396948b4112978fc86aad17c521e18d2d62d7a56cd6a5e9fcaa98"
+      "change": "45e3daf8d64ddf126bf71754af1cfa4546daa3d7a5a798fac5e164ced5bed64b"
     },
     "study/19s": {
       "issue": "coordinator/v1131",
@@ -1077369,7 +1077519,7 @@
     },
     "study/1s": {
       "issue": "coordinator/v1132",
-      "change": "18641ffd6c2f52ec5cfa92a188b77d09f8e55b3e9e73ff418637df815c9b2eeb"
+      "change": "6519b738c9a333629412ee33b3a7ce316bc6e0c4ce1ff8a96bc3581dcf886533"
     },
     "study/20s": {
       "issue": "coordinator/v1132",
@@ -1077497,7 +1077647,7 @@
     },
     "study/49s": {
       "issue": "coordinator/v1133",
-      "change": "51f2375c3f0af8052c5b4aaf102a005e637416f8b47bd3bd82d7e98debab6bf6"
+      "change": "d1591fe63b1e42d4a163a31a5586627474f6d0a4f192567f46d60adb5af47fb4"
     },
     "study/4s": {
       "issue": "coordinator/v1132",
@@ -1077621,7 +1077771,7 @@
     },
     "study/77s": {
       "issue": "coordinator/v1132",
-      "change": "0b47479cf74416a1c67fb83fc68716c6b160d146742c239bc6f479eba5c13483"
+      "change": "6a1555e5116dff1f90fcc5fe8edada865db466c06c08d86b52d6bcd99f19b0f1"
     },
     "study/78s": {
       "issue": "coordinator/v1132",

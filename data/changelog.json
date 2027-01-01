@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1144",
+      "date": "2027-01-01",
+      "changes": [
+        "You may have learned this wrong: in nine tables of the printed Harrison questions the values stood under the column beside them. Insulin: the onset stood as the peak, and the peak as the duration. Also transplant survival, tuberculosis regimens, hemolytic anemia, obesity syndromes, porphyrias, nerve roots and vaccines. Now each value stands under its own heading.",
+        "Tables: each correction stands in the row that it is about, each footnote letter begins its own line, and each score and dose stands beside its own limit.",
+        "Medicine cards: when one line covers two drugs, each drug stands with its own dose, and every drug of a class opens with one tap.",
+        "Notebook: a mark on one line of a list shows that line and no longer the whole list."
+      ]
+    },
+    {
       "version": "v1143",
       "date": "2027-01-01",
       "changes": [
