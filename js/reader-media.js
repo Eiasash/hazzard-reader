@@ -1391,10 +1391,12 @@ function tableHeadingMatchesLaw(table){
 }
 // "46%." in a Hebrew cell shows its full stop in front of the number, where it reads as a decimal point.
 function hideLastStop(cell){
-  const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);let last;
-  while(walker.nextNode())if(walker.currentNode.data.trim())last=walker.currentNode;
+  const walker=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT);let last,text='';
+  // The exam link of a Key number stands behind its text and is no part of it.
+  while(walker.nextNode())if(!walker.currentNode.parentElement.closest('a,.key-number-source,[data-reader-metadata],[hidden]')){text+=walker.currentNode.data;if(walker.currentNode.data.trim())last=walker.currentNode;}
+  text=text.trim();
+  if(!/%\.$/.test(text)&&!(text.length<=40&&/\d\.$/.test(text)))return;
   const at=last.data.lastIndexOf('.');
-  if(at<0||last.data.slice(at+1).trim())return;
   const stop=at?last.splitText(at):last,hidden=document.createElement('span');
   hidden.hidden=true;stop.before(hidden);hidden.append(stop);
 }
@@ -1537,7 +1539,7 @@ function layoutGrid(table){
       }
       cellList(cell);
       const lines=hebrew?cell.querySelectorAll('.cell-line,li'):[];
-      for(const part of hebrew?lines.length?lines:[cell]:[])if(tableText(part).length<=40&&/[\d%]\.$/.test(tableText(part)))hideLastStop(part);
+      for(const part of hebrew?lines.length?lines:[cell]:[])hideLastStop(part);
       for(const hr of cell.querySelectorAll('hr'))hr.hidden=true;
       const heading=cell.querySelector(':scope > strong:only-child');
       if(row.hasAttribute('data-group-band')||!parallelList&&single&&!cell.hasAttribute('data-paired-fields')&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
@@ -2278,7 +2280,7 @@ function summaryProjection(copy,partner,book,number,order){
   const record={kind:'table',chapter:book,route,tableId:'table-'+HazzardTextKey('book-'+number)+'-0',title:caption};
   tableRecords.set(grid,record);tableRoots.set(record,copy);
   tableHeadings.set(grid,{chapter:notebookTitle(book),caption});
-  wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);
+  wrap.append(grid);partner.wrap.after(wrap);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,copy._readingMaterial);
   return grid;
 }
 // In the running text of the Book the name of a table opens that table (Eias, 31.12.2026). The words stay where they are:
@@ -2310,7 +2312,7 @@ async function linkTableNames(copy,order){
     const wrap=document.createElement('div');
     wrap.className='reading-table-frame';
     tableHeadings.set(grid,{chapter:notebookTitle(book),caption:printedCaption(number,entry)});
-    wrap.append(grid);order.push(grid);installGrid(wrap,grid);
+    wrap.append(grid);order.push(grid);installGrid(wrap,grid);HazzardReading.correctTable(wrap,book,chapters[book]);
     shown.set(number,grid);return grid;
   }
   for(const nodes of blocks.values()){
@@ -2365,6 +2367,7 @@ function linkSummaryTables(copy,mounted,book,order){
   const quick=item=>!!item.wrap.closest('[data-reading-quick-only]');
   const typed=mounted.filter(item=>item.grid&&!item.image&&!quick(item)&&!item.wrap.closest('[data-non-hazzard]'));
   const printed=mounted.filter(item=>item.image&&item.grid&&!item.wrap.closest('[data-non-hazzard]'));
+  for(const item of printed)HazzardReading.correctTable(item.wrap,book,copy._readingMaterial);
   const full=new Map(printed.filter(item=>!quick(item)).map(item=>[item.number,item]));
   const labelFor=number=>'See the book\u2019s full table (Table '+number+')';
   for(const [number,title] of Object.entries(pairs)){
@@ -2691,7 +2694,7 @@ function showTable(table,markId,switching=false){
    }
    const enlarged=table.cloneNode(true);
    for(const cell of enlarged.querySelectorAll('tbody :is(td,th)'))if(!tableText(cell)&&!cell.querySelector('img,svg,button,a'))cell.dataset.emptyDetail='';
-   for(const control of enlarged.querySelectorAll('.reading-more-row'))control.remove();
+   for(const control of enlarged.querySelectorAll('.reading-more-row,.print-note'))control.remove();
    for(const row of enlarged.querySelectorAll('[data-extra-row]'))delete row.dataset.extraRow;
    if(!enlarged.matches('.visual-grid'))layoutGrid(enlarged);
   HazzardEvidence.cloneTableControls(table,enlarged);
@@ -2740,13 +2743,15 @@ function showTable(table,markId,switching=false){
 }
 // What belongs to a table and stands beside it on the page: its Current practice box, its correction and its notes.
 function tableCompany(table){
-  const frame=table.closest('.reading-table-frame'),company=[];
+  const frame=table.closest('.reading-table-frame'),company=[],words=[...frame?.querySelectorAll('.print-note')||[]];
   for(let node=frame?.nextElementSibling;node;node=node.nextElementSibling){
-    if(node.matches('[hidden],[data-reader-metadata],[data-table-heading-copy],.reading-source-former,.reading-tested-former'))continue;
+    // The Book's table behind a Summary table is hidden on the page, and its notes with it.
+    if(node.matches('[hidden],[data-reader-metadata],[data-table-heading-copy],.reading-source-former,.reading-tested-former')&&!(frame.hidden&&node._readingNoteOwner===frame))continue;
     if(!node.matches('.dose-note-open')&&node._readingNoteOwner!==frame&&!/^(?:Current practice|Correction|נוהג עדכני)/.test(tableText(node.matches('.study-current-practice')?node:null)))break;
-    company.push(node.cloneNode(true));
+    words.push(...node.querySelectorAll('.print-note'));company.push(node.cloneNode(true));company.at(-1).hidden=false;
   }
-  for(const note of frame?.querySelector(':scope .reading-media-footer .print-note')?._notes||[]){
+  for(const box of company)for(const word of box.querySelectorAll('.print-note'))word.remove();
+  for(const note of words.flatMap(word=>word._notes)){
     const box=document.createElement('div');box.className='dose-note-open';
     for(const part of note.childNodes)if(!part.hidden)box.append(part.cloneNode(true));
     for(const line of box.querySelectorAll('[hidden]'))line.remove();

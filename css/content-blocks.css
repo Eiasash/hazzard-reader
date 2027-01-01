@@ -511,8 +511,8 @@ body #reader #copy .harrison-chapter-number {font:500 13px/18px var(--ui)!import
 #copy .reading-table-subject {font-weight:700!important}
 #copy li.printed-list-marker {list-style:none}
 
-#copy .sic-replacement::before {content:attr(data-shown)}
-#copy .sic-printed-original,#copy .sic-printed-original * {font-size:0!important;line-height:0!important}
+:is(#copy,#tableViewer) .sic-replacement::before {content:attr(data-shown)}
+:is(#copy,#tableViewer) .sic-printed-original,:is(#copy,#tableViewer) .sic-printed-original * {font-size:0!important;line-height:0!important}
 :is(#copy,#tableViewer) .practice-inline-label:not(.practice-both) {text-transform:capitalize}
 #copy .reading-guidance-link {font:600 var(--type-small)/1.4 var(--ui)!important}
 #mcqViewport [data-mcq="mark-test"][aria-pressed=true] svg {fill:currentColor}

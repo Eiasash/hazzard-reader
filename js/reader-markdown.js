@@ -23,7 +23,7 @@
     63:[['I-metaiodobenzyl guanindine','I-metaiodobenzylguanidine']],
     70:[['have a least','have at least']],
     72:[['derive enjoyment','derive enjoyment or'],['resistant organisms as well','resistant organisms as well as']],
-    83:[['urine protein-creatinine protein','urine protein-creatinine']],
+    83:[['urine protein-creatinine protein','urine protein-creatinine'],['anti-GMB','anti-GBM']],
     86:[['and cross-over syndromes','and cross-over syndromes with']],
     88:[['and congestive heart','and congestive heart failure'],['are more likely to report','are more likely to report poor']],
     89:[['was developed predict','was developed to predict']],
