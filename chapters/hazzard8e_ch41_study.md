@@ -148,13 +148,13 @@ Single-disease clinical trials routinely exclude older adults with MCC. **The av
 
 Because MCC trial evidence is limited, management relies heavily on expert consensus. Two AGS work groups created **5 Guiding Principles** and an Action Steps framework, translated below into four practical steps. This framework complements the geriatric "5Ms": mentation, medications, mobility, multicomplexity, and what matters most.
 
-### 1. Eliciting patient goals and priorities
+### Eliciting patient goals and priorities
 
 Older adults with MCC vary widely in values, medical status, and life context. Therefore, **eliciting and communicating health goals and priorities** is the essential first step. Translate broad values into concrete outcomes, such as staying home, walking to a shop, or dressing without pain. Pair each outcome with an acceptable level of treatment workload.
 
 Validated tools guide these conversations across care settings. The **Patient Priorities Identification** tool (`www.patientprioritiescare.org`) and AGS questions (`GeriatricsCareOnline.org`) fit all older adults with MCC. VITALtalk (`www.vitaltalk.org`) and Prepare for your Care (`www.prepareforyourcare.org`) fit advanced illness. Revisit priorities after major changes like functional decline or spousal loss, and document them for the whole team.
 
-### 2. Assessing and discussing health trajectory
+### Assessing and discussing health trajectory
 
 **Health trajectory** means likely patterns of change in function, health status, or quality of life, including death risk. Discussing functional expectations, such as repeated hospitalizations or needing supportive housing, may be just as helpful as a more precise prognosis.
 
@@ -162,7 +162,7 @@ Validated tools guide these conversations across care settings. The **Patient Pr
 - **Time horizons:** Frame decisions across 1–2, 2–5, 6–10, or 10+ year horizons. Life-expectancy calculators at `www.eprognosis.org` can support these estimates.
 - **Lag time (time to benefit):** Compare expected survival against lag times as practical guides, not rigid survival cutoffs. Many cancer screenings take about 10 years, versus 2 to 3 years for antihypertensive therapy.
 
-### 3. Addressing treatment complexity and treatment burden
+### Addressing treatment complexity and treatment burden
 
 **Treatment burden** is the negative effect of managing treatments and health tasks on quality of life. Approximately 40% of older adults report treatment burden. Patients and caregivers average 2 hours per day on health tasks, such as checking blood sugar. They also spend an average of 2 hours per health care visit.
 
@@ -170,7 +170,7 @@ Heavy burden triggers a **self-reinforcing cycle**: workload increases the risk 
 
 Walk through an actual day with the patient and caregiver to identify what is feasible or skipped. Cutting low-value tasks improves quality of life and frees capacity for goal-concordant care. Existing burden surveys remain more useful in research than routine practice.
 
-### 4. Refining and aligning the treatment plan
+### Refining and aligning the treatment plan
 
 Guided by priorities, trajectory, and time to benefit, **periodically review all medications, appointments, and self-management tasks together**. Stop care that is harmful, burdensome, or misaligned with priorities. Align decisions across all clinicians around overarching patient goals rather than isolated organ targets.
 

@@ -164,7 +164,9 @@ Order serum **anti-acetylcholine receptor (AChR)** antibodies by radioimmunoassa
 
 ## Myasthenia gravis: nerve tests, imaging and mimics
 
-Stop cholinesterase inhibitors 12 to 24 hours before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable. Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
+Stop cholinesterase inhibitors 12 to 24 hours, or as long as he can safely do without them, before repetitive nerve stimulation at 2 to 3 per second. A **decrement greater than 10%** at 3 Hz makes myasthenia gravis highly probable.
+
+Single-fiber electromyography (EMG) shows blocking and jitter. Do it when repetitive stimulation is normal or symptoms are purely ocular: it is more sensitive, but not specific.
 
 An ice pack over a ptotic eyelid for 2 minutes supports an NMJ defect if the lid rises 2 mm. The classic edrophonium test depends on a drug no longer marketed in some countries.
 
@@ -247,7 +249,7 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 
 | Domain | Assessment tool | Scope / scale |
 | :--- | :--- | :--- |
-| **Dietary intake** | Functional Oral Intake Scale (FOIS); International Dysphagia Diet Standardisation Initiative Functional Diet Scale (IDDSI-FDS) | FOIS scores **1** (tube dependent) to **7** (unrestricted oral); IDDSI-FDS maps texture restrictions |
+| **Dietary intake** | Functional Oral Intake Scale (FOIS); International Dysphagia Diet Standardisation Initiative Functional Diet Scale (IDDSI-FDS) | FOIS scores **1** (nothing by mouth; the book prints tube dependent) to **7** (unrestricted oral); IDDSI-FDS maps texture restrictions |
 | **Patient-reported** | Eating Assessment Tool (EAT-10);<br>Swallowing Quality of Life (SWAL-QOL);<br>Sydney Swallow Questionnaire (SSQ);<br>MD Anderson Dysphagia Inventory (MDADI) | EAT-10 (**10** items); SSQ (**17** questions); MDADI for head and neck cancer |
 | **Clinical screening** | **90 mL** water swallow test (WST);<br>Yale Swallow Protocol; Toronto Bedside Swallow Screening Test (TOR-BSST);<br>Timed Water Swallowing Test (TWST);<br>Test of Mastication and Swallowing Solids (TOMASS) | Yale combines cognition, oral motor exam, and 90 mL WST; TOR-BSST for stroke; TWST for neurogenic dysphagia |
 | **Instrumental scales** | Penetration-Aspiration Scale (PAS);<br>Modified Barium Swallow Impairment Profile (MBSImP);<br>Dynamic Imaging Grade of Swallowing Toxicity (DIGEST);<br>Yale Pharyngeal Residue Severity Rating Scale | MBSImP (**17** physiologic components); DIGEST grades safety and efficiency; Yale Residue used on FEES |
@@ -256,7 +258,7 @@ Structured instruments (<a href="?chapter=31#book-table-31-1">Table 31-1</a>) as
 **How to read swallowing assessment scales (Table 31-1)**
 
 - **Instrumental grading & caveat:** **PAS**, **MBSImP** (17 components), **DIGEST**, and **Yale Residue** (FEES) define pathophysiology; bedside screening alone risks false negatives and cannot replace instrumental studies.
-- **Memory hook:** **FOIS** climbs from **F**eeding tube (1) to **F**ull oral diet (7); **PAS** = how far the bolus **Passes** into the airway; **EAT-10** = **10** things he tells you.
+- **Memory hook:** **FOIS** climbs from **F**asting, nothing by mouth (1), to **F**ull oral diet (7); **PAS** = how far the bolus **Passes** into the airway; **EAT-10** = **10** things he tells you.
 
 <p class="section-sources">Sources: <a href="?chapter=31#p439">Hazzard pp. 439, 447</a>.</p>
 
@@ -280,7 +282,7 @@ Bedside findings such as increased secretions or a wet voice only raise suspicio
 | Instrumental study | Strengths & clinical utility | Limitations & risks |
 | :--- | :--- | :--- |
 | **Videofluoroscopy / modified barium swallow (MBS)** | Procedure of choice for suspected oropharyngeal dysphagia;<br>records dynamic biomechanics, trials thickened liquids and postures (such as chin tuck), and can extend into an esophagram for rings, strictures, or stasis | Restricted to a few minutes to limit radiation (a small dose);<br>radiology setting can distract confused patients;<br>barium lacks real-food taste and smell |
-| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric, or unstable patients;<br>repeatable; uses real food and liquid;<br>supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction;<br>uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
+| **Fiberoptic endoscopic evaluation of swallowing (FEES)** | Portable for long-term care, bariatric patients, or patients too unstable to be moved;<br>repeatable; uses real food and liquid;<br>supports biofeedback and residue grading | Pharyngeal swallow is briefly "whited out" during constriction;<br>uncommon risks include epistaxis, mucosal injury, gagging, anesthetic allergy, laryngospasm, and vasovagal syncope |
 
 **Algorithm — bedside and instrumental dysphagia evaluation (pp. 448–449)**
 
@@ -288,7 +290,7 @@ Bedside findings such as increased secretions or a wet voice only raise suspicio
 Do a bedside examination in 4 parts: history, voice, mouth and throat, and trial swallows -> No cough does not exclude silent aspiration, so choose an instrumental test
 Is the patient stable, and able to go to radiology?
 yes: Do a videofluoroscopy (MBS). It shows the whole swallow and tests postures and textures, and an esophagram can be added
-no: Do a portable FEES with real food. It suits long-term care, severe obesity and unstable patients
+no: Do a portable FEES with real food. It suits long-term care, severe obesity and patients too unstable to be moved
 Treat the mechanism that you found, with postures, a changed diet and exercises
 ```
 
@@ -396,7 +398,7 @@ Minimizing dysphagia-provoking medications is central to prevention. Review ever
 
 Silent oropharyngeal microaspiration occurs in up to half of older adults hospitalized for pneumonia.
 
-Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present.
+Daily oral care includes twice-daily brushing, daily flossing, denture soaking, and weekly checks. Add **chlorhexidine gluconate** rinses when gingivitis is present and he can spit them out.
 
 A trial across 36 nursing homes (n = 834) tested twice-daily tooth brushing plus 0.12% chlorhexidine rinse and upright feeding. This regimen did not lower first pneumonia (27.4% vs 23.5%, P = 0.44). A 2022 Cochrane review (6 trials, n = 6244) also found inconclusive evidence for pneumonia incidence. It noted only low-certainty suggestion of lower 24-month pneumonia mortality.
 
@@ -485,7 +487,7 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 
 - **Texture-modified diets and safe-swallow strategies (LOE C–D):** Match diet texture (soft and bite-sized, minced and moist, pureed, or liquidized; LOE D) and commercially thickened drinks (LOE D) to the degree of chewing and swallowing impairment (LOE C).
 - Present pureed or chopped foods in a **visually appealing** way (LOE C) to encourage intake, and consult a speech therapist for targeted strategies including **effortful swallow**, chin tuck, pacing, and controlled bolus size (LOE D).
-- **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
+- **Managing dry mouth (LOE D):** Avoid caffeine, alcohol, tobacco, and dry, bulky, spicy, salty, or highly acidic foods; keep lips moist with petroleum jelly and take frequent sips of water, if thin liquids are safe for him. Sugarless hard candy or chewing gum can stimulate saliva **only** in patients without **dementia or dysphagia**.
 - **Mealtime strategies in dementia (LOE C):** Simplify meal presentation by serving **one food at a time**, arrange plates for self-feeding, reduce noise and visual clutter (plain tablecloth or placemat), use verbal cueing and **demonstrate eating motions** for imitation, watch for signs of rushing or swallowing difficulty, check for food pocketing, and offer **finger foods** once utensils can no longer be used.
 - **Baseline nutrition targets and mealtime support (LOE C–D):** Healthy older adults generally need **30 kcal/kg/day** and **1.0 g/kg/day** of protein (adjusted for malnutrition or stress; LOE C).
 - Avoid restrictive diets in adults aged **≥75** (LOE C), fortify foods (eggs, oils, creams, protein powders, maltodextrin; LOE C), perform mouth care and place dentures **before** serving meals (LOE D), and give oral nutrition supplements **between meals** (not within 1 hour before a meal) or at bedtime so they do not displace meals (LOE D).
@@ -496,7 +498,7 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 
 - **PEG tube complications and gastroparesis caveat:** Beyond local infection and bacteremia, PEG complications include **peritonitis**, bleeding, **tumor seeding**, esophageal perforation, leaks, **buried bumper syndrome**, and tube dislodgement. Because a gastric PEG tube does not bypass the stomach, severe refractory gastroparesis requiring direct enteral feeding needs **jejunal access** (direct jejunostomy or PEG-J).
 - **Refeeding syndrome monitoring (LOE D):** During the **first week** of aggressive enteral or parenteral nutritional repletion, monitor closely for **hypophosphatemia, hypokalemia, hypomagnesemia**, hyperglycemia or hypoglycemia, fluid overload (daily weights and strict intake/output), and heart failure.
-- **Minimizing NPO duration (LOE C–D):** Schedule procedures and diagnostic tests **early in the day** to limit fasting time; if late-day testing is unavoidable, order an early breakfast.
+- **Minimizing NPO duration (LOE C–D):** Schedule procedures and diagnostic tests **early in the day** to limit fasting time; if late-day testing is unavoidable, order an early breakfast, when the fasting rules for the test allow it.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 316, 473–474</p>
 
@@ -507,7 +509,7 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 <div lang="he" dir="rtl">
 <p><strong>איך מעבירים הנחיית מרקם?</strong> משרד הבריאות אימץ מינוח אחיד של IDDSI (International Dysphagia Diet Standardisation Initiative). קלינאי התקשורת והדיאטנית מסווגים את המזונות והמשקאות המוגשים במוסד לפי מאפייניהם ושיטות המדידה. קובעים בנפרד מה מתאים למטופל ומתעדים את רמת המרקם ברשומה ובמכתב השחרור.<br><br>המדרג כולל שמונה רמות, מ־0 עד 7: משקאות ברמות 0 עד 4 ומזונות ברמות 3 עד 7. לדוגמה, רמה 0 מציינת משקה דליל, רמה 4 סמיכות כבדה, רמה 6 מזון רך וחתוך ורמה 7 מזון רגיל. ציון הרמה מאפשר גם למטבח וגם לצוות הממשיך להבין איזו מנה נדרשת. <a href="https://www.gov.il/BlobFolder/policy/guidelines-terminology-uniformity-food-beverage-textures/he/files_regulation_guidelines-terminology-uniformity-food-beverage-textures.pdf">משרד הבריאות, 09.05.2021</a>.</p>
 <p><strong>מה בודקים ליד המיטה?</strong> אחות שמזהה קושי באכילה, קול רטוב או שאריות בפה מפנה להערכה רב־מקצועית. לפני חלוקת המנה מוודאים את ההנחיות למזון ולשתייה. מאכילים כשהמטופל ערני, בישיבה זקופה ככל האפשר, בכמויות קטנות, וממתינים לבליעה לפני הכפית הבאה.<br><br>בסוף הארוחה בודקים אם נותר מזון בפה, ומומלץ לא להשכיב את המטופל כ־20 דקות לאחר האכילה (לפי Hazzard<span class="study-source-link"> (עמ׳ 1690)</span>: שעתיים). רצוי לא להתקדם במרקם המזון או הנוזל ללא הערכה חוזרת. <a href="https://www.gov.il/BlobFolder/dynamiccollectorresultitem/safety-igeret-prevention-of-aspiration/he/files_databases_Quality_Patient_safety_patient-safty-risks_safety-Igeret_Prevention_of_Aspiration.pdf">משרד הבריאות, ״מניעת אספירציה במוסדות הרפואיים״, עמ׳ 1–3, המלצות 1 ו־4–9</a>.</p>
-<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית; הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). בשלב הסופי חובה לספק נוזלים בלבד, ולא מזון (החלטה ב).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, כגון סיכונים או סיבוכים רפואיים או סבל משמעותי, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
+<p><strong>דמנציה בחולה שהוגדר על פי החוק כנוטה למות.</strong> המותב הארצי של משרד הבריאות קבע כי לחולה עם קיהיון המוגדר כנוטה למות על פי החוק יש לספק מזון ונוזלים, אפילו באמצעים מלאכותיים, אלא אם כן יש הוריית נגד רפואית ברורה וספציפית.<br><br>הרופא האחראי מתעד את ההחלטה ונימוקיה בתיק הרפואי (החלטה א). בשלב הסופי החובה חלה על נוזלים בלבד, ולא על מזון (החלטה ב).<br><br>הימנעות ממתן מזון ונוזלים מותרת רק בשל הוריית נגד רפואית, כגון סיכונים או סיבוכים רפואיים או סבל משמעותי, ולא בשל שיפוט איכות החיים במצב הקוגניטיבי, ואף רצונו של החולה עת היה כשיר אינו בסיס להחלטה כזו (החלטה ג).</p>
 
 <p>הדרך המועדפת היא דרך הפה: דיאטנית מעריכה את הצרכים, קלינאית תקשורת מעריכה את הבליעה, וההאכלה זהירה, איטית וסבלנית (החלטה ו). אם אי אפשר להאכיל ולהשקות דרך הפה במידה הראויה מבחינה רפואית־תזונתית, יש לספק מזון ונוזלים בעירוי, בזונדה או ב־PEG; ככל שהדבר אפשרי מבחינה רפואית יש עדיפות ל־PEG, וזונדה משמשת רק באופן זמני ולא כתחליף קבוע (החלטה ח).</p>
 

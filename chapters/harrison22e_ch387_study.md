@@ -16,8 +16,8 @@ Bursae are synovial-lined thin-walled sacs (>150 in adults) that reduce tendon a
 | **Trochanteric (greater trochanteric pain syndrome)** | Gluteus medius/minimus tendinopathy ± bursa at greater trochanter insertion | Lateral hip and upper thigh pain, worse **lying on affected side**;<br>posterior greater trochanter tenderness;<br>pain on **external rotation, resisted hip abduction**, and direct pressure |
 | **Olecranon** | Posterior elbow | Visible posterior elbow swelling; if **acutely red or warm**, aspirate for Gram stain, culture, and urate crystals |
 | **Achilles (subcutaneous calcaneal)** | Between skin and Achilles tendon; overuse and ill-fitting shoes | Superficial posterior heel pain/irritation |
-| **Retrocalcaneal** | Deeper bursa between calcaneus and posterior Achilles tendon; repetitive motion, trauma, **spondyloarthritis, RA, or gout** | Posterior heel pain with swelling medial and/or lateral to the Achilles tendon |
-| **Ischial** | Between gluteus medius and ischial tuberosity; prolonged sitting on hard surfaces | Localized gluteal/ischial sitting pain |
+| **Retrocalcaneal** | Deeper bursa between calcaneus and the front of the Achilles tendon (the book prints its posterior surface); repetitive motion, trauma, **spondyloarthritis, RA, or gout** | Posterior heel pain with swelling medial and/or lateral to the Achilles tendon |
+| **Ischial** | Between gluteus maximus (the book prints medius) and ischial tuberosity; prolonged sitting on hard surfaces | Localized gluteal/ischial sitting pain |
 | **Iliopsoas** | **Largest bursa in the body**; anterior hip joint beneath iliopsoas muscle; overuse or systemic disease | Anterior hip pain worse with **hip extension and flexion**; must distinguish from intra-articular hip disease |
 | **Anserine** | Medial tibia under sartorius, gracilis, and semitendinosus conjoint tendon | Pain climbing stairs; direct tenderness **~5 cm below the medial knee joint line** |
 | **Prepatellar** | Between patella and overlying skin; kneeling on hard surfaces; also **gout or infection** | Anterior patellar swelling; exclude infection/crystals if acutely inflamed |
@@ -57,9 +57,9 @@ In older adults, the single highest-yield bedside step is comparing **active ver
 - **Lateral epicondylitis ("tennis elbow"):** Pain at the common extensor attachment on the lateral epicondyle radiating down the forearm/dorsal wrist, driven by repetitive resisted **wrist extension and supination**—most commonly non-tennis tasks (carrying suitcases/briefcases, pulling weeds, using a screwdriver; reproduced by shaking hands or opening doors). <br><br>Treat with rest, activity avoidance, NSAIDs, ice/ultrasound/friction massage, sling or **90° flexion splint** if severe, and a **one-time** local glucocorticoid injection for severe acute pain (**avoid repeat injections**). Start PT after **4–6 weeks** of rest; a forearm band **2.5–5.0 cm** below the elbow reduces extensor tension. Recalcitrant cases may receive US-guided needle tenotomy, platelet-rich plasma, or surgical extensor aponeurosis release.
 - **Medial epicondylitis:** Much less common, usually in patients **>35 years**, from repetitive resisted **wrist flexion and pronation** (microtears at pronator teres and forearm flexors, especially flexor carpi radialis). Tenderness sits just distal to the medial epicondyle; reproduced by resisted wrist flexion and pronation with the elbow extended; radiographs are usually normal. Treat conservatively with rest (**≥4–6 weeks**), NSAIDs, ice/ultrasound/massage, splinting, optional one-time glucocorticoid injection, and PT; surgical flexor release is considered if debilitating pain persists after **≥1 year**.
 - **De Quervain's tenosynovitis:** Inflammation of the **abductor pollicis longus** and **extensor pollicis brevis** sheath at the radial styloid from repetitive wrist twisting, pregnancy, or holding infants with outstretched thumbs. Causes pain on thumb grasping/pinching, radial styloid swelling/tenderness, and a positive **Finkelstein test** (thumb placed in palm, fingers closed over thumb, then ulnar wrist deviation reproduces radial styloid pain). Initial treatment: **wrist splinting and NSAIDs**; local glucocorticoid injection for severe or refractory cases.
-- **Drug-induced tendinopathies:** Essential during geriatric medication review. The most implicated drug classes are **quinolones, glucocorticoids, aromatase inhibitors, and statins**. Lower-extremity tendons—especially the **Achilles tendon**—are most frequently affected, and patients may present initially with **tendon rupture**. Ultrasound or MRI evaluates tendon integrity. **Withdraw the suspected drug and avoid reintroduction where possible**; rupture may require surgery.
+- **Drug-induced tendinopathies:** Essential during geriatric medication review. The most implicated drug classes are **quinolones, glucocorticoids, aromatase inhibitors, and statins**. Lower-extremity tendons—especially the **Achilles tendon**—are most frequently affected, and patients may present initially with **tendon rupture**. Ultrasound or MRI evaluates tendon integrity. **Withdraw the suspected drug and avoid reintroduction where possible**, but taper long-term glucocorticoids. Rupture may require surgery.
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Q-G-A-S tendon-risk drug classes</strong></summary><div class="memory-hook-body"><ul><li><strong>Q</strong>uinolones, <strong>G</strong>lucocorticoids, <strong>A</strong>romatase inhibitors, <strong>S</strong>tatins.</li><li>Target site: lower-extremity tendons, especially the <strong>Achilles</strong> — stop the culprit and avoid rechallenge.</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>Q-G-A-S tendon-risk drug classes</strong></summary><div class="memory-hook-body"><ul><li><strong>Q</strong>uinolones, <strong>G</strong>lucocorticoids, <strong>A</strong>romatase inhibitors, <strong>S</strong>tatins.</li><li>Target site: lower-extremity tendons, especially the <strong>Achilles</strong> — stop the culprit (taper long-term glucocorticoids) and avoid rechallenge.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 387, pp. 2974–2975.</p>
 
@@ -98,7 +98,7 @@ In older adults, the single highest-yield bedside step is comparing **active ver
 
 <details class="study-self-check" data-check-key="h387:recall-1"><summary>What distinguishes adhesive capsulitis from rotator cuff tear and calcific tendinitis on exam and imaging?</summary>
 
-<strong>Adhesive capsulitis restricts both active and passive shoulder ROM despite normal X-ray, ultrasound, and MRI</strong> (whereas cuff tears show abduction/external rotation weakness on US/MRI and calcific tendinitis shows hydroxyapatite deposits on X-ray/US). (Harrison 22e, pp. 2974–2975)
+<strong>Adhesive capsulitis restricts both active and passive shoulder ROM despite normal X-ray, ultrasound, and MRI</strong> (whereas cuff tears show abduction/external rotation weakness on examination and a tear on US/MRI, and calcific tendinitis shows hydroxyapatite deposits on X-ray/US). (Harrison 22e, pp. 2974–2975)
 
 </details>
 
@@ -110,7 +110,7 @@ In older adults, the single highest-yield bedside step is comparing **active ver
 
 <details class="study-self-check" data-check-key="h387:recall-3"><summary>Which four drug classes are most associated with drug-induced tendinopathy, and what is the primary management step?</summary>
 
-<strong>Quinolones, glucocorticoids, aromatase inhibitors, and statins</strong> (most often affecting lower-extremity tendons, especially the Achilles); <strong>withdraw the suspected agent and avoid reintroduction</strong> where possible. (Harrison 22e, p. 2974)
+<strong>Quinolones, glucocorticoids, aromatase inhibitors, and statins</strong> (most often affecting lower-extremity tendons, especially the Achilles); <strong>withdraw the suspected agent and avoid reintroduction</strong> where possible, but taper long-term glucocorticoids. (Harrison 22e, p. 2974)
 
 </details>
 

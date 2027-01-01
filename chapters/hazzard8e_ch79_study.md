@@ -121,7 +121,7 @@ Ask about smoking, alcohol, diet and physical activity, and about illnesses that
 
 Screen for **primary aldosteronism** with plasma aldosterone, renin and their ratio in resistant hypertension, whatever the potassium<span class="study-source-link"> (AHA/ACC, 2025)</span>. The Endocrine Society suggests it in everyone with hypertension<span class="study-source-link"> (Endocrine Society, 2025)</span>.
 
-Correct a low potassium before the test, and stop spironolactone or eplerenone at least 4 to 6 weeks before.
+Correct a low potassium before the test, and stop spironolactone or eplerenone at least 4 to 6 weeks before, when that is safe for him.
 
 A beta-blocker can give a false positive ratio, and an ACE inhibitor or angiotensin receptor blocker (ARB) a false negative one in milder cases<span class="study-source-link"> (Harrison 22e, p. 3061)</span>.
 
@@ -439,7 +439,7 @@ Look first for missed doses, pain and anxiety. Then start, restart or step up hi
 **The limits of the two drugs:**
 
 - Avoid intravenous nicardipine in severe aortic stenosis.
-- Intravenous labetalol is contraindicated in obstructive airway disease, COPD, bradycardia, and second- or third-degree heart block<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
+- Intravenous labetalol is contraindicated in obstructive airway disease, COPD, bradycardia, and second- or third-degree heart block<span class="study-source-link"> (Harrison 22e, p. 2148)</span>. It is best avoided in acute pulmonary edema<span class="study-source-link"> (BIHS, 2023)</span>.
 
 Nitroprusside may be considered as a second-line drug, but not when intracranial pressure is raised<span class="study-source-link"> (BIHS, 2023)</span>, and papilledema suggests that it is. It can also drop the pressure too far, so it needs careful monitoring<span class="study-source-link"> (Harrison 22e, p. 2148)</span>.
 
@@ -597,13 +597,13 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 | **ACP / AAFP** | General adults ≥60 years (endorses JNC 8) | SBP ≥150 (consider lower if high risk) | SBP <150; **<140** if prior stroke/TIA (weak/moderate evidence) or high CV risk (weak/low evidence) |
 | **ACC / AHA** | Noninstitutionalized, ambulatory community-living adults ≥65 years | ≥130/80 | SBP <130 |
 
-- **Diabetes, CKD, and frailty caveats:** In older adults (mean age 62) with HTN, diabetes, and CAD, tight SBP control (<130/80) did not beat usual control and may cause long-term harm (JNC 8 target <140/90 in diabetes). Now: <130/80 if safe, and a systolic below 120 is encouraged at high cardiovascular or kidney risk<span class="study-source-link"> (ADA, 2027)</span>; in BPROAD<span class="study-source-link"> (2025)</span> this goal, instead of 140, cut major cardiovascular events by 21%. In CKD, SBP <120 is recommended, though harms may outweigh benefits in older or very frail adults. Because HYVET excluded frail, medically compromised older adults, assess frailty with CGA or the **Clinical Frailty Scale (CSHA)** before setting intensive goals past age 85.
+- **Diabetes, CKD, and frailty caveats:** In older adults (mean age 62) with HTN, diabetes, and CAD, tight SBP control (<130/80) did not beat usual control and may cause long-term harm (JNC 8 target <140/90 in diabetes). Now: <130/80 if safe, and a systolic below 120 is encouraged at high cardiovascular or kidney risk<span class="study-source-link"> (ADA, 2027)</span>; in BPROAD<span class="study-source-link"> (2025)</span> this goal, instead of 140, cut major cardiovascular events by 21%. In CKD, SBP <120 is recommended, though harms may outweigh benefits in older or very frail adults. Because HYVET patients were in relatively good health for their age, assess frailty with CGA or the **Clinical Frailty Scale (CSHA)** before setting intensive goals past age 85.
 - **Severe asymptomatic hypertension (SBP ≥180 or DBP ≥110 without acute end-organ injury):** Symptoms such as headache, dizziness, nausea, palpitations, or dyspnea may occur without organ injury; short-term risk is minimal. Administer missed home doses, provide quiet rest and pain/anxiety relief, and—if still above 160–180/100–110—start or adjust **long-acting first-line oral drugs** with close outpatient follow-up (avoiding short-acting oral clonidine, labetalol, prazosin, or nifedipine paste in older adults).
 - **Hypertensive emergencies (acute end-organ damage):**
   - **General MAP target:** Lower **MAP by ≤25% in the first hour** (some sources cite 10%–15%; the BIHS no more than 20%–25% over the first 6–24 hours, except in acute aortic syndromes)<span class="study-source-link"> (BIHS, 2023)</span>, and achieve **≤160/110 mm Hg within 6 hours** (or another 10%–15% MAP drop if still elevated).
 
     Then move to oral medications over **48–72 hours**: lowering too suddenly or too far risks organ hypoperfusion.
-  - **Condition-specific targets:** **Aortic dissection** → **SBP 100–120 mm Hg** and **HR <60 bpm** (Harrison: 60–80 bpm)<span class="study-source-link"> (p. 2170)</span>. In dissection the IV beta-blocker comes first; an IV CCB is the alternative when it is contraindicated, and IV nitroprusside is added if needed. **Acute ischemic stroke** → **<185/110 mm Hg** before IV fibrinolytics (COR I) or mechanical thrombectomy (COR IIa). **Acute hemorrhagic stroke** → **SBP 130–140 mm Hg**, more slowly if it starts above 220<span class="study-source-link"> (AHA/ASA, 2026)</span>.
+  - **Condition-specific targets:** **Aortic dissection** → **SBP 100–120 mm Hg** and **HR <60 bpm** (Harrison: 60–80 bpm)<span class="study-source-link"> (p. 2170)</span>. In dissection the IV beta-blocker comes first; IV diltiazem or verapamil is the alternative when it is contraindicated, and IV nitroprusside is added if needed. **Acute ischemic stroke** → **<185/110 mm Hg** before IV fibrinolytics (COR I) or mechanical thrombectomy (COR IIa). **Acute intracerebral hemorrhage** (not subarachnoid) → **SBP 130–140 mm Hg**, more slowly if it starts above 220<span class="study-source-link"> (AHA/ASA, 2026)</span>.
   - **Dissection of the descending aorta (type B):** treat with drugs while it is stable. A stent graft is for growth, a blocked branch, threatening rupture or pain that goes on<span class="study-source-link"> (Harrison p. 2170)</span>.
   - **Preferred vs avoided IV agents in older adults:** Prefer **clevidipine, nicardipine, labetalol, esmolol, and fenoldopam** for titratability and tolerability; **avoid nitroprusside, hydralazine, and nifedipine** due to side effects and unpredictable responses.
 
@@ -638,7 +638,7 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 | **First-line class preference at age ≥60** | Thiazide-type diuretic preferred first for most older patients | **Thiazides and CCBs** are most effective first-line at age ≥60 (ACEis/ARBs may be less effective due to lower renin); escalate dose or add the other class (**thiazide + CCB**) if not at goal within **1 month** |
 | **Alpha-blockers in BPH** | α1-blocker alone only in men with BPH symptoms (doubled HF hospitalization versus a diuretic in ALLHAT) | ALLHAT also showed **25% excess total CV events** vs chlorthalidone; if an α-blocker is required for BPH, prefer **silodosin** (most prostate-selective), with **tamsulosin** second-line |
 
-**Additional class pearls:** **Thiazides** lower **pulse pressure** more effectively than ACEis or CCBs and reduce **hip fracture** risk (via lower urinary calcium and increased serum bicarbonate, reducing acid-induced bone buffering); **ACEis and ARBs** may also exert bone-protective effects. Avoid **beta-blockers** first-line for uncomplicated HTN at age ≥60 due to higher stroke risk, **particularly with atenolol**. In **erectile dysfunction**, prefer **CCBs or ARBs** (less likely to impair erectile function) or add a **PDE-5 inhibitor**, which treats ED and LUTS while also lowering BP.
+**Additional class pearls:** **Thiazides** lower **pulse pressure** more effectively than ACEis or CCBs and reduce **hip fracture** risk (via lower urinary calcium and increased serum bicarbonate, reducing acid-induced bone buffering); **ACEis and ARBs** may also exert bone-protective effects. Avoid **beta-blockers** first-line for uncomplicated HTN at age ≥60 due to higher stroke risk, **particularly with atenolol**. In **erectile dysfunction**, prefer **CCBs or ARBs** (less likely to impair erectile function) or add a **PDE-5 inhibitor** (never with nitrates), which treats ED and LUTS while also lowering BP.
 
 **Antihypertensive selection by compelling comorbidity (Fig. 48.3 and text)**
 
@@ -647,7 +647,7 @@ A trial took patients aged 80 or older with SBP below 150 mm Hg on at least 2 dr
 | **Ischemic heart disease / high CVD risk** | Beta-blocker, ACEi, or ARB (in angina/prior MI: beta-blocker then ACEi/ARB, then long-acting CCB, thiazide, or MRA) |
 | **Post-myocardial infarction** | Beta-blocker, ACEi or ARB, aldosterone antagonist |
 | **Angina pectoris** | Beta-blocker, CCB |
-| **Heart failure (HFrEF and HFpEF)** | HFrEF: ACEi/ARB + beta-blocker (LOE A), plus MRA or ARNI;<br>avoid non-DHP CCBs (LOE C).<br>HFpEF: CCB, ACEi/ARB, diuretic, or spironolactone (watch hypotension).<br>Use loop diuretics for symptoms, not primary HTN control |
+| **Heart failure (HFrEF and HFpEF)** | HFrEF: ACEi/ARB + beta-blocker (LOE A), plus MRA; an ARNI only in place of the ACEi/ARB, 36 hours after the last ACEi;<br>avoid non-DHP CCBs (LOE C).<br>HFpEF: CCB, ACEi/ARB, diuretic, or spironolactone (watch hypotension).<br>Use loop diuretics for symptoms, not primary HTN control |
 | **Aortic aneurysm** | Beta-blocker, ACEi or ARB, thiazide, CCB |
 | **Diabetes mellitus** | ACEi or ARB, CCB, thiazide (all first-line classes effective, COR 1, LOE A).<br>Beta-blocker only for prior MI, angina or HFrEF<span class="study-source-link"> (ADA, 2027)</span> |
 | **Recurrent stroke / TIA prevention** | Start/resume at ≥130/80 after first several days; prefer **thiazide, ACEi, or ARB** (LOE A) |

@@ -22,7 +22,7 @@ Most normal decline appears **after age 60**, with minimal or nonexistent change
 
 ### How common dementia is
 
-Global dementia prevalence is expanding rapidly as more people reach older age. Cases are projected to climb from **over 20 million** in 2000 to over 100 million by 2040. About 5 million new cases arise each year. Projected increases are nearly 100% in developed countries versus over 300% in developing countries with lengthening lifespans.
+Global dementia prevalence is expanding rapidly as more people reach older age. Cases are projected to climb from **over 20 million** in 2000 to over 100 million by 2040. That projection counts an average of about 5 million new cases each year. Projected increases are nearly 100% in developed countries versus over 300% in developing countries with lengthening lifespans.
 
 ### Distinguishing MCI from normal aging and dementia
 
@@ -36,7 +36,7 @@ Patients with MCI face an **annual conversion rate of 10% to 15%** to dementia, 
 Start with cognitive decline after age 60. It typically affects working, short-term or delayed memory recall, and sometimes processing speed or spatial memory. Evaluate it clinically, with the neuroimaging beside it: structural changes beyond normal aging support a disorder, but a normal scan does not exclude it
 Do his cognitive deficits exceed what is normal for his age and education [p. 836]?
 yes: Objective cognitive disorder. If daily independence and social function remain intact, diagnose mild cognitive impairment. It converts to dementia at 10% to 15% a year. Modify risk factors and follow closely. If daily function is impaired, first exclude delirium and major psychiatric disorder, then diagnose dementia, which raises mortality; evaluate its cause and the support needed
-no: This is normal cognitive aging, so reassure. If he feels a decline although his tests are normal, retest yearly. Physical exercise, cognitive stimulation, diet and treatment of vascular and metabolic comorbidities might help mitigate age-associated decline
+no: If his daily life is intact too, this is normal cognitive aging, so reassure. If he only feels a decline with normal tests, retest yearly. If daily life suffers despite a normal score, dementia is not excluded: refer for neuropsychological testing. Physical exercise, cognitive stimulation, diet and treatment of vascular and metabolic comorbidities might help mitigate age-associated decline
 ```
 
 ### Synaptic plasticity: long-term potentiation and depression
@@ -259,7 +259,7 @@ Neurotrophin effects depend on dimerization between tyrosine-kinase receptors (T
 
 **With aging, mature NGF stays unchanged while TrkA falls and p75NTR rises**. This TrkA-to-p75NTR switch links to cognitive decline and AD risk in rodents. The switch is also seen after surgical menopause in rodents, which suggests a possible effect in postmenopausal women.
 
-Ligand competition worsens this receptor shift. BDNF competes with NGF at TrkA homodimers. Meanwhile, pro-NGF rises with age and competes at p75NTR dimers. Pro-NGF overexpression produces an AD-like phenotype in mice, and postmortem AD brains contain elevated pro-NGF.
+Ligand competition worsens this receptor shift. The book lets BDNF compete with NGF at TrkA homodimers, but the receptor of BDNF is TrkB<span class="study-source-link"> (Harrison 22e, p. 3185)</span>. Meanwhile, pro-NGF rises with age and competes at p75NTR dimers. Pro-NGF overexpression produces an AD-like phenotype in mice, and postmortem AD brains contain elevated pro-NGF.
 
 <p class="section-sources">Sources: <a href="?chapter=56#p843">Hazzard p. 843–844</a></p>
 
@@ -317,11 +317,11 @@ Across rodents, nonhuman primates, and humans, normal brain aging alters **only 
 
 In AD, disease-causing mutations in **`APP`, presenilin 1 (`PSEN1`), and presenilin 2 (`PSEN2`)** drive familial early-onset AD. Familial AD makes up **1% to 5%** of all AD cases, and the known mutations in these three genes explain only about 0.5%. Predisposition polymorphisms modify sporadic late-onset AD risk (`APOE`: see Longevity genes above).
 
-Down syndrome (trisomy 21): the extra `APP` dose causes AD pathology after age 40.
+Down syndrome (trisomy 21): the extra `APP` dose causes AD pathology in practically all who live past age 40.
 
 ### Segmental progeroid syndromes
 
-Progeroid syndromes are classified as unimodal (single organ) or segmental (multiorgan), with clinical focus on segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>). **Progeroid syndromes are specific diseases rather than true replicas of normal aging**. They arise from defects in DNA transcription, repair, recombination, or nuclear lamin structure. Patients develop shortened lifespans alongside characteristic multiorgan findings:
+Progeroid syndromes are classified as unimodal (single organ) or segmental (multiorgan), with clinical focus on segmental forms (<a href="?chapter=56#book-table-56-3">Table 56-3</a>). **Progeroid syndromes are specific diseases rather than true replicas of normal aging**. Most arise from defects in DNA transcription, repair, recombination, or nuclear lamin structure. Patients develop shortened lifespans alongside characteristic multiorgan findings:
 
 - **Metabolic and endocrine:** diabetes and osteoporosis
 - **Skin and appendages:** skin atrophy and alopecia
@@ -339,7 +339,7 @@ Progeroid syndromes are classified as unimodal (single organ) or segmental (mult
 | Cockayne syndrome | `ERCC8`, `ERCC6`; autosomal recessive | ~20 years |
 | Berardinelli–Seip syndrome | Autosomal recessive | ~40 years |
 | Trichothiodystrophy | Autosomal recessive | ~10 years |
-| Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology after age 40 |
+| Down syndrome | Trisomy 21 | ~60 years; extra `APP` dose causes AD pathology in practically all who live past age 40 |
 | Ataxia-telangiectasia | Autosomal recessive | ~45 to 50 years; two large clinical cohorts report median survival of 19 and 25 years, with a wide range |
 
 ### The brain as a regulator of lifespan
@@ -389,13 +389,13 @@ Clinical diagnostic criteria for AD have limited accuracy and weak autopsy corre
 What the result of a plasma test, such as p-tau217, can do depends on the accuracy of the test<span class="study-source-link"> (Alzheimer's Association, 2025)</span>:
 
 - **Sensitivity and specificity of at least 90%:** it can replace amyloid PET or cerebrospinal fluid.
-- **Sensitivity of at least 90%, with specificity of at least 75% but below 90%:** it can only triage. A negative result makes Alzheimer disease very unlikely. Confirm a positive one by cerebrospinal fluid or amyloid PET.
+- **Sensitivity of at least 90%, with specificity of at least 75% but below 90%:** it can only triage. A negative result makes Alzheimer disease very unlikely when the suspicion was low, but does not exclude it when the suspicion is high. Confirm a positive one by cerebrospinal fluid or amyloid PET.
 
 **Alzheimer biomarkers, predictive power, and diagnostic specificity**
 
 | Biomarker | Predicting power | Clinical performance & specificity |
 | --- | --- | --- |
-| Amyloid PET | High | Pairs with CSF markers to track progression |
+| Amyloid PET | High | Book: pairs with CSF markers to track progression.<br>**Now:** a repeat scan does not show progression |
 | CSF Aβ42 | High | Falls with plaque load, but also low in frontotemporal and Lewy body dementias |
 | CSF Aβ42/Aβ40 ratio | High | Resolves Aβ42 nonspecificity; **85% to 90%** mean sensitivity and specificity |
 | CSF total tau | High | Tracks AD severity (released on neurodegeneration), but nonspecific |
@@ -404,7 +404,9 @@ What the result of a plasma test, such as p-tau217, can do depends on the accura
 | Tau PET | Uncertain in the book.<br>**Now:** helps with staging and prognosis | Book: predictive value not yet settled.<br>**Now:** when amyloid PET is positive too, cognition declines fastest<span class="study-source-link"> (Harrison 22e, p. 197)</span> |
 | Blood Aβ42, Aβ42/Aβ40, tau, neurofilament light chain | Low | Outperformed by CSF |
 
-Each CSF analyte answers a distinct question, and no mechanism explains why CSF Aβ42 falls with plaque burden. Combining CSF Aβ and tau improves diagnosis even in **prodromal AD**. Pairing those CSF markers with amyloid PET reliably tracks disease progression.
+Each CSF analyte answers a distinct question, and no mechanism explains why CSF Aβ42 falls with plaque burden. Combining CSF Aβ and tau improves diagnosis even in **prodromal AD**.
+
+The book pairs those CSF markers with amyloid PET to track disease progression. Now progression is followed clinically, with cognitive tests, and a repeat amyloid PET does not show it<span class="study-source-link"> (Alzheimer's Association, 2025)</span>.
 
 Always interpret biomarkers alongside cognitive performance, everyday independence, and the clinical picture. No biomarker replaces comprehensive clinical evaluation.
 
@@ -416,7 +418,7 @@ Prefer CSF biomarkers and amyloid PET over peripheral blood markers for higher p
 Is only CSF Aβ42 low, with no Aβ42/Aβ40 ratio?
 yes: Interpret cautiously because low CSF Aβ42 also occurs in frontotemporal and Lewy body dementias (p. 850)
 no: Use the CSF Aβ42/Aβ40 ratio, whose mean sensitivity and specificity are 85% to 90%. Combine it with phospho-tau for specificity for AD, even in prodromal stages
-Pair CSF Aβ and tau with amyloid PET to track progression. Remember that total tau reflects how severe the neurodegeneration is
+Track progression by cognition and daily function, not by repeat amyloid PET (the book pairs it with CSF Aβ and tau for this). Remember that total tau reflects how severe the neurodegeneration is
 ```
 
 <p class="section-sources">Sources: <a href="?chapter=56#p849">Hazzard p. 849–850</a> (also p. 835–837)</p>
@@ -431,7 +433,7 @@ Several dietary risk factors for cardiovascular disease, cancer, and diabetes ar
 
 <a href="?chapter=56#book-table-56-4">Table 56-4</a> summarizes five core preventive strategies to protect the aging brain.
 
-- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, improved spatial memory, and tracked higher serum BDNF.
+- **Physical exercise:** Exercise improves cardiovascular function, reduces brain volume loss, and stimulates neurogenesis. In a randomized trial of 120 older adults, aerobic training grew anterior hippocampal volume by 2%. That gain reversed 1 to 2 years of loss, went with better spatial memory, and tracked higher serum BDNF.
 - **Intellectual and outdoor activities:** These activities stimulate neurogenesis and synaptic plasticity while increasing brain capacity.
 - **Diet:** Modest calorie reduction and high fruit and vegetable intake are associated with better brain health. Antiaging effects are associated with polyunsaturated and monounsaturated fatty acids, vitamins, phytochemicals, polyphenols, and antioxidants. These are associations.<br><br>Do not restrict food or protein in an older patient to prolong life. He usually needs at least 1 g/kg of protein a day, about 0.8 g/kg in chronic kidney disease stages 3 to 5 without dialysis<span class="study-source-link"> (ESPEN, 2022; KDIGO, 2024)</span>. Without a deficiency give no vitamin B, vitamin E, omega-3 or multivitamin to prevent dementia<span class="study-source-link"> (WHO, 2026)</span>.
 - **Correction of existing medical conditions:** Treating hypercholesterolemia, dyslipidemias, diabetes, and hypertension may help protect cerebrovascular and cognitive health alongside its known cardiovascular benefit. For cognition the trials support mainly blood pressure treatment: statins and intensive instead of standard diabetes control did not prevent cognitive decline<span class="study-source-link"> (JAMA Internal Medicine, 2024)</span>.
@@ -504,7 +506,7 @@ Physical training appears more effective for spatial and speed memory, whereas c
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Down syndrome and Alzheimer disease | People with Down syndrome have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>The extra APP dose causes Alzheimer pathology after age 40.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a>, <a href="?chapter=59#p900">Ch. 59, p. 900</a></span> |
+| Down syndrome and Alzheimer disease | People with Down syndrome have a higher propensity for Alzheimer disease, tied to the extra APP gene.<br>The extra APP dose causes Alzheimer pathology in practically all who live past age 40.<br>Mean lifespan is about 60 years. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a>, <a href="?chapter=59#p900">Ch. 59, p. 900</a></span> |
 | Lifespan in progeroid syndromes | Werner 45 to 50 years, Berardinelli–Seip 40, Cockayne 20.<br>Hutchinson–Gilford progeria 10 to 15 years, trichothiodystrophy 10. | <span class="study-source-link"><a href="?chapter=56#p846">p. 846</a></span> |
 
 ### Biomarkers

@@ -127,7 +127,7 @@ Structured communication improves difficult conversations. The six-step **SPIKES
 
 | SPIKES step | Key clinical action |
 | --- | --- |
-| **1. Setting** | Private, quiet room with seating for all, family invited, phones silenced, rapport via eye contact and touch |
+| **1. Setting** | Private, quiet room with seating for all, family invited if the patient agrees, phones silenced, rapport via eye contact and touch |
 | **2. Perception** | Ask what the patient and family already understand and correct misperceptions |
 | **3. Invitation** | Ask how much and what kind of information they want or do not want |
 | **4. Knowledge** | Give a brief warning, share facts succinctly in plain language, and pause for absorption |
@@ -226,7 +226,9 @@ Sedation for isolated existential or spiritual distress remains controversial (H
 
 ### Drugs for palliative sedation, and the rule in Israel
 
-The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. Above 60 years halve the first dose. If more than 10 mg an hour is needed, consider adding or changing to levomepromazine or chlorpromazine. Propofol, best with an anesthesiologist, is the last step<span class="study-source-link"> (European Association for Palliative Care, 2024)</span>.
+The usual drug is midazolam, titrated to effect<span class="study-source-link"> (Ministry of Health Circular 04/2015; European Association for Palliative Care, 2024)</span>. Above 60 years halve the first dose, and wait 6 to 8 hours before raising the infusion.
+
+If more than 10 mg an hour is needed, consider adding or changing to levomepromazine or chlorpromazine. Propofol, best with an anesthesiologist, is the last step<span class="study-source-link"> (European Association for Palliative Care, 2024)</span>.
 
 In Israel, palliative sedation is for a dying patient as the Dying Patient Act defines one, and fluids and feeding follow the patient's wishes, medical need, and that Act<span class="study-source-link"> (Ministry of Health Circular 04/2015)</span>.
 
@@ -271,7 +273,7 @@ Household firearms increase completed suicide risk. Ask routinely about firearms
 | **Loaded** | Is the firearm kept loaded? |
 | **Locked** | Is it locked and stored separately from ammunition? |
 | **Little children** | Are young children present in the home? |
-| **Low** | Is suicide risk present (for example, Patient Health Questionnaire-2 [PHQ-2] screen)? |
+| **Low** | Is the person feeling low, at risk of suicide? Ask directly: the Patient Health Questionnaire-2 (PHQ-2) screens only for depression. |
 | **Learned** | Does the person know how to use it, or is dementia present? |
 
 ### Long-term care: frequent dilemmas
@@ -489,13 +491,13 @@ On p. 1106, the chapter prose omits Luxembourg when listing countries where volu
 
 ### הסכמה מדעת
 
-<p dir="rtl">סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת מידע רפואי מלא — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות.<br><br>חריג: בסכנה חמורה רשאי מטפל לטפל בניגוד לרצון המטופל אם ועדת האתיקה, לאחר ששמעה אותו, אישרה זאת בתנאי החוק (סעיף 15(2)).</p>
+<p dir="rtl">סעיף <strong>13</strong> לחוק זכויות החולה מתנה כל טיפול בהסכמה מדעת לאחר מסירת המידע הרפואי הדרוש לו להחלטה — ולכן מטופל כשיר רשאי לסרב לטיפול (כולל הפסקת דיאליזה) גם אם אינו מוגדר חולה הנוטה למות.<br><br>חריג: בסכנה חמורה רשאי מטפל לטפל בניגוד לרצון המטופל אם ועדת האתיקה, לאחר ששמעה אותו, אישרה זאת בתנאי החוק (סעיף 15(2)).</p>
 
 ### כשרות משפטית, תומך החלטות וייפוי כוח מתמשך
 
 <p dir="rtl">לפי סעיף <strong>2</strong> לחוק הכשרות המשפטית והאפוטרופסות (התשכ״ב–1962), כל אדם כשר לפעולות משפטיות אלא אם הוגבל בחוק או בפסק דין (בגיר מגיל <strong>18</strong>, סעיף 3).</p>
 
-<p dir="rtl">תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך או שניתן להסתפק בחלופה מגבילה פחות.</p>
+<p dir="rtl">תיקון 18 עיגן מדרג חלופות המגבילות פחות את העצמאות: <strong>תומך בקבלת החלטות (סעיף 67ב)</strong> מסייע לבגיר המסוגל להחליט בעצמו בקבלת מידע, בהבנת חלופות ובמימוש החלטות אך <strong>אינו מחליט בשמו</strong>; <strong>אפוטרופוס (סעיף 33א)</strong> הוא מוצא אחרון המצומצם לעניין ולתקופה הנדרשים, ולא ימונה אם הופקד ייפוי כוח מתמשך לאותו עניין או שניתן להסתפק בחלופה מגבילה פחות.</p>
 
 <p dir="rtl"><strong>ייפוי כוח מתמשך (סעיפים 32א–32כא)</strong> נחתם בפני עורך דין שעבר הכשרה ומופקד אצל האפוטרופוס הכללי כתנאי לכניסתו לתוקף (שאינה שוללת כשלעצמה כשרות משפטית, סעיף 32כ). <strong>ייפוי כוח רפואי בלבד</strong> (טופס ד׳; סעיפים 32טו, 32יז(ב)) נחתם בפני עורך דין, רופא מורשה, עובד סוציאלי, פסיכולוג או אח/ות מוסמכים; ללא הפקדה תוקפו <strong>שנה אחת</strong> (ונמשך אם נכנס לתוקף במהלכה).</p>
 
@@ -505,7 +507,7 @@ On p. 1106, the chapter prose omits Luxembourg when listing countries where volu
 
 <p dir="rtl">תיקון 16 לחוק זכויות החולה (סעיפים <strong>14א–14ג</strong>) אושר ב־15.01.2024<span class="study-source-link"> (חוזר חטיבת הרפואה 15.2.2024)</span>. הוא יצר חלופה מוסדית למינוי אפוטרופוס ל<strong>פעולה רפואית דחופה</strong> בבגיר שאינו מסוגל לתת הסכמה מדעת (להבדיל מחירום ב־3 רופאים, ושאינה אשפוז פסיכיאטרי). התנאים: אינו מסוגל להסכים גם לאחר התאמות הנגשה, ולא ידוע על אפוטרופוס רפואי או על ייפוי כוח פעיל. אם הופקד ייפוי כוח מתמשך שעוד לא הופעל, או הנחיות מקדימות לפי סעיף 35א, האישור ניתן לאדם שצוין בהם.<br><br><strong>רופא מומחה</strong> קובע דחיפות וחוסר יכולת הסכמה (ובספק מתייעץ עם גריאטר או פסיכיאטר).<br><br><strong>עובד סוציאלי של המוסד</strong> בודק אם הופקדו ייפוי כוח או הנחיות לפי סעיף 35א, ורק בהיעדרם מברר הסכמה משפחתית. מדרג החוק: <strong>בן/בת זוג ← ילד ← הורה ← אח/ות</strong>, או הסכמה אחרת ביניהם. את מי שהוסכם עליו הוא מחתים על הצהרה (נספח א׳).<br><br> <strong>מנהל המוסד</strong> (או הרופא המחוזי בקופה / מוסמך מטעמם) חותם על אישור (נספח ב׳).<br><br>התנאי: המטופל לא הביע התנגדות לאותו אדם.</p>
 
-<p dir="rtl">האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57).</p>
+<p dir="rtl">האישור תקף ל־<strong>6 חודשים</strong> לרבות בקהילה, בתנאי ש<strong>לפני כל טיפול בודקים מחדש את כשירות המטופל</strong> (וכן לפני שחרור), ואינו חל על חוק החולה הנוטה למות (סעיף 57). הוא פוקע קודם אם מונה אפוטרופוס רפואי או נכנס לתוקף ייפוי כוח מתמשך.</p>
 
 ### מינוי אפוטרופוס באשפוז ממושך (חוזר 10/2006)
 

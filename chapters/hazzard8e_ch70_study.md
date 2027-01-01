@@ -58,7 +58,7 @@ Frailty causes gradual multidimensional vulnerability rather than clear single-o
 
 A high-yield upstream step is structured **polypharmacy review and deprescribing**. Retain symptom-relieving QOL drugs, taper futile preventive or burdensome agents, and document the rationale for downstream prescribers.
 
-If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again<span class="study-source-link"> (Canadian dementia consensus, 2022)</span>.
+If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again<span class="study-source-link"> (Canadian dementia consensus, 2022)</span>. Rivastigmine that was off for more than 3 days starts again from the lowest dose.
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard p. 1077–1080</a>, <a href="?chapter=70#p1086">p. 1086</a>; CBS press release 344/2026.</p>
 
@@ -72,7 +72,7 @@ Inpatient palliative care has advanced more than in any other setting over the p
 
 In Israel about 60% of deaths from age 65 do (60.1% in 2023, statistical yearbook 2025). Teams include physicians, nurses, social workers, and chaplains. They deliver symptom control, prognostic guidance, family support, and community linkage.
 
-Compared with usual care, inpatient consultation improves quality, satisfaction, and discharge transitions. It also lowers laboratory testing, imaging use, and hospital costs. Consultation reduces intensive care unit (ICU) admissions and shortens ICU length of stay (LOS), especially among hospitalized decedents (patients who die during hospitalization).
+Compared with usual care, inpatient consultation improves quality, satisfaction, and discharge transitions. It also lowers the costs of laboratory tests, of imaging and of the hospital stay. Consultation reduces intensive care unit (ICU) admissions and shortens ICU length of stay (LOS), especially among hospitalized decedents (patients who die during hospitalization).
 
 ### How older inpatients differ from younger patients
 
@@ -317,7 +317,7 @@ Hazzard Figure 70-3 (panel B, p. 1082) prints the intensive care unit length-of-
 |---|---|---|
 | Length of hospice stay | Median 18 days in Hazzard. Over half enroll for 30 days or less.<br>Of these, 28% die in the first 7 days. | <span class="study-source-link"><a href="?chapter=70#p1085">p. 1085</a></span> |
 | Dying patient in Israeli law | Life expectancy of at most 6 months despite treatment.<br>Final stage: several vital systems failing, at most 2 weeks. | <span class="study-source-link">Dying Patient Act 2005</span> |
-| Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
+| Advance directive and proxy | Advance directives and proxy appointment are valid for 5 years, or less if the form says so, and renewable. | <span class="study-source-link">Dying Patient Act 2005</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=70#p1077">Hazzard pp. 1077–1086</a>; Dying Patient Act 2005 (sections 8, 34, 39)</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a4591cf08e389264496b6571">Asked 1x · 2024</a></p>
@@ -372,13 +372,13 @@ Three of the tools are the **Palliative Performance Scale** (printed “Index”
 
 סעיף 23 קובע חובה מפורשת על הרופא האחראי לפעול להקלה מרבית על כאבו וסבלו של חולה הנוטה למות באמצעים תרופתיים (לרבות משככי כאבים), פסיכולוגיים, סיעודיים וסביבתיים — **אף אם הדבר כרוך בסיכון סביר לחייו** — וכן לדאוג לרווחת בני משפחתו.
 
-החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף, כגון הנשמה מכנית (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. חולה כשיר הנוטה למות שאינו רוצה שחייו יוארכו: נמנעים מהטיפול שהוא מסרב לו (סעיף 15).
+החוק אוסר המתה במעשה (סעיף 19), סיוע להתאבדות (סעיף 20), והפסקת טיפול רפואי רציף, כגון הנשמה מכנית (סעיף 21), אך מתיר הימנעות מחידוש טיפול מחזורי או טיפול רציף שנפסק שלא במכוון בהתאם לרצון החולה. האיסור חל על הפסקת טיפול רציף העלולה להביא למותו. חולה כשיר הנוטה למות שאינו רוצה שחייו יוארכו: נמנעים מהטיפול שהוא מסרב לו (סעיף 15).
 
 אינו כשיר וסובל סבל משמעותי: נמנעים לפי רצונו רק מטיפול במחלה חשוכת המרפא, וממשיכים מזון, נוזלים וטיפול שגרתי, בכפוף לשיקול רפואי (סעיף 16). בשלב סופי נמנעים גם ממזון ומטיפול שגרתי, אבל הנוזלים ממשיכים, אלא אם הרופא האחראי קבע שהם גורמים לו סבל או נזק (סעיף 17).
 
 בפרק ה' לחוק, כל אדם **בעל כשרות** (מגיל **17**, המסוגל להביע רצונו ולא הוכרז פסול דין) רשאי לתת **הנחיות רפואיות מקדימות** לאחר קבלת מידע רפואי, ו/או למנות **מיופה כוח**. לייפוי כוח נדרש מידע רפואי כשהוא מתייחס למצבים או לטיפולים מסוימים, או כשכבר נקבע שהאדם נוטה למות<span class="study-source-link"> (סעיפים 37(ד), 41)</span>.
 
-ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** שאין להם עניין כלכלי או אחר ושאינם מיופה הכוח (תוקף: **5 שנים**, עם אפשרות הארכה, סעיפים 34, 39; רישום במאגר משרד הבריאות — ראו [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
+ההנחיות וייפוי הכוח נחתמים בכתב בפני **שני עדים** שאין להם עניין כלכלי או אחר ושאינם מיופה הכוח (תוקף: **5 שנים**, אלא אם נקבעה תקופה קצרה יותר, עם אפשרות הארכה, סעיפים 34, 39; רישום במאגר משרד הבריאות — ראו [חוק החולה הנוטה למות](?chapter=laws&lawCard=ima-2026-04#law-card-ima-2026-04)).
 
 **חוזר מנכ"ל משרד הבריאות 30/2009 ("הפעלת שירות פליאטיבי (הוספיס) בקהילה, בבית חולים כללי ובמוסד סיעודי", 12.7.2009).** החוזר מאמץ רשמית את הגדרת ארגון הבריאות העולמי (WHO) לטיפול פליאטיבי — גישה שניתנת ליישום מוקדם לצד טיפולים מאריכי חיים, ואינה מכוונת להחיש או לדחות מוות.
 

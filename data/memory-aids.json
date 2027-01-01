@@ -1340,7 +1340,7 @@
             "items": [
               "At 4 the person is slowed but needs no daily help.",
               "At 5 help is with finances, transport and heavy housework.",
-              "Living alone, needing escort outdoors and help with housework, shopping and cooking scores 6. Asked in 2026.",
+              "Living alone, needing escort outdoors and help with bathing, housework, shopping and cooking scores 6. Asked in 2026.",
               "At 7 all personal care is done by others, but the person is stable, without high 6-month mortality risk.",
               "At 8 the person is completely dependent and nearing death."
             ]
@@ -1737,7 +1737,7 @@
             "items": [
               "The grasp reflex points to frontal lobe damage. Asked in 2025.",
               "The palmomental reflex may be normal unless it is unilateral or does not fatigue.",
-              "Lateralized hyperreflexia, spasticity and Babinski sign signal disease of the opposite pyramidal tract."
+              "Lateralized hyperreflexia, spasticity and Babinski sign signal disease of the opposite side of the brain, or of the same side of the spinal cord."
             ]
           }
         ],
@@ -6092,7 +6092,7 @@
             "items": [
               "Confirm the position by x-ray.",
               "Formulas are at most 70% to 80% water. Add 300 to 400 mL of water per °C of fever.",
-              "Flush with warm water, not cola, and hold feeds for 15 minutes around ciprofloxacin."
+              "Flush with warm water, not cola. Hold feeds around ciprofloxacin: 15 minutes for the exam, now 2 hours before and after."
             ]
           }
         ],
@@ -6190,7 +6190,7 @@
             "items": [
               "Obesity raises the risk of urinary incontinence. Asked in 2021.",
               "Sarcopenic obesity (heavy frame, little muscle) carries an especially high risk of disability. Dieting alone strips muscle and bone.",
-              "Give 1100 to 1300 kcal a day with at least 1.0 g/kg of protein, and add endurance and resistance exercise."
+              "Cut energy only moderately, for example to 1100 to 1300 kcal a day, with at least 1.0 g/kg of protein, and add endurance and resistance exercise."
             ]
           }
         ],
@@ -6273,7 +6273,7 @@
             "title": "",
             "items": [
               "The mouth phase is horizontal and under the patient's control. The pharyngeal phase is vertical, so gravity helps.",
-              "Three closures guard the airway: first the aryepiglottic folds, then the false vocal folds, and last the true vocal folds.",
+              "Three closures guard the airway, from above down: the aryepiglottic folds, the false vocal folds and the true vocal folds.",
               "The upper esophageal sphincter opens before the bolus arrives. It relaxes, its tissue stretches, the hyoid and larynx pull it open, and the bolus pushes."
             ]
           }
@@ -6494,7 +6494,7 @@
             "title": "",
             "items": [
               "Offer careful hand feeding, not percutaneous tubes, in advanced dementia.",
-              "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated; in the final stage only fluids."
+              "Israel differs: the national panel requires food and fluids, even artificially, for a dying patient with dementia unless medically contraindicated; in the final stage only fluids are a duty."
             ]
           }
         ],
@@ -6512,7 +6512,7 @@
             "items": [
               "Starting omeprazole does not help to prevent aspiration pneumonia. Asked in 2020.",
               "With poor oral hygiene after strokes, careful mouth care may lower the risk of aspiration pneumonia. Asked in 2025.",
-              "Take pills sitting up, with plenty of water.",
+              "Take pills sitting up, with plenty of water, unless he aspirates thin liquids.",
               "Angiotensin-converting enzyme inhibitors may protect by boosting cough."
             ]
           }
@@ -6631,7 +6631,7 @@
             "items": [
               "The salivary glands lose about 30% of their tissue, yet they make as much saliva as before.",
               "A dry mouth means drugs, radiation, or a disease such as Sjögren syndrome.",
-              "First stop, lower, switch, or split drugs that dry the mouth."
+              "First stop, lower or switch drugs that dry the mouth, or give the daily dose in smaller parts."
             ]
           }
         ],
@@ -6684,7 +6684,7 @@
           {
             "title": "",
             "items": [
-              "Relieve the denture or stop the suspect drug, and then biopsy any lesion that has not healed after 2 to 3 weeks."
+              "Relieve the denture, or stop or replace the suspect drug, and then biopsy any lesion that has not healed after 2 to 3 weeks."
             ]
           }
         ],
@@ -6723,7 +6723,7 @@
               "Coming back: aphthous or traumatic ulcers.",
               "Chronic, multiple: pemphigus vulgaris, mucous membrane pemphigoid, lupus, lichen planus, dysplasia, or carcinoma.",
               "When you suspect pemphigus, pemphigoid or lichen planus, add direct immunofluorescence from the tissue beside the lesion.",
-              "Treat a proven autoimmune disease with steroid gels, steroid rinses, or prednisone plus azathioprine (the book). In moderate to severe pemphigus vulgaris Harrison gives daily prednisone, increasingly with early rituximab.",
+              "Treat a proven autoimmune disease with steroid gels, steroid rinses, or prednisone plus azathioprine (the book). With the eyes, larynx or esophagus involved, gels and rinses are not enough: treat systemically at once. In moderate to severe pemphigus vulgaris Harrison gives daily prednisone, increasingly with early rituximab.",
               "Watch for candidiasis that follows."
             ]
           }
@@ -6904,7 +6904,7 @@
             "title": "",
             "items": [
               "Macular disease: after losing the center in both eyes, patients usually look with another spot of the retina, sometimes unaware of the scotoma.",
-              "Diabetic retinopathy: sudden smoky vision, a dropped veil or black or red strings mean a hemorrhage.",
+              "Diabetic retinopathy: sudden smoky vision, a dropped veil or black or red strings mean a hemorrhage or a detached retina. Send the patient to the ophthalmologist the same day.",
               "Glaucoma takes the peripheral field.",
               "Operate on a cataract when it interferes with the patient's life."
             ]
@@ -7278,7 +7278,7 @@
             "title": "",
             "items": [
               "In acute care, suspect abuse when an injury has no explanation, when visits are repeated and vague, in acute confusion, or when a companion interferes.",
-              "Israel: a physician must report suspected abuse of a helpless person by a caregiver to a social worker or the police. State this limit before the patient discloses."
+              "Israel: a physician must report suspected abuse of a helpless person by the one responsible for them to a social worker appointed by law or the police. State this limit before the patient discloses."
             ]
           }
         ],
@@ -8194,7 +8194,7 @@
             "title": "",
             "items": [
               "After a long lie in very old age, the main cause is weaker heat production by shivering. Asked in 2025.",
-              "Always use a low-reading thermometer. Check thyroid-stimulating hormone to exclude myxedema coma. Think also of sepsis, hypoglycemia, sedative drugs, malnutrition and cold rooms.",
+              "Always use a low-reading thermometer. Check thyroid-stimulating hormone and free T4 for myxedema coma: a sick pituitary leaves the first one normal. Think also of sepsis, hypoglycemia, sedative drugs, malnutrition and cold rooms.",
               "Electrocardiograms may show specific Osborn J waves."
             ]
           }
@@ -10757,7 +10757,7 @@
             "title": "",
             "items": [
               "Slow or abnormal gait can come before cognitive decline, especially vascular dementia.",
-              "In older adults without disability, poor performance doubled the hospital admissions over 4 years."
+              "In older adults without disability, poor performance doubled the risk of a hospital admission over 4 years."
             ]
           }
         ],
@@ -12226,7 +12226,7 @@
             "title": "",
             "items": [
               "CSF phosphorylated tau is quite specific for Alzheimer disease. Total tau only grades neurodegeneration.",
-              "Now a raised plasma p-tau217 on an accurate assay counts as proof of Alzheimer pathology in a cognitively impaired patient.",
+              "Now a raised plasma p-tau217 on an accurate assay can establish Alzheimer pathology in a cognitively impaired patient.",
               "Trap: low CSF Aβ42 alone also occurs in frontotemporal and Lewy body dementia. The Aβ42/Aβ40 ratio resolves it."
             ]
           }
@@ -14831,7 +14831,7 @@
             "title": "",
             "items": [
               "Stage I has 1 or 2 focal lesions in the cortex.",
-              "Stage II has 3 lesions or more, with superficial spread. The medial temporal lobe is spared.",
+              "Stage II has 3 lesions or more, with superficial spread. The medial temporal lobe is largely spared.",
               "Stage III reaches the hippocampus and the medial temporal lobe.",
               "Stage IV fills the cortex, brainstem, cerebellum and spinal cord."
             ]
@@ -15861,7 +15861,7 @@
             "title": "",
             "items": [
               "Edmonton Symptom Assessment Scale rates 9 symptoms (0 to 10).",
-              "Brief Symptom Inventory: 10 common symptoms, developed in 1,000 community-dwelling older adults.",
+              "Brief Symptom Inventory (its authors call it the Brief Symptom Screen): 10 common symptoms, developed in 1,000 community-dwelling older adults.",
               "The 32-item Memorial scale's length can hinder clinic use."
             ]
           }
@@ -16121,7 +16121,7 @@
             "title": "",
             "items": [
               "In frailty, keep the drugs that give comfort, and taper preventive ones that no longer help.",
-              "If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again."
+              "If a patient with dementia clearly gets worse after memantine or a cholinesterase inhibitor was tapered, and the taper seems to be the cause, start the drug again. Rivastigmine that was off for more than 3 days starts again from the lowest dose."
             ]
           }
         ],
@@ -16286,8 +16286,8 @@
             "title": "",
             "items": [
               "Israel's Dying Patient Law requires relief of pain and suffering even at reasonable risk to life.",
-              "The law forbids active killing, assisted suicide and stopping continuous treatment, such as mechanical ventilation.",
-              "A dying patient does not want his life prolonged: a cyclic treatment may be left unrenewed. If he can decide, leave out what he refuses. If he cannot, food, fluids and routine treatment go on, unless they harm him. In the final stage, if he suffers much, of these only the fluids go on."
+              "The law forbids active killing, assisted suicide and stopping a continuous treatment when this may cause death, such as mechanical ventilation.",
+              "A dying patient does not want his life prolonged: a cyclic treatment may be left unrenewed. If he can decide, leave out what he refuses. If he cannot, food, fluids and routine treatment go on, unless they harm him. In the final stage, if he suffers much, of these only the fluids go on, unless they too harm him or make him suffer."
             ]
           }
         ],
@@ -19823,7 +19823,7 @@
             "title": "",
             "items": [
               "Stop the antibiotic that caused it. In older adults, metronidazole fails more often and relapses are more common after it.",
-              "Intravenous vancomycin never reaches the inside of the colon. With nothing by mouth, give a vancomycin retention enema.",
+              "Intravenous vancomycin never reaches the inside of the colon. With nothing by mouth, give vancomycin by nasogastric tube; with ileus, or if no tube is possible, give a vancomycin retention enema.",
               "A relapse usually comes within 28 days, not from resistance. When a vancomycin taper fails, fecal microbiota transplantation is highly effective."
             ]
           }
@@ -19929,7 +19929,7 @@
             "title": "",
             "items": [
               "Small-bowel ischemia usually follows a blockage of the superior mesenteric artery. CT angiography is a safer way to diagnose it.",
-              "Of patients with colon ischemia, 90% are over 60. Most cases are nonocclusive, so angiography adds little, except in isolated right colon ischemia: there do CT angiography (ACG, 2015).",
+              "Of patients with colon ischemia, 90% are over 60. Most cases are nonocclusive, so angiography adds little. But if only the right colon is ischemic, or small-bowel ischemia cannot be excluded, do CT angiography at once (ACG, 2015).",
               "In colon ischemia, severe pain may mean necrosis of the whole wall, and heavy bleeding suggests another source."
             ]
           }
@@ -19945,7 +19945,7 @@
           {
             "title": "",
             "items": [
-              "First order contrast CT of the abdomen and pelvis. Wait 24 to 48 hours before the colonoscopy.",
+              "First order contrast CT of the abdomen and pelvis. Do a gentle colonoscopy at 24 to 48 hours, only if it is safe: not with peritonitis, gangrene or pneumatosis.",
               "Isolated right-colon ischemia, pancolitis, gangrene, pneumatosis, portal venous gas or peritoneal signs make the disease severe.",
               "Rest the bowel, and give antibiotics if moderate or severe. Avoid systemic glucocorticoids, which raise the risk of perforation."
             ]
@@ -19963,7 +19963,7 @@
             "title": "",
             "items": [
               "In a distended abdomen after hip replacement, the common electrolyte disorder is hypokalemia. Asked in 2023.",
-              "Massive distention with air in the rectum, after surgery or severe illness, means a pseudo-obstruction, not a mechanical block.",
+              "Massive distention with air in the rectum, after surgery or severe illness, suggests a pseudo-obstruction, not a mechanical block. Confirm it by CT.",
               "Before neostigmine, exclude mechanical obstruction. Beware bradycardia, beta-blockers, asthma, a recent infarction, acidosis or an ulcer."
             ]
           }
@@ -19986,7 +19986,7 @@
           {
             "title": "",
             "items": [
-              "Resuscitate first. An unstable patient with hematochezia has an upper endoscopy first. A bile-stained aspirate without blood usually means a lower source, but not always.",
+              "Resuscitate first. An unstable patient with hematochezia has an upper endoscopy first. Now, if he stays unstable and bleeds on, CT angiography comes first (ESGE, 2021). A bile-stained aspirate without blood usually means a lower source, but not always.",
               "Once stable, do a colonoscopy after a rapid purge (the exam); now after bowel preparation, not urgently (ACG, 2023). With no time to prepare, use CT angiography.",
               "A red-cell scan shows the site but cannot treat it. Embolization stops 70% to 90% of the bleeds."
             ]
@@ -20329,7 +20329,7 @@
           {
             "title": "",
             "items": [
-              "Stage fatty liver with Fibrosis-4 (FIB-4) and then elastography. In fibrosis, aim to lose over 10% of weight.",
+              "Stage fatty liver with Fibrosis-4 (FIB-4) and then elastography. In fibrosis with excess weight, aim to lose over 10%, unless the patient is frail.",
               "Alcohol abstinence helps even after the liver has decompensated.",
               "Trap: hepatocellular carcinoma can occur even without cirrhosis."
             ]
@@ -20381,7 +20381,7 @@
           {
             "title": "",
             "items": [
-              "The antimitochondrial M2 antibody usually makes a biopsy unnecessary in primary biliary cholangitis. Ursodeoxycholic acid can halt the disease.",
+              "The antimitochondrial M2 antibody usually makes a biopsy unnecessary in primary biliary cholangitis. Ursodeoxycholic acid can halt the disease. Obeticholic acid, the old add-on to ursodeoxycholic acid, has lost its approval in America and Europe.",
               "Autoimmune hepatitis has a second peak from the sixth decade. Prednisone plus azathioprine is standard. Budesonide can replace prednisone, but do not give it in cirrhosis.",
               "Up to 70% of patients with primary sclerosing cholangitis also have inflammatory bowel disease."
             ]
@@ -21046,7 +21046,7 @@
             "title": "",
             "items": [
               "Conservation equals mastectomy in survival. Offer reconstruction to older women too.",
-              "Skip axillary dissection when its result would not change adjuvant chemotherapy."
+              "Without planned chemotherapy, do not dissect the axilla only for prognosis. Three or more positive sentinel nodes still need dissection."
             ]
           }
         ],
@@ -21398,7 +21398,7 @@
             "title": "",
             "items": [
               "No staging imaging for very low or low risk.",
-              "Bone scan only when high risk, or unfavorable intermediate with T2 and PSA above 10.",
+              "Without bone pain, a bone scan only when high risk, or unfavorable intermediate with T2 and PSA above 10.",
               "When findings clash, such as a high PSA with a low Gleason score, online nomograms can sometimes help more than the broad risk groups."
             ]
           }
@@ -22163,7 +22163,7 @@
       },
       {
         "title": "Keratinocyte risk zones and local therapy",
-        "mnemonic": "High risk is over 5 mm on the mask, 9 on neck, 19 on trunk.",
+        "mnemonic": "The mask is high risk at any size. By size: over 5 mm there, 9 on neck, 19 on trunk.",
         "page": "1460–1462",
         "groups": [
           {
@@ -22587,7 +22587,7 @@
             "title": "",
             "items": [
               "Frequent preceding MDS worsens the prognosis of AML in older adults. Asked in 2025.",
-              "Unfit adults get venetoclax plus azacitidine by injection, not the tablets. Fit older adults get intensive induction."
+              "Unfit adults get venetoclax plus injected azacitidine, not azacitidine tablets. Fit older adults get intensive induction."
             ]
           }
         ],
@@ -26226,7 +26226,7 @@
               "Human metapneumovirus is RSV's milder cousin.",
               "Parainfluenza type 3 most often causes severe disease.",
               "Rhinovirus triggers wheeze.",
-              "Adenovirus can cause conjunctivitis. Intravenous cidofovir helps immunocompromised patients but can harm the kidneys."
+              "Adenovirus can cause conjunctivitis. In severe disease intravenous cidofovir helps immunocompromised patients but can harm the kidneys."
             ]
           }
         ],

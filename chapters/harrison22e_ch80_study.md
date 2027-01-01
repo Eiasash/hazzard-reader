@@ -28,7 +28,7 @@ Symptoms worsen lying flat or bending forward. Obstruction above the azygos vein
 - **Non-small-cell lung cancer or metastatic solid tumors:** local radiation is the main treatment.
 - **Small-cell lung cancer, lymphoma or germ cell tumor:** chemotherapy is the main treatment. Steroids have a limited role outside mediastinal lymphoma.
 - **Severe symptoms or recurrence:** self-expanding endovascular stents can give rapid relief. Consider early stenting for cerebral or laryngeal edema or postural hypotension. SVCS recurs in 10% to 30%. Watch for acute heart failure or pulmonary edema as venous return rises suddenly.
-- **Catheter thrombosis:** Harrison describes catheter removal with anticoagulation. Early fibrinolysis may salvage the catheter.
+- **Catheter thrombosis:** Harrison describes catheter removal with anticoagulation. Early fibrinolysis may salvage the catheter. **Now:** under an anticoagulant a catheter that is still needed may stay<span class="study-source-link"> (ASH, 2021)</span>.
 - **Pericardial disease in cancer (p. 587).** Malignant pericardial involvement is found at 5%–10% of cancer autopsies, especially with lung or breast cancer, leukemia or lymphoma. Most pericardial metastases cause no symptoms. Conversely, roughly half of symptomatic pericardial disease in patients with cancer has a nonmalignant cause. Consider irradiation up to 20 years earlier, medication toxicity, hypothyroidism, infection or autoimmune disease. A high diagnostic yield of cytology in malignant effusions does not mean most cancer patients with pericarditis have malignant cells.
 
 **Which test helps most?** Echocardiography is the most useful investigation. Chest x-ray and ECG are abnormal in 90% of patients, but half the abnormalities are nonspecific. Look for an enlarged cardiac silhouette, low voltage and tachycardia.
@@ -47,7 +47,7 @@ Symptoms worsen lying flat or bending forward. Obstruction above the azygos vein
 
 - Protect the airway. Place the patient with the bleeding side down if known.
 - Bronchial artery embolization is first-line definitive control, effective in 75% to 90%. Without surgery, 20% to 50% rebleed.
-- Consider an Aspergillus cavity during recovery from neutropenia. Bevacizumab and ramucirumab increase risk in non-small-cell lung cancer, especially squamous cancer. Cavitation or a previous bleed of at least 2.5 mL in the last 3 months increases risk.
+- Consider an Aspergillus cavity during recovery from neutropenia. Bevacizumab and ramucirumab increase risk in non-small-cell lung cancer, especially squamous cancer. Cavitation or a previous bleed of at least 2.5 mL in the last 3 months increases risk. Cavitation or a tumor in the great vessels rules out ramucirumab; a recent bleed above 2.5 mL rules out bevacizumab<span class="study-source-link"> (EMA product information)</span>.
 
 <div class="mistake-trap"><p><strong>Exam trap:</strong> In SVCS, <strong>primary lung cancer</strong> (~85% of malignant cases)—NOT metastatic disease—dominates malignant causes, and stable patients without known cancer need <strong>biopsy (EBUS) before empiric radiation</strong>. In pericardial effusion, order <strong>fluid cytology</strong>, not fluid tumor markers.</p></div>
 
@@ -90,7 +90,7 @@ About 25% of cancer patients have brain metastases at death. Common sources are 
 
 **Neoplastic meningitis** affects 3% to 8% of cancer patients. Suspect it when deficits involve several cranial nerves or spinal levels. Consider melanoma, lobular or triple-negative breast cancer, EGFR- or ALK-driven non-small-cell lung cancer, lymphoma and acute leukemia.
 
-- **CSF cytology can be falsely negative in up to 40%.** Repeat lumbar puncture if negative. CSF protein is almost always high.
+- **CSF cytology can be falsely negative in up to 40%.** Repeat lumbar puncture if negative. Image the brain before any lumbar puncture, because a mass risks herniation. CSF protein is almost always high.
 - Obtain MRI of the whole spine. About 20% have cord nodules.
 - Median survival is 10 to 12 weeks. Options include intrathecal methotrexate, cytarabine or thiotepa and, where indicated, CNS-penetrating tyrosine kinase inhibitors. Use focal radiotherapy for bulky disease or lesions obstructing CSF flow.
 
@@ -102,9 +102,9 @@ CNS metastases are the most common cause. Seizures are the presenting symptom in
 - **No routine anticonvulsant prophylaxis.** Withdraw postoperative prophylaxis within 2 weeks of craniotomy.
 - **After a seizure:** prefer levetiracetam. Lacosamide and lamotrigine are alternatives. Unlike phenytoin, these agents do not induce hepatic CYP450 enzymes that alter the metabolism of chemotherapy and targeted drugs.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Back pain <em>relieved</em> by lying flat argues <strong>against</strong> MSCC (epidural metastasis worsens supine). In suspected MSCC, give <strong>IV dexamethasone first</strong>, then obtain a <strong>whole-spine MRI</strong>—not a thoracic-only MRI.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Back pain <em>relieved</em> by lying flat argues <strong>against</strong> MSCC (epidural metastasis worsens supine). Relief never excludes it: a metastasis can also hurt on standing or moving. With cord signs on examination, such as weakness or a sensory level, give <strong>IV dexamethasone first</strong>, then obtain a <strong>whole-spine MRI</strong>—not a thoracic-only MRI.</p></div>
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>MSCC 3-S rule &amp; non-CYP AEDs (L-L-L)</strong></summary><div class="memory-hook-body"><ul><li><strong>MSCC:</strong> <strong>S</strong>upine pain worse -> <strong>S</strong>teroids (IV dexamethasone) first -> <strong>S</strong>pine-wide MRI (25% multifocal; 70% thoracic).</li><li><strong>Cancer seizures:</strong> <strong>L</strong>evetiracetam (preferred), <strong>L</strong>acosamide, <strong>L</strong>amotrigine — zero CYP450 induction, no prophylaxis.</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>MSCC 3-S rule &amp; non-CYP AEDs (L-L-L)</strong></summary><div class="memory-hook-body"><ul><li><strong>MSCC:</strong> <strong>S</strong>upine pain worse; with cord signs -> <strong>S</strong>teroids (IV dexamethasone) first -> <strong>S</strong>pine-wide MRI (25% multifocal; 70% thoracic).</li><li><strong>Cancer seizures:</strong> <strong>L</strong>evetiracetam (preferred), <strong>L</strong>acosamide, <strong>L</strong>amotrigine — zero CYP450 induction, no prophylaxis.</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 80, pp. 588–591; Fig. 80-2.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;session=mcq-79201e3cb138819edd15513d,mcq-b369cd97128201e3adc35ff2">Asked 2x · 2026, 2024</a></p>
@@ -125,12 +125,12 @@ Median survival is 3 to 4 months and operative mortality is 10% to 20%. Palliati
 - **Flank pain, sepsis or a fistula** calls for immediate urinary drainage by ureteral stent or percutaneous nephrostomy. Watch for pyelonephritis after nephrostomy.
 - **Biliary:** painless jaundice is typical. Drain for palliation **only** if pruritus resists treatment, malabsorption is severe or infection develops. Use endoscopic or image-guided stenting. If ERCP fails, consider drainage under endoscopic ultrasound guidance.
 
-**Leukostasis: look at the lungs and brain.** In acute leukemia a white cell count above 100,000/μL can accompany fatal pulmonary leukostasis or early intracranial bleeding. Watch for stupor and stroke. The correct unit is per microliter<span class="study-source-link"> (Harrison p. 828, correcting p. 591)</span>.
+**Leukostasis: look at the lungs and brain.** In acute leukemia a white cell count above 100,000/μL can accompany fatal pulmonary leukostasis or early intracranial bleeding. Leukostasis can also occur below this count. Watch for stupor and stroke. The correct unit is per microliter<span class="study-source-link"> (Harrison p. 828, correcting p. 591)</span>.
 
 Hyperleukocytosis occurs in 5% to 13% of AML and 10% to 30% of ALL. Leukostasis itself is rare in ALL, CLL and CML.
 
 - Use pulse oximetry. White cells can consume oxygen in the blood sample and give a falsely low arterial oxygen tension.
-- Harrison describes urgent cytoreduction with hydroxyurea, prompt induction therapy and leukapheresis for symptomatic patients.
+- Harrison describes urgent cytoreduction with hydroxyurea, prompt induction therapy and leukapheresis for symptomatic patients. Avoid leukapheresis in suspected acute promyelocytic leukemia, because it can cause fatal bleeding<span class="study-source-link"> (Brazilian consensus, 2024)</span>.
 - Avoid volume depletion and unnecessary red cell transfusions, which increase viscosity.
 
 **Metabolic and endocrine emergencies**
@@ -156,7 +156,7 @@ Risk is high with rapidly proliferating cancers such as Burkitt lymphoma, other 
 - **Phosphate:** release from tumor cells lowers calcium and may cause tetany or nephrocalcinosis.
 - **Potassium:** rapid release from cells can cause fatal ventricular arrhythmias.
 - **High risk:** a large tumor burden, impaired kidney function at baseline and LDH above 1,500 units/L.
-- **Lab pitfalls:** High WBC/platelet counts cause **pseudohyperkalemia** (follow **plasma** K+; normal ECG). **Rasburicase** causes ex vivo degradation of uric acid at room temperature. **Cool blood samples immediately** to deactivate the enzyme and prevent spuriously low uric acid readings <span class="study-source-link">(pp. 593–594)</span>.
+- **Lab pitfalls:** High WBC/platelet counts cause **pseudohyperkalemia** (follow **plasma** K+; no ECG changes, but a normal ECG does not exclude true hyperkalemia). **Rasburicase** causes ex vivo degradation of uric acid at room temperature. **Cool blood samples immediately** to deactivate the enzyme and prevent spuriously low uric acid readings <span class="study-source-link">(pp. 593–594)</span>.
 
 **Preventing and treating tumor lysis**
 
@@ -196,19 +196,19 @@ Consider neutropenic enterocolitis in acute leukemia and after high-dose chemoth
 - **Drugs:** mitomycin and gemcitabine are the commonest causes. Risk relates to the cumulative dose for mitomycin but the relationship is unclear for gemcitabine. Other causes include cisplatin, bleomycin with Raynaud phenomenon, and proteasome or VEGF inhibitors.
 - **Blood:** look for microangiopathic hemolytic anemia with schistocytes, a negative Coombs test, high LDH and low haptoglobin. Platelets are usually below 100,000/μL.
 - **Kidney and circulation:** look for subacute AKI, hypertension and pulmonary edema. Transfusion can rapidly worsen hemolysis, hypertension and kidney failure.
-- **Treatment:** plasma exchange performs poorly. Options include rituximab and the C5 inhibitors eculizumab and ravulizumab. Give meningococcal vaccination before either C5 inhibitor.
+- **Treatment:** stop the suspected drug at once. Plasma exchange performs poorly. Options include rituximab and, for atypical HUS, the C5 inhibitors eculizumab and ravulizumab. Give meningococcal vaccination before either C5 inhibitor. If treatment starts within 2 weeks of it, add prophylactic antibiotics until 2 weeks have passed<span class="study-source-link"> (EMA product information)</span>.
 
 **Which treatment caused the pulmonary infiltrates?**
 
 - **Cytotoxic pneumonitis:** consider bleomycin, methotrexate, gemcitabine or taxanes. Use the lowest inspired oxygen concentration that maintains adequate saturation. Excess oxygen can amplify drug or radiation injury.
 - **Targeted drugs:** tyrosine kinase inhibitors, mTOR inhibitors and trastuzumab deruxtecan can cause fatal interstitial lung disease. A distinct pattern with osimertinib is asymptomatic, transient ground-glass opacities that resolve during continued treatment.
 - **Immune checkpoint inhibitor pneumonitis** occurs in about 10%. Lower-lobe nodules or ground-glass changes can mimic COVID-19. Management includes withholding the drug and high-dose glucocorticoids.
-- **Radiation pneumonitis** usually appears 2 to 6 months after treatment and stays within the radiation field. Asymptomatic infiltrates need no therapy. For symptoms, give prednisone and taper slowly to avoid rebound.
+- **Radiation pneumonitis** usually appears 2 to 6 months after treatment and mostly stays within the radiation field. Asymptomatic infiltrates need no therapy. For symptoms, give prednisone and taper slowly to avoid rebound.
 
 **Hemorrhagic cystitis**
 
-- Cyclophosphamide and ifosfamide produce acrolein, which injures the bladder. Maintain high urine flow. Mesna detoxifies the metabolites. On the day of ifosfamide, each of the usual **three mesna doses is 20% of the total ifosfamide dose**.
-- For refractory bleeding, options include bladder irrigation with alum or formalin. N-acetylcysteine irrigation may help. Carboprost can inhibit bleeding.
+- Cyclophosphamide and ifosfamide produce acrolein, which injures the bladder. Maintain high urine flow. Mesna detoxifies the metabolites. On the day of ifosfamide, each of the usual **three mesna doses is 20% of the total ifosfamide dose**. This suits a bolus: a 24-hour infusion needs mesna throughout and for 12 hours after<span class="study-source-link"> (UK mesna SmPC)</span>.
+- For refractory bleeding, options include bladder irrigation with alum or formalin. Formalin comes last, under anesthesia, after a cystogram excludes reflux and perforation<span class="study-source-link"> (Jefferson and Linder, 2023)</span>. N-acetylcysteine irrigation may help. Carboprost can inhibit bleeding.
 - **After bone marrow transplantation:** early cystitis usually reflects drugs, while late disease suggests BK virus or adenovirus type 11. Hyperbaric oxygen can help with BK virus, cyclophosphamide or radiation cystitis. Hemorrhagic cystitis affects up to 5% after pelvic irradiation.
 
 **When did the hypersensitivity reaction occur?**
@@ -217,7 +217,7 @@ Consider neutropenic enterocolitis in acute leukemia and after high-dose chemoth
 - **Platinum compounds:** usually after prolonged exposure. Skin testing can help assess carboplatin reactions.
 - Elevated tryptase supports mast cell activation. Selected patients with IgE-mediated reactions may undergo rapid desensitization in intensive care.
 
-<div class="mistake-trap"><p><strong>Exam trap:</strong> Neutropenic fever + RLQ peritonitis + CT cecal wall thickening/pneumatosis after 5-FU or leukemia therapy is <strong>typhlitis</strong>—start broad-spectrum antibiotics, bowel rest, and NG suction rather than rushing straight to appendectomy unless perforation, gangrene, or uncontrolled hemorrhage occurs.</p></div>
+<div class="mistake-trap"><p><strong>Exam trap:</strong> Neutropenic fever + RLQ pain + CT cecal wall thickening/pneumatosis after 5-FU or leukemia therapy is <strong>typhlitis</strong>—start broad-spectrum antibiotics, bowel rest, and NG suction rather than rushing straight to appendectomy unless perforation, peritonitis, gangrene, or uncontrolled hemorrhage occurs.</p></div>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 80, pp. 594–598; Figs. 80-5, 80-6.</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-1dc986e49fd4e512f9a3ad6b">Asked 1x · 2022</a></p>
@@ -278,7 +278,7 @@ Consider neutropenic enterocolitis in acute leukemia and after high-dose chemoth
 
 <details class="study-self-check" data-check-key="h80:recall-4"><summary>Why is levetiracetam preferred over phenytoin for seizures caused by CNS metastases, and should AEDs be given prophylactically?</summary>
 
-<strong>Levetiracetam (like lacosamide and lamotrigine) is not metabolized by and does not induce hepatic CYP450</strong>, avoiding altered metabolism of cytotoxic and targeted anticancer drugs; <strong>prophylactic anticonvulsants are NOT recommended</strong>. (Harrison 22e, p. 591)
+<strong>Levetiracetam is not metabolized by hepatic CYP450 and, like lacosamide and lamotrigine, does not induce it</strong>, avoiding altered metabolism of cytotoxic and targeted anticancer drugs; <strong>prophylactic anticonvulsants are NOT recommended</strong>. (Harrison 22e, p. 591)
 
 </details>
 
