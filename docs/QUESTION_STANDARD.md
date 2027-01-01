@@ -14,7 +14,7 @@ Use this standard for the bank, the build, push and review. **Check** identifies
 
 ## Scope and source order
 
-Start with past-paper explanations and the questions readers miss or save. Work through the 55 high-yield chapters in exam-yield order, including each chapter's official explanations, then the remaining chapters. When deepening explanations, take calculation, scoring and multiple-answer questions first, then every thin one. Use batches small enough for an individual read, usually 40–45. Preserve the original format of published reviews.
+Order of the work (Eias, 01.01.2027): what was lost goes back first into the questions he marked, missed or flagged, then into the other past-paper explanations, then into the practice questions, the most asked and most damaged first. Preserve the original format of published reviews.
 
 **Harrison textbook review questions (Eias, 24.12.2026).** Keep the published questions with `source: harrison-rq` active in their original wording and choice order, with their keys, explanations, tables and figures, under their own Harrison chapters. Do not rewrite them to this standard or retire them for failing it or because a topic has enough questions.
 
@@ -47,7 +47,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 
 **Read the meaning.** A sentence match establishes location and numerical support. Check the population, comparator, direction, exceptions, and whether the wording changes an association into a cause. The reviewer decides whether the source actually supports the claim.
 
-**Freeze after v777.** Correct a reported or discovered error only. In `corrections`, give the item or chapter key returned by `changes`, with `issue` set to the finding identifier and `change` to its exact edit digest. A new practice question, Study section, sentence or row, flashcard or concept card requires the exact item key and digest under `additions` on an independently approved main branch. Appending a practice item must preserve all earlier IDs and their order. Generate recall cards and search with the release build. Both push and vet compare them with a fresh trusted regeneration.
+**What may change.** A reported or discovered error is corrected, and a lost fact goes back. In `corrections`, give the item or chapter key returned by `changes`, with `issue` set to the finding identifier and `change` to its exact edit digest. A new practice question, Study section, sentence or row, flashcard or concept card requires the exact item key and digest under `additions`, inside the release that brings it, approved by the coordinator for its exact head (Eias, 01.01.2027). Appending a practice item must preserve all earlier IDs and their order. Generate recall cards and search with the release build. Both push and vet compare them with a fresh trusted regeneration.
 
 ## Cases and decisions
 
@@ -162,7 +162,7 @@ For a file, give its exact relative name under `guidelines/`, `law/`, `law-sourc
 - **Bold** marks the few words that decide: the number, the limit, the finding, the turn. In the Key point the first sentence and one to three pieces of at most eight words, together less than half of the box unless the box is very short; one or two places in a choice, one to three in the Trap. Whoever reads only the bold words has the decision and its reason. Never a whole paragraph, never a name for its own sake.
 - **The ward’s word**, as doctors write it: IV, abdomen, organism, ptosis, analgesic, renal failure, heart failure, pulmonary edema, tolerates. Not “into the vein”, “belly”, “germ”, “drooping lid”, “painkiller”, “failing kidneys”, “bears”.
 - **Short paragraphs, not blocks.** Whole, linked sentences (“because”, “so”, “but”), one thought each, in the order he needs them. The reader breaks a box at the sentence ends.
-- **The proof is the eye.** The writer and the coordinator each look at the finished question on the phone screen, from the case through the choices to the Trap, as the tired doctor who chose the wrong answer. A list of lines or a passing check never stands for this. The case and the choices are read too: a word that gives the answer away, or a second choice that is also right, is a finding.
+- **The proof is the eye.** The writer reads every finished question, and the coordinator samples of them on the phone screen, from the case through the choices to the Trap, as the tired doctor who chose the wrong answer. A list of lines or a passing check never stands for this. The case and the choices are read too: a word that gives the answer away, or a second choice that is also right, is a finding.
 
 **Check and read.** Every active explanation, including every official item, opens with a bold concept and keyed point in plain sentences. Follow with supporting detail: the reasons may go on after it on the same line, in plain type with their own bold words. See `mcq-e3bc0e4c400793e7d44ff0c7`. A standalone fixed-letter answer is prohibited. See how `pq-e755615da61509b7` names the metabolite instead. Name the answer by content. The reader supplies the current result and letter.
 
@@ -223,7 +223,7 @@ Only `mcq-1b9947447ef263b529e44bd0` (2020 Q62) and `mcq-3d120d60b44ebbce0e55c23d
 
 A previous date without a time covers that whole date in Israel. A replacement timestamp must fall on a later Israeli date. When the previous value includes a time zone, compare the two instants.
 
-**Read.** Record VERIFIED when checked. For CONTRADICTED, record the evidence locator and re-key or retire the practice item. Give every retired item its reason in `retiredReason`. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A reviewer reads every changed item before merge for difficulty, plausibility, scope, factual support and actual teaching value.
+**Read.** Record VERIFIED when checked. For CONTRADICTED, record the evidence locator and re-key or retire the practice item. Give every retired item its reason in `retiredReason`. Preserve official keys and explain the conflict. For NOT IN HAND, keep the item unchanged after searching every source folder. Re-read newer upstream wording before applying a patch. Record changed IDs, removed cues and source findings by chapter. A second reader of another model lays the source beside every changed item for factual support and teaching value, and the coordinator reads samples whole before the merge.
 
 **Check.** The generator runs the repository check against the base. Push and vet use the trusted copy from main, with the independent official guard pinned in `ext_write.py`. A branch cannot relax its own gate. Changing a protected checker or its allowlist requires coordinator approval of the exact base and head.
 
