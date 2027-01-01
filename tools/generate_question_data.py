@@ -126,6 +126,64 @@ def review_titles(bank):
     return titles
 
 
+# The layout of a printed review counts the letters of the printed text. Our notes are not in that count:
+# without them every letter behind a note stands one place too far, and a table is cut into wrong cells.
+REVIEW_NOTE = re.compile(
+    r"\s*\(\s*(?:[Ee]ditor[\u2019']s note\b|Note:)(?:[^()]|\([^()]*\))*\)"
+    r"|[;,]?\s*[Ee]ditor[\u2019']s note\b(?:[^()]|\([^()]*\))*(?=\))"
+    r"|\n+(?:Key note|Current practice|Now|Editor[\u2019']s note|Note)(?:, [^:\n]{1,40})?: [^\n]*")
+
+
+def notes_outside(text, missing):
+    """The notes that the layout does not count, as [start, end]: together they have the missing letters."""
+    spans = []
+    for note in REVIEW_NOTE.finditer(text):
+        # The blank or line in front of a note may belong to the print.
+        lead = len(note[0]) - len(note[0].lstrip())
+        spans.append([(note.start() + k, note.end()) for k in range(lead + 1)])
+
+    def pick(i, left):
+        if not left:
+            return []
+        if i == len(spans):
+            return None
+        for start, end in spans[i]:
+            if end - start <= left:
+                rest = pick(i + 1, left - (end - start))
+                if rest is not None:
+                    return [(start, end), *rest]
+        return pick(i + 1, left)
+    return pick(0, missing)
+
+
+def fit_review_layout(q):
+    """Lay our notes into the layout of the printed explanation. The record itself stays as it was approved."""
+    review, text = q['reviewLayout'], q['explanation']
+    layout, missing = review['explanation'], len(text) - sum(n for n in review['explanation'] if isinstance(n, int))
+    if not missing:
+        return q
+    notes = notes_outside(text, missing) if missing > 0 else None
+    if not notes:
+        raise ValueError(f"The layout of {q['id']} does not fit its explanation: {missing} letters")
+    fitted, read = [], 0  # read: letters of the text so far
+    for part in layout:
+        if not isinstance(part, int):
+            fitted.append(part)
+            continue
+        size = part
+        # A note stands with the words in front of it, a note on its own line at the end stands for itself below.
+        while notes and notes[0][0] - read <= size and not (notes[0][1] == len(text) and text[notes[0][0]] == '\n'):
+            size += notes[0][1] - notes[0][0]
+            notes.pop(0)
+        fitted.append(size)
+        read += size
+    for start, end in notes:
+        fitted.extend(['p', end - start, '/p'])
+    if sum(n for n in fitted if isinstance(n, int)) != len(text):
+        raise ValueError(f"The notes of {q['id']} do not fit its layout")
+    return dict(q, reviewLayout=dict(review, explanation=fitted))
+
+
 def clean_question(question):
     cleaned = dict(question)
     if cleaned.get('source') == 'harrison-rq' and cleaned.get('images') and not cleaned.get('reviewLayout'):
@@ -144,6 +202,8 @@ def clean_question(question):
         cleaned['q'] = '\n\n'.join(blocks).strip()
         if not 0 <= cleaned.get('stemImageCount', len(cleaned['images'])) <= len(cleaned['images']):
             raise ValueError(f"Invalid image split for {cleaned['id']}")
+    if cleaned.get('reviewLayout') and not cleaned.get('retired'):
+        cleaned = fit_review_layout(cleaned)
     if 'sourceChecked' in cleaned:
         cleaned['sourceChecked'] = clean_source_checked(cleaned['sourceChecked'])
     if isinstance(cleaned.get('explanationSource'), dict) and 'evidence' in cleaned['explanationSource']:
