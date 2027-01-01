@@ -59,7 +59,7 @@ The two small 2s in the name mark what counts double: **A**ge 75 and **S**troke.
 | 4 | **4.0%** |
 | 5 | 6.7% |
 | 6 | 9.8% |
-| 7, 8 and 9 | 9.6%, 6.7% and 15.2% |
+| 7<br>8<br>9 | 9.6%<br>6.7%<br>15.2% |
 
 **The bleeding score, HAS-BLED**
 
@@ -485,7 +485,7 @@ Everything else about fainting: <a href="?chapter=45s&amp;focus=full">Syncope an
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
 | **CHA₂DS₂-VASc annual stroke rates** | Score 0: **0%**, 1: **1.3%**, 4: **4.0%**, 5: **6.7%**, 6: **9.8%**, 7: **9.6%**, 8: **6.7%**, 9: **15.2%** | Score 0: **0.2%**, 1: **0.6%**, 4: **4.8%**, 5: **7.2%**, 6: **9.7%**, 7: **11.2%**, 8: **10.8%**, 9: **12.2%** (scores 2 and 3 match: 2.2% and 3.2%) |
-| **Warfarin target INR in older adults** | Target INR **2–3** [[p. 1203](?chapter=77#p1203)]. Target **2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)]. | States older adults typically require **2–5 mg daily** and lists **2–2.5** as the recommended target INR for patients over 65 |
+| **Warfarin target INR in older adults** | Target INR **2–3** [[p. 1203](?chapter=77#p1203)]. Target **2.5–3.5** for mechanical mitral valves and mechanical aortic valves with AF [[p. 1161](?chapter=75#p1161)]. | Older adults typically need **2–5 mg daily**. The recommended target INR over 65 is **2–2.5**. |
 | **Warfarin efficacy vs placebo** | States anticoagulant therapy reduces AF stroke risk and mortality without percentages [[p. 1202](?chapter=77#p1202)]. Harrison reports **64%** lower annual stroke risk vs placebo and **37%** vs antiplatelet therapy [p. 1950]. | Cites RCTs showing warfarin lowers stroke and systemic embolism by **67%**, ischemic stroke by **65%**, and all-cause mortality by **26%** vs placebo/control |
 
 **CHA₂DS₂-VASc annual stroke risk: Hazzard vs Ham's (Box 42.7)**

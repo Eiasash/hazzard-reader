@@ -123,6 +123,8 @@ Acute hematogenous long-bone infection needs **4–6 weeks** of antibiotics (no 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-5d5e6bceb2d9ff0127364f73"><span>June 2025 Basic Q102</span> Withholding empirical antibiotics pending culture results in stable vertebral osteomyelitis (pp. 1062–1063)</a></p>
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-9f42d74bd26f15ffdb55fe39"><span>May 2024 Basic Q134</span> First-line initial IV β-lactam therapy for <em>Pseudomonas aeruginosa</em> vertebral osteomyelitis (p. 1064)</a></p>
 
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-aa5e3ea32669e116822f830b"><span>June 2022 Basic Q106</span> Bone scan against CT for an infected hip implant with a draining sinus</a></p>
+
 <details class="study-self-check" data-check-key="h136:recall-1"><summary>Why does a normal CRP strongly argue against acute vertebral osteomyelitis, and when should antibiotics be started before culture results?</summary>
 
 <strong>CRP is elevated in 100%</strong> and <strong>ESR in 98%</strong> of acute vertebral osteomyelitis (vs only 65% leukocytosis and 40% neutrophilia), making normal CRP highly useful for exclusion. <strong>Withhold antibiotics until blood cultures or CT-guided/open biopsy identify the pathogen</strong>, starting empirical therapy beforehand <strong>only if the patient has sepsis syndrome or a new neurologic deficit</strong><span class="study-source-link"> (IDSA, 2015)</span>. (Harrison 22e, pp. 1062–1063)

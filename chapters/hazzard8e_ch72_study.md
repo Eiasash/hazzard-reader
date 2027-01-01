@@ -560,11 +560,11 @@ On p. 1106, the chapter prose omits Luxembourg when listing countries where volu
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-7bd5c333fb742a1192c41f33"><span>June 2023 Q39</span> Request to stop maintenance dialysis</a> <a class="study-source-link" href="?chapter=83#p1296" aria-label="Related teaching, Ch 83 p1296">Ch 83 p1296</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77439aa8a979ace4bbc4db8e"><span>June 2023 Q84</span> Responsible physician under Dying Patient Law</a> <a class="study-source-link" href="?chapter=72#ch72-il-authority" aria-label="Israeli law context">Israeli law</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-77439aa8a979ace4bbc4db8e"><span>June 2023 Q84</span> Responsible physician under Dying Patient Law</a> <a class="study-source-link" href="?chapter=72#ch72-il-authority" aria-label="Who decides under the law">Who decides under the law</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b548e0a478043a7ca7d21e89"><span>June 2023 Q87</span> Withholding dialysis via close-person statement</a> <a class="study-source-link" href="?chapter=72#ch72-il-close-person" aria-label="Israeli law context">Israeli law</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-b548e0a478043a7ca7d21e89"><span>June 2023 Q87</span> Withholding dialysis via close-person statement</a> <a class="study-source-link" href="?chapter=72#ch72-il-close-person" aria-label="Statement of a close person">Statement of a close person</a></p>
 
-<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-da1e76694d63f5b833729f75"><span>June 2022 Q31</span> Emergency hyperkalemia in final-stage dying patient</a> <a class="study-source-link" href="?chapter=72#ch72-il-emergency" aria-label="Israeli law context">Israeli law</a></p>
+<p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-da1e76694d63f5b833729f75"><span>June 2022 Q31</span> Emergency hyperkalemia in final-stage dying patient</a> <a class="study-source-link" href="?chapter=72#ch72-il-emergency" aria-label="Emergency treatment under the law">Emergency treatment under the law</a></p>
 
 <p class="study-question-row"><a href="?chapter=bank&amp;q=mcq-c96af8d727732c9078673e23"><span>June 2025 Q59</span> Deactivating ICD shocks vs continuous treatments</a> <a class="study-source-link" href="?chapter=72#ch72-il-icd" aria-label="Israeli law and IMA guidance">Israeli law</a></p>
 

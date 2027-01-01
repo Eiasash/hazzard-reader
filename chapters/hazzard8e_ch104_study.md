@@ -364,7 +364,7 @@ Function decides the strategy, never age alone.
 
 **Strategies for the infected prosthesis**
 
-| Strategy | When | Antibiotics |
+| Strategy | When | Antibiotics and procedures |
 |---|---|---|
 | Debridement, implant kept | Within one of the time limits: symptoms under 3 weeks, or under 30 days since implantation.<br>Stable implant.<br>Organism highly susceptible to a well-absorbed oral drug.<br>Skin and soft tissue in good condition<span class="study-source-link"> (Harrison 22e, p. 1067)</span>. | 2 weeks intravenous.<br>Then oral: 24 weeks for a knee, at least 12 for other joints. |
 | One-step exchange | Past one limit or both: symptoms of 3 weeks or more, or 30 days or more since implantation.<br>Highly susceptible organism.<br>When keeping the implant fits too: a loose implant is exchanged. | 2 to 6 weeks intravenous.<br>Then oral, as long as after debridement. |

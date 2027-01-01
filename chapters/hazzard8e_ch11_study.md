@@ -364,6 +364,20 @@ More than half of the residents take 9 or more drugs. Stop those that only preve
 | **Respiratory syncytial virus (RSV)** | One-time dose |
 | **Hepatitis A / hepatitis B** | Only if high risk |
 
+**Pneumococcal vaccine by what he had before (Ham's Figure 16.1, American intervals)**
+
+| Had before | What to give, and when |
+| --- | --- |
+| **None** | Option A: PCV20 or PCV21.<br>Option B: PCV15, and after at least 1 year PPSV23, PCV20, or PCV21. |
+| **PPSV23 only, at any age** | After at least 1 year: PCV20, PCV21, or PCV15. |
+| **PCV13 only, at any age** | After at least 1 year: PCV20 or PCV21. |
+| **PCV13 at any age and PPSV23 before age 65** | After at least 5 years: PCV20 or PCV21. |
+| **Complete series: PCV13 at any age and PPSV at 65 or later** | After at least 5 years: PCV20 or PCV21 (optional, based on shared decision making with the patient). |
+
+The usual intervals have exceptions in an immunocompromising condition, a cochlear implant, or a CSF leak.
+
+**In Israel:** one dose of PCV20, at least 1 year after the last older dose.
+
 <figure><img src="hams8e_ch16_figure-16-1_b59d500c.webp" alt="Figure 16.1"><figcaption>Pneumococcal vaccination recommendations and intervals by prior vaccine history (Ham's 8e, Fig. 16.1, p. 152)</figcaption></figure>
 
 - **Immunosenescence and opportunistic vaccination:** Aging slows immune activation, blunts primary and secondary antibody responses, and accelerates memory-cell loss, raising vulnerability to severe infection and viral reactivation. Review vaccination gaps at every clinic visit, hospital discharge, and long-term care stay.

@@ -143,7 +143,7 @@ Order brain magnetic resonance imaging (MRI), preferred over contrast CT, for SC
 **How to read NSCLC 8th-edition stages and operability thresholds**
 
 - **Anatomic survival ladder (Table 91-1, 5-year survival):** **Stage I** (≤4 cm, N0 M0: 68%–92%) → **Stage II** (>4–7 cm N0, or T1–T2 N1: 53%–60%) → **Stage III** (T3 N1, T4 or N2–N3: 13%–36%) → **Stage IV** (M1a–c: <10%).
-- **Pulmonary resection cutoffs (Harrison 22e):** **FEV₁ >2 L (>80%)** may tolerate pneumonectomy and **>1.5 L** lobectomy; resection is contraindicated if **FEV₁ <1 L**, **PCO₂ >45 mm Hg**, or **DLCO <40%**; predicted postoperative FEV₁ <0.8 L or **VO₂max <10–15 mL/kg/min** flag high surgical risk.
+- **Pulmonary resection cutoffs (Harrison 22e):** **FEV₁ >2 L (>80%)** may tolerate pneumonectomy and **>1.5 L** lobectomy; resection is contraindicated if **FEV₁ <1 L**, **PCO₂ >45 mm Hg**, or **DLCO <40%**; predicted postoperative FEV₁ <0.8 L or **VO₂max <10–15 mL/kg/min** flag high surgical risk. For pneumonectomy either limit is enough: FEV₁ **more than 2 L, or more than 80%** of predicted.
 - **Cardiac contraindications:** MI within **3 months** (relative within 6 months), uncontrolled arrhythmia, or severe pulmonary hypertension preclude major thoracic resection.
 - **Memory hook:** "**I** is **I**n place, **II** reaches the **nodes** nearby, **III** the **mediastinum**, **IV** goes **far**"; small-cell is only "**limited** (one radiation field) or **extensive**".
 

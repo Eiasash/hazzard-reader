@@ -480,7 +480,7 @@ Suspect it with an adenoma over 1 cm, head radiation or severe head injury. A no
 - Low free T4 with normal TSH is central hypothyroidism.
 - After menopause LH and FSH should be high. Premenopausal values mean failure.
 
-Check cortisol above all: low cortisol can kill. It needs hydrocortisone, an alert bracelet and the sick-day rules above (Daily dose, and sick days). Growth hormone generally does not help.
+Check cortisol above all: low cortisol can kill. It needs hydrocortisone, an alert bracelet and the sick-day rules above ([Daily dose, and sick days](?chapter=97s&focus=full#daily-dose-and-sick-days)). Growth hormone generally does not help.
 
 <div hidden data-reader-metadata="part" data-part="Water and salt"></div>
 
