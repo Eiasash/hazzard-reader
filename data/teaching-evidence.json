@@ -36430,12 +36430,6 @@
       "firstSix": "If an asymptomatic simple cyst is",
       "sha256": "82be566fa0de14288ce9060211d1229dc481e2b00571f1f5d5c9311808fb019e"
     },
-    "study/36s/diagram/0bb7eec435640daa49e7@0bb7eec435640daa49e747a824bd47acb304e51d593b1c479ce6f71e5d8092c6": {
-      "source": "Hazzard 8e",
-      "locator": "p. 537",
-      "firstSix": "TABLE 36-4 CRITERIA ALL OF WHICH",
-      "sha256": "30537db6ccca2e5e2ae2a675c15b0ea8a5e7ea1826543c559fd7124534bff68a"
-    },
     "study/36s/diagram/1490725ddcd9b61be178@1490725ddcd9b61be178c2a62d3a9bcd4158eb2845d8298cbf68a900cb4dfa4a": {
       "source": "Hazzard 8e",
       "locator": "p. 539",
@@ -37221,18 +37215,6 @@
       "locator": "p. 552",
       "firstSix": "Sexual dysfunction symptoms eg low libido",
       "sha256": "1e0a407d0cf968827a74faf5825923dfdf323a472c99a0fdd14d3162b6cb7385"
-    },
-    "study/37s/diagram/62b5e00810bd9f650ead@93a9bb0d096ec48c5e83c5742d8917888de3ef0daf0e39bf9c4aac2d0ae62fed": {
-      "source": "Hazzard 8e",
-      "locator": "p. 552",
-      "firstSix": "Sexual dysfunction symptoms eg low libido",
-      "sha256": "1e0a407d0cf968827a74faf5825923dfdf323a472c99a0fdd14d3162b6cb7385"
-    },
-    "study/37s/diagram/62b5e00810bd9f650ead@e5723dfe2e6b4d4bcafcb8a69647310da1d26d201fc7ec86829d1aa31d6c3854": {
-      "source": "Hazzard 8e",
-      "locator": "p. 552",
-      "firstSix": "As per the Endocrine Society clinical",
-      "sha256": "8b84a78a95adc7388843f9b441be88c46bc49d1b6ef050f0ffd183ec76bd23a7"
     },
     "study/37s/diagram/ac758988701f394441a0@09a58f02512d63aeba68791a7f01529115ed54fc6f2ad5ed71a8eafde9c395c9": {
       "source": "Hazzard 8e",
@@ -114821,12 +114803,6 @@
       "sha256": "89b7d333ea36375f3f9a0957bba9a017c06c9ad7c6a5bb5efdbd180a696b61a1",
       "source": "Harrison 22e"
     },
-    "study/H316s/sentence/492c79496e4800daf445@492c79496e4800daf445a927641977fc9cb6eef25f34ac6a6b521c245f6acb91": {
-      "firstSix": "Pulmonary edema ot ot ot T",
-      "locator": "p. 2329",
-      "sha256": "f0b033c98486b3c46b78552210ffa7104070cf335db26d7463eacb24f1f0d3dd",
-      "source": "Harrison 22e"
-    },
     "study/H316s/sentence/4e610784cebd46db01ff@4e610784cebd46db01ff2ded71153f77d80cd97f8b44428ff3ee5a028b550a1a": {
       "firstSix": "Pulmonary edema ot ot ot T",
       "locator": "p. 2329",
@@ -114911,18 +114887,6 @@
       "locator": "p. 2336",
       "firstSix": "Chest com pressions should be initiated",
       "sha256": "b2be0e74d69abe6b920f8eae19beba2f5bebd62ab9b6dd8c0586c6eb3a2d103e"
-    },
-    "study/H317s/row/fe45c0828475212902d8@4f80181f0b57e92900915cde9bec26a4b1b8388a9540cae02428eaf2ea0f63a6": {
-      "firstSix": "TABLE 317-3 Implantable Cardioverter Defibrillator ICD",
-      "locator": "p. 2339",
-      "sha256": "2410fc37bf749adb4984239d33642d8e5ffd1c200b9f6c9951b1ba1edb8f712a",
-      "source": "Harrison 22e"
-    },
-    "study/H317s/row/fe45c0828475212902d8@d7304af2958bdc2914b28493afa1b870264bd10a40b7bee7b599d29d5a868823": {
-      "firstSix": "TABLE 317-3 Implantable Cardioverter Defibrillator ICD",
-      "locator": "p. 2340",
-      "sha256": "e78e2338bbaf4698d73deb7493d8a919be064d94e9ded66e88d96164de48210e",
-      "source": "Harrison 22e"
     },
     "study/H317s/sentence/1314af45405b751b91e0@1314af45405b751b91e08e6c5e220897643b80b9833450d46789254e6f1a49d6": {
       "source": "Harrison 22e",
@@ -125521,30 +125485,6 @@
       "sha256": "0489a1ba3c58807afd2f827a28afcdbb3707bd5f71e4d042e964dada477b7013",
       "source": "Harrison 22e"
     },
-    "study/H56s/row/0426298ba41b2a78fff5@4f45c89a3f29979c3c3e7561199f01e20a232cae35b1fa01f4fbcb25c0be9f96": {
-      "firstSix": "2024",
-      "locator": "PDF p. 1",
-      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b",
-      "source": "subspecialty/2024a_key.pdf"
-    },
-    "study/H56s/row/0426298ba41b2a78fff5@5b0db438823dc03927337934134fa5a1c72c2cb19ee762a8d0f2108bb254d927": {
-      "firstSix": "The recommended dose is 10 mL",
-      "locator": "p. 361",
-      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
-      "source": "Harrison 22e"
-    },
-    "study/H56s/row/0426298ba41b2a78fff5@91952f283a1ed988a5ef3f926d72a1ce52aede7d5c306d12066cbce59fd32461": {
-      "firstSix": "The effect of the infusion starts",
-      "locator": "p. 361",
-      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0",
-      "source": "Harrison 22e"
-    },
-    "study/H56s/row/0426298ba41b2a78fff5@e630e0ab1070fd3d055beec42f6020a264a176d4100d9ee1d9abc45bb86c7e7b": {
-      "firstSix": "The recommended dose is 10 units",
-      "locator": "p. 361",
-      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908",
-      "source": "Harrison 22e"
-    },
     "study/H56s/row/0f77ecd6d74c8d3d4f3a@2278cf51640d91e25eec4f22bef9da282d94a78ecc14cf677cd8869d3a74f300": {
       "source": "Harrison 22e",
       "locator": "p. 361",
@@ -132135,30 +132075,6 @@
       "firstSix": "These two basic features mandate early",
       "locator": "p. 580",
       "sha256": "4e273a85910f8f0f7ae7a26774586dd0cf297d81cc335597f770bc697927126e",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/row/8224242370b4e19e20e3@6c735a98e485038c89e43cbd9cdb6511527a74985ba3a2cc17723deb611f8872": {
-      "firstSix": "It increases uric acid solubility but",
-      "locator": "p. 593",
-      "sha256": "a656d90ab368f24d7f4e1281288460d7e442d46f5d010ee020d1f5804822ac31",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/row/8224242370b4e19e20e3@8a4fca4efc86555e5b4c911e51ec5ecd695f08a6ab62968fdcace1a492b82ff3": {
-      "firstSix": "per day Monitor serum chemistry If",
-      "locator": "p. 594",
-      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/row/8224242370b4e19e20e3@9fb204c3abf06c1048a6c7a22e12b1d5eafcf3442ddf7fe73fb09ac1797b36a7": {
-      "firstSix": "594 3 4 E F 2",
-      "locator": "p. 594",
-      "sha256": "3b8168bd46297179df6a4671676e73b6bd7da2f5ea7ae73abe4a783da78c0a90",
-      "source": "Harrison 22e"
-    },
-    "study/H80s/row/8224242370b4e19e20e3@b52f1059a1752ff3025b76bd69d94ab1eeb4aba436d2c9a6c3aec9899fbc39b4": {
-      "firstSix": "per day Administer allopurinol at 300",
-      "locator": "p. 594",
-      "sha256": "c99292ea4bea7f61b5c6a02e90f298b541c870e3eb3a1466f00de3b0c8253376",
       "source": "Harrison 22e"
     },
     "study/H80s/row/f42999ae0ddbda6c660d@442bf775902a6b1a65d6d56066b5b02298708cb4b0c1be6aa8a350705f0c69c8": {
@@ -178797,26 +178713,6 @@
         }
       ]
     },
-    "study/92s/row/68c9bdfdaefa01d10690@bf6f3e28655caac917552499d43dece0980fcd8430ada98171f052e534b06f3b": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1439",
-      "firstSix": "Sensitivity of FIT to detect CRC",
-      "sha256": "068481d202538e8b5ede221f2e70fa434333a1cfeb3609700c044693599fe5d3",
-      "also": [
-        {
-          "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
-          "locator": "section: Stool-Based Tests",
-          "firstSix": "9 10 Using the threshold recommended",
-          "sha256": "aa3e683e01aaba27963bd431d16b7bc496b0084f5c1413479b7facc000298748"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1439",
-          "firstSix": "In fact sensitivity of fecal immunochemical",
-          "sha256": "ab716a9234c0a61bb685d329e9211c39b80ac495a483003cc4d77c8ad52b695b"
-        }
-      ]
-    },
     "study/92s/sentence/d26bf2d5770ebf5ddfff@d26bf2d5770ebf5ddfff426c7318d1daf2cd74bd10dd66a7d9628beaabc942cf": {
       "source": "Hazzard 8e",
       "locator": "p. 1447",
@@ -179576,12 +179472,6 @@
           "sha256": "4c825c9d84a96c6f44000f73cf40c04306de352d476b08e0c8fa029907cf8822"
         }
       ]
-    },
-    "study/92s/row/68c9bdfdaefa01d10690@d07e7af0487466e19dea5b442e5022308a332a2f6d63c128930fc84b3bff6229": {
-      "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
-      "locator": "section: Stool-Based Tests",
-      "firstSix": "Positive results on stool-based screening tests",
-      "sha256": "1dc095976147d01a2e30e3f7fd0b014278edf8170515cab13cc68c00f36e2443"
     },
     "study/92s/row/a6a545a3caefb149ec50@d6bed21b6ea09da5e3734483ccf3ecdd8756caa9fc9d4e4fc413b295510d79f9": {
       "source": "Hazzard 8e",
@@ -931020,12 +930910,6 @@
       "firstSix": "Alternatively or in addition 80 yrs",
       "sha256": "c8033aab3c6c531897e590ef01d31190cc943d6eb572086675dcfc423e5450fb"
     },
-    "study/29s/sentence/d5524d6f76078c85dedc@d5524d6f76078c85dedc8c4c0ff11b3963e5fe08c15618b9ec449a6725fe4bcf": {
-      "source": "Hazzard 8e",
-      "locator": "p. 402",
-      "firstSix": "Patients who had both a major",
-      "sha256": "87d4d7d3872c322ef09d6fd101db3e1dd289480f5ecd76562ab60869d3e8f8dc"
-    },
     "study/91s/sentence/f5ec0afdb554a36bf0ff@f5ec0afdb554a36bf0ffdcb6896c02b04cc84ac8b1c44ce6f5223f876c21ab4f": {
       "source": "Hazzard 8e",
       "locator": "p. 1432",
@@ -938431,12 +938315,6 @@
       "locator": "PDF p. 39",
       "firstSix": "IIa C Patients with STEMI Enoxaparin",
       "sha256": "32bc9401ac3038ce5a46bdbee55bab1599557787132c62c7c74adceb3095abbd"
-    },
-    "study/29s/row/6a55f40c581b4675eca3@6a55f40c581b4675eca3df85cdb7f36a641ed617386895715bee61e842f02c3a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 402",
-      "firstSix": "Patients who had both a major",
-      "sha256": "87d4d7d3872c322ef09d6fd101db3e1dd289480f5ecd76562ab60869d3e8f8dc"
     },
     "study/78s/row/7affcc3f3519171e3b61@02ebc097919fe374a72e92b1f00d25e4856560c84bf73dbcc14b0c987d108ee2": {
       "source": "Hazzard 8e",
@@ -986232,32 +986110,6 @@
       "firstSix": "Given the clinically significant cardiovascular and",
       "sha256": "8f2d1fd3a44f41e26248dfef094a07b92b14ac2a1ee261a65cb9eb415e49e174"
     },
-    "study/69s/row/96cd0d0d271e09d53388@1afadb00b27731bdf197914fcf8721c250adcdf7d245e4a780863df20c077442": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1073",
-      "firstSix": "In the palliative care setting for",
-      "sha256": "d57f02a6ae5b48b7bb95c477cd86bcbc10bd0b7c0a52686f3dbae08ddbc0e4cd"
-    },
-    "study/69s/row/96cd0d0d271e09d53388@014011ed1a31ba2103f17548f05a4371cfa9f320881b56c2e658392c63f471dc": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1073",
-      "firstSix": "In a study of predominantly older",
-      "sha256": "a3b9cae4e4da0fcd766b6d0a5a813198c3150e62c655aae71dc9f3e61283f613",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1073",
-          "firstSix": "A recent within-person crossover trial cast",
-          "sha256": "aa63cbb8752dfa95c44b4fc55cd9cce8fed2a30b3966d3216cd592cab8256b7e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1073",
-          "firstSix": "Among 43 participants who alternated between",
-          "sha256": "f6c2d1d9b9f0493a89f2dcd8d4cc3cf9734aa9ac25b64b7bdd124e3e22d536d3"
-        }
-      ]
-    },
     "study/103s/row/701ae3f6157d2a2a00c7@9a396918097bf655ea2442a0c429c25ff4d8d055f82f249b0181fe47af277f0d": {
       "source": "Hazzard 8e",
       "locator": "p. 1658",
@@ -993043,12 +992895,6 @@
       "firstSix": "Oral hypoglycemic agonists should not be",
       "sha256": "9d1b38a93a4a8f960c28dfabad2e484c04ae68d512dcab173e3a238d06274a92"
     },
-    "study/95s/sentence/65def4329d4e271d698f@65def4329d4e271d698ff279975b7c41f053c70c3c148d291beb4761bf69970b": {
-      "source": "Harrison 22e",
-      "locator": "p. 889",
-      "firstSix": "TABLE 116-3 Risk Stratification in Myeloma",
-      "sha256": "afaa146016b4c5b0550786bf688ddec2549ab71980f10f5e8c7a88681f95b096"
-    },
     "study/88s/sentence/aff48a11b0664454d6f9@aff48a11b0664454d6f9053982ab536189516b32b10c035b287f88552fc902f2": {
       "source": "guidelines/PubMed-36252154-Morris-2023-ASCO-metastatic-colorectal-cancer-guideline-JCO-abstract.txt",
       "locator": "section: RECOMMENDATIONS",
@@ -994620,36 +994466,6 @@
       "locator": "p. 3648",
       "firstSix": "Rare cases continue to progress after",
       "sha256": "657bbbd847a510f63fcff3cc67bd9d51e4dc2600899fa3ac84deb9367f65d895"
-    },
-    "study/8s/row/8df3214b41aeb5b68f26@7c363a9a9471a096dc6a82d5244eb35b53b2139fd486791d740c9a388c8ebdf1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 122",
-      "firstSix": "Education bias when 12 y of",
-      "sha256": "3373ff10850ea3926bad9a068a9d9456dc6d324c28fcd48be85c0267f694809d"
-    },
-    "study/8s/row/8df3214b41aeb5b68f26@005e0cb60b9e0a92d97090fded5fc9ffc7187f19d739879fbdb6f854b212858b": {
-      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
-      "locator": "section: Is training and certification mandatory?",
-      "firstSix": "MoCA Certification remains required for healthcare",
-      "sha256": "dfadf006e4afd8086ecc52a3d9790d6fdd344e0022bd0f0524b9a1f37f7c7e13"
-    },
-    "study/8s/row/8df3214b41aeb5b68f26@50838977034062b00d4ba5a8f4022978c0da532856fbfe6c86965014a5db8a17": {
-      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
-      "locator": "section: Is training and certification mandatory?",
-      "firstSix": "As of December 2025 MoCA Certification",
-      "sha256": "7c4db29fc278e691d17b4f7e7296adef8bb0a0d9b2ae9e08028db84d6151afbb"
-    },
-    "study/8s/row/8df3214b41aeb5b68f26@d7d4e31c625aff7c90df1ae858c207b9addbf1414e323393251dc8ed6efbb52a": {
-      "source": "Hazzard 8e",
-      "locator": "p. 122",
-      "firstSix": "Mini-CogTM 2 4 76 89 Developed",
-      "sha256": "a2d380522ddb4ad91552e5d83b9404245a2c558df1b0c768bcda330cbe3d9ac0"
-    },
-    "study/8s/row/8df3214b41aeb5b68f26@832ed288035f4738850bfc23377186362cdd755f9a19b34f3eae0b33103fbdc4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 122",
-      "firstSix": "Requires paid certification at https www.mocatest.org",
-      "sha256": "282517413f3d843599d26fd0fefcb1cb9a518ab2dd078e552f62c0e969c4b710"
     },
     "study/85s/sentence/236998588f50a492ff00@236998588f50a492ff009f19ed497b8cc14ffdab35fe562d92928527f2e0dcc0": {
       "source": "Harrison 22e",
@@ -1008391,40 +1008207,6 @@
         }
       ]
     },
-    "study/155s/row/504a5b83d51c6b58c2ed@154ce27d5b02a0f0a95baf1aa247b001e2477a3ac29e4e74119b35a0dfd19a10": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "3 Moderate Assistance The patient requires",
-      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
-    },
-    "study/155s/row/504a5b83d51c6b58c2ed@6f2ee574b5753134449282a4f3ec3d4f2a6e8a6fc5eeecb581d00a777c2c8a38": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "4 Minimal Contact Assistance The patient",
-      "sha256": "f328a75395e4c80429dc3c2182bf1b6469e2ff4faf81353ce05cfa2425e1f5b7",
-      "also": [
-        {
-          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "2 Maximal Assistance The patient expends",
-          "sha256": "a1be737549a1f22a22e83c0ad8d95c9188217fe4b2be04b79b4d2f7323143693"
-        }
-      ]
-    },
-    "study/155s/row/504a5b83d51c6b58c2ed@ed0a4bdfd68e87b5eff4320f0c78ea5630e6463c7da895dc44e8a97f8a7e3cfc": {
-      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-      "locator": "PDF p. 47",
-      "firstSix": "2 Maximal Assistance The patient expends",
-      "sha256": "a1be737549a1f22a22e83c0ad8d95c9188217fe4b2be04b79b4d2f7323143693",
-      "also": [
-        {
-          "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
-          "locator": "PDF p. 47",
-          "firstSix": "3 Moderate Assistance The patient requires",
-          "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
-        }
-      ]
-    },
     "study/155s/row/5101a6e7fcc196191cf0@5101a6e7fcc196191cf0085fd8433dd13ce88524b57c36719c42a05a8cca1519": {
       "source": "guidelines/Hartford-Try-This-23-Lawton-IADL-2019.pdf",
       "locator": "PDF p. 2",
@@ -1014818,32 +1014600,6 @@
           "sha256": "749899ca614d01f83efa22f739618404b13144bc0ed5e2c40bddd14cfc1b4626"
         }
       ]
-    },
-    "study/108s/row/f00d901e74510623d859@3ecaa5f09114dbc74f121b266ba880a00b4ff551cc90b6a7cf5febd1c469c6bd": {
-      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "On days patients with severe renal",
-      "sha256": "f5a4a20cb5b035f55e00b729ca3d7e23feec4132889e6494605e293ee7106fab"
-    },
-    "study/108s/row/f00d901e74510623d859@3f9b5c26c26d116a9ce09da09407e27b6339b1e66cce67788b119d2fff1c634c": {
-      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Day 1 300 mg nirmatrelvir two",
-      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e",
-      "also": [
-        {
-          "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-          "locator": "section: dosage_and_administration",
-          "firstSix": "Moderate renal impairment eGFR 30 to",
-          "sha256": "a06122669a859d4abc9cb561a1a76de22401c059676945eca05208fbb75b7b5a"
-        }
-      ]
-    },
-    "study/108s/row/f00d901e74510623d859@97ffd2ae31f150587a511ae3d79730f646919923609312437ceb9a25baf35ace": {
-      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
-      "locator": "section: dosage_and_administration",
-      "firstSix": "Day 1 300 mg nirmatrelvir two",
-      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e"
     },
     "study/108s/sentence/10a0f492db001532aec1@10a0f492db001532aec182afb2664f84eb65aad66b0c5209c6e62d5a919a3961": {
       "source": "guidelines/PMC6653685-Uyeki-2019-IDSA-seasonal-influenza-guideline-fulltext.xml",
@@ -1030895,26 +1030651,6 @@
       "firstSix": "As mentioned earlier screening should continue",
       "sha256": "5bddc1f04854b729a4f5a2e8de2ca758c739948baa8fda7f5210c1548b99f5b8"
     },
-    "study/36s/diagram/ecfe5830ca2a158a72a1@8161fc24e3074d1043ac3127753b518d2d62cdc73d14aae3c949b02d913bef3c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 537",
-      "firstSix": "Screening of women who have undergone",
-      "sha256": "c61db506c7ada80bde1bd60f51fb7bee82e05967e09f1fc7f5c0aa72c3d6f01d",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 537",
-          "firstSix": "screening 3 consecutive negative cervical cytology",
-          "sha256": "6c681fe02baa27511df72621bdfd94ed8bc2c599bba09f83e14d25b8565a119a"
-        }
-      ]
-    },
-    "study/36s/diagram/ecfe5830ca2a158a72a1@df536dd468fba15c553501b86d8bd4c7175f166b535b59ccb017c4485f486050": {
-      "source": "Hazzard 8e",
-      "locator": "p. 537",
-      "firstSix": "If a cervix is unexpectedly discovered",
-      "sha256": "1240cbf168ddb0cb84d0acde55cf28b148c430b2037e0ec09d2cda7ad02e3a74"
-    },
     "study/36s/sentence/230a28dbee9e88149106@230a28dbee9e881491069ce3badfa91feaa3dddda6002316b32a7af07fac5ff8": {
       "source": "Hazzard 8e",
       "locator": "p. 541",
@@ -1035603,20 +1035339,6 @@
         }
       ]
     },
-    "study/H18s/row/2568c5f92db54f5be9df@2568c5f92db54f5be9dfacc52b1c8940e8994b500dc7d8b325407d14697a379f": {
-      "source": "guidelines/NICE-NG127-2026-neurological-conditions-adults-recognition.html",
-      "locator": "section: 1.7.3",
-      "firstSix": "Refer immediately in line with local",
-      "sha256": "8860d589f4bc4835031ec92979ee8009b21f86a95901d78a2edd4032e69ed355",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 120",
-          "firstSix": "Patients frequently report sensory deficits and",
-          "sha256": "bc0561d55c78f2ebeaa15a2619a3c8f95cd8dc0da24e045fab5cf69794c0d935"
-        }
-      ]
-    },
     "study/H18s/row/779ef2a9533e15bb11b0@779ef2a9533e15bb11b0addb79654d6dc788da24c5fc30d103cfb327cd4d6a03": {
       "source": "Hazzard 8e",
       "locator": "p. 1638",
@@ -1036672,20 +1036394,6 @@
       "locator": "section: RECOMMENDATIONS",
       "firstSix": "In out-of-hospital emergency department or general",
       "sha256": "417c28efb492fd7ce51aeb90cf4603bcf7caa596d1bfc38a04610f75f8c2ed63"
-    },
-    "study/H314s/row/0da12d70ff8ee48ba7aa@0da12d70ff8ee48ba7aabb68c1b5c546534b602ff7d9442e42856989326eccaa": {
-      "source": "Harrison 22e",
-      "locator": "p. 2994",
-      "firstSix": "Secondary adrenal insufficiency caused by ACTH",
-      "sha256": "784db96031e7b60a405a474d6e525586c0dff17a34bd11ae3a8f84c84ca5bbd2",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 2311",
-          "firstSix": "Studies have demonstrated extravasation of up",
-          "sha256": "445da2a7e61275589cc3e8832fc2779f21c3c31b93cd60520e613baacc23ef3f"
-        }
-      ]
     },
     "study/H314s/row/26f595decfc516638e87@26f595decfc516638e87393be64827116820589eebcc3cb37aa5d38832ba95a8": {
       "source": "Harrison 22e",
@@ -1038886,12 +1038594,6 @@
           "sha256": "d1db53ce03c72883b49b50568a7c22a57853a845fbd748de81e0847f66b55c94"
         }
       ]
-    },
-    "study/H388s/row/30e5ccc10e52d3a017e9@30e5ccc10e52d3a017e9220c0f895ac73b4eca7f95c7e697b92c3324bca78d6d": {
-      "source": "Harrison 22e",
-      "locator": "p. 3030",
-      "firstSix": "A normal TSH level excludes primary",
-      "sha256": "5bd84dccf126e97966898fc5126fccdb264d105e9874fffcd787741dabebc2e3"
     },
     "study/H388s/row/665dae2aa6d618dacfbd@665dae2aa6d618dacfbdb1454103ebeb9430c341b9d5c911f4b1df3f50b65c19": {
       "source": "Harrison 22e",
@@ -1041230,6 +1040932,736 @@
       "locator": "p. 621",
       "firstSix": "Patients with a forced expiratory volume",
       "sha256": "8c6e46638da0a44540dd53596f4679fcd6ef19266dfdeb2123e93b3b396652ed"
+    },
+    "study/108s/row/7ee3222acdf489cfe89f@3ecaa5f09114dbc74f121b266ba880a00b4ff551cc90b6a7cf5febd1c469c6bd": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "On days patients with severe renal",
+      "sha256": "f5a4a20cb5b035f55e00b729ca3d7e23feec4132889e6494605e293ee7106fab"
+    },
+    "study/108s/row/7ee3222acdf489cfe89f@64b078d10b69d74b6b8ff44d3ae7a0287301486ecc15bcc8c55f79b54daaee27": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e"
+    },
+    "study/108s/row/7ee3222acdf489cfe89f@ec2d3e57d6accd6d33bed3713c4e02b6d60105c04bbf62abbc33def31f00bd59": {
+      "source": "guidelines/FDA-label-Paxlovid-nirmatrelvir-ritonavir-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Day 1 300 mg nirmatrelvir two",
+      "sha256": "f067f0f14bdfb065e939ea2107831f33f7f2ae86f494043055f0e436eb3f2f1e"
+    },
+    "study/155s/row/80be34db1d96259b5aac@154ce27d5b02a0f0a95baf1aa247b001e2477a3ac29e4e74119b35a0dfd19a10": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
+    },
+    "study/155s/row/80be34db1d96259b5aac@2f3002419b7f4c8014261917ef14e33b068c165a57752c18c7a00bcb47edd871": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although the Katz ADL Index is",
+      "sha256": "a37909b1850278476286b91cbac9c579dd06858472844d5cc6c81bf2c094abe6",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "3",
+          "sha256": "267c23695b6e8fc29bd88b9f5d1962d3d208fa9c2fafd974614e6ab3b84fa55c"
+        }
+      ]
+    },
+    "study/155s/row/80be34db1d96259b5aac@724fce1a036e5ced8d26c39166a590bb47c1a8fff465a96ef02004d1f186f54a": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
+    },
+    "study/155s/row/fdb37a5f6f41b339a9ea@0e4b08384337676f8b08471062a3296cdeffed06fd16864f53354c76feb18a37": {
+      "source": "guidelines/Hartford-Try-This-02-Katz-Index-ADL-2007.pdf",
+      "locator": "PDF p. 2",
+      "firstSix": "Although the Katz ADL Index is",
+      "sha256": "a37909b1850278476286b91cbac9c579dd06858472844d5cc6c81bf2c094abe6",
+      "also": [
+        {
+          "source": "guidelines/PMC11628411-2024-Barthel-Index-Appendix-fulltext.pdf",
+          "locator": "PDF p. 10",
+          "firstSix": "2",
+          "sha256": "6bc54f13bea593dc5e1c8e6b16249e669d1ce99cbeac65f2a10f36e1d86f1fd4"
+        }
+      ]
+    },
+    "study/155s/row/fdb37a5f6f41b339a9ea@154ce27d5b02a0f0a95baf1aa247b001e2477a3ac29e4e74119b35a0dfd19a10": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "3 Moderate Assistance The patient requires",
+      "sha256": "fef51c26994d8a475e10027f58971d4eaa89a49d4373f1f38dbc655d8dadb05c"
+    },
+    "study/155s/row/fdb37a5f6f41b339a9ea@5504e2c89f7fce49ea7e6bf3da900cf40526f6300dacafb8eff09563d6d5062d": {
+      "source": "guidelines/CMS-IRF-PAI-Training-Manual-2012-FIM.pdf",
+      "locator": "PDF p. 47",
+      "firstSix": "2 Maximal Assistance The patient expends",
+      "sha256": "a1be737549a1f22a22e83c0ad8d95c9188217fe4b2be04b79b4d2f7323143693"
+    },
+    "study/29s/row/f00c27d0979aadc3019e@9ae87bca500e60862e07247ffa86fdde27e548f3112b6c69446b0315caf0bc28": {
+      "source": "Hazzard 8e",
+      "locator": "p. 402",
+      "firstSix": "Patients who had both a major",
+      "sha256": "87d4d7d3872c322ef09d6fd101db3e1dd289480f5ecd76562ab60869d3e8f8dc"
+    },
+    "study/29s/row/f00c27d0979aadc3019e@fb295aa01257408e94e9be7ce9168f012449ab37c2d727156421f09d632ce1ab": {
+      "source": "Hazzard 8e",
+      "locator": "p. 402",
+      "firstSix": "Patients who had both a major",
+      "sha256": "87d4d7d3872c322ef09d6fd101db3e1dd289480f5ecd76562ab60869d3e8f8dc"
+    },
+    "study/34s/sentence/3a5f72ae2d1a8db4dc92@3a5f72ae2d1a8db4dc927e519c336bc5604c3b6c8add4d0a4e7868f3c0263243": {
+      "source": "Hazzard 8e",
+      "locator": "p. 496",
+      "firstSix": "A normal ear Figure 34-5C right",
+      "sha256": "3b1f560da8e94ee6b347ad4de5d74ae7cf097bac99c1193107b630af53ce00e0"
+    },
+    "study/36s/diagram/3f1dad07e245233a2861@3f1dad07e245233a28618511c1f8c4f0de6b6840195571efb4f6808d64afefec": {
+      "source": "Hazzard 8e",
+      "locator": "p. 537",
+      "firstSix": "Adequate negative screening 3 consecutive negative",
+      "sha256": "11d764505bda1f8ff474bfe21b3bbd12e2ab9d3f2b3dba9c96ba8264fc6fafb3"
+    },
+    "study/36s/diagram/9060e22797a442d67739@9060e22797a442d67739a4f9ca3e8d248eec829d2dd54ed9d4e2d0a376db174e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 537",
+      "firstSix": "TABLE 36-4 CRITERIA ALL OF WHICH",
+      "sha256": "95f3336c270ff3613ac13e7c1d726f0bd7dcf9d4c347f6f0e833afba12bb284b"
+    },
+    "study/36s/diagram/a4f57317ffb94cabffd6@a4f57317ffb94cabffd61d4fb1fde84f9fa43182ea2ac56f2de8ddc1988fc697": {
+      "source": "Hazzard 8e",
+      "locator": "p. 537",
+      "firstSix": "Screening of women who have undergone",
+      "sha256": "c61db506c7ada80bde1bd60f51fb7bee82e05967e09f1fc7f5c0aa72c3d6f01d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 537",
+          "firstSix": "Adequate negative screening 3 consecutive negative",
+          "sha256": "11d764505bda1f8ff474bfe21b3bbd12e2ab9d3f2b3dba9c96ba8264fc6fafb3"
+        }
+      ]
+    },
+    "study/36s/diagram/df536dd468fba15c5535@df536dd468fba15c553501b86d8bd4c7175f166b535b59ccb017c4485f486050": {
+      "source": "Hazzard 8e",
+      "locator": "p. 537",
+      "firstSix": "If a cervix is unexpectedly discovered",
+      "sha256": "1240cbf168ddb0cb84d0acde55cf28b148c430b2037e0ec09d2cda7ad02e3a74"
+    },
+    "study/36s/diagram/ec011bb47f90cf1162dd@ec011bb47f90cf1162dde637d48cf5b748271abde0be822b5e6d64d630fe7ce3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 537",
+      "firstSix": "Screening of women who have undergone",
+      "sha256": "c61db506c7ada80bde1bd60f51fb7bee82e05967e09f1fc7f5c0aa72c3d6f01d",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 537",
+          "firstSix": "Adequate negative screening 3 consecutive negative",
+          "sha256": "11d764505bda1f8ff474bfe21b3bbd12e2ab9d3f2b3dba9c96ba8264fc6fafb3"
+        }
+      ]
+    },
+    "study/37s/diagram/8cfde5634347c7aa2f54@8cfde5634347c7aa2f54b7972432e09afade3970314201840b7fba58559e6af2": {
+      "source": "Hazzard 8e",
+      "locator": "p. 552",
+      "firstSix": "As per the Endocrine Society clinical",
+      "sha256": "8b84a78a95adc7388843f9b441be88c46bc49d1b6ef050f0ffd183ec76bd23a7"
+    },
+    "study/69s/row/ba5a799513f3ac880bab@014011ed1a31ba2103f17548f05a4371cfa9f320881b56c2e658392c63f471dc": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "In a study of predominantly older",
+      "sha256": "a3b9cae4e4da0fcd766b6d0a5a813198c3150e62c655aae71dc9f3e61283f613",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "A recent within-person crossover trial cast",
+          "sha256": "aa63cbb8752dfa95c44b4fc55cd9cce8fed2a30b3966d3216cd592cab8256b7e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1073",
+          "firstSix": "Among 43 participants who alternated between",
+          "sha256": "f6c2d1d9b9f0493a89f2dcd8d4cc3cf9734aa9ac25b64b7bdd124e3e22d536d3"
+        }
+      ]
+    },
+    "study/69s/row/ba5a799513f3ac880bab@c84dd7072a032976985ef8726bfdf9cac99935106f336303c932d443a42dc474": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1073",
+      "firstSix": "In the palliative care setting for",
+      "sha256": "d57f02a6ae5b48b7bb95c477cd86bcbc10bd0b7c0a52686f3dbae08ddbc0e4cd"
+    },
+    "study/71s/sentence/d405e3500044e8cbcd54@d405e3500044e8cbcd54343794249bc00e0687c4031aa1f14c0d3e71de09c511": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1090",
+      "firstSix": "Step 1 Prepare In the outpatient",
+      "sha256": "ed77fa1c23e31637fb3d996af8e525fdaf47e8ca1e7b9fefdccfc7ec66ca673f"
+    },
+    "study/8s/row/fe642bffbb1aa61a347d@005e0cb60b9e0a92d97090fded5fc9ffc7187f19d739879fbdb6f854b212858b": {
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
+      "locator": "section: Is training and certification mandatory?",
+      "firstSix": "MoCA Certification remains required for healthcare",
+      "sha256": "dfadf006e4afd8086ecc52a3d9790d6fdd344e0022bd0f0524b9a1f37f7c7e13"
+    },
+    "study/8s/row/fe642bffbb1aa61a347d@50838977034062b00d4ba5a8f4022978c0da532856fbfe6c86965014a5db8a17": {
+      "source": "guidelines/MoCA-official-site-FAQ-mocacognition-2026.html",
+      "locator": "section: Is training and certification mandatory?",
+      "firstSix": "As of December 2025 MoCA Certification",
+      "sha256": "7c4db29fc278e691d17b4f7e7296adef8bb0a0d9b2ae9e08028db84d6151afbb"
+    },
+    "study/8s/row/fe642bffbb1aa61a347d@7c363a9a9471a096dc6a82d5244eb35b53b2139fd486791d740c9a388c8ebdf1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Education bias when 12 y of",
+      "sha256": "3373ff10850ea3926bad9a068a9d9456dc6d324c28fcd48be85c0267f694809d"
+    },
+    "study/8s/row/fe642bffbb1aa61a347d@832ed288035f4738850bfc23377186362cdd755f9a19b34f3eae0b33103fbdc4": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Requires paid certification at https www.mocatest.org",
+      "sha256": "282517413f3d843599d26fd0fefcb1cb9a518ab2dd078e552f62c0e969c4b710"
+    },
+    "study/8s/row/fe642bffbb1aa61a347d@979ec5c3dc0e92758bc2b6ccd90b886800180b156afceb19d912758a36d4f743": {
+      "source": "Hazzard 8e",
+      "locator": "p. 122",
+      "firstSix": "Mini-CogTM 2 4 76 89 Developed",
+      "sha256": "a2d380522ddb4ad91552e5d83b9404245a2c558df1b0c768bcda330cbe3d9ac0"
+    },
+    "study/92s/row/63c93286a69a5e1a6b9f@bf6f3e28655caac917552499d43dece0980fcd8430ada98171f052e534b06f3b": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1439",
+      "firstSix": "Sensitivity of FIT to detect CRC",
+      "sha256": "068481d202538e8b5ede221f2e70fa434333a1cfeb3609700c044693599fe5d3",
+      "also": [
+        {
+          "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+          "locator": "section: Stool-Based Tests",
+          "firstSix": "9 10 Using the threshold recommended",
+          "sha256": "aa3e683e01aaba27963bd431d16b7bc496b0084f5c1413479b7facc000298748"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1439",
+          "firstSix": "In fact sensitivity of fecal immunochemical",
+          "sha256": "ab716a9234c0a61bb685d329e9211c39b80ac495a483003cc4d77c8ad52b695b"
+        }
+      ]
+    },
+    "study/92s/row/63c93286a69a5e1a6b9f@d07e7af0487466e19dea5b442e5022308a332a2f6d63c128930fc84b3bff6229": {
+      "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+      "locator": "section: Stool-Based Tests",
+      "firstSix": "Positive results on stool-based screening tests",
+      "sha256": "1dc095976147d01a2e30e3f7fd0b014278edf8170515cab13cc68c00f36e2443"
+    },
+    "study/92s/row/63c93286a69a5e1a6b9f@e374c058b37bba8fed05fdadc9b9562f937fd98387d07d2806c5b07ec12e2692": {
+      "source": "guidelines/USPSTF-2021-colorectal-cancer-screening-recommendation-page.html",
+      "locator": "section: Stool-Based Tests",
+      "firstSix": "Both high-sensitivity gFOBT and FIT detect",
+      "sha256": "df01f7fca6064a5796413aa1732d45dd685e5fca5ace0fcd5399352d403b6424"
+    },
+    "study/95s/sentence/a3550b71a0803dd32dc9@a3550b71a0803dd32dc9af64e0490aad311b0d510c5c5fc8741a01440858e79a": {
+      "source": "Harrison 22e",
+      "locator": "p. 889",
+      "firstSix": "Combination of serum B microglobulin and",
+      "sha256": "d6ba4415117c2cecdcedf9d4822d4e07cf3e188b2659ecdc2b49d566e262e18d"
+    },
+    "study/H18s/row/2690fa7321eb2480242e@2690fa7321eb2480242e5fafaaeebc83b642d712e7a48f8dd8e575a34298928c": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/393b0e23422d1fc90e35@393b0e23422d1fc90e35d238fddcc678ee7e2171ee168159bbfaa3b2b6582b30": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/59d7396ed3349a6f61de@59d7396ed3349a6f61de8e3c0ef7db4ef4448ce9029486ddf6e214da29638a46": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 120",
+          "firstSix": "Patients frequently report sensory deficits and",
+          "sha256": "bc0561d55c78f2ebeaa15a2619a3c8f95cd8dc0da24e045fab5cf69794c0d935"
+        }
+      ]
+    },
+    "study/H18s/row/803dd84d3a52279a0948@803dd84d3a52279a0948da94526fe6e4eaef2e654b38bd1edff7da6210c5987e": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/8bb5f02e42df7b18b149@8bb5f02e42df7b18b14976c0aa9fc0ea76b343ffd264bad5275e1d90e93977d6": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/cf43be1f5070c87202f0@cf43be1f5070c87202f00b0581055695cd8851d20293320e07a0dab866056d96": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/d9d0087ce11279af2aeb@d9d0087ce11279af2aebc530254598ff3dad0a613925cdd27fbb039b89bb3618": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/eabd78c52b0ef302d01c@eabd78c52b0ef302d01c93fdccde4405231aa939c3fce0fb8e35f984ef84f647": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H18s/row/f213cb5015e9560a0538@f213cb5015e9560a0538e01186187fa2fd7d653ac5397b626f085cc70dbd995a": {
+      "source": "Harrison 22e",
+      "locator": "p. 126",
+      "firstSix": "TABLE 18-4 Red Flag Symptoms and",
+      "sha256": "9c9f3c2b5acca6f07634b666092a290d2cbc1c3f5fa2a566609aec36b1a63e30"
+    },
+    "study/H305s/row/bc4c2b5605780cb11c32@bc4c2b5605780cb11c32c3967bab2a32a85bcbed12e9862221abedc26c52871d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2267",
+      "firstSix": "PF/serum protein 0.5 PF/serum LDH 0.6",
+      "sha256": "09490c8d408ba8a3209072e464ae63b82595d36c6f83f3662332aa8e9a9d3045",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2267",
+          "firstSix": "Serum to pleural fluid protein gradient",
+          "sha256": "255ade1ffacb0146123e97fa6551f45be5f83bcbbb40e38d5df6cfb91647b0e7"
+        }
+      ]
+    },
+    "study/H314s/row/24cebc036f89d3177ca3@24cebc036f89d3177ca37c1c633786323b94fd1ff7d80743e6762b03624a6313": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "TABLE 314-2 Hemodynamic Characteristics of the",
+      "sha256": "32221c14024fca4b43c247b34bcb63a758e1ab8f9d6d537c0a8591f4a72cb11f"
+    },
+    "study/H314s/row/3a2955fd39beb05573d7@3a2955fd39beb05573d7c166b0df173dc0d36c1fa658ba7441d44b7bcb28ee1c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "TABLE 314-2 Hemodynamic Characteristics of the",
+      "sha256": "32221c14024fca4b43c247b34bcb63a758e1ab8f9d6d537c0a8591f4a72cb11f"
+    },
+    "study/H314s/row/418ca0c0f0fa9e381172@418ca0c0f0fa9e3811722bd9a4eea96876dbe7f71ad9670073612effe38e0153": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "Examples include GI illnesses causing profound",
+      "sha256": "8548cf270665e0a0dfdb5bc88de81d00601f30d3c67ee8dd54b3432c51ef090a",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2314",
+          "firstSix": "Most patients with any of the",
+          "sha256": "984005cbc4a74b403f304f351caea682434a09f2bca242bf3f62cf12e141fd81"
+        }
+      ]
+    },
+    "study/H314s/row/6b7ab666ec3b8a68d7bd@84926b23361bbfc6d5519d3a9458f0e055054d35f635dc5da220c252204708f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2310",
+      "firstSix": "Severe mitral valve insufficiency Obstructive Tension",
+      "sha256": "f45f48f5160eb9fed134893ff0717093fd0f9ac50d69178c234b830b838891df"
+    },
+    "study/H314s/row/6b7ab666ec3b8a68d7bd@dd9e25f1e0ea8fa899bd97fb059c4d607c5ac3575e1b974a58a71891031299a8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "Specific processes that can impede venous",
+      "sha256": "18f56a3efc9155dd0ce72bd2c3481e63c0a87792f4da09abcb511a459d2f8d16"
+    },
+    "study/H314s/row/97069c4506413fc47edb@97069c4506413fc47edb62720cad012a36c50a12d8ccb20c5ad4b6e155fbe224": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "TABLE 314-2 Hemodynamic Characteristics of the",
+      "sha256": "32221c14024fca4b43c247b34bcb63a758e1ab8f9d6d537c0a8591f4a72cb11f"
+    },
+    "study/H314s/row/b1f974014e1fe99400a8@b1f974014e1fe99400a8c90de5c70ec95177aee46d7c333c20ff2feb4fb6b493": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "TABLE 314-2 Hemodynamic Characteristics of the",
+      "sha256": "32221c14024fca4b43c247b34bcb63a758e1ab8f9d6d537c0a8591f4a72cb11f"
+    },
+    "study/H314s/row/cc079dcc3fb74700ee80@268e4926566389e18842d524e23b6adea891402cb7e2150deb88509aeacf6391": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "In cardiogenic shock the SV may",
+      "sha256": "a28dab567648c377763732a12569927a30b07c9077d667595c4c4edf9c004aa0"
+    },
+    "study/H314s/row/f701a6d0f25e430c75b5@f701a6d0f25e430c75b587cf0cfdfcc200daf239d904b94e13074fcfda5f0798": {
+      "source": "Harrison 22e",
+      "locator": "p. 2994",
+      "firstSix": "Secondary adrenal insufficiency caused by ACTH",
+      "sha256": "784db96031e7b60a405a474d6e525586c0dff17a34bd11ae3a8f84c84ca5bbd2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 2311",
+          "firstSix": "Studies have demonstrated extravasation of up",
+          "sha256": "445da2a7e61275589cc3e8832fc2779f21c3c31b93cd60520e613baacc23ef3f"
+        }
+      ]
+    },
+    "study/H314s/sentence/9d05519312532fd394f9@9d05519312532fd394f925099bc1660b36e8a397c274a4c5083c74f302c9d40b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2311",
+      "firstSix": "Any process causing a reduction in",
+      "sha256": "19f8c3699c9ae8ebb1038f78b014d6c03f86decc63a7158c9166b326980a8304"
+    },
+    "study/H316s/row/032b3509c720f3bddf87@032b3509c720f3bddf878624fd8aeb8e981a734ecd9f12c34dfa65d3b545dac7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/24426f72763bcfb82645@24426f72763bcfb82645d09190b7ac85585da165b97067422dff5ea5860b7bc7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2326",
+      "firstSix": "Equalization of diastolic pressures suggests cardiac",
+      "sha256": "24e0b2308d45d4f940708c1ef8ce8c8c0adf088183f30c09bd75b30ccc79e141"
+    },
+    "study/H316s/row/28cdd2b1e7c126b54fcf@28cdd2b1e7c126b54fcfd23eb76f6e31ca5cdb84c276adbed00705e4fad6a253": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/2a393b95483f891f30bb@2a393b95483f891f30bba402d23c88d57b4da495200d11e41667de1e2a35664c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/2bb934c39d65d5277e10@2bb934c39d65d5277e10b10dbfaebc975a031801caeb6129f64f92ceef8b0a10": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "High right-sided pressures may be absent",
+      "sha256": "0a06ccb5a820da511391bc0f7b8c98b160e8f773d8f5a7193511c523e3f2c5f9"
+    },
+    "study/H316s/row/32c837619efa9178ce57@32c837619efa9178ce57a142234ea4d3fc184b82a5c4281692e4fc9e55b5f41a": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/3ccc86e54fe3b82c1786@3ccc86e54fe3b82c17868a1fa424bf301de12c00d8fd299e2bbaa5a45c8750d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/4717db12a025d9b63855@4717db12a025d9b6385543d9a8dc8bf799af7289130b7fce38e0a81cc34fedb8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/59b7c2551306116d4740@59b7c2551306116d4740ce4521803a8072ee2a672f62d52c6b79a3e501cc0198": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/5b5ef18df49ec830d7c2@5b5ef18df49ec830d7c2a3ec08858a72928e25a53e011673f71d5ca364053b0b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/69264974c2f4c30af93a@69264974c2f4c30af93ae3b960d1872498cdcbc22697d925b30108dc456de276": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/7e416756602ceba8951e@7e416756602ceba8951e8f10558115bd070c83e24f9d17c122772b80056c4c54": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/7eab82d9ef6340a13562@7eab82d9ef6340a1356240cb846fbd6b797d3a2c1c05a85360b428c48015c2d4": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/88645124766f33aab590@88645124766f33aab590841baf4f6eefbae25aff3b518170eb5e3ecd0ed18260": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/a773d5d7a55603dccdb9@a773d5d7a55603dccdb9ae60c8f13c14c2e55d20e8020e7270f5bbcaeecc48d2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/d5f6ad92272e1caac733@d5f6ad92272e1caac733f1a407977850ecc7e7290d772e0423e1148ac225ec0e": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/de0caa995c757a340916@de0caa995c757a340916617fe96ccf8cb9d5fafe44aa17b9fecc9b234582b200": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/row/ff5589d7a2e465be9286@ff5589d7a2e465be928607ae65f37cc8b3f266d3aafc423284ce1df2a68f0679": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "Abbreviations Cl cardiac index LV left",
+      "sha256": "469734d5ea3c5e68fec0d94801dc661e7942fb8f6bb73aef8d6c844c66c5ae3a"
+    },
+    "study/H316s/sentence/03e6db3dc40d6e973ef4@03e6db3dc40d6e973ef4f163cf6e85f38969fdbb6eab846d24dcd94f5ce1f2b3": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H316s/sentence/419b801aa0c96fd23f5e@419b801aa0c96fd23f5e4b47b576b3fe1f13ca8c3b4a2945d5270eca8afcce2d": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "PCW and pulmonary artery pressures may",
+      "sha256": "6c53117372917b439ee209e83f850795989dbbfaf656c0ed815579a0b08d3217"
+    },
+    "study/H316s/sentence/a0a1dcfd1ba7d1c34de1@e3d9c802e14f444fbaaa69db5b16f52506f6e1b6d4acf75841213c9d3320fda0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2329",
+      "firstSix": "TABLE 316-3 Hemodynamic Patternsa RA mmHg",
+      "sha256": "48ad31da8ac645ebcd3dc65b3e837ef961d4850673c9ecad522c301aaddda550"
+    },
+    "study/H317s/row/065d1d4f8706fe20a604@065d1d4f8706fe20a604f3516c31c5fcd6ab43055f7fb37ad661ac4bd50e2d47": {
+      "source": "Harrison 22e",
+      "locator": "p. 2340",
+      "firstSix": "TABLE 317-3 Implantable Cardioverter Defibrillator ICD",
+      "sha256": "e78e2338bbaf4698d73deb7493d8a919be064d94e9ded66e88d96164de48210e"
+    },
+    "study/H317s/row/ccabebf9cce8d5b38dd3@7b553cc1ba29c3c251996366122eb316b908f28b6d10e3fceb6a81d1bef4bc38": {
+      "source": "Harrison 22e",
+      "locator": "p. 2339",
+      "firstSix": "TABLE 317-3 Implantable Cardioverter Defibrillator ICD",
+      "sha256": "2410fc37bf749adb4984239d33642d8e5ffd1c200b9f6c9951b1ba1edb8f712a"
+    },
+    "study/H322s/row/cd4ce06edec9012b4ba5@4834a9cb8d9209d12a4a75632535f8107e664d3f7fbb5650fd310a9db641b7f2": {
+      "source": "Harrison 22e",
+      "locator": "p. 2386",
+      "firstSix": "2386 PART 9 Disorders of the",
+      "sha256": "424959ca109c32e6d5d779646eb91015aaf691d16aefb6b95684075797a2c801"
+    },
+    "study/H388s/row/741dacd6b4d408ed3bdc@741dacd6b4d408ed3bdc29623f35f181ad638cffeb0968d0ba0aefe335a5465b": {
+      "source": "Harrison 22e",
+      "locator": "p. 2980",
+      "firstSix": "An elevated TSH level is almost",
+      "sha256": "cc419dc0d381e5b18183874c33ecb26ee3dd9554c3ef288b9d7042c7caf6ba6c"
+    },
+    "study/H388s/row/9eddbb535e99cf5761a3@9eddbb535e99cf5761a3cf882b49d6eb04dedaa881a97c83ddda3790debbee47": {
+      "source": "Harrison 22e",
+      "locator": "p. 2980",
+      "firstSix": "An elevated TSH level is almost",
+      "sha256": "cc419dc0d381e5b18183874c33ecb26ee3dd9554c3ef288b9d7042c7caf6ba6c"
+    },
+    "study/H388s/row/d5348c0e8dcbfebe1739@d5348c0e8dcbfebe173900b1a7b071631241c5c6eac595f15be159b597659540": {
+      "source": "Harrison 22e",
+      "locator": "p. 2980",
+      "firstSix": "In the less common circumstance when",
+      "sha256": "ea2801dc608d43671323f76ce2b9559bf71840c1bd8e2a0a39672df35cc3b4f1"
+    },
+    "study/H438s/row/7266a2019465f39f0187@8118cbd5565b9c5c36c663ebaab3a2677b8da7371dd9916f8c21cbac3a184332": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3448",
+          "firstSix": "ABCD2 Score Total 3-Month Rate of",
+          "sha256": "fb3be859bd72a4e034d059d7032b9e4514a866eec60347bbde67e7ceed76fbed"
+        }
+      ]
+    },
+    "study/H438s/row/7266a2019465f39f0187@cdc08e5bcd4a9ac39d70c197ba038c62c94c1c5dbe513d3bc67dd435f2ae2148": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2"
+    },
+    "study/H438s/row/85c12226b38f28fbd914@866045a3c85ff72b26e83b4e7c91a4a95dc1f2dd76a37fb0f9a052b2a07bd784": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2"
+    },
+    "study/H438s/row/85c12226b38f28fbd914@b02e2f4f25e6e6fbbd369a36e8c1119968bd3f631e67f259ed907b1f99562a93": {
+      "source": "Harrison 22e",
+      "locator": "p. 3448",
+      "firstSix": "TABLE 438-5 Risk of Stroke Following",
+      "sha256": "02f4d0aa4d758c7d67d681311985e54147005c4100120672f8c49fcff5de59d2",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3448",
+          "firstSix": "ABCD2 Score Total 3-Month Rate of",
+          "sha256": "fb3be859bd72a4e034d059d7032b9e4514a866eec60347bbde67e7ceed76fbed"
+        }
+      ]
+    },
+    "study/H49s/sentence/2ed3cd319e465b1c97d8@2ed3cd319e465b1c97d8bfd8add84420987f9e2d28efe0f5268fe8a5d8ab4c23": {
+      "source": "Harrison 22e",
+      "locator": "p. 305",
+      "firstSix": "Daycare attendees and their family members",
+      "sha256": "36829a2a8c4e98b4fc11e0ddfe4847c0c2cab57aa45f2b87ad0876bed704e61e"
+    },
+    "study/H49s/sentence/3eb0a1e82a43965709b0@3eb0a1e82a43965709b0dda28c210489b9c2466b1f716ad5f75cc18a607dd792": {
+      "source": "Harrison 22e",
+      "locator": "p. 305",
+      "firstSix": "In the United States five high-risk",
+      "sha256": "81e71dc0bc7aa0a3c8ac285960b3088a334089898a4b727810525a11d1e95c03"
+    },
+    "study/H49s/sentence/764e75c59a90b08d461a@764e75c59a90b08d461ac666e1b14cdc438e5cd469d2bb532ec36efa544ebce6": {
+      "source": "Harrison 22e",
+      "locator": "p. 305",
+      "firstSix": "Diarrhea closely following food consumption at",
+      "sha256": "b315fca3b2ae0d57764ba2dffa22e40bae3062c13682551987be622f5c5984a9"
+    },
+    "study/H49s/sentence/b85cd3066572771b8de0@b85cd3066572771b8de079852e0f19ad805ad126bdbb40822b10393049c44e7b": {
+      "source": "Harrison 22e",
+      "locator": "p. 305",
+      "firstSix": "Persons with hemochromatosis are especially prone",
+      "sha256": "8359340a9ad42be3733a76851e3f7509533d0fa388c16b2a08543338b65c2729"
+    },
+    "study/H49s/sentence/ddf92510a4446903d023@ddf92510a4446903d02376c0afd40f05735d9c78485fd7b1689ae26b94886d39": {
+      "source": "Harrison 22e",
+      "locator": "p. 306",
+      "firstSix": "TABLE 49-2 Association Between Pathobiology of",
+      "sha256": "90c2a25ce2bbdb825680f89def856ec14aee8a2d59906da9facd126cf37a0b8b"
+    },
+    "study/H49s/sentence/e8af158158728942580c@e8af158158728942580cb4f5db41cc8805874751ff7136a370bc7721f49653cd": {
+      "source": "Harrison 22e",
+      "locator": "p. 305",
+      "firstSix": "Infectious diarrhea is one of the",
+      "sha256": "632e7b3c93c45913e13867ec346a819a75de54ecfb604170489b67a6fd3fd60f"
+    },
+    "study/H53s/row/359aa0415f0233f6135a@359aa0415f0233f6135a1eef7bfffb9269209e7c588fad83ca33119849b1c9b0": {
+      "source": "Harrison 22e",
+      "locator": "p. 328",
+      "firstSix": "For high-SAAG 1.1 ascites the ascitic",
+      "sha256": "5573673f4ada64b6763492cec64d0ff6c3c86af0c7121ae6078ae13fccb51954",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 329",
+          "firstSix": "329 Ascitic protein 2.5 g/dL Ascitic",
+          "sha256": "f2678a7a0da8f205a334144986b499437d94448be26498914b8a690b0f392a26"
+        }
+      ]
+    },
+    "study/H56s/row/7f8c7011fb0b6bc25afe@1391a2fb28691703c7e2302daa76d21db717f67f3cd249c7e4c630adfc4d670a": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "175c0c1d76c1c165ca61c5240bfef17044fece7fd21188c8e8ca45366c00340c"
+    },
+    "study/H56s/row/7f8c7011fb0b6bc25afe@4f45c89a3f29979c3c3e7561199f01e20a232cae35b1fa01f4fbcb25c0be9f96": {
+      "firstSix": "2024",
+      "locator": "PDF p. 1",
+      "sha256": "6557739a67283a8de383fc5c0997fbec7c5721a46f28f3235fc9607598d9016b",
+      "source": "subspecialty/2024a_key.pdf"
+    },
+    "study/H56s/row/7f8c7011fb0b6bc25afe@5b0db438823dc03927337934134fa5a1c72c2cb19ee762a8d0f2108bb254d927": {
+      "firstSix": "The recommended dose is 10 mL",
+      "locator": "p. 361",
+      "sha256": "f0210a4e41661611c41359589f1cdfa52fbd0a0c63187747da8a7ebe9f0276fa",
+      "source": "Harrison 22e"
+    },
+    "study/H56s/row/7f8c7011fb0b6bc25afe@91952f283a1ed988a5ef3f926d72a1ce52aede7d5c306d12066cbce59fd32461": {
+      "firstSix": "The effect of the infusion starts",
+      "locator": "p. 361",
+      "sha256": "df4aac1f4b2a0e1d8dbc9d146f459a67934743470d534cc90cfb1ce841e5d8c0",
+      "source": "Harrison 22e"
+    },
+    "study/H56s/row/7f8c7011fb0b6bc25afe@e630e0ab1070fd3d055beec42f6020a264a176d4100d9ee1d9abc45bb86c7e7b": {
+      "firstSix": "The recommended dose is 10 units",
+      "locator": "p. 361",
+      "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908",
+      "source": "Harrison 22e"
+    },
+    "study/H56s/sentence/1391a2fb28691703c7e2@1391a2fb28691703c7e2302daa76d21db717f67f3cd249c7e4c630adfc4d670a": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "The recommended dose is 10 mL",
+      "sha256": "175c0c1d76c1c165ca61c5240bfef17044fece7fd21188c8e8ca45366c00340c"
+    },
+    "study/H56s/sentence/fce146c1c301df6a71a0@fce146c1c301df6a71a07bb54df3d94384ea299645c422ae92ee2438c572bfb3": {
+      "source": "Harrison 22e",
+      "locator": "p. 361",
+      "firstSix": "Hypercalcemia potentiates the cardiac toxicity of",
+      "sha256": "47e8cd79f43be1678bf93175e2e23d0122f84b501e87e48d7325ccc12ac7d06f"
+    },
+    "study/H66s/sentence/f55a9b82ffdd8d46fec2@f55a9b82ffdd8d46fec2c595cc3ac64072cff8a3ea5eb6102501dd9b55ac4a06": {
+      "source": "Harrison 22e",
+      "locator": "p. 452",
+      "firstSix": "If serum EPO levels are elevated",
+      "sha256": "5e7612ef8e8501fa594ba41b23387820c70772aa67d087b41b99c0a2912db203"
+    },
+    "study/H80s/row/0067a38d10a6705ac286@6f7d8c235b4b4528a524fbbeed142ee8d6b9a1f16dda51bae5b435bf0d37b724": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "No improvement Maintain hydration by administration",
+      "sha256": "46576a5f0c8af6ba9fcba3b669cabd48ba4e8a0d0c1fdc97a21254471120aafa",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 594",
+          "firstSix": "594 3 4 E F 2",
+          "sha256": "3b8168bd46297179df6a4671676e73b6bd7da2f5ea7ae73abe4a783da78c0a90"
+        }
+      ]
+    },
+    "study/H80s/row/de6e10f05bf65100e3db@6c735a98e485038c89e43cbd9cdb6511527a74985ba3a2cc17723deb611f8872": {
+      "firstSix": "It increases uric acid solubility but",
+      "locator": "p. 593",
+      "sha256": "a656d90ab368f24d7f4e1281288460d7e442d46f5d010ee020d1f5804822ac31",
+      "source": "Harrison 22e"
+    },
+    "study/H80s/row/de6e10f05bf65100e3db@8a4fca4efc86555e5b4c911e51ec5ecd695f08a6ab62968fdcace1a492b82ff3": {
+      "firstSix": "per day Monitor serum chemistry If",
+      "locator": "p. 594",
+      "sha256": "7db0512a4d571aa416d5cb4c50549c6a69b5dd58d8be6ff287442aee571cdd62",
+      "source": "Harrison 22e"
+    },
+    "study/H80s/row/de6e10f05bf65100e3db@9fb204c3abf06c1048a6c7a22e12b1d5eafcf3442ddf7fe73fb09ac1797b36a7": {
+      "firstSix": "594 3 4 E F 2",
+      "locator": "p. 594",
+      "sha256": "3b8168bd46297179df6a4671676e73b6bd7da2f5ea7ae73abe4a783da78c0a90",
+      "source": "Harrison 22e"
+    },
+    "study/H80s/row/de6e10f05bf65100e3db@c8612687a724a20c14fb0b5134561a78f34c13cbc9f8a917e52692d204d3cae2": {
+      "source": "Harrison 22e",
+      "locator": "p. 594",
+      "firstSix": "No improvement Maintain hydration by administration",
+      "sha256": "46576a5f0c8af6ba9fcba3b669cabd48ba4e8a0d0c1fdc97a21254471120aafa"
     }
   },
   "corrections": {
@@ -1077475,7 +1077907,7 @@
     },
     "study/108s": {
       "issue": "coordinator/v1132",
-      "change": "4d6a39b8c6a301d840db6604d5ac5dd14fbf746ee66db3b5038dd82351e75847"
+      "change": "38d4c0e8d96819b103fbe5b762948bed2f03ee3d4a22c449acf4bebc0e859c64"
     },
     "study/10s": {
       "issue": "coordinator/v1132",
@@ -1077559,7 +1077991,7 @@
     },
     "study/29s": {
       "issue": "coordinator/v1132",
-      "change": "9a950f46560c9b6818dc04934421aee8ebb50f1bbf5e9fa530e77b620b150c9b"
+      "change": "ff241d8259ccec1259d13d685a50a38c539df14a7361283a570b74a23c2a42d6"
     },
     "study/2s": {
       "issue": "coordinator/v1132",
@@ -1077583,7 +1078015,7 @@
     },
     "study/34s": {
       "issue": "coordinator/v1133",
-      "change": "7d8701975d545ac03a6672b13e2d3d1c33ada258ac7e659f406022ee4a2cd18a"
+      "change": "73186ab753c5c4d1e7700e5040a4303ca5596e13e24111eb6e1d2184c69304e7"
     },
     "study/35s": {
       "issue": "coordinator/v1133",
@@ -1077591,11 +1078023,11 @@
     },
     "study/36s": {
       "issue": "coordinator/v1132",
-      "change": "7f92d5cca89b07f28215daad271c19888dfe16ccfee546877f1607adddac0ad9"
+      "change": "b5e064131a08f9add76d4086a5c39d76db1448ec24c9dafe3ea8b438f61b998d"
     },
     "study/37s": {
       "issue": "coordinator/v1132",
-      "change": "247b3724d97f3fe640c75bb3d02acdfc6f94fe530d48590ee5dde9eee968d88f"
+      "change": "3b37586a1e74f6fa320733cf7c9400e388e3fb429de6c3f21354040b16d5d41b"
     },
     "study/38s": {
       "issue": "coordinator/v1133",
@@ -1077735,7 +1078167,7 @@
     },
     "study/69s": {
       "issue": "coordinator/v1132",
-      "change": "8a5293a03e6c3198ecea8579ae6e4f0a585371fced9d7582bc5596d74a1861a3"
+      "change": "bfb2580c5781290af6426e8d48c979421b06416438a6f170cc5c9b3bcf07e838"
     },
     "study/6s": {
       "issue": "coordinator/v1132",
@@ -1077747,7 +1078179,7 @@
     },
     "study/71s": {
       "issue": "coordinator/v1132",
-      "change": "ea0de4a106ec3cf84bae3b9e67a32e14be56ec0bee155e22159595e91f6f7205"
+      "change": "ed36c82a1e3ce3bd6ebd4bd1d828f9a7ab041208dc222e7164769dde86155112"
     },
     "study/72s": {
       "issue": "coordinator/v1132",
@@ -1077827,7 +1078259,7 @@
     },
     "study/8s": {
       "issue": "coordinator/v1132",
-      "change": "eb9cd92f99bd9d6b01a7334249a6f75d4f37a30d68553cf9ae4872cb9ecf5446"
+      "change": "524b09b3bc781ba5adf6f1d1e5e5c5e163557c5eafc9f8525361b954689f3cc7"
     },
     "study/90s": {
       "issue": "coordinator/v1133",
@@ -1077839,7 +1078271,7 @@
     },
     "study/92s": {
       "issue": "coordinator/v1132",
-      "change": "fa62ca790acdb2b0b2b371e72c2473f35ba1db3f6a1e0cc72e710a583f722036"
+      "change": "5d38785c81abcac23795a9f4f78a9d8bb06e1f5b25796ceddca5200fe351b6ec"
     },
     "study/93s": {
       "issue": "coordinator/v1132",
@@ -1077851,7 +1078283,7 @@
     },
     "study/95s": {
       "issue": "coordinator/v1132",
-      "change": "723a096319db398f11aa0aad7b9470d08dd3174aaaefbe8c6bac5afbffbb512a"
+      "change": "aec91f4b006e44d12c58f163b4270e4ba3f1881cc4331a2a091761c11a483ebc"
     },
     "study/96s": {
       "issue": "coordinator/v1132",
@@ -1077926,7 +1078358,7 @@
       "change": "c1405427d5cf20d6fd1d21d3d606b2c4e96d0df10b355b02bca72d7858f508e0"
     },
     "study/H18s": {
-      "change": "2e7d3f728e4b0edbab80388d38bdb71ef36018f131f5b1f7f88c60577b847050",
+      "change": "bcaa79aa65e3db93196582a145753edbdc43d4b0576781bc6289a09a2e8fab56",
       "issue": "r2-pg2#1/78/79"
     },
     "study/H20s": {
@@ -1077959,7 +1078391,7 @@
     },
     "study/H305s": {
       "issue": "coordinator/v1132",
-      "change": "fb359c3a446ef7c9d4b742dd52e2e26db2c5e6a048bef03703fca3db5b879cc5"
+      "change": "abd4f843b5bde5be5bdb9901a99977ff1d6c222b244c6acfab152d4ec232eb1a"
     },
     "study/H30s": {
       "issue": "Audit-B-metric",
@@ -1077971,7 +1078403,7 @@
     },
     "study/H314s": {
       "issue": "coordinator/v1132",
-      "change": "c6c51fc3e048e8a0396c7d3f2a3993e9a36046fe088c1a3227b40076cf3fe34d"
+      "change": "cf1b54be6f3ae017d67f74d6dbc0a79d3942eee724b2cef3ea5e4b11b29d7d4e"
     },
     "study/H315s": {
       "issue": "final-2612/t1/H315s",
@@ -1077979,11 +1078411,11 @@
     },
     "study/H316s": {
       "issue": "r2-pg3#85/86",
-      "change": "525e5cbe0b91c4ecb864d791b38194b158437fe838691b4f2a2ce7dfb8b43678"
+      "change": "cd83abb240524ecb2489c653ecd20c0e76b4af0641f300e81b05066473319016"
     },
     "study/H317s": {
       "issue": "Audit-B-metric",
-      "change": "82cf236f0af2352e48d3ee2220619d80ecd7b17510a7eb4f56b5a9e1ce873c27"
+      "change": "86ffcfa5228640c32b973384b6885fae6950b4a94a84ed0817e1f2876f3a2bbc"
     },
     "study/H319s": {
       "change": "17cc61498ea0bec50359bb177feeb869680b1e943851dfc86018b42bf536a54b",
@@ -1077995,7 +1078427,7 @@
     },
     "study/H322s": {
       "issue": "U1b-dose-CKD-oxygen",
-      "change": "a4d58b1682f3a0e7c328934c95685c30233fac61a1a91507105502e40432b7c4"
+      "change": "e501adf7db3c42910e7f0fe752a50ef071b2a9a7c2df70b3c8daba95c15863fe"
     },
     "study/H332s": {
       "issue": "prose-2512/s23/H332s",
@@ -1078031,7 +1078463,7 @@
     },
     "study/H388s": {
       "issue": "prose-2512/s23/H388s",
-      "change": "15f9eb04e7b99afba438a6d89c31a382ecce22b2b1b36196d85f8d41bcc21fd1"
+      "change": "1339353df7278538b04ab45b7c202ceb6ed5a45a701fa3e6e682fb40a1d614ce"
     },
     "study/H39s": {
       "issue": "coordinator/v1132",
@@ -1078063,7 +1078495,7 @@
     },
     "study/H438s": {
       "issue": "summary2-2612/sH438/H438s",
-      "change": "b4120a8dd51b4fda194b37dbc3e376455f6bbb06bce788576804d21cbffde490"
+      "change": "e724a84de0c238fee21ea394df67dcfad9278658275c8db6c0cc1202d11c3f5d"
     },
     "study/H439s": {
       "issue": "t18-2712/s2/H439s",
@@ -1078087,7 +1078519,7 @@
     },
     "study/H49s": {
       "issue": "Audit-B-metric",
-      "change": "7439abef1f8f8b687795a24b9fdced1fd6bc4c27018b5822f75a28838ca00066"
+      "change": "c08a58f68f722cfba666ab8c71e20682a568f226b62b73eea752165e222bd3bc"
     },
     "study/H50s": {
       "issue": "prose-2512/s23/H50s",
@@ -1078103,7 +1078535,7 @@
     },
     "study/H53s": {
       "issue": "prose-2512/s23/H53s",
-      "change": "92b53757059129b63adcde70fa08fce5d62f5ca68deff04ec0b3971eda5cb8e4"
+      "change": "1fc3694173f172cfc59bcc5acdcd3c5ffe39536735cb7f82da03022a26f3d975"
     },
     "study/H55s": {
       "issue": "prose-2512/s23/H55s",
@@ -1078111,7 +1078543,7 @@
     },
     "study/H56s": {
       "issue": "U2-H56s",
-      "change": "182dad1cb4cc6231b26ad3d55e0818287a7ea34f004dad86e788bfa4c0a7091e"
+      "change": "7f474a5e5476c914d7113f262192ca24415cbfa7c0614def7357d29b597c75a1"
     },
     "study/H57s": {
       "issue": "prose-2512/s23/H57s",
@@ -1078123,7 +1078555,7 @@
     },
     "study/H66s": {
       "issue": "U2-H66s",
-      "change": "975f3421d6555ae3fec8a2afd762fb4fdc74f4ad02d341858e99a0d218217f0e"
+      "change": "32116e1d3bfea5d29e929ccc2af86bc21af9d4ec62cfae7a4ca4ea6df4f244f1"
     },
     "study/H67s": {
       "issue": "prose-2512/s23/H67s",
@@ -1078143,7 +1078575,7 @@
     },
     "study/H80s": {
       "issue": "U2-H80s",
-      "change": "6e06181005d28aa48140f1299ca4a10ef2860d740dcfb24efb4b144843a93a56"
+      "change": "708b594f7bd7071477cdac406a2a639de31565384e1cd932a415cbb9be6f88ab"
     },
     "study/articles": {
       "issue": "coordinator/v1132",
@@ -1078743,7 +1079175,7 @@
     },
     "study/155s": {
       "issue": "coordinator/v1132",
-      "change": "2ec1203ed198154656e5f9e79d7dd52af01721db495067faf551f1cade4fd5ff"
+      "change": "555393f85383f27adf25239503590e65f17ad0332d936f941b39b068cf7dfc63"
     },
     "flashcard/ch37-study-15": {
       "issue": "coordinator/v1132",
