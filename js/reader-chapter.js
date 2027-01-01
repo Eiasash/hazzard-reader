@@ -347,7 +347,7 @@ function mergeBookContinuations(root){
       if([...inline,next].some(node=>node.matches('[data-unit],[data-marked],[data-mark-key]')))break;
       // A box under the second half speaks of this paragraph, not of the table that the page break put between.
       const boxes=[];
-      if(media.length)for(let box=next.nextElementSibling;box?.matches('.study-current-practice,.note')||box?.matches('.book-section-notes')&&box.textContent.trim()==='Current practice';box=box.nextElementSibling)boxes.push(box);
+      if(media.length)for(let box=next.nextElementSibling;box?.matches('.study-current-practice')||box?.matches('.note,.book-section-notes')&&/^Current practice(?! ·)/.test(box.textContent.trim());box=box.nextElementSibling)boxes.push(box);
       for(const part of [...inline,next])takeInto(p,part,part!==next&&bookPageBreak(part));
       if(media.length){tail.after(...boxes,...media);tail=media.at(-1);}
     }

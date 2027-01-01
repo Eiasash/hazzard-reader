@@ -319,7 +319,7 @@ img[src*="b09128bb5da3dce46882"]{clip-path:inset(4.2% 0 0)}
 #mcqViewport .mcq-option-explanation.picked{--status-bg:var(--wrong-bg);--status:var(--wrong)}
 #mcqViewport .mcq-explanation .answer-source-original{display:none!important}
 #mcqViewport .mcq-explanation .show-saved-reference{display:inline!important}
-#mcqViewport .mcq-explanation .answer-key-note{display:block;font:400 max(13px,.83em)/1.5 var(--reading);color:var(--muted);padding:0;margin:.9em 0;text-align:start}
+#mcqViewport .mcq-explanation .answer-key-note{display:block;padding:0;margin:.9em 0;text-align:start}
 #mcqViewport .mcq-explanation .answer-sources :is(span,bdi){display:inline;min-height:0;padding:0;font:inherit;color:inherit}
 
 #mcqViewport .mcq-explanation .mcq-option-explanation[dir="ltr"]{direction:ltr!important;text-align:left}
