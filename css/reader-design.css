@@ -99,7 +99,7 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!im
 
 
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
-  padding-block:calc(var(--active-header-height,48px) + 10px) calc(var(--tabs-height) + 14px);
+  padding-block:calc(var(--active-header-height,48px) + 10px) calc(var(--tabs-height) + var(--update-gap,0px) + 14px);
 }
 #panel [data-pane=practice] .practice-due,
 #desk .practice-due {

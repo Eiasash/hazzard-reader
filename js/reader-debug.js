@@ -518,7 +518,7 @@
     ['.study-abbr','explain abbreviation'],['#copy a[href*="chapter=bank"]','reading question'],['#copy a[href*="chapter="]','reading chapter'],['a[target=_blank]','external link'],
     ['#copy .table-name','table name'],['#copy a','reading link'],['[data-size]','font size'],['[data-theme-choice]','theme'],['[data-font]','font'],
     ['#examDatePick','calendar'],['#examDateClear','clear exam date'],['#examDateSave','save exam date'],
-    ['#downloadOffline','download'],['#redownloadOffline','download again'],
+    ['#readerUpdateButton,#settingsUpdate','update'],['#downloadOffline','download'],['#redownloadOffline','download again'],
     ['#settingsAdvanced a','diagnostics'],['#readerDebug table a','weak topic'],['#keepOnPhone','keep offline'],['#goBackNotebook','earlier copies'],
     ['#backupNotebook','save backup'],['#sendNotebook','send backup'],['#confirmBackupSent','confirm backup'],
     ['#backupNoteProceed','continue backup'],['#backupNoteWarning button','cancel backup'],['#restoreNotebook','restore backup'],

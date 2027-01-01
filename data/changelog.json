@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1150",
+      "date": "2027-01-01",
+      "changes": [
+        "Update is back: when a new version is ready, a button with its number stands low on the screen. Tap it, and the same page opens again in the new version, at the same place.",
+        "Pull down at the top of any page to load it again. If a new version waits, the same pull puts it in; if not, the page says that you have the newest one.",
+        "Nothing is put in by itself any more, and a new version never interrupts a question set or an open note."
+      ]
+    },
+    {
       "version": "v1149",
       "date": "2027-01-01",
       "changes": [

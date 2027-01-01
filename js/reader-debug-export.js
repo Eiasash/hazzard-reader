@@ -683,12 +683,12 @@
       if(week.medianQuestionSec!=null||week.medianAfterWrongSec!=null)
         row('Usual time',[[week.medianQuestionSec,'on a question'],[week.medianAfterWrongSec,'on the reason after a miss']]
           .filter(([n])=>n!=null).map(([n,what])=>n+' s '+what));
-      if(week.medianAfterWrongSec!=null)row('Left a wrong answer in under 5 s',sum(usage.lastSeven.wrongReasonsUnder5s));
+      if(week.medianAfterWrongSec!=null)row('Left a wrong answer in under 5\u00a0s',sum(usage.lastSeven.wrongReasonsUnder5s));
       if(usage.lastSeven.crossedRight>0)row('Crossed out the right answer',usage.lastSeven.crossedRight);
       const {changedAnswers:changed,slowSubjects:slow,notFinished:left,medicinesAgain:again}=usage.lastSeven,label=id=>usage.chapters?.[id]||id;
       if(changed.wrongToRight||changed.rightToWrong)
         row('Answers changed in papers and tests',['Wrong to right: '+changed.wrongToRight,'Right to wrong: '+changed.rightToWrong]);
-      if(slow.length)row('Slowest subjects, usual time on a question',slow.slice(0,3).map(r=>label(r.subject)+' · '+r.seconds+' s'));
+      if(slow.length)row('Slowest subjects, usual time on a question',slow.slice(0,3).map(r=>label(r.subject)+' · '+r.seconds+'\u00a0s'));
       if(left.length)row('Pages not read to the end',left.slice(0,3).map(p=>{
         const [id,view]=p.page.split('/');
         return label(id)+' · '+view+', '+['a quarter','half','three quarters'][Math.min(p.quarter,3)-1];

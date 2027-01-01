@@ -1470,7 +1470,7 @@ window.HazzardMCQ = (() => {
       // latest choice. Never present a later retry as the original choice.
       if(answer?.checked&&ownedNew.has(id)&&events?.length>1){
         const original=events.find(e=>e[3].startsWith(newAttempt));
-        if(original&&(original!==events.at(-1)||(original[1]==='c')!==byId.get(id)?.accepted.includes(answer.selected)))return {checked:true,selected:null,right:original[1]==='c',at:original[0]*60000};
+        if(original&&(original!==events.at(-1)||(original[1]==='c')!==byId.get(id)?.accepted.includes(answer.selected)))return {checked:true,selected:null,right:original[1]==='c',at:original[0]*60000,...(answer.wording!=null?{wording:answer.wording}:{})};
       }
       return answer;
     }

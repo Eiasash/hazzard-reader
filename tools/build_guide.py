@@ -138,7 +138,7 @@ def steps(page, url):
         page.wait_for_timeout(250)
 
     yield ('Put it on your phone',
-           'On Android, open the site in Chrome, open the menu and tap Add to Home screen. On iPhone, open it in Safari, tap Share, then Add to Home Screen. Open it from its icon from then on. Settings tells you when everything is saved for use without a connection. A newer version comes by itself: it is put in when you leave the app, and the next time you open it you are in it.',
+           'On Android, open the site in Chrome, open the menu and tap Add to Home screen. On iPhone, open it in Safari, tap Share, then Add to Home Screen. Open it from its icon from then on. Settings tells you when everything is saved for use without a connection. When a newer version is ready, Update stands above the bottom bar with its number. Tap it, and the same page opens again in the new version. To look for one yourself, pull down at the top of any page.',
            None, [])
 
     go('?tab=settings&panel=exam-date')
