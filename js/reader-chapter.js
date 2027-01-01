@@ -308,7 +308,7 @@ function joinSplitSentences(root){
       const p=node.matches('p')?node:[...node.querySelectorAll('li')].at(-1),text=p?paragraphText(p).text.trim():'';
       if(text.length<=60&&!/;$/.test(text)||/[.!?:]["”’)\]]*$/.test(text)||/=/.test(text))continue;
       // The text of a point can stand in a paragraph of its own inside the point.
-      if(!p.querySelector('img,svg'))takeInto(p.matches('li')&&p.lastElementChild?.matches('p')?p.lastElementChild:p,next);
+      if(!p.querySelector('img,svg')){const own=p.matches('li')&&[...p.children].filter(part=>part.textContent.trim()).at(-1);takeInto(own&&own.matches('p')?own:p,next);}
       break;
     }
   }

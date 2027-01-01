@@ -94,7 +94,7 @@ window.HazzardDrugs = (() => {
     for(const text of item.notes||[]){
       const practice=/^Current practice\b/.test(text),note=el('p','',practice?'':'dose-note-open');
       // What the exam wants and what is done now stand on two lines.
-      text.split(/ (?=Now: )/).forEach((line,i)=>note.append(...(i?[el('br')]:[]),line));
+      text.split(/ (?=Now: )/i).forEach((line,i)=>note.append(...(i?[el('br')]:[]),line));
       row.append(note);
     }
     HazzardChapterContent.decorateBlocks(row);

@@ -584,7 +584,7 @@ LEANS=re.compile(LEAD+r'(?:(?:They|Them|Their|Its|These|Those(?! (?:who|whom|who
     r'|It\b(?! (?:is|was|has been|may be|remains|should be|seems|appears|would be)\s+(?:\w+\s+){0,3}(?:to|that|whether|if|for|how|why|when)\b| (?:seems|appears) )'
     r'|(?:In|For|Under|With|At|After|During|By|From|To|Among|Of) (?:this|these|such|those(?! (?:who|whom|whose|with|without|in|aged|taking|receiving|on|at|older|younger|patients who)\b)|that)\b|If (?:this|these|so|not|they|it|neither|either)\b|When (?:this|these|they|it)\b'
     r')',re.I)
-JOINS=re.compile(r'(?:(?:Patients|Participants|Subjects) were (?:randomi[sz]ed|assigned|followed)|The (?:study|trial|investigators|authors|results|findings|primary (?:outcome|end ?point))(?! of)|There (?:was|were) no|(?:A |In )?(?:subgroup|secondary|post[ -]?hoc) analys[ei]s|However|But|Yet|Another|Others?|Nevertheless|Nonetheless|Conversely|Otherwise|Instead|Alternatively|Similarly|Likewise|In contrast(?! to)|On the other hand|In comparison(?! (?:to|with))|Even so|Still|Rather(?! than)|Then|Subsequently|Thereafter|For example|For instance|Specifically|In particular|In fact|As a result|Accordingly)\b',re.I)
+JOINS=re.compile(r'(?:(?:Patients|Participants|Subjects) were (?:randomi[sz]ed|assigned|followed)|All (?:patients|participants|subjects) (?:received|were)|The (?:study|trial|investigators|authors|results|findings|primary (?:outcome|end ?point))(?! of)|There (?:was|were) no|(?:A |In )?(?:subgroup|secondary|post[ -]?hoc) analys[ei]s|However|But|Yet|Another|Others?|Nevertheless|Nonetheless|Conversely|Otherwise|Instead|Alternatively|Similarly|Likewise|In contrast(?! to)|On the other hand|In comparison(?! (?:to|with))|Even so|Still|Rather(?! than)|Then|Subsequently|Thereafter|For example|For instance|Specifically|In particular|In fact|As a result|Accordingly)\b',re.I)
 WITHIN=re.compile(r'\b(?:this|these|such|the (?:former|latter|above)) (?:\w+ )?'+KIND+r'\b|\bthe same (?:cohort|trial|study|patients|condition|group|population)\b|\b(?:prior to|before|after|following) (?:the )?(?:treatment|procedure)\b',re.I)
 LIMITS=re.compile(r'(?:However|But|Although|Though|Except|Unless|Nevertheless|Nonetheless|Yet|Conversely|On the other hand|Otherwise|Exceptions?|Caution|That said|Even so|Contraindications?|In (?:more )?severe)\b')
 FORBIDS=re.compile(LEAD+r'(?:They|It|This|These|Its|Their|The (?:drug|agent|dose|medication)s?)\b[^.]*\b(?:not be|avoid(?:ed)?|contraindicated|not recommended|caution(?:ed)?|discontinued|only (?:if|in|for|when|after))\b',re.I)
@@ -596,7 +596,7 @@ LONGEST=110
 
 def whole_sentence(text):
     # A key to abbreviations ("IV, intravenous; LP, lumbar puncture") or the credit of a figure teaches nothing away from it.
-    if re.match(r'\(?(?:Data from|Reproduced|Adapted|Courtesy|Redrawn|Modified from)\b',text) or len(re.findall(r'(?:^|; )[\w/α-ω-]{2,12}, [^;]{4,60}(?=;|\.$)',text))>2 or len(text.split())<3:return False
+    if re.match(r'(?i:(?:figure|table)\s+\d)|\(?(?:Data from|Reproduced|Adapted|Courtesy|Redrawn|Modified from)\b',text) or len(re.findall(r'(?:^|; )[\w/α-ω-]{2,12}, [^;]{4,60}(?=;|\.$)',text))>2 or len(text.split())<3:return False
     return bool(re.match(r'[“"‘(\[]*(?:[A-Zα-ωβ]|\d|[a-z]?[A-Z]|\d+[-‐–])',text) and re.search(r'[.!?][)”"’]*$',text))
 
 
@@ -617,7 +617,8 @@ def window(paragraph,hit):
         """Is better read with the one before it."""
         sentence=text[found[i][0]:found[i][1]].strip().lstrip('(“"')
         inner=WITHIN.search(sentence)
-        return bool(JOINS.match(sentence) or inner and (len(sentence[:inner.start()].split())<14 or NAMELESS.search(inner[0]))
+        # Seven words ("Vancomycin prophylaxis is also effective.") seldom say of what.
+        return bool(JOINS.match(sentence) or i and i==own and len(sentence.split())<8 or inner and (len(sentence[:inner.start()].split())<14 or NAMELESS.search(inner[0]))
             or first<last and STUDY.search(text[found[last][0]:found[last][1]]) and not STUDIED.search(text[found[i][0]:found[last][0]]))
     lead=''
     while leans(first) or joins(first):
@@ -701,7 +702,7 @@ def paragraphs(blocks,asides):
         for score,shared,b,end in places:
             # "Hold warfarin 48 hours ... Before an emergency operation: concentrate": one line can answer two sentences.
             own=words_of(b['text'][next(s for s,e in reversed(sentences(b['text'])) if s<end):end]) if note['kind']=='practice' and b['tag']!='tr' else set()
-            if (score,end)==(best[0],best[3]) and b is best[2] or len(own&whole)>3 and len(own&whole)>=.2*len(own) and (len(own&subject)>1 or sum(len(w)>6 for w in own&whole)>2) or shared>=need and score>=best[0]*.75 and b['tag']=='tr'==best[2]['tag'] and note['kind']=='note':
+            if (score,end)==(best[0],best[3]) and b is best[2] or len(own&whole)>1 and len(own&whole)>=.6*len(own) or len(own&whole)>3 and len(own&whole)>=.2*len(own) and (len(own&subject)>1 or sum(len(w)>6 for w in own&whole)>2) or shared>=need and score>=best[0]*.75 and b['tag']=='tr'==best[2]['tag'] and note['kind']=='note':
                 b['notes'].append({'at':len(b['text'][:end].rstrip()),**({'mark':note['mark']} if 'mark' in note else {'text':said}),'kind':note['kind']})
 
 
