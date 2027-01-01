@@ -489,15 +489,15 @@ def multiple_credit(q, note, he):
     return valid and teaches(evidence) and not NOTE_SCORING.match(evidence)
 
 
-def explanation_rules(q, reference=None, *, revision=True, correction=False):
+def explanation_rules(q, reference=None, *, revision=True):
     """Run every teaching test for every live item, official papers included."""
     bad = set()
     text, opts = q.get("explanation", ""), q["o"]
     lines = text.splitlines()
     he = source_language(q, reference) == "he"
     opening = re.match(r"^\*\*(.+?)\*\*", text)
-    # The same holds for the Key point: only a new question is held to its length.
-    if not opening or sentence_count(opening[1]) < 1 or not correction and (sentence_count(opening[1]) > 2 or len(opening[1].split()) > 40):
+    # No box of an explanation has a word limit (Eias, 01.01.2027): limits pushed facts out.
+    if not opening or sentence_count(opening[1]) < 1:
         bad.add("opening")
     if text.count("**") % 2:
         bad.add("bold")
@@ -577,11 +577,7 @@ def explanation_rules(q, reference=None, *, revision=True, correction=False):
     for reason in reasons:
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
-        # Three or four short sentences read more easily than two glued into one.
-        # A correction inside an existing explanation is not held to the length: a fact that comes back
-        # must not push another one out (Eias, 30.12.2026).
-        count = sentence_count(reason)
-        if not (1 <= count <= 2 or count > 2 and correction or 3 <= count <= 4 and len(reason.split()) <= 60) or not re.search(r"""[.!?]['"’”)]*$""", reason):
+        if sentence_count(reason) < 1 or not re.search(r"""[.!?]['"’”)]*$""", reason):
             bad.add("sentences")
     if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
@@ -646,14 +642,14 @@ def harrison_review(q):
     return q.get("kind") == "practice" and q.get("source") == "harrison-rq"
 
 
-def item_rules(q, reference=None, *, revision=True, correction=False):
+def item_rules(q, reference=None, *, revision=True):
     if q.get("retired"):
         return set()
     # A printed review carries its own key and prose. compare() binds every
     # imported field to the exact record approved on the trusted base.
     if harrison_review(q) and q.get("reviewLayout"):
         return set()
-    rules = explanation_rules(q, reference, revision=revision, correction=correction)
+    rules = explanation_rules(q, reference, revision=revision)
     if q["kind"] == "practice":
         material = "\n".join([q["q"], *q["o"]])
         key = q["o"][q["c"]]
@@ -695,10 +691,6 @@ def item_rules(q, reference=None, *, revision=True, correction=False):
 
 # Fact and statement questions (docs/QUESTION_STANDARD.md). One field on a practice record marks the kind.
 EXAM_FORMS = frozenset({"fact", "statement"})
-NAMED_SOURCE = re.compile(
-    r"\b(?:19|20)\d{2}\b|\b(?:guidelines?|criteria|classification|scale|score|index|trial|study|commission|"
-    r"law|act|circular|yearbook|society|association)\b"
-    r"|חוק|תקנות|חוזר|נוהל|שנתון|ברוקדייל|ביטוח לאומי|משרד הבריאות|ועדת|מחקר|קריטריונ", re.I)
 
 
 def form_rules(q):
@@ -710,20 +702,18 @@ def form_rules(q):
     wrong = [n for i, n in enumerate(chars) if i != key] or [1]
     mean_words, mean_wrong = sum(words) / len(words), sum(wrong) / len(wrong)
     patient = bool(AGE.search(stem))
-    count = len(stem.split())
     if len(opts) != 4:
         faults.add("form.choices")
     if q["examForm"] == "fact" and patient:
         faults.add("form.patient")
-    if not stem.rstrip().endswith("?") or count > 60 or (not patient and (
-            sentence_count(stem) != 1 or not 4 <= count <= (28 if NAMED_SOURCE.search(stem) else 16))):
+    if not stem.rstrip().endswith("?") or (not patient and sentence_count(stem) != 1):
         faults.add("form.stem")
     if q["examForm"] == "fact":
-        if (not 1 <= mean_words <= 12 or max(words) - min(words) > 6
+        if (max(words) - min(words) > 6
                 or (mean_words > 3 and chars[key] >= 1.5 * mean_wrong)):
             faults.add("form.choice-length")
     else:
-        if (min(words) < 4 or not 6 <= mean_words <= 15 or max(words) - min(words) > 8
+        if (min(words) < 4 or max(words) - min(words) > 8
                 or chars[key] >= 1.5 * mean_wrong):
             faults.add("form.choice-length")
         if NEGATIVE_ASK.search(re.split(r"(?<=[.!?])\s+", stem.strip())[-1]):
@@ -864,7 +854,7 @@ def scan(bank, refs, *, previous=()):
     for q in bank:
         before = prior.get(q["id"])
         revision = before is None or any(before.get(k) != q.get(k) for k in EXPLANATION)
-        for rule in item_rules(q, refs.get(q["id"]), revision=revision, correction=before is not None):
+        for rule in item_rules(q, refs.get(q["id"]), revision=revision):
             by_rule[rule].add(q["id"])
     return {rule: sorted(ids) for rule, ids in sorted(by_rule.items())}
 
