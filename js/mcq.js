@@ -4,35 +4,23 @@ window.HazzardMCQ = (() => {
   const isProseNode=(...args)=>HazzardChapterContent.isProseNode(...args);
   const isProseRange=(...args)=>HazzardChapterContent.isProseRange(...args);
   const proseWalker=(...args)=>HazzardChapterContent.proseWalker(...args);
-  // Regular practice shares one set of crossed-out options per question. Look
-  // up the previous route format only until this question is next edited.
+  // Regular practice shares one set of crossed-out options per question. They belong to one try: an unanswered question
+  // keeps them while he goes back and forth, and its answer clears them (v1147; marks of earlier versions are not shown).
   // Timed papers and full exams still own the marks of their particular attempt.
-  function crossouts(scope,previousRoute){
-    const key='hazzard-attempt-crossouts-v1',shared='questions';
-    let recent,legacy;
-    function prior(id){
-      if(!legacy||recent!==scope()){
-        recent=scope();
-        legacy={...HazzardScreenResume.get(previousRoute,key),...HazzardScreenResume.get(recent,key)};
-      }
-      return legacy[id];
-    }
+  function crossouts(){
+    const key='hazzard-attempt-crossouts-v2',shared='questions';
     let saved=HazzardScreenResume.get(shared,key)||{};
     const change=fn=>{saved=HazzardScreenResume.update(key,shared,40,fn)};
     return {
-      has:(id,index)=>!!(saved[id]??prior(id))?.[index],
+      has:(id,index)=>!!saved[id]?.[index],
       toggle(id,index){
-        change(state=>{
-          const options={...(state[id]??prior(id))};
-          options[index]=!options[index];
-          return {...state,[id]:options};
-        });
+        change(state=>({...state,[id]:{...state[id],[index]:!state[id]?.[index]}}));
         return saved[id][index];
       },
       clear(ids){
-        const changed=ids.filter(id=>saved[id]||prior(id));
+        const changed=ids.filter(id=>saved[id]);
         if(changed.length)change(state=>{
-          for(const id of changed)state[id]={};
+          for(const id of changed)delete state[id];
           return state;
         });
       }
