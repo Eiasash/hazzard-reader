@@ -30,6 +30,7 @@
    display:flex;flex-wrap:wrap;column-gap:.55em;align-items:baseline;direction:ltr;
    & bdi {min-inline-size:0;max-inline-size:100%;overflow-wrap:anywhere}
  }
+ #copy.drug-index .drug-brand-name small {flex-basis:100%;font:400 var(--type-small)/1.4 var(--ui);color:var(--muted);& b {font-weight:600;color:var(--ink)}}
  body #reader #copy.drug-index .drug-more-passages {display:block;width:100%;text-align:start;min-block-size:44px!important}
  #copy.drug-index #drugLetters {
     display:flex;flex-direction:column;height:100%;

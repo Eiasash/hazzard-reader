@@ -19,6 +19,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 
 
+RAISED = {'sup': str.maketrans('0123456789+-−abcdefgh', '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻⁻ᵃᵇᶜᵈᵉᶠᵍʰ'), 'sub': str.maketrans('0123456789+-−', '₀₁₂₃₄₅₆₇₈₉₊₋₋')}
+
+
 class Node:
     def __init__(self, tag='', attrs=(), parent=None):
         self.tag, self.attrs, self.parent, self.children = tag, dict(attrs), parent, []
@@ -56,13 +59,16 @@ class Tree(HTMLParser):
             n = n.parent
 
     def handle_data(self, text):
+        # 10<sup>9</sup>/L is not 109/L, and the mark of a footnote is no letter of the word before it.
+        if self.current.tag in RAISED and re.fullmatch(r'[\d+−-]+|[a-h](?:, ?[a-h])*', text):
+            text = text.translate(RAISED[self.current.tag])
         self.current.children.append(text)
 
 
 
 PAGE_ANCHOR = re.compile(r'p(\d+)$')
 PAGE_REFS = re.compile(r'\b(?:pp?\.?|pages?)\s*(\d{1,4})(?:\s*[-–—]\s*(\d{1,4}))?((?:\s*,\s*\d{1,4}(?:\s*[-–—]\s*\d{1,4})?)*)', re.I)
-EDITOR_NOTE = re.compile(r'⟨[^⟩]*⟩|\[(?:sic\b|editor(?:ial)? note\b|reader note\b)[^\]]*\]', re.I)
+EDITOR_NOTE = re.compile(r'⟨[^⟩]*⟩|\[(?:sic\b|editor(?:ial)? note\b|reader note\b)(?:[^\[\]]|\[[^\[\]]*\])*\]', re.I)
 PAGE_LABEL = re.compile(r'\[\s*p(?:age)?\.?\s*\d+\s*\]', re.I)
 SKIP_SECTION = re.compile(r'^(?:References and source notes|What the exams asked|Exam-cited book images|Sources and scope)\s*$', re.I)
 BIBLIOGRAPHY = re.compile(r'^(?:Further Reading|References|Selected Readings|Selected References|Bibliography)\s*$',re.I)
@@ -76,8 +82,21 @@ def plain(value):
     return re.sub(r'\s+', ' ', value).strip()
 
 
+def parted(value):
+    """The printed text, and each note of the page with its place in that text."""
+    value=value.replace('\x07',' ')
+    notes,text=[],''
+    marks=EDITOR_NOTE.findall(value)
+    for i,piece in enumerate(EDITOR_NOTE.split(value)):
+        piece=re.sub(r'\s+',' ',PAGE_LABEL.sub(' ',piece))
+        if i:text=text.rstrip() if re.match(r'\s*[,;:.)]',piece) else text.rstrip()+' '
+        text+=piece.lstrip() if text=='' or text[-1]==' ' or i and re.match(r'\s*[,;:.)]',piece) else piece
+        if i<len(marks):notes.append((len(text.strip()),marks[i]))
+    return text.strip(),notes
+
+
 def clean(value):
-    return plain(PAGE_LABEL.sub(' ', EDITOR_NOTE.sub(' ', value.replace('\x07',' '))))
+    return parted(value)[0]
 
 
 def bank_text(value):
@@ -87,7 +106,7 @@ def bank_text(value):
     return plain(re.sub(r'\*{1,2}','',value))
 
 
-DROP_FOOTNOTES = str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠ')
+DROP_FOOTNOTES = str.maketrans('', '', 'ᵃᵇᶜᵈᵉᶠᵍʰ')
 DASHES = str.maketrans('‐‑–—−','     ')
 
 
@@ -334,26 +353,81 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
     start, end = bounds.get(ch.rstrip('s'), (None, None))   # a page of the app's own has no pages in the book
     page = None if study else start
     heading, anchor = entry['title'], 'copy'
+    above = {}
+    table, rows = '', None
     stopped = bibliography = 0
     pieces = []
     owner = None
     output = []
 
+    def section():
+        # "Treatment" alone does not say of what.
+        level=max(above,default=0)
+        parent=next((above[n] for n in sorted(above,reverse=True) if 1<n<level and not GENERAL.fullmatch(above[n])),'')
+        return parent+' · '+heading if parent and GENERAL.fullmatch(heading) else heading
+
     def flush():
+        nonlocal table,rows
         if pieces:
             joined=''.join(pieces)
             raw=plain(joined.replace('\x1f',' '))
-            cells=[s for part in joined.split('\x1f') if (s:=clean(part))]
+            printed=[parted(part) for part in joined.split('\x1f')]
             pieces.clear()
-            text = ' '.join(cells)
+            text,cells,notes,spans='',[],[],[]
+            for cell,marks in printed:
+                start=len(text)+(1 if text and cell else 0)
+                notes+=[(start+at,mark) for at,mark in marks]
+                spans.append((start,start+len(cell)))
+                if cell:
+                    text=text+' '+cell if text else cell
+                    cells.append(cell)
+            row=None
+            tag=owner.tag if owner is not None else ''
+            if tag=='tr':
+                spans=spans[1:];values=[text[a:b] for a,b in spans]
+                filled=[v for v in values if v]
+                strong=[plain(''.join(n.text() for n in c.walk() if n.tag in ('strong','b')))==plain(c.text())
+                        for c in owner.children if isinstance(c,Node) and plain(c.text())]
+                bold=all(strong)
+                if rows is None:rows={'heads':[],'group':'','label':''}
+                if any(isinstance(c,Node) and c.tag=='th' for c in owner.children) or bold and len(filled)>1:
+                    rows={'heads':values,'group':'','label':''}
+                elif len(filled)==1 and len(values)>1 and values[0] and (bold or len(values[0].split())<7):
+                    rows={**rows,'group':filled[0],'label':''}
+                elif filled:
+                    # "**5-Alpha Reductase Inhibitor** | | Inhibits ...": the name of the rows below it, with a word of its own.
+                    if values[0] and strong[0] and not bold and len(values)>2 and not values[1]:rows={**rows,'group':''}
+                    first=next(c for c in owner.children if isinstance(c,Node) and c.tag in ('td','th'))
+                    rows={**rows,'label':clean((cell_lines(first) or [''])[0]) or rows['label']}
+                    row={**rows,'cells':spans}
+                    if values[0] and strong[0] and not bold and len(values)>2 and not values[1]:rows={**rows,'group':rows['label']}
+            else:
+                rows=None
+                named=re.match(r'(Table \d+[-–.]\d+[a-z]?)\b',text,re.I)
+                if named and tag!='li' and (len(text.split())<40 or re.search(r'\b(?:foot)?notes?\b',text[:60],re.I)):
+                    table=named[1].capitalize()
+                elif tag in ('p','figcaption') and text and text!=table:
+                    table='' if not re.fullmatch(r'[^.]{0,90}',text) else table
             if text and not SKIP_START.search(text) and not re.fullmatch(r'(?:Answer|Show answer|\d+\.)',text,re.I):
                 output.append({'chapter':ch,'kind':'study' if study else 'chapter','anchor':anchor if study else 'p'+str(page),
-                               'section':heading,'page':page,'text':text,'raw':raw,'ordinal':len(output),
+                               'section':table if table and (tag=='tr' or tag=='li' and table) else section(),'heading':heading,'page':page,'text':text,'raw':raw,'ordinal':len(output),
+                               'tag':tag,'notes':notes,'row':row,
                                'termText':'\x1f'.join(cells),
                                'sourceType':'bibliography' if bibliography else 'prose','searchable':owner is not None and owner.tag!='tr' and not any(c is not owner and c.tag in {'p','li','td','th','details','h1','h2','h3','h4'} for c in owner.walk())})
 
+    def aside(node,after):
+        # A note in a box or a line of its own speaks of the text above it.
+        for part in [n for n in node.walk() if n.tag in ('p','li')] or [node]:
+            text=plain(part.text())
+            if text.startswith('Current practice (not the book):'):
+                asides.append({'after':after,'kind':'practice','text':text})
+            elif marks:=parted(text)[1]:
+                asides.extend({'after':after,'kind':'note','mark':mark} for _,mark in marks)
+            elif re.match(r'(?:US drug information|Table (?:and|against) text|Note\b|Route correction)',text):
+                asides.append({'after':after,'kind':'note','text':text})
+
     def visit(node, block=None):
-        nonlocal owner,page,heading,anchor,stopped,bibliography
+        nonlocal owner,page,heading,anchor,stopped,bibliography,table
         if not isinstance(node,Node):
             if block is not None and not stopped:
                 if owner is not block:
@@ -369,8 +443,13 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
                 page=candidate
         if attrs.get('data-reader-metadata') or node.tag in {'script','style','template','button'}:
             return
+        if 'section-sources' in attrs.get('class','').split():
+            # The sources of a section name medicines in their titles. They are no passage on them.
+            return
         if node.tag in {'blockquote','div'} and (node.tag=='blockquote' or 'note' in attrs.get('class','').split()):
             # Notes in the reader are editorial; the source text stays separate.
+            if not stopped and not study:
+                aside(node,len(output)+bool(pieces))
             return
         if node.tag in HEADINGS:
             flush()
@@ -380,6 +459,9 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
             if bibliography and level<=bibliography:
                 bibliography=0
             heading=clean(node.text())
+            table=''
+            for deeper in [n for n in above if n>=level]:del above[deeper]
+            above[level]=heading
             if SKIP_SECTION.fullmatch(heading) or (not study and EXAM_ADDENDUM.search(heading)):
                 stopped=level
             if BIBLIOGRAPHY.fullmatch(heading):
@@ -388,6 +470,8 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
                 anchor=attrs['id']
         if node.tag in BLOCKS and (block is None or block.tag!='tr'):
             flush();block=node
+            if node.tag=='p' and not study and not stopped and not parted(node.text())[0] and not any(n.tag=='img' or PAGE_ANCHOR.fullmatch(n.attrs.get('id','')) for n in node.walk()):
+                aside(node,len(output));return
         if node.tag in {'td','th'}:
             pieces.append('\x1f')
         for child in node.children:
@@ -395,8 +479,10 @@ def blocks_for(entry,html,bounds,anchors=None,root=None):
         if node is block:
             flush();owner=None
 
+    asides = []
     if root is None:root=Tree(html).root
     visit(root);flush()
+    paragraphs(output,asides)
     # Some printed chapter-end pages contain only references and have no anchor.
     page_anchors={n.attrs['id'] for n in root.walk() if PAGE_ANCHOR.fullmatch(n.attrs.get('id',''))}
     if anchors is not None and not study:
@@ -424,6 +510,7 @@ def corpus(anchors=None,study=None):
                 study.append((chapter,*row))
         if re.fullmatch(r'\d+s?',chapter):
             blocks.extend(blocks_for(entry,html,bounds,anchors,root))
+    corrected(blocks)
     return blocks
 
 
@@ -457,22 +544,226 @@ def snippet(text,hit,limit=210):
     return whole_reference(tokens[i].start(),tokens[j].end())
 
 
-def sentence_excerpt(text,hit):
-    """The complete source sentence containing the matched drug or class."""
-    start,end=hit
+@cache
+def sentences(text):
+    """The sentences of a passage, as places in it."""
     breaks=[0]
-    for m in re.finditer(r'(?<=[.!?])\s+',text):
+    # "blockers 1. Offer one of ... 2. Do not combine": the number belongs to the item behind it. "below 2." is no item.
+    items=set()
+    for m in re.finditer(r'(?:^|(?<=\s))(\d{1,2})\.(?=\s+[A-Z])',text):
+        if int(m[1])==len(items)+1 and not re.search(r'\b(?:of|to|than|is|was|and|or|by|at|from|below|above|age|type|stage|grade|class|phase|table|figure|chapter|day|week|month|year)\s+$',text[:m.start()],re.I):
+            items.add(m.end())
+            if m.start():breaks.append(m.start())
+    for m in re.finditer(r'(?<=[.!?])[”"’)]*\s+',text):
         # The book prints a full stop inside a sentence ("denosumab treatment.
         # lowers the risk"). A word in small letters goes on with it.
-        if re.match(r'[a-z]{2,}(?=[\s,;])',text[m.end():]):
+        if m.start() in items or re.match(r'[a-z]{2,}(?=[\s,;])',text[m.end():]):
             continue
         prefix=text[max(0,m.start()-20):m.start()]
         if re.search(r'\b(?:p|pp|fig|eq|vol|vs|no|st|dr|mr|mrs|e\.g|i\.e|et al)\.$',prefix,re.I):
             continue
-        breaks.append(m.end())
-    left=breaks[bisect_right(breaks,start)-1]
-    right=next((boundary for boundary in breaks if boundary>=end),len(text))
+        if text[m.end():]:breaks.append(m.end())
+    breaks=sorted(set(breaks))
+    return list(zip(breaks,breaks[1:]+[len(text)]))
+
+
+def sentence_excerpt(text,hit):
+    """The complete source sentence containing the matched drug or class."""
+    found=sentences(text)
+    left=next(a for a,b in reversed(found) if a<=hit[0])
+    right=next((b for a,b in found if b>=hit[1]),len(text))
     return text[left:right].strip()
+
+
+# A card is read without its page. A sentence that leans on its neighbours takes them along: one that opens with They,
+# This agent or However needs the one before it, one that the next sentence limits needs that one too.
+GENERAL=re.compile(r'(?:(?:medical|drug|pharmacologic(?:al)?|nonpharmacologic(?:al)?|initial|acute|general|surgical|clinical)\s+)?(?:treatments?|therapy|therapies|management|diagnosis|evaluation|approach|prevention|prognosis|epidemiology|etiology|pathophysiology|presentation|features|complications|overview|introduction|summary|assessment|screening|medications?|interventions?|considerations|pharmacotherapy|risk factors|follow-up|monitoring|side effects|adverse effects|clinical presentation|laboratory evaluation)(?:\s+(?:and|of|&)\s+(?:treatments?|therapy|management|diagnosis|evaluation|prevention|prognosis|follow-up))?',re.I)
+KIND=r'(?:agents?|drugs?|medications?|medicines?|conditions?|disorders?|patients?|individuals|persons|people|cases?|settings?|situations?|circumstances|scenarios?|cohort|groups?|populations?|class(?:es)?|regimens?|approach(?:es)?|therap(?:y|ies)|treatments?|trials?|stud(?:y|ies)|effects?|complications?|reasons?|criteria|doses?|dosages?|combinations?|options?|interventions?|procedures?|measures|recommendations?|products?|preparations?|formulations?|compounds?|antibodies|infections?|syndromes?|diseases?|inhibitors?|symptoms?|findings|changes)'
+LEAD=r'(?:(?:Overall|In addition|Additionally|Moreover|Furthermore|Therefore|Thus|Hence|Consequently|Also|Indeed|Notably|Of note|In general|Generally|Typically|Usually|Finally|Currently|Unfortunately|Importantly|As such|Fortunately|Because of this|For this reason|When used alone|Used alone|Like [^,.]{3,60}|Unlike [^,.]{3,60}),?\s+)?'
+LEANS=re.compile(LEAD+r'(?:(?:They|Them|Their|Its|These|Those(?! (?:who|whom|whose|with|without|in|aged|taking|receiving|on|at|older|younger|patients who)\b)|This|Such|(?:Both|Neither|Each|Either)(?! [^,.]{2,60}? (?:and|or|nor) )|The (?:former|latter|others?|same|(?:drug|agent|medication|dose|effect)(?! of))|Here|(?:The |These )?(?:side |adverse )?(?:effects?|response|benefits?|results?) (?:are|is|were|was|include)|(?:Patients|Individuals|Those) who (?:do not|did not|fail|cannot|respond|are not))\b'
+    r'|It\b(?! (?:is|was|has been|may be|remains|should be|seems|appears|would be)\s+(?:\w+\s+){0,3}(?:to|that|whether|if|for|how|why|when)\b| (?:seems|appears) )'
+    r'|(?:In|For|Under|With|At|After|During|By|From|To|Among|Of) (?:this|these|such|those(?! (?:who|whom|whose|with|without|in|aged|taking|receiving|on|at|older|younger|patients who)\b)|that)\b|If (?:this|these|so|not|they|it|neither|either)\b|When (?:this|these|they|it)\b'
+    r')',re.I)
+JOINS=re.compile(r'(?:(?:Patients|Participants|Subjects) were (?:randomi[sz]ed|assigned|followed)|The (?:study|trial|investigators|authors|results|findings|primary (?:outcome|end ?point))(?! of)|There (?:was|were) no|(?:A |In )?(?:subgroup|secondary|post[ -]?hoc) analys[ei]s|However|But|Yet|Another|Others?|Nevertheless|Nonetheless|Conversely|Otherwise|Instead|Alternatively|Similarly|Likewise|In contrast(?! to)|On the other hand|In comparison(?! (?:to|with))|Even so|Still|Rather(?! than)|Then|Subsequently|Thereafter|For example|For instance|Specifically|In particular|In fact|As a result|Accordingly)\b',re.I)
+WITHIN=re.compile(r'\b(?:this|these|such|the (?:former|latter|above)) (?:\w+ )?'+KIND+r'\b|\bthe same (?:cohort|trial|study|patients|condition|group|population)\b|\b(?:prior to|before|after|following) (?:the )?(?:treatment|procedure)\b',re.I)
+LIMITS=re.compile(r'(?:However|But|Although|Though|Except|Unless|Nevertheless|Nonetheless|Yet|Conversely|On the other hand|Otherwise|Exceptions?|Caution|That said|Even so|Contraindications?|In (?:more )?severe)\b')
+FORBIDS=re.compile(LEAD+r'(?:They|It|This|These|Its|Their|The (?:drug|agent|dose|medication)s?)\b[^.]*\b(?:not be|avoid(?:ed)?|contraindicated|not recommended|caution(?:ed)?|discontinued|only (?:if|in|for|when|after))\b',re.I)
+STUDY=re.compile(r'\b(?:this|these|the same) (?:cohort|trial|study|analysis|studies|trials)\b',re.I)
+STUDIED=re.compile(r'\b(?:trials?|stud(?:y|ies)|cohorts?|analys[ie]s|randomi[sz]ed|investigat\w+)\b',re.I)
+NAMELESS=re.compile(r'condition|\bcases?\b|cohort|setting|scenario|treatment|procedure',re.I)
+LONGEST=110
+
+
+def whole_sentence(text):
+    # A key to abbreviations ("IV, intravenous; LP, lumbar puncture") or the credit of a figure teaches nothing away from it.
+    if re.match(r'\(?(?:Data from|Reproduced|Adapted|Courtesy|Redrawn|Modified from)\b',text) or len(re.findall(r'(?:^|; )[\w/α-ω-]{2,12}, [^;]{4,60}(?=;|\.$)',text))>2 or len(text.split())<3:return False
+    return bool(re.match(r'[“"‘(\[]*(?:[A-Zα-ωβ]|\d|[a-z]?[A-Z]|\d+[-‐–])',text) and re.search(r'[.!?][)”"’]*$',text))
+
+
+def window(paragraph,hit):
+    """The sentence of a hit and what it needs, as a place in its paragraph. None when it has to stay on the page."""
+    text=paragraph['text'];found=sentences(text)
+    own=first=next(i for i in reversed(range(len(found))) if found[i][0]<=hit[0])
+    last=next((i for i in range(len(found)) if found[i][1]>=hit[1]),len(found)-1)
+    def words_of(i,j):return len(text[found[i][0]:found[j][1]].split())
+    def leans(i):
+        """Cannot be read without the one before it."""
+        sentence=text[found[i][0]:found[i][1]].strip().lstrip('(“"')
+        joined=JOINS.match(sentence)
+        if LEANS.match(sentence) or joined and LEANS.match(sentence[joined.end():].lstrip(' ,')):return True
+        shown=text[found[i][0]:found[last][1]]
+        return shown.count('”')>shown.count('“') or shown.count(')')>shown.count('(')+len(re.findall(r'(?:^|\s)\(?\w{1,2}\)',shown))
+    def joins(i):
+        """Is better read with the one before it."""
+        sentence=text[found[i][0]:found[i][1]].strip().lstrip('(“"')
+        inner=WITHIN.search(sentence)
+        return bool(JOINS.match(sentence) or inner and (len(sentence[:inner.start()].split())<14 or NAMELESS.search(inner[0]))
+            or first<last and STUDY.search(text[found[last][0]:found[last][1]]) and not STUDIED.search(text[found[i][0]:found[last][0]]))
+    lead=''
+    while leans(first) or joins(first):
+        if first==0:
+            lead=paragraph.get('lead','')
+            short=not lead and leans(first)
+        else:short=words_of(first-1,last)>LONGEST and leans(first)
+        if short:
+            # What it joins on to is out of reach. A sentence that only joins can stand alone, one that leans cannot.
+            if leans(own):return None
+            first=own
+            break
+        if first==0 or words_of(first-1,last)>LONGEST:break
+        first-=1
+    while last+1<len(found):
+        after=text[found[last+1][0]:found[last+1][1]].strip()
+        if not (LIMITS.match(after) or FORBIDS.match(after)) or words_of(first,last+1)>LONGEST:break
+        last+=1
+    if first<own and not whole_sentence(text[found[first][0]:found[last][1]].strip()) and not leans(own):first=own
+    start,end=found[first][0],found[last][1]
+    # The number of a list item says nothing away from its list.
+    if number:=re.match(r'(?:\(?\d{1,2}[.)]|[•▪])\s+(?=\S)',text[start:end]):start+=number.end()
+    return (start,end,lead) if whole_sentence(text[start:end].strip()) else None
+
+
+def told(block,start,end):
+    """The text between two places with its misprints corrected, and the notes that stand there."""
+    text=block['text'];shown,notes=text[start:end],[]
+    for note in block['notes']:
+        if not start<note['at']<=end and not (note['at']==start==0):continue
+        fix=note.get('fix')
+        if fix and start<=fix['start'] and fix['end']<=end:continue
+        if note['text'] not in notes:notes.append(note['text'])
+    # Two corrections of the same words (a dose list and a note) count once, the longer one.
+    fixes=[]
+    for fix in sorted((n['fix'] for n in block['notes'] if n.get('fix')),key=lambda f:f['start']-f['end']):
+        if not any(fix['start']<other['end'] and other['start']<fix['end'] for other in fixes):fixes.append(fix)
+    for fix in sorted(fixes,key=lambda f:-f['start']):
+        if start<=fix['start'] and fix['end']<=end:
+            shown=shown[:fix['start']-start]+fix['shown']+shown[fix['end']-start:]
+    return shown.strip(),notes
+
+
+def paragraphs(blocks,asides):
+    """Join what a printed page break cut in two, and lay each note beside the sentence it speaks of."""
+    previous=lead=None
+    for b in blocks:
+        b['notes']=[{'at':at,'mark':mark} for at,mark in b['notes']]
+        if b['tag'] not in ('p','li'):continue
+        if b['tag']=='p' and previous and previous['heading']==b['heading'] and re.match(r'[a-z(]',b['text']) and not re.search(r'[.!?:;][)”"’]*$',previous['text']):
+            whole=previous['paragraph'];at=len(whole['text'])+1
+            whole['text']+=' '+b['text'];whole['blocks'].append(b)
+            b['paragraph'],b['at']=whole,at
+        else:
+            b['paragraph'],b['at']={'text':b['text'],'blocks':[b]},0
+            if b['tag']=='li' and lead and lead['heading']==b['heading']:
+                b['paragraph']['lead']=lead['text'][sentences(lead['text'])[-1][0]:].strip()
+        if b['tag']=='p':
+            if len(b['text'].split())>7 and not re.match(r'(?:table|figure)\s+\d',b['text'],re.I):previous=b
+            lead=b if b['text'].endswith(':') else None
+    for note in asides:
+        words_of=lambda text:{w for w in re.findall(r'[a-z]{4,}|\d[\d.,/–-]*\d|\d',norm(text)) if w not in COMMON}
+        said=note.get('text') or note['mark']
+        about=said.removeprefix('Current practice (not the book):')
+        subject=words_of(re.split(r'\b[Nn]ow:',about)[0])
+        places=[]
+        back=0
+        for far,b in enumerate(reversed(blocks[:note['after']])):
+            # A table between two paragraphs does not part them.
+            if far>40 or back>6:break
+            parts=[(0,len(b['text']))] if b['tag']=='tr' else sentences(b['text'])
+            for start,end in parts:
+                shared=subject&words_of(b['text'][start:end])
+                places.append((sum(1+(len(w)>6) for w in shared)-min(back,3)*.5,len(shared),b,end))
+            back+=b['tag']!='tr'
+        if not places:continue
+        best=max(places,key=lambda v:v[0])
+        whole=words_of(about)
+        need=3 if len(subject)>5 else 2
+        if best[1]<need:continue
+        for score,shared,b,end in places:
+            # "Hold warfarin 48 hours ... Before an emergency operation: concentrate": one line can answer two sentences.
+            own=words_of(b['text'][next(s for s,e in reversed(sentences(b['text'])) if s<end):end]) if note['kind']=='practice' and b['tag']!='tr' else set()
+            if (score,end)==(best[0],best[3]) and b is best[2] or len(own&whole)>3 and len(own&whole)>=.2*len(own) and (len(own&subject)>1 or sum(len(w)>6 for w in own&whole)>2) or shared>=need and score>=best[0]*.75 and b['tag']=='tr'==best[2]['tag'] and note['kind']=='note':
+                b['notes'].append({'at':len(b['text'][:end].rstrip()),**({'mark':note['mark']} if 'mark' in note else {'text':said}),'kind':note['kind']})
+
+
+COMMON=set('about above after also among another because been before being between both does during each either exam from give given gives have into less like more most much must need note often only other over printed rather same should some such than that their them then there these they this those through under used uses using very what when where which while will with within without would book table text year years treatment therapy patients patient older adults'.split())
+
+
+def corrected(blocks):
+    """Read each note as the Book page reads it: one that names the right word replaces the printed one."""
+    doses={k:v for entry in json.loads((ROOT/'data/reading-material.json').read_bytes()).values() for k,v in entry.get('doseNotes',{}).items()}
+    marked=[(b,n) for b in blocks for n in b.get('notes',()) if 'mark' in n]
+    rows=[[b['text'],n['at'],n['mark'],b['chapter'],n.get('kind','')] for b,n in marked]
+    script="const fs=require('fs'),m=require('./js/reader-markdown.js');process.stdout.write(JSON.stringify(JSON.parse(fs.readFileSync(0,'utf8')).map(([text,at,mark,chapter,kind])=>{const body=m.noteBody(mark);return [body,kind?null:m.printedWord(text.slice(0,at)+' '+mark,at,mark,body,chapter,{clinicalNote:m.clinicalNote(body)}),m.misprintNote(body)&&!/\\d/.test(body)?'spelling':''];})));"
+    read=json.loads(subprocess.run(['node','-e',script],cwd=ROOT,input=json.dumps(rows),capture_output=True,text=True,encoding='utf-8',check=True).stdout) if rows else []
+    for (b,n),(body,fix,kind) in zip(marked,read):
+        n['text']=(body[:1].upper()+body[1:] if re.match(r'[a-z][a-z]* ',body) else body)+('' if re.search(r'[.!?)]$',body) else '.') if body and kind!='spelling' else ''
+        if fix:n['fix']=fix
+    for b in blocks:
+        for record in doses.get(b['chapter'],[]):
+            for rule in record['corrections']:
+                start=b['text'].find(rule['printed'])
+                if start>=0 and norm(rule.get('context','')) in norm(b['text']):
+                    b.setdefault('notes',[]).append({'at':start+len(rule['printed']),'text':'','fix':{'start':start,'end':start+len(rule['printed']),'shown':rule['shown']}})
+        if b.get('notes'):b['notes']=sorted((n for n in b['notes'] if n['text'] or n.get('fix')),key=lambda n:n['at'])
+    for b in blocks:
+        whole=b.get('paragraph')
+        if whole and b is whole['blocks'][0]:
+            whole['notes']=[{**n,'at':n['at']+part['at'],**({'fix':{**n['fix'],'start':n['fix']['start']+part['at'],'end':n['fix']['end']+part['at']}} if n.get('fix') else {})}
+                            for part in whole['blocks'] for n in part.get('notes',())]
+
+
+def passage_of(block,hit,line=False):
+    """What a card shows of a block: whole sentences, or the cell of a table with its row and its column."""
+    row=block.get('row')
+    if row:
+        column=next((i for i,(a,b) in enumerate(row['cells']) if a<=hit[0]<b),0)
+        a,b=row['cells'][column]
+        # Two drugs in one row, each with a dose of its own: only the table shows which belongs to which.
+        if any(len(re.findall(r'•',block['text'][x:y]))>1 or len(block['text'][x:y].split())<25 and re.search(r'\bOR\b',block['text'][x:y]) for x,y in row['cells'][:2]) and len(row['cells'])>1:return None
+        if line and any(row['heads']) and len(block['text'].split())<=55:
+            # The whole row, each cell under the name of its column.
+            parts=[(row['heads'][i] if i<len(row['heads']) else '',told(block,x,y)[0]) for i,(x,y) in enumerate(row['cells'])]
+            text=' · '.join(filter(None,[row['group'],'' if parts[0][1] else row['label'],*(f'{head}: {cell}' if head and i else cell for i,(head,cell) in enumerate(parts) if cell)]))
+            return {'text':text,'notes':[n['text'] for n in block['notes'] if n['text'] and not n.get('fix')],'key':(id(block),0,len(block['text']))}
+        if not any(whole_sentence(block['text'][a+x:a+y].strip()) for x,y in sentences(block['text'][a:b]) if x<=hit[0]-a<y):return None
+        if len(block['text'][a:b].split())>55:
+            part=window({'text':block['text'][a:b]},(hit[0]-a,hit[1]-a))
+            if not part:return None
+            a,b=a+part[0],a+part[1]
+        text,notes=told(block,a,b)
+        # A note under the table speaks of the whole row.
+        notes=list(dict.fromkeys(notes+[n['text'] for n in block['notes'] if n['text'] and n.get('kind')]))
+        group,label,head=(row['group'],row['label'],row['heads'][column] if column<len(row['heads']) else '') if column else ('','','')
+        return {'text':' · '.join(filter(None,(group,label)))+(' · '+head if head else '')+(': ' if column else '')+text,'notes':notes,'key':(id(block),a,b),'same':text}
+    if block.get('sourceType')=='bibliography':
+        return {'text':block['text'],'notes':[],'key':(id(block),0,len(block['text']))} if whole_sentence(block['text']) else None
+    whole=block.get('paragraph')
+    if not whole:return None
+    found=window(whole,(hit[0]+block['at'],hit[1]+block['at']))
+    if not found and line and not re.match(r'Table \d',whole['text'],re.I) and len(whole['text'].split())<=30 and not LEANS.match(whole['text']):found=(0,len(whole['text']),whole.get('lead',''))
+    if not found:return None
+    text,notes=told(whole,found[0],found[1])
+    return {'text':(found[2]+' ' if found[2] else '')+text,'notes':notes,'key':(id(whole),found[0],found[1])}
 
 
 def complete_quote(text,start,end):
@@ -517,6 +808,29 @@ def words(text):
 def stable_key(block):
     material='\n'.join([block['chapter'],str(block['page']),block.get('termText',block['text'])])
     return blake2s(material.encode(),digest_size=10).hexdigest()
+
+
+ROUTE_WORDS={'PER OS':'oral','ORAL':'oral','I.V':'IV','I.V.':'IV','I.M':'IM','S.C':'SC','I.V. INFUSION':'IV','I.V INJECTION':'IV','OCULAR':'eye','OTIC':'ear','TOPICAL- SCALP':'scalp','INHALATION WITH NEBULISER':'nebuliser','NASAL SPRAY':'nasal','TOPICAL ANNAL':'rectal','INTRAVAGINAL':'vaginal','DERMAL':'skin','CUTANEOUS':'skin','EXTERNAL':'skin','TOPICAL':'topical','ORAL TRANSMUCOSAL':'oromucosal','MUCOSAL':'oromucosal','LOCAL ORAL':'mouth'}
+ROUTES=(('Under the tongue or in the cheek',r'SUBLINGUAL|BUCCAL|OROMUCOSAL|TRANSMUCOSAL'),('Oral',r'^(?:PER OS|ORAL)$'),('Injection or infusion',r'^I\.[VM]|^S\.C|INTRA-?\s?(?!VAG|VES|RECT|PERIOD)|EPIDURAL|SPINAL|DENTAL|INFILTRATION|BLOCK|PERINEURAL|CAUDAL|SACRAL|SUBMUCOSAL|PERIARTICULAR|EXTRACORPOREAL|CYST AND|PARACERVICAL|PUDENTAL'),
+        ('Patch or gel through the skin',r'TRANSDERMAL'),('Inhaled',r'INHALATION'),('Nasal',r'NASAL'),('Eye',r'OCULAR'),('Ear',r'OTIC'),('Rectal',r'RECTAL|ANNAL|PERIANAL'),('Vaginal',r'VAGINAL'),('Bladder or urethra',r'VESICAL|URETHRAL|PYELO'),('Into the bowel',r'INTESTINAL'),('On the skin or mucosa',r''))
+
+
+def brand_view(brand):
+    """A brand with its form and its route in words, and the route it stands under."""
+    forms=dict.fromkeys(r['form'] for r in brand['registrations'] if r.get('form'))
+    routes=list(dict.fromkeys(r for reg in brand['registrations'] for r in reg.get('routes',[])))
+    first=next((name for name,pattern in ROUTES for route in [*forms,*routes][:len(forms) if name.startswith('Under') else None] if name.startswith('Under') and re.search(pattern,route)),None)
+    under=first or next((name for route in routes for name,pattern in ROUTES if re.search(pattern,route)),'Other')
+    shown=[re.sub(r'\bINJ/INF\b','INJECTION/INFUSION',re.sub(r'^CAPSULE, (\w+)$',r'\1 CAPSULE',re.sub(r'^(TABLETS|CAPSULES) (?!SOLUBLE|IN|FOR)(.+)$',r'\2 \1',form))).lower() for form in forms]
+    words=list(dict.fromkeys(ROUTE_WORDS.get(route,route.lower()) for route in routes))
+    if under.startswith('Under'):words=[w for w in words if w!='oral']
+    words=[w for w in words if w not in ' '.join(shown)]
+    return {**brand,'route':under,'form':' · '.join(filter(None,[', '.join(shown),', '.join(words)]))}
+
+
+def brands_by_route(brands):
+    order=[name for name,_ in ROUTES]
+    return sorted(map(brand_view,brands),key=lambda b:(('Oral',*order).index(b['route']) if b['route'] in order else 99,bool(b.get('use'))))
 
 
 def brand_names(item):
@@ -643,15 +957,14 @@ def printed_content(path,lexicon,entry_ids,toc,sources):
                     if identity not in entry_ids:
                         continue
                     # One source passage may name the same drug several times.
-                    clips=[];sentences={}
+                    clips=[]
                     for a,b in spans:
                         clip=snippet(text,(indexes[a],indexes[b]),180)
-                        sentences[clip]=sentence_excerpt(text,(indexes[a],indexes[b]))
                         if clip not in clips:
                             clips.append(clip)
                     citation=bool(re.search(r'\b(?:19|20)\d\d;\s*\d+[\w()]*:\s*\d+',text))
                     output[identity].append({'chapter':ch,'page':page,'block':block_no,
-                                             'type':'bibliography' if bibliography or citation else 'print-only','clips':clips,'sentences':sentences})
+                                             'type':'bibliography' if bibliography or citation else 'print-only','clips':clips})
             if (ch,page) in requested:
                 page_text=' '.join(page_blocks)
                 for source in requested[(ch,page)]:
@@ -671,7 +984,6 @@ def verify_printed(path, entries, blocks, lexicon, ids, toc):
             by_page[identity][p['page']].append(p)
     covered=set()
     deviations={}
-    verbatim={}
     for b in blocks:
         if b['kind']!='chapter':
             continue
@@ -709,15 +1021,7 @@ def verify_printed(path, entries, blocks, lexicon, ids, toc):
                 deviations.setdefault(stable_key(b),{})[identity]=matches[0][1]['page'] if matches else None
             for _,p in matches:
                 covered.add((identity,p['page'],p['block']))
-            if matches:
-                best=max(matches,key=lambda pair:pair[0])[1]
-                display=max(best['clips'],key=lambda other:affinity(clips[0],other))
-                # In the HTML the text may have been shortened or editorially
-                # rewritten. Display the actual printed context in that case.
-                if norm(clips[0]) != norm(display):
-                    verbatim.setdefault(stable_key(b),{})[identity]=best['sentences'][display]
     supplements=defaultdict(dict)
-    full_clips={}
     for identity,passages in physical.items():
         for p in passages:
             if (identity,p['page'],p['block']) in covered:
@@ -727,13 +1031,12 @@ def verify_printed(path, entries, blocks, lexicon, ids, toc):
                     continue
                 bucket=supplements[(p['chapter'],p['page'],p['block'],p['type'])]
                 bucket.setdefault(clip,set()).add(identity)
-                full_clips[(p['chapter'],p['page'],p['block'],clip)]=p['sentences'][clip]
     rows=[]
     for (ch,page,block,kind),quotes in supplements.items():
         for text,matches in quotes.items():
             # A printed excerpt is limited to this passage. Store each once
             # even if it names several entries, and never ship the source PDF.
-            rows.append({'chapter':ch,'page':page,'block':block,'type':kind,'text':text,'sentence':full_clips[(ch,page,block,text)],'entries':sorted(matches)})
+            rows.append({'chapter':ch,'page':page,'block':block,'type':kind,'text':text,'entries':sorted(matches)})
     checked=sum(len(v) for v in physical.values())
     with Path(path).open('rb') as verified:
         digest=sha256()
@@ -742,7 +1045,7 @@ def verify_printed(path, entries, blocks, lexicon, ids, toc):
     return {'schema':1,'source':'Hazzard 8e, marked 1824-page copy (printed page + 34)',
             'sourceSha256':digest.hexdigest(),
             'signature':evidence_signature(entries,blocks),'checkedPdfEntryBlocks':checked,
-            'coveredPdfEntryBlocks':len(covered),'deviations':deviations,'verbatim':verbatim,
+            'coveredPdfEntryBlocks':len(covered),'deviations':deviations,
             'supplemental':rows,'printedSourceQuotes':checked_quotes}
 
 
@@ -779,7 +1082,6 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
     for b in blocks:
         if b['kind']=='chapter':
             b['pageChanges']=result['deviations'].get(stable_key(b),{})
-            b['printQuotes']=result['verbatim'].get(stable_key(b),{})
     for index,r in enumerate(result['supplemental']):
         ch,page=r['chapter'],r['page']
         found=set(names.matches(folded(r['text'])[0],page))
@@ -787,7 +1089,7 @@ def checked_blocks(catalog,blocks,names,ids,book,anchors):
             raise ValueError(f'Printed excerpt lost a matched term on p{page}: {set(r["entries"])-found}')
         blocks.append({'chapter':ch,'kind':'chapter','section':'Further reading' if r['type']=='bibliography' else 'Printed passage',
                        'anchor':anchors.get((ch,page),''),'page':page,'text':r['text'],'raw':r['text'],
-                       'ordinal':'print-'+str(index),'sourceType':r['type'],'sentence':r['sentence'],'verifiedEntries':set(r['entries'])})
+                       'ordinal':'print-'+str(index),'sourceType':r['type'],'verifiedEntries':set(r['entries'])})
     return result
 
 
@@ -1027,10 +1329,10 @@ def build(destination=None, audit=None, book=None):
             if identity in changes:
                 page=changes[identity]
                 if page is None:
-                    continue
+                    # The PDF cuts a table row into columns. Only its whole row proves it.
+                    if not b.get('row') or not any(passage_of(b,(indexes[s],indexes[e])) for s,e in spans):continue
+                    page=b['page']
                 cited={**b,'page':page,'anchor':anchors.get((b['chapter'],page),'')}
-            if identity in b.get('printQuotes',{}):
-                cited={**cited,'printQuote':b['printQuotes'][identity]}
             hits=[(indexes[start],indexes[end]) for start,end in spans]
             mentions[identity].append((cited,hits))
             if b['kind']=='chapter':
@@ -1093,10 +1395,6 @@ def build(destination=None, audit=None, book=None):
                 result['memberTerms']=sorted(evidence['member'])
             qlinks[identity].append(result)
 
-    reader_pages=defaultdict(list)
-    for block in blocks:
-        if block['kind']=='chapter' and block.get('searchable') and block['sourceType'] in ('prose','bibliography'):
-            reader_pages[(block['chapter'],block['page'])].append(block['text'])
     page_art=defaultdict(list)
     for asset in sorted((ROOT/'chapters').iterdir()):
         match=re.fullmatch(r'hazzard8e_ch(\d+)_(table|figure)[^/]*?_p(\d+)\.(?:png|webp|jpg)',asset.name,re.I)
@@ -1104,35 +1402,6 @@ def build(destination=None, audit=None, book=None):
             page_art[(match[1],int(match[3]))].append(asset.name)
     for key_art in list(page_art):
         page_art[key_art]=dedup_page_art(page_art[key_art])
-    sentence_cache={}
-    def whole_passage(excerpt,chapter,page,source_type='prose'):
-        # Check the text within its source paragraph before accepting what
-        # appears to be a complete sentence: a clipped tail may also end in a period.
-        if source_type=='print-only' and len(excerpt.split())<3:
-            return None
-        key=(chapter,page,excerpt,source_type)
-        if key in sentence_cache:
-            return sentence_cache[key]
-        near=[p for n in (page,page-1,page+1) for p in reader_pages[(chapter,n)]]
-        candidates=set()
-        for para in near:
-            start=para.find(excerpt)
-            if start<0: continue
-            full=sentence_excerpt(para,(start,start+len(excerpt)))
-            if full and full[0].isupper() and re.search(r'[.!?][)”"]?$',full):
-                candidates.add(full)
-        if len(candidates)==1:
-            full=candidates.pop()
-        elif len(excerpt.split())>=4 and excerpt[0].isupper() and re.search(r'[.!?][)”"]?$',excerpt):
-            full=excerpt
-        else:
-            full=None
-        # Native table extraction sometimes starts halfway through a drug
-        # name, a preceding cell, or a strength. Such fragments are locators.
-        if full and re.match(r'^(?:AMA, LABA|aler\);|loxacin;|HCI\b|Class Ic AAD .* and class III$)',full):
-            full=None
-        sentence_cache[key]=full
-        return full
     records=[]
     omissions=defaultdict(list)
     evidence_errors=[]
@@ -1165,21 +1434,18 @@ def build(destination=None, audit=None, book=None):
                 context=words(b['text'])
                 read,readspans=max(candidates,key=lambda v:len(context.intersection(words(v[0]['text']))))
                 span_pairs=[(spans[0], max(readspans,key=lambda sp:len(context.intersection(words(sentence_excerpt(read['text'],sp))))))]
-            elif b['kind']=='chapter' and len(spans)>1 and not read.get('printQuote') and not read.get('sentence'):
-                seen_sents=set()
-                span_pairs=[]
+            elif b['kind']=='chapter' and len(spans)>1:
+                found={}
                 for sp in spans:
-                    sent=sentence_excerpt(read['text'],sp)
-                    if sent not in seen_sents:
-                        seen_sents.add(sent)
-                        span_pairs.append((sp,sp))
+                    if shown:=passage_of(read,sp):found.setdefault(shown['key'],(sp,sp))
+                span_pairs=list(found.values()) or [(spans[0],readspans[0])]
             else:
                 span_pairs=[(spans[0],readspans[0])]
             for sp_idx,(b_span,r_span) in enumerate(span_pairs):
-                s,e=r_span;excerpt=display_quote(item,read.get('printQuote') or read.get('sentence') or sentence_excerpt(read['text'],(s,e)))
+                shown=passage_of(read,r_span)
                 pid=b['chapter']+'-'+str(b['ordinal'])+(f'-{sp_idx+1}' if sp_idx else '')
                 passage={'passageId':pid, 'chapter':b['chapter'],'kind':b['kind'],
-                         'anchor':b['anchor'],'section':b['section'],'page':read['page'],'excerpt':excerpt}
+                         'anchor':b['anchor'],'section':b['section'],'page':read['page']}
                 passage['sourceType']=read.get('sourceType','prose')
                 if read.get('image'):
                     passage['image']=read['image']
@@ -1190,27 +1456,25 @@ def build(destination=None, audit=None, book=None):
                 s,e=b_span;selected=snippet(b['text'],(s,e))
                 offset=b['text'].find(selected)
                 if offset>=0 and offset<=s<e<=offset+len(selected) and selected in b['raw'] and b.get('searchable'):
-                    passage['target']={'q':b['text'][s:e],'offset':s-offset}
-                    if selected!=excerpt or b is not read:
-                        passage['target']['excerpt']=selected
-                if read['kind']=='chapter':
-                    complete=whole_passage(excerpt,read['chapter'],read['page'],passage['sourceType'])
-                    if complete:
-                        passage['excerpt']=display_passage(complete, passage['section'])
-                        # Link offsets point into the original page, including its heading.
-                        if passage['excerpt']!=excerpt and 'target' in passage:
-                            passage['target'].setdefault('excerpt',excerpt)
-                    else:
-                        passage['sourceLocator']=True
-                        plates=page_art.get((read['chapter'],read['page']),[])
-                        if passage.get('image'):
-                            plates=[Path(passage['image']).name]
-                        if plates:passage['pageArt']=plates
-                        # A PDF cell can be split into many native blocks. Keep
-                        # one route to the verified page and its full-size plates.
-                        passage.pop('target',None)
-                        passage.pop('excerpt',None)
-                        passage.pop('image',None)
+                    # The link looks for the words of the page itself.
+                    passage['target']={'q':b['text'][s:e],'offset':s-offset,'excerpt':selected}
+                if shown:
+                    passage['excerpt']=display_quote(item,display_passage(shown['text'],read.get('heading',passage['section'])))
+                    if shown['notes']:passage['notes']=shown['notes']
+                    passage['key']=shown['key'];passage['same']=shown.get('same',passage['excerpt'])
+                else:
+                    passage['sourceLocator']=True
+                    # The name of this very medicine can be the misprint (sulfadiazine for sulfasalazine in Table 84-8).
+                    wrong=[f'Printed “{fix["printed"]}”. Read “{fix["shown"]}”.' for n in read.get('notes',()) if (fix:=n.get('fix')) and fix.get('printed') and fix['start']<r_span[1] and r_span[0]<fix['end']]
+                    if wrong:passage['notes']=wrong
+                    plates=page_art.get((read['chapter'],read['page']),[])
+                    if passage.get('image'):
+                        plates=[Path(passage['image']).name]
+                    if plates:passage['pageArt']=plates
+                    # A PDF cell can be split into many native blocks. Keep
+                    # one route to the verified page and its full-size plates.
+                    passage.pop('target',None)
+                    passage.pop('image',None)
                 passages.append(passage)
         unique=[]
         locators={}
@@ -1224,18 +1488,26 @@ def build(destination=None, audit=None, book=None):
                 locators[canonical]=passage
                 passage['section']='Printed page'
                 unique.append(passage)
-            elif passage.get('pageArt'):
+                continue
+            if passage.get('notes'):
+                prior['notes']=list(dict.fromkeys(prior.get('notes',[])+passage['notes']))
+            if passage.get('pageArt'):
                 prior['pageArt']=dedup_page_art(prior.get('pageArt',[])+passage['pageArt'])
-        seen_print_excerpts=set()
-        deduped=[]
-        for passage in unique:
-            if passage.get('sourceType')=='print-only' and passage.get('excerpt'):
-                pkey=(passage['chapter'],passage['kind'],passage['page'],passage['excerpt'])
-                if pkey in seen_print_excerpts:
-                    continue
-                seen_print_excerpts.add(pkey)
-            deduped.append(passage)
-        passages=deduped
+        # Each sentence stands once on a card: in its longest passage, the Book's own before the Summary's.
+        windows=sorted((p for p in unique if 'key' in p),key=lambda p:(p['kind']=='study',p['key'][1]-p['key'][2]))
+        kept=[];said=set()
+        for passage in windows:
+            place,start,end=passage.pop('key')
+            same=passage.pop('same')
+            twice=same in said or any(place==other and left<=start and end<=right for other,left,right in kept)
+            if twice and passage['kind']=='chapter':
+                passage['twice']=True
+            elif twice:
+                # The Summary names the same sentence: its link is enough.
+                passage.pop('excerpt');passage.pop('notes',None)
+            else:
+                kept.append((place,start,end));said.add(same)
+        passages=[p for p in unique if not p.pop('twice',False)]
         for chapter_page,table in catalog.get('tableMentions',{}).items():
             if item['name'] not in table['entries']:continue
             chapter,number=chapter_page.split(':');page=int(number)
@@ -1256,15 +1528,29 @@ def build(destination=None, audit=None, book=None):
             passages=[p for p in passages if not p.pop('_duplicateTableRow',False)]
 
         sources=[]
+        stands=[p['excerpt'] for p in passages if p.get('excerpt')]
+        def reference(block,quote):
+            # A reference shows a whole sentence, or the whole line of a list. A piece of a table stays on its page.
+            raw,indexes=folded(block['text']) if block else ('',[])
+            at=raw.find(norm(clean(quote)))
+            if at<0:return {}
+            hits=names.matches(raw,block['page']).get(identity) or []
+            end=at+len(norm(clean(quote)))
+            hit=next(((a,b) for a,b in hits if at<=a and b<=end),(at,end))
+            shown=passage_of(block,(indexes[hit[0]],indexes[hit[1]]),True)
+            if not shown or re.search(r'\b(?:same )?as above\b|: Above\b',shown['text']) or len(shown['text'].split())<6 or any(shown['text'] in other or other in shown['text'] for other in stands):return {}
+            stands.append(shown['text'])
+            return {'quote':display_quote(item,display_passage(shown['text'])),**({'notes':shown['notes']} if shown['notes'] else {})}
         for source in item.get('sources',[]):
             if source.get('printedOnly'):
                 verified=print_report.get('printedSourceQuotes',{}).get(quote_key(source))
+                typed=next((b for b in by_chapter[source['chapter']] if b['kind']=='chapter' and b['page']==source['page'] and norm(clean(source['quote'])) in b['normalized']),None)
                 image=source.get('image') or source.get('source')
                 if not verified and not (image and str(image).startswith('chapters/') and (ROOT/image).is_file()):
                     evidence_errors.append((item['name'],source['page'],source['quote'],'printed quote not verified'))
                     continue
                 sources.append({'chapter':source['chapter'],'page':source['page'],'anchor':anchors.get((source['chapter'],source['page']),''),
-                                'quote':display_passage(display_quote(item,verified or clean(source['quote']))),**({'image':image} if image else {})})
+                                **reference(typed,source['quote']),**({'image':image} if image else {})})
                 continue
             needle=norm(clean(source['quote']))
             found=[b for b in by_chapter[source['chapter']] if needle in b['normalized'] and b['kind']=='chapter']
@@ -1275,9 +1561,15 @@ def build(destination=None, audit=None, book=None):
                 continue
             b=found[0]
             page=source.get('page',b['page'])
-            verified=checked_quote(b['text'],source['quote']) or clean(source['quote'])
-            sources.append({'chapter':source['chapter'],'anchor':anchors.get((source['chapter'],page),''),'page':page,'quote':display_passage(display_quote(item,verified)),
+            sources.append({'chapter':source['chapter'],'anchor':anchors.get((source['chapter'],page),''),'page':page,**reference(b,source['quote']),
                             **({'image':b['image']} if b.get('image') else {})})
+        # One link to a page is enough, unless a sentence of its own stands beside it.
+        pages=set();once=[]
+        for source in sorted(sources,key=lambda s:'quote' not in s):
+            place=(source['chapter'],source['page'])
+            if 'quote' in source or place not in pages:once.append(source)
+            pages.add(place)
+        sources=sorted(once,key=sources.index)
         bank_sources=[]
         stale_practice_sources=[]
         for source in item.get('bankSources',[]):
@@ -1309,14 +1601,14 @@ def build(destination=None, audit=None, book=None):
             published=next((p for p in passages if p['kind']=='chapter' and p.get('excerpt')),None)
             if published:
                 sources.append({'chapter':published['chapter'],'page':published['page'],'anchor':published['anchor'],
-                                'quote':published['excerpt'],**({'image':published['image']} if published.get('image') else {})})
+                                **({'image':published['image']} if published.get('image') else {})})
         if item.get('bankOnly') and not passages and not qlinks[identity] and not item.get('israeliBrands') and not item.get('israeliCombinations'):
             continue
         old_id=re.sub(r'[^a-z0-9]+','-',norm(item['name'])).strip('-')
         records.append({'id':identity,**({'previousId':old_id} if old_id!=identity else {}),'name':item['name'],'kind':item.get('kind','drug'),'class':item['class'],
                         **({'classSource':item['classSource']} if 'classSource' in item else {}),
-                        'aliases':item.get('aliases',[]),'israeliBrands':item.get('israeliBrands',[]),
-                        **({'israeliCombinations':item['israeliCombinations']} if item.get('israeliCombinations') else {}),'sources':sources,
+                        'aliases':item.get('aliases',[]),'israeliBrands':brands_by_route(item.get('israeliBrands',[])),
+                        **({'israeliCombinations':[{**c,'brands':brands_by_route(c['brands'])} for c in item['israeliCombinations']]} if item.get('israeliCombinations') else {}),'sources':sources,
                         'bankOnly':bool(item.get('bankOnly') and not passages),'bankSources':bank_sources,
                         'passages':sorted(passages,key=lambda v:(int(v['chapter'].rstrip('s')),v['kind']=='study',v['page'])),
                         'questions':sorted(qlinks[identity],key=lambda v:(v['kind']!='past',v.get('sitting',''),v.get('number') or 0,v['id']))})

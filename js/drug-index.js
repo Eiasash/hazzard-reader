@@ -89,6 +89,18 @@ window.HazzardDrugs = (() => {
     return {key:kind.toLowerCase()+':'+num.toLowerCase(),label:kind+' '+num,rank};
   }
 
+  // A passage carries the note that stands beside it in the Book, in the Book's own boxes.
+  function withNotes(row,item){
+    for(const text of item.notes||[]){
+      const practice=/^Current practice\b/.test(text),note=el('p','',practice?'':'dose-note-open');
+      // What the exam wants and what is done now stand on two lines.
+      text.split(/ (?=Now: )/).forEach((line,i)=>note.append(...(i?[el('br')]:[]),line));
+      row.append(note);
+    }
+    HazzardChapterContent.decorateBlocks(row);
+    return row;
+  }
+
   // Every study line of a medicine shows, in every text size (Eias, 30.12.2026): a line is never left out because the
   // card is longer than the screen.
   function studyLines(entry,body,titleOf){
@@ -295,8 +307,8 @@ window.HazzardDrugs = (() => {
               if(img.complete&&img.naturalWidth){img.onload=null;window.HazzardOpenZoom(img);}
             });
           }
-        }else row.append(el('blockquote', (p.image ? 'Table entry · ' : '') + excerpt, 'drug-excerpt content-note'));
-        return row;
+        }else if(excerpt)row.append(el('blockquote', (p.image ? 'Table entry · ' : '') + excerpt, 'drug-excerpt content-note'));
+        return withNotes(row,p);
       }
       for (const [type, heading, passages] of [['chapter', 'Book passages', chapterPassages], ['study', 'Summary passages', studyPassages]]) {
         if (!passages.length) continue;
@@ -389,6 +401,12 @@ window.HazzardDrugs = (() => {
           body.append(panel);
         }
       }
+      // Tablets, patches and injections of one medicine stand apart, each brand under its own route.
+      function brandGroups(brands){
+        const routes=Map.groupBy(brands,brand=>brand.route);
+        if(routes.size<2)return [brandRows(brands)];
+        return [...routes].flatMap(([route,own])=>[el('strong',route),brandRows(own)]);
+      }
       function brandRows(brands){
         const list=el('ul');
         for(const brand of brands){
@@ -400,6 +418,9 @@ window.HazzardDrugs = (() => {
             const hebrew=el('bdi',brand.hebrewName);
             hebrew.dir=HazzardChapterContent.textDir(brand.hebrewName);hebrew.lang='he';link.append(' ',hebrew);
           }
+          const use=el('small',brand.form);
+          if(brand.use)use.append(' · ',el('b',brand.use));
+          link.append(use);
           row.append(link);
           if(brand.registrations?.length>1){
             const details=el('details'),registrations=el('ul');
@@ -416,7 +437,7 @@ window.HazzardDrugs = (() => {
       }
       if(entry.israeliBrands?.length){
         const panel=el('details','','drug-links drug-brands');
-        panel.append(foldLabel('Israeli brands · '+entry.israeliBrands.length,'tag'),brandRows(entry.israeliBrands));body.prepend(panel);
+        panel.append(foldLabel('Israeli brands · '+entry.israeliBrands.length,'tag'),...brandGroups(entry.israeliBrands));body.prepend(panel);
         panel.open=entry.israeliBrands.length<=3;
       }
       if(entry.israeliCombinations?.length){
@@ -439,7 +460,8 @@ window.HazzardDrugs = (() => {
         const page=s.page||(/^p\d+$/.test(s.anchor)?Number(s.anchor.slice(1)):null);
         if(!page)continue;
         const p=el('p'),link=el('a','Ch. '+s.chapter+' · p. '+page);
-        link.href=passageURL(s);p.append(link,' · ',el('q',s.quote));sources.append(p);
+        link.href=passageURL(s);p.append(link);if(s.quote)p.append(' · ',el('q',s.quote));
+        sources.append(p);withNotes(sources,s);
       }
       if(sources.children.length>1)body.append(sources);
       studyLines(entry,body,titleOf);

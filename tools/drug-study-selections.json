@@ -908,7 +908,7 @@
     ["105s", "key", "Tuberculosis drugs and the liver", "Stop all but ethambutol", "times with symptoms).", null]
   ],
   "ethosuximide": [
-    ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca2+", "for rare marrow suppression", null]
+    ["H436s", "row", "Typical absence", "Ethosuximide blocks thalamic T-type Ca²⁺", "for rare marrow suppression", null]
   ],
   "etomidate": [
     ["28s", "hook", "", "Dose slowly in steps. Propofol", null, null]
@@ -1320,8 +1320,7 @@
   ],
   "lactulose": [
     ["87s", "key", "Lactulose and sorbitol", "Sugars that are not", null, null],
-    ["87s", "row", "Lactulose or sorbitol", "Sweet taste, gas, cramps", null, "@"],
-    ["87s", "key", "Lactulose and sorbitol", "Sugars that are not absorbed.", "bacteria split lactulose.", null]
+    ["87s", "row", "Lactulose or sorbitol", "Sweet taste, gas, cramps", null, "@"]
   ],
   "lamotrigine": [
     ["H436s", "line", "", "Lamotrigine: Slow titration required to", "h to 59 h)", null]
@@ -2249,7 +2248,6 @@
     ["87s", "key", "Senna and bisacodyl dose", "Senna 20 mg daily was", null, null],
     ["87s", "row", "Senna", "Stimulates the nerve plexus", null, "@"],
     ["87s", "row", "Senna", "Melanosis coli, cramps.", null, "@"],
-    ["87s", "key", "Senna and bisacodyl dose", "Senna 20 mg daily", "to 12 hours.", null],
     ["87s", "hook", "", "Polyethylene glycol has the strongest", null, null]
   ],
   "sertraline": [
@@ -2431,8 +2429,7 @@
     ["88s", "line", "", "Always prevent and treat constipation", null, null]
   ],
   "theophylline": [
-    ["81s", "key", "Theophylline", "Target 8 to 12 mcg/mL.", null, null],
-    ["81s", "key", "Theophylline", "It can cause tachyarrhythmias and seizures.", "", null]
+    ["81s", "key", "Theophylline", "Target 8 to 12 mcg/mL.", null, null]
   ],
   "thiamine": [
     ["76s", "hook", "", "Thiamine deficiency causes high-output", null, null],
@@ -2514,8 +2511,7 @@
   ],
   "tramadol": [
     ["52s", "key", "Harm from tramadol", "It is linked with higher", null, null],
-    ["103s", "key", "Tramadol", "Start with 25 mg a", null, null],
-    ["52s", "key", "Harm from tramadol", "It is linked with higher mortality.", "", null]
+    ["103s", "key", "Tramadol", "Start with 25 mg a", null, null]
   ],
   "trametinib": [
     ["91s", "hook", "", "With osimertinib watch for pneumonitis", null, null]
