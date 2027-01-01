@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1141",
+      "date": "2027-01-01",
+      "changes": [
+        "Tables on the phone: long texts stand under their names with the whole width, each card has its name, a correction stands at its words, and each note begins its line.",
+        "The reading of all subjects from A to Z is finished: about 2,000 more places have their missing condition, dose or limit back, or the newer guideline beside the book.",
+        "Printed Harrison review questions: 213 carry a short editor's note where a newer guideline or the case says otherwise, and two wrong printed keys are corrected (upper motor neuron, air hunger)."
+      ]
+    },
+    {
       "version": "v1140",
       "date": "2027-01-01",
       "changes": [
