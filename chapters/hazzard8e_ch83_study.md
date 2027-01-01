@@ -605,7 +605,7 @@ Consider a search for **cancer**, because membranous nephropathy and minimal cha
 - Restrict sodium (not salt) to **below 2 g/day**. Remove edema slowly with loop diuretics, to avoid hypovolemia and acute kidney injury.
 - After a thrombosis the book says to consider anticoagulation. Harrison: in renal vein thrombosis it is the treatment<span class="study-source-link"> (22e, p. 2447)</span>.
 - High lipids usually settle with remission. Harrison still treats them with a lipid-lowering drug<span class="study-source-link"> (22e, p. 2421)</span>.
-- Immunosuppression depends on the disease and its risks. It usually starts with pulse steroids, then oral steroids. Anti-CD20 antibodies, calcineurin inhibitors or mycophenolate mofetil may be added.
+- Immunosuppression depends on the disease and its risks. By the book it usually starts with pulse steroids, then oral steroids. Now: minimal change disease and primary FSGS start with high-dose oral steroids<span class="study-source-link"> (KDIGO, 2021)</span>. Anti-CD20 antibodies, calcineurin inhibitors or mycophenolate mofetil may be added.
 - Discuss prognosis early: infection and cardiovascular disease threaten life, and kidney failure can follow even with treatment.
 
 ### Membranous nephropathy
@@ -675,7 +675,9 @@ The antibodies give the type. Pauci-immune means that the biopsy shows few or no
 
 **Corticosteroids** anchor treatment, requiring close monitoring for relapse during tapering and withdrawal. Not after a streptococcal infection: there give supportive care and no immunosuppression, even with crescents<span class="study-source-link"> (Harrison 22e, p. 2417)</span>.
 
-Consider adding cyclophosphamide when the biopsy shows crescentic or proliferative disease, or when a complication may **threaten life**, such as lung bleeding, severe hemolytic anemia or thrombocytopenia. Recent studies suggest rituximab has equivalent potency. In anti-GBM disease start **plasma exchange** promptly too, above all when the lungs bleed<span class="study-source-link"> (Harrison 22e, p. 2355, p. 2419)</span>.
+Consider adding cyclophosphamide when the biopsy shows crescentic or proliferative disease, or when a complication may **threaten life**, such as lung bleeding, severe hemolytic anemia or thrombocytopenia. Recent studies suggest rituximab has equivalent potency.
+
+In anti-GBM disease start **plasma exchange** promptly too, above all when the lungs bleed<span class="study-source-link"> (Harrison 22e, p. 2355, p. 2419)</span>. Now: there cyclophosphamide and steroids belong to it, and rituximab is only tried in refractory disease. No maintenance follows, unless ANCA is positive too<span class="study-source-link"> (KDIGO, 2021)</span>.
 
 Maintenance treatment is usually needed, at the lowest dose that prevents a flare, alongside supportive care.
 

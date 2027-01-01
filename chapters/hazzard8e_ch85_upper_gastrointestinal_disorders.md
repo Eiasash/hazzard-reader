@@ -237,7 +237,7 @@ is prolonged for a period of 1 year or longer. Additional risk factors for osteo
 1. Proton-pump inhibitor, then Stomach: Parietal cell hyperplasia induced by stomach acid suppression.
 2. Proton-pump inhibitor, then Colon: Altered gut microbiota due to decreased gastric acidity; Trophic effect of hypergastrinemia on colonocytes.
 3. Proton-pump inhibitor, then Kidney: Recurrent acute interstitial nephritis.
-4. Proton-pump inhibitor, then Cardiovascular: Increased asymmetric dimethylarginine leading to reduced endothelial nitrous oxide, potentially leading to thrombosis.
+4. Proton-pump inhibitor, then Cardiovascular: Increased asymmetric dimethylarginine leading to reduced endothelial nitric oxide (the figure prints "nitrous oxide"), potentially leading to thrombosis.
 5. Proton-pump inhibitor, then Drug Interactions: Clopidogrel inhibition through interaction with cytochrome P2C19.
 6. Proton-pump inhibitor, then Infections: Altered microbiota and gut intestinal mucosal barrier.
 7. Proton-pump inhibitor, then Metabolism: Decreased gastric acidity leads to iron and vitamin B12 deficiencies.
@@ -259,7 +259,7 @@ Due to omeprazole’ and esomeprazole’s competitive interference with the conv
 
 **The role of surgery** The role of surgery in the treatment of GERD is controversial. Laparoscopic fundoplication has greatly reduced the morbidity and mortality of antireflux surgery, and this is also true for older adults. Indications for surgery are evolving; at present, evidence suggests that surgery may be indicated in older patients who (1) are medical treatment failures; (2) have severe complications, such as strictures not treatable by endoscopy; (3) have severe dysphagia, aspiration, or atypical symptoms associated with a large hiatal hernia; and/or (4) have preneoplastic lesions, that is, Barrett esophagus with high-grade dysplasia. Randomized clinical studies are needed to compare the outcome of antireflux surgery with that of medical therapy in older adults. Furthermore, surgery for GERD should be centralized to units specialized in these techniques to reduce surgical complications and improve successful clinical outcomes.
 
-> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery — Harrison 22e, p. 2511, 2025.
+> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic resection and/or ablation, not surgery — Harrison 22e, p. 2511, 2025.
 
 ## PEPTIC ULCER DISEASE
 

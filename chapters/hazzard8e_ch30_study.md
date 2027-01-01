@@ -144,7 +144,7 @@ After age 65 poor nutrition is common: 6% to 15% of outpatients, 12% to 50% of p
 Screen with the Malnutrition Screening Tool (MST), Malnutrition Universal Screening Tool (MUST), or Mini-Nutrition Assessment (MNA).
 
 - The **short MNA** has six questions: food intake, weight loss, mobility, stress or acute disease, dementia or depression, and the body mass index.
-- The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days.
+- The **MUST** looks at the body mass index, the weight lost, and, when he is acutely ill, whether he has eaten nothing for more than 5 days or is likely not to.
 
 Proposed adult malnutrition criteria require at least 2 of these 6 features:
 
@@ -331,8 +331,8 @@ After prolonged poor intake, carbohydrate given too rapidly releases insulin. Ph
 
 **Two definitions of the syndrome are in use**
 
-- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories. A fall of 10% to 20% is mild, and of 20% to 30% moderate. More than 30%, or an organ that fails from it, is severe.
-- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs, without another cause and with symptoms.
+- **ASPEN, 2020:** phosphate, potassium or magnesium falls by at least 10% within 5 days of restarting calories. A fall of 10% to 20% is mild, and of 20% to 30% moderate. More than 30%, or an organ that fails from it or from lack of thiamine, is severe.
+- **AuSPEN, 2025:** phosphate falls by 30% within 72 hours of reaching half of the needs for a full day, without another cause and with symptoms.
 
 **Who is at high risk of refeeding syndrome (NICE)**
 
@@ -394,8 +394,8 @@ No formula covers the basal water need (about 30 mL/kg a day), so most patients 
 | **Aspiration** | Raise the head of the bed at least 30°, ideally 45°. Keep the mouth clean. | Even postpyloric feeding cannot prevent secretion aspiration, the usual cause of aspiration pneumonia. |
 | **High glucose during an overnight feed** | Consider isophane (NPH) insulin when the feed starts. | Usually keep the basal dose. |
 | **Tube plugged** | Flush with 30 to 60 mL of warm water, or pancreatic enzymes. | Cola works no better, and its residue can narrow the tube. |
-| **Gastrostomy or jejunostomy tube out** | First 2–3 weeks after placement: replacement by the original specialist.<br>**Under 4 weeks:** an emergency, straight to hospital<span class="study-source-link"> (ESPEN, 2020)</span>.<br>Well-established tract, later: patient or caregiver gently replaces the tube. After more than 6–12 hours the tract may close. | No feeding until x-ray confirms the position. |
-| **Drugs such as ciprofloxacin or azithromycin** | Hold the feed 15 minutes before and after the dose. | The feed lowers their bioavailability. |
+| **Gastrostomy or jejunostomy tube out** | First 2–3 weeks after placement: replacement by the original specialist.<br>**Under 4 weeks:** an emergency, straight to hospital<span class="study-source-link"> (ESPEN, 2020)</span>.<br>Well-established tract, later: patient or caregiver gently replaces a gastrostomy tube. A jejunostomy tube only the specialist replaces, the same day. After more than 6–12 hours the tract may close. | No feeding until x-ray confirms the position. |
+| **Drugs such as ciprofloxacin or azithromycin** | **Exam:** hold the feed 15 minutes before and after the dose.<br>**Now, ciprofloxacin:** 2 hours before and after, or give it IV<span class="study-source-link"> (NHS, 2025)</span>. | The feed lowers their bioavailability. |
 
 <p class="section-sources">Sources: <a href="?chapter=30#p430">Hazzard pp. 430–432</a>; ADA Standards of Care, hospital care, 2027; OxyContin (oxycodone) label (FDA), 2026; Ham's 8e, p. 474</p>
 
@@ -420,14 +420,14 @@ Refeeding syndrome can follow PN too: start it slowly and do not overfeed. <a hr
 | PN parameter | Limit | Why |
 | --- | --- | --- |
 | Dextrose infusion rate | ≤ 5 mg/kg/min | Higher rates risk hyperglycemia, excess carbon dioxide, and fatty liver |
-| Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories) | Fat overload can disturb organ function and raises the risk of sepsis |
+| Lipid dose | ≤ 2.5 g/kg/day (or 50%–60% of nonprotein calories)<br>**Now, in intensive care:** at most 1.5 g/kg/day, with the fat of propofol counted<span class="study-source-link"> (ESPEN, 2023)</span> | Fat overload can disturb organ function and raises the risk of sepsis |
 | Blood glucose | Avoid values above 200 mg/dL<br>**Now:** 100 to 180 mg/dL, in intensive care 140 to 180<span class="study-source-link"> (ADA, 2027)</span> | This may lower infection risk |
 
 Adjust the electrolytes for heart failure, renal dysfunction and renal or gut fluid losses.
 
 **What to check, and how often**
 
-- **QID until stable:** bedside glucose
+- **QID until stable:** bedside glucose. On IV insulin every 30 minutes to 2 hours<span class="study-source-link"> (ADA, 2027)</span>
 - **Three times a day until stable:** vital signs
 - **Every day:** weight, fluid input and output, and the line site
 - **Every day until stable, then twice a week:** electrolytes, urea nitrogen, creatinine, glucose, calcium, phosphorus and magnesium
@@ -593,6 +593,8 @@ The original Age-Related Eye Disease Study (AREDS) formula, with beta-carotene, 
 
 Table 30-5 prints the calcium tolerable upper limit as 2500 mg/day (the general adult value), whereas the text specifies 2000 mg/day for adults over age 50 (pp. 418, 420).
 
+In parenteral nutrition Table 30-13 prints manganese as 0.5 µg a day. The usual adult dose is 55 µg<span class="study-source-link"> (ESPEN, 2022; p. 433)</span>.
+
 ## Key numbers
 
 ### Basics
@@ -621,7 +623,7 @@ Table 30-5 prints the calcium tolerable upper limit as 2500 mg/day (the general 
 | Tube feeding: start and route | Start at 10 to 30 mL an hour.<br>More than 4 weeks expected: gastrostomy or jejunostomy. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
 | Refeeding in the first days | Glucose rises. Phosphate, potassium and magnesium fall, because they move into the cells.<br>At risk: thiamine before the first feed.<br>First three days: check phosphate, potassium, magnesium and thiamine, and replace even mild deficiency. | <span class="study-source-link"><a href="?chapter=30#p432">p. 432</a>, ESPEN 2022, NICE</span> · <span class="exam-chip">2023, 2020</span> |
 | Tube feeding and aspiration | Raise the head of the bed at least 30°, ideally 45°.<br>Gastric residual, only with symptoms: investigate above 250 mL, hold above 500 mL. | <span class="study-source-link"><a href="?chapter=30#p430">p. 430</a>, <a href="?chapter=30#p431">p. 431</a></span> |
-| Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Dextrose at most 5 mg/kg/min.<br>Lipid at most 2.5 g/kg a day.<br>Blood glucose: avoid above 200 mg/dL. **Now:** at most 180.<br>Stop once oral or enteral intake passes 60% of energy needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
+| Parenteral nutrition limits | Peripheral vein: less than 10% dextrose.<br>Dextrose at most 5 mg/kg/min.<br>Lipid at most 2.5 g/kg a day, in intensive care now 1.5.<br>Blood glucose: avoid above 200 mg/dL. **Now:** at most 180.<br>Stop once oral or enteral intake passes 60% of energy needs. | <span class="study-source-link"><a href="?chapter=30#p433">p. 433</a>, <a href="?chapter=30#p434">p. 434</a></span> |
 
 ### Obesity
 

@@ -591,7 +591,7 @@ Inflammation also lowers serum albumin, so a low value alone does not diagnose m
 | **Respiratory tract infection** | Fever ≤38.9 °C | Cough *plus* at least one of: tachycardia >100 beats/min, delirium, rigors, or respiratory rate >25 breaths/min |
 | **Respiratory tract infection** | Afebrile with COPD | New or increased cough *and* purulent sputum production |
 | **Respiratory tract infection** | Afebrile without COPD | New cough with purulent sputum *plus* respiratory rate >25 breaths/min *or* delirium |
-| **Skin / soft tissue infection** | Intact skin, devices, or ulcers | Fever, *or* new or increasing redness, tenderness, warmth, or swelling at the site (excludes viral, deep tissue, or bone infection and mimics like burns, VTE, or gout) |
+| **Skin / soft tissue infection** | Intact skin, devices, or ulcers | New or increasing pus, *or* at least two of: fever, new or increasing redness, tenderness, warmth, or swelling at the site (excludes viral, deep tissue, or bone infection and mimics like burns, VTE, or gout) |
 | **Fever / focus unknown** | Any resident | Fever *and* either new-onset delirium *or* rigors |
 
 *Fever in the Loeb criteria is a single temperature >37.9 °C or >1.5 °C above baseline unless otherwise stated.*

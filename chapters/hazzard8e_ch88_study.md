@@ -182,7 +182,7 @@ All along, go back to the goals of the patient and the caregiver.
 
 ## Cancer surgery: timing, comanagement and nutrition
 
-It is often better to operate before an emergency, when complications are more common. Even in advanced colorectal cancer, a hemicolectomy may prevent an emergency operation for perforation or obstruction.
+Often it is better to operate before an emergency, when complications are more common. Even in advanced colorectal cancer, a hemicolectomy may prevent an emergency operation for perforation or obstruction. Now: without symptoms and with metastases that cannot be removed, resection first brought no longer survival<span class="study-source-link"> (JCOG1007, 2021)</span>. NICE still lets one consider it.
 
 In one retrospective cohort from age 75, adjusted 90-day mortality was 4.3% with geriatric comanagement, against 8.9% without<span class="study-source-link"> (Shahrokni, 2020)</span>.
 
@@ -246,7 +246,7 @@ These harms of chemotherapy are more frequent and more severe in older patients:
 
 | Treatment | What you see | What to do |
 | --- | --- | --- |
-| Trastuzumab | Ejection fraction down by at least 10 points to below 50% | Suspend it and repeat the test in about 3 weeks<span class="study-source-link"> (<a href="?chapter=89">chapter 89</a>)</span>. |
+| Trastuzumab | Ejection fraction down by at least 10 points to below 50% | Suspend it and repeat the test in about 3 weeks<span class="study-source-link"> (<a href="?chapter=89">chapter 89</a>)</span>.<br>The European cardiology guideline goes on with heart drugs, without symptoms and from 40% on<span class="study-source-link"> (ESC, 2022)</span>. |
 | Taxane | Numb feet | If painful: duloxetine<span class="study-source-link"> (ASCO, 2020)</span>.<br>Falls: balance exercise reduces them<span class="study-source-link"> (<a href="?chapter=43">chapter 43</a>)</span>. |
 | Capecitabine | Red, swollen, painful hands (moderate) | Pause until almost clear, then give the same dose.<br>Second episode: 75%<br>Third: 50%<br>Fourth: stop<span class="study-source-link"> (label)</span>. |
 

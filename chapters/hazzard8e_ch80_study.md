@@ -195,7 +195,7 @@ Then refer him. If none of this is there, repeat the CT after 2 to 3 years. Thin
 - **Liver:** test it before the start, monthly for 6 months, then every 3 months.
   - Stop the drug for good when ALT or AST is above 5 times the upper limit, or above 3 times with symptoms or a high bilirubin.
 
-**Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
+**Nerandomilast** is newer and also slows the loss of FVC in IPF<span class="study-source-link"> (FIBRONEER-IPF, 2025)</span>. The dose is 18 mg twice a day, and 9 mg twice a day beside a strong CYP3A inhibitor such as clarithromycin, itraconazole or ritonavir<span class="study-source-link"> (EMA)</span>. It brought diarrhea in 41% (16% on placebo) and did not lower exacerbations, admissions or deaths.
 
 **When comfort matters more to him** than slowing the disease, he can stop the antifibrotic. Tell him what he gives up. He needs no other drug in its place.
 
@@ -384,7 +384,7 @@ Other scarring lung diseases that get worse despite treatment **get nintedanib t
 | --- | --- | --- | --- | --- |
 | **Short-acting β-adrenergic agonist (SABA)** | Rescue medication. Now: in asthma not alone, but together with an ICS; preferred is ICS/formoterol as the reliever, by GINA<span class="study-source-link"> (Harrison 22e, pp. 2224, 2226)</span> | Bronchodilator; effect may be reduced in older adults | Tachycardia, hypokalemia | Albuterol |
 | **Inhaled corticosteroid (ICS)** | Maintenance / controller cornerstone | Reduces hospitalizations and mortality; may not be effective in neutrophilic-driven asthma | Candidiasis, hoarseness; osteoporosis and cataracts after many years of use | Beclometasone, budesonide, ciclesonide, fluticasone, mometasone, triamcinolone |
-| **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS in asthma | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol, olodaterol |
+| **Long-acting β-adrenergic agonist (LABA)** | Long-acting bronchodilator; should not be used alone without ICS in asthma | — | Tachycardia, muscle tremors; usually well tolerated | Formoterol. Ham's also prints olodaterol, but that is for COPD only. |
 | **Long-acting muscarinic antagonist (LAMA)** | Add-on therapy to ICS/LABA | Effective bronchodilator useful in asthma–COPD overlap syndrome | Well tolerated in older adults | Tiotropium |
 | **Leukotriene receptor antagonist (LRA)** | Controller medication; not as effective as ICS | Improves symptoms, though less than in younger patients | Well tolerated, but linked to suicidal thoughts<span class="study-source-link"> (Harrison 22e, p. 2225)</span> | Montelukast |
 | **Anti-IgE** | Atopic asthma unresponsive to ICS/LABA and/or LAMA | Reduces exacerbations and ED visits; may be effective at advanced age | Adrenal insufficiency, increased risk of parasitic infections | Omalizumab |

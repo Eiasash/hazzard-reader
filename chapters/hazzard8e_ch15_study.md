@@ -119,7 +119,7 @@ Clinician judgment alone misses delirium. The chapter favors the **brief Confusi
 
 - A 4AT score of **4 or higher** indicates possible delirium with or without cognitive impairment.
 - Scores of 1 to 3 suggest possible cognitive impairment. **A score of 1 to 3 is unfinished** while nobody has told you whether the change is acute, because that item alone adds 4.
-- A score of 0 makes both unlikely, unless nobody could tell you whether the change is acute.
+- A score of 0 makes delirium or severe cognitive impairment unlikely, unless nobody could tell you whether the change is acute.
 
 An acute change alone reaches 4, even when he is alert and answers everything right today. Look for the cause now.
 
@@ -157,7 +157,7 @@ The validated **bCAM** (<a href="?chapter=15#book-figure-15-2">Figure 15-2</a>) 
 
 - **Step I:** Acute onset or fluctuating mental status is required.
 - **Step II, inattention:** the months backward from December to July. **More than 1 error** is positive, and so is a patient too agitated or sedated to test.
-- **Step III:** after positive steps I and II, any RASS score other than 0 makes bCAM positive. If it is 0, Step IV decides.
+- **Step III:** after positive steps I and II, any RASS score other than 0 makes bCAM positive. If it is 0, Step IV decides. At −4 or −5 he is in coma and cannot be tested.
 - **Step IV, disorganized thinking:** four yes/no questions and a two-finger command. **1 error** is enough.
   - **The four questions:** Does a stone sink in water? Are there fish in the sea? Do 2 pounds weigh more than 1? Can you use a hammer to pound a nail?
   - **The command:** show him two fingers and ask for the same. Then with the other hand, without showing it.
@@ -224,7 +224,7 @@ After admission, give at-risk patients a tailored multicomponent prevention pack
 
 Consider **haloperidol** only for a patient who has delirium and is distressed or a danger to himself or others, when calming him has failed or is not possible<span class="study-source-link"> (National Institute for Health and Care Excellence, 2023; <a href="?chapter=58s&amp;focus=full#delirium-haloperidol">dose: Delirium</a>)</span>. Start with the lowest dose, raise it with care, and stop after a short time, usually 1 week or less.
 
-**Avoid haloperidol in Parkinson disease and Lewy body dementia.** Before the first dose take an ECG and correct the electrolytes<span class="study-source-link"> (MHRA, 2021)</span>.
+**Avoid haloperidol in Parkinson disease and Lewy body dementia.** Before the first dose take an ECG and correct the electrolytes. A long QTc or another QT-prolonging drug rules it out<span class="study-source-link"> (MHRA, 2021)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=15#p209">Hazzard pp. 209–212</a>, <a href="?chapter=58#p885">Ch. 58 pp. 885–886</a>, <a href="?chapter=58#p889">Ch. 58 p. 889</a>, <a href="?chapter=66#p1026">Ch. 66 pp. 1026–1027</a>; NICE Delirium Guideline CG103, 2023; Geriatric ED Guidelines (delirium), 2026</p>
 
@@ -366,7 +366,7 @@ When you find such a drug, start to **deprescribe** in the ED. Tell his usual do
 
 **Never stop a regular benzodiazepine at once.** He may depend on it, so lower the dose step by step<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
-If withdrawal from a **benzodiazepine** stays intolerable although the taper was slowed and paused, consider going back to the last tolerated dose until he is stable. Going back up is otherwise generally avoided. Consider inpatient care for severe or complicated withdrawal<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
+If withdrawal from a **benzodiazepine** stays intolerable although the taper was slowed and paused, consider going back to the last tolerated dose until he is stable. Going back up is otherwise generally avoided. Severe or complicated withdrawal is treated in the hospital<span class="study-source-link"> (benzodiazepine tapering guideline, 2025)</span>.
 
 In four hospitals, **EQUiPPED** (education, personal feedback and computer decision support) lowered unsuitable prescribing, and the effect held at 1 year.
 
@@ -454,7 +454,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 - **Overnight boarding** in the ED is associated with increased in-hospital mortality, making ED avoidance preferable whenever safe outpatient alternatives exist.
 - **Goals of care before emergencies:** In one cohort, **75%** of older adults visited an ED in the last 6 months of life and **>50%** in the last month.
 - Although **>90%** of emergency physicians view goals-of-care discussions as within their scope, **66%** report difficulty initiating them (citing insufficient time, lack of an established relationship, and patient expectations)—highlighting the need for primary care clinicians to hold these discussions early and communicate preferences verbally or via written life-sustaining treatment orders.
-- **Primary care vs emergency medicine approach:** Emergency clinicians rely on rapid **heuristic decision-making** (e.g., PERC, HEART score, qSOFA) that prioritizes high sensitivity over specificity to rule out time-sensitive threats amid constant interruptions, whereas primary care uses longitudinal, deductive evaluation aimed at a definitive diagnosis.
+- **Primary care vs emergency medicine approach:** Emergency clinicians rely on rapid **heuristic decision-making** (e.g., PERC, HEART score) that prioritizes high sensitivity over specificity to rule out time-sensitive threats amid constant interruptions, whereas primary care uses longitudinal, deductive evaluation aimed at a definitive diagnosis.<br><br>The qSOFA is a quick rule too, but a low score does not rule out sepsis<span class="study-source-link"> (Surviving Sepsis Campaign, 2026)</span>.
 
 **Common avoidable emergency department referrals**
 
@@ -492,7 +492,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 - **Transition tools and Hospital at Home:** Effective transition practices include direct EMR messaging between ED and outpatient clinicians, standardized handoff tools, clear advance-directive transfer, and geriatric nurse coordinators or discharge planners. Good evidence shows **Hospital at Home (HaH)** programs can reduce costs, adverse events, and functional decline while improving satisfaction in appropriately selected patients.
 - **Chest pain triage (ACS, aortic dissection, PE, zoster):** Over half of myocardial infarctions occur in adults >65; while atypical symptoms (weakness, malaise, back pain) are more frequent than in younger adults, pain radiating to both arms, resembling prior ischemia, or changing over 24 hours strongly suggests ischemia.
-- The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS. <br><br>Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
+- The **HEART score** stratifies risk: patients scoring **0–3** generally do not require urgent hospital testing, and when symptoms have lasted **≥3–6 hours**, a single undetectable **high-sensitivity troponin** in a low-risk (HEART ≤3) pathway reasonably excludes ACS, if the ECG shows no ischemia. <br><br>Maintain high suspicion for **acute aortic dissection** (mortality nearly **60%** in some subtypes)—nearly **40%** lack a widened mediastinum and **>12%** have a normal chest radiograph. Inspect the skin for **herpes zoster**, and treat GERD as a diagnosis of exclusion for new chest pain.
 
 **HEART score for acute chest pain risk stratification**
 
@@ -501,11 +501,11 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 | **History** | Slightly or nonsuspicious | Moderately suspicious | Highly suspicious |
 | **ECG** | Normal | Nonspecific repolarization disturbances | Significant ST deviation |
 | **Age (years)** | <45 | 45 to under 65 | ≥65 |
-| **Risk factors** | 0 risk factors | 1–2 risk factors | ≥3 risk factors |
+| **Risk factors** | 0 risk factors | 1–2 risk factors | ≥3 risk factors, or known atherosclerotic disease |
 | **Troponin** | <Normal limit | 1–3× normal limit | >3× normal limit |
 
 - **HEART score disposition:** **0–3 points** (low) — outpatient follow-up likely appropriate; **4–6 points** (moderate) — ED/hospital observation or admission (Harrison); Ham's also allows close outpatient follow-up; **7–10 points** (high) — hospitalization appropriate.
-- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care.<br><br>In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency). **Venous blood gas** pH and CO₂ correlate closely with arterial measurements (Ham's), though venous CO₂ is normally several points higher (Harrison).<br><br>Significant hypercapnia or acidosis prompts ED referral. In confusion, sleepiness, marked distress, advanced COPD or past CO₂ retention he needs an **arterial** blood gas (Harrison).<br><br>Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement.<br><br>Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults. The Westermark sign and Hampton hump are specific but insensitive.<br><br>In a low-risk patient, use an **age-adjusted D-dimer**, which is more specific in older adults.<br><br>The limit is **age × 10 µg/L**, with **500 µg/L** as the lowest value.<br><br>A higher pretest probability calls for CT angiography or V/Q imaging, usually through the ED, so that it is done in time. Select stable patients may start anticoagulation as outpatients.
+- **Shortness of breath triage (pneumonia, COPD, PE):** Pneumonia occurs at **4×** the general-population rate in older adults; use **CURB-65** or the **PORT score** to identify low-risk candidates for outpatient care.<br><br>In **COPD exacerbations**, tachypnea, pursed-lip breathing, or accessory muscle use indicate advancing severity, and **altered mental status** strongly suggests hypoxia or hypercarbia (true emergency). **Venous blood gas** pH and CO₂ correlate closely with arterial measurements (Ham's), though venous CO₂ is normally several points higher (Harrison).<br><br>Significant hypercapnia or acidosis prompts ED referral. In confusion, sleepiness, marked distress, advanced COPD or past CO₂ retention he needs an **arterial** blood gas (Harrison).<br><br>Dyspnea with a **normal lung exam or normal oxygenation** should raise suspicion for ACS, PE, or metabolic derangement.<br><br>Older adults with **PE** present more often with syncope, hypoxia, and cyanosis than younger adults. The Westermark sign and Hampton hump are specific but insensitive.<br><br>In a low-risk patient, use an **age-adjusted D-dimer**, which is more specific in older adults.<br><br>The limit is **age × 10 µg/L**, with **500 µg/L** as the lowest value, for a test whose usual limit is 500 µg/L.<br><br>A higher pretest probability calls for CT angiography or V/Q imaging, usually through the ED, so that it is done in time. Select stable patients may start anticoagulation as outpatients.
 - **Acute abdominal pain triage and mimics:** Keep a low threshold for ED referral or advanced imaging because the classic signs are often absent.
 - **How often the classic signs appear:** the fever response is blunted in **20%–30%** of older adults. The appendicitis triad (anorexia, fever, RLQ pain) appears in just **20%**. The triad of an AAA (abdominal and back pain, hypotension, pulsatile mass) appears in **<50%**. In cholangitis the **Charcot triad** appears in as few as **30%**.
 - Contemporary data indicate **contrast-induced nephropathy (CIN)** risk has been overestimated, so clinically indicated IV contrast for abdominal CT should still be considered. Always evaluate for **extra-abdominal mimics**.
@@ -519,7 +519,8 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 | **Neurologic** | Peripheral nerve tumor |
 | **Metabolic** | Diabetic or alcoholic ketoacidosis, adrenal insufficiency, hypercalcemia, uremia |
 | **Hematologic** | Acute leukemia, rectus sheath hematoma |
-| **Infectious** | Herpes zoster, cellulitis, uterine or bladder prolapse, urinary retention |
+| **Infectious** | Herpes zoster, cellulitis |
+| **Genitourinary** (Ham's prints these two under Infectious) | Uterine or bladder prolapse, urinary retention |
 | **Toxicologic** | Iron or heavy metal overdose, opioid withdrawal, antibiotic side effects |
 
 <p class="section-sources">Sources: Ham's 8e, pp. 297–300, 301.e1</p>
@@ -627,7 +628,7 @@ Figure 15-2 (p. 211): the 4AT items with their points and score bands, and the R
 
 <details class="study-self-check" data-check-key="15s:recall-4"><summary>How is the 4AT scored, and what thresholds define possible delirium versus cognitive impairment?</summary>
 
-<strong>≥4 possible delirium, 1–3 cognitive impairment, 0 unlikely</strong> (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (<a href="?chapter=15#p211">p. 211</a>)
+<strong>≥4 possible delirium, 1–3 cognitive impairment, 0 delirium or severe impairment unlikely</strong> (if acute info complete): alertness 0/4, AMT4 0/1/2 (0/1/≥2 errors), months <7=1 (untestable=2), acute change 0/4. (<a href="?chapter=15#p211">p. 211</a>)
 
 </details>
 

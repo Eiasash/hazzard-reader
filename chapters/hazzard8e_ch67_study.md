@@ -280,7 +280,7 @@ He is not choking, and the rattling breath probably does not trouble him. Tell t
 
 ## Palliative sedation and total pain
 
-**Palliative sedation is the last resort:** a symptom that he cannot bear, after every other treatment failed. That he is dying is no reason by itself.
+**Palliative sedation is the last resort:** a symptom that he cannot bear, when the accepted palliative treatments did not relieve him enough. That he is dying is no reason by itself.
 
 ### Total pain: ask with FICA
 

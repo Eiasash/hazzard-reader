@@ -212,7 +212,7 @@ All α-blockers can cause significant hypotension, several interact via cytochro
 
 > Current practice (not the book): Exam: the Beers Criteria avoid α-blockers and antimuscarinics after falls or fractures. Now: they avoid only antimuscarinics after falls or fractures, and doxazosin, prazosin and terazosin for hypertension or in orthostatic syncope. <span class="study-source-link">— AGS Beers Criteria, 2023</span>
 
-STOPP is stricter: with recurrent falls, symptomatic orthostatic hypotension or an earlier syncope, no α-blocker for the prostate except silodosin<span class="study-source-link"> (STOPP version 3, 2023)</span>.
+STOPP is stricter: with recurrent falls, symptomatic orthostatic hypotension or an earlier syncope, no α-blocker for the prostate except silodosin<span class="study-source-link"> (STOPP version 3, 2023)</span>. The leaflet of silodosin advises against it too in orthostatic hypotension<span class="study-source-link"> (EMA)</span>.
 
 ### α1-Blockers for rapid relief
 

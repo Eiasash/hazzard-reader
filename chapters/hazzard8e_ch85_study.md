@@ -147,7 +147,7 @@ A hernia above 3 cm speaks for long treatment.
 
 **Before surgery:** manometry, to see whether the esophagus still moves<span class="study-source-link"> (ACG, 2022)</span>.
 
-> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
+> Current practice (not the book): Exam: Barrett esophagus with high-grade dysplasia may be an indication for surgery; now: endoscopic resection and/or ablation, not surgery. <span class="study-source-link">— Harrison 22e, pp. 2510–2511, 2025</span>
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1318">Hazzard pp. 1318–1321</a>, <a href="?chapter=85#p1321">pp. 1321–1322</a>, <a href="?chapter=85#p1324">p. 1324</a>; ACG, 2022; Israeli Pramin label, 2024.</p>
 
@@ -177,7 +177,7 @@ A hernia above 3 cm speaks for long treatment.
 **Uncertain or harmless:**
 
 - Whether he loses iron by it is uncertain.
-- Polyps of the gastric fundus are common and harmless.
+- Fundic gland polyps of the stomach are common and harmless.
 - About cancer of the stomach the data conflict.
 
 ![Figure 85-10: Possible mechanisms of adverse events associated with long-term use of proton pump inhibitors (p. 1323)](hazzard8e_ch85_figure-85-10_p1323.webp)
@@ -368,7 +368,7 @@ Hematemesis or melena usually indicates bleeding from the upper gut. **Or he onl
 
 **In this order: the first steps when he bleeds**
 
-1. **Fluids and blood first.** Hold the anticoagulant. No endoscopy until his circulation is stable.
+1. **Fluids and blood first.** Hold the anticoagulant. Stabilize his circulation before the endoscopy. If he bleeds on and stays unstable, endoscopy is urgent.
 2. **He has cirrhosis, or you suspect it:** octreotide or terlipressin and an antibiotic at once. They do not wait for the endoscopy<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Endoscopy within 12 hours; when his circulation stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 3. **An intravenous PPI:** 80 mg, then 8 mg/h. It spares some endoscopic treatments, but does not change the outcome.
 4. **Endoscopy.** Intravenous erythromycin 250 mg 30 to 90 minutes before gives a better view<span class="study-source-link"> (Harrison 22e, p. 319)</span>. Look at the ECG first: not with a long QT<span class="study-source-link"> (Baveno VIII, 2026)</span>.
@@ -424,7 +424,7 @@ In old age function, cognition, nutrition and the number of drugs count as much.
 
 Hold it. The book then delays the endoscopy. In a severe bleed it reverses the drug, and the endoscopy is urgent.
 
-Dabigatran 150 mg twice a day, rivaroxaban and edoxaban 60 mg bleed from the upper gut more than warfarin.
+Rivaroxaban, dabigatran 150 mg twice a day and edoxaban 60 mg once a day bleed from the upper gut more than warfarin.
 
 > Current practice (not the book): Exam: reverse severe bleeding with idarucizumab (dabigatran) or andexanet alfa (factor Xa inhibitors). Now: no routine reversal; consider it only in life-threatening bleeding within 24 hours of the last dose. <span class="study-source-link">— ACG–CAG, 2022</span>
 
@@ -455,7 +455,7 @@ Varices bleed when the pressure gradient is above 12 mm Hg, above all large ones
 
 Fluids and blood come first here too, but give blood only up to a hemoglobin of 7 to 8 g/dL, more with heart disease or while he still bleeds<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
-**Endoscopy within 12 hours.** Here it does not wait for a stable circulation: when it stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+**Endoscopy within 12 hours.** If he vomits blood or is confused, he is intubated before it. Here it does not wait for a stable circulation: when it stays unstable, as soon as possible<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 **Bleeding in cirrhosis: what endoscopy found**
 
@@ -484,7 +484,7 @@ A slow hidden loss can come from the swollen lining of the stomach (portal hyper
 
 ### Varices: preventing the first bleed
 
-**He has varices and has not bled yet:** a nonselective beta-blocker, best carvedilol. If he cannot take it, band ligation. Watch his pressure when he stands, his strength and his mood. Lower or stop it when the systolic pressure stays below 90 or the mean below 65 mm Hg, or when the liver disease harms the kidneys (hepatorenal)<span class="study-source-link"> (Baveno VIII, 2026)</span>.
+**He has varices and has not bled yet:** a nonselective beta-blocker, best carvedilol. If he cannot take it, band ligation of large varices in the esophagus. Watch his pressure when he stands, his strength and his mood. Lower or stop it when the systolic pressure stays below 90 or the mean below 65 mm Hg, or when the liver disease harms the kidneys (hepatorenal)<span class="study-source-link"> (Baveno VIII, 2026)</span>.
 
 <p class="section-sources">Sources: <a href="?chapter=85#p1332">Hazzard pp. 1332–1334</a>; Baveno VIII, 2026; Harrison 22e, pp. 319, 2633, 2714</p>
 
@@ -510,6 +510,7 @@ A slow hidden loss can come from the swollen lining of the stomach (portal hyper
 - Hazzard prints "nitrates" as "nitroderivates" in the list of drugs that reduce lower esophageal sphincter pressure (Table 85-2, p. 1316).
 - Hazzard prints serology sensitivity and specificity for Helicobacter pylori as "85%–79%" in Table 85-5 (p. 1328).
 - Hazzard Figure 85-20 misprints the Forrest 1a–1b active bleeding row label as "Type II: Active bleeding" instead of Type I (p. 1333).
+- Hazzard Figure 85-10 prints "nitrous oxide" instead of nitric oxide <span class="study-source-link">(p. 1323)</span>.
 
 ## Key numbers
 

@@ -54,7 +54,7 @@ Over the past decade, basic mobility disability declined in adults aged >85. Art
 
 ### Biomechanical gait cycle
 
-Normal walking alternates between **stance** (heel strike, mid-stance, toe off) and swing phases. Double support occurs when one leg hits heel strike as the other reaches toe off. Single support occurs in between. Normal gait initiates at the ankle through forefoot plantar-flexion push-off, not at the hip.
+Normal walking alternates between **stance** (heel strike, mid-stance, toe off) and swing phases. Double support lasts from the heel strike of one leg to the toe off of the other. Single support occurs in between. Normal gait initiates at the ankle through forefoot plantar-flexion push-off, not at the hip.
 
 ### Spatial gait metrics: step length, stride length, step width and regularity
 
@@ -187,7 +187,7 @@ Clinician-rated and self-report instruments span from nonambulatory care to vigo
 
 **How to read self-report mobility and ADL scales**
 
-- **Range & ceiling/floor:** **Barthel** runs 0–100 (or 0–20; MCID 9.8, BADLs only); **FIM** runs 18–126 across 18 items scored 1–7 (inpatient rehab disability); **SF-36** (0–100) loses sensitivity at low mobility.
+- **Range & ceiling/floor:** **Barthel** runs 0–100 (MCID 9.8; another form runs 0–20; BADLs only). **FIM** runs 18–126 across 18 items scored 1–7 (inpatient rehab disability); **SF-36** (0–100) loses sensitivity at low mobility.
 - **Early preclinical detection:** asking about **mobility modifications** (changing how one walks 800 m or climbs stairs) and **Avlund Mob-T** catch fatigue/decline before overt dependence.
 - **Israeli rehab threshold:** Israeli Ministry of Health (MoH) Circular 4/2009 mandates inpatient neuro/stroke rehab for **FIM <75** or **Barthel <16/20**.
 
@@ -204,7 +204,7 @@ The cutoffs in the table are Hazzard's; EWGSOP2 (European Working Group on Sarco
 | Short Physical Performance Battery (SPPB) | 4-m walk (0–4), 5 chair rises (0–4), 3 balance stances (0–4); total 0–12. Meaningful change: 0.5 (small), 1.0 (substantial) | `<10` predicts disability risk |
 | Usual gait speed | Timed standardized walk; change `0.05` (small) / `0.10 m/s` (substantial) | Over 1.2 m/s is desired and 1.0 or more is normal.<br>Under 1.0 means risk of disability and death.<br>Under 0.6 is slow, and under 0.4 very slow. |
 | Timed Up and Go (TUG) | Rise, walk 3 m, turn, return, sit (TUG-cog adds cognitive task) | `<10 s` normal; `<20 s` community; `20–30 s` evaluate; `>30 s` needs help |
-| Six-minute walk test (6MWT) | Uninterrupted 6-min distance; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |
+| Six-minute walk test (6MWT) | 6-min distance on an uninterrupted course; change 20 m (small) / 50 m (substantial) | 300 m or more means walking in the community |
 | Long-distance corridor walk (LDCW) | 2-min walk distance plus time to finish 400 m on 20-m course | Each extra minute is associated with a 52% higher rate of mobility disability |
 
 **How to read performance-based mobility cutoffs**
@@ -507,7 +507,7 @@ Pressure ulcers begin within hours of unrelieved pressure. Combined with acute i
 
 ### ספי הפניה לאשפוז שיקומי, משכי מינימום וזמני תגובה בקהילה
 
-במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2).
+במטופל לאחר אירוע מוחי או פגיעה נוירולוגית, ציון תפקודי של **`FIM < 75`** או **`Barthel < 16`** (בסולם 0–20) מהווה התוויה מחייבת ל**שיקום באשפוז** ולא בקהילה (סעיף 7.6), עם משך מינימום באשפוז של **14 ימים** לפחות בשיקום אורתופדי ו-**25 ימים** לפחות בשיקום נוירולוגי (סעיף 9.2). מטופל שביקש בכתב שיקום בקהילה מופנה לשם למרות ההתוויה (סעיף 10.4).
 
 נדרשת הערכה במדדים אחידים כדוגמת **FIM** בקבלה, לקראת שחרור ולמעקב תוצאות בקופות החולים (סעיפים 8.4, 13.2). הכלי האחיד עצמו מומלץ, לא חובה.
 

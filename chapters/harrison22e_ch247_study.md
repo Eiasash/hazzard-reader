@@ -106,7 +106,7 @@ Recognize **STEMI** promptly. Emergency reperfusion within minutes to hours has 
 - **STEMI:** an early ECG can look normal. Hyperacute T waves may appear first, followed by ST elevation, T-wave inversion and often abnormal Q waves.
 - **Old infarction:** classify it by the presence or absence of Q waves. Q waves alone cannot distinguish transmural from subendocardial infarction.
 - **Prinzmetal angina:** transient transmural ischemia from coronary spasm can resolve without leaving Q waves.
-- **Wellens sign:** deep T-wave inversions in V1 to V4, sometimes also in I and aVL, suggest severe LAD stenosis in a patient with ischemic chest pain. Cardiac enzymes can be normal.
+- **Wellens sign:** deep T-wave inversions in V1 to V4, sometimes also in I and aVL, suggest severe LAD stenosis in a patient with ischemic chest pain. Biphasic T waves there mean the same, even when the pain has gone. Cardiac enzymes can be normal.
 - **ST elevation persisting for weeks after a Q-wave MI** suggests a severe wall motion abnormality. An aneurysm is possible but is not required.
 
 **One normal ECG cannot exclude an acute MI.** A tracing that stays normal throughout an infarct is unusual. LBBB, ventricular pacing and preexcitation in WPW can mask ischemia.
@@ -130,7 +130,7 @@ Electrolyte abnormalities, medicines, hypothermia and intracranial hemorrhage ca
 
 | Condition / Agent | ECG hallmark | Key mechanism & clinical pitfall (pp. 1868, 1870, 1874–1875; Figs. 247-14 to 247-16) |
 | :--- | :--- | :--- |
-| **Hyperkalemia** | Progressive sequence: **narrow peaked ("tented") T waves** → **AV conduction disturbances, diminished/absent P waves, QRS widening** → **"sine-wave" pattern → asystole** | Earliest sign is T-wave tenting, followed by AV block, diminished P waves, and QRS widening |
+| **Hyperkalemia** | Progressive sequence: **narrow peaked ("tented") T waves** → **AV conduction disturbances, diminished/absent P waves, QRS widening** → **"sine-wave" pattern → asystole** | Earliest sign is usually T-wave tenting, followed by AV block, diminished P waves, and QRS widening. The signs can also come together, or be missing in severe hyperkalemia |
 | **Hypokalemia** | Prolonged repolarization, ST depression/flattened T waves, **prominent U waves (>1 mm)** | High risk of **torsades de pointes**; check K⁺ (and Mg²⁺) in older patients on thiazides or amiodarone |
 | **Hypocalcemia** | **Prolonged QT interval** specifically by **lengthening the ST segment** (e.g., QT 480 ms / QTc 500 ms) | Prolonged phase 2 plateau; suspect post-thyroid/neck radiation or hypoparathyroidism with paresthesias/carpal spasm |
 | **Hypercalcemia** | **Shortened QT interval** via **abbreviated/absent ST segment** (e.g., QT 260 ms / QTc 350 ms; T wave arises off QRS) | Shortened ventricular repolarization; **hypercalcemia NEVER prolongs QT**; suspect with confusion, nausea, or malignancy |

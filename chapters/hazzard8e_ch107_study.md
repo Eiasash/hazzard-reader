@@ -198,7 +198,7 @@ The label warns of Guillain-Barré syndrome in the 42 days after vaccination; th
 
 **Which test:** the fourth-generation test, for antibodies and the p24 antigen.
 
-**Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** The viral load turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
+**Contact some days or weeks ago, or fever with enlarged nodes? Add the viral load today.** Within 72 hours of a risky contact start preventive treatment at once. The viral load turns positive 5 to 7 days before p24. A negative test from before the contact does not count.
 
 **Positive?** A second test confirms it and tells HIV-1 from HIV-2. A quick test or a home kit sees only antibodies and misses more.
 
@@ -234,8 +234,8 @@ Harrison checks the CD4 cells every 3 to 6 months for the first 2 years<span cla
 | Look at | Why, and what to do |
 | --- | --- |
 | **Thinking** | Almost a fivefold risk of cognitive impairment. The MMSE misses it: take the **MoCA,** and ask about depression and alcohol. |
-| **His drugs** | A protease inhibitor raises atorvastatin by over 800%. Check every new drug, and vitamins too (HIV-druginteractions.org). |
-| **Heart** | From 40 a statin even at a low risk. **Pitavastatin 4 mg** disturbs the HIV drugs least. |
+| **His drugs** | A protease inhibitor can raise atorvastatin by over 800%. Check every new drug, and vitamins too (HIV-druginteractions.org). |
+| **Heart** | From 40 a statin even at a low risk. **Pitavastatin 4 mg** disturbs the HIV drugs least. In severe renal impairment the dose is lower. |
 | **Falls and bones** | At 45 to 65 he falls as often as others above 65. Train his strength, measure his bones. |
 | **Anal cancer** | It is more common. In good health consider looking for it. From 35, treating a high-grade precancer lowers the risk. |
 | **Bowel cancer** | Screen when he will live 10 years. This chapter alone accepts 5 to 7. |
@@ -261,9 +261,9 @@ Harrison checks the CD4 cells every 3 to 6 months for the first 2 years<span cla
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Antiviral start window | Within 72 hours of the rash.<br>Later too in ophthalmic zoster, in facial palsy (Ramsay Hunt), or while new vesicles form. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
-| Oral antivirals for zoster | Acyclovir 800 mg five times daily for 7 days.<br>Or valacyclovir 1 g, or famciclovir 500 mg, every 8 hours.<br>Mild immune compromise: 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
+| Oral antivirals for zoster | Acyclovir 800 mg five times daily for 7 days.<br>Or valacyclovir 1 g, or famciclovir 500 mg, every 8 hours.<br>Mild immune compromise: 7 to 10 days.<br>All three: a lower dose in renal impairment. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a></span> · <span class="exam-chip">2023</span> |
 | Oral antivirals and the kidneys | Valacyclovir every 12 hours at a creatinine clearance of 30 to 49.<br>At 10 to 29: 1 g every 24 hours. Below 10: 500 mg every 24 hours.<br>Oral acyclovir every 8 hours at 10 to 25.<br>Below 10: 800 mg every 12 hours. | <span class="study-source-link">drug labels</span> |
-| When zoster needs intravenous acyclovir | Severe immune compromise or dissemination: 10 mg/kg every 8 hours for 7 to 10 days. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> · <span class="exam-chip">2022</span> |
+| When zoster needs intravenous acyclovir | Severe immune compromise or dissemination: 10 mg/kg every 8 hours for 7 to 10 days. At a creatinine clearance of 50 or below every 12 or 24 hours, below 10 half the dose. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> · <span class="exam-chip">2022</span> |
 | Intravenous acyclovir and the kidneys | Creatinine clearance above 50: every 8 hours.<br>25 to 50: every 12 hours. 10 to 25: every 24 hours.<br>Below 10: half of 10 mg/kg, every 24 hours.<br>The label puts 25 in both bands. | <span class="study-source-link">acyclovir injection label</span> |
 | Zoster resistant to acyclovir | Foscarnet 40 mg/kg every 8 hours until healed. It harms the kidneys. | <span class="study-source-link"><a href="?chapter=107#p1727">p. 1727</a>, Harrison 22e, p. 1486</span> |
 | Prednisone for acute zoster pain | A 21-day taper: 60, 30, then 15 mg/day, 7 days each, always with an antiviral.<br>It does not prevent postherpetic neuralgia. | <span class="study-source-link"><a href="?chapter=107#p1728">p. 1728</a>, Harrison 22e, p. 1507</span> |
@@ -299,8 +299,8 @@ Harrison checks the CD4 cells every 3 to 6 months for the first 2 years<span cla
 
 ### Starting and monitoring antiretroviral therapy
 
-- **Stopping opportunistic-infection prophylaxis:** Ham's: once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.<br><br>Harrison stops sooner, with the virus suppressed: *Pneumocystis* and toxoplasmosis after 3 months above 200. After toxoplasmic encephalitis it takes 6 months above 200; for *Mycobacterium avium* complex it stops at any CD4 count<span class="study-source-link"> (22e, pp. 1596, 1597, 1609, 1803)</span>.
-- **Severe Pneumocystis pneumonia, trimethoprim-sulfamethoxazole not tolerated:** pentamidine IV, or clindamycin with primaquine if G6PD is normal<span class="study-source-link"> (Harrison p. 1734)</span>.
+- **Stopping opportunistic-infection prophylaxis:** Ham's: once CD4+ counts exceed **200 cells/mm³** for approximately **12 months** on ART, the risk of opportunistic infections (*Pneumocystis jirovecii* pneumonia, candidiasis, *Mycobacterium avium* complex, toxoplasmosis) declines substantially and preventive medications can be stopped.<br><br>Harrison stops sooner, with the virus suppressed: *Pneumocystis* and toxoplasmosis after 3 months above 200. After toxoplasmic encephalitis it takes 6 months above 200; for *Mycobacterium avium* complex it stops at any CD4 count, unless he already had that disease<span class="study-source-link"> (22e, pp. 1596, 1597, 1609, 1803)</span>.
+- **Severe Pneumocystis pneumonia, trimethoprim-sulfamethoxazole not tolerated:** pentamidine IV, or clindamycin with primaquine if G6PD is normal<span class="study-source-link"> (Harrison p. 1734)</span>. With a PaO2 below 70 mmHg add a glucocorticoid at once<span class="study-source-link"> (Harrison p. 1596)</span>.
 - **Medication-change coordination:** Because polypharmacy amplifies drug-interaction risk in older adults, consult the HIV specialist whenever any change in co-medications is planned.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 552–553</p>

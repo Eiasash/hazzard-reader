@@ -101,7 +101,7 @@ Ask about **falls, sleep, losses and mood**. Addiction in him or in his family r
 
 With liver disease or alcohol use the book allows 2,000 to 3,000 mg; the Israeli pain paper cuts the dose by 50% to 75%, gives none in advanced liver failure and warns in liver failure, chronic alcohol use or dependence<span class="study-source-link"> (IMA, 2025)</span>. In chronic alcohol use as little as 2 g can already be toxic (Harrison).
 
-Below 50 kg give less, tablets too: at most 75 mg/kg a day from all sources; the infusion is 15 mg/kg every 6 hours.
+Below 50 kg give less, tablets too: at most 75 mg/kg a day from all sources; the infusion is 15 mg/kg every 6 hours. **Now:** the Israeli infusion leaflet stops at 60 mg/kg and 3 g a day for over 33 to 50 kg, other paracetamol included.
 
 **Exam:** 1 g by infusion four times a day is already the maximum, so add no more. Its main danger is liver damage from an overdose.
 
@@ -303,7 +303,7 @@ Then the law orders it (Dying Patient Act, 2005). Treat pain, breathlessness and
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Acetaminophen (paracetamol) | 500 to 1,000 mg every 6 hours. At most 4,000 mg a day from all sources.<br>With liver disease or alcohol use, 2,000 to 3,000 mg a day; the Israeli pain paper<span class="study-source-link"> (IMA, 2025)</span> cuts by 50% to 75%, gives none in advanced liver failure, and warns in liver failure, chronic alcohol use or dependence.<br>Below 50 kg at most 75 mg/kg a day from all sources; the infusion is 15 mg/kg every 6 hours. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
+| Acetaminophen (paracetamol) | 500 to 1,000 mg every 6 hours. At most 4,000 mg a day from all sources.<br>With liver disease or alcohol use, 2,000 to 3,000 mg a day; the Israeli pain paper<span class="study-source-link"> (IMA, 2025)</span> cuts by 50% to 75%, gives none in advanced liver failure, and warns in liver failure, chronic alcohol use or dependence.<br>Below 50 kg at most 75 mg/kg a day from all sources; the infusion is 15 mg/kg every 6 hours, by the Israeli leaflet at most 60 mg/kg and 3 g a day. | <span class="study-source-link"><a href="?chapter=68#p1062">p. 1062</a></span> · <span class="exam-chip">2025</span> |
 | Nonsteroidal anti-inflammatory drugs (NSAIDs) | At most a day:<br>ibuprofen 2400 mg<br>naproxen 1000 mg<br>diclofenac 150 to 200 mg.<br>Avoid indomethacin and ketorolac. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a></span> |
 | Duloxetine | For neuropathic pain, and back pain that resists paracetamol and physiotherapy, above all with low mood.<br>30 mg daily for 1 week, then 60 mg.<br>It raises blood pressure.<br>Not under a creatinine clearance of 30 mL/min or after falls.<br>Stop it by a taper over 4 weeks. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, FDA label, 2023</span> · <span class="exam-chip">2026, 2024</span> |
 | Gabapentin and pregabalin | Gabapentin: from 100 mg at bedtime to 900 mg three times a day.<br>Pregabalin: from 25 mg at bedtime to 75 mg three times a day.<br>Reduce below creatinine clearance 60 mL/min.<br>**Exam:** the book calls them contraindicated in renal impairment. | <span class="study-source-link"><a href="?chapter=68#p1063">p. 1063</a>, AGS Beers 2023, Table 6</span> · <span class="exam-chip">2020</span> |
@@ -448,7 +448,7 @@ With all opioids: no meperidine and no codeine; start a daily stimulant or osmot
 - **Topical agents:**
   - **Lidocaine:** Less than **5%** is absorbed systemically. A network meta-analysis ranked topical lidocaine the preferred topical therapy for **postherpetic neuralgia (PHN)** (up to **3** 5% patches simultaneously, **12 h on / 12 h off**; 5% gel may be more cost-effective; 4% patch OTC), though evidence in other pain syndromes is limited.
   - **Capsaicin:** Low-strength gel (0.025% or 0.075%, 3–4×/day) takes **4–6 weeks** of regular use to desensitize TRPV1; a clinician-applied **8% capsaicin patch** approved for PHN relieves pain for up to **3 months** and may help chemotherapy-induced peripheral neuropathy.
-  - **Topical NSAIDs:** Diclofenac (1%/3% gel, 5% solution) and topical salicylate help localized hand/knee OA and acute strains/sprains, though partial absorption still warrants caution in severe renal insufficiency.
+  - **Topical NSAIDs:** Diclofenac (1%/3% gel, 5% solution) and topical salicylate help localized hand/knee OA and acute strains/sprains, though partial absorption still warrants caution in severe renal insufficiency. Joints get the 1% gel; the 3% gel sold in Israel (Sunactic) is for actinic keratosis.
 - **Gabapentinoids, SNRIs, muscle relaxants, and cannabinoids:**
   - **Pregabalin vs gabapentin:** Pregabalin has much higher bioavailability (**>90%** vs **30%–60%** for gabapentin); divide the daily gabapentin dose by 6 (**1:6**) when rotating from gabapentin to pregabalin, and allow **~4 weeks** at a therapeutic dose for an adequate trial.
   - **SNRIs:** **Duloxetine** has the strongest neuropathic pain evidence (take with food to curb nausea; watch for hyponatremia). **Venlafaxine** is primarily serotonergic below **150 mg/day** and adds noradrenergic activity above **150 mg/day** (max **225 mg/day**). Bedtime dosing may reduce daytime sedation; allow **4–6 weeks** for efficacy.
@@ -463,7 +463,7 @@ With all opioids: no meperidine and no codeine; start a daily stimulant or osmot
 | **NSAID** | **Naproxen** | 220–500 mg twice daily | GI, renal, and cardiac adverse effects; use cautiously in older adults |
 | **NSAID (COX-2)** | **Celecoxib** | 100–200 mg daily to twice daily | Preferred oral NSAID in older adults requiring one (less GI toxicity) |
 | **Nonopioid** | **Acetaminophen** | 1,000 mg 3×/day, up to 1,000 mg q6h | First choice for mild-to-moderate musculoskeletal pain; caution in hepatic dysfunction (text suggests 3,000 mg/day max) |
-| **Topical** | **Diclofenac (1%, 3% gel; 5% solution)** | Apply gel up to 4×/day | Safer than oral NSAIDs but still absorbed; caution in severe renal insufficiency (1% OTC) |
+| **Topical** | **Diclofenac (1%, 3% gel; 5% solution)** | Apply the 1% gel up to 4×/day.<br>The 3% gel (Sunactic) is for actinic keratosis, not for joints. | Safer than oral NSAIDs but still absorbed; caution in severe renal insufficiency (1% OTC) |
 | **Topical** | **Lidocaine 5% patch** | Up to 3 patches to intact skin simultaneously, 12 h on / 12 h off | Indicated for PHN; used daily or PRN in other neuropathic pain (4% patch OTC) |
 | **Topical** | **Capsaicin** | 0.025% or 0.075% gel to intact skin 3–4×/day | Burning of skin/eyes/airway; needs 4–6 weeks of regular use, then daily maintenance (OTC) |
 | **Anticonvulsant** | **Gabapentin** | 100–300 mg at bedtime; increase by 100–300 mg q3d up to 1,800–3,600 mg/day in 3 divided doses | Drowsiness, dizziness, fatigue, nausea, edema, weight gain; renally cleared (reduce in renal failure) |

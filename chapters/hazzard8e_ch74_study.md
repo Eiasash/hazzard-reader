@@ -61,7 +61,7 @@ The treadmill finds 68% of those who have the disease, and it is negative in 77%
 | The patient | The test |
 |---|---|
 | **Can exercise, normal resting ECG, no stent or bypass** | Exercise ECG, when the likelihood is low to intermediate;<br>when it is higher, exercise or a drug with imaging.<br>If he is unfit, a slower protocol, or a drug with imaging. |
-| **Can exercise, but the resting ECG is abnormal:** a pacemaker rhythm, left bundle branch block, ST depression, a thick ventricle with strain, preexcitation | Exercise **with imaging:** echocardiography or nuclear perfusion |
+| **Can exercise, but the resting ECG is abnormal:** a pacemaker rhythm, left bundle branch block, ST depression, a thick ventricle with strain, preexcitation | Exercise **with imaging:** echocardiography or nuclear perfusion.<br>With left bundle branch block or a paced rhythm, perfusion is better done with a drug than with exercise. |
 | **Can exercise, had a stent or a bypass** | Exercise **with imaging** |
 | **Cannot exercise** | **A drug with imaging:** dobutamine, adenosine or dipyridamole.<br>**No adenosine or dipyridamole** with bronchospasm (asthma), a second- or third-degree AV block or a systolic pressure below 90. No dobutamine with critical aortic stenosis or an obstructed outflow tract<span class="study-source-link"> (AHA/ACC, 2026)</span>. |
 
@@ -181,7 +181,7 @@ Do not promise him that a stent protects his memory. Up to half of the patients 
 | The ECG | What to do |
 |---|---|
 | **ST elevation (STEMI)** | **Primary PCI** (percutaneous coronary intervention)**.** If it is not possible within 120 minutes, and the pain began less than 12 hours ago: fibrinolysis at once if nothing forbids it, then transfer to a PCI center. **After 12 hours PCI, not fibrinolysis.** After 48 hours, when he has no more symptoms, no routine PCI of the closed artery<span class="study-source-link"> (ESC, 2023)</span>. |
-| **No ST elevation, but in danger** | **Angiography at once:** shock, acute heart failure, pain that drugs do not stop, a dangerous arrhythmia or cardiac arrest, ST changes that come and go<span class="study-source-link"> (ESC, 2023)</span> |
+| **No ST elevation, but in danger** | **Angiography at once:** shock, acute heart failure, pain that drugs do not stop, a dangerous arrhythmia or cardiac arrest after he came in, ST changes that come and go<span class="study-source-link"> (ESC, 2023)</span> |
 | **No ST elevation (NSTEMI), stable** | **Exam:** angiography in most old patients, early, within 48 hours. **Now:** think of it within 24 hours. In a frail patient decide case by case<span class="study-source-link"> (ESC, 2023)</span>. |
 
 **Go in through the artery of the wrist:** it bleeds less than the groin.
@@ -196,7 +196,7 @@ Renal impairment is no reason to hold back either: from age 80 patients with kid
 
 Which arteries to open:
 
-- In a stable patient with more stenosed arteries open them all, now or within 45 days.
+- In a stable STEMI with more arteries severely stenosed open them all, now or within 45 days. In a stable NSTEMI consider the same, best in one session.
 - In shock open only the artery of the infarction, and use no balloon pump as a routine<span class="study-source-link"> (ESC, 2023)</span>.
 
 ### Fibrinolysis for a STEMI
@@ -210,7 +210,7 @@ Which arteries to open:
 - With a brain tumor or a malformed brain vessel
 - After a serious head or face injury in the past 3 months, or an operation on the brain or spine in the past 2 months
 - With a bleeding tendency or active internal bleeding
-- With a systolic pressure above 180 mm Hg or a diastolic one above 110 mm Hg
+- With a systolic pressure above 180 mm Hg or a diastolic one above 110 mm Hg (ACC/AHA: when treatment does not bring it down)
 - With a suspected aortic dissection
 
 With an anticoagulant weigh it carefully<span class="study-source-link"> (Harrison 22e, p. 2120; ACC/AHA, 2025)</span>.
@@ -244,7 +244,7 @@ With an anticoagulant weigh it carefully<span class="study-source-link"> (Harris
 | **Prasugrel** | 60 mg, then 10 mg a day. Below 60 kg 5 mg. | **Not from 75, and never after a stroke or TIA.** If it must be from 75, 5 mg. |
 | **Enoxaparin** | 1 mg/kg every 12 hours.<br>At PCI, when the last dose was more than 8 hours ago: 0.3 mg/kg IV. | **Clearance below 30 mL/min: once a day.** Below 15: none. |
 | **Heparin** | At PCI 70 to 100 U/kg.<br>Before PCI, or with fibrinolysis: 60 U/kg, at most 4000 U, then 12 U/kg an hour, at most 1000 U an hour (the ESC starts with 70 to 100 U/kg before PCI too)<span class="study-source-link"> (ACC/AHA, 2025; ESC, 2023)</span>. Then by the aPTT, 60 to 80 seconds | He easily gets too much. |
-| **Bivalirudin** | 0.75 mg/kg, then 1.75 mg/kg an hour | Less bleeding. Clearance below 30 mL/min: 1 mg/kg an hour. |
+| **Bivalirudin** | 0.75 mg/kg, then 1.75 mg/kg an hour | Less bleeding. Clearance below 30 mL/min: 1 mg/kg an hour. On hemodialysis 0.25 mg/kg an hour. |
 | **Fondaparinux** | 2.5 mg a day | Not for primary PCI. Clearance below 30 mL/min: none (the ESC says below 20)<span class="study-source-link"> (label; ESC, 2023)</span>. |
 
 **Fondaparinux** is for an NSTEMI when angiography waits more than a day. During PCI he then needs heparin too<span class="study-source-link"> (ESC, 2023)</span>.
@@ -274,9 +274,9 @@ After an infarction 24% of old patients died within a year with a creatinine bel
 **How long two antiplatelet drugs**
 
 - **After a type 1 infarction,** when he takes no anticoagulant: aspirin with clopidogrel or ticagrelor for 12 months, then aspirin alone. No events and no high risk of a clot: 3 to 6 months.
-- **After a type 1 infarction, with a high bleeding risk:** 1 month.
+- **After a type 1 infarction, with a high bleeding risk:** 1 month may be enough, then one of the two alone<span class="study-source-link"> (ESC, 2023)</span>.
 - **He bleeds easily,** after a type 1 infarction: ticagrelor can be changed to clopidogrel after the first month<span class="study-source-link"> (ESC, 2023)</span>.
-- **He also has atrial fibrillation,** after a type 1 infarction: three drugs together for a week, up to a month when the risk of a new clot is high. Then the anticoagulant with clopidogrel for 12 months, or for 6 months when he bleeds easily. After that the anticoagulant alone<span class="study-source-link"> (ESC, 2023)</span>.
+- **He also has atrial fibrillation,** after a type 1 infarction: three drugs together for a week, up to a month when the risk of a new clot is high. Then the anticoagulant with clopidogrel for 12 months, or for 6 months when he bleeds easily.<br><br>After that the anticoagulant alone. Without a stent leave aspirin out from the start<span class="study-source-link"> (ESC, 2023)</span>.
 - **After a planned stent in stable disease** give aspirin with clopidogrel for up to 6 months, then one of them. With a high risk of bleeding and no high risk of a clot, 1 to 3 months are enough<span class="study-source-link"> (ESC, 2024)</span>.
 - **He also has atrial fibrillation,** after a planned stent, without an infarction: of the anticoagulant with clopidogrel 6 months are enough for most<span class="study-source-link"> (ESC, 2024)</span>.
 - **After a type 2 infarction** treat the cause, and decide on each of these drugs from the table for itself. After a bleed two antiplatelet drugs would do harm.
@@ -333,7 +333,7 @@ The Israel Medical Association also advises against it as a routine<span class="
 
 | The dose | LDL falls by | In a day |
 | --- | --- | --- |
-| High | 50% or more | Atorvastatin 40 to 80 mg<br>Rosuvastatin 20 to 40 mg |
+| High | 50% or more | Atorvastatin 40 to 80 mg<br>Rosuvastatin 20 to 40 mg (never 40 mg with a clearance below 60 mL/min) |
 | Moderate | 30% to 49% | Atorvastatin 10 to 20 mg<br>Rosuvastatin 5 to 10 mg<br>Simvastatin 20 to 40 mg (beside amlodipine at most 20 mg, beside diltiazem or verapamil at most 10 mg)<br>Pravastatin 40 to 80 mg |
 | Low | below 30% | Simvastatin 10 mg<br>Pravastatin 10 to 20 mg |
 
@@ -351,8 +351,8 @@ In people from age 70 without vascular disease, diabetes or dementia atorvastati
 
 | His risk | LDL below |
 |---|---|
-| **Very high:** vascular disease, or 20% and more in 10 years | **55 mg/dL** (1.4 mmol/L), and at least half of where it began |
-| **High:** 10% to under 20% | **70 mg/dL** (1.8), and at least half |
+| **Very high:** vascular disease, or 20% and more in 10 years | **55 mg/dL** (1.4 mmol/L), and at most half of where it began |
+| **High:** 10% to under 20% | **70 mg/dL** (1.8), and at most half of where it began |
 | **Moderate:** 2% to under 10% | 100 mg/dL (2.6) |
 | **Low:** under 2% | 116 mg/dL (3.0) |
 
@@ -373,7 +373,7 @@ In people from age 70 without vascular disease, diabetes or dementia atorvastati
 | The drug | For whom | Watch |
 |---|---|---|
 | **Bempedoic acid** 180 mg a day | He cannot take any statin: 13% fewer events. | Gout and gallstones. Not with simvastatin above 20 mg or pravastatin above 40 mg. |
-| **Icosapent ethyl** 2 g twice a day | Triglycerides of 135 to 499 mg/dL in spite of a statin | More atrial fibrillation and serious bleeding<span class="study-source-link"> (ACC/AHA, 2026)</span>. It treats triglycerides, not LDL. |
+| **Icosapent ethyl** 2 g twice a day | Triglycerides of 135 to 499 mg/dL in spite of a statin, with vascular disease or its risk factors. The ADA starts at 150<span class="study-source-link"> (2027)</span>. | More atrial fibrillation and serious bleeding<span class="study-source-link"> (ACC/AHA, 2026)</span>. It treats triglycerides, not LDL. |
 | **Inclisiran** Injected at the start, after 3 months, then every 6 months; lowers LDL by about 50% | In place of alirocumab or evolocumab, when he cannot tolerate or get them, or prefers fewer injections<span class="study-source-link"> (ACC/AHA, 2026)</span>. | Not yet proved to prevent events |
 
 > Current practice (not the book): Exam: only statins, alone or with ezetimibe or a PCSK9 inhibitor, are proven for secondary prevention; now: also bempedoic acid if statins are not tolerated, and icosapent ethyl if triglycerides stay high on a statin. <span class="study-source-link">— ESC/EAS, 2025; Harrison 22e, pp. 3250–3251, 2025</span>
@@ -444,8 +444,8 @@ Measure lipoprotein(a) once in every adult<span class="study-source-link"> (ACC/
 | Aspirin dose for secondary prevention | 81 mg daily. Above 150 mg/day bleeding rises without added efficacy. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> |
 | Aspirin for primary prevention | After 70: no gain in disability-free survival, and more major hemorrhage.<br>In diabetes, 100 mg a day cut cardiovascular events. Major bleeding rose from 3.2% to 4.1%. | <span class="study-source-link"><a href="?chapter=74#p1140">p. 1140</a></span> · <span class="exam-chip">2024</span> |
 | Statin above age 75 | With vascular disease: yes, at any age. Without it: no proven benefit.<br>Now a moderate dose may be reasonable without it too, if he is likely to live 2.5 years or more. | <span class="study-source-link"><a href="?chapter=74#p1141">p. 1141</a>, <a href="?chapter=74#p1142">p. 1142</a>, ACC/AHA 2026</span> · <span class="exam-chip">2022</span> |
-| Statin doses | A moderate dose: atorvastatin 10 to 20 mg or rosuvastatin 5 to 10 mg a day.<br>A high one: atorvastatin 40 to 80 mg or rosuvastatin 20 to 40 mg. | <span class="study-source-link">ACC/AHA 2026</span> |
-| LDL goal with vascular disease | Below 55 mg/dL, and at least half of where it began.<br>After a second event within 2 years on the highest statin dose: below 40 mg/dL may be considered. | <span class="study-source-link">ESC 2023, ESC/EAS 2025</span> |
+| Statin doses | A moderate dose: atorvastatin 10 to 20 mg or rosuvastatin 5 to 10 mg a day.<br>A high one: atorvastatin 40 to 80 mg or rosuvastatin 20 to 40 mg, never 40 mg with a clearance below 60 mL/min. | <span class="study-source-link">ACC/AHA 2026</span> |
+| LDL goal with vascular disease | Below 55 mg/dL, and at most half of where it began.<br>After a second event within 2 years on the highest statin dose: below 40 mg/dL may be considered. | <span class="study-source-link">ESC 2023, ESC/EAS 2025</span> |
 
 ### Follow-up
 

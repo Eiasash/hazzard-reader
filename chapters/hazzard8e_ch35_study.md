@@ -204,7 +204,7 @@ Routine progestogen is not indicated with low-dose vaginal estrogen. However, en
 
 Avoid ospemifene in known, suspected, or prior breast cancer. Contraindications include estrogen-dependent neoplasia, active or prior DVT, pulmonary embolism, stroke or myocardial infarction, and undiagnosed bleeding. Do not combine it with estrogens, selective estrogen receptor modulators (SERMs), fluconazole, or rifampin.
 
-**Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and has not been studied in women with prior breast cancer.
+**Intravaginal prasterone** (vaginal DHEA, 6.5 mg daily at bedtime) has no boxed warning. It is contraindicated in undiagnosed abnormal genital bleeding. Prasterone metabolizes to estrogen and, by its US label, has not been studied in women with prior breast cancer. The Israeli leaflet contraindicates it there.
 
 ## Treatment of orgasmic disorder
 
@@ -216,7 +216,7 @@ Hormone therapies are not approved for interest/arousal disorder, though relievi
 
 **Flibanserin** (100 mg orally at bedtime) is a serotonin 1A (5-HT1A) agonist and 5-HT2A antagonist. Stop it after 8 weeks without improvement. It is contraindicated in hepatic impairment or with moderate or strong cytochrome P450 3A4 (CYP3A4) inhibitors.
 
-A boxed warning for flibanserin covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip flibanserin after ≥3 drinks.
+A boxed warning for flibanserin covers alcohol hypotension and syncope: wait ≥2 hours after 1–2 drinks; skip flibanserin after ≥3 drinks. After the bedtime dose, no alcohol until the next day.
 
 **Bremelanotide** is a melanocortin-4 receptor agonist restricted to premenopausal women. Inject 1.75 mg subcutaneously ≥45 minutes pre-sex, maximum once per 24 hours and ≤8 doses monthly. Stop bremelanotide at 8 weeks without benefit; it is contraindicated in uncontrolled hypertension or cardiovascular disease. Adverse effects include transient blood pressure elevation, nausea (~40%), and focal hyperpigmentation (~1%).
 
@@ -224,7 +224,7 @@ Systematic reviews show no efficacy for systemic DHEA in interest/arousal disord
 
 **Transdermal testosterone** modestly improves postmenopausal HSDD (~1 additional satisfying event monthly), its only evidence-based female indication.
 
-Use physiologic premenopausal doses of testosterone, avoid compounded, injectable, or pellet products, and never diagnose HSDD by blood testosterone levels. It remains off-label, lacks established geriatric safety, and carries rare irreversible virilization like deepened voice or facial hair.
+Use physiologic premenopausal doses of testosterone, avoid compounded, injectable, or pellet products, and never diagnose HSDD by blood testosterone levels. Check the level at 3–6 weeks; stop at 6 months without benefit. It remains off-label, lacks established geriatric safety, and carries rare irreversible virilization like deepened voice or facial hair.
 
 ## Unproven agents and antidepressant-related dysfunction
 
@@ -244,7 +244,7 @@ Bacterial STIs (*Chlamydia trachomatis*, *Neisseria gonorrhoeae*, syphilis) are 
 
 Few older adults use condoms, partly believing them unnecessary without pregnancy risk. Counsel women with new or multiple partners on **barrier protection** options and offer STI testing:
 
-- Single-use male condoms, or nonlatex condoms for latex allergy
+- Single-use male condoms, or synthetic nonlatex condoms for latex allergy, never natural membrane ones
 - Nitrile female condoms, useful when full erection occurs only after penetration begins
 - Dental dams for oral sex
 - Avoid spermicide-coated condoms: unnecessary postmenopause, shorter shelf-life, and urinary tract infection (UTI) risk in younger women
@@ -257,7 +257,7 @@ Lifetime intimate partner violence (IPV) affects **20%–26%** of older women, w
 
 Trauma predisposes to vaginismus, dyspareunia, anorgasmia, lack of pleasure, and disturbing fantasies. Psychotherapy combined with medical care and/or physical therapy can help women with these sequelae.
 
-Screen privately at new and annual visits by normalizing the inquiry. State local mandatory-reporting limits, including **Israel Penal Law §368d** for helpless older adults or facility residents.
+Screen privately at new and annual visits by normalizing the inquiry. State local mandatory-reporting limits, including **Israel Penal Law §368d** for helpless older adults, at home or in a facility.
 
 - Ask about threats, forced sex, and physical harm (*"hit, slapped, kicked, bitten, pushed, shoved"*).
 - Ask about disability-specific interference involving assistive devices, medicines, or toileting.
@@ -287,7 +287,7 @@ Parity, childbirth injury, trauma, obesity (confounded by body image and chronic
 
 Screen women stopping or resuming sex after a hiatus for overlooked anal (stool or flatus) and urinary incontinence. Hemorrhoids may bleed with sex, especially anal sex. Timing meals can partly control borborygmi. Treating constipation can overcome the dyspareunia it causes.
 
-**Before cancer treatment**, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy during and after pelvic radiation.
+**Before cancer treatment**, counsel all women regardless of age or partner status and document baseline function. Offer vaginal dilation therapy to women who have pelvic radiation. It starts after the treatment, once the tissue has healed.
 
 ## Sexuality in dementia, long-term care, and palliative care
 
@@ -314,11 +314,11 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Vaginal dryness without hormones | Moisturizer 2 to 3 times a week.<br>After breast cancer this comes first. | <span class="study-source-link"><a href="?chapter=35#p522">p. 522</a></span> |
-| Local estrogen for vaginal dryness | Insert or tablet, 4 µg or 10 µg: daily for 2 weeks, then twice weekly.<br>Ring of 7.5 µg. It is replaced every 90 days.<br>Conjugated estrogens cream: 0.5 to 1 g (0.5 g is the moderate dose, from 1 g on it counts as higher), 1 to 3 times a week. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a></span> |
+| Local estrogen for vaginal dryness | Insert or tablet, 4 µg or 10 µg: daily for 2 weeks, then twice weekly.<br>Ring of 7.5 µg a day. It is replaced every 90 days.<br>Conjugated estrogens cream: 0.5 to 1 g (0.5 g is the moderate dose, from 1 g on it counts as higher), 1 to 3 times a week. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a></span> |
 | Ospemifene by mouth | 60 mg daily with food.<br>Boxed warning: deep vein thrombosis, stroke and endometrial cancer.<br>Avoid ospemifene after breast cancer, deep vein thrombosis, pulmonary embolism, stroke or myocardial infarction. | <span class="study-source-link"><a href="?chapter=35#p523">p. 523</a>, FDA label</span> |
 | Vaginal prasterone (DHEA) | 6.5 mg once daily. Insert at bedtime.<br>Avoid with undiagnosed bleeding.<br>After breast cancer prasterone is unstudied<span class="study-source-link"> (label)</span>, and Harrison lists it as contraindicated. | <span class="study-source-link"><a href="?chapter=36#p536">Ch. 36, p. 536</a>, FDA label</span> |
 | Flibanserin | 100 mg at bedtime.<br>Stop at 8 weeks without benefit.<br>**Now:** for women under 65, no longer only before menopause<span class="study-source-link"> (label, 2025)</span>. Not indicated at age 65 or older.<br>Per Hazzard, neither flibanserin nor bremelanotide is approved for postmenopausal women (p. 523). | <span class="study-source-link">FDA label</span> |
-| Bremelanotide | Premenopausal only. 1.75 mg subcutaneously at least 45 minutes before sex.<br>At most 1 dose a day and 8 a month. | <span class="study-source-link">FDA label</span> |
+| Bremelanotide | Premenopausal only. 1.75 mg subcutaneously at least 45 minutes before sex.<br>At most 1 dose in 24 hours and 8 a month. | <span class="study-source-link">FDA label</span> |
 
 ### Basics
 
@@ -352,15 +352,15 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 
 - **Symptom prevalence and distress:** Approximately **40%** of women (including older women) report some sexual dissatisfaction, with nearly **15%** experiencing personal or interpersonal distress.
 - In the English Longitudinal Study of Aging (ELSA; >6,200 adults aged 50–90), sexually active women reported difficulty with arousal (**32%**) and orgasm (**27%**), and unlike men were less likely to be concerned about sexual health as they aged.
-- Postmenopausal urogenital problem rates cited include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
-- **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning across arousal, contentment, orgasm, and pain (`P < 0.029`).
+- Postmenopausal urogenital problem rates cited for sexually active women aged 75–85 include lubrication difficulty (**44%**), inability to climax (**38%**), lack of pleasure (**25%**), and dyspareunia (**12%**).
+- **Psychosocial predictors:** Among sexually active women aged 40–73, relationship satisfaction, emotional support, self-esteem, optimism, and life satisfaction each significantly predicted overall sexual functioning or parts of it: arousal, contentment, orgasm, and pain (`P < 0.029`).
 
 <p class="section-sources">Sources: Ham's 8e, pp. 286, 290–291</p>
 
 ### Female sexual response models, menopause, and systemic physiology
 
 - **Medical comorbidity burdens:**
-  - **Insulin-treated diabetes:** In a cross-sectional study of >2,000 women, those with insulin-treated diabetes (`n = 486`) were **twice as likely** to report difficulty with lubrication and orgasm.
+  - **Insulin-treated diabetes:** In a cross-sectional study of >2,000 women, those with insulin-treated diabetes (`n = 139`, of 486 with diabetes) were **twice as likely** to report difficulty with lubrication and orgasm.
   - **Rheumatic diseases:** Increase sexual dysfunction risk, with the highest rates in **Sjögren syndrome (74%)** and **systemic sclerosis (69%)**.
   - **Breast cancer survivors:** Reported dysfunction rates include decreased libido (**23%–64%**), arousal or lubrication concerns (**20%–48%**), orgasmic concerns (**16%–36%**), and dyspareunia (**35%–38%**), with highest risk after chemotherapy or aromatase inhibitors.
 - **Pain–arousal cycle in GSM:** Repeated painful intercourse triggers anticipatory pain, further blunting arousal and lubrication; persistent arousal or pain problems typically require restoring the premenopausal vaginal hormonal milieu.
@@ -373,7 +373,7 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 
 | Topic | Hazzard | Ham's |
 | --- | --- | --- |
-| **Ospemifene and vaginal DHEA in breast cancer survivors** | Hazzard notes ospemifene carries estrogen-like contraindications despite no clinically significant estrogenic breast effect.<br>Hazzard states dehydroepiandrosterone is not yet sufficiently studied.<br>The FDA ospemifene label warns against use with known, suspected, or history of breast cancer.<br>The FDA prasterone label notes it is unstudied in women with a history of breast cancer. | States ospemifene does not affect breast cancer risk and describes both vaginal DHEA and ospemifene as **safe in breast cancer survivors** (lubricants remain first-line) |
+| **Ospemifene and vaginal DHEA in breast cancer survivors** | Hazzard notes ospemifene carries estrogen-like contraindications despite no clinically significant estrogenic breast effect.<br>Hazzard states dehydroepiandrosterone is not yet sufficiently studied.<br>The FDA ospemifene label warns against use with known, suspected, or history of breast cancer.<br>The FDA prasterone label notes it is unstudied in women with a history of breast cancer.<br>The Israeli leaflet contraindicates prasterone after breast cancer. | States ospemifene does not affect breast cancer risk and describes both vaginal DHEA and ospemifene as **safe in breast cancer survivors** (lubricants remain first-line) |
 | **Testosterone for postmenopausal HSDD** | Hazzard cites a meta-analysis confirming efficacy for low libido and notes the 2019 Global Consensus found physiologic dosing had no severe side effects while **long-term safety and efficacy are unestablished**.<br>The Davis Global Consensus supports **postmenopausal HSDD** treatment at physiologic premenopausal doses using an approved formulation while advising against compounded testosterone. | States the Global Consensus recommended **against** testosterone due to adverse effects (acne, increased hair growth, weight gain). If prescribed off-label, advises a fractionated approved male product (e.g., **1% cream 0.5–1 mL once daily**) |
 | **Vaginal estrogen cream dosing** | Lists **0.5–1 g** conjugated equine estrogen cream 1–3 times weekly, or 4 µg or 10 µg estradiol inserts. 1 g or more can bring estradiol to premenopausal levels<span class="study-source-link"> (p. 536)</span>. | Describes applying a **dime-size (1–2 g)** cream dose to the lower one-third of the vagina daily for **2 weeks**, then **2–3×/week**. |
 
@@ -412,11 +412,11 @@ Serious illness in **palliative care** does not end the wish for closeness. When
 
 בנוסף מצוינים יובש ודיספראוניה לאחר הפסקת הווסת, עם הפניה להתאמת חומרי סיכה (על בסיס מים) או טיפול הורמונלי בהתייעצות גינקולוגית.
 
-**חובת דיווח בחוק הישראלי על עבירות מין והתעללות בחסר ישע ובדיירי מוסדות (חוק העונשין, תשל"ז-1977, סעיף 368ד).**
+**חובת דיווח בחוק הישראלי על עבירות מין והתעללות בחסר ישע, גם במוסדות (חוק העונשין, תשל"ז-1977, סעיף 368ד).**
 
 בעת בירור מיני או חשד לניצול מיני, תקיפה או הזנחה של מטופלת קשישה חסרת ישע—למשל עקב ירידה קוגניטיבית או תלות תפקודית—**כשהחשד הוא נגד האחראי עליה**, חלה על **רופא, אחות, עובד סוציאלי, פסיכולוג, איש מקצוע פרה-רפואי וכן מנהל או איש צוות במעון או במוסד** **חובת דיווח** (סעיפים **368ד(ב)** ו-**368ד(ד)**, ובכלל זה עבירות מין לפי סעיפים 345, 346, 347א, 348 ו-351 המנויות בסעיף **368ד(ח)(3)**) **בהקדם האפשרי לעובד סוציאלי שמונה לפי חוק או למשטרה** (אי-דיווח הוא עבירה שעונשה עד 6 חודשי מאסר).
 
-על עבירת מין, חבלה חמורה או התעללות במי שנמצאת במוסד חייבים מנהל או איש צוות במקום לדווח גם כשהפוגע אינו האחראי עליה (סעיף 368ד(ד)).
+על עבירת מין, חבלה חמורה או התעללות בחסרת ישע שנמצאת במוסד חייבים מנהל או איש צוות במקום לדווח גם כשהפוגע אינו האחראי עליה (סעיף 368ד(ד)).
 
 יש להסביר למטופלת מראש את גבולות הסודיות הרפואית ואת חובת הדיווח החוקית במסגרת שיחה פרטית ומכבדת.
 

@@ -523,7 +523,7 @@ For counting infections, not for deciding on an antibiotic: this table is the re
 
 ### Asymptomatic bacteriuria: whom to screen and treat
 
-**Very low bacteremia risk in isolated mental-status change:** In a large multicenter cohort of nearly **12,000** hospitalized patients with bacteriuria, bacteremia occurred in only **0.7%** of those with altered mental status and no physical signs of infection. Even with the strongest urinary bacteremia predictors (hemodynamic instability or leukocytosis), bacteremia rates did **not exceed 2%**, supporting withholding antibiotics when systemic and localizing signs are absent.
+**Very low bacteremia risk in isolated mental-status change:** In a large multicenter cohort of nearly **12,000** hospitalized patients with bacteriuria, bacteremia occurred in only **0.7%** of those with altered mental status and no physical signs of infection. No single predictor, not even the strongest (hemodynamic instability or leukocytosis), brought the bacteremia risk **above 2%**. Several together can. This supports withholding antibiotics when systemic and localizing signs are absent.
 
 <p class="section-sources">Sources: Ham's 8e, p. 540</p>
 
@@ -536,7 +536,7 @@ For counting infections, not for deciding on an antibiotic: this table is the re
 <pre data-reader-metadata="hams-visual"><code class="language-chart">type: bar
 title: Urinary fever and bacteremia rates (%) (From Ham's 8e, p. 540)
 Isolated mental change bacteremia | 0.7% | Ham's 8e (p. 540)
-Mental change + leukocytosis/instability (≤) | 2% | Ham's 8e (p. 540)
+Leukocytosis or instability alone (≤) | 2% | Ham's 8e (p. 540)
 Nursing-home fevers with urinary source | 10% | Ham's 8e (p. 540)
 Febrile catheterized patients with bacteremia | 50% | Ham's 8e (p. 540)</code></pre>
 

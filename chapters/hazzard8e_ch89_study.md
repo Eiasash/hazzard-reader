@@ -174,7 +174,7 @@ Reasonably healthy older women tolerate mastectomy as well as younger women. Bre
 
 **After lumpectomy.** Whole-breast radiation lowers in-breast recurrence from 30%–40% to under 10%. It may also improve survival in higher-risk disease. Radiation remains recommended when healthy older women have tumors over 3 cm or positive nodes and reasonable life expectancy.
 
-**Omitting radiation after lumpectomy trades higher local recurrence for fewer treatments.** Selected older women taking adjuvant endocrine therapy may omit radiation after lumpectomy. Eligible tumors are hormone receptor-positive, node-negative, and 3 cm or smaller. Ten-year in-breast recurrence is about 10% without radiation versus 2%–3% with it, while overall survival stays similar.
+**Omitting radiation after lumpectomy trades higher local recurrence for fewer treatments.** Selected older women taking adjuvant endocrine therapy may omit radiation after lumpectomy. Eligible tumors are hormone receptor-positive, node-negative, 3 cm or smaller, and removed with clear margins. Ten-year in-breast recurrence is about 10% without radiation versus 2%–3% with it, while overall survival stays similar.
 
 **The two trials:**
 
@@ -208,7 +208,7 @@ Adjuvant chemotherapy improves survival in fit older women. It is for those in w
 
 **Tools:**
 
-- Oncotype Dx estimates chemotherapy benefit in hormone receptor-positive tumors, while PREDICT models survival with and without chemotherapy.
+- Oncotype Dx estimates chemotherapy benefit in early hormone receptor-positive tumors with up to three positive nodes, while PREDICT models survival with and without chemotherapy.
 - The ePrognosis calculator estimates competing noncancer mortality.
 
 The American Society of Clinical Oncology (ASCO) and the International Society of Geriatric Oncology (SIOG) provide geriatric oncology guidelines. The Cancer and Aging Research Group (CARG) also offers geriatric decision resources.
@@ -273,7 +273,7 @@ Median survival is about 2 to 7 years after recurrence is found (Hazzard); under
 
 Start hormone receptor-positive, HER2-negative disease with endocrine therapy unless visceral disease threatens life or progresses rapidly. An aromatase inhibitor plus a CDK4/6 inhibitor appears effective and about as well tolerated as in younger patients. Monitor patients for cytopenias or diarrhea. For HER2-positive disease a taxane with pertuzumab and trastuzumab is preferred first<span class="study-source-link"> (Harrison 22e, p. 641)</span>.
 
-Choose chemotherapy first for visceral crisis, endocrine-refractory disease, or triple-negative tumors. Sequential single agents match combinations in survival with less toxicity, though patients declining chemotherapy may choose endocrine therapy. In a visceral crisis, where the tumor must shrink fast, a combination may be used<span class="study-source-link"> (Harrison 22e, p. 640, 2025)</span>.
+Choose chemotherapy first for visceral crisis, endocrine-refractory disease, or triple-negative tumors. Sequential single agents match combinations in survival with less toxicity, though patients with receptor-positive tumors who decline chemotherapy may choose endocrine therapy. In a visceral crisis, where the tumor must shrink fast, a combination may be used<span class="study-source-link"> (Harrison 22e, p. 640, 2025)</span>.
 
 Single agents produce responses in 20% to 30% and combinations in 50% to 70%, lasting on average 6 to 12 months; later salvage responses are generally low and brief.
 
@@ -294,7 +294,7 @@ no: Start systemic chemotherapy for visceral crisis, endocrine-refractory diseas
 
 ### Chemotherapy tolerance in older adults
 
-Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so probably only major liver dysfunction alters metabolism significantly.
+Fit older patients achieve response and toxicity rates similar to younger patients. Most cytotoxic drugs undergo hepatic clearance, so probably only major liver dysfunction alters metabolism significantly. Still, docetaxel and doxorubicin need a dose adjusted to liver function<span class="study-source-link"> (Harrison 22e, pp. 562–563)</span>.
 
 However, methotrexate, carboplatin, and cisplatin depend on renal excretion and need renal dose attention. Capecitabine too: 25% less at a creatinine clearance of 30 to 50 mL/min, and no established dose below 30<span class="study-source-link"> (label, 2026)</span>.
 
@@ -318,7 +318,9 @@ Older adults experience more myelosuppression because of reduced marrow reserve.
 
 **Trastuzumab causes cardiomyopathy and infusion reactions.** Trastuzumab is a monoclonal antibody targeting HER2. The highest incidence of cardiac dysfunction occurs when trastuzumab is administered with an anthracycline (which independently causes cardiomyopathy). Unlike anthracycline injury, the dysfunction is usually reversible and does not depend on cumulative dose<span class="study-source-link"> (Harrison 22e, p. 754)</span>.
 
-Check the ejection fraction before trastuzumab, every 3 months during it, and every 6 months for 24 months after the last dose<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
+Check the ejection fraction before trastuzumab, every 3 months during it, and every 6 months for 24 months after the last dose<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>.
+
+If it falls by at least 10 points to below 50%, suspend trastuzumab and repeat the test in about 3 weeks<span class="study-source-link"> (Herceptin label, European Medicines Agency, 2026)</span>. The European cardiology guideline goes on with heart drugs, without symptoms and from 40% on<span class="study-source-link"> (ESC, 2022)</span>.
 
 Paclitaxel characteristically causes peripheral neuropathy, hypersensitivity reactions, and myelosuppression rather than left ventricular dysfunction.
 
@@ -474,7 +476,7 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 | Positive sentinel nodes | 1 or 2: axillary dissection can be omitted if she gets radiation.<br>3 or more: dissect. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400, ASCO, 2025</a></span> |
 | When axillary staging may be omitted | Age 70 or older, clinically node-negative, ER-positive tumor of 2 cm or less.<br>With at least 5 years of endocrine therapy.<br>Now also from age 50 after menopause, with breast conservation: negative axillary ultrasound, 2 cm or less, grade 1–2, ER-positive, HER2-negative. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400, ASCO, 2025</a></span> |
 | Radiation after mastectomy | Standard for tumors over 5 cm, or 4 or more positive nodes.<br>It cuts local recurrence by 70%. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
-| Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
+| Omitting radiation after lumpectomy | A tumor up to 3 cm, node-negative and ER-positive, removed with clear margins, in an older woman on endocrine therapy.<br>PRIME II took women from age 65. | <span class="study-source-link"><a href="?chapter=89#p1400">p. 1400</a></span> |
 | Screening before chemotherapy | Screen those older than 70 years or with several illnesses. Use VES-13 or G8.<br>Today every patient over 65 with cancer should have a geriatric assessment, not only those who screen positive. | <span class="study-source-link"><a href="?chapter=89#p1402">p. 1402</a>, ASCO, 2023</span> |
 | Scores before chemotherapy | CARG-BC score for toxicity: 0 to 5 is low risk, 6 to 11 intermediate, 12 or more high. | <span class="study-source-link"><a href="?chapter=89#p1401">p. 1401</a>, <a href="?chapter=89#p1402">p. 1402</a>, <a href="?chapter=89#p1403">p. 1403</a></span> |
 | Primary endocrine therapy | It shrinks the tumor in 40% to 70% of patients.<br>Control lasts 18 to 24 months. | <span class="study-source-link"><a href="?chapter=89#p1403">p. 1403</a></span> |
@@ -555,7 +557,7 @@ Symptoms should direct any further testing. Routine distant imaging, tumor marke
 
 <details class="study-self-check" data-check-key="89s:recall-5"><summary>Which older women may be spared radiotherapy after breast-conserving surgery, and what is the cost in recurrence?</summary>
 
-<strong>Women with HR-positive, node-negative tumors ≤3 cm taking endocrine therapy</strong>; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (<a href="?chapter=89#p1400">p. 1400</a>)
+<strong>Women with HR-positive, node-negative tumors ≤3 cm and clear margins, taking endocrine therapy</strong>; 10-year in-breast recurrence is ~10% without radiation versus 2%–3% with it (similar survival). (<a href="?chapter=89#p1400">p. 1400</a>)
 
 </details>
 

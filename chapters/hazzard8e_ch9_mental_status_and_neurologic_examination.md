@@ -387,7 +387,7 @@ Cranial nerve VII: facial The facial nerve supplies the facial musculature, lacr
 | Rebound | Horizontal jerk nystagmus transiently after sustained gaze to opposite side | Cerebellar pathways |
 | Convergence-retraction | Eyes converge and move rhythmically back into the orbits on attempted upgaze | Periaqueductal gray (midbrain) |
 | Ocular dysmetria | Overshoot or terminal oscillation of saccadic movements | Cerebellar pathways |
-| Hypometric saccades | Slowed movements | Parkinson disease, basal ganglia |
+| Hypometric saccades | Slowed movements *[sic — saccades that fall short of the target]* | Parkinson disease, basal ganglia |
 | Opsoclonus | Chaotic multidirectional conjugate saccades | Paraneoplastic syndrome (neuroblastoma, breast, lung) |
 | Square-wave jerks | Small saccades interfering with visual fixation | Progressive supranuclear palsy |
 | Ocular myoclonus | Rhythmic oscillations, usually vertical | Associated with palatal myoclonus, brain stem lesion |

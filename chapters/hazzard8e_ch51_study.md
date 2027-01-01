@@ -205,7 +205,7 @@ From age 75 a healthy person can take vitamin D without a blood test<span class=
 | **Zoledronic acid** | 5 mg IV once a year.<br>Vertebral fractures fall by 70%, hip fractures by 41%. After a hip fracture fewer patients die (9.6% against 13%).<br>Fever and aches may follow. Not below 35 mL/min: before each infusion calculate the creatinine clearance with her weight (Cockcroft-Gault). |
 | **Denosumab** | 60 mg subcutaneously every 6 months. **Never miss a dose.**<br>Vertebral fractures fall by 68%, hip fractures by 40%.<br>Below 30 mL/min or on dialysis denosumab can drop the calcium severely. |
 | **Teriparatide** | 20 mcg subcutaneously every day. At most 2 years.<br>It builds bone. Vertebral fractures fall by 65%, others by 53%.<br>Not together with a bisphosphonate. |
-| **Abaloparatide** | 80 mcg subcutaneously every day, at most 2 years.<br>It builds bone too. Vertebral fractures fall by 86%, others by 43%. |
+| **Abaloparatide** | 80 mcg subcutaneously every day, at most 2 years; in Europe 18 months<span class="study-source-link"> (UK guideline, 2024)</span>.<br>It builds bone too. Vertebral fractures fall by 86%, others by 43%. |
 | **Romosozumab** | 210 mg subcutaneously once a month. At most 12 months.<br>It builds bone and also slows its loss. Vertebral fractures fall by 75% when denosumab follows.<br>Not after an infarction or a stroke. |
 | **Raloxifene** | 60 mg by mouth every day.<br>It protects only the vertebra (30% to 55% fewer fractures).<br>It can cause deep vein thrombosis: not after an earlier clot<span class="study-source-link"> (UK guideline, 2024)</span>. Usually not over age 70, because more may die of stroke<span class="study-source-link"> (Harrison 22e, p. 3303)</span>. |
 | **Ibandronate** | 150 mg by mouth once a month, fasting and upright for 60 minutes, or 3 mg IV every 3 months.<br>It protects only the vertebra, by about half. |
@@ -491,7 +491,7 @@ If positive clue: order thoracic/lumbar spine X-ray or DXA vertebral fracture as
 | **Zoledronate** | Antiresorptive | 5 mg IV annually | Postmenopausal, GIOP, men | Vertebral, nonvertebral, hip | CrCl <35 mL/min | Yes (A) |
 | **Denosumab** | Antiresorptive | 60 mg SC every 6 months | Postmenopausal, GIOP, men | Vertebral, nonvertebral, hip | No fixed cutoff. CrCl <30 mL/min or dialysis: severe low calcium, so first PTH, calcium and 25(OH)D | No (A) |
 | **Teriparatide** | Anabolic | 20 mcg SC daily × 2 years | Postmenopausal, GIOP, men | Vertebral, nonvertebral | Ham's: none. UK guideline, 2024: not in severe renal impairment | No (A) |
-| **Abaloparatide** | Anabolic | 80 mcg SC daily × 2 years | Postmenopausal | Vertebral, nonvertebral | Ham's: none. UK guideline, 2024: not in severe renal impairment | No (A) |
+| **Abaloparatide** | Anabolic | 80 mcg SC daily × 2 years; in Europe 18 months<span class="study-source-link"> (UK guideline, 2024)</span> | Postmenopausal | Vertebral, nonvertebral | Ham's: none. UK guideline, 2024: not in severe renal impairment | No (A) |
 | **Romosozumab** | Anabolic | 210 mg SC monthly × 12 months | Postmenopausal | Vertebral | No cutoff. In severe renal impairment or on dialysis the calcium may fall | No (A) |
 | **Raloxifene** | Other | 60 mg PO daily | Postmenopausal | Vertebral | Ham's: none. UK guideline, 2024: not in severe renal impairment | No (A) |
 | **Estrogen** | Other | Dosage varies | Postmenopausal | Vertebral, nonvertebral, hip | None | No (A) |

@@ -100,7 +100,7 @@ In adults with a healthy immune system metapneumovirus, parainfluenza, rhinoviru
 
 **Do not wait for the result.** From age 65, in a nursing home, or with heart or lung disease or immunosuppression, start oseltamivir as soon as you think of influenza.
 
-> Current practice (not the book): Exam: start influenza antivirals within 48 hours of symptom onset. Now: as early as possible, and still after 48 hours in anyone hospitalized, severely ill or getting worse. <span class="study-source-link">— IDSA, 2019; Harrison 22e, p. 1550, 2025</span>
+> Current practice (not the book): Exam: start influenza antivirals within 48 hours of symptom onset. Now: as early as possible, and still after 48 hours in anyone hospitalized, severely ill, getting worse or at high risk, as from age 65. <span class="study-source-link">— IDSA, 2019; Harrison 22e, p. 1550, 2025</span>
 
 **Which drug for which patient with influenza**
 
@@ -108,7 +108,7 @@ In adults with a healthy immune system metapneumovirus, parainfluenza, rhinoviru
 | --- | --- |
 | **Almost everybody, also in hospital** | **Oseltamivir**, less in renal impairment |
 | **Asthma or COPD** | Oseltamivir. **Not zanamivir:** the inhaled powder can close the airways. |
-| **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir IV**. |
+| **He cannot swallow** | Oseltamivir through a feeding tube. Without a tube, or when the gut does not take it up, a single dose of **peramivir IV**; in hospital consider several daily doses. |
 | **Immunosuppression, still very ill after 5 days, and the swab still positive** | Go on with oseltamivir. |
 
 **Influenza antiviral dosing, cautions, and renal adjustments**
@@ -120,7 +120,7 @@ In adults with a healthy immune system metapneumovirus, parainfluenza, rhinoviru
 | **Peramivir** (IV) | Single **600 mg** IV dose | Adjust for renal insufficiency |
 | **Baloxavir marboxil** (oral) | Single dose within 48 hours (age ≥5 years): **40 mg** (20 to <80 kg) or **80 mg** (≥80 kg) | Resistance emerges quickly (treatment-emergent in **1%–11%** of adult trial infections, by subtype); avoid dairy, calcium-fortified drinks, and polyvalent-cation antacids or supplements |
 
-**The 48 hours in the table are for a mild illness.** A patient in hospital with pneumonia still gets oseltamivir later.
+**The 48 hours in the table are for a mild illness in a patient at low risk.** A patient in hospital with pneumonia still gets oseltamivir later.
 
 **The influenza PCR is negative and the lungs are clear?** Stop oseltamivir and treat the symptoms. If influenza is on his ward, he goes on with the preventive dose instead.
 
@@ -181,7 +181,7 @@ An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel
 
 ## COVID-19: drugs, risk and isolation
 
-> Current practice (not the book): Exam: dexamethasone when oxygen is needed; antivirals are unproven. Now: high-risk outpatients get nirmatrelvir–ritonavir within 5 days of symptom onset or intravenous remdesivir; inpatients on oxygen get remdesivir plus dexamethasone. <span class="study-source-link">— Harrison 22e, pp. 1488, 1542, 2025; Paxlovid and Veklury labels, 2026</span>
+> Current practice (not the book): Exam: dexamethasone when oxygen is needed; antivirals are unproven. Now: high-risk outpatients get nirmatrelvir–ritonavir within 5 days of symptom onset or intravenous remdesivir; inpatients on low-flow oxygen get remdesivir plus dexamethasone. <span class="study-source-link">— Harrison 22e, pp. 1488, 1542, 2025; Paxlovid and Veklury labels, 2026</span>
 
 **COVID-19: which drug at home, and which in hospital**
 
@@ -198,14 +198,14 @@ An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel
 | --- | --- |
 | **60 or more** | 300 mg and 100 mg, twice a day |
 | **30 to 59** | 150 mg and 100 mg, twice a day |
-| **Below 30, also on dialysis** | On day 1 300 mg and 100 mg once. On days 2 to 5 150 mg and 100 mg once a day, after the dialysis. |
+| **Below 30, also on dialysis** | On day 1 300 mg and 100 mg once. On days 2 to 5 150 mg and 100 mg once a day. On each dialysis day, also day 1, give it after the dialysis. |
 
 **Nirmatrelvir–ritonavir and his other drugs**
 
 | He takes | What to do |
 | --- | --- |
 | **Amiodarone** | **Forbidden together.** Give remdesivir. |
-| **Colchicine** | Forbidden in renal or hepatic impairment |
+| **Colchicine** | **Do not give together:** its level rises, and this can kill. Forbidden in renal or hepatic impairment |
 | **Rivaroxaban** | **Avoid:** he may bleed. |
 | **Clopidogrel, ticagrelor** | **Avoid.** Clopidogrel works less beside it. |
 | **Tamsulosin, salmeterol** | Avoid |
@@ -217,7 +217,7 @@ These are the ones an old patient often takes. The full list is longer, so check
 
 ### COVID-19 in hospital: dexamethasone and tocilizumab
 
-**Dexamethasone needs oxygen.** It lowers the mortality of hospital patients who need oxygen or a ventilator. Without that need it does not help. A saturation that is normal only **with** oxygen counts as needing it.
+**Dexamethasone needs oxygen.** It lowers the mortality of hospital patients who need oxygen or a ventilator. Without that need it does not help. A saturation that is normal only **with** oxygen counts as needing it, unless this is his usual home oxygen.
 
 **Tocilizumab** comes only on top of a steroid and oxygen. Do not start it with platelets below 50,000/µL, neutrophils below 1,000/µL, or an ALT or AST above 10 times the upper limit. A test for latent tuberculosis is not needed first.
 
@@ -289,7 +289,7 @@ The Ministry of Health advises the COVID-19 vaccine from age 65 and for resident
 
 - From age 75
 - From age 65 in an institution, an old age home or sheltered housing
-- At any age with severe immune suppression
+- At any age with severe immune suppression; after a bone marrow transplant or CAR-T a new basic series comes first
 
 ### The RSV vaccine
 
@@ -326,7 +326,7 @@ The Ministry of Health advises the COVID-19 vaccine from age 65 and for resident
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| When to treat influenza | From age 65, do not wait for the test result: the risk of severe disease is higher.<br>Now: also after 48 hours in anyone hospitalized, severely ill or getting worse. | <span class="study-source-link">IDSA 2019, Harrison 22e, p. 1550</span> |
+| When to treat influenza | From age 65, do not wait for the test result: the risk of severe disease is higher.<br>Now: also after 48 hours in anyone hospitalized, severely ill, getting worse or at high risk, as from age 65. | <span class="study-source-link">IDSA 2019, Harrison 22e, p. 1550</span> |
 | Oseltamivir adult dose | 75 mg twice a day for 5 days to treat, or once a day to prevent.<br>The dose is adjusted in renal insufficiency. To treat: CrCl >30–60 mL/min 30 mg twice daily, >10–30 mL/min 30 mg once daily.<br>To prevent: CrCl >30–60 mL/min 30 mg once daily, >10–30 mL/min 30 mg every other day. | <span class="study-source-link">Harrison 22e, p. 1487, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Prophylaxis after influenza exposure | At high risk and not vaccinated lately: oseltamivir beside the vaccine.<br>Start within 2 days of the contact, go on until 1 week after the last contact.<br>With asthma or COPD, do not use inhaled zanamivir.<br>If symptoms appear, use treatment doses. | <span class="study-source-link"><a href="?chapter=108#p1736">p. 1736</a>, Harrison 22e, p. 1488</span> · <span class="exam-chip">2024</span> |
 | Influenza outbreak in a nursing home | Give oseltamivir or zanamivir to exposed residents, vaccinated or not.<br>At least 2 weeks, and until 1 week after the last case.<br>In Israel: at least 2 influenza cases, one of them laboratory-confirmed, for all residents of the institution and for unvaccinated staff. | <span class="study-source-link">CDC, 2026, Ministry of Health, 2022</span> |
@@ -335,7 +335,7 @@ The Ministry of Health advises the COVID-19 vaccine from age 65 and for resident
 
 | Measure | Value | Page / Asked |
 |---|---|---|
-| Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions.<br>eGFR 30 to 59: nirmatrelvir 150 mg with ritonavir 100 mg, twice a day.<br>eGFR below 30, also on dialysis<span class="study-source-link"> (label, 2026)</span> (Harrison still says avoid it): on day 1 300 mg and 100 mg once, on days 2 to 5 150 mg and 100 mg once a day, after the dialysis. | Paxlovid label, 2026, <span class="study-source-link">Harrison 22e, p. 1542</span> |
+| Nirmatrelvir–ritonavir for COVID-19 | Nirmatrelvir 300 mg with ritonavir 100 mg twice daily for 5 days.<br>Start within 5 days of symptom onset.<br>Lower the dose for reduced renal function, and check drug interactions.<br>eGFR 30 to 59: nirmatrelvir 150 mg with ritonavir 100 mg, twice a day.<br>eGFR below 30, also on dialysis<span class="study-source-link"> (label, 2026)</span> (Harrison still says avoid it): on day 1 300 mg and 100 mg once, on days 2 to 5 150 mg and 100 mg once a day; on each dialysis day, also day 1, after the dialysis. | Paxlovid label, 2026, <span class="study-source-link">Harrison 22e, p. 1542</span> |
 
 ### RSV
 
@@ -345,7 +345,7 @@ The Ministry of Health advises the COVID-19 vaccine from age 65 and for resident
 | Measure | Value | Page / Asked |
 |---|---|---|
 | High-dose influenza vaccine | It has 4 times the antigen of the standard dose.<br>Enhanced vaccines work better in older adults. | <span class="study-source-link">p. 1734, p. 1735</span> |
-| COVID vaccine in Israel | From age 65: one dose a year.<br>Two, 6 months apart:<br>from age 75<br>from 65 in an institution or sheltered housing<br>and at any age with severe immune suppression. | <span class="study-source-link">MoH, November 2026</span> |
+| COVID vaccine in Israel | From age 65: one dose a year.<br>Two, 6 months apart:<br>from age 75<br>from 65 in an institution or sheltered housing<br>and at any age with severe immune suppression (after a bone marrow transplant or CAR-T first a new basic series). | <span class="study-source-link">MoH, November 2026</span> |
 | RSV vaccine in Israel | One dose from age 60 by shared decision, and at 18 to 59 for adults at increased risk. | <span class="study-source-link">MoH, August 2026</span> |
 
 <p class="section-sources">Sources: <a href="?chapter=108#p1733">Hazzard pp. 1733–1740</a>; IDSA influenza guideline 2019; oseltamivir and baloxavir prescribing information 2025; nirmatrelvir–ritonavir and remdesivir prescribing information 2026; Ministry of Health RSV vaccine guide, August 2026, and COVID-19 vaccine guide, November 2026</p>
