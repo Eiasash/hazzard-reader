@@ -43,7 +43,8 @@
     ["H17s", "key", "IIH diagnostic CSF removal & initial drug dose", "Symptomatic LP removing 20–30 mL", null, null]
   ],
   "acetylcysteine": [
-    ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null]
+    ["86s", "key", "Acetaminophen overdose", "The antidote is acetylcysteine. Given", "often prevents serious toxicity.", null],
+    ["86s", "key", "Acetaminophen overdose", "Start within 8 hours, but", null, null]
   ],
   "aclidinium": [
     ["81s", "line", "", "Prefer a LAMA first", "long-acting β₂-agonist (LABA).", null],
@@ -495,7 +496,7 @@
     ["66s", "row", "Acute alcohol withdrawal", "Chlordiazepoxide is not preferred", "", null]
   ],
   "chlorhexidine": [
-    ["H147s", "key", "ICU central line daily bath concentration & dressing interval", "2% chlorhexidine gluconate daily; dressing ≥every 7 days", null, null]
+    ["H147s", "key", "ICU central line daily bath concentration & dressing interval", "2% chlorhexidine gluconate daily; dressing changed at least every 7 days, sooner if soiled or loose", null, null]
   ],
   "chloroquine": [
     ["H436s", "line", "", "antimalarials (chloroquine, mefloquine)", "", "seizure-provoking drugs"]
@@ -1069,7 +1070,7 @@
     ["99s", "row", "Repaglinide", "It can cause low", null, null]
   ],
   "gentamicin": [
-    ["104s", "hook", "", "A native valve gets vancomycin", null, "Empirical therapy for suspected endocarditis"]
+    ["104s", "hook", "", "A prosthetic valve in the exam:", null, "Empirical therapy for suspected endocarditis"]
   ],
   "ginkgo-biloba-extract": [
     ["22s", "row", "Herbal products", "Ginkgo biloba with warfarin", "may increase bleeding.", null]
@@ -1483,7 +1484,7 @@
     ["59s", "key", "Memantine dose", "Full dose: 10 mg twice", "can cause headache.", null]
   ],
   "meperidine": [
-    ["H14s", "line", "", "Meperidine (50–100 mg IM/IV q3–4h):", null, null]
+    ["H14s", "line", "", "Meperidine (50–100 mg IM/SC q3–4h):", null, null]
   ],
   "mepolizumab": [
     ["H375s", "line", "", "mepolizumab 300 mg SC monthly", "(NOT for severe/life-threatening disease)", "EGPA management"]
@@ -1748,6 +1749,9 @@
   ],
   "obinutuzumab": [
     ["95s", "line", "", "First-line options include oral Bruton", "1-year venetoclax plus obinutuzumab.", "Combination · B-cell CLL"]
+  ],
+  "obeticholic-acid": [
+    ["86s", "hook", "", "Obeticholic acid, the old add-on", "in America and Europe.", null]
   ],
   "octreotide": [
     ["H51s", "key", "Octreotide regimen for variceal bleeding", "50 μg IV bolus →", null, null]
@@ -2032,6 +2036,7 @@
     ["96s", "line", "", "Monitor aPTT to assess response", "heparin with protamine sulfate.", null]
   ],
   "prothrombin-complex-concentrate": [
+    ["62s", "row", "Warfarin", "INR 2.0 or more: four-factor", "IV vitamin K 10 mg", null],
     ["27s", "key", "Reversing warfarin", "Vitamin K, 1 mg", null, null]
   ],
   "prucalopride": [
