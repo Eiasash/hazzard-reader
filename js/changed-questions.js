@@ -115,6 +115,12 @@ window.HazzardChanged = (() => {
   function indexPractice(rows){
     practice=new Map(rows.filter(q=>q.kind==='practice'&&q.wording!=null).map(q=>[q.id,q]));
   }
+  // Two printed review keys were misprints and were put right in v1141 (Eias, 1 January 2027). An answer from
+  // before keeps the grade that it got then: standing() reads it from the log, and the question can be answered anew.
+  const keyPutRight = new Map([
+    ['pq-3a399c125d2abb44',Date.parse('2027-01-01T13:15:00Z')],
+    ['pq-ae18ef01bc251cac',Date.parse('2027-01-01T13:15:00Z')]
+  ]);
   function current(q){return q.wording==null&&q.kind!=='past'?practice.get(q.id)||q:q;}
   function rewritten(q, answer) {
     q=current(q);
@@ -127,7 +133,7 @@ window.HazzardChanged = (() => {
     if (q.wording != null) return rewritten(q, answer) ? {...answer,checked:false,olderVersion:true} : answer;
     // Compact chapter annotations carry only IDs and accepted indexes.
     const changedAt = q.sourceChecked?.changedAt ? Date.parse(q.sourceChecked.changedAt)
-      : reorderedKeys.has(q.id) ? optionalThrough.get(q.id) : NaN;
+      : reorderedKeys.has(q.id) ? optionalThrough.get(q.id) : keyPutRight.get(q.id) ?? NaN;
     if (!answer?.checked || !(answer.at < changedAt)) return answer;
     if (!wordingOnly(q.id, changedAt)) return {...answer,checked:false,olderVersion:true};
     if (!reorderedKeys.has(q.id)) return answer;
