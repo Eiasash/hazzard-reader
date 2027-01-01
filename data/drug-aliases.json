@@ -40283,6 +40283,7 @@
       "israeliBrands": [
         {
           "name": "HAIRGAIN 5%",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "הרגיין % 5",
           "sourceUrl": "https://registries.health.gov.il/Medicines/138%2028%2031485%2000",
           "registrations": [
@@ -40302,6 +40303,7 @@
         },
         {
           "name": "HAIRGAIN FOAM",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "הרגיין קצף",
           "sourceUrl": "https://registries.health.gov.il/Medicines/151%2007%2033885%2000",
           "registrations": [
@@ -40317,6 +40319,7 @@
         },
         {
           "name": "MINOXI 2",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "מינוקסי 2",
           "sourceUrl": "https://registries.health.gov.il/Medicines/049%2097%2026155%2000",
           "registrations": [
@@ -40336,6 +40339,7 @@
         },
         {
           "name": "MINOXI 5",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "מינוקסי 5",
           "sourceUrl": "https://registries.health.gov.il/Medicines/109%2097%2029349%2000",
           "registrations": [
@@ -40355,6 +40359,7 @@
         },
         {
           "name": "NOXIDIL 5 %",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "נוקסידיל % 5",
           "sourceUrl": "https://registries.health.gov.il/Medicines/144%2070%2033300%2000",
           "registrations": [
@@ -40374,6 +40379,7 @@
         },
         {
           "name": "NOXIDIL FOAM",
+          "use": "for hair loss, on the scalp",
           "hebrewName": "נוקסידיל קצף",
           "sourceUrl": "https://registries.health.gov.il/Medicines/169%2098%2037276%2099",
           "registrations": [

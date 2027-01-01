@@ -63,6 +63,7 @@ body #reader #copy .reading-sources .reading-page-trigger,#panel .reading-source
   display:inline-block;inline-size:max-content;max-inline-size:100%;
   white-space:normal;overflow-wrap:anywhere;vertical-align:top;
 }
+.reading-sources .source-aside bdi[dir=ltr] {white-space:nowrap}
 
 /* Shared reading tables and book crops, including study summaries and feedback. */
 :is(#copy[data-summary-mode],#tableViewer,.cram-numbers) table:not(.visual-grid) tbody tr>:first-child {font-weight:700}

@@ -218,8 +218,10 @@ const tableText=node=>node?.textContent.replace(/\s+/g,' ').trim()||'';
  }
 // Cell edits change the content hash. Reuse an old bookmark only for a
 // unique named text table on its original route. Never guess from a position.
+// A table that got another name keeps its old bookmark.
+const formerTitles={'chapter=59s|FAST stages (Reisberg) — not in Hazzard':'The FAST stages'};
 function matchesSavedTable(record,saved){
-  return record&&record.route===saved.route&&record.chapter===saved.chapter&&record.title===saved.title&&
+  return record&&record.route===saved.route&&record.chapter===saved.chapter&&record.title===(formerTitles[saved.route+'|'+saved.title]||saved.title)&&
     record.tableId.split('-')[0]===saved.tableId.split('-')[0];
 }
 function tableById(root,id,saved){
@@ -288,10 +290,6 @@ const quantity=/\bLVEF[  ]+(?:[<>≤≥=]+[  ]*)?\d+(?:[.,]\d+)?(?:%[–−-]\
 const unitSlash=/(?<=(?:^|[\s(/])(?:mc|[mkµμnp])?(?:g|L|mol|Eq|U|IU|units?|cells?))\/(?=\p{L})/gu;
 const fieldName=text=>text.replace(unitSlash,'/\u2060').replace(/\/(?=\p{L})/gu,'/\u200b');
 function prepareReadingGrid(table){
-  for(const line of table.querySelectorAll('tfoot p')){
-    const small=line.firstElementChild;
-    if(small?.matches('sub')&&tableText(small)===tableText(line))small.classList.add('small-print');
-  }
   for(const row of table.tHead?.rows||[]){
     if(!tableText(row)&&!row.querySelector('img,svg,math,button'))row.hidden=true;
   }
@@ -443,6 +441,8 @@ function tableTitle(table,wrap,scan,above,chapter){
     if(label&&lead&&label===withoutPrintLocator(titleOf(lead))&&(!/[.!]$/.test(label)||isTableHeading(label))){
       return {caption:label,source:above};
     }
+    // "**Staging systems (AJCC, UICC)**; the rows are from a 2014 paper": the warning belongs to the name.
+    if(label&&lead?.matches('strong')&&!lead.previousSibling?.textContent.trim()&&/^;\s/.test(lead.nextSibling?.textContent||'')&&label.length<=220&&!/[.!]$/.test(label))return {caption:label,source:above};
   }
   // Under the name of its part the table is called what it is.
   if(wrap.closest('.study-numbers'))return {caption:reader.cid==='laws'?section():'Key numbers'};
@@ -690,6 +690,12 @@ function listTable(list,number){
       if(category){
         const split=document.createRange();
         split.setStart(item,0);split.setEndAfter(category);
+        // The colon between the category and its causes is not drawn: the category has a line of its own.
+        const rest=document.createTreeWalker(item,NodeFilter.SHOW_TEXT);rest.currentNode=category.lastChild||category;
+        let after=rest.nextNode();while(after&&(category.contains(after)||!after.data))after=rest.nextNode();
+        if(/^\s*:\s*/.test(after?.data||'')){
+          const text=after.splitText(/^\s*:\s*/.exec(after.data)[0].length),sign=document.createElement('span');sign.hidden=true;text.before(sign);sign.append(after);
+        }
         const label=document.createElement('th');label.scope='row';
         label.append(split.extractContents());row.append(label);
         if(item.dataset.unit)label.dataset.unit=item.dataset.unit;
@@ -736,6 +742,20 @@ function cellList(cell){
     const lines=[...line.parentElement.children].filter(node=>node.matches('.cell-line,li')),alone=lines.filter(node=>!node.matches('.cell-aside')).length===1;
     for(const node of lines)node.classList.toggle('cell-alone',alone);
   }
+  // Roman numbers under a letter, and numbers under those (Table 72-1): each level stands further in.
+  const roman=/^(?:i{1,3}|iv|vi{0,3}|ix)[.)]\s+\S/;
+  const printed=[...cell.querySelectorAll('.cell-line')].map(tableText);
+  if(printed.some(text=>/^i[.)]\s/.test(text))&&printed.some(text=>/^a[.)]\s/.test(text))&&!printed.some(text=>/^h[.)]\s/.test(text))){
+    let under='',steps=0;
+    for(const line of cell.querySelectorAll('.cell-line')){
+      const text=tableText(line);
+      if(roman.test(text)&&under){line.classList.add('cell-numbered');line.dataset.nested='2';under='roman';}
+      else if(/^[a-h][.)]\s/.test(text)){line.classList.add('cell-numbered');line.dataset.nested='1';under='letter';}
+      else if(/^\d+[.)]\s/.test(text)&&under==='roman'){line.classList.add('cell-numbered');line.dataset.nested='3';steps++;}
+      else if(/^\d+[.)]\s/.test(text))line.classList.add('cell-numbered');
+    }
+    return;
+  }
   let numbered=false;
   const points=[...cell.querySelectorAll('.cell-line,li')],lettered=points.some(line=>/^a[.)]\s+\S/i.test(tableText(line)));
   for(const line of points){
@@ -747,9 +767,21 @@ function cellList(cell){
   // A word between numbered lines (Plus, Or) is no point.
   if(numbered)for(const line of cell.querySelectorAll('.cell-line'))if(!line.matches('.cell-numbered,.cell-lettered,.cell-aside'))line.classList.add('cell-plain');
 }
+// The nodes of one printed line in a box of their own, for the helpers that work on a box.
+function lineHost(line){
+  const host=document.createElement('span');line[0].before(host);host.append(...line);line.splice(0,line.length,host);return host;
+}
+function hideHyphen(nodes){
+  const first=nodes.map(node=>node.nodeType===Node.TEXT_NODE?node:document.createTreeWalker(node,NodeFilter.SHOW_TEXT).nextNode()).find(node=>node?.data.trim()),sign=/^\s*-(?=\p{Lu}\p{Ll})/u.exec(first?.data||'');
+  if(!sign)return;
+  const rest=first.splitText(sign[0].length),hidden=document.createElement('span');
+  hidden.hidden=true;rest.before(hidden);hidden.append(first);
+  const at=nodes.indexOf(first);if(at>=0)nodes.splice(at,1,hidden,rest);
+}
 function linesOfCell(cell){
   if(cell.querySelector('ul,ol,.cell-line'))return;
   if(!cell.querySelector('br')){
+    hideHyphen([...cell.childNodes]);
     if(/^[•◦▪]\s*/u.test(tableText(cell))){
       const n=document.createTreeWalker(cell,NodeFilter.SHOW_TEXT).nextNode(),mark=n?.data.match(/^\s*[•◦▪]\s*/u);
       if(mark){n.splitText(mark[0].length);const original=document.createElement('span');original.hidden=true;n.before(original);original.append(n);}
@@ -761,6 +793,8 @@ function linesOfCell(cell){
     if(node.nodeName==='BR')lines.push([]);else lines.at(-1).push(node);
   }
   const value=line=>line.map(n=>n.textContent).join('').trim();
+  // "-Watchful waiting": the print sets a hyphen where others set a dot (Figure 65-2). One sign is enough.
+  for(const line of lines)hideHyphen(line);
   const bullets=lines.some(line=>/^[•◦▪]/.test(value(line)));
   if(lines.length<2)return;
   // A line that holds only or, + or and belongs to the choice it brings in. Before a printed number it stays a line.
@@ -768,6 +802,9 @@ function linesOfCell(cell){
   for(let i=lines.length-2;i>0;i--){
     const word=value(lines[i]);
     if(!/^(?:or|and|and\/or|plus|[+±])$/i.test(word)||!value(lines[i+1])||/^(?:\d{1,2}|[a-z])[.)]\s/i.test(value(lines[i+1])))continue;
+    // The word takes the place of the dot of the line it brings in: that line stays a point.
+    const dot=/^[•◦▪]/.exec(value(lines[i+1]))?.[0];
+    if(dot){const mark=document.createTextNode(dot+' ');hideBullet(lineHost(lines[i+1]));lines[i].unshift(mark);}
     const space=document.createElement('span');space.dataset.readerMetadata='table';space.textContent=' ';
     const [join]=lines.splice(i,1);lines[i].unshift(...join,space);joined.set(lines[i],/^or$/i.test(word)?'or':'plus');
   }
@@ -781,6 +818,11 @@ function linesOfCell(cell){
       if(mixed&&joined.get(line)==='plus')block.classList.add('cell-group');
       // The line that opens the others is no point of its own.
       if(/:$/.test(value(line))&&!cell.querySelector('.cell-line ~ .cell-line'))block.classList.add('cell-lead');
+      // "Two, 6 months apart:" opens the lines under it that go on with a small letter.
+      const small=line=>!!line&&/^\p{Ll}{2}/u.test(value(line)),at=lines.indexOf(line);
+      let over=at;while(over>0&&small(lines[over]))over--;
+      if(/:$/.test(value(line))&&!small(line)&&small(lines[at+1]))block.classList.add('cell-lead');
+      else if(small(line)&&over<at&&/:$/.test(value(lines[over])))block.dataset.nested='1';
       if(/^(?!or\b|and\b|to\b|mg\b|vs\b)[a-z]+(?![A-Za-z\d])/.test(value(line))&&!/^\d+$/.test(reader.cid))HazzardChapterContent.capitalizeBoxStart(block);
     }
     // "3" over "Heavy" is one entry: the score, then what it stands for.
@@ -797,7 +839,7 @@ function linesOfCell(cell){
   }
   cell.replaceChildren();
   const levels='•◦▪';
-  let lists=[];
+  let lists=[],base=0;
   for(const line of lines){
     if(!value(line))continue;
     let level=levels.indexOf(value(line)[0]);
@@ -805,8 +847,23 @@ function linesOfCell(cell){
     // "the third and fourth infusion ..." goes on with the points above it. A title begins with a capital.
     if(level<0&&lists.length&&/^\p{Ll}/u.test(value(line)))level=lists.length-1;
     if(level<0){
-      const title=document.createElement('div');title.className='row-band';title.append(...line);cell.append(title);lists=[];continue;
+      const lead=line.find(n=>n.textContent.trim()),text=value(line),title=document.createElement('div');
+      lists=[];
+      // "Hip flexion—have patient lie supine ...": the short name is the title, and what to do stands under it in plain type.
+      const names=parts=>parts.find(n=>n.textContent.trim())?.matches?.('em,i,strong,b')&&value(parts).length>90&&/^[^—]{1,60}—/.test(value(parts));
+      if(text.length>90&&lines.some(names)){
+        const named=names(line);
+        if(named){title.className='row-band';title.append(lead);cell.append(title);}
+        const body=document.createElement('div');body.className='cell-line cell-plain';body.append(...line.filter(n=>!named||n!==lead));cell.append(body);
+        const first=named&&document.createTreeWalker(body,NodeFilter.SHOW_TEXT).nextNode(),dash=/^\s*[—–:]\s*/.exec(first?.data||'');
+        if(dash){const rest=first.splitText(dash[0].length),hidden=document.createElement('span');hidden.hidden=true;rest.before(hidden);hidden.append(first);}
+        continue;
+      }
+      title.className='row-band';title.append(...line);cell.append(title);continue;
     }
+    // The first sign of a list is its outermost, whatever sign the print uses there (Table 30-7).
+    if(!lists.length)base=level;
+    level=Math.max(0,level-base);
     const depth=Math.min(level,lists.length);
     if(depth===lists.length){
       const list=document.createElement('ul');
@@ -834,6 +891,22 @@ function separateRowLocator(label){
   }
   return parts.slice(0,-1).map(tableText).join(' ');
 }
+// The printed review sets a dash where a root goes on over several lines: its further findings stand under the root's name.
+function joinDashedRows(table){
+  if(!table.closest('#mcqViewport'))return;
+  const rows=[...table.tBodies].flatMap(body=>[...body.rows]),dash=cell=>/^[—–]$/.test(tableText(cell));
+  if(rows.length<3||dash(rows[0].cells[0])||rows[0].cells.length<4||rows.some(row=>row.cells.length!==rows[0].cells.length||[...row.cells].some(c=>c.colSpan>1||c.rowSpan>1))||rows.filter(row=>dash(row.cells[0])).length<2)return;
+  let owner;
+  for(const row of rows){
+    if(!dash(row.cells[0])){owner=row;continue;}
+    for(const [i,cell] of [...row.cells].entries()){
+      if(!i||dash(cell)||!tableText(cell))continue;
+      const target=owner.cells[i];
+      if(dash(target))target.replaceChildren(...cell.childNodes);else target.append(document.createElement('br'),...cell.childNodes);
+    }
+    row.hidden=true;
+  }
+}
 function groupRepeatedTableLabels(table){
   for(const body of table.tBodies){
     const rows=[...body.rows].filter(row=>!row.hidden&&!row.hasAttribute('data-table-heading-copy'));
@@ -855,6 +928,23 @@ function groupRepeatedTableLabels(table){
         row.cells[1].prepend(name);
       }
     }
+    // Three columns whose second repeats as well (Low-risk, High-risk; Blood, Urine): it stands once over the list of its values.
+    if(columns===3)for(const group of groups){
+      const runs=[];
+      for(const row of group.rows){const text=tableText(row.cells[1]);if(text&&runs.at(-1)?.text===text)runs.at(-1).rows.push(row);else runs.push({text,rows:[row]});}
+      group.runs=runs;
+    }
+    const nested=columns===3&&groups.reduce((sum,group)=>sum+group.runs.length,0)<=rows.length/2&&!rows.some(row=>row.cells[1].matches('[data-marked],:has([data-marked])'));
+    if(nested)table.dataset.nestedRows='';
+    if(nested)for(const group of groups)for(const run of group.runs){
+      const [first,...others]=run.rows,value=first.cells[2];
+      const lines=run.rows.map(row=>{const line=document.createElement('div');line.className='cell-line';const cell=row.cells[2];
+        for(const attr of cell.attributes)if(attr.name.startsWith('data-')||attr.name==='id')line.setAttribute(attr.name,attr.value);
+        line.append(...cell.childNodes);return line;});
+      value.removeAttribute('id');value.append(...lines);
+      for(const row of others)row.hidden=true;
+      if(lines.length===1)lines[0].classList.add('cell-alone');
+    }
     for(const group of groups){
       const first=group.rows[0],band=document.createElement('tr');
       band.dataset.groupBand='';
@@ -867,15 +957,18 @@ function groupRepeatedTableLabels(table){
 // Under the name of a group the first cell that is left names its card: the finding, the drug.
 function groupedNames(table,rows,cells){
   if(!table.hasAttribute('data-grouped-rows'))return new Set();
+  if(table.hasAttribute('data-nested-rows'))return new Set(rows.filter(row=>!row.hasAttribute('data-group-band')).map(row=>cells(row)[0]));
   const names=[];
   for(const row of rows){
     if(row.hasAttribute('data-group-band'))continue;
     const list=cells(row),text=tableText(list[0]);
-    if(list.length<2||list[0].matches('[data-paired-fields]')||list[0].querySelector('br,ul,ol,p,.cell-line')||!/\p{L}{2}/u.test(text)||text.length>90)return new Set();
+    if(list.length<2||list[0].matches('[data-paired-fields]')||list[0].querySelector('ul,ol,p,.cell-line')||!/\p{L}{2}/u.test(text)||text.length>90)return new Set();
     names.push(list[0]);
   }
+  // One name can carry a second line (Abaloparatide, approved in some locations). Lines in most of them are lists.
+  if(names.filter(name=>name.querySelector('br')).length>names.length/5)return new Set();
   // A value that comes again and again (Yes, High) names nothing.
-  return new Set(new Set(names.map(tableText)).size>names.length*.8?names:[]);
+  return new Set(new Set(names.map(tableText)).size>names.length*.7?names:[]);
 }
 function splitTableLines(cell){
   const lines=[[]];
@@ -900,7 +993,16 @@ function columnGroups(table){
   const head=table.tHead?.rows[0];
   if(!head)return;
   const cells=[...head.cells],groups=[];
+  // A column without a name that holds only and, or: the word stands in front of the value it brings in (Table 79-1).
+  const printed=[...table.tBodies].flatMap(body=>[...body.rows]);
   for(const [i,cell] of cells.entries()){
+    const column=printed.map(row=>row.cells[i]);
+    if(tableText(cell)||!cells[i+1]||!column.some(c=>tableText(c))||!column.every(c=>/^(?:and|or)?$/i.test(tableText(c))))continue;
+    for(const word of column)if(word){if(tableText(word))word.nextElementSibling?.prepend(...word.childNodes,' ');word.hidden=true;}
+    cell.hidden=true;
+  }
+  for(const [i,cell] of cells.entries()){
+    if(cell.hidden)continue;
     const name=tableText(cell),last=groups.at(-1);
     if(last&&(!name||name===last.name&&name))last.indices.push(i);
     else groups.push({name,indices:[i]});
@@ -921,13 +1023,25 @@ function columnGroups(table){
     if(subhead)continue;
     // The printed heading spans these cells. Follow its reading order across
     // each line before proceeding to the next, retaining the authored nodes.
-    for(const body of table.tBodies)for(const row of body.rows){
+    const names=printed.map(row=>tableText(row.cells[0]));
+    for(const [at,row] of printed.entries()){
       const all=[...row.cells],left=all[firstIndex];
       if(!left||group.indices.some(i=>!all[i]))continue;
-      const lines=group.indices.map(i=>splitTableLines(all[i]));
+      const lines=group.indices.map(i=>splitTableLines(all[i])),filled=lines.filter(column=>column.length);
       const count=Math.max(...lines.map(x=>x.length));
+      // Cells of one length are read across. Of unequal ones each is a list of its own (Table 90-2: what both groups share,
+      // the name of the group, its criteria), and the name of the group tells two cards of one name apart.
+      const across=filled.every(column=>column.length===count),own=!across&&filled.slice(1).find(column=>column.length===1);
+      const add=parts=>{
+        const bulleted=/^[•◦▪]/.test(tableLineText(parts)),line=moveTableLine(left,parts);
+        if(bulleted)hideBullet(line);else if(!across)line.classList.add('cell-lead');
+      };
+      if(own&&firstIndex&&[names[at-1],names[at+1]].includes(names[at])){
+        const name=document.createElement('span');name.dataset.readerMetadata='table';name.textContent=' · '+tableLineText(own[0]);all[0].append(name);
+      }
       left.replaceChildren();
-      for(let i=0;i<count;i++)for(const column of lines)if(column[i])moveTableLine(left,column[i]);
+      if(across){for(let i=0;i<count;i++)for(const column of filled)add(column[i]);}
+      else for(const column of filled)column.forEach(add);
       left.colSpan=group.indices.length;
       for(const i of otherIndices)all[i].hidden=true;
     }
@@ -997,13 +1111,24 @@ function cardsByColumn(table,rows,head,cells){
     }
   }
 }
+// Table I-6 of the printed review: two lists side by side, each with a bold title, and two more under them. Nothing pairs
+// a line of one with the line beside it.
+function printedLists(table){
+  if(table.tHead||!table.closest('#mcqViewport'))return false;
+  const rows=[...table.tBodies].flatMap(body=>[...body.rows]),bold=row=>row.cells.length===2&&[...row.cells].every(cell=>{const strong=cell.querySelector('strong,b');return strong&&tableText(strong)===tableText(cell);});
+  if(!rows[0]||!bold(rows[0]))return false;
+  table.createTHead().append(rows[0]);
+  return true;
+}
 function parallelColumns(table,layout){
-  if(layout?.byColumn||layout?.shared)return;
-  if(table.closest('#mcqViewport,#flashcardView,.study-numbers')||table.querySelector('[data-paired-fields]'))return;
+  if(layout?.practice)layout=undefined;
+  if(layout?.byColumn||layout?.shared||layout?.shortNames)return;
+  const lists=printedLists(table);
+  if(!lists&&table.closest('#mcqViewport,#flashcardView')||!layout&&table.closest('.study-numbers')||table.querySelector('[data-paired-fields]'))return;
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
   const allRows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
-  if(!allRows.length||!layout&&(allRows.length>1||comparesEditions(tableHeadings.get(table)?.caption||'')))return;
+  if(!allRows.length||!layout&&!lists&&(allRows.length>1||comparesEditions(tableHeadings.get(table)?.caption||'')))return;
   if(layout?.groups){pairedParallelLists(table,heads,allRows,layout);return;}
   const same=(a,b)=>a.toLowerCase()===b.toLowerCase();
   const boundary=layout?.before&&allRows.find(row=>same(tableText(row.cells[0]),layout.before));
@@ -1043,7 +1168,9 @@ function parallelColumns(table,layout){
     table.insertBefore(table.tHead,body.nextElementSibling);
   }
   function addEntries(container,sourceRows,column){
-    let previous='';
+    let previous='',entries=0;
+    // How deep the print sets each line under its heading.
+    const levels=layout?.levels?.[column];
     for(const old of sourceRows){
       const cell=[...old.cells].filter(c=>!c.hidden)[column],text=tableText(cell);
       if(!cell||!text||/^[–—-]$/.test(text)||layout?.deduplicate&&text===previous)continue;
@@ -1058,7 +1185,10 @@ function parallelColumns(table,layout){
       for(const [i,parts] of lines.entries()){
         const line=moveTableLine(container,parts);
         hideBullet(line);
-        if(/:$/.test(tableLineText(parts))&&lines[i+1])line.classList.add('cell-lead');
+        // A line without a dot over lines with one names them (Common, Uncommon).
+        const dotted=parts=>!!parts&&/^[•◦▪]/.test(tableLineText(parts));
+        if(lists&&/^(?:Assessment|Radiology)$/.test(tableLineText(parts))||/:$/.test(tableLineText(parts))&&(lines[i+1]||sourceRows.slice(sourceRows.indexOf(old)+1).some(row=>tableText([...row.cells].filter(c=>!c.hidden)[column])))||!dotted(parts)&&(dotted(lines[i+1])||lines.length===1&&sourceRows.some(row=>row!==old&&/^[^•]+•/.test(tableText([...row.cells].filter(c=>!c.hidden)[column])))))line.classList.add('cell-lead');
+        const level=levels?.[entries++];if(level)line.dataset.nested=level;
         if(!i)for(const attr of cell.attributes)if(attr.name.startsWith('data-')||attr.name==='id')line.setAttribute(attr.name,attr.value);
         if(!i)cell.removeAttribute('id');
         if(parts.some(n=>n.matches?.('strong,b')&&tableText(n)===tableLineText(parts)))line.classList.add('parallel-line-title');
@@ -1078,7 +1208,7 @@ function parallelColumns(table,layout){
       for(let column=1;column<headings.length;column++){
         if(!group.rows.some(row=>tableText(row.cells[column])))continue;
         const header=body.insertRow();header.dataset.groupBand='';
-        const name=document.createElement('th');name.className='row-band';name.dataset.readerMetadata='table';name.textContent=columnLabel(headings[column]);header.append(name);
+        const name=document.createElement('th');name.className='group-label';name.dataset.readerMetadata='table';name.textContent=columnLabel(headings[column]);header.append(name);
         addEntries(body.insertRow().insertCell(),group.rows,column);
       }
     }
@@ -1175,6 +1305,9 @@ function pairDrugLines(table){
     // In the antibody table, Anti-ARS is the general function row; the
     // eight printed frequencies start with Anti-Jo-1.
     if(antibodyPair&&columns.length===2&&/^Anti-ARS$/i.test(trim(names[0]||[]))&&details[1].length===names.length-1)details[1].unshift([]);
+    // "Every 1–2 mo (fasting)", "Every 4–6 mo (HgbA1C)": each value names its own test, and one line holds both tests.
+    const tests=details[0].map(group=>/\(([^()]+)\)$/.exec(trim(group[0]))?.[1].toLowerCase());
+    if(tests.length>1&&tests.every(Boolean)&&names.some(name=>tests.every(test=>trim(name).toLowerCase().includes(test))))continue;
     const shared=!!category&&/^insulin/i.test(labels[0])&&names.length>1&&details.every(group=>group.length===1);
     if(!names.length||!shared&&details.some(group=>group.length!==names.length))continue;
     // All labels and values retain the actual source nodes and their mark units.
@@ -1206,6 +1339,33 @@ function pairDrugLines(table){
       if(separators.has(name))moveTableLine(first,separators.get(name),'paired-route');
     }
     for(const i of columns){cells[i].hidden=true;}
+  }
+}
+// Two columns of lines that belong to each other one by one: each outcome stands beside its own range.
+const pairedColumns={'15-4':[4,5],'30-12':[0,1],'95-9':[1,2]};
+function pairColumns(table,number){
+  const columns=pairedColumns[number],head=table.tHead?.rows[0];
+  if(!columns||!head)return;
+  const labels=[...head.cells].map(columnLabel);
+  for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+    const [left,right]=columns.map(i=>row.cells[i]);
+    if(!left||!right||left.hidden||right.hidden)continue;
+    const names=splitTableLines(left),values=splitTableLines(right),bold=line=>{const all=line.filter(n=>n.textContent.trim());return all.length===1&&all[0].matches?.('strong,b');};
+    // In the first column the first line names the card (Gastrointestinal), and the pairs stand under it.
+    const first=!columns[0],titles=names.filter((line,i)=>first?!i:bold(line));
+    if(values.length<2||names.length-titles.length!==values.length)continue;
+    const host=first?right:left;
+    host.replaceChildren();
+    if(first){left.replaceChildren(...names[0]);}
+    for(const line of names){
+      if(titles.includes(line)){if(!first)moveTableLine(host,line,'row-band');continue;}
+      const pair=document.createElement('div'),name=document.createElement('div'),value=document.createElement('div');
+      pair.className='drug-dose-pair';name.className='paired-name';value.className='paired-value';
+      name.append(...line);value.append(...values.shift());pair.append(name,value);host.append(pair);
+    }
+    if(first)continue;
+    right.hidden=true;left.colSpan=2;
+    row._readingFields=labels.map((label,i)=>i===columns[0]?label+' · '+labels[columns[1]]:label);
   }
 }
 function splitKeyFacts(value){
@@ -1242,13 +1402,22 @@ function variableColumnHeadings(table,number){
         const label=cells[0];label.colSpan=cells.length;strip.append(label);row.before(strip);
       }else for(const cell of used){fields[cell.cellIndex]=columnLabel(cell);notes[cell.cellIndex]=columnFootnote(cell);}
       row.hidden=true;(table.tFoot||table.createTFoot()).append(row);
+    }else if(number==='64-1'&&used.length>1){
+      row._readingFields=fields.slice();row._readingNotes=notes.slice();
+      // In the grid the names of the columns change in the middle of the table: each value carries its own.
+      for(const cell of used)if(cell.cellIndex&&fields[cell.cellIndex])cell.dataset.gridName=fields[cell.cellIndex];
+    }else if(number==='64-1'&&used.length===1&&/^•/.test(tableText(used[0]))&&used[0].cellIndex){
+      // The ten findings belong to both limits above them, below 5 and 5 or more.
+      for(const cell of cells.slice(1))if(cell!==used[0])cell.hidden=true;
+      used[0].colSpan=cells.length-1;row._readingFields=[];row._readingNotes=[];
     }else{row._readingFields=number==='38-3'&&/Total Score:/i.test(tableText(row))?[]:fields.slice();row._readingNotes=notes.slice();}
   }
 }
 function sharedReadingCells(table,number){
-  if(!['89-4','28-1'].includes(number))return;
+  if(!['89-4','28-1','101-4'].includes(number))return;
   const rows=[...table.tBodies].flatMap(b=>[...b.rows]);
   const groups=number==='89-4'?[{first:/^Anastrozole\b/i,last:/^Exemestane\b/i,col:1}]:
+    number==='101-4'?[{first:/^Etanercept\b/i,last:/^Golimumab\b/i,col:2,whose:'All five TNF inhibitors'}]:
     [{first:/^Barbiturate.*Thiopental/i,last:/^Benzodiazepine.*Midazolam/i,col:4}];
   for(const group of groups){
     const start=rows.findIndex(r=>group.first.test([...r.cells].map(tableText).join(' ')));
@@ -1263,8 +1432,8 @@ function sharedReadingCells(table,number){
     }else{
       const strip=document.createElement('tr');strip.dataset.groupBand='';
       const cell=strip.insertCell();cell.colSpan=rows[start].cells.length;cell.className='table-shared-text';
-      const label=document.createElement('strong');label.dataset.readerMetadata='table';label.textContent=columnLabel(table.tHead.rows[0].cells[group.col]);
-      cell.append(label,...source.childNodes);rows[start].before(strip);
+      const label=document.createElement('strong');label.dataset.readerMetadata='table';label.textContent=group.whose||columnLabel(table.tHead.rows[0].cells[group.col]);
+      cell.append(label,...(group.whose?[document.createElement('br')]:[]),...source.childNodes);rows[start].before(strip);
     }
   }
 }
@@ -1335,7 +1504,7 @@ function listLeads(table){
 }
 function layoutTableHierarchy(table,number){
   const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
-  const singleGroups=new Set(['36-2','102-3','9-7']);
+  const singleGroups=new Set(['36-2','102-3','9-7','62-1']);
   if(singleGroups.has(number)){
     for(const row of rows){
       const cell=row.cells[0];if(!cell)continue;
@@ -1411,6 +1580,10 @@ const bareValue=/^(?:(?:below|above|under|over|at least|at most|less than|more t
 // value, a longer one or one with its unit once above the cards. A bare number of a list joins the name beside it.
 function nameCards(table,rows,fields,cells){
   const own=rows.filter(row=>!row.hasAttribute('data-group-band')&&cells(row).length>1),names=own.map(row=>tableText(cells(row)[0]));
+  // "Below 30" under Avoid and under Lower the dose: what is done stands in each name.
+  if(fields.length===2&&own.length>1&&/^(?:avoid|lower the dose|reduce|stop)$/i.test(fields[1])&&names.every(text=>bareValue.test(text))){
+    for(const row of own){const cell=cells(row)[0];cell.dataset.nameOf=fields[1]+(/^\d/.test(tableText(cell))?' at':'');cell.dataset.nameRunsOn='';}
+  }
   if(fields.length<3||own.length<2||table.hasAttribute('data-grouped-rows')||own.some(row=>cells(row).some(cell=>cell.colSpan>1||cell.rowSpan>1||cell.hasAttribute('data-paired-fields'))))return;
   const name=fields[0];
   if(/^(?:#|no\.?|number|item|מספר|מס[׳'])?$/iu.test(name)&&names.every(text=>/^\d{1,3}(?:\s*[–,-]\s*\d{1,3})*[.)]?$/.test(text))&&own.every(row=>tableText(cells(row)[1]).length>3)){
@@ -1441,13 +1614,26 @@ function layoutGrid(table){
     const parts=[];
     while(walker.nextNode())parts.push(walker.currentNode);
     for(const node of parts)for(const hit of [...node.data.matchAll(/(?<=Insulin-like growth factors) (?=Transforming growth factor)|(?<=Transforming growth factor) (?=Mechanical force)|(?<=Fibroblast growth factors) (?=Platelet-derived growth factor)|(?<=Superficial NFTs in neocortex) (?=NFTs in locus coeruleus)/gi)].reverse()){
-      node.splitText(hit.index+1).before(document.createElement('br'));
+      // The break stands between two lines of the cell, not inside the words of one.
+      let tail=node.splitText(hit.index+1);const cell=tail.parentElement.closest('td,th');
+      while(tail.parentNode!==cell){
+        const parent=tail.parentNode,rest=parent.cloneNode(false);rest.removeAttribute('id');
+        while(tail.nextSibling)rest.append(tail.nextSibling);
+        rest.prepend(tail);parent.after(rest);tail=rest;
+      }
+      tail.before(document.createElement('br'));
     }
+  }
+  // Each heading of Table 72-2 spans two lists: they are one list under it.
+  if(number==='72-2')for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+    const [left,right]=row.cells;if(!right||!/^•/.test(tableText(left))||!/^•/.test(tableText(right)))continue;
+    left.append(document.createElement('br'),...right.childNodes);
   }
   sharedReadingCells(table,number);
   groupSpecificFields(table,number);
   tickTable(table);
   pairDrugLines(table);
+  pairColumns(table,number);
   parallelColumns(table,parallelLayout);
   layoutTableHierarchy(table,number);
   listLeads(table);
@@ -1470,6 +1656,38 @@ function layoutGrid(table){
       table.dataset.sourceBelow='';
     }
   }
+  // The names of the columns printed again in the middle, with a new name for the first (Online tools and calculators).
+  if(headRows.length)for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+    const list=[...row.cells],names=[...headRows.at(-1).cells].map(c=>tableText(c).toLowerCase());
+    if(row.hidden||list.length<3||list.length!==names.length||!tableText(list[0])||list.slice(1).some((c,i)=>!tableText(c)||tableText(c).toLowerCase()!==names[i+1]))continue;
+    list[0].colSpan=list.length;list[0].classList.add('row-band');row.dataset.groupBand='';for(const c of list.slice(1))c.hidden=true;
+  }
+  // "Grade 3" under each symptom: the card says of which.
+  if(number==='107-2'){
+    let symptom='';
+    for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+      const cell=row.cells[0],text=tableText(cell);
+      if(!/^Grade 3/.test(text)){symptom=text;continue;}
+      cell.dataset.nameOf=symptom+' ·';
+    }
+  }
+  // A row without a name goes on with the one above it: a single further point joins its field, and a pair of finding and
+  // comment keeps together under the same name.
+  if(headRows.length&&!table.hasAttribute('data-blank-grid')&&!keyTable){
+    let owner=null;
+    for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
+      const list=[...row.cells];
+      if(row.hidden||list.some(c=>c.hidden||c.colSpan>1||c.rowSpan>1)){owner=null;continue;}
+      if(tableText(list[0])){owner=list.slice(1).some(c=>tableText(c))?row:null;continue;}
+      const own=list.slice(1).filter(c=>tableText(c));
+      if(!owner||list[0].querySelector('img,svg,a,button,[id]')||list.length!==owner.cells.length||list.length<3||!own.length)continue;
+      if(own.length===1&&/\p{L}{3}.*\s/u.test(tableText(own[0]))&&!/^(?:sub)?total\b/i.test(tableText(own[0]))&&tableText(owner.cells[own[0].cellIndex])){
+        const target=owner.cells[own[0].cellIndex];
+        if(target.querySelector('ul,ol,p,.cell-line'))continue;
+        target.append(document.createElement('br'),...own[0].childNodes);row.hidden=true;
+      }else if(own.length===list.length-1&&/^103-3$/.test(number)){row.dataset.continues='';row._readingOwner=owner;}
+    }
+  }
   for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
     const entries=[...row.cells].filter(c=>!c.hidden);
     if(!table.hasAttribute('data-blank-grid')&&entries.length>1&&tableText(entries[0])&&entries.slice(1).every(c=>!tableText(c)&&!c.querySelector('img,svg,a,button,[data-marked]'))){
@@ -1477,12 +1695,19 @@ function layoutGrid(table){
       row.dataset.groupBand='';for(const c of entries.slice(1))c.hidden=true;
     }
   }
+  joinDashedRows(table);
   groupRepeatedTableLabels(table);
 
   const cells=row=>[...row.cells].filter(c=>!c.matches('[hidden],.reading-source-former'));
   const rows=[...table.tBodies].flatMap(body=>[...body.rows]).filter(row=>!row.hidden);
   const head=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy')).at(-1);
-  const fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnLabel(c))):[];
+  let fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnLabel(c))):[];
+  // A name that runs over both rows of the heading holds its own column: the names of the lower row stand beside it.
+  const tall=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy'));
+  if(tall.length===2&&tall[0].cells[0]?.rowSpan===2){
+    const lower=[...fields];
+    fields=cells(tall[0]).flatMap(c=>c.rowSpan===2?Array(c.colSpan).fill(columnLabel(c)):lower.splice(0,c.colSpan));
+  }
   const fieldNotes=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
   const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
@@ -1491,6 +1716,8 @@ function layoutGrid(table){
   if(number==='17-2'&&fields[2]==='Setting')fields[2]='Study design';
   if(number==='100-3')table.dataset.sharedHead='';
   if(number==='20-3')table.dataset.sharedOverview='';
+  // One long heading for every value (Table 22-3): the headings stand once over the cards, and each value has its first word.
+  if(parallelLayout?.shortNames){table.dataset.headKey='';for(const [i,name] of parallelLayout.shortNames.entries())fields[i+1]=name;}
   const columns=Math.max(fields.length,1,...rows.map(row=>cells(row).reduce((n,c)=>n+c.colSpan,0)));
   table.dataset.columns=columns;
   // In the card form the column names stand small at the side, in a column as wide as their longest word.
@@ -1513,6 +1740,8 @@ function layoutGrid(table){
     }
   }
   if(!descriptiveRowNames.has(number))nameCards(table,rows,fields,cells);
+  // What all the percentages count stands in the name of the first column (Mortality).
+  if(number==='78-1')table.dataset.nameAbove='';
   if(fields.length>1&&tableHeadings.get(table)?.caption===fields.slice(0,3).join(' · ')&&fields.length<=3)table.dataset.headSaid='';
   if(head&&fields.some(text=>/^AHA\/ACC\/HFSA 2022$/.test(text))&&fields.includes('Phenotype'))
     table.classList.add('reading-definition-grid');
@@ -1529,6 +1758,9 @@ function layoutGrid(table){
     // A printed line without a word is no card.
     if(shown.every(cell=>!tableText(cell)&&!cell.id&&!cell.querySelector('img,svg,button,a,[id],[data-marked]'))&&!table.hasAttribute('data-blank-grid')){row.hidden=true;continue;}
     const single=shown.length===1,parallelList=row.hasAttribute('data-parallel-list-body'),rowFields=row._readingFields||fields,rowNotes=row._readingNotes||fieldNotes;
+    if(row._readingOwner){
+      const name=document.createElement('span');name.dataset.readerMetadata='table';name.textContent=tableText(row._readingOwner.cells[0]);shown[0].append(name);shown[0].dataset.again='';
+    }
     if(span>0){row.dataset.rowName=carry;span--;}
     let col=row.dataset.rowName?1:0;
     const dashes=[];
@@ -1540,6 +1772,21 @@ function layoutGrid(table){
       cellList(cell);
       const lines=hebrew?cell.querySelectorAll('.cell-line,li'):[];
       for(const part of hebrew?lines.length?lines:[cell]:[])hideLastStop(part);
+      // "BMI ≤ 24 ≤ 29": the second number is the grip, in kilograms as the note of the chapter says.
+      if(number==='8-5')for(const line of cell.querySelectorAll('.cell-line,li')){
+        if(/^(?:Males|Females)$/.test(tableText(line)))line.classList.add('cell-lead');
+        const text=document.createTreeWalker(line,NodeFilter.SHOW_TEXT).nextNode(),pair=/^(\s*BMI [≤<>]? ?[\d–]+) ?(?=≤ ?\d+\s*$)/.exec(tableText(line));
+        if(!pair)continue;
+        const say=words=>{const span=document.createElement('span');span.dataset.readerMetadata='table';span.textContent=words;return span;};
+        const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT);let grip,at=0;
+        for(let node;node=walker.nextNode();)if(node.data.includes('≤')){grip=node;at=node.data.lastIndexOf('≤');}
+        (at?grip.splitText(at):grip).before(say('· grip '));
+        line.append(say(' kg'));
+      }
+      // The heading of this column says what the numbers under each finding are, and the cards do not show it.
+      if(number==='100-3'&&col===0)for(const line of cell.querySelectorAll('.cell-line'))if(/^\(\d[\d.]* \[/.test(tableText(line))){
+        const label=document.createElement('span');label.dataset.readerMetadata='table';label.textContent='Odds ratio [95% CI] ';line.prepend(label);
+      }
       for(const hr of cell.querySelectorAll('hr'))hr.hidden=true;
       const heading=cell.querySelector(':scope > strong:only-child');
       if(row.hasAttribute('data-group-band')||!parallelList&&single&&!cell.hasAttribute('data-paired-fields')&&(cell.colSpan>=columns&&columns>1||heading&&tableText(heading)===text)){
@@ -1551,6 +1798,8 @@ function layoutGrid(table){
         else if(cell.querySelector('.cell-line')){
           // On a Study page a first cell without a bold title or a colon lists equal things, so every line is the row's name.
           if(/s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||'')&&!cell.querySelector('.cell-line strong')&&!/:$/.test(tableText(cell.querySelector('.cell-line'))))cell.classList.add('row-name');
+          // Three numbered effects with one implication (Table 84-2), four lettered answers: each is the row's name.
+          else if([...cell.querySelectorAll('.cell-line')].every(line=>line.matches('.cell-numbered,.cell-lettered')))cell.classList.add('row-name');
           else{const first=cell.querySelector('.cell-line');first.classList.add('row-band');cell.dataset.rowTitleDetail='';}
         }else if(!cell.querySelector('p,ul,ol')){
           cell.classList.add('row-name');
@@ -1754,7 +2003,8 @@ function separateCardField(value,line){
       const separator=document.createElement('span');
       separator.dataset.fieldBreak='';separator.dataset.readerMetadata='table';
       separator.setAttribute('aria-hidden','true');node.after(separator);
-    }else node.dataset.fieldBreak='';
+    // The points of a list stand apart already. A wider gap before one of them would part it from its list.
+    }else if(!node.matches('li,.cell-line'))node.dataset.fieldBreak='';
   }
 }
 function fitCardFields(table){
@@ -1950,7 +2200,7 @@ function mountFigure(figure){
     }
   }
   title=plainName(title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2'));
-  const wrong=reader.copy._readingMaterial?.corrections?.[/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0].toLowerCase()];
+  const notes=reader.copy._readingMaterial?.corrections,wrong=notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]? \(continued\)/i.exec(title)?.[0].toLowerCase()]||notes?.[/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0].toLowerCase()];
   if(wrong)title=title.replace(/\s*\[sic\b(?:[^[\]]|\[[^[\]]*\])*\]/giu,'').trim();
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const figureNumber=(figure.id||'').match(/^book-figure-(\d+-\d+[a-z]?)/i)?.[1]||
@@ -1980,7 +2230,17 @@ function mountFigure(figure){
     caption.dataset.tableHeadingCopy='';
     if((panels||split>=0)&&!caption.querySelector('[data-marked]')){
       const rest=document.createElement('figcaption');
-      rest.dataset.readerMetadata='legend';rest.dir='auto';rest.textContent=label.slice(panels?start:start+split+1).trim();
+      rest.dataset.readerMetadata='legend';rest.dir='auto';
+      let legend=label.slice(panels?start:start+split+1).trim();
+      // Two plates of chapter 1 print their panels side by side, the picture sets them one above the other.
+      if(/^(?:1-4|1-8)$/.test(figureNumber))legend=legend.replace(/\b(left) panel(?: \(A\))?/i,'$& (A, above)').replace(/\b(right) panel(?: \(B\))?/i,'$& (B, below)').replace(/\(([AB])\) \(\1, /g,'($1, ');
+      // Each panel of the picture (A. ... B. ...) begins a line of its own.
+      const marks=[...legend.matchAll(/(?<=^|[.;)\w] )([A-H])\. (?=[A-Z])/g)].filter((m,i)=>m[1]==='ABCDEFGH'[i]);
+      if(marks.length>1)for(const [i,at] of [0,...marks.map(m=>m.index),legend.length].entries()){
+        const next=[0,...marks.map(m=>m.index),legend.length][i+1];
+        if(next===undefined||next===at)continue;
+        const line=document.createElement('span');line.className='legend-panel';line.textContent=legend.slice(at,next);rest.append(line);
+      }else rest.textContent=legend;
       figure.append(rest);
     }
   }
@@ -2048,7 +2308,7 @@ function oneNote(notes){
 // "Geriatric dosage*" on a Study page: the paragraph with the star right behind the table explains it, in the full screen too.
 function starNote(table,wrap){
   const line=neighbor(wrap,'nextElementSibling');
-  if(line?.matches('p')&&/^\*[^*\s]/.test(tableText(line)))noteCell(table).append(line);
+  if(line?.matches('p')&&/^(?:\*[^*\s]|Asterisk \(\*\)|High-risk factor definitions\b)/.test(tableText(line)))noteCell(table).append(line);
 }
 // The transcription ends at the first ordinary paragraph. Keep the printed
 // notes and abbreviation key in the same table, outside the body row count.
@@ -2524,7 +2784,11 @@ function mountLooseTableLists(root){
         if(fold(node.textContent).includes(wanted)){found=true;break;}
       }
       if(!found){parts.length=0;continue;}
-      for(const part of parts)if(part.matches('p')&&printedNumber(titleOf(part))===number&&!part.querySelector('[data-marked]'))part.dataset.tableHeadingCopy='';
+      for(const part of parts)if(part.matches('p')&&printedNumber(titleOf(part).replace(/^\(continued\)\s*/i,''))===number&&!part.querySelector('[data-marked]')){
+        // The mark of the printed page stays in its place.
+        for(const anchor of part.querySelectorAll('a[id^=p]:empty'))part.before(anchor);
+        part.dataset.tableHeadingCopy='';
+      }
     }
     if(!parts.length||!ends[number]&&!parts.some(part=>part.matches('ul,ol')))continue;
     const table=document.createElement('table'),body=table.createTBody(),cell=body.insertRow().insertCell();
@@ -2556,15 +2820,31 @@ function combineComparisons(root){
   const host=root.querySelector('.hams-notes')||root;
   (host.querySelector('.hams-notes-intro')||host.firstElementChild).after(first);
   const record=tableRecords.get(table);
-  for(const box of others){
+  // Each group of rows keeps the name of the section it came from.
+  const sections=boxes.map(box=>{let title=box.previousElementSibling;while(title&&!title.matches('h2,h3,h4,.reading-subtitle'))title=title.previousElementSibling;return title&&!title.closest('.reading-table-frame')?tableText(title):'';});
+  const band=(body,text)=>{
+    if(!body||!text||sections.every(name=>name===sections[0]))return;
+    const strip=document.createElement('tr'),name=document.createElement('th');strip.dataset.groupBand='';
+    name.className='row-band';name.colSpan=Number(table.dataset.columns)||table.rows[0].cells.length;name.dataset.readerMetadata='table';name.textContent=text;
+    strip.append(name);body.prepend(strip);
+  };
+  band(table.tBodies[0],sections[0]);
+  for(const [i,box] of others.entries()){
     const next=box.querySelector('table');
     if(!next)continue;
+    band(next.tBodies[0],sections[i+1]);
     (record.continued||=[]).push(tableRecords.get(next).tableId);
     table.append(...next.tBodies);box.hidden=true;
     first.append(...box.querySelectorAll('a.reading-asked'));
   }
   first.querySelector('.reading-more-rows')?.remove();
   previewRows(first,table);
+  // A heading whose whole section moved up into the comparison has nothing left under it.
+  for(const title of root.querySelectorAll('h3,h4')){
+    let next=title.nextElementSibling;
+    while(next&&!next.matches('h1,h2,h3,h4')&&(next.hidden||next.matches('[data-reader-metadata],.section-sources,.reading-source-former,.reading-section-footer')||!next.getAttribute('src')&&!next.querySelector('img,svg')&&!tableText(next)))next=next.nextElementSibling;
+    if((!next||next.matches('h1,h2,h3,h4'))&&others.some(box=>title.compareDocumentPosition(box)&Node.DOCUMENT_POSITION_FOLLOWING&&(!next||next.compareDocumentPosition(box)&Node.DOCUMENT_POSITION_PRECEDING))&&!title.querySelector('[data-marked]'))title.hidden=true;
+  }
 }
 window.HazzardTables={footer:readingMediaFooter,noteCell,placeRevisionTable,combineComparisons,replacementFor,pairedSummaryText,attachGuide:guideFor,
   mount:mountTables,keyNumbers:keyNumberTable,mountFigure,revealRow,
@@ -2747,8 +3027,16 @@ function tableCompany(table){
   for(let node=frame?.nextElementSibling;node;node=node.nextElementSibling){
     // The Book's table behind a Summary table is hidden on the page, and its notes with it.
     if(node.matches('[hidden],[data-reader-metadata],[data-table-heading-copy],.reading-source-former,.reading-tested-former')&&!(frame.hidden&&node._readingNoteOwner===frame))continue;
+    // A box under a paragraph speaks of that paragraph, whatever table was placed between them.
+    if(node._subject&&node._subject!==frame&&node._readingNoteOwner!==frame)break;
     if(!node.matches('.dose-note-open')&&node._readingNoteOwner!==frame&&!/^(?:Current practice|Correction|נוהג עדכני)/.test(tableText(node.matches('.study-current-practice')?node:null)))break;
     words.push(...node.querySelectorAll('.print-note'));company.push(node.cloneNode(true));company.at(-1).hidden=false;
+  }
+  // "In the table below, read ... in thousands": the line over the table says how to read it.
+  let above=frame?.previousElementSibling;
+  while(above?.matches('[hidden],[data-reader-metadata],.reading-source-former'))above=above.previousElementSibling;
+  if(above?.matches('p')&&/^In (?:the table|Table \d+-\d+[a-z]?) below\b/.test(tableText(above))){
+    const box=document.createElement('div');box.className='dose-note-open';box.append(...above.cloneNode(true).childNodes);company.unshift(box);
   }
   for(const box of company)for(const word of box.querySelectorAll('.print-note'))word.remove();
   for(const note of words.flatMap(word=>word._notes)){

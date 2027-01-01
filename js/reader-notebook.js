@@ -143,6 +143,13 @@ window.HazzardCreateNotebook=reader=>{
     if(!heading||heading.matches('h1'))return '';
     return HazzardChapterContent.headingLabel(compact(heading.textContent),root.dataset.chapterId);
   }
+  // The names of the columns a mark runs over, when it holds more than one cell of a row.
+  function rowFields(index,start,end){
+    const first=index.nodes[start]?.parentElement?.closest('td'),last=index.nodes[end-1]?.parentElement?.closest('td'),row=first?.parentElement;
+    if(!last||first===last||last.parentElement!==row)return '';
+    const head=[...row.closest('table').tHead?.rows||[]].at(-1);
+    return head?[...row.cells].slice(first.cellIndex,last.cellIndex+1).map(cell=>compact(head.cells[cell.cellIndex]?.textContent)).filter(Boolean).join(' · '):'';
+  }
   function notebookPlacements(root,units,items){
     const index=bookTextIndex(root),ranges=new Map(),unitsFor=new Map();
     for(const span of root.querySelectorAll('[data-range]')){
@@ -167,7 +174,7 @@ window.HazzardCreateNotebook=reader=>{
         continue;
       }
       const {start,end}=offsets,target=index.nodes[start]?.parentElement;
-      result.set(item.id,{start,context:displayContext(item,passage(index,start,end),items),heading:sectionTitle(root,index,start),
+      result.set(item.id,{start,context:displayContext(item,passage(index,start,end),items),heading:sectionTitle(root,index,start),fields:rowFields(index,start,end),
         displaySource:target?.closest(REVISION_TEXT)?'Revision':''});
     }
     return result;
@@ -583,13 +590,15 @@ window.HazzardCreateNotebook=reader=>{
         }
         line.append(text.slice(end));
       }else{
-        const context=peers||r.unplaced||order==='recent'&&!short?{quote:m.text}:r.context||savedContext(m,[m]);
+        const context=peers||r.unplaced?{quote:m.text}:order==='recent'&&!short?{quote:r.context?.quote||m.text,footnotes:r.context?.footnotes}:r.context||savedContext(m,[m]);
         if(short)line.classList.add('nb-fragment');
         line.append(context.left||'',quoted(r,context,true,compact(context.left)||compact(context.right)),context.right||'');
       }
     }else{
       line.append(el('span','nb-quote-text',clean(r.title)));
     }
+    // A row of a table says what its values are.
+    if(r.fields){const fields=el('small','nb-fields',r.fields);fields.dir=sideOf(r.fields);link.append(fields);}
     line.dir=sideOf(line.textContent);link.append(line);
     if(m.note){
       const note=el('small','nb-typed-note',m.note);note.dir='auto';link.append(note);

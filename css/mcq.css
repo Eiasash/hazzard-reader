@@ -220,6 +220,10 @@ body #mcqViewport :is(.mcq-question-toolbar,.review-progress) .mcq-question-tool
 }
 
 #mcqViewport .mcq-image img{max-height:none}
+/* Figure V-12 came with its white ground turned black: its dark names of the axes are lifted until they can be read. */
+img[src*="026fdfa14277e8ccf9ab"]{filter:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='g' color-interpolation-filters='sRGB'%3E%3CfeComponentTransfer%3E%3CfeFuncR type='gamma' exponent='.5'/%3E%3CfeFuncG type='gamma' exponent='.5'/%3E%3CfeFuncB type='gamma' exponent='.5'/%3E%3C/feComponentTransfer%3E%3C/filter%3E%3C/svg%3E#g")!important}
+/* The print sets the answer as the title of this tracing (Figure IV-17). */
+img[src*="b09128bb5da3dce46882"]{clip-path:inset(4.2% 0 0)}
 #mcqViewport .mcq-stem .mcq-stem-points{padding-inline-start:1.45em}
 #mcqViewport .mcq-stem-points li{margin-block:.35em}.mock-builder details>summary{min-block-size:44px;align-content:center;cursor:pointer}
 .question-counter{display:inline-flex;align-items:center;gap:4px;color:var(--accent);font:600 var(--type-label)/1.35 var(--ui);font-variant-numeric:tabular-nums;border:1px solid var(--rule);border-radius:.5rem;background:var(--surface);padding:.35rem .6rem;min-height:40px}

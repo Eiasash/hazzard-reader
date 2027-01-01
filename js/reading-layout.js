@@ -170,11 +170,17 @@ window.HazzardReading = (() => {
       if(range&&from)addSource(sources,'pp. '+range[1]+'–'+range[2],from.getAttribute('href'));
     }
     for(const a of links){
-      if(!a.href.includes('chapter=bank'))addSource(sources,sourceLabel(a),a.getAttribute('href'));
-      a.replaceWith(' · ');
+      // Links in brackets belong to the source they stand behind: "Ch. 5 (praxis, aphasia, crossed signs)".
+      const before=document.createRange();before.setStart(remaining,0);before.setEndBefore(a);
+      const ahead=before.toString(),open=ahead.lastIndexOf('(')>ahead.lastIndexOf(')')&&/\p{L}.*\($/u.test(ahead.slice(0,ahead.lastIndexOf('(')+1).split(/[;·]/).at(-1));
+      if(!a.href.includes('chapter=bank'))addSource(sources,sourceLabel(a).replace(/^(Table|Figure)s(?= \d+[-–]\d+[a-z]?$)/,'$1').replace(/^(?=\d+[-–]\d+[a-z]?$)/,/figure/i.test(a.hash)?'Figure ':'Table '),a.getAttribute('href'));
+      a.replaceWith(open?a.textContent:' · ');
     }
-    for(const text of remaining.textContent.split(/\s*[;·]\s*|,\s*(?=[);])/))
-      if(!/^(?:(?:Sources?|References?)\s*:)?[\s(),.]*$/i.test(text))addSource(sources,text);
+    for(const part of remaining.textContent.split(/\s*[;·]\s*|,\s*(?=[);])/)){
+      // What is left between two links (and, with, Tables and) names no source.
+      const text=part.replace(/[\s,(]+(?:tables?\s+)?(?:and|or|with)\s*$/i,'').replace(/^\s*(?:and|or|with)\b\s*/i,'');
+      if(!/^(?:(?:Sources?|References?)\s*:)?[\s(),.]*$/i.test(text)&&!/^\s*tables?\s*$/i.test(text))addSource(sources,text);
+    }
   }
   // Extract or rewrite a prose range only when it contains no graphic, formula or source block.
   function proseOnly(el){
@@ -193,6 +199,9 @@ window.HazzardReading = (() => {
       const links=cite.matches('a[href]')?[cite]:[...cite.querySelectorAll('a[href]:not(.study-abbr)')];
       if(!links.length&&bareYear.test(clean(cite.textContent)))continue;
       // An external link is a source when labelled as a citation or placed at the end of a teaching block.
+      // An address that is what its cell is for (Web address, "search online here:") stays in the table.
+      const own=cite.matches('a[href^="http"]')&&cite.closest('td');
+      if(own&&(clean(own.textContent)===clean(cite.textContent)||/:\s*$/.test(cite.previousSibling?.textContent||'')))continue;
       if(cite.matches('a[href^="http"]')&&!cite.closest('.memory-aid-source,.clinical-sources,.law-sources')&&
         !/(?:source|guidelin|circular|label|trial|study|review|MoH|Harrison|Hazzard|et al|20\d{2}|עמ[׳״']|ברוקדייל|למ[״״\u0022]ס|משרד הבריאות|חוזר|נוהל|תקנות|חוק)/i.test(sourceLabel(cite))){
         const after=document.createRange();after.selectNodeContents(node);after.setStartAfter(cite);
@@ -201,6 +210,8 @@ window.HazzardReading = (() => {
         if(/\b(?:and|or)\s*$/i.test(cite.previousSibling?.textContent||''))continue;
       }
       if(links.some(a=>a.href.includes('chapter=bank')))continue;
+      // "note Harrison 22e's update that ...": without its name the sentence says whose update no more.
+      if(!links.length&&/^['’]s\b/.test(cite.nextSibling?.textContent||''))continue;
       if(links.length){
         for(const a of links)put(sourceLabel(a),a.getAttribute('href'));
         // Keep mixed named/linked references intact. Names carry information a bare page link cannot express.
@@ -209,7 +220,11 @@ window.HazzardReading = (() => {
           const tail=clean(remaining.textContent).replace(/^[\s()[\],;·–—-]+|[\s()[\],;·–—-]+$/g,'');
           if(tail&&/[\p{L}]{3,}/u.test(tail)&&!/^(?:and|or|see)$/i.test(tail))put(tail,null);
         }
-      }else put(sourceLabel(cite),null);
+      }else{
+        // "STOPP (version 3, 2023)": the version alone names no source.
+        const name=/^\W*version \d/i.test(cite.textContent)&&/([\p{Lu}][\p{L}\d-]+)\s*$/u.exec(cite.previousSibling?.textContent||'')?.[1];
+        put((name?name+' ':'')+sourceLabel(cite),null);
+      }
       if(cite.matches('.study-source-cite')&&!/^\s*[([]/.test(cite.textContent)){
         const following=cite.nextSibling?.textContent||'',before=cite.previousSibling?.textContent||'';
         // Its name goes to the sources. A sentence that it opened keeps a subject, whatever the verb.
@@ -790,6 +805,16 @@ window.HazzardReading = (() => {
     fold.dir=fold.firstElementChild.dir=direction(fold.firstElementChild);
     for(const row of fold.querySelectorAll(':scope > div:not([popover])'))row.dir=direction(row);
     for(const item of fold.querySelectorAll('.source-item'))formatSourceItem(item);
+    // In a Hebrew line the exam dates are one English piece: Tested: June 2022 · June 2023.
+    for(const item of fold.querySelectorAll('.source-item'))if(/^Tested:/.test(item.textContent.trim())&&item.parentElement.closest('[dir]')?.dir==='rtl'){
+      const group=document.createElement('bdi');group.dir='ltr';group.className='source-dates';item.before(group);group.append(item);
+      while(group.nextSibling?.nodeType===Node.TEXT_NODE&&/^\s*·\s*$/.test(group.nextSibling.data)&&group.nextSibling.nextSibling?.matches?.('.source-item')&&/^(?:[A-Z][a-z]+ )?\d{4}$/.test(group.nextSibling.nextSibling.textContent.trim()))group.append(group.nextSibling,group.nextSibling.nextSibling);
+    }
+    // A bracket that fills the line ends it: no dot opens the next one.
+    for(const item of fold.querySelectorAll('.source-item:has(> .source-aside:last-child)')){
+      const dot=item.nextSibling;
+      if(dot?.nodeType===Node.TEXT_NODE&&/^\s*·\s*$/.test(dot.data)&&item.querySelector('.source-aside[dir=rtl]')&&item.dir==='ltr')dot.data=' ';
+    }
   }
   function separateSourceItems(row){
     let previous=false,separators=[];
@@ -1113,14 +1138,37 @@ window.HazzardReading = (() => {
   // A correction inside a table stands at the words it corrects, under their line, and names them: so it is there on the
   // cards, in the grid and in the full screen. A single misprinted word, and how the print looks, are no correction of a fact.
   function cellCorrection(block,note,body){
+    // A note under the table quotes the words it corrects: the correction goes to them.
+    const foot=block.closest('tfoot'),quoted=foot&&/[“"]([^“”"]+)[”"]\s*$/.exec(textBefore(note))?.[1];
+    if(quoted){
+      const lines=[...foot.parentElement.querySelectorAll('tbody :is(.cell-line,li,.cell-value)')].filter(line=>!line.querySelector('.cell-line,li')&&clean(shownText(line)).includes(clean(quoted)));
+      if(lines.length===1){lines[0].append(correctionLine(quoted,body));note.hidden=true;return true;}
+    }
     if(!block.closest('table.visual-grid')||body.split(/\s+/).length<3||/\bprint(?:s|ed)\b/i.test(body)||marked.misprintNote(body))return false;
+    sentenceNote(note,note,correctionLine(/^(?:["“]|the book\b)/i.test(body)?'':spokenOf(textBefore(note)),body));note.hidden=true;
+    return true;
+  }
+  function textBefore(note){
     const own=note.closest('p,li,.cell-line,.cell-value,td,th'),range=document.createRange();range.setStart(own,0);range.setEndBefore(note);
     const before=range.cloneContents();
     for(const node of before.querySelectorAll('[hidden],[data-reader-metadata],.sic-note,.reading-source-former'))node.remove();
     for(const br of before.querySelectorAll('br'))br.replaceWith(' ');
-    const words=/^(?:["“]|the book\b)/i.test(body)?'':spokenOf(before.textContent),line=meta('span','cell-correction'),lead=document.createElement('strong');
+    return before.textContent;
+  }
+  function correctionLine(words,body){
+    const line=meta('span','cell-correction'),lead=document.createElement('strong');
     lead.textContent='Correction';line.append(lead,(words?' of “'+words+'”: ':': ')+body+(/[.!?]$/.test(body)?'':'.'));
-    sentenceNote(note,note,line);note.hidden=true;
+    return line;
+  }
+  // A note under a table that names the drug of one row stands in that row (Table 106-6, the dose of the first antibiotic).
+  function rowCorrection(frame,note,body){
+    const said=' '+doseText(body)+' ',named=[...frame.querySelectorAll('table.visual-grid tbody tr')].filter(row=>{
+      const name=doseText(shownText(row.cells[0]));
+      return name.length>4&&row.cells[1]&&!row.hasAttribute('data-group-band')&&said.includes(' '+name+' ');
+    });
+    const value=named.length===1&&[...named[0].cells].slice(1).find(cell=>!cell.hidden&&shownText(cell));
+    if(!value)return false;
+    (value.querySelector(':scope > .cell-value')||value).append(correctionLine('',body));note.hidden=true;
     return true;
   }
   // "213; see Further Reading" says nothing in a list away from its sentence: the last printed words before the note.
@@ -1184,7 +1232,10 @@ window.HazzardReading = (() => {
       const candidates=[...copy.querySelectorAll('p,li,td,th')].filter(el=>
         !el.querySelector('p,li,td,th')&&!el.closest('[hidden],[data-reader-metadata],.note,.sic-note')&&
         (!rule.context||doseText((el.closest('tr')||el).textContent).includes(doseText(rule.context))));
+      // The same misprint can stand twice in one row (Hgb in FLIPI and FLIPI2).
+      let row;
       for(const block of candidates){
+        if(row&&block.closest('tr')!==row)continue;
         const walker=HazzardChapterContent.proseWalker(block),parts=[];let text='';
         while(walker.nextNode()){
           const n=walker.currentNode;if(n.parentElement.closest('[data-reader-metadata],.sic-replacement,[hidden]'))continue;
@@ -1193,7 +1244,9 @@ window.HazzardReading = (() => {
         const at=text.indexOf(rule.printed);
         if(at<0)continue;
         const point=i=>{const p=parts.findLast(([,offset])=>offset<=i);return p?[p[0],i-p[1]]:null;};
-        const start=point(at),end=point(at+rule.printed.length);if(!start||!end)continue;
+        // The end belongs to the letter before it, not to the next line of the cell.
+        const start=point(at),end=point(at+rule.printed.length-1);if(!start||!end)continue;
+        end[1]++;
         const range=document.createRange();range.setStart(...start);range.setEnd(...end);
         if(!HazzardChapterContent.isProseRange(range))continue;
         const replacement=document.createElement('span');replacement.className='sic-replacement';
@@ -1201,7 +1254,7 @@ window.HazzardReading = (() => {
         const original=document.createElement('span');original.className='sic-printed-original';original.append(range.extractContents());replacement.append(original);range.insertNode(replacement);
         (copy._misprints||=[]).push({text:misread(rule.printed,rule.shown)});
         if(!copy._doseTargets.has(record.line))copy._doseTargets.set(record.line,block);
-        break;
+        row=block.closest('tr');if(!row)break;
       }
     }
   }
@@ -1237,7 +1290,8 @@ window.HazzardReading = (() => {
     }
     const at=text.indexOf(printed);if(at<0)return null;
     const point=i=>{const p=parts.findLast(([,offset])=>offset<=i);return p?[p[0],i-p[1]]:null;};
-    const start=point(at),end=point(at+printed.length);if(!start||!end)return null;
+    const start=point(at),end=point(at+printed.length-1);if(!start||!end)return null;
+    end[1]++;
     const range=document.createRange();range.setStart(...start);range.setEnd(...end);
     if(!HazzardChapterContent.isProseRange(range))return null;
     const replacement=document.createElement('span');replacement.className='sic-replacement';
@@ -1305,6 +1359,11 @@ window.HazzardReading = (() => {
               const named=body.match(/\bTable\s+(\d+[-–.]\d+[a-z]?)/i)?.[1]?.replace(/[–.]/g,'-');
               const frame=block.closest('.reading-table-frame')||(named&&copy.querySelector('[data-printed-object="table '+CSS.escape(named)+'"]'));
               const owner=dose&&copy._doseTargets?.get(dose.line);
+              if(named&&frame&&!frame.hidden&&!block.closest('table')&&!text.slice(0,hit.index).trim()&&rowCorrection(frame,note,body)){
+                note.classList.remove('dose-note-open');
+                if(panel!==frame&&!panel.contains(frame)&&!panel.textContent.replace(hit[0],'').trim())panel.hidden=true;
+                continue;
+              }
               const target=frame?frame.hidden?frame._pairedControl?.closest('.reading-table-frame')||panel:frame:owner?.closest('.reading-table-frame')||owner||panel;
               for(const key of ['readingFullOnly','readingQuickOnly']){
                 const owner=target.closest('[data-'+key.replace(/[A-Z]/g,m=>'-'+m.toLowerCase())+']')||panel.closest('[data-'+key.replace(/[A-Z]/g,m=>'-'+m.toLowerCase())+']');
@@ -1341,6 +1400,12 @@ window.HazzardReading = (() => {
             continue;
           }
         }
+        // "under Slowness ...": the note under a table speaks of that row.
+        if(standalone&&/^under \p{Lu}/u.test(body)){
+          let near=container.previousElementSibling;
+          for(let i=0;i<4&&near&&!near.matches('.reading-table-frame');i++)near=near.previousElementSibling;
+          if(near?.matches('.reading-table-frame')&&rowCorrection(near,note,body)){if(!container.querySelector('[data-marked]'))container.hidden=true;continue;}
+        }
         noteAt(note,standalone?(target||note):note,true);
         if(standalone&&target&&!container.querySelector('button,[data-marked]'))container.hidden=true;
       }
@@ -1353,7 +1418,7 @@ window.HazzardReading = (() => {
     page.dataset.chapterId=chapter;page._readingMaterial=material;
     if(parentNode)frame.replaceWith(place);
     page.append(frame);frame.hidden=false;
-    applyDoseCorrections(page);sicNotes(page);
+    applyDoseCorrections(page);sicNotes(page);smallPrint(page);
     for(const part of page.children)part.hidden=hidden;
     if(parentNode)place.replaceWith(...page.childNodes);
   }
@@ -1382,6 +1447,18 @@ window.HazzardReading = (() => {
   }
   // A paragraph cut by a printed page is joined after the notes have found their place: the word goes on to the end of its sentence.
   function settleNotes(copy){
+    // A box or a note on a paragraph stands under that paragraph, before the tables that were placed between them.
+    for(const box of copy.querySelectorAll(':scope > :is(.study-current-practice,.note,.dose-note-open):not([hidden])')){
+      const owner=box._readingNoteOwner,subject=box._subject||owner;
+      if(!subject||subject.matches('.reading-table-frame')||owner?.matches('.reading-table-frame'))continue;
+      // A table that the print sets as a list has its frame only now.
+      const [number]=Object.entries(copy._readingMaterial?.parallelTables||{}).find(([,{practice}])=>practice&&box.textContent.includes(practice))||[],table=number&&copy.querySelector('[data-printed-object="table '+number+'"]');
+      if(table){box._subject=box._readingNoteOwner=table;continue;}
+      let before=box,last=null;
+      do{before=before.previousElementSibling;if(before?.matches('.reading-table-frame:not([hidden])'))last=before;}
+      while(before&&(before===last||before.matches('[hidden],[data-reader-metadata],.reading-source-former,.study-current-practice,.note,.dose-note-open,.reading-guide,.reading-guidance-link,.book-table-footnote,.book-media-caption')));
+      if(last)last.before(box);
+    }
     for(const word of copy.querySelectorAll('p > .print-note,li > .print-note,p :not(p,li) > .print-note')){
       const block=word.closest('p,li'),range=document.createRange();range.selectNodeContents(block);range.setEndBefore(word);
       const before=range.cloneContents();for(const node of before.querySelectorAll('[hidden],[data-reader-metadata],.reading-source-former'))node.remove();
@@ -1508,7 +1585,7 @@ window.HazzardReading = (() => {
     for(const exam of copy.querySelectorAll('p')){
       if(!exam.isConnected&&!copy.contains(exam)||!/^(?:Exam|בבחינה):/.test(text(exam))||
         exam.closest('li,table,details:not(.study-current-practice),.note,.study-current-practice,.mistake-trap,.memory-hook,[hidden],[data-reader-metadata]'))continue;
-      const parts=[exam,...listOf(exam)],now=beyond(parts.at(-1)),pair=now?.matches('p')&&/^(?:Now|היום|כיום):/.test(text(now));
+      const parts=[exam,...listOf(exam)],now=beyond(parts.at(-1)),pair=now?.matches('p')&&/^(?:Now(?:, in Israel)?|היום|כיום):/.test(text(now));
       if(pair)parts.push(now,...listOf(now));
       if(parts.length<2)continue;
       const box=document.createElement('div'),he=rtl(exam);
@@ -1540,7 +1617,7 @@ window.HazzardReading = (() => {
   }
   function readingBoxes(root){
     for(const fold of root.querySelectorAll('details.study-current-practice')){
-      const block=openBlock(fold,'div');
+      const block=openBlock(fold,'div');block._subject=fold._subject;
       block.classList.remove('book-note-entry');
       block.querySelector('.hook-heading')?.insertAdjacentHTML('afterbegin',HazzardIcon('warning'));
       for(const el of block.querySelectorAll('[data-practice-prefix]'))el.hidden=true;
@@ -1689,11 +1766,34 @@ window.HazzardReading = (() => {
     }
     const placements=copy._readingMaterial?.placements||{};
     const normalize=text=>String(text||'').normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(' ')||'';
+    // "Tables 95-1 and 95-2" names both, and "Table 95-10" is not 95-1.
+    const mentions=(text,label)=>{const [,kind,number]=/^(table|figure) (.+)$/.exec(normalize(label))||[];
+      return !!kind&&new RegExp('\\b'+kind+'s?(?: \\d+ \\d+[a-z]?(?: and| or| to| through)?)* '+number+'(?![\\da-z])').test(normalize(text));};
+    // The caption that the source repeats behind the notes of its table says nothing new.
+    const caption=text=>normalize(text).replace(/ p \d+$/,'');
+    for(const line of copy.querySelectorAll(':scope > :is(.note,p)')){
+      const number=/^Table (\d+-\d+[a-z]?) [—–-] /.exec(shownText(line))?.[1],frame=number&&copy.querySelector('[data-printed-object="table '+number+'"]');
+      if(frame&&!line.querySelector('[data-marked],button')&&caption(shownText(line))===caption(frame.getAttribute('aria-label')))line.dataset.tableHeadingCopy='';
+    }
+    // Whose words a Current practice box speaks of: the table or the paragraph it stands under in the source.
+    for(const box of copy.querySelectorAll(':scope > :is(.study-current-practice,.note)')){
+      let subject=box.previousElementSibling;
+      while(subject?.matches('[hidden],[data-reader-metadata],.study-current-practice,.note,.sic-note,.reading-source-former'))subject=subject.previousElementSibling;
+      box._subject=subject;
+    }
+    // "Note: This table shows ..." names no table: it is the one it stands under in the source.
+    // So do its levels, a name and a limit on each line (Frailty: 3 or more of the five, Table 8-5).
+    const levels=line=>line.firstElementChild?.matches('em')&&/:$/.test(shownText(line.firstElementChild))&&line.querySelectorAll('em').length>1&&shownText(line).split('\n').every(part=>/^\s*\p{Lu}[^:]{2,40}:/u.test(part));
+    for(const line of copy.querySelectorAll(':scope > p')){
+      if(!/^Note: This table\b/.test(shownText(line))&&!levels(line))continue;
+      let above=line.previousElementSibling;
+      while(above&&!above.matches('.reading-table-frame')&&(above.matches('[hidden],[data-reader-metadata],.reading-source-former,.reading-guide')||noteKeys(above)||/^[A-Z][\w/]*, [a-z]/.test(shownText(above))))above=above.previousElementSibling;
+      if(above?.matches('.reading-table-frame'))line._noteOf=above.querySelector('table.visual-grid');
+    }
     const blocks=[...copy.querySelectorAll('p,li')].filter(node=>!node.closest('.reading-table-frame,table,figure,.note,details,.chapter-misprints,.reading-guide,[hidden],[data-reader-metadata]')&&!node.querySelector('p,li'));
     const indexed=blocks.map(node=>({node,text:normalize(HazzardChapterContent.sourceText(node))}));
     function firstMention(label){
-      const wording=normalize(label);
-      return indexed.find(x=>normalize(x.node.textContent).includes(wording))?.node;
+      return indexed.find(x=>mentions(x.node.textContent,label))?.node;
     }
     const groups=new Map();
     for(const frame of copy.querySelectorAll('.reading-table-frame:not([hidden])')){
@@ -1712,14 +1812,14 @@ window.HazzardReading = (() => {
         for(let n=Math.min(words.length,12);n>=4&&!target;n--){
           const suffix=words.slice(-n).join(' '),matches=indexed.filter(x=>x.text.includes(suffix));
           if(matches.length===1)target=matches[0].node;
-          else if(matches.length>1){const named=matches.find(x=>x.node.textContent.toLowerCase().includes(label));if(named)target=named.node;}
+          else if(matches.length>1){const named=matches.find(x=>mentions(x.node.textContent,label));if(named)target=named.node;}
         }
       }
       if(!target&&tail){
         const wanted=normalize(tail);
         const head=[...copy.querySelectorAll('h2,h3,h4')].find(h=>normalize(h.textContent)===wanted);
         if(head){
-          target=indexed.find(x=>head.compareDocumentPosition(x.node)&Node.DOCUMENT_POSITION_FOLLOWING&&normalize(x.node.textContent).includes(normalize(label)))?.node;
+          target=indexed.find(x=>head.compareDocumentPosition(x.node)&Node.DOCUMENT_POSITION_FOLLOWING&&mentions(x.node.textContent,label))?.node;
           if(!target)target=indexed.find(x=>head.compareDocumentPosition(x.node)&Node.DOCUMENT_POSITION_FOLLOWING)?.node;
         }
       }
@@ -1727,7 +1827,7 @@ window.HazzardReading = (() => {
       const first=firstMention(label);
       target||=first;
       if(first&&target!==first&&(target.compareDocumentPosition(first)&Node.DOCUMENT_POSITION_FOLLOWING)&&
-         !normalize(target.textContent).includes(normalize(label)))target=first;
+         !mentions(target.textContent,label))target=first;
       if(!target){frame.dataset.mediaPlacement='unresolved';continue;}
       if(target.nextElementSibling?.matches('ul,ol')&&/[:;]\s*$/.test(clean(target.textContent)))target=target.nextElementSibling;
       const list=target.closest('ul,ol');if(list){target=list;while(target.parentElement.closest('ul,ol'))target=target.parentElement.closest('ul,ol');}
@@ -1745,16 +1845,39 @@ window.HazzardReading = (() => {
         after.after(frame,...siblings);after=siblings.at(-1)||frame;
       }
     }
+    // A Current practice box that the source sets before its table, or behind other rows than the one it changes.
+    for(const [number,{practice,row}] of Object.entries(copy._readingMaterial?.parallelTables||{})){
+      if(!practice)continue;
+      const frame=copy.querySelector('[data-printed-object="table '+number+'"]'),box=[...copy.querySelectorAll(':scope > :is(.study-current-practice,.note)')].find(box=>box.textContent.includes(practice));
+      if(!frame||!box)continue;
+      box._subject=box._readingNoteOwner=frame;
+      const line=row&&[...frame.querySelectorAll('tbody tr')].find(tr=>clean(shownText(tr.cells[0]))===row);
+      if(!line){frame.after(box);continue;}
+      const strip=document.createElement('tr'),cell=strip.insertCell();strip.dataset.practiceRow='';
+      cell.colSpan=Number(line.closest('table').dataset.columns)||line.cells.length;cell.append(box);line.after(strip);
+    }
   }
   // The notes of a printed table can stand on the next page of the print, in the middle of the text. They belong into the
   // frame of the table whose letters and abbreviations they explain, once.
   const noteWords=/^(?:\+\/[–-](?: denotes|,)|Level \[\d\] indicates|(?:Adapted|Reproduced|Modified) (?:with permission )?from\b|Reproduced with permission|Data from (?:[A-Z][\p{L}-]+ [A-Z]{1,3}\b|DHHS)|Note: (?:This|Printed) table)/u;
   function noteKeys(p){
+    // A paragraph of the text that opens with its own bold title is no key, whatever its title begins with.
+    const lead=p.firstElementChild;
+    if(lead?.matches('strong,b')&&shownText(p).startsWith(shownText(lead))&&shownText(lead).split(/\s+/).length>3&&!/^Note\b/.test(shownText(lead)))return null;
     const text=shownText(p).replace(/\s+/g,' '),sup=p.querySelector('sup'),letter=sup&&clean(sup.textContent);
-    if(letter&&/^[a-z*†‡§]$/.test(letter)&&text.startsWith(letter))return {letters:[...p.querySelectorAll('sup')].map(s=>clean(s.textContent)).filter(s=>/^[a-z*†‡§]$/.test(s)),names:[]};
+    // The letter opens the paragraph, or a printed line in it.
+    const opens=sup&&(()=>{const range=document.createRange();range.setStart(p,0);range.setEndBefore(sup);return /^\s*$|[.;)]\s*\n\s*$/.test(range.toString());})();
+    if(letter&&/^[a-z*†‡§]$/.test(letter)&&opens)return {letters:[...p.querySelectorAll('sup')].map(s=>clean(s.textContent)).filter(s=>/^[a-z*†‡§]$/.test(s)),names:[]};
     const names=text.split(/;\s*/).map(part=>/^([A-Z][\w/α-ω+-]*\+?|[a-z][A-Z]\w*), [a-z]/.exec(part)?.[1]).filter(Boolean);
     if(names.length>1&&names.length>=text.split(/;\s*/).length/2)return {letters:[],names};
     return noteWords.test(text)?{letters:[],names:[],words:/^Level \[/.test(text)?'[1]':/^\+/.test(text)?'+':''}:null;
+  }
+  // A whole note that the print sets as a subscript has the size of every other note.
+  function smallPrint(root){
+    for(const line of root.querySelectorAll('tfoot p')){
+      const small=line.firstElementChild;
+      if(small?.matches('sub')&&shownText(small)===shownText(line))small.classList.add('small-print');
+    }
   }
   function placeTableNotes(copy){
     const tables=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-placement-key^="table"] table.visual-grid')];
@@ -1763,7 +1886,7 @@ window.HazzardReading = (() => {
     for(let i=0;i<paragraphs.length;i++){
       const group=[],keys=[];
       while(paragraphs[i]&&(!group.length||group.at(-1).nextElementSibling===paragraphs[i])){
-        const key=noteKeys(paragraphs[i]);if(!key)break;
+        const key=noteKeys(paragraphs[i])||paragraphs[i]._noteOf&&{letters:[],names:[]};if(!key)break;
         group.push(paragraphs[i]);keys.push(key);i++;
       }
       if(!group.length||group.some(p=>p.querySelector('img,svg,details')))continue;
@@ -1776,13 +1899,30 @@ window.HazzardReading = (() => {
         return letters.length>0&&letters.every(l=>own.has(l))&&!group.some(p=>clean(foot.textContent).includes(clean(p.textContent)));};
       const fits=table=>{const s=seen.get(table);return !told(table)&&(!letters.length||letters.every(l=>s.letters.has(l)||s.title.endsWith(l)))&&
         (!names.length||names.filter(n=>s.text.includes(' '+n+' ')||s.title.includes(n)).length>=names.length/2)&&(!words||s.raw.includes(words));};
-      const owner=letters.length||names.length||words?near.find(fits)||(names.length&&!letters.length?before.slice(0,1).find(t=>names.some(n=>seen.get(t).text.includes(' '+n+' '))):null):before[0];
+      const owner=group.find(p=>p._noteOf)?._noteOf||(letters.length||names.length||words?near.find(fits)||(names.length&&!letters.length?before.slice(0,1).find(t=>names.some(n=>seen.get(t).text.includes(' '+n+' '))):null):before[0]);
       if(!owner)continue;
       const cell=HazzardTables.noteCell(owner),known=clean(cell.textContent);
       // A box right behind the notes that says only which table it corrects goes with them.
       const box=group.at(-1).nextElementSibling,frame=owner.closest('.reading-table-frame'),note=box?.matches('.note')&&box.querySelector('.print-note');
       if(note&&!box.querySelector('[data-marked]')&&/^Hazzard Ch\.? ?\d+, Tables?\b/.test(shownText(box))&&shownText(box).includes(frame.dataset.placementKey.slice(6))){moveNote(note,frame.querySelector('.reading-table-title'));box.hidden=true;}
       for(const p of group){if(known.includes(clean(p.textContent))&&!p.querySelector('[data-marked]'))p.hidden=true;else cell.append(p);}
+    }
+    smallPrint(copy);
+    for(const foot of copy.querySelectorAll('.printed-notes')){
+      // "Data from <address>": the address went to the sources, and the word alone says nothing.
+      for(const line of foot.querySelectorAll('p'))if(/^(?:Data|Source|Adapted|Modified|Reproduced)(?: from)?[\s.,:;]*$/i.test(shownText(line))&&!line.querySelector('[data-marked]'))line.hidden=true;
+      const table=foot.closest('table'),notes=shownText(foot);
+      if(/\bitalics? (?:indicates?|denotes?)\b/i.test(notes))table.dataset.italicsMean='';
+      // A letter that is the whole value of a cell says nothing there: the words of its note stand with it (Table 30-5).
+      for(const sup of table.querySelectorAll('tbody td sup')){
+        const cell=sup.closest('td'),letter=clean(sup.textContent);
+        if(!/^[a-z]$/.test(letter)||shownText(cell)!==letter)continue;
+        const own=[...foot.querySelectorAll('sup')].find(s=>clean(s.textContent)===letter);
+        const range=own&&document.createRange();if(!range)continue;
+        range.setStartAfter(own);range.setEndAfter(own.closest('p,li')||foot.lastChild);
+        const words=clean(range.toString()).split(/(?<=\.)\s/)[0].replace(/\.$/,'').replace(/^Tolerable upper limit\s+/i,'');
+        if(words&&words.length<=40)sup.before(meta('span','note-words',words[0].toUpperCase()+words.slice(1)));
+      }
     }
     // Each note letter begins its line, and so does each line of the notes as they are set.
     for(const foot of copy.querySelectorAll('.printed-notes')){
@@ -1797,8 +1937,11 @@ window.HazzardReading = (() => {
       for(const node of nodes)for(const hit of [...node.data.matchAll(/(?<=[.;)]\s)[ᵃ-ᵛᶜᶠᶻʰⁱ](?=[A-Z<>≥≤(“])/gu)].reverse())node.splitText(hit.index).before(document.createElement('br'));
     }
     for(const sup of copy.querySelectorAll('.printed-notes sup')){
-      const before=sup.previousSibling;
-      if(/^[a-z*†‡§]$/.test(clean(sup.textContent))&&before?.nodeType===Node.TEXT_NODE&&/[.;)]\s*$/.test(before.data)&&/^\s*[A-Z<>≥≤(“]/.test(sup.nextSibling?.textContent||''))sup.before(document.createElement('br'));
+      if(!/^[a-z*†‡§]$/.test(clean(sup.textContent)))continue;
+      // The sentence before the letter can stand in a span of its own.
+      const line=sup.closest('p,li')||sup.closest('.printed-notes'),side=(from,to)=>{const range=document.createRange();range.setStart(...from);range.setEnd(...to);const part=range.cloneContents();for(const node of part.querySelectorAll('[hidden],.print-note'))node.remove();return part.lastChild?.nodeName==='BR'?'':part.textContent;};
+      const parent=sup.parentNode,at=[...parent.childNodes].indexOf(sup);
+      if(/[.;)]\s*$/.test(side([line,0],[parent,at]))&&/^\s*[A-Z<>≥≤(“]/.test(side([parent,at+1],[line,line.childNodes.length])))sup.before(document.createElement('br'));
     }
   }
   // The words of the app inside the printed text wear one form (Eias, 31.12.2026): the yellow box that says

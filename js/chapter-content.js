@@ -305,13 +305,15 @@ function layOutReadableBlocks(root,{book=false}={}){
     for(let i=1;i<pieces.length;i++)if(pieces[i].node.parentElement.closest('.reading-ordinal-point')!==pieces[i-1].node.parentElement.closest('.reading-ordinal-point'))edges.add(pieces[i].start);
     const cuts=new Map(),safe=readableBoundaries(text);
     // A series inside a cell, (1) (2) (3), (a) (b) (c) or 1 = 2 = 3 =, has a line for each, with its "or" and "and".
-    if(block.closest('table')&&!block.querySelector('.cell-line,p,li'))for(const [series,place] of [
-      [/(?:^|\s)(?:(?:and|or)\s+)?\(([1-9]\d?)\)\s*(?=\S)/g,i=>String(i+1)],
+    // So do four points or more in one long bullet of a Study page (the six safeguards).
+    if((block.closest('table')||!book&&block.matches('li')&&text.length>500&&/\(4\)/.test(text))&&!block.querySelector('.cell-line,p,li'))for(const [series,place] of [
+      [/(?:^|\s)(?:(?:and|or|AND|OR)\s+)?\(([1-9]\d?)\)\s*(?=\S)/g,i=>String(i+1)],
       [/(?:^|\s)(?:(?:and|or)\s+)?\(([a-z])\)\s*(?=\S)/g,i=>'abcdefghijklmnopqrstuvwxyz'[i]],
       [/[:;]\s+(\d)(?=\s=\s)/g,i=>String(i+1)]]){
       const points=[...text.matchAll(series)];
-      if(points.length<3||points.some((m,i)=>m[1]!==place(i)))continue;
-      const scores=points[0][0].includes('(1)')&&!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
+      // Two choices joined by OR are a series as well: (1) ..., OR (2) ...
+      if(points.length<(points.length===2&&/\bor\s/i.test(points[1][0])&&/[:;]\s*$|\bof\s*$/.test(text.slice(0,points[0].index))?2:3)||points.some((m,i)=>m[1]!==place(i)))continue;
+      const scores=points[0][0].includes('(1)')&&!points.some(m=>/\bor\s/i.test(m[0]))&&!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
       for(const [i,m] of points.entries()){
         // The word before the first point belongs to the sentence that opens the series.
         const sign=m.index+Math.max(m[0].indexOf('('),m[0].search(/[^\s:;]/)),at=scores?m.index+m[0].length:i?m.index+m[0].search(/[^\s:;]/):sign,mark=scores?at:sign;
@@ -614,6 +616,17 @@ function formatSourceItem(item){
   if(!/[\u05d0-\u05ea]/u.test(item.textContent)&&!item.closest('[dir=rtl]'))return;
   item.dir=textDir(item.textContent);
   formatHebrewReferences(item,true);
+  if(item.dir!=='rtl')return;
+  // In a Hebrew line a range reads from the left (6–8), and an English remark is one piece.
+  const walker=proseWalker(item),nodes=[];
+  while(walker.nextNode())if(!walker.currentNode.parentElement.closest('bdi[dir=ltr],[data-bidi-edge=both]'))nodes.push(walker.currentNode);
+  for(const node of nodes){
+    const frag=document.createDocumentFragment();let last=0;
+    for(const m of node.data.matchAll(/\(?not from Hazzard\)?|\d+(?:[–—-]\d+)+/g)){
+      const bdi=document.createElement('bdi');bdi.dir='ltr';bdi.textContent=m[0];if(/^\(?not/.test(m[0]))bdi.className='source-remark';frag.append(node.data.slice(last,m.index),bdi);last=m.index+m[0].length;
+    }
+    if(last){frag.append(node.data.slice(last));node.replaceWith(frag);}
+  }
 }
 function placeExamQuestions(copy,exam){
   if(!exam)return;
@@ -985,7 +998,7 @@ function glueCiteTokens(group){
 const editionSource=String.raw`(?:Harrison(?:['’]s)?|Hazzard(?:['’]s)?|Ham['’]s)\s+\d{1,2}(?:e\b|(?:st|nd|rd|th)\s+ed(?:ition)?\.?)`;
 // The one page-list pattern ("435", "713-714", "435, 451") for every screen that strips, groups or links page cites.
 // A listed page ends at a word boundary, so "p. 1423, 8th TNM" cites p. 1423 and leaves "8th TNM" as text.
-const pageNumber=String.raw`\d+(?![\p{L}\p{N}])`;
+const pageNumber=String.raw`\d+(?:\.e\d+)?(?![\p{L}\p{N}])`;
 const PAGE_LIST=String.raw`${pageNumber}(?:\s*[–—−-]\s*${pageNumber})?(?:\s*,\s*${pageNumber}(?:\s*[–—−-]\s*${pageNumber})?)*`;
 const printedPage=String.raw`(?:pp?\.?\s*|pages?\s+|עמ[׳']?\s*)${PAGE_LIST}`;
 const printedLocator=String.raw`(?:${printedPage}|(?:Tables?|Fig(?:ure)?s?\.?|Box|Chapter|Ch\.|section|§)\s+\d+(?:[-–.]\d+)*[a-z]?)`;
@@ -1206,6 +1219,9 @@ function textDir(text){
   if(/[֐-׿]/u.test(text.match(/\p{L}/u)?.[0]||''))return 'rtl';
   return (text.match(/[֐-׿]/gu)||[]).length>(text.match(/[A-Za-z]/g)||[]).length?'rtl':'ltr';
 }
+// A number stays on the line of its unit, and a unit in one piece (mL/min). Before 1.73 m² a line may end.
+const UNIT='(?:mm ?Hg|[Mm][Cc][Gg]|MCG|[µμ]g|[Mm][Gg]|ng|[Kk][Gg]|[Gg]|m[Ll]|ML|dL|L|mEq|mmol|IU|[Uu]nits?|U|cm|mm|m²|hours?|days?|weeks?|months?|years?|minutes?|min|h)(?![\\p{L}\\d])';
+const keepQuantities=text=>String(text||'').replace(new RegExp('(\\d) (?='+UNIT+')','gu'),'$1\u00a0').replace(new RegExp('(?<=[\\d\\u00a0/](?:mcg|MCG|[µμ]g|mg|MG|ng|kg|KG|g|G|mL|ML|ml|dL|L|mEq|mmol|IU|units?|U))/(?=\\d*\\u00a0?'+UNIT+')','gu'),'/\u2060');
 const layoutText=text=>String(text||'').replace(/[\u2060\u200e\u200f]/g,'').replace(/\s+/g,' ').trim();
 function layoutElement(tag,cls,text){
   const e=document.createElement(tag);e.className=cls;e.dataset.readerMetadata='reading-layout';e.dir='auto';
@@ -1331,6 +1347,8 @@ function cleanBlock(block,selector){
     const next=t.slice(m.index+m[0].length);
     return !/^\.\d/.test(next); // Don't turn "dose .5 mg" into "dose.5 mg".
   });
+  // "Q138, pp. 275–276, Figure 41-1" without its pages keeps one comma.
+  eraseMatches(v,/[,;](?=[ \t\u00a0]*[,;])/g);
   eraseMatches(v,/(?<=[(\[])[ \t\u00a0]+/g);
   eraseMatches(v,/(?<=[ \t\u00a0])[ \t\u00a0]+/g);
   v=view(false);
@@ -1481,9 +1499,17 @@ function markLines(copy){
     if(!bold||!text.startsWith(plain(bold)))continue;
     if(/^(?:Exam|בבחינה):/.test(text)){
       const next=p.nextElementSibling;
-      if(/(?:^|\s)(?:Now|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now|היום):/.test(plain(next)))continue; // examBoxes in js/reading-layout.js
+      if(/(?:^|\s)(?:Now(?:, in Israel)?|היום):|:$/.test(text)||next?.matches('p')&&/^(?:Now(?:, in Israel)?|היום):/.test(plain(next)))continue; // examBoxes in js/reading-layout.js
       p.classList.add('exam-line');bold.classList.add('exam-word');
     }else if(text===plain(bold)&&!/(?:[.:]|\b(?:and|or|when|if|with|has|about))$/.test(text)&&text.split(' ').length<=9&&!p.previousElementSibling?.matches('h3,h4'))p.classList.add('reading-subtitle');
+  }
+  // A name right above another name has nothing under it. It stays a bold line over the names that follow.
+  for(const p of copy.querySelectorAll('p.reading-subtitle[data-content-block="how-to-read"]'))if(p.nextElementSibling?.matches('p.reading-subtitle'))p.classList.remove('reading-subtitle');
+  // Of two names of one pattern the longer one is a subtitle too (the PTH is low, the PTH is high or high-normal: causes ...).
+  const tail=text=>/:\s+\S+(?:\s+\S+){2,}$/.exec(text)?.[0],named=new Set([...copy.querySelectorAll('p.reading-subtitle')].map(p=>tail(plain(p))).filter(Boolean));
+  if(named.size)for(const p of copy.querySelectorAll('p:not(.reading-subtitle):has(> :is(strong,b):only-child)')){
+    const text=plain(p);
+    if(text===plain(p.firstElementChild)&&text.split(' ').length<=12&&named.has(tail(text))&&!p.closest('li,table,details,.note,blockquote,.study-current-practice'))p.classList.add('reading-subtitle');
   }
 }
 function markTraps(root){
@@ -1522,6 +1548,6 @@ function decorateBlocks(root){
 }
 // What is known about a chapter picture: its size, and the title printed on it (or 1 when the chapter text carries the title).
 const pictureInfo=image=>window.HazzardChapterImages?.[(image.dataset.src||image.getAttribute('src')||'').split('/').pop()];
-  return {nameLead,learnWords,writtenWord,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
+  return {keepQuantities,nameLead,learnWords,writtenWord,layOutReadableBlocks,insertReadableBreak,editorial,searchableHit,searchMetadata,passageTarget,compStem,extractCompanionTokens,scoreCompanionCandidate,layoutText,layoutElement,cleanSourceGaps,pictureInfo,nonProseSelector,isProseNode,isProseRange,proseWalker,formatHebrewReferences,formatSourceItem,tidyBrackets,isolateMixedText,renderMarkdown,prepareMarkdown,smoothPageMarkers,searchText,searchBlocks,applyLayout,prepareChapterText,formatReadEndMatter,placeOpeningPage,presentChapter,headingLabel,wrapInlineCitations,sizePageMarks,isCitationAside,withoutCitationAsides,PAGE_LIST,
     capitalizeBoxStart,BLOCK_LABEL,PRACTICE_LABEL,blockLead,textDir,disclosure,practiceFold,sourceText,foldPractice,decorateBlocks};
 })();

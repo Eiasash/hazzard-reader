@@ -291,13 +291,18 @@ def reading_sections():
             corrections[match[2].lower()] = match[1]
         # So does a note under a caption that says the picture shows something else than its caption.
         figure = None
+        # In Summary the picture of a continued figure has its own note (Figure 15-2, the RASS panel).
+        for match in re.finditer(r'^!\[(Figure [\d–-]+[a-z]? \(continued\))[^\n]*\n+\*\[sic — ([^\n]+)\]\*\s*$', summary, re.M):
+            corrections[match[1].lower()] = match[2]
         for line in book.splitlines():
             if caption := re.match(r'^>?\s*[*_]*(figure \d+-\d+[a-z]?)[.:]?\s', line, re.I):
                 figure = caption[1].lower()
+            elif picture := re.match(r'^!\[(figure \d+-\d+[a-z]?)\]\(', line, re.I):
+                figure = picture[1].lower()
             elif line.startswith(('#', '![')) and not line.startswith('![Figure'):
                 figure = None
-            note = re.search(r'(?:^>\s*|\*\s*)\*\[sic — (.+)\]\*\s*$', line)
-            if figure and note and re.search(r'\b(?:legend labels|x-axis|scan|illustrates|printed chart|Figure [\d-]+ chart|The diagram shows|The artwork shows)\b', note[1]):
+            note = re.search(r'(?:^>?\s*|\*\s*)\*\[sic — (.+)\]\*\s*$', line)
+            if figure and note and re.search(r'\b(?:legend labels|x-axis|scan|illustrates|printed chart|printed plots|Figure [\d-]+ chart|The diagram shows|The artwork shows)\b', note[1]):
                 text = re.sub(r'\*([^*]+)\*', r'\1', note[1]).strip()
                 corrections.setdefault(figure, text[0].upper()+text[1:]+('' if text.endswith('.') else '.'))
         figure_titles = {}
@@ -328,8 +333,10 @@ def reading_material():
     for chapter, entries in doses.items():
         sections.setdefault(chapter.rstrip('s'), {}).setdefault('doseNotes', {})[chapter] = entries
     parallel = json.loads((ROOT/'data/reading-parallel-tables.json').read_text(encoding='utf-8'))
-    for section in sections.values():
-        layouts = {number:layout for number,layout in parallel.items() if number in section.get('tables', {})}
+    for chapter, section in sections.items():
+        # A table that the book sets as a list has no typed table: its box still belongs to it.
+        layouts = {number:layout for number,layout in parallel.items() if number in section.get('tables', {})
+                   or isinstance(layout, dict) and 'practice' in layout and number.split('-')[0] == chapter}
         if layouts:
             section['parallelTables'] = layouts
     for entry in parallel.get('named', []):
