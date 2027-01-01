@@ -634,7 +634,7 @@
         if(rollover&&(waiting()||reloadOnly()))retryWhenVisible(0);
         if(source===refreshWorker&&typeof data.refreshReady==='boolean'){
           refreshWorker=null;
-          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source===waiting())applyUpdate('refresh');
+          if(data.complete===true&&data.refreshReady&&workerIsNewer(data.version)&&source===waiting()&&navigator.onLine)applyUpdate('refresh');
         }
       });
       if(!navigator.onLine)sw.getRegistration().then(reg=>{

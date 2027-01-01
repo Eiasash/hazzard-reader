@@ -34,6 +34,12 @@ body:has(#readerUpdateButton:not([hidden])):not(.marking,.keyboard-open,:has(
   --update-gap:56px;
   padding-block-end:calc(var(--tabs-height) + var(--update-gap));
   & #readerUpdateButton {display:flex}
+  /* Lists that scroll with the window end above the row, as the reading pages do. */
+  &::after {
+    content:"";position:fixed;z-index:89;inset-inline:0;inset-block-end:calc(var(--vv-bottom-gap,0px) + var(--tabs-height));
+    block-size:var(--update-gap);background:var(--page);
+  }
+  &:has(#readerActions>.exam-return)::after {background:var(--surface)}
   & #readerViewport {--reader-bottom:calc(var(--vv-bottom-gap,0px) + var(--tabs-height) + var(--update-gap))}
   /* Sections keeps its place among the tabs, and Back to question stays above the pill. */
   &.reader-section-mode:has(#readerActions>#edgeSections:not([hidden])) {
@@ -45,8 +51,9 @@ body:has(#readerUpdateButton:not([hidden])):not(.marking,.keyboard-open,:has(
     }
   }
 }
+/* Over the title of the bar, never over the words or buttons below it. */
 #pullRefresh:not([hidden]) {
-  position:fixed;z-index:90;inset-block-start:calc(var(--vv-top,0px) + var(--active-header-height,48px) + 8px);
+  position:fixed;z-index:90;inset-block-start:calc(var(--vv-top,0px) + env(safe-area-inset-top,0px) + 10px);
   inset-inline-start:calc(var(--vv-left,0px) + var(--vv-width,100vw) / 2);translate:-50%;
   display:flex;align-items:center;gap:8px;inline-size:max-content;max-inline-size:calc(var(--vv-width,100vw) - 24px);
   padding:6px 14px;border:1px solid var(--rule);border-radius:999px;background:var(--surface);color:var(--ink);
