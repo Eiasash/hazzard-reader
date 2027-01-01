@@ -148,8 +148,22 @@ window.HazzardCreateNotebook=reader=>{
   function rowFields(index,start,end){
     const first=index.nodes[start]?.parentElement?.closest('td'),last=index.nodes[end-1]?.parentElement?.closest('td'),row=first?.parentElement;
     if(!last||first===last||last.parentElement!==row)return '';
-    const head=[...row.closest('table').tHead?.rows||[]].at(-1);
-    return head?[...row.cells].slice(first.cellIndex,last.cellIndex+1).map(cell=>compact(head.cells[cell.cellIndex]?.textContent)).filter(Boolean).join(' · '):'';
+    const names=[],taken=[];
+    for(const [line,cells] of [...row.closest('table').tHead?.rows||[]].map(head=>head.cells).entries()){
+      let at=0;
+      for(const cell of cells){
+        while(taken[line]?.[at])at++;
+        const text=compact(cell.textContent);
+        for(const stop=at+cell.colSpan;at<stop;at++){
+          if(text||!names[at])names[at]=text;
+          for(let under=line;under<line+cell.rowSpan;under++)(taken[under]||=[])[at]=true;
+        }
+      }
+    }
+    // The layout lifts the name of a group out of its first row, so the cells are counted from the end of the row.
+    let at=names.length;const columns=new Map();
+    for(const cell of [...row.cells].reverse())columns.set(cell,at-=cell.colSpan);
+    return [...row.cells].slice(first.cellIndex,last.cellIndex+1).map(cell=>names[columns.get(cell)]).filter(Boolean).join(' · ');
   }
   function notebookPlacements(root,units,items){
     const index=bookTextIndex(root),ranges=new Map(),unitsFor=new Map();
