@@ -1040,7 +1040,7 @@ body #mcqViewport :is(.mcq-result.correct,.mcq-result.wrong){color:var(--ink)!im
 
 
 body #panel[open][data-primary=true]>[data-pane=practice]:not([hidden]){
-  padding-block:calc(var(--active-header-height,48px) + 10px) calc(var(--tabs-height) + 14px);
+  padding-block:calc(var(--active-header-height,48px) + 10px) calc(var(--tabs-height) + var(--update-gap,0px) + 14px);
 }
 #panel [data-pane=practice] .practice-due,
 #desk .practice-due {
@@ -1227,7 +1227,7 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;flex-wrap:wrap;align
 /* Home fits one phone screen in Small and Medium text, also on a day with the backup line. */
 body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
   display:flex;flex-direction:column;justify-content:flex-start;gap:9px;
-  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px));
+  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
   padding-block-end:9px;
 }
 @media (min-width:900px) {

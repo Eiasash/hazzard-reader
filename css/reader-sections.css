@@ -33,7 +33,7 @@
     position:absolute;inset-inline-start:calc(var(--column-start) + var(--app-gutter) - var(--reader-outline-width) - 8px);
     inset-block-start:0;pointer-events:auto;
     inline-size:var(--reader-outline-width);box-sizing:border-box;
-    block-size:calc(var(--vv-height,100dvh) - var(--active-header-height,48px) - var(--tabs-height));
+    block-size:calc(var(--vv-height,100dvh) - var(--active-header-height,48px) - var(--tabs-height) - var(--update-gap,0px));
     padding: 0 12px 8px;
     border-inline-end: 1px solid var(--rule);
     background: var(--surface);
@@ -42,7 +42,7 @@
     inset-block-start:0;
   }
   #readerSectionOutline.bars-hidden:not([hidden]) {
-    block-size:calc(var(--vv-height,100dvh) - var(--tabs-height));
+    block-size:calc(var(--vv-height,100dvh) - var(--tabs-height) - var(--update-gap,0px));
   }
   #readerSectionOutline h2 {
     margin: 0;

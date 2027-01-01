@@ -560,7 +560,7 @@ $('#backupSentStatus').insertAdjacentHTML('afterend',HazzardTip('tipBackup','Abo
 document.documentElement.classList.add('hide-printed-marks');
 
 const offlineGroup=document.createElement('section');offlineGroup.className='settings-appearance';offlineGroup.setAttribute('aria-labelledby','offlineHeading');
-offlineGroup.innerHTML='<h2 id="offlineHeading">Offline'+HazzardTip('offlineNotebookNote','About the offline copy','The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.')+'</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div>';
+offlineGroup.innerHTML='<h2 id="offlineHeading">Offline'+HazzardTip('offlineNotebookNote','About the offline copy','The offline copy lets the reader open without a connection. Downloading it again replaces the reader\u2019s files only. Your notes and highlights are not affected.')+'</h2><p id="settingsOfflineStatus" class="meta" role="status">Preparing offline storage</p><div class="card-actions"><button type="button" id="settingsUpdate" hidden>'+HazzardIcon('redo')+'<span>Update</span></button><button type="button" id="downloadOffline" hidden></button><button type="button" id="redownloadOffline" hidden aria-describedby="offlineNotebookNote">'+HazzardIcon('redo')+'<span>Download again</span></button></div>';
 const advanced=document.createElement('section');advanced.id='settingsAdvanced';advanced.className='settings-appearance';advanced.setAttribute('aria-labelledby','advancedHeading');
 advanced.innerHTML='<h2 id="advancedHeading">Advanced</h2><a class="settings-row" href="?tab=settings&amp;panel=diagnostics">Diagnostics</a>';
 advanced.append($('#keepOnPhone'),$('#storageProtectionHelp'));
@@ -1974,11 +1974,110 @@ document.addEventListener('scroll',event=>{
 window.visualViewport?.addEventListener('scroll',()=>followScroll(document.scrollingElement,true),{passive:true});
 document.addEventListener('reader-scroll-bars',event=>setHeaderHidden(event.detail===true));
 document.addEventListener('reader-question-navigation',()=>{syncTrailButtons();if(questionScreenOpen())setHeaderHidden(false);});
-// An update waits for these gestures, editors, open dialogs and file windows.
+// Pull-down and a reload that cannot wait both wait for these gestures, editors, open dialogs and file windows.
 window.HazzardBusyReading=()=>backupTools?.busy() || readingTools?.readerInputState.stroke?.selecting ||
   !window.getSelection()?.isCollapsed || !!document.querySelector(
     'dialog[open]:not(#panel),.list-sheet[open],[popover]:popover-open,#highlightEditor:not([hidden]),.note-sheet-open,'+
     '#mcqViewport:is([data-timed-exam],[data-timed-paper]):not([hidden]),body.marking');
+// Pull down at the top of any screen to reload, in the installed reader and in a browser tab alike.
+// Chrome's own pull-to-refresh stays off (html,body overscroll-behavior-y:none), so one pull reloads once.
+if(matchMedia('(pointer: coarse)').matches){
+  const indicator=document.createElement('div');
+  indicator.id='pullRefresh';
+  indicator.setAttribute('role','status');
+  indicator.hidden=true;
+  document.body.append(indicator);
+  const threshold=70;
+  let pull=null,blockedAtContact=false,refreshing=false,swallowClick=false;
+  // A sheet over the page moves by itself.
+  const blocked=()=>refreshing||HazzardBusyReading()||!!document.querySelector('#panel[open]:not([data-primary=true])');
+  // The screen's own scroller: the nearest ancestor that scrolls vertically, then the page itself. A bar docked over a page
+  // (its title, Back to question, the marking tools) belongs to that page: it stands at the top only when the page does.
+  function atTop(target){
+    const page=currentPrimaryScroller();
+    if(page?.scrollTop>0&&!page.contains(target))return false;
+    for(let element=target;element&&element!==document.body;element=element.parentElement){
+      const style=getComputedStyle(element);
+      if(element.scrollWidth>element.clientWidth+1&&/auto|scroll/.test(style.overflowX))return false;
+      if(element.scrollHeight>element.clientHeight+1&&/auto|scroll/.test(style.overflowY)&&element.scrollTop>0)return false;
+    }
+    return (document.scrollingElement?.scrollTop||0)===0;
+  }
+  function reset(){
+    pull=null;
+    if(!refreshing&&!indicator.hidden)indicator.hidden=true;
+  }
+  async function refresh(){
+    refreshing=true;window.HazzardDebug?.step('pulled to refresh');
+    indicator.textContent='Refreshing…';delete indicator.dataset.said;
+    indicator.hidden=false;
+    try{
+      if(window.HazzardRefresh){
+        await window.HazzardRefresh();
+        refreshing=false;reset();
+        return;
+      }
+      // The status module may still be loading on a first visit.
+      await prepareReaderUpdate();
+    }catch(error){
+      refreshing=false;
+      indicator.dataset.said='';indicator.textContent='Not refreshed · '+HazzardHealth.plain(error,HazzardHealth.trouble.updateSave);
+      setTimeout(()=>{if(!refreshing&&!indicator.hidden)indicator.hidden=true;},4000);
+      return;
+    }
+    location.reload();
+  }
+  // The reader can close a mark editor on pointerdown, before touchstart.
+  addEventListener('pointerdown',event=>{
+    if(event.pointerType==='touch'&&event.isPrimary)blockedAtContact=blocked();
+  },true);
+  function tableScrollsSideways(target){
+    return ['.table-wrap','.mcq-lab-scroll'].some(selector=>{
+      const container=target.closest(selector);
+      return container&&container.scrollWidth>container.clientWidth+1;
+    });
+  }
+  addEventListener('touchstart',event=>{
+    reset();swallowClick=false;
+    const target=event.target;
+    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
+       target.closest('input,textarea,select,[contenteditable=true],#appTabs')||tableScrollsSideways(target)||!atTop(target))return;
+    const finger=event.touches[0];
+    pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
+  },{capture:true,passive:true});
+  addEventListener('touchmove',event=>{
+    if(!pull)return;
+    const finger=event.touches[0];
+    if(event.touches.length!==1||finger.identifier!==pull.id||blocked()||!atTop(pull.target)){
+      reset();return;
+    }
+    const dx=Math.abs(finger.clientX-pull.x),dy=finger.clientY-pull.y;
+    if(!pull.dragging&&Math.max(dx,Math.abs(dy))<6)return;
+    if(!event.cancelable||dy<=dx){
+      reset();return;
+    }
+    event.preventDefault();
+    // A drag past 6 px is a pull, not a tap on the card, row or link it started on.
+    pull.dragging=true;swallowClick=true;
+    pull.ready=dy>=threshold;
+    if(pull.ready&&indicator.hidden){
+      indicator.textContent='Release to refresh';
+      delete indicator.dataset.said;
+      indicator.hidden=false;
+    }else if(!pull.ready&&!indicator.hidden)indicator.hidden=true;
+  },{capture:true,passive:false});
+  addEventListener('touchend',event=>{
+    const finger=event.changedTouches[0];
+    const ready=pull?.ready&&finger.identifier===pull.id&&finger.clientY-pull.y>=threshold&&atTop(pull.target)&&!blocked();
+    reset();
+    if(ready){event.preventDefault();refresh();}
+  },{capture:true,passive:false});
+  addEventListener('click',event=>{
+    if(!swallowClick)return;
+    swallowClick=false;event.preventDefault();event.stopImmediatePropagation();
+  },true);
+  addEventListener('touchcancel',reset,{capture:true,passive:true});
+}
 // The chapter's name stands over its first paragraph. While it is on the screen the bar above does not repeat it.
 function syncChapterName(){
   nameFrame=0;

@@ -45,7 +45,7 @@ body :is(#desk,#statsViewport) .home-coverage {display:flex;flex-wrap:wrap;align
 /* Home fits one phone screen in Small and Medium text, also on a day with the backup line. */
 body #desk.page:not([hidden]),html[data-initial-home] body #desk.page {
   display:flex;flex-direction:column;justify-content:flex-start;gap:9px;
-  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px));
+  min-block-size:calc(var(--vv-height,100dvh) - var(--tabs-height,52px) - var(--update-gap,0px));
   padding-block-end:9px;
 }
 @media (min-width:900px) {
