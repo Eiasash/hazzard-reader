@@ -28,14 +28,6 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
     // Track is session-only: reload retains the existing Subspecialty default.
     let track=dependencies.activeTrack;
      const params=new URL(location.href).searchParams;
-     const attemptParams=new URLSearchParams(params);
-     for(const name of ['q','practiceResume','askedTitle','findText','quick4'])attemptParams.delete(name);
-     attemptParams.sort();
-     // A Notebook note or highlight identifies the landing, not another attempt. Keep old routes readable.
-     const notebookLink=bankMode&&!todayMode&&(params.has('errorNote')||params.has('answerHighlight'));
-     const previousRoute=notebookLink?attemptParams.toString():null;
-     if(notebookLink){attemptParams.delete('errorNote');attemptParams.delete('answerHighlight');}
-     const attemptRoute=attemptParams.toString();
      const crossed=mockMode?{
        has:(id,index)=>!!paper?.crossed?.[id]?.[index],
        toggle(id,index){
@@ -50,8 +42,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
          return marked;
        },
        clear(){if(paper)delete paper.crossed;}
-     }:crossouts(()=>weakTopic?'weak:'+weakTopic+':'+(weakSession?.token||params.get('weakRun')||''):
-       attemptRoute+(todayMode?':'+(reviewBatch?.day||HazzardReview.day()):''),previousRoute);
+     }:crossouts();
      const directoryRun=!mockMode&&!todayMode&&params.has('startPractice');
     let preferredVariant=params.get('q');
      let bonusMode=todayMode&&params.get('bonus')==='1';
@@ -2287,6 +2278,7 @@ window.HazzardMCQView = function({chapter,viewport,readerScroll,onShow,onNotes,o
           persistTodaySession();
         }
         if(log)window.HazzardDebug?.study?.trackAttempt(q.id,eventId,nextState.selected);
+        if(!mockMode)try{crossed.clear([q.id]);}catch{}   // the crossed-out choices belonged to this try
         HazzardMCQ.gradesSaved({[q.id]:nextState},{first:log?.entry[2]?(isCorrect?'right':'wrong'):null,outcome:isCorrect?'right':'wrong'});
         const y=host.scrollTop;render('answer');host.scrollTop=y;
         host.querySelector('[data-mcq="next"]')?.focus({preventScroll:true});

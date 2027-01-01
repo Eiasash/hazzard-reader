@@ -471,7 +471,7 @@ function tableTitle(table,wrap,scan,above,chapter){
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
-const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI HAND IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
+const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS CIED CIED-IE DICE DKA DLB DNA DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI HAND IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HBV HCV HF HFPEF HDL HFREF HHS HIV IDL IFN LDL VLDL MRSA PVE RBV RNA HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
 const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Clostridium Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
 tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
@@ -966,6 +966,9 @@ function groupRepeatedTableLabels(table){
       const first=group.rows[0],band=document.createElement('tr');
       band.dataset.groupBand='';
       const header=first.cells[0];header.colSpan=columns-1;
+      // "+" or "−" alone names nothing: the name of its column stands before it (HBsAg +).
+      const column=table.closest('#mcqViewport')&&/^[+−–±/-]{1,3}$/.test(group.label)&&table.tHead?.rows[table.tHead.rows.length-1].cells[0];
+      if(column&&tableText(column)){const name=document.createElement('span');name.dataset.readerMetadata='table';name.textContent=tableText(column)+' ';header.prepend(name);}
       header.classList.add('row-band');band.append(header);first.before(band);
       for(const row of group.rows.slice(1))row.cells[0].hidden=true;
     }
@@ -1137,10 +1140,48 @@ function printedLists(table){
   table.createTHead().append(rows[0]);
   return true;
 }
+// A printed table of one row (Table I-7: Venous, Venous and arterial): nothing in it names the row, each column is a list
+// under its own name.
+function oneRowOfLists(table){
+  if(!table.closest('#mcqViewport')||table.tHead?.rows.length!==1)return false;
+  const rows=[...table.tBodies].flatMap(body=>[...body.rows]),head=[...table.tHead.rows[0].cells];
+  return rows.length===1&&head.length>1&&rows[0].cells.length===head.length&&[...head,...rows[0].cells].every(cell=>cell.colSpan===1&&cell.rowSpan===1&&tableText(cell));
+}
+// Table III-2 of the printed review: a bold title over one column, one over two columns, and a part under them as wide as
+// the table. Every column stands as a list of its own under its title, none is left out.
+function spannedLists(table){
+  if(table.tHead||!table.closest('#mcqViewport'))return false;
+  const rows=[...table.tBodies].flatMap(body=>[...body.rows]),bold=cell=>{const strong=cell.querySelector('strong,b');return !!strong&&tableText(strong)===tableText(cell);};
+  const titles=[...rows[0]?.cells||[]],width=titles.reduce((sum,cell)=>sum+cell.colSpan,0);
+  if(titles.length<2||width===titles.length||!titles.every(bold))return false;
+  const wide=row=>row.cells.length===1&&row.cells[0].colSpan>=width,end=rows.findIndex((row,i)=>i&&wide(row)),columns=rows.slice(1,end<0?undefined:end),under=end<0?[]:rows.slice(end);
+  if(!columns.length||columns.some(row=>row.cells.length!==width)||!under.every(wide))return false;
+  const body=table.createTBody();table.dataset.parallelLists='';
+  const title=source=>{
+    const row=body.insertRow(),th=document.createElement('th');row.dataset.groupBand='';th.className='row-band';
+    th.append(...source.childNodes);row.append(th);
+  };
+  const list=(sources,name)=>{
+    const cell=body.insertRow().insertCell();
+    if(name){const label=document.createElement('strong');label.dataset.readerMetadata='table';label.textContent=name;moveTableLine(cell,[label]).classList.add('parallel-line-title');}
+    for(const source of sources)for(const parts of splitTableLines(source)){const lines=parts.filter(node=>node.matches?.('p'));for(const line of lines.length>1?lines.map(node=>[node]):[parts])hideBullet(moveTableLine(cell,line));}
+  };
+  let at=0;
+  for(const source of titles){
+    title(source);
+    for(let i=0;i<source.colSpan;i++)list(columns.map(row=>row.cells[at+i]),source.colSpan>1?'Column '+(i+1):'');
+    at+=source.colSpan;
+  }
+  for(const row of under)if(bold(row.cells[0]))title(row.cells[0]);else list([row.cells[0]]);
+  const originals=table.tFoot||table.createTFoot();
+  for(const row of rows){row.hidden=true;originals.append(row);}
+  return true;
+}
 function parallelColumns(table,layout){
   if(layout?.practice)layout=undefined;
   if(layout?.byColumn||layout?.shared||layout?.shortNames)return;
-  const lists=printedLists(table);
+  if(spannedLists(table))return;
+  const lists=printedLists(table)||oneRowOfLists(table);
   if(!lists&&table.closest('#mcqViewport,#flashcardView')||!layout&&table.closest('.study-numbers')||table.querySelector('[data-paired-fields]'))return;
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
@@ -1681,6 +1722,21 @@ function nameCards(table,rows,fields,cells){
     if(before)for(const row of own)cells(row)[0].dataset.nameOf=short;
   }
 }
+// The headings over each column, from the first row to the last, when names run over several columns or rows.
+function headingsByColumn(rows){
+  const columns=[],taken=[];
+  for(const [line,row] of rows.entries()){
+    let at=0;
+    for(const cell of row){
+      while(taken[line]?.[at])at++;
+      for(const stop=at+cell.colSpan;at<stop;at++){
+        for(let under=line;under<line+cell.rowSpan;under++)(taken[under]||=[])[at]=true;
+        (columns[at]||=[]).push(cell);
+      }
+    }
+  }
+  return [...columns].map(names=>names||[]);
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
@@ -1789,13 +1845,13 @@ function layoutGrid(table){
   let fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnLabel(c))):[];
   // A name that runs over both rows of the heading holds its own column: the names of the lower row stand beside it.
   const tall=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy'));
-  if(tall.length===2&&tall[0].cells[0]?.rowSpan===2){
-    const lower=[...fields];
-    fields=cells(tall[0]).flatMap(c=>c.rowSpan===2?Array(c.colSpan).fill(columnLabel(c)):lower.splice(0,c.colSpan));
-  }
-  const fieldNotes=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
+  const columnHeads=tall.length>1&&tall.some(r=>cells(r).some(c=>c.rowSpan>1))||tall.length>2?headingsByColumn(tall.map(cells)):null;
+  if(columnHeads)fields=columnHeads.map(names=>names.length?columnLabel(names.at(-1)):'');
+  const fieldNotes=columnHeads?columnHeads.map(names=>names.length?columnFootnote(names.at(-1)):''):head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
   const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
+  // Three rows of headings: a value is named by all of them (Proportion of cases · TAVR PVE · N = 295).
+  if(upper.length&&tall.length>2)for(const [i,names] of columnHeads.entries())upper[i]=[...new Set(names.slice(0,-1).map(c=>{const name=c.cloneNode(true);for(const letter of name.querySelectorAll('sup'))letter.remove();return sentenceCaseHeading(titleOf(name));}))].filter(Boolean).join(' · ');
   const covered=upper.length?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(c.colSpan>1?c:null)):[];
   const clearLower=clearLowerHeadingTables.has(number);
   if(clearLower)for(let i=0;i<upper.length;i++)if(!fields[i])fields[i]=upper[i];

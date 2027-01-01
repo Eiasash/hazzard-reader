@@ -2,6 +2,20 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1147",
+      "date": "2027-01-01",
+      "changes": [
+        "You may have learned this wrong: Harrison itself prints a wrong key in 15 of its review questions. Now each has the right key, and a Key note says why. Your old answers keep the mark that they had.",
+        "Also wrong until now: in two printed Harrison tables, organisms of infective endocarditis and drugs for relapsing multiple sclerosis, each value stood under the wrong name. Now each stands under its own.",
+        "Printed Harrison questions: 22 tables that had lost their lines are back, powers of ten stand raised again, and two questions have their right picture.",
+        "Notes stand beside about 240 printed places where the text, a unit or a number is wrong or out of date. The print itself stays as it is.",
+        "Nine printed questions moved to the topic that they belong to.",
+        "The red underline is one thin line without gaps.",
+        "Choices that you crossed out are clean when the question comes back after you answered it.",
+        "The question on the man who forgets his levothyroxine names its test again: MMSE 19 of 30, and 23 six months ago."
+      ]
+    },
+    {
       "version": "v1146",
       "date": "2027-01-01",
       "changes": [

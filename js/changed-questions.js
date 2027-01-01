@@ -119,7 +119,22 @@ window.HazzardChanged = (() => {
   // before keeps the grade that it got then: standing() reads it from the log, and the question can be answered anew.
   const keyPutRight = new Map([
     ['pq-3a399c125d2abb44',Date.parse('2027-01-01T13:15:00Z')],
-    ['pq-ae18ef01bc251cac',Date.parse('2027-01-01T13:15:00Z')]
+    ['pq-ae18ef01bc251cac',Date.parse('2027-01-01T13:15:00Z')],
+    ['pq-17c059c432567bce',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-c39985ef7aa936f4',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-7eaa9bbdc79fb293',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-f3b22c5b527cc9ee',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-216db5b070891829',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-153ac2636bad6aba',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-2aa9a323156e424a',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-79ea9516ad729edf',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-80b260ace1e76e0c',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-a9477a327a7a7240',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-48de08097445316f',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-720d8f05f65cea74',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-3e2b982ef12ab872',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-ac3fcd1056edf2a1',Date.parse('2027-01-01T18:30:00Z')],
+    ['pq-2e0d3bc0ec2579af',Date.parse('2027-01-01T18:30:00Z')]
   ]);
   function current(q){return q.wording==null&&q.kind!=='past'?practice.get(q.id)||q:q;}
   function rewritten(q, answer) {
