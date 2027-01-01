@@ -1041607,18 +1041607,6 @@
       "sha256": "f0918f5418384f44a61cfb2f0dda4cde95451eb04c9a0397d4efd67ef8d23908",
       "source": "Harrison 22e"
     },
-    "study/H56s/sentence/1391a2fb28691703c7e2@1391a2fb28691703c7e2302daa76d21db717f67f3cd249c7e4c630adfc4d670a": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "The recommended dose is 10 mL",
-      "sha256": "175c0c1d76c1c165ca61c5240bfef17044fece7fd21188c8e8ca45366c00340c"
-    },
-    "study/H56s/sentence/fce146c1c301df6a71a0@fce146c1c301df6a71a07bb54df3d94384ea299645c422ae92ee2438c572bfb3": {
-      "source": "Harrison 22e",
-      "locator": "p. 361",
-      "firstSix": "Hypercalcemia potentiates the cardiac toxicity of",
-      "sha256": "47e8cd79f43be1678bf93175e2e23d0122f84b501e87e48d7325ccc12ac7d06f"
-    },
     "study/H66s/sentence/f55a9b82ffdd8d46fec2@f55a9b82ffdd8d46fec2c595cc3ac64072cff8a3ea5eb6102501dd9b55ac4a06": {
       "source": "Harrison 22e",
       "locator": "p. 452",
@@ -1078543,7 +1078531,7 @@
     },
     "study/H56s": {
       "issue": "U2-H56s",
-      "change": "7f474a5e5476c914d7113f262192ca24415cbfa7c0614def7357d29b597c75a1"
+      "change": "be7cfb624bce55c44fb5330d85fa67614475a26430e5b9a672115baa72dd78ed"
     },
     "study/H57s": {
       "issue": "prose-2512/s23/H57s",
