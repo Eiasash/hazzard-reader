@@ -1664,7 +1664,7 @@
   ],
   "naloxone": [
     ["H14s", "key", "Meperidine normeperidine seizure threshold", "Above about 1 g of", null, null],
-    ["H14s", "key", "Chronic opioid MME/day caution & avoidance thresholds", "≥50 MME/d (closer follow-up, consider naloxone); avoid ≥90 MME/d", null, "Chronic opioid exposure · MME/day"]
+    ["H14s", "key", "Chronic opioid MME/day caution & avoidance thresholds", "≥50 MME/d (closer follow-up, offer naloxone); avoid ≥90 MME/d (now a guide, not a rigid limit)", null, "Chronic opioid exposure · MME/day"]
   ],
   "naltrexone": [
     ["23s", "key", "Naltrexone", "50 to 100 mg a", null, null]
@@ -2425,7 +2425,8 @@
     ["97s", "key", "Follow-up on testosterone", "Check the hematocrit after 3", null, null]
   ],
   "tetanus-immune-globulin": [
-    ["16s", "line", "", "For an unvaccinated patient, start", "never needs immune globulin.", null]
+    ["16s", "line", "", "For an unvaccinated patient, start", "HIV or severe immunodeficiency).", null],
+    ["16s", "line", "", "A clean minor wound", "never needs immune globulin.", null]
   ],
   "tetracycline": [
     ["31s", "line", "", "Doxycycline and tetracycline", null, "Pill esophagitis · Common culprits"],
