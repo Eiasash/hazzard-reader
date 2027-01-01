@@ -460,7 +460,7 @@ function tableTitle(table,wrap,scan,above,chapter){
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
-const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI HAND IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
+const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS CIED CIED-IE DICE DKA DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI HAND IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HDL HFREF HHS HIV IDL LDL VLDL PVE HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
 const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Clostridium Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
 tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
@@ -1596,6 +1596,21 @@ function nameCards(table,rows,fields,cells){
     if(before)for(const row of own)cells(row)[0].dataset.nameOf=short;
   }
 }
+// The headings over each column, from the first row to the last, when names run over several columns or rows.
+function headingsByColumn(rows){
+  const columns=[],taken=[];
+  for(const [line,row] of rows.entries()){
+    let at=0;
+    for(const cell of row){
+      while(taken[line]?.[at])at++;
+      for(const stop=at+cell.colSpan;at<stop;at++){
+        for(let under=line;under<line+cell.rowSpan;under++)(taken[under]||=[])[at]=true;
+        (columns[at]||=[]).push(cell);
+      }
+    }
+  }
+  return [...columns].map(names=>names||[]);
+}
 function layoutGrid(table){
   if(table.classList.contains('visual-grid'))return;
   table.classList.add('visual-grid');
@@ -1704,13 +1719,13 @@ function layoutGrid(table){
   let fields=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnLabel(c))):[];
   // A name that runs over both rows of the heading holds its own column: the names of the lower row stand beside it.
   const tall=[...table.tHead?.rows||[]].filter(r=>!r.hidden&&!r.hasAttribute('data-table-heading-copy'));
-  if(tall.length===2&&tall[0].cells[0]?.rowSpan===2){
-    const lower=[...fields];
-    fields=cells(tall[0]).flatMap(c=>c.rowSpan===2?Array(c.colSpan).fill(columnLabel(c)):lower.splice(0,c.colSpan));
-  }
-  const fieldNotes=head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
+  const columnHeads=tall.length>1&&tall.some(r=>cells(r).some(c=>c.rowSpan>1))||tall.length>2?headingsByColumn(tall.map(cells)):null;
+  if(columnHeads)fields=columnHeads.map(names=>names.length?columnLabel(names.at(-1)):'');
+  const fieldNotes=columnHeads?columnHeads.map(names=>names.length?columnFootnote(names.at(-1)):''):head?cells(head).flatMap(c=>Array(c.colSpan).fill(columnFootnote(c))):[];
   for(const row of table.tHead?.rows||[])for(const cell of row.cells)renderColumnCase(cell);
   const upper=!table.hasAttribute('data-parallel-lists')&&headRows.length>1?cells(headRows[0]).flatMap(c=>Array(c.colSpan).fill(clearLowerHeadingTables.has(number)?columnLabel(c):sentenceCaseHeading(titleOf(c)))):[];
+  // Three rows of headings: a value is named by all of them (Proportion of cases · TAVR PVE · N = 295).
+  if(upper.length&&tall.length>2)for(const [i,names] of columnHeads.entries())upper[i]=[...new Set(names.slice(0,-1).map(c=>{const name=c.cloneNode(true);for(const letter of name.querySelectorAll('sup'))letter.remove();return sentenceCaseHeading(titleOf(name));}))].filter(Boolean).join(' · ');
   const clearLower=clearLowerHeadingTables.has(number);
   if(clearLower)for(let i=0;i<upper.length;i++)if(!fields[i])fields[i]=upper[i];
   if(number==='17-2'&&fields[2]==='Setting')fields[2]='Study design';
