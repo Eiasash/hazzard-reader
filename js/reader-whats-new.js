@@ -49,7 +49,7 @@
         section.className = 'release-entry';
         heading.textContent = release.version + (release.date ? ' · ' + release.date.split('-').reverse().join('.') : '');
         section.append(heading, ul);
-        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Exam simulation|Mock builder|Start today|Daily review|Question bank|Last-week cram|Statistics|Memory aids|Full chapter|Book text)\b/gi, old => ({
+        for (const change of release.changes) { const li = document.createElement('li'); li.textContent = change.replace(/\b(?:Exam simulation|Mock builder|Start today|Daily review|Question bank|Last-week cram|Statistics|Memory aids|Full chapter|Book text)\b/g, old => ({
             'exam simulation':'Full past papers','mock builder':'Create a test','start today':'Today','daily review':'Today','question bank':'Questions','last-week cram':'Key numbers','statistics':'Progress','memory aids':'Memory hooks','full chapter':'Book','book text':'Book'
           })[old.toLowerCase()]); HazzardChapterLabel.references(li); ul.append(li); }
         const isNew = lastSeenIndex>=0 ? index<lastSeenIndex : releaseNumber(release.version)>lastSeen;
