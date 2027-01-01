@@ -800,7 +800,7 @@ The exam takes vascular dementia from the VasCog-2-WSO criteria<span class="stud
 
 Vascular mild cognitive impairment and vascular dementia together are vascular cognitive impairment and dementia (VCID).
 
-### 1. Mild impairment or dementia: how severe
+### Mild impairment or dementia: how severe
 
 Both levels need a concern about decline (patient, informant or doctor) and a deficit on objective testing in at least one of these DSM-5 domains:
 
@@ -820,7 +820,7 @@ Both levels need a concern about decline (patient, informant or doctor) and a de
 
 When formal testing is not available, a clinical evaluation with valid screening tests can replace it.
 
-### 2. A vascular cause: the clinical picture and the imaging
+### A vascular cause: the clinical picture and the imaging
 
 The clinical picture must be one of these two:
 
@@ -850,7 +850,7 @@ Microbleeds, cortical superficial siderosis and signs of cerebral amyloid angiop
 
 **Exam:** Attention problems with several lacunes were credited as vascular dementia, although the question gave no functional history. A single lacune with preserved daily function was a wrong choice.
 
-### 3. Mixed dementia and other causes: another disease
+### Mixed dementia and other causes: another disease
 
 Vascular dementia makes up 15% to 20% of dementias, but vascular disease may contribute in up to 75%.
 

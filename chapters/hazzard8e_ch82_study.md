@@ -299,7 +299,7 @@ IV only when it is severe, when the gut cannot take it (ileus), or in an arrhyth
 |---|---|---|
 | Hyperkalemia: cutoff and danger | Above 5.3 mmol/L in serum. Now the cutoff is 5.5.<br>Moderate from 6.0, severe from 6.5.<br>A normal ECG never excludes danger. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, UKKA 2026</span> |
 | Drug pairs that raise potassium | Trimethoprim–sulfamethoxazole with spironolactone.<br>Two renin–angiotensin blockers together. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a></span> |
-| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>The calcium works in 1 to 3 minutes and lasts 30 to 60.<br>Then insulin 10 units IV with 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
+| Treating acute hyperkalemia | First, when the ECG has changed, calcium gluconate 10%: 10 mL IV over 2 to 3 minutes, repeated if needed. Now 30 mL over 10 minutes.<br>The calcium works in 1 to 3 minutes and lasts 30 to 60.<br>Then insulin 10 units IV with 25 g of glucose: 50 mL of 50% dextrose.<br>Then remove it: loop diuretic, binder or dialysis. | <span class="study-source-link"><a href="?chapter=82#p1271">p. 1271</a>, Harrison 22e, p. 361</span> · <span class="exam-chip">2024</span> |
 
 ### Low potassium
 

@@ -373,6 +373,8 @@ Two minimally invasive procedures, vertebroplasty (VP) and kyphoplasty (KP), are
 
 symptomatic OA that have responded unfavorably to physical therapy or nonsteroidal anti-inflammatory medications. Corticosteroid medications usually contain 40 to 80 mg of a depot steroid preparation such as triamcinolone acetate or methylprednisolone acetate in combination with a local anesthetic such as bupivacaine or lidocaine.
 
+> Current practice (not the book): Exam: 40 to 80 mg of a depot steroid. Now: injectable triamcinolone is the acetonide, not the acetate. One large joint gets up to 40 mg, and 80 mg is the total for several joints. <span class="study-source-link">— UK Kenalog product information, section 4.2</span>
+
 HA is naturally found in the knee and acts as a shock absorber and lubricant. Decreasing levels of HA are associated with OA. There are several commercially available HA preparations in the United States including Supartz, Synvisc, and Orthovisc. These formulations vary in origin (rooster combs vs bacterial), molecular weight, and the number of recommended injections (1–5).
 
 PRP is the injection of autologous plasma with a high concentration of platelets into an affected joint or other area of interest. PRP injections are thought to relieve OA-related symptoms via the interaction of platelets, intrinsic joint tissues, and the release of growth factors and cytokines by activated platelets, which ultimately act to reduce inflammation and promote local healing.

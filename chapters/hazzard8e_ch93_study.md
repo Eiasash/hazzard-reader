@@ -14,7 +14,7 @@ Main types of skin cancer are **basal cell carcinoma (BCC)** (79%), squamous cel
 
 BCC and SCC are called nonmelanoma skin cancer (NMSC) or keratinocyte carcinomas. Melanoma represents only 5% of diagnoses, yet causes nearly half of global skin cancer deaths. World Health Organization (WHO) 2018 estimates show 60,172 melanoma deaths versus 65,155 keratinocyte carcinoma deaths.
 
-Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunburns drives all skin cancers. Five or more blistering sunburns at ages 15–20 raised keratinocyte carcinoma risk by 68% in fair-skinned women. That exposure also raised melanoma risk by 80%, and adult or lifetime sunburns elevate risk.
+Cumulative **ultraviolet (UV)** radiation from sunlight, tanning beds, and sunburns is the major risk factor for all forms of skin cancer. Five or more blistering sunburns at ages 15–20 raised keratinocyte carcinoma risk by 68% in fair-skinned women. That exposure also raised melanoma risk by 80%, and adult or lifetime sunburns elevate risk.
 
 UV light directly damages deoxyribonucleic acid (DNA), impairs DNA repair, and alters local cutaneous immunity.
 
@@ -307,7 +307,7 @@ Consider adjuvant RT for desmoplastic or neurotropic melanoma and selected high-
 
 ### BRAF and MEK inhibitors
 
-Confirm **BRAF V600** status before targeted therapy. Pair vemurafenib, dabrafenib, or encorafenib with a mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: trametinib, cobimetinib, or binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
+Confirm **BRAF V600** status before targeted therapy. Pair each BRAF inhibitor with its mitogen-activated extracellular signal-regulated kinase (MEK) inhibitor: vemurafenib with cobimetinib, dabrafenib with trametinib, encorafenib with binimetinib; in metastatic disease, nivolumab plus ipilimumab usually comes before this pair unless a rapid response is needed<span class="study-source-link"> (ESMO, 2025)</span>.
 
 Dabrafenib plus trametinib preserves efficacy in older adults. However, older patients have more peripheral edema (26% versus 12%) and anorexia (21% versus 9%). Because dabrafenib lowers warfarin exposure, monitor the international normalized ratio (INR) closely at start and stop.
 
@@ -382,7 +382,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | Measure | Value | Page / Asked |
 |---|---|---|
 | Suspicious skin lesion | Any lesion suspicious for carcinoma, such as a pearly papule below the eyelid, is biopsied before treatment. | <span class="study-source-link"><a href="?chapter=93#p1457">p. 1457</a></span> · <span class="exam-chip">2024</span> |
-| High-risk size of keratinocyte cancer (basal or squamous cell) | Over 5 mm: mask areas (eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular), genitals, hands and feet.<br>Over 9 mm: cheek, forehead, neck and scalp.<br>Over 19 mm: trunk and limbs, not shin or ankle. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
+| High-risk size of keratinocyte cancer (basal or squamous cell) | Over 5 mm: mask areas (eyelid, eyebrow, periorbital, nose, lip, chin, mandible, temple, ear, pre-/postauricular), genitals, hands and feet. These places are high risk at any size.<br>Over 9 mm: cheek, forehead, neck and scalp.<br>Over 19 mm: trunk and limbs, not shin or ankle. | <span class="study-source-link"><a href="?chapter=93#p1460">p. 1460</a></span> |
 | Actinic keratosis treatment | Isolated lesions: liquid nitrogen.<br>Large areas: imiquimod twice a week for 16 weeks. Or 5-fluorouracil once a day for up to 4 weeks. Its label says twice a day for 2 to 4 weeks. | <span class="study-source-link">p. 1460, p. 1461</span> |
 | Excision margin of keratinocyte cancer | Standard excision: 4 to 10 mm. A Mohs stage takes a 1 to 3 mm margin. | <span class="study-source-link"><a href="?chapter=93#p1462">p. 1462</a></span> |
 | Radiation and life expectancy | Not ideal for keratinocyte cancer if life expectancy is over 15 years, because of second skin cancers. | <span class="study-source-link"><a href="?chapter=93#p1461">p. 1461</a></span> |
@@ -648,8 +648,8 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 ### Eczematous dermatoses and topical steroids
 
 - **Morphology and pathophysiology:** Eczema reflects epidermal spongiosis (edema) rather than dermal inflammation. Acute flares produce oozing seropapules or lateral-finger vesicles often misdiagnosed as infection or warts; chronic disease presents as dry scaly patches, **lichenification**, and painful **fissures**.
-- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**).<br><br>Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization.<br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation. Before the stockings feel the pulses, and measure the ankle-brachial index when they are weak: below 0.8 no strong compression.<br><br>Acute-phase options are NSAIDs, anabolic steroid derivatives (**danazol**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy). Ham's also names oxandrolone, but its US approval was withdrawn in 2023.
-- **An ulcer in stasis dermatitis:** a semipermeable dressing and compression when the pulses are good. The topical steroid goes on the skin around it, never on the ulcer<span class="study-source-link"> (Harrison p. 385)</span>.
+- **Stasis dermatitis and lipodermatosclerosis:** Venous insufficiency (incompetence, prior DVT, saphenous vein harvest) causes stasis dermatitis and chronic subcutaneous panniculitis (**lipodermatosclerosis**).<br><br>Acute lipodermatosclerosis causes pain, warmth, redness, and tenderness that frequently mimic **bilateral leg cellulitis**, leading to unnecessary antibiotics and hospitalization.<br><br>Combine leg elevation, compression stockings, weight loss, and smoking cessation. Before the stockings feel the pulses and measure the ankle-brachial index: below 0.8 no strong compression.<br><br>Acute-phase options are NSAIDs, anabolic steroid derivatives (**danazol**), intralesional triamcinolone, or **capsaicin transdermal patches** for neuropathic pain (LOE D; pentoxifylline, hydroxychloroquine [LOE C], and colchicine have uncertain efficacy). Ham's also names oxandrolone, but its US approval was withdrawn in 2023.
+- **An ulcer in stasis dermatitis:** a semipermeable dressing, and compression when the pulses are good and the ankle-brachial index allows it. The topical steroid goes on the skin around it, never on the ulcer<span class="study-source-link"> (Harrison p. 385)</span>.
 - **Nummular, contact, and autosensitization dermatitis:**
   - **Nummular (discoid) eczema:** Coin-shaped red scaly plaques on extremities lacking psoriasis's silvery scale and extensor bias; distinguish from "refractory" tinea corporis with a **KOH scraping**. Ask about metal contact (**nickel, cobalt, chromates**—belt buckles, jean studs).
   - **Contact dermatitis:** Well-demarcated geometric or linear rashes (irritant or type IV allergic). Older adults and stasis-dermatitis patients self-medicating show high allergic sensitization to **neomycin** and **fragrance mixes**; eyelid dermatitis stems from eye drops, nail cosmetics, shaving cream, and hair products, while airborne allergens mimic photodistributed rashes. Complete allergen avoidance is essential because **a single exposure can sustain a flare >1 month**; refer for **skin patch testing** (not prick/scratch testing).
@@ -810,7 +810,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 
 <details class="study-self-check" data-check-key="93s:recall-2"><summary>Which anatomic sites and lesion sizes place basal or squamous cell carcinoma into the high-risk category, and what is the gold-standard local treatment?</summary>
 
-<strong>Mohs surgery</strong> treats mask/genital/acral (>5 mm), cheek/forehead/scalp/neck (>9 mm), and trunk/limb (>19 mm) tumors, achieving 1% BCC recurrence and up to 96% SCC cure. (<a href="?chapter=93#p1460">pp. 1460, 1462</a>)
+<strong>Mohs surgery</strong> treats mask/genital/acral (any size; size limit >5 mm), cheek/forehead/scalp/neck (>9 mm), and trunk/limb (>19 mm) tumors, achieving 1% BCC recurrence and up to 96% SCC cure. (<a href="?chapter=93#p1460">pp. 1460, 1462</a>)
 
 </details>
 

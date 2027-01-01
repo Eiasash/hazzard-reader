@@ -59,7 +59,7 @@ Mucosal pallor, resting tachycardia and a flow murmur cannot reliably predict th
 - **MCH** (28.5 to 32.3 pg) varies linearly with MCV.
 - **MCHC** (33.8 to 34.2 g/dL) changes little in most anemias.
 
-Neither adds much to the MCV. A raised **RDW** points to iron deficiency, because the red cells vary in size (**anisocytosis**). In thalassemia the cells are more uniform and the RDW is low.
+Neither adds much to the MCV. A raised **RDW** points to iron deficiency, because the red cells vary in size (**anisocytosis**). In thalassemia the cells are more uniform and the RDW is normal or low.
 
 **Why can the reticulocyte percentage mislead?** As the hematocrit falls, the percentage can rise without any increase in production. At a hematocrit of 23%, a reticulocyte count of 1% can appear to be 2%.
 
@@ -118,7 +118,7 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 
 | MCV / smear branch | Core mechanism | Key etiologies & diagnostic clues |
 | :--- | :--- | :--- |
-| **Microcytic** (low MCV) | Impaired hemoglobin synthesis (cytoplasmic defect) | **Iron deficiency** (high RDW, low ferritin **<30 µg/L**);<br>**thalassemia** (low/homogeneous RDW, normal ferritin);<br>**sideroblastic anemia** (heme defect);<br>**anemia of inflammation** (often normocytic, may be microcytic) |
+| **Microcytic** (low MCV) | Impaired hemoglobin synthesis (cytoplasmic defect) | **Iron deficiency** (high RDW, low ferritin **<30 µg/L**);<br>**thalassemia** (uniform cells with a normal or low RDW, normal ferritin);<br>**sideroblastic anemia** (heme defect);<br>**anemia of inflammation** (often normocytic, may be microcytic) |
 | **Macrocytic — oval macrocytes** | Impaired DNA synthesis (nuclear defect) | **Vitamin B12 or folate deficiency** causes megaloblastic anemia.<br>It shows **hypersegmented neutrophils** and a remarkably **hypercellular marrow** with large abnormal precursors.<br>If macro-ovalocytes are seen but nutritional tests are normal, suspect **myelodysplasia** and test the bone marrow.<br>Molecular mutation testing helps diagnose it.<br>Chemotherapy and some antiseizure drugs are also causes. |
 | **Macrocytic — round macrocytes** | Membrane defects / nonmegaloblastic | **Hypothyroidism**, **alcohol use**, **liver disease**, **reticulocytosis**, dysproteinemia, hypoxia, smoking |
 | **Normocytic** (normal MCV) | Blunted EPO, marrow failure, or infiltration | **Renal disease** (GFR <30 mL/min/1.73 m²);<br>**anemia of inflammation** (↑ hepcidin blocks iron absorption/release + ↓ EPO; diagnosis of exclusion);<br>**anemia of aging** (↓ EPO);<br>**multiple myeloma** and metastatic cancer (e.g., prostate) or TB/histoplasmosis (**marrow replacement** → myelophthisic smear);<br>**pure red cell aplasia** (autoimmune, **parvovirus B19**, very low retics);<br>**aplastic anemia** (hypocellular marrow, pancytopenia); endocrinopathies |
@@ -192,8 +192,8 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 **High EPO suggests secondary polycythemia.** Is it a response to hypoxia or autonomous EPO production?
 
 - **Oxygen saturation below 92%:** look for chronic lung disease, heart disease or high altitude.
-- **Normal saturation in a smoker:** measure carboxyhemoglobin (COHb). Carbon monoxide displaces oxygen. High COHb supports smoker's polycythemia. Advise smoking cessation. Harrison describes phlebotomy if the patient cannot quit.
-- **Normal saturation in a nonsmoker:** consider high-affinity hemoglobin, renal artery stenosis, renal cysts and EPO-producing tumors.
+- **Normal saturation in a smoker:** measure carboxyhemoglobin (COHb). Carbon monoxide displaces oxygen. High COHb supports smoker's polycythemia. Advise smoking cessation. Harrison describes phlebotomy if the patient cannot quit. **Now:** when hypoxia drives the count, phlebotomy is considered for hyperviscosity symptoms or a hematocrit above 56%<span class="study-source-link"> (British Society for Haematology, 2018)</span>.
+- **Normal saturation in a nonsmoker:** ask first about snoring and sleep apnea, since saturation may fall only at night. Then consider high-affinity hemoglobin, renal artery stenosis, renal cysts and EPO-producing tumors.
 - **High hematocrit after a kidney transplant, other causes excluded:** an ACE inhibitor or an ARB such as losartan lowers it<span class="study-source-link"> (British Society for Haematology, 2018)</span>.
 
 **Where to look next**
@@ -265,6 +265,6 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 
 <details class="study-self-check" data-check-key="h66:recall-5"><summary>After excluding hypoxemia in a patient with persistent polycythemia, how does serum EPO direct the next step?</summary>
 
-<strong>Low or normal EPO</strong> points to <strong>polycythemia vera</strong>—order <strong><em>JAK2</em></strong> mutation testing (Val617Phe in 90–95%; exon 12 in others) and abdominal ultrasound for splenomegaly. <strong>Elevated EPO</strong> indicates secondary erythrocytosis: check smoking/<strong>COHb</strong> first, then high-O₂-affinity hemoglobin, <strong>renal artery stenosis</strong>/cysts, or <strong>EPO-secreting tumors</strong> (abdominopelvic CT). (Harrison 22e, pp. 451–452)
+<strong>Low or normal EPO</strong> points to <strong>polycythemia vera</strong>—order <strong><em>JAK2</em></strong> mutation testing (Val617Phe in 90–95%; exon 12 in others) and abdominal ultrasound for splenomegaly. <strong>Elevated EPO</strong> indicates secondary erythrocytosis: check smoking/<strong>COHb</strong> and sleep apnea first, then high-O₂-affinity hemoglobin, <strong>renal artery stenosis</strong>/cysts, or <strong>EPO-secreting tumors</strong> (abdominopelvic CT). (Harrison 22e, pp. 451–452)
 
 </details>

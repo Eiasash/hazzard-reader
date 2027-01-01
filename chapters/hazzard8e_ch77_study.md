@@ -189,7 +189,7 @@ When nothing slows the heart, ablate the AV node and give a pacemaker: the AF an
 | **Coronary disease** | Sotalol, dofetilide, dronedarone, amiodarone | **Flecainide, propafenone** |
 | **Healthy** | Flecainide, propafenone, sotalol, dofetilide, dronedarone. Amiodarone only later: it harms thyroid, lung, liver and skin. | – |
 
-Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long and large U waves appear, stop it and check potassium at once.
+Start dofetilide or sotalol in hospital and watch the QT. When the QT grows long or large U waves appear, stop it and check potassium at once.
 
 ### Cardioversion: the anticoagulant before and after it
 

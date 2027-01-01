@@ -165,6 +165,8 @@ Hepatitis A virus (HAV) is an RNA virus spread via fecal-oral transmission. Acut
 | HDV | RNA | Parenteral | Acute and chronic | HDV Ag, IgM Ab, IgG Ab, quant. RNA | (+) Ag = infection | HBV vaccine; PEG-IFN-α +/- HBV meds |
 | HEV | RNA | Fecal-oral | Acute and chronic | HEV IgM Ab, IgG Ab, quant. RNA | HEV RNA most reliable marker of infection | Supportive; PEG-IFN-α and ribavirin with chronic HEV |
 
+> Current practice (not the book): Exam: a positive hepatitis C antibody means infection. Now: the antibody stays after a cure, so test HCV RNA to show a current infection — Harrison 22e, p. 2658, 2025.
+
 #### Hepatitis B
 
 Hepatitis B virus (HBV) is a DNA virus and blood-borne pathogen. Nearly 1.2 million people in the United States and over 350 million people worldwide are infected with chronic hepatitis B. Less than 5% of acute HBV infections arising de novo in adults living in the United States will lead to chronic infections. Acute HBV infection is relatively rare in older adults, as the primary risk factors associated with transmission are intravenous drug use and high-risk sexual behavior. There is an increased risk of becoming a chronic HBV carrier with increasing age at acquisition, which is possibly related to an age-related decline in cellular immunity. Chronic HBV infection is a risk factor for hepatocellular carcinoma, and this risk increases with age. With regards to therapy, entecavir and adefovir are safe to use irrespective of age. Lastly, there is a significant age-related decreased antibody response rate after immunization with the HBV vaccine. Older patients might require an additional injection in order to improve immunogenic HBV vaccine response.

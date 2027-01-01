@@ -31,7 +31,7 @@
 | **Ears** | He loses the high tones, and speech in a noisy room. | The tuning fork goes to one side. |
 | **Nose** | He loses some of the smell. | The lost smell comes with headaches or a changed character. |
 
-**The leg was amputated?** Flick the nail of the middle finger down. If the thumb or index finger bends (Hoffmann sign), it means the same as a Babinski sign.
+**The leg was amputated?** Flick the nail of the middle finger down. If the thumb or index finger bends (Hoffmann sign), it can mean the same as a Babinski sign.
 
 ### Headache: dangerous or benign
 
@@ -93,7 +93,7 @@ Up to 20% of patients in hospital get a delirium; the <a href="?chapter=58s&amp;
 
 **Which side of the frontal lobe?** He names things well but finds few animals: the left dorsolateral part. He finds many words but draws the same two designs again and again: the right one.
 
-**He forgot his wedding but knows this week's appointments:** that is a psychogenic memory loss. In a brain disease the new goes first and the old stays longest.
+**He forgot his wedding but knows this week's appointments:** think of a psychogenic memory loss. In most brain diseases the new goes first and the old stays longest.
 
 **Cognitive screening tools, administration times, and key biases**
 
@@ -343,7 +343,7 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 | **Behind the ear, then beside it** (Rinne) | Better through the bone | Better through the air, but both are weak |
 | **What is lost** | Low tones | High tones. In Ménière disease: low tones |
 
-**A noise in the ear that you hear too** with the stethoscope comes from a vessel or a muscle: a carotid bruit, a vascular malformation, a glomus tumor. If only he hears it, the ear or its nerve is ill.
+**A noise in the ear that you hear too** with the stethoscope comes from a vessel or a muscle: a carotid bruit, a vascular malformation, a glomus tumor. If only he hears it, the ear or its nerve is ill, unless it beats with his pulse: then image the vessels too.
 
 **Vertigo, ear or brain?** Look at the nystagmus:
 
@@ -390,7 +390,7 @@ A few fine jerks at the far end of a look to the side are normal. **Periodic alt
 | --- | --- |
 | Hands and feet are weak on both sides, and feeling is lost like stockings and gloves. | Peripheral nerves |
 | **Shoulders and hips are weak,** the hands are strong. | **Muscle** |
-| One side is weak and stiff, with brisk reflexes and a Babinski sign. | The other half of the brain |
+| One side is weak and stiff, with brisk reflexes and a Babinski sign. | The other half of the brain, or the same half of the cord in the neck |
 | One reflex is gone, with a strip of lost feeling. | A nerve root |
 | The ankle jerks are lost, but **the knee jerks are brisk.** | **The spinal cord too,** not the nerves alone |
 
@@ -492,7 +492,7 @@ With asthma or bradycardia she gets **primidone** instead. A mild tremor needs n
 | Bent forward, with pain in the back | Lumbar stenosis |
 | He pushes himself up with his arms, from the chair and on the stairs. This is the Gowers sign. | Muscle disease, myasthenia gravis |
 
-**He lurches wildly but does not fall:** psychosis or malingering (astasia-abasia).
+**He lurches wildly but does not fall:** a functional gait disorder (astasia-abasia). The book's table calls it psychosis or malingering.
 
 **Pull him backwards by the shoulders,** and stand ready to catch him. It tests his postural stability and the righting response. One or two steps back are normal.
 
@@ -513,11 +513,12 @@ With asthma or bradycardia she gets **primidone** instead. A mild tremor needs n
 - The chapter text refers to conduction aphasia as "conductive" aphasia (p. 140).
 - Hazzard prints "Rosenberg card" for the Rosenbaum near-vision card (p. 142).
 - Hazzard places trigeminal neuralgia trigger zones mainly in the mandibular division, whereas standard neurology references include both maxillary and mandibular divisions (p. 143).
+- Table 9-6 describes hypometric saccades as "Slowed movements", whereas they fall short of the target (p. 144).
 - Table 9-8 is titled "Causes of Bell palsy" while listing secondary causes of peripheral facial palsy alongside idiopathic Bell palsy (p. 144).
 - Hazzard attributes palatal droop and uvula deviation to glossopharyngeal (IX) lesions, whereas palatal motor control is mediated by the vagus (X) nerve and the glossopharyngeal nerve's only motor target is the stylopharyngeus (p. 145).
 - Hazzard states that tongue atrophy and fasciculations suggest upper motor neuron disease, whereas they are lower motor neuron signs (p. 146).
 - Hazzard states that pain and temperature travel in small unmyelinated fibres, omitting small myelinated fibres (p. 146).
-- Table 9-14 misspells propranolol as "Propanolol" (p. 149).
+- Table 9-14 misspells propranolol as "Propanolol" and amantadine as "Amantidine" <span class="study-source-link">(p. 149)</span>.
 
 ## Key numbers
 

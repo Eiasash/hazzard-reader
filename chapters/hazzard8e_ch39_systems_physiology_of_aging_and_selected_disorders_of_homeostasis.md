@@ -275,7 +275,7 @@ illness may keep some older adults from seeking assistance and from taking sensi
 
 Immediate on-site management must include removal of clothing, cooling the patient’s skin with cold water or ice packs, and transfer to a cooler setting. Cool intravenous fluids should be considered, as oral hydration may lead to aspiration. Other effective cooling techniques include ice water baths, cold water gastrointestinal lavage, or the administration of cool water followed by warm air to promote evaporation. Irrespective of the technique chosen, speed is of the essence with careful continuous monitoring in order to prevent hypothermic overshoot. Careful fluid balance management and cardiovascular monitoring are also essential. However, given the high prevalence and mortality associated with heatstroke, preventive measures are extremely important. Above all, vulnerable older adults, as well as their families and neighbors, must be educated regarding both the seriousness of this problem and commonsense strategies, which can help reduce its toll.
 
-> Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: for classic heatstroke, cool-water spray, fans and ice packs to neck, axillae and groin; immersion is for young athletes — Harrison 22e, p. 3775, 2025.
+> Current practice (not the book): Exam: any fast method, such as an ice-water bath, cold gastrointestinal lavage, or cool water with warm air. Now: for classic heatstroke, cool-water spray, fans and ice packs to neck, axillae and groin; immersion is best proven safe in the young — Harrison 22e, p. 3775, 2025.
 
 ### Orthostasis, Meals, and Hypovolemia
 

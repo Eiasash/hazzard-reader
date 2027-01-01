@@ -99,7 +99,7 @@ Concentrated urine is not always SIADH: gut losses concentrate it too and need 0
 
 > Current practice (not the book): Exam: SIADH with concentrated urine responds best to hypertonic saline, with or without a loop diuretic. Now: symptoms determine urgency. For stable SIADH below 130 mmol/L, try fluid restriction first, then urea or a low-dose loop diuretic with salt. The European guideline advises against vaptans. <span class="study-source-link">— European hyponatraemia guideline, 2014; Harrison 22e, pp. 350–351, 2025</span>
 
-Harrison keeps tolvaptan, started in hospital, for SIADH that lasts in spite of fluid restriction, furosemide and salt tablets<span class="study-source-link"> (Harrison 22e, p. 351)</span>.
+Harrison keeps tolvaptan, started in hospital, for SIADH that lasts in spite of fluid restriction, furosemide and salt tablets<span class="study-source-link"> (Harrison 22e, p. 351)</span>. The restriction then ends: he drinks more than 2 L a day, and the sodium is checked often.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p586">Hazzard pp. 586–587</a>; Harrison 22e, pp. 347, 350–351; European hyponatraemia guideline, 2014</p>
 <p><a class="exam-chip" dir="ltr" lang="en" data-reader-metadata="exam" href="?chapter=bank&amp;q=mcq-a607490c61c3576b8a25b473">Asked 1x · 2021</a></p>
@@ -116,7 +116,7 @@ Severe symptomatic hyponatremia (seizures, coma, or obtundation) is an emergency
 
 If the urine pours after saline (above 100 mL/hour), check the sodium every 2 hours.
 
-**If the sodium has passed the ceiling**, stop the saline and call an expert: it is brought back down with dextrose in water IV, desmopressin or both<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
+**If the sodium has passed the ceiling**, stop the saline and call an expert. He decides whether to bring it back down with dextrose in water IV, desmopressin or both, above all after alcohol, malnutrition or low potassium<span class="study-source-link"> (Harrison 22e, p. 351; European hyponatraemia guideline, 2014)</span>.
 
 **Osmotic demyelination** harms the pons. One or more days after the correction he has weak arms and legs, slurred speech, dysphagia or double vision, and he can lose consciousness.
 
@@ -176,7 +176,7 @@ Two tests suggest depletion, but can mislead:
 
 Suspect aldosterone or adrenal deficiency when fatigue and hypotension keep returning and respond to saline, with a relatively high urine sodium. The potassium may be high, but is often normal.
 
-**In shock or collapse do not wait for the tests.** Give hydrocortisone 100 mg IV or IM at once, together with saline<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
+**In shock or collapse, or when you suspect an adrenal crisis, do not wait for the tests.** Give hydrocortisone 100 mg IV or IM at once, together with saline, then 200 mg over 24 hours<span class="study-source-link"> (Endocrine Society, 2016; <a href="?chapter=97s&amp;focus=full">chapter 97</a>)</span>.
 
 If he is stable and suspicion is high, consider fasting morning cortisol, renin and aldosterone. The corticotropin (ACTH) test decides<span class="study-source-link"> (<a href="?chapter=97#p1531">Ch. 97, p. 1531</a>; Harrison 22e, p. 350)</span>.
 
@@ -188,7 +188,7 @@ The old kidney excretes a salt load slowly, which predisposes to overload and wo
 
 Edema of the legs and pulmonary edema are the marks of too much salt. But look first for a systemic cause; a local one, such as venous insufficiency, gets compression stockings. In heart failure, kidney or liver disease treat the disease itself.
 
-In heart failure with kidney disease the advice pulls in two directions: diuresis for the heart, more salt and water for the kidney.
+In heart failure with kidney disease the advice pulls in two directions: diuresis for the heart, more salt and water for the kidney. With congestion the diuresis comes first.
 
 ### Drugs that hold salt
 
@@ -252,18 +252,18 @@ Severe hypothermia belongs in intensive care. Its mortality is above 50%.
 - **Infection:** always suspect it and give broad-spectrum antibiotics without waiting for cultures. Cold hides fever and a high white count<span class="study-source-link"> (Harrison 22e, p. 3771)</span>.
 - **Heart, in severe hypothermia:** monitor at once, because minor stimuli can start an arrhythmia. Avoid compressions and pacing while he has a heartbeat and breathes. Avoid central lines.
 - **Volume:** correct the depletion, which constricted vessels hide until he warms<span class="study-source-link"> (Paal, 2021)</span>.
-- **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait.
+- **Drugs:** they work poorly and clear slowly in the cold, so repeated doses may pile up and act as he warms. Insulin does not work **below 30°C**, so wait. In cardiac arrest no epinephrine below 30°C either, then only every 6 to 10 minutes until 35°C.
 
 **Warming**
 
 > Current practice (not the book): Exam: below 32°C, active core rewarming, most practically by warm peritoneal dialysis. Now: active rewarming also above 32°C in the unstable, at extremes of age, with a disturbed brain or hormones, or when an illness is the cause. Use forced-air blankets on the trunk. Consider extracorporeal support when severe. <span class="study-source-link">— Harrison 22e, p. 3770, 2025</span>
 
 - **Rewarming:** if he keeps cooling under a warm-air blanket, warm the core<span class="study-source-link"> (Paal, 2021)</span>. Put no tube for warming into the left chest while the heart beats<span class="study-source-link"> (Harrison 22e, p. 3770)</span>.
-- **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core safely.
+- **Warm peritoneal dialysis:** the fluid is 40°C and without potassium. Six to eight exchanges warm the core.
 
 **When to stop, and what to watch for later**
 
-- **When to stop resuscitation in the cold:** these may end it before he is warm (33°C): a core below 10 to 12°C, a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
+- **When to stop resuscitation in the cold:** no single value ends it, and the cause of the cold counts. Ask an extracorporeal center first.<br><br>These speak against going on until he is warm (33°C): a core below 10 to 12°C, a potassium above 12 mmol/L, a pH below 6.5 or clotted vessels with a fibrinogen below 50 mg/dL, above all when the heart stopped before he cooled<span class="study-source-link"> (Harrison p. 3769)</span>.
 - **When he has survived the first hours:** watch for pneumonia, aspiration, pulmonary edema, pancreatitis, gastrointestinal bleeding, kidney failure and thrombosis.
 
 <p class="section-sources">Sources: <a href="?chapter=39#p582">Hazzard pp. 582–584</a>, <a href="?chapter=98#p1552">Ch. 98 p. 1552</a>; Harrison 22e, pp. 3769–3771; Paal et al., accidental hypothermia, 2021</p>

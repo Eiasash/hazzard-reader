@@ -206,7 +206,7 @@ Patients with a rising PSA and no clinical, symptomatic, or radiographic evidenc
 
 LHRH, luteinizing hormone–releasing hormone.
 
-*[sic — the table says LHRH agonists/antagonists stop the pulsatile secretion of LHRH "from the pituitary"; the book's own p1533 places gonadotropin-releasing hormone secretion in the hypothalamus, and Harrison 22e, p701, gives the drugs acting on pituitary receptors. The table's examples (Zoladex, Lupron, Trelstar) are all agonists]*
+*[sic — the table says LHRH agonists/antagonists stop the pulsatile secretion of LHRH "from the pituitary"; the book's own p1533 places gonadotropin-releasing hormone secretion in the hypothalamus, and Harrison 22e, p701, gives the drugs acting on pituitary receptors. The table's examples (Zoladex, Lupron, Trelstar) are all agonists]* *[sic — not every one is one pill a day: flutamide (Eulexin) is taken three times a day, darolutamide twice a day]*
 
 PSA at the time of recurrence and the PSA-doubling time. PSA-doubling time has been shown to be a useful parameter for monitoring patients and deciding when to initiate treatment after biochemical recurrence. PSA-doubling time of fewer than or equal to 3 months predicts cancer-specific mortality among patients with biochemical recurrence after either RP or EBRT.
 

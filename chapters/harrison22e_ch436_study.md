@@ -57,7 +57,11 @@ Age strongly predicts seizure etiology (Table 436-4, p. 3413). Whereas genetic i
 
 ## Evaluation and differentiating seizure from syncope and psychogenic events
 
-Initial evaluation prioritizes airway/breathing/circulation, halting active seizures, and excluding acute life-threatening triggers (infection, metabolic derangement, drug toxicity) (pp. 3415–3416, Fig. 436-2). Obtain CBC, electrolytes, calcium, magnesium, glucose, hepatic/renal panels, urinalysis, and toxicology screen; perform lumbar puncture if CNS infection is suspected—and **mandatorily in all HIV-infected patients** even without infectious signs (pp. 3416–3417).
+Initial evaluation prioritizes airway/breathing/circulation, halting active seizures, and excluding acute life-threatening triggers (infection, metabolic derangement, drug toxicity) (pp. 3415–3416, Fig. 436-2).
+
+Obtain CBC, electrolytes, calcium, magnesium, glucose, hepatic/renal panels, urinalysis, a toxicology screen in patients at risk, and a 12-lead ECG, because an arrhythmia can look like a seizure.
+
+Perform lumbar puncture, after brain imaging has excluded a mass, if CNS infection is suspected—and **mandatorily in all HIV-infected patients** even without infectious signs (pp. 3416–3417). Do not delay antibiotics for the image.
 
 Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** for structural/cortical lesions and hippocampal sclerosis, though emergent **CT** is used when CNS infection or a mass lesion is suspected and MRI is not immediately available (p. 3418).
 
@@ -79,7 +83,7 @@ Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** f
 
 <p data-content-block="how-to-read"><strong>How to read Table 436-7 (seizure vs. syncope)</strong></p>
 
-- **Most reliable discriminators:** Prolonged motor activity (**30–60 s** vs. **never >15 s**), cyanosis vs. pallor, prolonged postictal confusion (**minutes to hours** vs. **<5 min**), and **post-event muscle aching** (often in seizure) (pp. 3418–3419).
+- **Most reliable discriminators:** Prolonged motor activity (**30–60 s** vs. **never >15 s**), cyanosis vs. pallor, prolonged postictal confusion (**minutes to hours** vs. **<5 min**), and **post-event muscle aching** (often in seizure) (pp. 3418–3419). Older patients can stay confused longer after syncope <span class="study-source-link">(Hazzard p. 669)</span>.
 - **Do not overcall convulsive syncope:** Brief myoclonic/clonic jerks (**1–10 s**) frequently occur at syncope onset (especially if kept upright) due to cerebral hypoperfusion, and **incontinence or headache** cannot reliably separate syncope from seizure (pp. 3418–3419).
 
 - **Psychogenic nonepileptic seizures:** Clues include side-to-side head turning, ictal eye closure, asynchronous large-amplitude limb shaking, four-limb twitching without loss of consciousness, pelvic thrusting, and prolonged waxing-and-waning duration; video-EEG during generalized-appearing spells stays normal, and the 30-min postictal serum prolactin rise seen in most GTC seizures is absent (though unreliable alone). Psychogenic events and true epilepsy often coexist (p. 3419).
@@ -89,7 +93,7 @@ Nearly all new-onset seizures require brain imaging: **MRI is superior to CT** f
 
 ## Antiseizure drug initiation, selection, monitoring, and withdrawal
 
-Seizures provoked solely by a reversible metabolic derangement or drug/toxin are treated by correcting or removing the precipitant without chronic antiseizure drugs (p. 3419). After resection of an epileptogenic structural lesion (tumor, abscess, vascular malformation), patients are typically kept on antiseizure medication for **6–12 months** before attempting withdrawal if seizure-free (p. 3419).
+Seizures provoked solely by a reversible metabolic derangement or drug/toxin are treated by correcting or removing the precipitant without chronic antiseizure drugs (p. 3419). After resection of an epileptogenic structural lesion (tumor, abscess, vascular malformation), patients are typically kept on antiseizure medication for **6–12 months** before attempting withdrawal if seizure-free and no tumor is left (p. 3419).
 
 **When to start after a single unprovoked seizure:** First-year recurrence risk ranges from **31–71%** (p. 3420). Most patients with **≥1 recurrence risk factor** should be treated: **(1) prior brain insult** (e.g., remote stroke or trauma), **(2) epileptiform EEG**, **(3) significant brain imaging abnormality**, or **(4) nocturnal seizure** [p. 3420].
 
@@ -127,23 +131,23 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 
 | Stage of adult SE (Fig. 436-5) | Pharmacologic protocol |
 | --- | --- |
-| **Impending & early SE (5–30 min)** | **Step 1 — IV benzodiazepine:** lorazepam **0.1 mg/kg**, or midazolam **0.2 mg/kg**, or clonazepam **0.015 mg/kg**.<br>**Step 2 — IV antiseizure drug:** phenytoin/fosphenytoin **20 mg/kg**, or valproic acid **20–30 mg/kg**, or levetiracetam **20–30 mg/kg** (p. 3426) |
+| **Impending & early SE (5–30 min)** | **Step 1 — IV benzodiazepine:** lorazepam **0.1 mg/kg** (at most 4 mg per dose), or midazolam **0.2 mg/kg**, or clonazepam **0.015 mg/kg**.<br>**Step 2 — IV antiseizure drug:** phenytoin/fosphenytoin **20 mg/kg**, or valproic acid **20–30 mg/kg**, or levetiracetam **20–30 mg/kg** (p. 3426) |
 | **Established & early refractory SE (30 min–48 h)** | **GCSE / subtle SE:** IV **midazolam** (0.2 mg/kg → 0.2–0.6 mg/kg/h) and/or IV **propofol** (2 mg/kg → 2–10 mg/kg/h) → escalate to **pentobarbital** (5 mg/kg → 1–5 mg/kg/h) or thiopental (1 mg/kg → 1–5 mg/kg/h).<br>**Focal-complex / myoclonic / absence SE:** try further IV/PO antiseizure drug (VPA, LEV, LCM, TPM, PGB) before anesthetic coma (p. 3426) |
 | **Late refractory SE (>48 h)** | Other anesthetics (**isoflurane, desflurane, ketamine**), other drugs (lidocaine, verapamil, magnesium, ketogenic diet, immunomodulation), or surgery/VNS/RNS/ECT/hypothermia (p. 3426) |
 
-**Fosphenytoin** is counted in phenytoin equivalents, and one dose is at most 1500 mg.
+**Fosphenytoin** is counted in phenytoin equivalents, and one dose is at most 1500 mg. The book gives valproate and levetiracetam 20–30 mg/kg; now the load is valproate 40 mg/kg (at most 3000 mg) or levetiracetam 60 mg/kg (at most 4500 mg).
 
 <p data-content-block="how-to-read"><strong>How to read the stages of status epilepticus and their treatment</strong></p>
 
 * **What it is for:** stages generalized convulsive status epilepticus (SE) in adults by duration and ties each stage to the next drug step.
-* **The stages:** impending and early SE (5–30 minutes): an intravenous benzodiazepine (lorazepam 0.1 mg/kg, or midazolam 0.2 mg/kg), then an intravenous antiseizure drug (fosphenytoin or phenytoin 20 mg/kg, valproate 20–30 mg/kg, or levetiracetam 20–30 mg/kg); established and early refractory SE (30 minutes to 48 hours): anesthetic infusion (midazolam or propofol, then pentobarbital or thiopental) with EEG monitoring; late refractory SE (over 48 hours): other anesthetics or drugs, ketogenic diet, immunotherapy, surgery or stimulation.
+* **The stages:** impending and early SE (5–30 minutes): an intravenous benzodiazepine (lorazepam 0.1 mg/kg, at most 4 mg per dose, or midazolam 0.2 mg/kg), then an intravenous antiseizure drug (fosphenytoin or phenytoin 20 mg/kg, valproate 20–30 mg/kg, or levetiracetam 20–30 mg/kg); established and early refractory SE (30 minutes to 48 hours): anesthetic infusion (midazolam or propofol, then pentobarbital or thiopental) with EEG monitoring; late refractory SE (over 48 hours): other anesthetics or drugs, ketogenic diet, immunotherapy, surgery or stimulation.
 * **What it means:** each step starts as soon as the previous one fails; prolonged convulsive SE causes cardiorespiratory, metabolic and neuronal injury.
 * **Exam trap:** after 30–45 minutes convulsions may fade to subtle twitching while electrical seizures continue, so the absence of jerks is not control; EEG is needed.
 * **Memory hook:** the ladder is "**Benzo, Load, Drip, Barbiturate**" (as in the memory hook below the table).
 
 - **Comorbidities, mortality & counseling:** Depression affects **~20–30%** of people with epilepsy (higher suicide risk; **SSRIs** have minimal seizure effect, whereas **TCAs** may lower seizure threshold); *postictal psychosis* occurs after a lucid interval of up to 1 week following seizure clusters (pp. 3426–3427). Mortality is **2–3×** matched controls—driven mainly by underlying **stroke or tumor in older adults**, plus accidents, SE, and **SUDEP** (predominantly young adults with nocturnal convulsive seizures) (p. 3427). <br><br>Advise patients with uncontrolled seizures (affecting awareness or motor control) not to drive (following local laws) and to avoid heights, machinery, or unsupervised swimming/bathing (p. 3427). <br><br>In pregnancy, maintain effective monotherapy (lowest dose) with **folate 1–4 mg/d**, check levels monthly (risk rises if levels drop **>35%**), and give **oral vitamin K 20 mg/d** in the last 2 weeks (+ **1 mg IM** to newborn) for enzyme-inducer exposure (p. 3427).
 
-<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>GCSE ladder: Benzo → Load → Drip → Barbiturate</strong></summary><div class="memory-hook-body"><ul><li><strong>5–30 min:</strong> Lorazepam 0.1 mg/kg (or MDZ 0.2 mg/kg) → IV PHT/fosphenytoin 20 mg/kg (or VPA/LEV 20–30 mg/kg)</li><li><strong>30 min–48 h:</strong> Midazolam and/or propofol infusion → pentobarbital 5 mg/kg bolus + infusion</li><li><strong>Rule of thumb:</strong> Never give more paralytics to "stop" convulsions—paralysis hides ongoing brain injury!</li></ul></div></details>
+<details class="memory-hook"><summary><span class="memory-aid-label">Memory hook</span><strong>GCSE ladder: Benzo → Load → Drip → Barbiturate</strong></summary><div class="memory-hook-body"><ul><li><strong>5–30 min:</strong> Lorazepam 0.1 mg/kg, max 4 mg (or MDZ 0.2 mg/kg) → IV PHT/fosphenytoin 20 mg/kg (or VPA/LEV 20–30 mg/kg; now 40/60)</li><li><strong>30 min–48 h:</strong> Midazolam and/or propofol infusion → pentobarbital 5 mg/kg bolus + infusion</li><li><strong>Rule of thumb:</strong> Never give more paralytics to "stop" convulsions—paralysis hides ongoing brain injury!</li></ul></div></details>
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 436, pp. 3425–3427; Fig. 436-5.</p>
 
@@ -161,7 +165,7 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 | Steady state before dose escalation / withdrawal taper | ≥5 half-lives / taper over 2–3 months (peak relapse in first 3 months) | p. 3424 |
 | Temporal lobectomy seizure freedom / complications | ~70% seizure-free (+15–25% ≥90% reduction) / <5% complications | p. 3425 |
 | Practical GCSE threshold / subtle SE onset | >5 min (traditional 15–30 min) / 30–45 min | pp. 3425–3426 |
-| GCSE first- & second-line IV doses | LZP 0.1 mg/kg (or MDZ 0.2 mg/kg) → PHT 20 mg/kg or VPA/LEV 20–30 mg/kg | p. 3426 |
+| GCSE first- & second-line IV doses | LZP 0.1 mg/kg, at most 4 mg (or MDZ 0.2 mg/kg) → PHT 20 mg/kg or VPA/LEV 20–30 mg/kg.<br>Now: VPA 40, LEV 60 mg/kg | p. 3426 |
 | Depression prevalence / excess mortality in epilepsy | ~20–30% / 2–3× matched population | pp. 3426–3427 |
 
 <p class="section-sources">Sources: Harrison 22e, Ch. 436, pp. 3408–3427.</p>
@@ -193,6 +197,6 @@ Seizures provoked solely by a reversible metabolic derangement or drug/toxin are
 
 <details class="study-self-check" data-check-key="h436:recall-4"><summary>What is the next drug after IV lorazepam fails in generalized convulsive status epilepticus, and why is EEG required if the patient is paralyzed?</summary>
 
-Give an <strong>IV antiseizure loading drug (phenytoin/fosphenytoin 20 mg/kg, valproic acid 20–30 mg/kg, or levetiracetam 20–30 mg/kg)</strong>, escalating to midazolam/propofol infusion if refractory. Neuromuscular blockade masks convulsions while ongoing electrographic seizures continue to cause <strong>irreversible CNS injury</strong>. (Harrison 22e, pp. 3425–3426, Fig. 436-5)
+Give an <strong>IV antiseizure loading drug (phenytoin/fosphenytoin 20 mg/kg, valproic acid 20–30 mg/kg, or levetiracetam 20–30 mg/kg; now valproate 40 and levetiracetam 60 mg/kg)</strong>, escalating to midazolam/propofol infusion if refractory. Neuromuscular blockade masks convulsions while ongoing electrographic seizures continue to cause <strong>irreversible CNS injury</strong>. (Harrison 22e, pp. 3425–3426, Fig. 436-5)
 
 </details>

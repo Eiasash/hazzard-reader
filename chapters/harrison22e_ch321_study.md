@@ -119,7 +119,7 @@ About **1% of cardiac and vascular procedures** lead to AKI requiring dialysis. 
 | **Iodinated contrast (CI-AKI)** | Contrast can cause renal vasoconstriction.<br>**Creatinine rises within 24 to 48 hours, peaks in 3 to 5 days and usually recovers within a week.** | Risk is negligible with normal baseline kidney function.<br>Risk increases with CKD, especially diabetic kidney disease, heart failure or myeloma.<br>FeNa can be below 1%. |
 | **Aminoglycosides** | The kidney filters these drugs freely. They accumulate in the renal cortex and cause tubular necrosis.<br>**AKI usually appears after 5 to 7 days and can first appear after treatment stops.** | Nonoliguric AKI (over 400 mL of urine daily) occurs in 10% to 30% of courses, even at therapeutic levels.<br>Look for hypomagnesemia and hypokalemia that may resist replacement.<br>Urine may contain granular casts and renal tubular epithelial cell casts. |
 | **Vancomycin** | **Direct tubular injury** is more likely at high trough levels or with other nephrotoxic antibiotics.<br>**Crystals can also obstruct the tubules.** | The injury is usually reversible after withdrawal. Recovery has no fixed deadline. |
-| **Amphotericin B** | Risk rises with the dose and duration of treatment.<br>Tubuloglomerular feedback causes vasoconstriction. Reactive oxygen species damage tubular cells. The drug also binds to membrane cholesterol and forms pores. | Look for polyuria, low magnesium, low calcium and metabolic acidosis with a normal anion gap. |
+| **Amphotericin B** | Risk rises with the dose and duration of treatment.<br>Tubuloglomerular feedback causes vasoconstriction. Reactive oxygen species damage tubular cells. The drug also binds to membrane cholesterol and forms pores. | Look for polyuria, low magnesium, low calcium, low potassium and metabolic acidosis with a normal anion gap. |
 | **Acyclovir and cancer drugs** | **Acyclovir** can form obstructing crystals, especially after a high IV bolus or with hypovolemia.<br>**Cisplatin and carboplatin** injure proximal tubules and can cause ATN. Creatinine may rise 3 to 5 days to 2 weeks after the first exposure.<br>**Ifosfamide** can cause Fanconi syndrome with type II renal tubular acidosis.<br>**Bevacizumab, gemcitabine and mitomycin C** can cause thrombotic microangiopathy (TMA).<br>**Immune checkpoint inhibitors** can cause acute interstitial nephritis (AIN). | Lower GFR, PPI use and immune reactions outside the kidney increase the risk with checkpoint inhibitors. |
 | **Drug-induced AIN** | Drugs account for about **75% of biopsy-proven AIN**. They cause an allergic or inflammatory infiltrate in the tubules and interstitium.<br>Review β-lactams, quinolones, sulfonamides, rifampin, PPIs, NSAIDs and immune checkpoint inhibitors. | Urine output is often preserved.<br>Look for sterile pyuria and white cell casts.<br>**Absence of fever, rash or eosinophilia does not exclude AIN**, especially with a PPI. |
 | **Endogenous toxins** | **Rhabdomyolysis and hemolysis:** pigments constrict vessels and injure tubules. Myoglobin or hemoglobin can precipitate with uromodulin, especially in acidic urine.<br>**Tumor lysis syndrome (TLS):** uric acid often exceeds 15 mg/dL and precipitates in tubules.<br>**Myeloma:** light chains form casts with uromodulin. Hypercalcemia can also cause AKI. | **Pigment injury:** a heme-positive dipstick with few red cells and persistent color in the supernatant suggests pigment. FeNa can be below 1%.<br>High CK suggests rhabdomyolysis. High LDH with low haptoglobin suggests hemolysis.<br>**TLS:** potassium, phosphate and uric acid rise while calcium falls.<br>**Myeloma:** think of it after age 60 with a low anion gap. An albumin dipstick misses light chains. |
@@ -169,7 +169,7 @@ About **1% of cardiac and vascular procedures** lead to AKI requiring dialysis. 
 
 **When will a biopsy help?** Consider kidney biopsy when prerenal, postrenal, ischemic and toxic causes are unlikely. It can identify GN, vasculitis, unexplained or persistent AIN, myeloma kidney, TMA or allograft dysfunction. Weigh the bleeding risk, especially with thrombocytopenia or coagulopathy.
 
-**Will oliguric AKI progress?** The furosemide stress test uses **1.0 to 1.5 mg/kg as an IV bolus**. Urine output **below 200 mL in 2 hours** signals a higher risk of progression and need for dialysis.
+**Will oliguric AKI progress?** The furosemide stress test uses **1.0 to 1.5 mg/kg as an IV bolus**. Do it only when volume depletion has been excluded or corrected. Urine output **below 200 mL in 2 hours** signals a higher risk of progression and need for dialysis.
 
 **Markers under study** include KIM-1 and suPAR. NGAL can rise within 2 hours of bypass. Urinary IGFBP7 and TIMP-2 together help predict risk. CXCL9 is under study for AIN.
 
@@ -207,17 +207,17 @@ Aim for **mean arterial pressure above 65 mm Hg**. Give fluid **only for intrava
 - Trials have also failed to show benefit from atrial natriuretic peptide, endothelin antagonists, erythropoietin, prostaglandin analogues, antioxidants, antibodies against leukocyte adhesion molecules or growth factors.
 - **Drug-induced AIN:** stop the culprit immediately. Clinicians sometimes use glucocorticoids if AKI persists or worsens after withdrawal.
 - **Rhabdomyolysis:** start aggressive IV volume replacement early. Harrison describes initial requirements as high as 10 L per day. Reassess the response to avoid fluid overload. The chapter discusses diuretics only after adequate fluids fail to achieve urine output of 200 to 300 mL/hour. It also describes possible benefit from 75 mmol/L sodium bicarbonate in 0.45% saline, with a risk of worsening hypocalcemia.
-- **Tumor lysis:** give IV fluids and either allopurinol or rasburicase.
-- **Hepatorenal syndrome:** liver transplantation is definitive. Bridge with norepinephrine, terlipressin or the combination of octreotide and midodrine. Add IV albumin, 25 to 50 g with a maximum of 100 g/day.
+- **Tumor lysis:** give IV fluids and either allopurinol or rasburicase. Test G6PD before rasburicase: without the enzyme it destroys red cells.
+- **Hepatorenal syndrome:** liver transplantation is definitive. Bridge with norepinephrine, terlipressin or the combination of octreotide and midodrine. Add IV albumin, 25 to 50 g with a maximum of 100 g/day, but withhold it in fluid overload or pulmonary edema.
 - **Scleroderma renal crisis:** use an ACE inhibitor.
-- **Idiopathic TTP:** arrange urgent plasma exchange.
+- **Idiopathic TTP:** arrange urgent plasma exchange and add a glucocorticoid.
 - **Atypical HUS:** complement blockade may help.
 - **Postrenal AKI:** relieve obstruction with a bladder catheter, nephrostomy or ureteral stent, depending on the level. Watch for post-obstructive polyuria.
 
 **Manage volume and electrolytes**
 
-- **Severe volume overload:** restrict sodium and fluid. Harrison describes a 200 mg IV furosemide bolus followed by 10 to 40 mg/h, with or without a thiazide. In decompensated heart failure, stepped diuretic therapy preserved renal function better than ultrafiltration.
-- **Hyperkalemia:** IV calcium protects the heart. Insulin with glucose and an inhaled beta agonist shift potassium into cells. A loop diuretic promotes urinary potassium loss. Potassium binders include sodium zirconium cyclosilicate, patiromer and polystyrene sulfonate.
+- **Severe volume overload:** restrict sodium and fluid. Harrison describes a 200 mg IV furosemide bolus followed by 10 to 40 mg/h, with or without a thiazide. Give the bolus no faster than 4 mg a minute, to protect hearing. In decompensated heart failure, stepped diuretic therapy preserved renal function better than ultrafiltration.
+- **Hyperkalemia:** IV calcium protects the heart. Insulin with glucose and an inhaled beta agonist shift potassium into cells. A loop diuretic promotes urinary potassium loss. Potassium binders include sodium zirconium cyclosilicate, patiromer and polystyrene sulfonate. Polystyrene needs over 4 hours and acts unpredictably: not for an emergency.
 - **Acidosis:** Harrison reserves bicarbonate for severe acidosis, with **both pH below 7.20 and serum bicarbonate below 15 mmol/L**.
 - **Hyperphosphatemia:** limit dietary phosphate and give binders with meals.
 
@@ -316,6 +316,6 @@ Some nephrologists start empirically when BUN exceeds 100 mg/dL and kidney funct
 
 <details class="study-self-check" data-check-key="h321:recall-5"><summary>Which clinical findings—rather than isolated BUN/SCr numbers—mandate urgent dialysis in AKI?</summary>
 
-<strong>Medically refractory volume overload (e.g., furosemide-refractory pulmonary edema), refractory hyperkalemia, refractory metabolic acidosis (pH &lt;7.20 failing bicarbonate), selected dialyzable toxins, or severe uremia</strong> (encephalopathy, asterixis, pericardial rub/effusion, uremic bleeding). Early empirical dialysis before clinical indications has not improved survival in RCTs. (Harrison 22e, p. 2384)
+<strong>Medically refractory volume overload (e.g., furosemide-refractory pulmonary edema), refractory hyperkalemia, refractory metabolic acidosis (for example pH &lt;7.20 failing bicarbonate), selected dialyzable toxins, or severe uremia</strong> (encephalopathy, asterixis, pericardial rub/effusion, uremic bleeding). Early empirical dialysis before clinical indications has not improved survival in RCTs. (Harrison 22e, p. 2384)
 
 </details>

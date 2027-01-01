@@ -51,19 +51,19 @@ An angiography comes only when somebody plans to open the artery.
 
 - A strong statin
 - One antiplatelet drug
-- With symptoms and a low risk of bleeding: rivaroxaban 2.5 mg twice a day beside low-dose aspirin protects heart and leg<span class="study-source-link"> (ACC/AHA, 2024)</span>
+- With symptoms and a low risk of bleeding: rivaroxaban 2.5 mg twice a day beside low-dose aspirin protects heart and leg<span class="study-source-link"> (ACC/AHA, 2024)</span>. Never after hemorrhagic or lacunar stroke, or any stroke within a month
 - With type 2 diabetes also an SGLT2 inhibitor or a GLP-1 drug (liraglutide, semaglutide): fewer infarctions and strokes
 - To stop smoking: counseling **with** varenicline, bupropion or nicotine
 
-**An anticoagulant in full dose for PAD alone does harm**<span class="study-source-link"> (ACC/AHA, 2024)</span>. He takes it only for another reason, such as atrial fibrillation.
+**An anticoagulant in full dose for PAD alone does harm**<span class="study-source-link"> (ACC/AHA, 2024)</span>. He takes it only for another reason, such as atrial fibrillation. With stable PAD he usually takes it alone, without an antiplatelet drug<span class="study-source-link"> (ACC/AHA, 2023)</span>.
 
 **Exam:** four old patients with a high LDL. Who needs no statin? **The very old man with only hypertension and smoking.**
 
 In your clinic you decide this together with him, because past 75 the benefit without a disease of the arteries is not proven. An infarction or PAD needs a statin at any age, and so does diabetes up to 75.
 
-**Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to aspirin with rivaroxaban.
+**Cilostazol** can lengthen the walk by up to 50%. Consider it if claudication still limits him after exercise and smoking cessation. It also slows the platelets, so do not add it to two other blood thinners, such as aspirin with rivaroxaban or with clopidogrel.
 
-> Current practice (not the book): Exam: use cilostazol with caution in heart failure. Now: do not give it in heart failure of any severity. <span class="study-source-link">— EMA, 2013; ACC/AHA, 2024</span>
+> Current practice (not the book): Exam: use cilostazol with caution in heart failure. Now: do not give it in heart failure of any severity, with a creatinine clearance of 25 mL/min or less, or within 6 months of an infarction or coronary stent. <span class="study-source-link">— EMA, 2013; ACC/AHA, 2024</span>
 
 **When is the artery opened?** When he walked for months and still cannot do what he needs, such as his shopping. A short narrowing does well with angioplasty and a stent. A long closed piece is open in only about half of the patients after 6 months.
 
@@ -76,7 +76,7 @@ In your clinic you decide this together with him, because past 75 the benefit wi
 
 | What you find | What to do |
 | --- | --- |
-| **The leg is suddenly painful, cold and pale** | **An emergency: call the vascular surgeon now** and give heparin, unless he bleeds.<br>When feeling or movement begins to go, it can be saved only at once. The pulse does not tell you this. |
+| **The leg is suddenly painful, cold and pale** | **An emergency: call the vascular surgeon now** and give heparin, unless he bleeds, may have an aortic dissection, or once had thrombocytopenia from heparin.<br>When feeling or movement begins to go, it can be saved only at once. The pulse does not tell you this. |
 | **Pain in the foot at rest, a wound that does not heal, or gangrene** | Walking is no longer enough. **Open the artery,** by the book first with a catheter. **Now:** a good vein and a low surgical risk speak for a bypass<span class="study-source-link"> (ACC/AHA, 2024)</span>. |
 | **The same, but at high risk:** over 80, kidney failure, oxygen at home, heart failure. Each adds to it. | A bypass is dangerous for him. **Ask first about a catheter.** If that fails him, an amputation may be the better way to end pain and infection. |
 
@@ -250,7 +250,7 @@ A beta-blocker or doxycycline does not slow the aneurysm down. A statin and an a
 - **C5:** an ulcer that healed
 - **C6:** an open ulcer
 
-**Before compression. First the arteries: feel the pulses, and measure the ABI when they are weak.** Below 0.8 is usually taken as the limit: no strong compression.
+**Before compression. First the arteries: feel the pulses and measure the ABI.** Below 0.8 is usually taken as the limit: no strong compression.
 
 **Then legs up, and a stocking or a bandage:** 20 to 30 mm Hg for varicose veins, 30 to 40 mm Hg for an ulcer. With good arteries 90% of the ulcers heal, if he really wears it.
 
@@ -340,7 +340,7 @@ A beta-blocker or doxycycline does not slow the aneurysm down. A statin and an a
 | **Asymptomatic repair threshold** | Considers asymptomatic CEA above **70%–80%** stenosis if 30-day risk **<3%** and life expectancy **>5 years** | States surgical correction for **70%–99%** asymptomatic stenosis and accepts 30-day stroke/death risk **≤3%** for **>60%** stenosis with life expectancy **>5 years** |
 
 - **Exam, imaging caveats, and surveillance:** Up to **90%** of patients with cerebrovascular disease have concurrent cardiovascular disease, and absence of a carotid bruit does **not** exclude significant stenosis. **MRA** tends to **overestimate** stenosis severity and is limited by cost, availability, and ferrous implants (though many centers now use MRI protocols for pacemakers and ICDs), so reserve it for suspected stroke with intracranial imaging or severe iodinated contrast allergy. Before a carotid intervention, most patients need both duplex and CT angiography. When CT angiography is not possible, two duplex scans are done by different examiners (Israeli Society for Vascular Surgery). <br><br>While the **USPSTF** advises against population screening, Ham's notes selected adults **>60 years** with risk factors (hypertension and CAD, current smoking, first-degree relative with stroke, or planned CABG) may be considered. After revascularization, obtain **postoperative duplex ultrasound within 30 days** (plus contralateral monitoring if >50% stenosis), followed typically by yearly duplex surveillance.
-- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone.<br><br>**TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons.<br><br>Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**. Use **dual antiplatelet therapy** (aspirin plus clopidogrel) after a noncardioembolic carotid TIA or minor stroke for only **21 days**, then one drug alone, when no operation or stent is planned<span class="study-source-link"> (ESVS, 2023)</span>. Combination therapy showed **no benefit** in asymptomatic carotid stenosis.
+- **CEA, TCAR, and medical therapy details:** In symptomatic **>70%** stenosis, CEA lowers 5-year stroke risk from **28% to 13%** compared with medical therapy alone.<br><br>**TCAR** (hybrid neck exposure with flow reversal) is indicated for high-risk anatomy or physiology—age **>75 years**, severe COPD or CAD, prior neck dissection or irradiation, restenosis after CEA/CAS, high inaccessible lesions, contralateral occlusion, or cervical spine immobility—and achieved **~1.4%** 30-day stroke rates (**~0.6%** per-protocol) in the **ROADSTER** trials, with the lowest myocardial infarction rates in observational registry comparisons.<br><br>Give all patients with documented carotid disease a **high-potency statin regardless of cholesterol levels**. Use **dual antiplatelet therapy** (aspirin plus clopidogrel) after a noncardioembolic carotid TIA or minor stroke for only **21 days**, then one drug alone, when no operation or stent is planned<span class="study-source-link"> (ESVS, 2023)</span>.<br><br>Without a stent, combination therapy showed **no benefit** in asymptomatic carotid stenosis. After stenting give both for at least 4 weeks.
 
 <p class="section-sources">Sources: Ham's 8e, pp. 592–595</p>
 
@@ -356,7 +356,7 @@ A beta-blocker or doxycycline does not slow the aneurysm down. A statin and an a
 
 - **Venous leg ulcer features and mimics:** Venous leg ulcers (VLUs) typically occur on the **distal one-third** of the lower leg (mid-calf to just below the ankle) with irregular shapes and well-defined borders. Associated signs include **telangiectasias**, **corona phlebectatica** (dilated ankle/foot veins), **atrophie blanche** (atrophic white scarring), lipodermatosclerosis, and **inverted champagne-bottle leg deformity** (Fig. 33.5). Evaluate for coexisting arterial disease (mixed ulcers) and nonvenous mimics: **malignancy, pyoderma gangrenosum, vasculitis, sickle cell disease, and calciphylaxis**.
 - **Compression cutoffs and adherence:** Arterial disease is often cited as contraindicating compression below an **ABI of 0.8**, though many RCTs use a stricter cutoff of **0.9**. Compression grades span light (**14–17 mm Hg**), moderate (**18–24 mm Hg**), high (**23–35 mm Hg**), and extra-high (**up to 60 mm Hg**); because higher pressure lowers ulcer recurrence at the cost of reduced adherence, prescribe the **highest pressure acceptable to the patient** as **lifelong** therapy.
-- **Wound cleansing, dressings, and disposition:** Cleanse and debride VLUs with a nontoxic agent—**hypochlorous acid** (applied via moistened sterile gauze) is preferred for its antimicrobial action without damaging viable tissue. A **Cochrane review** found **sucralfate** and **silver dressings** increased VLU healing probability. Manage mild-to-moderate VLUs outpatient with wound specialists, and admit patients with limb-threatening disease or severe infection who cannot perform self-care.
+- **Wound cleansing, dressings, and disposition:** Cleanse and debride VLUs with a nontoxic agent—**hypochlorous acid** (applied via moistened sterile gauze) is preferred for its antimicrobial action without damaging viable tissue. A **Cochrane review** found **sucralfate** and **silver dressings** increased VLU healing probability. Manage mild-to-moderate VLUs outpatient with wound specialists, and admit patients with limb-threatening disease or severe infection, above all those who cannot perform self-care.
 
 <figure><img src="hams8e_ch33_figure-33-5_b212f9cb.webp" alt="Figure 33.5"><figcaption>Inverted champagne-bottle leg deformity with venous disease (Ham's 8e, Fig. 33.5, p. 345)</figcaption></figure>
 

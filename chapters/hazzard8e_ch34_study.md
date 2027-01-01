@@ -52,8 +52,8 @@ Decibels measure sound intensity, whereas hertz measure vibration frequency and 
 | Vacuum cleaner | 60–70 dB | Under the 85 dB limit for an 8-hour workday |
 | Screaming child | 70–90 dB | Can pass the 85 dB limit for an 8-hour workday |
 | Occupational workday limit | **85 dB** | Maximum for 8-hour workday |
-| Limit for 15 minutes | 100 dB | Safe for 15 min or less |
-| Mower/chainsaw | 105–110 dB | Safe ~1 min 29 s at 110 dB |
+| Limit for 15 minutes | 100 dB | Safe for 15 min or less in a whole day |
+| Mower/chainsaw | 105–110 dB | Safe ~1 min 29 s in a whole day at 110 dB |
 | Maximum portable player | 115 dB | Over the 110 dB that is safe for 1 min 29 s |
 | Concert, front row | 120 dB | Over the 110 dB that is safe for 1 min 29 s |
 | Jet taking off | 120–130 dB | Over the 110 dB that is safe for 1 min 29 s |
@@ -120,7 +120,7 @@ Initial primary-care evaluation targets treatable conductive causes. Common exam
 - Unremitting tinnitus or vertigo.
 - Fluctuating, asymmetric, or sudden hearing loss. Acute hearing loss with vertigo can be a stroke, and the first sign of a catastrophic basilar artery infarction: think of it first<span class="study-source-link"> (Harrison 22e, p. 247)</span>.
 
-**Sudden sensorineural hearing loss (SNHL)** has an annual incidence of 1 in 10,000. Most affected patients are aged 40 years or older. It presents as acute, painless, unilateral near-complete loss of hearing and speech comprehension.
+**Sudden sensorineural hearing loss (SNHL)** has an annual incidence of 1 in 10,000. Most affected patients are aged 40 years or older. It often presents as acute, painless, unilateral near-complete loss of hearing and speech comprehension.
 
 Urgent otolaryngology evaluation, ideally within 3 days after onset (Lin), is needed because early glucocorticoids may improve recovery. NICE is stricter: refer at once, seen within 24 hours, if it began in the past 30 days.
 
