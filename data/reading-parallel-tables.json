@@ -17,6 +17,29 @@
   "85-1": true,
   "85-2": true,
   "85-3": true,
+  "75-12": {
+    "byColumn": true
+  },
+  "81-5": {
+    "shared": [
+      "Comment"
+    ]
+  },
+  "81-6": {
+    "shared": [
+      "Outcomes"
+    ]
+  },
+  "81-10": {
+    "shared": [
+      "Therapeutic benefits"
+    ]
+  },
+  "81-14": {
+    "shared": [
+      "Notes"
+    ]
+  },
   "59-4": {
     "itemsInHead": true
   },

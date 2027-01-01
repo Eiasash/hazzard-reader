@@ -121,8 +121,7 @@ window.HazzardMemoryAids = (() => {
     }
     content.append(...section.querySelectorAll(':scope>.memory-aid-source'));
     HazzardReading.sourceSections(content);
-    HazzardReading.hookYears(content);
-    box.append(content);section.replaceChildren(box);section.dir=he?'rtl':'auto';
+    box.append(content);HazzardReading.hookYears(box);section.replaceChildren(box);section.dir=he?'rtl':'auto';
   }
   // One renderer for the Study page and the Key numbers page.
   function render(chapter, aids, onStudyPage) {

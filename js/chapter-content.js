@@ -297,19 +297,26 @@ function layOutReadableBlocks(root,{book=false}={}){
       const node=walker.currentNode;if(node.parentElement.closest('[data-reader-metadata],[hidden],.reading-source-former,.reading-tested-former,.source-aside'))continue;
       pieces.push({node,start:text.length});text+=node.data;
     }
-    const edges=new Set([0,text.length]);
+    const edges=new Set([0,text.length]),gaps=new Map();
     for(const gap of block.querySelectorAll('.reading-paragraph-break,br')){
       const following=pieces.find(({node})=>gap.compareDocumentPosition(node)&Node.DOCUMENT_POSITION_FOLLOWING);
-      if(following)edges.add(following.start);
+      if(following){edges.add(following.start);gaps.set(following.start,gap);}
     }
     for(let i=1;i<pieces.length;i++)if(pieces[i].node.parentElement.closest('.reading-ordinal-point')!==pieces[i-1].node.parentElement.closest('.reading-ordinal-point'))edges.add(pieces[i].start);
-    const points=[...text.matchAll(/(?:^|\s)\(([1-9]\d?)\)\s*(?=\S)/g)];
     const cuts=new Map(),safe=readableBoundaries(text);
-    if(block.closest('table')&&points.length>=3&&points.every((m,i)=>+m[1]===i+1)){
-      const scores=!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
-      for(const m of points){
-        const at=m.index+(scores?m[0].length:m[0].indexOf('('));
-        if(at&&at<text.length&&!edges.has(at)&&safe(at)){edges.add(at);cuts.set(at,'point');}
+    // A series inside a cell, (1) (2) (3), (a) (b) (c) or 1 = 2 = 3 =, has a line for each, with its "or" and "and".
+    if(block.closest('table')&&!block.querySelector('.cell-line,p,li'))for(const [series,place] of [
+      [/(?:^|\s)(?:(?:and|or)\s+)?\(([1-9]\d?)\)\s*(?=\S)/g,i=>String(i+1)],
+      [/(?:^|\s)(?:(?:and|or)\s+)?\(([a-z])\)\s*(?=\S)/g,i=>'abcdefghijklmnopqrstuvwxyz'[i]],
+      [/[:;]\s+(\d)(?=\s=\s)/g,i=>String(i+1)]]){
+      const points=[...text.matchAll(series)];
+      if(points.length<3||points.some((m,i)=>m[1]!==place(i)))continue;
+      const scores=points[0][0].includes('(1)')&&!!text.slice(0,points[0].index).trim()&&!/[:;,.]$/.test(text.slice(0,points[0].index).trim());
+      for(const [i,m] of points.entries()){
+        // The word before the first point belongs to the sentence that opens the series.
+        const sign=m.index+Math.max(m[0].indexOf('('),m[0].search(/[^\s:;]/)),at=scores?m.index+m[0].length:i?m.index+m[0].search(/[^\s:;]/):sign,mark=scores?at:sign;
+        if(gaps.get(at)?.dataset.readingBreak)gaps.get(at).dataset.readingBreak='point';
+        if(at&&at<text.length&&!edges.has(at)&&safe(mark)){edges.add(at);cuts.set(at,'point');}
       }
     }
     if(!book&&block.dir==='rtl'&&block.matches('.study-page p')&&text.length>240){

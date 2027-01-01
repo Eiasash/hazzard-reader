@@ -304,8 +304,8 @@ body.nav-page-open #readerViewport,body.nav-page-open #library,body.nav-page-ope
   #fastScrollThumb::after {right:3px;width:7px}
 }
 
-/* Page references flow with the sentence. */
-:is(#reader #copy, #mcqViewport) a[href*="#p"]:not(.pg,.reading-page-trigger,.sheet-row):not(.mcq-ref-link):not(.mcq-ref-page):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a):not([data-card-passage]) {
+/* Page references (#p123) flow with the sentence. A section whose name begins with p (#potassium) is an ordinary link. */
+:is(#reader #copy, #mcqViewport) a:is([href*="#p1"],[href*="#p2"],[href*="#p3"],[href*="#p4"],[href*="#p5"],[href*="#p6"],[href*="#p7"],[href*="#p8"],[href*="#p9"]):not(.pg,.reading-page-trigger,.sheet-row):not(.mcq-ref-link):not(.mcq-ref-page):not(.memory-aid-source a):not(.study-question-row a):not(.clinical-sources a):not(.drug-index a):not([data-card-passage]) {
   display: inline !important;
   min-inline-size: 0 !important;
   min-block-size: 0 !important;

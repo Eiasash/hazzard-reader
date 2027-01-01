@@ -269,6 +269,8 @@ def reading_sections():
                 # transcription. A mere plate caption or name in prose cannot.
                 grid = printed_rows(texts.get(owner+'s', summary), key, photo_anchors=False)
             if grid:
+                # A bare number over the typed rows: the caption as it is printed under the picture names the table.
+                grid['title'] = grid['title'] or next((name for plate in by_number.get(key, []) if (name := original_captions.get(plate.file))), '')
                 grids[key] = grid
                 typed_photos.update((plate.file,key) for plate in by_number.get(key,[]))
                 continue
@@ -287,6 +289,17 @@ def reading_sections():
         corrections = {}
         for match in re.finditer(r'^<strong>(Route correction\b[^\n]*?\b(Figure [\d–-]+[a-z]?)\b[^\n]*?)</strong>', book, re.M):
             corrections[match[2].lower()] = match[1]
+        # So does a note under a caption that says the picture shows something else than its caption.
+        figure = None
+        for line in book.splitlines():
+            if caption := re.match(r'^>?\s*[*_]*(figure \d+-\d+[a-z]?)[.:]?\s', line, re.I):
+                figure = caption[1].lower()
+            elif line.startswith(('#', '![')) and not line.startswith('![Figure'):
+                figure = None
+            note = re.search(r'(?:^>\s*|\*\s*)\*\[sic — (.+)\]\*\s*$', line)
+            if figure and note and re.search(r'\b(?:legend labels|x-axis|scan|illustrates|printed chart|Figure [\d-]+ chart|The diagram shows|The artwork shows)\b', note[1]):
+                text = re.sub(r'\*([^*]+)\*', r'\1', note[1]).strip()
+                corrections.setdefault(figure, text[0].upper()+text[1:]+('' if text.endswith('.') else '.'))
         figure_titles = {}
         for text in (summary, book):
             for image in re.finditer(r'!\[(Figure [\d–.-]+[a-z]?\s*[:. —–-]\s*[^\]\n]+)\]\(([^)\s]+)\)', text, re.I):

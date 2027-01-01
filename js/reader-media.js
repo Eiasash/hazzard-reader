@@ -95,10 +95,10 @@ function openZoom(src,fromNotebook=false,tap=null){
   const rowTitle=src.closest('tr')?.cells[0]?.innerText?.trim();
   const individual=src.closest('td')&&label&&label!=='Zoomed figure';
   title.textContent=individual?[...new Set([rowTitle,label].filter(Boolean))].join(' · '):
-    src.closest('figure')?.querySelector('.reading-table-subject')?.textContent||label;
+    shownName(src.closest('figure')?.querySelector('.reading-table-subject'))||label;
   zoom.setAttribute('aria-label',label);
   const wrong=src.closest('figure')?.querySelector(':scope > .figure-correction'),correction=zoom.querySelector('.zoom-correction');
-  correction.hidden=!wrong;correction.textContent=wrong?tableText(wrong.querySelector(':scope > strong:not(.hook-heading)')):'';
+  correction.hidden=!wrong;correction.textContent=wrong?tableText(wrong).replace(/^Correction\s*/,''):'';
   const caption=zoom.querySelector('.zoom-caption');
   const figureCaption=src.closest('figure')?.querySelector('figcaption:not([data-table-heading-copy])')?.innerText?.trim()||'';
   caption.textContent=/^figure\s+\d+(?:[-–‑]\w+)+\.?$/i.test(figureCaption)?'':figureCaption;
@@ -122,6 +122,13 @@ function openZoom(src,fromNotebook=false,tap=null){
   try{
     if(!fromNotebook){HazzardScreenResume.push({hazzardZoom:1});zoomEntry=location.href;}
   }catch{}
+}
+// A name as it is read: the corrected word and not the printed one behind it, no note.
+function shownName(subject){
+  const copy=subject?.cloneNode(true);
+  for(const word of copy?.querySelectorAll('.sic-replacement')||[])word.replaceWith(word.dataset.shown);
+  for(const note of copy?.querySelectorAll('[hidden],.sic-note,.print-note')||[])note.remove();
+  return tableText(copy);
 }
 window.HazzardOpenZoom=openZoom;
 function closeZoom(fromPop){
@@ -453,7 +460,7 @@ function tableTitle(table,wrap,scan,above,chapter){
   return {caption:headings.length?headings.slice(0,3).join(' · '):section()};
 }
 const numberedTableCaption=/^(Table|טבלה)\s+(\d+(?:[-.–—]\d+[a-z]?)?)(?=\s|[■:—–.,-]|Table\s|$)/iu;
-const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
+const tableCaptionInitials=new Set('AAA AD AF AGS AMDA APA APOE AUD B12 BMI BP CGA CI CKD COPD COVID CT CNS DICE DLB DOAC DSM DVT ECG EKG EMS FDA FIM GERD GI HAND IDSA SHEA AMDA UTI HADS HAS-BLED HBMC HF HFPEF HFREF HIV HSCS ICD ICU IM IV LTSS MRI NIA-AA NPS NSAIDS OH OSA OUD PAD PBS PE PEG PHQ POD PPI PROSPECT PSA PSP REM RZV SD SOAP SPECT SPIKES SUD TIA TPN US VA VAS VTE WHO WOMAC'.split(' '));
 const tableCaptionNames=new Map('Alzheimer American Americans Barthel Bates Beers Clostridium Confucius Cornell Fried Harrison Hazzard Helicobacter Jensen Katz Lewy McGill Medicare Mediterranean Mini-Cog Morisky Parkinson Pfeffer Pylori Reisberg Rockwood States United'.split(' ').map(word=>[word.toUpperCase(),word]));
 tableCaptionNames.set('NSAIDS','NSAIDs');
 tableCaptionNames.set('HFPEF','HFpEF');
@@ -492,7 +499,9 @@ function typedHeading(cell,text){
   if(!/s$/.test(cell.closest('[data-chapter-id]')?.dataset.chapterId||''))return false;
   const row=(cell.parentElement?.matches('tr')?cell.parentElement:cell).cloneNode(true);
   for(const letter of row.querySelectorAll('sup'))letter.remove();
-  return /\p{Ll}/u.test((row.textContent||text).replace(smallInCapitals,''));
+  // The name of a group stands alone in its row (DORA): the column names show that the table is ours. A printed table keeps its own case.
+  const table=cell.closest('table'),head=row.cells?.length===1&&table&&!tableNumber(table)?table.tHead?.textContent:'';
+  return /\p{Ll}/u.test([row.textContent||text,head].join(' ').replace(smallInCapitals,''));
 }
 const printLocator=/\s*(?:\bon\s+)?(?:\bpp?\.\s*\d+(?:\s*[–-]\s*\d+)?(?:,\s*\d{2,4}(?:\s*[–-]\s*\d+)?)*|\b(?:Harrison\s+)?(?:Tables?|Figs?\.|Figures?)\s*\d+-\d+[A-Z]?(?:\s*(?:,|to|and|&|–)\s*\d+-\d+[A-Z]?)*)/g;
 function columnLabel(cell){
@@ -754,11 +763,22 @@ function linesOfCell(cell){
   const value=line=>line.map(n=>n.textContent).join('').trim();
   const bullets=lines.some(line=>/^[•◦▪]/.test(value(line)));
   if(lines.length<2)return;
+  // A line that holds only or, + or and belongs to the choice it brings in. Before a printed number it stays a line.
+  const joined=new Map();
+  for(let i=lines.length-2;i>0;i--){
+    const word=value(lines[i]);
+    if(!/^(?:or|and|and\/or|plus|[+±])$/i.test(word)||!value(lines[i+1])||/^(?:\d{1,2}|[a-z])[.)]\s/i.test(value(lines[i+1])))continue;
+    const space=document.createElement('span');space.dataset.readerMetadata='table';space.textContent=' ';
+    const [join]=lines.splice(i,1);lines[i].unshift(...join,space);joined.set(lines[i],/^or$/i.test(word)?'or':'plus');
+  }
+  const mixed=new Set(joined.values()).size>1;
   if(!bullets){
     cell.replaceChildren();
     for(const line of lines){
       if(!value(line))continue;
       const block=document.createElement('div');block.className='cell-line';block.append(...line);cell.append(block);
+      // (A or B) + (C or D): a line between the two groups of choices.
+      if(mixed&&joined.get(line)==='plus')block.classList.add('cell-group');
       // The line that opens the others is no point of its own.
       if(/:$/.test(value(line))&&!cell.querySelector('.cell-line ~ .cell-line'))block.classList.add('cell-lead');
       if(/^(?!or\b|and\b|to\b|mg\b|vs\b)[a-z]+(?![A-Za-z\d])/.test(value(line))&&!/^\d+$/.test(reader.cid))HazzardChapterContent.capitalizeBoxStart(block);
@@ -844,6 +864,19 @@ function groupRepeatedTableLabels(table){
     }
   }
 }
+// Under the name of a group the first cell that is left names its card: the finding, the drug.
+function groupedNames(table,rows,cells){
+  if(!table.hasAttribute('data-grouped-rows'))return new Set();
+  const names=[];
+  for(const row of rows){
+    if(row.hasAttribute('data-group-band'))continue;
+    const list=cells(row),text=tableText(list[0]);
+    if(list.length<2||list[0].matches('[data-paired-fields]')||list[0].querySelector('br,ul,ol,p,.cell-line')||!/\p{L}{2}/u.test(text)||text.length>90)return new Set();
+    names.push(list[0]);
+  }
+  // A value that comes again and again (Yes, High) names nothing.
+  return new Set(new Set(names.map(tableText)).size>names.length*.8?names:[]);
+}
 function splitTableLines(cell){
   const lines=[[]];
   for(const node of cell.childNodes){
@@ -852,6 +885,14 @@ function splitTableLines(cell){
   return lines.filter(line=>line.some(n=>n.textContent.trim()||n.matches?.('img,svg')));
 }
 const tableLineText=line=>line.map(n=>n.textContent).join('').trim();
+// A printed bullet stays in the text and is not drawn beside ours.
+function hideBullet(line){
+  const first=document.createTreeWalker(line,NodeFilter.SHOW_TEXT).nextNode(),marker=first?.data.match(/^\s*[•◦▪]\s*/);
+  if(!marker)return;
+  const tail=first.splitText(marker[0].length),hidden=document.createElement('span');
+  hidden.hidden=true;first.before(hidden);hidden.append(first);
+  return tail;
+}
 function moveTableLine(cell,line,cls='cell-line'){
   const block=document.createElement('div');block.className=cls;block.append(...line);cell.append(block);return block;
 }
@@ -942,7 +983,22 @@ function pairedParallelLists(table,heads,rows,layout){
   for(const row of rows){row.hidden=true;originals.append(row);}
   for(const head of heads)head.hidden=true;
 }
+// Table 75-12 joins its criteria down the columns ("None and", "1 index or"): a card is a risk level with all its criteria.
+// The rows of the print stay as they are and stand so in the grid; the cards only draw the cells in the other order.
+function cardsByColumn(table,rows,head,cells){
+  const raised=text=>[...text].map(letter=>'ᵃᵇᶜᵈᵉᶠᵍʰⁱʲ'['abcdefghij'.indexOf(letter)]||letter).join('');
+  table.dataset.byColumn='';
+  for(const [column,name] of cells(head).entries())name.style.setProperty('--card-order',column*100);
+  for(const [i,row] of rows.entries()){
+    const [name,...values]=cells(row),label=name.cloneNode(true);
+    for(const letter of label.querySelectorAll('sup'))letter.textContent=raised(letter.textContent);
+    for(const [column,cell] of values.entries()){
+      cell.style.setProperty('--card-order',(column+1)*100+i+1);cell.dataset.column=fieldName(tableText(label));cell.dataset.field=i;
+    }
+  }
+}
 function parallelColumns(table,layout){
+  if(layout?.byColumn||layout?.shared)return;
   if(table.closest('#mcqViewport,#flashcardView,.study-numbers')||table.querySelector('[data-paired-fields]'))return;
   const heads=[...table.tHead?.rows||[]],bottom=heads.at(-1);
   if(!bottom||bottom.cells.length<2)return;
@@ -1001,6 +1057,8 @@ function parallelColumns(table,layout){
       }
       for(const [i,parts] of lines.entries()){
         const line=moveTableLine(container,parts);
+        hideBullet(line);
+        if(/:$/.test(tableLineText(parts))&&lines[i+1])line.classList.add('cell-lead');
         if(!i)for(const attr of cell.attributes)if(attr.name.startsWith('data-')||attr.name==='id')line.setAttribute(attr.name,attr.value);
         if(!i)cell.removeAttribute('id');
         if(parts.some(n=>n.matches?.('strong,b')&&tableText(n)===tableLineText(parts)))line.classList.add('parallel-line-title');
@@ -1056,10 +1114,33 @@ function tickTable(table){
     const label=document.createElement('span');label.dataset.readerMetadata='table';label.textContent=text?'Yes':'No';cell.append(original,label);
   }
 }
+// Clindamycin OR Cephalexin in one cell and their two doses in the next: each choice is one line with its own dose and route.
+function pairOptions(rows,at){
+  const options=rows.map(row=>{
+    const names=[],doses=row.cells[at+1]?splitTableLines(row.cells[at+1]):[];let join=null;
+    for(const line of row.cells[at]?splitTableLines(row.cells[at]):[]){
+      if(/^or$/i.test(tableLineText(line))){join=line;continue;}
+      names.push({line,join});join=null;
+    }
+    return names.length&&names.length===doses.length?{row,names,doses}:null;
+  });
+  if(options.some(option=>!option)||!options.some(({names})=>names.some(name=>name.join)))return;
+  for(const {row,names,doses} of options){
+    const cell=row.cells[at],dose=row.cells[at+1];
+    cell.replaceChildren();cell.dataset.pairedFields='';cell.colSpan=2;dose.hidden=true;
+    for(const [i,{line,join}] of names.entries()){
+      const pair=document.createElement('div'),value=document.createElement('div');pair.className='drug-dose-pair paired-option';value.className='paired-value';
+      if(join){const space=document.createElement('span');space.dataset.readerMetadata='table';space.textContent=' ';line.unshift(...join,space);}
+      moveTableLine(pair,line,'paired-name');moveTableLine(value,doses[i],'paired-line');pair.append(value);cell.append(pair);
+    }
+  }
+}
 function pairDrugLines(table){
   const head=[...table.tHead?.rows||[]].at(-1);
   if(!head||head.cells.length<2)return;
   const labels=[...head.cells].map(tableText);
+  const second=labels.findIndex((label,i)=>i&&/^(?:antibiotic|drug|agent)s?$/i.test(label)&&/^dos(?:e|age|ing)/i.test(labels[i+1]||''));
+  if(second>0)pairOptions([...table.tBodies].flatMap(body=>[...body.rows]),second);
   const antibodyPair=/^autoantibody$/i.test(labels[0])&&/^target autoantigen\b/i.test(labels[1]);
   if(!antibodyPair&&(!/drug|agent|class|insulin|test|practice|target autoantigen/i.test(labels[0])||
      !/dos(?:e|age|ing)|onset|frequency/i.test(labels[1])))return;
@@ -1067,12 +1148,7 @@ function pairDrugLines(table){
   for(let i=2;!antibodyPair&&i<labels.length&&/dos(?:e|age|ing)|onset|peak|duration|frequency/i.test(labels[i]);i++)columns.push(i);
   const trim=line=>tableLineText(line).replace(/^[•◦▪]\s*/,'');
   const bullet=line=>/^[•◦▪]/.test(tableLineText(line));
-  const addLine=(target,line)=>{
-    const el=moveTableLine(target,line,'paired-line');
-    const walker=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n=walker.nextNode();
-    const marker=n?.data.match(/^\s*[•◦▪]\s*/);
-    if(marker){const tail=n.splitText(marker[0].length),hidden=document.createElement('span');hidden.hidden=true;n.before(hidden);hidden.append(n);}
-  };
+  const addLine=(target,line)=>{hideBullet(moveTableLine(target,line,'paired-line'));};
   for(const row of [...table.tBodies].flatMap(body=>[...body.rows])){
     const cells=[...row.cells],first=cells[0];
     if(!first||columns.some(i=>!cells[i]||cells[i].hidden))continue;
@@ -1250,6 +1326,13 @@ function groupSpecificFields(table,number){
   }
   if(number==='44-4')table.dataset.blankGrid='';
 }
+// "In high-risk patients (...)" between two lists is the title of the list under it.
+function listLeads(table){
+  for(const lead of table.querySelectorAll('tbody :is(td,th) p')){
+    const text=tableText(lead);
+    if(lead.nextElementSibling?.matches('ul,ol')&&text.length<=130&&!/[.;,]$/.test(text)&&!lead.matches('.reading-subtitle,.book-lead,.printed-notes *'))lead.classList.add('list-lead');
+  }
+}
 function layoutTableHierarchy(table,number){
   const rows=[...table.tBodies].flatMap(b=>[...b.rows]).filter(r=>!r.hidden);
   const singleGroups=new Set(['36-2','102-3','9-7']);
@@ -1365,6 +1448,7 @@ function layoutGrid(table){
   pairDrugLines(table);
   parallelColumns(table,parallelLayout);
   layoutTableHierarchy(table,number);
+  listLeads(table);
   if(number==='41-1')consolidateScheduleColumns(table);
   if(/^קל להתבלבל: תשוש/.test(tableHeadings.get(table)?.caption||''))table.dataset.uniformFields='';
   const keyTable=!!table.closest('.study-numbers,.cram-numbers');
@@ -1436,6 +1520,7 @@ function layoutGrid(table){
   let carry='',span=0;
   const namedFields=new Set();
   const hebrew=/[\u05D0-\u05EA]/.test(table.rows[0]?.textContent||'');
+  const items=groupedNames(table,rows,cells);
   for(const row of rows){
     const shown=cells(row);
     if(!shown.length)continue;
@@ -1470,7 +1555,8 @@ function layoutGrid(table){
           // "**Zoster** (recombinant)": the name is the bold part, and what stands beside it is plain.
           if([...cell.children].some(node=>node.matches('strong')&&tableText(node)&&tableText(node)!==text))cell.dataset.rowNameLead='';
         }else if(cell.querySelector(':scope > :is(p,strong,em)'))cell.querySelector(':scope > :is(p,strong,em)').classList.add('row-band');
-      }else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
+      }else if(col===0&&items.has(cell))cell.classList.add('item-name');
+      else if(!parallelList&&rowFields[col]&&!cell.hasAttribute('data-paired-fields')){
         let label=rowFields[col];
         if(number==='5-1'&&/^Age-adjusted ratio/i.test(tableText(row.cells[0]))){
           label='Age-adjusted ratio · '+(col<=2?'1960':'2017');
@@ -1506,7 +1592,7 @@ function layoutGrid(table){
       const title=cell.matches('.row-name,.row-band')&&separateRowLocator(cell);
       for(const band of cell.querySelectorAll('.row-band'))separateRowLocator(band);
       if(col===0&&cell.rowSpan>1){carry=title||text;span=cell.rowSpan-1;}
-      if(!cell.matches('.row-name,.row-band')){
+      if(!cell.matches('.row-name,.row-band,.item-name')){
         const value=document.createElement('div');value.className='cell-value';value.append(...cell.childNodes);cell.append(value);
         if(cell.dataset.columnNote){
           const title=document.createElement('div');title.className='table-field-note-label';title.dataset.readerMetadata='table';
@@ -1530,6 +1616,36 @@ function layoutGrid(table){
     }
   }
   sayAbove(table,rows,cells);
+  if(parallelLayout?.byColumn)cardsByColumn(table,rows,head,cells);
+  if(parallelLayout?.shared)shareValues(table,rows,cells,parallelLayout.shared);
+  // The notes are as wide as the columns that are left: Table 105-6 folds two into one.
+  for(const cell of table.tFoot?.querySelectorAll('.printed-notes')||[])if(cell.colSpan>columns)cell.colSpan=columns;
+}
+// A comment that the print repeats in row after row (Table 81-5) stands once on the cards, in the first, which says for whom
+// else it holds. In the grid each row keeps its own. Only the columns named in data/reading-parallel-tables.json: a dose,
+// a treatment or a warning stands on every card it belongs to.
+function shareValues(table,rows,cells,shared){
+  const list=row=>row.hasAttribute('data-group-band')?[]:cells(row);
+  for(let at=0;at<rows.length;at++){
+    const first=list(rows[at]);
+    for(const [column,cell] of first.entries()){
+      const text=tableText(cell);
+      if(!column||!shared.includes(cell.dataset.column)||cell.dataset.sharedAbove!==undefined||cell.matches('[data-dashes],[data-empty-detail]'))continue;
+      const run=[rows[at]];
+      for(let next=at+1;next<rows.length&&list(rows[next]).length===first.length&&tableText(list(rows[next])[column])===text;next++)run.push(rows[next]);
+      if(run.length<2)continue;
+      const short=c=>tableText(c?.querySelector('.cell-line')||c).split(/\s*\(/)[0],whole=c=>[...c.querySelectorAll('.cell-line')].map(tableText).join(' ')||tableText(c);
+      // What tells the cards apart is their name, or the first field that differs (the therapies of dyspnea).
+      const named=first.findIndex((c,i)=>i!==column&&new Set(run.map(row=>tableText(list(row)[i]))).size>1);
+      // Two cards of one drug (albuterol) go by their whole name, with the brand.
+      const own=named<0?'':short(first[named]),names=named<0?[]:[...new Set(run.slice(1).map(row=>list(row)[named]).map(c=>short(c)===own?whole(c):short(c)))].filter(name=>name&&name.length<=60&&name!==whole(first[named]));
+      if(!names.length)continue;
+      const label=cell.dataset.column+' (also for '+names.join(', ')+')',note=cell.querySelector(':scope > .table-field-note-label')?.firstChild;
+      if(note)note.data=label;
+      cell.dataset.column=label;cell.dataset.sharedValue='';
+      for(const row of run.slice(1))list(row)[column].dataset.sharedAbove='';
+    }
+  }
 }
 // "Same as above" on a card sends him back past other cards: the card shows the words it means, and whose they are.
 function sayAbove(table,rows,cells){
@@ -1549,23 +1665,31 @@ function sayAbove(table,rows,cells){
     }
   }
 }
+const longestWord=text=>Math.max(0,...text.split(/[\s\u200b]+|(?<=[–-])/).map(boldWidth));
 function sideColumn(table,names){
-  const field=Math.max(0,...names.flatMap(text=>[...text.split(/[\s\u200b]+|(?<=[–-])/).map(boldWidth),boldWidth(text)*.56]));
-  if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,8.6).toFixed(2)+' * var(--field-size) + 2px)');
+  const word=Math.max(0,...names.map(longestWord)),field=Math.max(word,...names.map(text=>boldWidth(text)*.56));
+  if(field>5.8)table.style.setProperty('--field-width','calc('+Math.min(field,Math.max(word,8.6)).toFixed(2)+' * var(--field-size) + 2px)');
   else table.style.removeProperty('--field-width');
 }
 // A text stands beside the name of its field. Where one is longer than eight lines, the texts of its
 // table that wrap stand under their names with the whole width, and the titles inside them say again whose they are.
 const LONG_FIELD=8;
+// A correction in a cell is no text of the table: it does not decide its form.
+const correctionHeight=cell=>[...cell.querySelectorAll('.cell-correction')].reduce((sum,note)=>sum+note.offsetHeight+6,0);
 function placeCardFields(table,line){
   const cells=[...table.querySelectorAll('tbody td[data-field]')];
   for(const cell of cells)cell.removeAttribute('data-long-field');
   if(table.dataset.columns==='2'||table.hasAttribute('data-one-value'))return;
-  const shown=cells.filter(cell=>cell.offsetWidth),names=new Map(shown.map(cell=>[cell.dataset.field,cell.dataset.column]));
+  const shown=cells.filter(cell=>cell.offsetWidth&&!cell.hasAttribute('data-shared-value')),names=new Map(shown.map(cell=>[cell.dataset.field,cell.dataset.column]));
+  // A name whose longest word would take more than two fifths of the card stands above its text. It is never cut.
+  const size=shown.length?parseFloat(getComputedStyle(shown[0],'::before').fontSize):0,above=new Set([...names].filter(([,name])=>
+    longestWord(name)*size+2>Math.max(8.6*size+2,shown[0].clientWidth*.42)).map(([field])=>field));
+  for(const cell of shown)if(above.has(cell.dataset.field))cell.dataset.longField='';
+  for(const field of above)names.delete(field);
   sideColumn(table,[...names.values()]);
   // A column moves only if a text of it gets shorter there: lists of single words gain nothing from the whole width.
-  const high=cell=>Math.round(Math.max(0,...[...cell.querySelectorAll(':scope > :is(.cell-value,.said-above)')].map(text=>text.offsetHeight))/line);
-  const beside=new Map(shown.map(cell=>[cell,high(cell)]).filter(([,lines])=>lines>1));
+  const high=cell=>Math.round((Math.max(0,...[...cell.querySelectorAll(':scope > :is(.cell-value,.said-above)')].map(text=>text.offsetHeight))-correctionHeight(cell))/line);
+  const beside=new Map(shown.filter(cell=>names.has(cell.dataset.field)).map(cell=>[cell,high(cell)]).filter(([,lines])=>lines>1));
   if(![...beside.values()].some(lines=>lines>LONG_FIELD))return;
   for(const cell of beside.keys())cell.dataset.longField='';
   const won=new Map([...beside].map(([cell,lines])=>[cell,lines-high(cell)]));
@@ -1573,9 +1697,9 @@ function placeCardFields(table,line){
     long=worth?[...beside.keys()].filter(cell=>gains.has(cell.dataset.field)):[];
   for(const cell of beside.keys())if(!long.includes(cell))cell.removeAttribute('data-long-field');
   if(!long.length)return;
-  sideColumn(table,[...new Set(shown.filter(cell=>!long.includes(cell)).map(cell=>names.get(cell.dataset.field)))]);
+  sideColumn(table,[...new Set(shown.filter(cell=>names.has(cell.dataset.field)&&!long.includes(cell)).map(cell=>names.get(cell.dataset.field)))]);
   for(const cell of long){
-    const title=cell.parentElement.querySelector(':scope > .row-name'),owner=title&&(title.hasAttribute('data-row-name-lead')?tableText(title.querySelector('strong')):tableText(title)).split(/\s*\(/)[0];
+    const title=cell.parentElement.querySelector(':scope > :is(.row-name,.item-name)'),owner=title&&(title.hasAttribute('data-row-name-lead')?tableText(title.querySelector('strong')):tableText(title)).split(/\s*\(/)[0];
     for(const band of cell.querySelectorAll('.row-band'))if(owner&&owner.length<=32&&!tableText(band).includes(owner))band.dataset.owner=owner;
   }
 }
@@ -1652,7 +1776,7 @@ function outgrown(table,limit,line){
     if(cell.scrollWidth>cell.clientWidth+1)return true;
     if(row.parentElement===table.tFoot||columns>1&&cell.colSpan>=columns||row.offsetHeight-17<=lines*line+2)return false;
     measure.selectNodeContents(cell);
-    return measure.getBoundingClientRect().height>lines*line+2;
+    return measure.getBoundingClientRect().height-correctionHeight(cell)>lines*line+2;
   }));
 }
 function shortCells(table){
@@ -1677,8 +1801,11 @@ function fitReadingGrid(table){
   table.dataset.fitGeometry=geometry;
   table.classList.remove('visual-cards','close-columns');
   const limit=box.clientWidth-parseFloat(style.marginLeft)-parseFloat(style.marginRight),line=parseFloat(style.lineHeight);
-  let cards=table.hasAttribute('data-key-number-grid')||outgrown(table,limit,line);
-  if(cards&&!table.hasAttribute('data-key-number-grid')&&shortCells(table)){
+  // Where some rows carry their field names (Onset, Peak, Duration), the others do too.
+  const named=[...table.querySelectorAll('tbody > tr:not([hidden]) > :first-child[data-paired-fields]:is([colspan])')].length;
+  const fixed=table.hasAttribute('data-key-number-grid')||named>0&&[...table.tBodies].some(body=>[...body.rows].some(row=>!row.hidden&&!row.hasAttribute('data-group-band')&&row.cells[0]?.colSpan===1&&row.cells.length>2));
+  let cards=fixed||outgrown(table,limit,line);
+  if(cards&&!fixed&&shortCells(table)){
     table.classList.add('close-columns');cards=outgrown(table,limit,line);
     if(cards)table.classList.remove('close-columns');
   }
@@ -1789,15 +1916,16 @@ function hideMediaAnnouncement(wrap,kind,number,caption=''){
   if(!number)return;
   for(const side of ['previousElementSibling','nextElementSibling']){
     const line=neighbor(wrap,side);
-    if(!line?.matches('p')||line.querySelector('img,svg,table,button,[data-marked],[data-mark-key]')||
+    if(!line?.matches('p,.note')||line.querySelector('img,svg,table,button,[data-marked],[data-mark-key]')||
        line.matches('[data-marked],[data-mark-key]'))continue;
     const text=tableText(line);
-    const lead=/^(Table|Figure)\s+(\d+\s*[-–.]\s*\d+[a-z]?)(?:\s*\(pp?\.\s*[\d–-]+\))?\s*[:—–]\s*/i.exec(text);
+    const lead=/^(Table|Figure)\s+(\d+\s*[-–.]\s*\d+[a-z]?)(?:\s*\(pp?\.\s*[\d–-]+\))?\s*[:.—–]\s*/i.exec(text);
     if(!lead||lead[1].toLowerCase()!==kind.toLowerCase()||
        lead[2].toLowerCase().replace(/\s/g,'').replace(/[–.]/g,'-')!==number)continue;
     const description=text.slice(lead[0].length);
-    const normalized=value=>value.replace(/[.\s]+$/,'').trim().toLowerCase();
+    const normalized=value=>value.replace(/^(?:Table|Figure)\s+[\d–.-]+[a-z]?\s*[:.—–-]\s*/i,'').replace(/\s*\(pp?\.[^)]*\)/gi,'').replace(/[.\s]+$/,'').trim().toLowerCase();
     if(caption&&normalized(text)===normalized(caption)){line.dataset.tableHeadingCopy='';continue;}
+    if(line.matches('.note'))continue;
     if(!/\d|[!?]|\.\s+\S/.test(description)&&
       /^(?:what (?:to do|it shows|is included)|side-by-side (?:features|comparison)|uses and limits|examples? of |comparison of |summary of |overview of |criteria for |components of )/i.test(description))
       line.dataset.tableHeadingCopy='';
@@ -1820,6 +1948,8 @@ function mountFigure(figure){
     }
   }
   title=plainName(title.replace(/^(Figure\s+\d+)\s*:\s*(\d+[a-z]?)\b/i,'$1-$2'));
+  const wrong=reader.copy._readingMaterial?.corrections?.[/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0].toLowerCase()];
+  if(wrong)title=title.replace(/\s*\[sic\b(?:[^[\]]|\[[^[\]]*\])*\]/giu,'').trim();
   const id=/^figure\s+\d+[-–.]\s*\d+[a-z]?/i.exec(title)?.[0];
   const figureNumber=(figure.id||'').match(/^book-figure-(\d+-\d+[a-z]?)/i)?.[1]||
     diagramNumber(image.alt||'')||imageBasename(image).match(/(?:figure-?)(\d+-\d+[a-z]?)(?=[_.-])/i)?.[1]||diagramNumber(title);
@@ -1852,10 +1982,9 @@ function mountFigure(figure){
       figure.append(rest);
     }
   }
-  const wrong=id&&reader.copy._readingMaterial?.corrections?.[id.toLowerCase()];
   if(wrong){
-    const box=document.createElement('p');box.className='study-current-practice figure-correction';box.dataset.readerMetadata='correction';
-    box.innerHTML='<strong class="hook-heading">Correction</strong><strong>'+wrong+'</strong>';image.before(box);
+    const box=document.createElement('div');box.className='study-current-practice figure-correction';box.dataset.readerMetadata='correction';
+    box.innerHTML='<strong class="hook-heading">Correction</strong><span>'+wrong+'</span>';image.before(box);
   }
   const words=[...figure.querySelectorAll('.figure-words')];
   if(!words.length&&id){
@@ -1903,6 +2032,22 @@ function noteLines(wrap){
   }
   return lines;
 }
+// The print can set the same notes twice, on both pages of a table: the longer copy stands.
+function oneNote(notes){
+  const words=node=>tableText(node).replace(/\[sic\b[^\]]*\]/gi,'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
+  const lines=[...notes?.querySelectorAll(':scope > p')||[]].map(node=>({node,words:words(node),whole:tableText(node).length}));
+  for(const line of lines){
+    if(line.words.length<20||line.node.querySelector('[id]'))continue;
+    if(lines.some(other=>other!==line&&!other.twice&&other.words.includes(line.words)&&(other.words.length>line.words.length||other.whole>=line.whole))){
+      line.twice=true;line.node.dataset.tableHeadingCopy='';
+    }
+  }
+}
+// "Geriatric dosage*" on a Study page: the paragraph with the star right behind the table explains it, in the full screen too.
+function starNote(table,wrap){
+  const line=neighbor(wrap,'nextElementSibling');
+  if(line?.matches('p')&&/^\*[^*\s]/.test(tableText(line)))noteCell(table).append(line);
+}
 // The transcription ends at the first ordinary paragraph. Keep the printed
 // notes and abbreviation key in the same table, outside the body row count.
 function printedNotes(table,wrap,number){
@@ -1914,7 +2059,12 @@ function printedNotes(table,wrap,number){
   }
   if(!scan){
     for(const note of table.parentElement.querySelectorAll(':scope > .book-table-footnote'))append(note);
-    for(const line of [...noteLines(wrap),...wrap._laterNotes||[]])append(line);
+    for(const line of [...noteLines(wrap),...wrap._laterNotes||[]]){
+      const list=/:$/.test(tableText(line))&&line.nextElementSibling;
+      append(line);
+      if(list&&list.matches('ul,ol'))append(list);
+    }
+    oneNote(notes);
   }
   // The print can set a paragraph between the table and its notes. Its own letters, not yet explained, still name them.
   if(!scan){
@@ -2104,6 +2254,7 @@ function mountReadingTable(parts,order){
   for(const photo of photos)aliasTableImage(photo,grid,wrap);
   if(grid){
     if(/^\d+$/.test(reader.cid))printedNotes(grid,wrap,number);
+    else if(!scan)starNote(grid,wrap);
     if(number==='46-2')for(const row of grid.rows)
       if(/^\(table continues on p\. 694\)$/i.test(tableText(row)))row.dataset.tableHeadingCopy='';
     if(number==='figure-46-1'||number==='figure-46-2')formatWoundFigure(grid);
@@ -2542,9 +2693,6 @@ function showTable(table,markId,switching=false){
    for(const cell of enlarged.querySelectorAll('tbody :is(td,th)'))if(!tableText(cell)&&!cell.querySelector('img,svg,button,a'))cell.dataset.emptyDetail='';
    for(const control of enlarged.querySelectorAll('.reading-more-row'))control.remove();
    for(const row of enlarged.querySelectorAll('[data-extra-row]'))delete row.dataset.extraRow;
-   // Notes printed under three columns must not hold two empty ones open beside a list.
-   const columns=Number(enlarged.dataset.columns)||0;
-   for(const cell of columns?enlarged.querySelectorAll('[colspan]'):[])if(cell.colSpan>columns)cell.colSpan=columns;
    if(!enlarged.matches('.visual-grid'))layoutGrid(enlarged);
   HazzardEvidence.cloneTableControls(table,enlarged);
   for(const node of enlarged.querySelectorAll('[id],[tabindex],[data-unit]')){
@@ -2562,7 +2710,7 @@ function showTable(table,markId,switching=false){
    raiseNoteLetter(name,table.closest('.reading-table-frame')?.querySelector('.reading-table-subject'));
    tableDialog.setAttribute('aria-label',viewerTableTitle(table,true));
    if(record)head.querySelector('.table-close').before(tableBookmarkButton(record,tableDialog.lang==='he'));
-  stage.replaceChildren(enlarged);if(!tableDialog.open)HazzardControls.viewer(tableDialog);
+  stage.replaceChildren(enlarged,...tableCompany(table));if(!tableDialog.open)HazzardControls.viewer(tableDialog);
   HazzardChapterContent.layOutReadableBlocks(enlarged,{book:versions?.book===table||/^\d+$/.test(reader.cid)});
    const activeTableURL=new URL(location.href);
    const last=history.state?.tableVisit;
@@ -2589,6 +2737,23 @@ function showTable(table,markId,switching=false){
     tableDialog.querySelector('.table-close').focus({preventScroll:true});
   }
    tableDialogURL=location.href;
+}
+// What belongs to a table and stands beside it on the page: its Current practice box, its correction and its notes.
+function tableCompany(table){
+  const frame=table.closest('.reading-table-frame'),company=[];
+  for(let node=frame?.nextElementSibling;node;node=node.nextElementSibling){
+    if(node.matches('[hidden],[data-reader-metadata],[data-table-heading-copy],.reading-source-former,.reading-tested-former'))continue;
+    if(!node.matches('.dose-note-open')&&node._readingNoteOwner!==frame&&!/^(?:Current practice|Correction|נוהג עדכני)/.test(tableText(node.matches('.study-current-practice')?node:null)))break;
+    company.push(node.cloneNode(true));
+  }
+  for(const note of frame?.querySelector(':scope .reading-media-footer .print-note')?._notes||[]){
+    const box=document.createElement('div');box.className='dose-note-open';
+    for(const part of note.childNodes)if(!part.hidden)box.append(part.cloneNode(true));
+    for(const line of box.querySelectorAll('[hidden]'))line.remove();
+    company.push(box);
+  }
+  for(const box of company)for(const node of [box,...box.querySelectorAll('[id],[data-unit],[data-mark-key],[data-marked]')])for(const key of ['id','data-unit','data-mark-key','data-marked'])node.removeAttribute(key);
+  return company;
 }
  function setTableLayout(layout,scale=1){
    const blankGrid=tableDialog.lastElementChild.firstElementChild.hasAttribute('data-blank-grid');
