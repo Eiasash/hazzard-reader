@@ -2040,7 +2040,7 @@ if(matchMedia('(pointer: coarse)').matches){
   addEventListener('touchstart',event=>{
     reset();swallowClick=false;
     const target=event.target;
-    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel')||
+    if(event.touches.length!==1||blockedAtContact||blocked()||!target.closest?.('main,#panel,#chapterHeader')||
        target.closest('input,textarea,select,[contenteditable=true],#appTabs')||tableScrollsSideways(target)||!atTop(target))return;
     const finger=event.touches[0];
     pull={target,id:finger.identifier,x:finger.clientX,y:finger.clientY,dragging:false,ready:false};
