@@ -2,6 +2,17 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1148",
+      "date": "2027-01-01",
+      "changes": [
+        "Facts that had been lost from the explanations are back in about 1,250 questions: numbers, doses, side effects, conditions, and why a wrong choice is wrong. Nothing was taken out for them.",
+        "Sentences that promised too much now say what is true: \"never\", \"only\" and \"X would be right if\" have their condition beside them.",
+        "In about 160 practice questions the choices now say plainly what they mean: the drug, the test or the disease has its name.",
+        "The heart valve question that you flagged as missing text: its choices now say what is meant.",
+        "The question on weakness after an immune checkpoint inhibitor, which you flagged too, now says in its last line what it asks for."
+      ]
+    },
+    {
       "version": "v1147",
       "date": "2027-01-01",
       "changes": [
