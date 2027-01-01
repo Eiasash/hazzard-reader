@@ -1170,9 +1170,11 @@ window.HazzardReading = (() => {
   const doseText=txt=>String(txt||'').normalize('NFKC').toLowerCase().match(/[\p{L}\p{N}]+/gu)?.join(' ')||'';
   function doseRecord(copy,block,body){
     const records=copy._readingMaterial?.doseNotes?.[copy.dataset.chapterId]||[];
-    const text=doseText(body||block.textContent);
+    const text=doseText(body||block.textContent),around=doseText(block.textContent);
+    // What another note of the same cell says in its own words is not said of this one.
+    const others=[...block.textContent.matchAll(/\[sic\b(?:[^[\]]|\[[^[\]]*\])*\]/gi)].map(([mark])=>marked.noteBody(mark)).filter(other=>body&&other!==body).map(doseText);
     return records.find(record=>record.prefix&&text.includes(record.prefix))||
-      records.find(record=>record.prefix&&doseText(block.textContent).includes(record.prefix));
+      records.find(record=>record.prefix&&around.includes(record.prefix)&&!others.some(other=>other.includes(record.prefix)));
   }
   const misread=(printed,shown)=>'Printed “'+printed+'”. Read “'+shown+'”.';
   function applyDoseCorrections(copy){
@@ -1343,6 +1345,17 @@ window.HazzardReading = (() => {
         if(standalone&&target&&!container.querySelector('button,[data-marked]'))container.hidden=true;
       }
     }
+  }
+  // A printed table drawn away from its Book page (in Summary and Revision, or opened by its name from another chapter)
+  // carries the same corrections. They are made in a page of its own, and the table goes back to its place with its notes.
+  function correctTable(frame,chapter,material){
+    const page=document.createElement('article'),place=document.createComment(''),{hidden,parentNode}=frame;
+    page.dataset.chapterId=chapter;page._readingMaterial=material;
+    if(parentNode)frame.replaceWith(place);
+    page.append(frame);frame.hidden=false;
+    applyDoseCorrections(page);sicNotes(page);
+    for(const part of page.children)part.hidden=hidden;
+    if(parentNode)place.replaceWith(...page.childNodes);
   }
   function editorialNotes(copy,book){
     for(const old of copy.querySelectorAll('.book-sic:not(.sic-note):has(.sic-note)'))old.classList.remove('book-sic');
@@ -1744,7 +1757,7 @@ window.HazzardReading = (() => {
     return noteWords.test(text)?{letters:[],names:[],words:/^Level \[/.test(text)?'[1]':/^\+/.test(text)?'+':''}:null;
   }
   function placeTableNotes(copy){
-    const tables=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-printed-object^="table"] table.visual-grid')];
+    const tables=[...copy.querySelectorAll('.reading-table-frame:not([hidden])[data-placement-key^="table"] table.visual-grid')];
     const seen=new Map(tables.map(table=>[table,{text:' '+shownText(table).replace(/[^\w/α-ω+-]+/g,' ')+' ',raw:table.textContent,letters:new Set([...table.querySelectorAll('tbody sup,thead sup')].flatMap(s=>clean(s.textContent).split(/[\s,]+/))),title:table.closest('.reading-table-frame').querySelector('.reading-table-subject')?.textContent||''}]));
     const paragraphs=[...copy.querySelectorAll(':scope > p:not([hidden])')];
     for(let i=0;i<paragraphs.length;i++){
@@ -1758,11 +1771,17 @@ window.HazzardReading = (() => {
       const before=tables.filter(t=>t.compareDocumentPosition(group[0])&Node.DOCUMENT_POSITION_FOLLOWING).reverse(),after=tables.filter(t=>!before.includes(t));
       const letters=[...new Set(keys.flatMap(k=>k.letters))],names=[...new Set(keys.flatMap(k=>k.names))],words=keys.map(k=>k.words).find(Boolean);
       const near=[...before.slice(0,3).map((t,n)=>[t,n*2]),...after.slice(0,2).map((t,n)=>[t,n*2+1])].sort((a,b)=>a[1]-b[1]).map(([t])=>t);
-      const fits=table=>{const s=seen.get(table);return (!letters.length||letters.every(l=>s.letters.has(l)||s.title.endsWith(l)))&&
+      // A table whose letters are explained already is not meant by a second set of them, unless the print says the same twice.
+      const told=table=>{const foot=table.tFoot?.querySelector('.printed-notes'),own=new Set([...foot?.querySelectorAll('sup')||[]].map(s=>clean(s.textContent)));
+        return letters.length>0&&letters.every(l=>own.has(l))&&!group.some(p=>clean(foot.textContent).includes(clean(p.textContent)));};
+      const fits=table=>{const s=seen.get(table);return !told(table)&&(!letters.length||letters.every(l=>s.letters.has(l)||s.title.endsWith(l)))&&
         (!names.length||names.filter(n=>s.text.includes(' '+n+' ')||s.title.includes(n)).length>=names.length/2)&&(!words||s.raw.includes(words));};
       const owner=letters.length||names.length||words?near.find(fits)||(names.length&&!letters.length?before.slice(0,1).find(t=>names.some(n=>seen.get(t).text.includes(' '+n+' '))):null):before[0];
       if(!owner)continue;
       const cell=HazzardTables.noteCell(owner),known=clean(cell.textContent);
+      // A box right behind the notes that says only which table it corrects goes with them.
+      const box=group.at(-1).nextElementSibling,frame=owner.closest('.reading-table-frame'),note=box?.matches('.note')&&box.querySelector('.print-note');
+      if(note&&!box.querySelector('[data-marked]')&&/^Hazzard Ch\.? ?\d+, Tables?\b/.test(shownText(box))&&shownText(box).includes(frame.dataset.placementKey.slice(6))){moveNote(note,frame.querySelector('.reading-table-title'));box.hidden=true;}
       for(const p of group){if(known.includes(clean(p.textContent))&&!p.querySelector('[data-marked]'))p.hidden=true;else cell.append(p);}
     }
     // Each note letter begins its line, and so does each line of the notes as they are set.
@@ -1972,5 +1991,5 @@ window.HazzardReading = (() => {
     }
   }
 
-  return {compose,settleNotes,readingBoxes,hookYears,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
+  return {compose,correctTable,settleNotes,readingBoxes,hookYears,arrange,mode,finish,prepareBook,prepareLawSources,finishSources,figureCredits,isSourceLine:text=>sourceLine.test(text),sourceSections,sourceFooter,questionIds,asked,disclosure};
 })();
