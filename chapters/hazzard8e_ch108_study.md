@@ -198,7 +198,7 @@ An outbreak starts suddenly, and even trained nurses missed outbreaks. In Israel
 | --- | --- |
 | **60 or more** | 300 mg and 100 mg, twice a day |
 | **30 to 59** | 150 mg and 100 mg, twice a day |
-| **Below 30, also on dialysis** | On day 1 300 mg and 100 mg once. On days 2 to 5 150 mg and 100 mg once a day. On each dialysis day, also day 1, give it after the dialysis. |
+| **Below 30, also on dialysis** | On day 1, nirmatrelvir 300 mg and ritonavir 100 mg once.<br>On days 2 to 5, nirmatrelvir 150 mg and ritonavir 100 mg once a day.<br>On each dialysis day, also day 1, give it after the dialysis. |
 
 **Nirmatrelvir–ritonavir and his other drugs**
 

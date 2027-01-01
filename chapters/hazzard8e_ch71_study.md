@@ -115,9 +115,10 @@ Follow the six-step SPIKES roadmap, expanded as P-SPIKES by adding mental prepar
 
 **SPIKES: six steps for difficult news**
 
+**P: Prepare (P-SPIKES)** — Prepare mentally before entering the room.
+
 | Step | Clinical action |
 | --- | --- |
-| P: Prepare (P-SPIKES) | Prepare mentally before entering the room. |
 | S: Setup | Arrange a private seated space, gather collateral clinical details, and check your own emotional state. |
 | P: Perception | Use ASK–TELL–ASK to assess baseline understanding and clarify misconceptions. |
 | I: Invitation | Confirm how much detail the patient wants and whether they want news shared directly or with someone else. |

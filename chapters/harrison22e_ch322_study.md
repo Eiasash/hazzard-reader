@@ -101,7 +101,7 @@ Abnormalities in phosphate, **FGF-23**, calcitriol, and PTH begin once **GFR fal
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Normal age-related GFR decline | ~1 mL/min/yr/1.73 m² from peak ~120 → mean 70 at age 70 | p. 2387 |
-| KDIGO CKD GFR stages (1 / 2 / 3a / 3b / 4 / 5) | ≥90 / 60–89 / 45–59 / 30–44 / 15–29 / <15 mL/min/1.73 m² | pp. 2386, 2388 |
+| KDIGO CKD GFR stages (mL/min/1.73 m²) | 1: ≥90<br>2: 60–89<br>3a: 45–59<br>3b: 30–44<br>4: 15–29<br>5: <15 | pp. 2386, 2388 |
 | Persistent spot UACR threshold (early injury) | >2.5 mg/mmol (men) / >3.5 mg/mmol (women) on 2–3 samples | p. 2387 |
 | CKD metabolic acidosis pH & bicarbonate trigger | pH rarely <7.32; consider oral NaHCO₃ when HCO₃⁻ <20–23 mmol/L | [pp. 2389–2390] · 2025 |
 | Secondary HPT onset & target PTH in CKD | Changes start when GFR falls below 60 mL/min. Aim for a PTH between 2 and 9 times the upper limit of normal (KDIGO 2017: on dialysis). | <span class="study-source-link">pp. 2390–2391</span> · <span class="exam-chip">2022</span> |

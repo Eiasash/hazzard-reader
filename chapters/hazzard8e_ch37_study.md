@@ -185,7 +185,7 @@ Baseline hematocrit: Harrison does not start testosterone at **50% or more**<spa
 **Algorithm — hypogonadism diagnosis and testosterone therapy (p. 552)**
 
 ```flow
-Are there symptoms or signs of low testosterone, such as low libido, ED or no spontaneous erections? -> Is the morning testosterone, preferably fasting, low on at least 2 occasions?
+Are both present, (1) symptoms or signs of low testosterone, such as low libido, ED or no spontaneous erections, and (2) morning testosterone, preferably fasting, low on at least 2 occasions?
 yes: This is hypogonadism. Testosterone improves libido, activity and ED modestly to moderately
 no: Hypogonadism is not proven. Repeat a single low value, and check free testosterone if SHBG is altered. With a normal level testosterone does not improve libido, activity or ED. Treat the ED directly
 ```

@@ -93,7 +93,7 @@ Perform diagnostic thoracentesis first to separate a **transudate** (altered sys
 | Measure | Value | Page / Asked |
 | :--- | :--- | :--- |
 | Normal pleural pressure & lymphatic reserve | −3 to −5 cmH2O; 20× normal absorption | p. 2267 |
-| Light's exudate cutoffs (PF/serum protein, PF/serum LDH, PF LDH) | >0.5; >0.6; >2/3 upper normal serum limit | p. 2267 · 2024, 2022 |
+| Light's exudate cutoffs | PF/serum protein: >0.5<br>PF/serum LDH: >0.6<br>PF LDH: >2/3 upper normal serum limit | p. 2267 · 2024, 2022 |
 | Transudates misclassified as exudates ("pseudoexudates") | ~25% | p. 2267 · 2022 |
 | Pseudoexudate rescue gradients (SPPG / SPAG) | >3.1 g/dL / >1.2 g/dL (100% HF, 99% hepatic) | pp. 2267–2268 · 2022 |
 | Pleural fluid NT-proBNP supporting heart failure | >1500 pg/mL | p. 2268 |

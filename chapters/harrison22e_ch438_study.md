@@ -128,9 +128,9 @@ Evaluate a TIA as urgently as a stroke. Harrison puts the risk of stroke at **10
 | Component | Criteria | Points | Total ABCD² Score | 3-Month Stroke Rate |
 | :--- | :--- | :--- | :--- | :--- |
 | **A** — Age | **≥60 years** | 1 | **0** | 0% |
-| **B** — Presenting BP | **SBP >140 mmHg or DBP >90 mmHg** | 1 | **1** | 2% |
+| **B** — Presenting BP | **SBP >140 mmHg or DBP >90 mmHg**<br>In the original score 140 or 90 already counts. | 1 | **1** | 2% |
 | **C** — Clinical features | **Unilateral weakness** / Speech disturbance without weakness | 2 / 1 | **2–3** | 3% |
-| **D** — Duration | **>60 min** / 10–59 min | 2 / 1 | **4** | 8% |
+| **D** — Duration | **>60 min** / 10–59 min<br>Clinically, events lasting ≥60 min are commonly scored 2 points. | 2 / 1 | **4** | 8% |
 | **D** — Diabetes | Oral medications or insulin | 1 | **5 / 6 / 7** | **12% / 17% / 22%** |
 
 <p data-content-block="how-to-read"><strong>How to read the ABCD² score</strong></p>

@@ -478,7 +478,9 @@ The **Revised** International Staging System, now in use, adds LDH and the high-
 
 - **Stage I:** β2-microglobulin below 3.5 mg/L, and albumin 3.5 g/dL or more. Half are alive after 62 months.
 - **Stage II:** neither I nor III. Half are alive after 44 months.
-- **Stage III:** β2-microglobulin above 5.5 mg/L. Half are alive after 29 months.<br>These three survival figures belong to the older system. Harrison now gives over 8 years for all patients, and 3 to 4 years at high risk<span class="study-source-link"> (22e, pp. 889, 892)</span>.
+- **Stage III:** β2-microglobulin above 5.5 mg/L. Half are alive after 29 months.
+
+The three survival figures belong to the older system. Harrison now gives over 8 years for all patients, and 3 to 4 years at high risk<span class="study-source-link"> (22e, pp. 889, 892)</span>.
 
 A frailty score from age above 80, dependence in daily activities and other diseases predicts harm from the treatment, and survival.
 

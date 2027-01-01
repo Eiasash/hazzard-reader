@@ -123,7 +123,7 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 | **Macrocytic — round macrocytes** | Membrane defects / nonmegaloblastic | **Hypothyroidism**, **alcohol use**, **liver disease**, **reticulocytosis**, dysproteinemia, hypoxia, smoking |
 | **Normocytic** (normal MCV) | Blunted EPO, marrow failure, or infiltration | **Renal disease** (GFR <30 mL/min/1.73 m²);<br>**anemia of inflammation** (↑ hepcidin blocks iron absorption/release + ↓ EPO; diagnosis of exclusion);<br>**anemia of aging** (↓ EPO);<br>**multiple myeloma** and metastatic cancer (e.g., prostate) or TB/histoplasmosis (**marrow replacement** → myelophthisic smear);<br>**pure red cell aplasia** (autoimmune, **parvovirus B19**, very low retics);<br>**aplastic anemia** (hypocellular marrow, pancytopenia); endocrinopathies |
 
-<p data-content-block="how-to-read"><strong>How to interpret iron studies and nutritional deficiencies</strong></p>
+### How to interpret iron studies and nutritional deficiencies
 
 **What does the iron panel measure?**
 
@@ -189,7 +189,9 @@ Start with the **absolute reticulocyte count** (Fig. 66-17):
 - Figure 66-18 includes *JAK2* and *LNK* testing. It marks a variant allele frequency (VAF) of 5% or more as positive on the PV pathway.
 - With negative tests or a VAF below 5%, still consider PV. Also consider renal disease, tumors, an inherited EPO receptor mutation or high-affinity hemoglobin.
 
-**High EPO suggests secondary polycythemia.** Is it a response to hypoxia or autonomous EPO production?
+**High EPO**
+
+High EPO suggests secondary polycythemia. Is it a response to hypoxia or autonomous EPO production?
 
 - **Oxygen saturation below 92%:** look for chronic lung disease, heart disease or high altitude.
 - **Normal saturation in a smoker:** measure carboxyhemoglobin (COHb). Carbon monoxide displaces oxygen. High COHb supports smoker's polycythemia. Advise smoking cessation. Harrison describes phlebotomy if the patient cannot quit. **Now:** when hypoxia drives the count, phlebotomy is considered for hyperviscosity symptoms or a hematocrit above 56%<span class="study-source-link"> (British Society for Haematology, 2018)</span>.

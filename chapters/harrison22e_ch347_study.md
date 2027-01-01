@@ -144,7 +144,7 @@ Initial liver tests (ALT, AST, AlkP, total/direct bilirubin, albumin, PT/INR ± 
 
 <details class="study-self-check" data-check-key="h347:recall-1"><summary>How do the autoantibody and immunoglobulin profiles distinguish autoimmune hepatitis, primary biliary cholangitis, primary sclerosing cholangitis, and alcoholic liver disease?</summary>
 
-<strong>Autoimmune hepatitis:</strong> ANA or SMA (or anti-LKM) + <strong>elevated IgG</strong> (a polyclonal &gt;100% rise alerts; a normal level does not exclude it) with hepatocellular pattern. <strong>PBC:</strong> <strong>AMA + elevated IgM</strong> (cholestatic). <strong>PSC:</strong> <strong>P-ANCA</strong> + cholangiography. <strong>Alcoholic liver disease:</strong> <strong>elevated IgA</strong> (with AST:ALT &gt;2:1–3:1). (Harrison 22e, Ch. 347, p. 2630; Ch. 348, pp. 2635–2636)
+<strong>Autoimmune hepatitis:</strong> ANA or SMA (or anti-LKM) + <strong>elevated IgG</strong> (a polyclonal &gt;100% rise alerts; a normal level does not exclude it) with hepatocellular pattern.<br><br><strong>PBC:</strong> <strong>AMA + elevated IgM</strong> (cholestatic).<br><br><strong>PSC:</strong> <strong>P-ANCA</strong> + cholangiography.<br><br><strong>Alcoholic liver disease:</strong> <strong>elevated IgA</strong> (with AST:ALT &gt;2:1–3:1). (Harrison 22e, Ch. 347, p. 2630; Ch. 348, pp. 2635–2636)
 
 </details>
 

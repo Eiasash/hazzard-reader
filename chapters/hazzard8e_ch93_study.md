@@ -697,7 +697,7 @@ Near the end of life, **active nonintervention** can reasonably be considered fo
 | **Ointment vehicles** | More potent than other vehicles containing the same steroid molecule |
 | **Propylene glycol** | Common excipient in topical agents that can trigger irritant contact dermatitis |
 
-*Steroid potency examples (Ham's Table 46.7):* **High-potency:** clobetasol 0.05%, halobetasol 0.05%, betamethasone dipropionate 0.05%, fluocinonide 0.05%. **Mid-potency:** triamcinolone 0.1%, betamethasone valerate 0.1%, fluocinolone propionate 0.05%. **Low-potency:** hydrocortisone butyrate 0.1%, hydrocortisone 2.5%, desonide 0.05%.
+*Steroid potency examples (Ham's Table 46.7):*<br>**High-potency:** clobetasol 0.05%, halobetasol 0.05%, betamethasone dipropionate 0.05%, fluocinonide 0.05%.<br>**Mid-potency:** triamcinolone 0.1%, betamethasone valerate 0.1%, fluocinolone propionate 0.05%.<br>**Low-potency:** hydrocortisone butyrate 0.1%, hydrocortisone 2.5%, desonide 0.05%.
 
 **Estimating topical medication quantity (fingertip units)**
 
