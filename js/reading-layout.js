@@ -1773,7 +1773,7 @@ window.HazzardReading = (() => {
         const end=hit.index+hit[0].length,rest=end<node.length?node.splitText(end):null;
         if(rest)nodes.splice(nodes.indexOf(node)+1,0,rest);
         let edge=node;while(!edge.nextSibling&&edge.parentNode!==foot&&!edge.parentNode.matches('p,li'))edge=edge.parentNode;
-        if(edge.parentNode!==foot&&edge.nextSibling&&!edge.nextSibling.matches?.('br,p,ul,ol'))edge.after(document.createElement('br'));
+        if(edge.parentNode!==foot&&edge.nextSibling&&!edge.nextSibling.matches?.('br,p,ul,ol,li'))edge.after(document.createElement('br'));
       }
       for(const node of nodes)for(const hit of [...node.data.matchAll(/(?<=[.;)]\s)[ᵃ-ᵛᶜᶠᶻʰⁱ](?=[A-Z<>≥≤(“])/gu)].reverse())node.splitText(hit.index).before(document.createElement('br'));
     }
