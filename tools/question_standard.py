@@ -83,7 +83,15 @@ NOT_ABBREVIATIONS = set("MOL MMOL MCG AND NOT ALL EXCEPT TRUE FALSE III VII VIII
 # The ward's own short forms that no official paper happens to print. Refused bare, they made 58 explanations say
 # electrocardiogram (Eias, 27.12.2026: the word doctors say).
 NOT_ABBREVIATIONS |= set("ABG ABI ABPM AIDS ALS ARB CBC CEA CHF CJD CML CMV CRC DEXA EBV ECG ERCP ESBL EUS FRAX GCA GLP HCC HIV IBD "
-                         "IBS ICU ILD IPF ITP LBBB LMWH MNA NIV OSA TTP TURP VRE VZV".split())
+                         "IBS ICU ILD IPF ITP LBBB LMWH MNA NIV OSA TTP TURP VRE VZV BIPAP CFU CNS DPD FLAIR FOBT FSH IIIB MDS MRSA NPH REM SIADH TIA".split())
+# Names, not short forms: societies, trials, scores, genes, proteins and a few substances that have no better name.
+# Refused bare they held back 81 finished explanations in v1149 (Eias, 01.01.2027: no abbreviation is taken out, and a
+# check that stops good work is measured and mended).
+NOT_ABBREVIATIONS |= set("AAN ACC ACR ADA AGS AHA ASA ASAM ATA ATS AUA CDC DSM EAN ESC ESVS ESE EULAR IDSA IPA ISCVID JAMA KDIGO NEJM NIA NICE PNS START STOPP SUFU WHO "
+                         "ACCORD ACTION AREDS CASCADE CHARM COAPT DAPA DIG ECLIPSE ELITE EMPA EMPEROR EPHESUS FOCUS HEALTH HELP HTA JATOS LEADER MIND "
+                         "PACIFIC PCPT POINTER RALES REDUCE REGAIN SADD SAMSON SENIORS SHIFT SPRINT STEP VALISH "
+                         "ADCOMS BODE CRB EPI EXIT FIB FIM GLIM PHQ PSI SCAP SMART COP STS PARESIS POEMS "
+                         "ADP APOE APP ATM BCL COX DHEA DHEAS EDTA EMLA FUS GABA GFAP HACEK HDL HMG IGF JAK KIT LCMV MIBG MPTP MTBR NMDA PHMB PML RANK RANKL SERCA TDP TRPV VDRL".split())
 # Short forms the official papers print bare in stems and choices (MMSE, COPD, CRP, CSF, CURB...). A practice stem or
 # choice may use them bare too, as the board does; scan() fills this from the bank's official items (Eias, 20.12.2026).
 # An explanation uses them bare as well, and every short form its own question prints: a doctor reads TSH, not thyrotropin.
@@ -130,6 +138,7 @@ def sentence_count(text):
 def unexplained(text, allowed=frozenset()):
     """Conservative first-use screen. A reader still checks names, links and short forms."""
     seen = set()
+    text = text.replace("**", "")
     for match in ABBREVIATION.finditer(text):
         code = match.group()
         if code in seen or code in NOT_ABBREVIATIONS or code in allowed:
@@ -138,6 +147,13 @@ def unexplained(text, allowed=frozenset()):
         # Full name followed by (ABC), or ABC (full name).
         before, after = text[:match.start()], text[match.end():]
         if re.search(r"(?:[A-Za-zא-ת-]{2,}\s+){2,}\($", before[-120:]):
+            continue
+        # One long word and (ABC), or (full name, ABC), or (ABC, full name), or a name just told and "called ABC".
+        if re.search(r"(?:[A-Za-zא-ת-]{8,}\s*\(|\((?:[A-Za-z-]{2,}\s+)+[A-Za-z-]{2,},\s*)$", before[-120:]) and re.match(r"(?:-\w+)?[,:)]", after):
+            continue
+        if before.endswith("(") and re.match(r",\s+(?:the\s+)?[A-Za-z-]{3,}\s+[A-Za-z-]{3,}", after):
+            continue
+        if re.search(r"\b(?:called|[Ss]hort name)\s+$", before):
             continue
         if re.match(r"\s*\([A-Za-zא-ת-]{2,}\s+[A-Za-zא-ת-]{2,}", after):
             continue
@@ -398,7 +414,7 @@ def states_conflict(note):
 # Identify attribution in teaching prose. The immutable option heading, the
 # final citation, source conflicts and current-practice box stay separate.
 ATTRIBUTION = re.compile(
-    r"\b(?:Cochrane|et al\b|the (?:official |final |answer )?key (?:accepts?|credits?|gives?|lists?)|"
+    r"\b(?:et al\b|the (?:official |final |answer )?key (?:accepts?|credits?|gives?|lists?)|"
     r"(?:the|this) (?:table|text|article|paper|guideline|source|passage|authors?) "
     r"(?:used|cited|quoted|shown|above|below|here|says?|states?|lists?|recommends?|"
     r"reports?|found|concludes?|shows?|showed|describes?|according)|"
@@ -410,8 +426,9 @@ BYLINE = re.compile(
     r"\b(?:[A-Z][a-z]+(?:[A-Z][a-z]+)?(?: (?:and|&) [A-Z][a-z]+)?"
     r"(?: \((?:19|20)\d{2}\))? (?:reported|reports|writes?|wrote|describes?|described|"
     r"concluded|found|demonstrated|showed|argues?|proposed)|"
-    r"(?:[A-Z][a-z]+ and [A-Z][a-z]+|[A-Z][a-z]+['’]s) (?:article|study|paper|review)|"
-    r"(?!(?:ICU|MRI|PET|EEG|ECG|EP|IPF|RCT|BMD|CT|III|II|ICD|PPI|GET)\b)[A-Z][A-Z0-9-]{2,}(?: [IVX]+)? (?:study|trials?|review))\b")
+    r"(?:[A-Z][a-z]+ and [A-Z][a-z]+|[A-Z][a-z]+['’]s) (?:article|study|paper|review))\b")
+# A trial or a Cochrane review may be named in the body (RALES, SPRINT-MIND): the board knows them by these names, and
+# no term is taken out (Eias, 01.01.2027). The names of authors stay on the Reference line.
 CITED_AUTHOR = re.compile(
     r"(?:^|[.;:]\s+)([A-Z][a-zA-Z'’\-]{2,}(?: (?:and|&) [A-Z][a-zA-Z'’\-]+)?)"
     r"(?: [A-Z]{1,3})?(?: et al\.?)?,\s+(?=[A-Z])")
@@ -434,7 +451,7 @@ def body_attribution(prose, reference):
                 continue
         return phrase
     for name in CITED_AUTHOR.findall(reference):
-        if re.search(r"\b" + re.escape(name) + r"\b", prose):
+        if name != "Cochrane" and re.search(r"\b" + re.escape(name) + r"\b", prose):
             return name
     for title in TITLE.findall(reference):
         if len(title.split()) >= 4 and title.casefold() in prose.casefold():
@@ -552,7 +569,7 @@ def explanation_rules(q, reference=None, *, revision=True):
     for reason in reasons:
         if not re.match(r"""^[^\w]*[A-Zא-ת0-9]""", reason):
             bad.add("capital")
-        if sentence_count(reason) < 1 or not re.search(r"""[.!?]['"’”)]*$""", reason):
+        if sentence_count(reason) < 1 or not re.search(r"""[.!?]['"’”)*]*$""", reason):
             bad.add("sentences")
     if blocks_at and blocks_at[-1] - blocks_at[0] + 1 != len(blocks_at):
         bad.add("block-spacing")
@@ -665,13 +682,9 @@ EXAM_FORMS = frozenset({"fact", "statement"})
 
 
 def form_rules(q):
-    """The measurable rules of a marked item: the stem, the patient, the choice lengths and the true-statement ask."""
-    stem, opts, key = q["q"], q["o"], q["c"]
+    """The measurable rules of a marked item: the stem, the patient and the true-statement ask. No word limit for a choice (Eias, 01.01.2027)."""
+    stem, opts = q["q"], q["o"]
     faults = set()
-    words = [len(t.split()) for t in opts]
-    chars = [len(t.strip()) for t in opts]
-    wrong = [n for i, n in enumerate(chars) if i != key] or [1]
-    mean_words, mean_wrong = sum(words) / len(words), sum(wrong) / len(wrong)
     patient = bool(AGE.search(stem))
     if len(opts) != 4:
         faults.add("form.choices")
@@ -679,16 +692,8 @@ def form_rules(q):
         faults.add("form.patient")
     if not stem.rstrip().endswith("?") or (not patient and sentence_count(stem) != 1):
         faults.add("form.stem")
-    if q["examForm"] == "fact":
-        if (max(words) - min(words) > 6
-                or (mean_words > 3 and chars[key] >= 1.5 * mean_wrong)):
-            faults.add("form.choice-length")
-    else:
-        if (min(words) < 4 or max(words) - min(words) > 8
-                or chars[key] >= 1.5 * mean_wrong):
-            faults.add("form.choice-length")
-        if NEGATIVE_ASK.search(re.split(r"(?<=[.!?])\s+", stem.strip())[-1]):
-            faults.add("form.negative")
+    if q["examForm"] != "fact" and NEGATIVE_ASK.search(re.split(r"(?<=[.!?])\s+", stem.strip())[-1]):
+        faults.add("form.negative")
     return faults
 
 
