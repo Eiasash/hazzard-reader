@@ -1017833,12 +1017833,6 @@
       "firstSix": "Unfortunately older adults often move into",
       "sha256": "852372520b63cbfda37177cb4a9aeed5aafd3da825e298064f448e87500494fc"
     },
-    "question/mcq-76fb4ce0edbbab9f1ac529f2/option/3@58582b53ab00756393baed3c74ec4f46837b7e30254518e41bfb934c06b3fcf4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
-    },
     "question/mcq-76fb4ce0edbbab9f1ac529f2/option/3@601de3ced8320a4261c862536a6f5f19fbcb2abec4bdcee923c9703de97ebdcd": {
       "source": "Hazzard 8e",
       "locator": "p. 1150",
@@ -1153350,12 +1153344,6 @@
       "locator": "p. 1151",
       "firstSix": "On average the probability of a",
       "sha256": "b9bcb28a78362486f77472513d98b9a25e1beed45bcedeb1e9adf9a6096e02bc"
-    },
-    "question/mcq-8156db221ae040e30d41f894/option/0@f92d8795534d69429489000b066b060f3b7603ed7d07c5e990ba5b32d6be1686": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
     },
     "question/mcq-8156db221ae040e30d41f894/option/1@87ccee3a69818b8713c33fbb70f546ac290d65a4f9178f8b6e4ec3c752c7f6a5": {
       "source": "Hazzard 8e",
@@ -1457222,23 +1457210,11 @@
       "firstSix": "Patients with discordant normal-flow low-gradient AS",
       "sha256": "36cf7abb64e834db0b9dda8475488d5a3e67c7f353dc49dd3f37ff4cdf0a9b48"
     },
-    "question/mcq-14106973742a6cc5096a4454/option/2@6bac68cc00a478af31a0563d4261ada02c5b5477c03001775039556dd11e4e89": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
-    },
     "question/mcq-14106973742a6cc5096a4454/option/2@81e03070dc8d63cb8a41a081a92b7d705b57875388165618258a2b3467d80037": {
       "source": "Hazzard 8e",
       "locator": "p. 1152",
       "firstSix": "Asymptomatic patients with severe aortic stenosis",
       "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
-    },
-    "question/mcq-14106973742a6cc5096a4454/trap@f67e3fad77664ec40f7ea03fb046fe15daacec60eb71b777cd466f20e84b9743": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 31",
-      "firstSix": "However exercise testing is not always",
-      "sha256": "849de569ff1fcdc5bc1cc55fa203773fdb5bb4228f44be3753c48ee5cecf43b4"
     },
     "question/mcq-1fe337b10d1224a6d320cfd3/option/2@0af4321002cbef8f8cf8318267597aa22b33bfa13c7777c82ee3ca0ae13ef999": {
       "source": "Harrison 22e",
@@ -1457687,6 +1457663,110 @@
       "locator": "p. 1631",
       "firstSix": "Osteoporotic compression fractures that develop slowly",
       "sha256": "a2c2b8c468f4cf11063f12fbd82eabdf5c22fc01b5b6f4d1eeef68ffcad3f6d3"
+    },
+    "question/mcq-3f078734c18f5b45b1c0bdb4/trap@1a8cc0632be4758ac948b53325ddb8c6a5d918b96e8cbc307ae23e24dad0505d": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+    },
+    "question/mcq-14106973742a6cc5096a4454/trap@56dc4ec5f17ba5ffc25117f1ffd15cefa9130836857676fdbc1125a8cac6e993": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with very severe aortic",
+      "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822",
+      "also": [
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "LVEF 55 without another cause.14 354",
+          "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
+        },
+        {
+          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+          "locator": "PDF p. 36",
+          "firstSix": "Markedly elevated BNP/NT-proBNP levels more than",
+          "sha256": "67e1d89456845015e7bb55af652c45896d9d439b1c3593060fb0f89eb57ede91"
+        }
+      ]
+    },
+    "question/mcq-76fb4ce0edbbab9f1ac529f2/option/3@44b2bc11af42eb2dbe1a1738dffb352b8b63905dbe8d18a961b6a72da08207b3": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with very severe aortic",
+          "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
+        }
+      ]
+    },
+    "question/mcq-14106973742a6cc5096a4454/option/2@798ba070976e58b7eb7ae41a7bbd2d8c1e7237d79e9d917d76ed888682c2b32f": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+        }
+      ]
+    },
+    "question/mcq-14106973742a6cc5096a4454/option/2@8bf6d1044c59e27754558d9c869d97d04db7a0a979ab164e8c9681f3edd0de77": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+    },
+    "question/mcq-8156db221ae040e30d41f894/option/0@216b4c0708b130a374e3ee5640777e0511d3092cdfb340b5fa9a4def1a204e58": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+        }
+      ]
     }
   },
   "corrections": {
@@ -1462640,7 +1462720,7 @@
     },
     "question/mcq-14106973742a6cc5096a4454": {
       "issue": "explback/mcq-14106973742a6cc5096a4454",
-      "change": "c20d670b06b87f7159ea801b45ca4baf8f0e1f73f6317661e6639d187e5b35b7"
+      "change": "e406508c30d6893e292e778c49be84aaab31a4e00038d0763357e3b1bedddbec"
     },
     "question/mcq-141fb224311d4c71ea10eacd": {
       "issue": "explback/mcq-141fb224311d4c71ea10eacd",
@@ -1467212,7 +1467292,7 @@
     },
     "question/mcq-3f078734c18f5b45b1c0bdb4": {
       "issue": "explback/mcq-3f078734c18f5b45b1c0bdb4",
-      "change": "0935b45d2d54d704758c1fe8bef89a48289a0a2c972cfebbe30ab8e6334310ad"
+      "change": "a4869c6438b818268eef09f8f267edf01b7ff379f385e136179c0ab155e4d5b2"
     },
     "question/mcq-3f0a1a2f8beaefaa2993056d": {
       "issue": "explback/mcq-3f0a1a2f8beaefaa2993056d",
@@ -1473392,7 +1473472,7 @@
     },
     "question/mcq-76fb4ce0edbbab9f1ac529f2": {
       "issue": "explback/mcq-76fb4ce0edbbab9f1ac529f2",
-      "change": "cd3472dc6fcd813d4930b93fac10094cd3dbd4ae4145784f5c0ac31ee2d1657b"
+      "change": "599e450ce7866295b407561e3fd9cdf9db2607c6a31d0262a77a3f9538adb0d8"
     },
     "question/mcq-770045052f12dae4345fcca7": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1474492,7 +1474572,7 @@
     },
     "question/mcq-8156db221ae040e30d41f894": {
       "issue": "explback/mcq-8156db221ae040e30d41f894",
-      "change": "4edf42234fb0bf2ecd600bb2633e6d090cd8e6e6cc21d67873d5cbd930e0f93f"
+      "change": "3d7e7e2bd1f12be28f6032266c218e11f5fb50846f1c308d239a96176a768f3b"
     },
     "question/mcq-81577a261d274597c2f04b65": {
       "issue": "explback/mcq-81577a261d274597c2f04b65",
