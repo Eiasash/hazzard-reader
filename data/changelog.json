@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1157",
+      "date": "2027-01-02",
+      "changes": [
+        "The finished past-exam questions are being read a second time beside their sources, most asked first. Most changes add the condition that was missing: from which kidney function, in which patient, for how long, and what the book says where newer guidance differs.",
+        "33 explanations get back a sentence that had been written but never showed on the screen, such as what a drug is and how it works.",
+        "The Reference line at the end of an explanation now names every source of a mended sentence."
+      ]
+    },
+    {
       "version": "v1156",
       "date": "2027-01-02",
       "changes": [
