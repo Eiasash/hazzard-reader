@@ -1227000,12 +1227000,6 @@
       "firstSix": "If the impulse from the sinus",
       "sha256": "a546feec99aa202705829a7d8ad862357dbbca795577823df9daa9d9a89a9d45"
     },
-    "question/mcq-7b6cc300fca7b2feb736490d/opening@3c4bb608f7c726647b1787421894ffa71e4e4307b45f08cc81c27b3401debfdc": {
-      "source": "Harrison 22e",
-      "locator": "p. 3907",
-      "firstSix": "TABLE 492-2 Clinical Markers Included in",
-      "sha256": "7a21720560783247d427643097cb979198861bf15fd9d359b1efa65a3c57d72a"
-    },
     "question/mcq-7b6cc300fca7b2feb736490d/opening@4857d2dee30669fb3cf71d1e91987f45152a1e3fe997fc01e685ead32f87af66": {
       "source": "Harrison 22e",
       "locator": "p. 1940",
@@ -1445423,12 +1445417,6 @@
       "firstSix": "Treatment is generally symptomatic with about",
       "sha256": "51f059589478d4dbe2ee7c2cbe967b5b8a73421189606649dfc5d248caaba166"
     },
-    "question/mcq-c69b8e39936a3e480b518b24/option/1@2eee7e1552818d049569319b78c878bab8251c6550a27efa7752757bccf04202": {
-      "source": "guidelines/AHA-ACC-2024-noncardiac-surgery-professional-heart-org-slide-set.pdf",
-      "locator": "PDF p. 19",
-      "firstSix": "Planned highrisk procedure intraperitoneal intrathoracic or",
-      "sha256": "c75fbb7cd0fb85840d135e9c2ae7541a67ec73d56808fb1b432f2d01bd7862fb"
-    },
     "question/mcq-d6b4bb88d21cf2e2129180eb/trap@a1bbdcfe6347652f2cba64b741241693872356a84c37a4e7256d25067fb86754": {
       "source": "Hazzard 8e",
       "locator": "p. 534",
@@ -1449291,12 +1449279,6 @@
       "firstSix": "The calcium to creatine clearance ratio",
       "sha256": "96ab42ce0bb5fe840b7855cb151ce95736830e13f40c583456c3c7c39e52cb9d"
     },
-    "question/mcq-2cf219f745c2137c537e9179/option/1@429584c533f51fbd792862cc495285509facad24885f080f6b4e8b646e65924c": {
-      "source": "Harrison 22e",
-      "locator": "p. 365",
-      "firstSix": "Lower doses of denosumab e.g 0.3",
-      "sha256": "7268b8a44ef5ee771b8d8fbe9cc9faa7abd06204b5af9f191a3117c992da43ba"
-    },
     "question/mcq-2cf219f745c2137c537e9179/option/1@4b01de30daf31eca7c7d329b97cd020ae53a1ec915b645538eb19d5c137c2ae9": {
       "source": "Harrison 22e",
       "locator": "p. 3280",
@@ -1451356,6 +1451338,38 @@
       "locator": "p. 658",
       "firstSix": "A patient with metastatic disease lives",
       "sha256": "f4139b28c3f38c73bab8eff1b3f13ed2402b627687a14aa8bebadc990de4c9b6"
+    },
+    "question/mcq-7b6cc300fca7b2feb736490d/opening@30200d2b4aab1a794472539d2a37694f181d4342f3ce26f82a1be502ab41629a": {
+      "source": "Harrison 22e",
+      "locator": "p. 3907",
+      "firstSix": "TABLE 492-2 Clinical Markers Included in",
+      "sha256": "1bb8ac03e5b47513d2a0fa7419ad4ebf6e0626fa7c0f2b756e829d0075f7ea24"
+    },
+    "question/mcq-c69b8e39936a3e480b518b24/option/1@cf32f01f3ec6cc2f8979bd766d441ed48661f105afaa5c93dae45dfe99b63896": {
+      "source": "Harrison 22e",
+      "locator": "p. 3907",
+      "firstSix": "TABLE 492-2 Clinical Markers Included in",
+      "sha256": "1bb8ac03e5b47513d2a0fa7419ad4ebf6e0626fa7c0f2b756e829d0075f7ea24"
+    },
+    "question/mcq-2cf219f745c2137c537e9179/option/1@105dc2509043bb380b3e66ea2fda8cfea4a4d3159b5b92ca6a390dbe578ad223": {
+      "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+      "locator": "section: dosage_and_administration",
+      "firstSix": "Dose adjustments of zoledronic acid injection",
+      "sha256": "9cd8bce64362dcc7e27e4b284ce62fe5a5a1c85569da31e7fe21d5972c6be72b",
+      "also": [
+        {
+          "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Zoledronic acid injection treatment in patients",
+          "sha256": "cfa539b035fdd23a536509b7271bfc0751b086b7123c6df47006853013ff3f29"
+        }
+      ]
+    },
+    "question/mcq-2cf219f745c2137c537e9179/option/1@55a95eb780fa8b0874693c9f199bebdf7aae826a9dfdc9f4c1951f1dc781c698": {
+      "source": "Harrison 22e",
+      "locator": "p. 365",
+      "firstSix": "Lower doses of denosumab e.g 0.3",
+      "sha256": "7268b8a44ef5ee771b8d8fbe9cc9faa7abd06204b5af9f191a3117c992da43ba"
     }
   },
   "corrections": {
@@ -1458949,7 +1458963,7 @@
     },
     "question/mcq-2cf219f745c2137c537e9179": {
       "issue": "explback/mcq-2cf219f745c2137c537e9179",
-      "change": "9e5fc5361de1954ced2e01c3f91d9b28c8364cc6c4b142f24e9e72cce2d2b36b"
+      "change": "7bae3d11203c27ee5b251e23f355f342d0b61ab0db10979e02726c6dd7a5d7b3"
     },
     "question/mcq-2cf222f861a418e2598df22f": {
       "issue": "explback/mcq-2cf222f861a418e2598df22f",
@@ -1467561,7 +1467575,7 @@
     },
     "question/mcq-7b6cc300fca7b2feb736490d": {
       "issue": "explback/mcq-7b6cc300fca7b2feb736490d",
-      "change": "812348388fe18c9f8b2bcf2c2762b8fcb9b98e33637d62fccb94c137c4d493ae"
+      "change": "975713a330d4ab89097bd16d1b634a664e6a66e0b29987550e6d873fe8695d1b"
     },
     "question/mcq-7b70f07311595f68ed7aa9ea": {
       "issue": "explback/mcq-7b70f07311595f68ed7aa9ea",
@@ -1475465,7 +1475479,7 @@
     },
     "question/mcq-c69b8e39936a3e480b518b24": {
       "issue": "explback/mcq-c69b8e39936a3e480b518b24",
-      "change": "b166c27d94ec2efc64b267c0ee63d37cce6f56e468269a5da9011c6b9eda95f8"
+      "change": "7ab1a7326ab35fa709ec29675c240fa89582e1e43bb9051885b5cdf6b77b2f01"
     },
     "question/mcq-c69df75f45927d1cec24bcda": {
       "issue": "explback/mcq-c69df75f45927d1cec24bcda",
