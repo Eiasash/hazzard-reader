@@ -1171339,20 +1171339,6 @@
       "firstSix": "TABLE 51-3 RECOMMENDATIONS FOR EVALUATION OF",
       "sha256": "230768d7fe3f29cae0f91fb06cf85229ea916976a1b93d61b3b06c329a9f39c9"
     },
-    "question/mcq-005672e3540ae987934cb10e/trap@ea652a75435bbe4ea4f8dd16cab237b0b1df28a3ea653eb7edf822ac318d111a": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "Because bone loss and increased fracture",
-      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 771",
-          "firstSix": "Assessment of BMD should be considered",
-          "sha256": "978f5de95a4819cf42af45851dc7624bab681371d435cdf53fcdd2d8b7c7aa08"
-        }
-      ]
-    },
     "question/mcq-075934150905206a93ff7f1d/opening@4af8fcfbc1d25bd3f3956388bbee6465cc408f997fb2bb77da77c66f28077983": {
       "source": "Hazzard 8e",
       "locator": "p. 17",
@@ -1457008,18 +1456994,6 @@
       "firstSix": "Perform pituitary imaging magnetic resonance imaging",
       "sha256": "8399c4bfe47429d09631f8712146cb4defb2ba2fda7f8fe6426eefaf28f0ba0a"
     },
-    "question/mcq-6e7571e224e7074b8a7523b6/option/3@2d3741a760cafb7d5242a0b2c62ef876a74236604f432cf663f39aa103f6a26c": {
-      "source": "Harrison 22e",
-      "locator": "p. 3273",
-      "firstSix": "Heterozygous loss-of-function CaSR mutations cause familial",
-      "sha256": "de7e13ebcba3d7c3cbd35451433bfc094c30cdc6a9ecce39baea9f77e50c30a0"
-    },
-    "question/mcq-6e7571e224e7074b8a7523b6/option/3@53107874113ec78170dee82cad15319d514917bb00355c3dff85c7570d794cb5": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1538",
-      "firstSix": "If PTH-dependent hypercalcemia is established with",
-      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
-    },
     "question/mcq-aa49c3e5aa4681724ac21c8f/option/1@6775248396730a378ea146445fd719a47c3989f8afdcc62e41e2004f9af1f087": {
       "source": "guidelines/ESPEN-2022-practical-guideline-clinical-nutrition-hydration-geriatrics-Volkert-ClinNutr.pdf",
       "locator": "PDF p. 4",
@@ -1457692,29 +1457666,11 @@
       "firstSix": "The reticulocyte count is typically elevated",
       "sha256": "d9279fc6d97397f6737ce47b1bca04398d1ea0611b1d334aff5362d7486cf021"
     },
-    "question/mcq-005672e3540ae987934cb10e/option/2@8539b046dc70f993a58a1997a44c54d4c7b5867918ce2812d3821eaa2b758681": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "Because bone loss and increased fracture",
-      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
-    },
-    "question/mcq-005672e3540ae987934cb10e/option/2@8adc40578b0f03bf3713bab80d1ac0f59a3323d68ea47459a1bea80412fd1324": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "Because bone loss and increased fracture",
-      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
-    },
     "question/mcq-005672e3540ae987934cb10e/trap@0d22ac8e458a4b48d770501ca106d4ad84caf140e51caab59cfe72dad1ed289e": {
       "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
       "locator": "PDF p. 40",
       "firstSix": "Because bone loss and increased fracture",
       "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab"
-    },
-    "question/mcq-005672e3540ae987934cb10e/trap@df61aca144b52a7b285d7a23430eb165f68c8375c625bdbce8d27146f46a6fe0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 769",
-      "firstSix": "Bone loss typically occurs in the",
-      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
     },
     "question/mcq-1c8246c567d5d3e5df583fdb/option/0@b2d10e75dfa2fb3cf86b3db52ddfe0c57770f28bd48b1d87b15e756535699a58": {
       "source": "Harrison 22e",
@@ -1458927,6 +1458883,40 @@
       "locator": "section: dosage_and_administration",
       "firstSix": "2 DOSAGE AND ADMINISTRATION Nonvalvular Atrial",
       "sha256": "9a17d9c6a5a3b24ecf51cb666c14dad30d3d38a5930614b949c4aede08f4a203"
+    },
+    "question/mcq-005672e3540ae987934cb10e/trap@199654f0c305c1ba0d5af52ff71ac06d4176f90a57db987ea52b75def13ed1ce": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "A FRAX assessment should be performed",
+      "sha256": "4560aa1443736669b56b7451af0a4dd345d6061ba4d0cffdc36fb93b3fe63799"
+    },
+    "question/mcq-005672e3540ae987934cb10e/trap@feb13d20a3efd26279c2cc6af507c01618a3b925b99c04330b1574903315079a": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Table 1 Clinical risk factors included",
+          "sha256": "d06269b6090418e7143ba16416a99f4219e4ee0b07ef7487ab78f5b7a64587aa"
+        }
+      ]
+    },
+    "question/mcq-6e7571e224e7074b8a7523b6/option/3@94b9c23fc3886f24ccbfc13bdd2eeb00325dad7d90ea944c02f3f9728bdccd90": {
+      "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
+      "locator": "section: 7. Molecular Diagnosis",
+      "firstSix": "The possibility of a hereditary condition",
+      "sha256": "3da22466596c9be55724cdcc67645dd7016f12ee7d5a407a228a834ece96c8c8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 3273",
+          "firstSix": "Heterozygous loss-of-function CaSR mutations cause familial",
+          "sha256": "de7e13ebcba3d7c3cbd35451433bfc094c30cdc6a9ecce39baea9f77e50c30a0"
+        }
+      ]
     }
   },
   "corrections": {
@@ -1461608,7 +1461598,7 @@
     },
     "question/mcq-005672e3540ae987934cb10e": {
       "issue": "explback/mcq-005672e3540ae987934cb10e",
-      "change": "20af2aa33819ada681927d44d361c5ac9abd4bb79691d6e72301dc23247ed484"
+      "change": "90fe5eaf7fd14f1f4f29211ac041a356d3362d6a628348e17247b0b191c8c030"
     },
     "question/mcq-005b58e051e8bfb19d2aed22": {
       "issue": "explback/mcq-005b58e051e8bfb19d2aed22",
@@ -1473672,7 +1473662,7 @@
     },
     "question/mcq-6e7571e224e7074b8a7523b6": {
       "issue": "explback/mcq-6e7571e224e7074b8a7523b6",
-      "change": "6e4f0d85597438bd7bb290c6c15499f634663c996e055e6b9d36445fe46b0e1f"
+      "change": "03573f91601f85056ef9be1c66e622586d5d10ab0ccc5400bc623e0317fc5e42"
     },
     "question/mcq-6e7c3a2df20fa0241706cd18": {
       "issue": "explback/mcq-6e7c3a2df20fa0241706cd18",
