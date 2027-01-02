@@ -194,7 +194,7 @@ window.HazzardDrugs = (() => {
       'Thrombin inhibitors':['Direct thrombin inhibitor'],
       'Anticholinergic':['Antimuscarinic','Antimuscarinics for parkinsonism','Long-acting muscarinic antagonists','Short-acting inhaled muscarinic antagonists'],
       'Antibiotics':['Aminoglycosides','Amphenicols','Antifolate antibiotics','Antipseudomonal penicillin','Carbapenems','Cephalosporin','Fluoroquinolones','Glycopeptide antibiotics','Lincosamide antibiotics','Lipopeptide antibiotics','Macrocyclic antibiotics','Macrolide','Monobactams','Nitrofuran antibiotics','Nitroimidazole antimicrobials','Oxazolidinone antibiotics','Penicillins','Phosphonic acid antibiotics','Sulfonamide antibiotics','Tetracyclines','Topical antibiotics'],
-      'Sodium channel blockers':['Class Ic AAD','Local anesthetic'],
+      'Sodium channel blockers':['Class Ic antiarrhythmics','Local anesthetic'],
       'Nicotine replacement':['Drugs for substance use disorders']
     };
     const UMBRELLA_EXTRA_DRUGS={
@@ -592,7 +592,9 @@ window.HazzardDrugs = (() => {
       // Every row carries its own brands, so the typed words count alone here; a listed name (Aredia) still stands for its medicine.
       let query=HazzardSearchTerms.compile(input.value),layout='';
       const index=query.text?terms():null;
-      const selectedID=new URL(location.href).searchParams.get('drug');
+      // A renamed group is still asked for by its former id: an old link opens the group under its new name.
+      const askedID=new URL(location.href).searchParams.get('drug');
+      const selectedID=data.entries.find(e=>e.previousId===askedID)?.id||askedID;
       const select=q=>data.entries.filter(e=>(q.text||e.kind==='drug'||e.id===selectedID)&&
         (!index||q.test(index.get(e.id),!q.named)||e.id===selectedID));
       let matches=select(query);
@@ -603,7 +605,7 @@ window.HazzardDrugs = (() => {
           if(query.text)matches=select(query);
         }
       }
-      const restoreDrug=history.state?.hazzardDrugState?.drugId===selectedID?history.state.hazzardDrugState:null;
+      const restoreDrug=history.state?.hazzardDrugState?.drugId===askedID?history.state.hazzardDrugState:null;
       const groups=new Map(),jumps=document.createDocumentFragment();
       batchFor.clear();
       for(const entry of matches){

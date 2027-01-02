@@ -119,7 +119,7 @@ Complex regimens erode adherence across five barrier categories: patient, medica
 **Computerized decision support (CDS)** systems reduce potentially inappropriate prescriptions (PIP) and drug–drug interactions in multimorbid older adults. Explicit prescribing tools also guide safer choices:
 
 - **American Geriatrics Society (AGS) Beers Criteria:** identify drugs generally best avoided in older adults due to high risk of adverse effects.
-- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START). STOPP lists potentially inappropriate medications; START lists potential prescribing omissions, that is, beneficial medication that is inappropriately unprescribed.<br><br>The two improved prescribing. The book says they also lowered falls and all-cause mortality; now it is uncertain whether patients do better<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
+- **STOPP and START criteria:** the Screening Tool of Older Persons' Prescriptions (STOPP) and Screening Tool to Alert to Right Treatment (START). STOPP lists potentially inappropriate medications; START lists potential prescribing omissions, that is, beneficial medication that is inappropriately unprescribed.<br><br>Used together, STOPP and START improved prescribing. The book says they also lowered falls and all-cause mortality; now it is uncertain whether patients do better<span class="study-source-link"> (O'Mahony et al., 2023)</span>.
 
 By the Beers Criteria<span class="study-source-link"> (American Geriatrics Society [AGS], 2023)</span>:
 

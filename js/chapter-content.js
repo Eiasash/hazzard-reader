@@ -285,8 +285,21 @@ function stepLeads(root){
     node.before(label);label.append(node);
   }
 }
+// An empty line typed as <br><br> is twice as high as the gap between two paragraphs. It gets the gap of all
+// others; the line breaks stay in the page, so that copied text and marks read as before.
+function evenTypedGaps(root){
+  for(const first of root.querySelectorAll('br')){
+    const second=first.nextSibling;
+    if(second?.nodeName!=='BR'||first.hidden||first.closest('table,figure'))continue;
+    const gap=document.createElement('span');
+    gap.className='reading-paragraph-break';gap.dataset.readingBreak='typed';
+    gap.dataset.readerMetadata='paragraph-break';gap.setAttribute('aria-hidden','true');
+    first.before(gap);first.hidden=second.hidden=true;
+  }
+}
 function layOutReadableBlocks(root,{book=false}={}){
   if(!root)return;
+  if(!book)evenTypedGaps(root);
   displayMathSigns(root);
   if(!book)stepLeads(root);
   const selector='p,li,.cell-value,.cell-line,.mcq-option-rationale,.study-current-practice,.mistake-trap,.reader-guidance,.table-shared-text';

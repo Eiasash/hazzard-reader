@@ -1672,7 +1672,7 @@ def build(destination=None, audit=None, book=None):
                                 **({'image':published['image']} if published.get('image') else {})})
         if item.get('bankOnly') and not passages and not qlinks[identity] and not item.get('israeliBrands') and not item.get('israeliCombinations'):
             continue
-        old_id=re.sub(r'[^a-z0-9]+','-',norm(item['name'])).strip('-')
+        old_id=re.sub(r'[^a-z0-9]+','-',norm(item.get('formerName') or item['name'])).strip('-')  # a renamed entry still opens from its old link
         records.append({'id':identity,**({'previousId':old_id} if old_id!=identity else {}),'name':item['name'],'kind':item.get('kind','drug'),'class':item['class'],
                         **({'classSource':item['classSource']} if 'classSource' in item else {}),
                         'aliases':item.get('aliases',[]),'israeliBrands':brands_by_route(item.get('israeliBrands',[])),

@@ -97,7 +97,7 @@ With symptoms this valve, a low-flow, low-gradient severe stenosis, is replaced 
 
 **Consider it early**, at low surgical risk:
 
-- when his blood pressure falls or he tires early on an exercise test
+- when he tires early on an exercise test, or his blood pressure falls on it (**now** by more than 20 mm Hg, and it stays down<span class="study-source-link">; European guideline, 2025</span>)
 - when the velocity is 5 m/s or more
 - when BNP is repeatedly more than 3 times normal
 - or when the stenosis grows fast. The usual pace is 0.3 m/s and 0.1 cm² a year.
@@ -481,7 +481,7 @@ Endocarditis prophylaxis needs **both**: a high-risk heart, and a dental procedu
 | Untreated symptomatic aortic stenosis | With angina, 50% survive 5 years (Harrison: death comes on average after 3 years).<br>With syncope, 3-year mortality is 50%.<br>With heart failure, 2-year mortality is 50%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
 | Aortic stenosis: severity | Severe: valve area under 1.0 cm², jet velocity over 4 m/s, mean gradient over 40 mmHg.<br>Moderate: 1.0 to 1.5 cm², 3 to 4 m/s, 25 to 40 mmHg.<br>Mild: over 1.5 cm², under 3 m/s, under 25 mmHg. | <span class="study-source-link"><a href="?chapter=75#p1150">p. 1150</a></span> · <span class="exam-chip">2023, 2020</span> |
 | Aortic stenosis: when to replace | Severe with symptoms. Without them: ejection fraction below 50%, or another heart operation.<br>Exam: without symptoms, with an ejection fraction of 50% or more and no other operation, follow-up, not surgery.<br>Also a severe stenosis with low flow, a low gradient and an ejection fraction above 50%, if it fits the symptoms. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> · <span class="exam-chip">2023, 2020</span> |
-| Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
+| Silent severe stenosis: replace early | At low surgical risk: poor exercise tolerance, pressure falls on exercise, or velocity 5 m/s or more.<br>Now the fall must last and be more than 20 mm Hg<span class="study-source-link"> (Europe, 2025)</span>.<br>Or rapid progression, or natriuretic peptide over 3 times normal. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Balloon aortic valvuloplasty | A bridge or palliation only. Valve area rarely exceeds 1.0 cm².<br>Restenosis follows within 6 months to a year. One-year mortality is 35% to 50%. | <span class="study-source-link"><a href="?chapter=75#p1152">p. 1152</a></span> |
 | Exercise test in silent stenosis | Never with symptoms. It may bring them out in up to a third.<br>Stop it at a pressure fall, ST depression or arrhythmia.<br>After an abnormal test, 19% stay symptom-free for 2 years, against 85%. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> |
 | Echo in silent aortic stenosis | Severe: once or twice a year.<br>Moderate: every 1 to 2 years. Mild: every 3 to 5 years.<br>Now severe: at least every 6 months<span class="study-source-link"> (Europe, 2025)</span>. | <span class="study-source-link"><a href="?chapter=75#p1151">p. 1151</a></span> · <span class="exam-chip">2024</span> |
