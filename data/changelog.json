@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1161",
+      "date": "2027-01-02",
+      "changes": [
+        "The second look at the practice questions goes on. About 290 explanations now name a condition that was missing: which kind of patient, which kidney function, how long.",
+        "Long brackets full of limits became plain sentences, above all at mirabegron, blood pressure after a stroke and acid at night.",
+        "Five cases say what was missing in them: Parkinson disease, depression with dementia, belly pain under morphine, normal aging, and the time after a hip fracture.",
+        "Where Hazzard and Harrison give different numbers for the same thing (protein loss in nephrotic syndrome, recent surgery in the Wells score of the leg), both now stand there by name."
+      ]
+    },
+    {
       "version": "v1160",
       "date": "2027-01-02",
       "changes": [
