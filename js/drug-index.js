@@ -194,7 +194,7 @@ window.HazzardDrugs = (() => {
       'Thrombin inhibitors':['Direct thrombin inhibitor'],
       'Anticholinergic':['Antimuscarinic','Antimuscarinics for parkinsonism','Long-acting muscarinic antagonists','Short-acting inhaled muscarinic antagonists'],
       'Antibiotics':['Aminoglycosides','Amphenicols','Antifolate antibiotics','Antipseudomonal penicillin','Carbapenems','Cephalosporin','Fluoroquinolones','Glycopeptide antibiotics','Lincosamide antibiotics','Lipopeptide antibiotics','Macrocyclic antibiotics','Macrolide','Monobactams','Nitrofuran antibiotics','Nitroimidazole antimicrobials','Oxazolidinone antibiotics','Penicillins','Phosphonic acid antibiotics','Sulfonamide antibiotics','Tetracyclines','Topical antibiotics'],
-      'Sodium channel blockers':['Class Ic AAD','Local anesthetic'],
+      'Sodium channel blockers':['Class Ic antiarrhythmics','Local anesthetic'],
       'Nicotine replacement':['Drugs for substance use disorders']
     };
     const UMBRELLA_EXTRA_DRUGS={

@@ -142,7 +142,7 @@ A **Geriatric Depression Scale (GDS) score above 13** of 30 marked high symptom 
 | Age 85+ | 14% | Purpose 76% |
 | Moderate instrumental activities of daily living (IADL) or extremity limitation, no ADL difficulty | 13% | Helplessness 9.3%; purpose 80%; variety 70% |
 | Activities of daily living (ADL) difficulty, no help | 16% | Helplessness 6.8%; purpose 75% |
-| ADL difficulty, personal assistance | 29%. | Helplessness 20%; purpose 72%.<br>Satisfied with help received 75%, with help given 56%, with variety 51%. |
+| ADL difficulty, personal assistance | 29% | Helplessness 20%; purpose 72%.<br>Satisfied with help received 75%, with help given 56%, with variety 51%. |
 
 Depressed mood rises with disability, yet most of these women kept their well-being. So screen mood and support, and do not infer a patient's inner state from a disability score. A patient with fewer chances to help others may still feel satisfied with support received.
 

@@ -26198,10 +26198,12 @@
       ]
     },
     {
-      "name": "Class Ic AAD",
+      "name": "Class Ic antiarrhythmics",
+      "formerName": "Class Ic AAD",
       "kind": "class",
       "class": "Drug class",
       "aliases": [
+        "Class Ic AAD",
         "class IC antiarrhythmic drugs"
       ],
       "sources": [
@@ -26214,7 +26216,7 @@
     },
     {
       "name": "Flecainide",
-      "class": "Class Ic AAD",
+      "class": "Class Ic antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -26319,7 +26321,7 @@
     },
     {
       "name": "Propafenone",
-      "class": "Class Ic AAD",
+      "class": "Class Ic antiarrhythmics",
       "aliases": [
         "Rythmex",
         "ריתמקס"
@@ -26392,10 +26394,12 @@
       ]
     },
     {
-      "name": "Class III AAD",
+      "name": "Class III antiarrhythmics",
+      "formerName": "Class III AAD",
       "kind": "class",
       "class": "Drug class",
       "aliases": [
+        "Class III AAD",
         "class III antiarrhythmic drugs"
       ],
       "sources": [
@@ -26408,7 +26412,7 @@
     },
     {
       "name": "Sotalol",
-      "class": "Class III AAD",
+      "class": "Class III antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -26420,7 +26424,7 @@
     },
     {
       "name": "Amiodarone",
-      "class": "Class III AAD",
+      "class": "Class III antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -26479,7 +26483,7 @@
     },
     {
       "name": "Dronedarone",
-      "class": "Class III AAD",
+      "class": "Class III antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -26523,7 +26527,7 @@
     },
     {
       "name": "Dofetilide",
-      "class": "Class III AAD",
+      "class": "Class III antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -72879,7 +72883,7 @@
     },
     {
       "name": "Ibutilide",
-      "class": "Class III AAD",
+      "class": "Class III antiarrhythmics",
       "aliases": [],
       "sources": [
         {
@@ -78481,7 +78485,7 @@
       "entries": {
         "Flecainide": "Patients without heart disease: class Ic AAD (flecainide, propafenone) and class III AAD (sotalol, amiodarone, dronedarone, dofetilide). Patients with CAD: class Ic AAD are contraindicated.",
         "Propafenone": "Patients without heart disease: class Ic AAD (flecainide, propafenone) and class III AAD (sotalol, amiodarone, dronedarone, dofetilide). Patients with CAD: class Ic AAD are contraindicated.",
-        "Class Ic AAD": "Patients without heart disease: class Ic AAD (flecainide, propafenone) and class III AAD (sotalol, amiodarone, dronedarone, dofetilide). Patients with CAD: class Ic AAD are contraindicated."
+        "Class Ic antiarrhythmics": "Patients without heart disease: class Ic AAD (flecainide, propafenone) and class III AAD (sotalol, amiodarone, dronedarone, dofetilide). Patients with CAD: class Ic AAD are contraindicated."
       }
     },
     "81:1249": {
