@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1154",
+      "date": "2027-01-02",
+      "changes": [
+        "More practice questions have their full explanations: why each choice is right or wrong, with the dose, the limit and what comes next.",
+        "About 100 practice cases now print the value that decides, for example a potassium of 2.7 or an ejection fraction of 36%, where they only said low or high. These questions count as new.",
+        "In a few practice questions a second answer could be defended; the case or that choice is clearer now. The right answer stays the same."
+      ]
+    },
+    {
       "version": "v1153",
       "date": "2027-01-02",
       "changes": [
