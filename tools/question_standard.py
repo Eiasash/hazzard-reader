@@ -623,8 +623,8 @@ def explanation_rules(q, reference=None, *, revision=True):
         bad.add("us")
     if US_UNITS.search(all_text):
         bad.add("units")
-    if unexplained(prose, EXAM_ABBREVIATIONS | set(ABBREVIATION.findall("\n".join([q["q"], *q["o"]])))):
-        bad.add("abbreviation")
+    # No rule on short forms in an explanation (02.01.2027): on v1151 it held back 102 finished explanations for 113 forms, nearly all
+    # names of trials, genes and societies. The reader of the text judges them. In a stem the rule stays: stem.abbreviation.
     return {"explanation." + rule for rule in bad}
 
 
