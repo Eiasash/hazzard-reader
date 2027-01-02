@@ -120875,7 +120875,7 @@
     "id": "mcq-960d38b9a283bd4596cae818",
     "sourceIndex": 1435,
     "kind": "practice",
-    "q": "An 84-year-old man with Alzheimer disease has taken risperidone for five weeks because he struck his carers. The dose has been 1 mg a day for the past four weeks. Pain and infection have been excluded. He strikes them as often as before, and he is now sleepy and has fallen twice. While an antipsychotic is given at all, NICE asks for a new assessment at least every 6 weeks. What should be done with the drug?",
+    "q": "An 84-year-old man with Alzheimer disease has taken risperidone for five weeks because he struck his carers. The dose has been 1 mg a day for the past four weeks. Pain and infection have been excluded. He strikes them as often as before, and he is now sleepy and has fallen twice. What should be done with the drug?",
     "o": [
       "Continue the same dose",
       "Increase the dose",
@@ -120899,9 +120899,9 @@
       "source": "Hazzard 8e and NICE NG97",
       "locator": "Hazzard 8e, Ch. 60, pp. 927, 928 and NICE NG97, recommendations 1.7.6 to 1.7.8",
       "outcome": "VERIFIED",
-      "release": "v1151",
+      "release": "v935",
       "route": "meaning",
-      "changedAt": "2027-01-01T23:45:52+00:00",
+      "changedAt": "2026-12-20T13:03:22+00:00",
       "blindTest": "two-step decision"
     },
     "optionRationales": [
@@ -556714,7 +556714,7 @@
     "id": "mcq-9db5505a98b0c7907a908379",
     "sourceIndex": 7447,
     "kind": "practice",
-    "q": "A 68-year-old woman has had 6 years of progressive forgetfulness and now needs help dressing. She still knows what words mean and recognizes her family.\nOf the aphasias the semantic variant brings the most behavior trouble: overeating or putting things in the mouth (hyperorality), disinhibition and compulsions. So craving alone does not part it from the behavioral variant; the lost meaning of words does. In the past 4 months she has begun insulting visitors and craving sweets. Which diagnosis best fits?",
+    "q": "A 68-year-old woman has had 6 years of progressive forgetfulness and now needs help dressing. She still knows what words mean and recognizes her family. In the past 4 months she has begun insulting visitors and craving sweets. Which diagnosis best fits?",
     "o": [
       "Alzheimer disease",
       "Behavioral variant frontotemporal dementia",
@@ -556794,12 +556794,12 @@
     ],
     "content_changed": true,
     "sourceChecked": {
-      "release": "v1151",
+      "release": "v968",
       "route": "parked-rewrite",
       "source": "Hazzard's Geriatric Medicine and Gerontology, 8th ed., Ch. 63",
       "locator": "Hazzard 8e, ch. 63, pp. 983, 987–989",
       "outcome": "VERIFIED",
-      "changedAt": "2027-01-01T23:45:52+00:00"
+      "changedAt": "2026-12-23T23:17:51+00:00"
     },
     "he": {
       "q": "בת 68 עם ירידה הדרגתית בזיכרון מזה 6 שנים נזקקת כעת לעזרה בלבוש. היא עדיין מבינה את משמעות המילים ומזהה את בני משפחתה. ב-4 החודשים האחרונים החלה להעליב אורחים ולגלות תשוקה למתוקים. מה האבחנה הסבירה ביותר?",
@@ -780335,7 +780335,7 @@
     "id": "mcq-300408a80b3f83981078959c",
     "sourceIndex": 45082,
     "kind": "practice",
-    "q": "A 79-year-old woman has had 8 months of poor recall of recent conversations with her daughter. She manages her own bills and medicines, sleeps poorly since her husband died, and retells a newspaper article in detail. Her hearing aids stay in a drawer because they whistle.\n**The rule:** hearing loss can look like a cognitive disorder, because what is not heard well is not stored. What best explains her poor recall?",
+    "q": "A 79-year-old woman has had 8 months of poor recall of recent conversations with her daughter. She manages her own bills and medicines, sleeps poorly since her husband died, and retells a newspaper article in detail. Her hearing aids stay in a drawer because they whistle. What best explains her poor recall?",
     "o": [
       "Hearing loss",
       "Depression",
@@ -780359,10 +780359,10 @@
       "source": "Hazzard 8e",
       "locator": "Hazzard 8e, Ch. 59, pp. 895, 905, 906, 907",
       "outcome": "VERIFIED",
-      "release": "v1151",
+      "release": "v963",
       "route": "closeout",
       "blindTest": "two-step decision",
-      "changedAt": "2027-01-01T23:45:52+00:00"
+      "changedAt": "2026-12-22T21:52:01+00:00"
     },
     "optionRationales": [
       [
