@@ -1003752,12 +1003752,6 @@
       "firstSix": "If the tachycardia is regular and",
       "sha256": "2280ca234e753daa1e1151f118491b823507a51cd3ec1384718a8f6496cbbe02"
     },
-    "question/mcq-6106e05466de68c93c2de399/option/3@227c541dbdb674284de71511262d66baace5f2bbecc195df6e0f7103a42c7fbf": {
-      "source": "Harrison 22e",
-      "locator": "p. 1943",
-      "firstSix": "It is contraindicated in patients with",
-      "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
-    },
     "question/mcq-6106e05466de68c93c2de399/option/3@93a328fa7abdf9e9fe37b07903690495dd09cbccbb6b712f5a5649628678013e": {
       "source": "Harrison 22e",
       "locator": "p. 1943",
@@ -1128535,12 +1128529,6 @@
       "locator": "p. 2632",
       "firstSix": "TABLE 347-5 Selected Noninvasive Methods of",
       "sha256": "84809317e1eda82dca300177dda4b086c7cdfeec554a3ddb04dd4c3211140b90"
-    },
-    "question/mcq-6c1cd2dd860fc2678f715511/option/3@53a5510e0166a32fd6d18439222123f81faf345b86bc647a0869d272f58cd07e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2704",
-      "firstSix": "Due to low accuracy in patients",
-      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
     },
     "question/mcq-6c1cd2dd860fc2678f715511/option/3@5cdcfc923967ad22552f5e73980b425d6a47392f4ea519baefb4267ee91b7d17": {
       "source": "Harrison 22e",
@@ -1303397,26 +1303385,6 @@
         }
       ]
     },
-    "question/mcq-4b83e5306947286d7edb4daa/option/2@f75b8d53acfc7aa1493ef8594f70d40a3351a9dda3ca4e28f7f6f5565d78ca37": {
-      "source": "Harrison 22e",
-      "locator": "p. 1964",
-      "firstSix": "Adenosine should not be used if",
-      "sha256": "fb8850b3ad29ebfc4d33191b8ba66498bb241c0fda26986f53414b4192cabf7d",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1943",
-          "firstSix": "It is contraindicated in patients with",
-          "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
-        },
-        {
-          "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
-          "locator": "PDF p. 338",
-          "firstSix": "Adenosine may cause severe bradycardia if",
-          "sha256": "a4c9202212deed60ae7fb0a37f322326c52a68cccbfac603471cf2981f9ee1fe"
-        }
-      ]
-    },
     "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@f89fdea79d6611b9143645e7c689afe79241a0b6e2912156e22ee005d995ba73": {
       "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
       "locator": "PDF p. 12",
@@ -1303506,20 +1303474,6 @@
           "locator": "p. 365",
           "firstSix": "Lower doses of denosumab e.g 0.3",
           "sha256": "7268b8a44ef5ee771b8d8fbe9cc9faa7abd06204b5af9f191a3117c992da43ba"
-        }
-      ]
-    },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/0@60f6e6a738a811ae6be5e93bba592c755a069005fb91a05140b6fe45a49f9d9e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1943",
-      "firstSix": "Adenosine precipitates AF which is usually",
-      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 1943",
-          "firstSix": "It is contraindicated in patients with",
-          "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
         }
       ]
     },
@@ -1317423,12 +1317377,6 @@
       "firstSix": "In areas of baseline low/borderline low",
       "sha256": "d091b8bb00fba73e22730f18e931cb0fec33b7b3b2f16882ce5d4b0a30bd951b"
     },
-    "question/mcq-b46921d2b81578892cd8ed3d/opening@115fc07ad282a24ddffd1997b3134c77e1f128a34b7db390a34ab7037446ca6e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2704",
-      "firstSix": "Due to low accuracy in patients",
-      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
-    },
     "question/mcq-b46921d2b81578892cd8ed3d/opening@2260e2f07fc27faa3c61f08961cc4fbbb0fdeb67a5dc34fd93265dbaefa62a8e": {
       "source": "Harrison 22e",
       "locator": "p. 2705",
@@ -1317489,12 +1317437,6 @@
       "firstSix": "When the Fibrosis-4 index FIB-4 is",
       "sha256": "f368f6940390d34784ac06591a7191e00a923744aebd4277cf692f8489486501"
     },
-    "question/mcq-b46921d2b81578892cd8ed3d/option/2@fbe0a433f06f9e21476b1a3795678b97402295aeb013d2c420896c40645c112a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2704",
-      "firstSix": "Due to low accuracy in patients",
-      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
-    },
     "question/mcq-b46921d2b81578892cd8ed3d/option/3@d5183e6d0059d0357700974e7e131f5b08c22de1efc9d8d13828a6d2388c0c51": {
       "source": "guidelines/ABIM-2026-January-laboratory-reference-ranges.txt",
       "locator": "section: Laboratory Test Reference Ranges, January 2026",
@@ -1317506,12 +1317448,6 @@
       "locator": "p. 2712",
       "firstSix": "Treatment is straightforward with regular therapeutic",
       "sha256": "3b633ea5a28159967f5acb7626e73b6c89f171ce55d79e50c4c9a5afca362ebc"
-    },
-    "question/mcq-b46921d2b81578892cd8ed3d/trap@074d0205e742a51202b05cce6ca8e1f786b2530c32ac53ade27a4951f9bcdfd0": {
-      "source": "Harrison 22e",
-      "locator": "p. 2704",
-      "firstSix": "Due to low accuracy in patients",
-      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
     },
     "question/mcq-b46921d2b81578892cd8ed3d/trap@2dd0bb9c6ba2c2c089c5ca8d341aa2fc4f55fef995ae8b315c77dd77c0c18ad6": {
       "source": "Harrison 22e",
@@ -1324193,12 +1324129,6 @@
       "firstSix": "Adenosine may produce transient chest pain",
       "sha256": "1c8bf816e25b5f8e16937adcde90897221ba9028d628de04a1e03c352fd8b61e"
     },
-    "question/mcq-0b1a62fb3a563d81ebbfa463/option/2@827ad9ca38a02fe4750a384c6f9e8fb261977a9a7b4a1bb0e88f9beda667c9d4": {
-      "source": "Harrison 22e",
-      "locator": "p. 1943",
-      "firstSix": "It is contraindicated in patients with",
-      "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
-    },
     "question/mcq-0b1a62fb3a563d81ebbfa463/option/3@16359221ecf9f1e8b0e0b970737111201e0b1f5fe59412ef17fda2b27192c7a7": {
       "source": "Hazzard 8e",
       "locator": "p. 1201",
@@ -1328586,12 +1328516,6 @@
       "locator": "p. 1941",
       "firstSix": "The QRS complex can appear quite",
       "sha256": "52d7120243bd39bbb1e6b1039eac73f650ed942ba1e1e5a05cb3b626a4d2a11e"
-    },
-    "question/mcq-ddb202fd1687faf8598be3f6/option/0@8914d3abc5ba78a8856c667bc304b6380a2fbbd804dab636f51dd6b5d50df9b1": {
-      "source": "Harrison 22e",
-      "locator": "p. 1943",
-      "firstSix": "Adenosine precipitates AF which is usually",
-      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8"
     },
     "question/mcq-ddb202fd1687faf8598be3f6/option/0@d39bc4435f1191548cd6bbbed9032be7168e5cee9cc6e0f1fd60a3aa21704d6c": {
       "source": "Harrison 22e",
@@ -1375190,6 +1375114,130 @@
       "locator": "p. 657",
       "firstSix": "In contrast to most other cancers",
       "sha256": "0e7a1f6df335fb5640be1866e1acfacc64d796d25bcfe11c9df6df98e7443d2c"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/2@eff76b23d6825120cc93dbd331025eb4788a013bb5a1c3d9b776232c1bea6641": {
+      "source": "guidelines/ISHLT-2022-Velleca-care-of-heart-transplant-recipients-adenosine-extract.txt",
+      "locator": "section: Arrhythmias after heart transplantation, guideline of 2022, page e15",
+      "firstSix": "However a recent study suggests minimal",
+      "sha256": "d6ade5700a55655610fb202eb884f908ed78a61b0ab7d60ef3615bf4163a55eb"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/2@822aadc893a82a213baf21f195f3bfa149c321add48f4bdcc0ad778e6c1c2b40": {
+      "source": "Harrison 22e",
+      "locator": "p. 1964",
+      "firstSix": "Adenosine should not be used if",
+      "sha256": "fb8850b3ad29ebfc4d33191b8ba66498bb241c0fda26986f53414b4192cabf7d",
+      "also": [
+        {
+          "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
+          "locator": "PDF p. 338",
+          "firstSix": "Following a heart transplant the heart",
+          "sha256": "10771a8d5372cd3763c02142a12ad36e33633be8bd64037eea435a3310411dec"
+        }
+      ]
+    },
+    "question/mcq-b46921d2b81578892cd8ed3d/trap@4c8f6b50490a173052aff7eb0c805c5a5d93c5d72667c17f9ac1b70403ff88e7": {
+      "source": "Harrison 22e",
+      "locator": "p. 2704",
+      "firstSix": "Due to low accuracy in patients",
+      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
+    },
+    "question/mcq-0b1a62fb3a563d81ebbfa463/option/2@733e83c990c28e8d0f1dcda81ed965333b89e01fffb32edea5aac7c56b3289ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "It is contraindicated in patients with",
+      "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
+    },
+    "question/mcq-0b1a62fb3a563d81ebbfa463/option/2@5f0fcdd717d4271485f6040ec4b3eb277f6bd3d78c24f02a36da5d6d58aee36c": {
+      "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
+      "locator": "PDF p. 338",
+      "firstSix": "Adenosine may precipitate bronchospasm and should",
+      "sha256": "66399ea0f664510e917a070e2d28a1c9f9cbbd0d459fdf0351659fffd37a6bf6"
+    },
+    "question/mcq-0b1a62fb3a563d81ebbfa463/option/2@1bf326b56fb068c1cf44353ca13175500e9f7529de7953a259322e154947a6b0": {
+      "source": "guidelines/ISHLT-2022-Velleca-care-of-heart-transplant-recipients-adenosine-extract.txt",
+      "locator": "section: Arrhythmias after heart transplantation, guideline of 2022, page e15",
+      "firstSix": "However a recent study suggests minimal",
+      "sha256": "d6ade5700a55655610fb202eb884f908ed78a61b0ab7d60ef3615bf4163a55eb"
+    },
+    "question/mcq-6c1cd2dd860fc2678f715511/option/3@a967ed474aaec83084767121a008b7d7845d76b04c47764e7c7104f07be836c1": {
+      "source": "guidelines/ADA-2027-S4-comprehensive-evaluation-comorbidities.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "In individuals with diabetes who are",
+      "sha256": "a67a4ee015d6641b9be9e8ad6b3a9168db7fe8ddf6fff79c5b0880c1ab5098ea"
+    },
+    "question/mcq-6c1cd2dd860fc2678f715511/option/3@586fec73a51f37fbd8f1941bd9f7af6c338ddbc6cee850d42c795d46ff939284": {
+      "source": "Harrison 22e",
+      "locator": "p. 2704",
+      "firstSix": "Due to low accuracy in patients",
+      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/0@bba15cdf947f17ecad160bdcce5da3e5ca131fb0def97417e11d1e1d84f9444b": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Adenosine precipitates AF which is usually",
+      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8",
+      "also": [
+        {
+          "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
+          "locator": "PDF p. 338",
+          "firstSix": "Following a heart transplant the heart",
+          "sha256": "10771a8d5372cd3763c02142a12ad36e33633be8bd64037eea435a3310411dec"
+        }
+      ]
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/0@0073daf99f739facfce8113761ad40298cbbf41be069558a40d6ae0bde28364f": {
+      "source": "guidelines/ISHLT-2022-Velleca-care-of-heart-transplant-recipients-adenosine-extract.txt",
+      "locator": "section: Arrhythmias after heart transplantation, guideline of 2022, page e15",
+      "firstSix": "However a recent study suggests minimal",
+      "sha256": "d6ade5700a55655610fb202eb884f908ed78a61b0ab7d60ef3615bf4163a55eb"
+    },
+    "question/mcq-6106e05466de68c93c2de399/option/3@0073daf99f739facfce8113761ad40298cbbf41be069558a40d6ae0bde28364f": {
+      "source": "guidelines/ISHLT-2022-Velleca-care-of-heart-transplant-recipients-adenosine-extract.txt",
+      "locator": "section: Arrhythmias after heart transplantation, guideline of 2022, page e15",
+      "firstSix": "However a recent study suggests minimal",
+      "sha256": "d6ade5700a55655610fb202eb884f908ed78a61b0ab7d60ef3615bf4163a55eb"
+    },
+    "question/mcq-6106e05466de68c93c2de399/option/3@733e83c990c28e8d0f1dcda81ed965333b89e01fffb32edea5aac7c56b3289ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "It is contraindicated in patients with",
+      "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/0@1bf326b56fb068c1cf44353ca13175500e9f7529de7953a259322e154947a6b0": {
+      "source": "guidelines/ISHLT-2022-Velleca-care-of-heart-transplant-recipients-adenosine-extract.txt",
+      "locator": "section: Arrhythmias after heart transplantation, guideline of 2022, page e15",
+      "firstSix": "However a recent study suggests minimal",
+      "sha256": "d6ade5700a55655610fb202eb884f908ed78a61b0ab7d60ef3615bf4163a55eb"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/0@733e83c990c28e8d0f1dcda81ed965333b89e01fffb32edea5aac7c56b3289ec": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "It is contraindicated in patients with",
+      "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
+    },
+    "question/mcq-ddb202fd1687faf8598be3f6/option/0@8a2612e6b9c6f83e44b8645e244375ffa8de95fd402d2e2f95bfef3fac838b99": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Adenosine precipitates AF which is usually",
+      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8"
+    },
+    "question/mcq-b46921d2b81578892cd8ed3d/option/2@82b870a175d8135752c107d5f1711b66622b17d6ef7c8c33554ba85d19156e8f": {
+      "source": "Harrison 22e",
+      "locator": "p. 2704",
+      "firstSix": "Due to low accuracy in patients",
+      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
+    },
+    "question/mcq-b46921d2b81578892cd8ed3d/opening@a967ed474aaec83084767121a008b7d7845d76b04c47764e7c7104f07be836c1": {
+      "source": "guidelines/ADA-2027-S4-comprehensive-evaluation-comorbidities.pdf",
+      "locator": "PDF p. 19",
+      "firstSix": "In individuals with diabetes who are",
+      "sha256": "a67a4ee015d6641b9be9e8ad6b3a9168db7fe8ddf6fff79c5b0880c1ab5098ea"
+    },
+    "question/mcq-b46921d2b81578892cd8ed3d/opening@7cbfe5ed33d39896d6089e154110f12622cea2abca4e8b47fa7221743c8c8df8": {
+      "source": "Harrison 22e",
+      "locator": "p. 2704",
+      "firstSix": "Due to low accuracy in patients",
+      "sha256": "ff81e632bd93a4a81d6f572bb186afea1d82fc4eba0fff9fe65e00e2c26836ff"
     }
   },
   "corrections": {
@@ -1379115,7 +1379163,7 @@
     },
     "question/mcq-0b1a62fb3a563d81ebbfa463": {
       "issue": "explback/mcq-0b1a62fb3a563d81ebbfa463",
-      "change": "041c96f24da38e1c58b0f585af674567bd9d757ef14ef760cc1906f7ada08a4b"
+      "change": "1fbf427bc7d40a98ae3f30189dcdc355dadf9eb1a63e708c00d40966915db848"
     },
     "question/mcq-0b3a1e91eb40ee076419243b": {
       "issue": "explback/mcq-0b3a1e91eb40ee076419243b",
@@ -1385115,7 +1385163,7 @@
     },
     "question/mcq-42975f36d3ae5968e8c461bb": {
       "issue": "explback/mcq-42975f36d3ae5968e8c461bb",
-      "change": "b5525a818b8f909e52fc3a3ba29ee450bb059d32375caa7dacdaaa87e7e05083"
+      "change": "c694c1da45d4b176df7e452042e3507ca86189653af8a723fe12a0a45716b2ce"
     },
     "question/mcq-42a6bbffd62043a7248a99e8": {
       "issue": "explback/mcq-42a6bbffd62043a7248a99e8",
@@ -1386107,7 +1386155,7 @@
     },
     "question/mcq-4b83e5306947286d7edb4daa": {
       "issue": "explback/mcq-4b83e5306947286d7edb4daa",
-      "change": "1fb5a0186c9ebd747c6d0649553ed45e77995f6ab864052f31edcac4df42cba9"
+      "change": "c622fa33cb2a080c5d789d5f596155f01f7d4e1775656ee91ec6505b8f9031dd"
     },
     "question/mcq-4b889e042763375fce9f63c3": {
       "issue": "coordinator/v1132",
@@ -1388495,7 +1388543,7 @@
     },
     "question/mcq-6106e05466de68c93c2de399": {
       "issue": "explback/mcq-6106e05466de68c93c2de399",
-      "change": "59c9c2dd183b9cd4549282a1fc55b637360771079a325256cf751cb7d1422d28"
+      "change": "1b6fcc799112bf505b8f9ea2a7138d02fb83e46ba984bade6f11d501fddae40a"
     },
     "question/mcq-6109da3d3d42107aafeb13c6": {
       "issue": "explback/mcq-6109da3d3d42107aafeb13c6",
@@ -1389659,7 +1389707,7 @@
     },
     "question/mcq-6c1cd2dd860fc2678f715511": {
       "issue": "explback/mcq-6c1cd2dd860fc2678f715511",
-      "change": "e431490b3241db19ab52e9e7403bd271fe539e78af743387366fcb59cb34054f"
+      "change": "5bcd03bb46a365bb592a107c5eda8af74c8b1d6758065094fd1806646d09990c"
     },
     "question/mcq-6c3dd75478c77ae06abb85ca": {
       "issue": "explback/mcq-6c3dd75478c77ae06abb85ca",
@@ -1397387,7 +1397435,7 @@
     },
     "question/mcq-b46921d2b81578892cd8ed3d": {
       "issue": "explback/mcq-b46921d2b81578892cd8ed3d",
-      "change": "1ab3608aac3e7af6ee31db111c3cec077ad933a99f4a3a357423d49b70d332e1"
+      "change": "c1bc59266a3eb1f766b0b282df3e7e6681087e2ab9cf1f22887fa5b2a499be81"
     },
     "question/mcq-b46cd8ffb128f21dac24b95e": {
       "issue": "explback/mcq-b46cd8ffb128f21dac24b95e",
@@ -1401667,7 +1401715,7 @@
     },
     "question/mcq-ddb202fd1687faf8598be3f6": {
       "issue": "explback/mcq-ddb202fd1687faf8598be3f6",
-      "change": "89b4628c22aaf968846dbcb27e6a1e467c5579ef302d2d0b677762017682beaa"
+      "change": "af2799093e9bf90c7ef6586fe89289c93e0c5334379d662882be790b1b2bed26"
     },
     "question/mcq-ddc41cdea6a68b740f1b447a": {
       "issue": "parked-unchecked-16.12.2026",
