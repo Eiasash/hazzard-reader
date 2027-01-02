@@ -522,7 +522,7 @@ Prophylactic oral antibiotics fail to prevent aspiration pneumonia and breed res
 Past-exam questions linked to this chapter (2):
 
 - [2020 Q42](?chapter=bank&q=mcq-0763892c4fe5cc16609cece1) — feeding tubes versus careful hand feeding in advanced dementia (AGS Choosing Wisely, recommendation 1; feeding decisions on [p451](?chapter=31#p451)).
-- [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c) — reducing recurrent aspiration pneumonia in a stroke patient with poor oral hygiene ([Table 31-5](?chapter=31#book-table-31-5), [p446](?chapter=31#p446); oral care in <a href="?chapter=105s&amp;focus=full">Bacterial Pneumonia and Tuberculosis</a>, [pp1690–1691](?chapter=105#p1690)).
+- [June 2025 Q71](?chapter=bank&q=mcq-4c3fda6b97055d09bfccf60c) — reducing recurrent aspiration pneumonia in a stroke patient with poor oral hygiene<span class="study-source-link"> ([Table 31-5](?chapter=31#book-table-31-5), [p. 446](?chapter=31#p446); oral care in <a href="?chapter=105s&amp;focus=full">Bacterial Pneumonia and Tuberculosis</a>, [pp. 1690–1691](?chapter=105#p1690))</span>.
 
 <details class="study-self-check" data-check-key="31s:1"><summary>What is the prevalence of dysphagia in community-dwelling older adults compared with those in institutions?</summary>
 
