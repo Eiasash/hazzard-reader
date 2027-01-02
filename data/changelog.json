@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1164",
+      "date": "2027-01-02",
+      "changes": [
+        "The second look at the practice questions goes on. About 200 explanations now name a condition that was missing: which kidney function, which kind of patient, what to do next.",
+        "Osteoporosis, syncope, kidney and potassium, myeloma and lymphoma, chronic obstructive lung disease and heart valves got the most of them.",
+        "Practice questions: one case now gives the width of the red rim around a diabetic foot ulcer, and one wrong choice names the exact kidney test it means. Both come up as new."
+      ]
+    },
+    {
       "version": "v1163",
       "date": "2027-01-02",
       "changes": [
