@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1158",
+      "date": "2027-01-02",
+      "changes": [
+        "About 190 explanations are more exact after a second look at the past-exam questions. Most of them now name a condition that was missing: which kind of patient, which kidney function, how long.",
+        "Practice questions with a picture now say where to look in it, and what tells the finding from its neighbor.",
+        "More explanations name the guideline behind a sentence in their Reference line."
+      ]
+    },
+    {
       "version": "v1157",
       "date": "2027-01-02",
       "changes": [
