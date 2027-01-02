@@ -1713,5 +1713,1259 @@
         1
       ]
     }
+  },
+  "mcq-aeff6c7b34b5f7365142a004": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Thyroid-stimulating hormone (TSH), mU/L",
+          "58",
+          "0.5 to 4.0"
+        ],
+        [
+          "Free T4, ng/dL",
+          "0.3",
+          "0.8 to 1.8"
+        ],
+        [
+          "Sodium, mmol/L",
+          "130",
+          "136 to 145"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "10.8",
+          "12 to 16"
+        ],
+        [
+          "Mean corpuscular volume, fL",
+          "101",
+          "80 to 98"
+        ],
+        [
+          "Vitamin B12, pg/mL",
+          "460",
+          "200 to 800"
+        ],
+        [
+          "Cortisol at 8 in the morning, µg/dL",
+          "15",
+          "5 to 25"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nThyroid-stimulating hormone (TSH), mU/L | 58 | 0.5 to 4.0\nFree T4, ng/dL | 0.3 | 0.8 to 1.8\nSodium, mmol/L | 130 | 136 to 145\nHemoglobin, g/dL | 10.8 | 12 to 16\nMean corpuscular volume, fL | 101 | 80 to 98\nVitamin B12, pg/mL | 460 | 200 to 800\nCortisol at 8 in the morning, µg/dL | 15 | 5 to 25"
+    }
+  },
+  "mcq-7f7fa83e229f5bc2df027cc1": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "pH",
+          "7.36",
+          "7.35 to 7.45"
+        ],
+        [
+          "PaCO2, mm Hg",
+          "58",
+          "35 to 45"
+        ],
+        [
+          "PaO2, mm Hg",
+          "58",
+          "75 to 100"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "32",
+          "23 to 28"
+        ]
+      ],
+      "span": "Test | Patient | Normal\npH | 7.36 | 7.35 to 7.45\nPaCO2, mm Hg | 58 | 35 to 45\nPaO2, mm Hg | 58 | 75 to 100\nBicarbonate, mmol/L | 32 | 23 to 28"
+    }
+  },
+  "mcq-deaa2259991b8015d6ab69b2": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Calcium, total, mg/dL",
+          "10.0",
+          "8.6 to 10.2"
+        ],
+        [
+          "Albumin, g/dL",
+          "2.5",
+          "3.5 to 5.5"
+        ],
+        [
+          "Parathyroid hormone (PTH), pg/mL",
+          "128",
+          "10 to 65"
+        ],
+        [
+          "Phosphorus, mg/dL",
+          "2.5",
+          "3.0 to 4.5"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.8",
+          "0.50 to 1.10"
+        ],
+        [
+          "25-hydroxyvitamin D, ng/mL",
+          "34",
+          "30 to 60"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nCalcium, total, mg/dL | 10.0 | 8.6 to 10.2\nAlbumin, g/dL | 2.5 | 3.5 to 5.5\nParathyroid hormone (PTH), pg/mL | 128 | 10 to 65\nPhosphorus, mg/dL | 2.5 | 3.0 to 4.5\nCreatinine, mg/dL | 0.8 | 0.50 to 1.10\n25-hydroxyvitamin D, ng/mL | 34 | 30 to 60"
+    }
+  },
+  "mcq-315fad426ce1bdd2482d99a8": {
+    "labTable": {
+      "header": [
+        "CSF test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "White cells, per µL",
+          "140",
+          "below 5"
+        ],
+        [
+          "Protein, mg/dL",
+          "82",
+          "15 to 45"
+        ],
+        [
+          "Glucose, mg/dL",
+          "63",
+          "40 to 85"
+        ],
+        [
+          "Opening pressure, mm H2O",
+          "170",
+          "50 to 180"
+        ]
+      ],
+      "span": "CSF test | Patient | Normal\nWhite cells, per µL | 140 | below 5\nProtein, mg/dL | 82 | 15 to 45\nGlucose, mg/dL | 63 | 40 to 85\nOpening pressure, mm H2O | 170 | 50 to 180"
+    }
+  },
+  "mcq-c4504242d306bf852e309728": {
+    "labTable": {
+      "header": [
+        "Arterial and venous blood",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "pH",
+          "7.44",
+          "7.35 to 7.45"
+        ],
+        [
+          "PaCO2, mm Hg",
+          "21",
+          "35 to 45"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "14",
+          "23 to 28"
+        ],
+        [
+          "Sodium, mmol/L",
+          "140",
+          "136 to 145"
+        ],
+        [
+          "Chloride, mmol/L",
+          "103",
+          "98 to 106"
+        ],
+        [
+          "Lactate, mmol/L",
+          "1.8",
+          "0.7 to 2.1"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "1.0",
+          "0.70 to 1.30"
+        ]
+      ],
+      "span": "Arterial and venous blood | Patient | Normal\npH | 7.44 | 7.35 to 7.45\nPaCO2, mm Hg | 21 | 35 to 45\nBicarbonate, mmol/L | 14 | 23 to 28\nSodium, mmol/L | 140 | 136 to 145\nChloride, mmol/L | 103 | 98 to 106\nLactate, mmol/L | 1.8 | 0.7 to 2.1\nCreatinine, mg/dL | 1.0 | 0.70 to 1.30"
+    }
+  },
+  "mcq-8401cc8ba9c80a8c0f157754": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Albumin, g/dL",
+          "2.3",
+          "3.5 to 5.5"
+        ],
+        [
+          "C-reactive protein (CRP), mg/dL",
+          "14",
+          "up to 0.8"
+        ],
+        [
+          "Ferritin, ng/mL",
+          "620",
+          "24 to 307"
+        ],
+        [
+          "Prothrombin time, seconds",
+          "12",
+          "11 to 13"
+        ],
+        [
+          "Bilirubin, total, mg/dL",
+          "0.7",
+          "0.3 to 1.0"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.8",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nAlbumin, g/dL | 2.3 | 3.5 to 5.5\nC-reactive protein (CRP), mg/dL | 14 | up to 0.8\nFerritin, ng/mL | 620 | 24 to 307\nProthrombin time, seconds | 12 | 11 to 13\nBilirubin, total, mg/dL | 0.7 | 0.3 to 1.0\nCreatinine, mg/dL | 0.8 | 0.50 to 1.10"
+    }
+  },
+  "mcq-cb3de01cdf5f323f80def448": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "139",
+          "136 to 145"
+        ],
+        [
+          "Potassium, mmol/L",
+          "2.8",
+          "3.5 to 5.0"
+        ],
+        [
+          "Phosphorus, mg/dL",
+          "1.0",
+          "3.0 to 4.5"
+        ],
+        [
+          "Magnesium, mg/dL",
+          "1.2",
+          "1.6 to 2.6"
+        ],
+        [
+          "Blood urea nitrogen (BUN), mg/dL",
+          "13",
+          "8 to 20"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.8",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 139 | 136 to 145\nPotassium, mmol/L | 2.8 | 3.5 to 5.0\nPhosphorus, mg/dL | 1.0 | 3.0 to 4.5\nMagnesium, mg/dL | 1.2 | 1.6 to 2.6\nBlood urea nitrogen (BUN), mg/dL | 13 | 8 to 20\nCreatinine, mg/dL | 0.8 | 0.50 to 1.10"
+    }
+  },
+  "mcq-340705d5b90f9043da58db29": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "White cells, per µL",
+          "2,100",
+          "4,000 to 11,000"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "14.6",
+          "14 to 18"
+        ],
+        [
+          "Platelets, per µL",
+          "218,000",
+          "150,000 to 450,000"
+        ],
+        [
+          "C-reactive protein (CRP), mg/dL",
+          "0.3",
+          "up to 0.8"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nWhite cells, per µL | 2,100 | 4,000 to 11,000\nHemoglobin, g/dL | 14.6 | 14 to 18\nPlatelets, per µL | 218,000 | 150,000 to 450,000\nC-reactive protein (CRP), mg/dL | 0.3 | up to 0.8"
+    }
+  },
+  "mcq-88c93001979b7ccc68900627": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "144",
+          "136 to 145"
+        ],
+        [
+          "Potassium, mmol/L",
+          "2.8",
+          "3.5 to 5.0"
+        ],
+        [
+          "Chloride, mmol/L",
+          "101",
+          "98 to 106"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "33",
+          "23 to 28"
+        ],
+        [
+          "Fasting glucose, mg/dL",
+          "134",
+          "70 to 99"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.70 to 1.30"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 144 | 136 to 145\nPotassium, mmol/L | 2.8 | 3.5 to 5.0\nChloride, mmol/L | 101 | 98 to 106\nBicarbonate, mmol/L | 33 | 23 to 28\nFasting glucose, mg/dL | 134 | 70 to 99\nCreatinine, mg/dL | 0.9 | 0.70 to 1.30"
+    }
+  },
+  "mcq-a3dc09d312e85a7dd701229c": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Albumin, g/dL",
+          "2.2",
+          "3.5 to 5.5"
+        ],
+        [
+          "Bilirubin, total, mg/dL",
+          "4.6",
+          "0.3 to 1.0"
+        ],
+        [
+          "Prothrombin time, seconds",
+          "22",
+          "11 to 13"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.70 to 1.30"
+        ],
+        [
+          "Cortisol at 8 in the morning, µg/dL",
+          "19",
+          "5 to 25"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nAlbumin, g/dL | 2.2 | 3.5 to 5.5\nBilirubin, total, mg/dL | 4.6 | 0.3 to 1.0\nProthrombin time, seconds | 22 | 11 to 13\nCreatinine, mg/dL | 0.9 | 0.70 to 1.30\nCortisol at 8 in the morning, µg/dL | 19 | 5 to 25"
+    }
+  },
+  "mcq-14a87ade1a67b17254bb1890": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Week 2",
+        "Week 7"
+      ],
+      "rows": [
+        [
+          "Carbamazepine level, µg/mL",
+          "7.8",
+          "4.9"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.8",
+          "0.8"
+        ],
+        [
+          "Albumin, g/dL",
+          "3.9",
+          "3.9"
+        ],
+        [
+          "Alanine aminotransferase (ALT), U/L",
+          "22",
+          "24"
+        ]
+      ],
+      "span": "Test | Week 2 | Week 7\nCarbamazepine level, µg/mL | 7.8 | 4.9\nCreatinine, mg/dL | 0.8 | 0.8\nAlbumin, g/dL | 3.9 | 3.9\nAlanine aminotransferase (ALT), U/L | 22 | 24"
+    }
+  },
+  "mcq-322ac98933fa09c66e7d1f81": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "127",
+          "136 to 145"
+        ],
+        [
+          "Alanine aminotransferase (ALT), U/L",
+          "268",
+          "10 to 40"
+        ],
+        [
+          "Aspartate aminotransferase (AST), U/L",
+          "190",
+          "10 to 40"
+        ],
+        [
+          "Alkaline phosphatase, U/L",
+          "104",
+          "30 to 120"
+        ],
+        [
+          "Bilirubin, total, mg/dL",
+          "0.9",
+          "0.3 to 1.0"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 127 | 136 to 145\nAlanine aminotransferase (ALT), U/L | 268 | 10 to 40\nAspartate aminotransferase (AST), U/L | 190 | 10 to 40\nAlkaline phosphatase, U/L | 104 | 30 to 120\nBilirubin, total, mg/dL | 0.9 | 0.3 to 1.0"
+    }
+  },
+  "mcq-c154bb4fa935dca25058506d": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Before",
+        "After six weeks",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "B-type natriuretic peptide (BNP), pg/mL",
+          "390",
+          "560",
+          "below 100"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.9",
+          "0.50 to 1.10"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "12.8",
+          "12.9",
+          "12 to 16"
+        ],
+        [
+          "Potassium, mmol/L",
+          "4.5",
+          "4.4",
+          "3.5 to 5.0"
+        ]
+      ],
+      "span": "Test | Before | After six weeks | Normal\nB-type natriuretic peptide (BNP), pg/mL | 390 | 560 | below 100\nCreatinine, mg/dL | 0.9 | 0.9 | 0.50 to 1.10\nHemoglobin, g/dL | 12.8 | 12.9 | 12 to 16\nPotassium, mmol/L | 4.5 | 4.4 | 3.5 to 5.0"
+    }
+  },
+  "mcq-d2ad7895093f01f107be5325": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "B-type natriuretic peptide (BNP), pg/mL",
+          "1,180",
+          "below 100"
+        ],
+        [
+          "C-reactive protein (CRP), mg/dL",
+          "0.5",
+          "up to 0.8"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.50 to 1.10"
+        ],
+        [
+          "Blood urea nitrogen (BUN), mg/dL",
+          "19",
+          "8 to 20"
+        ],
+        [
+          "Thyroid-stimulating hormone (TSH), mU/L",
+          "2.4",
+          "0.5 to 4.0"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "12.6",
+          "12 to 16"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nB-type natriuretic peptide (BNP), pg/mL | 1,180 | below 100\nC-reactive protein (CRP), mg/dL | 0.5 | up to 0.8\nCreatinine, mg/dL | 0.9 | 0.50 to 1.10\nBlood urea nitrogen (BUN), mg/dL | 19 | 8 to 20\nThyroid-stimulating hormone (TSH), mU/L | 2.4 | 0.5 to 4.0\nHemoglobin, g/dL | 12.6 | 12 to 16"
+    }
+  },
+  "mcq-694d1ae696a85309f1c2d9d8": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "129",
+          "136 to 145"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.7",
+          "0.50 to 1.10"
+        ],
+        [
+          "Alanine aminotransferase, U/L",
+          "126",
+          "10 to 40"
+        ],
+        [
+          "Aspartate aminotransferase, U/L",
+          "98",
+          "10 to 40"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 129 | 136 to 145\nCreatinine, mg/dL | 0.7 | 0.50 to 1.10\nAlanine aminotransferase, U/L | 126 | 10 to 40\nAspartate aminotransferase, U/L | 98 | 10 to 40"
+    }
+  },
+  "mcq-534d7cf7be61a919703d4e6b": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Thyrotropin (TSH), mU/L",
+          "0.01",
+          "0.5 to 4.0"
+        ],
+        [
+          "Free thyroxine (free T4), ng/dL",
+          "3.1",
+          "0.8 to 1.8"
+        ],
+        [
+          "Morning cortisol, µg/dL",
+          "15",
+          "5 to 25"
+        ],
+        [
+          "Calcium, total, mg/dL",
+          "9.7",
+          "8.6 to 10.2"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "12.9",
+          "12 to 16"
+        ],
+        [
+          "Albumin, g/dL",
+          "3.8",
+          "3.5 to 5.5"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nThyrotropin (TSH), mU/L | 0.01 | 0.5 to 4.0\nFree thyroxine (free T4), ng/dL | 3.1 | 0.8 to 1.8\nMorning cortisol, µg/dL | 15 | 5 to 25\nCalcium, total, mg/dL | 9.7 | 8.6 to 10.2\nHemoglobin, g/dL | 12.9 | 12 to 16\nAlbumin, g/dL | 3.8 | 3.5 to 5.5"
+    }
+  },
+  "mcq-0fa991eb6d6ac876b21a9944": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "124",
+          "136 to 145"
+        ],
+        [
+          "Potassium, mmol/L",
+          "4.2",
+          "3.5 to 5.0"
+        ],
+        [
+          "Blood urea nitrogen, mg/dL",
+          "7",
+          "8 to 20"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.6",
+          "0.50 to 1.10"
+        ],
+        [
+          "Uric acid, mg/dL",
+          "2.5",
+          "3.0 to 7.0"
+        ],
+        [
+          "Serum osmolality, mOsm/kg",
+          "256",
+          "275 to 295"
+        ],
+        [
+          "Thyrotropin (TSH), mU/L",
+          "2.0",
+          "0.5 to 4.0"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 124 | 136 to 145\nPotassium, mmol/L | 4.2 | 3.5 to 5.0\nBlood urea nitrogen, mg/dL | 7 | 8 to 20\nCreatinine, mg/dL | 0.6 | 0.50 to 1.10\nUric acid, mg/dL | 2.5 | 3.0 to 7.0\nSerum osmolality, mOsm/kg | 256 | 275 to 295\nThyrotropin (TSH), mU/L | 2.0 | 0.5 to 4.0"
+    }
+  },
+  "mcq-6dfdcd9b8f398cb43a6b7483": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Hemoglobin, g/dL",
+          "14.3",
+          "14 to 18"
+        ],
+        [
+          "Mean corpuscular volume (MCV), fL",
+          "104",
+          "80 to 98"
+        ],
+        [
+          "Vitamin B12, pg/mL",
+          "430",
+          "200 to 800"
+        ],
+        [
+          "Thyrotropin (TSH), mU/L",
+          "2.2",
+          "0.5 to 4.0"
+        ],
+        [
+          "Aspartate aminotransferase (AST), U/L",
+          "112",
+          "10 to 40"
+        ],
+        [
+          "Alanine aminotransferase (ALT), U/L",
+          "44",
+          "10 to 40"
+        ],
+        [
+          "Creatine kinase, U/L",
+          "95",
+          "55 to 170"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nHemoglobin, g/dL | 14.3 | 14 to 18\nMean corpuscular volume (MCV), fL | 104 | 80 to 98\nVitamin B12, pg/mL | 430 | 200 to 800\nThyrotropin (TSH), mU/L | 2.2 | 0.5 to 4.0\nAspartate aminotransferase (AST), U/L | 112 | 10 to 40\nAlanine aminotransferase (ALT), U/L | 44 | 10 to 40\nCreatine kinase, U/L | 95 | 55 to 170"
+    }
+  },
+  "mcq-f99fced13933289efa8d6ca7": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Calcium, mg/dL",
+          "11.6",
+          "8.6 to 10.2"
+        ],
+        [
+          "Albumin, g/dL",
+          "4.1",
+          "3.5 to 5.5"
+        ],
+        [
+          "Parathyroid hormone, pg/mL",
+          "94",
+          "10 to 65"
+        ],
+        [
+          "Thyrotropin (TSH), mU/L",
+          "12.8",
+          "0.5 to 4.0"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nCalcium, mg/dL | 11.6 | 8.6 to 10.2\nAlbumin, g/dL | 4.1 | 3.5 to 5.5\nParathyroid hormone, pg/mL | 94 | 10 to 65\nThyrotropin (TSH), mU/L | 12.8 | 0.5 to 4.0\nCreatinine, mg/dL | 0.9 | 0.50 to 1.10"
+    }
+  },
+  "mcq-395edadf1e08d40bd99d3dcd": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Arterial pH",
+          "7.18",
+          "7.35 to 7.45"
+        ],
+        [
+          "Arterial PaCO2, mm Hg",
+          "60",
+          "35 to 45"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "22",
+          "23 to 28"
+        ],
+        [
+          "Sodium, mmol/L",
+          "139",
+          "136 to 145"
+        ],
+        [
+          "Chloride, mmol/L",
+          "95",
+          "98 to 106"
+        ],
+        [
+          "Albumin, g/dL",
+          "4.2",
+          "3.5 to 5.5"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nArterial pH | 7.18 | 7.35 to 7.45\nArterial PaCO2, mm Hg | 60 | 35 to 45\nBicarbonate, mmol/L | 22 | 23 to 28\nSodium, mmol/L | 139 | 136 to 145\nChloride, mmol/L | 95 | 98 to 106\nAlbumin, g/dL | 4.2 | 3.5 to 5.5"
+    }
+  },
+  "mcq-03897f68a7920b1cdc7ac356": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Predicted for him"
+      ],
+      "rows": [
+        [
+          "Forced expiratory volume in 1 second, L",
+          "1.1",
+          "2.6"
+        ],
+        [
+          "Forced vital capacity, L",
+          "2.6",
+          "3.6"
+        ],
+        [
+          "Total lung capacity, L",
+          "8.0",
+          "6.1"
+        ],
+        [
+          "Residual volume, L",
+          "5.4",
+          "2.5"
+        ],
+        [
+          "Diffusing capacity, % of predicted",
+          "42",
+          "100"
+        ]
+      ],
+      "span": "Test | Patient | Predicted for him\nForced expiratory volume in 1 second, L | 1.1 | 2.6\nForced vital capacity, L | 2.6 | 3.6\nTotal lung capacity, L | 8.0 | 6.1\nResidual volume, L | 5.4 | 2.5\nDiffusing capacity, % of predicted | 42 | 100"
+    }
+  },
+  "mcq-f2afe336ce4405d9bd369f06": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Calcium, mg/dL",
+          "8.2",
+          "8.6 to 10.2"
+        ],
+        [
+          "Albumin, g/dL",
+          "3.9",
+          "3.5 to 5.5"
+        ],
+        [
+          "Phosphorus, mg/dL",
+          "2.3",
+          "3.0 to 4.5"
+        ],
+        [
+          "Alkaline phosphatase, U/L",
+          "236",
+          "30 to 120"
+        ],
+        [
+          "Parathyroid hormone, pg/mL",
+          "148",
+          "10 to 65"
+        ],
+        [
+          "25-hydroxyvitamin D, ng/mL",
+          "7",
+          "30 to 60"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.8",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nCalcium, mg/dL | 8.2 | 8.6 to 10.2\nAlbumin, g/dL | 3.9 | 3.5 to 5.5\nPhosphorus, mg/dL | 2.3 | 3.0 to 4.5\nAlkaline phosphatase, U/L | 236 | 30 to 120\nParathyroid hormone, pg/mL | 148 | 10 to 65\n25-hydroxyvitamin D, ng/mL | 7 | 30 to 60\nCreatinine, mg/dL | 0.8 | 0.50 to 1.10"
+    }
+  },
+  "mcq-f3fc7c5c93e9c306df54bc27": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Thyrotropin (TSH), mU/L",
+          "17.2",
+          "0.5 to 4.0"
+        ],
+        [
+          "Free thyroxine (T4), ng/dL",
+          "1.1",
+          "0.8 to 1.8"
+        ],
+        [
+          "Sodium, mmol/L",
+          "139",
+          "136 to 145"
+        ],
+        [
+          "Creatine kinase, U/L",
+          "96",
+          "30 to 135"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nThyrotropin (TSH), mU/L | 17.2 | 0.5 to 4.0\nFree thyroxine (T4), ng/dL | 1.1 | 0.8 to 1.8\nSodium, mmol/L | 139 | 136 to 145\nCreatine kinase, U/L | 96 | 30 to 135"
+    }
+  },
+  "mcq-3f3fbcc586c98b96a5937748": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Hemoglobin, g/dL",
+          "8.4",
+          "14 to 18"
+        ],
+        [
+          "Mean cell volume (MCV), fL",
+          "72",
+          "80 to 98"
+        ],
+        [
+          "Ferritin, ng/mL",
+          "9",
+          "24 to 336"
+        ],
+        [
+          "Platelets, per µL",
+          "236,000",
+          "150,000 to 450,000"
+        ],
+        [
+          "Prothrombin time, seconds",
+          "12",
+          "11 to 13"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nHemoglobin, g/dL | 8.4 | 14 to 18\nMean cell volume (MCV), fL | 72 | 80 to 98\nFerritin, ng/mL | 9 | 24 to 336\nPlatelets, per µL | 236,000 | 150,000 to 450,000\nProthrombin time, seconds | 12 | 11 to 13"
+    }
+  },
+  "mcq-af1c2a6ec3182c6935aed700": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Albumin, g/dL",
+          "2.1",
+          "3.5 to 5.5"
+        ],
+        [
+          "B-type natriuretic peptide (BNP), pg/mL",
+          "24",
+          "below 100"
+        ],
+        [
+          "Bilirubin, mg/dL",
+          "0.7",
+          "0.3 to 1.0"
+        ],
+        [
+          "Prothrombin time, seconds",
+          "12",
+          "11 to 13"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nAlbumin, g/dL | 2.1 | 3.5 to 5.5\nB-type natriuretic peptide (BNP), pg/mL | 24 | below 100\nBilirubin, mg/dL | 0.7 | 0.3 to 1.0\nProthrombin time, seconds | 12 | 11 to 13\nCreatinine, mg/dL | 0.9 | 0.50 to 1.10"
+    }
+  },
+  "mcq-93c0326f4f08c130f14392cf": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Sodium, mmol/L",
+          "128",
+          "136 to 145"
+        ],
+        [
+          "Potassium, mmol/L",
+          "3.1",
+          "3.5 to 5.0"
+        ],
+        [
+          "Calcium, mg/dL",
+          "10.6",
+          "8.6 to 10.2"
+        ],
+        [
+          "Uric acid, mg/dL",
+          "8.8",
+          "3.0 to 7.0"
+        ],
+        [
+          "Albumin, g/dL",
+          "4.1",
+          "3.5 to 5.5"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nSodium, mmol/L | 128 | 136 to 145\nPotassium, mmol/L | 3.1 | 3.5 to 5.0\nCalcium, mg/dL | 10.6 | 8.6 to 10.2\nUric acid, mg/dL | 8.8 | 3.0 to 7.0\nAlbumin, g/dL | 4.1 | 3.5 to 5.5\nCreatinine, mg/dL | 0.9 | 0.50 to 1.10"
+    }
+  },
+  "mcq-562f2a5e63ea6a8ba2cb2cbd": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Calcium, total, mg/dL",
+          "13.2",
+          "8.6 to 10.2"
+        ],
+        [
+          "Albumin, g/dL",
+          "4.0",
+          "3.5 to 5.5"
+        ],
+        [
+          "Parathyroid hormone, pg/mL",
+          "6",
+          "10 to 65"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "36",
+          "23 to 28"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "2.3",
+          "0.50 to 1.10"
+        ],
+        [
+          "25-hydroxyvitamin D, ng/mL",
+          "42",
+          "30 to 60"
+        ],
+        [
+          "Hemoglobin, g/dL",
+          "13.1",
+          "12 to 16"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nCalcium, total, mg/dL | 13.2 | 8.6 to 10.2\nAlbumin, g/dL | 4.0 | 3.5 to 5.5\nParathyroid hormone, pg/mL | 6 | 10 to 65\nBicarbonate, mmol/L | 36 | 23 to 28\nCreatinine, mg/dL | 2.3 | 0.50 to 1.10\n25-hydroxyvitamin D, ng/mL | 42 | 30 to 60\nHemoglobin, g/dL | 13.1 | 12 to 16"
+    }
+  },
+  "mcq-5cf55a444429f97a65b5aab0": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Hemoglobin, g/dL",
+          "8.9",
+          "12 to 16"
+        ],
+        [
+          "Mean cell volume, fL",
+          "104",
+          "80 to 98"
+        ],
+        [
+          "White cells, per µL",
+          "1,700",
+          "4,000 to 11,000"
+        ],
+        [
+          "Platelets, per µL",
+          "58,000",
+          "150,000 to 450,000"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "2.4",
+          "0.50 to 1.10"
+        ],
+        [
+          "Urea nitrogen, mg/dL",
+          "62",
+          "8 to 20"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nHemoglobin, g/dL | 8.9 | 12 to 16\nMean cell volume, fL | 104 | 80 to 98\nWhite cells, per µL | 1,700 | 4,000 to 11,000\nPlatelets, per µL | 58,000 | 150,000 to 450,000\nCreatinine, mg/dL | 2.4 | 0.50 to 1.10\nUrea nitrogen, mg/dL | 62 | 8 to 20"
+    }
+  },
+  "mcq-588afac91aa3a1b299a3478a": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Before",
+        "Day 4",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Creatinine, mg/dL",
+          "1.0",
+          "1.2",
+          "0.50 to 1.10"
+        ],
+        [
+          "Urea nitrogen, mg/dL",
+          "15",
+          "15",
+          "8 to 20"
+        ],
+        [
+          "Potassium, mmol/L",
+          "4.2",
+          "4.4",
+          "3.5 to 5.0"
+        ],
+        [
+          "White cells, per µL",
+          "15,200",
+          "7,900",
+          "4,000 to 11,000"
+        ]
+      ],
+      "span": "Test | Before | Day 4 | Normal\nCreatinine, mg/dL | 1.0 | 1.2 | 0.50 to 1.10\nUrea nitrogen, mg/dL | 15 | 15 | 8 to 20\nPotassium, mmol/L | 4.2 | 4.4 | 3.5 to 5.0\nWhite cells, per µL | 15,200 | 7,900 | 4,000 to 11,000"
+    }
+  },
+  "mcq-aeb6b0668d6c94e34cc44a4d": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Thyrotropin, mU/L",
+          "72",
+          "0.5 to 4.0"
+        ],
+        [
+          "Free thyroxine, ng/dL",
+          "0.3",
+          "0.8 to 1.8"
+        ],
+        [
+          "Sodium, mmol/L",
+          "130",
+          "136 to 145"
+        ],
+        [
+          "Creatine kinase, U/L",
+          "480",
+          "30 to 135"
+        ],
+        [
+          "Potassium, mmol/L",
+          "4.3",
+          "3.5 to 5.0"
+        ],
+        [
+          "Creatinine, mg/dL",
+          "0.9",
+          "0.50 to 1.10"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nThyrotropin, mU/L | 72 | 0.5 to 4.0\nFree thyroxine, ng/dL | 0.3 | 0.8 to 1.8\nSodium, mmol/L | 130 | 136 to 145\nCreatine kinase, U/L | 480 | 30 to 135\nPotassium, mmol/L | 4.3 | 3.5 to 5.0\nCreatinine, mg/dL | 0.9 | 0.50 to 1.10"
+    }
+  },
+  "mcq-c3fcd2db43a629a5bb4cc677": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "CSF white cells, per µL",
+          "1,450",
+          "below 5"
+        ],
+        [
+          "CSF protein, mg/dL",
+          "210",
+          "15 to 45"
+        ],
+        [
+          "CSF glucose, mg/dL",
+          "28",
+          "40 to 85"
+        ],
+        [
+          "Fasting blood glucose, mg/dL",
+          "126",
+          "70 to 99"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nCSF white cells, per µL | 1,450 | below 5\nCSF protein, mg/dL | 210 | 15 to 45\nCSF glucose, mg/dL | 28 | 40 to 85\nFasting blood glucose, mg/dL | 126 | 70 to 99"
+    }
+  },
+  "mcq-8046e8015083863b9fdf5cb3": {
+    "labTable": {
+      "header": [
+        "Test",
+        "Patient",
+        "Normal"
+      ],
+      "rows": [
+        [
+          "Arterial pH",
+          "7.24",
+          "7.35 to 7.45"
+        ],
+        [
+          "PaCO2, mm Hg",
+          "65",
+          "35 to 45"
+        ],
+        [
+          "PaO2, mm Hg",
+          "62",
+          "75 to 100"
+        ],
+        [
+          "Bicarbonate, mmol/L",
+          "27",
+          "23 to 28"
+        ]
+      ],
+      "span": "Test | Patient | Normal\nArterial pH | 7.24 | 7.35 to 7.45\nPaCO2, mm Hg | 65 | 35 to 45\nPaO2, mm Hg | 62 | 75 to 100\nBicarbonate, mmol/L | 27 | 23 to 28"
+    }
   }
 }
