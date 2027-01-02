@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1163",
+      "date": "2027-01-02",
+      "changes": [
+        "Medicines: the two groups of drugs for the heart rhythm are called Class Ic antiarrhythmics and Class III antiarrhythmics. The old short name still finds them.",
+        "The gap between two paragraphs is the same on all pages.",
+        "Valvular heart disease: a fall in blood pressure on the exercise test counts when it lasts and is more than 20 mm Hg (Europe, 2025)."
+      ]
+    },
+    {
       "version": "v1162",
       "date": "2027-01-02",
       "changes": [

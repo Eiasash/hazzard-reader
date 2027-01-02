@@ -77410,18 +77410,6 @@
         }
       ]
     },
-    "study/75s/row/0ed348e2469a16bf011b@6119587f1b2096d2be2a974bd3104a3b052ffd442f7e9e6649b621e0c13be937": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
-    },
-    "study/75s/row/0ed348e2469a16bf011b@63f23e6a401d96a496478fca83fe87732c35e11ba16a627cbe9cc587fa1a8028": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with very severe aortic",
-      "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822"
-    },
     "study/75s/row/11b65db9179ba92b4532@80c81311775b73de157531de8205450e8b62bcf715c4208b4ef0582de815ee54": {
       "source": "Hazzard 8e",
       "locator": "p. 1150",
@@ -868958,12 +868946,6 @@
       "firstSix": "In 17 3.7 of the 458",
       "sha256": "84ae8569c7dbe26df3b2f08132cd4af6990a271259070966aeb7a506a1fef7db"
     },
-    "study/75s/sentence/29f060f75e55c4e5949d@29f060f75e55c4e5949dd1c285f5c494bdf0be68ce2d22ec71915de5e5cd88c2": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "TABLE 75-2 AMERICAN COLLEGE OF CARDIOLOGY",
-      "sha256": "d9321dcc3113c4c04d7324bc109ece2726f69305b64dd381cd58bcffea6a3549"
-    },
     "study/106s/row/6472558cec1f28b4c134@c2255f69b08206b7f21033f4431a2ae6175fd29f9bf515f7a60239a638524aa5": {
       "source": "Hazzard 8e",
       "locator": "p. 1706",
@@ -870709,12 +870691,6 @@
       "locator": "p. 138",
       "firstSix": "TABLE 9-4 CHARACTERISTICS OF APHASIAS FEATURE",
       "sha256": "182f0649aacca004f50f52d14753ceb735de8e75cac39b3addd0b601e294f7a7"
-    },
-    "study/2s/sentence/4435519b33544129766e@4435519b33544129766efb238b212f31a6d21fc5ef82e98b8ead775ac08abc3c": {
-      "firstSix": "286 בני65 בישראל 2025 לוח4.5 זכאים",
-      "locator": "PDF p. 288",
-      "sha256": "df7499c64e059698c325bd82d0f2f17359a6a408ec9ee4c2910bc5527b26d3fc",
-      "source": "law/shnaton-2025.pdf"
     },
     "study/51s/row/f33a112b6c0f597c418d@501863adbdeb94942c5dbde107f64d40e8d1d14d53f62f13e607b75862e3508c": {
       "source": "Hazzard 8e",
@@ -896477,38 +896453,6 @@
       "locator": "p. 2974",
       "firstSix": "Adhesive capsulitis occurs more commonly in",
       "sha256": "7e52aa650c4b4c252b7f0d68cd90371c42c7472a09102911aa2ddef7eec63643"
-    },
-    "study/4s/row/f4130120d87193828961@07f89ad187e1b8bead0baa725a324b326a62ab769c3b4b8d6a33ea58a192674c": {
-      "source": "Hazzard 8e",
-      "locator": "p. 73",
-      "firstSix": "High level of depressive symptoms GDS",
-      "sha256": "6b70adf13ae0b838b772e28fbe8819778f5c9e7abb801f7eec4b09582fd30b6e"
-    },
-    "study/4s/row/f4130120d87193828961@b3f090b7c5f1cfe433e5cae437d8783b5605e4ee0acb8e418495ae9499ef8326": {
-      "source": "Hazzard 8e",
-      "locator": "p. 73",
-      "firstSix": "Satisfied with the meaning and purpose",
-      "sha256": "f18698988b600cdaee7f819dc9a1bf4117e9d1d6e4b526cf839104b4c6046f44"
-    },
-    "study/4s/row/f4130120d87193828961@7cf878e61562c769c5d8591c95d4281c09d8b37943efd90a98f3e18291628887": {
-      "source": "Hazzard 8e",
-      "locator": "p. 73",
-      "firstSix": "Satisfied with help received from family",
-      "sha256": "07ab5501359bccac408fe27e2dc050be081450dc8222b5937d361a6de0ee2587",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 73",
-          "firstSix": "Satisfied with help you give to",
-          "sha256": "580053505a28c3c7a7ea59c9533a9ca0ca0ef2e92bc4329cd85188abbf5c6269"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 73",
-          "firstSix": "Satisfied with amount of variety in",
-          "sha256": "30fc756665163b96c976f56191b13cd24e1fd60776ee1909b933c29de3a20370"
-        }
-      ]
     },
     "study/98s/row/742632c31fdfa6a13d81@51ebfea092f045d41c1a2aa0f54c910926100b0f5e6a8ea49fcfab7b512225a8": {
       "source": "Hazzard 8e",
@@ -956392,12 +956336,6 @@
       "locator": "p. 174",
       "firstSix": "STOPP/START has been found to be",
       "sha256": "5cb5aa0b28ec010df316847198fd7c42c0cdb1ebff2b92d19fdd4988d9c7a949"
-    },
-    "study/12s/sentence/10cab654135e63609f8e@10cab654135e63609f8e299eada9ee6f5239ab3b054088f713068fc979016cde": {
-      "source": "Hazzard 8e",
-      "locator": "p. 174",
-      "firstSix": "When used the criteria significantly improved",
-      "sha256": "571e0acb00ab02a20b08c8f035809b0af3464ab9db4174e644e5826800fbffb0"
     },
     "study/12s/sentence/5b90f5d10e2999c155f4@5b90f5d10e2999c155f4704e569d5607e51e97df56a89e18466171de70757335": {
       "source": "Hazzard 8e",
@@ -1457743,6 +1457681,74 @@
           "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
         }
       ]
+    },
+    "study/75s/sentence/4fbaa450e9f996c93fc0@4fbaa450e9f996c93fc05f6040a19ed4bfb187aba424004f102d35e2add8a04e": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+    },
+    "study/2s/sentence/5194d4664ec39e04836e@5194d4664ec39e04836e69c9866785adfe70b355fd2ce5a87e782110f021860e": {
+      "source": "law/shnaton-2024.pdf",
+      "locator": "PDF p. 270",
+      "firstSix": "אחוז בני 65 הרשומים במחלקות לשירותים",
+      "sha256": "b32a7800ce6cd59f6d6a522b2ffaaed08cfc62d2711c026ce1206ef515f55514"
+    },
+    "study/75s/row/3334465cea0d44517cc3@ecb99dad4da96b6ed89616b92139881fab1842bc86034e50876322b8ee649ada": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
+    },
+    "study/75s/row/3334465cea0d44517cc3@6119587f1b2096d2be2a974bd3104a3b052ffd442f7e9e6649b621e0c13be937": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
+    },
+    "study/75s/row/3334465cea0d44517cc3@63f23e6a401d96a496478fca83fe87732c35e11ba16a627cbe9cc587fa1a8028": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with very severe aortic",
+      "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822"
+    },
+    "study/75s/sentence/9f8bba4768b4077e389e@9f8bba4768b4077e389e541e3c7ffd44baacc5505150e9f243af630b0f42f8f1": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1152",
+      "firstSix": "Asymptomatic patients with severe aortic stenosis",
+      "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+    },
+    "study/4s/row/1119f5556b30c3b908ab@e3ead60c87a2288359fe816c003474a949ebbc2a3642d02bd1397d96f222e97e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 73",
+      "firstSix": "Satisfied with the meaning and purpose",
+      "sha256": "f18698988b600cdaee7f819dc9a1bf4117e9d1d6e4b526cf839104b4c6046f44"
+    },
+    "study/4s/row/1119f5556b30c3b908ab@7cf878e61562c769c5d8591c95d4281c09d8b37943efd90a98f3e18291628887": {
+      "source": "Hazzard 8e",
+      "locator": "p. 73",
+      "firstSix": "Satisfied with help received from family",
+      "sha256": "07ab5501359bccac408fe27e2dc050be081450dc8222b5937d361a6de0ee2587",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 73",
+          "firstSix": "Satisfied with help you give to",
+          "sha256": "580053505a28c3c7a7ea59c9533a9ca0ca0ef2e92bc4329cd85188abbf5c6269"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 73",
+          "firstSix": "Satisfied with amount of variety in",
+          "sha256": "30fc756665163b96c976f56191b13cd24e1fd60776ee1909b933c29de3a20370"
+        }
+      ]
+    },
+    "study/12s/sentence/ad0ea9292f9def1bd712@ad0ea9292f9def1bd7128add850b408caa7c3c5e164444040d925c424c54f36e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 174",
+      "firstSix": "When used the criteria significantly improved",
+      "sha256": "571e0acb00ab02a20b08c8f035809b0af3464ab9db4174e644e5826800fbffb0"
     }
   },
   "corrections": {
@@ -1494000,7 +1494006,7 @@
     },
     "study/12s": {
       "issue": "coordinator/v1132",
-      "change": "4505189a2d36e50ada946dd8baef0dc2b6cea133e6c9fe9f934e51a3ae5ad706"
+      "change": "df9ade809b7043dddb532e9e1b8bdb2bac3f95ef8f6b869a140555c9da1747f5"
     },
     "study/13s": {
       "issue": "coordinator/v1131",
@@ -1494076,7 +1494082,7 @@
     },
     "study/2s": {
       "issue": "coordinator/v1132",
-      "change": "e0ef01f78443ba6a4c5ad33537f653b7f5cd6577e3748527bae41dc1b9990264"
+      "change": "dd26a9be55e33b96d7fa07ca68d3d9182c933183f04dc5828fa18e3f6f6971b8"
     },
     "study/30s": {
       "issue": "coordinator/v1132",
@@ -1494164,7 +1494170,7 @@
     },
     "study/4s": {
       "issue": "coordinator/v1132",
-      "change": "43d49a12f1523c850f599c7fa31dc057d0d4c4350d533106770b21906368340f"
+      "change": "165efcbb3a6572d57500f56241c61134da2e59b8af0f955627c82f1d1e871419"
     },
     "study/50s": {
       "issue": "coordinator/v1133",
@@ -1494276,7 +1494282,7 @@
     },
     "study/75s": {
       "issue": "coordinator/v1132",
-      "change": "10682e54c41c38f931cbaac19a298ef6f390c924ac434d3523f7fac362aff4fa"
+      "change": "f5841a54a1a897bc2ab3f2d12d42624bdf470afa96deaa221bf701779bfa36e4"
     },
     "study/76s": {
       "issue": "coordinator/v1133",
