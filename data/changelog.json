@@ -2,6 +2,16 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1151",
+      "date": "2027-01-02",
+      "changes": [
+        "Full explanations are back in the past-exam questions and in the first 800 or so practice questions: every box teaches something that an examiner could ask, with the names, numbers and reasons that had been lost.",
+        "Practice questions name their drug, test or treatment in the choices now, where a vague word stood before.",
+        "Questions with a picture: the explanation now says what in the picture decides.",
+        "Sentences that the book refutes are corrected, and numbers that contradicted each other are settled."
+      ]
+    },
+    {
       "version": "v1150",
       "date": "2027-01-01",
       "changes": [
