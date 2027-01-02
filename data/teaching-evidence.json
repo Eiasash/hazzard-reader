@@ -1194278,12 +1194278,6 @@
       "firstSix": "However the use of systemic estrogen",
       "sha256": "d972d16182c7a1c91c7d9c07fd44028be4c4548a853f6963affdb3d882191124"
     },
-    "question/mcq-4c163dcfdbc593e097a17817/option/3@092776f14acdef2b16c4eb204234deec8f088c5be3cbd79b5a91870246669545": {
-      "source": "Hazzard 8e",
-      "locator": "p. 540",
-      "firstSix": "While initiation of HT after age",
-      "sha256": "a1d3ab0afafeb2441f1923b5d2de8ca1a443f39033fc25de0fb767b314e4719f"
-    },
     "question/mcq-4c163dcfdbc593e097a17817/option/3@66a741811c3d9d30f4819bbf7795153fcb3d2fba658721ddd95ac86312010cd9": {
       "source": "Hazzard 8e",
       "locator": "p. 540",
@@ -1345663,12 +1345657,6 @@
       "firstSix": "Subcutaneous once or twice a week",
       "sha256": "18e58f1ddc4983095e0ab1f083143b85f1335a77a3133a2342fecd59e5f024c5"
     },
-    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@da89b497318f8e16758e9fa1e0f948aff8bc8a70def519903c765e0695f6e539": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "Anti-TNF agents should be avoided in",
-      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
-    },
     "question/mcq-1fe337b10d1224a6d320cfd3/option/1@133127bbb8322ee7769d4755f7c65f41a545e27e72f9f2ef0eecac7a63764665": {
       "source": "Hazzard 8e",
       "locator": "p. 1614",
@@ -1366880,12 +1366868,6 @@
       "locator": "p. 2850",
       "firstSix": "dose up to 10 mg/kg every",
       "sha256": "460b5b94e7e8fa124e1f9e1ed7461eecf170173f4eeb921699c2d16eceac0ce6"
-    },
-    "question/mcq-53e2057fa8e20833f278d093/option/2@a2f08a507a33b22698ea2986f20a62664476c233c060df71d347b6a501c2f42e": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "Anti-TNF agents should be avoided in",
-      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
     },
     "question/mcq-53e2057fa8e20833f278d093/option/3@94c83e07b47bd4b1207834b0a79109096f6fa3885e230367c409e20f57a8b22b": {
       "source": "Harrison 22e",
@@ -1398835,12 +1398817,6 @@
       "firstSix": "The ring can remain in the",
       "sha256": "b199a6d9bf898d89e7ce45e212749cc18d10bc2566997339755b042dfd7103f1"
     },
-    "question/mcq-1d7c2af18bedc9ae42315752/option/3@091f86b9bc426a31d387bb6c7c3479b0fc5ce1570a233d5ff6b504937a7c8698": {
-      "source": "Hazzard 8e",
-      "locator": "p. 540",
-      "firstSix": "While initiation of HT after age",
-      "sha256": "a1d3ab0afafeb2441f1923b5d2de8ca1a443f39033fc25de0fb767b314e4719f"
-    },
     "question/mcq-1d7c2af18bedc9ae42315752/option/3@a803986ac4e486f72d4978f34723e5e94dae222ba5f2ce1f6195ac499f7edbb1": {
       "source": "Hazzard 8e",
       "locator": "p. 540",
@@ -1401729,12 +1401705,6 @@
         }
       ]
     },
-    "question/mcq-f9e01c5c473afd5df4957617/option/3@798a8373a96f05959c95fecf3454e7852b95c05d1db0b246cb8e744ac9c10db8": {
-      "source": "Hazzard 8e",
-      "locator": "p. 712",
-      "firstSix": "Vibegron Gemtesa 75 mg qd Beta-3-agonist",
-      "sha256": "b24170e2c5902a398041e8eb8c75883a44f52ed57e9c283c210403dc185ca439"
-    },
     "question/mcq-f9e01c5c473afd5df4957617/option/3@c5cb6ed72d3691110fab1bdacab4ee7952edd44c00bac6b6d3a3d8d050d68297": {
       "source": "Hazzard 8e",
       "locator": "p. 714",
@@ -1402500,12 +1402470,6 @@
       "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
     },
     "question/mcq-2c887f3258ec49e879e0de80/opening@49b6e422fc44f85391c733b3949d12e4e9a894713616906e1a2b2ae135dc5f5a": {
-      "source": "Harrison 22e",
-      "locator": "p. 2851",
-      "firstSix": "Anti-TNF agents should be avoided in",
-      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
-    },
-    "question/mcq-2c887f3258ec49e879e0de80/option/0@a60de4710db9d0786c3f099b7fe61a0951df32c8e4b388e25681b268f37bf1e1": {
       "source": "Harrison 22e",
       "locator": "p. 2851",
       "firstSix": "Anti-TNF agents should be avoided in",
@@ -1411240,12 +1411204,6 @@
       "locator": "p. 1309",
       "firstSix": "Bone infection malignant otitis externa Cefepime",
       "sha256": "af407d70981b8fd529b7849cb9fc80806ea5a0d7c3d260174b04dd1c37cc0e1a"
-    },
-    "question/mcq-34ec9037ef6268928fe3565b/option/1@7180451fa54fad8c300645e3b2c3b6800e8244aad2dbaeded6a5108a2891e920": {
-      "source": "Harrison 22e",
-      "locator": "p. 1311",
-      "firstSix": "The ESR is invariably elevated 100",
-      "sha256": "a66a8e85f7f3716e32d947815c5648c908277c6953ffc340b99c19d0a2114cd7"
     },
     "question/mcq-34ec9037ef6268928fe3565b/option/1@905730bec421145fad1f837db050f9f86e129659e5733e338e27bca428b2d980": {
       "source": "Harrison 22e",
@@ -1422418,6 +1422376,102 @@
       "locator": "p. 2304",
       "firstSix": "Of note when physical function is",
       "sha256": "6a76a8014f6f4db7fe490cfe6b277a64dab30782320e85f3ebb5dc71bf866f94"
+    },
+    "question/mcq-34ec9037ef6268928fe3565b/option/1@ea5d60033ddb9e32a79b406ddb21f72b64acb1d78bb05fad4d0f367ff95f920e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1311",
+      "firstSix": "The ESR is invariably elevated 100",
+      "sha256": "a66a8e85f7f3716e32d947815c5648c908277c6953ffc340b99c19d0a2114cd7"
+    },
+    "question/mcq-f9e01c5c473afd5df4957617/option/3@70ed0b0228e89fcc4ad45aa0823718ff6e3c65f3bc114e393154dce81f15e98a": {
+      "source": "guidelines/BGCS-BMS-2024-hormone-replacement-after-gynaecological-cancer-abstract.txt",
+      "locator": "section: Abstract",
+      "firstSix": "Vaginal estrogens can be very effective",
+      "sha256": "c39d495f550c04ad37abbd61a1b965e8d084413e77ceecc7d1258f614a21e050"
+    },
+    "question/mcq-f9e01c5c473afd5df4957617/option/3@0ab0672df4597b3074d993ce0f227d206c6f17cb5d5d92a99e67fc635d1d7082": {
+      "source": "Hazzard 8e",
+      "locator": "p. 712",
+      "firstSix": "Vibegron Gemtesa 75 mg qd Beta-3-agonist",
+      "sha256": "b24170e2c5902a398041e8eb8c75883a44f52ed57e9c283c210403dc185ca439"
+    },
+    "question/mcq-f9e01c5c473afd5df4957617/opening@685f966b0f50222b77d9495f15c993a8df615cde7172de5b68f2db19f2d1e9fc": {
+      "source": "guidelines/DailyMed-Gemtesa-vibegron-25f21d25-label.pdf",
+      "locator": "PDF p. 9",
+      "firstSix": "Blood Pressure In a 4-week randomized",
+      "sha256": "968fd97576691280636627e1a3b2e4a6e3840c81db5170e8700351f8f3645afe"
+    },
+    "question/mcq-2c887f3258ec49e879e0de80/option/0@ce5e2008da209e1fda2dbc67fa22714a526532d56cb321e974cee9cb395f5dee": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Anti-TNF agents should be avoided in",
+      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
+    },
+    "question/mcq-2c887f3258ec49e879e0de80/option/0@3314f8469aa695179b923017adf49300fb3fe2cae3111df8badd5e54249c4fb0": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Prophylactic antiviral therapy recommended over frequent",
+      "sha256": "0db093d563d51ad2e71960b5d3d3fa3bc6040df97c3f624a77fb2c9f312f9fad"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@0c6723d51265808580f1b05d7f487151e0df5e8de6f7c021feece55bbbc0557c": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Anti-TNF agents should be avoided in",
+      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
+    },
+    "question/mcq-1fe337b10d1224a6d320cfd3/option/0@f0d55f48d2130eb08ac78029801ba9b830fc2f5519d25d95347e3b501e5eedad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Prophylactic antiviral therapy recommended over frequent",
+      "sha256": "0db093d563d51ad2e71960b5d3d3fa3bc6040df97c3f624a77fb2c9f312f9fad"
+    },
+    "question/mcq-53e2057fa8e20833f278d093/option/2@1be350ae6d596b50a37f29f7d25aa65919bb5e1a28df2f903c84e373ebf19939": {
+      "source": "Harrison 22e",
+      "locator": "p. 2851",
+      "firstSix": "Anti-TNF agents should be avoided in",
+      "sha256": "c1c078417b668212b49573b790e1fbbc6d3dad60c7de2470d693ddcbdc870fe4"
+    },
+    "question/mcq-53e2057fa8e20833f278d093/option/2@f0d55f48d2130eb08ac78029801ba9b830fc2f5519d25d95347e3b501e5eedad": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1616",
+      "firstSix": "Prophylactic antiviral therapy recommended over frequent",
+      "sha256": "0db093d563d51ad2e71960b5d3d3fa3bc6040df97c3f624a77fb2c9f312f9fad"
+    },
+    "question/mcq-e2a9f5ace31e635c39772ebc/option/1@797d24ab0415d8a3ca56fa80e45126f7fe7beba022d69ccaaa395d84b9d06c3a": {
+      "source": "guidelines/BGCS-BMS-2024-hormone-replacement-after-gynaecological-cancer-abstract.txt",
+      "locator": "section: Abstract",
+      "firstSix": "Vaginal estrogens can be very effective",
+      "sha256": "c39d495f550c04ad37abbd61a1b965e8d084413e77ceecc7d1258f614a21e050"
+    },
+    "question/mcq-1d7c2af18bedc9ae42315752/option/3@11198c9aa4367ba495383e9f6ccb272f60028d40df5fd7f4bf968dec1ed18749": {
+      "source": "guidelines/PubMed-35797481-NAMS-2022-hormone-therapy-position-statement-abstract.txt",
+      "locator": "section: Beginning",
+      "firstSix": "For women who initiate hormone therapy",
+      "sha256": "471867a43c1f63a82bd8acd95b45080d883d66acf8b353a198ecc233b7f2b38d"
+    },
+    "question/mcq-1d7c2af18bedc9ae42315752/option/3@4e42fd0f68d2e671b68077c52cb4d44729146847a247d08e1b62dfda5a08d6e5": {
+      "source": "Hazzard 8e",
+      "locator": "p. 540",
+      "firstSix": "While initiation of HT after age",
+      "sha256": "a1d3ab0afafeb2441f1923b5d2de8ca1a443f39033fc25de0fb767b314e4719f"
+    },
+    "question/mcq-4c163dcfdbc593e097a17817/option/3@7e1f585b0c1f7e16c681283704296a6c31af474a4e3190d31826886bb9e06bc3": {
+      "source": "Hazzard 8e",
+      "locator": "p. 540",
+      "firstSix": "While initiation of HT after age",
+      "sha256": "a1d3ab0afafeb2441f1923b5d2de8ca1a443f39033fc25de0fb767b314e4719f"
+    },
+    "question/mcq-4c163dcfdbc593e097a17817/option/3@11198c9aa4367ba495383e9f6ccb272f60028d40df5fd7f4bf968dec1ed18749": {
+      "source": "guidelines/PubMed-35797481-NAMS-2022-hormone-therapy-position-statement-abstract.txt",
+      "locator": "section: Beginning",
+      "firstSix": "For women who initiate hormone therapy",
+      "sha256": "471867a43c1f63a82bd8acd95b45080d883d66acf8b353a198ecc233b7f2b38d"
+    },
+    "question/mcq-1b0192a332196e360df7c59d/option/2@797d24ab0415d8a3ca56fa80e45126f7fe7beba022d69ccaaa395d84b9d06c3a": {
+      "source": "guidelines/BGCS-BMS-2024-hormone-replacement-after-gynaecological-cancer-abstract.txt",
+      "locator": "section: Abstract",
+      "firstSix": "Vaginal estrogens can be very effective",
+      "sha256": "c39d495f550c04ad37abbd61a1b965e8d084413e77ceecc7d1258f614a21e050"
     }
   },
   "corrections": {
@@ -1427987,7 +1428041,7 @@
     },
     "question/mcq-1b0192a332196e360df7c59d": {
       "issue": "explback/mcq-1b0192a332196e360df7c59d",
-      "change": "892bec5e7ae9e4937be2b6532c18e8b3284531be9a5912f3ba1544afa22e0b15"
+      "change": "d3c983e903306ed8111953bde72817b47741440649133431bd2a2c0f8d335f8d"
     },
     "question/mcq-1b1d9482fdca9627c5b97eb8": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1428231,7 +1428285,7 @@
     },
     "question/mcq-1d7c2af18bedc9ae42315752": {
       "issue": "explback/mcq-1d7c2af18bedc9ae42315752",
-      "change": "0a1e8ee863ae543dc96a967e5ae8099bded315267d008a48dcc87ff3884a4e76"
+      "change": "ffd5cb43e63e6de6df7626031a1389c695b8fc14f18b47afa6925f42e9ac9d6e"
     },
     "question/mcq-1d8966037feba8a6988f41ef": {
       "issue": "explback/mcq-1d8966037feba8a6988f41ef",
@@ -1428555,7 +1428609,7 @@
     },
     "question/mcq-1fe337b10d1224a6d320cfd3": {
       "issue": "explback/mcq-1fe337b10d1224a6d320cfd3",
-      "change": "e9a334e2955677e14138e856bbe09010352e2ff213a26d474c16dac7295de91c"
+      "change": "8c7dfee307aded9b52bc3da32eb823c9d8d3749ff26f2d6d31b58b7d87ad1d07"
     },
     "question/mcq-1fe592ff3546753d251deb09": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1429971,7 +1430025,7 @@
     },
     "question/mcq-2c887f3258ec49e879e0de80": {
       "issue": "explback/mcq-2c887f3258ec49e879e0de80",
-      "change": "8e983ca19759d2e9794f0b9e6e5c57eadaf8cef68a40434d67586ef5a4899a49"
+      "change": "d2a2a4ab317365eb8b857f927b0ae0e6731cfeb9e3339887cd1d2bb7306e8bc1"
     },
     "question/mcq-2c97cfa8e17ba9d561302b60": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1430903,7 +1430957,7 @@
     },
     "question/mcq-34ec9037ef6268928fe3565b": {
       "issue": "explback/mcq-34ec9037ef6268928fe3565b",
-      "change": "b3fd3883af83885e1fac1d99d288846bf42701b56e145d3ca7bfc03431057284"
+      "change": "c4bb4de58d4621e171498687512720b0e88679952c9e6d8db0b04f316826cd0b"
     },
     "question/mcq-34fda92cc9da0a949200ac61": {
       "issue": "explback/mcq-34fda92cc9da0a949200ac61",
@@ -1433395,7 +1433449,7 @@
     },
     "question/mcq-4c163dcfdbc593e097a17817": {
       "issue": "coordinator/v1132",
-      "change": "98816f4ee583af15508d516f1fa45bc7c6e70cfdead56e36d3cbdfc7674f2836"
+      "change": "c15232fa0e5b89474c6ffa41020abfb6cad3e1f79eb54adfbca60462427e1317"
     },
     "question/mcq-4c1729df08cf0a5ad7491025": {
       "issue": "explback/mcq-4c1729df08cf0a5ad7491025",
@@ -1434251,7 +1434305,7 @@
     },
     "question/mcq-53e2057fa8e20833f278d093": {
       "issue": "explback/mcq-53e2057fa8e20833f278d093",
-      "change": "d5a937738c1f4a06ad4952ce2380d0f04700466ddb194fe701ed5419d1d324db"
+      "change": "b8cd652c3faf8f766d5223bccdd3f2b7ec61243b3ecdbbf7f19f3a458277fd1d"
     },
     "question/mcq-53e39be871f93eea8552ef06": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1449411,7 +1449465,7 @@
     },
     "question/mcq-e2a9f5ace31e635c39772ebc": {
       "issue": "explback/mcq-e2a9f5ace31e635c39772ebc",
-      "change": "3495e735966936b8a6ec6f1113a6f10788921c08ac4401008631b18109a3c46e"
+      "change": "0054693df391b49bdbeb1bc973b7624915aa856bb645329e27ef0ae82be53528"
     },
     "question/mcq-e2b37964579670e14f796ff5": {
       "issue": "fixleft-fixleft-b03-rows201-260-mcq-e2b37964579670e14f796ff5",
@@ -1452007,7 +1452061,7 @@
     },
     "question/mcq-f9e01c5c473afd5df4957617": {
       "issue": "explback/mcq-f9e01c5c473afd5df4957617",
-      "change": "d1249b929cd64f3ea6a5d3292119c765d21d6215bd7414b5c29653585864fd9d"
+      "change": "4400e4f6e0babdf0844df8b5a9c1d5016fba72f6cfc2a525ada1b767e593e486"
     },
     "question/mcq-f9e69ba839597c6b7706aa53": {
       "issue": "explback/mcq-f9e69ba839597c6b7706aa53",
