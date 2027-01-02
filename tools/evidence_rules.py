@@ -143,6 +143,16 @@ WRITTEN = re.compile(r"\b(" + "|".join(TENS) + r")(?:[- ]ו?(" +
 YEAR = re.compile(r"19[5-9]\d|20[0-3]\d")
 AMOUNT = re.compile(r"\s*(?:IU|units?|kcal|calories|steps|patients|people|women|men|adults|participants|residents)\b", re.I)
 LIMIT = re.compile(r"\b(?:about|over|under|above|below|than|to|least|most|of|or|nearly|almost)\s*$", re.I)
+# "The guideline of 2024 asks for" names its source as "the 2024 guideline" does: a year behind the name of a source, at the
+# end of a phrase or before what the source does. "A study of 2000 frail patients" counts and needs its source.
+SOURCE_OF = re.compile(
+    r"\b(?:guidelines?|guidance|consensus|statements?|criteria|definitions?|standards?|recommendations?|reviews?|trials?|"
+    r"stud(?:y|ies)|surveys?|papers?|reports?|labels?|limits|editions?|regulations?|circulars?|laws?|acts?)\s+of\s*$", re.I)
+SOURCE_DOES = re.compile(
+    r"\s*(?:[,.;:()\]]|$|(?:above|advises?|adds?|allows?|also|and|are|asks?|begins?|below|calls?|considers?|counts?|credited|did|do|does|draws?|"
+    r"even|finds?|forbids?|found|gave|gives?|goes|had|has|have|is|keeps?|limits?|lists?|lowers?|makes?|names?|no|now|offers?|only|"
+    r"opens?|prefers?|puts?|recommends?|requires?|says?|sets?|showed|shows?|starts?|suggests?|takes?|uses?|waits?|wants?|was|were)\b)",
+    re.I)
 COUNTED = re.compile(
     r"(?:[ -](?:or|to|and)[ -][\w-]+)?[ -](?:[^\W\d_]+[ -])?"
     r"(?:days?|weeks?|months?|years?|hours?|minutes?|seconds?|doses?|tablets?|grams?|milligrams?|kilograms?|percent|"
@@ -158,6 +168,15 @@ BOUND = re.compile(
 OPEN_END = re.compile(r"\s+(?:or (?:more|fewer|less)|ומעלה|או יותר|או פחות)\b", re.I)
 
 
+# The rate behind a unit, in words: "200 mg a day" is 200 mg/day. It belongs to this one number and to no other.
+PER = {"/day": r"\s+(?:a|per|each)\s+day\b", "/h": r"\s+(?:an|per|each)\s+hour\b", "/min": r"\s+(?:a|per|each)\s+minute\b"}
+
+
+class Unit(str):
+    """The unit of a number in a claim, with the rate that stands behind it in words."""
+    per = ""
+
+
 def demanded(text):
     """The quantities of a claim that need a source."""
     text = normalized(text)
@@ -167,9 +186,12 @@ def demanded(text):
             continue
         unit = UNIT.match(text, match.end())
         if (YEAR.fullmatch(match[0]) and not unit and not AMOUNT.match(text, match.end())
-                and not LIMIT.search(text[:match.start()])):
+                and (not LIMIT.search(text[:match.start()])
+                     or SOURCE_OF.search(text[:match.start()]) and SOURCE_DOES.match(text, match.end()))):
             continue
-        yield value(match[0]), unit[0].strip().casefold() if unit else ""
+        name = Unit(unit[0].strip().casefold() if unit else "")
+        name.per = next((sign for sign, words in PER.items() if unit and re.match(words, text[unit.end():], re.I)), "")
+        yield value(match[0]), name
     text = text.casefold()
     for match in WRITTEN.finditer(text):
         if match[3] and not (COUNTED.match(text, match.end()) or OPEN_END.match(text, match.end())
@@ -403,6 +425,12 @@ def _compatible(left, right):
     return not left or not right or left == right
 
 
+def _same_unit(unit, other):
+    """One unit in other letters: mcg is μg, and "200 mg a day" in the claim is 200 mg/day in the source."""
+    unit, rate, other = unit.replace("mcg", "μg"), getattr(unit, "per", ""), other.replace("mcg", "μg")
+    return unit == other or bool(unit and rate) and other == unit + rate
+
+
 def _product_units(left, right, result):
     """Match left * right = result by cancelling equal units, without rescaling."""
     a, _, b = left.partition("/")
@@ -470,7 +498,8 @@ def verify_claim(claim, evidence, lookup, question_inputs=(), case_numbers=()):
         # A result stands with the unit of its working. A third unit (mL/min from age, weight and creatinine) is printed there.
         if unit in units or unit and {"", "?"} & set(units) and unit in printed:
             continue
-        if (number, unit) in supplied or any(n == number and _compatible(unit, u) for n, u in inputs):
+        if (number, unit) in supplied or any(
+                n == number and (_compatible(unit, u) or _same_unit(unit, u)) for n, u in inputs):
             continue
         if not _one_step(number, unit, inputs):
             raise ValueError(f"unverified number {number} {unit}".rstrip())
