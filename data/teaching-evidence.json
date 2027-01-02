@@ -1458917,6 +1458917,18 @@
           "sha256": "d06269b6090418e7143ba16416a99f4219e4ee0b07ef7487ab78f5b7a64587aa"
         }
       ]
+    },
+    "question/mcq-005672e3540ae987934cb10e/option/2@8c976d128a8f63dca5c4e5c1d0031b5cac8b3456177667d388d0057dced2b90a": {
+      "source": "Hazzard 8e",
+      "locator": "p. 769",
+      "firstSix": "Bone loss typically occurs in the",
+      "sha256": "e7e255b92de8228a5c134151da22db45d7e90700aadc38d0fb53d0a124332704"
+    },
+    "question/mcq-6e7571e224e7074b8a7523b6/option/3@03dd4e15407cef6e50028aae1351a1652b62eac069c14efb96f39c4e4cbf678c": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1538",
+      "firstSix": "If PTH-dependent hypercalcemia is established with",
+      "sha256": "d0bd6ffa58012f487951ebe79a3475c985eda69da4203542566aeb23f99152ab"
     }
   },
   "corrections": {
