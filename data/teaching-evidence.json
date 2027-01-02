@@ -51967,12 +51967,6 @@
       "firstSix": "The chair stand test measures the",
       "sha256": "9308b6e56a9985cdd03851f307b8d9418c4873f3535feccad368a2a946a80c50"
     },
-    "study/50s/sentence/d8dd631b790279133c97@d8dd631b790279133c97cb81ec3a02bde0486d70f173259d7599270d00ccbcb2": {
-      "source": "guidelines/PubMed-21205966-Studenski-2011-JAMA-gait-speed-survival-abstract.txt",
-      "locator": "section: RESULTS",
-      "firstSix": "Gait speed was associated with survival",
-      "sha256": "d522ec65c4b45143f4a782efd934ac946c7f4e68b6b7c2a09aa4c95920afb231"
-    },
     "study/50s/sentence/db45d979c26c4c4ef471@db45d979c26c4c4ef471c05fa5e663332c42806b04c57d7354ef4ad72f003bc2": {
       "source": "Hazzard 8e",
       "locator": "p. 745",
@@ -864966,26 +864960,6 @@
         }
       ]
     },
-    "study/50s/sentence/2f21cc1cdb19e23ce540@2f21cc1cdb19e23ce5405c27ab78a06d5557df75baae814b07325d0c0566c50d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 750",
-      "firstSix": "3.5 4 METs sustained activity Level",
-      "sha256": "8bdf80448fe704f73834a2c191cb55fdf0a125a8b1db59c25f21c23fd6fe3c21",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 750",
-          "firstSix": "for at least 15 min like",
-          "sha256": "13d432d09b9c6d26667d72415e6c676ca79d1a808edb8674238f3ab113428a21"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 750",
-          "firstSix": "2.5 3.5 METs limited duration of",
-          "sha256": "bfc17b13416a79346ce7fd897ac89feba1006de1559a9a966b82acdd43dd92e5"
-        }
-      ]
-    },
     "study/97s/sentence/ab7667c2c98a3298a1b8@ab7667c2c98a3298a1b8128fec9ba7ca081278dfa1a476cf325d300d6cc500dd": {
       "source": "subspecialty/2024a_paper.pdf",
       "locator": "PDF p. 17",
@@ -872211,20 +872185,6 @@
       "locator": "PDF p. 4",
       "firstSix": "14 risk factors account for nearly",
       "sha256": "7feddebc49bd50996b7cb7069494846257e2f1cab35d0a913b7e4c5040c1a87f"
-    },
-    "study/50s/sentence/4893bbdb4ac7a86b01e1@4893bbdb4ac7a86b01e1e408a64c2a051821d87b90fdbbb5e93aa6935e453cd0": {
-      "source": "Hazzard 8e",
-      "locator": "p. 750",
-      "firstSix": "Greater than 4 METs sustained activity",
-      "sha256": "2f980e5a0162e5361b40e95f989e3d9e4e30a868705bc0da726a4e709f5a2f63",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 750",
-          "firstSix": "3.5 4 METs sustained activity Level",
-          "sha256": "8bdf80448fe704f73834a2c191cb55fdf0a125a8b1db59c25f21c23fd6fe3c21"
-        }
-      ]
     },
     "study/13s/sentence/9a1f3794512d2f17775b@9a1f3794512d2f17775b86060414589c7d1b804bdc1386dac4ad253e5425067d": {
       "source": "law/israel-data-latest.md",
@@ -914219,12 +914179,6 @@
       "locator": "PDF p. 17",
       "firstSix": "א34 שנים מיום חתימת טופס ההנחיות",
       "sha256": "3ffdbba8457b072ce343257b795bb176efb6bd599b09ede81aec3afa5cdcbdf5"
-    },
-    "study/89s/sentence/1f7467924828ee155773@1f7467924828ee15577306b56b46608ec065ff40fd82323d5c9d925cce22c3c4": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1404",
-      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
-      "sha256": "6d3029c6ff124772f6d06e501b8855a0d62e120bc7658215a3a6b22d2260fa9e"
     },
     "study/65s/sentence/eed6113b594c7d01d04e@eed6113b594c7d01d04e2d85077d381f8706bbdc18690867e82e1d4ea0ba511b": {
       "source": "hams/Hams8e-ch22-Late-Life-Depression-Clinical-Presentation-Diagnosis-and-Tre.pdf",
@@ -1455143,6 +1455097,128 @@
       "locator": "p. 81",
       "firstSix": "Patients with cirrhosis can receive doses",
       "sha256": "41d2f1446d4c9e25dea3fa42a71369bde7c873aa57ed32fd20f891b72f3d262e"
+    },
+    "study/89s/sentence/696bcb819f1d5e71a0bc@696bcb819f1d5e71a0bc8d234939b98b9b9479d5197943ceb1eae5902500789e": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "6d3029c6ff124772f6d06e501b8855a0d62e120bc7658215a3a6b22d2260fa9e"
+    },
+    "study/50s/sentence/204196cedc53180919af@204196cedc53180919af28924dd0177235785213f4a08689bb2f703eff18b79d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "for at least 15 min like",
+      "sha256": "13d432d09b9c6d26667d72415e6c676ca79d1a808edb8674238f3ab113428a21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 750",
+          "firstSix": "2.5 3.5 METs limited duration of",
+          "sha256": "bfc17b13416a79346ce7fd897ac89feba1006de1559a9a966b82acdd43dd92e5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+          "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "0.5 mile",
+          "to": "800 m"
+        }
+      ]
+    },
+    "study/20s/sentence/451e1b5db1e545b7cb3b@451e1b5db1e545b7cb3b8e090afba755c7accf62b2e4f4c1e02e79802169d695": {
+      "source": "Hazzard 8e",
+      "locator": "p. 284",
+      "firstSix": "All forms of elder abuse can",
+      "sha256": "8ccf3c902815ffa2710895a4a7d2f8953fe3a519edb16e60a81f527846f653b7"
+    },
+    "study/25s/sentence/a81ea8ef3fa3a354fc78@a81ea8ef3fa3a354fc7888a64e4d2996f779a5991f3c959f5a6ff1e039c82e1f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 347",
+      "firstSix": "It is often discussed in relationship",
+      "sha256": "1e29a5b311f98d8fffcd688064cdc45a2c152a63190487721770a0857aeb11e4",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 348",
+          "firstSix": "Maintenance Considered most often in health",
+          "sha256": "79fd591c7d348c9608c2626ba99da3c3705c49ab26f6ea473de3d5cc07efb039"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 353",
+          "firstSix": "Evidence suggests it improves glycemic self-management",
+          "sha256": "ab5b51be3bfff3808dd6a1b80c3f7fba3036fc063c3308602d1934c8a4eb4ab3"
+        }
+      ]
+    },
+    "study/50s/sentence/ec640df4e7963aefbee6@ec640df4e7963aefbee692d0c211e9a237c3272acc7f3554f33a9b211ef93802": {
+      "source": "guidelines/PubMed-21205966-Studenski-2011-JAMA-gait-speed-survival-abstract.txt",
+      "locator": "section: RESULTS",
+      "firstSix": "Gait speed was associated with survival",
+      "sha256": "d522ec65c4b45143f4a782efd934ac946c7f4e68b6b7c2a09aa4c95920afb231"
+    },
+    "study/25s/sentence/623bc63710ba3352b023@623bc63710ba3352b023f09739cacc388f1bd233b568198799f354f9361a92ac": {
+      "source": "Hazzard 8e",
+      "locator": "p. 352",
+      "firstSix": "Weight loss can impact both fat",
+      "sha256": "7b28aeafa32fc762792f9dc4dbe2269d054bd713c6d24fb08af19a132bade352",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 352",
+          "firstSix": "Body composition changes with age and",
+          "sha256": "7fe4f3a4afea63dda445f62f5de150bbcc468de7723b225e33e8790e6931f97f"
+        }
+      ]
+    },
+    "flashcard/ch48-study-15@62fa6355aaed1a80b6cf115510fb1552ab499e2445547487abdf863bc312cd5f": {
+      "source": "Hazzard 8e",
+      "locator": "p. 719",
+      "firstSix": "Key Clinical Point Learning Objectives Elder",
+      "sha256": "8d1f72552a37cac9d7ddd730f89b90462f101a6ced16fee2314edf904a25ce28"
+    },
+    "study/64s/sentence/4e39c66487009a2c359b@4e39c66487009a2c359bdd55ad01f73ab8ae9e9a232883b793227360d1bac903": {
+      "source": "Hazzard 8e",
+      "locator": "p. 924",
+      "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
+      "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1"
+    },
+    "study/50s/sentence/fc568f09bae97e2875d7@fc568f09bae97e2875d7d4fd85558908c7598e25c42ed9e828cedf1f87282717": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "Greater than 4 METs sustained activity",
+      "sha256": "2f980e5a0162e5361b40e95f989e3d9e4e30a868705bc0da726a4e709f5a2f63",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 750",
+          "firstSix": "3.5 4 METs sustained activity Level",
+          "sha256": "8bdf80448fe704f73834a2c191cb55fdf0a125a8b1db59c25f21c23fd6fe3c21"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+          "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "1 mile",
+          "to": "1.6 km"
+        }
+      ]
+    },
+    "study/31s/sentence/e66bb4e82674397c37c6@e66bb4e82674397c37c69c6f4fde49b434f63e9e5b7d205d391c49a52d515c7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Oral hygiene should be performed daily",
+      "sha256": "61e81022e1b4edae4f545bbae477db75fa42960641ff8d791c37313ee34fdcbb"
     }
   },
   "corrections": {
@@ -1491436,7 +1491512,7 @@
     },
     "study/20s": {
       "issue": "coordinator/v1132",
-      "change": "21eef30ff463ed2e274f5235587f180ad816597b2c050f6a31788c3996de1173"
+      "change": "d6652bcf81b2196dd5900a04aa562b2f5912ac2c518ae04b83cd7469f24e9122"
     },
     "study/21s": {
       "issue": "coordinator/v1132",
@@ -1491456,7 +1491532,7 @@
     },
     "study/25s": {
       "issue": "coordinator/v1132",
-      "change": "1f5ab92ae93db4ed40d40e25158f14472316c169c82dc92b0f1d90a0eb8d2b5d"
+      "change": "116b7b432b9f5d6019fc5c8a93c22007cb67640fd4018c2fc0e34b17995d523e"
     },
     "study/26s": {
       "issue": "coordinator/v1132",
@@ -1491484,7 +1491560,7 @@
     },
     "study/31s": {
       "issue": "coordinator/v1133",
-      "change": "c575cc40b2dd6ba696e3c23881ac77e77371eb933a5bc00102b2ed76ae9b1186"
+      "change": "9f103aaabe15c9ee24ff110c5b0848d8f1557fc2e7e422a40ed671a87bd4d332"
     },
     "study/32s": {
       "issue": "coordinator/v1132",
@@ -1491568,7 +1491644,7 @@
     },
     "study/50s": {
       "issue": "coordinator/v1133",
-      "change": "5d9a982d2d947ea8894137756a716aaf6fe975782f4a946b7134a4b7350100d1"
+      "change": "e968c206d1cec44a17b880350573db3e78cf041879b46b1e43191d201215942b"
     },
     "study/51s": {
       "issue": "coordinator/v1133",
@@ -1491580,7 +1491656,7 @@
     },
     "study/53s": {
       "issue": "coordinator/v1133",
-      "change": "8fffb08fd2f76617f10024edeb83d46e7bf0c709f63c268c5e8d97d1a79f345f"
+      "change": "2dd98b5d0632efcf586b61d367e0b1e1d736bb5f3d463d054aa095e7f21e6871"
     },
     "study/54s": {
       "issue": "coordinator/v1132",
@@ -1491628,7 +1491704,7 @@
     },
     "study/64s": {
       "issue": "coordinator/v1132",
-      "change": "ccd1e5c008a9a6f5223a14d8f9068e1c7e017ecfeeb807237cf32610525a2614"
+      "change": "a1e7c2d95b0b0fa6365b574c97299e4ce9563741257dfe4eb52ca2fe036ad6ee"
     },
     "study/65s": {
       "issue": "coordinator/v1133",
@@ -1491736,7 +1491812,7 @@
     },
     "study/89s": {
       "issue": "coordinator/v1133",
-      "change": "b8874d86a5dc298a96c2ce9bdd62923620fe886301551cd00bad9adbaa4e9546"
+      "change": "b40692b1b0b55d6de020cfacfeb4caef789db9bf731dc69f59432fd87597881d"
     },
     "study/8s": {
       "issue": "coordinator/v1132",
