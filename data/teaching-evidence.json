@@ -1458890,20 +1458890,6 @@
       "firstSix": "A FRAX assessment should be performed",
       "sha256": "4560aa1443736669b56b7451af0a4dd345d6061ba4d0cffdc36fb93b3fe63799"
     },
-    "question/mcq-005672e3540ae987934cb10e/trap@feb13d20a3efd26279c2cc6af507c01618a3b925b99c04330b1574903315079a": {
-      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-      "locator": "PDF p. 40",
-      "firstSix": "Because bone loss and increased fracture",
-      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
-      "also": [
-        {
-          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
-          "locator": "PDF p. 12",
-          "firstSix": "Table 1 Clinical risk factors included",
-          "sha256": "d06269b6090418e7143ba16416a99f4219e4ee0b07ef7487ab78f5b7a64587aa"
-        }
-      ]
-    },
     "question/mcq-6e7571e224e7074b8a7523b6/option/3@94b9c23fc3886f24ccbfc13bdd2eeb00325dad7d90ea944c02f3f9728bdccd90": {
       "source": "guidelines/PMC13802938-2026-Diagnostics-approach-primary-hyperparathyroidism-review-fulltext.xml",
       "locator": "section: 7. Molecular Diagnosis",
@@ -1458915,6 +1458901,20 @@
           "locator": "p. 3273",
           "firstSix": "Heterozygous loss-of-function CaSR mutations cause familial",
           "sha256": "de7e13ebcba3d7c3cbd35451433bfc094c30cdc6a9ecce39baea9f77e50c30a0"
+        }
+      ]
+    },
+    "question/mcq-005672e3540ae987934cb10e/trap@2b5194a446ca4db52a8367a44b097dd6e29ded3c33f1298d6a1058a973a97802": {
+      "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+      "locator": "PDF p. 40",
+      "firstSix": "Because bone loss and increased fracture",
+      "sha256": "e62e48e3720fce34caf12968a94ba9121b3c04afba89d382bc03fd283f2011ab",
+      "also": [
+        {
+          "source": "guidelines/NOGG-Guideline-2024-UK-fracture-prevention.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "Table 1 Clinical risk factors included",
+          "sha256": "d06269b6090418e7143ba16416a99f4219e4ee0b07ef7487ab78f5b7a64587aa"
         }
       ]
     }
@@ -1461598,7 +1461598,7 @@
     },
     "question/mcq-005672e3540ae987934cb10e": {
       "issue": "explback/mcq-005672e3540ae987934cb10e",
-      "change": "90fe5eaf7fd14f1f4f29211ac041a356d3362d6a628348e17247b0b191c8c030"
+      "change": "b1f6c43948407ec926cdebbdbf37dc7482482e0a06d2c7e07489ff4febfe0d93"
     },
     "question/mcq-005b58e051e8bfb19d2aed22": {
       "issue": "explback/mcq-005b58e051e8bfb19d2aed22",
