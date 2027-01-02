@@ -791,6 +791,13 @@ function hideHyphen(nodes){
   hidden.hidden=true;rest.before(hidden);hidden.append(first);
   const at=nodes.indexOf(first);if(at>=0)nodes.splice(at,1,hidden,rest);
 }
+// Each point has its own line and its dot, so the semicolon that parted them in one line is not shown. The Book keeps its print.
+function hideSemicolon(line){
+  const walker=document.createTreeWalker(line,NodeFilter.SHOW_TEXT);let last=null;
+  while(walker.nextNode())if(walker.currentNode.data.trim()&&!walker.currentNode.parentElement.closest('[hidden]'))last=walker.currentNode;
+  const at=last?last.data.search(/;\s*$/u):-1;if(at<0)return;
+  const sign=last.splitText(at),hidden=document.createElement('span');hidden.hidden=true;sign.before(hidden);hidden.append(sign);
+}
 function linesOfCell(cell){
   if(cell.querySelector('ul,ol,.cell-line'))return;
   if(!cell.querySelector('br')){
@@ -847,7 +854,7 @@ function linesOfCell(cell){
         tableText(block)===[...block.querySelectorAll('strong,b')].filter(node=>!node.parentElement.closest('strong,b')).map(tableText).join(' ');
       if(blocks.length>2&&name(blocks[0])&&!name(blocks[1])&&(!cell.closest('td,th')?.cellIndex||/^(?:\d+-(?:day|month|year)\b|For \w+$)/.test(tableText(blocks[0]))))
         for(const block of blocks)if(name(block))block.classList.add('cell-lead');
-    }
+    }else for(const block of [...cell.querySelectorAll('.cell-line')].slice(0,-1))hideSemicolon(block);
     return;
   }
   cell.replaceChildren();

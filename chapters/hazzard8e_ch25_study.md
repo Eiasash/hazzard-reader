@@ -56,7 +56,7 @@ Chronic disease self-management fits within a three-tier prevention spectrum. Ea
 
 Hazzard calls this "a common interpretation", and says that the link of the framework to chronic conditions "can sometimes be interpreted in different ways". Treatment after stents or bypass, called secondary cardiac prevention in the Israeli table of this page, falls here under tertiary prevention.
 
-Self-management support for substance use in older adults is taught separately in Chapter 23.
+Self-management support for substance use in older adults is taught separately in <a href="?chapter=23s&amp;focus=full">Substance Use and Disorders</a>.
 
 <p class="section-sources">Sources: <a href="?chapter=25#p345">Hazzard p. 345–347</a></p>
 
@@ -186,7 +186,7 @@ Crucially, **fewer than 5%** of patients with HF have HF alone. Most carry 5 to 
 
 Obesity self-management in older adults requires careful geriatric judgment. Body mass index (BMI) likely follows a **U-shaped relationship** with risk, and the overweight range may be protective. Both very low and very high BMIs are associated with poor outcomes.
 
-Aging brings muscle loss (sarcopenia, Chapter 30) and fat redistribution, so weight loss can remove muscle as well as fat and worsen sarcopenia.
+Aging brings muscle loss (sarcopenia, <a href="?chapter=30s&amp;focus=full">Nutrition Disorders, Obesity, and Enteral/Parenteral Alimentation</a>) and fat redistribution, so weight loss can remove muscle as well as fat and worsen sarcopenia.
 
 **Sarcopenic obesity** (low muscle mass despite obesity) and "fat frailty" (obese adults meeting frailty criteria) predict poor outcomes. Unintentional weight loss from chronic illness or unmet personal care needs also confounds assessment.
 
