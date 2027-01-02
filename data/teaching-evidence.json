@@ -1455098,38 +1455098,6 @@
       "firstSix": "Patients with cirrhosis can receive doses",
       "sha256": "41d2f1446d4c9e25dea3fa42a71369bde7c873aa57ed32fd20f891b72f3d262e"
     },
-    "study/89s/sentence/696bcb819f1d5e71a0bc@696bcb819f1d5e71a0bc8d234939b98b9b9479d5197943ceb1eae5902500789e": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1404",
-      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
-      "sha256": "6d3029c6ff124772f6d06e501b8855a0d62e120bc7658215a3a6b22d2260fa9e"
-    },
-    "study/50s/sentence/204196cedc53180919af@204196cedc53180919af28924dd0177235785213f4a08689bb2f703eff18b79d": {
-      "source": "Hazzard 8e",
-      "locator": "p. 750",
-      "firstSix": "for at least 15 min like",
-      "sha256": "13d432d09b9c6d26667d72415e6c676ca79d1a808edb8674238f3ab113428a21",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 750",
-          "firstSix": "2.5 3.5 METs limited duration of",
-          "sha256": "bfc17b13416a79346ce7fd897ac89feba1006de1559a9a966b82acdd43dd92e5"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 743",
-          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
-          "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
-        }
-      ],
-      "conversions": [
-        {
-          "from": "0.5 mile",
-          "to": "800 m"
-        }
-      ]
-    },
     "study/20s/sentence/451e1b5db1e545b7cb3b@451e1b5db1e545b7cb3b8e090afba755c7accf62b2e4f4c1e02e79802169d695": {
       "source": "Hazzard 8e",
       "locator": "p. 284",
@@ -1455188,7 +1455156,39 @@
       "firstSix": "GENERAL MANAGEMENT Dementia Care Models The",
       "sha256": "03cb932eadcc6665aaa18f045e95503f0b9799b4e04ef34d17fa5a86b15ae2b1"
     },
-    "study/50s/sentence/fc568f09bae97e2875d7@fc568f09bae97e2875d7d4fd85558908c7598e25c42ed9e828cedf1f87282717": {
+    "study/31s/sentence/e66bb4e82674397c37c6@e66bb4e82674397c37c69c6f4fde49b434f63e9e5b7d205d391c49a52d515c7d": {
+      "source": "Hazzard 8e",
+      "locator": "p. 1690",
+      "firstSix": "Oral hygiene should be performed daily",
+      "sha256": "61e81022e1b4edae4f545bbae477db75fa42960641ff8d791c37313ee34fdcbb"
+    },
+    "study/50s/sentence/e1e5aeb7339f58def7dc@e1e5aeb7339f58def7dc560438b052b8b29b24e714d5ce6f4ea2d6eff3976fc6": {
+      "source": "Hazzard 8e",
+      "locator": "p. 750",
+      "firstSix": "for at least 15 min like",
+      "sha256": "13d432d09b9c6d26667d72415e6c676ca79d1a808edb8674238f3ab113428a21",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 750",
+          "firstSix": "2.5 3.5 METs limited duration of",
+          "sha256": "bfc17b13416a79346ce7fd897ac89feba1006de1559a9a966b82acdd43dd92e5"
+        },
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 743",
+          "firstSix": "TABLE 50-2 INSTRUMENTS USED TO SCREEN",
+          "sha256": "8ef7662707331ebe32a2319c6fb85c9b977713de586812a994ea7f581c1295f2"
+        }
+      ],
+      "conversions": [
+        {
+          "from": "0.5 mile",
+          "to": "800 m"
+        }
+      ]
+    },
+    "study/50s/sentence/1ab41af049d21d74f525@1ab41af049d21d74f52597a31158f257b906fce6c5637f7e19d9b417479e9c0b": {
       "source": "Hazzard 8e",
       "locator": "p. 750",
       "firstSix": "Greater than 4 METs sustained activity",
@@ -1455214,11 +1455214,11 @@
         }
       ]
     },
-    "study/31s/sentence/e66bb4e82674397c37c6@e66bb4e82674397c37c69c6f4fde49b434f63e9e5b7d205d391c49a52d515c7d": {
+    "study/89s/sentence/cb2e01acfb623e30270f@cb2e01acfb623e30270f8863be59495b6535f37a6a7f4d9910f5ea15e176266c": {
       "source": "Hazzard 8e",
-      "locator": "p. 1690",
-      "firstSix": "Oral hygiene should be performed daily",
-      "sha256": "61e81022e1b4edae4f545bbae477db75fa42960641ff8d791c37313ee34fdcbb"
+      "locator": "p. 1404",
+      "firstSix": "TABLE 89-4 ENDOCRINE AND CYTOTOXIC AGENTS",
+      "sha256": "6d3029c6ff124772f6d06e501b8855a0d62e120bc7658215a3a6b22d2260fa9e"
     }
   },
   "corrections": {
@@ -1491644,7 +1491644,7 @@
     },
     "study/50s": {
       "issue": "coordinator/v1133",
-      "change": "e968c206d1cec44a17b880350573db3e78cf041879b46b1e43191d201215942b"
+      "change": "a6b7a057ce663ffcec4e6ac78271a1748fe17cfd729588eaeb96c533fe6330bf"
     },
     "study/51s": {
       "issue": "coordinator/v1133",
@@ -1491812,7 +1491812,7 @@
     },
     "study/89s": {
       "issue": "coordinator/v1133",
-      "change": "b40692b1b0b55d6de020cfacfeb4caef789db9bf731dc69f59432fd87597881d"
+      "change": "8dc4c36c176116c71cffd474161b85ccc794eed35402fdc1c818fa66f67ec04f"
     },
     "study/8s": {
       "issue": "coordinator/v1132",

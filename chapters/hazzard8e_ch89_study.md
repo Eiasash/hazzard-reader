@@ -351,7 +351,7 @@ Other cytotoxic and HER2-targeted agents<span class="study-source-link"> (Table 
 
 ### Endocrine and cytotoxic drugs in the printed table
 
-Table 89-4<span class="study-source-link"> (p. 1404)</span>, Systemic breast cancer drug toxicities, lists cisplatin alongside carboplatin as causing only 'mild' nausea and vomiting and omits cisplatin nephrotoxicity.
+Hazzard's Table 89-4<span class="study-source-link"> (p. 1404)</span>, Systemic breast cancer drug toxicities, lists cisplatin alongside carboplatin as causing only 'mild' nausea and vomiting and omits cisplatin nephrotoxicity.
 
 ![Table 89-4, p1404](hazzard8e_ch89_table89-4_p1404.webp)
 

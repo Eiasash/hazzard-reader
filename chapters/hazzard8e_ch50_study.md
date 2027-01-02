@@ -144,8 +144,8 @@ One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self
 An energy-based seven-level scale spans from vigorous function to total transfer dependence.
 
 - **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs).
-- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1.6 km or more (`3.5–4 METs`).
-- **Level 3:** physical activity at a usual pace for at least 15 min like walking 800 m (`2.5–3.5 METs`, limited duration of activity).
+- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1.6 km (1 mile) or more (`3.5–4 METs`).
+- **Level 3:** physical activity at a usual pace for at least 15 min like walking 800 m (1/2 mile) (`2.5–3.5 METs`, limited duration of activity).
 - **Level 4** covers walking 1 block, often with a cane (`2.0–2.5 METs`).
 - **Level 5:** physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker (`< 2 METs`).
 - **Level 6** is indoor wheelchair use. The patient transfers independently (`1.5 METs`).
