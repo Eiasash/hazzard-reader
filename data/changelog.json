@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1159",
+      "date": "2027-01-02",
+      "changes": [
+        "The second look has gone on to the practice questions, the most asked subjects first. About 250 explanations now name a condition that was missing: which kind of patient, which kidney function, how long.",
+        "The questions on Israeli law are more exact: when a power of attorney begins, who may consent in place of the patient, what a dying patient still has to get, and how long rehabilitation lasts.",
+        "The last dose of enoxaparin before an operation, home oxygen in critical illness and the end of an insulin drip say today's rule beside the book's."
+      ]
+    },
+    {
       "version": "v1158",
       "date": "2027-01-02",
       "changes": [
