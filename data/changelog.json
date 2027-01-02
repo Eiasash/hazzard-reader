@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1153",
+      "date": "2027-01-02",
+      "changes": [
+        "More practice questions have their full explanations back: every box teaches something that an examiner could ask, with the names, numbers and reasons that had been lost.",
+        "In five practice questions the right answer now follows the book, and today's guideline stands in the note. They are about transfusion after an ulcer bleed, prevention before a tooth is pulled, a severe aortic leak, a high potassium in heart failure, and home oxygen.",
+        "The first past-exam questions have been read a second time, and missing conditions are in."
+      ]
+    },
+    {
       "version": "v1152",
       "date": "2027-01-02",
       "changes": [
