@@ -1111750,20 +1111750,6 @@
       "firstSix": "DIAGNOSTIC APPROACH The first step in",
       "sha256": "73b53bfe5730372f5a4b2a7a5939320a44c70a59f216723deeac02fadc731ac9"
     },
-    "question/mcq-3e26586450f462f149ebe4da/option/0@4715d9dbd3199168a0f9ddcd2e53412b41f51f13fd53cfba3f3a424dc95c77ab": {
-      "source": "Harrison 22e",
-      "locator": "p. 364",
-      "firstSix": "Zoledronic acid 4 mg intravenously over",
-      "sha256": "dfb81859365ae17513f009957a990dd85bcb13c849817512983334f714944c83",
-      "also": [
-        {
-          "source": "Harrison 22e",
-          "locator": "p. 366",
-          "firstSix": "366 25 OH D levels which",
-          "sha256": "43c751b24adef7014c0ed2cfe9bf80ddbfe0c5632cdf4a00597d5765ffdc3c40"
-        }
-      ]
-    },
     "question/mcq-3e26586450f462f149ebe4da/option/0@489b43990f3a60ed018e0d63c48981b93dfc1ca413bfaea8bc0165ea3322097b": {
       "source": "Harrison 22e",
       "locator": "p. 364",
@@ -1120727,12 +1120713,6 @@
       "locator": "p. 1182",
       "firstSix": "The most common and important side",
       "sha256": "87e647529d0f73370654eb349108b8dece79d3d2b67ca6cf39ec39841ec22049"
-    },
-    "question/mcq-301dc0644594574dc95b4f33/trap@5c1bc876e95c93344388295afa8348ed74b88a4e0da1a483de116de633a96321": {
-      "source": "Hazzard 8e",
-      "locator": "p. 586",
-      "firstSix": "In these cases the serum osmolality",
-      "sha256": "f82a304bd1d4c950ed8181962e3e3bfd421ce99c2a69fb577410f53b1a9ceaea"
     },
     "question/mcq-301dc0644594574dc95b4f33/trap@afc33de2cf912f4f0ddc02e992263e67222bf55bfde3d031de96a64193a21074": {
       "source": "Hazzard 8e",
@@ -1236628,12 +1236608,6 @@
       "firstSix": "264 may be associated with marked",
       "sha256": "d27f79be9fd4a55e6452d327920454bd150b1b3a004404c9125f6a123c40d693"
     },
-    "question/mcq-34da31658225e74b32fbade6/trap@568c08fc63340ee7ca5375587e8fa2d4410e36f31b0e81ad290cfca63fcf2504": {
-      "source": "Harrison 22e",
-      "locator": "p. 2084",
-      "firstSix": "However in cor pulmonale advanced parenchymal",
-      "sha256": "78ddbd5d903a9d2e6d7ea4c63deaaeaf4d630a3a5ec10f9556998d67730b5e5e"
-    },
     "question/mcq-34da31658225e74b32fbade6/trap@8331c960c4d26f66fff2225ca505c678055aff6c9dfda06a8e6d180c690e94ac": {
       "source": "Harrison 22e",
       "locator": "p. 2084",
@@ -1247111,12 +1247085,6 @@
       "locator": "p. 2191",
       "firstSix": "A decrease in mPAP by 10",
       "sha256": "f6b7e1ba7153358aee3891eaa4f237eba8b76c959ee38220e2589bd586003143"
-    },
-    "question/mcq-fe149fc5ec253958c3f1c6f3/option/0@b5dbea60de29b668521d9f1f17faf02f0bb96e0be16b8b893c268867a3de17fd": {
-      "source": "Harrison 22e",
-      "locator": "p. 2191",
-      "firstSix": "Vasoreactivity testing should be reserved for",
-      "sha256": "c8271614c76cf2e01a57dab769059a6fa167424ee3677e238b1d4dfa68f5fea5"
     },
     "question/mcq-fe149fc5ec253958c3f1c6f3/option/1@68b0352f3c48718c463f1d64a6dc534c0d7ff0b00499438b5c865bc1c23784a0": {
       "source": "guidelines/AHA-ACC-HFSA-2022-heart-failure-guideline-Heidenreich-fulltext.pdf",
@@ -1281249,12 +1281217,6 @@
       "firstSix": "If the corrected serum sodium falls",
       "sha256": "87f779ac480054f191f1cb9a3c754761a6f64451cceb961b4cd90a66f5c7dff9"
     },
-    "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@b86b150a90c60eb8c944f29e0063d7209af4ba0b86f8a89b04a6db932009af7f": {
-      "source": "Hazzard 8e",
-      "locator": "p. 586",
-      "firstSix": "If the corrected serum sodium falls",
-      "sha256": "87f779ac480054f191f1cb9a3c754761a6f64451cceb961b4cd90a66f5c7dff9"
-    },
     "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@cb5e5b3354785f3da17f0026b1409f4bfe7a81213a5e5112c24456f77e2166fc": {
       "source": "Hazzard 8e",
       "locator": "p. 586",
@@ -1289497,23 +1289459,11 @@
       "firstSix": "Atrial flutter",
       "sha256": "737aaf86af6cef0cf94b53801c8ec3662f12e1244c04b7cfa0d3e5a0012a3232"
     },
-    "question/mcq-4b83e5306947286d7edb4daa/option/0@797c0e2ac49df062b77ab90df542c90e3b34ca69a09c3c483e844c71fa9ff90b": {
-      "source": "Harrison 22e",
-      "locator": "p. 1942",
-      "firstSix": "In the presence of hypotension with",
-      "sha256": "4cbd172b888ae9ccab00150ae2993d14cef4592c4910878f1a62bc58035c53d3"
-    },
     "question/mcq-4b83e5306947286d7edb4daa/option/1@a7ae00df28c0d65d2d4344b07b8563de02065cfd663a7988f2a63b1851f8c808": {
       "source": "Harrison 22e",
       "locator": "p. 2123",
       "firstSix": "In addition hypokalemia and hypomagnesemia are",
       "sha256": "cf6840b93775236830c8059d161a24aa02627167bb1b6365c8c30d6f8d2d6faf"
-    },
-    "question/mcq-4b83e5306947286d7edb4daa/option/2@30ff105c43f60a9eae805bdbf8388f74de495b2ff041879c5a7f517168f4e83d": {
-      "source": "Harrison 22e",
-      "locator": "p. 1964",
-      "firstSix": "Adenosine should not be used if",
-      "sha256": "fb8850b3ad29ebfc4d33191b8ba66498bb241c0fda26986f53414b4192cabf7d"
     },
     "question/mcq-4b83e5306947286d7edb4daa/option/2@87d9fcf3131be34d688a9603b1c78e58d0fd224526a07e23c27a053ac307571b": {
       "source": "Harrison 22e",
@@ -1294689,12 +1294639,6 @@
       "firstSix": "cannot be performed intravenous adenosine will",
       "sha256": "d3b9459686080b12ea17f8153fdf8ba4166f9deadbf770aef152794faaf6c97a"
     },
-    "question/mcq-42975f36d3ae5968e8c461bb/option/0@e5dd358d4e33cd6bd60851e0a7b34cda58defc83fa54505fa5ac25cd46e638cd": {
-      "source": "Harrison 22e",
-      "locator": "p. 1943",
-      "firstSix": "Adenosine precipitates AF which is usually",
-      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8"
-    },
     "question/mcq-42975f36d3ae5968e8c461bb/option/0@e818ce72d1329e101ecaa3a9ec710c8f40254632886a0ab3d0b413b584b612dc": {
       "source": "Harrison 22e",
       "locator": "p. 1932",
@@ -1296724,12 +1296668,6 @@
       "locator": "p. 1040",
       "firstSix": "A negative TEE when IE is",
       "sha256": "a82aa987724e6eed760c199b093b160b6ba0c2315b522d5fa6eb01a2bbf54262"
-    },
-    "question/mcq-9589275e9e6cc01bc663adb2/option/2@859445f5aa95f176c63872dfb8d0cf62774e1d78e7cc1686da34a9138d9fc28e": {
-      "source": "Harrison 22e",
-      "locator": "p. 1040",
-      "firstSix": "Echocardiography or cardiac CT showing vegetation",
-      "sha256": "24ff3307f5807b5833ce382df649d6b1c8628f752b80eb046371c3a3c94dcaf3"
     },
     "question/mcq-9589275e9e6cc01bc663adb2/option/2@f486867c7c26e421919f45d6733f22f11eabe23a8551c0f805c945bd89ecfd91": {
       "source": "Harrison 22e",
@@ -1314133,20 +1314071,6 @@
       "firstSix": "Primary hyperparathyroidism is the most common",
       "sha256": "565692528be64767c84876543006251517906f968530aa7fdb4577904c23ffa8"
     },
-    "question/mcq-ac5dbf93b93126b7b23d4967/option/0@2761b02c11fd79ac5081ff20f99b3c9118763894e41a754e9e7ca85f5e0ae321": {
-      "source": "Harrison 22e",
-      "locator": "p. 364",
-      "firstSix": "Initial therapy of significant hypercalcemia begins",
-      "sha256": "a08907209bfd8eb7473001120267d6bf765994bef667d90dd40884c56b5d1458",
-      "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 882",
-          "firstSix": "Major iatrogenic events occur in up",
-          "sha256": "c3aeeb18b9c3fea8f720adf2c5496f048a84c7bb920cfd6afdc08de4f6573f2c"
-        }
-      ]
-    },
     "question/mcq-ac5dbf93b93126b7b23d4967/option/0@3aa04e5e707e24dd5c37d922c6570c5b1941e75f53ca429c94dbd0a3708756c1": {
       "source": "Harrison 22e",
       "locator": "p. 364",
@@ -1315936,6 +1315860,144 @@
           "sha256": "32a3a3ab25898966049cc9eae7e6a942749146ef88a47630c02bd381fb8955c0"
         }
       ]
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/2@f75b8d53acfc7aa1493ef8594f70d40a3351a9dda3ca4e28f7f6f5565d78ca37": {
+      "source": "Harrison 22e",
+      "locator": "p. 1964",
+      "firstSix": "Adenosine should not be used if",
+      "sha256": "fb8850b3ad29ebfc4d33191b8ba66498bb241c0fda26986f53414b4192cabf7d",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1943",
+          "firstSix": "It is contraindicated in patients with",
+          "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
+        },
+        {
+          "source": "guidelines/StJohn-NZ-Clinical-Procedures-2025.pdf",
+          "locator": "PDF p. 338",
+          "firstSix": "Adenosine may cause severe bradycardia if",
+          "sha256": "a4c9202212deed60ae7fb0a37f322326c52a68cccbfac603471cf2981f9ee1fe"
+        }
+      ]
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@f89fdea79d6611b9143645e7c689afe79241a0b6e2912156e22ee005d995ba73": {
+      "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+      "locator": "PDF p. 12",
+      "firstSix": "The resulting translocational hyponatraemia is often",
+      "sha256": "f8b4c11d79a771398d0f9e739ec3f7c5a3d115b080fcbaae2f3ce7eb8f50095e",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 586",
+          "firstSix": "If the corrected serum sodium falls",
+          "sha256": "87f779ac480054f191f1cb9a3c754761a6f64451cceb961b4cd90a66f5c7dff9"
+        }
+      ]
+    },
+    "question/mcq-ff19c1f7f610de55dfb31dfc/option/3@aed34fb95ddefa74fc505b1c0bd450e8a4e1bb2abc18b837051afd1a9dde7269": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "If the corrected serum sodium falls",
+      "sha256": "87f779ac480054f191f1cb9a3c754761a6f64451cceb961b4cd90a66f5c7dff9"
+    },
+    "question/mcq-4b83e5306947286d7edb4daa/option/0@042088e725f2ff5bff7d9134e2371e213e26a65d0e899571f1e72739b8555371": {
+      "source": "Harrison 22e",
+      "locator": "p. 1964",
+      "firstSix": "If hypotension impaired consciousness or pulmonary",
+      "sha256": "d0f429029a05d96f1f71e6296b8da4c77b66ad88c60474d44a368be17318e9ac"
+    },
+    "question/mcq-301dc0644594574dc95b4f33/trap@b9d27b8b80e99989bdea515cd013641b7b2dc5c0cd0bc7b86f81d447b073cf43": {
+      "source": "Hazzard 8e",
+      "locator": "p. 586",
+      "firstSix": "In these cases the serum osmolality",
+      "sha256": "f82a304bd1d4c950ed8181962e3e3bfd421ce99c2a69fb577410f53b1a9ceaea",
+      "also": [
+        {
+          "source": "guidelines/Spasovski-2014-EJE-hyponatraemia-guideline-fulltext.pdf",
+          "locator": "PDF p. 12",
+          "firstSix": "The resulting translocational hyponatraemia is often",
+          "sha256": "f8b4c11d79a771398d0f9e739ec3f7c5a3d115b080fcbaae2f3ce7eb8f50095e"
+        }
+      ]
+    },
+    "question/mcq-9589275e9e6cc01bc663adb2/option/2@688cfbcfb3d6723566eca318a99647cf07db46dc4b7f2cd5fd1ecf9c9a1ae01a": {
+      "source": "guidelines/PMC10681650-Fowler-2023-CID-Duke-ISCVID-IE-criteria-fulltext.html",
+      "locator": "section: Table 2.",
+      "firstSix": "MINOR CRITERIA A Predisposition Previous history",
+      "sha256": "47e56d967a9ad78230278022735b2f2eb4be86ce75788257083fbbfcd38483dc"
+    },
+    "question/mcq-fe149fc5ec253958c3f1c6f3/option/0@e1e4679ef31dfbefa4932394097939e61f39e7fa441754c6c45b4d0b312d3f98": {
+      "source": "Harrison 22e",
+      "locator": "p. 2196",
+      "firstSix": "Newly diagnosed patients with idiopathic hereditary",
+      "sha256": "000dd277d7e9a22294aaa7736ff1c31bf0fbd3b25a57d3aaba1e5960bdd03cdb"
+    },
+    "question/mcq-ac5dbf93b93126b7b23d4967/option/0@abf1fbbbafdbe901bee3c0f88daa69368239d2662df57120da0d4cab5c5b8285": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Zoledronic acid 4 mg intravenously over",
+      "sha256": "dfb81859365ae17513f009957a990dd85bcb13c849817512983334f714944c83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 365",
+          "firstSix": "Lower doses of denosumab e.g 0.3",
+          "sha256": "7268b8a44ef5ee771b8d8fbe9cc9faa7abd06204b5af9f191a3117c992da43ba"
+        },
+        {
+          "source": "guidelines/FDA-label-zoledronic-acid-4mg-oncology-Avenacy-2026-openFDA.json",
+          "locator": "section: warnings_and_cautions",
+          "firstSix": "Zoledronic acid injection treatment in patients",
+          "sha256": "cfa539b035fdd23a536509b7271bfc0751b086b7123c6df47006853013ff3f29"
+        }
+      ]
+    },
+    "question/mcq-3e26586450f462f149ebe4da/option/0@7dbb25d9c01a52c9129a7cc103f3feae23704099a9c44f6ab991cf5355f0d5c8": {
+      "source": "Harrison 22e",
+      "locator": "p. 364",
+      "firstSix": "Zoledronic acid 4 mg intravenously over",
+      "sha256": "dfb81859365ae17513f009957a990dd85bcb13c849817512983334f714944c83",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 364",
+          "firstSix": "The onset of intravenous aminobisphosphonate action",
+          "sha256": "33d1eabb0b0cd5b26e472d010a52eb1238dc990ef55d3c2c78b951a8ac2828a2"
+        },
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 365",
+          "firstSix": "Lower doses of denosumab e.g 0.3",
+          "sha256": "7268b8a44ef5ee771b8d8fbe9cc9faa7abd06204b5af9f191a3117c992da43ba"
+        }
+      ]
+    },
+    "question/mcq-42975f36d3ae5968e8c461bb/option/0@60f6e6a738a811ae6be5e93bba592c755a069005fb91a05140b6fe45a49f9d9e": {
+      "source": "Harrison 22e",
+      "locator": "p. 1943",
+      "firstSix": "Adenosine precipitates AF which is usually",
+      "sha256": "a5d37c5cd9be634e924566cb45dc00478baad2a73072cf6ed7fb8090e0048fe8",
+      "also": [
+        {
+          "source": "Harrison 22e",
+          "locator": "p. 1943",
+          "firstSix": "It is contraindicated in patients with",
+          "sha256": "ab933d8d2d1853cf6280494fc94c695697594e32c26c1c57052e2f018ddc86e2"
+        }
+      ]
+    },
+    "question/mcq-34da31658225e74b32fbade6/trap@d0b8d15a87cdf5aa2b83e5840efaea9bdc7fb1c5f73e2b9610f8b22f687ce6f3": {
+      "source": "Harrison 22e",
+      "locator": "p. 1983",
+      "firstSix": "Elevation in JVP during inspiration or",
+      "sha256": "e352363a56ff1147f46f0085ed8440db98b695dd1bc92d9c40407c45ff044494"
+    },
+    "question/mcq-34da31658225e74b32fbade6/trap@0e3975b024c839753c98387905835a8d517d122dad9d3b27c5f183be52b38cc0": {
+      "source": "Harrison 22e",
+      "locator": "p. 2084",
+      "firstSix": "However in cor pulmonale advanced parenchymal",
+      "sha256": "78ddbd5d903a9d2e6d7ea4c63deaaeaf4d630a3a5ec10f9556998d67730b5e5e"
     }
   },
   "corrections": {
@@ -1323865,7 +1323927,7 @@
     },
     "question/mcq-301dc0644594574dc95b4f33": {
       "issue": "coordinator/v1132",
-      "change": "015045513664cbec8c95ebd2df1ef295ee44a04e7ce7d56008b3f823d421aca0"
+      "change": "6b0113006116456ffa6903a2d0d3666e9dd19f0673c525bb30696191ce3b7fba"
     },
     "question/mcq-302c0d07801c46afa4d22575": {
       "issue": "explback/mcq-302c0d07801c46afa4d22575",
@@ -1324409,7 +1324471,7 @@
     },
     "question/mcq-34da31658225e74b32fbade6": {
       "issue": "explback/mcq-34da31658225e74b32fbade6",
-      "change": "9088dc9a3b717fbafe60044cbd1f87f9f3abc2621a29caa269b6c2f04a924ffb"
+      "change": "4fc53e52f945544c3d24806d88e4c45161580c3be0ee8fcd1f8327434898b740"
     },
     "question/mcq-34e1d46e2494d66ce26a4331": {
       "issue": "explback/mcq-34e1d46e2494d66ce26a4331",
@@ -1325861,7 +1325923,7 @@
     },
     "question/mcq-42975f36d3ae5968e8c461bb": {
       "issue": "explback/mcq-42975f36d3ae5968e8c461bb",
-      "change": "2a965d4567e0c69af3afd4d0c34fe32e050d9c91161b6b2addc9d796367c138c"
+      "change": "b5525a818b8f909e52fc3a3ba29ee450bb059d32375caa7dacdaaa87e7e05083"
     },
     "question/mcq-42a6bbffd62043a7248a99e8": {
       "issue": "explback/mcq-42a6bbffd62043a7248a99e8",
@@ -1326853,7 +1326915,7 @@
     },
     "question/mcq-4b83e5306947286d7edb4daa": {
       "issue": "explback/mcq-4b83e5306947286d7edb4daa",
-      "change": "ecb53bff40ddfa76088afa852bf097c3c2165a2adb85c75392253d7bef48e557"
+      "change": "1fb5a0186c9ebd747c6d0649553ed45e77995f6ab864052f31edcac4df42cba9"
     },
     "question/mcq-4b889e042763375fce9f63c3": {
       "issue": "coordinator/v1132",
@@ -1334893,7 +1334955,7 @@
     },
     "question/mcq-9589275e9e6cc01bc663adb2": {
       "issue": "explback/mcq-9589275e9e6cc01bc663adb2",
-      "change": "30a14a355786ea944d081d6980f1d6c7b18a0b49da4672272bdcc839b442a694"
+      "change": "901e123484691407d65fb78274de9c22cb73da244efb7432808464d5edc87830"
     },
     "question/mcq-959b2f7d4e884127feb5dee5": {
       "issue": "coordinator/v1132",
@@ -1337301,7 +1337363,7 @@
     },
     "question/mcq-ac5dbf93b93126b7b23d4967": {
       "issue": "explback/mcq-ac5dbf93b93126b7b23d4967",
-      "change": "20903b9a5843a9b967d25f5eaa6e910e3c91dc6e1c1f6b2adc85d114498087d5"
+      "change": "eb0416b00e9d21142ff155edf27de948a2970e6cc0e2dcc21791edf3838a2d5c"
     },
     "question/mcq-ac637cbe5f26dc8819470129": {
       "issue": "parked-unchecked-16.12.2026",
@@ -1345893,7 +1345955,7 @@
     },
     "question/mcq-fe149fc5ec253958c3f1c6f3": {
       "issue": "explback/mcq-fe149fc5ec253958c3f1c6f3",
-      "change": "5b64ebbd7094739284385efac8d7b444bace900ed2256dac682ca1236e5eee44"
+      "change": "af2c55c8efffa27b3b56ac9d5724aa1fa79b533b9acfdce40152a7b7fa4660f2"
     },
     "question/mcq-fe286e3590b1475618e15f43": {
       "issue": "explback/mcq-fe286e3590b1475618e15f43",
@@ -1345973,7 +1346035,7 @@
     },
     "question/mcq-ff19c1f7f610de55dfb31dfc": {
       "issue": "coordinator/v1132",
-      "change": "e112d9e38bbb8dd905f6137ed5782dfb355158c43d07209fa578cb606bb251ae"
+      "change": "72f09228ba99d50f4a386135cfa8be5f9cf769108e3347dadf8c24cb137ffa26"
     },
     "question/mcq-ff1bb9a8fb50801f49be7e43": {
       "issue": "explback/mcq-ff1bb9a8fb50801f49be7e43",
@@ -1353149,7 +1353211,7 @@
     },
     "question/mcq-3e26586450f462f149ebe4da": {
       "issue": "explback/mcq-3e26586450f462f149ebe4da",
-      "change": "adc0db5185cd515db24d32950601243b9a09268a1adb39f321c986330bd01278"
+      "change": "95de6783c08e41c65b287f210f162de5e661f272f3f12f91aa629bfda07a725b"
     },
     "question/mcq-44851c0d7817660f8719bc7f": {
       "issue": "explback/mcq-44851c0d7817660f8719bc7f",
