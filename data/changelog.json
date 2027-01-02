@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1155",
+      "date": "2027-01-02",
+      "changes": [
+        "More questions have their full explanations: why each choice is right or wrong, with the dose, the limit and what comes next.",
+        "Sentences in past-exam explanations that could not be understood at the first reading now say plainly which drug, which test or which patient they mean.",
+        "In one more practice question, changed with the last update, the right answer now follows the book; today's guideline stands in its note."
+      ]
+    },
+    {
       "version": "v1154",
       "date": "2027-01-02",
       "changes": [
