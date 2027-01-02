@@ -1492829,6 +1492829,10 @@
     "question/pq-e5a47450e5d5a801": {
       "issue": "labels/pq-e5a47450e5d5a801",
       "change": "2f11ab9a13d3df59278f13dcb85133223aed63115a60768ce81a853017786c50"
+    },
+    "flashcard/ch48-study-15": {
+      "issue": "review/small-0201",
+      "change": "f9d4207b9a564736495e24ce47be12bb1e60e9256cb5c9a769d8f026c767bd02"
     }
   }
 }
