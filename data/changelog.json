@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1152",
+      "date": "2027-01-02",
+      "changes": [
+        "More practice questions have their full explanations back: every box teaches something that an examiner could ask, with the names, numbers and reasons that had been lost.",
+        "Explanations of past-exam questions that had waited for a source or a form rule are in now.",
+        "Units are given as the ward uses them."
+      ]
+    },
+    {
       "version": "v1151",
       "date": "2027-01-02",
       "changes": [
