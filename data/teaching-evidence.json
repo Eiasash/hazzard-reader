@@ -1034408,12 +1034408,6 @@
       "firstSix": "Patients with mechanical aortic valves without",
       "sha256": "735d7d4636c17652dd1f9f6a79d1f64ed70dab9c671f329de3787858c90dd59b"
     },
-    "question/mcq-14024c36301bd94117cfdcb6/option/1@d6f3dc904106ab5cfaf47020cc62f4b0ac7ac09a948b6f04501a7e8e080efb88": {
-      "source": "Hazzard 8e",
-      "locator": "p. 380",
-      "firstSix": "LMWH should be stopped 24 hours",
-      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
-    },
     "question/mcq-14024c36301bd94117cfdcb6/option/3@0ad6c4115de2675afc5070cc585369d47c64f7a55edef90b5df03355449a0e06": {
       "source": "Harrison 22e",
       "locator": "p. 3907",
@@ -1452031,12 +1452025,6 @@
       "firstSix": "Surgery should also be recommended for",
       "sha256": "54e471ef1c7241d9cf0be527209676580c26bd75605238ce88a2a1a0dc37becb"
     },
-    "question/mcq-14024c36301bd94117cfdcb6/option/1@2107312f53568a40d37aef6c09e4e35d5dbefc613be5938f8b9c8516dc12ac40": {
-      "source": "Harrison 22e",
-      "locator": "p. 952",
-      "firstSix": "The last dose of LMWH should",
-      "sha256": "317708e71e87500cf094d06fc6b532b74564c0c7f2246614fcc1f5626c12719b"
-    },
     "question/mcq-14024c36301bd94117cfdcb6/option/1@62ced7a8cc48657c79a46bb2421b8390c5cedffeb5e4b5ef78e43fb04c661466": {
       "source": "Harrison 22e",
       "locator": "p. 2483",
@@ -1454054,6 +1454042,32 @@
       "locator": "PDF p. 3",
       "firstSix": "אם לא חוסנו לפני הטיפול אפשר",
       "sha256": "20f8977fc0d42d4a6a59dc57372c6120b9ab5570ab49477b6e382f0f66e8a54a"
+    },
+    "question/mcq-14024c36301bd94117cfdcb6/option/1@cdc62acd609a3796ce744fab715828cca4da1193a598d1dd5b5b56f34d071fe7": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f",
+      "also": [
+        {
+          "source": "guidelines/ASRA-2018-4th-ed-Horlocker-regional-anesthesia-antithrombotic-therapy-RAPM.pdf",
+          "locator": "PDF p. 4",
+          "firstSix": "Patients at high risk of thromboembolism",
+          "sha256": "2e0c15b01f5c022dffb323431190bedb824f9fd8571f11dd79b0d3711b59e86c"
+        }
+      ]
+    },
+    "question/mcq-14024c36301bd94117cfdcb6/option/1@227febf05ab1f14c5662f1a915f3d992f2ad6d0e54ab982e9586dd7bae5e19ef": {
+      "source": "Hazzard 8e",
+      "locator": "p. 380",
+      "firstSix": "LMWH should be stopped 24 hours",
+      "sha256": "28a1b6e06003b6e35e5d265bfd42c55c387cfcb942479976ec960de991446b6f"
+    },
+    "question/mcq-14024c36301bd94117cfdcb6/option/1@b1780f43d896e23b2b9cf008be3c6b65e5fd15ac75590f1310fe89686c170779": {
+      "source": "Harrison 22e",
+      "locator": "p. 952",
+      "firstSix": "The last dose of LMWH should",
+      "sha256": "8fb033ffea31ee765b8caede4a964f9b748471613308060800b069e32b0ec041"
     }
   },
   "corrections": {
@@ -1458999,7 +1459013,7 @@
     },
     "question/mcq-14024c36301bd94117cfdcb6": {
       "issue": "explback/mcq-14024c36301bd94117cfdcb6",
-      "change": "5818be74afd17ca49fc7b8518d2d823e65c1feaf34f3b3a06a213997d4024257"
+      "change": "1767d6d0c9142936c4341135e6ffa2723aa82170743ac25e9aa3e37f01473438"
     },
     "question/mcq-14048e7f3bac621d08d5fd03": {
       "issue": "explback/mcq-14048e7f3bac621d08d5fd03",
