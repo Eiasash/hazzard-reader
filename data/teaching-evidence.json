@@ -1238598,12 +1238598,6 @@
       "firstSix": "Thirty to fifty percent of older",
       "sha256": "d7e24b63ae53a930c08f57325619f5be3517c2e7afcbc59de5b03f2e2f18d1e8"
     },
-    "question/mcq-9252cca7cc97b33043eb6e5f/option/3@7a2929927cdbaea3c9d76e2457696848bdd45c322ff21f8f09e345cc5980b6b0": {
-      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
-      "locator": "PDF p. 138",
-      "firstSix": "For people with AKI or an",
-      "sha256": "82323f5dafd8e8760def381413a1e28d74f413553d1bc64417be040797334bc9"
-    },
     "question/mcq-94928b22cb885b503819ffb4/opening@34a380b1920f8dfd4026d1dd6a96c757696a7393b11cc6caf1509d831fb2be2f": {
       "source": "Harrison 22e",
       "locator": "p. 1871",
@@ -1253353,12 +1253347,6 @@
       "locator": "p. 2123",
       "firstSix": "Beta-adrenoceptor blocking agents are effective in",
       "sha256": "b0584d52f5cff0e9751d950fd097b8e00cc61f008eb386991ef18a6a048bcad4"
-    },
-    "question/mcq-ff76bcabb8895e106bbaed7b/option/0@4c0fec2741e98bca2cd079b4498638bed5d5f5ac50337eb625baeeffce448a75": {
-      "source": "Harrison 22e",
-      "locator": "p. 3266",
-      "firstSix": "The concentration of magnesium in serum",
-      "sha256": "54210759d4f34cbe5c85482c12e4a43b10db83aaa04b099db166d81e73974d4e"
     },
     "question/mcq-ff76bcabb8895e106bbaed7b/option/0@50ca2715328cca7822bfd0f37a1a0d50e4ffcb0e59539b92a2f8b1007983d31a": {
       "source": "Harrison 22e",
@@ -1315928,6 +1315916,26 @@
       "locator": "p. 708",
       "firstSix": "Two or more symptomatic episodes in",
       "sha256": "02f2efe978f11e5d51aa8fd304c77b8538da797bab9a2dff736cdd393b8a353b"
+    },
+    "question/mcq-ff76bcabb8895e106bbaed7b/option/0@24c5c906e25c154b4bb617d14e0331d2e9a498fa77078c2b0e33679106dfdd4f": {
+      "source": "guidelines/ABIM-2026-January-laboratory-reference-ranges.txt",
+      "locator": "section: Laboratory Test Reference Ranges, January 2026",
+      "firstSix": "Magnesium serum normal range 1.6 2.6",
+      "sha256": "b46ca89798e60ecf5d1cc1145a87fb624f7cace6660c59df75f70c5628f4d8d6"
+    },
+    "question/mcq-9252cca7cc97b33043eb6e5f/option/3@a05bfe6a3f964c28015db8f77bd0c157c8ee49a3bb8f12506a0dfc0f0761f969": {
+      "source": "guidelines/KDIGO-2024-CKD-guideline.pdf",
+      "locator": "PDF p. 138",
+      "firstSix": "For people with AKI or an",
+      "sha256": "82323f5dafd8e8760def381413a1e28d74f413553d1bc64417be040797334bc9",
+      "also": [
+        {
+          "source": "guidelines/IMA-2023-iodinated-contrast-kidney-disease.pdf",
+          "locator": "PDF p. 8",
+          "firstSix": "o מטפורמין ותרופות המשולבות עם מטפורמין",
+          "sha256": "32a3a3ab25898966049cc9eae7e6a942749146ef88a47630c02bd381fb8955c0"
+        }
+      ]
     }
   },
   "corrections": {
@@ -1334493,7 +1334501,7 @@
     },
     "question/mcq-9252cca7cc97b33043eb6e5f": {
       "issue": "explback/mcq-9252cca7cc97b33043eb6e5f",
-      "change": "8815caee41be60a2be2bf5b2e88cdb7731b04a68393b9359791a9eb501e6620a"
+      "change": "437701c8abd65f75aa02abb9b08dce069b4545693410eb6532c086b1446123be"
     },
     "question/mcq-925ab73abc0a22707ef4193c": {
       "issue": "explback/mcq-925ab73abc0a22707ef4193c",
@@ -1346013,7 +1346021,7 @@
     },
     "question/mcq-ff76bcabb8895e106bbaed7b": {
       "issue": "coordinator/v1132",
-      "change": "994931cb9c655042246c3effb09e10b36f56310159f315431d3dd459568b4005"
+      "change": "a8cccb6810142f6524d7accd1a2bb7df93701ff6962565b5d775518cfe121760"
     },
     "question/mcq-ff7b83115dce7c458d1f0ba0": {
       "issue": "explback/mcq-ff7b83115dce7c458d1f0ba0",
