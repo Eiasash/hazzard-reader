@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1162",
+      "date": "2027-01-02",
+      "changes": [
+        "The second look at the practice questions goes on. About NNN explanations now name a condition that was missing: which kind of patient, which kidney function, what to do on dialysis.",
+        "Artificial valves, stroke, adrenal insufficiency, Paget disease, pituitary tumors and low sodium got the most of them.",
+        "The Wells score of the leg is now told in two groups: what the history says and what the leg shows."
+      ]
+    },
+    {
       "version": "v1161",
       "date": "2027-01-02",
       "changes": [
