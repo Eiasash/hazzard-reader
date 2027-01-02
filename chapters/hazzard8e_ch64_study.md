@@ -341,7 +341,7 @@ Neuroinflammation, p-tau staining density, and white-matter rarefaction increase
 Past-exam questions linked to this chapter (2):
 
 - [May 2024 Q63](?chapter=bank&q=mcq-f6a71ecfcb071e0bd0b70bca) — which condition correlates highly with traumatic brain injury; printed page 997.
-- [May 2024 Q66](?chapter=bank&q=mcq-18490c5933b53a866c445587) — which letter-and-step pairing fits the DICE model for behavioral symptoms of dementia; linked to this chapter by the exam's reference list, taught in Chapter 60 (p924, with the DICE table).
+- [May 2024 Q66](?chapter=bank&q=mcq-18490c5933b53a866c445587) — which letter-and-step pairing fits the DICE model for behavioral symptoms of dementia; linked to this chapter by the exam's reference list, taught in <a href="?chapter=60s&amp;focus=full">Behavioral Symptoms of Dementia and Psychoactive Drug Therapy</a> (p924, with the DICE table).
 
 <details class="study-self-check" data-check-key="64s:1"><summary>Which features should be documented when characterizing a TBI (traumatic brain injury)?</summary>
 

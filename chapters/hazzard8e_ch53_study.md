@@ -297,7 +297,7 @@ By the same circular, a temporary order not to bear weight is no reason to withh
 
 The circular also sets inpatient orthopedic rehabilitation at 14 days or more. A shorter stay needs a reason in the record and the discharge letter, based on a full functional assessment<span class="study-source-link"> (section 9.2)</span>.
 
-### Going home: Bedroom and toilet upstairs
+### Going home: bedroom and toilet upstairs
 
 If he lived independently with the bedroom and toilet upstairs, one of **four arrangements** must be ready before he goes home:
 

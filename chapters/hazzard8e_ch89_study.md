@@ -282,7 +282,7 @@ Single agents produce responses in 20% to 30% and combinations in 50% to 70%, la
 **Algorithm — first-line systemic and supportive management of metastatic breast cancer (p. 1403–1404)**
 
 ```flow
-Confirm metastatic recurrence, receptor status, and symptom burden -> add palliative radiation for symptomatic focal lesions and osteoclast inhibition for bone metastases (p. 1403–1404)
+Confirm metastatic recurrence, receptor status, and symptom burden -> Add palliative radiation for symptomatic focal lesions and osteoclast inhibition for bone metastases (p. 1403–1404)
 Hormone receptor-positive and HER2-negative, without rapidly progressive or life-threatening visceral disease [p. 1403]?
 yes: Start initial endocrine therapy (such as an aromatase inhibitor plus a CDK4/6 inhibitor) and monitor for myelosuppression or diarrhea (p. 1403)
 no: Start systemic chemotherapy for visceral crisis, endocrine-refractory disease, or triple-negative tumors. In most patients sequential single agents match combinations with less toxicity. HER2-positive: a taxane with pertuzumab and trastuzumab first (Harrison, 2025)
@@ -351,11 +351,9 @@ Other cytotoxic and HER2-targeted agents<span class="study-source-link"> (Table 
 
 ### Endocrine and cytotoxic drugs in the printed table
 
-Table 89-4<span class="study-source-link"> (p. 1404)</span> lists cisplatin alongside carboplatin as causing only 'mild' nausea and vomiting and omits cisplatin nephrotoxicity.
+Table 89-4<span class="study-source-link"> (p. 1404)</span>, Systemic breast cancer drug toxicities, lists cisplatin alongside carboplatin as causing only 'mild' nausea and vomiting and omits cisplatin nephrotoxicity.
 
 ![Table 89-4, p1404](hazzard8e_ch89_table89-4_p1404.webp)
-
-*Systemic breast cancer drug toxicities (Table 89-4, p1404).*
 
 <p class="section-sources">Sources: <a href="?chapter=89#p1404">Hazzard p. 1404</a> (Table 89-4); Harrison 22e, p. 563 (cyclophosphamide acrolein cystitis and hydration); European Medicines Agency Herceptin (trastuzumab) SmPC; Herceptin (trastuzumab) prescribing information.</p>
 

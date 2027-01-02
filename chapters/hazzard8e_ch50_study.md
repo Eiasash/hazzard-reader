@@ -144,8 +144,8 @@ One metabolic equivalent (MET) equals lying in bed, and 2 METs approximates self
 An energy-based seven-level scale spans from vigorous function to total transfer dependence.
 
 - **Level 1** requires sustained vigorous activity for at least 30 min (more than 4 METs).
-- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1 or more miles (`3.5–4 METs`).
-- **Level 3:** physical activity at a usual pace for at least 15 min like walking 1/2 mile (`2.5–3.5 METs`, limited duration of activity).
+- **Level 2:** sustained physical activity for at least 60 min at a usual pace like walking 1.6 km or more (`3.5–4 METs`).
+- **Level 3:** physical activity at a usual pace for at least 15 min like walking 800 m (`2.5–3.5 METs`, limited duration of activity).
 - **Level 4** covers walking 1 block, often with a cane (`2.0–2.5 METs`).
 - **Level 5:** physical activity limited. May have difficulty walking one block but able to walk across a room. May use assistive device like a cane or a walker (`< 2 METs`).
 - **Level 6** is indoor wheelchair use. The patient transfers independently (`1.5 METs`).
@@ -426,7 +426,7 @@ Difficulty walking 2 km or climbing one flight of stairs doubles 8-year mortalit
 
 A `0.1 m/s` decline over 1 year doubles 5-year mortality. Conversely, a `0.1 m/s` improvement over 1 year lowers 8-year mortality by 40%.
 
-Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="?chapter=50#p746">p. 746</a>] **Studenski and colleagues (JAMA, external).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
+Hazzard reports **13% lower mortality** for each 0.1 m/s faster gait. [<a href="?chapter=50#p746">p. 746</a>] **Studenski and colleagues (2011).** In a pooled analysis of 34,485 community-dwelling older adults, each `0.1 m/s` faster gait was associated with 12% lower mortality (hazard ratio [HR] 0.88).
 
 ### What else poor mobility predicts: disability, hospital stay, dementia
 

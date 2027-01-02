@@ -667,7 +667,7 @@ The social worker forwards the report with a recommendation to the police. Polic
 
 </details>
 
-<details class="study-self-check" data-check-key="48s:15"><summary>What categories of elder mistreatment are defined in Chapter 48?</summary>
+<details class="study-self-check" data-check-key="48s:15"><summary>What categories of elder mistreatment does the book define?</summary>
 
 <strong>Physical, sexual, and psychological abuse, neglect, abandonment, financial exploitation</strong>, and violation of a trusting relationship; multiple types frequently coexist. (<a href="?chapter=48#p719">pp. 719–720</a>)
 
