@@ -1457671,10 +1457671,10 @@
       "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
     },
     "question/mcq-14106973742a6cc5096a4454/trap@56dc4ec5f17ba5ffc25117f1ffd15cefa9130836857676fdbc1125a8cac6e993": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with very severe aortic",
-      "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822",
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 31",
+      "firstSix": "However exercise testing is not always",
+      "sha256": "849de569ff1fcdc5bc1cc55fa203773fdb5bb4228f44be3753c48ee5cecf43b4",
       "also": [
         {
           "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
@@ -1457687,24 +1457687,6 @@
           "locator": "p. 1152",
           "firstSix": "Asymptomatic patients with severe aortic stenosis",
           "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1152",
-          "firstSix": "Asymptomatic patients with severe aortic stenosis",
-          "sha256": "398a18d681c8396678415b8235f43e2bf9f6218226be1577ee310f96868e4ccb"
-        },
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1152",
-          "firstSix": "Asymptomatic patients with severe aortic stenosis",
-          "sha256": "c82ba52aebfd652df90052ddabf3216866e278db725f0e661a8652ea4f6c2b0e"
-        },
-        {
-          "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-          "locator": "PDF p. 36",
-          "firstSix": "Markedly elevated BNP/NT-proBNP levels more than",
-          "sha256": "67e1d89456845015e7bb55af652c45896d9d439b1c3593060fb0f89eb57ede91"
         }
       ]
     },
@@ -1457714,12 +1457696,6 @@
       "firstSix": "LVEF 55 without another cause.14 354",
       "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3",
       "also": [
-        {
-          "source": "Hazzard 8e",
-          "locator": "p. 1152",
-          "firstSix": "Asymptomatic patients with severe aortic stenosis",
-          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
-        },
         {
           "source": "Hazzard 8e",
           "locator": "p. 1152",
