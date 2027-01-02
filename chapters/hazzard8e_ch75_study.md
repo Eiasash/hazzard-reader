@@ -97,7 +97,7 @@ With symptoms this valve, a low-flow, low-gradient severe stenosis, is replaced 
 
 **Consider it early**, at low surgical risk:
 
-- when his blood pressure falls or he tires early on an exercise test. **Now** the fall counts when it lasts and is more than 20 mm Hg<span class="study-source-link"> (European guideline, 2025)</span>.
+- when he tires early on an exercise test, or his blood pressure falls on it (**now** by more than 20 mm Hg, and it stays down<span class="study-source-link">; European guideline, 2025</span>)
 - when the velocity is 5 m/s or more
 - when BNP is repeatedly more than 3 times normal
 - or when the stenosis grows fast. The usual pace is 0.3 m/s and 0.1 cm² a year.

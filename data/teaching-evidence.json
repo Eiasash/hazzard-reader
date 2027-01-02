@@ -1457682,12 +1457682,6 @@
         }
       ]
     },
-    "study/75s/sentence/4fbaa450e9f996c93fc0@4fbaa450e9f996c93fc05f6040a19ed4bfb187aba424004f102d35e2add8a04e": {
-      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
-      "locator": "PDF p. 36",
-      "firstSix": "LVEF 55 without another cause.14 354",
-      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3"
-    },
     "study/2s/sentence/5194d4664ec39e04836e@5194d4664ec39e04836e69c9866785adfe70b355fd2ce5a87e782110f021860e": {
       "source": "law/shnaton-2024.pdf",
       "locator": "PDF p. 270",
@@ -1457711,12 +1457705,6 @@
       "locator": "p. 1152",
       "firstSix": "Asymptomatic patients with very severe aortic",
       "sha256": "083f7913060e90f7de0214c93932a93a4f280f690ebd54844d9994d10b445822"
-    },
-    "study/75s/sentence/9f8bba4768b4077e389e@9f8bba4768b4077e389e541e3c7ffd44baacc5505150e9f243af630b0f42f8f1": {
-      "source": "Hazzard 8e",
-      "locator": "p. 1152",
-      "firstSix": "Asymptomatic patients with severe aortic stenosis",
-      "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
     },
     "study/4s/row/1119f5556b30c3b908ab@e3ead60c87a2288359fe816c003474a949ebbc2a3642d02bd1397d96f222e97e": {
       "source": "Hazzard 8e",
@@ -1457749,6 +1457737,20 @@
       "locator": "p. 174",
       "firstSix": "When used the criteria significantly improved",
       "sha256": "571e0acb00ab02a20b08c8f035809b0af3464ab9db4174e644e5826800fbffb0"
+    },
+    "study/75s/sentence/808730548fc6d48fec8a@808730548fc6d48fec8ae9292d0f12574e008e054a568c818f3cbb37a468a364": {
+      "source": "guidelines/ESC-EACTS-2025-valvular-heart-disease-guideline-Praz-EurHeartJ-46-4635.pdf",
+      "locator": "PDF p. 36",
+      "firstSix": "LVEF 55 without another cause.14 354",
+      "sha256": "d974e70f10ad0ed890687b9a71f773ed317633bab1886961d1418f38b183e6d3",
+      "also": [
+        {
+          "source": "Hazzard 8e",
+          "locator": "p. 1152",
+          "firstSix": "Asymptomatic patients with severe aortic stenosis",
+          "sha256": "4e8ec277b91a6b817c187aaeeb819c38640bf66d8c64ac07991aec3d10ab4f6e"
+        }
+      ]
     }
   },
   "corrections": {
@@ -1494282,7 +1494284,7 @@
     },
     "study/75s": {
       "issue": "coordinator/v1132",
-      "change": "f5841a54a1a897bc2ab3f2d12d42624bdf470afa96deaa221bf701779bfa36e4"
+      "change": "cebd4271419c569b49b102755e00592668e67f527a5fea89e9f3a7b9040ed50e"
     },
     "study/76s": {
       "issue": "coordinator/v1133",
