@@ -2,6 +2,15 @@
   "schema": 1,
   "releases": [
     {
+      "version": "v1165",
+      "date": "2027-01-02",
+      "changes": [
+        "About 340 explanations now name a condition that was missing (which kidney function, which kind of patient, what to do next) or the source of an earlier correction. With these every practice question has been read a second time with the books open.",
+        "Where Hazzard and another source give different limits, both stand there by name, for example the ejection fraction at which a leaking mitral valve is operated on.",
+        "Practice questions: five cases now say what closes a second answer (groin pain, a wrist deposit on dialysis, iron tablets, burning pain of the vulva, scoring a wheelchair). They come up as new."
+      ]
+    },
+    {
       "version": "v1164",
       "date": "2027-01-02",
       "changes": [
